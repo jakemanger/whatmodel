@@ -6,7 +6,7 @@
 
 Sber · released 2026-07 · 0.22B params · mit
 
-**score 42.1** ±7.0 · #135 of 163 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 41.5** ±7.0 · #137 of 165 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -22,8 +22,8 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/ai-sage/GigaAM-Multilingual/blob/2f8a57144e6ec3adfd32fe0484d9ea9913305bc8/README.md">Common Voice English WER (version…</a>   26.0%  ●···█·█····█ beats 0/3    avg 20%        62%  typical
-<a href="https://huggingface.co/ai-sage/GigaAM-Multilingual/blob/2f8a57144e6ec3adfd32fe0484d9ea9913305bc8/README.md">FLEURS English test WER (maker)</a>      12.2%  ▁··▁▁●▁▂▃█▂▁ beats 5/64   avg 6.6%       19%  blunt
+<a href="https://huggingface.co/ai-sage/GigaAM-Multilingual/blob/2f8a57144e6ec3adfd32fe0484d9ea9913305bc8/README.md">Common Voice English WER (version…</a>   26.0%  ●···█·█····█ beats 0/3    avg 19%        61%  typical
+<a href="https://huggingface.co/ai-sage/GigaAM-Multilingual/blob/2f8a57144e6ec3adfd32fe0484d9ea9913305bc8/README.md">FLEURS English test WER (maker)</a>      12.2%  ▁··▁▁●▁▂▃█▂▁ beats 5/66   avg 6.5%       20%  blunt
 </pre>
 
 </details>
@@ -36,7 +36,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="card3-ai-sage-gigaam-multilingual"></a><a href="https://huggingface.co/ai-sage/GigaAM-Multilingual/blob/2f8a57144e6ec3adfd32fe0484d9ea9913305bc8/README.md">ai-sage/GigaAM-Multilingual model card …</a>        2   81% ▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                       19% ▇▇
-weighted average                                   = 42.1
+weighted average                                   = 41.5
 </pre>
 
 <sub>Licences: ai-sage/GigaAM-Multilingual model card ([MIT](https://opensource.org/licenses/MIT))</sub>

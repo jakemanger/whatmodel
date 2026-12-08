@@ -6,7 +6,7 @@
 
 IBM · released 2025-10 · 1.46B params · apache-2.0
 
-**score 41.6** ±0.8 · #548 of 746 · from 29 benchmark results across 2 sources
+**score 41.6** ±0.8 · #553 of 751 · from 29 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▃●█▄▅▆▃▃▃▁   #266 of 322*    1.9%      1
+agent tasks     ▁▁▂●█▄▅▆▃▃▃▁   #270 of 326*    1.9%      1
 coding          █··········●        #1 of 4     25%      7
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄    #252 of 410    6.2%      3
-math            ▁▁▃●█▆▅█▄▁▁▁    #344 of 440     30%      7
+math            ▁▁▃●█▆▅█▄▂▁▁    #354 of 449     30%      7
 </pre>
 
-<details><summary>agent tasks · #266 of 322 · 1.9% of its score</summary>
+<details><summary>agent tasks · #270 of 326 · 1.9% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall.
 
@@ -63,7 +63,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #344 of 440 · 30% of its score</summary>
+<details><summary>math · #354 of 449 · 30% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall. Trails [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md) here, though they rank lower overall.
 
@@ -72,9 +72,9 @@ test                                result  vs the others in its run  difficulty
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">GSM8K</a>                                69.6%  █····▄●▄···█ beats 3/6    very easy · avg 87%     15%  sharp · at its level · several runs
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">DeepMind Mathematics (maker)</a>         35.0%  ▅····●·█▃▃·▅ beats 3/10   medium · avg 51%       3.9%  at its level
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">Minerva MATH (maker)</a>                 49.4%  ▁·▃▁▁▂▁█●▁▃▃ beats 20/27  medium · avg 60%       3.0%  at its level
-<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">GSM-Symbolic (maker)</a>                 65.7%  ▃▃····●·▅▅█▃ beats 2/10   easy · avg 79%         2.7%  at its level
-<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MGSM, 5 languages (en, es, fr, ja…</a>   27.5%  █·●▄██···█·▄ beats 2/10   medium · avg 47%       2.1%  at its level
-<a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">AIME 2025</a>                             1.0%  ▄●··▄···▄··█ beats 1/6    hard · avg 31%         1.8%  sharp · noisy
+<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">GSM-Symbolic (maker)</a>                 65.7%  ▃▃····●·▅▅█▃ beats 2/10   easy · avg 79%         2.6%  at its level
+<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MGSM, 5 languages (en, es, fr, ja…</a>   27.5%  █·●▄██···█·▄ beats 2/10   medium · avg 47%       2.0%  at its level
+<a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">AIME 2025</a>                             1.0%  ▄●··▄···▄··█ beats 1/6    hard · avg 31%         1.9%  sharp · noisy
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">MATH-500</a>                             47.2%  ▄··█●·▄···▄▄ beats 3/6    easy · avg 78%         1.6%  at its level · noisy
 </pre>
 
@@ -87,7 +87,7 @@ test                               result  vs the others in its run   difficulty
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">BIG-Bench Hard (maker)</a>              59.7%  ▁▁▁▁▂▄▅●█▃▃▁ beats 86/155  easy · avg 76%      7.8%  sharp · at its level
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">GPQA (subset unspecified) (maker)</a>   29.7%  ▂▁▂▂●▃▆▃▅█▃▃ beats 19/106  hard · avg 37%      7.2%  sharp · too hard for it
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MMLU (maker)</a>                        59.7%  ▁▁▁▁▁▂▂▅●█▆▄ beats 85/215  easy · avg 75%      6.6%  at its level
-<a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">MMLU-Pro</a>                            27.6%  █···█·●█·███ beats 2/6     medium · avg 47%    5.9%  several runs
+<a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">MMLU-Pro</a>                            27.6%  █···█·●█·███ beats 2/6     medium · avg 47%    6.0%  several runs
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">INCLUDE (maker)</a>                     43.4%  ▂····●▂▄▄▄█▄ beats 4/36    medium · avg 52%    2.9%  typical
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MMMLU (maker)</a>                       49.4%  ▂▁▁▂▃●▄▄▅██▃ beats 10/46   medium · avg 57%    2.4%  at its level
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">GPQA Diamond</a>                        24.3%  ●··········█ beats 0/5     hard · avg 41%      2.1%  sharp · too hard for it · noisy

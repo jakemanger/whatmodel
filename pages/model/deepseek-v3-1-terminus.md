@@ -6,7 +6,7 @@
 
 DeepSeek · released 2025-09 · 671B params (37B active) · mit
 
-**score 65.2** ±1.3 · #140 of 746 · from 11 benchmark results across 2 sources
+**score 65.2** ±1.3 · #145 of 751 · from 11 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,28 +16,28 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▃▆█▄●▆▃▃▃▁    #144 of 322     31%      5
-coding          ▁▁▁▃▅▆█▇●▃▃▁    #117 of 478     44%      4
-chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #103 of 410*     15%      1
+agent tasks     ▁▁▂▆█▄●▆▃▃▃▁    #148 of 326     31%      5
+coding          ▁▁▁▃▅▆█▇●▃▃▁    #121 of 482     44%      4
+chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #103 of 410*     14%      1
 web search      █········█·●       #1 of 3*     11%      2
 </pre>
 
-<details><summary>agent tasks · #144 of 322 · 31% of its score</summary>
+<details><summary>agent tasks · #148 of 326 · 31% of its score</summary>
 
 Beats [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus/blob/19510d6dc61f79dbd925bd51ee8a9081c509a4b6/README.md">SWE-bench Verified (maker)</a>           68.4%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 75/140  hard · avg 24%          10%  sharp · at its level · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus/blob/19510d6dc61f79dbd925bd51ee8a9081c509a4b6/README.md">SWE-bench Multilingual (maker)</a>       57.8%  ▁··▂▂▃●█▃▂▁▁ beats 21/69   hard · avg 23%         6.5%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus/blob/19510d6dc61f79dbd925bd51ee8a9081c509a4b6/README.md">SWE-bench Multilingual (maker)</a>       57.8%  ▁··▂▂▃●█▃▂▁▁ beats 21/69   hard · avg 23%         6.6%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus/blob/19510d6dc61f79dbd925bd51ee8a9081c509a4b6/README.md">BrowseComp-ZH (maker)</a>                45.0%  ▁▁▁▁▁▃·▁●▅▄█ beats 10/23   hard · avg 18%         6.4%  at its level · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus/blob/19510d6dc61f79dbd925bd51ee8a9081c509a4b6/README.md">BrowseComp (maker)</a>                   38.5%  ▁·▃▁▁▂●▄█▃▂▄ beats 12/48   hard · avg 16%         4.5%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus/blob/19510d6dc61f79dbd925bd51ee8a9081c509a4b6/README.md">BrowseComp (maker)</a>                   38.5%  ▁·▃▁▁●▇█▃▄▃▄ beats 12/50   hard · avg 16%         4.6%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus/blob/19510d6dc61f79dbd925bd51ee8a9081c509a4b6/README.md">Terminal-Bench (pre-2.0 release) …</a>   36.7%  ▃·▃···▃▃▅·●█ beats 6/10    very hard · avg 15%    3.8%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>coding · #117 of 478 · 44% of its score</summary>
+<details><summary>coding · #121 of 482 · 44% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [Grok 4.3](grok-4-3.md), [Muse Glimmer 30B](muse-glimmer-30b.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Nemotron Cascade 2 30B-A3B](nemotron-cascade-2-30b-a3b.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank lower overall.
 
@@ -45,19 +45,19 @@ Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [Grok 4.3](grok-4-3.md), [Muse
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus/blob/19510d6dc61f79dbd925bd51ee8a9081c509a4b6/README.md">Aider polyglot (225 exercises, tw…</a>   76.1%  ▂▁▁▃▆▃▄▆█▃●▂ beats 63/71   very hard · avg 13%     23%  sharp · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus/blob/19510d6dc61f79dbd925bd51ee8a9081c509a4b6/README.md">SWE-bench Verified (maker)</a>           68.4%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 75/140  hard · avg 24%          10%  sharp · at its level · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus/blob/19510d6dc61f79dbd925bd51ee8a9081c509a4b6/README.md">SWE-bench Multilingual (maker)</a>       57.8%  ▁··▂▂▃●█▃▂▁▁ beats 21/69   hard · avg 23%         6.5%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus/blob/19510d6dc61f79dbd925bd51ee8a9081c509a4b6/README.md">SWE-bench Multilingual (maker)</a>       57.8%  ▁··▂▂▃●█▃▂▁▁ beats 21/69   hard · avg 23%         6.6%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus/blob/19510d6dc61f79dbd925bd51ee8a9081c509a4b6/README.md">LiveCodeBench (version unspecifie…</a>   74.9%  ▁···▁▁▁█▇▃●▁ beats 34/38   medium · avg 43%       5.0%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #103 of 410 · 15% of its score</summary>
+<details><summary>chat &amp; writing · #103 of 410 · 14% of its score</summary>
 
 Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling Small (266B-A12B)](inkling-small.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Kimi K2 Instruct (0905)](kimi-k2-0905.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1416.3  ▁▁▁▂▃▃▃▆▆●█▃ beats 270/394  avg 1264       15%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1416.3  ▁▁▁▂▃▃▃▆▆●█▃ beats 270/394  avg 1264       14%  blunt
 </pre>
 
 </details>
@@ -67,7 +67,7 @@ test            result  vs the others in its run    difficulty  counts  why
 <pre>
 test                   result  vs the others in its run  difficulty      counts  why
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus/blob/19510d6dc61f79dbd925bd51ee8a9081c509a4b6/README.md">BrowseComp-ZH (maker)</a>   45.0%  ▁▁▁▁▁▃·▁●▅▄█ beats 10/23  hard · avg 18%    6.4%  at its level · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus/blob/19510d6dc61f79dbd925bd51ee8a9081c509a4b6/README.md">BrowseComp (maker)</a>      38.5%  ▁·▃▁▁▂●▄█▃▂▄ beats 12/48  hard · avg 16%    4.5%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus/blob/19510d6dc61f79dbd925bd51ee8a9081c509a4b6/README.md">BrowseComp (maker)</a>      38.5%  ▁·▃▁▁●▇█▃▄▃▄ beats 12/50  hard · avg 16%    4.6%  at its level · small run
 </pre>
 
 </details>
@@ -76,8 +76,8 @@ test                   result  vs the others in its run  difficulty      counts 
 
 <pre>
 test                          result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus/blob/19510d6dc61f79dbd925bd51ee8a9081c509a4b6/README.md">GPQA Diamond (maker)</a>           80.7%  ▁▁▁▁▂▃▅▆▇●█▂ beats 207/336  hard · avg 43%           14%  sharp · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus/blob/19510d6dc61f79dbd925bd51ee8a9081c509a4b6/README.md">Humanity's Last Exam (maker)</a>   21.7%  ▁▁▁▄▆▇●█▆▁▂▁ beats 55/115   very hard · avg 4.8%    6.6%  small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus/blob/19510d6dc61f79dbd925bd51ee8a9081c509a4b6/README.md">GPQA Diamond (maker)</a>           80.7%  ▁▁▁▁▂▃▅▆▇●█▂ beats 207/346  hard · avg 43%           14%  sharp · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus/blob/19510d6dc61f79dbd925bd51ee8a9081c509a4b6/README.md">Humanity's Last Exam (maker)</a>   21.7%  ▁▁▁▄▆▇●█▆▂▂▁ beats 55/117   very hard · avg 4.7%    6.9%  small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus/blob/19510d6dc61f79dbd925bd51ee8a9081c509a4b6/README.md">MMLU-Pro (maker)</a>               85.0%  ▁▁·▁▁▁▃▂▄▅●▁ beats 171/189  medium · avg 59%        6.1%  small run
 </pre>
 
@@ -90,7 +90,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="card-deepseek-ai-deepseek-v3-1-terminus"></a><a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus/blob/19510d6dc61f79dbd925bd51ee8a9081c509a4b6/README.md">DeepSeek-V3.1-Terminus model card (subm…</a>       10   85% ▇▇▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   15% ▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   14% ▇▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 65.2
 </pre>

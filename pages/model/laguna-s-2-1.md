@@ -6,7 +6,7 @@
 
 Poolside · released 2026-07 · 118B params (8B active) · openmdw-1.1
 
-**score 70.9** ±3.8 · #82 of 983 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 70.8** ±3.7 · #84 of 984 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,8 +26,8 @@ coding       ▁▁▁▃▅▆█▇▆●▄▁   #71 of 496*     94%      2
 test                            result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/poolside/Laguna-S-2.1/blob/0f573140834b11cfac0c2af97a101a7a69a13e22/README.md#benchmark-results">SWE-bench Multilingual (maker)</a>   78.5%  ▁··▂▂▃▆█●▂▁▁ beats 56/69  hard · avg 29%           69%  small run
 <a href="https://huggingface.co/poolside/Laguna-S-2.1/blob/0f573140834b11cfac0c2af97a101a7a69a13e22/README.md#benchmark-results">SWE-bench Pro (maker)</a>            59.4%  ▄▂▂▂▄▂▆●·▂·▂ beats 13/16  hard · avg 31%           25%  blunt · at its level · small run
-<a href="https://huggingface.co/poolside/Laguna-S-2.1/blob/0f573140834b11cfac0c2af97a101a7a69a13e22/README.md#benchmark-results">Terminal-Bench 2.1 (maker)</a>       70.2%  ▁·▁·▁▁▄▃▅●▆█ beats 39/68  very hard · avg 7.8%       —  not counted yet: no other model in the …
-<a href="https://huggingface.co/poolside/Laguna-S-2.1/blob/0f573140834b11cfac0c2af97a101a7a69a13e22/README.md#benchmark-results">Toolathlon-Verified (maker)</a>      49.7%  ▂·▂▂▅●···▃██ beats 6/19   hard · avg 24%             —  not counted yet: no other model in the …
+<a href="https://huggingface.co/poolside/Laguna-S-2.1/blob/0f573140834b11cfac0c2af97a101a7a69a13e22/README.md#benchmark-results">Terminal-Bench 2.1 (maker)</a>       70.2%  ▁·▁·▁▁▄▃▅●▆█ beats 39/69  very hard · avg 7.8%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/poolside/Laguna-S-2.1/blob/0f573140834b11cfac0c2af97a101a7a69a13e22/README.md#benchmark-results">Toolathlon-Verified (maker)</a>      49.7%  ▁·▁▁▄●···▃█▇ beats 6/20   hard · avg 24%             —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -52,7 +52,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="first-party-poolside-scores"></a><a href="https://huggingface.co/poolside/Laguna-S-2.1/blob/0f573140834b11cfac0c2af97a101a7a69a13e22/README.md#benchmark-results">Poolside vendor-reported benchmark scor…</a>        2   94% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        6% ▇
-weighted average                                   = 70.9
+weighted average                                   = 70.8
 </pre>
 
 <details><summary>Not counted (2)</summary>

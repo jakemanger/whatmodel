@@ -6,7 +6,7 @@
 
 Microsoft · released 2024-06 · 3.82B params · mit
 
-**score 45.4** ±0.9 · #471 of 746 · from 7 benchmark results across 3 sources
+**score 45.4** ±0.9 · #476 of 751 · from 7 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅●█▇▆▃▃▁   #338 of 478*     23%      1
-chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄   #370 of 410*    7.2%      1
-math            ▁▁▃●█▆▅█▄▁▁▁   #389 of 440*     22%      2
+coding          ▁▁▁▃▅●█▇▆▃▃▁   #342 of 482*     23%      1
+chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄   #370 of 410*    6.9%      1
+math            ▁▁▃●█▆▅█▄▂▁▁   #398 of 449*     22%      2
 </pre>
 
-<details><summary>coding · #338 of 478 · 23% of its score</summary>
+<details><summary>coding · #342 of 482 · 23% of its score</summary>
 
 Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507](qwen3-4b-instruct-2507.md), [Qwen3-VL 8B Instruct](qwen3-vl-8b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Llama 3.2 11B Vision Instruct](llama-3-2-11b-vision.md) here, though they rank lower overall.
 
@@ -32,25 +32,25 @@ test                               result  vs the others in its run  difficulty 
 
 </details>
 
-<details><summary>chat &amp; writing · #370 of 410 · 7.2% of its score</summary>
+<details><summary>chat &amp; writing · #370 of 410 · 6.9% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1143.2  ▁▁▁●▃▃▃▆▆▇█▃ beats 35/394  avg 1264      7.2%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1143.2  ▁▁▁●▃▃▃▆▆▇█▃ beats 35/394  avg 1264      6.9%  blunt
 </pre>
 
 </details>
 
-<details><summary>math · #389 of 440 · 22% of its score</summary>
+<details><summary>math · #398 of 449 · 22% of its score</summary>
 
 Beats [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md), [OPT-1.3B](opt-1-3b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/gsm.summary.json">GSM8K (ZeroEval, zero-shot)</a>          75.5%  ▁▄·▁●█▅▅▅███ beats 6/43   very easy · avg 88%     15%  sharp
-<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/math-l5.summary.json">MATH Level 5 (ZeroEval, 721 probl…</a>   16.2%  ▁▁▁●█▂▇▇▄··▂ beats 4/38   hard · avg 32%         6.9%  sharp
+<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/math-l5.summary.json">MATH Level 5 (ZeroEval, 721 probl…</a>   16.2%  ▁▁▁●█▂▇▇▄··▂ beats 4/38   hard · avg 32%         7.0%  sharp
 </pre>
 
 </details>

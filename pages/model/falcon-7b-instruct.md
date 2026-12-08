@@ -6,7 +6,7 @@
 
 TII · released 2023-04 · 7.22B params · apache-2.0
 
-**score 25.5** ±2.2 · #698 of 746 · from 11 benchmark results across 7 sources
+**score 25.5** ±2.2 · #703 of 751 · from 11 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

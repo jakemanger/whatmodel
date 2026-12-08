@@ -6,7 +6,7 @@
 
 Zhipu AI (THUDM) · released 2023-10 · 6.24B params · chatglm3-6b-license
 
-**score 29.7** ±2.1 · #675 of 746 · from 4 benchmark results across 4 sources
+**score 29.7** ±2.1 · #680 of 751 · from 4 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●▆█▄▅▆▃▃▃▁   #304 of 322*     11%      1
+agent tasks     ▁▁●▆█▄▅▆▃▃▃▁   #308 of 326*     11%      1
 chat &amp; writing  ▁▁●▄▆▄▆█▇▇█▄   #402 of 410*     80%      2
 </pre>
 
-<details><summary>agent tasks · #304 of 322 · 11% of its score</summary>
+<details><summary>agent tasks · #308 of 326 · 11% of its score</summary>
 
 Beats [GLM-4 9B Chat](glm-4-9b-chat.md), [DBRX Instruct](dbrx-instruct.md), [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank lower overall.
 
@@ -47,7 +47,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   56.0%  ▃▁▁▁▁▁▁▁●█▅▁ beats 79/276  medium · avg 72%    7.0%  noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   56.0%  ▃▁▁▁▁▁▁▁●█▅▁ beats 79/276  medium · avg 72%    7.1%  noisy
 </pre>
 
 </details>

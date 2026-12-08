@@ -6,7 +6,7 @@
 
 Open Thoughts · released 2025-05 · 7.62B params · apache-2.0
 
-**score 50.0** ±0.9 · #376 of 746 · from 17 benchmark results across 3 sources
+**score 50.1** ±0.9 · #376 of 751 · from 17 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅▆●▇▆▃▃▁    #276 of 478     10%      3
+coding          ▁▁▁▃▅▆●▇▆▃▃▁    #280 of 482     10%      3
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #353 of 410*    5.4%      2
-math            ▁▁▃▅█▆●█▄▁▁▁    #178 of 440     36%      4
+math            ▁▁▃▅█▆●█▄▂▁▁    #187 of 449     37%      4
 </pre>
 
-<details><summary>coding · #276 of 478 · 10% of its score</summary>
+<details><summary>coding · #280 of 482 · 10% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [Phi-3 Medium 128K Instruct](phi-3-medium-128k-instruct.md), [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank lower overall.
 
@@ -46,14 +46,14 @@ test                              result  vs the others in its run  difficulty  
 
 </details>
 
-<details><summary>math · #178 of 440 · 36% of its score</summary>
+<details><summary>math · #187 of 449 · 37% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall.
 
 <pre>
 test                         result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2512.13961v2">AIME 2025</a>                     57.2%  ▄··▄····●▄▄▄ beats 2/6    medium · avg 51%        13%  sharp · at its level
-<a href="https://arxiv.org/html/2512.13961v2">AIME 2024</a>                     67.7%  ▄·····▄··●██ beats 2/6    medium · avg 59%        10%  sharp · at its level
+<a href="https://arxiv.org/html/2512.13961v2">AIME 2024</a>                     67.7%  ▄·····▄··●██ beats 2/6    medium · avg 59%        11%  sharp · at its level
 <a href="https://huggingface.co/allenai/Olmo-3-7B-Think/blob/d97e442d7cc678210054dbcc9b440894d62c89a4/README.md">MATH (subset unspecified)</a>     94.5%  ▃·····▃···●█ beats 3/6    very easy · avg 91%    8.2%  typical
 <a href="https://huggingface.co/allenai/Olmo-3-7B-Think/blob/d97e442d7cc678210054dbcc9b440894d62c89a4/README.md">OMEGA (math generalisation)</a>   38.4%  ▄······█●▄·█ beats 3/6    hard · avg 32%         5.1%  at its level
 </pre>
@@ -86,7 +86,7 @@ source                              results  share of the score
 <a name="card2-allenai-olmo-3-7b-think"></a><a href="https://huggingface.co/allenai/Olmo-3-7B-Think/blob/d97e442d7cc678210054dbcc9b440894d62c89a4/README.md">allenai/Olmo-3-7B-Think model card</a>        2   13% ▇▇
 <a name="bridge-medical-leaderboard"></a><a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE Medical Leaderboard</a>                1    5% ▇
 prior: pull toward the middle                  0% ▇
-weighted average                             = 50.0
+weighted average                             = 50.1
 </pre>
 
 <sub>Licences: Olmo 3 ([CC BY 4.0](../../licenses/report-2512.13961v2.txt)) · allenai/Olmo-3-7B-Think model card ([Apache-2.0](../../licenses/allenai--Olmo-3-7B-Think.txt)) · BRIDGE Medical Leaderboard ([MIT](../../licenses/bridge-medical-leaderboard-MIT.txt))</sub>

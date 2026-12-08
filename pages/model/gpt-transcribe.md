@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-07 · proprietary
 
-**score 63.9** ±4.1 · #11 of 163 · from 3 benchmark results across 2 sources
+**score 63.7** ±4.0 · #13 of 165 · from 3 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -22,9 +22,9 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench · batch canonical …</a>   89.3%  ▄···▄··▄▄●·█ beats 4/6    easy · avg 77%     39%  typical
-<a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench · batch WER (300 E…</a>    6.1%  ▄·▄·▄·●█···▄ beats 3/6    avg 12%            32%  typical
-<a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   16.7%  ▂▂···▃▂▅█▃●▂ beats 15/16  avg 32%            22%  blunt
+<a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench · batch canonical …</a>   89.3%  ▄···▄··▄▄●·█ beats 4/6    easy · avg 77%     38%  typical
+<a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench · batch WER (300 E…</a>    6.1%  ▄·▄·▄·●█···▄ beats 3/6    avg 12%            31%  typical
+<a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   16.7%  ▂▂···▃▂▅█▃●▃ beats 16/18  avg 31%            25%  blunt
 </pre>
 
 </details>
@@ -35,10 +35,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                             results  share of the score
-<a name="speech-stt-voicecodebench-report"></a><a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench</a>                           2   71% ▇▇▇▇▇▇▇▇▇
-<a name="speech-stt-danish-asr-ryeai-mit"></a><a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish Speech-to-Text Leaderboard</a>        1   22% ▇▇▇
-prior: pull toward the middle                 7% ▇
-weighted average                            = 63.9
+<a name="speech-stt-voicecodebench-report"></a><a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench</a>                           2   69% ▇▇▇▇▇▇▇▇
+<a name="speech-stt-danish-asr-ryeai-mit"></a><a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish Speech-to-Text Leaderboard</a>        1   25% ▇▇▇
+prior: pull toward the middle                 6% ▇
+weighted average                            = 63.7
 </pre>
 
 <sub>Licences: VoiceCodeBench ([CC BY 4.0](../../licenses/speech-stt-voicecodebench-report.txt)) · Danish Speech-to-Text Leaderboard ([MIT](https://github.com/Rye-A1/danish-asr-leaderboard/blob/f4a0ddc2d6703c43130788507a89231a44f32d1d/LICENSE))</sub>

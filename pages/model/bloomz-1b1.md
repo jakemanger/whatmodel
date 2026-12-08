@@ -33,7 +33,7 @@ test               result  vs the others in its run  difficulty        counts  w
 <pre>
 test                      result  vs the others in its run  difficulty        counts  why
 <a href="https://aclanthology.org/2023.acl-long.891.pdf">WinoGrande (maker)</a>         51.1%  █··▁●·▁··▁·▃ beats 8/12   medium · avg 68%     12%  too hard for it · noisy
-<a href="https://aclanthology.org/2023.acl-long.891.pdf">COPA (maker)</a>               58.0%  ▃··█●▃▃▅·▃▃▃ beats 5/12   easy · avg 91%      8.8%  at its level · noisy
+<a href="https://aclanthology.org/2023.acl-long.891.pdf">COPA (maker)</a>               58.0%  ▃··█●▃▃▅·▃▃▃ beats 5/12   easy · avg 91%      8.7%  at its level · noisy
 <a href="https://aclanthology.org/2023.acl-long.891.pdf">Story Cloze Test (maker)</a>   59.0%  █·▂··●··▂▂▂▃ beats 7/12   easy · avg 88%      2.1%  blunt · at its level · noisy
 <a href="https://aclanthology.org/2023.emnlp-main.760.pdf">IndoMMLU (zero-shot)</a>       22.4%  ●▃▅··▃···▃▃█ beats 0/10   hard · avg 37%      1.5%  blunt · too hard for it · noisy
 </pre>
@@ -47,7 +47,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="acl-2023-acl-long-891"></a><a href="https://aclanthology.org/2023.acl-long.891.pdf">Crosslingual Generalization through Mul…</a>        4   94% ▇▇▇▇▇▇▇▇▇▇▇
-<a name="acl-2023-emnlp-main-760"></a><a href="https://aclanthology.org/2023.emnlp-main.760.pdf">Large Language Models Only Pass Primary…</a>        1    2% ▇
+<a name="acl-2023-emnlp-main-760"></a><a href="https://aclanthology.org/2023.emnlp-main.760.pdf">Large Language Models Only Pass Primary…</a>        1    1% ▇
 prior: pull toward the middle                        5% ▇
 weighted average                                   = 17.9
 </pre>

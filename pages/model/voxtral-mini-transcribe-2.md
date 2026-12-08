@@ -6,7 +6,7 @@
 
 Mistral · released 2026-02 · proprietary
 
-**score 59.3** ±2.8 · #38 of 163 · from 6 benchmark results across 3 sources
+**score 59.1** ±2.8 · #40 of 165 · from 6 benchmark results across 3 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -37,7 +37,7 @@ Trails [Omnilingual ASR CTC 1B v2](omniasr-ctc-1b-v2.md), [Omnilingual ASR CTC 7
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2602.11298v1">Voxtral report · Common Voice 12-…</a>    8.1%  █··█·······● beats 2/2    avg 18%        17%  small run
+<a href="https://arxiv.org/html/2602.11298v1">Voxtral report · Common Voice 12-…</a>    8.1%  █··█·······● beats 2/2    avg 17%        17%  small run
 <a href="https://arxiv.org/html/2602.11298v1">Voxtral report · FLEURS 13-langua…</a>    5.9%  █·█········● beats 2/2    avg 11%        16%  small run
 </pre>
 
@@ -49,7 +49,7 @@ test                                result  vs the others in its run  difficulty
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/939431c9206d1e7676347a95d13317f9a3226181/results/voxtral-mini-2602.json">Dutch ASR Leaderboard · average W…</a>    8.2%  ▄··▄█···●··▄ beats 5/6    avg 16%        20%  typical
 <a href="https://arxiv.org/html/2602.11298v1">Voxtral report · English short-fo…</a>    7.3%  █··█·█·····● beats 3/3    avg 12%        18%  typical
-<a href="https://huggingface.co/datasets/koedesk/stt-bench/blob/c97de119c0511900d559bde5024c2fdc31be0b2c/scores.json">koedesk FLEURS first-200 · 9-lang…</a>    5.2%  ▄·····●··▄█▄ beats 1/5    avg 7.9%      9.3%  typical
+<a href="https://huggingface.co/datasets/koedesk/stt-bench/blob/c97de119c0511900d559bde5024c2fdc31be0b2c/scores.json">koedesk FLEURS first-200 · 9-lang…</a>    5.2%  ▄·····●··▄█▄ beats 1/5    avg 7.8%      9.3%  typical
 </pre>
 
 </details>
@@ -64,7 +64,7 @@ source                                    results  share of the score
 <a name="speech-stt-dutch-asr-tvosch-apache"></a><a href="https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/939431c9206d1e7676347a95d13317f9a3226181/results/voxtral-mini-2602.json">Dutch ASR Leaderboard</a>                           1   20% ▇▇
 <a name="speech-stt-koedesk-ccby"></a><a href="https://huggingface.co/datasets/koedesk/stt-bench/blob/c97de119c0511900d559bde5024c2fdc31be0b2c/scores.json">koedesk STT Bench v1</a>                            1    9% ▇
 prior: pull toward the middle                        3% ▇
-weighted average                                   = 59.3
+weighted average                                   = 59.1
 </pre>
 
 <sub>Licences: Voxtral Realtime ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Dutch ASR Leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · koedesk STT Bench v1 ([CC BY 4.0](../../licenses/speech-stt-koedesk-ccby.txt))</sub>

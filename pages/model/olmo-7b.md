@@ -6,7 +6,7 @@
 
 Allen Institute for AI · released 2024-02 · 6.89B params · apache-2.0
 
-**score 29.6** ±1.2 · #676 of 746 · from 13 benchmark results across 1 source · † no independently run results verified
+**score 29.6** ±1.2 · #681 of 751 · from 13 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others      rank  counts  tests
-coding  ●··········█   #2 of 2*    8.5%      1
+coding  ●··········█   #2 of 2*    8.6%      1
 math    ●··········█   #2 of 2*     11%      1
 </pre>
 
-<details><summary>coding · #2 of 2 · 8.5% of its score</summary>
+<details><summary>coding · #2 of 2 · 8.6% of its score</summary>
 
 <pre>
 test                               result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2402.00838v4#A5.T8">Tulu 2: CodexEval pass@10 (maker)</a>   21.4%  ●▃▄▁▄▃▃█▃▁▁▄ beats 0/27   easy · avg 79%    8.5%  sharp · small run
+<a href="https://arxiv.org/html/2402.00838v4#A5.T8">Tulu 2: CodexEval pass@10 (maker)</a>   21.4%  ●▃▄▁▄▃▃█▃▁▁▄ beats 0/27   easy · avg 79%    8.6%  sharp · small run
 </pre>
 
 </details>

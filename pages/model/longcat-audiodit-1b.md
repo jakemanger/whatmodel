@@ -27,8 +27,8 @@ Beats [Gemini 3.1 Flash TTS Preview](gemini-3-1-flash-tts-preview.md) here, thou
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">Seed-TTS test-en · speaker simila…</a>   76.2%  ▁·▂▂▂█▆●▅··▂ beats 22/30  medium · avg 53%     36%  at its level · small run
 <a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">Seed-TTS test-zh · speaker simila…</a>   81.2%  ▁·▂··▂·█▄·▃● beats 24/25  medium · avg 62%     32%  small run
-<a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">Seed-TTS test-en · Whisper large-…</a>    1.8%  ▁···▂▂▂▂●▆▄▂ beats 19/35  avg 3.6%             14%  blunt · small run
-<a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">Seed-TTS test-zh · Paraformer CER…</a>    1.2%  ▁·▂▁▁▁▂▃●█·▂ beats 14/30  avg 2.1%             11%  blunt · small run
+<a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">Seed-TTS test-en · Whisper large-…</a>    1.8%  ▁···▂▂▂▂●▇▄▂ beats 19/36  avg 3.6%             14%  blunt · small run
+<a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">Seed-TTS test-zh · Paraformer CER…</a>    1.2%  ▁·▂▁▁▁▂▃●█▁▂ beats 14/31  avg 2.1%             11%  blunt · small run
 </pre>
 
 </details>

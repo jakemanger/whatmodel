@@ -6,7 +6,7 @@
 
 Alibaba · proprietary
 
-**score 71.9** ±3.2 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 71.9** ±3.3 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -21,7 +21,7 @@ chat &amp; writing  ▁▁▁▃▅▅▆█▇▇●▃   #38 of 596*     95%  
 
 <details><summary>chat &amp; writing · #38 of 596 · 95% of its score</summary>
 
-Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md), [GPT-6.2 Astra](gpt-6-2-astra.md) here, though they rank higher overall. Trails [GLM-5.2](glm-5-2.md), [Muse Spark 1.2](muse-spark-1-2.md), [Gemini 3.6 Flash](gemini-3-6-flash.md) here, though they rank lower overall.
+Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md), [GPT-6.1 Terra](gpt-6-1-terra.md) here, though they rank higher overall. Trails [GLM-5.2](glm-5-2.md), [Gemini 3.6 Flash](gemini-3-6-flash.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why

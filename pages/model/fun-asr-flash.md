@@ -6,7 +6,7 @@
 
 Alibaba · closed weights
 
-**score 59.4** ±4.3 · comparison only: no current run option verified · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 59.3** ±4.3 · comparison only: no current run option verified · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2609.07549v2">Qwen-Audio-3.0-ASR report · Chine…</a>    3.0%  ▄········●·█ beats 1/3    avg 6.7%       55%  sharp
+<a href="https://arxiv.org/html/2609.07549v2">Qwen-Audio-3.0-ASR report · Chine…</a>    3.0%  ▄········●·█ beats 1/3    avg 6.6%       55%  sharp
 <a href="https://arxiv.org/html/2609.07549v2">Qwen-Audio-3.0-ASR report · Engli…</a>    2.9%  █···█··●···█ beats 2/3    avg 5.6%       38%  typical
 </pre>
 
@@ -36,7 +36,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="speech-stt-qwen-audio3-asr-report"></a><a href="https://arxiv.org/html/2609.07549v2">Qwen-Audio-3.0-ASR Technical Report (su…</a>        2   93% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        7% ▇
-weighted average                                   = 59.4
+weighted average                                   = 59.3
 </pre>
 
 <sub>Licences: Qwen-Audio-3.0-ASR Technical Report ([CC BY 4.0](../../licenses/speech-stt-qwen-audio3-asr-report.txt))</sub>

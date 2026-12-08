@@ -16,28 +16,28 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-chat &amp; writing      ▁▁▁▃▅▅▆●▇▇▇▃   #289 of 596*     58%      1
-vision &amp; documents  ▁▁▂▃▂▃▅●▆▇█▄   #132 of 211*     39%      1
+chat &amp; writing      ▁▁▁▃▅▅▆●▇▇▇▃   #289 of 596*     57%      1
+vision &amp; documents  ▁▁▂▃▂▃▅●▆▇█▄   #132 of 211*     41%      1
 </pre>
 
-<details><summary>chat &amp; writing · #289 of 596 · 58% of its score</summary>
+<details><summary>chat &amp; writing · #289 of 596 · 57% of its score</summary>
 
 Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [Gemma 3 12B](gemma-3-12b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1319.7  ▁▁▁▂▃▃▃●▆▇█▃ beats 153/394  avg 1264       58%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1319.7  ▁▁▁▂▃▃▃●▆▇█▃ beats 153/394  avg 1264       57%  blunt
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #132 of 211 · 39% of its score</summary>
+<details><summary>vision &amp; documents · #132 of 211 · 41% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Hunyuan-Vision-1.5-Thinking](hunyuan-vision-1-5-thinking.md), [GPT-5 nano](gpt-5-nano.md) here, though they rank higher overall. Trails [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1154.5  ▁▁▂▂▂▂▃●▅▆██ beats 51/156  avg 1067       39%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1154.5  ▁▁▂▂▂▂▃●▅▆██ beats 51/156  avg 1067       41%  blunt
 </pre>
 
 </details>

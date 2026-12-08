@@ -27,8 +27,8 @@ Trails [Spark-TTS 0.5B](spark-tts-0-5b.md) here, though they rank lower overall.
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2410.06885v1">Seed-TTS test-en · speaker simila…</a>   64.0%  ▁·▂▂●█▆▃▅··▂ beats 5/30   medium · avg 53%     19%  at its level
 <a href="https://arxiv.org/html/2410.06885v1">Seed-TTS test-zh · speaker simila…</a>   75.0%  ▁·▂··▂·●▄·▃▄ beats 5/25   medium · avg 62%     17%  at its level
-<a href="https://arxiv.org/html/2410.06885v1">Seed-TTS test-en · Whisper large-…</a>    3.4%  ▁···▂●▂▂█▆▄▂ beats 3/35   avg 3.6%             11%  blunt · several runs
-<a href="https://arxiv.org/html/2410.06885v1">Seed-TTS test-zh · Paraformer CER</a>     3.1%  ▁·●▁▁▁▂▃▅█·▂ beats 1/30   avg 2.1%            6.9%  blunt · several runs
+<a href="https://arxiv.org/html/2410.06885v1">Seed-TTS test-en · Whisper large-…</a>    3.4%  ▁···▂●▂▂█▇▄▂ beats 3/36   avg 3.6%             11%  blunt · several runs
+<a href="https://arxiv.org/html/2410.06885v1">Seed-TTS test-zh · Paraformer CER</a>     3.1%  ▁·●▁▁▁▂▃▅█▁▂ beats 1/31   avg 2.1%            6.9%  blunt · several runs
 </pre>
 
 </details>

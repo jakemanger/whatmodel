@@ -6,7 +6,7 @@
 
 Team-ACE (Huawei Noah's Ark & USTC) · released 2025-03 · 8.03B params · apache-2.0
 
-**score 58.8** ±3.6 · #262 of 983 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 58.8** ±3.6 · #263 of 984 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▃▆█●▅▅▃▃▂▁   #197 of 363*     94%      2
+agent tasks  ▁▁▂▆█●▅▅▃▃▂▁   #197 of 363*     94%      2
 </pre>
 
 <details><summary>agent tasks · #197 of 363 · 94% of its score</summary>
@@ -26,7 +26,7 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0
 <pre>
 test                             result  vs the others in its run    difficulty        counts  why
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>   42.4%  ▁▁▁▂██▅●▆▂▂▂ beats 48/77    hard · avg 32%       65%  at its level
-<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                           68.7%  ▁▁▁▁▁▃▅█▅●▁▁ beats 106/114  medium · avg 51%     29%  blunt · at its level
+<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                           68.7%  ▁▁▁▁▁▃▅█▅●▁▁ beats 106/114  medium · avg 52%     29%  blunt · at its level
 </pre>
 
 </details>

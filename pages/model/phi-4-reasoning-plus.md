@@ -6,7 +6,7 @@
 
 Microsoft · released 2025-04 · 14.7B params · mit
 
-**score 57.9** ±0.7 · #232 of 746 · from 32 benchmark results across 5 sources
+**score 57.9** ±0.7 · #237 of 751 · from 32 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-coding          ▁▁▁▃▅▆█●▆▃▃▁   #184 of 478     13%      5
+coding          ▁▁▁▃▅▆█●▆▃▃▁   #188 of 482     13%      5
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #165 of 410    7.3%      3
-math            ▁▁▃▅█▆●█▄▁▁▁   #172 of 440     35%      5
+math            ▁▁▃▅█▆●█▄▂▁▁   #181 of 449     35%      5
 </pre>
 
-<details><summary>coding · #184 of 478 · 13% of its score</summary>
+<details><summary>coding · #188 of 482 · 13% of its score</summary>
 
 Beats [Gemini 2.5 Pro](gemini-2-5-pro.md), [Grok 4.1 Fast (Reasoning)](grok-4-1-fast-reasoning.md), [Qwen3.5 Flash](qwen3-5-flash.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
@@ -44,18 +44,18 @@ Beats [INTELLECT-3](intellect-3.md), [MiniMax-M2](minimax-m2.md), [MiniCPM5 2B](
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2504.21318v1">Arena-Hard (version/judge unspeci…</a>   79.0%  ▃▃▂▅▃▆▅█▅●▂▃ beats 27/30   medium · avg 60%    5.3%  at its level · several runs
 <a href="https://huggingface.co/microsoft/Phi-4-reasoning/blob/1de18ec97600877ce63dbf60c73b998da99f0195/README.md">IFEval strict (prompt/instruction…</a>   84.9%  █·········█● beats 2/2     easy · avg 68%      1.1%  small run
-<a href="https://arxiv.org/html/2504.21318v1">IFEval (aggregation unspecified) …</a>   84.9%  ▁▂▄▂▂▄▆●█▅▂▁ beats 73/145  easy · avg 74%      0.9%  typical
+<a href="https://arxiv.org/html/2504.21318v1">IFEval (aggregation unspecified) …</a>   84.9%  ▁▂▄▂▂▄▆●█▅▂▁ beats 73/146  easy · avg 74%      0.9%  typical
 </pre>
 
 </details>
 
-<details><summary>math · #172 of 440 · 35% of its score</summary>
+<details><summary>math · #181 of 449 · 35% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md), [Qwen3-VL 4B Thinking](qwen3-vl-4b-thinking.md), [Nemotron 3 Nano 30B-A3B](nemotron-3-nano-30b-a3b.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2504.21318v1">AIME 2025 (maker)</a>                 78.0%  █··▄··█··●·▄ beats 5/6    medium · avg 54%        12%  sharp · several runs
+<a href="https://arxiv.org/html/2504.21318v1">AIME 2025 (maker)</a>                 78.0%  █··▄··█··●·▄ beats 5/6    medium · avg 53%        12%  sharp · several runs
 <a href="https://arxiv.org/html/2504.21318v1">AIME 2024 (maker)</a>                 81.3%  ▄···▄█·▄●··▄ beats 5/6    medium · avg 64%        12%  sharp · several runs
 <a href="https://arxiv.org/html/2601.02346v1">HMMT 2025 (edition unspecified)</a>   47.7%  ▄··●▄·▄····█ beats 1/5    hard · avg 31%         6.5%  sharp · at its level
 <a href="https://arxiv.org/html/2601.02346v1">MATH-500</a>                          95.4%  ▄·●·····█··█ beats 1/5    very easy · avg 93%    2.5%  maxed out
@@ -70,7 +70,7 @@ test                             result  vs the others in its run  difficulty   
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://arxiv.org/html/2504.21318v1">GPQA Diamond (maker)</a>                 69.3%  █··●··▄···█▄ beats 2/6      hard · avg 44%           24%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2601.02346v1">MMLU-Pro</a>                             79.2%  █··█··███··● beats 5/5      medium · avg 58%         10%  at its level · several runs
-<a href="https://arxiv.org/html/2601.02346v1">Humanity's Last Exam</a>                  5.9%  █··█●···█·██ beats 2/5      very hard · avg 3.8%    4.1%  typical
+<a href="https://arxiv.org/html/2601.02346v1">Humanity's Last Exam</a>                  5.9%  █··█●···█·██ beats 2/5      very hard · avg 3.7%    4.3%  typical
 <a href="https://arxiv.org/html/2504.21318v1">FlenQA (3K-token subset) (maker)</a>     97.9%  ▄···▄····▄·● beats 4/4      easy · avg 86%          2.6%  sharp · noisy · several runs
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   66.0%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 121/276  medium · avg 72%        1.1%  at its level · noisy
 <a href="https://arxiv.org/html/2601.02346v1">IFBench (aggregation unspecified)</a>    51.7%  ███···●█···█ beats 3/5      hard · avg 35%          1.1%  at its level

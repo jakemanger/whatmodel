@@ -6,7 +6,7 @@
 
 OpenAI · released 2019-08 · 0.774B params · mit
 
-**score -2.7** ±1.2 · #741 of 746 · from 35 benchmark results across 9 sources
+**score -2.8** ±1.2 · #746 of 751 · from 35 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ●▁▃▅█▆▅█▄▁▁▁   #440 of 440*    0.4%      1
+math  ●▁▃▅█▆▅█▄▂▁▁   #449 of 449*    0.4%      1
 </pre>
 
-<details><summary>math · #440 of 440 · 0.4% of its score</summary>
+<details><summary>math · #449 of 449 · 0.4% of its score</summary>
 
 Trails [GPT-2 Small (124M)](gpt-2-small.md), [GPT-2 Medium (355M)](gpt-2-medium.md), [GPT-Neo 125M](gpt-neo-125m.md) here, though they rank lower overall.
 
@@ -39,7 +39,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2021.emnlp-main.564.pdf">COPA</a>                                 69.8%  ▁·▁▁▁●▅█▆▂▁▁ beats 16/67   very easy · avg 97%     13%  at its level · several runs
 <a href="https://aclanthology.org/2021.emnlp-main.564.pdf">HellaSwag</a>                            35.0%  ▁▁▁●▂▂▄▆█▇▄▂ beats 8/135   easy · avg 88%          10%  several runs
 <a href="https://aclanthology.org/2021.emnlp-main.564.pdf">ARC Easy</a>                             52.7%  ▁▃▂●▆█▅▃▁··▁ beats 18/100  very easy · avg 90%    9.1%  blunt · at its level · several runs
-<a href="https://aclanthology.org/2021.emnlp-main.564.pdf">Story Cloze Test</a>                     66.1%  ▃▃●▂▅█▅▂▁··▂ beats 10/50   easy · avg 91%         8.5%  blunt · at its level · several runs
+<a href="https://aclanthology.org/2021.emnlp-main.564.pdf">Story Cloze Test</a>                     66.1%  ▃▃●▂▅█▅▂▁··▂ beats 10/50   easy · avg 91%         8.4%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2021.findings-acl.404.pdf">PROST physical reasoning (zero-sh…</a>   26.4%  █···█●·█···█ beats 2/4     easy · avg 86%         5.4%  too hard for it
 <a href="https://aclanthology.org/2022.emnlp-main.335.pdf">COPEN concept identification in c…</a>   33.8%  ▃···▃▃·●·▃·█ beats 3/7     easy · avg 81%         3.8%  too hard for it
 <a href="https://aclanthology.org/2023.findings-emnlp.152.pdf">12-dataset text classification, 4…</a>   36.4%  ●▂··▂·█···▂▂ beats 0/8     easy · avg 79%         2.8%  blunt · at its level
@@ -75,7 +75,7 @@ source                                    results  share of the score
 <a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                           2    0% ▇
 <a name="open-pt-llm-leaderboard"></a><a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open Portuguese LLM Leaderboard</a>                 1    0% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = -2.7
+weighted average                                   = -2.8
 </pre>
 
 <sub>Licences: Coherence boosting: When your pretrained language model is not paying enough attention ([CC BY 4.0](../../licenses/acl-2022-acl-long-565-CC-BY-4-0.txt)) · Surface Form Competition ([CC BY 4.0](../../licenses/acl-2021-emnlp-main-564-CC-BY-4.0.txt)) · CASE: Commonsense-Augmented Score with an Expanded Answer Space ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-180-CC-BY-4-0.txt)) · PROST ([CC BY 4.0](../../licenses/_cc-by-4.0-legalcode.txt)) · COPEN ([CC BY 4.0](../../licenses/copen-emnlp2022-zero-shot-CC-BY-4.0.txt)) · Generative Calibration for In-context Learning ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-152-CC-BY-4-0.txt)) · Large Language Models Are Reasoning Teachers ([CC BY 4.0](../../licenses/acl-2023-acl-long-830-CC-BY-4-0.txt)) · EuroEval leaderboards ([MIT](https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/LICENSE)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt))</sub>

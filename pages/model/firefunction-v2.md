@@ -6,7 +6,7 @@
 
 Fireworks AI · released 2024-06 · 70.55B params · llama3
 
-**score 50.6** ±5.9 · #467 of 983 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 50.6** ±5.9 · #468 of 984 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▃●█▄▅▅▃▃▂▁   #299 of 363*     84%      1
+agent tasks  ▁▁▂●█▄▅▅▃▃▂▁   #299 of 363*     84%      1
 </pre>
 
 <details><summary>agent tasks · #299 of 363 · 84% of its score</summary>
@@ -25,7 +25,7 @@ Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Sky-T1 32B Pre
 
 <pre>
 test     result  vs the others in its run   difficulty        counts  why
-<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>   52.3%  ▁▁▁▁▁▃▅●▅▄▁▁ beats 45/114  medium · avg 51%     84%  blunt · at its level
+<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>   52.3%  ▁▁▁▁▁▃▅●▅▄▁▁ beats 45/114  medium · avg 52%     84%  blunt · at its level
 </pre>
 
 </details>

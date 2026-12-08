@@ -6,7 +6,7 @@
 
 OpenBMB · released 2026-09 · 2.52B params · apache-2.0
 
-**score 62.4** ±1.0 · #184 of 746 · from 20 benchmark results across 1 source · † no independently run results verified
+**score 62.4** ±1.0 · #190 of 751 · from 20 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,39 +16,39 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▃▆█▄●▆▃▃▃▁    #147 of 322     22%      5
-coding          ▁▁▁▃▅▆█●▆▃▃▁    #168 of 478     33%      5
+agent tasks     ▁▁▂▆█▄●▆▃▃▃▁    #151 of 326     22%      5
+coding          ▁▁▁▃▅▆█●▆▃▃▁    #172 of 482     33%      5
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #187 of 410*    0.3%      1
-math            ▁▁▃▅█▆●█▄▁▁▁    #151 of 440     29%      4
-web search      ▅·▅▅█·▃●▃·▅▃      #5 of 15*    4.5%      1
+math            ▁▁▃▅█▆●█▄▂▁▁    #161 of 449     29%      4
+web search      ▅·▅▅█·▃●▃·▅▃      #5 of 15*    4.4%      1
 </pre>
 
-<details><summary>agent tasks · #147 of 322 · 22% of its score</summary>
+<details><summary>agent tasks · #151 of 326 · 22% of its score</summary>
 
 Beats [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SWE-bench Verified (maker)</a>           46.4%  ▄··▄▄█··▄·▄● beats 8/8    very hard · avg 11%     5.8%  sharp · at its level · noisy
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SWE-bench Pro (split unspecified)…</a>   14.4%  █▂···▂···●·▂ beats 7/8    very hard · avg 4.0%    5.7%  sharp · noisy
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">BrowseComp-ZH (maker)</a>                43.5%  ▄▄·▄▄▄·█···● beats 8/8    very hard · avg 13%     4.5%  at its level · noisy
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">BFCL V4 (December 2025 archive) (…</a>   66.6%  ▄·█·▄▄▄▄·▄·● beats 8/8    medium · avg 44%        4.1%  at its level
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SWE-bench Pro (split unspecified)…</a>   14.4%  █▂···▂···●·▂ beats 7/8    very hard · avg 3.9%    5.9%  sharp · noisy
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SWE-bench Verified (maker)</a>           46.4%  ▄··▄▄█··▄·▄● beats 8/8    very hard · avg 11%     5.7%  sharp · at its level · noisy
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">BrowseComp-ZH (maker)</a>                43.5%  ▄▄·▄▄▄·█···● beats 8/8    very hard · avg 13%     4.4%  at its level · noisy
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">BFCL V4 (December 2025 archive) (…</a>   66.6%  ▄·█·▄▄▄▄·▄·● beats 8/8    medium · avg 44%        4.0%  at its level
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">τ²-bench Telecom (maker)</a>             97.1%  ▁·▅█▆▅▂▃▃●▃▁ beats 79/89  medium · avg 37%        1.8%  sharp · noisy · small run
 </pre>
 
 </details>
 
-<details><summary>coding · #168 of 478 · 33% of its score</summary>
+<details><summary>coding · #172 of 482 · 33% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LiveCodeBench Pro 2025Q2 (Medium)…</a>   17.5%  █···▂··▄▂··● beats 8/8    very hard · avg 2.2%    9.3%  sharp · noisy
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LiveCodeBench Pro 2025Q2 (Medium)…</a>   17.5%  █···▂··▄▂··● beats 8/8    very hard · avg 2.2%    9.2%  sharp · noisy
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LiveCodeBench v6 (window unspecif…</a>   69.1%  ▃····█·▃▅▃·● beats 8/8    medium · avg 40%        7.0%  at its level
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SWE-bench Verified (maker)</a>           46.4%  ▄··▄▄█··▄·▄● beats 8/8    very hard · avg 11%     5.8%  sharp · at its level · noisy
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SWE-bench Pro (split unspecified)…</a>   14.4%  █▂···▂···●·▂ beats 7/8    very hard · avg 4.0%    5.7%  sharp · noisy
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LiveCodeBench Pro 2025Q2 (Easy) (…</a>   68.0%  ▄···█▄··▄█▄● beats 8/8    hard · avg 34%          5.5%  at its level
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SWE-bench Pro (split unspecified)…</a>   14.4%  █▂···▂···●·▂ beats 7/8    very hard · avg 3.9%    5.9%  sharp · noisy
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SWE-bench Verified (maker)</a>           46.4%  ▄··▄▄█··▄·▄● beats 8/8    very hard · avg 11%     5.7%  sharp · at its level · noisy
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LiveCodeBench Pro 2025Q2 (Easy) (…</a>   68.0%  ▄···█▄··▄█▄● beats 8/8    hard · avg 34%          5.4%  at its level
 </pre>
 
 </details>
@@ -64,27 +64,27 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #151 of 440 · 29% of its score</summary>
+<details><summary>math · #161 of 449 · 29% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3 32B Think](olmo-3-32b-think.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">HMMT February 2026 (maker)</a>   63.8%  ▅··▃▃·▃··▃·● beats 7/8    hard · avg 32%          13%  sharp · at its level
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">AIME 2025 (maker)</a>            86.5%  █▄▄▄▄····█·● beats 8/8    medium · avg 43%       7.8%  sharp
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">AIME 2026 (maker)</a>            86.5%  ▄·▄█·▄▄···█● beats 8/8    medium · avg 50%       6.3%  sharp
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">AIME 2025 (maker)</a>            86.5%  █▄▄▄▄····█·● beats 8/8    medium · avg 43%       7.9%  sharp
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">AIME 2026 (maker)</a>            86.5%  ▄·▄█·▄▄···█● beats 8/8    medium · avg 49%       6.4%  sharp
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">MATH-500 (maker)</a>             94.6%  ██▄▄●··▄···▄ beats 6/8    very easy · avg 89%    2.5%  maxed out
 </pre>
 
 </details>
 
-<details><summary>web search · #5 of 15 · 4.5% of its score</summary>
+<details><summary>web search · #5 of 15 · 4.4% of its score</summary>
 
 Trails [Spark-X2.5 1.7B](spark-x2-5-1-7b.md), [Spark-X2.6 1.7B](spark-x2-6-1-7b.md) here, though they rank lower overall.
 
 <pre>
 test                   result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">BrowseComp-ZH (maker)</a>   43.5%  ▄▄·▄▄▄·█···● beats 8/8    very hard · avg 13%    4.5%  at its level · noisy
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">BrowseComp-ZH (maker)</a>   43.5%  ▄▄·▄▄▄·█···● beats 8/8    very hard · avg 13%    4.4%  at its level · noisy
 </pre>
 
 </details>
@@ -94,8 +94,8 @@ test                   result  vs the others in its run  difficulty           co
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">OJBench (maker)</a>                      32.5%  ▃····▃▅··█▃● beats 8/8    very hard · avg 13%    5.9%  at its level
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LongBench v2 (maker)</a>                 43.7%  ▃······▅▅▃·● beats 7/8    very hard · avg 32%    5.3%  at its level
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">MMLU-Pro (maker)</a>                     70.8%  ▂··▂█·▂●···▂ beats 7/8    medium · avg 60%       4.4%  typical
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LongBench v2 (maker)</a>                 43.7%  ▃······▅▅▃·● beats 7/8    very hard · avg 32%    5.2%  at its level
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">MMLU-Pro (maker)</a>                     70.8%  ▂··▂█·▂●···▂ beats 7/8    medium · avg 60%       4.3%  typical
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SuperGPQA (maker)</a>                    40.8%  ▃·▃·▃▅●····▃ beats 7/8    hard · avg 33%         3.8%  at its level
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">MMLU-Redux (maker)</a>                   84.7%  ▂···█··▂●··▂ beats 7/8    easy · avg 77%         3.4%  typical
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">IFBench (aggregation unspecified)…</a>   66.3%  ▅····▃▃·█·●▃ beats 7/8    medium · avg 45%       2.3%  at its level

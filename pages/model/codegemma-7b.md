@@ -6,7 +6,7 @@
 
 Google · released 2024-03 · 8.54B params · gemma
 
-**score 39.7** ±0.6 · #583 of 746 · from 14 benchmark results across 4 sources
+**score 39.7** ±0.6 · #588 of 751 · from 14 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃●▆█▇▆▃▃▁    #411 of 478     93%      9
-math    ▁▁▃▅█●▅█▄▁▁▁   #237 of 440*    3.0%      2
+coding  ▁▁▁▃●▆█▇▆▃▃▁    #415 of 482     93%      9
+math    ▁▁▃▅█●▅█▄▂▁▁   #239 of 449*    3.0%      2
 </pre>
 
-<details><summary>coding · #411 of 478 · 93% of its score</summary>
+<details><summary>coding · #415 of 482 · 93% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Falcon3 3B Instruct](falcon3-3b.md) here, though they rank lower overall.
 
@@ -39,7 +39,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #237 of 440 · 3.0% of its score</summary>
+<details><summary>math · #239 of 449 · 3.0% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md) here, though they rank lower overall.
 

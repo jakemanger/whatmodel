@@ -6,7 +6,7 @@
 
 Meta · released 2023-11 · 2.31B params · cc-by-nc-4.0
 
-**score 54.9** ±3.5 · #75 of 163 · from 8 benchmark results across 7 sources
+**score 54.2** ±3.4 · #80 of 165 · from 8 benchmark results across 7 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 task                    vs the others       rank  counts  tests
-multilingual transcri…  ▂··▃▄█▆▅▄▂·●   #2 of 36*    7.1%      1
+multilingual transcri…  ▂··▃▄█▆▅▄▂·●   #2 of 36*    6.5%      1
 </pre>
 
-<details><summary>multilingual transcription · #2 of 36 · 7.1% of its score</summary>
+<details><summary>multilingual transcription · #2 of 36 · 6.5% of its score</summary>
 
 Beats [Universal-3.5 Pro](assemblyai-universal-3-5-pro.md), [Cohere Transcribe Arabic (07-2026)](cohere-transcribe-arabic-07-2026.md), [Cohere Transcribe (03-2026)](cohere-transcribe-03-2026.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2609.36920v1">Iberian ASR benchmark · 7-languag…</a>    8.1%  █▃▃··▅▃▃··●▃ beats 9/10   avg 38%       7.1%  noisy
+<a href="https://arxiv.org/html/2609.36920v1">Iberian ASR benchmark · 7-languag…</a>    8.1%  █▃▃··▅▃▃··●▃ beats 9/10   avg 38%       6.5%  noisy
 </pre>
 
 </details>
@@ -34,13 +34,13 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2509.14128v2#A2.T12">Multilingual LibriSpeech 6 langua…</a>    5.4%  █·▄········● beats 3/3    avg 11%        24%  typical
-<a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   32.2%  ▂▂···▃▂●█▃▂▂ beats 5/16   avg 32%        16%  blunt
-<a href="https://huggingface.co/ai-sage/GigaAM-Multilingual/blob/2f8a57144e6ec3adfd32fe0484d9ea9913305bc8/README.md">Common Voice English WER (version…</a>   16.2%  █···█·█····● beats 3/3    avg 20%        15%  typical
+<a href="https://arxiv.org/html/2509.14128v2#A2.T12">Multilingual LibriSpeech 6 langua…</a>    5.4%  █·▄········● beats 3/3    avg 11%        22%  typical
+<a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   32.2%  ▂▂···▃▂●█▃▃▃ beats 5/18   avg 31%        18%  blunt
+<a href="https://huggingface.co/ai-sage/GigaAM-Multilingual/blob/2f8a57144e6ec3adfd32fe0484d9ea9913305bc8/README.md">Common Voice English WER (version…</a>   16.2%  █···█·█····● beats 3/3    avg 19%        15%  typical
 <a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/667db1e1e40c38f1c5667f7dca1a90eac113231d/app.py">Open Universal Arabic ASR Leaderb…</a>   38.2%  ▃·▂▂▅●▅▃▂▅▂▂ beats 10/22  avg 40%        12%  blunt
 <a href="https://huggingface.co/spaces/yagmurtuncer/turkish-asr-leaderboard/blob/c27251669fb421135aa8dc2c138b802051775bc8/turkasr_bench.json">TurkASR-Bench (7 Turkish sources,…</a>   21.6%  ▃··▃▃··●··█▅ beats 4/9    avg 17%        10%  blunt
-<a href="https://huggingface.co/spaces/Quran-Lab/quranic-asr-leaderboard/blob/47d9dd9840ed6897c2c305e4319d16f13360dea0/results.json">Quranic ASR Leaderboard · held-ou…</a>   25.9%  ▃·▅·●▃▃·▃▃▃█ beats 3/12   avg 24%       7.3%  blunt
-<a href="https://huggingface.co/ai-sage/GigaAM-Multilingual/blob/2f8a57144e6ec3adfd32fe0484d9ea9913305bc8/README.md">FLEURS English test WER</a>               5.8%  ▁··▁▁▁▁▂●█▂▁ beats 21/64  avg 6.6%      4.8%  blunt
+<a href="https://huggingface.co/spaces/Quran-Lab/quranic-asr-leaderboard/blob/47d9dd9840ed6897c2c305e4319d16f13360dea0/results.json">Quranic ASR Leaderboard · held-ou…</a>   25.9%  ▃·▅·●▃▃·▃▃▃█ beats 3/12   avg 24%       7.5%  blunt
+<a href="https://huggingface.co/ai-sage/GigaAM-Multilingual/blob/2f8a57144e6ec3adfd32fe0484d9ea9913305bc8/README.md">FLEURS English test WER</a>               5.8%  ▁··▁▁▁▁▂●█▂▁ beats 21/66  avg 6.5%      4.7%  blunt
 </pre>
 
 </details>
@@ -51,15 +51,15 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="paper-2509.14128v2-canary-parakeet"></a><a href="https://arxiv.org/html/2509.14128v2#A2.T12">Canary-1B-v2 &amp; Parakeet-TDT-0.6B-v3: Ef…</a>        1   24% ▇▇▇
-<a name="card3-ai-sage-gigaam-multilingual"></a><a href="https://huggingface.co/ai-sage/GigaAM-Multilingual/blob/2f8a57144e6ec3adfd32fe0484d9ea9913305bc8/README.md">ai-sage/GigaAM-Multilingual model card</a>          2   20% ▇▇
-<a name="speech-stt-danish-asr-ryeai-mit"></a><a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish Speech-to-Text Leaderboard</a>               1   16% ▇▇
+<a name="paper-2509.14128v2-canary-parakeet"></a><a href="https://arxiv.org/html/2509.14128v2#A2.T12">Canary-1B-v2 &amp; Parakeet-TDT-0.6B-v3: Ef…</a>        1   22% ▇▇▇
+<a name="card3-ai-sage-gigaam-multilingual"></a><a href="https://huggingface.co/ai-sage/GigaAM-Multilingual/blob/2f8a57144e6ec3adfd32fe0484d9ea9913305bc8/README.md">ai-sage/GigaAM-Multilingual model card</a>          2   19% ▇▇
+<a name="speech-stt-danish-asr-ryeai-mit"></a><a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish Speech-to-Text Leaderboard</a>               1   18% ▇▇
 <a name="speech-stt-arabic-oual-elm-apache"></a><a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/667db1e1e40c38f1c5667f7dca1a90eac113231d/app.py">Open Universal Arabic ASR Leaderboard</a>           1   12% ▇
 <a name="speech-stt-turkasr-bench-mit"></a><a href="https://huggingface.co/spaces/yagmurtuncer/turkish-asr-leaderboard/blob/c27251669fb421135aa8dc2c138b802051775bc8/turkasr_bench.json">Turkish ASR Leaderboard</a>                         1   10% ▇
 <a name="speech-stt-quranic-asr-lb-apache"></a><a href="https://huggingface.co/spaces/Quran-Lab/quranic-asr-leaderboard/blob/47d9dd9840ed6897c2c305e4319d16f13360dea0/results.json">Quranic ASR Leaderboard</a>                         1    7% ▇
 <a name="speech-stt-iberian-bench-ccby"></a><a href="https://arxiv.org/html/2609.36920v1">Benchmarking Automatic Speech Recogniti…</a>        1    7% ▇
 prior: pull toward the middle                        5% ▇
-weighted average                                   = 54.9
+weighted average                                   = 54.2
 </pre>
 
 <sub>Licences: Canary-1B-v2 & Parakeet-TDT-0.6B-v3: Efficient and High-Performance Models for Multilingual ASR and AST ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) · ai-sage/GigaAM-Multilingual model card ([MIT](https://opensource.org/licenses/MIT)) · Danish Speech-to-Text Leaderboard ([MIT](https://github.com/Rye-A1/danish-asr-leaderboard/blob/f4a0ddc2d6703c43130788507a89231a44f32d1d/LICENSE)) · Open Universal Arabic ASR Leaderboard ([Apache-2.0](../../licenses/speech-stt-arabic-oual-elm-apache.txt)) · Turkish ASR Leaderboard ([MIT](../../licenses/speech-stt-turkasr-bench-mit.txt)) · Quranic ASR Leaderboard ([Apache-2.0](../../licenses/speech-stt-quranic-asr-lb-apache.txt)) · Benchmarking Automatic Speech Recognition Tools for Iberian Languages ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

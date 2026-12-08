@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-10 · 2.13B params · apache-2.0
 
-**score 44.1** ±0.6 · #501 of 746 · from 41 benchmark results across 5 sources
+**score 44.1** ±0.6 · #506 of 751 · from 41 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▃●█▄▅▆▃▃▃▁   #256 of 322*    1.9%      1
-coding              ▁▁▁●▅▆█▇▆▃▃▁   #435 of 478*    2.5%      1
+agent tasks         ▁▁▂●█▄▅▆▃▃▃▁   #260 of 326*    1.9%      1
+coding              ▁▁▁●▅▆█▇▆▃▃▁   #439 of 482*    2.5%      1
 chat &amp; writing      ▁▁▁▄▆▄●█▇▇█▄   #294 of 410*    4.3%      1
-math                ▁▁▃▅●▆▅█▄▁▁▁   #312 of 440*    8.8%      2
+math                ▁▁▃▅●▆▅█▄▂▁▁   #326 of 449*    8.8%      2
 vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #141 of 157     54%     19
 </pre>
 
-<details><summary>agent tasks · #256 of 322 · 1.9% of its score</summary>
+<details><summary>agent tasks · #260 of 326 · 1.9% of its score</summary>
 
 Beats [o3-mini](o3-mini.md), [Llama 4 Maverick (402B-A17B)](llama-4-maverick.md), [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3 1.7B](qwen3-1-7b.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test             result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #435 of 478 · 2.5% of its score</summary>
+<details><summary>coding · #439 of 482 · 2.5% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md), [Granite 3B Code Base (2K)](granite-3b-code-base-2k.md) here, though they rank lower overall.
 
@@ -56,9 +56,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #312 of 440 · 8.8% of its score</summary>
+<details><summary>math · #326 of 449 · 8.8% of its score</summary>
 
-Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
+Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank higher overall. Trails [StarCoder2 7B](starcoder2-7b.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md) here, though they rank lower overall.
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
@@ -85,8 +85,8 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">RealWorldQA (maker)</a>                  63.9%  ●▃·▃▅▅·█·▃▅█ beats 1/16   easy · avg 71%         1.9%  blunt · at its level · several runs
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">DocVQA (maker)</a>                       93.3%  ▃··●▃▅▃█▃█▅▅ beats 2/17   very easy · avg 94%    1.8%  blunt · maxed out
 <a href="https://arxiv.org/html/2606.01348v3">ChartArena chart parsing (English…</a>   27.0%  ▁·▁·▃●▁▇▃█·▄ beats 5/22   hard · avg 27%         1.6%  blunt
-<a href="https://arxiv.org/pdf/2511.21631v2#page=18">ScreenSpot-Pro (maker)</a>               48.5%  ▂····▂●··▂█▆ beats 2/11   medium · avg 46%       1.0%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">CC-OCR (maker)</a>                       72.8%  ▃··●▅·▅▅·█▅▃ beats 1/13   easy · avg 74%         1.0%  blunt · at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=18">ScreenSpot-Pro (maker)</a>               48.5%  ▂····▂●··▂█▆ beats 2/11   medium · avg 46%       1.0%  blunt · at its level
 <a href="https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct/blob/fa548d9aa62c1220bfd21fc6cfc465f1bd2a1a40/README.md">MMBench-EN dev v1.1</a>                  74.4%  █·····▃··●·▃ beats 4/5    easy · avg 79%         0.9%  blunt · at its level
 <a href="https://arxiv.org/html/2608.17895v1">BEAR-Bench (bilingual RU/EN enter…</a>   14.3%  ▃●·▅·▃·█·█▅▅ beats 1/14   hard · avg 25%         0.9%  typical
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">OCRBench (maker)</a>                     85.8%  ▅█·▃▃●▃▅▅▃·▃ beats 7/16   easy · avg 84%         0.8%  blunt · several runs
@@ -108,7 +108,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">Video-MME (without subtitles) (ma…</a>   61.9%  ▃··●··▅█▃▃▅▃ beats 1/13   medium · avg 67%    2.5%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">AndroidWorld (maker)</a>                 36.4%  ●··▃▅▃▃▃▃▃·█ beats 0/11   medium · avg 43%    2.3%  at its level
 <a href="https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct/blob/fa548d9aa62c1220bfd21fc6cfc465f1bd2a1a40/README.md">MMLU</a>                                 63.0%  ▄·····▄▄··●█ beats 3/5    medium · avg 70%    2.3%  at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=18">LVBench (maker)</a>                      47.4%  ●··▃·▅▃▃·█·▃ beats 0/10   medium · avg 51%    2.0%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=18">LVBench (maker)</a>                      47.4%  ●··▃·▅▃▃·█·▃ beats 0/10   hard · avg 51%      2.0%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MVBench (maker)</a>                      61.7%  ●▂▂·▂█··▆▄·▂ beats 0/13   medium · avg 67%    1.0%  blunt · at its level
 <a href="https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct/blob/fa548d9aa62c1220bfd21fc6cfc465f1bd2a1a40/README.md">Multi-IF (aggregation unspecified)</a>   52.3%  ▄·▄··█●····▄ beats 4/5    medium · avg 58%    0.8%  at its level
 </pre>

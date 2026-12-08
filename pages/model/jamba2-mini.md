@@ -6,7 +6,7 @@
 
 AI21 Labs · released 2026-01 · 52B params (12B active) · apache-2.0
 
-**score 51.7** ±14.9 · #438 of 983 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 51.7** ±14.9 · #439 of 984 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

@@ -6,7 +6,7 @@
 
 DeepSeek · released 2024-12 · 236B params (21B active) · deepseek
 
-**score 55.9** ±1.3 · #267 of 746 · from 6 benchmark results across 5 sources
+**score 55.9** ±1.3 · #272 of 751 · from 6 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅▆█●▆▃▃▁   #209 of 478*     68%      2
-chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #208 of 410*     25%      2
-math            ▁▁▃▅█●▅█▄▁▁▁   #250 of 440*    5.5%      1
+coding          ▁▁▁▃▅▆█●▆▃▃▁   #213 of 482*     68%      2
+chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #208 of 410*     24%      2
+math            ▁▁▃▅█●▅█▄▂▁▁   #258 of 449*    5.6%      1
 </pre>
 
-<details><summary>coding · #209 of 478 · 68% of its score</summary>
+<details><summary>coding · #213 of 482 · 68% of its score</summary>
 
 Beats [Gemini 2.5 Flash](gemini-2-5-flash.md), [Devstral 2 (2512)](devstral-2.md), [Qwen3.5 4B](qwen3-5-4b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #208 of 410 · 25% of its score</summary>
+<details><summary>chat &amp; writing · #208 of 410 · 24% of its score</summary>
 
 Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [Gemma 3 12B](gemma-3-12b.md) here, though they rank lower overall.
 
@@ -45,13 +45,13 @@ test                        result  vs the others in its run    difficulty      
 
 </details>
 
-<details><summary>math · #250 of 440 · 5.5% of its score</summary>
+<details><summary>math · #258 of 449 · 5.6% of its score</summary>
 
-Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
 <pre>
 test              result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2.5-1210/blob/6f134cbe88cb9284a8ce696e8ac8eefd0bc24ede/README.md#1-introduction">MATH-500 (maker)</a>   82.8%  ▁▃▂▃▄●▅▇█▄▂▁ beats 24/85  easy · avg 77%    5.5%  small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2.5-1210/blob/6f134cbe88cb9284a8ce696e8ac8eefd0bc24ede/README.md#1-introduction">MATH-500 (maker)</a>   82.8%  ▁▃▂▃▄●▅▇█▄▂▁ beats 24/85  easy · avg 77%    5.6%  small run
 </pre>
 
 </details>

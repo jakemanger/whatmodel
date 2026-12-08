@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▂●▆█▇▆▃▃▁   #462 of 549*    1.0%      1
-math    ▁▂▃▆█●▅▇▄▁▁▁    #272 of 540     27%      2
+coding  ▁▁▁▂●▆█▇▆▃▃▁   #466 of 553*    1.0%      1
+math    ▁▂▃▆█●▅▇▃▁▁▁    #274 of 550     27%      2
 </pre>
 
-<details><summary>coding · #462 of 549 · 1.0% of its score</summary>
+<details><summary>coding · #466 of 553 · 1.0% of its score</summary>
 
-Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Tulu 2 70B](tulu-2-70b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Falcon3 3B Instruct](falcon3-3b.md) here, though they rank lower overall.
+Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Falcon3 3B Instruct](falcon3-3b.md) here, though they rank lower overall.
 
 <pre>
 test       result  vs the others in its run   difficulty      counts  why
@@ -31,7 +31,7 @@ test       result  vs the others in its run   difficulty      counts  why
 
 </details>
 
-<details><summary>math · #272 of 540 · 27% of its score</summary>
+<details><summary>math · #274 of 550 · 27% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ test   result  vs the others in its run  difficulty        counts  why
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://arxiv.org/html/2201.11903v6">AQuA-RAT</a>                             45.3%  █▁·▁▁·····▂● beats 12/12    medium · avg 49%        17%  sharp · several runs
 <a href="https://arxiv.org/html/2201.11903v6">SVAMP</a>                                76.4%  ▃▅█···▅·▃▃▃● beats 11/12    easy · avg 82%          14%  sharp · several runs
-<a href="https://arxiv.org/html/2201.11903v6">CommonsenseQA</a>                        82.3%  █······▁·▁▁● beats 12/12    easy · avg 88%         8.3%  sharp · several runs
+<a href="https://arxiv.org/html/2201.11903v6">CommonsenseQA</a>                        82.3%  █······▁·▁▁● beats 12/12    easy · avg 88%         8.4%  sharp · several runs
 <a href="https://arxiv.org/html/2201.11903v6">ASDiv</a>                                80.4%  ▅▃▃▅··▃▃·▃▃● beats 12/12    easy · avg 84%         5.5%  sharp · several runs
 <a href="https://arxiv.org/html/2201.11903v6">MAWPS (CoT-paper union)</a>              92.6%  ▅▃█···▅·▃▃▃● beats 11/12    very easy · avg 94%    4.2%  sharp
 <a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard</a>                       52.8%  ▂▂▂▂·▅·▃▂█●▃ beats 16/18    medium · avg 61%       3.9%  sharp · at its level · several runs

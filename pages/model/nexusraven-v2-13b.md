@@ -6,7 +6,7 @@
 
 Nexusflow · released 2023-12 · 13.02B params · other
 
-**score 30.1** ±2.9 · #674 of 746 · from 5 benchmark results across 2 sources
+**score 30.1** ±2.9 · #679 of 751 · from 5 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁●▆█▄▅▆▃▃▃▁   #311 of 322*     17%      1
+agent tasks  ▁▁●▆█▄▅▆▃▃▃▁   #315 of 326*     17%      1
 </pre>
 
-<details><summary>agent tasks · #311 of 322 · 17% of its score</summary>
+<details><summary>agent tasks · #315 of 326 · 17% of its score</summary>
 
 Beats [QwQ-32B-Preview](qwq-32b-preview.md), [DeepSeek-Coder-V2 Lite Instruct (16B-A2.4B)](deepseek-coder-v2-lite-instruct.md), [Phi-4-mini 3.8B](phi-4-mini.md) here, though they rank higher overall. Trails [Granite 4.0 350M](granite-4-0-350m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md), [ChatGLM3-6B](chatglm3-6b.md) here, though they rank lower overall.
 
 <pre>
 test     result  vs the others in its run   difficulty        counts  why
-<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>   36.0%  ▁▁▁▁●▃▅█▅▄▁▁ beats 11/114  medium · avg 51%     17%  blunt · at its level
+<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>   36.0%  ▁▁▁▁●▃▅█▅▄▁▁ beats 11/114  medium · avg 52%     17%  blunt · at its level
 </pre>
 
 </details>

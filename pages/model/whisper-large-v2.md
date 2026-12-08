@@ -6,7 +6,7 @@
 
 OpenAI · released 2022-12 · 1.55B params · apache-2.0
 
-**score 51.1** ±2.2 · #95 of 163 · from 12 benchmark results across 7 sources
+**score 50.9** ±2.2 · #97 of 165 · from 12 benchmark results across 7 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -36,14 +36,14 @@ test                            result  vs the others in its run  difficulty  co
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/whisper-large-v2.json">LibriSpeech test-clean WER</a>            2.7%  ▁···▁▁▂·●▄██ beats 14/56  avg 2.3%       22%  blunt · several runs
 <a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    7.8%  ▁▁▁▃··▁▁▂●█▆ beats 40/86  avg 8.2%       17%  blunt
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/whisper-large-v2.json">FLEURS English test WER</a>               4.2%  ▁··▁▁▁▁▁▁▃●▁ beats 47/56  avg 5.8%      8.6%  blunt
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/whisper-large-v2.json">FLEURS Mandarin test error rate</a>      15.4%  ▂▂··▂▄●▂·▆██ beats 5/17   avg 12%       8.1%  typical
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/whisper-large-v2.json">FLEURS English test WER</a>               4.2%  ▁··▁▁▁▁▁▁▃●▁ beats 47/56  avg 5.8%      8.5%  blunt
 <a href="https://github.com/ArmanJR/PESTE-Benchmark/blob/4ca05cd34f90342d76d12d9e8074e7a26de97e96/generated/leaderboard.csv">PESTE · Persian FLEURS (fa_ir) co…</a>    8.5%  ▄··▄·▄▄▄··●█ beats 6/8    avg 12%       8.1%  typical
-<a href="https://huggingface.co/spaces/kamaal-08/bavarian-asr-leaderboard/blob/1a8d0ac6d092ce3d5fc46d41e9cbc2cd74240bed/data/leaderboard.csv">Betthupferl (German dialect ASR b…</a>   12.2%  ▄·█·▄▄▄▄·●▄▄ beats 7/10   avg 15%       4.9%  blunt
-<a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/667db1e1e40c38f1c5667f7dca1a90eac113231d/app.py">Open Universal Arabic ASR Leaderb…</a>   40.2%  ▃·▂▂▅●▅▃▂▅▂▂ beats 7/22   avg 40%       4.9%  blunt
-<a href="https://huggingface.co/spaces/yagmurtuncer/turkish-asr-leaderboard/blob/c27251669fb421135aa8dc2c138b802051775bc8/turkasr_bench.json">TurkASR-Bench (7 Turkish sources,…</a>   15.3%  ▃··▃▃··▅··●▅ beats 7/9    avg 17%       4.0%  blunt
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/whisper-large-v2.json">FLEURS Mandarin test error rate</a>      15.4%  ▂▂··▂▄●▂·▆██ beats 5/17   avg 12%       8.1%  typical
+<a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/667db1e1e40c38f1c5667f7dca1a90eac113231d/app.py">Open Universal Arabic ASR Leaderb…</a>   40.2%  ▃·▂▂▅●▅▃▂▅▂▂ beats 7/22   avg 40%       5.0%  blunt
+<a href="https://huggingface.co/spaces/kamaal-08/bavarian-asr-leaderboard/blob/1a8d0ac6d092ce3d5fc46d41e9cbc2cd74240bed/data/leaderboard.csv">Betthupferl (German dialect ASR b…</a>   12.2%  ▄·█·▄▄▄▄·●▄▄ beats 7/10   avg 15%       5.0%  blunt
+<a href="https://huggingface.co/spaces/yagmurtuncer/turkish-asr-leaderboard/blob/c27251669fb421135aa8dc2c138b802051775bc8/turkasr_bench.json">TurkASR-Bench (7 Turkish sources,…</a>   15.3%  ▃··▃▃··▅··●▅ beats 7/9    avg 17%       4.1%  blunt
 <a href="https://huggingface.co/spaces/kamaal-08/bavarian-asr-leaderboard/blob/1a8d0ac6d092ce3d5fc46d41e9cbc2cd74240bed/data/leaderboard.csv">Betthupferl (German dialect ASR b…</a>   39.5%  ▃█····▃▅●·▅▃ beats 7/10   avg 41%       2.2%  blunt
-<a href="https://arxiv.org/html/2403.07937v3">TED-LIUM test WER (short-form)</a>       12.1%  ▂····▂▂▂█▃●▂ beats 11/13  avg 9.2%      1.2%  blunt
+<a href="https://arxiv.org/html/2403.07937v3">TED-LIUM test WER (short-form)</a>       12.1%  ▂····▂▂▂█▃●▂ beats 11/13  avg 9.1%      1.2%  blunt
 </pre>
 
 </details>
@@ -55,14 +55,14 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="speech-stt-transcribecpp-mit"></a><a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/whisper-large-v2.json">transcribe.cpp model catalog · LibriSpe…</a>        3   38% ▇▇▇▇▇
-<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                            2   34% ▇▇▇▇
+<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR Leaderboard</a>                            2   34% ▇▇▇▇
 <a name="speech-stt-peste-apache"></a><a href="https://github.com/ArmanJR/PESTE-Benchmark/blob/4ca05cd34f90342d76d12d9e8074e7a26de97e96/generated/leaderboard.csv">PESTE · Persian Speech to Text benchmark</a>        1    8% ▇
 <a name="speech-stt-bavarian-betthupferl-mit"></a><a href="https://huggingface.co/spaces/kamaal-08/bavarian-asr-leaderboard/blob/1a8d0ac6d092ce3d5fc46d41e9cbc2cd74240bed/data/leaderboard.csv">German dialect ASR Benchmark</a>                    2    7% ▇
 <a name="speech-stt-arabic-oual-elm-apache"></a><a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/667db1e1e40c38f1c5667f7dca1a90eac113231d/app.py">Open Universal Arabic ASR Leaderboard</a>           1    5% ▇
 <a name="speech-stt-turkasr-bench-mit"></a><a href="https://huggingface.co/spaces/yagmurtuncer/turkish-asr-leaderboard/blob/c27251669fb421135aa8dc2c138b802051775bc8/turkasr_bench.json">Turkish ASR Leaderboard</a>                         1    4% ▇
 <a name="speech-stt-srb-report"></a><a href="https://arxiv.org/html/2403.07937v3">Speech Robust Bench</a>                             2    2% ▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 51.1
+weighted average                                   = 50.9
 </pre>
 
 <sub>Licences: transcribe.cpp model catalog · LibriSpeech test-clean WER of validated full-precision ports ([MIT](../../licenses/speech-stt-transcribecpp-mit.txt)) · Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · PESTE · Persian Speech to Text benchmark ([Apache-2.0](../../licenses/speech-stt-peste-apache.txt)) · German dialect ASR Benchmark ([MIT](../../licenses/speech-stt-bavarian-betthupferl-mit.txt)) · Open Universal Arabic ASR Leaderboard ([Apache-2.0](../../licenses/speech-stt-arabic-oual-elm-apache.txt)) · Turkish ASR Leaderboard ([MIT](../../licenses/speech-stt-turkasr-bench-mit.txt)) · Speech Robust Bench ([CC BY 4.0](../../licenses/speech-stt-srb-report.txt))</sub>

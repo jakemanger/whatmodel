@@ -6,7 +6,7 @@
 
 Hugging Face · released 2023-10 · 7.24B params · mit
 
-**score 38.1** ±1.1 · #603 of 746 · from 10 benchmark results across 6 sources
+**score 38.1** ±1.1 · #607 of 751 · from 10 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       10.3%  ▁▂▂▃●▆█▆▄▄▁▁ beats 22/122  medium · avg 36%        24%  sharp
+<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       10.3%  ▁▂▂▃●▆█▆▄▄▁▁ beats 22/122  medium · avg 36%        25%  sharp
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1051.0  ▂▁▂▁▃●█▆▇▄▂▂ beats 26/95   avg 1192                11%  typical
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1127.1  ▁▁▁●▃▃▃▆▆▇█▃ beats 24/394  avg 1264                11%  blunt
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval/alpaca_eval_gpt4_leaderboard.csv">AlpacaEval 1.0 win rate (vs text-…</a>   85.8%  ▂▂·▆·▇▃●█▆▄▂ beats 23/45   very easy · avg 94%    2.5%  sharp · noisy
@@ -38,7 +38,7 @@ test                                result  vs the others in its run   difficult
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                 18.6%  ▁▁▁▂▂●▂█▆▃▅▃ beats 13/61    medium · avg 39%     32%  typical
-<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/HuggingFaceH4/zephyr-7b-alpha/results_2024-02-12%2016%3A24%3A44.695702.json">Natural Questions (closed book)</a>      26.2%  ▁·▁·▁▂▁▂·▅▂● beats 21/28    medium · avg 49%     12%  at its level
+<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/HuggingFaceH4/zephyr-7b-alpha/results_2024-02-12%2016%3A24%3A44.695702.json">Natural Questions (closed book)</a>      26.2%  ▁·▁·▁▂▁▂·▅▂● beats 21/28    medium · avg 49%     13%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   66.2%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 122/276  medium · avg 72%    2.8%  at its level · noisy
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/HuggingFaceH4/zephyr-7b-alpha/results_2023-12-19%2016%3A57%3A22.897308.json">TriviaQA</a>                             65.9%  ▁··▁█▃▃▁▄▅▄● beats 25/28    easy · avg 74%      1.5%  at its level · noisy
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/HuggingFaceH4/zephyr-7b-alpha/results_2023-12-13%2018%3A25%3A28.889934.json">HaluEval QA hallucination detecti…</a>   62.4%  █▁▁·▁▁·▁▁▁●▁ beats 25/27    hard · avg 66%      1.1%  noisy

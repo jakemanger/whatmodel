@@ -6,7 +6,7 @@
 
 Snorkel AI · released 2024-01 · apache-2.0
 
-**score 45.1** ±1.3 · #641 of 983 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 45.1** ±1.3 · #643 of 984 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,7 +26,7 @@ Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Gemma 4 E
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       26.4%  ▁▂▂▃▆▆●▆▄▄▁▁ beats 70/122  medium · avg 36%     62%  sharp
-<a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   20.7%  ▂▁▁▅●▅▄▃▃▅▃▁ beats 15/60   medium · avg 48%     38%  sharp · at its level
+<a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   20.7%  ▂▁▁▅●▅▄▃▃▅▃▁ beats 15/60   medium · avg 49%     38%  sharp · at its level
 </pre>
 
 </details>

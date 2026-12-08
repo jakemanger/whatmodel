@@ -6,7 +6,7 @@
 
 Alibaba (FunAudioLLM) · released 2024-07 · 0.234B params · funasr-model-license
 
-**score 45.4** ±2.7 · #122 of 163 · from 8 benchmark results across 2 sources
+**score 45.3** ±2.7 · #123 of 165 · from 8 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -26,7 +26,7 @@ test                             result  vs the others in its run  difficulty  c
 <a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">LibriSpeech test-other WER</a>         6.8%  ●██·····██·█ beats 0/5    avg 5.7%       18%  typical
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/sensevoice-small.json">FLEURS English test WER</a>            7.1%  ▁··▁▁▁▁▁●▃█▁ beats 11/56  avg 5.8%       17%  blunt · several runs
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/sensevoice-small.json">FLEURS Mandarin test error rate</a>   10.1%  ▂▂··▂▄▂▂·●██ beats 9/17   avg 12%        17%  several runs
-<a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">VoxPopuli English test WER</a>         8.6%  ●··▄··▄···█▄ beats 0/5    avg 7.4%      8.5%  typical
+<a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">VoxPopuli English test WER</a>         8.6%  ●··▄··▄···█▄ beats 0/5    avg 7.4%      8.6%  typical
 </pre>
 
 </details>
@@ -40,7 +40,7 @@ source                                    results  share of the score
 <a name="speech-stt-transcribecpp-mit"></a><a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/sensevoice-small.json">transcribe.cpp model catalog · LibriSpe…</a>        3   55% ▇▇▇▇▇▇▇
 <a name="card3-microsoft-vibevoice-asr-bitnet"></a><a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">microsoft/VibeVoice-ASR-BitNet model ca…</a>        5   42% ▇▇▇▇▇
 prior: pull toward the middle                        3% ▇
-weighted average                                   = 45.4
+weighted average                                   = 45.3
 </pre>
 
 <sub>Licences: transcribe.cpp model catalog · LibriSpeech test-clean WER of validated full-precision ports ([MIT](../../licenses/speech-stt-transcribecpp-mit.txt)) · microsoft/VibeVoice-ASR-BitNet model card ([MIT](https://opensource.org/licenses/MIT))</sub>

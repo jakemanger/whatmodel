@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  █·●······█·█      #3 of 4*    2.6%      2
-math    ▁▂▃▆●▇▅▇▄▁▁▁   #384 of 540     18%      3
+math    ▁▂▃▆●▇▅▇▃▁▁▁   #383 of 550     18%      3
 </pre>
 
 <details><summary>coding · #3 of 4 · 2.6% of its score</summary>
@@ -30,9 +30,9 @@ test               result  vs the others in its run   difficulty        counts  
 
 </details>
 
-<details><summary>math · #384 of 540 · 18% of its score</summary>
+<details><summary>math · #383 of 550 · 18% of its score</summary>
 
-Beats [Molmo 2 8B](molmo-2-8b.md), [GPT-4 (0613)](gpt-4-0613.md), [Llama 3.1 Nemotron 70B Instruct](llama-3-1-nemotron-70b.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md), [Gemma 7B (base)](gemma-7b-base.md) here, though they rank lower overall.
+Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md), [Gemma 7B (base)](gemma-7b-base.md) here, though they rank lower overall.
 
 <pre>
 test                  result  vs the others in its run  difficulty        counts  why
@@ -83,7 +83,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2212.13138v1">PubMedQA (few-shot prompted) (mak…</a>   57.8%  ▄·······▄●▄█ beats 2/5      medium · avg 75%        0.4%  at its level · noisy
 <a href="https://arxiv.org/html/2204.02311v5">CoQA (maker)</a>                         75.7%  ▂···▃▂▂·▆▅▂● beats 14/17    very easy · avg 88%     0.3%  small run
 <a href="https://arxiv.org/html/2204.02311v5">Winograd Schema Challenge (WSC273…</a>   87.5%  █▃·▅▃▃█▅██●▃ beats 20/21    easy · avg 92%          0.3%  blunt · small run
-<a href="https://arxiv.org/html/2204.02311v5">SuperGLUE WSC (prompted) (maker)</a>     86.3%  █··▁·▃·▄▂▁▅● beats 25/26    easy · avg 83%          0.3%  blunt · at its level · small run
+<a href="https://arxiv.org/html/2204.02311v5">SuperGLUE WSC (prompted) (maker)</a>     86.3%  █··▁·▃·▄▂▁▅● beats 25/26    medium · avg 82%        0.3%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2204.02311v5">ANLI Round 3 (prompted) (maker)</a>      36.7%  ▂·▆▂██·●··▂▂ beats 13/16    hard · avg 44%          0.3%  small run
 <a href="https://arxiv.org/html/2204.02311v5">OpenBookQA (maker)</a>                   50.4%  ▅▁▁▁▂▂▃●▃▁▃▁ beats 74/107   medium · avg 59%        0.3%  noisy · small run
 <a href="https://arxiv.org/html/2204.02311v5">RACE-middle (maker)</a>                  64.3%  ▄▄····▄█·█●█ beats 8/10     easy · avg 74%          0.2%  blunt · at its level · small run
@@ -92,7 +92,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2204.02311v5">DROP (maker)</a>                         57.9%  ▃▅█▅·▃·●▄▂▁▃ beats 29/44    medium · avg 62%        0.2%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2204.02311v5">RACE-high (maker)</a>                    47.5%  ▂▄·▂▂▂▂▂▆▄▂● beats 16/17    medium · avg 53%        0.2%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2204.02311v5">CommitmentBank (prompted) (maker)</a>    57.1%  ▂▃·▂█▂▂▂·●·▂ beats 12/13    medium · avg 60%        0.1%  blunt · at its level · small run
-<a href="https://arxiv.org/html/2204.02311v5">WebQuestions (closed book) (maker)</a>   11.5%  ▅▅▃▅▃·▃▃▅█●▃ beats 15/17    very hard · avg 4.2%    0.0%  blunt · too hard for it · small run
+<a href="https://arxiv.org/html/2204.02311v5">WebQuestions (closed book) (maker)</a>   11.5%  ▅▅▃▅▃·▃▃▅█●▃ beats 15/17    very hard · avg 4.1%    0.0%  blunt · too hard for it · small run
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 BioMistral · released 2024-02 · apache-2.0
 
-**score 39.0** ±3.0 · #589 of 746 · from 3 benchmark results across 3 sources
+**score 39.0** ±3.0 · #594 of 751 · from 3 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

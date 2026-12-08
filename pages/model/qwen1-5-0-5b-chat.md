@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-01 · 0.62B params · tongyi-qianwen-research
 
-**score 23.0** ±2.9 · #708 of 746 · from 3 benchmark results across 3 sources
+**score 23.0** ±2.9 · #713 of 751 · from 3 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

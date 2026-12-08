@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▂▄▆●▇▆▃▃▁   #316 of 549*     17%      1
+coding          ▁▁▁▂▄▆●▇▆▃▃▁   #320 of 553*     17%      1
 chat &amp; writing  ▁▁▁▃▅▄▇●▇▇█▃   #257 of 483*     31%      1
-math            ▁▂▃●█▇▅▇▄▁▁▁   #446 of 540*    6.0%      1
+math            ▁▂▃●█▇▅▇▃▁▁▁   #459 of 550*    6.0%      1
 </pre>
 
-<details><summary>coding · #316 of 549 · 17% of its score</summary>
+<details><summary>coding · #320 of 553 · 17% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [QwQ-32B-Preview](qwq-32b-preview.md), [InternLM2.5 20B Chat](internlm2-5-20b-chat.md) here, though they rank lower overall.
 
@@ -43,7 +43,7 @@ test                            result  vs the others in its run    difficulty  
 
 </details>
 
-<details><summary>math · #446 of 540 · 6.0% of its score</summary>
+<details><summary>math · #459 of 550 · 6.0% of its score</summary>
 
 Trails [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
 
@@ -60,7 +60,7 @@ test                         result  vs the others in its run  difficulty       
 test                                          result  vs the others in its run  difficulty           counts  why
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">MMLU-Redux (ZeroEval, 2,778 quest…</a>             82.2%  ▁·▁▁▄▄▄▅●▄▂▁ beats 36/53  easy · avg 76%          26%  at its level
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>             18.9%  ▁▁▃▆●█▁▁·▁▁▁ beats 27/57  hard · avg 16%          12%  sharp
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  55.2946 WB-Score  ▁·▁▁·▃█▄▇▆▅● beats 48/52  avg 43.724 WB-Score    7.3%  sharp
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  55.2946 WB-Score  ▁·▁▁·▃█▄▇▆▅● beats 48/52  avg 43.758 WB-Score    7.3%  sharp
 </pre>
 
 </details>

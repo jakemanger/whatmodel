@@ -6,7 +6,7 @@
 
 LG AI Research · released 2025-03 · 2.41B params · exaone
 
-**score 49.3** ±1.4 · #391 of 746 · from 5 benchmark results across 1 source · † no independently run results verified
+**score 49.3** ±1.4 · #396 of 751 · from 5 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  ●█·········█      #3 of 3*    9.0%      1
-math    ▁▁▃▅●▆▅█▄▁▁▁   #269 of 440     60%      3
+math    ▁▁▃▅●▆▅█▄▂▁▁   #287 of 449     60%      3
 </pre>
 
 <details><summary>coding · #3 of 3 · 9.0% of its score</summary>
@@ -29,9 +29,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #269 of 440 · 60% of its score</summary>
+<details><summary>math · #287 of 449 · 60% of its score</summary>
 
-Beats [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Mistral Large 2 (2411)](mistral-large-2.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
+Beats [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Llama 3.1 405B Instruct](llama-3-1-405b.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
 
 <pre>
 test               result  vs the others in its run  difficulty           counts  why

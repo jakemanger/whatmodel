@@ -16,28 +16,28 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-chat &amp; writing      ▁▁▁▃▅▅▆●▇▇▇▃   #338 of 596*     58%      1
-vision &amp; documents  ▁▁▂▃▂▃▅●▆▇█▄   #134 of 211*     39%      1
+chat &amp; writing      ▁▁▁▃▅▅▆●▇▇▇▃   #338 of 596*     57%      1
+vision &amp; documents  ▁▁▂▃▂▃▅●▆▇█▄   #134 of 211*     41%      1
 </pre>
 
-<details><summary>chat &amp; writing · #338 of 596 · 58% of its score</summary>
+<details><summary>chat &amp; writing · #338 of 596 · 57% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen2.5 Coder 32B Instruct](qwen2-5-coder-32b.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Gemma 3 4B](gemma-3-4b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1293.9  ▁▁▁▂▃▃▃●▆▇█▃ beats 126/394  avg 1264       58%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1293.9  ▁▁▁▂▃▃▃●▆▇█▃ beats 126/394  avg 1264       57%  blunt
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #134 of 211 · 39% of its score</summary>
+<details><summary>vision &amp; documents · #134 of 211 · 41% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5 nano](gpt-5-nano.md), [Step 3](step-3.md) here, though they rank higher overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1150.1  ▁▁▂▂▂▂▃●▅▆██ beats 48/156  avg 1067       39%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1150.1  ▁▁▂▂▂▂▃●▅▆██ beats 48/156  avg 1067       41%  blunt
 </pre>
 
 </details>

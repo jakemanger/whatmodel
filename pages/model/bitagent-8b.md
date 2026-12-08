@@ -6,7 +6,7 @@
 
 BitAgent (Bittensor) · released 2025-02 · 8.03B params · apache-2.0
 
-**score 61.5** ±6.1 · #217 of 983 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 61.5** ±6.1 · #218 of 984 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▃▆●▄▅▅▃▃▂▁   #206 of 363*     83%      1
+agent tasks  ▁▁▂▆█●▅▅▃▃▂▁   #206 of 363*     83%      1
 </pre>
 
 <details><summary>agent tasks · #206 of 363 · 83% of its score</summary>
@@ -25,7 +25,7 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0
 
 <pre>
 test     result  vs the others in its run    difficulty        counts  why
-<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>   67.5%  ▁▁▁▁▁▃▅█▅●▁▁ beats 101/114  medium · avg 51%     83%  blunt · at its level
+<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>   67.5%  ▁▁▁▁▁▃▅█▅●▁▁ beats 101/114  medium · avg 52%     83%  blunt · at its level
 </pre>
 
 </details>

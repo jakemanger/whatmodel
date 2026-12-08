@@ -6,7 +6,7 @@
 
 Liquid AI · released 2025-09 · 2.57B params · lfm1.0
 
-**score 43.8** ±1.4 · #512 of 746 · from 13 benchmark results across 2 sources
+**score 43.8** ±1.4 · #517 of 751 · from 13 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #257 of 410*     12%      1
-math            ▁▁▃▅●▆▅█▄▁▁▁   #310 of 440*    8.1%      2
+math            ▁▁▃▅●▆▅█▄▂▁▁   #322 of 449*    8.2%      2
 </pre>
 
 <details><summary>chat &amp; writing · #257 of 410 · 12% of its score</summary>
@@ -31,13 +31,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #310 of 440 · 8.1% of its score</summary>
+<details><summary>math · #322 of 449 · 8.2% of its score</summary>
 
-Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
+Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank higher overall. Trails [StarCoder2 7B](starcoder2-7b.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2511.23404v1">MATH-500 (maker)</a>                     63.6%  ▃····●·█···▃ beats 1/5    easy · avg 80%    6.9%  at its level
+<a href="https://arxiv.org/html/2511.23404v1">MATH-500 (maker)</a>                     63.6%  ▃····●·█···▃ beats 1/5    easy · avg 80%    7.1%  at its level
 <a href="https://arxiv.org/html/2511.23404v1">GSM8K loose substring accuracy (m…</a>   82.4%  █·█··█●█···█ beats 3/5    easy · avg 84%    1.1%  blunt
 </pre>
 
@@ -49,11 +49,11 @@ test                                result  vs the others in its run  difficulty
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://arxiv.org/html/2511.23404v1">MMLU (maker)</a>                         64.4%  ▄█···●·····▄ beats 3/5     easy · avg 74%          18%  at its level
 <a href="https://arxiv.org/html/2511.23404v1">GPQA Diamond (maker)</a>                 26.6%  █●····███··█ beats 1/5     very hard · avg 34%     11%  sharp · too hard for it
-<a href="https://arxiv.org/html/2511.23404v1">MMLU-Pro (maker)</a>                     26.0%  ██●···██···█ beats 2/5     medium · avg 43%        10%  typical
-<a href="https://arxiv.org/html/2511.23404v1">IFBench (aggregation unspecified)…</a>   22.2%  █··█●█··█··█ beats 2/5     hard · avg 32%          10%  typical
+<a href="https://arxiv.org/html/2511.23404v1">MMLU-Pro (maker)</a>                     26.0%  ██●···██···█ beats 2/5     medium · avg 44%        10%  typical
+<a href="https://arxiv.org/html/2511.23404v1">IFBench (aggregation unspecified)…</a>   22.2%  █··█●█··█··█ beats 2/5     hard · avg 32%         9.5%  typical
 <a href="https://arxiv.org/html/2511.23404v1">Multi-IF three-turn average (make…</a>   60.3%  ▄··█●··▄···▄ beats 3/5     easy · avg 70%         8.4%  at its level
 <a href="https://arxiv.org/html/2511.23404v1">MMMLU seven languages (Liquid) (m…</a>   55.4%  ▄·█····●···▄ beats 4/5     medium · avg 59%       7.7%  at its level
-<a href="https://arxiv.org/html/2511.23404v1">MGSM six languages, loose (Liquid…</a>   74.3%  ▄·▄·●···▄··▄ beats 3/5     easy · avg 81%         5.7%  at its level
+<a href="https://arxiv.org/html/2511.23404v1">MGSM six languages, loose (Liquid…</a>   74.3%  ▄·▄·●···▄··▄ beats 3/5     easy · avg 81%         5.6%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   64.5%  ▃·▁▁▂▁▂●█▇▄▁ beats 39/100  medium · avg 68%       3.8%  sharp · at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   76.3%  ▁▁▁▁▁▁▁▂●█▄▃ beats 54/146  easy · avg 82%         3.1%  at its level · noisy
 <a href="https://arxiv.org/html/2511.23404v1">GSM-Plus (maker)</a>                     60.8%  █·····██●·██ beats 3/5     easy · avg 72%         2.0%  blunt · at its level

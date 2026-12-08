@@ -6,7 +6,7 @@
 
 Mistral · released 2025-12 · 3.85B params · apache-2.0
 
-**score 45.6** ±0.8 · #468 of 746 · from 33 benchmark results across 8 sources
+**score 45.6** ±0.8 · #473 of 751 · from 33 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁●▆█▄▅▆▃▃▃▁   #309 of 322*    1.7%      1
+agent tasks         ▁▁●▆█▄▅▆▃▃▃▁   #313 of 326*    1.7%      1
 chat &amp; writing      ▁▁▁▄●▄▆█▇▇█▄   #344 of 410*    3.6%      2
-math                ▁▁▃▅●▆▅█▄▁▁▁    #286 of 440     27%      4
+math                ▁▁▃▅●▆▅█▄▂▁▁    #296 of 449     28%      4
 vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #140 of 157     10%      9
 </pre>
 
-<details><summary>agent tasks · #309 of 322 · 1.7% of its score</summary>
+<details><summary>agent tasks · #313 of 326 · 1.7% of its score</summary>
 
 Beats [QwQ-32B-Preview](qwq-32b-preview.md), [DeepSeek-Coder-V2 Lite Instruct (16B-A2.4B)](deepseek-coder-v2-lite-instruct.md), [Olmo 3 7B Instruct](olmo-3-7b-instruct.md) here, though they rank higher overall. Trails [Granite 4.0 350M](granite-4-0-350m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md), [ChatGLM3-6B](chatglm3-6b.md) here, though they rank lower overall.
 
@@ -45,7 +45,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #286 of 440 · 27% of its score</summary>
+<details><summary>math · #296 of 449 · 28% of its score</summary>
 
 Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
 
@@ -84,9 +84,9 @@ test                           result  vs the others in its run  difficulty     
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://arxiv.org/html/2604.25578v1">MMLU</a>                                 69.8%  ▄···●▄·▄█··█ beats 1/7     easy · avg 75%          12%  at its level · several runs
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.3927  ▁▄●▃▇▄█▃▅▁▁▁ beats 4/30    avg 0.423               12%  sharp
-<a href="https://arxiv.org/html/2604.25578v1">MMLU-Pro</a>                             49.5%  ▄····●·▄█·▄▄ beats 2/7     medium · avg 55%       8.5%  at its level · several runs
+<a href="https://arxiv.org/html/2604.25578v1">MMLU-Pro</a>                             49.5%  ▄····●·▄█·▄▄ beats 2/7     medium · avg 55%       8.6%  at its level · several runs
 <a href="https://arxiv.org/html/2604.25578v1">GPQA Diamond</a>                         31.6%  ▄···●·▄·█·▄▄ beats 1/7     hard · avg 37%         6.1%  sharp
-<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   39.3%  ▂▃●▂▆▃█▅█▅▃▆ beats 4/34    medium · avg 42%       4.9%  blunt · at its level
+<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   39.3%  ▂▃●▂▆▃█▅█▅▃▆ beats 4/34    medium · avg 42%       4.8%  blunt · at its level
 <a href="https://arxiv.org/html/2604.25578v1">MMLU-ProX-Lite (Marco)</a>               26.7%  ●··▄··█··█·▄ beats 0/7     medium · avg 43%       3.6%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">GlobalMMLU (Marco evaluation)</a>        38.4%  ●··▃▃··▅···█ beats 0/7     medium · avg 57%       2.6%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">MMMLU (Marco evaluation)</a>             39.4%  ●···▄·█·▄·▄█ beats 0/7     medium · avg 60%       2.3%  at its level

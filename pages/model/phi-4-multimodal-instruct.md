@@ -6,7 +6,7 @@
 
 Microsoft · released 2025-02 · 5.57B params · mit
 
-**score 57.9** ±1.8 · #48 of 163 · from 7 benchmark results across 5 sources
+**score 57.7** ±1.8 · #50 of 165 · from 7 benchmark results across 5 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -25,8 +25,8 @@ Beats [Qwen3-ASR-1.7B](qwen3-asr-1-7b.md), [Voxtral Mini Transcribe V2](voxtral-
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>             4.4%  ▂··▂▃▂█▃●▂▁▁ beats 23/29  avg 8.9%       39%  typical
-<a href="https://arxiv.org/html/2609.36920v1">Iberian ASR benchmark · 7-languag…</a>   56.3%  ●▃▃··▅▃▃··▃▃ beats 1/10   avg 38%       2.0%  noisy
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>             4.4%  ▂··▂▃▂█▃●▂▁▁ beats 23/29  avg 8.7%       39%  typical
+<a href="https://arxiv.org/html/2609.36920v1">Iberian ASR benchmark · 7-languag…</a>   56.3%  ●▃▃··▅▃▃··▃▃ beats 1/10   avg 38%       1.8%  noisy
 </pre>
 
 </details>
@@ -35,8 +35,8 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · 7-region …</a>   25.9%  ▂····▂···●▆█ beats 2/11   avg 46%        22%  typical
-<a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · Parliamen…</a>   36.7%  ▂▂····●·▅·▃█ beats 2/12   avg 52%        18%  sharp
+<a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · 7-region …</a>   25.9%  ▂····▂···●▆█ beats 2/11   avg 45%        22%  typical
+<a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · Parliamen…</a>   36.7%  ▂▂····●·▅·▃█ beats 2/12   avg 51%        18%  sharp
 <a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    6.0%  ▁▁▁▃··▁▁▂██● beats 78/86  avg 8.2%       11%  blunt
 <a href="https://huggingface.co/spaces/idsudd/open_asr_leaderboard_cl/blob/7dfb852bee82c9b602548abb33213449c360e31b/results.csv">Open ASR Leaderboard – Chilean Sp…</a>    9.4%  ▂▂·····▂●·█▂ beats 3/8    avg 13%       5.4%  typical
 <a href="https://arxiv.org/html/2605.02782v2">Speech Accessibility Project dysa…</a>   15.8%  ▂·▂··▂····●█ beats 4/9    avg 18%       1.3%  blunt
@@ -56,7 +56,7 @@ source                                    results  share of the score
 <a name="speech-stt-iberian-bench-ccby"></a><a href="https://arxiv.org/html/2609.36920v1">Benchmarking Automatic Speech Recogniti…</a>        1    2% ▇
 <a name="speech-stt-sap-dysarthric-report"></a><a href="https://arxiv.org/html/2605.02782v2">Dysarthric ASR with clinical context on…</a>        1    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 57.9
+weighted average                                   = 57.7
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · AfriSpeech-MultiBench ([CC BY 4.0](../../licenses/speech-stt-afrispeech-multibench-report.txt)) · Open ASR Leaderboard – Chilean Spanish ([Apache-2.0](../../licenses/speech-stt-cl-spanish-asr-apache.txt)) · Benchmarking Automatic Speech Recognition Tools for Iberian Languages ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Dysarthric ASR with clinical context on the Speech Accessibility Project ([CC BY 4.0](../../licenses/speech-stt-sap-dysarthric-report.txt))</sub>

@@ -6,7 +6,7 @@
 
 IBM · released 2025-09 · 32.2B params (9B active) · apache-2.0
 
-**score 52.0** ±0.6 · #342 of 746 · from 39 benchmark results across 7 sources
+**score 52.0** ±0.6 · #346 of 751 · from 39 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,8 +18,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others         rank  counts  tests
 agent tasks     ▄·▄········●      #1 of 4*    0.7%      1
 coding          █···▄······●       #1 of 4     15%      7
-chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #246 of 410    6.0%      3
-math            ▁▁▃▅█●▅█▄▁▁▁   #243 of 440     21%      8
+chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #246 of 410    5.9%      3
+math            ▁▁▃▅█●▅█▄▂▁▁   #252 of 449     21%      8
 </pre>
 
 <details><summary>agent tasks · #1 of 4 · 0.7% of its score</summary>
@@ -46,22 +46,22 @@ test                  result  vs the others in its run    difficulty           c
 
 </details>
 
-<details><summary>chat &amp; writing · #246 of 410 · 6.0% of its score</summary>
+<details><summary>chat &amp; writing · #246 of 410 · 5.9% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Instruct](qwen2-5-coder-32b.md), [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Gemma 3 4B](gemma-3-4b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1287.3  ▁▁▁▂▃▃●▆▆▇█▃ beats 117/394  avg 1264               3.8%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1287.3  ▁▁▁▂▃▃●▆▆▇█▃ beats 117/394  avg 1264               3.7%  blunt
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">IFEval prompt-level strict (maker)</a>   85.2%  ▁▁··▂··▂▇●▃▃ beats 14/26    easy · avg 81%         1.1%  typical
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">IFEval instruction-level strict (…</a>   89.9%  ▄▄····▄▄█▄·● beats 7/8      very easy · avg 88%    1.1%  typical
 </pre>
 
 </details>
 
-<details><summary>math · #243 of 440 · 21% of its score</summary>
+<details><summary>math · #252 of 449 · 21% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
@@ -81,7 +81,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://arxiv.org/html/2604.25578v1">MMLU</a>                                 76.7%  ▄···▄▄·▄●··█ beats 5/7      easy · avg 75%         8.3%  at its level · several runs
+<a href="https://arxiv.org/html/2604.25578v1">MMLU</a>                                 76.7%  ▄···▄▄·▄●··█ beats 5/7      easy · avg 75%         8.4%  at its level · several runs
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.4452  ▁▄▃▃●▄█▃▅▁▁▁ beats 10/30    avg 0.423              8.1%  sharp
 <a href="https://arxiv.org/html/2604.25578v1">GPQA Diamond</a>                         38.6%  ▄···█·▄·●·▄▄ beats 4/7      hard · avg 37%         7.7%  sharp
 <a href="https://arxiv.org/html/2604.25578v1">MMLU-Pro</a>                             57.1%  ▄····█·▄●·▄▄ beats 4/7      medium · avg 55%       6.6%  at its level · several runs

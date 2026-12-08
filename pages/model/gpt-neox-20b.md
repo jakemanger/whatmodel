@@ -6,7 +6,7 @@
 
 EleutherAI · released 2022-02 · 20.55B params · apache-2.0
 
-**score 27.8** ±0.8 · #691 of 746 · from 32 benchmark results across 7 sources
+**score 27.8** ±0.8 · #696 of 751 · from 32 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -27,7 +27,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_gpt-neox-20B.json">HellaSwag</a>                            71.4%  ▃···▁▇▅●▇▃▁▁ beats 14/26   very easy · avg 91%    7.4%  at its level · several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_gpt-neox-20B.json">ARC Easy</a>                             68.7%  ▁▁·▁▁▄▅▄●▅▁▃ beats 15/26   easy · avg 85%         5.3%  blunt · at its level · several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_gpt-neox-20B.json">BoolQ</a>                                69.5%  ▂▃▂▅▆▂●▆█▂▂▂ beats 12/26   easy · avg 88%         5.0%  at its level
-<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_gpt-neox-20B.json">OpenBookQA</a>                           29.8%  █·▁▁▃·▁▃●▇▃▄ beats 13/26   hard · avg 50%         4.8%  too hard for it · several runs
+<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_gpt-neox-20B.json">OpenBookQA</a>                           29.8%  █·▁▁▃·▁▃●▇▃▄ beats 13/26   hard · avg 50%         4.9%  too hard for it · several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_gpt-neox-20B.json">SciQ</a>                                 93.1%  ▁·▁·▁·▃▅▃●▄▁ beats 14/26   very easy · avg 98%    4.5%  blunt · several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_gpt-neox-20B.json">PIQA</a>                                 77.4%  ▁·▁··▁▁▃█●█▂ beats 16/26   easy · avg 87%         3.6%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2204.06745v1">TriviaQA (maker)</a>                     25.9%  █···█·██●··█ beats 4/5     easy · avg 68%         3.2%  at its level
@@ -36,7 +36,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.acl-long.367.pdf">CoNLL-2003 English NER, few-shot …</a>   58.1%  ▃···▅·▃●··▃█ beats 4/9     very easy · avg 86%    2.3%  at its level
 <a href="https://arxiv.org/html/2204.06745v1">ANLI Round 1 (prompted) (maker)</a>      34.0%  █··●·······▂ beats 4/5     hard · avg 46%         2.0%  sharp · too hard for it · noisy
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_gpt-neox-20B.json">Social IQA</a>                           42.0%  ▁···▁▃●▁▁▁·▁ beats 11/26   hard · avg 56%         1.4%  blunt
-<a href="https://aclanthology.org/2023.findings-emnlp.152.pdf">12-dataset text classification, 4…</a>   56.6%  ▂▂··▂·●···▂▂ beats 3/8     easy · avg 79%         1.3%  blunt · at its level
+<a href="https://aclanthology.org/2023.findings-emnlp.152.pdf">12-dataset text classification, 4…</a>   56.6%  ▂▂··▂·●···▂▂ beats 3/8     easy · avg 79%         1.2%  blunt · at its level
 <a href="https://arxiv.org/html/2204.06745v1">ANLI Round 3 (prompted) (maker)</a>      35.4%  ▃······▃●··▃ beats 3/5     hard · avg 44%         1.2%  too hard for it
 <a href="https://arxiv.org/html/2204.06745v1">ANLI Round 2 (prompted) (maker)</a>      34.3%  ██·██●·····█ beats 4/5     very hard · avg 43%    1.1%  too hard for it · noisy
 <a href="https://aclanthology.org/2023.emnlp-main.530.pdf">Anthropic HH helpful preference c…</a>   55.0%  ●········█·█ beats 0/2     hard · avg 65%         1.0%  small run

@@ -6,7 +6,7 @@
 
 01.AI · released 2023-11 · 34.39B params · apache-2.0
 
-**score 44.6** ±1.0 · #493 of 746 · from 8 benchmark results across 7 sources
+**score 44.6** ±1.0 · #498 of 751 · from 8 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄    #327 of 410     81%      5
-math            ▁▁●▅█▆▅█▄▁▁▁   #407 of 440*     11%      1
+math            ▁▁●▅█▆▅█▄▂▁▁   #416 of 449*     11%      1
 </pre>
 
 <details><summary>chat &amp; writing · #327 of 410 · 81% of its score</summary>
@@ -27,7 +27,7 @@ Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Cod
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       27.2%  ▁▂▂▃▆▆●▆▄▄▁▁ beats 72/122  medium · avg 36%        37%  sharp
-<a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   23.1%  ▂▁▁▅●▅▄▃▃▅▃▁ beats 19/60   medium · avg 48%        22%  sharp · at its level
+<a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   23.1%  ▂▁▁▅●▅▄▃▃▅▃▁ beats 19/60   medium · avg 49%        22%  sharp · at its level
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1101.0  ▂▁▂▁▃▇●▆▇▄▂▂ beats 46/95   avg 1192                10%  typical
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1183.8  ▁▁▁▂●▃▃▆▆▇█▃ beats 61/394  avg 1264                10%  blunt
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval/alpaca_eval_gpt4_leaderboard.csv">AlpacaEval 1.0 win rate (vs text-…</a>   94.1%  ▂▂·▆·▇▃▆█●▄▂ beats 39/45   very easy · avg 94%    1.3%  sharp · noisy
@@ -35,7 +35,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #407 of 440 · 11% of its score</summary>
+<details><summary>math · #416 of 449 · 11% of its score</summary>
 
 Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -52,7 +52,7 @@ test          result  vs the others in its run  difficulty      counts  why
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2312.06281v2">EQ-Bench v1 (60 questions, paper …</a>   51.0%  ▂··▄·▂▆▄▂●·▂ beats 11/14    medium · avg 54%    5.0%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   70.8%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 173/276  medium · avg 72%    2.8%  at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         14.7%  ▁▁▁▁▂▃▅▆▇▇█▂ beats 0/336    hard · avg 39%         —  failed run: Well below the 25% guess ra…
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         14.7%  ▁▁▁▁▂▃▅▆▇██▂ beats 0/346    hard · avg 39%         —  failed run: Well below the 25% guess ra…
 </pre>
 
 </details>

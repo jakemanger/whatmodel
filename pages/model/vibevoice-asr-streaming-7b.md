@@ -6,7 +6,7 @@
 
 Microsoft · released 2026-09 · 8.67B params · mit
 
-**score 47.2** ±5.1 · #112 of 163 · from 3 benchmark results across 1 source · † no independently run results verified
+**score 47.0** ±5.1 · #114 of 165 · from 3 benchmark results across 1 source · † no independently run results verified
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -22,8 +22,8 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 test                                result  vs the others in its run   difficulty  counts  why
-<a href="https://arxiv.org/html/2609.02812v2">GigaSpeech test WER (maker)</a>          10.2%  ▁····▁··▁●█▂ beats 6/17    avg 9.9%       40%  small run
-<a href="https://arxiv.org/html/2609.02812v2">LibriSpeech test-other WER (maker)</a>    6.5%  ▁···▁▁▁●▆█▆▁ beats 13/56   avg 4.8%       38%  small run
+<a href="https://arxiv.org/html/2609.02812v2">GigaSpeech test WER (maker)</a>          10.2%  ▁····▁··▁●█▂ beats 6/17    avg 9.8%       40%  small run
+<a href="https://arxiv.org/html/2609.02812v2">LibriSpeech test-other WER (maker)</a>    6.5%  ▁···▁▁▁●▆█▆▁ beats 13/56   avg 4.7%       38%  small run
 <a href="https://arxiv.org/html/2609.02812v2">LibriSpeech test-clean WER (maker)</a>    2.3%  ▁·▁·▁▁▁▁▃●█▆ beats 41/102  avg 2.1%       12%  blunt · small run
 </pre>
 
@@ -37,7 +37,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="speech-vibevoice-asr-streaming-report-ccby"></a><a href="https://arxiv.org/html/2609.02812v2">VibeVoice-ASR-Streaming Technical Repor…</a>        3   90% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                       10% ▇
-weighted average                                   = 47.2
+weighted average                                   = 47.0
 </pre>
 
 <sub>Licences: VibeVoice-ASR-Streaming Technical Report ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

@@ -6,7 +6,7 @@
 
 Cohere For AI · released 2024-05 · 8.03B params · cc-by-nc-4.0
 
-**score 43.7** ±2.5 · #514 of 746 · from 4 benchmark results across 4 sources
+**score 43.7** ±2.5 · #519 of 751 · from 4 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

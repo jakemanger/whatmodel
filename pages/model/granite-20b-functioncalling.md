@@ -6,7 +6,7 @@
 
 IBM · released 2024-07 · 20.07B params · apache-2.0
 
-**score 45.8** ±3.8 · #619 of 983 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 45.8** ±3.8 · #621 of 984 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▃●█▄▅▅▃▃▂▁   #318 of 363*     93%      2
+agent tasks  ▁▁▂●█▄▅▅▃▃▂▁   #318 of 363*     93%      2
 </pre>
 
 <details><summary>agent tasks · #318 of 363 · 93% of its score</summary>
@@ -26,7 +26,7 @@ Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Magistral Smal
 <pre>
 test                             result  vs the others in its run   difficulty        counts  why
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>   23.2%  ▁▁▁▂●█▅▅▆▂▂▂ beats 11/77   hard · avg 32%       58%  at its level
-<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                           48.9%  ▁▁▁▁▁▃●█▅▄▁▁ beats 32/114  medium · avg 51%     35%  blunt · at its level
+<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                           48.9%  ▁▁▁▁▁▃●█▅▄▁▁ beats 32/114  medium · avg 52%     36%  blunt · at its level
 </pre>
 
 </details>

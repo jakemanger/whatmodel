@@ -6,7 +6,7 @@
 
 Meta · released 2021-04 · 0.32B params · apache-2.0
 
-**score 14.6** ±4.6 · #154 of 163 · from 4 benchmark results across 3 sources
+**score 14.5** ±4.7 · #156 of 165 · from 4 benchmark results across 3 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -22,9 +22,9 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>   22.9%  ▁▁▁●··▁▁▂██▆ beats 7/86   avg 8.2%       74%  blunt
-<a href="https://arxiv.org/html/2605.02782v2">Speech Accessibility Project dysa…</a>   32.6%  ▂·●··▂····▆█ beats 1/9    avg 18%       8.5%  blunt
-<a href="https://arxiv.org/html/2403.07937v3">TED-LIUM test WER (short-form)</a>       15.2%  ▂····▂▂●█▃▃▂ beats 3/13   avg 9.2%      5.4%  blunt
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>   22.9%  ▁▁▁●··▁▁▂██▆ beats 7/86   avg 8.2%       73%  blunt
+<a href="https://arxiv.org/html/2605.02782v2">Speech Accessibility Project dysa…</a>   32.6%  ▂·●··▂····▆█ beats 1/9    avg 18%       8.6%  blunt
+<a href="https://arxiv.org/html/2403.07937v3">TED-LIUM test WER (short-form)</a>       15.2%  ▂····▂▂●█▃▃▂ beats 3/13   avg 9.1%      5.4%  blunt
 <a href="https://arxiv.org/html/2403.07937v3">LibriSpeech test-clean WER</a>            2.6%  ▂··▂·▃▂█▂●▃▃ beats 12/16  avg 1.7%      4.2%  blunt · noisy
 </pre>
 
@@ -36,11 +36,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                            1   74% ▇▇▇▇▇▇▇▇▇
+<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                            1   73% ▇▇▇▇▇▇▇▇▇
 <a name="speech-stt-srb-report"></a><a href="https://arxiv.org/html/2403.07937v3">Speech Robust Bench</a>                             2   10% ▇
-<a name="speech-stt-sap-dysarthric-report"></a><a href="https://arxiv.org/html/2605.02782v2">Dysarthric ASR with clinical context on…</a>        1    8% ▇
+<a name="speech-stt-sap-dysarthric-report"></a><a href="https://arxiv.org/html/2605.02782v2">Dysarthric ASR with clinical context on…</a>        1    9% ▇
 prior: pull toward the middle                        8% ▇
-weighted average                                   = 14.6
+weighted average                                   = 14.5
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · Speech Robust Bench ([CC BY 4.0](../../licenses/speech-stt-srb-report.txt)) · Dysarthric ASR with clinical context on the Speech Accessibility Project ([CC BY 4.0](../../licenses/speech-stt-sap-dysarthric-report.txt))</sub>

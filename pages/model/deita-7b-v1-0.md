@@ -6,7 +6,7 @@
 
 HKUST NLP · released 2023-12 · 7.24B params · apache-2.0
 
-**score 41.5** ±1.8 · #549 of 746 · from 3 benchmark results across 2 sources
+**score 41.5** ±1.8 · #554 of 751 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

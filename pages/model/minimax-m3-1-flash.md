@@ -6,7 +6,7 @@
 
 MiniMax · released 2026-10 · proprietary
 
-**score 72.6** ±1.3 · #63 of 983 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 72.5** ±1.5 · #62 of 984 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,28 +16,40 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▃▆█▄▅▅●▃▂▁   #66 of 363*     63%      1
-coding       ▁▁▁▃▅▆█▇▆▃●▁   #49 of 496*     36%      1
+agent tasks  ▁▁▂▆█▄▅▅●▃▂▁   #65 of 363*     59%      2
+coding       ▁▁▁▃▅▆█▇▆▃●▁   #50 of 496*     40%      2
 </pre>
 
-<details><summary>agent tasks · #66 of 363 · 63% of its score</summary>
+<details><summary>agent tasks · #65 of 363 · 59% of its score</summary>
 
-Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md) here, though they rank higher overall. Trails [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md) here, though they rank lower overall.
+Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md) here, though they rank higher overall. Trails [Claude Sonnet 4.6](claude-sonnet-4-6.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0568 IPS  ▁▁▁▃●█▃▁▂▁▁▁ beats 22/75  avg -0.519 IPS     63%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0568 IPS  ▁▁▁▃●█▃▁▂▁▁▁ beats 22/75  avg -0.499 IPS     59%  sharp
+<a href="https://www.minimax.io/blog/minimax-m31f">DeepSWE v1.1 (resolved) (maker)</a>           73.7%  ▁····▂▁▁▅▆▅● beats 31/42                       —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>coding · #49 of 496 · 36% of its score</summary>
+<details><summary>coding · #50 of 496 · 40% of its score</summary>
 
-Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen3.8-Flash-Next](qwen3-8-flash-next.md) here, though they rank lower overall.
+Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
 <pre>
-test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1584.4  ▁▂▃▂▅█▄▇●▅▂▂ beats 99/145  avg 995        36%  sharp
+test                             result  vs the others in its run   difficulty  counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1584.4  ▁▂▃▂▅█▄▇●▅▂▂ beats 99/145  avg 1004       40%  sharp
+<a href="https://www.minimax.io/blog/minimax-m31f">DeepSWE v1.1 (resolved) (maker)</a>   73.7%  ▁····▂▁▁▅▆▅● beats 31/42                    —  not counted yet: no other model in the …
+</pre>
+
+</details>
+
+<details><summary>other tests (2)</summary>
+
+<pre>
+test                            result  vs the others in its run  difficulty            counts  why
+<a href="https://www.minimax.io/blog/minimax-m31f">AutomationBench v1.0.6 (maker)</a>   62.8%  ▁···▁·▁▁··█● beats 11/11  very hard · avg 7.6%       —  not counted yet: no other model in the …
+<a href="https://www.minimax.io/blog/minimax-m31f">CyberGym (maker)</a>                 82.0%  ▃··▃··▃▃▅●▃▃ beats 7/10                              —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -50,10 +62,21 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 72.6
+weighted average                        = 72.5
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>
+
+<details><summary>Not counted (3)</summary>
+
+<pre>
+source                  test                     score  why
+MiniMax official pric…  <a href="https://www.minimax.io/blog/minimax-m31f">DeepSWE v1.1 (resolved)</a>  73.7%  too few models have it yet
+MiniMax official pric…  <a href="https://www.minimax.io/blog/minimax-m31f">AutomationBench v1.0.6</a>   62.8%  too few models have it yet
+MiniMax official pric…  <a href="https://www.minimax.io/blog/minimax-m31f">CyberGym</a>                 82.0%  too few models have it yet
+</pre>
+
+</details>
 
 ## How to run it
 

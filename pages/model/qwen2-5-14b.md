@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-09 · 14.8B params · apache-2.0
 
-**score 51.8** ±0.8 · #345 of 746 · from 36 benchmark results across 13 sources
+**score 51.8** ±0.8 · #350 of 751 · from 36 benchmark results across 13 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,25 +16,25 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▃▆●▄▅▆▃▃▃▁   #233 of 322*    6.0%      2
-coding          ▁▁▁▃▅▆●▇▆▃▃▁    #253 of 478     17%      7
+agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #237 of 326*    6.0%      2
+coding          ▁▁▁▃▅▆●▇▆▃▃▁    #257 of 482     17%      7
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄    #263 of 410    8.8%      4
-math            ▁▁▃▅●▆▅█▄▁▁▁    #260 of 440     13%      4
+math            ▁▁▃▅●▆▅█▄▂▁▁    #272 of 449     13%      4
 </pre>
 
-<details><summary>agent tasks · #233 of 322 · 6.0% of its score</summary>
+<details><summary>agent tasks · #237 of 326 · 6.0% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test              result  vs the others in its run   difficulty           counts  why
 <a href="https://arxiv.org/html/2602.22697v1">τ²-bench Telecom</a>   17.5%  ▁·●█▆▅▂▃▃▂▃▁ beats 9/89    very hard · avg 13%    4.6%  sharp · small run
-<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-04-25/score/data_overall.csv">BFCL v3</a>            58.7%  ▁▁▁▁▁▃▅█●▄▁▁ beats 78/114  medium · avg 51%       1.4%  blunt · at its level
+<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-04-25/score/data_overall.csv">BFCL v3</a>            58.7%  ▁▁▁▁▁▃▅█●▄▁▁ beats 78/114  medium · avg 52%       1.4%  blunt · at its level
 </pre>
 
 </details>
 
-<details><summary>coding · #253 of 478 · 17% of its score</summary>
+<details><summary>coding · #257 of 482 · 17% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [InternLM2.5 20B Chat](internlm2-5-20b-chat.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md) here, though they rank lower overall.
 
@@ -43,9 +43,9 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2412.08905v1">HumanEval+</a>                           79.1%  ▁·▁▁▂▃▄▄█●▄▃ beats 106/145  easy · avg 73%      5.9%  sharp
 <a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">HumanEval</a>                            72.1%  ▁▁▁▁▂▂▆▆●▅▂▁ beats 146/205  easy · avg 72%      3.3%  sharp · small run
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   57.1%  █▂▁▁▂▂▂▃▅▅●▇ beats 39/47    hard · avg 34%      2.3%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   81.9%  ▃··▁▂▂▃▂█▃●▂ beats 44/47    medium · avg 53%    1.9%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   81.9%  ▃··▁▂▂▃▂█▃●▂ beats 44/47    medium · avg 53%    1.8%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2412.08905v1">HumanEval (simple-evals)</a>             72.1%  ●▅▆█▅▃··▂··▂ beats 0/19     easy · avg 77%      1.8%  typical
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   36.8%  ▁▁▁▁▁▁▂▂▃█●▄ beats 36/47    hard · avg 32%      1.7%  at its level
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   36.8%  ▁▁▁▁▁▁▂▂▃█●▄ beats 36/47    hard · avg 32%      1.6%  at its level
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   73.3%  ▁▁▁······▁▃● beats 26/47    easy · avg 67%      0.1%  blunt · at its level · noisy
 </pre>
 
@@ -60,14 +60,14 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2501.00656v3">AlpacaEval 2 length-controlled</a>       34.6%  ▃▃·▁▁●▇▅·▁·▁ beats 11/22   medium · avg 41%    4.0%  sharp · at its level
 <a href="https://arxiv.org/html/2412.08905v1">Arena-Hard (version/judge unspeci…</a>   70.2%  ▃▃▂▅▃▆▅●▅▅▂▃ beats 20/30   easy · avg 66%      2.8%  at its level
 <a href="https://arxiv.org/html/2501.00656v3">IFEval prompt-level loose</a>            82.4%  ▁▃▁▃▁▄▁▁●▃▃▁ beats 13/22   easy · avg 79%      1.1%  typical
-<a href="https://arxiv.org/html/2412.08905v1">IFEval (aggregation unspecified)</a>     78.7%  ▁▂▄▂▂●▆██▅▂▁ beats 48/145  easy · avg 76%      0.8%  typical
+<a href="https://arxiv.org/html/2412.08905v1">IFEval (aggregation unspecified)</a>     78.7%  ▁▂▄▂▂●▆██▅▂▁ beats 48/146  easy · avg 76%      0.8%  typical
 </pre>
 
 </details>
 
-<details><summary>math · #260 of 440 · 13% of its score</summary>
+<details><summary>math · #272 of 449 · 13% of its score</summary>
 
-Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
+Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md), [Command A (03-2025)](command-a.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run  difficulty           counts  why
@@ -95,7 +95,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   55.6%  ▂▄▂▃█▄●▆▃▅▂▂ beats 45/81    medium · avg 57%        2.8%  blunt · at its level
 <a href="https://arxiv.org/html/2412.08905v1">MMLU (simple-evals, zero-shot CoT)</a>   79.9%  ▁···●▁▅█▂▂▃▁ beats 1/22     easy · avg 80%          2.2%  typical
 <a href="https://arxiv.org/html/2501.00656v3">PopQA</a>                                21.1%  ▁▁▁▃▃●▁█▁▃·▄ beats 7/21     hard · avg 31%          1.9%  at its level
-<a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">SimpleQA</a>                              5.4%  ▄▄●▆█▆███·▂█ beats 5/32     very hard · avg 4.8%    1.8%  too hard for it · small run
+<a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">SimpleQA</a>                              5.4%  ▄▄●▆█▆███·▂█ beats 5/32     very hard · avg 4.9%    1.8%  too hard for it · small run
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   79.0%  ▃▁▁▁▁▁▁▁▂█●▁ beats 249/276  medium · avg 72%        1.4%  at its level · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   95.8%  ▁▁▂▃▄▄●▆▃▂▂▁ beats 81/140   very easy · avg 94%     0.4%  blunt · maxed out · noisy
 <a href="https://arxiv.org/html/2412.08905v1">DROP F1, 3-shot (simple-evals)</a>       85.5%  ▅▂▆█▆·●·▂▅·▂ beats 17/23    easy · avg 80%          0.3%  blunt

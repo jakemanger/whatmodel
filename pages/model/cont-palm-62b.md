@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  █·█······●·█       #2 of 4*     14%      2
-math    ▁▂▃▆█●▅▇▄▁▁▁   #303 of 540*     23%      2
+math    ▁▂▃▆█●▅▇▃▁▁▁   #307 of 550*     23%      2
 </pre>
 
 <details><summary>coding · #2 of 4 · 14% of its score</summary>
@@ -30,9 +30,9 @@ test               result  vs the others in its run   difficulty        counts  
 
 </details>
 
-<details><summary>math · #303 of 540 · 23% of its score</summary>
+<details><summary>math · #307 of 550 · 23% of its score</summary>
 
-Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run   difficulty        counts  why
@@ -47,7 +47,7 @@ test           result  vs the others in its run   difficulty        counts  why
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         61.2%  ▁···▁··▃▁▅●█ beats 10/18    easy · avg 75%          22%  at its level · several runs
-<a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               41.7%  ▂▂▂▂·▅·●▂█▃▃ beats 8/18     medium · avg 61%        13%  sharp · at its level
+<a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               41.7%  ▂▂▂▂·▅·●▂█▃▃ beats 8/18     medium · avg 61%        12%  sharp · at its level
 <a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   45.7%  ▂··▂·▂▄▄·●██ beats 10/18    medium · avg 62%       5.7%  at its level
 <a href="https://arxiv.org/html/2204.02311v5">TriviaQA (maker)</a>                     71.8%  ▁▁▂▂▄▄▃▆▅█●▂ beats 71/80    easy · avg 81%         4.4%  at its level
 <a href="https://arxiv.org/html/2204.02311v5">Natural Questions (closed book) (…</a>   21.8%  ▂▁▁▁▂▄▄▃▅●▅▁ beats 45/68    hard · avg 32%         4.4%  typical

@@ -6,7 +6,7 @@
 
 Google · released 2024-02 · 2.51B params · gemma
 
-**score 30.8** ±0.6 · #670 of 746 · from 37 benchmark results across 9 sources
+**score 30.8** ±0.6 · #675 of 751 · from 37 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁●▅▆█▇▆▃▃▁    #455 of 478     67%      7
-math    ▁▁▃▅●▆▅█▄▁▁▁   #340 of 440*    3.9%      2
+coding  ▁▁▁●▅▆█▇▆▃▃▁    #459 of 482     67%      7
+math    ▁▁▃▅●▆▅█▄▂▁▁   #346 of 449*    3.9%      2
 </pre>
 
-<details><summary>coding · #455 of 478 · 67% of its score</summary>
+<details><summary>coding · #459 of 482 · 67% of its score</summary>
 
 Beats [Qwen3.5 2B](qwen3-5-2b.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7B](tulu-2-7b.md) here, though they rank higher overall. Trails [Falcon3 1B Instruct](falcon3-1b.md), [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md) here, though they rank lower overall.
 
@@ -37,13 +37,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #340 of 440 · 3.9% of its score</summary>
+<details><summary>math · #346 of 449 · 3.9% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall.
 
 <pre>
 test           result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2403.08295v4#S3.T6">GSM8K (maker)</a>   17.7%  ▂▂▂▂▃●▅▇██▆▄ beats 48/206  easy · avg 79%      2.6%  sharp · small run
+<a href="https://arxiv.org/html/2403.08295v4#S3.T6">GSM8K (maker)</a>   17.7%  ▂▂▂▂▃●▅▇██▆▄ beats 48/206  easy · avg 79%      2.5%  sharp · small run
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">MATH (maker)</a>    11.8%  ▃▅▂●▅▃▅▅█▃▃▂ beats 9/30    medium · avg 49%    1.3%  small run
 </pre>
 
@@ -56,7 +56,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>                    12.8%  ●▂▃▄▄█▁▄▅▃▁▃ beats 0/42    medium · avg 53%       5.6%  typical
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/google/gemma-2b/results_2024-04-04%2021%3A13%3A00.669268.json">Natural Questions (closed book)</a>      14.8%  ▁·▁·▁▂▁▂·●▂█ beats 13/28   medium · avg 49%       3.6%  several runs
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">CommonsenseQA (maker)</a>                65.3%  █·····▂▂▃▂●▄ beats 27/38   very easy · avg 94%    2.9%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2403.08295v4#S3.T6">BIG-Bench Hard (maker)</a>               35.2%  ▁▁▁▁▂●▅▆█▃▃▁ beats 24/155  easy · avg 79%         2.0%  sharp · small run
+<a href="https://arxiv.org/html/2403.08295v4#S3.T6">BIG-Bench Hard (maker)</a>               35.2%  ▁▁▁▁▂●▅▆█▃▃▁ beats 24/155  easy · avg 80%         2.0%  sharp · small run
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/google/gemma-2b/results_2024-05-18%2022%3A12%3A37.308839.json">MedQA (USMLE, 4 options)</a>             29.2%  ▁▁··▄●▁··▄▃█ beats 5/17    medium · avg 72%       1.9%  sharp
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">ARC Challenge (maker)</a>                42.1%  ▄▁▁▂▁▄●▇▃▂▃▂ beats 59/140  easy · avg 79%         1.8%  sharp · small run
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/google/gemma-2b/results_2024-03-17%2019%3A52%3A39.397717.json">TriviaQA</a>                             47.8%  ▁··▁█▃▃▁▄●▄█ beats 19/28   easy · avg 81%         1.4%  at its level · small run · several runs

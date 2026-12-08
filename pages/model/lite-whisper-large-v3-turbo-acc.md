@@ -6,7 +6,7 @@
 
 Efficient-Speech (LiteASR) · released 2025-02 · 0.66B params · apache-2.0
 
-**score 52.8** ±4.0 · #85 of 163 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 52.6** ±4.1 · #87 of 165 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -37,7 +37,7 @@ source                                results  share of the score
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                        1   56% ▇▇▇▇▇▇▇
 <a name="speech-stt-liteasr-report-ccby"></a><a href="https://arxiv.org/html/2502.20583v2">LiteASR (submitted / maker-reported)</a>        1   38% ▇▇▇▇▇
 prior: pull toward the middle                    6% ▇
-weighted average                               = 52.8
+weighted average                               = 52.6
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · LiteASR ([CC BY 4.0](../../licenses/speech-stt-liteasr-report-ccby.txt))</sub>

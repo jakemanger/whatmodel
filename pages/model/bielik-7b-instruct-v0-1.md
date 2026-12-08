@@ -6,7 +6,7 @@
 
 SpeakLeash · released 2024-03 · 7.24B params · cc-by-nc-4.0
 
-**score 42.5** ±2.5 · #721 of 983 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 42.5** ±2.5 · #720 of 984 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▂●▆█▇▅▇▄▁▁▁   #497 of 540    6.6%      2
+math  ▁▂●▆█▇▅▇▃▁▁▁   #506 of 550    6.6%      2
 </pre>
 
-<details><summary>math · #497 of 540 · 6.6% of its score</summary>
+<details><summary>math · #506 of 550 · 6.6% of its score</summary>
 
-Beats [Command R (03-2024)](command-r-03-2024.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Mistral 7B Instruct v0.3](mistral-7b-instruct-v0-3.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
+Beats [Yi 34B Chat](yi-34b-chat.md), [Command R (03-2024)](command-r-03-2024.md), [Molmo 7B-D (0924)](molmo-7b-d.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run   difficulty        counts  why
-<a href="https://aclanthology.org/2023.resourceful-1.13.pdf">GSM8K</a>    0.0%  ▂▂▂▂●▄▅▇██▆▄ beats 34/206  medium · avg 62%    4.4%  sharp · small run · several runs
+<a href="https://aclanthology.org/2023.resourceful-1.13.pdf">GSM8K</a>    0.0%  ▂▂▂▂●▄▅▇██▆▄ beats 34/206  medium · avg 63%    4.4%  sharp · small run · several runs
 <a href="https://arxiv.org/html/2210.11416v5">MGSM</a>     5.7%  ▆·▂·▄●▂▂▂█▄▆ beats 6/18    medium · avg 49%    2.2%  sharp · too hard for it
 </pre>
 
@@ -38,7 +38,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2204.06745v1">ARC Challenge</a>                        43.5%  ▄····▄···█▄● beats 5/5     easy · avg 79%          14%  sharp · several runs
 <a href="https://huggingface.co/EleutherAI/gpt-j-6b/blob/47e169305d2e8376be1d31e765533382721b2cc1/README.md">WinoGrande</a>                           72.0%  ▄·▄·▄▄▄··█·● beats 7/7     easy · avg 87%          10%  at its level · several runs
 <a href="https://huggingface.co/EleutherAI/gpt-j-6b/blob/47e169305d2e8376be1d31e765533382721b2cc1/README.md">HellaSwag</a>                            78.0%  ▄·█·█··▄▄··● beats 7/7     easy · avg 83%         8.3%  at its level · several runs
-<a href="https://aclanthology.org/2023.emnlp-main.522.pdf">CommonsenseQA</a>                        58.2%  █·····▂▂▃●▄▄ beats 26/38   very easy · avg 93%    8.0%  sharp · at its level · small run · seve…
+<a href="https://aclanthology.org/2023.emnlp-main.522.pdf">CommonsenseQA</a>                        58.2%  █·····▂▂▃●▄▄ beats 26/38   very easy · avg 93%    8.1%  sharp · at its level · small run · seve…
 <a href="https://arxiv.org/html/2210.11416v5">MMLU</a>                                 39.7%  ▁···▁··●▁▅▅█ beats 3/18    easy · avg 75%         7.2%  several runs
 <a href="https://arxiv.org/html/2204.06745v1">OpenBookQA</a>                           33.6%  ▅·······█··● beats 5/5     hard · avg 50%         4.8%  several runs
 <a href="https://aclanthology.org/2023.emnlp-main.927.pdf">DMath (English) few-shot CoT accu…</a>   17.1%  █·●······▄·▄ beats 2/4     medium · avg 64%       2.9%  typical
@@ -65,7 +65,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2204.06745v1">QA4MRE 2013 (harness)</a>                42.6%  ▄····▄█▄···● beats 5/5     medium · avg 57%       0.8%  blunt · at its level
 <a href="https://arxiv.org/html/2204.06745v1">PROST (harness, micro accuracy)</a>      26.7%  ▃······●···▅ beats 1/5     very hard · avg 35%    0.8%  blunt · too hard for it
 <a href="https://aclanthology.org/2023.findings-acl.551.pdf">SelfAware unanswerable-question d…</a>   45.7%  ●▄▄▄·······▄ beats 0/5     medium · avg 63%       0.8%  blunt · at its level
-<a href="https://aclanthology.org/2023.acl-long.754.pdf">Super-NaturalInstructions English…</a>    6.8%  ●·▄······▄▄█ beats 0/5     medium · avg 63%       0.6%  at its level · noisy · small run
+<a href="https://aclanthology.org/2023.acl-long.754.pdf">Super-NaturalInstructions English…</a>    6.8%  ●·▄······▄▄█ beats 0/5     medium · avg 64%       0.6%  at its level · noisy · small run
 <a href="https://arxiv.org/html/2204.06745v1">HEAD-QA (English, harness)</a>           35.6%  █··█····█··● beats 3/3     medium · avg 58%       0.6%  blunt · at its level
 <a href="https://arxiv.org/html/2204.06745v1">SuperGLUE WSC (prompted)</a>             54.8%  █··········● beats 4/5     hard · avg 62%         0.5%  blunt
 <a href="https://aclanthology.org/2023.findings-acl.666.pdf">LMentry accuracy (zero-shot)</a>         38.0%  ▂▆·●▄█▂·▂··▂ beats 5/14    medium · avg 65%       0.3%  blunt · at its level

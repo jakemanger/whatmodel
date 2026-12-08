@@ -6,7 +6,7 @@
 
 NVIDIA · released 2024-01 · 1.07B params · cc-by-4.0
 
-**score 58.0** ±1.6 · #45 of 163 · from 14 benchmark results across 4 sources
+**score 57.8** ±1.6 · #48 of 165 · from 14 benchmark results across 4 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -34,18 +34,18 @@ test                            result  vs the others in its run  difficulty  co
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · 7-region …</a>   25.6%  ▂····▂···▂●█ beats 3/11   avg 46%        16%  typical
-<a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · Parliamen…</a>   26.8%  ▂▂····▂·●·▃█ beats 5/12   avg 52%        13%  sharp
+<a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · 7-region …</a>   25.6%  ▂····▂···▂●█ beats 3/11   avg 45%        16%  typical
+<a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · Parliamen…</a>   26.8%  ▂▂····▂·●·▃█ beats 5/12   avg 51%        13%  sharp
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/parakeet-rnnt-1.1b.json">LibriSpeech test-clean WER</a>            1.5%  ▁···▁▁▂·▄▄█● beats 48/56  avg 2.3%       12%  blunt · several runs
-<a href="https://huggingface.co/nvidia/parakeet-rnnt-1.1b/blob/2acc4c61eede2f52ddefe74935de1930a9064d4a/README.md">SPGISpeech test WER (maker)</a>           3.1%  ▄▄··▄●█··▄██ beats 3/11   avg 5.4%      8.5%  sharp
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    7.1%  ▁▁▁▃··▁▁▂█●▆ beats 56/86  avg 8.2%      8.3%  blunt
-<a href="https://huggingface.co/nvidia/parakeet-rnnt-1.1b/blob/2acc4c61eede2f52ddefe74935de1930a9064d4a/README.md">Earnings-22 WER (short-form, Open…</a>   14.1%  ●······███·█ beats 0/4    avg 21%       7.0%  typical
-<a href="https://huggingface.co/nvidia/parakeet-rnnt-1.1b/blob/2acc4c61eede2f52ddefe74935de1930a9064d4a/README.md">AMI WER (Open ASR / ESB test spli…</a>   17.1%  ●▄·······█·▄ beats 0/4    avg 24%       6.7%  typical
+<a href="https://huggingface.co/nvidia/parakeet-rnnt-1.1b/blob/2acc4c61eede2f52ddefe74935de1930a9064d4a/README.md">SPGISpeech test WER (maker)</a>           3.1%  ▃···▃▃·●█·█▅ beats 4/12   avg 5.3%      8.6%  sharp
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    7.1%  ▁▁▁▃··▁▁▂█●▆ beats 56/86  avg 8.2%      8.2%  blunt
+<a href="https://huggingface.co/nvidia/parakeet-rnnt-1.1b/blob/2acc4c61eede2f52ddefe74935de1930a9064d4a/README.md">Earnings-22 WER (short-form, Open…</a>   14.1%  ▂····●···▆█▂ beats 1/9    avg 21%       7.0%  typical
+<a href="https://huggingface.co/nvidia/parakeet-rnnt-1.1b/blob/2acc4c61eede2f52ddefe74935de1930a9064d4a/README.md">AMI WER (Open ASR / ESB test spli…</a>   17.1%  ▂····●█▂··▄▂ beats 1/9    avg 23%       6.7%  typical
 <a href="https://huggingface.co/nvidia/parakeet-rnnt-1.1b/blob/2acc4c61eede2f52ddefe74935de1930a9064d4a/README.md">GigaSpeech test WER (maker)</a>          10.0%  ▁····▁··▁▄●▂ beats 10/17  avg 17%       6.2%  typical
-<a href="https://huggingface.co/nvidia/parakeet-rnnt-1.1b/blob/2acc4c61eede2f52ddefe74935de1930a9064d4a/README.md">LibriSpeech test-other WER (maker)</a>    2.5%  ▁···▁▁▁▆▆█▆● beats 56/56  avg 5.4%      5.0%  typical
+<a href="https://huggingface.co/nvidia/parakeet-rnnt-1.1b/blob/2acc4c61eede2f52ddefe74935de1930a9064d4a/README.md">LibriSpeech test-other WER (maker)</a>    2.5%  ▁···▁▁▁▆▆█▆● beats 56/56  avg 5.3%      5.0%  typical
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/parakeet-rnnt-1.1b.json">FLEURS English test WER</a>               4.5%  ▁··▁▁▁▁▁▁▃●▁ beats 39/56  avg 5.8%      4.2%  blunt
-<a href="https://huggingface.co/nvidia/parakeet-rnnt-1.1b/blob/2acc4c61eede2f52ddefe74935de1930a9064d4a/README.md">VoxPopuli English test WER (maker)</a>    5.4%  █▄▄··████▄●█ beats 13/16  avg 9.0%      3.3%  typical
-<a href="https://huggingface.co/nvidia/parakeet-rnnt-1.1b/blob/2acc4c61eede2f52ddefe74935de1930a9064d4a/README.md">TED-LIUM test WER (short-form) (m…</a>    3.9%  ▁·▁▇█▃·▁▁▃●▄ beats 19/27  avg 5.0%      0.3%  blunt
+<a href="https://huggingface.co/nvidia/parakeet-rnnt-1.1b/blob/2acc4c61eede2f52ddefe74935de1930a9064d4a/README.md">VoxPopuli English test WER (maker)</a>    5.4%  █▄▄··████▄●█ beats 13/16  avg 8.9%      3.4%  typical
+<a href="https://huggingface.co/nvidia/parakeet-rnnt-1.1b/blob/2acc4c61eede2f52ddefe74935de1930a9064d4a/README.md">TED-LIUM test WER (short-form) (m…</a>    3.9%  ▁·▁▇█▃·▃▁▃●▄ beats 20/28  avg 5.0%      0.3%  blunt
 <a href="https://huggingface.co/nvidia/parakeet-rnnt-1.1b/blob/2acc4c61eede2f52ddefe74935de1930a9064d4a/README.md">Common Voice 9.0 English test WER…</a>    5.8%  no other model yet                         —  not counted yet: no other model in the …
 </pre>
 
@@ -59,10 +59,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="first-party-nvidia-asr-cards"></a><a href="https://huggingface.co/nvidia/parakeet-rnnt-1.1b/blob/2acc4c61eede2f52ddefe74935de1930a9064d4a/README.md">NVIDIA ASR model cards (submitted / mak…</a>        8   39% ▇▇▇▇▇
 <a name="speech-stt-afrispeech-multibench-report"></a><a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench</a>                           2   29% ▇▇▇
-<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                            2   17% ▇▇
+<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR Leaderboard</a>                            2   17% ▇▇
 <a name="speech-stt-transcribecpp-mit"></a><a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/parakeet-rnnt-1.1b.json">transcribe.cpp model catalog · LibriSpe…</a>        2   15% ▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 58.0
+weighted average                                   = 57.8
 </pre>
 
 <sub>Licences: NVIDIA ASR model cards ([CC BY 4.0](../../licenses/nvidia--parakeet-tdt-0.6b-v2.txt)) · AfriSpeech-MultiBench ([CC BY 4.0](../../licenses/speech-stt-afrispeech-multibench-report.txt)) · Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · transcribe.cpp model catalog · LibriSpeech test-clean WER of validated full-precision ports ([MIT](../../licenses/speech-stt-transcribecpp-mit.txt))</sub>

@@ -6,7 +6,7 @@
 
 Google · released 2023-05 · proprietary
 
-**score 50.0** ±3.7 · comparison only: no current run option verified · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 49.9** ±3.7 · comparison only: no current run option verified · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 task                    vs the others        rank  counts  tests
-long-form transcripti…  ▁▁▅▁·●▅█▆▁▂▂   #24 of 31*     47%      1
+long-form transcripti…  ▁▁▅▁·●▅█▆▁▂▂   #24 of 31*     48%      1
 </pre>
 
-<details><summary>long-form transcription · #24 of 31 · 47% of its score</summary>
+<details><summary>long-form transcription · #24 of 31 · 48% of its score</summary>
 
 Trails [Whisper large (v1)](whisper-large.md) here, though they rank lower overall.
 
 <pre>
 test                            result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR English long-form WER</a>   11.5%  ▁▁▅▁·●▅█▆▁▂▂ beats 7/30   avg 12%        47%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR English long-form WER</a>   11.5%  ▁▁▅▁·●▅█▆▁▂▂ beats 7/30   avg 12%        48%  typical
 </pre>
 
 </details>
@@ -45,9 +45,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                 2   95% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR Leaderboard</a>                 2   95% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             5% ▇
-weighted average                        = 50.0
+weighted average                        = 49.9
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt))</sub>

@@ -6,7 +6,7 @@
 
 Arcee AI · released 2025-12 · 26.12B params (3B active) · openmdw-1.1
 
-**score 52.7** ±5.3 · #414 of 983 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 52.7** ±5.3 · #415 of 984 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

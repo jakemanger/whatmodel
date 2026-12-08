@@ -6,7 +6,7 @@
 
 Meituan · released 2025-08 · 560B params (27B active) · mit
 
-**score 64.8** ±0.9 · #150 of 746 · from 23 benchmark results across 2 sources
+**score 64.8** ±0.9 · #156 of 751 · from 23 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▃▆█▄●▆▃▃▃▁    #122 of 322     22%      5
-coding          ▁▁▁▃▅▆█●▆▃▃▁    #174 of 478     23%      4
+agent tasks     ▁▁▂▆█▄●▆▃▃▃▁    #126 of 326     22%      5
+coding          ▁▁▁▃▅▆█●▆▃▃▁    #178 of 482     23%      4
 chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #124 of 410*     11%      2
-math            ▁▁▃▅█▆▅●▄▁▁▁    #133 of 440    8.0%      3
+math            ▁▁▃▅█▆▅●▄▂▁▁    #139 of 449    8.1%      3
 </pre>
 
-<details><summary>agent tasks · #122 of 322 · 22% of its score</summary>
+<details><summary>agent tasks · #126 of 326 · 22% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [Nova 2 Pro (Preview)](nova-2-pro.md) here, though they rank lower overall.
 
@@ -31,20 +31,20 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">SWE-bench Verified (maker)</a>           60.4%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 58/140  hard · avg 17%          7.8%  sharp · at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">τ²-bench Retail (maker)</a>              71.3%  ▅···●·▃····▃ beats 4/6     medium · avg 41%        4.9%  at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">τ²-bench Telecom (maker)</a>             73.7%  ██··███···█● beats 6/6     very hard · avg 9.4%    4.5%  sharp · at its level · noisy
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">τ²-bench Airline (maker)</a>             58.0%  ▄·▄··▄···█●▄ beats 5/6     hard · avg 26%          3.3%  at its level
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">τ²-bench Airline (maker)</a>             58.0%  ▄·▄··▄···█●▄ beats 5/6     hard · avg 26%          3.2%  at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">Terminal-Bench (pre-2.0 release) …</a>   39.5%  ▄·▄···▄▄···● beats 4/5     very hard · avg 13%     1.9%  at its level
 </pre>
 
 </details>
 
-<details><summary>coding · #174 of 478 · 23% of its score</summary>
+<details><summary>coding · #178 of 482 · 23% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">SWE-bench Verified (maker)</a>           60.4%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 58/140  hard · avg 17%      7.8%  sharp · at its level
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">LiveCodeBench (version unspecifie…</a>   48.0%  █·······▄▄▄● beats 5/5     hard · avg 22%      6.2%  at its level
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">LiveCodeBench (version unspecifie…</a>   48.0%  █·······▄▄▄● beats 5/5     hard · avg 21%      6.3%  at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">MBPP+ (maker)</a>                        79.6%  ▃·····▃●▃··▃ beats 2/6     medium · avg 61%    4.4%  typical
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">HumanEval+ (maker)</a>                   88.4%  ▄▄●·····▄▄·█ beats 2/6     easy · avg 67%      4.1%  sharp · maxed out
 </pre>
@@ -57,20 +57,20 @@ Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Step 3.5 Flash (196B-A11B)](st
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1400.5  ▁▁▁▂▃▃▃▆▆●█▃ beats 247/394  avg 1264          7.9%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1400.5  ▁▁▁▂▃▃▃▆▆●█▃ beats 247/394  avg 1264          7.6%  blunt
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">IFEval (aggregation unspecified) …</a>   89.6%  █··█·█··███● beats 6/6      easy · avg 75%    3.5%  typical
 </pre>
 
 </details>
 
-<details><summary>math · #133 of 440 · 8.0% of its score</summary>
+<details><summary>math · #139 of 449 · 8.1% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 30B-A3B Thinking](qwen3-vl-30b-a3b-thinking.md), [Granite 4.2 8B](granite-4-2-8b.md) here, though they rank lower overall.
 
 <pre>
 test               result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">AIME 2025 (maker)</a>   61.3%  ▄▄···▄▄··●·█ beats 4/6    hard · avg 17%         4.2%  sharp · at its level · noisy
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">AIME 2024 (maker)</a>   70.4%  ▁▂·▂▁▂▂▄●▅▆▁ beats 38/86  hard · avg 32%         2.2%  sharp · at its level · noisy
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">AIME 2024 (maker)</a>   70.4%  ▁▂·▂▁▂▂▄●▅▆▁ beats 38/86  hard · avg 32%         2.3%  sharp · at its level · noisy
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">MATH-500 (maker)</a>    96.4%  ▄·▄··●··▄·▄▄ beats 3/6    very easy · avg 87%    1.6%  maxed out · noisy
 </pre>
 

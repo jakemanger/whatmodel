@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ●▁▁▃▅▄▇█▇▇█▃   #478 of 483*     18%      2
-math            ▁▂▃●█▇▅▇▄▁▁▁   #429 of 540*     10%      1
+math            ▁▂▃●█▇▅▇▃▁▁▁   #433 of 550*     10%      1
 </pre>
 
 <details><summary>chat &amp; writing · #478 of 483 · 18% of its score</summary>
@@ -32,9 +32,9 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #429 of 540 · 10% of its score</summary>
+<details><summary>math · #433 of 550 · 10% of its score</summary>
 
-Beats [Athene-70B](athene-70b.md), [Gemma 2 9B IT](gemma-2-9b.md), [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
+Beats [Athene-70B](athene-70b.md), [Hermes 2 Theta Llama-3 70B](hermes-2-theta-llama-3-70b.md), [Gemma 2 9B IT](gemma-2-9b.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run   difficulty      counts  why
@@ -60,7 +60,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">ARC Easy</a>                             67.0%  ▁▃▂▄▆●▅▃▁··▁ beats 50/100   easy · avg 81%         2.3%  blunt · at its level
 <a href="https://aclanthology.org/2022.emnlp-main.340.pdf">Super-NaturalInstructions English…</a>   52.1%  █····█··●··█ beats 2/3      easy · avg 71%         2.2%  at its level
 <a href="https://aclanthology.org/2023.findings-acl.551.pdf">SelfAware unanswerable-question d…</a>   49.6%  █●▄▄·······▄ beats 2/5      medium · avg 63%       1.7%  blunt · at its level
-<a href="https://aclanthology.org/2023.acl-long.754.pdf">Super-NaturalInstructions English…</a>   40.8%  ▄·▄······▄▄● beats 4/5      medium · avg 63%       1.4%  at its level · noisy · small run
+<a href="https://aclanthology.org/2023.acl-long.754.pdf">Super-NaturalInstructions English…</a>   40.8%  ▄·▄······▄▄● beats 4/5      medium · avg 64%       1.4%  at its level · noisy · small run
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">PIQA</a>                                 79.1%  ▁▁▁▂▂▃▅●▅▃▁▁ beats 85/123   easy · avg 86%         1.4%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.600.pdf">SummEdits factual-consistency det…</a>   51.9%  ●····▄·█···▄ beats 0/4      hard · avg 65%         1.3%  noisy
 <a href="https://aclanthology.org/2023.findings-acl.666.pdf">LMentry accuracy (zero-shot)</a>         63.1%  ▂▆·▄▄█▂·●··▂ beats 13/14    medium · avg 65%       0.7%  blunt · at its level

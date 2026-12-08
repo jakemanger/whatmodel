@@ -6,7 +6,7 @@
 
 Google · released 2024-07 · 2.61B params · gemma
 
-**score 38.8** ±0.6 · #593 of 746 · from 29 benchmark results across 10 sources
+**score 38.8** ±0.6 · #598 of 751 · from 29 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●▆█▇▆▃▃▁    #421 of 478     15%      3
-chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #322 of 410*    5.0%      2
-math            ▁▁●▅█▆▅█▄▁▁▁    #418 of 440     20%      4
+coding          ▁▁▁▃●▆█▇▆▃▃▁    #425 of 482     15%      3
+chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #322 of 410*    4.8%      2
+math            ▁▁●▅█▆▅█▄▂▁▁    #428 of 449     20%      4
 </pre>
 
-<details><summary>coding · #421 of 478 · 15% of its score</summary>
+<details><summary>coding · #425 of 482 · 15% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [Code Llama 7B Instruct](codellama-7b-instruct.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
 
@@ -34,19 +34,19 @@ test                               result  vs the others in its run  difficulty 
 
 </details>
 
-<details><summary>chat &amp; writing · #322 of 410 · 5.0% of its score</summary>
+<details><summary>chat &amp; writing · #322 of 410 · 4.8% of its score</summary>
 
 Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 
 <pre>
 test                              result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                    1200.1  ▁▁▁▂▃●▃▆▆▇█▃ beats 69/394  avg 1264          3.5%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                    1200.1  ▁▁▁▂▃●▃▆▆▇█▃ beats 69/394  avg 1264          3.3%  blunt
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">IFEval (aggregation unspecified)</a>   53.8%  ▄····█·▄··█● beats 7/7     easy · avg 66%    1.5%  at its level
 </pre>
 
 </details>
 
-<details><summary>math · #418 of 440 · 20% of its score</summary>
+<details><summary>math · #428 of 449 · 20% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md), [Mistral 7B Instruct v0.3](mistral-7b-instruct-v0-3.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -67,7 +67,7 @@ test                                          result  vs the others in its run  
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">MMLU-Redux (ZeroEval, 2,778 quest…</a>             51.9%  ▁·●▁▄▄▄▅█▄▂▁ beats 1/53     easy · avg 76%          19%  at its level
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">BIG-Bench Hard</a>                                 43.5%  ▃▃···▃··●··▅ beats 3/7      medium · avg 64%       6.7%  sharp
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">MMLU</a>                                           56.8%  ▄····▄·▄▄●·█ beats 4/7      easy · avg 76%         4.4%  at its level
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  27.8260 WB-Score  ▁·▁▁·▃●▄▇▆▅▆ beats 9/52     avg 43.724 WB-Score    4.1%  sharp
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  27.8260 WB-Score  ▁·▁▁·▃●▄▇▆▅▆ beats 9/52     avg 43.758 WB-Score    4.1%  sharp
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">GPQA (subset unspecified)</a>                      29.4%  ▄·▄··▄··▄●·█ beats 5/7      hard · avg 37%         3.6%  sharp · too hard for it
 <a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>             53.0%  ▁▂▂▂●█▃▆▅▄▂▃ beats 19/95    easy · avg 65%         3.3%  at its level
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">MMLU-Pro</a>                                       27.2%  ▄·····█··●▄█ beats 3/7      medium · avg 45%       3.0%  typical

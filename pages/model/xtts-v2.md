@@ -26,8 +26,8 @@ Beats [StyleTTS 2 (LibriTTS)](styletts-2-libritts.md) here, though they rank hig
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://github.com/Edresson/ZS-TTS-Evaluation/blob/a9086e4192b6ccba9f06c492a5ef68b52ae8ccbe/Evaluation/XTTS_v2.0.2/metrics.csv">ZS-TTS-Evaluation · English zero-…</a>    0.5%  █······█··█● beats 3/3    avg 0.0%      9.5%  typical
-<a href="https://github.com/open-mmlab/Amphion/blob/26f6883110181f1dbfe95c70a7c7dbaf4de5f42a/models/tts/maskgct/README.md">Seed-TTS test-en · Whisper large-…</a>    3.2%  ▁···▂●▂▂█▆▄▂ beats 4/35   avg 3.6%      1.8%  blunt
-<a href="https://github.com/open-mmlab/Amphion/blob/26f6883110181f1dbfe95c70a7c7dbaf4de5f42a/models/tts/maskgct/README.md">Seed-TTS test-zh · Paraformer CER</a>     2.9%  ▁·●▁▁▁▂▃▅█·▂ beats 2/30   avg 2.1%      1.3%  blunt · small run
+<a href="https://github.com/open-mmlab/Amphion/blob/26f6883110181f1dbfe95c70a7c7dbaf4de5f42a/models/tts/maskgct/README.md">Seed-TTS test-en · Whisper large-…</a>    3.2%  ▁···▂●▂▂█▇▄▂ beats 4/36   avg 3.6%      1.8%  blunt
+<a href="https://github.com/open-mmlab/Amphion/blob/26f6883110181f1dbfe95c70a7c7dbaf4de5f42a/models/tts/maskgct/README.md">Seed-TTS test-zh · Paraformer CER</a>     2.9%  ▁·●▁▁▁▂▃▅█▁▂ beats 2/31   avg 2.1%      1.3%  blunt · small run
 </pre>
 
 </details>

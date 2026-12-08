@@ -29,8 +29,8 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2607.23938v1">Seed-TTS test-en · speaker simila…</a>   77.1%  █····●··█··█ beats 1/3    medium · avg 54%     11%  typical
 <a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">Seed-TTS test-en · speaker simila…</a>   78.6%  ▁·▂▂▂█▆▃●··▂ beats 27/30  medium · avg 53%    8.3%  at its level · small run
 <a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">Seed-TTS test-zh · speaker simila…</a>   81.8%  ▁·▂··▂·█▄·▃● beats 25/25  medium · avg 62%    7.4%  small run
-<a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">Seed-TTS test-en · Whisper large-…</a>    1.5%  ▁···▂▂▂▂█●▄▂ beats 28/35  avg 3.6%            3.3%  blunt · small run
-<a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">Seed-TTS test-zh · Paraformer CER…</a>    1.1%  ▁·▂▁▁▁▂▃●█·▂ beats 16/30  avg 2.1%            2.4%  blunt · small run
+<a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">Seed-TTS test-en · Whisper large-…</a>    1.5%  ▁···▂▂▂▂█●▄▂ beats 29/36  avg 3.6%            3.3%  blunt · small run
+<a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">Seed-TTS test-zh · Paraformer CER…</a>    1.1%  ▁·▂▁▁▁▂▃●█▁▂ beats 16/31  avg 2.1%            2.4%  blunt · small run
 </pre>
 
 </details>

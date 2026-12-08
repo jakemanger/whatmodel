@@ -6,7 +6,7 @@
 
 JasperV13 · released 2025-04 · 7B params · apache-2.0
 
-**score 55.6** ±3.8 · #329 of 983 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 55.5** ±3.8 · #330 of 984 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -35,7 +35,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                               results  share of the score
 <a name="inception-leaderboards-space"></a><a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">Inception Arabic/Hindi leaderboards</a>        1   94% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                   6% ▇
-weighted average                              = 55.6
+weighted average                              = 55.5
 </pre>
 
 <sub>Licences: Inception Arabic/Hindi leaderboards ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt))</sub>

@@ -28,7 +28,7 @@ test                                  result  vs the others in its run  difficul
 <a href="https://arxiv.org/html/2510.12210v2">Seed-TTS test-en · human speaker-…</a>  3.08 / 5  ▄········●·▄ beats 2/3    medium · avg 2.46 / 5     17%  at its level
 <a href="https://arxiv.org/html/2510.12210v2">Seed-TTS test-en · speaker simila…</a>     68.0%  ▁·▂▂▂●▆▃▅··▂ beats 10/30  medium · avg 53%          15%  at its level · small run
 <a href="https://arxiv.org/html/2510.12210v2">Seed-TTS test-en · UTMOS (predict…</a>  3.66 / 5  ▄█▄··▄···●·▄ beats 5/6    medium · avg 2.51 / 5    7.6%  at its level · small run
-<a href="https://arxiv.org/html/2510.12210v2">Seed-TTS test-en · Whisper large-…</a>      1.4%  ▁···▂▂▂▂█▆●▂ beats 30/35  avg 3.6%                 7.0%  blunt · small run
+<a href="https://arxiv.org/html/2510.12210v2">Seed-TTS test-en · Whisper large-…</a>      1.4%  ▁···▂▂▂▂█▇●▂ beats 31/36  avg 3.6%                 7.0%  blunt · small run
 </pre>
 
 </details>
@@ -37,7 +37,7 @@ test                                  result  vs the others in its run  difficul
 
 <pre>
 test                                  result  vs the others in its run  difficulty             counts  why
-<a href="https://arxiv.org/html/2510.12210v2">LibriSpeech-PC test-clean (F5-TTS…</a>     68.0%  ▄······▄·█●▄ beats 4/5    medium · avg 52%          18%  at its level · small run
+<a href="https://arxiv.org/html/2510.12210v2">LibriSpeech-PC test-clean (F5-TTS…</a>     68.0%  ▄·····▄▄·█●▄ beats 5/6    medium · avg 52%          18%  at its level · small run
 <a href="https://arxiv.org/html/2510.12210v2">LibriSpeech-PC test-clean (F5-TTS…</a>  3.83 / 5  █···●······█ beats 1/2    medium · avg 3.13 / 5     11%  at its level · small run
 <a href="https://arxiv.org/html/2510.12210v2">LibriSpeech-PC test-clean (F5-TTS…</a>      2.0%  █····████··● beats 5/5    avg 4.2%                  11%  small run
 <a href="https://arxiv.org/html/2602.00443v2">RVCBench LibriTTS clean voice clo…</a>     56.0%  ▃·····▂▂▂▃●▆ beats 8/15   medium · avg 46%          10%  blunt · at its level

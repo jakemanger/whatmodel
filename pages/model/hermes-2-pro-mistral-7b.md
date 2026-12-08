@@ -6,7 +6,7 @@
 
 Nous Research · released 2024-03 · 7.24B params · apache-2.0
 
-**score 42.9** ±6.0 · #708 of 983 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 42.9** ±6.0 · #708 of 984 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [Bielik 11B v2.3 Instruct](bielik-11b-v2-3-instruct.md), [GLM-4 9B Chat](g
 
 <pre>
 test     result  vs the others in its run   difficulty        counts  why
-<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-04-13/score/data_overall.csv">BFCL v3</a>   41.3%  ▁▁▁▁▁●▅█▅▄▁▁ beats 18/114  medium · avg 51%     84%  blunt · at its level
+<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-04-13/score/data_overall.csv">BFCL v3</a>   41.3%  ▁▁▁▁▁●▅█▅▄▁▁ beats 18/114  medium · avg 52%     84%  blunt · at its level
 </pre>
 
 </details>

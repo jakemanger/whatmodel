@@ -27,8 +27,8 @@ Beats [Gemini 3.1 Flash TTS Preview](gemini-3-1-flash-tts-preview.md) here, thou
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2606.07080v2">Seed-TTS test-en · speaker simila…</a>   76.2%  ▁·▂▂▂█▆●▅··▂ beats 23/30  medium · avg 53%     14%  small run
 <a href="https://arxiv.org/html/2606.07080v2">Seed-TTS test-zh · speaker simila…</a>   80.0%  ▁·▂··▂·█▄·●▄ beats 20/25  medium · avg 62%     13%  small run
-<a href="https://arxiv.org/html/2606.07080v2">Seed-TTS test-en · Whisper large-…</a>    1.3%  ▁···▂▂▂▂█▆●▂ beats 33/35  avg 3.6%            6.1%  blunt · small run
-<a href="https://arxiv.org/html/2606.07080v2">Seed-TTS test-zh · Paraformer CER…</a>    0.9%  ▁·▂▁▁▁▂▃▅●·▂ beats 22/30  avg 2.1%            4.5%  blunt · small run
+<a href="https://arxiv.org/html/2606.07080v2">Seed-TTS test-en · Whisper large-…</a>    1.3%  ▁···▂▂▂▂█▇●▂ beats 34/36  avg 3.6%            6.1%  blunt · small run
+<a href="https://arxiv.org/html/2606.07080v2">Seed-TTS test-zh · Paraformer CER…</a>    0.9%  ▁·▂▁▁▁▂▃▅●▁▂ beats 22/31  avg 2.1%            4.5%  blunt · small run
 </pre>
 
 </details>

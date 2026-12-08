@@ -23,7 +23,7 @@ voice cloning  ▁·▁▁●▁▁▁▇█▃▃   #33 of 37*     41%      1
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/open-mmlab/Amphion/blob/26f6883110181f1dbfe95c70a7c7dbaf4de5f42a/models/tts/maskgct/README.md">Seed-TTS test-en · Whisper large-…</a>    7.6%  ●···▂▂▂▂█▆▄▂ beats 0/35   avg 3.6%       41%  blunt
+<a href="https://github.com/open-mmlab/Amphion/blob/26f6883110181f1dbfe95c70a7c7dbaf4de5f42a/models/tts/maskgct/README.md">Seed-TTS test-en · Whisper large-…</a>    7.6%  ●···▂▂▂▂█▇▄▂ beats 0/36   avg 3.6%       41%  blunt
 </pre>
 
 </details>

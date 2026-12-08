@@ -28,9 +28,9 @@ test                                  result  vs the others in its run  difficul
 <a href="https://arxiv.org/html/2410.06885v1">Seed-TTS test-en · speaker simila…</a>     71.0%  ▁·▂▂▂█●▃▅··▂ beats 17/30  medium · avg 53%          16%  at its level · several runs
 <a href="https://arxiv.org/html/2510.12210v2">Seed-TTS test-en · human speaker-…</a>  3.29 / 5  ▄········█·● beats 3/3    medium · avg 2.46 / 5    8.0%  at its level
 <a href="https://arxiv.org/html/2410.06885v1">Seed-TTS test-zh · speaker simila…</a>     73.0%  ▁·▂··●·█▄·▃▄ beats 4/25   medium · avg 62%         7.2%  at its level
-<a href="https://arxiv.org/html/2410.06885v1">Seed-TTS test-en · Whisper large-…</a>      2.2%  ▁···▂▂▂●█▆▄▂ beats 9/35   avg 3.6%                 6.8%  blunt · several runs
+<a href="https://arxiv.org/html/2410.06885v1">Seed-TTS test-en · Whisper large-…</a>      2.2%  ▁···▂▂▂●█▇▄▂ beats 9/36   avg 3.6%                 6.8%  blunt · several runs
 <a href="https://arxiv.org/html/2510.12210v2">Seed-TTS test-en · UTMOS (predict…</a>  3.20 / 5  ▄█▄··●···▄·▄ beats 4/6    medium · avg 2.51 / 5    3.5%  at its level · small run
-<a href="https://arxiv.org/html/2410.06885v1">Seed-TTS test-zh · Paraformer CER…</a>      2.0%  ▁·▂▁▁●▂▃▅█·▂ beats 5/30   avg 2.1%                 2.0%  blunt
+<a href="https://arxiv.org/html/2410.06885v1">Seed-TTS test-zh · Paraformer CER…</a>      2.0%  ▁·▂▁▁●▂▃▅█▁▂ beats 5/31   avg 2.1%                 2.0%  blunt
 </pre>
 
 </details>

@@ -15,9 +15,13 @@ Pinned public model card and documented runtime. No measured runtime memory requ
 Published measurements are available, but there is not enough shared evaluation data to calculate a comparable overall score yet.
 
 <pre>
-test                        result  reported by  source
-LibriSpeech test-clean WER    4.3%  maker        <a href="https://huggingface.co/Cactus-Compute/whistle/blob/741118687e1f008f06d1351a402a731274789790/README.md">Cactus Whistle model card</a>
-LibriSpeech test-other WER   10.5%  maker        <a href="https://huggingface.co/Cactus-Compute/whistle/blob/741118687e1f008f06d1351a402a731274789790/README.md">Cactus Whistle model card</a>
+test                                result  reported by  source
+LibriSpeech test-clean WER            4.3%  maker        <a href="https://huggingface.co/Cactus-Compute/whistle/blob/741118687e1f008f06d1351a402a731274789790/README.md">Cactus Whistle model card</a>
+LibriSpeech test-other WER           10.5%  maker        <a href="https://huggingface.co/Cactus-Compute/whistle/blob/741118687e1f008f06d1351a402a731274789790/README.md">Cactus Whistle model card</a>
+SPGISpeech test WER                   7.6%  maker        <a href="https://huggingface.co/Cactus-Compute/whistle/blob/741118687e1f008f06d1351a402a731274789790/README.md">Cactus Whistle model card</a>
+Earnings-22 WER (short-form, Open…   19.0%  maker        <a href="https://huggingface.co/Cactus-Compute/whistle/blob/741118687e1f008f06d1351a402a731274789790/README.md">Cactus Whistle model card</a>
+AMI WER (Open ASR / ESB test spli…   26.1%  maker        <a href="https://huggingface.co/Cactus-Compute/whistle/blob/741118687e1f008f06d1351a402a731274789790/README.md">Cactus Whistle model card</a>
+TED-LIUM test WER (short-form)        7.6%  maker        <a href="https://huggingface.co/Cactus-Compute/whistle/blob/741118687e1f008f06d1351a402a731274789790/README.md">Cactus Whistle model card</a>
 </pre>
 
 <sub>Licences: Cactus Whistle model card ([apache-2.0](../../licenses/cards-gap-LICENSE-Apache-2.0.txt))</sub>

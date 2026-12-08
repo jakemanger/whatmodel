@@ -27,8 +27,8 @@ Beats [GLM-TTS](glm-tts.md), [CosyVoice2-0.5B](cosyvoice2-0-5b.md), [MaskGCT](ma
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2410.06885v1">Seed-TTS test-en · speaker simila…</a>   67.0%  ▁·▂▂▂●▆▃▅··▂ beats 7/30   medium · avg 53%     16%  at its level
 <a href="https://arxiv.org/html/2410.06885v1">Seed-TTS test-zh · speaker simila…</a>   76.0%  ▁·▂··▂·●▄·▃▄ beats 10/25  medium · avg 62%     13%  at its level
-<a href="https://arxiv.org/html/2410.06885v1">Seed-TTS test-en · Whisper large-…</a>    1.8%  ▁···▂▂▂▂●▆▄▂ beats 16/35  avg 3.6%            6.1%  blunt
-<a href="https://arxiv.org/html/2410.06885v1">Seed-TTS test-zh · Paraformer CER…</a>    1.6%  ▁·▂▁▁▁●▃▅█·▂ beats 6/30   avg 2.1%            3.4%  blunt
+<a href="https://arxiv.org/html/2410.06885v1">Seed-TTS test-en · Whisper large-…</a>    1.8%  ▁···▂▂▂▂●▇▄▂ beats 16/36  avg 3.6%            6.1%  blunt
+<a href="https://arxiv.org/html/2410.06885v1">Seed-TTS test-zh · Paraformer CER…</a>    1.6%  ▁·▂▁▁▁●▃▅█▁▂ beats 6/31   avg 2.1%            3.4%  blunt
 </pre>
 
 </details>

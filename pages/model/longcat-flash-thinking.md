@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▅█▄▅●▃▃▂▁    #121 of 364     17%      4
-coding          ▁▁▁▂▄▆█▇▆●▃▁    #68 of 549*    5.3%      1
+agent tasks     ▁▁▂▆█▄▅●▃▃▂▁    #125 of 368     17%      4
+coding          ▁▁▁▂▄▆█▇▆●▃▁    #72 of 553*    5.3%      1
 chat &amp; writing  ▁▁▁▃▅▄▇█▇●█▃   #161 of 483*    3.0%      1
-math            ▁▂▃▆█▇▅●▄▁▁▁     #92 of 540     30%      4
+math            ▁▂▃▆█▇▅●▃▁▁▁    #103 of 550     30%      4
 </pre>
 
-<details><summary>agent tasks · #121 of 364 · 17% of its score</summary>
+<details><summary>agent tasks · #125 of 368 · 17% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md), [Qwen3.5 35B-A3B](qwen3-5-35b-a3b.md) here, though they rank lower overall.
 
@@ -36,7 +36,7 @@ test                      result  vs the others in its run    difficulty        
 
 </details>
 
-<details><summary>coding · #68 of 549 · 5.3% of its score</summary>
+<details><summary>coding · #72 of 553 · 5.3% of its score</summary>
 
 Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall.
 
@@ -58,14 +58,14 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #92 of 540 · 30% of its score</summary>
+<details><summary>math · #103 of 550 · 30% of its score</summary>
 
-Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.7 Plus](qwen3-7-plus.md), [Claude Opus 4.5](claude-opus-4-5.md) here, though they rank higher overall. Trails [Granite 4.2 30B](granite-4-2-30b.md), [INTELLECT-3](intellect-3.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md) here, though they rank lower overall.
+Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.7 Plus](qwen3-7-plus.md), [Claude Opus 4.5](claude-opus-4-5.md) here, though they rank higher overall. Trails [Granite 4.2 30B](granite-4-2-30b.md), [Qwen3-Next 80B-A3B Instruct](qwen3-next-80b-a3b-instruct.md), [Qwen3 235B-A22B Instruct 2507](qwen3-235b-a22b-instruct-2507.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">AIME 2025 (maker)</a>                    90.6%  ▁·▁▁▁▃▅▇█●▃▁ beats 117/134  medium · avg 52%        11%  sharp
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">AIME 2024 (maker)</a>                    93.3%  ▁▂·▂▁▂▂▄█▅●▁ beats 82/86    medium · avg 63%       8.7%  sharp · maxed out
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">AIME 2024 (maker)</a>                    93.3%  ▁▂·▂▁▂▂▄█▅●▁ beats 82/86    medium · avg 63%       8.8%  sharp · maxed out
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">HMMT 2025 (edition unspecified) (…</a>   83.7%  ▄··▄··▄·▄··● beats 4/5      hard · avg 33%         7.9%  sharp
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">MATH-500 (maker)</a>                     99.2%  █···██·█·●·█ beats 4/5      very easy · avg 92%    2.1%  maxed out · noisy
 </pre>

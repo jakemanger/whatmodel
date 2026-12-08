@@ -6,7 +6,7 @@
 
 Inception (G42) · released 2024-08 · 13.46B params · apache-2.0
 
-**score 45.3** ±2.8 · #635 of 983 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 45.3** ±2.8 · #636 of 984 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆●▇█▆▆▇▃   #344 of 481*     61%      1
+chat &amp; writing  ▁▁▁▄▆●▇█▆▆▇▃   #344 of 481*     62%      1
 </pre>
 
-<details><summary>chat &amp; writing · #344 of 481 · 61% of its score</summary>
+<details><summary>chat &amp; writing · #344 of 481 · 62% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank higher overall. Trails [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [LFM2 700M](lfm2-700m.md), [Flan-T5 XXL](flan-t5-xxl.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/ifeval_results.jsonl">Arabic IFEval prompt-level (Incep…</a>   28.5%  ▁·▁▁▂▁▄▄●▄█▄ beats 15/38  medium · avg 47%     61%  sharp · at its level
+<a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/ifeval_results.jsonl">Arabic IFEval prompt-level (Incep…</a>   28.5%  ▁·▁▁▂▁▄▄●▄█▄ beats 15/38  medium · avg 47%     62%  sharp · at its level
 </pre>
 
 </details>

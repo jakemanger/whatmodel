@@ -6,7 +6,7 @@
 
 Microsoft · released 2023-12 · 2.78B params · mit
 
-**score 40.1** ±0.6 · #572 of 746 · from 19 benchmark results across 8 sources
+**score 40.1** ±0.6 · #577 of 751 · from 19 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,20 +16,20 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●▆█▇▆▃▃▁    #391 of 478     70%      6
-chat &amp; writing  ▁●▁▄▆▄▆█▇▇█▄   #406 of 410*    7.9%      2
-math            ▁▁▃▅█●▅█▄▁▁▁   #223 of 440*    2.7%      1
+coding          ▁▁▁▃●▆█▇▆▃▃▁    #395 of 482     70%      6
+chat &amp; writing  ▁●▁▄▆▄▆█▇▇█▄   #406 of 410*    8.0%      2
+math            ▁▁▃▅█●▅█▄▂▁▁   #221 of 449*    2.7%      1
 </pre>
 
-<details><summary>coding · #391 of 478 · 70% of its score</summary>
+<details><summary>coding · #395 of 482 · 70% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Granite 3B Code Instruct (2K)](granite-3b-code-instruct-2k.md) here, though they rank lower overall.
 
 <pre>
 test        result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    49.4%  ▁·▁▁▃▄●▅█▃▁▁ beats 35/99  easy · avg 77%       43%  sharp · at its level · several runs
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   45.1%  ▁·▁▁▁▃▄●▄█▃▁ beats 37/99  easy · avg 71%       19%  sharp · at its level
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>        54.2%  ▁···▁▁▂▅●█▆▂ beats 25/75  easy · avg 67%      3.8%  at its level
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   45.1%  ▁·▁▁▁▃▄●▄█▃▁ beats 37/99  easy · avg 71%       20%  sharp · at its level
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>        54.2%  ▁···▁▁▂▅●█▆▂ beats 25/75  easy · avg 67%      3.9%  at its level
 <a href="https://arxiv.org/html/2404.06395v3">MBPP</a>         55.0%  ▁▁▁▄▅█●▅▄▁▂▁ beats 46/86  easy · avg 69%      1.6%  at its level
 <a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-I</a>   31.6%  ▁··▁●▂█▇▁··▁ beats 5/22   medium · avg 52%    1.1%  at its level
 <a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-O</a>   33.5%  ▁·▂●▁█▁▂···▁ beats 4/22   medium · avg 51%    1.1%  blunt · at its level
@@ -37,7 +37,7 @@ test        result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>chat &amp; writing · #406 of 410 · 7.9% of its score</summary>
+<details><summary>chat &amp; writing · #406 of 410 · 8.0% of its score</summary>
 
 Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Falcon 7B Instruct](falcon-7b-instruct.md) here, though they rank lower overall.
 
@@ -49,9 +49,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #223 of 440 · 2.7% of its score</summary>
+<details><summary>math · #221 of 449 · 2.7% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall.
 
 <pre>
 test   result  vs the others in its run   difficulty      counts  why
@@ -64,7 +64,7 @@ test   result  vs the others in its run   difficulty      counts  why
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>                    31.8%  ▂▂▃▄▄●▁▄▅▃▁▃ beats 16/42    medium · avg 53%       7.9%  at its level
+<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>                    31.8%  ▂▂▃▄▄●▁▄▅▃▁▃ beats 16/42    medium · avg 53%       7.8%  at its level
 <a href="https://arxiv.org/html/2404.06395v3">BIG-Bench Hard</a>                       43.4%  ▁▁▁▁▂▄●▆█▃▃▁ beats 44/155   medium · avg 65%       4.6%  sharp
 <a href="https://arxiv.org/html/2404.06395v3">ARC Challenge</a>                        71.3%  ▄▁▁▂▁▄█▇▃●▃▂ beats 120/140  easy · avg 85%         2.3%  sharp · at its level
 <a href="https://arxiv.org/html/2404.06395v3">MMLU</a>                                 52.7%  ▁▁▁▁▁▂▂●██▆▄ beats 60/215   easy · avg 80%         2.2%  at its level

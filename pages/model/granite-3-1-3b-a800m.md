@@ -6,7 +6,7 @@
 
 IBM · released 2024-12 · 3.3B params (0.8B active) · apache-2.0
 
-**score 36.5** ±1.6 · #625 of 746 · from 6 benchmark results across 1 source · † no independently run results verified
+**score 36.5** ±1.6 · #631 of 751 · from 6 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #331 of 410*    7.8%      1
-math            ▁▁▃●█▆▅█▄▁▁▁   #374 of 440*     35%      1
+math            ▁▁▃●█▆▅█▄▂▁▁   #382 of 449*     35%      1
 </pre>
 
 <details><summary>chat &amp; writing · #331 of 410 · 7.8% of its score</summary>
@@ -26,12 +26,12 @@ Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Cod
 
 <pre>
 test                                result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">IFEval (aggregation unspecified) …</a>   55.2%  ▁▂●▂▂▄▆██▅▂▁ beats 19/145  easy · avg 77%    7.8%  at its level
+<a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">IFEval (aggregation unspecified) …</a>   55.2%  ▁▂●▂▂▄▆██▅▂▁ beats 19/146  easy · avg 77%    7.8%  at its level
 </pre>
 
 </details>
 
-<details><summary>math · #374 of 440 · 35% of its score</summary>
+<details><summary>math · #382 of 449 · 35% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
 
@@ -48,8 +48,8 @@ test           result  vs the others in its run   difficulty           counts  w
 test                   result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">ARC Challenge (maker)</a>   50.4%  ▄▁▁▂▁▄█●▃▂▃▂ beats 87/140  easy · avg 78%       24%  sharp · at its level
 <a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">WinoGrande (maker)</a>      64.9%  ▁▁▁▁▂▁▁▅●█▃▁ beats 58/131  medium · avg 81%     12%  at its level
-<a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">HellaSwag (maker)</a>       73.0%  ▁▁▁▂▂▂▄▆●▇▄▂ beats 83/135  easy · avg 87%       10%  at its level
 <a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">MMLU (maker)</a>            52.2%  ▁▁▁▁▁▂▂●██▆▄ beats 57/215  easy · avg 74%       10%  at its level
+<a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">HellaSwag (maker)</a>       73.0%  ▁▁▁▂▂▂▄▆●▇▄▂ beats 83/135  easy · avg 87%       10%  at its level
 </pre>
 
 </details>

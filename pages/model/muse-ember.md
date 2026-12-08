@@ -6,7 +6,7 @@
 
 Meta · released 2026-11 · proprietary
 
-**score 74.3** ±1.3 · #38 of 746 · from 3 benchmark results across 2 sources
+**score 74.2** ±0.6 · #40 of 751 · from 11 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,29 +16,56 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▃▆█▄▅▆▃●▃▁   #33 of 322*     68%      2
-coding       ▁▁▁▃▅▆█▇▆▃●▁   #44 of 478*     31%      1
+agent tasks  ▁▁▂▆█▄▅▆▃●▃▁   #36 of 326*     13%      2
+coding       ▁▁▁▃▅▆█▇▆▃●▁   #48 of 482*    6.6%      1
+math         ▁▁▃▅█▆▅█●▂▁▁    #36 of 449     45%      3
 </pre>
 
-<details><summary>agent tasks · #33 of 322 · 68% of its score</summary>
+<details><summary>agent tasks · #36 of 326 · 13% of its score</summary>
 
-Beats [GPT-5.5](gpt-5-5.md), [Hy4 preview (770B-A49B)](hy4-preview.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [GLM-5.3](glm-5-3.md) here, though they rank lower overall.
+Beats [GPT-5.5](gpt-5-5.md), [Hy4 preview (770B-A49B)](hy4-preview.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [GLM-5.3](glm-5-3.md), [GLM-5.4](glm-5-4.md) here, though they rank lower overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0040 IPS  ▁▁▁▃▃●▃▁▂▁▁▁ beats 36/75  avg -0.519 IPS           56%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-10-meta-muse-ember-1-0-xhigh-muse-code.json">Terminal-Bench 4.1</a>                        30.6%  ▂▂▂··▅·▂▅●▃▆ beats 10/20  very hard · avg 0.9%     12%  sharp · at its level · noisy
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0040 IPS  ▁▁▁▃▃●▃▁▂▁▁▁ beats 36/75  avg -0.499 IPS           10%  sharp
+<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-10-meta-muse-ember-1-0-xhigh-muse-code.json">Terminal-Bench 4.1</a>                        30.6%  ▁▁▁··▄·▁▄●▄▅ beats 10/22  very hard · avg 1.0%    2.9%  sharp · at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>coding · #44 of 478 · 31% of its score</summary>
+<details><summary>coding · #48 of 482 · 6.6% of its score</summary>
 
-Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen3.8-Flash-Next](qwen3-8-flash-next.md) here, though they rank lower overall.
+Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1584.5  ▁▂▃▂▅█▄▇●▅▂▂ beats 100/145  avg 995        31%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1584.5  ▁▂▃▂▅█▄▇●▅▂▂ beats 100/145  avg 1004      6.6%  sharp
+</pre>
+
+</details>
+
+<details><summary>math · #36 of 449 · 45% of its score</summary>
+
+Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md) here, though they rank higher overall. Trails [GPT-5.6 Luna](gpt-5-6-luna.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank lower overall.
+
+<pre>
+test                       result  vs the others in its run    difficulty            counts  why
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      43.9%  ▁▂▁▂█●▃▃▂▁▁▁ beats 47/81    very hard · avg 0.1%     25%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   72.6%  ▁··▁▁▂▄▄█●▄▃ beats 68/100   very hard · avg 1.4%     19%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    98.9%  ▃▃▄▃▃▃▇▆█▄▃● beats 186/217  very hard · avg 7.6%    0.4%  sharp · maxed out · noisy
+</pre>
+
+</details>
+
+<details><summary>other tests (5)</summary>
+
+<pre>
+test                          result  vs the others in its run    difficulty            counts  why
+<a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>     48.3%  ████●█▁▃▃▅·▅ beats 27/46    very hard · avg 0.7%     10%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>              17.1%  ▃▃▅●█▇▇▅▁▃·▁ beats 10/37    very hard · avg 0.2%    8.8%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   28.0%  █·▂▁▇●█▄▃▁▁▁ beats 47/91    very hard · avg 9.4%    8.1%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          43.0%  █▁▁▁▂▂▄▂●▂▁▁ beats 130/168  very hard · avg 5.6%    7.4%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv">MirrorCode (Epoch)</a>             40.0%  ▁▁▁▃●▅▆▁▁▁▁▁ beats 15/45    very hard · avg 3.0%    1.3%  sharp · at its level · noisy
 </pre>
 
 </details>
@@ -49,13 +76,14 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   87% ▇▇▇▇▇▇▇▇▇▇
-<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-10-meta-muse-ember-1-0-xhigh-muse-code.json">Terminal-Bench 4.0 official leaderboard…</a>        1   12% ▇
-prior: pull toward the middle                        1% ▇
-weighted average                                   = 74.3
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        8   81% ▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   16% ▇▇
+<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-10-meta-muse-ember-1-0-xhigh-muse-code.json">Terminal-Bench 4.0 official leaderboard…</a>        1    3% ▇
+prior: pull toward the middle                        0% ▇
+weighted average                                   = 74.2
 </pre>
 
-<sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Terminal-Bench 4.0 official leaderboard submissions ([Apache-2.0](../../licenses/terminal-bench-leaderboard-submissions-Apache-2.0.txt))</sub>
+<sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Terminal-Bench 4.0 official leaderboard submissions ([Apache-2.0](../../licenses/terminal-bench-leaderboard-submissions-Apache-2.0.txt))</sub>
 
 ## How to run it
 

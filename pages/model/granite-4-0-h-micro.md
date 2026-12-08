@@ -6,7 +6,7 @@
 
 IBM · released 2025-09 · 3.19B params · apache-2.0
 
-**score 47.1** ±0.9 · #433 of 746 · from 24 benchmark results across 3 sources
+**score 47.1** ±0.9 · #437 of 751 · from 24 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ●·▄········█       #4 of 4*    1.4%      1
 coding          ●···▄······▄        #4 of 4     32%      7
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #220 of 410*    4.8%      2
-math            ▁▁▃▅●▆▅█▄▁▁▁    #282 of 440     25%      5
+math            ▁▁▃▅●▆▅█▄▂▁▁    #291 of 449     25%      5
 </pre>
 
 <details><summary>agent tasks · #4 of 4 · 1.4% of its score</summary>
@@ -62,9 +62,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #282 of 440 · 25% of its score</summary>
+<details><summary>math · #291 of 449 · 25% of its score</summary>
 
-Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Tulu 2 DPO 13B](tulu-2-dpo-13b.md) here, though they rank lower overall.
+Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why

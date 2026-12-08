@@ -28,8 +28,8 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2508.21376v2#A8.T11">AHELM MUStARD audio sarcasm detec…</a>   59.3%  ▂·······▆█●▆ beats 8/13   very hard · avg 57%    5.8%  blunt
 <a href="https://arxiv.org/html/2508.21376v2#A8.T9">AHELM AIR-Bench Foundation music …</a>   52.7%  ▃●▃▅▃·▃·▃▅▃▃ beats 3/13   medium · avg 57%       4.2%  blunt · at its level
 <a href="https://arxiv.org/html/2508.21376v2#A8.T8">AHELM VoxCeleb2 same-speaker dete…</a>   57.0%  ▂·▂·▂█▂●▄··▄ beats 8/13   very hard · avg 54%    4.1%  sharp · too hard for it · noisy
-<a href="https://arxiv.org/html/2508.21376v2#A8.T11">AHELM MELD audio emotion classifi…</a>   45.6%  ▃··▃▃▃·▃▅●█▅ beats 7/13   medium · avg 40%       3.3%  blunt · at its level
-<a href="https://arxiv.org/html/2508.21376v2#A8.T15">AHELM FLEURS 7-language transcrip…</a>   77.1%  ▄▂···●▆▂█▂·▂ beats 3/13   avg 82%                2.2%  blunt · noisy
+<a href="https://arxiv.org/html/2508.21376v2#A8.T11">AHELM MELD audio emotion classifi…</a>   45.6%  ▃··▃▃▃·▃▅●█▅ beats 7/13   medium · avg 40%       3.2%  blunt · at its level
+<a href="https://arxiv.org/html/2508.21376v2#A8.T15">AHELM FLEURS 7-language transcrip…</a>   77.1%  ▄▂···●▆▂█▂·▂ beats 3/13   avg 81%                2.2%  blunt · noisy
 <a href="https://arxiv.org/html/2508.21376v2#A8.T15">AHELM Multilingual LibriSpeech 7-…</a>   16.2%  ▂▂▂··▂●·▂▂█▆ beats 4/13   avg 13%                0.5%  blunt · noisy
 <a href="https://arxiv.org/html/2508.21376v2#A8.T8">AHELM VocalSound human-sound reco…</a>   83.3%  ██▄▄·█·█·●▄▄ beats 10/13  easy · avg 67%         0.0%  blunt · at its level · noisy
 </pre>

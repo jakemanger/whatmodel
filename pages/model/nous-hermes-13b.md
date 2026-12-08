@@ -6,7 +6,7 @@
 
 Nous Research · released 2023-06 · gpl
 
-**score 36.1** ±2.1 · #631 of 746 · from 3 benchmark results across 2 sources
+**score 36.1** ±2.1 · #636 of 751 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

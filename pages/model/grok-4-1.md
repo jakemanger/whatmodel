@@ -6,7 +6,7 @@
 
 SpaceXAI (xAI) · released 2025-11 · closed weights
 
-**score 63.1** ±1.8 · comparison only: no current run option verified · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 63.1** ±1.9 · comparison only: no current run option verified · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,28 +16,28 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▂▄▆█●▆▃▃▁   #251 of 582*     67%      1
-chat &amp; writing  ▁▁▁▃▅▅▆█▇▇●▃    #52 of 596*     31%      1
+coding          ▁▁▁▂▄▆█●▆▃▃▁   #251 of 582*     65%      1
+chat &amp; writing  ▁▁▁▃▅▅▆█▇▇●▃    #52 of 596*     33%      1
 </pre>
 
-<details><summary>coding · #251 of 582 · 67% of its score</summary>
+<details><summary>coding · #251 of 582 · 65% of its score</summary>
 
 Trails [QwQ-32B-Preview](qwq-32b-preview.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1215.9  ▁▂●▂▅█▄▇█▅▂▂ beats 6/145  avg 995        67%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1215.9  ▁▂●▂▅█▄▇█▅▂▂ beats 6/145  avg 1004       65%  sharp
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #52 of 596 · 31% of its score</summary>
+<details><summary>chat &amp; writing · #52 of 596 · 33% of its score</summary>
 
-Beats [GPT-6 Sol](gpt-6-sol.md), [GPT-6.2 Sol](gpt-6-2-sol.md), [Claude Haiku 5.5](claude-haiku-5-5.md) here, though they rank higher overall.
+Beats [GPT-6.2 Sol](gpt-6-2-sol.md), [GPT-6 Sol](gpt-6-sol.md), [Claude Haiku 5.5](claude-haiku-5-5.md) here, though they rank higher overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1465.4  ▁▁▁▂▃▃▃▆▆▇●▃ beats 343/394  avg 1264       31%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1465.4  ▁▁▁▂▃▃▃▆▆▇●▃ beats 343/394  avg 1264       33%  blunt
 </pre>
 
 </details>

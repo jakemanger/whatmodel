@@ -6,7 +6,7 @@
 
 Google · released 2024-02 · 8.54B params · gemma
 
-**score 36.9** ±0.5 · #621 of 746 · from 37 benchmark results across 9 sources
+**score 36.9** ±0.5 · #626 of 751 · from 37 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁●▅▆█▇▆▃▃▁   #433 of 478     70%      7
-math    ▁▁▃▅█●▅█▄▁▁▁   #230 of 440    5.5%      2
+coding  ▁▁▁●▅▆█▇▆▃▃▁   #437 of 482     70%      7
+math    ▁▁▃▅█●▅█▄▂▁▁   #232 of 449    5.5%      2
 </pre>
 
-<details><summary>coding · #433 of 478 · 70% of its score</summary>
+<details><summary>coding · #437 of 482 · 70% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md), [Granite 3B Code Base (2K)](granite-3b-code-base-2k.md) here, though they rank lower overall.
 
@@ -37,7 +37,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #230 of 440 · 5.5% of its score</summary>
+<details><summary>math · #232 of 449 · 5.5% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall.
 
@@ -56,7 +56,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>                    23.0%  ▂▂▃●▄█▁▄▅▃▁▃ beats 7/42     medium · avg 53%       6.2%  typical
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">CommonsenseQA (maker)</a>                71.3%  █·····▂▂▃▂●▄ beats 31/38    very easy · avg 94%    2.2%  sharp · at its level · small run
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/google/gemma-7b/results_2024-05-16%2018%3A02%3A08.310603.json">MedQA (USMLE, 4 options)</a>             48.7%  ▁▁··▄▁▁··▄●█ beats 10/17    medium · avg 72%       2.1%  sharp · at its level
-<a href="https://arxiv.org/html/2403.08295v4#S3.T6">BIG-Bench Hard (maker)</a>               55.1%  ▁▁▁▁▂▄▅●█▃▃▁ beats 76/155   easy · avg 79%         1.9%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2403.08295v4#S3.T6">BIG-Bench Hard (maker)</a>               55.1%  ▁▁▁▁▂▄▅●█▃▃▁ beats 76/155   easy · avg 80%         1.9%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">ARC Challenge (maker)</a>                53.2%  ▄▁▁▂▁▄█●▃▂▃▂ beats 95/140   easy · avg 79%         1.6%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">MMLU (maker)</a>                         64.3%  ▁▁▁▁▁▂▂▅●█▆▄ beats 102/215  easy · avg 82%         1.2%  at its level · small run
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/google/gemma-7b/results_2024-05-16%2018%3A02%3A08.310603.json">MedMCQA</a>                              49.3%  ▂▂··▄▄▂▂·▄●█ beats 12/17    medium · avg 64%       1.0%  at its level

@@ -6,7 +6,7 @@
 
 Meta · released 2022-05 · 30B params · opt-175b-license-noncommercial
 
-**score 28.0** ±0.7 · #689 of 746 · from 48 benchmark results across 11 sources
+**score 28.0** ±0.7 · #694 of 751 · from 48 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,7 +26,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2304.01373v2">WinoGrande</a>                           68.2%  ▄····▄▆▂▄▆▆● beats 18/19   easy · avg 88%          16%  at its level · several runs
 <a href="https://arxiv.org/html/2304.01373v2">ARC Easy</a>                             70.0%  ▃·▅▃▃▅·██▃█● beats 17/19   easy · avg 87%          11%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2304.01373v2">PIQA</a>                                 77.6%  ▂·▄▄·▄▂▆▂▄█● beats 18/19   easy · avg 87%         6.5%  blunt · at its level · several runs
-<a href="https://arxiv.org/html/2210.17323v2">Story Cloze Test</a>                     77.3%  ▂▂▄▂·▂·▆·▂●▂ beats 12/14   easy · avg 89%         4.4%  blunt · at its level · several runs
+<a href="https://arxiv.org/html/2210.17323v2">Story Cloze Test</a>                     77.3%  ▂▂▄▂·▂·▆·▂●▂ beats 12/14   easy · avg 89%         4.3%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2210.01296v2">TriviaQA</a>                             45.9%  ▁▁▂▂▄▄▃▆●█▅▂ beats 43/80   easy · avg 77%         4.0%  at its level · small run · several runs
 <a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   53.2%  ▂·▄·▂█▄▄●▄▂▆ beats 15/21   easy · avg 74%         3.7%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.522.pdf">MMLU</a>                                 25.9%  ▁●▁▁▁▂▂▅██▆▄ beats 4/215   medium · avg 60%       3.6%  too hard for it · small run · several r…

@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁●▃▅▄▇█▇▇█▃   #469 of 483*    0.3%      1
-math            ▁▂▃▆█●▅▇▄▁▁▁    #286 of 540     29%      2
+math            ▁▂▃▆█●▅▇▃▁▁▁    #289 of 550     29%      2
 </pre>
 
 <details><summary>chat &amp; writing · #469 of 483 · 0.3% of its score</summary>
@@ -31,9 +31,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #286 of 540 · 29% of its score</summary>
+<details><summary>math · #289 of 550 · 29% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run  difficulty        counts  why
@@ -68,8 +68,8 @@ test                                result  vs the others in its run    difficul
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS QuALITY (zero-shot ac…</a>   69.0%  ▃····▃·▃▃●▅▅ beats 5/10     easy · avg 82%         0.8%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.483.pdf">SciTab 3-class claim verification…</a>   41.4%  █···▄▄·▄▄▄·● beats 7/7      medium · avg 51%       0.7%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.530.pdf">Anthropic HH helpful preference c…</a>   63.0%  █········█·● beats 2/2      hard · avg 65%         0.7%  at its level · small run
-<a href="https://aclanthology.org/2023.nlrse-1.2.pdf">WinoGrande</a>                           73.5%  ▁▁▁▁▂▁▁▅▇●▃▁ beats 108/131  medium · avg 74%       0.7%  at its level
 <a href="https://aclanthology.org/2023.acl-long.202.pdf">ACE05-E event argument extraction…</a>   60.4%  █·····█····● beats 2/2      easy · avg 65%         0.7%  at its level · small run
+<a href="https://aclanthology.org/2023.nlrse-1.2.pdf">WinoGrande</a>                           73.5%  ▁▁▁▁▂▁▁▅▇●▃▁ beats 108/131  medium · avg 74%       0.7%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.600.pdf">SummEdits factual-consistency det…</a>   70.7%  ▄····▄·█···● beats 4/4      hard · avg 65%         0.6%  noisy
 <a href="https://aclanthology.org/2023.acl-long.550.pdf">CSK-PN boolean commonsense QA (10…</a>   84.2%  ▃·▃·····▃▃▃● beats 5/7      easy · avg 87%         0.6%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.891.pdf">RadNLI (3-class radiology NLI), z…</a>   55.9%  █·●········█ beats 1/2      easy · avg 66%         0.5%  at its level · small run

@@ -6,7 +6,7 @@
 
 OpenAI · released 2025-03 · proprietary
 
-**score 50.4** ±5.1 · #473 of 983 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 49.8** ±5.2 · #495 of 984 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task        vs the others        rank  counts  tests
-web search  ▁●▁▅▄█▃▃▁▁▁▁   #84 of 88*     89%      1
+web search  ▁●▁▅▄█▃▃▁▁▁▁   #84 of 88*     88%      1
 </pre>
 
-<details><summary>web search · #84 of 88 · 89% of its score</summary>
+<details><summary>web search · #84 of 88 · 88% of its score</summary>
 
 Beats [GLM-4.5](glm-4-5.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Claude Haiku 4.5](claude-haiku-4-5.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/search_style_control/latest-00000-of-00001.parquet">Arena search systems (style contr…</a>  1083.8  ▁●·▁▁▂▂▄█▅▆▃ beats 1/41   avg 1081       89%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/search_style_control/latest-00000-of-00001.parquet">Arena search systems (style contr…</a>  1083.8  ▁●·▁▁▂▂▄█▅▆▃ beats 1/41   avg 1085       88%  blunt
 </pre>
 
 </details>
@@ -36,9 +36,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/search_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   89% ▇▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle            11% ▇
-weighted average                        = 50.4
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/search_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   88% ▇▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle            12% ▇
+weighted average                        = 49.8
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

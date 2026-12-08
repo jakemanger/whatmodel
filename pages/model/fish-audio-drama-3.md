@@ -15,14 +15,27 @@ Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot]
 <sub>● marks Fish Audio Drama 3 among every model on that task or test, worst to best.</sub>
 
 <pre>
-
+task                     rank  counts  tests
+voice cloning  not ranked yet       —      2
 </pre>
 
-<details><summary>other tests (1)</summary>
+<details><summary>voice cloning · 0.0% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2610.18010v1">MiniMax multilingual 24-language …</a>    3.1%  █·●········█ beats 1/2    avg 2.9%       35%  blunt · small run
+<a href="https://arxiv.org/html/2610.18010v1">Seed-TTS test-en · Whisper large-…</a>    1.5%  ▁···▂▂▂▂█●▄▂ beats 27/36  avg 3.6%         —  not counted yet: no other model in the …
+<a href="https://arxiv.org/html/2610.18010v1">Seed-TTS test-zh · Paraformer CER…</a>    0.8%  ▁·▂▁▁▁▂▃▅█●▂ beats 29/31  avg 2.1%         —  not counted yet: no other model in the …
+</pre>
+
+</details>
+
+<details><summary>other tests (3)</summary>
+
+<pre>
+test                                  result  vs the others in its run  difficulty             counts  why
+<a href="https://arxiv.org/html/2610.18010v1">MiniMax multilingual 24-language …</a>      3.1%  █·●········█ beats 1/2    avg 2.9%                  35%  blunt · small run
+<a href="https://arxiv.org/html/2610.18010v1">LibriSpeech-PC test-clean (F5-TTS…</a>     60.5%  ▄·····●▄·█▄▄ beats 1/6    medium · avg 52%            —  not counted yet: no other model in the …
+<a href="https://arxiv.org/html/2610.18010v1">LibriSpeech-PC test-clean (F5-TTS…</a>  4.31 / 5  ▄···▄······● beats 2/3    medium · avg 3.13 / 5       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -39,6 +52,18 @@ weighted average                                   = 48.5
 </pre>
 
 <sub>Licences: Fish Audio Drama 3 technical report ([CC BY 4.0](../../licenses/CC-BY-4.0.txt))</sub>
+
+<details><summary>Not counted (4)</summary>
+
+<pre>
+source                  test                               score  why
+Fish Audio Drama 3 te…  <a href="https://arxiv.org/html/2610.18010v1">Seed-TTS test-en · Whisper la…</a>      1.5%  too few models have it yet
+Fish Audio Drama 3 te…  <a href="https://arxiv.org/html/2610.18010v1">Seed-TTS test-zh · Paraformer…</a>      0.8%  too few models have it yet
+Fish Audio Drama 3 te…  <a href="https://arxiv.org/html/2610.18010v1">LibriSpeech-PC test-clean (F5…</a>     60.5%  too few models have it yet
+Fish Audio Drama 3 te…  <a href="https://arxiv.org/html/2610.18010v1">LibriSpeech-PC test-clean (F5…</a>  4.31 / 5  too few models have it yet
+</pre>
+
+</details>
 
 ## How to run it
 

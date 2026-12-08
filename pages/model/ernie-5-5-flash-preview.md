@@ -6,7 +6,7 @@
 
 Baidu · released 2026-11 · 280B params (14B active) · proprietary
 
-**score 75.0** ±2.2 · #37 of 983 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 74.9** ±2.4 · #36 of 984 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -15,17 +15,54 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <sub>● marks ERNIE 5.5 Flash Preview (280B-A14B) among every model on that task or test, worst to best.</sub>
 
 <pre>
-task    vs the others         rank  counts  tests
-coding  ▁▁▁▃▅▆█▇▆▃●▁   #40 of 496*     98%      1
+task         vs the others            rank  counts  tests
+agent tasks                 not ranked yet       —      6
+coding       ▁▁▁▃▅▆█▇▆▃●▁      #40 of 496*     98%      2
+web search                  not ranked yet       —      1
 </pre>
+
+<details><summary>agent tasks · 0.0% of its score</summary>
+
+<pre>
+test                             result  vs the others in its run  difficulty            counts  why
+<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">BrowseComp (maker)</a>                87.4%  ▁·▃▁▁▃▇█▃▄●▄ beats 44/50  very hard · avg 12%        —  not counted yet: no other model in the …
+<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">Terminal-Bench 4.0 (maker)</a>        46.5%  ▁·▁··▁▄▄▄█●▃ beats 32/45  very hard · avg 0.6%       —  not counted yet: no other model in the …
+<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">MCP-Atlas (public set) (maker)</a>    84.6%  ▁·▁▂▁·▂▁█▅▅● beats 43/43  hard · avg 32%             —  not counted yet: no other model in the …
+<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">DeepSWE v1.1 (resolved) (maker)</a>   71.2%  ▁····▂▁▁▅▆●█ beats 28/42                             —  not counted yet: no other model in the …
+<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">Toolathlon-Verified (maker)</a>       75.0%  ▁·▁▁▄▃···▃●▇ beats 13/20  hard · avg 24%             —  not counted yet: no other model in the …
+<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">APEX-Agents (pass@1) (maker)</a>      64.2%  ▃▃·▃·█▃▃·▃·● beats 9/9    very hard · avg 2.1%       —  not counted yet: no other model in the …
+</pre>
+
+</details>
 
 <details><summary>coding · #40 of 496 · 98% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Grok 4.7](grok-4-7.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank lower overall.
 
 <pre>
-test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1613.0  ▁▂▃▂▅█▄▇●▅▂▂ beats 107/145  avg 995        98%  sharp
+test                             result  vs the others in its run    difficulty  counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1613.0  ▁▂▃▂▅█▄▇●▅▂▂ beats 107/145  avg 1004       98%  sharp
+<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">DeepSWE v1.1 (resolved) (maker)</a>   71.2%  ▁····▂▁▁▅▆●█ beats 28/42                     —  not counted yet: no other model in the …
+</pre>
+
+</details>
+
+<details><summary>web search · 0.0% of its score</summary>
+
+<pre>
+test                result  vs the others in its run  difficulty           counts  why
+<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">BrowseComp (maker)</a>   87.4%  ▁·▃▁▁▃▇█▃▄●▄ beats 44/50  very hard · avg 12%       —  not counted yet: no other model in the …
+</pre>
+
+</details>
+
+<details><summary>other tests (3)</summary>
+
+<pre>
+test                             result  vs the others in its run    difficulty            counts  why
+<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">Humanity's Last Exam (maker)</a>      46.4%  ▁▁▁▄▆▇▅█▆●▂▁ beats 107/117  very hard · avg 3.9%       —  not counted yet: no other model in the …
+<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">NL2Repo (maker)</a>                   64.8%  ▂▂▂·▃▃▅█▃▅▆● beats 24/26    very hard · avg 9.6%       —  not counted yet: no other model in the …
+<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">ProgramBench (Almost@1) (maker)</a>   29.5%  ▄▄·█●▄·▄·▄·▄ beats 4/8                                 —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -38,10 +75,27 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             2% ▇
-weighted average                        = 75.0
+weighted average                        = 74.9
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>
+
+<details><summary>Not counted (9)</summary>
+
+<pre>
+source                  test                     score  why
+Baidu ERNIE release p…  <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">Terminal-Bench 4.0</a>       46.5%  too few models have it yet
+Baidu ERNIE release p…  <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">DeepSWE v1.1 (resolved)</a>  71.2%  too few models have it yet
+Baidu ERNIE release p…  <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">ProgramBench (Almost@1)</a>  29.5%  too few models have it yet
+Baidu ERNIE release p…  <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">NL2Repo</a>                  64.8%  too few models have it yet
+Baidu ERNIE release p…  <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">APEX-Agents (pass@1)</a>     64.2%  too few models have it yet
+Baidu ERNIE release p…  <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">Toolathlon-Verified</a>      75.0%  too few models have it yet
+Baidu ERNIE release p…  <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">MCP-Atlas (public set)</a>   84.6%  too few models have it yet
+Baidu ERNIE release p…  <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">BrowseComp</a>               87.4%  too few models have it yet
+Baidu ERNIE release p…  <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">Humanity's Last Exam</a>     46.4%  too few models have it yet
+</pre>
+
+</details>
 
 ## How to run it
 

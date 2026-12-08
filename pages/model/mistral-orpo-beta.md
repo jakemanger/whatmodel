@@ -6,7 +6,7 @@
 
 KAIST AI · released 2024-03 · 7.24B params · mit
 
-**score 40.1** ±2.0 · #769 of 983 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 40.1** ±2.0 · #769 of 984 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

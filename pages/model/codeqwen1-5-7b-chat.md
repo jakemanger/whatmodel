@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-04 · 7.25B params · tongyi-qianwen
 
-**score 51.2** ±0.7 · #354 of 746 · from 14 benchmark results across 3 sources
+**score 51.2** ±0.7 · #359 of 751 · from 14 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃▅▆●▇▆▃▃▁   #254 of 478     82%      7
+coding  ▁▁▁▃▅▆●▇▆▃▃▁   #258 of 482     82%      7
 </pre>
 
-<details><summary>coding · #254 of 478 · 82% of its score</summary>
+<details><summary>coding · #258 of 482 · 82% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [InternLM2.5 20B Chat](internlm2-5-20b-chat.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md) here, though they rank lower overall.
 
@@ -40,7 +40,7 @@ test                result  vs the others in its run  difficulty        counts  
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Instruct) (maker)</a>      39.3%  ▃▂·▆▆██●▅▃▃▃ beats 24/33  medium · avg 39%    8.5%  at its level · several runs
+<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Instruct) (maker)</a>      39.3%  ▃▂·▆▆██●▅▃▃▃ beats 24/33  medium · avg 40%    8.5%  at its level · several runs
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete) (maker)</a>      43.7%  ▂▁▁▄▂▅▇●▆▂▂▂ beats 39/58  medium · avg 49%    6.2%  at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results/evalperf/Qwen--CodeQwen1.5-7B-Chat_vllm_temp_1.0_evalperf_results.brief.json">EvalPerf correctness (118 tasks, …</a>   74.1%  ▂·▂▂▂▆●▆▆▆▃█ beats 10/29  easy · avg 75%      3.1%  typical
 </pre>

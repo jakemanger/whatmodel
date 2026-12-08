@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▂●▆█▇▅▇▄▁▁▁   #511 of 540    9.4%      3
+math  ▁▂●▆█▇▅▇▃▁▁▁   #519 of 550    9.4%      3
 </pre>
 
-<details><summary>math · #511 of 540 · 9.4% of its score</summary>
+<details><summary>math · #519 of 550 · 9.4% of its score</summary>
 
-Beats [Command R (03-2024)](command-r-03-2024.md), [Llama 2 13B Chat](llama-2-13b-chat.md), [Qwen2 1.5B Instruct](qwen2-1-5b.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
+Beats [Command R (03-2024)](command-r-03-2024.md), [Mistral 7B Instruct v0.3](mistral-7b-instruct-v0-3.md), [Gemma 2 2B IT](gemma-2-2b.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
 <pre>
 test                  result  vs the others in its run  difficulty        counts  why
@@ -67,7 +67,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2204.02311v5">ANLI Round 1 (prompted) (maker)</a>      34.9%  █▁▃·●·▄·▃··▁ beats 10/16   hard · avg 51%          0.7%  sharp · too hard for it · small run
 <a href="https://arxiv.org/html/2204.02311v5">ARC Easy (maker)</a>                     69.2%  ▁▃▂▄▆●▅▃▁··▁ beats 63/100  easy · avg 85%          0.7%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2204.02311v5">ANLI Round 2 (prompted) (maker)</a>      35.8%  █▅▃▅▃▃●▃█··▃ beats 11/16   hard · avg 45%          0.6%  too hard for it · small run
-<a href="https://arxiv.org/html/2204.02311v5">SuperGLUE WSC (prompted) (maker)</a>     78.9%  █··▁·▃·▄▂▁●▃ beats 19/26   easy · avg 83%          0.6%  blunt · at its level · small run
+<a href="https://arxiv.org/html/2204.02311v5">SuperGLUE WSC (prompted) (maker)</a>     78.9%  █··▁·▃·▄▂▁●▃ beats 19/26   medium · avg 82%        0.6%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2204.02311v5">ReCoRD (SuperGLUE, prompted) (mak…</a>   87.8%  ▄·▄···▄●██▄▄ beats 4/10    very easy · avg 95%     0.5%  blunt · small run
 <a href="https://arxiv.org/html/2204.02311v5">PIQA (maker)</a>                         77.1%  ▁▁▁▂▂▃▅●▅▃▁▁ beats 63/123  easy · avg 86%          0.5%  blunt · at its level
 <a href="https://arxiv.org/html/2212.13138v1">PubMedQA (few-shot prompted) (mak…</a>   34.0%  ●·······▄▄▄█ beats 0/5     medium · avg 75%        0.5%  noisy
@@ -80,7 +80,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2204.02311v5">ANLI Round 3 (prompted) (maker)</a>      34.5%  ▂·▆●██·▄··▂▂ beats 4/16    hard · avg 44%          0.3%  too hard for it · small run
 <a href="https://arxiv.org/html/2204.02311v5">CommitmentBank (prompted) (maker)</a>    41.1%  ▂▃·▂●▂▂▂·▂·▂ beats 5/13    medium · avg 60%        0.2%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2204.02311v5">OpenBookQA (maker)</a>                   48.4%  ▅▁▁▁▂▂▃●▃▁▃▁ beats 63/107  medium · avg 59%        0.2%  noisy · small run
-<a href="https://arxiv.org/html/2204.02311v5">WebQuestions (closed book) (maker)</a>    6.7%  ▅▅▃▅▃·▃▃●█▅▃ beats 10/17   very hard · avg 4.2%    0.0%  blunt · too hard for it · small run
+<a href="https://arxiv.org/html/2204.02311v5">WebQuestions (closed book) (maker)</a>    6.7%  ▅▅▃▅▃·▃▃●█▅▃ beats 10/17   very hard · avg 4.1%    0.0%  blunt · too hard for it · small run
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 Mistral AI · released 2023-12 · 46.7B params (12.9B active) · apache-2.0
 
-**score 42.5** ±0.9 · #535 of 746 · from 19 benchmark results across 5 sources
+**score 42.5** ±0.9 · #539 of 751 · from 19 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃●▆█▇▆▃▃▁    #409 of 478     51%      7
-math    ▁▁▃▅█▆●█▄▁▁▁   #196 of 440*     11%      2
+coding  ▁▁▁▃●▆█▇▆▃▃▁    #413 of 482     51%      7
+math    ▁▁▃▅█▆●█▄▂▁▁   #200 of 449*     11%      2
 </pre>
 
-<details><summary>coding · #409 of 478 · 51% of its score</summary>
+<details><summary>coding · #413 of 482 · 51% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Falcon3 3B Instruct](falcon3-3b.md) here, though they rank lower overall.
 
@@ -37,9 +37,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #196 of 440 · 11% of its score</summary>
+<details><summary>math · #200 of 449 · 11% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md), [GPT-4.1](gpt-4-1.md) here, though they rank higher overall.
 
 <pre>
 test           result  vs the others in its run  difficulty      counts  why
@@ -61,7 +61,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">HellaSwag (maker)</a>                    84.4%  █···██···█●█ beats 4/5      very easy · avg 91%    3.0%  typical
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   67.9%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 141/276  medium · avg 72%       1.9%  at its level · noisy
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">ARC Easy (maker)</a>                     83.1%  ▄···▄···█▄·● beats 5/5      easy · avg 86%         1.6%  blunt
-<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   87.2%  ▁▁▁▁▁▁▁▂▄●▄▃ beats 105/146  easy · avg 82%         1.3%  at its level · noisy
+<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   87.2%  ▁▁▁▁▁▁▁▂▄●▄▃ beats 105/146  easy · avg 82%         1.2%  at its level · noisy
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">PIQA (maker)</a>                         83.6%  ▄····▄··█▄·● beats 5/5      easy · avg 87%         1.1%  blunt · at its level
 </pre>
 

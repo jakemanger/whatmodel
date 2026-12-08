@@ -6,7 +6,7 @@
 
 jieliu (Storm) · released 2024-04 · 7.24B params · apache-2.0
 
-**score 55.0** ±1.5 · #344 of 983 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 55.0** ±1.4 · #345 of 984 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

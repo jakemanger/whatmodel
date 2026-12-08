@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-12 · 35B params (3B active) · apache-2.0
 
-**score 73.6** ±1.3 · #52 of 983 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 72.4** ±1.3 · #61 of 751 · from 4 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,28 +16,40 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▃▆█▄▅▅▃●▂▁   #51 of 363*     63%      1
-coding       ▁▁▁▃▅▆█▇▆●▄▁   #54 of 496*     36%      1
+agent tasks  ▁▁▂▆█▄▅▆▃●▃▁   #47 of 326*     48%      2
+coding       ▁▁▁▃▅▆█▇▆●▃▁   #51 of 482*     32%      2
 </pre>
 
-<details><summary>agent tasks · #51 of 363 · 63% of its score</summary>
+<details><summary>agent tasks · #47 of 326 · 48% of its score</summary>
 
-Beats [Muse Spark 1.3](muse-spark-1-3.md), [GPT-6 Luna](gpt-6-luna.md), [GPT-5.6 Luna](gpt-5-6-luna.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Grok 4.7](grok-4-7.md) here, though they rank lower overall.
+Beats [GPT-5.4](gpt-5-4.md), [Muse Spark 1.3](muse-spark-1-3.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0135 IPS  ▁▁▁▃▃●▃▁▂▁▁▁ beats 30/75  avg -0.519 IPS     63%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0135 IPS  ▁▁▁▃▃●▃▁▂▁▁▁ beats 30/75  avg -0.499 IPS     45%  sharp
+<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/c93e56b88723044caa5fb44d752795e41f7a0cc8/README.md">DeepSWE v1.1 (resolved) (maker)</a>           61.8%  ▄····▄··█●·▄ beats 4/5    hard · avg 19%    2.3%  at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>coding · #54 of 496 · 36% of its score</summary>
+<details><summary>coding · #51 of 482 · 32% of its score</summary>
 
-Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md), [DeepSeek V4 Flash (0731)](deepseek-v4-flash.md) here, though they rank lower overall.
+Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
 <pre>
-test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1563.2  ▁▂▃▂▅█▄●█▅▂▂ beats 92/145  avg 995        36%  sharp
+test                             result  vs the others in its run   difficulty      counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1563.2  ▁▂▃▂▅█▄●█▅▂▂ beats 92/145  avg 1004           30%  sharp
+<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/c93e56b88723044caa5fb44d752795e41f7a0cc8/README.md">DeepSWE v1.1 (resolved) (maker)</a>   61.8%  ▄····▄··█●·▄ beats 4/5     hard · avg 19%    2.3%  at its level · noisy
+</pre>
+
+</details>
+
+<details><summary>other tests (2)</summary>
+
+<pre>
+test                  result  vs the others in its run    difficulty            counts  why
+<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/c93e56b88723044caa5fb44d752795e41f7a0cc8/README.md">GPQA Diamond (maker)</a>   86.9%  ▁▁▁▁▂▃▅▆▇●█▂ beats 251/346  hard · avg 40%           22%  sharp
+<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/c93e56b88723044caa5fb44d752795e41f7a0cc8/README.md">NL2Repo (maker)</a>        51.7%  ▂▂▂·▃▃▅█▃●▆▅ beats 17/26    very hard · avg 9.6%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -47,13 +59,23 @@ test                       result  vs the others in its run   difficulty  counts
 Each result implies a score on its own, after adjusting for how hard that test is and who ran it. The model's score is their weighted average, with a small pull toward the middle for thinly tested models. Each test's weight is its *counts* column above; here it is added up by who ran the tests. [Method](../method.md)
 
 <pre>
-source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   99% ▇▇▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle             1% ▇
-weighted average                        = 73.6
+source                             results  share of the score
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>              2   75% ▇▇▇▇▇▇▇▇▇
+<a name="first-party-qwen-scores"></a><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/c93e56b88723044caa5fb44d752795e41f7a0cc8/README.md">Qwen (submitted / maker-reported)</a>        2   24% ▇▇▇
+prior: pull toward the middle                 1% ▇
+weighted average                            = 72.4
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>
+
+<details><summary>Not counted (1)</summary>
+
+<pre>
+source  test     score  why
+Qwen    <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/c93e56b88723044caa5fb44d752795e41f7a0cc8/README.md">NL2Repo</a>  51.7%  too few models have it yet
+</pre>
+
+</details>
 
 ## How to run it
 

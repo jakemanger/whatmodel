@@ -6,7 +6,7 @@
 
 Meta · released 2026-08 · closed weights
 
-**score 71.4** ±1.0 · #68 of 746 · from 10 benchmark results across 3 sources
+**score 71.5** ±1.0 · #70 of 751 · from 10 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,65 +16,65 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▃▆█▄▅▆●▃▃▁    #65 of 322     44%      4
-coding              ▁▁▁▃▅▆█▇▆●▃▁   #55 of 478*     19%      1
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #13 of 410*    8.9%      1
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●   #12 of 157*    6.0%      1
-web search          ●··········█      #2 of 2*    2.2%      1
+agent tasks         ▁▁▂▆█▄▅▆●▃▃▁    #69 of 326     40%      4
+coding              ▁▁▁▃▅▆█▇▆●▃▁   #59 of 482*     19%      1
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #13 of 410*    9.5%      1
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●   #12 of 157*    6.8%      1
+web search          ●··········█      #2 of 2*    2.5%      1
 </pre>
 
-<details><summary>agent tasks · #65 of 322 · 44% of its score</summary>
+<details><summary>agent tasks · #69 of 326 · 40% of its score</summary>
 
 Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Muse Spark 1.1](muse-spark-1-1.md), [Qwen3.7 Max](qwen3-7-max.md) here, though they rank higher overall. Trails [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md) here, though they rank lower overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.1201 IPS  ▁▁▁●▃█▃▁▂▁▁▁ beats 10/75  avg -0.519 IPS       34%  sharp
-<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=3">Terminal-Bench 2.1 (maker)</a>                82.9%  ▁·▁·▁▁▄▃▅█●█ beats 51/68  hard · avg 28%      5.0%  sharp · small run
-<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">JobBench (maker)</a>                          61.6%  ●·█····█···█ beats 0/3    hard · avg 27%      3.3%  at its level
-<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">DeepSearchQA (maker)</a>                      85.9%  ▃·▃▃···▃●··█ beats 4/7    medium · avg 56%    2.2%  small run
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.1201 IPS  ▁▁▁●▃█▃▁▂▁▁▁ beats 10/75  avg -0.499 IPS       28%  sharp
+<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=3">Terminal-Bench 2.1 (maker)</a>                82.9%  ▁·▁·▁▁▄▃▅█●█ beats 51/69  hard · avg 28%      5.5%  sharp · small run
+<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">JobBench (maker)</a>                          61.6%  ●·█····█···█ beats 0/3    hard · avg 27%      3.7%  at its level
+<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">DeepSearchQA (maker)</a>                      85.9%  ▃·▃▃···▃●··█ beats 4/7    medium · avg 56%    2.5%  small run
 </pre>
 
 </details>
 
-<details><summary>coding · #55 of 478 · 19% of its score</summary>
+<details><summary>coding · #59 of 482 · 19% of its score</summary>
 
-Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [GPT-5.4](gpt-5-4.md) here, though they rank higher overall. Trails [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md) here, though they rank lower overall.
+Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [GPT-5.4](gpt-5-4.md) here, though they rank higher overall. Trails [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md), [Gemini 3.6 Flash](gemini-3-6-flash.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1533.4  ▁▂▃▂▅█▄●█▅▂▂ beats 83/145  avg 995        19%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1533.4  ▁▂▃▂▅█▄●█▅▂▂ beats 83/145  avg 1004       19%  sharp
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #13 of 410 · 8.9% of its score</summary>
+<details><summary>chat &amp; writing · #13 of 410 · 9.5% of its score</summary>
 
-Beats [GPT-6 Astra](gpt-6-astra.md), [GPT-6.1 Sol](gpt-6-1-sol.md), [GPT-6.1 Terra](gpt-6-1-terra.md) here, though they rank higher overall.
+Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.1 Sol](gpt-6-1-sol.md) here, though they rank higher overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1492.8  ▁▁▁▂▃▃▃▆▆▇█● beats 382/394  avg 1264      8.9%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1492.8  ▁▁▁▂▃▃▃▆▆▇█● beats 382/394  avg 1264      9.5%  blunt
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #12 of 157 · 6.0% of its score</summary>
+<details><summary>vision &amp; documents · #12 of 157 · 6.8% of its score</summary>
 
 Beats [GPT-6 Astra](gpt-6-astra.md), [GPT-6.1 Sol](gpt-6-1-sol.md), [GPT-6.1 Terra](gpt-6-1-terra.md) here, though they rank higher overall.
 
 <pre>
 test                             result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1292.8  ▁▁▂▂▂▂▃▅▅▆█● beats 149/156  avg 1067      6.0%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1292.8  ▁▁▂▂▂▂▃▅▅▆█● beats 149/156  avg 1067      6.8%  blunt
 </pre>
 
 </details>
 
-<details><summary>web search · #2 of 2 · 2.2% of its score</summary>
+<details><summary>web search · #2 of 2 · 2.5% of its score</summary>
 
 <pre>
 test                  result  vs the others in its run  difficulty        counts  why
-<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">DeepSearchQA (maker)</a>   85.9%  ▃·▃▃···▃●··█ beats 4/7    medium · avg 56%    2.2%  small run
+<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">DeepSearchQA (maker)</a>   85.9%  ▃·▃▃···▃●··█ beats 4/7    medium · avg 56%    2.5%  small run
 </pre>
 
 </details>
@@ -83,9 +83,9 @@ test                  result  vs the others in its run  difficulty        counts
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                27.0%  █▁▁▁▁▂▄●▃▃▂▁ beats 101/157  very hard · avg 5.6%     15%  sharp · at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    60.3%  ▁▂▂▂▅█●▃▂··▁ beats 73/91    very hard · avg 7.4%    4.6%  at its level
-<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">AutomationBench public set (Zapie…</a>   38.2%  ●······▄█··█ beats 1/6      very hard · avg 14%     1.7%  at its level · small run
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                27.0%  █▁▁▁▂▂▄●▆▂▁▁ beats 101/168  very hard · avg 5.6%     18%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    60.3%  ▁▂▁▂▅█●▄▂··▁ beats 78/100   very hard · avg 7.0%    5.3%  at its level
+<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">AutomationBench public set (Zapie…</a>   38.2%  ●······▄█··█ beats 1/6      very hard · avg 14%     1.9%  at its level · small run
 </pre>
 
 </details>
@@ -96,11 +96,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     4   68% ▇▇▇▇▇▇▇▇
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Epoch AI</a>                                        2   20% ▇▇
-<a name="first-party-meta-scores"></a><a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=3">Meta vendor-reported benchmark scores f…</a>        4   12% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     4   63% ▇▇▇▇▇▇▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Epoch AI</a>                                        2   23% ▇▇▇
+<a name="first-party-meta-scores"></a><a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=3">Meta vendor-reported benchmark scores f…</a>        4   14% ▇▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 71.4
+weighted average                                   = 71.5
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

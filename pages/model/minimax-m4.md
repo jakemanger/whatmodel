@@ -6,7 +6,7 @@
 
 MiniMax · released 2026-12 · 2740B params (66B active) · proprietary
 
-**score 78.6** ±1.7 · #19 of 983 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 78.6** ±1.9 · #18 of 984 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,27 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▃▆█▄▅▅▃▃●▁   #20 of 363*     99%      1
+agent tasks  ▁▁▂▆█▄▅▅▃▃●▁   #20 of 363*     98%      3
 </pre>
 
-<details><summary>agent tasks · #20 of 363 · 99% of its score</summary>
+<details><summary>agent tasks · #20 of 363 · 98% of its score</summary>
 
-Beats [GPT-5.5 Pro](gpt-5-5-pro.md), [Qwen4-Max](qwen4-max.md) here, though they rank higher overall. Trails [Muse Wonder](muse-wonder.md), [Kimi K3.1 Pro](kimi-k3-1-pro.md), [Claude Fable 5](claude-fable-5.md) here, though they rank lower overall.
+Beats [GPT-5.5 Pro](gpt-5-5-pro.md) here, though they rank higher overall. Trails [Kimi K3.1 Pro](kimi-k3-1-pro.md), [Muse Wonder](muse-wonder.md), [Claude Fable 5](claude-fable-5.md) here, though they rank lower overall.
 
 <pre>
-test                                    result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0935 IPS  ▁▁▁▃▃█▃●▂▁▁▁ beats 61/75  avg -0.519 IPS     99%  sharp
+test                                    result  vs the others in its run  difficulty            counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0935 IPS  ▁▁▁▃▃█▃●▂▁▁▁ beats 61/75  avg -0.499 IPS           98%  sharp
+<a href="https://minimax.io/blog/m4">Terminal-Bench 4.1 (maker)</a>               56.6%  ▁▁▁··▄·▁▄█▄● beats 21/23  very hard · avg 1.0%       —  not counted yet: no other model in the …
+<a href="https://minimax.io/blog/m4">OSWorld 2.1 (partial score) (make…</a>       80.0%  ██·····█·●██ beats 3/5                               —  not counted yet: no other model in the …
+</pre>
+
+</details>
+
+<details><summary>other tests (1)</summary>
+
+<pre>
+test                             result  vs the others in its run  counts  why
+<a href="https://minimax.io/blog/m4">ProgramBench (Almost@1) (maker)</a>   40.0%  ▄▄·█▄▄·●·▄·▄ beats 6/8         —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -36,12 +47,23 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   99% ▇▇▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle             1% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle             2% ▇
 weighted average                        = 78.6
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>
+
+<details><summary>Not counted (3)</summary>
+
+<pre>
+source                  test                         score  why
+MiniMax official pric…  <a href="https://minimax.io/blog/m4">Terminal-Bench 4.1</a>           56.6%  too few models have it yet
+MiniMax official pric…  <a href="https://minimax.io/blog/m4">ProgramBench (Almost@1)</a>      40.0%  too few models have it yet
+MiniMax official pric…  <a href="https://minimax.io/blog/m4">OSWorld 2.1 (partial score)</a>  80.0%  too few models have it yet
+</pre>
+
+</details>
 
 ## How to run it
 

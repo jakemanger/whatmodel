@@ -6,7 +6,7 @@
 
 Mistral · released 2025-07 · 4.68B params · apache-2.0
 
-**score 58.4** ±1.3 · #43 of 163 · from 24 benchmark results across 11 sources
+**score 58.1** ±1.3 · #46 of 165 · from 24 benchmark results across 11 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 task                    vs the others        rank  counts  tests
-multilingual transcri…  ▂··▃▄█▆●▄▂·▂   #12 of 36*     20%      2
+multilingual transcri…  ▂··▃▄█▆●▄▂·▂   #12 of 36*     19%      2
 </pre>
 
-<details><summary>multilingual transcription · #12 of 36 · 20% of its score</summary>
+<details><summary>multilingual transcription · #12 of 36 · 19% of its score</summary>
 
 Beats [Cohere Transcribe Arabic (07-2026)](cohere-transcribe-arabic-07-2026.md), [Qwen3-ASR-1.7B](qwen3-asr-1-7b.md), [Voxtral Mini Transcribe V2](voxtral-mini-transcribe-2.md) here, though they rank higher overall. Trails [SeamlessM4T v2 Large](seamless-m4t-v2-large.md), [Omnilingual ASR LLM 1B v2](omniasr-llm-1b-v2.md), [Whisper large-v3](whisper-large-v3.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>             5.1%  ▂··▂▃▂█●█▂▁▁ beats 18/29  avg 8.9%       19%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>             5.1%  ▂··▂▃▂█●█▂▁▁ beats 18/29  avg 8.7%       19%  typical
 <a href="https://arxiv.org/html/2609.36920v1">Iberian ASR benchmark · 7-languag…</a>   23.3%  █▃▃··●▃▃··▃▃ beats 5/10   avg 38%       0.9%  noisy
 </pre>
 
@@ -35,24 +35,24 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · 7-region …</a>   22.9%  ▂····▂···▂▆● beats 7/11   avg 46%        10%  typical
-<a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · Parliamen…</a>   21.1%  ▂▂····▂·▅·●█ beats 6/12   avg 52%       8.9%  sharp
+<a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · 7-region …</a>   22.9%  ▂····▂···▂▆● beats 7/11   avg 45%        10%  typical
+<a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · Parliamen…</a>   21.1%  ▂▂····▂·▅·●█ beats 6/12   avg 51%       8.8%  sharp
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/voxtral-mini-3b-2507.json">LibriSpeech test-clean WER</a>            1.9%  ▁···▁▁▂·▄▄●█ beats 30/56  avg 2.3%      7.9%  blunt · several runs
 <a href="https://arxiv.org/html/2605.19833v1">Mega-ASR adverse-condition suite …</a>   12.2%  ▄····●▄▄···▄ beats 1/5    avg 19%       6.1%  typical
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    7.0%  ▁▁▁▃··▁▁▂█●▆ beats 59/86  avg 8.2%      5.5%  blunt
-<a href="https://arxiv.org/html/2507.13264v1">SPGISpeech test WER (maker)</a>           2.2%  ▄▄··▄██··▄●█ beats 8/11   avg 5.4%      4.6%  sharp
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    7.0%  ▁▁▁▃··▁▁▂█●▆ beats 59/86  avg 8.2%      5.4%  blunt
+<a href="https://arxiv.org/html/2507.13264v1">SPGISpeech test WER (maker)</a>           2.2%  ▃···▃▃·▅█·●▅ beats 9/12   avg 5.3%      4.6%  sharp
 <a href="https://arxiv.org/html/2507.13264v1">SwitchBoard WER (maker)</a>              11.3%  ▄······▄···● beats 2/3    avg 22%       4.2%  typical
 <a href="https://arxiv.org/html/2507.13264v1">CHiME-4 WER (maker)</a>                  10.6%  █··█·●·····█ beats 2/3    avg 18%       3.9%  typical
 <a href="https://arxiv.org/html/2507.13264v1">Earnings-21 10-minute long-form W…</a>    9.6%  █···█·····●█ beats 2/3    avg 16%       3.7%  typical
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/voxtral-mini-3b-2507.json">FLEURS English test WER</a>               3.9%  ▁··▁▁▁▁▁▁▃█● beats 53/56  avg 5.8%      3.6%  blunt · several runs
-<a href="https://arxiv.org/html/2507.13264v1">Earnings-22 10-minute long-form W…</a>   11.8%  █····█·█···● beats 3/3    avg 21%       3.5%  typical
-<a href="https://arxiv.org/html/2507.13264v1">GigaSpeech test WER (maker)</a>          10.7%  ▁····▁··▁●█▂ beats 4/17   avg 19%       3.5%  typical
-<a href="https://arxiv.org/html/2507.13264v1">LibriSpeech test-other WER (maker)</a>    4.0%  ▁···▁▁▁▆▆●▆▁ beats 38/56  avg 6.0%      3.0%  typical
+<a href="https://arxiv.org/html/2507.13264v1">Earnings-22 10-minute long-form W…</a>   11.8%  █····█·█···● beats 3/3    avg 20%       3.5%  typical
+<a href="https://arxiv.org/html/2507.13264v1">GigaSpeech test WER (maker)</a>          10.7%  ▁····▁··▁●█▂ beats 4/17   avg 19%       3.4%  typical
+<a href="https://arxiv.org/html/2507.13264v1">LibriSpeech test-other WER (maker)</a>    4.0%  ▁···▁▁▁▆▆●▆▁ beats 38/56  avg 5.9%      3.0%  typical
 <a href="https://huggingface.co/spaces/idsudd/open_asr_leaderboard_cl/blob/7dfb852bee82c9b602548abb33213449c360e31b/results.csv">Open ASR Leaderboard – Chilean Sp…</a>    8.3%  ▂▂·····▂▂·●▂ beats 4/8    avg 13%       2.6%  typical
-<a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   25.5%  ▂▂···▃▂▅●▃▂▂ beats 10/16  avg 32%       2.1%  blunt
+<a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   25.5%  ▂▂···▃▂▅●▃▃▃ beats 10/18  avg 31%       2.5%  blunt
 <a href="https://arxiv.org/html/2507.13264v1">VoxPopuli English test WER (maker)</a>    6.9%  █▄▄··█●██▄██ beats 7/16   avg 11%       1.8%  typical
-<a href="https://huggingface.co/spaces/kamaal-08/bavarian-asr-leaderboard/blob/1a8d0ac6d092ce3d5fc46d41e9cbc2cd74240bed/data/leaderboard.csv">Betthupferl (German dialect ASR b…</a>   12.1%  ▄·█·▄▄▄▄·●▄▄ beats 8/10   avg 15%       1.6%  blunt
 <a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/667db1e1e40c38f1c5667f7dca1a90eac113231d/app.py">Open Universal Arabic ASR Leaderb…</a>   42.6%  ▃·▂▂●█▅▃▂▅▂▂ beats 4/22   avg 40%       1.6%  blunt
+<a href="https://huggingface.co/spaces/kamaal-08/bavarian-asr-leaderboard/blob/1a8d0ac6d092ce3d5fc46d41e9cbc2cd74240bed/data/leaderboard.csv">Betthupferl (German dialect ASR b…</a>   12.1%  ▄·█·▄▄▄▄·●▄▄ beats 8/10   avg 15%       1.6%  blunt
 <a href="https://huggingface.co/spaces/kamaal-08/bavarian-asr-leaderboard/blob/1a8d0ac6d092ce3d5fc46d41e9cbc2cd74240bed/data/leaderboard.csv">Betthupferl (German dialect ASR b…</a>   34.0%  ▃█····▃▅▃·●▃ beats 8/10   avg 41%       0.7%  blunt
 <a href="https://arxiv.org/html/2605.02782v2">Speech Accessibility Project dysa…</a>   15.3%  ▂·▂··▂····●█ beats 5/9    avg 18%       0.6%  blunt
 </pre>
@@ -71,16 +71,16 @@ source                                    results  share of the score
 <a name="speech-stt-transcribecpp-mit"></a><a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/voxtral-mini-3b-2507.json">transcribe.cpp model catalog · LibriSpe…</a>        2   10% ▇
 <a name="speech-stt-megaasr-report"></a><a href="https://arxiv.org/html/2605.19833v1">Mega-ASR</a>                                        1    6% ▇
 <a name="speech-stt-cl-spanish-asr-apache"></a><a href="https://huggingface.co/spaces/idsudd/open_asr_leaderboard_cl/blob/7dfb852bee82c9b602548abb33213449c360e31b/results.csv">Open ASR Leaderboard – Chilean Spanish</a>          1    3% ▇
-<a name="speech-stt-bavarian-betthupferl-mit"></a><a href="https://huggingface.co/spaces/kamaal-08/bavarian-asr-leaderboard/blob/1a8d0ac6d092ce3d5fc46d41e9cbc2cd74240bed/data/leaderboard.csv">German dialect ASR Benchmark</a>                    2    2% ▇
 <a name="speech-stt-danish-asr-ryeai-mit"></a><a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish Speech-to-Text Leaderboard</a>               1    2% ▇
+<a name="speech-stt-bavarian-betthupferl-mit"></a><a href="https://huggingface.co/spaces/kamaal-08/bavarian-asr-leaderboard/blob/1a8d0ac6d092ce3d5fc46d41e9cbc2cd74240bed/data/leaderboard.csv">German dialect ASR Benchmark</a>                    2    2% ▇
 <a name="speech-stt-arabic-oual-elm-apache"></a><a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/667db1e1e40c38f1c5667f7dca1a90eac113231d/app.py">Open Universal Arabic ASR Leaderboard</a>           1    2% ▇
 <a name="speech-stt-iberian-bench-ccby"></a><a href="https://arxiv.org/html/2609.36920v1">Benchmarking Automatic Speech Recogniti…</a>        1    1% ▇
 <a name="speech-stt-sap-dysarthric-report"></a><a href="https://arxiv.org/html/2605.02782v2">Dysarthric ASR with clinical context on…</a>        1    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 58.4
+weighted average                                   = 58.1
 </pre>
 
-<sub>Licences: Mistral AI ([CC BY 4.0](../../licenses/report-2507.13264v1.txt)) · Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · AfriSpeech-MultiBench ([CC BY 4.0](../../licenses/speech-stt-afrispeech-multibench-report.txt)) · transcribe.cpp model catalog · LibriSpeech test-clean WER of validated full-precision ports ([MIT](../../licenses/speech-stt-transcribecpp-mit.txt)) · Mega-ASR ([CC BY 4.0](../../licenses/speech-stt-megaasr-report.txt)) · Open ASR Leaderboard – Chilean Spanish ([Apache-2.0](../../licenses/speech-stt-cl-spanish-asr-apache.txt)) · German dialect ASR Benchmark ([MIT](../../licenses/speech-stt-bavarian-betthupferl-mit.txt)) · Danish Speech-to-Text Leaderboard ([MIT](https://github.com/Rye-A1/danish-asr-leaderboard/blob/f4a0ddc2d6703c43130788507a89231a44f32d1d/LICENSE)) · Open Universal Arabic ASR Leaderboard ([Apache-2.0](../../licenses/speech-stt-arabic-oual-elm-apache.txt)) · Benchmarking Automatic Speech Recognition Tools for Iberian Languages ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Dysarthric ASR with clinical context on the Speech Accessibility Project ([CC BY 4.0](../../licenses/speech-stt-sap-dysarthric-report.txt))</sub>
+<sub>Licences: Mistral AI ([CC BY 4.0](../../licenses/report-2507.13264v1.txt)) · Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · AfriSpeech-MultiBench ([CC BY 4.0](../../licenses/speech-stt-afrispeech-multibench-report.txt)) · transcribe.cpp model catalog · LibriSpeech test-clean WER of validated full-precision ports ([MIT](../../licenses/speech-stt-transcribecpp-mit.txt)) · Mega-ASR ([CC BY 4.0](../../licenses/speech-stt-megaasr-report.txt)) · Open ASR Leaderboard – Chilean Spanish ([Apache-2.0](../../licenses/speech-stt-cl-spanish-asr-apache.txt)) · Danish Speech-to-Text Leaderboard ([MIT](https://github.com/Rye-A1/danish-asr-leaderboard/blob/f4a0ddc2d6703c43130788507a89231a44f32d1d/LICENSE)) · German dialect ASR Benchmark ([MIT](../../licenses/speech-stt-bavarian-betthupferl-mit.txt)) · Open Universal Arabic ASR Leaderboard ([Apache-2.0](../../licenses/speech-stt-arabic-oual-elm-apache.txt)) · Benchmarking Automatic Speech Recognition Tools for Iberian Languages ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Dysarthric ASR with clinical context on the Speech Accessibility Project ([CC BY 4.0](../../licenses/speech-stt-sap-dysarthric-report.txt))</sub>
 
 ## How to run it
 

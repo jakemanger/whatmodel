@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  █·█······█·●      #1 of 4*    2.5%      2
-math    ▁▂▃▆█●▅▇▄▁▁▁   #276 of 540     21%      3
+math    ▁▂▃▆█●▅▇▃▁▁▁   #277 of 550     21%      3
 </pre>
 
 <details><summary>coding · #1 of 4 · 2.5% of its score</summary>
@@ -30,14 +30,14 @@ test               result  vs the others in its run   difficulty        counts  
 
 </details>
 
-<details><summary>math · #276 of 540 · 21% of its score</summary>
+<details><summary>math · #277 of 550 · 21% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md) here, though they rank lower overall.
 
 <pre>
 test                  result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2201.11903v6">GSM8K (maker)</a>          56.9%  █·▅▃▃▃·▃·▃▃● beats 11/12  easy · avg 67%       17%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>           45.9%  ▆·▂·▄▂▂▂▂█●▆ beats 15/18  medium · avg 49%    3.7%  sharp · at its level · several runs
+<a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>           45.9%  ▆·▂·▄▂▂▂▂█●▆ beats 15/18  medium · avg 49%    3.8%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2206.14858v2">Minerva MATH (maker)</a>    8.8%  ▄··▄··●·▄··█ beats 2/5    hard · avg 33%      0.6%  at its level
 </pre>
 
@@ -84,7 +84,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2203.11171v4">MultiArith (maker)</a>                   94.7%  █·········●█ beats 1/2      very easy · avg 93%     0.3%  noisy · small run
 <a href="https://arxiv.org/html/2204.02311v5">SQuAD 2.0 (prompted, F1) (maker)</a>     80.8%  ▃▃···▃▃█▃▃▃● beats 10/10    very easy · avg 85%     0.3%  small run
 <a href="https://arxiv.org/html/2204.02311v5">ANLI Round 3 (prompted) (maker)</a>      45.7%  ▂·▆▂██·▄··▂● beats 16/16    hard · avg 44%          0.3%  small run
-<a href="https://arxiv.org/html/2204.02311v5">SuperGLUE WSC (prompted) (maker)</a>     89.1%  █··▁·▃·▄▂▁▅● beats 26/26    easy · avg 83%          0.2%  blunt · at its level · small run
+<a href="https://arxiv.org/html/2204.02311v5">SuperGLUE WSC (prompted) (maker)</a>     89.1%  █··▁·▃·▄▂▁▅● beats 26/26    medium · avg 82%        0.2%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2204.02311v5">Winograd Schema Challenge (WSC273…</a>   90.1%  █▃·▅▃▃█▅██▅● beats 21/21    easy · avg 92%          0.2%  blunt · small run
 <a href="https://arxiv.org/html/2204.02311v5">CoQA (maker)</a>                         77.6%  ▂···▃▂▂·▆▅▂● beats 16/17    very easy · avg 88%     0.2%  small run
 <a href="https://arxiv.org/html/2204.02311v5">QuAC (prompted, F1) (maker)</a>          45.2%  ▅··▃▃█··▃▅·● beats 10/10    medium · avg 54%        0.2%  blunt · at its level · small run
@@ -93,7 +93,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2204.02311v5">DROP (maker)</a>                         69.4%  ▃▅█▅·▃·▆●▂▁▃ beats 35/44    medium · avg 62%        0.2%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2204.02311v5">ReCoRD (SuperGLUE, prompted) (mak…</a>   92.9%  ▄·▄···▄███▄● beats 10/10    very easy · avg 95%     0.1%  blunt · maxed out · small run
 <a href="https://arxiv.org/html/2204.02311v5">CommitmentBank (prompted) (maker)</a>    51.8%  ▂▃·▂█▂▂●·▂·▂ beats 11/13    medium · avg 60%        0.1%  blunt · at its level · small run
-<a href="https://arxiv.org/html/2204.02311v5">WebQuestions (closed book) (maker)</a>   10.6%  ▅▅▃▅▃·▃▃▅●▅▃ beats 13/17    very hard · avg 4.2%    0.0%  blunt · too hard for it · small run
+<a href="https://arxiv.org/html/2204.02311v5">WebQuestions (closed book) (maker)</a>   10.6%  ▅▅▃▅▃·▃▃▅●▅▃ beats 13/17    very hard · avg 4.1%    0.0%  blunt · too hard for it · small run
 </pre>
 
 </details>

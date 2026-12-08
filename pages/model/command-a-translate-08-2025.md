@@ -6,7 +6,7 @@
 
 Cohere · released 2025-08 · 111B params · cc-by-nc-4.0
 
-**score 51.2** ±4.2 · #355 of 746 · from 3 benchmark results across 1 source · † no independently run results verified
+**score 51.1** ±4.2 · #360 of 751 · from 3 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -22,9 +22,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2609.13916v1">WMT25 Terminology Translation (te…</a>   56.9%  ●·▂··▂·▄▂·█▆ beats 0/12   medium · avg 64%     54%  at its level · noisy
+<a href="https://arxiv.org/html/2609.13916v1">WMT25 Terminology Translation (te…</a>   56.9%  ●·▂··▂·▄▂·█▆ beats 0/12   medium · avg 64%     54%  at its level
 <a href="https://arxiv.org/html/2609.13916v1">WMT24++ (maker)</a>                      76.9%  ●·▃·▅▅▃···▃▃ beats 2/10   easy · avg 71%       20%  blunt · at its level
-<a href="https://arxiv.org/html/2609.13916v1">WMT26 General MT (GEMBA-ESA, LLM …</a>   70.0%  ▄·▄●▄·▄██▄█▄ beats 2/12   medium · avg 65%     18%  blunt · at its level
+<a href="https://arxiv.org/html/2609.13916v1">WMT26 General MT (GEMBA-ESA, LLM …</a>   70.0%  ▄·▄●▄·▄██▄█▄ beats 2/12   medium · avg 65%     17%  blunt · at its level
 </pre>
 
 </details>
@@ -37,7 +37,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                               results  share of the score
 <a name="paper-2609.13916v1-north-small-translate"></a><a href="https://arxiv.org/html/2609.13916v1">Cohere (submitted / maker-reported)</a>        3   92% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                   8% ▇
-weighted average                              = 51.2
+weighted average                              = 51.1
 </pre>
 
 <sub>Licences: Cohere ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

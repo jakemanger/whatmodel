@@ -6,7 +6,7 @@
 
 Upstage · released 2023-12 · 10.7B params · cc-by-nc-4.0
 
-**score 38.9** ±0.7 · #591 of 746 · from 13 benchmark results across 8 sources
+**score 38.9** ±0.7 · #595 of 751 · from 13 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●▆█▇▆▃▃▁    #418 of 478     76%      3
-chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #364 of 410*    9.1%      2
+coding          ▁▁▁▃●▆█▇▆▃▃▁    #422 of 482     76%      3
+chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #364 of 410*    8.9%      2
 </pre>
 
-<details><summary>coding · #418 of 478 · 76% of its score</summary>
+<details><summary>coding · #422 of 482 · 76% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [Code Llama 7B Instruct](codellama-7b-instruct.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
 
@@ -33,14 +33,14 @@ test        result  vs the others in its run  difficulty      counts  why
 
 </details>
 
-<details><summary>chat &amp; writing · #364 of 410 · 9.1% of its score</summary>
+<details><summary>chat &amp; writing · #364 of 410 · 8.9% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [Phi-3-mini-4k-instruct (June 2024 update)](phi-3-mini-4k-instruct-june-2024.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty  counts  why
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1064.0  ▂▁▂▁▃●█▆▇▄▂▂ beats 31/95   avg 1192      4.6%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1152.6  ▁▁▁▂●▃▃▆▆▇█▃ beats 42/394  avg 1264      4.5%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1152.6  ▁▁▁▂●▃▃▆▆▇█▃ beats 42/394  avg 1264      4.3%  blunt
 </pre>
 
 </details>

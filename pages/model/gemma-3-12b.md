@@ -6,7 +6,7 @@
 
 Google · released 2025-03 · 12.2B params · gemma
 
-**score 51.7** ±0.6 · #347 of 746 · from 56 benchmark results across 16 sources
+**score 51.7** ±0.6 · #352 of 751 · from 56 benchmark results across 16 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,26 +16,26 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▃●█▄▅▆▃▃▃▁   #271 of 322*    2.4%      2
-coding              ▁▁▁▃▅●█▇▆▃▃▁    #309 of 478    8.7%      5
-chat &amp; writing      ▁▁▁▄▆▄▆█●▇█▄   #183 of 410*    3.7%      2
-math                ▁▁▃▅█●▅█▄▁▁▁    #220 of 440     15%      6
+agent tasks         ▁▁▂●█▄▅▆▃▃▃▁   #275 of 326*    2.3%      2
+coding              ▁▁▁▃▅●█▇▆▃▃▁    #313 of 482    8.7%      5
+chat &amp; writing      ▁▁▁▄▆▄▆█●▇█▄   #183 of 410*    3.6%      2
+math                ▁▁▃▅█●▅█▄▂▁▁    #230 of 449     15%      6
 vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #133 of 157    6.9%      9
 </pre>
 
-<details><summary>agent tasks · #271 of 322 · 2.4% of its score</summary>
+<details><summary>agent tasks · #275 of 326 · 2.3% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank higher overall. Trails [Granite 4.0 H 1B](granite-4-0-h-1b.md), [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty        counts  why
-<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>   30.4%  ▁▁▁▂█●▅▅▆▂▂▂ beats 31/77   hard · avg 32%      1.6%  at its level
-<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                           50.6%  ▁▁▁▁▁▃●█▅▄▁▁ beats 36/114  medium · avg 51%    0.8%  blunt · at its level
+<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>   30.4%  ▁▁▁▂█●▅▅▆▂▂▂ beats 31/77   hard · avg 32%      1.5%  at its level
+<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                           50.6%  ▁▁▁▁▁▃●█▅▄▁▁ beats 36/114  medium · avg 52%    0.8%  blunt · at its level
 </pre>
 
 </details>
 
-<details><summary>coding · #309 of 478 · 8.7% of its score</summary>
+<details><summary>coding · #313 of 482 · 8.7% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3-VL 30B-A3B Instruct](qwen3-vl-30b-a3b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Yi 1.5 9B Chat](yi-1-5-9b-chat.md) here, though they rank lower overall.
 
@@ -44,27 +44,27 @@ test                                result  vs the others in its run    difficul
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">HumanEval (maker)</a>                    85.4%  ▁▁▁▁▂▂▆▆█●▂▁ beats 192/205  easy · avg 84%      2.9%  sharp
 <a href="https://arxiv.org/html/2608.10408v1">VisEditBench strict pass rate (1,…</a>   35.0%  ▄··●·▄··▄█·▄ beats 1/7      hard · avg 34%      1.9%  at its level
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">MBPP (maker)</a>                         73.0%  ▁▁▁▄▅█▆▅●▁▂▁ beats 73/86    easy · avg 71%      1.7%  at its level
-<a href="https://ai.google.dev/gemma/docs/core/model_card_3">LiveCodeBench (version unspecifie…</a>   24.6%  ▁···▁●▁█▇▃▄▁ beats 3/38     hard · avg 24%      1.6%  at its level
+<a href="https://ai.google.dev/gemma/docs/core/model_card_3">LiveCodeBench (version unspecifie…</a>   24.6%  ▁···▁●▁█▇▃▄▁ beats 3/38     hard · avg 24%      1.7%  at its level
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">BIRD-SQL (dev) (maker)</a>               47.9%  ▂·······▂▂●▆ beats 4/11     medium · avg 43%    0.6%  at its level
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #183 of 410 · 3.7% of its score</summary>
+<details><summary>chat &amp; writing · #183 of 410 · 3.6% of its score</summary>
 
 Beats [MiniCPM5 2B](minicpm5-2b.md), [Granite 4.2 30B](granite-4-2-30b.md), [Seed-OSS 36B Instruct](seed-oss-36b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1341.8  ▁▁▁▂▃▃▃▆●▇█▃ beats 179/394  avg 1264               3.1%  blunt
-<a href="https://ai.google.dev/gemma/docs/core/model_card_3">IFEval (aggregation unspecified) …</a>   88.9%  ▁▂▄▂▂▄▆█●▅▂▁ beats 105/145  very easy · avg 88%    0.6%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1341.8  ▁▁▁▂▃▃▃▆●▇█▃ beats 179/394  avg 1264               3.0%  blunt
+<a href="https://ai.google.dev/gemma/docs/core/model_card_3">IFEval (aggregation unspecified) …</a>   88.9%  ▁▂▄▂▂▄▆█●▅▂▁ beats 105/146  very easy · avg 88%    0.6%  typical
 </pre>
 
 </details>
 
-<details><summary>math · #220 of 440 · 15% of its score</summary>
+<details><summary>math · #230 of 449 · 15% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall. Trails [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md) here, though they rank lower overall.
 
 <pre>
 test                          result  vs the others in its run   difficulty            counts  why
@@ -72,8 +72,8 @@ test                          result  vs the others in its run   difficulty     
 <a href="https://arxiv.org/html/2604.25578v1">MATH (subset unspecified)</a>      83.8%  █▄··▄●▄····▄ beats 4/7     easy · avg 81%          4.0%  several runs
 <a href="https://arxiv.org/html/2604.25578v1">PolyMath (Marco evaluation)</a>    35.5%  ▄··▄██··●··▄ beats 6/7     hard · avg 29%          1.5%  at its level
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">MathVista (testmini) (maker)</a>   62.9%  ▁··▁▄▄▆●▄▅█▄ beats 19/48   medium · avg 61%        1.3%  at its level · small run
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>       16.7%  ▃▃▄▃●▃▇▆█▄▃█ beats 56/217  very hard · avg 7.6%    1.3%  sharp · noisy
 <a href="https://arxiv.org/html/2604.25578v1">MGSM (Marco evaluation)</a>        84.0%  ▄·▄·▄▄▄·▄··● beats 6/7     easy · avg 69%          1.3%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>       16.7%  ▃▃▄▃●▃▇▆█▄▃▆ beats 56/207  very hard · avg 7.7%    1.2%  sharp · noisy
 </pre>
 
 </details>
@@ -101,7 +101,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         39.5%  ▁▁▁▁▂●▅▄▄▆█▃ beats 37/221   hard · avg 37%           15%  sharp · several runs
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         39.5%  ▁▁▁▁▂●▆▅▅██▃ beats 37/230   hard · avg 37%           15%  sharp · several runs
 <a href="https://arxiv.org/html/2604.25578v1">MMLU</a>                                 76.2%  ▄···▄▄·▄●··█ beats 4/7      easy · avg 75%          7.3%  at its level · several runs
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.4379  ▁▄▃▃●▄█▃▅▁▁▁ beats 8/30     avg 0.423               6.7%  sharp
 <a href="https://arxiv.org/html/2604.25578v1">MMLU-Pro</a>                             55.8%  ▄····█·●█·▄▄ beats 3/7      medium · avg 55%        4.5%  at its level · several runs
@@ -125,7 +125,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   80.9%  ▃·▁▁▂▁▂▅█●▄▁ beats 75/100   medium · avg 68%        0.7%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2503.19786v1">WMT24++ (chrF) (maker)</a>               51.6%  █······█··●█ beats 2/3      medium · avg 52%        0.6%  blunt · at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   85.0%  ▁▁▁▁▁▁▁▂▄●▄▃ beats 99/146   easy · avg 82%          0.4%  noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▁▂▄▂▃▃▂▁ beats 31/157   very hard · avg 5.6%    0.3%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 31/168   very hard · avg 5.6%    0.3%  sharp · too hard for it · noisy
 <a href="https://arxiv.org/pdf/2601.09012v2">WMT24++ (maker)</a>                      81.6%  █···█·●··███ beats 2/5      easy · avg 73%          0.2%  blunt · at its level
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   97.2%  ▁▁▂▃▄▄█●▃▂▂▁ beats 110/140  very easy · avg 94%     0.2%  blunt · maxed out · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   95.6%  ▁▂▁▂▅█▂▃▃▃●▁ beats 96/100   very easy · avg 90%     0.0%  blunt

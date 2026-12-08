@@ -6,7 +6,7 @@
 
 Meta · released 2021-06 · 0.32B params · apache-2.0
 
-**score 15.0** ±4.3 · #153 of 163 · from 4 benchmark results across 3 sources
+**score 14.9** ±4.4 · #155 of 165 · from 4 benchmark results across 3 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -24,7 +24,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>   22.7%  ▁▁▁●··▁▁▂██▆ beats 8/86   avg 8.2%       64%  blunt
 <a href="https://arxiv.org/html/2403.07937v3">LibriSpeech test-clean WER</a>            2.1%  ▂··▂·▃▂█▂▃●▃ beats 14/16  avg 0.4%       24%  blunt · several runs
-<a href="https://arxiv.org/html/2403.07937v3">TED-LIUM test WER (short-form)</a>       14.7%  ▂····▂▂▂●▃▃▂ beats 5/13   avg 9.2%      4.7%  blunt
+<a href="https://arxiv.org/html/2403.07937v3">TED-LIUM test WER (short-form)</a>       14.7%  ▂····▂▂▂●▃▃▂ beats 5/13   avg 9.1%      4.7%  blunt
 </pre>
 
 </details>
@@ -39,7 +39,7 @@ source                             results  share of the score
 <a name="first-party-meta-asr-cards"></a><a href="https://huggingface.co/facebook/hubert-large-ls960-ft/blob/ece5fabbf034c1073acae96d5401b25be96709d8/README.md#evaluation">Meta (submitted / maker-reported)</a>        1   20% ▇▇
 <a name="speech-stt-srb-report"></a><a href="https://arxiv.org/html/2403.07937v3">Speech Robust Bench</a>                      2    8% ▇
 prior: pull toward the middle                 7% ▇
-weighted average                            = 15.0
+weighted average                            = 14.9
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · Meta ([Apache-2.0](https://huggingface.co/facebook/wav2vec2-base-960h/blob/22aad52d435eb6dbaf354bdad9b0da84ce7d6156/README.md)) · Speech Robust Bench ([CC BY 4.0](../../licenses/speech-stt-srb-report.txt))</sub>

@@ -6,7 +6,7 @@
 
 OpenAI · released 2019-05 · 0.355B params · mit
 
-**score -5.1** ±1.3 · #744 of 746 · from 36 benchmark results across 9 sources
+**score -5.1** ±1.3 · #749 of 751 · from 36 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ●▁▃▅█▆▅█▄▁▁▁   #439 of 440*    0.3%      1
+math  ●▁▃▅█▆▅█▄▂▁▁   #448 of 449*    0.3%      1
 </pre>
 
-<details><summary>math · #439 of 440 · 0.3% of its score</summary>
+<details><summary>math · #448 of 449 · 0.3% of its score</summary>
 
 Beats [GPT-2 Large (774M)](gpt-2-large.md) here, though they rank higher overall. Trails [GPT-2 Small (124M)](gpt-2-small.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Zhipu AI (THUDM) · released 2024-01
 
-**score 34.5** ±3.8 · #644 of 746 · from 3 benchmark results across 2 sources
+**score 34.5** ±3.8 · #649 of 751 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

@@ -6,7 +6,7 @@
 
 SK Telecom · released 2026-07 · 691.69B params (33B active) · apache-2.0
 
-**score 67.1** ±1.3 · #113 of 746 · from 7 benchmark results across 1 source · † no independently run results verified
+**score 67.1** ±1.3 · #118 of 751 · from 7 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,29 +16,29 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃▅▆█▇●▃▃▁   #84 of 478*     17%      2
-math    ▁▁▃▅█▆▅█●▁▁▁   #54 of 440*    8.0%      1
+coding  ▁▁▁▃▅▆█▇●▃▃▁   #88 of 482*     17%      2
+math    ▁▁▃▅█▆▅█●▂▁▁   #60 of 449*    7.9%      1
 </pre>
 
-<details><summary>coding · #84 of 478 · 17% of its score</summary>
+<details><summary>coding · #88 of 482 · 17% of its score</summary>
 
 Beats [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2608.30181v1">SciCode (level unspecified) (make…</a>   41.0%  ▄·····▄●▄▄·▄ beats 2/6    hard · avg 17%      8.8%  at its level
+<a href="https://arxiv.org/html/2608.30181v1">SciCode (level unspecified) (make…</a>   41.0%  ▄·····▄●▄▄·▄ beats 2/6    hard · avg 17%      8.7%  at its level
 <a href="https://arxiv.org/html/2608.30181v1">LiveCodeBench v6 (Feb–May 2025) (…</a>   84.0%  ▄··█····▄●·█ beats 4/6    medium · avg 48%    8.4%  typical
 </pre>
 
 </details>
 
-<details><summary>math · #54 of 440 · 8.0% of its score</summary>
+<details><summary>math · #60 of 449 · 7.9% of its score</summary>
 
-Beats [GLM-5.3-Flash](glm-5-3-flash.md), [GPT-5 Pro](gpt-5-pro.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md) here, though they rank higher overall.
+Beats [Gemini 3.5 Flash](gemini-3-5-flash.md), [GLM-5.3-Flash](glm-5-3-flash.md), [Gemini 3.6 Flash](gemini-3-6-flash.md) here, though they rank higher overall.
 
 <pre>
 test               result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2608.30181v1">AIME 2026 (maker)</a>   97.1%  ▄·▄·▄▄··█··● beats 6/6    medium · avg 59%    8.0%  sharp · maxed out · noisy
+<a href="https://arxiv.org/html/2608.30181v1">AIME 2026 (maker)</a>   97.1%  ▄·▄·▄▄··█··● beats 6/6    medium · avg 59%    7.9%  sharp · maxed out · noisy
 </pre>
 
 </details>
@@ -48,7 +48,7 @@ test               result  vs the others in its run  difficulty        counts  w
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/html/2608.30181v1">GPQA Diamond (maker)</a>                 85.6%  ▄·····●█▄▄·▄ beats 1/6    hard · avg 45%           35%  sharp
-<a href="https://arxiv.org/html/2608.30181v1">Humanity's Last Exam (maker)</a>         27.8%  ▂········●·▂ beats 3/6    very hard · avg 5.7%     15%  at its level
+<a href="https://arxiv.org/html/2608.30181v1">Humanity's Last Exam (maker)</a>         27.8%  ▂········●·▂ beats 3/6    very hard · avg 5.5%     16%  at its level
 <a href="https://arxiv.org/html/2608.30181v1">Global-MMLU-Lite (maker)</a>             87.6%  ▃······●··█▃ beats 2/6    medium · avg 63%         15%  typical
 <a href="https://arxiv.org/html/2608.30181v1">IFBench (aggregation unspecified)…</a>   75.9%  ▃······●▃▃·▃ beats 2/6    medium · avg 46%        8.9%  typical
 </pre>

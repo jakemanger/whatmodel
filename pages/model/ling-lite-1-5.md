@@ -6,7 +6,7 @@
 
 inclusionAI (Ant Group) · released 2025-05 · 16.8B params (2.75B active) · mit
 
-**score 52.1** ±5.9 · #429 of 983 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 52.1** ±5.9 · #430 of 984 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▃●█▄▅▅▃▃▂▁   #286 of 363*     84%      1
+agent tasks  ▁▁▂●█▄▅▅▃▃▂▁   #286 of 363*     84%      1
 </pre>
 
 <details><summary>agent tasks · #286 of 363 · 84% of its score</summary>
@@ -25,7 +25,7 @@ Beats [o3-mini](o3-mini.md), [Llama 4 Maverick (402B-A17B)](llama-4-maverick.md)
 
 <pre>
 test     result  vs the others in its run   difficulty        counts  why
-<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>   54.5%  ▁▁▁▁▁▃▅●▅▄▁▁ beats 54/114  medium · avg 51%     84%  blunt · at its level
+<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>   54.5%  ▁▁▁▁▁▃▅●▅▄▁▁ beats 54/114  medium · avg 52%     84%  blunt · at its level
 </pre>
 
 </details>

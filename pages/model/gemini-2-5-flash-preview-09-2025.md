@@ -16,44 +16,44 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▅█●▅▅▃▃▂▁    #202 of 364     27%      3
-coding              ▁▁▁▂▄▆█●▆▃▃▁   #220 of 549*     52%      2
-chat &amp; writing      ▁▁▁▃▅▄▇█▇●█▃   #138 of 483*     15%      1
+agent tasks         ▁▁▂▆█●▅▅▃▃▂▁    #206 of 368     27%      3
+coding              ▁▁▁▂▄▆█●▆▃▃▁   #224 of 553*     52%      2
+chat &amp; writing      ▁▁▁▃▅▄▇█▇●█▃   #138 of 483*     14%      1
 vision &amp; documents  ▁▁▂▃▂▃▅▃▆●█▄    #79 of 194*     10%      1
 </pre>
 
-<details><summary>agent tasks · #202 of 364 · 27% of its score</summary>
+<details><summary>agent tasks · #206 of 368 · 27% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
 <pre>
 test                result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">τ²-bench Retail</a>      61.7%  █●··▄··▄·▄·▄ beats 2/6    medium · avg 37%        11%  at its level
-<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">SWE-bench Verified</a>   34.2%  █·█●·······█ beats 4/6    very hard · avg 11%    8.4%  sharp · at its level
+<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">SWE-bench Verified</a>   34.2%  █·█●·······█ beats 4/6    very hard · avg 11%    8.5%  sharp · at its level
 <a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">τ²-bench Airline</a>     56.7%  ▄▄······●█▄▄ beats 2/6    hard · avg 29%         8.0%  at its level
 </pre>
 
 </details>
 
-<details><summary>coding · #220 of 549 · 52% of its score</summary>
+<details><summary>coding · #224 of 553 · 52% of its score</summary>
 
 Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [OpenThinker 32B](openthinker-32b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">Aider polyglot (225 exercises, tw…</a>   40.0%  ●▄····▄··█·▄ beats 1/6    very hard · avg 8.2%     44%  sharp · at its level
-<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">SWE-bench Verified</a>                   34.2%  █·█●·······█ beats 4/6    very hard · avg 11%     8.4%  sharp · at its level
+<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">Aider polyglot (225 exercises, tw…</a>   40.0%  ●▄····▄··█·▄ beats 1/6    very hard · avg 8.1%     44%  sharp · at its level
+<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">SWE-bench Verified</a>                   34.2%  █·█●·······█ beats 4/6    very hard · avg 11%     8.5%  sharp · at its level
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #138 of 483 · 15% of its score</summary>
+<details><summary>chat &amp; writing · #138 of 483 · 14% of its score</summary>
 
 Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [GPT-5.4 nano](gpt-5-4-nano.md), [Step 3.5 Flash (196B-A11B)](step-3-5-flash.md) here, though they rank higher overall. Trails [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1403.0  ▁▁▁▂▃▃▃▆▆●█▃ beats 250/394  avg 1264       15%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1403.0  ▁▁▁▂▃▃▃▆▆●█▃ beats 250/394  avg 1264       14%  blunt
 </pre>
 
 </details>
@@ -73,7 +73,7 @@ test                             result  vs the others in its run   difficulty  
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">Multi-IF (aggregation unspecified)</a>   82.5%  ▄·····●█▄▄·▄ beats 1/6    easy · avg 67%    4.0%  typical
+<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">Multi-IF (aggregation unspecified)</a>   82.5%  ▄·····●█▄▄·▄ beats 1/6    easy · avg 67%    4.1%  typical
 </pre>
 
 </details>

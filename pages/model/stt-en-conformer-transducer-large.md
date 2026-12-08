@@ -6,7 +6,7 @@
 
 NVIDIA · released 2022-09 · 0.12B params · cc-by-4.0
 
-**score 46.4** ±3.9 · #116 of 163 · from 3 benchmark results across 2 sources
+**score 46.2** ±3.9 · #117 of 165 · from 3 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -35,7 +35,7 @@ test                            result  vs the others in its run  difficulty  co
 <pre>
 test                                result  vs the others in its run   difficulty  counts  why
 <a href="https://github.com/NVIDIA/NeMo/blob/6f20e61e4d11ce4dafc0f037c3bad535e1ac3ea9/docs/source/asr/data/scores/en/conformer_en.csv">LibriSpeech test-other WER (maker)</a>    3.7%  ▁···▁▁▁▆▆█●▁ beats 46/56   avg 3.4%       32%  typical
-<a href="https://github.com/NVIDIA/NeMo/blob/6f20e61e4d11ce4dafc0f037c3bad535e1ac3ea9/docs/source/asr/data/scores/en/conformer_en.csv">LibriSpeech test-clean WER (maker)</a>    1.7%  ▁·▁·▁▁▁▁▃▇●▆ beats 81/102  avg 1.8%      9.2%  blunt
+<a href="https://github.com/NVIDIA/NeMo/blob/6f20e61e4d11ce4dafc0f037c3bad535e1ac3ea9/docs/source/asr/data/scores/en/conformer_en.csv">LibriSpeech test-clean WER (maker)</a>    1.7%  ▁·▁·▁▁▁▁▃▇●▆ beats 81/102  avg 1.8%      9.1%  blunt
 </pre>
 
 </details>
@@ -49,7 +49,7 @@ source                                    results  share of the score
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR Leaderboard</a>                            1   53% ▇▇▇▇▇▇
 <a name="speech-nemo-asr-scores-apache"></a><a href="https://github.com/NVIDIA/NeMo/blob/6f20e61e4d11ce4dafc0f037c3bad535e1ac3ea9/docs/source/asr/data/scores/en/conformer_en.csv">NVIDIA NeMo docs: ASR scores tables (su…</a>        2   41% ▇▇▇▇▇
 prior: pull toward the middle                        6% ▇
-weighted average                                   = 46.4
+weighted average                                   = 46.2
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · NVIDIA NeMo docs: ASR scores tables ([Apache-2.0](https://github.com/NVIDIA/NeMo/blob/6f20e61e4d11ce4dafc0f037c3bad535e1ac3ea9/LICENSE))</sub>

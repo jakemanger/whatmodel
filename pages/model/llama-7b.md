@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁●▂▄▆█▇▆▃▃▁   #535 of 549    6.3%      2
-math    ▁▂▃●█▇▅▇▄▁▁▁   #473 of 540     11%      3
+coding  ▁▁●▂▄▆█▇▆▃▃▁   #539 of 553    6.3%      2
+math    ▁▂▃●█▇▅▇▃▁▁▁   #478 of 550     11%      3
 </pre>
 
-<details><summary>coding · #535 of 549 · 6.3% of its score</summary>
+<details><summary>coding · #539 of 553 · 6.3% of its score</summary>
 
 Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank higher overall. Trails [OpenAssistant SFT-4 Pythia 12B](oasst-sft-4-pythia-12b.md), [Falcon3 1B Instruct](falcon3-1b.md), [Gemma 2B IT](gemma-2b.md) here, though they rank lower overall.
 
@@ -32,9 +32,9 @@ test          result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>math · #473 of 540 · 11% of its score</summary>
+<details><summary>math · #478 of 550 · 11% of its score</summary>
 
-Beats [Command R Plus (04-2024)](command-r-plus-04-2024.md), [Phi-3-mini-4k-instruct (June 2024 update)](phi-3-mini-4k-instruct-june-2024.md), [Yi 34B Chat](yi-34b-chat.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md), [OPT-1.3B](opt-1-3b.md) here, though they rank lower overall.
+Beats [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md), [Mistral NeMo Instruct (2407)](mistral-nemo-instruct-2407.md) here, though they rank higher overall. Trails [GPT-Neo 1.3B](gpt-neo-1-3b.md), [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md) here, though they rank lower overall.
 
 <pre>
 test          result  vs the others in its run  difficulty      counts  why
@@ -72,7 +72,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://aclanthology.org/2023.wmt-1.44.pdf">DiBiMT lexical-ambiguity translat…</a>   50.2%  ██···█●···██ beats 3/5    easy · avg 74%          0.5%  blunt · at its level
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-7B/llama-7B_common_sense_reasoning_0-shot.json">Winograd Schema Challenge (WSC273)</a>   81.0%  ▄▄·▄·▄··●··█ beats 4/7    very easy · avg 93%     0.5%  blunt · at its level
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/huggyllama-llama-7b.json">LAMBADA (OpenAI version), last-wo…</a>   73.5%  ▁··▂▁▁▁▂▆█●▃ beats 22/26  very easy · avg 86%     0.5%  blunt · at its level · several runs
-<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-7B/llama-7B_reading_comprehension_0-shot.json">RACE-high</a>                            39.9%  ▄···█··▄▄··● beats 6/6    medium · avg 52%        0.4%  blunt
+<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-7B/llama-7B_reading_comprehension_0-shot.json">RACE-high</a>                            39.9%  ▄···█··▄▄··● beats 6/6    medium · avg 51%        0.4%  blunt
 <a href="https://aclanthology.org/2023.emnlp-main.483.pdf">SciTab 3-class claim verification…</a>   32.3%  █···●▄·▄▄▄·▄ beats 2/7    medium · avg 51%        0.4%  blunt · at its level
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-7B/llama-7B_reading_comprehension_0-shot.json">DROP</a>                                 11.3%  ▄▄···█·▄·●·▄ beats 5/6    hard · avg 35%          0.4%  blunt
 <a href="https://aclanthology.org/2023.findings-emnlp.750.pdf">Spider dev execution accuracy, ze…</a>    4.1%  ●·█▄··▄····▄ beats 0/6    medium · avg 54%        0.3%  sharp · noisy
@@ -85,7 +85,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://aclanthology.org/2023.emnlp-main.726.pdf">VEC visual concepts, zero-shot pe…</a>   62.6%  ▅●▃█·▃··▃·▃▃ beats 3/11   hard · avg 66%          0.0%  blunt · at its level
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-7B/llama-7B_question_answering_0-shot.json">LogiQA (harness)</a>                     21.8%  ●··········▁ beats 8/14   very hard · avg 25%     0.0%  too hard for it · noisy
 <a href="https://aclanthology.org/2023.findings-emnlp.1022.pdf">SVAMP</a>                                32.8%  █▆▆▅▂▅▂●▂▂▅▃ beats 21/30  easy · avg 82%             —  not counted yet: no other model in the …
-<a href="https://aclanthology.org/2023.findings-emnlp.1011.pdf">Super-NaturalInstructions English…</a>   11.0%  ▄·●······▄▄█ beats 1/5    medium · avg 63%           —  not counted yet: no other model in the …
+<a href="https://aclanthology.org/2023.findings-emnlp.1011.pdf">Super-NaturalInstructions English…</a>   11.0%  ▄·●······▄▄█ beats 1/5    medium · avg 64%           —  not counted yet: no other model in the …
 <a href="https://aclanthology.org/2023.findings-emnlp.1011.pdf">Super-NaturalInstructions English…</a>   23.6%  ●··█···█·█·█ beats 0/4    easy · avg 71%             —  not counted yet: no other model in the …
 </pre>
 

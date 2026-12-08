@@ -6,7 +6,7 @@
 
 Fermion Research · released 2026-09 · 0.6B params · cc-by-4.0
 
-**score 56.1** ±6.5 · #62 of 163 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 56.0** ±6.5 · #64 of 165 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/FermionResearch/Phonon-2/blob/fb09063c9dc8e130d97b3a2191ed5aed6b71bb31/README.md">Open ASR seven English sets (Ferm…</a>    5.2%  █······█···● beats 2/2    avg 8.4%       84%  small run
+<a href="https://huggingface.co/FermionResearch/Phonon-2/blob/fb09063c9dc8e130d97b3a2191ed5aed6b71bb31/README.md">Open ASR seven English sets (Ferm…</a>    5.2%  █······█···● beats 2/2    avg 8.3%       84%  small run
 </pre>
 
 </details>
@@ -35,7 +35,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="phonon-2-card"></a><a href="https://huggingface.co/FermionResearch/Phonon-2/blob/fb09063c9dc8e130d97b3a2191ed5aed6b71bb31/README.md">Phonon-2 model card (submitted / maker-…</a>        1   84% ▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                       16% ▇▇
-weighted average                                   = 56.1
+weighted average                                   = 56.0
 </pre>
 
 <sub>Licences: Phonon-2 model card ([cc-by-4.0](../../licenses/CC-BY-4.0.txt))</sub>

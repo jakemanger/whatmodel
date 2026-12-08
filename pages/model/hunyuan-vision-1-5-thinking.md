@@ -6,7 +6,7 @@
 
 Tencent · released 2025-09 · closed weights
 
-**score 62.2** ±2.5 · #208 of 983 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 62.1** ±2.5 · #210 of 984 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,28 +16,28 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-chat &amp; writing      ▁▁▁▄▆▅▇█▆●▇▃   #131 of 481*     58%      1
-vision &amp; documents  ▁▁▂▃▁▃▄●▅▇█▄   #103 of 160*     39%      1
+chat &amp; writing      ▁▁▁▄▆▅▇█▆●▇▃   #131 of 481*     57%      1
+vision &amp; documents  ▁▁▂▃▁▃▄●▅▇█▄   #103 of 160*     41%      1
 </pre>
 
-<details><summary>chat &amp; writing · #131 of 481 · 58% of its score</summary>
+<details><summary>chat &amp; writing · #131 of 481 · 57% of its score</summary>
 
 Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Step 3.5 Flash (196B-A11B)](step-3-5-flash.md), [GPT-5 mini](gpt-5-mini.md) here, though they rank higher overall. Trails [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1394.4  ▁▁▁▂▃▃▃▆▆●█▃ beats 240/394  avg 1264       58%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1394.4  ▁▁▁▂▃▃▃▆▆●█▃ beats 240/394  avg 1264       57%  blunt
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #103 of 160 · 39% of its score</summary>
+<details><summary>vision &amp; documents · #103 of 160 · 41% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [Qwen3-VL 30B-A3B Thinking](qwen3-vl-30b-a3b-thinking.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1153.7  ▁▁▂▂▂▂▃●▅▆██ beats 50/156  avg 1067       39%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1153.7  ▁▁▂▂▂▂▃●▅▆██ beats 50/156  avg 1067       41%  blunt
 </pre>
 
 </details>
@@ -50,7 +50,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   97% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             3% ▇
-weighted average                        = 62.2
+weighted average                        = 62.1
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

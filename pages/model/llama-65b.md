@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁●▄▆█▇▆▃▃▁   #507 of 549     15%      2
-math    ▁▂▃▆█●▅▇▄▁▁▁   #293 of 540     15%      2
+coding  ▁▁▁●▄▆█▇▆▃▃▁   #511 of 553     15%      2
+math    ▁▂▃▆█●▅▇▃▁▁▁   #295 of 550     15%      2
 </pre>
 
-<details><summary>coding · #507 of 549 · 15% of its score</summary>
+<details><summary>coding · #511 of 553 · 15% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md), [Mistral 7B Instruct v0.1](mistral-7b-instruct-v0-1.md) here, though they rank lower overall.
 
@@ -32,14 +32,14 @@ test          result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>math · #293 of 540 · 15% of its score</summary>
+<details><summary>math · #295 of 550 · 15% of its score</summary>
 
-Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
 
 <pre>
 test          result  vs the others in its run  difficulty      counts  why
 <a href="https://arxiv.org/html/2306.04751v2">GSM8K</a>          50.0%  █···▄▄····▄● beats 5/5    easy · avg 72%     11%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2302.13971v1">MATH (maker)</a>   10.6%  ▃▅▂●▅▃▅▅█▃▃▂ beats 8/30   hard · avg 24%    3.9%  typical
+<a href="https://arxiv.org/html/2302.13971v1">MATH (maker)</a>   10.6%  ▃▅▂●▅▃▅▅█▃▃▂ beats 8/30   hard · avg 24%    4.0%  typical
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 Allen Institute for AI · released 2025-04 · 1.48B params · apache-2.0
 
-**score 34.5** ±1.4 · #643 of 746 · from 9 benchmark results across 2 sources
+**score 34.5** ±1.4 · #648 of 751 · from 9 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #351 of 410*     11%      2
-math            ▁▁●▅█▆▅█▄▁▁▁   #394 of 440*     30%      2
+math            ▁▁●▅█▆▅█▄▂▁▁   #403 of 449*     30%      2
 </pre>
 
 <details><summary>chat &amp; writing · #351 of 410 · 11% of its score</summary>
@@ -27,12 +27,12 @@ Beats [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2501.00656v3">IFEval prompt-level loose (maker)</a>    70.1%  ▁▃▁▃▁●▁▁█▃▃▁ beats 8/22   easy · avg 79%      5.9%  at its level
-<a href="https://arxiv.org/html/2501.00656v3">AlpacaEval 2 length-controlled (m…</a>    9.1%  ▃●·▁▁█▇▅·▁·▁ beats 2/22   medium · avg 41%    5.4%  sharp
+<a href="https://arxiv.org/html/2501.00656v3">AlpacaEval 2 length-controlled (m…</a>    9.1%  ▃●·▁▁█▇▅·▁·▁ beats 2/22   medium · avg 41%    5.5%  sharp
 </pre>
 
 </details>
 
-<details><summary>math · #394 of 440 · 30% of its score</summary>
+<details><summary>math · #403 of 449 · 30% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 

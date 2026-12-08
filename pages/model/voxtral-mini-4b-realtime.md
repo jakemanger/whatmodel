@@ -6,7 +6,7 @@
 
 Mistral · released 2026-02 · 4.43B params · apache-2.0
 
-**score 52.7** ±1.5 · #86 of 163 · from 15 benchmark results across 7 sources
+**score 52.5** ±1.5 · #88 of 165 · from 15 benchmark results across 7 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -37,10 +37,10 @@ Beats [GPT-4o Mini Transcribe](gpt-4o-mini-transcribe.md) here, though they rank
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>             6.3%  ▂··▂▃▂●▃█▂▁▁ beats 9/29   avg 8.9%       25%  typical
-<a href="https://arxiv.org/html/2602.11298v1">Voxtral report · Common Voice 12-…</a>   15.2%  ●··█·······█ beats 0/2    avg 18%       4.6%  small run
-<a href="https://arxiv.org/html/2602.11298v1">Voxtral report · FLEURS 13-langua…</a>    8.7%  ●·█········█ beats 0/2    avg 11%       4.2%  small run
-<a href="https://arxiv.org/html/2609.36920v1">Iberian ASR benchmark · 7-languag…</a>   48.5%  █●▃··▅▃▃··▃▃ beats 3/10   avg 38%       1.3%  noisy
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>             6.3%  ▂··▂▃▂●▃█▂▁▁ beats 9/29   avg 8.7%       25%  typical
+<a href="https://arxiv.org/html/2602.11298v1">Voxtral report · Common Voice 12-…</a>   15.2%  ●··█·······█ beats 0/2    avg 17%       4.6%  small run
+<a href="https://arxiv.org/html/2602.11298v1">Voxtral report · FLEURS 13-langua…</a>    8.7%  ●·█········█ beats 0/2    avg 11%       4.3%  small run
+<a href="https://arxiv.org/html/2609.36920v1">Iberian ASR benchmark · 7-languag…</a>   48.5%  █●▃··▅▃▃··▃▃ beats 3/10   avg 38%       1.2%  noisy
 </pre>
 
 </details>
@@ -56,8 +56,8 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2602.11298v1">Voxtral report · English short-fo…</a>    8.5%  ●··█·█·····█ beats 0/3    avg 12%       4.8%  typical
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/voxtral-mini-4b-realtime-2602.json">FLEURS English test WER</a>               6.3%  ▁··▁▁▁▁▁●▃█▁ beats 15/56  avg 5.8%      3.7%  blunt
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/voxtral-mini-4b-realtime-2602.json">FLEURS Mandarin test error rate</a>      10.4%  ▂▂··▂▄▂▂·●██ beats 8/17   avg 12%       3.5%  typical
-<a href="https://arxiv.org/html/2609.02812v2">GigaSpeech test WER</a>                  10.1%  ▁····▁··▁▄●▂ beats 8/17   avg 9.9%      3.3%  small run
-<a href="https://arxiv.org/html/2609.02812v2">LibriSpeech test-other WER</a>            4.1%  ▁···▁▁▁▆▆●▆▁ beats 36/56  avg 4.8%      3.2%  small run
+<a href="https://arxiv.org/html/2609.02812v2">GigaSpeech test WER</a>                  10.1%  ▁····▁··▁▄●▂ beats 8/17   avg 9.8%      3.3%  small run
+<a href="https://arxiv.org/html/2609.02812v2">LibriSpeech test-other WER</a>            4.1%  ▁···▁▁▁▆▆●▆▁ beats 36/56  avg 4.7%      3.2%  small run
 </pre>
 
 </details>
@@ -76,7 +76,7 @@ source                                    results  share of the score
 <a name="speech-stt-dutch-asr-tvosch-apache"></a><a href="https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/939431c9206d1e7676347a95d13317f9a3226181/results/mistralai__Voxtral-Mini-4B-Realtime-2602.json">Dutch ASR Leaderboard</a>                           1    5% ▇
 <a name="speech-stt-iberian-bench-ccby"></a><a href="https://arxiv.org/html/2609.36920v1">Benchmarking Automatic Speech Recogniti…</a>        1    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 52.7
+weighted average                                   = 52.5
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · Pipecat STT Benchmark · semantic WER results table ([BSD-2-Clause](https://github.com/pipecat-ai/stt-benchmark/blob/94f567299a21f8d617039bc69f137a131f5dedd5/LICENSE)) · Voxtral Realtime ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · transcribe.cpp model catalog · LibriSpeech test-clean WER of validated full-precision ports ([MIT](../../licenses/speech-stt-transcribecpp-mit.txt)) · VibeVoice-ASR-Streaming Technical Report ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Dutch ASR Leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · Benchmarking Automatic Speech Recognition Tools for Iberian Languages ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

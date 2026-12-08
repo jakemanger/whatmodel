@@ -15,9 +15,12 @@ BF16 checkpoint; card says Transformers implementation not yet included. SGLang 
 Published measurements are available, but there is not enough shared evaluation data to calculate a comparable overall score yet.
 
 <pre>
-test                result  reported by  source
-Terminal-Bench 2.1   54.9%  maker        <a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">Recursive Flint Apache-2.0 mo…</a>
-SWE-bench Verified   74.2%  maker        <a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">Recursive Flint Apache-2.0 mo…</a>
+test                                result  reported by  source
+Terminal-Bench 2.1                   54.9%  maker        <a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">Recursive Flint Apache-2.0 mo…</a>
+SWE-bench Verified                   74.2%  maker        <a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">Recursive Flint Apache-2.0 mo…</a>
+LiveCodeBench v6 (window unspecif…   80.3%  maker        <a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">Recursive Flint Apache-2.0 mo…</a>
+IFBench (aggregation unspecified)    89.2%  maker        <a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">Recursive Flint Apache-2.0 mo…</a>
+IFEval (aggregation unspecified)     95.1%  maker        <a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">Recursive Flint Apache-2.0 mo…</a>
 </pre>
 
 <sub>Licences: Recursive Flint Apache-2.0 model card ([Apache-2.0](../../licenses/flint-card.txt))</sub>

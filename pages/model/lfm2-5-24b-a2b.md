@@ -29,7 +29,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">WebArena-Verified (maker)</a>            26.8%  ●··█···█·█·█ beats 0/4     hard · avg 32%       27%  sharp · at its level · small run
 <a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">SWE-bench Verified (maker)</a>           51.0%  ▁▁▁▁▁▁▂●█▆▁▁ beats 43/140  medium · avg 47%    4.1%  at its level · small run
 <a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">BFCL V4 (December 2025 archive) (…</a>   65.0%  ▁▁▁▂▆▆▅▆█▂●▃ beats 98/114                         —  not counted yet: no other model in the …
-<a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">τ³-bench Banking (maker)</a>              8.0%  ▂▂·▅█▂●▃▃▆▂▆ beats 11/25                          —  not counted yet: no other model in the …
+<a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">τ³-bench Banking (maker)</a>              8.0%  ▂▂▂▆█●▄█▆▄▄▂ beats 11/26                          —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -48,7 +48,7 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">IFEval (aggregation unspecified) …</a>   96.8%  ▁▂▄▂▂▄▆██▅▂● beats 145/145  very easy · avg 97%    8.9%  maxed out · small run
+<a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">IFEval (aggregation unspecified) …</a>   96.8%  ▁▂▄▂▂▄▆██▅▂● beats 146/146  very easy · avg 97%    8.9%  maxed out · small run
 </pre>
 
 </details>
@@ -66,9 +66,9 @@ test              result  vs the others in its run  counts  why
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">Humanity's Last Exam (maker)</a>          7.4%  ▁▁▁●▆▇▅█▆▁▂▁ beats 10/115   very hard · avg 7.0%    8.9%  small run
-<a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">IFBench (aggregation unspecified)…</a>   74.7%  ▂▆▂▃▄▄▂▃▄▆●▇ beats 65/88    easy · avg 74%          8.0%  small run
-<a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">GPQA Diamond (maker)</a>                 74.4%  ▁▁▁▁▂▃▅▆●▇█▂ beats 174/336  medium · avg 69%        0.8%  blunt · at its level · small run
+<a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">Humanity's Last Exam (maker)</a>          7.4%  ▁▁▁●▆▇▅█▆▂▂▁ beats 10/117   very hard · avg 7.0%    8.9%  small run
+<a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">IFBench (aggregation unspecified)…</a>   74.7%  ▅▃▁▄▅▁▃▅●▇▁▁ beats 65/89    easy · avg 74%          8.0%  small run
+<a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">GPQA Diamond (maker)</a>                 74.4%  ▁▁▁▁▂▃▅▆●██▂ beats 174/346  medium · avg 69%        0.8%  blunt · at its level · small run
 </pre>
 
 </details>

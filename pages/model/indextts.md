@@ -27,7 +27,7 @@ Beats [Gemini 3.1 Flash TTS Preview](gemini-3-1-flash-tts-preview.md), [VoxCPM 0
 test                                  result  vs the others in its run  difficulty             counts  why
 <a href="https://arxiv.org/html/2510.12210v2">Seed-TTS test-en · speaker simila…</a>     61.0%  ▁·▂●▂█▆▃▅··▂ beats 4/30   medium · avg 53%          21%  at its level · small run
 <a href="https://arxiv.org/html/2510.12210v2">Seed-TTS test-en · UTMOS (predict…</a>  3.98 / 5  ▄█▄··▄···▄·● beats 6/6    medium · avg 2.51 / 5     11%  at its level · small run
-<a href="https://arxiv.org/html/2510.12210v2">Seed-TTS test-en · Whisper large-…</a>      1.9%  ▁···▂▂▂▂●▆▄▂ beats 15/35  avg 3.6%                  10%  blunt · small run
+<a href="https://arxiv.org/html/2510.12210v2">Seed-TTS test-en · Whisper large-…</a>      1.9%  ▁···▂▂▂▂●▇▄▂ beats 15/36  avg 3.6%                  10%  blunt · small run
 </pre>
 
 </details>
@@ -36,7 +36,7 @@ test                                  result  vs the others in its run  difficul
 
 <pre>
 test                                  result  vs the others in its run  difficulty             counts  why
-<a href="https://arxiv.org/html/2510.12210v2">LibriSpeech-PC test-clean (F5-TTS…</a>     62.0%  ▄······●·█▄▄ beats 1/5    medium · avg 52%          24%  at its level · small run
+<a href="https://arxiv.org/html/2510.12210v2">LibriSpeech-PC test-clean (F5-TTS…</a>     62.0%  ▄·····▄●·█▄▄ beats 2/6    medium · avg 52%          24%  at its level · small run
 <a href="https://arxiv.org/html/2510.12210v2">LibriSpeech-PC test-clean (F5-TTS…</a>  4.35 / 5  █···█······● beats 2/2    medium · avg 3.13 / 5     15%  at its level · small run
 <a href="https://arxiv.org/html/2510.12210v2">LibriSpeech-PC test-clean (F5-TTS…</a>      2.6%  █····██●█··█ beats 3/5    avg 4.2%                  15%  small run
 </pre>

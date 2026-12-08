@@ -30,9 +30,9 @@ test                                  result  vs the others in its run  difficul
 <a href="https://huggingface.co/nineninesix/gepard-1.0/blob/440c3a27797e98673c8e56f0569a86c09ea5de34/README.md">Seed-TTS test-en WER (transcriber…</a>      1.6%  ▃··········● beats 1/3    avg 4.2%                  10%  typical
 <a href="https://arxiv.org/html/2604.00688v3">Seed-TTS test-zh · speaker simila…</a>     77.7%  ▁·▂··▂·█●·▃▄ beats 18/25  medium · avg 62%         8.5%  typical
 <a href="https://huggingface.co/spaces/ghananlpcommunity/nsanku-tts-benchmark/blob/41b828ed6803bd052b1bef94bb6802fecd2edf8c/bundled_data.json">nsanku TTS Benchmark · 7 Ghanaian…</a>     14.1%  █··········● beats 2/2    avg 46%                  5.9%  small run
-<a href="https://arxiv.org/html/2604.00688v3">Seed-TTS test-en · Whisper large-…</a>      1.6%  ▁···▂▂▂▂█●▄▂ beats 26/35  avg 3.6%                 4.3%  blunt
+<a href="https://arxiv.org/html/2604.00688v3">Seed-TTS test-en · Whisper large-…</a>      1.6%  ▁···▂▂▂▂█●▄▂ beats 26/36  avg 3.6%                 4.3%  blunt
 <a href="https://huggingface.co/nineninesix/gepard-1.0/blob/440c3a27797e98673c8e56f0569a86c09ea5de34/README.md">Seed-TTS test-en · UTMOS (predict…</a>  2.63 / 5  █·····●█···█ beats 1/3    medium · avg 2.51 / 5    4.2%  at its level
-<a href="https://arxiv.org/html/2604.00688v3">Seed-TTS test-zh · Paraformer CER…</a>      0.8%  ▁·▂▁▁▁▂▃▅●·▂ beats 27/30  avg 2.1%                 2.8%  blunt
+<a href="https://arxiv.org/html/2604.00688v3">Seed-TTS test-zh · Paraformer CER…</a>      0.8%  ▁·▂▁▁▁▂▃▅●▁▂ beats 27/31  avg 2.1%                 2.8%  blunt
 </pre>
 
 </details>

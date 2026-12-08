@@ -6,7 +6,7 @@
 
 OpenAI · released 2022-09 · 0.039B params · apache-2.0
 
-**score 26.9** ±2.8 · #148 of 163 · from 7 benchmark results across 4 sources
+**score 26.7** ±2.8 · #150 of 165 · from 7 benchmark results across 4 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -25,9 +25,9 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/whisper-tiny.en.json">LibriSpeech test-clean WER</a>            5.8%  ▁···▁●▂·▄▄██ beats 2/56   avg 2.3%       35%  blunt · several runs
 <a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>   12.8%  ▁▁▁▃··●▁▂██▆ beats 13/86  avg 8.2%       26%  blunt
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/whisper-tiny.en.json">FLEURS English test WER</a>              10.7%  ▁··▁▁▁●▁▁▃█▁ beats 5/56   avg 5.8%       13%  blunt
-<a href="https://github.com/Picovoice/speech-to-text-benchmark/blob/43e7689f013694e9ba9910695643af9c579ca8d2/README.md">Picovoice STT benchmark · English…</a>   22.4%  ●·█···▄▄▄··▄ beats 1/7    avg 8.3%       13%  typical
-<a href="https://github.com/Picovoice/speech-to-text-benchmark/blob/43e7689f013694e9ba9910695643af9c579ca8d2/README.md">Picovoice STT benchmark · English…</a>   12.7%  ●···▄···▄··█ beats 0/4    avg 5.7%      7.6%  blunt
-<a href="https://arxiv.org/html/2403.07937v3">TED-LIUM test WER (short-form)</a>       13.7%  ▂····▂▂▂●▃▃▂ beats 7/13   avg 9.2%      1.9%  blunt
+<a href="https://github.com/Picovoice/speech-to-text-benchmark/blob/43e7689f013694e9ba9910695643af9c579ca8d2/README.md">Picovoice STT benchmark · English…</a>   22.4%  ●·█···▄▄▄··▄ beats 1/7    avg 8.2%       13%  typical
+<a href="https://github.com/Picovoice/speech-to-text-benchmark/blob/43e7689f013694e9ba9910695643af9c579ca8d2/README.md">Picovoice STT benchmark · English…</a>   12.7%  ●···▄···▄··█ beats 0/4    avg 5.6%      7.6%  blunt
+<a href="https://arxiv.org/html/2403.07937v3">TED-LIUM test WER (short-form)</a>       13.7%  ▂····▂▂▂●▃▃▂ beats 7/13   avg 9.1%      1.9%  blunt
 </pre>
 
 </details>
@@ -43,7 +43,7 @@ source                                    results  share of the score
 <a name="speech-stt-picovoice-apache"></a><a href="https://github.com/Picovoice/speech-to-text-benchmark/blob/43e7689f013694e9ba9910695643af9c579ca8d2/README.md">Picovoice speech-to-text-benchmark · En…</a>        2   21% ▇▇
 <a name="speech-stt-srb-report"></a><a href="https://arxiv.org/html/2403.07937v3">Speech Robust Bench</a>                             2    3% ▇
 prior: pull toward the middle                        3% ▇
-weighted average                                   = 26.9
+weighted average                                   = 26.7
 </pre>
 
 <sub>Licences: transcribe.cpp model catalog · LibriSpeech test-clean WER of validated full-precision ports ([MIT](../../licenses/speech-stt-transcribecpp-mit.txt)) · Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · Picovoice speech-to-text-benchmark · English batch-engine WER ([Apache-2.0](../../licenses/speech-stt-picovoice-apache.txt)) · Speech Robust Bench ([CC BY 4.0](../../licenses/speech-stt-srb-report.txt))</sub>

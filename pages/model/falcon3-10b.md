@@ -6,7 +6,7 @@
 
 TII · released 2024-12 · 10.31B params · falcon-llm
 
-**score 44.7** ±2.4 · #490 of 746 · from 7 benchmark results across 3 sources
+**score 44.7** ±2.4 · #495 of 751 · from 7 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,23 +16,23 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▃●█▄▅▆▃▃▃▁   #291 of 322*     36%      2
-coding       ▁▁▁▃▅●█▇▆▃▃▁    #367 of 478     47%      4
+agent tasks  ▁▁▂●█▄▅▆▃▃▃▁   #295 of 326*     36%      2
+coding       ▁▁▁▃▅●█▇▆▃▃▁    #371 of 482     47%      4
 </pre>
 
-<details><summary>agent tasks · #291 of 322 · 36% of its score</summary>
+<details><summary>agent tasks · #295 of 326 · 36% of its score</summary>
 
 Beats [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md), [Bielik 11B v2.3 Instruct](bielik-11b-v2-3-instruct.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen3 0.6B](qwen3-0-6b.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty        counts  why
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>   27.0%  ▁▁▁▂●█▅▅▆▂▂▂ beats 19/77   hard · avg 32%       22%  typical
-<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                           45.1%  ▁▁▁▁▁●▅█▅▄▁▁ beats 22/114  medium · avg 51%     14%  blunt · at its level
+<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                           45.1%  ▁▁▁▁▁●▅█▅▄▁▁ beats 22/114  medium · avg 52%     14%  blunt · at its level
 </pre>
 
 </details>
 
-<details><summary>coding · #367 of 478 · 47% of its score</summary>
+<details><summary>coding · #371 of 482 · 47% of its score</summary>
 
 Beats [LFM2.5 2.6B](lfm2-5-2-6b.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md) here, though they rank higher overall. Trails [Code Tulu 2 13B](code-tulu-2-13b.md), [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md) here, though they rank lower overall.
 

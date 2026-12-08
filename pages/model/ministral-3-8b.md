@@ -6,7 +6,7 @@
 
 Mistral · released 2025-12 · 8.92B params · apache-2.0
 
-**score 52.4** ±0.8 · #331 of 746 · from 23 benchmark results across 9 sources
+**score 52.4** ±0.8 · #338 of 751 · from 23 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▃▆●▄▅▆▃▃▃▁   #236 of 322*    3.5%      1
+agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #240 of 326*    3.5%      1
 chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #300 of 410*    2.8%      1
-math            ▁▁▃▅█●▅█▄▁▁▁    #227 of 440     23%      4
+math            ▁▁▃▅█●▅█▄▂▁▁    #238 of 449     23%      4
 </pre>
 
-<details><summary>agent tasks · #236 of 322 · 3.5% of its score</summary>
+<details><summary>agent tasks · #240 of 326 · 3.5% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
 
@@ -43,9 +43,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #227 of 440 · 23% of its score</summary>
+<details><summary>math · #238 of 449 · 23% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md) here, though they rank lower overall.
 
 <pre>
 test                         result  vs the others in its run  difficulty           counts  why
@@ -65,10 +65,10 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2604.25578v1">GPQA Diamond</a>                         44.8%  ▄···█·▄·█·●▄ beats 6/7    hard · avg 37%          13%  sharp
 <a href="https://arxiv.org/html/2604.25578v1">MMLU</a>                                 79.8%  ▄···▄▄·▄█··● beats 6/7    easy · avg 75%         7.9%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">MMLU-Pro</a>                             63.9%  ▄····█·▄█·●▄ beats 6/7    medium · avg 55%       6.1%  at its level
-<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   44.4%  ▂▃▅▂●▃█▅█▅▃▆ beats 9/34   medium · avg 42%       5.8%  blunt · at its level
+<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   44.4%  ▂▃▅▂●▃█▅█▅▃▆ beats 9/34   medium · avg 42%       5.7%  blunt · at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   89.7%  ▂·▂▂·▂·▃●·█▃ beats 6/14   easy · avg 81%         4.7%  typical
 <a href="https://arxiv.org/html/2604.25578v1">MMLU-ProX-Lite (Marco)</a>               43.3%  █··▄··●··█·▄ beats 3/7    medium · avg 43%       4.4%  at its level
-<a href="https://arxiv.org/html/2604.25578v1">GlobalMMLU (Marco evaluation)</a>        55.4%  ▃··▃▃··●···█ beats 3/7    medium · avg 57%       3.2%  at its level
+<a href="https://arxiv.org/html/2604.25578v1">GlobalMMLU (Marco evaluation)</a>        55.4%  ▃··▃▃··●···█ beats 3/7    medium · avg 57%       3.1%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), val…</a>   73.1%  ▂··▂▂·▂●▆█·▄ beats 6/15   medium · avg 64%       2.8%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">MMMLU (Marco evaluation)</a>             56.4%  ▄···▄·●·▄·▄█ beats 2/7    medium · avg 60%       2.7%  at its level
 <a href="https://arxiv.org/html/2609.05395v1">KOPA-Bench (pass@1)</a>                  13.0%  ●·█··▄··█▄·█ beats 0/8    very hard · avg 14%    2.3%  typical

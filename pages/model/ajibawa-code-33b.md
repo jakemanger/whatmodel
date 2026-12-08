@@ -6,7 +6,7 @@
 
 ajibawa-2023 · released 2023-12 · cc-by-nc-nd-4.0
 
-**score 42.3** ±0.8 · #725 of 983 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 42.3** ±0.8 · #726 of 984 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃●▆█▇▆▃▄▁   #390 of 496*    100%      2
+coding  ▁▁▁▃▅●█▇▆▃▄▁   #390 of 496*    100%      2
 </pre>
 
 <details><summary>coding · #390 of 496 · 100% of its score</summary>
@@ -25,7 +25,7 @@ Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thin
 
 <pre>
 test        result  vs the others in its run  difficulty      counts  why
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    54.9%  ▁·▁▁▃▄●▅█▃▁▁ beats 41/99  easy · avg 77%     56%  sharp · at its level
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    54.9%  ▁·▁▁▃▄●▅█▃▁▁ beats 41/99  easy · avg 77%     55%  sharp · at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   49.4%  ▁·▁▁▁▃▄●▄█▃▁ beats 40/99  easy · avg 71%     44%  sharp · at its level
 </pre>
 

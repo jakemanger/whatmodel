@@ -6,7 +6,7 @@
 
 Z.ai · released 2025-12 · 2.26B params · mit
 
-**score 56.7** ±3.9 · #58 of 163 · from 5 benchmark results across 2 sources
+**score 56.5** ±3.9 · #60 of 165 · from 5 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -24,9 +24,9 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 test                                result  vs the others in its run   difficulty  counts  why
 <a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    7.0%  ▁▁▁▃··▁▁▂█●▆ beats 60/86   avg 8.2%       51%  blunt
 <a href="https://github.com/zai-org/GLM-ASR/blob/a324aa59a30952c54e8097c85efea592b7fafd81/resources/bench.png">WenetSpeech test_meeting error ra…</a>    6.7%  ▄···▄·····▄● beats 3/4     avg 19%        17%  sharp · noisy · small run
-<a href="https://github.com/zai-org/GLM-ASR/blob/a324aa59a30952c54e8097c85efea592b7fafd81/resources/bench.png">LibriSpeech test-other WER (maker)</a>    4.2%  ▁···▁▁▁▆▆●▆▁ beats 35/56   avg 5.3%       16%  small run
+<a href="https://github.com/zai-org/GLM-ASR/blob/a324aa59a30952c54e8097c85efea592b7fafd81/resources/bench.png">LibriSpeech test-other WER (maker)</a>    4.2%  ▁···▁▁▁▆▆●▆▁ beats 35/56   avg 5.2%       16%  small run
 <a href="https://github.com/zai-org/GLM-ASR/blob/a324aa59a30952c54e8097c85efea592b7fafd81/resources/bench.png">LibriSpeech test-clean WER (maker)</a>    2.0%  ▁·▁·▁▁▁▁▃▇●▆ beats 58/102  avg 2.2%      5.5%  blunt · small run
-<a href="https://github.com/zai-org/GLM-ASR/blob/a324aa59a30952c54e8097c85efea592b7fafd81/resources/bench.png">FLEURS English test WER (maker)</a>       5.8%  ▁··▁▁▁▁▂●█▂▁ beats 22/64   avg 6.4%      4.9%  blunt · small run
+<a href="https://github.com/zai-org/GLM-ASR/blob/a324aa59a30952c54e8097c85efea592b7fafd81/resources/bench.png">FLEURS English test WER (maker)</a>       5.8%  ▁··▁▁▁▁▂●█▂▁ beats 22/66   avg 6.3%      4.9%  blunt · small run
 </pre>
 
 </details>
@@ -40,7 +40,7 @@ source                                    results  share of the score
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                            1   51% ▇▇▇▇▇▇
 <a name="speech-glm-asr-readme-apache"></a><a href="https://github.com/zai-org/GLM-ASR/blob/a324aa59a30952c54e8097c85efea592b7fafd81/resources/bench.png">zai-org/GLM-ASR README benchmark table …</a>        4   43% ▇▇▇▇▇
 prior: pull toward the middle                        6% ▇
-weighted average                                   = 56.7
+weighted average                                   = 56.5
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · zai-org/GLM-ASR README benchmark table ([Apache-2.0](https://github.com/zai-org/GLM-ASR/blob/a324aa59a30952c54e8097c85efea592b7fafd81/LICENSE))</sub>

@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▅▃▃▂▁   #307 of 364*    2.8%      1
+agent tasks     ▁▁▂●█▄▅▅▃▃▂▁   #311 of 368*    2.8%      1
 chat &amp; writing  ▁▁▁▃▅●▇█▇▇█▃    #361 of 483     97%      5
 </pre>
 
-<details><summary>agent tasks · #307 of 364 · 2.8% of its score</summary>
+<details><summary>agent tasks · #311 of 368 · 2.8% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank higher overall. Trails [Granite 4.0 H 1B](granite-4-0-h-1b.md), [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
 <pre>
 test     result  vs the others in its run   difficulty        counts  why
-<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-04-13/score/data_overall.csv">BFCL v3</a>   51.4%  ▁▁▁▁▁▃●█▅▄▁▁ beats 39/114  medium · avg 51%    2.8%  blunt · at its level
+<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-04-13/score/data_overall.csv">BFCL v3</a>   51.4%  ▁▁▁▁▁▃●█▅▄▁▁ beats 39/114  medium · avg 52%    2.8%  blunt · at its level
 </pre>
 
 </details>
@@ -38,7 +38,7 @@ Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Gemma 4 E
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       28.6%  ▁▂▂▃▆▆●▆▄▄▁▁ beats 76/122  medium · avg 36%        45%  sharp · at its level
-<a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   31.9%  ▂▁▁▅█●▄▃▃▅▃▁ beats 27/60   medium · avg 48%        28%  sharp · at its level
+<a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   31.9%  ▂▁▁▅█●▄▃▃▅▃▁ beats 27/60   medium · avg 49%        28%  sharp · at its level
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1153.0  ▂▁▂▁▃▇█▆●▄▂▂ beats 68/95   avg 1192                11%  typical
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1222.8  ▁▁▁▂▃●▃▆▆▇█▃ beats 77/394  avg 1264                11%  blunt
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval/alpaca_eval_gpt4_leaderboard.csv">AlpacaEval 1.0 win rate (vs text-…</a>   96.8%  ▂▂·▆·▇▃▆█▆▄● beats 44/45   very easy · avg 94%    1.2%  sharp · noisy

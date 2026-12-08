@@ -6,7 +6,7 @@
 
 AI21 Labs · released 2024-08 · 398B params (94B active) · jamba-open-model-license
 
-**score 51.2** ±1.1 · #353 of 746 · from 12 benchmark results across 3 sources
+**score 51.2** ±1.1 · #358 of 751 · from 12 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▃▆█▄●▆▃▃▃▁   #120 of 322*    2.3%      1
-coding          █··········●       #1 of 2*    7.6%      1
+agent tasks     ▁▁▂▆█▄●▆▃▃▃▁   #124 of 326*    2.3%      1
+coding          █··········●       #1 of 2*    7.7%      1
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄    #250 of 410     18%      3
-math            ▁▁▃▅●▆▅█▄▁▁▁   #284 of 440*     12%      1
+math            ▁▁▃▅●▆▅█▄▂▁▁   #295 of 449*     12%      1
 </pre>
 
-<details><summary>agent tasks · #120 of 322 · 2.3% of its score</summary>
+<details><summary>agent tasks · #124 of 326 · 2.3% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
@@ -33,11 +33,11 @@ test                               result  vs the others in its run  difficulty 
 
 </details>
 
-<details><summary>coding · #1 of 2 · 7.6% of its score</summary>
+<details><summary>coding · #1 of 2 · 7.7% of its score</summary>
 
 <pre>
 test               result  vs the others in its run    difficulty      counts  why
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">HumanEval (maker)</a>   71.3%  ▁▁▁▁▂▂▆▆●▅▂▁ beats 138/205  easy · avg 70%    7.6%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">HumanEval (maker)</a>   71.3%  ▁▁▁▁▂▂▆▆●▅▂▁ beats 138/205  easy · avg 70%    7.7%  sharp · at its level · small run
 </pre>
 
 </details>
@@ -50,12 +50,12 @@ Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Ins
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1289.5  ▁▁▁▂▃▃▃●▆▇█▃ beats 122/394  avg 1264             11%  blunt
 <a href="https://arxiv.org/html/2408.12570v1#S6.T3">Arena-Hard (version/judge unspeci…</a>   65.4%  ▃▃▂▅▃▆●█▅▅▂▃ beats 15/30    medium · avg 56%    4.1%  at its level · small run
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">IFEval (aggregation unspecified) …</a>   81.5%  ▁▂▄▂▂▄●██▅▂▁ beats 56/145   easy · avg 80%      2.8%  small run
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">IFEval (aggregation unspecified) …</a>   81.5%  ▁▂▄▂▂▄●██▅▂▁ beats 56/146   easy · avg 80%      2.8%  small run
 </pre>
 
 </details>
 
-<details><summary>math · #284 of 440 · 12% of its score</summary>
+<details><summary>math · #295 of 449 · 12% of its score</summary>
 
 Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
 
@@ -72,7 +72,7 @@ test           result  vs the others in its run    difficulty      counts  why
 test                               result  vs the others in its run    difficulty           counts  why
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro/blob/f418b116db00b065c2aea046518d8fcf74d39872/eval_results/model_outputs_jamba-1.5-large_5shots.zip">MMLU-Pro</a>                            49.5%  ▃▂▅█●·█▃▅··▂ beats 12/23    medium · avg 55%        28%  at its level · several runs
 <a href="https://arxiv.org/html/2408.12570v1#S6.T2">GPQA (subset unspecified) (maker)</a>   36.9%  ▂▁▂▂▄●▆▃▅█▃▃ beats 32/106   very hard · avg 36%     11%  sharp · small run
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">BIG-Bench Hard (maker)</a>              65.5%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 98/155   medium · avg 62%        10%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">BIG-Bench Hard (maker)</a>              65.5%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 98/155   medium · avg 62%        11%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2408.12570v1#S6.T2">MMLU (maker)</a>                        80.0%  ▁▁▁▁▁▂▂▅██●▄ beats 166/215  easy · avg 76%         8.2%  at its level · small run
 <a href="https://arxiv.org/html/2408.12570v1#S6.T2">ARC Challenge (maker)</a>               93.0%  ▄▁▁▂▁▄█▇▃▂▃● beats 139/140  easy · avg 77%         1.9%  sharp · at its level · noisy · small run
 </pre>

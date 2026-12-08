@@ -38,7 +38,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2212.12017v3">OpenBookQA (maker)</a>                   58.4%  ▅▁▁▁▂▂▃█●▁▃▁ beats 90/107  easy · avg 75%         1.7%  at its level · noisy · small run
 <a href="https://arxiv.org/html/2212.12017v3">Winograd Schema Challenge (WSC273…</a>   85.3%  █▃·▅▃▃█▅█●▅▃ beats 16/21   easy · avg 92%         1.4%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2212.12017v3">CommitmentBank (prompted) (maker)</a>    46.4%  ▂▃·▂█●▂▂·▂·▂ beats 9/13    medium · avg 60%       0.4%  blunt · at its level · small run
-<a href="https://arxiv.org/html/2212.12017v3">SuperGLUE WSC (prompted) (maker)</a>     51.4%  █··●·▃·▄▂▁▅▃ beats 8/26    medium · avg 71%       0.4%  blunt · noisy · small run
+<a href="https://arxiv.org/html/2212.12017v3">SuperGLUE WSC (prompted) (maker)</a>     51.4%  █··●·▃·▄▂▁▅▃ beats 8/26    medium · avg 70%       0.4%  blunt · noisy · small run
 <a href="https://aclanthology.org/2023.emnlp-main.726.pdf">VEC visual concepts, zero-shot pe…</a>   69.9%  ▅▅▃█·▃··▃·▃● beats 11/11   hard · avg 66%         0.1%  blunt · at its level
 </pre>
 
@@ -51,7 +51,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="paper-2210.17323v2-gptq"></a><a href="https://arxiv.org/html/2210.17323v2">GPTQ: Accurate Post-Training Quantizati…</a>        5   42% ▇▇▇▇▇
-<a name="paper-2212.12017v3-opt-iml"></a><a href="https://arxiv.org/html/2212.12017v3">OPT-IML: Scaling Language Model Instruc…</a>       15   35% ▇▇▇▇
+<a name="paper-2212.12017v3-opt-iml"></a><a href="https://arxiv.org/html/2212.12017v3">OPT-IML: Scaling Language Model Instruc…</a>       15   36% ▇▇▇▇
 <a name="acl-2023-emnlp-main-102"></a><a href="https://aclanthology.org/2023.emnlp-main.102.pdf">Outlier Suppression+: Accurate quantiza…</a>        4   19% ▇▇
 <a name="acl-2023-emnlp-main-726"></a><a href="https://aclanthology.org/2023.emnlp-main.726.pdf">Can Language Models Understand Physical…</a>        2    4% ▇
 prior: pull toward the middle                        0% ▇

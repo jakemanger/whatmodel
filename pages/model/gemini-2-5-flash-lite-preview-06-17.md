@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂●█▄▅▅▃▃▂▁   #291 of 364*     13%      1
-chat &amp; writing      ▁▁▁▃▅▄▇█●▇█▃   #169 of 483*     50%      1
-vision &amp; documents  ▁▁▂▃▂▃▅▃●▇█▄   #107 of 194*     34%      1
+agent tasks         ▁▁▂●█▄▅▅▃▃▂▁   #295 of 368*     13%      1
+chat &amp; writing      ▁▁▁▃▅▄▇█●▇█▃   #169 of 483*     49%      1
+vision &amp; documents  ▁▁▂▃▂▃▅▃●▇█▄   #107 of 194*     35%      1
 </pre>
 
-<details><summary>agent tasks · #291 of 364 · 13% of its score</summary>
+<details><summary>agent tasks · #295 of 368 · 13% of its score</summary>
 
 Beats [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3 1.7B](qwen3-1-7b.md) here, though they rank lower overall.
 
@@ -32,24 +32,24 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #169 of 483 · 50% of its score</summary>
+<details><summary>chat &amp; writing · #169 of 483 · 49% of its score</summary>
 
 Beats [o3-mini](o3-mini.md), [INTELLECT-3](intellect-3.md), [MiniMax-M2](minimax-m2.md) here, though they rank higher overall. Trails [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1374.9  ▁▁▁▂▃▃▃▆●▇█▃ beats 219/394  avg 1264       50%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1374.9  ▁▁▁▂▃▃▃▆●▇█▃ beats 219/394  avg 1264       49%  blunt
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #107 of 194 · 34% of its score</summary>
+<details><summary>vision &amp; documents · #107 of 194 · 35% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5 mini](gpt-5-mini.md), [GLM-4.6V](glm-4-6v.md) here, though they rank higher overall. Trails [Qwen3.5 4B](qwen3-5-4b.md), [GPT-4.1 mini](gpt-4-1-mini.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1189.2  ▁▁▂▂▂▂▃▅●▆██ beats 68/156  avg 1067       34%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1189.2  ▁▁▂▂▂▂▃▅●▆██ beats 68/156  avg 1067       35%  blunt
 </pre>
 
 </details>

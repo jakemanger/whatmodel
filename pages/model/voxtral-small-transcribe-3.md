@@ -4,13 +4,44 @@
 
 # Voxtral Small Transcribe 3
 
-Mistral AI · released 2026-10
+Mistral AI · released 2026-10 · proprietary
 
-20 October Voxtral 3 family release; exact batch/realtime/TTS variant retained. Public API confirmed, public downloadable weights not verified. No incompatible FLEURS subset or third-party AA result imported.
+**score 65.4** ±6.0 · #11 of 165 · from 3 benchmark results across 2 sources
 
-[Catalogue source](https://mistral.ai/news/voxtral-3)
+Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
-No reviewed benchmark results yet. This catalogue entry has no score or rank.
+## What it's good at
+
+<sub>● marks Voxtral Small Transcribe 3 among every model on that task or test, worst to best.</sub>
+
+<pre>
+
+</pre>
+
+<details><summary>other tests (3)</summary>
+
+<pre>
+test                                result  vs the others in its run  difficulty  counts  why
+<a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/ed00839c67fe9763f85e49cc4f2a3b239f4d77de/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   15.4%  ▂▂···▃▂▅█▃▃● beats 17/18  avg 31%        55%  blunt
+<a href="https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive">FLEURS Mandarin test error rate (…</a>    6.7%  ▃·▁▃▁▃▅●▁▁·▄ beats 17/22  avg 10%        20%  small run
+<a href="https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive">FLEURS English test WER (maker)</a>       2.5%  ▁··▁▁▁▁▂▃█▂● beats 65/66  avg 4.7%       12%  blunt · small run
+</pre>
+
+</details>
+
+## How the score was worked out
+
+Each result implies a score on its own, after adjusting for how hard that test is and who ran it. The model's score is their weighted average, with a small pull toward the middle for thinly tested models. Each test's weight is its *counts* column above; here it is added up by who ran the tests. [Method](../method.md)
+
+<pre>
+source                                    results  share of the score
+<a name="speech-stt-danish-asr-ryeai-mit"></a><a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/ed00839c67fe9763f85e49cc4f2a3b239f4d77de/data/results.parquet">Danish Speech-to-Text Leaderboard</a>               1   55% ▇▇▇▇▇▇▇
+<a name="first-party-mistral-scores"></a><a href="https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive">Mistral AI vendor-reported benchmark sc…</a>        2   31% ▇▇▇▇
+prior: pull toward the middle                       14% ▇▇
+weighted average                                   = 65.4
+</pre>
+
+<sub>Licences: Danish Speech-to-Text Leaderboard ([MIT](https://github.com/Rye-A1/danish-asr-leaderboard/blob/f4a0ddc2d6703c43130788507a89231a44f32d1d/LICENSE))</sub>
 
 ## How to run it
 
@@ -20,4 +51,4 @@ api (Mistral AI) · $0.0040/audio min · [mistral.ai](https://mistral.ai/news/vo
 
 <sub>[price source](https://mistral.ai/news/voxtral-3): Official USD API rate for this Voxtral 3 variant, observed 2026-10-21. Enterprise self-deployment terms separate.</sub>
 
-[Sources and licences](../method.md#sources) · [raw data](../../data/results.json) · [interactive version](https://whatmodel.sh/model/voxtral-small-transcribe-3)
+[interactive version](https://whatmodel.sh/model/voxtral-small-transcribe-3) · [JSON](https://whatmodel.sh/api?format=json&all=1)

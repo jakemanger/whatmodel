@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ●▂▃▆█▇▅▇▄▁▁▁   #538 of 540*    4.7%      1
+math  ●▂▃▆█▇▅▇▃▁▁▁   #548 of 550*    4.7%      1
 </pre>
 
-<details><summary>math · #538 of 540 · 4.7% of its score</summary>
+<details><summary>math · #548 of 550 · 4.7% of its score</summary>
 
 Trails [GPT-2 Small (124M)](gpt-2-small.md), [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md) here, though they rank lower overall.
 

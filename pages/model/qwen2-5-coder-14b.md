@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-11 · 14.77B params · apache-2.0
 
-**score 55.3** ±1.1 · #277 of 746 · from 15 benchmark results across 5 sources
+**score 55.3** ±1.1 · #282 of 751 · from 15 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃▅▆█●▆▃▃▁   #219 of 478     83%     12
+coding  ▁▁▁▃▅▆█●▆▃▃▁   #223 of 482     83%     12
 </pre>
 
-<details><summary>coding · #219 of 478 · 83% of its score</summary>
+<details><summary>coding · #223 of 482 · 83% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md), [Falcon-H1R 7B](falcon-h1r-7b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
 
@@ -31,8 +31,8 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2409.12186v3">MBPP (maker)</a>                         86.2%  █···███·█●·█ beats 5/6    easy · avg 78%      7.2%  typical
 <a href="https://arxiv.org/html/2409.12186v3">MultiPL-E (maker)</a>                    79.6%  ▄·▄····▄▄·▄● beats 6/6    easy · avg 70%      6.5%  typical
 <a href="https://arxiv.org/html/2409.12186v3">MBPP+ (maker)</a>                        72.8%  ▄····▄▄·▄·●▄ beats 5/6    easy · avg 66%      6.1%  at its level
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   37.3%  █▂▁▁▂▂▂▃▅●▅▇ beats 30/47  hard · avg 34%      5.5%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   46.6%  ▁▁▁▁▁▁▂▂▃█▅● beats 45/47  hard · avg 32%      4.1%  at its level
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   37.3%  █▂▁▁▂▂▂▃▅●▅▇ beats 30/47  hard · avg 34%      5.4%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   46.6%  ▁▁▁▁▁▁▂▂▃█▅● beats 45/47  hard · avg 32%      4.0%  at its level
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   56.2%  ▃··▁▂▂▃▂●▃▄▂ beats 31/47  medium · avg 53%    3.7%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2409.12186v3">CRUXEval-I (maker)</a>                   69.5%  █·██·█··█·●█ beats 5/6    medium · avg 56%    3.2%  at its level
 <a href="https://arxiv.org/html/2409.12186v3">CRUXEval-O (maker)</a>                   79.5%  ▄·█··▄·▄··●▄ beats 5/6    medium · avg 54%    1.2%  blunt · at its level
@@ -45,7 +45,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://arxiv.org/html/2608.30248v1">DSEffi-Bench Pass (1,000 data-sci…</a>   32.8%  ▅··▃●·█·▃██▃ beats 3/15     hard · avg 23%      8.9%  at its level
+<a href="https://arxiv.org/html/2608.30248v1">DSEffi-Bench Pass (1,000 data-sci…</a>   32.8%  ▅··▃●·█·▃██▃ beats 3/15     hard · avg 23%      9.0%  at its level
 <a href="https://arxiv.org/html/2409.12186v3">BigCodeBench (Instruct) (maker)</a>      48.4%  ▄······▄▄█·● beats 5/6      medium · avg 37%    4.8%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   73.1%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 204/276  medium · avg 72%    2.9%  at its level · noisy
 </pre>

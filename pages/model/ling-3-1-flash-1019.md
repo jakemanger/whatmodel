@@ -12,7 +12,21 @@ Exact 1019 post-trained checkpoint, distinct from Ling 3.1 Flash and base. All A
 
 [Catalogue source](https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/dddfee4bb43519a92761fbc5cefe3f0d3ff4aded/README.md)
 
-No reviewed benchmark results yet. This catalogue entry has no score or rank.
+Published measurements are available, but there is not enough shared evaluation data to calculate a comparable overall score yet.
+
+<pre>
+test                               result  reported by  source
+SWE-bench Pro (split unspecified)   67.2%  maker        <a href="https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/2109a6863fb14361eecc346ef98b3db88b8cdaee/README.md">inclusionAI Ling-3.1-flash-10…</a>
+DeepSWE v1.1 (resolved)             59.7%  maker        <a href="https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/2109a6863fb14361eecc346ef98b3db88b8cdaee/README.md">inclusionAI Ling-3.1-flash-10…</a>
+Terminal-Bench 2.1                  84.3%  maker        <a href="https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/2109a6863fb14361eecc346ef98b3db88b8cdaee/README.md">inclusionAI Ling-3.1-flash-10…</a>
+Terminal-Bench 4.0                  41.3%  maker        <a href="https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/2109a6863fb14361eecc346ef98b3db88b8cdaee/README.md">inclusionAI Ling-3.1-flash-10…</a>
+CyberGym                            90.8%  maker        <a href="https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/2109a6863fb14361eecc346ef98b3db88b8cdaee/README.md">inclusionAI Ling-3.1-flash-10…</a>
+τ³-bench Banking                    52.4%  maker        <a href="https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/2109a6863fb14361eecc346ef98b3db88b8cdaee/README.md">inclusionAI Ling-3.1-flash-10…</a>
+MCP-Atlas (public set)              83.4%  maker        <a href="https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/2109a6863fb14361eecc346ef98b3db88b8cdaee/README.md">inclusionAI Ling-3.1-flash-10…</a>
+BrowseComp                          93.1%  maker        <a href="https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/2109a6863fb14361eecc346ef98b3db88b8cdaee/README.md">inclusionAI Ling-3.1-flash-10…</a>
+WideSearch                          83.3%  maker        <a href="https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/2109a6863fb14361eecc346ef98b3db88b8cdaee/README.md">inclusionAI Ling-3.1-flash-10…</a>
+MultiChallenge                      69.7%  maker        <a href="https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/2109a6863fb14361eecc346ef98b3db88b8cdaee/README.md">inclusionAI Ling-3.1-flash-10…</a>
+</pre>
 
 ## How to run it
 

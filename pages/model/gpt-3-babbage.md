@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁●▃▆█▇▅▇▄▁▁▁   #524 of 540*    3.8%      1
+math  ▁●▃▆█▇▅▇▃▁▁▁   #534 of 550*    3.8%      1
 </pre>
 
-<details><summary>math · #524 of 540 · 3.8% of its score</summary>
+<details><summary>math · #534 of 550 · 3.8% of its score</summary>
 
 Beats [Flan-T5 Large](flan-t5-large.md), [OPT-66B](opt-66b.md), [Flan-T5 Base](flan-t5-base.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -53,7 +53,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2204.06745v1">PROST (harness, micro accuracy)</a>      27.0%  ▃······●···▅ beats 3/5    very hard · avg 35%    1.2%  blunt · too hard for it
 <a href="https://arxiv.org/html/2204.06745v1">ANLI Round 1 (prompted)</a>              32.6%  ●··▂·······▂ beats 1/5    hard · avg 46%         1.2%  sharp · too hard for it · noisy
 <a href="https://aclanthology.org/2023.acl-long.830.pdf">StrategyQA</a>                           46.1%  ●········▁▃▁ beats 4/9    hard · avg 62%         1.1%  too hard for it · noisy
-<a href="https://arxiv.org/html/2204.06745v1">ANLI Round 2 (prompted)</a>              30.8%  ●█·███·····█ beats 0/5    very hard · avg 43%    1.0%  too hard for it · noisy
+<a href="https://arxiv.org/html/2204.06745v1">ANLI Round 2 (prompted)</a>              30.8%  ●█·███·····█ beats 0/5    very hard · avg 43%    1.1%  too hard for it · noisy
 <a href="https://arxiv.org/html/2204.06745v1">SuperGLUE WSC (prompted)</a>             40.4%  ●··········▄ beats 0/5    hard · avg 62%         0.9%  blunt · too hard for it
 <a href="https://aclanthology.org/2023.findings-acl.666.pdf">LMentry accuracy (zero-shot)</a>         25.7%  ▂●·▄▄█▂·▂··▂ beats 2/14   medium · avg 65%       0.9%  blunt · at its level
 <a href="https://aclanthology.org/2023.acl-long.830.pdf">AQuA-RAT</a>                             13.8%  ●·····▁·▁··▁ beats 5/9    medium · avg 54%       0.0%  sharp · too hard for it · noisy

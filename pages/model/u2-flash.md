@@ -6,7 +6,7 @@
 
 Unisound · released 2026-09 · proprietary
 
-**score 74.7** ±2.2 · #39 of 983 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 74.6** ±2.4 · #38 of 984 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,8 +25,8 @@ math                        not ranked yet       —      2
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://maas.unisound.com/models/u2-flash">SWE-bench Pro (split unspecified)…</a>   61.6%  ▁·▁▁▁▁▁▄●▁▁▁ beats 49/64  very hard · avg 4.0%       —  not counted yet: no other model in the …
-<a href="https://maas.unisound.com/models/u2-flash">DeepSWE v1.1 (resolved) (maker)</a>      64.6%  ▂····▃▁▁▄●▆█ beats 13/36                             —  not counted yet: no other model in the …
+<a href="https://maas.unisound.com/models/u2-flash">SWE-bench Pro (split unspecified)…</a>   61.6%  ▁·▁▁▁▁▁▄●▁▁▁ beats 49/65  very hard · avg 3.9%       —  not counted yet: no other model in the …
+<a href="https://maas.unisound.com/models/u2-flash">DeepSWE v1.1 (resolved) (maker)</a>      64.6%  ▁····▂▁▁▅●▅█ beats 15/42                             —  not counted yet: no other model in the …
 <a href="https://maas.unisound.com/models/u2-flash">Terminal-Bench 3.0 (maker)</a>           24.3%  █·█··██···●█ beats 4/5                               —  not counted yet: no other model in the …
 </pre>
 
@@ -34,13 +34,13 @@ test                                result  vs the others in its run  difficulty
 
 <details><summary>coding · #43 of 496 · 98% of its score</summary>
 
-Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Qwen3.8-Omni-Flash](qwen3-8-omni-flash.md) here, though they rank lower overall.
+Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Grok 4.7](grok-4-7.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1606.0  ▁▂▃▂▅█▄▇●▅▂▂ beats 104/145  avg 995                  98%  sharp
-<a href="https://maas.unisound.com/models/u2-flash">SWE-bench Pro (split unspecified)…</a>   61.6%  ▁·▁▁▁▁▁▄●▁▁▁ beats 49/64    very hard · avg 4.0%       —  not counted yet: no other model in the …
-<a href="https://maas.unisound.com/models/u2-flash">DeepSWE v1.1 (resolved) (maker)</a>      64.6%  ▂····▃▁▁▄●▆█ beats 13/36                               —  not counted yet: no other model in the …
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1606.0  ▁▂▃▂▅█▄▇●▅▂▂ beats 104/145  avg 1004                 98%  sharp
+<a href="https://maas.unisound.com/models/u2-flash">SWE-bench Pro (split unspecified)…</a>   61.6%  ▁·▁▁▁▁▁▄●▁▁▁ beats 49/65    very hard · avg 3.9%       —  not counted yet: no other model in the …
+<a href="https://maas.unisound.com/models/u2-flash">DeepSWE v1.1 (resolved) (maker)</a>      64.6%  ▁····▂▁▁▅●▅█ beats 15/42                               —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -59,7 +59,7 @@ test                        result  vs the others in its run  difficulty        
 
 <pre>
 test                  result  vs the others in its run    difficulty      counts  why
-<a href="https://maas.unisound.com/models/u2-flash">GPQA Diamond (maker)</a>   92.4%  ▁▁▁▁▂▃▅▆▇▇●▂ beats 306/336  hard · avg 39%       —  not counted yet: no other model in the …
+<a href="https://maas.unisound.com/models/u2-flash">GPQA Diamond (maker)</a>   92.4%  ▁▁▁▁▂▃▅▆▇█●▂ beats 310/346  hard · avg 39%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -72,7 +72,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             2% ▇
-weighted average                        = 74.7
+weighted average                        = 74.6
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

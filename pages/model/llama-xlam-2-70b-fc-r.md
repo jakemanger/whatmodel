@@ -6,7 +6,7 @@
 
 Salesforce · released 2025-03 · 70.55B params · cc-by-nc-4.0
 
-**score 65.4** ±3.6 · #153 of 983 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 65.4** ±3.6 · #151 of 984 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▃▆█▄●▅▃▃▂▁   #162 of 363*     94%      2
+agent tasks  ▁▁▂▆█▄●▅▃▃▂▁   #162 of 363*     94%      2
 </pre>
 
 <details><summary>agent tasks · #162 of 363 · 94% of its score</summary>
@@ -26,7 +26,7 @@ Beats [watt-tool-70B](watt-tool-70b.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [x
 <pre>
 test                             result  vs the others in its run    difficulty        counts  why
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>   53.1%  ▁▁▁▂██▅▅●▂▂▂ beats 60/77    hard · avg 32%       67%  at its level
-<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                           78.5%  ▁▁▁▁▁▃▅█▅▄▁● beats 114/114  medium · avg 51%     27%  blunt · at its level
+<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                           78.5%  ▁▁▁▁▁▃▅█▅▄▁● beats 114/114  medium · avg 52%     27%  blunt · at its level
 </pre>
 
 </details>

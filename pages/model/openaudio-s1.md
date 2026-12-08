@@ -25,8 +25,8 @@ Trails [dots.tts SOAR 2B](dots-tts-soar.md), [Qwen-Audio-3.0-TTS-Plus](qwen-audi
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2603.08823v2">Seed-TTS test-en · Whisper large-…</a>    1.1%  ▁···▂▂▂▂█▆▄● beats 34/35  avg 3.6%       44%  blunt · small run
-<a href="https://arxiv.org/html/2603.08823v2">Seed-TTS test-zh · Paraformer CER…</a>    0.5%  ▁·▂▁▁▁▂▃▅█·● beats 29/30  avg 2.1%       34%  blunt · small run
+<a href="https://arxiv.org/html/2603.08823v2">Seed-TTS test-en · Whisper large-…</a>    1.1%  ▁···▂▂▂▂█▇▄● beats 35/36  avg 3.6%       44%  blunt · small run
+<a href="https://arxiv.org/html/2603.08823v2">Seed-TTS test-zh · Paraformer CER…</a>    0.5%  ▁·▂▁▁▁▂▃▅█▁● beats 30/31  avg 2.1%       34%  blunt · small run
 </pre>
 
 </details>

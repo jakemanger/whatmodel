@@ -6,7 +6,7 @@
 
 Amazon · released 2024-12 · closed weights
 
-**score 50.2** ±1.1 · #368 of 746 · from 17 benchmark results across 6 sources
+**score 50.1** ±1.1 · #375 of 751 · from 17 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,28 +16,28 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▃▆●▄▅▆▃▃▃▁    #231 of 322     15%      4
-coding              ▁▁▁▃▅▆●▇▆▃▃▁   #278 of 478*     29%      2
+agent tasks         ▁▁▂▆●▄▅▆▃▃▃▁    #235 of 326     15%      4
+coding              ▁▁▁▃▅▆●▇▆▃▃▁   #282 of 482*     29%      2
 chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄   #249 of 410*     11%      1
 math                ●··········█       #2 of 2*     12%      2
-vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #138 of 157     16%      3
+vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #138 of 157     17%      3
 </pre>
 
-<details><summary>agent tasks · #231 of 322 · 15% of its score</summary>
+<details><summary>agent tasks · #235 of 326 · 15% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>      25.0%  ▁▁▁▂●█▅▅▆▂▂▂ beats 14/77   hard · avg 32%      5.4%  at its level
-<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                              60.8%  ▁▁▁▁▁▃▅█●▄▁▁ beats 83/114  medium · avg 51%    4.5%  blunt · at its level · several runs
+<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                              60.8%  ▁▁▁▁▁▃▅█●▄▁▁ beats 83/114  medium · avg 52%    4.5%  blunt · at its level · several runs
 <a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v1.csv">Galileo Agent Leaderboard v1 (too…</a>   86.8%  ▃▃▃▃▆▅●▅█▂▅▂ beats 17/31   easy · avg 78%      2.6%  typical
 <a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v2.csv">Galileo Agent Leaderboard v2 (act…</a>   29.0%  ▅▃·▃●▅▅█▃█▅▅ beats 4/19    hard · avg 27%      2.2%  at its level
 </pre>
 
 </details>
 
-<details><summary>coding · #278 of 478 · 29% of its score</summary>
+<details><summary>coding · #282 of 482 · 29% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [Phi-3 Medium 128K Instruct](phi-3-medium-128k-instruct.md), [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank lower overall.
 
@@ -65,20 +65,20 @@ test            result  vs the others in its run    difficulty  counts  why
 <pre>
 test               result  vs the others in its run  difficulty           counts  why
 <a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">AIME 2025 (maker)</a>    5.3%  ▁·▁●▁▃▅▇█▆▃▁ beats 4/134  very hard · avg 13%    7.3%  sharp · small run
-<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">MATH-500 (maker)</a>    76.6%  ▁▃▂▃●▇▅▇█▄▂▁ beats 20/85  easy · avg 80%         4.5%  small run
+<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">MATH-500 (maker)</a>    76.6%  ▁▃▂▃●▇▅▇█▄▂▁ beats 20/85  easy · avg 80%         4.6%  small run
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #138 of 157 · 16% of its score</summary>
+<details><summary>vision &amp; documents · #138 of 157 · 17% of its score</summary>
 
 Trails [Qwen2-VL 7B Instruct](qwen2-vl-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [InternVL2-26B](internvl2-26b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1019.2  ▁▁▂●▂▂▃▅▅▆██ beats 14/156  avg 1067            7.6%  blunt
-<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">CharXiv (reasoning questions) (ma…</a>   40.6%  ▂▄▃●▅▅▅▅▅█▆▂ beats 19/105  medium · avg 39%    4.4%  at its level · small run
-<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">CharXiv descriptive questions (ma…</a>   70.5%  ▂▄▄●▇▄██▇▃▂▂ beats 13/61   easy · avg 73%      4.2%  at its level · small run
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1019.2  ▁▁▂●▂▂▃▅▅▆██ beats 14/156  avg 1067            7.9%  blunt
+<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">CharXiv (reasoning questions) (ma…</a>   40.6%  ▂▄▃●▅▅▅▅▅█▆▂ beats 19/105  medium · avg 40%    4.4%  at its level · small run
+<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">CharXiv descriptive questions (ma…</a>   70.5%  ▂▄▄●▇▄██▇▃▂▂ beats 13/61   easy · avg 73%      4.3%  at its level · small run
 </pre>
 
 </details>
@@ -87,8 +87,8 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">GPQA Diamond (maker)</a>                 50.0%  ▁▁▁▁▂▃●▆▇▇█▂ beats 87/336   hard · avg 47%          10%  sharp · at its level · small run
-<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">MMLU (maker)</a>                         85.9%  ▁▁▁▁▁▂▂▅██●▄ beats 192/215  easy · avg 82%         6.0%  small run
+<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">GPQA Diamond (maker)</a>                 50.0%  ▁▁▁▁▂▃●▆▇██▂ beats 87/346   hard · avg 47%          10%  sharp · at its level · small run
+<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">MMLU (maker)</a>                         85.9%  ▁▁▁▁▁▂▂▅██●▄ beats 192/215  easy · avg 82%         6.1%  small run
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   98.2%  ▁▁▂▃▄▄█▆▃●▂▁ beats 124/140  very easy · avg 94%    0.8%  blunt · maxed out · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   94.9%  ▁▂▁▂▅█▂▃▃●▁▁ beats 93/100   very easy · avg 90%    0.0%  blunt
 </pre>
@@ -108,7 +108,7 @@ source                                    results  share of the score
 <a name="galileo-agent-leaderboard"></a><a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v1.csv">Galileo Agent Leaderboard</a>                       2    5% ▇
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard</a>               2    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 50.2
+weighted average                                   = 50.1
 </pre>
 
 <sub>Licences: Aider code editing benchmark runs ([Apache-2.0](../../licenses/aider-polyglot-runs-Apache-2.0.txt)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Berkeley Function Calling Leaderboard result archive ([Apache-2.0](../../licenses/bfcl-result-archive-v4-Apache-2.0.txt)) · Galileo Agent Leaderboard ([Apache-2.0](../../licenses/galileo-agent-leaderboard-Apache-2.0.txt)) · Vectara hallucination leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

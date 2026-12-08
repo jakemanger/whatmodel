@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-07 · 8.4B params · apache-2.0
 
-**score 43.6** ±2.4 · #518 of 746 · from 10 benchmark results across 1 source
+**score 43.6** ±2.4 · #523 of 751 · from 10 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -29,7 +29,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2508.21376v2#A8.T9">AHELM AIR-Bench Foundation music …</a>   72.4%  ▃█▃▅▃·▃·▃▅●▃ beats 12/13  medium · avg 57%       4.3%  blunt · at its level
 <a href="https://arxiv.org/html/2508.21376v2#A8.T8">AHELM VoxCeleb2 same-speaker dete…</a>   24.0%  ●·▂·▂█▂▄▄··▄ beats 0/13   very hard · avg 54%    3.5%  sharp · too hard for it · noisy
 <a href="https://arxiv.org/html/2508.21376v2#A8.T11">AHELM MELD audio emotion classifi…</a>   26.0%  ●··▃▃▃·▃▅▅█▅ beats 0/13   medium · avg 40%       3.3%  blunt · at its level
-<a href="https://arxiv.org/html/2508.21376v2#A8.T15">AHELM FLEURS 7-language transcrip…</a>  224.0%  ●▂···▂▆▂█▂·▂ beats 1/13   avg 82%                2.2%  blunt · noisy
+<a href="https://arxiv.org/html/2508.21376v2#A8.T15">AHELM FLEURS 7-language transcrip…</a>  224.0%  ●▂···▂▆▂█▂·▂ beats 1/13   avg 81%                2.2%  blunt · noisy
 <a href="https://arxiv.org/html/2508.21376v2#A8.T15">AHELM Multilingual LibriSpeech 7-…</a>   33.7%  ▂▂●··▂▂·▂▂█▆ beats 2/13   avg 13%                0.5%  blunt · noisy
 <a href="https://arxiv.org/html/2508.21376v2#A8.T8">AHELM VocalSound human-sound reco…</a>   79.9%  ██▄▄·█·●·█▄▄ beats 9/13   easy · avg 67%         0.0%  blunt · at its level · noisy
 </pre>

@@ -6,7 +6,7 @@
 
 Google · released 2025-08 · 0.27B params · gemma
 
-**score 16.2** ±3.5 · #723 of 746 · from 5 benchmark results across 3 sources
+**score 16.2** ±3.5 · #728 of 751 · from 5 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://ai.google.dev/gemma/docs/core/model_card_3">IFEval (aggregation unspecified) …</a>   51.2%  ▁▂●▂▂▄▆██▅▂▁ beats 11/145  very easy · avg 88%     44%  at its level
+<a href="https://ai.google.dev/gemma/docs/core/model_card_3">IFEval (aggregation unspecified) …</a>   51.2%  ▁▂●▂▂▄▆██▅▂▁ beats 11/146  very easy · avg 88%     44%  at its level
 </pre>
 
 </details>
