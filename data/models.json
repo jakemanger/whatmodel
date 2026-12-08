@@ -88826,5 +88826,74 @@
     "local": null,
     "model_repo": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image",
     "identity_note": "MiniMax announcement (2026-11-11): 'Today, we're releasing MiniMax H3-Image, an open-weight image generation model built on H3.' Open weights at MiniMaxAI/MiniMax-H3-Image (pinned 5f90473; repository created 2026-11-03, weights committed 2026-11-10) under the MiniMax-H3-Image Community License Agreement, a custom licence, not an OSI licence. Also served on MiniMax's API as MiniMax-H3-Image and MiniMax-H3-Image-Highspeed; MiniMax prices it per token, not per image, so no price is recorded. No run command is listed yet. Distinct from the MiniMax H3 video model. Arena lists it as 'MiniMax H3-Image' on its text-to-image and image-edit boards."
+  },
+  {
+    "id": "gpt-6-2-astra",
+    "name": "GPT-6.2 Astra",
+    "provider": "OpenAI",
+    "category": "llm",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+      "provider": "OpenAI",
+      "price_in": 8,
+      "price_out": 40,
+      "price_source": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+      "price_note": "Observed 2026-12-08. USD per million tokens, Standard, prompts up to 272K input tokens; longer prompts 2x input and 1.5x output. Cached input, fast and regional premiums excluded."
+    },
+    "local": null,
+    "source": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+    "identity_note": "Official API model gpt-6.2-astra (page observed 2026-12-08); OpenAI's announcement https://openai.com/index/introducing-gpt-6-2-astra-sol says both models are available starting that day. Distinct from GPT-6.1 and GPT-6 models. Arena evaluation uses max reasoning.",
+    "context_k": 1050,
+    "context_source": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+    "context_note": "Official 1,050,000-token total window; maximum input 922,000 and maximum output 128,000. Observed 2026-12-08.",
+    "released": "2026-11",
+    "released_source": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
+  },
+  {
+    "id": "gpt-6-2-sol",
+    "name": "GPT-6.2 Sol",
+    "provider": "OpenAI",
+    "category": "llm",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+      "provider": "OpenAI",
+      "price_in": 2,
+      "price_out": 10,
+      "price_source": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+      "price_note": "Observed 2026-12-08. USD per million tokens, Standard, prompts up to 272K input tokens; longer prompts 2x input and 1.5x output. Cached input, fast and regional premiums excluded."
+    },
+    "local": null,
+    "source": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+    "identity_note": "Official API model gpt-6.2-sol (page observed 2026-12-08); OpenAI's announcement https://openai.com/index/introducing-gpt-6-2-astra-sol says both models are available starting that day. Distinct from GPT-6.1 and GPT-6 models. Arena evaluation uses max reasoning.",
+    "context_k": 1050,
+    "context_source": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+    "context_note": "Official 1,050,000-token total window; maximum input 922,000 and maximum output 128,000. Observed 2026-12-08.",
+    "released": "2026-11",
+    "released_source": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
+  },
+  {
+    "id": "gemini-4-neon",
+    "name": "Gemini 4 Neon",
+    "provider": "Google",
+    "category": "llm",
+    "released": "2026-11",
+    "released_source": "https://ai.google.dev/gemini-api/docs/changelog",
+    "source": "https://ai.google.dev/gemini-api/docs/changelog",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://ai.google.dev/gemini-api/docs/models/gemini-4-neon",
+      "provider": "Google",
+      "price_in": 3,
+      "price_out": 15,
+      "price_source": "https://ai.google.dev/gemini-api/docs/pricing",
+      "price_note": "USD per 1M tokens, Gemini API Standard paid tier for gemini-4-neon (output includes thinking tokens); no context-length tiers listed. Cached input and batch prices excluded. Google official pricing page, observed 2026-12-08."
+    },
+    "local": null,
+    "identity_note": "Gemini API changelog, November 18, 2026: 'Gemini 4 Neon (gemini-4-neon)' reached GA, available on the paid tier at $3.00 per 1M input tokens and $15.00 per 1M output tokens. Model code gemini-4-neon. Distinct from Gemini 4 Carbon and Gemini 4 Hydrogen. Arena lists it as 'Gemini 4 Neon (High)' on text and '(xHigh)' on web development and agent."
   }
 ]
