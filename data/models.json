@@ -57695,7 +57695,19 @@
     "params_b": 0.0076,
     "params_note": "7.62M as stated on the card (acoustic 3.69M + vocoder 3.93M).",
     "model_repo": "https://huggingface.co/cloud0day3/antalia-mini",
-    "local": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "fp32 (antalia-mini 1.0.0)",
+          "gb": 0.0305,
+          "gb_estimated": true,
+          "cmd": "pip install antalia-mini==1.0.0 && antalia-mini \"Merhaba, size nasıl yardımcı olabilirim?\" -o merhaba.wav",
+          "source": "https://huggingface.co/cloud0day3/antalia-mini/blob/1e8166a7436f3e11f7f03b339258ec30f366db60/README.md#quickstart",
+          "gb_source": "https://huggingface.co/api/models/cloud0day3/antalia-mini/revision/1e8166a7436f3e11f7f03b339258ec30f366db60?blobs=true",
+          "note": "Official antalia-mini package (PyPI, PatientDesk AI), CLI from the card: 'Command line: antalia-mini \"Merhaba, size nasıl yardımcı olabilirim?\" -o merhaba.wav'. Platform: 'uses a CUDA GPU if there is one, else the CPU'; 'Apple Silicon: the CPU is the default; the GPU is an option' (device=\"mps\"). No RAM requirement stated: gb is the fp32 weight files (acoustic.safetensors 14.76 MB + vocoder.safetensors 15.74 MB; card: 'downloads the weights (~31 MB) once'). Pinned to 1.0.0, the version the catalogued card describes."
+        }
+      ]
+    },
     "identity_note": "Patientdesk.ai's Antalia-2 Mini Turkish TTS (7.62M parameters: 3.69M acoustic + 3.93M vocoder; cloud0day3/antalia-mini, pinned 1e8166a, Apache-2.0; card version 1.0.0, pip package antalia-mini). The re-run table on its own card is by its makers (by: lab).",
     "identity_evidence": [
       {
@@ -57718,7 +57730,20 @@
     "params_b": 0.305,
     "params_note": "305M as printed in both tables.",
     "model_repo": "https://huggingface.co/cloud0day3/antalia-1",
-    "local": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "fp32 (+ BigVGAN v2 vocoder)",
+          "gb": 1.67,
+          "gb_estimated": true,
+          "cmd": "git clone https://github.com/0daycloud/antalia && cd antalia && git checkout 44965f1a7070ec574d5e8f0a04e11ed08401003f && pip install -e . && git clone https://github.com/NVIDIA/BigVGAN /opt/bigvgan && git -C /opt/bigvgan checkout 7d2b454564a6c7d014227f635b7423881f14bdac && patch -d /opt/bigvgan -p4 < scripts/patches/bigvgan-huggingface-hub-1.patch && export PYTHONPATH=/opt/bigvgan && python scripts/synthesize-crossflow.py --checkpoint cloud0day3/antalia-1 --vocoder nvidia/bigvgan_v2_24khz_100band_256x --speaker voicedata-candidate-b --prosody -1.2398956 1.1943912 -2.1267404 -0.9549347 0.9637866 0.5145879 --text-guidance 4.0 --sway -0.8 --steps 32 --mel-clamp 5.0 --min-seconds-per-char 0.085 --chunk-chars 120 --text \"Merhaba, randevunuzu yarın saat on dört otuz için yeniden planladım.\" --output merhaba.wav",
+          "platform": "nvidia",
+          "source": "https://huggingface.co/cloud0day3/antalia-1/blob/eaec2aad2da8c0db5fc359734470874dae82c603/README.md#quick-start",
+          "gb_source": "https://huggingface.co/api/models/cloud0day3/antalia-1/revision/eaec2aad2da8c0db5fc359734470874dae82c603?blobs=true",
+          "note": "Card Quick start joined into one line (the card's 'uv sync  # or: pip install -e .' uses the pip form so the later 'python' runs in the same environment; repo pinned to 0daycloud/antalia@44965f1, its main when checked). Card: 'Python 3.12; a CUDA GPU is recommended, CPU works slowly'; the script's --device defaults to cuda (pass --device cpu for CPU). Writing to /opt/bigvgan may need sudo. No memory requirement stated: gb is the weight files (model.safetensors 1.218 GB fp32 + bigvgan_generator.pt 0.450 GB from nvidia/bigvgan_v2_24khz_100band_256x@c329ede, which the loader downloads). Card command is single-seed; best-of-8 selection needs --seed-candidates 8 and scripts/select-best-of-n.py. Note the card's recipe table lists 'rescale 0.5' but the card's command has no --guidance-rescale flag; copied as given."
+        }
+      ]
+    },
     "identity_note": "Patientdesk.ai's Antalia 1 open-weights Turkish TTS (305M; cloud0day3/antalia-1, pinned eaec2aa, card licence openrail). EMA's card footnote: '\"Antalia 1\" by Sezgin Saygili, Emre Kaplaner, Oncel Ozgul and Fikri San Koktas (Patientdesk.ai): huggingface.co/cloud0day3/antalia-1. Three of its takes failed inside its own code and count as silence.' The Antalia re-run uses the release recipe (inference-recipe.json) per harness/systems/run_antalia.py.",
     "identity_evidence": [
       {
@@ -78200,7 +78225,53 @@
       "url": "https://developers.reflection.ai/models",
       "provider": "Reflection"
     },
-    "local": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "ud-q2_k_xl",
+          "gb": 186.9,
+          "cmd": "llama-server -hf unsloth/Beam-1.0-501B-A23B-GGUF:UD-Q2_K_XL",
+          "source": "https://huggingface.co/unsloth/Beam-1.0-501B-A23B-GGUF/tree/4cc80272381734e2b16b34c1af3362c7268a0ebc",
+          "size_source": "https://huggingface.co/api/models/unsloth/Beam-1.0-501B-A23B-GGUF/revision/4cc80272381734e2b16b34c1af3362c7268a0ebc?blobs=true",
+          "note": "Unsloth Dynamic GGUF, base_model reflection/Beam-1.0-501B-A23B, uploaded 2026-10-16 (launch day, same day as the official 'Beam is available' commit 0664107; official safetensors unchanged from 0664107 to c44fcf3). Tag resolves via HF manifest to UD-Q2_K_XL/...-00001-of-00005.gguf; 5 files, 186.88 GB. Unsloth card gives no CLI command (points to Unsloth Desktop); command in catalogue -hf form."
+        },
+        {
+          "quant": "ud-q4_k_xl",
+          "gb": 306.5,
+          "cmd": "llama-server -hf unsloth/Beam-1.0-501B-A23B-GGUF:UD-Q4_K_XL",
+          "source": "https://huggingface.co/unsloth/Beam-1.0-501B-A23B-GGUF/tree/4cc80272381734e2b16b34c1af3362c7268a0ebc",
+          "size_source": "https://huggingface.co/api/models/unsloth/Beam-1.0-501B-A23B-GGUF/revision/4cc80272381734e2b16b34c1af3362c7268a0ebc?blobs=true",
+          "note": "Same repo; UD-Q4_K_XL/...-00001-of-00008.gguf, 8 files, 306.53 GB. (bartowski/Beam-1.0-501B-A23B-GGUF@5e3b714 also exists, card command `llama-server -hf bartowski/Beam-1.0-501B-A23B-GGUF:Q4_K_M`, 314.53 GB, if a bartowski option is preferred.)"
+        },
+        {
+          "quant": "nvfp4",
+          "gb": 293.6,
+          "cmd": "VLLM_ENGINE_READY_TIMEOUT_S=3600 vllm serve reflection/Beam-1.0-501B-A23B-NVFP4 --kv-cache-dtype fp8 --tensor-parallel-size 4 --reasoning-parser beam --enable-auto-tool-choice --tool-call-parser beam",
+          "platform": "nvidia",
+          "source": "https://huggingface.co/reflection/Beam-1.0-501B-A23B-NVFP4/tree/bf06a4cef0664104f4dec6b2dd6777c5ff8be2d8",
+          "size_source": "https://huggingface.co/api/models/reflection/Beam-1.0-501B-A23B-NVFP4/revision/bf06a4cef0664104f4dec6b2dd6777c5ff8be2d8?blobs=true",
+          "note": "Reflection's own NVFP4 release (card: 'This release includes the instruction-tuned model in BF16, FP8, and NVFP4 numerics'). The official cards carry no serve command; command is the vLLM recipe's default (8x B300 TP4, NVFP4) at https://recipes.vllm.ai/reflection/Beam-1.0-501B-A23B.md, export inlined; needs vLLM >= 0.33.0 or vllm/vllm-openai:reflection-project-iris. 53 safetensors, 293.63 GB."
+        },
+        {
+          "quant": "fp8",
+          "gb": 503.3,
+          "cmd": "VLLM_ENGINE_READY_TIMEOUT_S=3600 vllm serve reflection/Beam-1.0-501B-A23B-FP8 --kv-cache-dtype fp8 --moe-backend triton --tensor-parallel-size 8 --reasoning-parser beam --enable-auto-tool-choice --tool-call-parser beam",
+          "platform": "nvidia",
+          "source": "https://huggingface.co/reflection/Beam-1.0-501B-A23B-FP8/tree/a94a81409022ec1bc1e3f5c85adc3eee61ba7867",
+          "size_source": "https://huggingface.co/api/models/reflection/Beam-1.0-501B-A23B-FP8/revision/a94a81409022ec1bc1e3f5c85adc3eee61ba7867?blobs=true",
+          "note": "Reflection's own FP8 release. Command from the vLLM recipe, variant fp8 on 8x H200 (https://recipes.vllm.ai/reflection/Beam-1.0-501B-A23B.md?variant=fp8&hardware=h200), export inlined. 188 safetensors, 503.29 GB."
+        },
+        {
+          "quant": "bf16",
+          "gb": 1002.7,
+          "cmd": "VLLM_ENGINE_READY_TIMEOUT_S=3600 vllm serve reflection/Beam-1.0-501B-A23B --kv-cache-dtype auto --tensor-parallel-size 8 --reasoning-parser beam --enable-auto-tool-choice --tool-call-parser beam",
+          "platform": "nvidia",
+          "source": "https://huggingface.co/reflection/Beam-1.0-501B-A23B/tree/c44fcf32af1019a6d7761d9bf3488dfec85d0b82",
+          "size_source": "https://huggingface.co/api/models/reflection/Beam-1.0-501B-A23B/revision/c44fcf32af1019a6d7761d9bf3488dfec85d0b82?blobs=true",
+          "note": "Official BF16 checkpoint (the precision the catalogue's lab results use). Command from the vLLM recipe, variant bf16 on 8x B300 (https://recipes.vllm.ai/reflection/Beam-1.0-501B-A23B.md?variant=bf16&hardware=b300), export inlined. 188 safetensors, 1,002.67 GB. Repo head c44fcf3 vs catalogue card pin 78f8f65: only eval/README/technical-report commits."
+        }
+      ]
+    },
     "model_repo": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
     "source": "https://huggingface.co/reflection/Beam-1.0-501B-A23B/blob/78f8f654d40a40919b8e9954b40dd879ecb9a692/README.md",
     "released_source": "https://huggingface.co/reflection/Beam-1.0-501B-A23B/blob/78f8f654d40a40919b8e9954b40dd879ecb9a692/README.md",
@@ -78227,7 +78298,36 @@
       "price_source": "https://api-docs.deepseek.com/quick_start/pricing",
       "price_note": "USD per 1M tokens, off-peak uncached input/output. Peak rates are $0.30/$1.20, 01:00–04:00 and 06:00–10:00 UTC weekdays excluding Chinese public holidays. Cached input excluded. API deepseek-flash serves the 1017 checkpoint; old Flash aliases also route here. Observed 2026-10-21."
     },
-    "local": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "ud-q2_k_xl",
+          "gb": 335.8,
+          "cmd": "llama-server -hf unsloth/DeepSeek-V4.1-Flash-1017-GGUF:UD-Q2_K_XL",
+          "source": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF/tree/dfcee0ec8d6b874c6663eca0fc55d90ab32534c8",
+          "size_source": "https://huggingface.co/api/models/unsloth/DeepSeek-V4.1-Flash-1017-GGUF/revision/dfcee0ec8d6b874c6663eca0fc55d90ab32534c8?blobs=true",
+          "split": true,
+          "note": "Last shard holds the engram n-gram table (IQ4_NL by default). Unsloth guide builds ggml-org/llama.cpp master; card also mentions their llama.cpp PR."
+        },
+        {
+          "quant": "ud-q4_k_xl",
+          "gb": 501.7,
+          "cmd": "llama-server -hf unsloth/DeepSeek-V4.1-Flash-1017-GGUF:UD-Q4_K_XL",
+          "source": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF/tree/dfcee0ec8d6b874c6663eca0fc55d90ab32534c8",
+          "size_source": "https://huggingface.co/api/models/unsloth/DeepSeek-V4.1-Flash-1017-GGUF/revision/dfcee0ec8d6b874c6663eca0fc55d90ab32534c8?blobs=true",
+          "split": true
+        },
+        {
+          "quant": "fp8 + fp4 experts",
+          "gb": 510.3,
+          "cmd": "VLLM_ENGINE_READY_TIMEOUT_S=3600 VLLM_USE_RUST_FRONTEND=1 vllm serve deepseek-ai/DeepSeek-V4.1-Flash-1017 --tokenizer-mode deepseek_v41 --tensor-parallel-size 2 --attention-config '{\"backend\":\"FLASHINFER_MLA_SPARSE_DSV41\",\"indexer_kv_dtype\":\"mxfp4\",\"indexer_sparse_logits\":true}' --kv-cache-dtype fp8 --max-num-seqs 128 --engram-config '{\"cpu_offload\":true}' --tool-call-parser deepseek_v41 --enable-auto-tool-choice --reasoning-parser deepseek_v41 --mm-encoder-tp-mode data",
+          "platform": "nvidia",
+          "source": "https://recipes.vllm.ai/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+          "size_source": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1017/revision/08c8657f02291e11b6f6b63e0e16014f8e748518?blobs=true",
+          "note": "vLLM recipe for this exact repo (recipe page not versioned; the official card only points to its inference/ reference implementation). config.json quantization_config: fp8 (block 32, ue8m0) with expert_dtype fp4. Repo weights unchanged since release commit 1bae0e1; head 08c8657 only adds a chat template."
+        }
+      ]
+    },
     "model_repo": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
     "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/1bae0e1088993b9b82de08f59de5be5a34e42170/README.md",
     "released_source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/1bae0e1088993b9b82de08f59de5be5a34e42170/README.md",
@@ -78363,7 +78463,38 @@
       "url": "https://bfl.ai",
       "provider": "Black Forest Labs"
     },
-    "local": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "bf16 (diffusers ModularPipeline, with 9B prompt upsampler)",
+          "gb": 39,
+          "gb_estimated": true,
+          "cmd": "uv run --with 'diffusers>=0.42.1' --with transformers --with accelerate --with torch python -c \"import torch; from diffusers import ModularPipeline; pipe = ModularPipeline.from_pretrained('black-forest-labs/flux-3-image-klein'); pipe.load_components(dtype=torch.bfloat16); pipe.to('cuda'); pipe(prompt='A red fox in a snow-covered forest clearing at golden hour', generator=torch.Generator().manual_seed(0), output='images')[0].save('fox.png')\"",
+          "platform": "nvidia",
+          "source": "https://huggingface.co/docs/diffusers/v0.43.0/en/api/pipelines/flux3",
+          "gb_source": "https://huggingface.co/docs/diffusers/v0.43.0/en/api/pipelines/flux3",
+          "note": "Gated repo: accept the FLUX Kommunity License on black-forest-labs/flux-3-image-klein and log in (hf auth login) first. Command is the diffusers docs' step-distilled example (ModularPipeline.from_pretrained(\"black-forest-labs/flux-3-image-klein\"); load_components(dtype=torch.bfloat16); 16 steps, no CFG) with the docs' fox prompt. Memory: docs 'Memory' section: 'Loading everything in bf16 takes about 39 GB of weights: the transformer is 5.5B parameters, the Qwen3-VL-4B text encoder 4B and the prompt upsampler 9B (about 19 GB on its own)... A pipeline built without the upsampler step loads about 20 GB.' Stated for the base model; the distilled repo has the same components (transformer 11.10 GB, text encoder 8.88 GB at flux-3-image-klein@3373376, upsampler black-forest-labs/flux-3-image-klein-pup@a578995 18.82 GB). Flux3 pipelines are in diffusers 0.42.x/0.43.0 docs; the model card itself is gated and was not readable."
+        },
+        {
+          "quant": "bf16 + Qwen3-VL 4B q4_k_m (sd.cpp)",
+          "gb": 13.93,
+          "gb_estimated": true,
+          "cmd": "sd-cli --diffusion-model models/flux-3-image-klein.safetensors --llm models/Qwen3VL-4B-Instruct-Q4_K_M.gguf --vae models/ae.safetensors -p \"a lovely cat holding a sign says 'flux3.cpp'\" --cfg-scale 1.0 --steps 16 --sampling-method euler --offload-to-cpu -v",
+          "source": "https://github.com/leejet/stable-diffusion.cpp/blob/682da3a5331d58b9b2a42e5374cfef77227441b7/docs/models/flux3.md",
+          "gb_source": "https://huggingface.co/api/models/black-forest-labs/flux-3-image-klein/revision/337337621b8526e120f2275d250242f4a6bedd75?blobs=true",
+          "note": "stable-diffusion.cpp sd-cli, which its README lists with CPU, Metal, CUDA and Vulkan backends (prebuilt binaries on the releases page); download the listed files into models/. Files: flux-3-image-klein.safetensors = the repo's root model.safetensors 11.10 GB (black-forest-labs/flux-3-image-klein@3373376, gated; the sd.cpp doc says 'Use the root model.safetensors for the diffusion model'); Qwen3VL-4B-Instruct-Q4_K_M.gguf 2.50 GB (Qwen/Qwen3-VL-4B-Instruct-GGUF@1cd86af); ae.safetensors 0.34 GB (same FLUX repo; the doc says the ae.safetensors included with FLUX.3 can be used). gb is the sum of these files (no memory figure stated). No prompt upsampler in this path."
+        },
+        {
+          "quant": "gguf-q4_k + Qwen3-VL 4B q4_k_m (sd.cpp)",
+          "gb": 6.35,
+          "gb_estimated": true,
+          "cmd": "sd-cli --diffusion-model models/flux3-image-klein-Q4_K.gguf --llm models/Qwen3VL-4B-Instruct-Q4_K_M.gguf --vae models/ae.safetensors -p \"a lovely cat holding a sign says 'flux3.cpp'\" --cfg-scale 1.0 --steps 16 --sampling-method euler --offload-to-cpu -v",
+          "source": "https://github.com/leejet/stable-diffusion.cpp/blob/682da3a5331d58b9b2a42e5374cfef77227441b7/docs/models/flux3.md",
+          "gb_source": "https://huggingface.co/leejet/flux-3-image-klein-GGUF/tree/57dfa91df2284f4985a4107c399d05d12e0f9b63",
+          "note": "stable-diffusion.cpp sd-cli, which its README lists with CPU, Metal, CUDA and Vulkan backends (prebuilt binaries on the releases page); download the listed files into models/. Files: flux3-image-klein-Q4_K.gguf 3.51 GB (leejet/flux-3-image-klein-GGUF@57dfa91, base_model black-forest-labs/flux-3-image-klein; linked from the sd.cpp doc as the GGUF for FLUX.3 Image Klein); Qwen3VL-4B-Instruct-Q4_K_M.gguf 2.50 GB (Qwen/Qwen3-VL-4B-Instruct-GGUF@1cd86af); ae.safetensors 0.34 GB (black-forest-labs/flux-3-image-klein@3373376, gated). gb is the sum of these files (no memory figure stated). No prompt upsampler in this path."
+        }
+      ]
+    },
     "model_repo": "https://huggingface.co/black-forest-labs/flux-3-image-klein",
     "source": "https://huggingface.co/black-forest-labs/flux-3-image-klein/blob/337337621b8526e120f2275d250242f4a6bedd75/README.md",
     "released_source": "https://huggingface.co/black-forest-labs/flux-3-image-klein/blob/337337621b8526e120f2275d250242f4a6bedd75/README.md",
@@ -78378,7 +78509,29 @@
     "released": "2026-10",
     "open_weights": true,
     "api": null,
-    "local": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "bf16",
+          "gb": 32.44,
+          "gb_estimated": true,
+          "cmd": "pip install git+https://github.com/huggingface/diffusers.git \"transformers>=5.17.0\" accelerate pillow && python -c \"import torch; from diffusers import QwenImage21Pipeline; pipe = QwenImage21Pipeline.from_pretrained('Qwen/Qwen-Image-2.1-Turbo', dtype=torch.bfloat16).to('cuda'); pipe(prompt='A cat holding a sign that says hello world', width=2048, height=2048, use_kv_cache=True, generator=torch.Generator('cpu').manual_seed(42)).images[0].save('t2i.png')\"",
+          "platform": "nvidia",
+          "source": "https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo/blob/fc13ba1986fcb905854dc8de2f52eee395f49b5b/README.md",
+          "gb_source": "https://huggingface.co/api/models/Qwen/Qwen-Image-2.1-Turbo/revision/fc13ba1986fcb905854dc8de2f52eee395f49b5b?blobs=true",
+          "note": "Card Quick Start (install a CUDA PyTorch build; diffusers from source for PR #14950 sampling sigmas; QwenImage21Pipeline, 8-step schedule saved in the checkpoint, CFG 1). Prompt shortened from the card's long poster prompt; 2048x2048 is the card's 1:1 preset. The card states no memory requirement: gb is the weight files' size (text_encoder 17.53 GB + transformer 14.23 GB + vae 0.68 GB)."
+        },
+        {
+          "quant": "gguf-q4_k_m + Qwen3-VL 8B q4_k_m (sd.cpp)",
+          "gb": 9.9,
+          "gb_estimated": true,
+          "cmd": "sd-cli --diffusion-model models/qwen-image-2.1-turbo-Q4_K_M.gguf --vae models/qwen_image_2.1_vae_bf16.safetensors --llm models/Qwen3VL-8B-Instruct-Q4_K_M.gguf -p \"a lovely cat holding a sign says 'qwen2.1.cpp'\" --sigmas qwen-image-2.1-turbo --steps 8 --cfg-scale 1.0 --sampling-method euler --offload-to-cpu -v -o qwen_image_2.1.png",
+          "source": "https://github.com/leejet/stable-diffusion.cpp/blob/682da3a5331d58b9b2a42e5374cfef77227441b7/docs/models/qwen_image_2.1.md",
+          "gb_source": "https://huggingface.co/unsloth/Qwen-Image-2.1-Turbo-GGUF/tree/bd53e520a64472adaff780da0b2f2d7eb1605e30",
+          "note": "stable-diffusion.cpp sd-cli, which its README lists with CPU, Metal, CUDA and Vulkan backends (prebuilt binaries on the releases page); download the listed files into models/. Command is the doc's text-to-image example with the Turbo weights and the doc's Turbo sampling options (--sigmas qwen-image-2.1-turbo --steps 8 --cfg-scale 1.0 --sampling-method euler) in place of --cfg-scale 6.0. Files: qwen-image-2.1-turbo-Q4_K_M.gguf 4.20 GB (unsloth/Qwen-Image-2.1-Turbo-GGUF@bd53e52, base_model Qwen/Qwen-Image-2.1-Turbo); Qwen3VL-8B-Instruct-Q4_K_M.gguf 5.03 GB (Qwen/Qwen3-VL-8B-Instruct-GGUF@f982a07); qwen_image_2.1_vae_bf16.safetensors 0.68 GB (Comfy-Org/Qwen-Image-2.1@aacf31a, the VAE the doc names). gb is the sum of these files (no memory figure stated)."
+        }
+      ]
+    },
     "model_repo": "https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo",
     "source": "https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo/blob/fc13ba1986fcb905854dc8de2f52eee395f49b5b/README.md",
     "released_source": "https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo/blob/fc13ba1986fcb905854dc8de2f52eee395f49b5b/README.md",
@@ -78396,7 +78549,55 @@
       "url": "https://platform.mosi.cn",
       "provider": "OpenMOSS"
     },
-    "local": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "bf16 (diffusers)",
+          "gb": 27.2,
+          "gb_estimated": true,
+          "cmd": "pip install \"diffusers>=0.38\" \"transformers>=5.3\" \"accelerate>=1.10\" \"safetensors>=0.6\" \"Pillow>=10\" && python -c \"import torch; from diffusers import DiffusionPipeline; pipe = DiffusionPipeline.from_pretrained('OpenMOSS-Team/MOSS-Image-SFT', custom_pipeline='pipeline_moss_image', trust_remote_code=True, torch_dtype={'default': torch.bfloat16, 'vae': torch.float32}); pipe.scheduler = type(pipe.scheduler).from_config(pipe.scheduler.config); pipe.to('cuda'); pipe('A cat holding a sign that says hello world', height=1024, width=1024, num_inference_steps=50, guidance_scale=3.0, uncond_skip_layers=[22], generator=torch.Generator('cpu').manual_seed(42)).images[0].save('out.png')\"",
+          "platform": "nvidia",
+          "source": "https://huggingface.co/OpenMOSS-Team/MOSS-Image-SFT/blob/f972bd4b4b9e3852133cc5da954d87bc32cd8fb9/README.md",
+          "gb_source": "https://huggingface.co/api/models/OpenMOSS-Team/MOSS-Image-SFT/revision/f972bd4b4b9e3852133cc5da954d87bc32cd8fb9?blobs=true",
+          "note": "Card Quick start ('Use Python 3.10 or later and an NVIDIA GPU with CUDA support. Install a PyTorch 2.9 or later build'); prompt shortened. GPU-resident mode; the card states no memory figure, so gb is the weight files' size (text_encoder 16.79 GB + transformer 10.16 GB + vae 0.25 GB)."
+        },
+        {
+          "quant": "bf16 (low-memory mode: DiT in CPU RAM)",
+          "gb": 4.13,
+          "gb_estimated": true,
+          "needs": [
+            {
+              "vram_gb": 4.13,
+              "ram_gb": 15.03
+            }
+          ],
+          "cmd": "git clone https://github.com/OpenMOSS/MOSS-Image.git && cd MOSS-Image && git checkout a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484 && python -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt && pip install -e '.[ui]' && python gradio_app.py --profile minimal --model OpenMOSS-Team/MOSS-Image-SFT",
+          "platform": "nvidia",
+          "source": "https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/README.md#memory-and-performance",
+          "gb_source": "https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/README.md#memory-and-performance",
+          "note": "Official repo Gradio app, 'minimal' profile (Low memory mode: 'Keep DiT weights in CPU RAM; load text encoder/VAE weights from disk as needed'). README measured peak for one 1024x1024 image, 50 steps: 'PyTorch GPU memory allocated / reserved 3.65 / 3.85 GiB', 'Task system RAM, including file cache 14.00 GiB' (3.85 GiB = 4.13 GB, 14 GiB = 15.03 GB). README's example uses --model OpenMOSS-Team/MOSS-Image-Base; SFT has the same architecture and the app takes any HF model id via --model. Web UI at http://127.0.0.1:7860. Keep model files on an SSD."
+        },
+        {
+          "quant": "fp16 DiT + bf16 text encoder (MPS)",
+          "gb": 32,
+          "gb_estimated": true,
+          "cmd": "git clone https://github.com/OpenMOSS/MOSS-Image.git && cd MOSS-Image && git checkout a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484 && MOSS_PYTHON=python3.12 bash scripts/setup-mac.sh && .venv/bin/hf download OpenMOSS-Team/MOSS-Image-SFT --local-dir models/MOSS-Image-SFT && bash scripts/gradio-mac.sh",
+          "platform": "mac",
+          "source": "https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/docs/macos.md",
+          "gb_source": "https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/docs/macos.md",
+          "note": "Official experimental Apple-silicon (PyTorch MPS) path. 'Recorded real-weight validation is on an M1 Max / 32 GB unified-memory Mac, with SFT. Other chips, lower-memory systems ... need testing.' The 32 GB is the validated machine, not a measured peak (the doc says the records are 'not ... peak-memory measurements'); encoder (~17 GB) and DiT (~10 GB) are staged so only one is resident. Open http://127.0.0.1:7860; start with 512x512, 10 steps."
+        },
+        {
+          "quant": "gguf-q4_k + Qwen3.5 9B q4_k_m (sd.cpp)",
+          "gb": 9.36,
+          "gb_estimated": true,
+          "cmd": "sd-cli --diffusion-model models/MOSS-Image-SFT-Q4_K.gguf --llm models/Qwen3.5-9B-Q4_K_M.gguf --vae models/flux2-vae.safetensors --tokenizer models/tokenizer.json -p \"a lovely cat holding a sign says 'moss-image.cpp'\" --cfg-scale 3.0 -H 1024 -W 1024 --offload-to-cpu -v",
+          "source": "https://github.com/leejet/stable-diffusion.cpp/blob/682da3a5331d58b9b2a42e5374cfef77227441b7/docs/models/moss_image.md",
+          "gb_source": "https://huggingface.co/leejet/MOSS-Image-SFT-GGUF/tree/2df0cb525ccf55467c6f8a9ee52fa8310db23b34",
+          "note": "stable-diffusion.cpp sd-cli, which its README lists with CPU, Metal, CUDA and Vulkan backends (prebuilt binaries on the releases page); download the listed files into models/. Doc's MOSS-Image SFT example with the doc-linked SFT GGUF in place of the int8 safetensors. Files: MOSS-Image-SFT-Q4_K.gguf 3.33 GB (leejet/MOSS-Image-SFT-GGUF@2df0cb5, base_model OpenMOSS-Team/MOSS-Image-SFT); Qwen3.5-9B-Q4_K_M.gguf 5.68 GB (unsloth/Qwen3.5-9B-GGUF@3885219, the doc's text encoder link); flux2-vae.safetensors 0.34 GB (Comfy-Org/MOSS-Image@2929efe, the doc's VAE link); tokenizer.json 0.02 GB (OpenMOSS-Team/MOSS-Image-SFT@f972bd4 tokenizer/, required via --tokenizer). gb is the sum of these files (no memory figure stated)."
+        }
+      ]
+    },
     "model_repo": "https://huggingface.co/OpenMOSS-Team/MOSS-Image-SFT",
     "source": "https://huggingface.co/OpenMOSS-Team/MOSS-Image-SFT/blob/f972bd4b4b9e3852133cc5da954d87bc32cd8fb9/README.md",
     "released_source": "https://huggingface.co/OpenMOSS-Team/MOSS-Image-SFT/blob/f972bd4b4b9e3852133cc5da954d87bc32cd8fb9/README.md",
@@ -78468,7 +78669,19 @@
     "released": "2026-10",
     "open_weights": true,
     "api": null,
-    "local": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "cactus-4bit (.cact, 2-4 bit)",
+          "gb": 0.0169,
+          "gb_estimated": true,
+          "cmd": "pip install -U cactus-compute && python -c \"import cactus; print(cactus.transcribe('clip.wav')['text'])\"",
+          "source": "https://huggingface.co/Cactus-Compute/whistle/blob/88cb00eeb8928ddbcd410b491584f938ba030b07/README.md",
+          "gb_source": "https://huggingface.co/api/models/Cactus-Compute/whistle/revision/88cb00eeb8928ddbcd410b491584f938ba030b07?blobs=true",
+          "note": "Card 'Get started' (cactus-compute 4.3.1 on PyPI when checked): 'Use a 16 kHz WAV file... The package downloads and caches the engine and weights on first use.' CPU engine (earlier card: 'runs on the same CPU engine as Needle ... with no dependencies and no GPU'; precision 'Whistle 2 to 4 bit'). No RAM requirement stated: gb is the size of whistle.cact (16,919,407 bytes; card: 'A 16.9 MB speech model')."
+        }
+      ]
+    },
     "model_repo": "https://huggingface.co/Cactus-Compute/whistle",
     "source": "https://huggingface.co/Cactus-Compute/whistle/blob/741118687e1f008f06d1351a402a731274789790/README.md",
     "released_source": "https://huggingface.co/Cactus-Compute/whistle/blob/741118687e1f008f06d1351a402a731274789790/README.md",
@@ -78634,7 +78847,28 @@
       "url": "https://platform.kimi.ai/",
       "provider": "Moonshot AI"
     },
-    "local": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "mxfp4",
+          "gb": 1561.3,
+          "cmd": "VLLM_ENGINE_READY_TIMEOUT_S=3600 vllm serve moonshotai/Kimi-K3.1-Pro --trust-remote-code --override-generation-config '{\"temperature\":1.0,\"top_p\":0.95}' --tensor-parallel-size 8 --load-format fastsafetensors --max-num-seqs 128 --no-enable-flashinfer-autotune --enable-auto-tool-choice --tool-call-parser kimi_k3 --reasoning-parser kimi_k3",
+          "platform": "nvidia",
+          "source": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/tree/80aff651e9b2d2f5b9f70f92a0a7a77054418e16",
+          "size_source": "https://huggingface.co/api/models/moonshotai/Kimi-K3.1-Pro/revision/80aff651e9b2d2f5b9f70f92a0a7a77054418e16?blobs=true",
+          "note": "Official card section 4 points to the vLLM recipe https://recipes.vllm.ai/moonshotai/Kimi-K3.1-Pro; command is its single-node 8x B300 TP8 configuration (https://recipes.vllm.ai/moonshotai/Kimi-K3.1-Pro.md?hardware=b300&strategy=single_node_tp), export inlined. Needs vLLM >= 0.35.0 nightly or vllm/vllm-openai:kimi-k31. Weights as released (MXFP4 experts, safetensors U8 packed + BF16); 96 safetensors, 1,561.29 GB. Repo head 80aff65 differs from the catalogue's d9e99b0 only in encoding_k3.py (blob listing compared)."
+        },
+        {
+          "quant": "nvfp4",
+          "gb": 1605.1,
+          "cmd": "vllm serve nvidia/Kimi-K3.1-Pro-NVFP4 --port 8000 --tensor-parallel-size 8 --max-model-len 1048576 --max-num-seqs 256 --load-format fastsafetensors --trust-remote-code --reasoning-parser kimi_k3 --enable-auto-tool-choice --tool-call-parser kimi_k3",
+          "platform": "nvidia",
+          "source": "https://huggingface.co/nvidia/Kimi-K3.1-Pro-NVFP4/tree/3af0462972c9cc07e5ba6e0867b44f961ce95e9b",
+          "size_source": "https://huggingface.co/api/models/nvidia/Kimi-K3.1-Pro-NVFP4/revision/3af0462972c9cc07e5ba6e0867b44f961ce95e9b?blobs=true",
+          "note": "NVIDIA Model Optimizer export (base_model moonshotai/Kimi-K3.1-Pro): routed experts converted MXFP4 to NVFP4, shared experts and KDA attention MXFP8, MLA BF16. Command verbatim from the card's Usage (vLLM, docker vllm/vllm-openai:kimi-k31-cu134); card states Blackwell only. 96 safetensors, 1,605.13 GB (larger than the official MXFP4 release). Card also gives: sglang serve --model-path nvidia/Kimi-K3.1-Pro-NVFP4 --tp 8 --trust-remote-code --max-running-requests 256 --reasoning-parser kimi_k3 --tool-call-parser kimi_k3."
+        }
+      ]
+    },
     "context_k": 1048.576,
     "context_source": "https://platform.kimi.ai/docs/pricing/chat",
     "context_note": "Official pricing documentation: all K3 series models support 1,048,576 tokens. Observed 2026-10-29.",
@@ -78680,7 +78914,50 @@
     "source": "https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md",
     "open_weights": true,
     "api": null,
-    "local": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "nvfp4",
+          "gb": 22.9,
+          "cmd": "ollama run flint:40b-a2b",
+          "source": "https://ollama.com/library/flint/tags",
+          "size_source": "https://registry.ollama.ai/v2/library/flint/manifests/40b-a2b",
+          "note": "Ollama default tag (= latest, 40b); config file_type NVFP4, model_type 39.8B. Library page links RecursiveSI/flint and was published ~1 month ago, before flint-v1.1 (created 2026-12-02)."
+        },
+        {
+          "quant": "q4_k_m",
+          "gb": 23.4,
+          "cmd": "llama-server -hf ggml-org/Flint-GGUF:Q4_K_M",
+          "source": "https://huggingface.co/ggml-org/Flint-GGUF/tree/b6763353f6f47bb4ae94f9f57d2d36906d2e4543",
+          "size_source": "https://huggingface.co/api/models/ggml-org/Flint-GGUF/revision/b6763353f6f47bb4ae94f9f57d2d36906d2e4543?blobs=true",
+          "note": "ggml-org card: 'llama serve -hf ggml-org/Flint-GGUF'; requires llama.cpp with Flint support (ggml-org/llama.cpp#30928). Last update 2026-11-12, before v1.1."
+        },
+        {
+          "quant": "q8_0",
+          "gb": 42.4,
+          "cmd": "llama-server -hf ggml-org/Flint-GGUF:Q8_0",
+          "source": "https://huggingface.co/ggml-org/Flint-GGUF/tree/b6763353f6f47bb4ae94f9f57d2d36906d2e4543",
+          "size_source": "https://huggingface.co/api/models/ggml-org/Flint-GGUF/revision/b6763353f6f47bb4ae94f9f57d2d36906d2e4543?blobs=true"
+        },
+        {
+          "quant": "q4_1",
+          "gb": 26,
+          "cmd": "llama-server -hf RecursiveSI/flint-int4-gguf:Q4_1",
+          "source": "https://huggingface.co/RecursiveSI/flint-int4-gguf/tree/9c47151036bc2c34331142dda04488bceab2bc9f",
+          "size_source": "https://huggingface.co/api/models/RecursiveSI/flint-int4-gguf/revision/9c47151036bc2c34331142dda04488bceab2bc9f?blobs=true",
+          "note": "Recursive's own Q4_1 GGUF of Flint ('Flint INT4 GGUF', created 2026-10-21 with the release). Card targets Apple Silicon (Metal, >=48 GB unified memory) and uses hf download + llama-server -m; -hf form resolves to the same single file."
+        },
+        {
+          "quant": "bf16",
+          "gb": 79.6,
+          "cmd": "hf download RecursiveSI/flint --local-dir flint && cd flint && docker build -t flint-sglang sglang && docker run -d --name flint --gpus '\"device=0\"' --ipc=host -p 127.0.0.1:30000:30000 -v \"$PWD:/model\" -e MODEL=/model flint-sglang bash /model/sglang/serve_b300.sh",
+          "platform": "nvidia",
+          "source": "https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md",
+          "size_source": "https://huggingface.co/api/models/RecursiveSI/flint/revision/2a247be0c0aec895ccb0ac7ca92229ec6df37288?blobs=true",
+          "note": "Official card 'Getting started': one B300 or H200 per replica with the SGLang kit in sglang/ (use serve_h200.sh on H200)."
+        }
+      ]
+    },
     "model_repo": "https://huggingface.co/RecursiveSI/flint",
     "license": "apache-2.0",
     "license_source": "https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/LICENSE",
@@ -78761,7 +79038,49 @@
     "source": "https://huggingface.co/LiquidAI/LFM3-VL-2B/blob/ba44bd51db20a2753f28c273a1571ccaa210d954/README.md",
     "open_weights": true,
     "api": null,
-    "local": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "q4_k_m",
+          "gb": 1.48,
+          "cmd": "ollama run lfm3-vl:2b",
+          "source": "https://ollama.com/library/lfm3-vl/tags",
+          "size_source": "https://registry.ollama.ai/v2/library/lfm3-vl/manifests/2b",
+          "note": "Ollama default tag (= 2b-q4_K_M, not the separate 2b-qad-q4_0 tag). Official GGUF card: 'ollama run lfm3-vl, for macOS: image input. Requires Ollama v0.40.12 or newer'."
+        },
+        {
+          "quant": "q8_0",
+          "gb": 2.23,
+          "cmd": "ollama run lfm3-vl:2b-q8_0",
+          "source": "https://ollama.com/library/lfm3-vl/tags",
+          "size_source": "https://registry.ollama.ai/v2/library/lfm3-vl/manifests/2b-q8_0"
+        },
+        {
+          "quant": "q4_k_m",
+          "gb": 1.3,
+          "cmd": "llama-server -hf LiquidAI/LFM3-VL-2B-GGUF:Q4_K_M",
+          "source": "https://huggingface.co/LiquidAI/LFM3-VL-2B-GGUF/tree/1add221a5ea6c047fcf1eaaf2d247939d7cf8849",
+          "size_source": "https://huggingface.co/api/models/LiquidAI/LFM3-VL-2B-GGUF/revision/1add221a5ea6c047fcf1eaaf2d247939d7cf8849?blobs=true",
+          "note": "Official GGUF repo; card asks for llama.cpp b11960+. Q4_K_M is a plain conversion; the card's own example tag Q4_0 resolves to the QAD-trained LFM3-VL-2B-QAD-Q4_0.gguf, which is not listed here."
+        },
+        {
+          "quant": "q8_0",
+          "gb": 2.05,
+          "cmd": "llama-server -hf LiquidAI/LFM3-VL-2B-GGUF:Q8_0",
+          "source": "https://huggingface.co/LiquidAI/LFM3-VL-2B-GGUF/tree/1add221a5ea6c047fcf1eaaf2d247939d7cf8849",
+          "size_source": "https://huggingface.co/api/models/LiquidAI/LFM3-VL-2B-GGUF/revision/1add221a5ea6c047fcf1eaaf2d247939d7cf8849?blobs=true"
+        },
+        {
+          "quant": "mlx-8bit",
+          "gb": 2.22,
+          "cmd": "pip install -U \"mlx-vlm>=0.7.11\" && python -m mlx_vlm.generate --model LiquidAI/LFM3-VL-2B-MLX-8bit --image /path/to/image.jpg --prompt \"Describe this image.\" --max-tokens 16384",
+          "platform": "mac",
+          "source": "https://huggingface.co/LiquidAI/LFM3-VL-2B-MLX-8bit/tree/6990b981e8235d1a41a3aa3c50b3402631659abb",
+          "size_source": "https://huggingface.co/api/models/LiquidAI/LFM3-VL-2B-MLX-8bit/revision/6990b981e8235d1a41a3aa3c50b3402631659abb?blobs=true",
+          "note": "Official 8-bit affine MLX (not QAD). The official MLX-4bit is QAD-trained, so it is not listed."
+        }
+      ]
+    },
     "model_repo": "https://huggingface.co/LiquidAI/LFM3-VL-2B",
     "license": "lfm1.0",
     "params_b": 1.92,
@@ -78781,7 +79100,35 @@
     "source": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/dddfee4bb43519a92761fbc5cefe3f0d3ff4aded/README.md",
     "open_weights": true,
     "api": null,
-    "local": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "q4_k_m",
+          "gb": 358,
+          "cmd": "llama-server -hf bartowski/Ling-3.1-flash-1019-GGUF:Q4_K_M",
+          "source": "https://huggingface.co/bartowski/Ling-3.1-flash-1019-GGUF/tree/bd3b910caa2b39f7e4d4f9c5bb973ba30630482d",
+          "size_source": "https://huggingface.co/api/models/bartowski/Ling-3.1-flash-1019-GGUF/revision/bd3b910caa2b39f7e4d4f9c5bb973ba30630482d?blobs=true",
+          "note": "Command verbatim from the bartowski card ('How to run'). base_model inclusionAI/Ling-3.1-flash-1019 (the exact -1019 checkpoint); quantised 2026-10-28 with llama.cpp b11913, after the official weights' last upload (dddfee4, 2026-10-27; later official commits are README only). Q4_K_M is 10 split files in folder Ling-3.1-flash-1019-Q4_K_M/ (HF manifest resolves the tag), 357.97 GB; MTP layers included (card: add --spec-type draft-mtp)."
+        },
+        {
+          "quant": "iq2_xxs",
+          "gb": 170.8,
+          "cmd": "llama-server -hf bartowski/Ling-3.1-flash-1019-GGUF:IQ2_XXS",
+          "source": "https://huggingface.co/bartowski/Ling-3.1-flash-1019-GGUF/tree/bd3b910caa2b39f7e4d4f9c5bb973ba30630482d",
+          "size_source": "https://huggingface.co/api/models/bartowski/Ling-3.1-flash-1019-GGUF/revision/bd3b910caa2b39f7e4d4f9c5bb973ba30630482d?blobs=true",
+          "note": "Same repo; IQ2_XXS tag resolves via the HF manifest to Ling-3.1-flash-1019-IQ2_XXS/...-00001-of-00005.gguf; 5 files, 170.79 GB."
+        },
+        {
+          "quant": "fp8",
+          "gb": 573.8,
+          "cmd": "vllm serve inclusionAI/Ling-3.1-flash-1019 --trust-remote-code --served-model-name auto --tensor-parallel-size 8 --gpu-memory-utilization 0.85 --enable-prefix-caching --enable-expert-parallel --mamba-cache-mode align --enable-auto-tool-choice --tool-call-parser ling3 --reasoning-parser ling3 --speculative-config '{\"method\":\"mtp\",\"num_speculative_tokens\":3}'",
+          "platform": "nvidia",
+          "source": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/tree/2109a6863fb14361eecc346ef98b3db88b8cdaee",
+          "size_source": "https://huggingface.co/api/models/inclusionAI/Ling-3.1-flash-1019/revision/2109a6863fb14361eecc346ef98b3db88b8cdaee?blobs=true",
+          "note": "Official card (README @2109a68) vLLM 'Server' command with \"$MODEL_PATH\" set to this repo and the --port \"$PORT\" placeholder dropped (vLLM default port). Card's environment: vLLM built from the 'vllm' branch (git clone -b vllm https://github.com/vllm-project/vllm.git; VLLM_USE_PRECOMPILED=1 uv pip install --editable .). Weights are FP8 (safetensors metadata F8_E4M3 570.6B, BF16 1.5B); 54 safetensors, 573.78 GB. The card's SGLang command names inclusionAI/Ling-3.1-flash (the undated checkpoint), so it was not used."
+        }
+      ]
+    },
     "model_repo": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019",
     "license": "mit",
     "params_b": 560,
@@ -88341,7 +88688,37 @@
       "url": "https://tinker-docs.thinkingmachines.ai/tinker/models/models_and_pricing/",
       "provider": "Thinking Machines (Tinker)"
     },
-    "local": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "ud-q2_k_xl",
+          "gb": 205.6,
+          "cmd": "llama-server -hf unsloth/Inkling-2-Small-GGUF:UD-Q2_K_XL",
+          "source": "https://huggingface.co/unsloth/Inkling-2-Small-GGUF/tree/42593c63926d23380ea03d643ab2cde742427608",
+          "size_source": "https://huggingface.co/api/models/unsloth/Inkling-2-Small-GGUF/revision/42593c63926d23380ea03d643ab2cde742427608?blobs=true",
+          "split": true,
+          "note": "Unsloth card: runs on llama.cpp master with Inkling 2 support (ggml-org/llama.cpp#32217)."
+        },
+        {
+          "quant": "ud-q4_k_xl",
+          "gb": 354.8,
+          "cmd": "llama-server -hf unsloth/Inkling-2-Small-GGUF:UD-Q4_K_XL",
+          "source": "https://huggingface.co/unsloth/Inkling-2-Small-GGUF/tree/42593c63926d23380ea03d643ab2cde742427608",
+          "size_source": "https://huggingface.co/api/models/unsloth/Inkling-2-Small-GGUF/revision/42593c63926d23380ea03d643ab2cde742427608?blobs=true",
+          "split": true,
+          "note": "Unsloth card: keeps the original NVFP4 experts with per-expert scales, so needs a llama.cpp build with ggml-org/llama.cpp#32657 (or Unsloth's prebuilt b12540-mix-c4017f9+); older builds stop with 'wrong number of tensors'."
+        },
+        {
+          "quant": "nvfp4",
+          "gb": 393.5,
+          "cmd": "vllm serve thinkingmachines/Inkling-2-Small --tensor-parallel-size 4 --max-model-len 131072 --max-num-seqs 256 --enable-batch-sharded-sampling --reasoning-parser inkling --speculative-config '{\"method\":\"dspark\",\"num_speculative_tokens\":7,\"draft_sample_method\":\"probabilistic\"}'",
+          "platform": "nvidia",
+          "source": "https://recipes.vllm.ai/thinkingmachines/Inkling-2-Small",
+          "size_source": "https://huggingface.co/api/models/thinkingmachines/Inkling-2-Small/revision/885d78bfca61a7e9a498e33cfa7ad35850533b8c?blobs=true",
+          "note": "Main NVFP4 checkpoint; card (https://huggingface.co/thinkingmachines/Inkling-2-Small/blob/885d78bfca61a7e9a498e33cfa7ad35850533b8c/README.md) links this vLLM recipe and says it needs >=500 GB aggregated VRAM (2x B300 or 4x H200). Weights unchanged since upload 78cb6c0; catalogue pin 8361e7a has the same weights. gb includes mtp.safetensors (3.42 GB). Recipe page is not versioned."
+        }
+      ]
+    },
     "model_repo": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
     "identity_note": "New, distinct second-generation model, not a revision of inkling-small (266B-A12B, open weights, July 2026). Announced 2026-11-05 ('Today we are introducing our second model generation with Inkling 2 Small'); 594B total / 17B active MoE with image input. Weights published 2026-11-12: Thinking Machines' post carries a 'Nov 12, 2026 Update' saying the weights are available on Hugging Face, at thinkingmachines/Inkling-2-Small (pinned 8361e7a; repository created 2026-11-04 as a placeholder, model uploaded 2026-11-12), Apache-2.0 per the card's front matter, not gated. Also served for inference and fine-tuning on Tinker. No local run command is listed yet. List price not recorded: only the Tinker docs page states it.",
     "identity_sources": [
@@ -88817,9 +89194,48 @@
       "url": "https://platform.minimax.io/",
       "provider": "MiniMax"
     },
-    "local": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "bf16 (vLLM-Omni)",
+          "gb": 153,
+          "gb_estimated": true,
+          "cmd": "uv venv --python 3.12 --seed && source .venv/bin/activate && uv pip install vllm==0.33.0 --torch-backend=cu130 && git clone https://github.com/vllm-project/vllm-omni.git && (cd vllm-omni && uv pip install -e .) && vllm serve MiniMaxAI/MiniMax-H3-Image --omni --host 0.0.0.0 --port 8000",
+          "platform": "nvidia",
+          "source": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image/blob/5f90473023975e6271b0ed1dd84c4e88e4bbc6d3/README.md#vllm-omni-deployment",
+          "gb_source": "https://recipes.vllm.ai/MiniMaxAI/MiniMax-H3-Image",
+          "note": "Serve command from the card ('Start the server on one GPU'); install steps from the vLLM recipe the card links (vLLM 0.33.0 + vLLM-Omni from source; or Docker image vllm/vllm-omni:minimax-h3-image). Memory: recipe default variant 'precision bf16, vram_minimum_gb 153: BF16 checkpoint: 66 GB DiT, 67 GB Qwen3-VL text encoder, 2.3 GB FP32 VAE'. The text encoder loads from MiniMaxAI/MiniMax-H3 text_encoder/ per model_index.json. Requests go to /v1/images/generations (num_inference_steps 6, guidance_scale 1). Card also lists AMD MI350X support."
+        },
+        {
+          "quant": "bf16 (vLLM-Omni layerwise offload)",
+          "gb": 16,
+          "gb_estimated": true,
+          "needs": [
+            {
+              "vram_gb": 16,
+              "ram_gb": 133
+            }
+          ],
+          "cmd": "uv venv --python 3.12 --seed && source .venv/bin/activate && uv pip install vllm==0.33.0 --torch-backend=cu130 && git clone https://github.com/vllm-project/vllm-omni.git && (cd vllm-omni && uv pip install -e .) && vllm serve MiniMaxAI/MiniMax-H3-Image --omni --host 0.0.0.0 --port 8000 --num-gpus 1 --usp 1 --text-encoder-tp-size 1 --diffusion-offload-config '{\"mode\":\"layer\",\"components\":[\"dit\",\"text_encoder\"]}'",
+          "platform": "nvidia",
+          "source": "https://recipes.vllm.ai/MiniMaxAI/MiniMax-H3-Image",
+          "gb_source": "https://recipes.vllm.ai/MiniMaxAI/MiniMax-H3-Image",
+          "note": "vLLM recipe 'BF16 + DLO' variant (linked from the official card): 'vram_minimum_gb 16. One GPU with distributed layerwise offload: the DiT and the text encoder stay in pinned host memory (about 124 GiB) and stream one block at a time. 14.7 GiB peak and 8.3 s per 2048² image on one H200.' ram_gb 133 = 124 GiB. Flags are the recipe's extra_args for this variant (for RTX 4090 it also adds --tensor-parallel-size 1)."
+        },
+        {
+          "quant": "bf16 (SGLang)",
+          "gb": 99.9,
+          "gb_estimated": true,
+          "cmd": "hf download MiniMaxAI/MiniMax-H3-Image && hf download MiniMaxAI/MiniMax-H3 --include \"text_encoder/*\" && sglang serve --model-path MiniMaxAI/MiniMax-H3-Image --host 0.0.0.0 --port 30000 --warmup-mode off",
+          "platform": "nvidia",
+          "source": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image/blob/5f90473023975e6271b0ed1dd84c4e88e4bbc6d3/README.md#sglang-deployment",
+          "gb_source": "https://docs.sglang.io/cookbook/diffusion/MiniMax/MiniMax-H3-Image",
+          "note": "Download and serve commands from the card (SGLang, 'Start the server on one GPU'). Memory from the SGLang cookbook the card links: 'Measured peak reserved memory over these workflows was about 93 GiB on one H200' (93 GiB = 99.9 GB; another section gives about 90 GiB). The cookbook recommends 1 GPU for B200/GB200/GB300, component offload on one H100 80 GB, and layerwise offload for 12-48 GB cards (no single memory figure for those). SGLang install not given on the card."
+        }
+      ]
+    },
     "model_repo": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image",
-    "identity_note": "MiniMax announcement (2026-11-11): 'Today, we're releasing MiniMax H3-Image, an open-weight image generation model built on H3.' Open weights at MiniMaxAI/MiniMax-H3-Image (pinned 5f90473; repository created 2026-11-03, weights committed 2026-11-10) under the MiniMax-H3-Image Community License Agreement, a custom licence, not an OSI licence. Also served on MiniMax's API as MiniMax-H3-Image and MiniMax-H3-Image-Highspeed; MiniMax prices it per token, not per image, so no price is recorded. No run command is listed yet. Distinct from the MiniMax H3 video model. Arena lists it as 'MiniMax H3-Image' on its text-to-image and image-edit boards."
+    "identity_note": "MiniMax announcement (2026-11-11): 'Today, we're releasing MiniMax H3-Image, an open-weight image generation model built on H3.' Open weights at MiniMaxAI/MiniMax-H3-Image (pinned 5f90473; repository created 2026-11-03, weights committed 2026-11-10) under the MiniMax-H3-Image Community License Agreement, a custom licence, not an OSI licence. Also served on MiniMax's API as MiniMax-H3-Image and MiniMax-H3-Image-Highspeed; MiniMax prices it per token, not per image, so no price is recorded. The pinned card lists vLLM-Omni and SGLang run commands (recorded as local variants, observed 2026-12-08). Distinct from the MiniMax H3 video model. Arena lists it as 'MiniMax H3-Image' on its text-to-image and image-edit boards."
   },
   {
     "id": "gpt-6-2-astra",
@@ -88944,7 +89360,55 @@
       "price_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
       "price_note": "USD per 1M tokens, qwen4-35b-a3b, International deployment (Singapore), thinking and non-thinking modes, 0<tokens≤1M tier; original list price. Alibaba Cloud official pricing page, observed 2026-12-08."
     },
-    "local": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "q4_k_m",
+          "gb": 37,
+          "cmd": "ollama run qwen4:35b-a3b",
+          "source": "https://ollama.com/library/qwen4/tags",
+          "size_source": "https://registry.ollama.ai/v2/library/qwen4/manifests/35b-a3b",
+          "size_note": "Qwen4 counts 35B parameters (params_b) but its weights also hold a 20B-parameter n-gram (engram) embedding table and a 2B MTP layer (model card: '35B with 3B activated, plus 20B n-gram embedding and 2B MTP'), so the download is larger than 35B parameters at this precision. Ollama's tag also includes the 0.9 GB vision projector."
+        },
+        {
+          "quant": "q4_k_m",
+          "gb": 33.5,
+          "cmd": "llama-server -hf ggml-org/Qwen4-35B-A3B-GGUF:Q4_K_M",
+          "source": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF/tree/a13293c9b6e09d4a3d767b3f5cad8e0b8491eb11",
+          "size_source": "https://huggingface.co/api/models/ggml-org/Qwen4-35B-A3B-GGUF/revision/a13293c9b6e09d4a3d767b3f5cad8e0b8491eb11?blobs=true",
+          "split": true,
+          "size_note": "Qwen4 counts 35B parameters (params_b) but its weights also hold a 20B-parameter n-gram (engram) embedding table and a 2B MTP layer (model card: '35B with 3B activated, plus 20B n-gram embedding and 2B MTP'), so the download is larger than 35B parameters at this precision. ggml-org keeps the n-gram table at IQ4_NL and small non-expert tensors at Q8_0 (card notes); includes the 0.61 GB Q8_0 vision projector llama.cpp fetches."
+        },
+        {
+          "quant": "ud-q2_k_xl",
+          "gb": 28.6,
+          "cmd": "llama-server -hf unsloth/Qwen4-35B-A3B-GGUF:UD-Q2_K_XL",
+          "source": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/252c8a4e6592fd0e6e9a603f0230eb55eddcbe5c",
+          "size_source": "https://huggingface.co/api/models/unsloth/Qwen4-35B-A3B-GGUF/revision/252c8a4e6592fd0e6e9a603f0230eb55eddcbe5c?blobs=true",
+          "split": true,
+          "size_note": "Qwen4 counts 35B parameters (params_b) but its weights also hold a 20B-parameter n-gram (engram) embedding table and a 2B MTP layer (model card: '35B with 3B activated, plus 20B n-gram embedding and 2B MTP'), so the download is larger than 35B parameters at this precision. The second shard (11.5 GB) is the n-gram table at IQ4_NL; includes the 0.9 GB BF16 vision projector."
+        },
+        {
+          "quant": "mlx-4bit",
+          "gb": 32.2,
+          "cmd": "pip install -U git+https://github.com/ml-explore/mlx-lm.git@refs/pull/2140/head && mlx_lm.generate --model mlx-community/Qwen4-35B-A3B-4bit --prompt \"hello\"",
+          "platform": "mac",
+          "source": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit/tree/8f55c0174eea7d6ee46ccaefdc1b59b219800209",
+          "size_source": "https://huggingface.co/api/models/mlx-community/Qwen4-35B-A3B-4bit/revision/8f55c0174eea7d6ee46ccaefdc1b59b219800209?blobs=true",
+          "size_note": "Qwen4 counts 35B parameters (params_b) but its weights also hold a 20B-parameter n-gram (engram) embedding table and a 2B MTP layer (model card: '35B with 3B activated, plus 20B n-gram embedding and 2B MTP'), so the download is larger than 35B parameters at this precision. Text and image conversion; MTP head not included."
+        },
+        {
+          "quant": "fp8",
+          "gb": 60.2,
+          "cmd": "VLLM_USE_RUST_FRONTEND=1 vllm serve Qwen/Qwen4-35B-A3B-FP8 --trust-remote-code --enable-prefix-caching --tensor-parallel-size 1 --max-model-len auto --disable-flashinfer-autotune --kv-cache-dtype nvfp4 --attention-config.indexer_kv_dtype fp8 --enable-auto-tool-choice --tool-call-parser qwen4 --reasoning-parser qwen4 --speculative-config '{\"method\":\"mtp\",\"num_speculative_tokens\":3,\"index_share_for_mtp_iteration\":true}'",
+          "platform": "nvidia",
+          "source": "https://recipes.vllm.ai/Qwen/Qwen4-35B-A3B",
+          "size_source": "https://huggingface.co/api/models/Qwen/Qwen4-35B-A3B-FP8/revision/96ea0a8503cae69ab63ba4710bce595e50d2998e?blobs=true",
+          "size_note": "Qwen4 counts 35B parameters (params_b) but its weights also hold a 20B-parameter n-gram (engram) embedding table and a 2B MTP layer (model card: '35B with 3B activated, plus 20B n-gram embedding and 2B MTP'), so the download is larger than 35B parameters at this precision. Official FP8 copy keeps some tensors (MTP shard, n-gram table shards) at higher precision.",
+          "note": "Command is the default (Hopper/Blackwell) command of the vLLM recipe linked from the official card (https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/c93e56b88723044caa5fb44d752795e41f7a0cc8/README.md, 'Serving Qwen4-35B-A3B'); the recipe page is not versioned. Weights: Qwen/Qwen4-35B-A3B-FP8@96ea0a8 (base_model Qwen/Qwen4-35B-A3B)."
+        }
+      ]
+    },
     "model_repo": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
     "identity_note": "Open-weights Qwen4 model. Model Studio release entry (2026-12-04): 'Qwen4-35B-A3B is the open-source version of the latest flagship Tongyi Qianwen series, released in December 2026.' Weights at Qwen/Qwen4-35B-A3B (pinned e45bb95; FP8 copy Qwen/Qwen4-35B-A3B-FP8 at aeea6b3), Apache-2.0. No local run command verified in this update."
   },
@@ -89038,7 +89502,36 @@
       "price_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.md",
       "price_note": "USD per 1M tokens, amazon.ergo-1.0 via the Global cross-region inference profile (global.amazon.ergo-1.0), Standard tier. US profile $1.10 / $3.30. Cache read $0.03 and cache write $1.25 excluded. AWS official Bedrock model card, observed 2026-12-08."
     },
-    "local": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "mxfp4",
+          "gb": 622,
+          "cmd": "llama-server -hf ggml-org/Ergo-GGUF:MXFP4",
+          "source": "https://huggingface.co/ggml-org/Ergo-GGUF/tree/ca71aedd45c61c8e1348ba5e03140a8a8f882b02",
+          "size_source": "https://huggingface.co/api/models/ggml-org/Ergo-GGUF/revision/ca71aedd45c61c8e1348ba5e03140a8a8f882b02?blobs=true",
+          "note": "ggml-org's automatic conversion (card: 'converted from the MXFP4 release: the routed experts stay MXFP4 and the rest of the tensors are BF16/F32'; convert.log: SRC_REPO=Amazon-FMR/Ergo, snapshot 368c866, whose safetensors are byte-identical to the catalogue's pinned 6c3135e: only README, generation_config and .eval_results changed since the 5700ec7 release commit). Card command is `llama serve -hf ggml-org/Ergo-GGUF`; written here in catalogue form with the only quant tag in the repo (MXFP4, 7 split files, 621.97 GB). Needs a llama.cpp build including PR 33485 (Ergo support)."
+        },
+        {
+          "quant": "mxfp4",
+          "gb": 626.1,
+          "cmd": "VLLM_USE_RUST_FRONTEND=1 vllm serve Amazon-FMR/Ergo --max-model-len 1048576 --override-generation-config '{\"max_new_tokens\": 131072}' --enable-prefix-caching --async-scheduling --enable-expert-parallel --tensor-parallel-size 4",
+          "platform": "nvidia",
+          "source": "https://huggingface.co/Amazon-FMR/Ergo/tree/6c3135eb42c8ef2ae46eb693e1a503f57432ff26",
+          "size_source": "https://huggingface.co/api/models/Amazon-FMR/Ergo/revision/6c3135eb42c8ef2ae46eb693e1a503f57432ff26?blobs=true",
+          "note": "Official card ('Your own hardware') links the vLLM recipe https://recipes.vllm.ai/Amazon-FMR/Ergo (updated 2026-12-03, vllm-project/vllm@4fe6dfb). Command is the recipe's default configuration (4x GB300 NVL4, TEP, MXFP4) rendered with features=none (https://recipes.vllm.ai/Amazon-FMR/Ergo.md?features=none), exports inlined; the default with features adds tool/reasoning parsers and a DSpark draft from the separate Amazon-FMR/Ergo-dspark repo. Needs vLLM nightly or the vllm/vllm-openai:amazon-fmr-ergo image. 65 safetensors, 626.06 GB."
+        },
+        {
+          "quant": "mxfp8",
+          "gb": 1167.2,
+          "cmd": "VLLM_USE_RUST_FRONTEND=1 VLLM_ENGINE_READY_TIMEOUT_S=1800 VLLM_ERGO_SP_FUSED_ALL_GATHER_MIN_ROWS=2048 VLLM_ENABLE_GEMM_RS=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True vllm serve Amazon-FMR/Ergo-mxfp8 --max-model-len 1048576 --override-generation-config '{\"max_new_tokens\": 131072}' --enable-prefix-caching --async-scheduling --enable-expert-parallel --tensor-parallel-size 8 --data-parallel-size 1 --moe-backend deep_gemm_mega_moe --attention-backend FLASHINFER --kv-cache-dtype fp8 --kv-cache-dtype-skip-layers sliding_window --enable-batch-sharded-sampling --max-num-seqs 64 --max-num-batched-tokens 8192 --attention-config '{\"disable_flashinfer_q_quantization\":true,\"use_trtllm_attention\":true,\"flashinfer_balanced_decode\":true,\"flash_attn_balanced_decode\":true}'",
+          "platform": "nvidia",
+          "source": "https://huggingface.co/Amazon-FMR/Ergo-mxfp8/tree/b6194d88041d5270a533cafe46c3855cdc378edb",
+          "size_source": "https://huggingface.co/api/models/Amazon-FMR/Ergo-mxfp8/revision/b6194d88041d5270a533cafe46c3855cdc378edb?blobs=true",
+          "note": "Amazon's own MXFP8 export (listed in the official card's precision table; base_model Amazon-FMR/Ergo-bf16). Command from the vLLM recipe, 8x B300 preset b300_tp8, variant mxfp8, features=none (https://recipes.vllm.ai/Amazon-FMR/Ergo.md?variant=mxfp8&hardware=b300&features=none), exports inlined. 65 safetensors, 1,167.23 GB."
+        }
+      ]
+    },
     "model_repo": "https://huggingface.co/Amazon-FMR/Ergo",
     "identity_note": "Amazon announcement 2026-12-01: 'Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work', released as open weights under the Amazon Ergo Open-Weights License (Hugging Face Amazon-FMR/Ergo, MXFP4, pinned 6c3135e; also Ergo-mxfp8 and Ergo-bf16). Bedrock model id amazon.ergo-1.0, launch date December 1, 2026. Arena entry 'Ergo'. No local run command verified in this update."
   },
@@ -89061,7 +89554,52 @@
     "context_source": "https://thinkingmachines.ai/model-card/inkling-2-mini",
     "context_note": "Model card: 'Inkling 2 Mini supports a context window of up to 1M tokens.' Tinker serves at most 256K. Observed 2026-12-08.",
     "api": null,
-    "local": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "iq4_nl",
+          "gb": 19,
+          "cmd": "ollama run inkling-2-mini:26b-a5b",
+          "source": "https://ollama.com/library/inkling-2-mini/tags",
+          "size_source": "https://registry.ollama.ai/v2/library/inkling-2-mini/manifests/26b-a5b",
+          "note": "Ollama default tag (= 26b-a5b-iq4_NL): IQ4_NL weights 17.63 GB + 0.64 GB vision projector + 0.75 GB DFlash draft. The library page is linked from the official card ('On Apple Silicon: Ollama')."
+        },
+        {
+          "quant": "nvfp4",
+          "gb": 18,
+          "cmd": "llama-server -hf ggml-org/Inkling-2-Mini-GGUF:NVFP4",
+          "source": "https://huggingface.co/ggml-org/Inkling-2-Mini-GGUF/tree/0bdc580634ceac4c4d921f452777bf44228de9af",
+          "size_source": "https://huggingface.co/api/models/ggml-org/Inkling-2-Mini-GGUF/revision/0bdc580634ceac4c4d921f452777bf44228de9af?blobs=true",
+          "note": "Tag from the ggml-org card's command (card: original NVFP4 experts in layers 0-19, everything else Q8_0). Official card links this repo for llama.cpp."
+        },
+        {
+          "quant": "q8_0",
+          "gb": 28.2,
+          "cmd": "llama-server -hf ggml-org/Inkling-2-Mini-GGUF:Q8_0",
+          "source": "https://huggingface.co/ggml-org/Inkling-2-Mini-GGUF/tree/0bdc580634ceac4c4d921f452777bf44228de9af",
+          "size_source": "https://huggingface.co/api/models/ggml-org/Inkling-2-Mini-GGUF/revision/0bdc580634ceac4c4d921f452777bf44228de9af?blobs=true"
+        },
+        {
+          "quant": "mlx-nvfp4",
+          "gb": 17.3,
+          "cmd": "pip install -U git+https://github.com/ml-explore/mlx-lm.git@refs/pull/2086/head && mlx_lm.chat --model mlx-community/Inkling-2-Mini-4bit",
+          "platform": "mac",
+          "source": "https://huggingface.co/mlx-community/Inkling-2-Mini-4bit/tree/9c0e2960609ba7cb40daf92c6f7bf8ed56e1dd62",
+          "size_source": "https://huggingface.co/api/models/mlx-community/Inkling-2-Mini-4bit/revision/9c0e2960609ba7cb40daf92c6f7bf8ed56e1dd62?blobs=true",
+          "note": "Card: routed experts keep the original NVFP4 (layers 0-19) / MXFP8 (layers 20-23) quantization; attention, embeddings and head 4-bit affine; vision tower bf16. Needs the mlx-lm PR branch the card installs (no mlx-lm release on PyPI after 0.32.2 of 2026-10-16). Card shows Python load/generate; mlx_lm.chat is the same package's CLI."
+        },
+        {
+          "quant": "nvfp4 + mxfp8",
+          "gb": 20.2,
+          "cmd": "vllm serve thinkingmachines/Inkling-2-Mini --tensor-parallel-size 1 --reasoning-parser inkling --speculative-config '{\"method\":\"dspark\",\"num_speculative_tokens\":7,\"draft_sample_method\":\"probabilistic\"}'",
+          "platform": "nvidia",
+          "source": "https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini",
+          "size_source": "https://huggingface.co/api/models/thinkingmachines/Inkling-2-Mini/revision/fcd43a4241eb71e9f56f5f4d4bb125438cc613d9?blobs=true",
+          "size_note": "Mixed-precision checkpoint: routed experts NVFP4 in layers 0-19 but MXFP8 in layers 20-23, non-expert weights and vision tower at higher precision, plus the 0.64 GB MTP (DSpark) head file, so it sits just above the usual 4-bit size.",
+          "note": "Official checkpoint ('single checkpoint of about 20GB, in mixed NVFP4 and MXFP8 precisions'); command from the vLLM recipe linked in the official card (https://huggingface.co/thinkingmachines/Inkling-2-Mini/blob/fcd43a4241eb71e9f56f5f4d4bb125438cc613d9/README.md, 'Required software'); the recipe page is not versioned. gb includes mtp.safetensors (0.64 GB)."
+        }
+      ]
+    },
     "model_repo": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
     "identity_note": "Thinking Machines, 'Introducing Inkling 2 Mini', Nov 20, 2026: full weights on Hugging Face (thinkingmachines/Inkling-2-Mini, pinned fcd43a4), Apache-2.0. Smaller sibling of Inkling 2 Small. Tinker lists only prefill/sample training rates ($0.15 / $0.50 per 1M tokens), no serverless inference price, so no API price is recorded. No local run command verified in this update."
   },
