@@ -89740,5 +89740,276 @@
         "reported_label": "doubao-seed-evolving_high (ByteDance)"
       }
     ]
+  },
+  {
+    "id": "nano-banana-3",
+    "name": "Nano Banana 3",
+    "provider": "Google",
+    "category": "image",
+    "released": "2026-12",
+    "released_source": "https://ai.google.dev/gemini-api/docs/changelog",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://aistudio.google.com/docs/models/gemini-nano-banana-3",
+      "provider": "Google",
+      "price": 0.0336,
+      "unit": "image",
+      "price_source": "https://ai.google.dev/gemini-api/docs/pricing",
+      "price_note": "USD per 1K (1024x1024) generated image on the Gemini Developer API Standard paid tier: image output $30.00 per 1M tokens; Google prints '$0.0336 per 1K image' (2K $0.0504, 4K $0.113, 8K $0.3402; Batch $0.0168 per 1K image); 1K images use 1,120 output tokens. Input ($1.50 per 1M text/image/video) and text/thinking output ($7.50 per 1M) are additional; free tier not available. Product: Gemini Developer API. API model: gemini-nano-banana-3. Settings: tier=Standard paid, resolution=1K, batch=no, n=1. Price basis: provider-published per-image equivalent. Currency: USD. Google pricing page (ai.google.dev/gemini-api/docs/pricing now 301-redirects to aistudio.google.com/docs/pricing), observed 2026-12-08."
+    },
+    "local": null,
+    "identity_note": "Google's Gemini Nano Banana 3, API model gemini-nano-banana-3, generally available on the Gemini API on 8 Dec 2026 (paid tier only); successor to gemini-nano-banana-2.1, which remains available. Distinct from nano-banana-2-1, nano-banana-2 and nano-banana-pro.",
+    "identity_evidence": [
+      {
+        "source": "https://ai.google.dev/gemini-api/docs/changelog",
+        "reported_label": "December 8, 2026 - Gemini Nano Banana 3 (gemini-nano-banana-3) generally available; paid tier only; gemini-nano-banana-2.1 remains available",
+        "note": "URL now redirects to aistudio.google.com/docs/changelog; observed 2026-12-08"
+      },
+      {
+        "source": "https://aistudio.google.com/docs/models/gemini-nano-banana-3",
+        "reported_label": "Gemini Nano Banana 3; Stable: gemini-nano-banana-3; Latest update December 2026",
+        "note": "observed 2026-12-08"
+      },
+      {
+        "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "reported_label": "Introducing Nano Banana 3 (Dec 08, 2026)",
+        "note": "observed 2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "happywan",
+    "name": "HappyWan",
+    "provider": "Alibaba",
+    "category": "video",
+    "released": "2026-12",
+    "released_source": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://www.alibabacloud.com/help/en/model-studio/happywan",
+      "provider": "Alibaba Cloud Model Studio",
+      "price": 0.1,
+      "unit": "video-second",
+      "price_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "price_note": "USD per second of video, 720P, International deployment (Singapore) list price. Product: Model Studio HappyWan video generation. API model: happywan (not happywan-prime, $0.14/s at 720P). Settings: resolution=720P. Price basis: published list price; free quota 'None'. Input videos are billed per second too (Singapore input $0.1/s at 720P), so video-to-video/extension costs more. 480P $0.05/s, 1080P $0.2/s. Global deployments (Tokyo/Frankfurt/Virginia/Hong Kong) and China (Beijing) list $0.082513/s at 720P. Currency: USD. Alibaba Cloud Model Studio pricing page (Last Updated Dec 09, 2026) and happywan model page (Last Updated Dec 08, 2026), observed 2026-12-08."
+    },
+    "local": null,
+    "identity_note": "Alibaba's HappyWan, Model Studio model id happywan, listed 2026-12-07 as 'an all-in-one reference video generation model (standard version)': text-to-video, first/last-frame image-to-video, omni-modal reference-to-video and video extension, 480P/720P/1080P, up to 45 seconds. Separate SKU from happywan-prime (fast version). Distinct from wan-3-0 and happyhorse-1-1."
+  },
+  {
+    "id": "happywan-prime",
+    "name": "HappyWan Prime",
+    "provider": "Alibaba",
+    "category": "video",
+    "released": "2026-12",
+    "released_source": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://www.alibabacloud.com/help/en/model-studio/happywan-prime",
+      "provider": "Alibaba Cloud Model Studio",
+      "price": 0.14,
+      "unit": "video-second",
+      "price_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "price_note": "USD per second of generated video, 720P, International deployment (Singapore) list price. Product: Model Studio HappyWan video generation. API model: happywan-prime (not happywan, $0.1/s at 720P). Settings: resolution=720P. Price basis: published list price; free quota 'None'. Input video seconds billed separately at $0.084/s (720P, Singapore). 480P $0.068/s, 1080P $0.28/s. Global and China (Beijing) deployments list $0.127199/s at 720P. Currency: USD. Alibaba Cloud Model Studio pricing page (Last Updated Dec 09, 2026) and happywan-prime model page (Last Updated Dec 08, 2026), observed 2026-12-08."
+    },
+    "local": null,
+    "identity_note": "Alibaba Model Studio model id happywan-prime, listed 2026-12-07: 'happywan-prime is the fast version of the HappyWan all-in-one reference video generation model' with the same capabilities as happywan. Kept separate like wan-3-0-prime."
+  },
+  {
+    "id": "cohere-transcribe-2-0",
+    "name": "Cohere Transcribe 2",
+    "provider": "Cohere",
+    "category": "stt",
+    "released": "2026-12",
+    "released_source": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/blob/48365bd792a8542f8a833ee468c261106a9dc80d/README.md",
+    "open_weights": true,
+    "license": "apache-2.0",
+    "params_b": 2.15,
+    "params_note": "Card: 'open-weight 2B-parameter'; 2.147B from HF safetensors metadata (huggingface.co/api/models/CohereLabs/cohere-transcribe-2.0, sha 48365bd).",
+    "api": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "bf16",
+          "cmd": "pip install \"transformers[torch,audio] @ git+https://github.com/huggingface/transformers\" && python -c 'from transformers import AutoModelForSpeechSeq2Seq, AutoProcessor; model_id = \"CohereLabs/cohere-transcribe-2.0\"; processor = AutoProcessor.from_pretrained(model_id); model = AutoModelForSpeechSeq2Seq.from_pretrained(model_id, device_map=\"auto\"); audio = \"https://huggingface.co/datasets/hf-internal-testing/dummy-audio-samples/resolve/main/fleurs_en_us_test_0346.wav\"; inputs = processor.apply_transcription_request(audio, language=\"en\").to(model.device, dtype=model.dtype); outputs = model.generate(**inputs); print(processor.decode(outputs, skip_special_tokens=True, audio_chunk_index=inputs[\"audio_chunk_index\"])[0])'",
+          "source": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/blob/48365bd792a8542f8a833ee468c261106a9dc80d/README.md",
+          "note": "Card install line and Quick Start Python joined into one command (code unchanged). Model code is on transformers main, hence the git install. device_map=auto: GPU if present. gb: estimate from the safetensors files listed on the repo at this commit (weights only); runtime memory is not stated on the card.",
+          "gb": 4.29,
+          "gb_estimated": true
+        }
+      ]
+    },
+    "model_repo": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+    "identity_note": "Cohere Transcribe 2, model id cohere-transcribe-2.0 (Cohere changelog 'Announcing Cohere Transcribe 2 and Transcribe 2 Nano', technical report dated 2026-12-07); successor to cohere-transcribe-03-2026. 14 languages, word timestamps, Apache 2.0. HF repo created 2026-12-04, made public with card edits through 2026-12-07."
+  },
+  {
+    "id": "cohere-transcribe-2-0-nano",
+    "name": "Cohere Transcribe 2 Nano",
+    "provider": "Cohere",
+    "category": "stt",
+    "released": "2026-12",
+    "released_source": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano/blob/5c711e69110b7a9759876fe2e1ad4d831ab7bdc8/README.md",
+    "open_weights": true,
+    "license": "apache-2.0",
+    "params_b": 0.456,
+    "params_note": "Card: 'open-weight 450M-parameter'; 0.456B from HF safetensors metadata (sha 5c711e6).",
+    "api": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "bf16",
+          "cmd": "pip install \"transformers[torch,audio] @ git+https://github.com/huggingface/transformers\" && python -c 'from transformers import AutoModelForSpeechSeq2Seq, AutoProcessor; model_id = \"CohereLabs/cohere-transcribe-2.0-nano\"; processor = AutoProcessor.from_pretrained(model_id); model = AutoModelForSpeechSeq2Seq.from_pretrained(model_id, device_map=\"auto\"); audio = \"https://huggingface.co/datasets/hf-internal-testing/dummy-audio-samples/resolve/main/fleurs_en_us_test_0346.wav\"; inputs = processor.apply_transcription_request(audio, language=\"en\").to(model.device, dtype=model.dtype); outputs = model.generate(**inputs); print(processor.decode(outputs, skip_special_tokens=True, audio_chunk_index=inputs[\"audio_chunk_index\"])[0])'",
+          "source": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano/blob/5c711e69110b7a9759876fe2e1ad4d831ab7bdc8/README.md",
+          "note": "Card install line and Quick Start Python joined into one command (code unchanged). Model code is on transformers main, hence the git install. device_map=auto: GPU if present. gb: estimate from the safetensors files listed on the repo at this commit (weights only); runtime memory is not stated on the card.",
+          "gb": 0.91,
+          "gb_estimated": true
+        }
+      ]
+    },
+    "model_repo": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+    "identity_note": "Cohere Transcribe 2 Nano, model id cohere-transcribe-2.0-nano, released alongside cohere-transcribe-2.0 (2026-12-07)."
+  },
+  {
+    "id": "ling-3-2-flash",
+    "name": "Ling 3.2 Flash (560B-A25B)",
+    "provider": "inclusionAI (Ant Group)",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://huggingface.co/inclusionAI/Ling-3.2-flash/blob/e3042e5f03c61d012b1574a0956bb03b16f464fc/README.md",
+    "open_weights": true,
+    "license": "mit",
+    "params_b": 560,
+    "active_b": 25,
+    "context_k": 1048.576,
+    "context_source": "https://huggingface.co/inclusionAI/Ling-3.2-flash/blob/e3042e5f03c61d012b1574a0956bb03b16f464fc/README.md",
+    "context_note": "Card: 'supports text, image, and video inputs in a 1M-token context window'; the serving recipes reach 1,048,576 tokens via a YaRN override (factor 4.0, original_max_position_embeddings 262144).",
+    "api": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "fp8",
+          "platform": "nvidia",
+          "cmd": "docker run --rm --gpus all --ipc=host --shm-size 32g -p 30000:30000 lmsysorg/sglang:ling-3.2-flash env SGLANG_ALLOW_OVERWRITE_LONGER_CONTEXT_LEN=1 python3 -m sglang.launch_server --model-path inclusionAI/Ling-3.2-flash --tp 8 --context-length 1048576 --json-model-override-args '{\"text_config\":{\"max_position_embeddings\":1048576,\"rope_parameters\":{\"rope_type\":\"yarn\",\"factor\":4.0,\"original_max_position_embeddings\":262144,\"partial_rotary_factor\":0.5,\"rope_theta\":6000000,\"mscale\":1,\"mscale_all_dim\":0,\"mrope_section\":[8,12,12],\"video_rope\":true}}}' --trust-remote-code --reasoning-parser auto --tool-call-parser auto --host 0.0.0.0 --port 30000",
+          "source": "https://huggingface.co/inclusionAI/Ling-3.2-flash/blob/e3042e5f03c61d012b1574a0956bb03b16f464fc/README.md",
+          "note": "Official card SGLang recipe (1M context, YaRN) on one line; the card’s -e HF_TOKEN line is omitted because the repo is not gated. Card: 8x 141GB-class GPUs (H20-3e/H200) or 4-GPU B300/GB300 nodes. Weights are FP8 (E4M3) with some BF16 modules.",
+          "gb": 574.7,
+          "size_source": "https://huggingface.co/api/models/inclusionAI/Ling-3.2-flash/revision/e3042e5f03c61d012b1574a0956bb03b16f464fc?blobs=true"
+        }
+      ]
+    },
+    "model_repo": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+    "identity_note": "inclusionAI Ling-3.2-flash, native multimodal hybrid-linear MoE, 560B total / 25B active; HF repo created 2026-12-07 (commit e3042e5). Successor to ling-3-1-flash-1019; not an existing catalogue entry."
+  },
+  {
+    "id": "flung-8b",
+    "name": "FLUNG 8B",
+    "provider": "Black Forest Labs",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://huggingface.co/black-forest-labs/flung-8b/blob/38e2406e4850e04e78f2032a7ad4c07e57ce81fe/README.md",
+    "open_weights": true,
+    "license": "cc-by-nc-4.0",
+    "params_b": 9.03,
+    "active_b": 9.03,
+    "params_note": "Card: '7.9B parameter (9.0B including embeddings) language flow transformer'; 9.032B from HF safetensors metadata. Dense.",
+    "api": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "bf16",
+          "platform": "nvidia",
+          "cmd": "pip install torch transformers==4.57.6 && python -c 'import torch; from transformers import AutoModel, AutoTokenizer; repo = \"black-forest-labs/flung-8b\"; tokenizer = AutoTokenizer.from_pretrained(repo, trust_remote_code=True); model = AutoModel.from_pretrained(repo, trust_remote_code=True, dtype=torch.bfloat16).to(\"cuda\").eval(); messages = [{\"role\": \"user\", \"content\": \"A train leaves at 9:40 and arrives at 13:15. How long is the trip in minutes?\"}]; out = model.generate_chat(messages, tokenizer); print(out[\"text\"])'",
+          "source": "https://huggingface.co/black-forest-labs/flung-8b/blob/38e2406e4850e04e78f2032a7ad4c07e57ce81fe/README.md",
+          "note": "Card Usage Python joined into one command (code unchanged; card: requires torch and transformers, tested with 4.57.6). Default sampler: 64 steps per 128-token block, early stop. Non-commercial research licence.",
+          "gb": 18.1,
+          "size_source": "https://huggingface.co/api/models/black-forest-labs/flung-8b/revision/38e2406e4850e04e78f2032a7ad4c07e57ce81fe?blobs=true"
+        }
+      ]
+    },
+    "model_repo": "https://huggingface.co/black-forest-labs/flung-8b",
+    "identity_note": "Black Forest Labs' first language model, a language flow (non-autoregressive) transformer released as a non-commercial research artifact with arXiv:2612.06003 (v1 submitted 3 Dec 2026). HF repo created 2026-12-04. Runs only via transformers with trust_remote_code (generate_chat); no copy-pasteable CLI command on the card, so no local variant recorded."
+  },
+  {
+    "id": "seed-1-8",
+    "name": "Seed 1.8",
+    "provider": "ByteDance Seed",
+    "category": "llm",
+    "released": "2025-12",
+    "released_source": "https://seed.bytedance.com/en/blog/official-release-of-seed1-8-a-generalized-agentic-model",
+    "open_weights": false,
+    "license": "proprietary",
+    "context_k": 256,
+    "context_source": "https://docs.volcengine.com/docs/ark/bytedance-seed-1-8?lang=zh",
+    "context_note": "Volcengine Ark model page for doubao-seed-1-8-251228: context window 256k, max input 224k, max output 64k, max chain-of-thought 32k (page updated 2026.07.22).",
+    "api": {
+      "url": "https://docs.volcengine.com/docs/ark/bytedance-seed-1-8?lang=zh",
+      "provider": "Volcengine Ark",
+      "price_note": "No USD price recorded: Volcengine lists CNY only (not converted); BytePlus ModelArk deactivated seed-1-8-251228 on 2026-11-11."
+    },
+    "identity_note": "ByteDance Seed's Seed1.8 ('Official Release of Seed1.8: A Generalized Agentic Model', dated 2025-12-18), served as Volcengine Ark doubao-seed-1-8-251228 ('豆包大模型1.8', doubao-seed-1.8 version 251228) and BytePlus ModelArk seed-1-8-251228. Epoch label 'seed-1.8_high' = think-high mode. Distinct from doubao-seed-2-0-*, doubao-seed-2-1-*, seed-oss-36b. No USD price recorded: BytePlus deactivated seed-1-8-251228 on 2026-11-11 (replacement seed-2-0-lite-260428); Volcengine lists only CNY prices (0.80 in / 2.00-8.00 out CNY per 1M at 0-32k input).",
+    "identity_evidence": [
+      {
+        "source": "https://seed.bytedance.com/en/blog/official-release-of-seed1-8-a-generalized-agentic-model",
+        "reported_label": "Seed1.8 (Date 2025-12-18)"
+      },
+      {
+        "source": "https://docs.volcengine.com/docs/ark/bytedance-seed-1-8?lang=zh",
+        "reported_label": "doubao-seed-1.8 | 251228; Model ID doubao-seed-1-8-251228"
+      },
+      {
+        "source": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-deprecation-notice",
+        "reported_label": "seed-1-8-251228 (deactivation November 11, 2026; replacement seed-2-0-lite-260428)"
+      },
+      {
+        "source": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf",
+        "reported_label": "Seed1.8 Model Card: Towards Generalized Real-World Agency (arXiv:submit/7089487, 17 Dec 2025)"
+      }
+    ]
+  },
+  {
+    "id": "subq-savant",
+    "name": "SubQ Savant",
+    "provider": "Subquadratic",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://subq.ai/introducing-subq-savant",
+    "open_weights": false,
+    "license": "proprietary",
+    "context_k": 4000,
+    "context_source": "https://subq.ai/introducing-subq-savant",
+    "context_note": "Launch post: '4 million-token context window'.",
+    "api": {
+      "url": "https://subq.ai/introducing-subq-savant",
+      "provider": "Subquadratic",
+      "price_in": 0.1,
+      "price_out": 0.5,
+      "price_source": "https://subq.ai/introducing-subq-savant",
+      "price_note": "USD per 1M tokens, SubQ self-serve pay-as-you-go API list price as printed in the launch post (2 Dec 2026); cached input $0.01 per 1M. API model id not printed. Observed 2026-12-08."
+    },
+    "local": null,
+    "identity_note": "Subquadratic's SubQ Savant, 'a reasoning model built for data-intensive tasks', launched 2 Dec 2026, API only (weights not mentioned). Open weights and parameter count not stated; licence recorded as proprietary because only API access is offered."
+  },
+  {
+    "id": "subq-snap-1-3",
+    "name": "SubQ Snap 1.3",
+    "provider": "Subquadratic",
+    "category": "decision",
+    "released": "2026-12",
+    "released_source": "https://subq.ai/subq-snap-1-3",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://subq.ai/subq-snap-1-3",
+      "provider": "Subquadratic",
+      "price": 0.04,
+      "unit": "1M-input-tokens",
+      "price_source": "https://subq.ai/subq-snap-1-3",
+      "price_note": "USD per 1M text input tokens; 'output is free'; image input $0.08 per 1M tokens. SubQ API list price printed in the release post (7 Dec 2026), observed 2026-12-08. API model id not printed."
+    },
+    "local": null,
+    "identity_note": "SubQ Snap 1.3, Subquadratic's long-context decision model (probabilities over supplied options; per call up to 256 questions, 2,500 options, 16 images), released 7 Dec 2026; successor to Snap 1.2 (11 Nov 2026, not in catalogue). No published score maps to an existing decision benchmark id (Enterprise-16 is HF Decision Index edition 0.3, not 0.4.1; the Artificial Analysis Decision Index figures are excluded)."
   }
 ]

@@ -472401,11 +472401,11 @@
   {
     "model": "inkling-2-mini",
     "bench": "gpqa-diamond",
-    "score": 0.8680555555555556,
+    "score": 0.8693181818181818,
     "source": "https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv",
     "by": "independent",
     "date": "2026-11-20",
-    "note": "Epoch AI internal evaluation; file gpqa_diamond.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'inkling-2-mini_xhigh'; run id BprTp4gfi2vmANoqed5g9C; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.020018371035584865. Date = Epoch 'Release date' column.",
+    "note": "Epoch AI internal evaluation; file gpqa_diamond.csv; snapshot 2026-12-08 (22:10 UTC) SHA256 23ea3b77247a62a5f95b586cc60b2d8468a9a0c41979f53bb98546da8ca9df28; exact model version 'inkling-2-mini_xhigh'; run id bFSuJiUU6rwsG37vAHDJrj; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.019656938869513037. Date = Epoch 'Release date' column. Epoch replaced its earlier run (score 0.8680555555555556) with this one.",
     "source_id": "epoch-internal"
   },
   {
@@ -472485,7 +472485,7 @@
     "source": "https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv",
     "by": "independent",
     "date": "2026-11-20",
-    "note": "Epoch AI internal evaluation; file otis_mock_aime_2024_2025.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'inkling-2-mini_xhigh'; run id hhJkmDbRiebqzHeRLuardV; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.03356924097137049. Date = Epoch 'Release date' column.",
+    "note": "Epoch AI internal evaluation; file otis_mock_aime_2024_2025.csv; snapshot 2026-12-08 (22:10 UTC) SHA256 23ea3b77247a62a5f95b586cc60b2d8468a9a0c41979f53bb98546da8ca9df28; exact model version 'inkling-2-mini_xhigh'; run id jJEXBRd5nY5xJ2VQnDHM2G; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.0342672208421171. Date = Epoch 'Release date' column. Epoch replaced its earlier run (score 0.925) with this one.",
     "source_id": "epoch-internal"
   },
   {
@@ -472661,11 +472661,11 @@
   {
     "model": "inkling-2-mini",
     "bench": "simpleqa-verified",
-    "score": 0.09,
+    "score": 0.086,
     "source": "https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv",
     "by": "independent",
     "date": "2026-11-20",
-    "note": "Epoch AI internal evaluation; file simpleqa_verified.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'inkling-2-mini_xhigh'; run id iknVxrjw7i3eAx5FyBzmXU; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.009054390204866477. Date = Epoch 'Release date' column.",
+    "note": "Epoch AI internal evaluation; file simpleqa_verified.csv; snapshot 2026-12-08 (22:10 UTC) SHA256 23ea3b77247a62a5f95b586cc60b2d8468a9a0c41979f53bb98546da8ca9df28; exact model version 'inkling-2-mini_xhigh'; run id Be4tQutqhefHtcCuqYBcbW; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.008870325962594761. Date = Epoch 'Release date' column. Epoch replaced its earlier run (score 0.09) with this one.",
     "source_id": "epoch-internal"
   },
   {
@@ -472741,11 +472741,11 @@
   {
     "model": "inkling-2-mini",
     "bench": "epoch-chess",
-    "score": 0.39,
+    "score": 0.42,
     "source": "https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv",
     "by": "independent",
     "date": "2026-11-20",
-    "note": "Epoch AI internal evaluation; file chess_puzzles.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'inkling-2-mini_xhigh'; run id SCas4rmf3i7hksNRnbiPc7; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.04902071300001973. Date = Epoch 'Release date' column.",
+    "note": "Epoch AI internal evaluation; file chess_puzzles.csv; snapshot 2026-12-08 (22:10 UTC) SHA256 23ea3b77247a62a5f95b586cc60b2d8468a9a0c41979f53bb98546da8ca9df28; exact model version 'inkling-2-mini_xhigh'; run id XqL6PEHmTqEm9XNGxdK5yK; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.04960449637488583. Date = Epoch 'Release date' column. Epoch replaced its earlier run (score 0.39) with this one.",
     "source_id": "epoch-internal"
   },
   {
@@ -473277,5 +473277,681 @@
     "date": "2026-11-02",
     "note": "Epoch AI internal evaluation; file simpleqa_verified.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'doubao-seed-evolving_high' (only Seed Evolving entry; 'high' is the API default effort); run id PWieWgMJqvCcm7zkN9iYqH; published 'Best score (across scorers)' column; stderr 0.015610338967577953. Date = Epoch 'Release date' column. doubao-seed-evolving is a rolling alias; this run started 2026-11-02.",
     "source_id": "epoch-internal"
+  },
+  {
+    "model": "qwen3-8-27b",
+    "bench": "epoch-chess",
+    "score": 0.18,
+    "source": "https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv",
+    "by": "independent",
+    "date": "2026-08-14",
+    "note": "Epoch AI internal evaluation; file chess_puzzles.csv; snapshot 2026-12-08 (22:10 UTC) SHA256 23ea3b77247a62a5f95b586cc60b2d8468a9a0c41979f53bb98546da8ca9df28; exact model version 'qwen3.8-27b_xhigh'; run id TrHPu77KZFqdsi5Qyq5WVx; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.03861229196653691. Date = Epoch 'Release date' column. Only Qwen3.8-27B entry ('xhigh' effort).",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "seed-1-8",
+    "bench": "epoch-chess",
+    "score": 0.21,
+    "source": "https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv",
+    "by": "independent",
+    "date": "2025-12-18",
+    "note": "Epoch AI internal evaluation; file chess_puzzles.csv; snapshot 2026-12-08 (22:10 UTC) SHA256 23ea3b77247a62a5f95b586cc60b2d8468a9a0c41979f53bb98546da8ca9df28; exact model version 'seed-1.8_high'; run id FaV4sErbsKj5FAjv8RaeS5; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.040936018074033236. Date = Epoch 'Release date' column. Only Seed 1.8 entry in the file.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-1-terra",
+    "bench": "frontiermath-erdos",
+    "score": 0.014705882352941176,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_erdos.csv",
+    "by": "independent",
+    "date": "2026-10-26",
+    "note": "Epoch AI internal evaluation; file frontiermath_erdos.csv; snapshot 2026-12-08 (22:10 UTC) SHA256 23ea3b77247a62a5f95b586cc60b2d8468a9a0c41979f53bb98546da8ca9df28; exact model version 'gpt-6.1-terra_max'; run id gpt61terra-max-bloom68-nr8hceuxgxgjuec9; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.014705882352941176. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "claude-fable-5-2",
+    "bench": "epoch-mirrorcode",
+    "score": 0.9888888888888889,
+    "source": "https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv",
+    "by": "independent",
+    "date": "2026-11-09",
+    "note": "Epoch AI internal evaluation; file mirrorcode.csv; snapshot 2026-12-08 (22:10 UTC) SHA256 23ea3b77247a62a5f95b586cc60b2d8468a9a0c41979f53bb98546da8ca9df28; exact model version 'claude-fable-5-2_max'; run id fable52-max-mc-fixup-e3-28g8wg5nj2387he1; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.01111111111111111. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "recursive-flint",
+    "bench": "gpqa-diamond",
+    "score": 0.73989898989899,
+    "source": "https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv",
+    "by": "independent",
+    "date": "2026-10-21",
+    "note": "Epoch AI internal evaluation; file gpqa_diamond.csv; snapshot 2026-12-08 (22:10 UTC) SHA256 23ea3b77247a62a5f95b586cc60b2d8468a9a0c41979f53bb98546da8ca9df28; exact model version 'flint'; run id 3D3yEPVWsJ6NW6BChRHTbx; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.02645174600925935. Date = Epoch 'Release date' column. Epoch also lists a separate 'flint-int4-gguf' run (Recursive's Q4_1 GGUF); not recorded here, this is the full-precision 'flint' entry.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "qwen3-8-27b",
+    "bench": "gpqa-diamond",
+    "score": 0.8920454545454546,
+    "source": "https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv",
+    "by": "independent",
+    "date": "2026-08-14",
+    "note": "Epoch AI internal evaluation; file gpqa_diamond.csv; snapshot 2026-12-08 (22:10 UTC) SHA256 23ea3b77247a62a5f95b586cc60b2d8468a9a0c41979f53bb98546da8ca9df28; exact model version 'qwen3.8-27b_xhigh'; run id DaHSiK6jEVJXKi5zRoyUfg; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.01960314004956419. Date = Epoch 'Release date' column. Only Qwen3.8-27B entry ('xhigh' effort).",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "seed-1-8",
+    "bench": "gpqa-diamond",
+    "score": 0.8106060606060606,
+    "source": "https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv",
+    "by": "independent",
+    "date": "2025-12-18",
+    "note": "Epoch AI internal evaluation; file gpqa_diamond.csv; snapshot 2026-12-08 (22:10 UTC) SHA256 23ea3b77247a62a5f95b586cc60b2d8468a9a0c41979f53bb98546da8ca9df28; exact model version 'seed-1.8_high'; run id acJVeUGikwfGFdzMug4gmd; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.023659913368571282. Date = Epoch 'Release date' column. Only Seed 1.8 entry in the file.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "recursive-flint",
+    "bench": "otis-mock-aime",
+    "score": 0.825,
+    "source": "https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv",
+    "by": "independent",
+    "date": "2026-10-21",
+    "note": "Epoch AI internal evaluation; file otis_mock_aime_2024_2025.csv; snapshot 2026-12-08 (22:10 UTC) SHA256 23ea3b77247a62a5f95b586cc60b2d8468a9a0c41979f53bb98546da8ca9df28; exact model version 'flint'; run id VyDkEkHB5m3W5MLSQEKS4f; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.04790431329560243. Date = Epoch 'Release date' column. Epoch also lists a separate 'flint-int4-gguf' run (Recursive's Q4_1 GGUF); not recorded here, this is the full-precision 'flint' entry.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "qwen3-8-27b",
+    "bench": "otis-mock-aime",
+    "score": 0.8833333333333333,
+    "source": "https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv",
+    "by": "independent",
+    "date": "2026-08-14",
+    "note": "Epoch AI internal evaluation; file otis_mock_aime_2024_2025.csv; snapshot 2026-12-08 (22:10 UTC) SHA256 23ea3b77247a62a5f95b586cc60b2d8468a9a0c41979f53bb98546da8ca9df28; exact model version 'qwen3.8-27b_xhigh'; run id S3hZjpTpPHnQ6LZeGVHsBC; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.040786150848175176. Date = Epoch 'Release date' column. Only Qwen3.8-27B entry ('xhigh' effort).",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "seed-1-8",
+    "bench": "otis-mock-aime",
+    "score": 0.8472222222222222,
+    "source": "https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv",
+    "by": "independent",
+    "date": "2025-12-18",
+    "note": "Epoch AI internal evaluation; file otis_mock_aime_2024_2025.csv; snapshot 2026-12-08 (22:10 UTC) SHA256 23ea3b77247a62a5f95b586cc60b2d8468a9a0c41979f53bb98546da8ca9df28; exact model version 'seed-1.8_high'; run id 2MPmG3NV3PYCFMjyEaYGf7; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.04510245227144381. Date = Epoch 'Release date' column. Only Seed 1.8 entry in the file.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "recursive-flint",
+    "bench": "simpleqa-verified",
+    "score": 0.069,
+    "source": "https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv",
+    "by": "independent",
+    "date": "2026-10-21",
+    "note": "Epoch AI internal evaluation; file simpleqa_verified.csv; snapshot 2026-12-08 (22:10 UTC) SHA256 23ea3b77247a62a5f95b586cc60b2d8468a9a0c41979f53bb98546da8ca9df28; exact model version 'flint'; run id Lf3T589zGDPoh8PrabxDPh; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.008018934050315124. Date = Epoch 'Release date' column. Epoch also lists a separate 'flint-int4-gguf' run (Recursive's Q4_1 GGUF); not recorded here, this is the full-precision 'flint' entry.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "qwen3-8-27b",
+    "bench": "simpleqa-verified",
+    "score": 0.097,
+    "source": "https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv",
+    "by": "independent",
+    "date": "2026-08-14",
+    "note": "Epoch AI internal evaluation; file simpleqa_verified.csv; snapshot 2026-12-08 (22:10 UTC) SHA256 23ea3b77247a62a5f95b586cc60b2d8468a9a0c41979f53bb98546da8ca9df28; exact model version 'qwen3.8-27b_xhigh'; run id Mm5YCJDDbSJ22vmf54BvCy; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.009363689373248062. Date = Epoch 'Release date' column. Only Qwen3.8-27B entry ('xhigh' effort).",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "seed-1-8",
+    "bench": "simpleqa-verified",
+    "score": 0.208,
+    "source": "https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv",
+    "by": "independent",
+    "date": "2025-12-18",
+    "note": "Epoch AI internal evaluation; file simpleqa_verified.csv; snapshot 2026-12-08 (22:10 UTC) SHA256 23ea3b77247a62a5f95b586cc60b2d8468a9a0c41979f53bb98546da8ca9df28; exact model version 'seed-1.8_high'; run id hEREnyDwz2qjvh2eKwHjJy; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.01284137457209706. Date = Epoch 'Release date' column. Only Seed 1.8 entry in the file.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "recursive-flint",
+    "bench": "epoch-mystery-games",
+    "score": 0.09,
+    "source": "https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv",
+    "by": "independent",
+    "date": "2026-10-21",
+    "note": "Epoch AI internal evaluation; file mystery_game_puzzles.csv; snapshot 2026-12-08 (22:10 UTC) SHA256 23ea3b77247a62a5f95b586cc60b2d8468a9a0c41979f53bb98546da8ca9df28; exact model version 'flint'; run id TgcY72tnqsPdfHAEokETeC; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.02876234912646613. Date = Epoch 'Release date' column. Epoch also lists a separate 'flint-int4-gguf' run (Recursive's Q4_1 GGUF); not recorded here, this is the full-precision 'flint' entry.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "qwen3-8-27b",
+    "bench": "epoch-mystery-games",
+    "score": 0.17,
+    "source": "https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv",
+    "by": "independent",
+    "date": "2026-08-14",
+    "note": "Epoch AI internal evaluation; file mystery_game_puzzles.csv; snapshot 2026-12-08 (22:10 UTC) SHA256 23ea3b77247a62a5f95b586cc60b2d8468a9a0c41979f53bb98546da8ca9df28; exact model version 'qwen3.8-27b_xhigh'; run id 6LRyGTbPSwzBVx6afbWKDm; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.03775251680686369. Date = Epoch 'Release date' column. Only Qwen3.8-27B entry ('xhigh' effort).",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "qwen3-8-27b",
+    "bench": "epoch-furniture",
+    "score": 0.15,
+    "source": "https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv",
+    "by": "independent",
+    "date": "2026-08-14",
+    "note": "Epoch AI internal evaluation; file furniture_assembly.csv; snapshot 2026-12-08 (22:10 UTC) SHA256 23ea3b77247a62a5f95b586cc60b2d8468a9a0c41979f53bb98546da8ca9df28; exact model version 'qwen3.8-27b_xhigh'; run id LV2z7yNMmdoaDrKUABQdiK; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.04494189594687161. Date = Epoch 'Release date' column. Only Qwen3.8-27B entry ('xhigh' effort).",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "seed-1-8",
+    "bench": "gpqa-diamond",
+    "score": 0.838,
+    "source": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Seed1.8 Model Card (ByteDance Seed, PDF linked as 'Model card' from seed.bytedance.com/en/seed1_8; arXiv:submit/7089487, 17 Dec 2025), Table 1, column Seed1.8: 'GPQA-Diamond' = 83.8. Table 1 reports Pass@1, no tools by default; section 2 states all Seed1.8 scores use think-high. Only the Seed1.8 column used (asterisked competitor cells are copied from their reports and excluded).",
+    "source_id": "first-party-bytedance-seed-1-8-modelcard"
+  },
+  {
+    "model": "seed-1-8",
+    "bench": "mmlu-pro",
+    "score": 0.849,
+    "source": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Seed1.8 Model Card (ByteDance Seed, PDF linked as 'Model card' from seed.bytedance.com/en/seed1_8; arXiv:submit/7089487, 17 Dec 2025), Table 1, column Seed1.8: 'MMLU-pro' = 84.9. Table 1 reports Pass@1, no tools by default; section 2 states all Seed1.8 scores use think-high. Only the Seed1.8 column used (asterisked competitor cells are copied from their reports and excluded).",
+    "source_id": "first-party-bytedance-seed-1-8-modelcard"
+  },
+  {
+    "model": "seed-1-8",
+    "bench": "mmlu",
+    "score": 0.923,
+    "source": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Seed1.8 Model Card (ByteDance Seed, PDF linked as 'Model card' from seed.bytedance.com/en/seed1_8; arXiv:submit/7089487, 17 Dec 2025), Table 1, column Seed1.8: 'MMLU' = 92.3. Table 1 reports Pass@1, no tools by default; section 2 states all Seed1.8 scores use think-high. Only the Seed1.8 column used (asterisked competitor cells are copied from their reports and excluded).",
+    "source_id": "first-party-bytedance-seed-1-8-modelcard"
+  },
+  {
+    "model": "seed-1-8",
+    "bench": "aime-2025",
+    "score": 0.943,
+    "source": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Seed1.8 Model Card (ByteDance Seed, PDF linked as 'Model card' from seed.bytedance.com/en/seed1_8; arXiv:submit/7089487, 17 Dec 2025), Table 1, column Seed1.8: 'AIME-25' = 94.3 (Table 7 gives the same 94.3 as Avg@10, no tools). Table 1 reports Pass@1, no tools by default; section 2 states all Seed1.8 scores use think-high. Only the Seed1.8 column used (asterisked competitor cells are copied from their reports and excluded).",
+    "source_id": "first-party-bytedance-seed-1-8-modelcard"
+  },
+  {
+    "model": "seed-1-8",
+    "bench": "hmmt-feb-2025",
+    "score": 0.897,
+    "source": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Seed1.8 Model Card (ByteDance Seed, PDF linked as 'Model card' from seed.bytedance.com/en/seed1_8; arXiv:submit/7089487, 17 Dec 2025), Table 1, column Seed1.8: 'HMMT25(Feb)' = 89.7 (Table 7: Avg@10). Table 1 reports Pass@1, no tools by default; section 2 states all Seed1.8 scores use think-high. Only the Seed1.8 column used (asterisked competitor cells are copied from their reports and excluded).",
+    "source_id": "first-party-bytedance-seed-1-8-modelcard"
+  },
+  {
+    "model": "seed-1-8",
+    "bench": "beyondaime",
+    "score": 0.77,
+    "source": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Seed1.8 Model Card (ByteDance Seed, PDF linked as 'Model card' from seed.bytedance.com/en/seed1_8; arXiv:submit/7089487, 17 Dec 2025), Table 1, column Seed1.8: 'BeyondAIME' = 77.0. Table 1 reports Pass@1, no tools by default; section 2 states all Seed1.8 scores use think-high. Only the Seed1.8 column used (asterisked competitor cells are copied from their reports and excluded).",
+    "source_id": "first-party-bytedance-seed-1-8-modelcard"
+  },
+  {
+    "model": "seed-1-8",
+    "bench": "livecodebench-v6-window-unspecified",
+    "score": 0.795,
+    "source": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Seed1.8 Model Card (ByteDance Seed, PDF linked as 'Model card' from seed.bytedance.com/en/seed1_8; arXiv:submit/7089487, 17 Dec 2025), Table 1, column Seed1.8: 'LiveCodeBench(v6)' = 79.5; date window not stated. (Table 7 lists 79.4 Avg@8 under 'LeetCodeBench(v6)'; the Table 1 figure is used.) Table 1 reports Pass@1, no tools by default; section 2 states all Seed1.8 scores use think-high. Only the Seed1.8 column used (asterisked competitor cells are copied from their reports and excluded).",
+    "source_id": "first-party-bytedance-seed-1-8-modelcard"
+  },
+  {
+    "model": "seed-1-8",
+    "bench": "phybench",
+    "score": 0.41,
+    "source": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Seed1.8 Model Card (ByteDance Seed, PDF linked as 'Model card' from seed.bytedance.com/en/seed1_8; arXiv:submit/7089487, 17 Dec 2025), Table 1, column Seed1.8: 'PHYBench' = 41.0. Table 1 reports Pass@1, no tools by default; section 2 states all Seed1.8 scores use think-high. Only the Seed1.8 column used (asterisked competitor cells are copied from their reports and excluded).",
+    "source_id": "first-party-bytedance-seed-1-8-modelcard"
+  },
+  {
+    "model": "seed-1-8",
+    "bench": "korbench",
+    "score": 0.762,
+    "source": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Seed1.8 Model Card (ByteDance Seed, PDF linked as 'Model card' from seed.bytedance.com/en/seed1_8; arXiv:submit/7089487, 17 Dec 2025), Table 1, column Seed1.8: 'KOR-Bench' = 76.2. Table 1 reports Pass@1, no tools by default; section 2 states all Seed1.8 scores use think-high. Only the Seed1.8 column used (asterisked competitor cells are copied from their reports and excluded).",
+    "source_id": "first-party-bytedance-seed-1-8-modelcard"
+  },
+  {
+    "model": "seed-1-8",
+    "bench": "multichallenge",
+    "score": 0.667,
+    "source": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Seed1.8 Model Card (ByteDance Seed, PDF linked as 'Model card' from seed.bytedance.com/en/seed1_8; arXiv:submit/7089487, 17 Dec 2025), Table 1, column Seed1.8: 'MultiChallenge' = 66.7. Table 1 reports Pass@1, no tools by default; section 2 states all Seed1.8 scores use think-high. Only the Seed1.8 column used (asterisked competitor cells are copied from their reports and excluded).",
+    "source_id": "first-party-bytedance-seed-1-8-modelcard"
+  },
+  {
+    "model": "seed-1-8",
+    "bench": "supergpqa",
+    "score": 0.648,
+    "source": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Seed1.8 Model Card (ByteDance Seed, PDF linked as 'Model card' from seed.bytedance.com/en/seed1_8; arXiv:submit/7089487, 17 Dec 2025), Table 1, column Seed1.8: 'SuperGPQA' = 64.8. Table 1 reports Pass@1, no tools by default; section 2 states all Seed1.8 scores use think-high. Only the Seed1.8 column used (asterisked competitor cells are copied from their reports and excluded).",
+    "source_id": "first-party-bytedance-seed-1-8-modelcard"
+  },
+  {
+    "model": "seed-1-8",
+    "bench": "hle",
+    "score": 0.221,
+    "source": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Seed1.8 Model Card, Table 7 ('All performance is reported without tool using'), row Seed1.8, column 'HLE (no tool)' text subset, Pass@1 = 22.1 (full set 21.4; vision 17.3). Text-only no-tool convention matches the catalogue's Seed2.0 HLE rows. The 40.9 'HLE(text-only)' in Table 4 is an agentic-search (with tools) figure and is not used here.",
+    "source_id": "first-party-bytedance-seed-1-8-modelcard"
+  },
+  {
+    "model": "seed-1-8",
+    "bench": "swe-bench-verified",
+    "score": 0.729,
+    "source": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Seed1.8 Model Card, Table 4 (agentic tasks, Pass@1 unless noted, think-high), column Seed1.8: 'SWE-Bench Verified' = 72.9. Scaffold not stated. Agentic setting with the model's tools/harness as described in the card; only the Seed1.8 column used.",
+    "source_id": "first-party-bytedance-seed-1-8-modelcard"
+  },
+  {
+    "model": "seed-1-8",
+    "bench": "multi-swe-bench",
+    "score": 0.42,
+    "source": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Seed1.8 Model Card, Table 4 (agentic tasks, Pass@1 unless noted, think-high), column Seed1.8: 'Multi-SWE-Bench' = 42.0. Scaffold/language set not stated. Agentic setting with the model's tools/harness as described in the card; only the Seed1.8 column used.",
+    "source_id": "first-party-bytedance-seed-1-8-modelcard"
+  },
+  {
+    "model": "seed-1-8",
+    "bench": "terminal-bench-2",
+    "score": 0.452,
+    "source": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Seed1.8 Model Card, Table 4 (agentic tasks, Pass@1 unless noted, think-high), column Seed1.8: 'Terminal Bench 2.0' = 45.2. Harness not stated. Agentic setting with the model's tools/harness as described in the card; only the Seed1.8 column used.",
+    "source_id": "first-party-bytedance-seed-1-8-modelcard"
+  },
+  {
+    "model": "seed-1-8",
+    "bench": "browsecomp",
+    "score": 0.676,
+    "source": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Seed1.8 Model Card, Table 4 (agentic tasks, Pass@1 unless noted, think-high), column Seed1.8: 'BrowseComp-en' = 67.6 (also stated in the seed.bytedance.com launch blog). With search tools. Agentic setting with the model's tools/harness as described in the card; only the Seed1.8 column used.",
+    "source_id": "first-party-bytedance-seed-1-8-modelcard"
+  },
+  {
+    "model": "seed-1-8",
+    "bench": "browsecomp-zh",
+    "score": 0.813,
+    "source": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Seed1.8 Model Card, Table 4 (agentic tasks, Pass@1 unless noted, think-high), column Seed1.8: 'BrowseComp-zh' = 81.3. With search tools. Agentic setting with the model's tools/harness as described in the card; only the Seed1.8 column used.",
+    "source_id": "first-party-bytedance-seed-1-8-modelcard"
+  },
+  {
+    "model": "seed-1-8",
+    "bench": "widesearch",
+    "score": 0.638,
+    "source": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Seed1.8 Model Card, Table 4 (agentic tasks, Pass@1 unless noted, think-high), column Seed1.8: 'WideSearch' = 63.8; metric (F1 vs success) not stated. Agentic setting with the model's tools/harness as described in the card; only the Seed1.8 column used.",
+    "source_id": "first-party-bytedance-seed-1-8-modelcard"
+  },
+  {
+    "model": "ling-3-2-flash",
+    "bench": "deepswe-v1-1",
+    "score": 0.721,
+    "source": "https://huggingface.co/inclusionAI/Ling-3.2-flash/blob/e3042e5f03c61d012b1574a0956bb03b16f464fc/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Pinned inclusionAI/Ling-3.2-flash model card (commit e3042e5, licence MIT), introduction text: 'On DeepSWE, Ling-3.2-flash solves 72.1% of multi-step engineering tasks ... up from 59.7% for Ling-3.1-flash-1019'. Version not printed; mapped to deepswe-v1-1 because the stated predecessor figure 59.7% is the catalogue's deepswe-v1-1 row for ling-3-1-flash-1019 from its own card. Harness and thinking setting not stated (thinking on by default). Benchmark charts on the card are images on an inaccessible intranet host and were not read.",
+    "source_id": "first-party-inclusionai-ling-3-2-flash"
+  },
+  {
+    "model": "ling-3-2-flash",
+    "bench": "omnidocbench-1-5-overall",
+    "score": 0.921,
+    "source": "https://huggingface.co/inclusionAI/Ling-3.2-flash/blob/e3042e5f03c61d012b1574a0956bb03b16f464fc/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Pinned Ling-3.2-flash card (commit e3042e5), text: 'It scores 92.1 on OmniDocBench 1.5, the highest of the seven models in our comparison.' Overall score, higher is better. Settings not stated.",
+    "source_id": "first-party-inclusionai-ling-3-2-flash"
+  },
+  {
+    "model": "flung-8b",
+    "bench": "gsm8k",
+    "score": 0.879,
+    "source": "https://huggingface.co/black-forest-labs/flung-8b/blob/38e2406e4850e04e78f2032a7ad4c07e57ce81fe/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Pinned black-forest-labs/flung-8b model card (commit 38e2406, CC BY-NC 4.0), Evaluation table, row '64 + ES (default)' (64 denoising steps per 128-token block with early stop, 4.8 tok/fwd): zero-shot generative, mean of 3 seeds, temperature 0.3, top-p 0.9. GSM8K = 87.9.",
+    "source_id": "first-party-bfl-flung-8b"
+  },
+  {
+    "model": "flung-8b",
+    "bench": "math-subset-unspecified",
+    "score": 0.505,
+    "source": "https://huggingface.co/black-forest-labs/flung-8b/blob/38e2406e4850e04e78f2032a7ad4c07e57ce81fe/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Pinned black-forest-labs/flung-8b model card (commit 38e2406, CC BY-NC 4.0), Evaluation table, row '64 + ES (default)' (64 denoising steps per 128-token block with early stop, 4.8 tok/fwd): zero-shot generative, mean of 3 seeds, temperature 0.3, top-p 0.9. MATH = 50.5 (full test vs MATH-500 not stated).",
+    "source_id": "first-party-bfl-flung-8b"
+  },
+  {
+    "model": "flung-8b",
+    "bench": "humaneval",
+    "score": 0.707,
+    "source": "https://huggingface.co/black-forest-labs/flung-8b/blob/38e2406e4850e04e78f2032a7ad4c07e57ce81fe/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Pinned black-forest-labs/flung-8b model card (commit 38e2406, CC BY-NC 4.0), Evaluation table, row '64 + ES (default)' (64 denoising steps per 128-token block with early stop, 4.8 tok/fwd): zero-shot generative, mean of 3 seeds, temperature 0.3, top-p 0.9. HE (HumanEval) = 70.7.",
+    "source_id": "first-party-bfl-flung-8b"
+  },
+  {
+    "model": "flung-8b",
+    "bench": "humaneval-plus",
+    "score": 0.657,
+    "source": "https://huggingface.co/black-forest-labs/flung-8b/blob/38e2406e4850e04e78f2032a7ad4c07e57ce81fe/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Pinned black-forest-labs/flung-8b model card (commit 38e2406, CC BY-NC 4.0), Evaluation table, row '64 + ES (default)' (64 denoising steps per 128-token block with early stop, 4.8 tok/fwd): zero-shot generative, mean of 3 seeds, temperature 0.3, top-p 0.9. HE+ = 65.7.",
+    "source_id": "first-party-bfl-flung-8b"
+  },
+  {
+    "model": "flung-8b",
+    "bench": "mbpp",
+    "score": 0.565,
+    "source": "https://huggingface.co/black-forest-labs/flung-8b/blob/38e2406e4850e04e78f2032a7ad4c07e57ce81fe/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Pinned black-forest-labs/flung-8b model card (commit 38e2406, CC BY-NC 4.0), Evaluation table, row '64 + ES (default)' (64 denoising steps per 128-token block with early stop, 4.8 tok/fwd): zero-shot generative, mean of 3 seeds, temperature 0.3, top-p 0.9. MBPP = 56.5.",
+    "source_id": "first-party-bfl-flung-8b"
+  },
+  {
+    "model": "flung-8b",
+    "bench": "mbpp-plus",
+    "score": 0.608,
+    "source": "https://huggingface.co/black-forest-labs/flung-8b/blob/38e2406e4850e04e78f2032a7ad4c07e57ce81fe/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Pinned black-forest-labs/flung-8b model card (commit 38e2406, CC BY-NC 4.0), Evaluation table, row '64 + ES (default)' (64 denoising steps per 128-token block with early stop, 4.8 tok/fwd): zero-shot generative, mean of 3 seeds, temperature 0.3, top-p 0.9. MBPP+ = 60.8.",
+    "source_id": "first-party-bfl-flung-8b"
+  },
+  {
+    "model": "flung-8b",
+    "bench": "ifeval-unspecified",
+    "score": 0.76,
+    "source": "https://huggingface.co/black-forest-labs/flung-8b/blob/38e2406e4850e04e78f2032a7ad4c07e57ce81fe/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Pinned black-forest-labs/flung-8b model card (commit 38e2406, CC BY-NC 4.0), Evaluation table, row '64 + ES (default)' (64 denoising steps per 128-token block with early stop, 4.8 tok/fwd): zero-shot generative, mean of 3 seeds, temperature 0.3, top-p 0.9. IFEval = 76.0 (prompt/instruction and strict/loose aggregation not stated).",
+    "source_id": "first-party-bfl-flung-8b"
+  },
+  {
+    "model": "subq-savant",
+    "bench": "gpqa-diamond",
+    "score": 0.924,
+    "source": "https://subq.ai/introducing-subq-savant",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "SubQ Savant launch post (Subquadratic, 2 Dec 2026), comparison table row 'GPQA Diamond | Scientific reasoning | 92.4', SubQ Savant column. Reasoning effort/tools not stated. Only the Savant column used.",
+    "source_id": "first-party-subquadratic"
+  },
+  {
+    "model": "subq-savant",
+    "bench": "ruler-128k",
+    "score": 0.98,
+    "source": "https://subq.ai/introducing-subq-savant",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "SubQ Savant launch post text: 'Savant scores 98.0% at 128K tokens and 92.6% at 4M' (RULER, 13 tasks).",
+    "source_id": "first-party-subquadratic"
+  },
+  {
+    "model": "subq-savant",
+    "bench": "longbench-v2",
+    "score": 0.68,
+    "source": "https://subq.ai/introducing-subq-savant",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "SubQ Savant launch post table row 'LongBench V2 (8k-2M context range) | 68'. Settings not stated.",
+    "source_id": "first-party-subquadratic"
+  },
+  {
+    "model": "orukeet",
+    "bench": "fleurs-25eu-avg-wer",
+    "score": 0.11584,
+    "raw_value": 11.584,
+    "scale_divisor": 100,
+    "source": "https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/orukeet.json",
+    "by": "independent",
+    "date": "2026-10-06",
+    "note": "transcribe.cpp catalog accuracy_benchmarks: FLEURS test split, Q8_0 GGUF, all 25 NVIDIA-set languages (bg cs da de el en es et fi fr hr hu it lt lv mt nl pl pt ro ru sk sl sv uk), corpus WER per language; whisper_normalizer EnglishTextNormalizer (en) / BasicTextNormalizer (others) + jiwer per docs/tools/wer.md. Derived unweighted 25-language mean by this project. engine 37273409, profile asr-publication-v2, backend cuda. Same transcribe.cpp run family as this model's existing fleurs-en-wer row (en component overlaps).",
+    "per_language_wer_pct": {
+      "bg": 11.14,
+      "cs": 10.22,
+      "da": 16.58,
+      "de": 5.64,
+      "el": 33.12,
+      "en": 4.43,
+      "es": 3.75,
+      "et": 15.16,
+      "fi": 11.88,
+      "fr": 6.17,
+      "hr": 11.26,
+      "hu": 13.53,
+      "it": 3.11,
+      "lt": 17.72,
+      "lv": 19.53,
+      "mt": 17.18,
+      "nl": 6.93,
+      "pl": 7.35,
+      "pt": 4.56,
+      "ro": 10.86,
+      "ru": 6.7,
+      "sk": 8.99,
+      "sl": 24,
+      "sv": 13.26,
+      "uk": 6.53
+    },
+    "derived": "unweighted mean of 25 per-language corpus WERs",
+    "data_license": "MIT",
+    "source_id": "speech-stt-transcribecpp-mit"
+  },
+  {
+    "model": "parakeet-ultra",
+    "bench": "fleurs-25eu-avg-wer",
+    "score": 0.107764,
+    "raw_value": 10.7764,
+    "scale_divisor": 100,
+    "source": "https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/parakeet-ultra.json",
+    "by": "independent",
+    "date": "2026-10-05",
+    "note": "transcribe.cpp catalog accuracy_benchmarks: FLEURS test split, Q8_0 GGUF, all 25 NVIDIA-set languages (bg cs da de el en es et fi fr hr hu it lt lv mt nl pl pt ro ru sk sl sv uk), corpus WER per language; whisper_normalizer EnglishTextNormalizer (en) / BasicTextNormalizer (others) + jiwer per docs/tools/wer.md. Derived unweighted 25-language mean by this project. engine 021aa17d, profile asr-publication-v2, backend cuda. Same transcribe.cpp run family as this model's existing fleurs-en-wer row (en component overlaps).",
+    "per_language_wer_pct": {
+      "bg": 11.04,
+      "cs": 11.04,
+      "da": 15.98,
+      "de": 4.58,
+      "el": 32.25,
+      "en": 4.26,
+      "es": 3.06,
+      "et": 14.44,
+      "fi": 11.14,
+      "fr": 4.66,
+      "hr": 11.3,
+      "hu": 13.09,
+      "it": 2.34,
+      "lt": 17.06,
+      "lv": 18.04,
+      "mt": 17.01,
+      "nl": 6.7,
+      "pl": 6.16,
+      "pt": 4.16,
+      "ro": 10.12,
+      "ru": 5.63,
+      "sk": 7.83,
+      "sl": 18.98,
+      "sv": 12.83,
+      "uk": 5.71
+    },
+    "derived": "unweighted mean of 25 per-language corpus WERs",
+    "data_license": "MIT",
+    "source_id": "speech-stt-transcribecpp-mit"
+  },
+  {
+    "model": "parakeet-tdt-0-6b-v3",
+    "bench": "fleurs-25eu-avg-wer",
+    "score": 0.129348,
+    "raw_value": 12.9348,
+    "scale_divisor": 100,
+    "source": "https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/parakeet-tdt-0.6b-v3.json",
+    "by": "independent",
+    "date": "2026-09-15",
+    "note": "transcribe.cpp catalog accuracy_benchmarks: FLEURS test split, Q8_0 GGUF, all 25 NVIDIA-set languages (bg cs da de el en es et fi fr hr hu it lt lv mt nl pl pt ro ru sk sl sv uk), corpus WER per language; whisper_normalizer EnglishTextNormalizer (en) / BasicTextNormalizer (others) + jiwer per docs/tools/wer.md. Derived unweighted 25-language mean by this project. measurement_provenance 'legacy-published' (engine/profile not recorded in the entry). Same transcribe.cpp run family as this model's existing fleurs-en-wer row (en component overlaps).",
+    "per_language_wer_pct": {
+      "bg": 12.81,
+      "cs": 12.31,
+      "da": 18.64,
+      "de": 5.24,
+      "el": 35.33,
+      "en": 4.83,
+      "es": 3.65,
+      "et": 17.96,
+      "fi": 13.3,
+      "fr": 5.3,
+      "hr": 12.59,
+      "hu": 16.06,
+      "it": 3.02,
+      "lt": 22.2,
+      "lv": 23.77,
+      "mt": 20.63,
+      "nl": 7.66,
+      "pl": 7.37,
+      "pt": 4.96,
+      "ro": 12.62,
+      "ru": 6.54,
+      "sk": 10.19,
+      "sl": 24.3,
+      "sv": 15.25,
+      "uk": 6.84
+    },
+    "derived": "unweighted mean of 25 per-language corpus WERs",
+    "data_license": "MIT",
+    "source_id": "speech-stt-transcribecpp-mit"
+  },
+  {
+    "model": "canary-1b-v2",
+    "bench": "fleurs-25eu-avg-wer",
+    "score": 0.093716,
+    "raw_value": 9.3716,
+    "scale_divisor": 100,
+    "source": "https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/canary-1b-v2.json",
+    "by": "independent",
+    "date": "2026-09-15",
+    "note": "transcribe.cpp catalog accuracy_benchmarks: FLEURS test split, Q8_0 GGUF, all 25 NVIDIA-set languages (bg cs da de el en es et fi fr hr hu it lt lv mt nl pl pt ro ru sk sl sv uk), corpus WER per language; whisper_normalizer EnglishTextNormalizer (en) / BasicTextNormalizer (others) + jiwer per docs/tools/wer.md. Derived unweighted 25-language mean by this project. measurement_provenance 'legacy-published' (engine/profile not recorded in the entry). Same transcribe.cpp run family as this model's existing fleurs-en-wer row (en component overlaps).",
+    "per_language_wer_pct": {
+      "bg": 9.22,
+      "cs": 8.56,
+      "da": 11.34,
+      "de": 4.46,
+      "el": 26.02,
+      "en": 4.47,
+      "es": 3.1,
+      "et": 12.72,
+      "fi": 8.86,
+      "fr": 5.09,
+      "hr": 8.4,
+      "hu": 13.06,
+      "it": 3.1,
+      "lt": 13.45,
+      "lv": 10.41,
+      "mt": 19.75,
+      "nl": 6.28,
+      "pl": 6.88,
+      "pt": 4.5,
+      "ro": 6.87,
+      "ru": 7.83,
+      "sk": 6.84,
+      "sl": 12.76,
+      "sv": 9.74,
+      "uk": 10.58
+    },
+    "derived": "unweighted mean of 25 per-language corpus WERs",
+    "data_license": "MIT",
+    "source_id": "speech-stt-transcribecpp-mit"
+  },
+  {
+    "model": "mai-transcribe-2",
+    "bench": "koedesk-fleurs200-9lang-headline-mean",
+    "score": 0.034772,
+    "raw_value": 0.034772,
+    "raw_unit": "error ratio (fraction)",
+    "source": "https://huggingface.co/datasets/koedesk/stt-bench/blob/466321ffc93aefcb82ca55e8b701a08ae734d400/scores.json",
+    "by": "independent",
+    "date": "2026-11-27",
+    "note": "Engine 'mai_transcribe_2', model_ids ['MAI-Transcribe-2'], run_dates ['2026-11-27'] (Amendment 9: Azure Speech fast transcription enhancedMode.model=MAI-Transcribe-2, api-version 2025-10-15, locale forced, verbatim style, no phraseList; response header reported mai-transcribe-2). Same 200 FLEURS test utterances x 9 languages, same frozen scoring as the July v1 engines (v1 blocks unchanged). Derived mean of per-language headline corpus rates (ja/zh CER, others WER). Benchmark author's product uses MAI-Transcribe-2.5 (disclosed COI); MAI-Transcribe-2.5 not measured.",
+    "per_language": {
+      "de": {
+        "metric": "wer",
+        "rate": 0.023037
+      },
+      "en": {
+        "metric": "wer",
+        "rate": 0.023245
+      },
+      "es": {
+        "metric": "wer",
+        "rate": 0.016679
+      },
+      "fr": {
+        "metric": "wer",
+        "rate": 0.032978
+      },
+      "ja": {
+        "metric": "cer",
+        "rate": 0.019276
+      },
+      "ko": {
+        "metric": "wer",
+        "rate": 0.102404
+      },
+      "pt": {
+        "metric": "wer",
+        "rate": 0.025683
+      },
+      "ru": {
+        "metric": "wer",
+        "rate": 0.018729
+      },
+      "zh": {
+        "metric": "cer",
+        "rate": 0.050918
+      }
+    },
+    "derived": "unweighted mean over de,en,es,fr,ja,ko,pt,ru,zh",
+    "data_license": "CC BY 4.0",
+    "source_id": "speech-stt-koedesk-ccby"
   }
 ]

@@ -4104,7 +4104,8 @@
     "attribution": "koedesk STT Bench, (c) 2026 Guide Inc. (koedesk), CC BY 4.0 (https://huggingface.co/datasets/koedesk/stt-bench). Reference texts derive from FLEURS (CC BY 4.0). Changes: selected engine rows, derived an equal-language mean over nine languages covered by every selected engine, error rates kept as fractions. Conflict of interest disclosed by source (koedesk uses ElevenLabs Scribe v2). No endorsement.",
     "verdict": "allowed",
     "match": [
-      "huggingface.co/datasets/koedesk/stt-bench/blob/c97de119c0511900d559bde5024c2fdc31be0b2c/scores.json"
+      "huggingface.co/datasets/koedesk/stt-bench/blob/c97de119c0511900d559bde5024c2fdc31be0b2c/scores.json",
+      "huggingface.co/datasets/koedesk/stt-bench/blob/466321ffc93aefcb82ca55e8b701a08ae734d400/scores.json"
     ],
     "exact": true,
     "icon": "huggingface.co",
@@ -20415,5 +20416,86 @@
     "icon": "volcengine.com",
     "attribution": "Volcengine Ark official model documentation, observed 2026-12-08",
     "quote": "Owner policy 2026-09-25: the vendor's own published list price/context limit for its own service, recorded manually as a fact with link and observation date; no page text or compilation reproduced; not scraped."
+  },
+  {
+    "id": "first-party-bytedance-seed-1-8-modelcard",
+    "name": "ByteDance Seed Seed1.8 model card PDF (lab-reported scores)",
+    "match": [
+      "lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf"
+    ],
+    "kind": "first-party",
+    "license": "Factual vendor-reported score (not licensed content)",
+    "terms_url": "https://seed.bytedance.com/en/seed1_8",
+    "verdict": "allowed",
+    "checked": "2026-12-08",
+    "exact": true,
+    "attribution": "ByteDance Seed, benchmark results it published for Seed1.8 in its model card PDF linked from https://seed.bytedance.com/en/seed1_8, observed 2026-12-08. Seed1.8 column only (think-high, as the card states). Lab-reported, not independent. Not endorsed by ByteDance Seed.",
+    "quote": "Owner rule (b), 2026-10-07 (docs/research/vendor-terms-2026-10-07.md). A vendor’s own published score for its own model may be recorded from its announcement page, model card or docs, one figure at a time, with the exact page, date and printed settings. Only the maker’s own models’ cells are used: other labs’ columns and cells the page credits to a third party (including Artificial Analysis) are excluded. Cells marked as sourced from other labs’ reports belong to other models and are not used. Remove these rows if the maker objects.",
+    "icon": "seed.bytedance.com"
+  },
+  {
+    "id": "first-party-volcengine-seed-1-8",
+    "name": "Volcengine Ark Seed 1.8 model page (context window)",
+    "match": [
+      "docs.volcengine.com/docs/ark/bytedance-seed-1-8"
+    ],
+    "kind": "first-party",
+    "license": "Factual vendor-published service fact (not licensed content)",
+    "terms_url": "https://docs.volcengine.com/docs/ark/bytedance-seed-1-8?lang=zh",
+    "verdict": "allowed",
+    "checked": "2026-12-08",
+    "exact": false,
+    "attribution": "Volcengine (ByteDance), Ark model page for doubao-seed-1-8-251228, observed 2026-12-08. Context window only.",
+    "quote": "Owner policy, 2026-09-25 (UPDATING.md, first-party facts): a vendor’s own published context window for its own service may be recorded by hand from its official page with the link and observation date. Query string (?lang=zh) differs only by language, hence exact false.",
+    "icon": "volcengine.com"
+  },
+  {
+    "id": "first-party-inclusionai-ling-3-2-flash",
+    "name": "inclusionAI Ling-3.2-flash model card (lab-reported scores)",
+    "match": [
+      "huggingface.co/inclusionAI/Ling-3.2-flash/blob/e3042e5f03c61d012b1574a0956bb03b16f464fc/README.md"
+    ],
+    "kind": "first-party",
+    "license": "Factual vendor-reported score (not licensed content)",
+    "terms_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/blob/e3042e5f03c61d012b1574a0956bb03b16f464fc/README.md",
+    "verdict": "allowed",
+    "checked": "2026-12-08",
+    "exact": true,
+    "attribution": "inclusionAI (Ant Group), benchmark results it published for Ling-3.2-flash in the text of its pinned model card, observed 2026-12-08. Lab-reported, not independent. Not endorsed by inclusionAI.",
+    "quote": "Owner rule (b), 2026-10-07 (docs/research/vendor-terms-2026-10-07.md). A vendor’s own published score for its own model may be recorded from its announcement page, model card or docs, one figure at a time, with the exact page, date and printed settings. Only the maker’s own models’ cells are used: other labs’ columns and cells the page credits to a third party (including Artificial Analysis) are excluded. The card front matter declares ’license: mit’ for the repository, but these rows rest on rule (b). Artificial Analysis Intelligence Index and AA-Briefcase figures on the card are not used. Remove these rows if the maker objects.",
+    "icon": "huggingface.co"
+  },
+  {
+    "id": "first-party-bfl-flung-8b",
+    "name": "Black Forest Labs FLUNG 8B model card (lab-reported scores)",
+    "match": [
+      "huggingface.co/black-forest-labs/flung-8b/blob/38e2406e4850e04e78f2032a7ad4c07e57ce81fe/README.md"
+    ],
+    "kind": "first-party",
+    "license": "Factual vendor-reported score (not licensed content)",
+    "terms_url": "https://huggingface.co/black-forest-labs/flung-8b/blob/38e2406e4850e04e78f2032a7ad4c07e57ce81fe/README.md",
+    "verdict": "allowed",
+    "checked": "2026-12-08",
+    "exact": true,
+    "attribution": "Black Forest Labs, benchmark results it published for FLUNG 8B in its pinned model card (row ’64 + ES (default)’), observed 2026-12-08. Lab-reported, not independent. Not endorsed by Black Forest Labs.",
+    "quote": "Owner rule (b), 2026-10-07 (docs/research/vendor-terms-2026-10-07.md). A vendor’s own published score for its own model may be recorded from its announcement page, model card or docs, one figure at a time, with the exact page, date and printed settings. Only the maker’s own models’ cells are used: other labs’ columns and cells the page credits to a third party (including Artificial Analysis) are excluded. Weights and code are CC BY-NC 4.0, which does not permit commercial reuse, so no licence claim is made; the rows rest on rule (b) only. Remove these rows if the maker objects.",
+    "icon": "huggingface.co"
+  },
+  {
+    "id": "first-party-subquadratic",
+    "name": "Subquadratic SubQ launch posts (lab-reported scores, prices, context)",
+    "match": [
+      "subq.ai/introducing-subq-savant",
+      "subq.ai/subq-snap-1-3"
+    ],
+    "kind": "first-party",
+    "license": "Factual vendor-reported score (not licensed content)",
+    "terms_url": "https://subq.ai/introducing-subq-savant",
+    "verdict": "allowed",
+    "checked": "2026-12-08",
+    "exact": true,
+    "attribution": "Subquadratic, benchmark results, list prices and context window it published for its own SubQ models on subq.ai, observed 2026-12-08. Lab-reported, not independent. Not endorsed by Subquadratic.",
+    "quote": "Owner rule (b), 2026-10-07 (docs/research/vendor-terms-2026-10-07.md). A vendor’s own published score for its own model may be recorded from its announcement page, model card or docs, one figure at a time, with the exact page, date and printed settings. Only the maker’s own models’ cells are used: other labs’ columns and cells the page credits to a third party (including Artificial Analysis) are excluded. Also covers the vendor’s own list price and context window (owner policy 2026-09-25). AA-LCR (Artificial Analysis) is not used. Remove these rows if the maker objects.",
+    "icon": "subq.ai"
   }
 ]
