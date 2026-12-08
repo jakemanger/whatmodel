@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-09 · 1.54B params · apache-2.0
 
-**score 46.9** ±1.8 · #446 of 743 · from 3 benchmark results across 1 source · † no independently run results verified
+**score 46.7** ±1.8 · #448 of 746 · from 3 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,8 +26,8 @@ Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-
 <pre>
 test                               result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2409.12122v1">GSM8K (maker)</a>                       84.8%  ▄···●▄▄·▄·▄█ beats 2/8    very easy · avg 92%     43%  sharp
-<a href="https://arxiv.org/html/2409.12122v1">Minerva MATH (maker)</a>                29.4%  ▃·····▃··●▅▅ beats 2/8    hard · avg 34%          33%  at its level
-<a href="https://arxiv.org/html/2409.12122v1">MATH (subset unspecified) (maker)</a>   75.8%  ▃····▃·▅·●·█ beats 5/8    easy · avg 74%          22%  at its level
+<a href="https://arxiv.org/html/2409.12122v1">Minerva MATH (maker)</a>                29.4%  ▃·····▃··●▅▅ beats 2/8    hard · avg 35%          32%  at its level
+<a href="https://arxiv.org/html/2409.12122v1">MATH (subset unspecified) (maker)</a>   75.8%  ▃····▃·▅·●·█ beats 5/8    easy · avg 74%          23%  at its level
 </pre>
 
 </details>
@@ -40,7 +40,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                             results  share of the score
 <a name="first-party-qwen-scores"></a><a href="https://arxiv.org/html/2409.12122v1">Qwen (submitted / maker-reported)</a>        3   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                 2% ▇
-weighted average                            = 46.9
+weighted average                            = 46.7
 </pre>
 
 ## How to run it

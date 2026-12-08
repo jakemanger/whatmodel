@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-09 · 7.62B params · apache-2.0
 
-**score 52.9** ±2.0 · #327 of 743 · from 3 benchmark results across 1 source · † no independently run results verified
+**score 52.7** ±2.0 · #330 of 746 · from 3 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command
 
 <pre>
 test                               result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2409.12122v1">Minerva MATH (maker)</a>                37.1%  ▃·····▃··█●▅ beats 6/8    hard · avg 34%          48%  at its level
+<a href="https://arxiv.org/html/2409.12122v1">Minerva MATH (maker)</a>                37.1%  ▃·····▃··█●▅ beats 6/8    hard · avg 35%          47%  at its level
 <a href="https://arxiv.org/html/2409.12122v1">GSM8K (maker)</a>                       95.2%  ▄···█▄▄·▄·●█ beats 6/8    very easy · avg 92%     29%  sharp · maxed out
 <a href="https://arxiv.org/html/2409.12122v1">MATH (subset unspecified) (maker)</a>   83.6%  ▃····▃·▅·▅·● beats 6/8    easy · avg 74%          22%  typical
 </pre>
@@ -40,7 +40,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                             results  share of the score
 <a name="first-party-qwen-scores"></a><a href="https://arxiv.org/html/2409.12122v1">Qwen (submitted / maker-reported)</a>        3   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                 2% ▇
-weighted average                            = 52.9
+weighted average                            = 52.7
 </pre>
 
 ## How to run it

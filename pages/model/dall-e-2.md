@@ -16,10 +16,10 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others          rank  counts  tests
-text to image  ▁▂●▇▇▅█▇▂▃▁▂   #142 of 160*     34%      2
+text to image  ▁▂●▇▆▅█▇▂▃▁▂   #145 of 163*     34%      2
 </pre>
 
-<details><summary>text to image · #142 of 160 · 34% of its score</summary>
+<details><summary>text to image · #145 of 163 · 34% of its score</summary>
 
 Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md) here, though they rank higher overall. Trails [CogView2](cogview2.md), [Versatile Diffusion v1.0](versatile-diffusion.md), [Dreamlike Photoreal 2.0](dreamlike-photoreal-2-0.md) here, though they rank lower overall.
 
@@ -35,8 +35,8 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                       result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2304.05977v4#S2.T1">ImageReward human ranking of T2I …</a>  390.0000 wins  ▄·········█● beats 3/3    avg 524.947 wins        43%  sharp
-<a href="https://arxiv.org/html/2311.04287v1#S7.T5">HEIM text-image alignment (aspect…</a>          97.1%  ▁····█▁·▁··● beats 9/9    very easy · avg 92%     18%  sharp · noisy
+<a href="https://arxiv.org/html/2304.05977v4#S2.T1">ImageReward human ranking of T2I …</a>  390.0000 wins  ▄·········█● beats 3/3    avg 525.266 wins        43%  sharp
+<a href="https://arxiv.org/html/2311.04287v1#S7.T5">HEIM text-image alignment (aspect…</a>          97.1%  ▁····█▁·▁··● beats 9/9    very easy · avg 92%     19%  sharp · noisy
 </pre>
 
 </details>
@@ -49,7 +49,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="visual-imagereward"></a><a href="https://arxiv.org/html/2304.05977v4#S2.T1">ImageReward: Learning and Evaluating Hu…</a>        1   43% ▇▇▇▇▇
 <a name="visual-imagenhub"></a><a href="https://arxiv.org/html/2310.01596v4#S5.T4">ImagenHub: Standardizing the evaluation…</a>        1   34% ▇▇▇▇
-<a name="visual-heim"></a><a href="https://arxiv.org/html/2311.04287v1#S7.T5">HEIM: Holistic Evaluation of Text-to-Im…</a>        1   18% ▇▇
+<a name="visual-heim"></a><a href="https://arxiv.org/html/2311.04287v1#S7.T5">HEIM: Holistic Evaluation of Text-to-Im…</a>        1   19% ▇▇
 <a name="visual-hpsv2-readme"></a><a href="https://github.com/tgxs002/HPSv2/blob/866735ecaae999fa714bd9edfa05aa2672669ee3/README.md#the-hps-benchmark">tgxs002/HPSv2 repository README</a>                 1    0% ▇
 prior: pull toward the middle                        5% ▇
 weighted average                                   = 36.3

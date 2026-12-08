@@ -6,7 +6,7 @@
 
 Meta · released 2023-02 · 65.2B params · llama-1-noncommercial-research
 
-**score 39.9** ±0.7 · comparison only: no current run option verified · from 38 benchmark results across 13 sources
+**score 39.8** ±0.7 · comparison only: no current run option verified · from 38 benchmark results across 13 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁●▅▆█▇▆▃▃▁   #502 of 544     15%      2
+coding  ▁▁▁●▄▆█▇▆▃▃▁   #507 of 549     15%      2
 math    ▁▂▃▆█●▅▇▄▁▁▁   #293 of 540     15%      2
 </pre>
 
-<details><summary>coding · #502 of 544 · 15% of its score</summary>
+<details><summary>coding · #507 of 549 · 15% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md), [Mistral 7B Instruct v0.1](mistral-7b-instruct-v0-1.md) here, though they rank lower overall.
 
@@ -39,7 +39,7 @@ Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command
 <pre>
 test          result  vs the others in its run  difficulty      counts  why
 <a href="https://arxiv.org/html/2306.04751v2">GSM8K</a>          50.0%  █···▄▄····▄● beats 5/5    easy · avg 72%     11%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2302.13971v1">MATH (maker)</a>   10.6%  ▃▅▂●▅▃▅▅█▃▃▂ beats 8/30   hard · avg 24%    4.0%  typical
+<a href="https://arxiv.org/html/2302.13971v1">MATH (maker)</a>   10.6%  ▃▅▂●▅▃▅▅█▃▃▂ beats 8/30   hard · avg 24%    3.9%  typical
 </pre>
 
 </details>
@@ -49,10 +49,10 @@ test          result  vs the others in its run  difficulty      counts  why
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://arxiv.org/html/2306.04751v2">MMLU</a>                                 63.3%  ▄·▄····▄·▄·● beats 5/5     easy · avg 80%          14%  at its level · several runs
-<a href="https://aclanthology.org/2023.emnlp-main.102.pdf">ARC Challenge</a>                        46.3%  ▄····▄·▄▄·▄● beats 6/6     easy · avg 74%          14%  sharp · at its level · several runs
+<a href="https://aclanthology.org/2023.emnlp-main.102.pdf">ARC Challenge</a>                        46.3%  ▄····▄·▄▄·▄● beats 6/6     easy · avg 75%          14%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2306.04751v2">BIG-Bench Hard</a>                       58.1%  █···▄··▄··▄● beats 5/5     easy · avg 75%         5.9%  sharp · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.102.pdf">WinoGrande</a>                           77.1%  ▃·▃▃▃▅·█···● beats 9/9     easy · avg 87%         5.8%  at its level · several runs
-<a href="https://aclanthology.org/2023.emnlp-industry.17.pdf">F2WTQ free-form table QA, 2-shot …</a>   36.2%  ▄···█·▄●··▄▄ beats 4/7     medium · avg 56%       4.2%  at its level
+<a href="https://aclanthology.org/2023.emnlp-industry.17.pdf">F2WTQ free-form table QA, 2-shot …</a>   36.2%  ▄···█·▄●··▄▄ beats 4/7     medium · avg 57%       4.2%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.102.pdf">HellaSwag</a>                            80.7%  ▅█······▃▃·● beats 8/8     very easy · avg 92%    4.1%  several runs
 <a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   65.1%  ▂·▄·▂█▄▄█▄▂● beats 21/21   easy · avg 74%         3.3%  blunt · at its level
 <a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   35.3%  ▅····▃▅·██·● beats 12/13   medium · avg 53%       2.8%  at its level
@@ -61,8 +61,8 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2302.13971v1">TriviaQA (maker)</a>                     72.6%  ▁▁▂▂▄▄▃▆▅█●▂ beats 72/80   easy · avg 85%         1.8%  at its level
 <a href="https://arxiv.org/html/2302.13971v1">BoolQ (maker)</a>                        85.3%  ▁····▁▂█▆▅▆● beats 93/103  easy · avg 90%         1.5%  at its level
 <a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   52.4%  ▃▅▃··▅▃·█▃▃● beats 13/13   medium · avg 61%       1.5%  at its level
-<a href="https://aclanthology.org/2023.findings-emnlp.750.pdf">Spider dev execution accuracy, ze…</a>   12.2%  █·█●··▄····▄ beats 4/6     medium · avg 54%       1.3%  sharp · at its level · noisy
 <a href="https://aclanthology.org/2023.emnlp-main.102.pdf">PIQA</a>                                 80.8%  ▄··▄··▄█··▄● beats 6/6     easy · avg 87%         1.3%  blunt · at its level · several runs
+<a href="https://aclanthology.org/2023.findings-emnlp.750.pdf">Spider dev execution accuracy, ze…</a>   12.2%  █·█●··▄····▄ beats 4/6     medium · avg 54%       1.3%  sharp · at its level · noisy
 <a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset (negation),…</a>   50.3%  ●▁····▃▁·▁·▁ beats 7/14    hard · avg 67%         1.2%  sharp · noisy
 <a href="https://aclanthology.org/2023.emnlp-main.102.pdf">ARC Easy</a>                             58.8%  ▃··●···▃·▃·▃ beats 1/6     easy · avg 87%         1.2%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2023.wmt-1.44.pdf">DiBiMT lexical-ambiguity translat…</a>   57.9%  ██···██···█● beats 5/5     easy · avg 74%         1.1%  blunt · at its level
@@ -94,7 +94,7 @@ source                                    results  share of the score
 <a name="acl-2023-emnlp-main-706"></a><a href="https://aclanthology.org/2023.emnlp-main.706.pdf">StoryAnalogy: Deriving Story-level Anal…</a>        1    0% ▇
 <a name="acl-2023-emnlp-main-760"></a><a href="https://aclanthology.org/2023.emnlp-main.760.pdf">Large Language Models Only Pass Primary…</a>        1    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 39.9
+weighted average                                   = 39.8
 </pre>
 
 <sub>Licences: LLaMA: Open and Efficient Foundation Language Models ([CC BY 4.0](../../licenses/paper-2302.13971v1-CC-BY-4.0.txt)) · How Far Can Camels Go? Exploring the State of Instruction Tuning on Open Resources ([CC BY 4.0](../../licenses/paper-2306.04751v2-tulu1-CC-BY-4-0.txt)) · Enhancing Chat Language Models by Scaling High-quality Instructional Conversations ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-183-CC-BY-4-0.txt)) · Outlier Suppression+: Accurate quantization of large language models by equivalent and effective shifting and scaling ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-102-CC-BY-4-0.txt)) · Towards a Holistic Evaluation of LLMs on Factual Knowledge Recall ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Investigating Table-to-Text Generation Capabilities of Large Language Models in Real-World Information Seeking Scenarios ([CC BY 4.0](../../licenses/acl-2023-emnlp-industry-17-CC-BY-4-0.txt)) · ImageNetVC: Zero- and Few-Shot Visual Commonsense Evaluation on 1000 ImageNet Categories ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-133-CC-BY-4-0.txt)) · Enhancing Computation Efficiency in Large Language Models through Weight and Activation Quantization ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-910-CC-BY-4-0.txt)) · Battle of the Large Language Models: Dolly vs LLaMA vs Vicuna vs Guanaco vs Bard vs ChatGPT - A Text-to-SQL Parsing Comparison ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-750-CC-BY-4-0.txt)) · This is not a Dataset: A Large Negation Benchmark to Challenge Large Language Models ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-531-CC-BY-4-0.txt)) · Towards Effective Disambiguation for Machine Translation with Large Language Models ([CC BY 4.0](../../licenses/acl-2023-wmt-1-44-CC-BY-4-0.txt)) · StoryAnalogy: Deriving Story-level Analogies from Large Language Models to Unlock Analogical Understanding ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-706-CC-BY-4-0.txt)) · Large Language Models Only Pass Primary School Exams in Indonesia: A Comprehensive Test on IndoMMLU ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-760-CC-BY-4-0.txt))</sub>

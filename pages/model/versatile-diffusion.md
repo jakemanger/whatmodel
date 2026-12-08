@@ -6,7 +6,7 @@
 
 SHI Labs · released 2022-11 · mit
 
-**score 29.3** ±4.4 · #136 of 147 · from 3 benchmark results across 2 sources
+**score 29.3** ±4.4 · #138 of 149 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others          rank  counts  tests
-text to image  ▂●▅▃▄▄█▃▂▁▁▁   #115 of 129*    0.5%      1
+text to image  ▂●▅▃▄▄█▃▂▁▁▁   #116 of 130*    0.5%      1
 </pre>
 
-<details><summary>text to image · #115 of 129 · 0.5% of its score</summary>
+<details><summary>text to image · #116 of 130 · 0.5% of its score</summary>
 
 Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md), [LCM-SSD-1B](lcm-ssd-1b.md) here, though they rank higher overall.
 
@@ -34,8 +34,8 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                       result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2304.05977v4#S2.T1">ImageReward human ranking of T2I …</a>  340.0000 wins  ▄·········●▄ beats 1/3    avg 524.947 wins     76%  sharp
-<a href="https://arxiv.org/html/2304.05977v4#S2.T1">MS-COCO 2014 zero-shot FID-30k at…</a>    18.4000 FID  ▄··········● beats 1/2    avg 7.926 FID        16%  blunt · small run
+<a href="https://arxiv.org/html/2304.05977v4#S2.T1">ImageReward human ranking of T2I …</a>  340.0000 wins  ▄·········●▄ beats 1/3    avg 525.266 wins     75%  sharp
+<a href="https://arxiv.org/html/2304.05977v4#S2.T1">MS-COCO 2014 zero-shot FID-30k at…</a>    18.4000 FID  ▄··········● beats 1/2    avg 7.896 FID        16%  blunt · small run
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 Lightricks · released 2026-01 · 19B params · ltx-2-community
 
-**score 46.6** ±7.6 · #58 of 94 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 46.4** ±7.5 · #59 of 95 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -14,10 +14,10 @@ Lightricks · released 2026-01 · 19B params · ltx-2-community
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▆▄▃▆●█▇▂▄·▄▅   #39 of 70*     76%      1
+text to video  ▆▄▃▆●█▇▂▄·▅▅   #40 of 71*     76%      1
 </pre>
 
-<details><summary>text to video · #39 of 70 · 76% of its score</summary>
+<details><summary>text to video · #40 of 71 · 76% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
@@ -34,7 +34,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="visual-scivbench"></a><a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench: Evaluating Knowledge- and R…</a>        1   76% ▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                       24% ▇▇▇
-weighted average                                   = 46.6
+weighted average                                   = 46.4
 </pre>
 
 <sub>Licences: Sci-VBench: Evaluating Knowledge- and Reasoning-Intensive Video Generation in Science Domains ([CC-BY-4.0](../../licenses/visual-scivbench.txt))</sub>

@@ -6,7 +6,7 @@
 
 Allen Institute for AI · released 2024-02 · 1.18B params · apache-2.0
 
-**score 20.8** ±1.7 · #710 of 743 · from 8 benchmark results across 1 source · † no independently run results verified
+**score 20.8** ±1.7 · #712 of 746 · from 8 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -28,7 +28,7 @@ test                   result  vs the others in its run  difficulty           co
 <a href="https://arxiv.org/html/2402.00838v4">SciQ (maker)</a>            88.1%  ▂·●···▂·▂·█▂ beats 1/8    very easy · avg 98%     13%  blunt
 <a href="https://arxiv.org/html/2402.00838v4">OpenBookQA (maker)</a>      46.4%  ▄·····▄●▄██▄ beats 2/8    easy · avg 81%          12%  typical
 <a href="https://arxiv.org/html/2402.00838v4">ARC Easy (maker)</a>        58.1%  ▃···●·▃··▃▅█ beats 1/8    easy · avg 85%          10%  blunt · at its level
-<a href="https://arxiv.org/html/2402.00838v4">BoolQ (maker)</a>           60.7%  ●····▃··█▃·▃ beats 0/8    easy · avg 88%         8.7%  at its level
+<a href="https://arxiv.org/html/2402.00838v4">BoolQ (maker)</a>           60.7%  ●····▃··█▃·▃ beats 0/8    easy · avg 89%         8.6%  at its level
 <a href="https://arxiv.org/html/2402.00838v4">PIQA (maker)</a>            73.7%  ▄····●·▄▄▄██ beats 1/8    easy · avg 87%         6.1%  blunt · at its level
 </pre>
 

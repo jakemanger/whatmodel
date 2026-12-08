@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 540B params · proprietary
 
-**score 50.7** ±1.2 · comparison only: no current run option verified · from 7 benchmark results across 2 sources · † no independently run results verified
+**score 50.6** ±1.2 · comparison only: no current run option verified · from 7 benchmark results across 2 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [Mistral Medium 3.5 (128B)](mistral-mediu
 
 <pre>
 test          result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>   57.0%  ▆·▂·▄▂▂▂▂█▄● beats 17/18  medium · avg 48%     23%  sharp · at its level
+<a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>   57.0%  ▆·▂·▄▂▂▂▂█▄● beats 17/18  medium · avg 49%     23%  sharp · at its level
 </pre>
 
 </details>
@@ -34,11 +34,11 @@ test          result  vs the others in its run  difficulty        counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               57.9%  ▂▂▂▂·▅·▃▂█▃● beats 17/18  medium · avg 60%     22%  sharp · at its level
-<a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         73.5%  ▁···▁··▃▁▅▅● beats 17/18  easy · avg 74%       21%  at its level
+<a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               57.9%  ▂▂▂▂·▅·▃▂█▃● beats 17/18  medium · avg 61%     22%  sharp · at its level
+<a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         73.5%  ▁···▁··▃▁▅▅● beats 17/18  easy · avg 75%       21%  at its level
 <a href="https://arxiv.org/html/2212.13138v1">MedQA USMLE 4-option (few-shot pr…</a>   60.3%  ▄······▄▄▄·● beats 5/5    medium · avg 58%     12%  at its level
 <a href="https://arxiv.org/html/2212.13138v1">MedMCQA (few-shot prompted) (make…</a>   56.5%  ▄·····▄··█·● beats 5/5    medium · avg 56%     10%  at its level
-<a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   67.8%  ▂··▂·▂▄▄·██● beats 17/18  medium · avg 61%    7.7%  at its level
+<a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   67.8%  ▂··▂·▂▄▄·██● beats 17/18  medium · avg 62%    7.7%  at its level
 <a href="https://arxiv.org/html/2212.13138v1">PubMedQA (few-shot prompted) (mak…</a>   79.0%  ▄·······▄▄▄● beats 5/5    medium · avg 75%    2.8%  at its level · noisy
 </pre>
 
@@ -53,7 +53,7 @@ source                                    results  share of the score
 <a name="paper-2210.11416v5"></a><a href="https://arxiv.org/html/2210.11416v5">Scaling Instruction-Finetuned Language …</a>        4   75% ▇▇▇▇▇▇▇▇▇
 <a name="paper-2212.13138v1"></a><a href="https://arxiv.org/html/2212.13138v1">Large Language Models Encode Clinical K…</a>        3   25% ▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 50.7
+weighted average                                   = 50.6
 </pre>
 
 <sub>Licences: Scaling Instruction-Finetuned Language Models ([CC BY 4.0](../../licenses/paper-2210.11416v5-CC-BY-4.0.txt)) · Large Language Models Encode Clinical Knowledge ([CC BY 4.0](../../licenses/paper-2212.13138v1-CC-BY-4-0.txt))</sub>

@@ -6,7 +6,7 @@
 
 ByteDance Seed · released 2025-06 · closed weights
 
-**score 46.9** ±2.7 · comparison only: no current run option verified · from 3 benchmark results across 3 sources
+**score 46.5** ±2.6 · comparison only: no current run option verified · from 3 benchmark results across 3 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,30 +16,30 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others          rank  counts  tests
-text to image           ▁▂█●▇▅█▇▂▃▁▂   #122 of 160*     30%      1
-image to image / edit…  ▁▁▁▃●▃█▅▃▅▂▁      #66 of 84     97%      3
+text to image           ▁▂█●▆▅█▇▂▃▁▂   #125 of 163*     28%      1
+image to image / edit…  ▁▁▁▃●▃█▄▂▅▂▂      #69 of 87     97%      3
 </pre>
 
-<details><summary>text to image · #122 of 160 · 30% of its score</summary>
+<details><summary>text to image · #125 of 163 · 28% of its score</summary>
 
 Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md) here, though they rank higher overall. Trails [PixArt-α (PixArt-XL-2-1024-MS)](pixart-alpha.md), [SDXL-Lightning (4-step UNet)](sdxl-lightning-4-step.md), [BLIP3-o 8B](blip3o-8b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2604.24023v2">ServImage task acceptance (human …</a>    7.0%  ●▃··▂··▃█··▂ beats 0/11   hard · avg 18%     30%  sharp
+<a href="https://arxiv.org/html/2604.24023v2">ServImage task acceptance (human …</a>    7.0%  ●▃··▂··▃█··▂ beats 0/11   hard · avg 19%     28%  sharp
 </pre>
 
 </details>
 
-<details><summary>image to image / editing · #66 of 84 · 97% of its score</summary>
+<details><summary>image to image / editing · #69 of 87 · 97% of its score</summary>
 
 Beats [Step1X-Edit v1.1](step1x-edit-v1-1.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>                    1139.1  ▂▁▁●▆█▅▇█▄▃▃ beats 5/56   avg 1160           44%  typical
-<a href="https://arxiv.org/html/2604.24023v2">ServImage task acceptance (human …</a>    7.0%  ●▃··▂··▃█··▂ beats 0/11   hard · avg 18%     30%  sharp
-<a href="https://arxiv.org/html/2512.02790v1#S6.T4">UnicBench (EN, overall)</a>              78.7%  ▂····▂▄▂▄·●▂ beats 8/11   easy · avg 74%     23%  at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>                    1139.1  ▂▁▁●▆█▅█▇▆▄▃ beats 5/59   avg 1164           46%  typical
+<a href="https://arxiv.org/html/2604.24023v2">ServImage task acceptance (human …</a>    7.0%  ●▃··▂··▃█··▂ beats 0/11   hard · avg 19%     28%  sharp
+<a href="https://arxiv.org/html/2512.02790v1#S6.T4">UnicBench (EN, overall)</a>              78.7%  ▂····▂▄▂▄·●▂ beats 8/11   easy · avg 74%     22%  at its level
 </pre>
 
 </details>
@@ -50,11 +50,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/image_edit/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   44% ▇▇▇▇▇
-<a name="paper-2604.24023v2-servimage"></a><a href="https://arxiv.org/html/2604.24023v2">ServImage: An Image Generation and Edit…</a>        1   30% ▇▇▇▇
-<a name="visual-unicbench"></a><a href="https://arxiv.org/html/2512.02790v1#S6.T4">UnicEdit-10M: A Dataset and Benchmark B…</a>        1   23% ▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_edit/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   46% ▇▇▇▇▇▇
+<a name="paper-2604.24023v2-servimage"></a><a href="https://arxiv.org/html/2604.24023v2">ServImage: An Image Generation and Edit…</a>        1   28% ▇▇▇
+<a name="visual-unicbench"></a><a href="https://arxiv.org/html/2512.02790v1#S6.T4">UnicEdit-10M: A Dataset and Benchmark B…</a>        1   22% ▇▇▇
 prior: pull toward the middle                        3% ▇
-weighted average                                   = 46.9
+weighted average                                   = 46.5
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · ServImage: An Image Generation and Editing Benchmark from Real-world Commercial Imaging Services ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · UnicEdit-10M: A Dataset and Benchmark Breaking the Scale-Quality Barrier via Unified Verification for Reasoning-Enriched Edits ([CC-BY-4.0](../../licenses/visual-unicbench.txt))</sub>

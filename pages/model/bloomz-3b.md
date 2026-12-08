@@ -6,7 +6,7 @@
 
 BigScience · released 2022-11 · 3B params · bigscience-bloom-rail-1.0
 
-**score 26.5** ±2.3 · comparison only: no current run option verified · from 5 benchmark results across 2 sources
+**score 26.5** ±2.2 · comparison only: no current run option verified · from 5 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -33,7 +33,7 @@ test               result  vs the others in its run  difficulty        counts  w
 <pre>
 test                      result  vs the others in its run  difficulty        counts  why
 <a href="https://aclanthology.org/2023.acl-long.891.pdf">WinoGrande (maker)</a>         51.8%  █··▁▃·●··▁·▃ beats 9/12   medium · avg 68%     10%  noisy
-<a href="https://aclanthology.org/2023.acl-long.891.pdf">COPA (maker)</a>               73.0%  ▃··█▅▃▃●·▃▃▃ beats 9/12   easy · avg 91%      4.4%  at its level · noisy
+<a href="https://aclanthology.org/2023.acl-long.891.pdf">COPA (maker)</a>               73.0%  ▃··█▅▃▃●·▃▃▃ beats 9/12   easy · avg 91%      4.5%  at its level · noisy
 <a href="https://aclanthology.org/2023.acl-long.891.pdf">Story Cloze Test (maker)</a>   85.2%  █·▂··▃··▂●▂▃ beats 9/12   easy · avg 88%      1.0%  blunt · at its level · noisy
 <a href="https://aclanthology.org/2023.emnlp-main.760.pdf">IndoMMLU (zero-shot)</a>       36.4%  ▅▃▅··▃···▃▃● beats 9/10   hard · avg 37%      1.0%  blunt · too hard for it · noisy
 </pre>

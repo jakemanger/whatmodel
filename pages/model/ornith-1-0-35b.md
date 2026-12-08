@@ -6,7 +6,7 @@
 
 DeepReinforce · released 2026-06 · 35B params (3B active) · mit
 
-**score 66.2** ±1.0 · #129 of 743 · from 17 benchmark results across 2 sources
+**score 65.8** ±1.0 · #131 of 746 · from 17 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▃▆█▄▅●▃▃▂▁   #109 of 319     78%      9
-coding       ▁▁▁▃▆▇█▆●▃▃▁   #114 of 474     53%      4
+agent tasks  ▁▁▃▆█▄▅●▃▃▃▁   #112 of 322     78%      9
+coding       ▁▁▁▃▅▆█▇●▃▃▁   #119 of 478     53%      4
 web search   ●··········█       #2 of 2    8.2%      3
 </pre>
 
-<details><summary>agent tasks · #109 of 319 · 78% of its score</summary>
+<details><summary>agent tasks · #112 of 322 · 78% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md), [Hy3 preview (295B-A21B)](hy3-preview.md) here, though they rank lower overall.
 
@@ -29,18 +29,18 @@ Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SWE-bench Verified</a>                   55.8%  ▄▄·····●▄▄▄█ beats 2/7    hard · avg 17%           19%  sharp · at its level · several runs
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SWE-bench Pro (split unspecified)</a>    34.5%  ▄···▄···▄●██ beats 3/7    very hard · avg 6.2%     18%  sharp · at its level · several runs
-<a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">Terminal-Bench 2.1</a>                   36.0%  ▄······█▄▄●▄ beats 6/7    very hard · avg 7.5%     18%  sharp · at its level · several runs
+<a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">Terminal-Bench 2.1</a>                   36.0%  ▄······█▄▄●▄ beats 6/7    very hard · avg 7.8%     17%  sharp · at its level · several runs
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SWE-bench Multilingual</a>               51.7%  ▄·▄·····█●█▄ beats 4/7    hard · avg 18%           11%  at its level · several runs
-<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">MCP-Atlas (public set) (maker)</a>       64.4%  ▂·▁▂▂·▁▃●▆▆▃ beats 18/41  hard · avg 31%          3.2%  at its level · small run
-<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">BrowseComp (maker)</a>                   63.5%  ▁·▃▁▁▂▆▄●▃▂▄ beats 30/48  hard · avg 27%          3.1%  at its level · small run
-<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">Humanity's Last Exam with tools (…</a>   30.1%  ▁·▁▂▁●▃▂█▅▄▁ beats 13/64  very hard · avg 12%     2.8%  at its level · small run
-<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">WideSearch (maker)</a>                   63.4%  █·●▆··▂···▂▂ beats 4/10   medium · avg 37%        2.2%  at its level · small run
-<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">Toolathlon-Verified (maker)</a>          42.4%  ▂·▂●▅▃···▃██ beats 2/19   hard · avg 27%          1.8%  blunt · at its level · small run
+<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">MCP-Atlas (public set) (maker)</a>       64.4%  ▂·▁▂▂·▁▃●▆▆▃ beats 18/41  hard · avg 32%          3.2%  at its level · small run
+<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">BrowseComp (maker)</a>                   63.5%  ▁·▃▁▁▂▆▄●▃▂▄ beats 30/48  hard · avg 28%          3.1%  at its level · small run
+<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">Humanity's Last Exam with tools (…</a>   30.1%  ▁·▁▂▁●▃▂█▅▄▁ beats 13/64  very hard · avg 12%     2.9%  at its level · small run
+<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">WideSearch (maker)</a>                   63.4%  █·●▆··▂···▂▂ beats 4/10   medium · avg 38%        2.1%  at its level · small run
+<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">Toolathlon-Verified (maker)</a>          42.4%  ▂·▂●▅▃···▃██ beats 2/19   hard · avg 27%          1.7%  blunt · at its level · small run
 </pre>
 
 </details>
 
-<details><summary>coding · #114 of 474 · 53% of its score</summary>
+<details><summary>coding · #119 of 478 · 53% of its score</summary>
 
 Beats [Grok 4.3](grok-4-3.md), [Muse Glimmer 30B](muse-glimmer-30b.md), [Qwen3.5 122B-A10B](qwen3-5-122b-a10b.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Nemotron Cascade 2 30B-A3B](nemotron-cascade-2-30b-a3b.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ test                               result  vs the others in its run  difficulty 
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SWE-bench Verified</a>                  55.8%  ▄▄·····●▄▄▄█ beats 2/7    hard · avg 17%           19%  sharp · at its level · several runs
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SWE-bench Pro (split unspecified)</a>   34.5%  ▄···▄···▄●██ beats 3/7    very hard · avg 6.2%     18%  sharp · at its level · several runs
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SWE-bench Multilingual</a>              51.7%  ▄·▄·····█●█▄ beats 4/7    hard · avg 18%           11%  at its level · several runs
-<a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SciCode (level unspecified)</a>         30.3%  ▄···▄▄●▄·▄·▄ beats 3/7    very hard · avg 13%     5.3%  at its level
+<a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SciCode (level unspecified)</a>         30.3%  ▄···▄▄●▄·▄·▄ beats 3/7    very hard · avg 13%     5.2%  at its level
 </pre>
 
 </details>
@@ -58,9 +58,9 @@ test                               result  vs the others in its run  difficulty 
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">BrowseComp (maker)</a>                   63.5%  ▁·▃▁▁▂▆▄●▃▂▄ beats 30/48  hard · avg 27%         3.1%  at its level · small run
-<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">Humanity's Last Exam with tools (…</a>   30.1%  ▁·▁▂▁●▃▂█▅▄▁ beats 13/64  very hard · avg 12%    2.8%  at its level · small run
-<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">WideSearch (maker)</a>                   63.4%  █·●▆··▂···▂▂ beats 4/10   medium · avg 37%       2.2%  at its level · small run
+<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">BrowseComp (maker)</a>                   63.5%  ▁·▃▁▁▂▆▄●▃▂▄ beats 30/48  hard · avg 28%         3.1%  at its level · small run
+<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">Humanity's Last Exam with tools (…</a>   30.1%  ▁·▁▂▁●▃▂█▅▄▁ beats 13/64  very hard · avg 12%    2.9%  at its level · small run
+<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">WideSearch (maker)</a>                   63.4%  █·●▆··▂···▂▂ beats 4/10   medium · avg 38%       2.1%  at its level · small run
 </pre>
 
 </details>
@@ -70,8 +70,8 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                          result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">GPQA Diamond (maker)</a>           86.2%  ▁▁▁▁▂▃▅▆▇●█▂ beats 244/336  hard · avg 46%          8.8%  sharp · small run
-<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">Humanity's Last Exam (maker)</a>   20.8%  ▁▁▁▄▆▇●█▆▁▂▁ beats 53/115   very hard · avg 4.9%    4.2%  small run
-<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">NL2Repo (maker)</a>                34.6%  ▂▂▂·▃●▅█▃▃▆▃ beats 6/24     very hard · avg 13%     3.1%  at its level · small run
+<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">Humanity's Last Exam (maker)</a>   20.8%  ▁▁▁▄▆▇●█▆▁▂▁ beats 53/115   very hard · avg 5.0%    4.3%  small run
+<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">NL2Repo (maker)</a>                34.6%  ▂▂▂·▃●▅█▃▃▆▃ beats 6/24     very hard · avg 13%     3.0%  at its level · small run
 </pre>
 
 </details>
@@ -85,7 +85,7 @@ source                                    results  share of the score
 <a name="card3-ornith-ai-ornith-1-5-35b-a3b"></a><a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">ornith-ai/Ornith-1.5-35B-A3B model card…</a>       12   52% ▇▇▇▇▇▇
 <a name="card3-kwaipilot-kat-coder-v2-5-dev"></a><a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">Kwaipilot/KAT-Coder-V2.5-Dev model card</a>         5   47% ▇▇▇▇▇▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 66.2
+weighted average                                   = 65.8
 </pre>
 
 <sub>Licences: ornith-ai/Ornith-1.5-35B-A3B model card ([MIT](https://opensource.org/licenses/MIT)) · Kwaipilot/KAT-Coder-V2.5-Dev model card ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

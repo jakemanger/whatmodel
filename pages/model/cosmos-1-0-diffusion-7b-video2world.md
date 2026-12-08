@@ -6,7 +6,7 @@
 
 NVIDIA · released 2025-01 · 7B params · nvidia-open-model
 
-**score 48.5** ±4.6 · comparison only: no current run option verified · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 48.4** ±4.6 · comparison only: no current run option verified · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 ## What it's good at
 
@@ -14,15 +14,17 @@ NVIDIA · released 2025-01 · 7B params · nvidia-open-model
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▆▅▃█▆●▆▂▅▁▄▃   #46 of 97*     91%      2
+text to video  ▆▅▃█▆●▆▂▅▁▅▃   #47 of 98*     91%      2
 </pre>
 
-<details><summary>text to video · #46 of 97 · 91% of its score</summary>
+<details><summary>text to video · #47 of 98 · 91% of its score</summary>
+
+Trails [LTX-2](ltx-2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2501.03575v3">Cosmos 3D consistency: camera-pos…</a>   68.4%  █·█·······█● beats 3/3    easy · avg 68%     87%  sharp · at its level
-<a href="https://arxiv.org/html/2501.03575v3">Cosmos 3D consistency: Sampson ep…</a>  0.4730  ●···█···█··█ beats 0/3    avg 0.385         4.2%  blunt · noisy
+<a href="https://arxiv.org/html/2501.03575v3">Cosmos 3D consistency: camera-pos…</a>   68.4%  █·█·······█● beats 3/3    easy · avg 69%     87%  sharp · at its level
+<a href="https://arxiv.org/html/2501.03575v3">Cosmos 3D consistency: Sampson ep…</a>  0.4730  ●···█···█··█ beats 0/3    avg 0.385         4.3%  blunt · noisy
 </pre>
 
 </details>
@@ -35,7 +37,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="paper-2501.03575v3-cosmos"></a><a href="https://arxiv.org/html/2501.03575v3">Cosmos World Foundation Model Platform …</a>        2   91% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        9% ▇
-weighted average                                   = 48.5
+weighted average                                   = 48.4
 </pre>
 
 <sub>Licences: Cosmos World Foundation Model Platform for Physical AI ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

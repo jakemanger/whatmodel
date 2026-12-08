@@ -6,7 +6,7 @@
 
 Kuaishou (Kling AI) · released 2025-05 · closed weights
 
-**score 53.0** ±2.9 · #42 of 94 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 52.6** ±2.8 · #43 of 95 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -14,16 +14,16 @@ Kuaishou (Kling AI) · released 2025-05 · closed weights
 
 <pre>
 task            vs the others        rank  counts  tests
-image to video  ▁▂·▂▅●▅▄▅▅▃▅   #39 of 51*     96%      1
+image to video  ▁▂·▂▅●▅▃▆▅▃▆   #40 of 52*     97%      1
 </pre>
 
-<details><summary>image to video · #39 of 51 · 96% of its score</summary>
+<details><summary>image to video · #40 of 52 · 97% of its score</summary>
 
 Trails [Cosmos3-Nano](cosmos3-nano.md), [Kling 2.1 Master](kling-2-1-master.md), [Hailuo 02](hailuo-02.md) here, though they rank lower overall.
 
 <pre>
 test                  result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4217986c2fa1163d072e7a3dda637bb56cce8d79/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1229.7  ▁▁▁▁▄●▃▇▂▃▅█ beats 11/42  avg 1197       96%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1229.8  ▁▁▁▂▃●▄▆▂▃▆█ beats 11/43  avg 1201       97%  typical
 </pre>
 
 </details>
@@ -34,9 +34,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4217986c2fa1163d072e7a3dda637bb56cce8d79/image_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   96% ▇▇▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle             4% ▇
-weighted average                        = 53.0
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   97% ▇▇▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle             3% ▇
+weighted average                        = 52.6
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

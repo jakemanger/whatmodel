@@ -6,7 +6,7 @@
 
 Zhipu AI (THUDM) · released 2024-08 · 2B params · apache-2.0
 
-**score 36.2** ±2.1 · #76 of 94 · from 4 benchmark results across 3 sources
+**score 36.1** ±2.1 · #77 of 95 · from 4 benchmark results across 3 sources
 
 ## What it's good at
 
@@ -14,19 +14,19 @@ Zhipu AI (THUDM) · released 2024-08 · 2B params · apache-2.0
 
 <pre>
 task           vs the others       rank  counts  tests
-text to video  ▆▄●▆▆█▇▂▄·▄▅   #54 of 70     98%      4
+text to video  ▆▄●▆▆█▇▂▄·▅▅   #55 of 71     98%      4
 </pre>
 
-<details><summary>text to video · #54 of 70 · 98% of its score</summary>
+<details><summary>text to video · #55 of 71 · 98% of its score</summary>
 
 Trails [Pika 2.2](pika-2-2.md), [LTX-2.3](ltx-2-3.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/spaces/TIGER-Lab/GenAI-Arena/blob/4197b3a6b50aca8fae6c01d5968f08c3537024d1/arena_elo/results/20250322/video_generation_leaderboard.csv">GenAI-Arena text-to-video (anonym…</a>  1053.5  ▃▃···▅▃·▃●·█ beats 6/10   avg 1231             41%  sharp
-<a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md#human-leaderboard-">VideoPhy (human, SA=1 &amp; PC=1)</a>        18.6%  ▄▄▄·▄●█····▄ beats 4/7    medium · avg 48%     36%  sharp
-<a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md#automatic-leaderboard-">VideoPhy (auto-evaluator average)</a>    39.0%  ▅·▃▅··●█···▃ beats 5/9    medium · avg 56%     11%  at its level
-<a href="https://arxiv.org/html/2406.18522v2#S5.T4">ChronoMagic-Bench-150 GPT4o-MTSco…</a>   61.8%  ▄·▄█▄▄▄·▄·▄● beats 9/10   medium · avg 71%    9.2%  at its level
+<a href="https://huggingface.co/spaces/TIGER-Lab/GenAI-Arena/blob/4197b3a6b50aca8fae6c01d5968f08c3537024d1/arena_elo/results/20250322/video_generation_leaderboard.csv">GenAI-Arena text-to-video (anonym…</a>  1053.5  ▃▃···▅▃·▃●·█ beats 6/10   avg 1233             41%  sharp
+<a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md#human-leaderboard-">VideoPhy (human, SA=1 &amp; PC=1)</a>        18.6%  ▄▄▄·▄●█····▄ beats 4/7    medium · avg 49%     36%  sharp
+<a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md#automatic-leaderboard-">VideoPhy (auto-evaluator average)</a>    39.0%  ▅·▃▅··●█···▃ beats 5/9    medium · avg 57%     12%  at its level
+<a href="https://arxiv.org/html/2406.18522v2#S5.T4">ChronoMagic-Bench-150 GPT4o-MTSco…</a>   61.8%  ▄·▄█▄▄▄·▄·▄● beats 9/10   medium · avg 72%     10%  at its level
 </pre>
 
 </details>
@@ -39,9 +39,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="visual-videophy-readme"></a><a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md#human-leaderboard-">VideoPhy / VideoPhy-2 official reposito…</a>        2   48% ▇▇▇▇▇▇
 <a name="video-genai-arena-space"></a><a href="https://huggingface.co/spaces/TIGER-Lab/GenAI-Arena/blob/4197b3a6b50aca8fae6c01d5968f08c3537024d1/arena_elo/results/20250322/video_generation_leaderboard.csv">GenAI-Arena</a>                                     1   41% ▇▇▇▇▇
-<a name="video-chronomagic-bench"></a><a href="https://arxiv.org/html/2406.18522v2#S5.T4">ChronoMagic-Bench: A Benchmark for Meta…</a>        1    9% ▇
+<a name="video-chronomagic-bench"></a><a href="https://arxiv.org/html/2406.18522v2#S5.T4">ChronoMagic-Bench: A Benchmark for Meta…</a>        1   10% ▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 36.2
+weighted average                                   = 36.1
 </pre>
 
 <sub>Licences: VideoPhy / VideoPhy-2 official repository leaderboards ([MIT](../../licenses/visual-videophy-readme.txt)) · GenAI-Arena ([MIT](../../licenses/video-genai-arena-space.txt)) · ChronoMagic-Bench: A Benchmark for Metamorphic Evaluation of Text-to-Time-lapse Video Generation ([CC-BY-4.0](../../licenses/video-chronomagic-bench.txt))</sub>

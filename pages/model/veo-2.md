@@ -6,7 +6,7 @@
 
 Google · released 2025-04 · closed weights
 
-**score 49.0** ±1.7 · comparison only: no current run option verified · from 3 benchmark results across 2 sources
+**score 48.7** ±1.7 · comparison only: no current run option verified · from 3 benchmark results across 2 sources
 
 ## What it's good at
 
@@ -14,29 +14,29 @@ Google · released 2025-04 · closed weights
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▆▅▃█▆●▆▂▅▁▄▃   #42 of 97*     58%      1
-image to video  ▁▁▂●█▇▅▃▃▃▃▃   #67 of 76*     41%      2
+text to video   ▆▅▃█▆●▆▂▅▁▅▃   #43 of 98*     58%      1
+image to video  ▁▁▂●█▇▅▃▄▃▃▄   #68 of 77*     41%      2
 </pre>
 
-<details><summary>text to video · #42 of 97 · 58% of its score</summary>
+<details><summary>text to video · #43 of 98 · 58% of its score</summary>
 
 Beats [Kling 2.1 Master](kling-2-1-master.md), [Wan 2.2 A14B](wan-2-2-a14b.md) here, though they rank higher overall.
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4217986c2fa1163d072e7a3dda637bb56cce8d79/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1164.6  ▂▂▃●█▃·▇▂▁█▃ beats 9/44   avg 1154       58%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1164.7  ▂▂▃●█▃·▇▂▁█▄ beats 9/45   avg 1158       58%  typical
 </pre>
 
 </details>
 
-<details><summary>image to video · #67 of 76 · 41% of its score</summary>
+<details><summary>image to video · #68 of 77 · 41% of its score</summary>
 
 Trails [Wan 2.1 I2V Turbo](wan-2-1-i2v-turbo.md), [HunyuanVideo-I2V](hunyuanvideo-i2v.md), [Hailuo 01 (MiniMax video-01 / I2V-01)](hailuo-01.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4217986c2fa1163d072e7a3dda637bb56cce8d79/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1167.0  ▁▁▁▁●▇▃▇▂▃▅█ beats 4/42   avg 1197       34%  typical
-<a href="https://arxiv.org/html/2504.08685v2#S4.T3">MagicArena image-to-video Elo (Se…</a>   992.0  ▄·····●█··▄▄ beats 1/5    avg 1047      6.6%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1167.1  ▁▁▁●▃▇▄▆▂▃▆█ beats 4/43   avg 1201       34%  typical
+<a href="https://arxiv.org/html/2504.08685v2#S4.T3">MagicArena image-to-video Elo (Se…</a>   992.0  ▄·····●█··▄▄ beats 1/5    avg 1049      6.3%  typical
 </pre>
 
 </details>
@@ -47,10 +47,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4217986c2fa1163d072e7a3dda637bb56cce8d79/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   92% ▇▇▇▇▇▇▇▇▇▇▇
-<a name="video-seaweed-7b"></a><a href="https://arxiv.org/html/2504.08685v2#S4.T3">Seaweed-7B: Cost-Effective Training of …</a>        1    7% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   92% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="video-seaweed-7b"></a><a href="https://arxiv.org/html/2504.08685v2#S4.T3">Seaweed-7B: Cost-Effective Training of …</a>        1    6% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 49.0
+weighted average                                   = 48.7
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Seaweed-7B: Cost-Effective Training of Video Generation Foundation Model ([CC-BY-4.0](../../licenses/video-seaweed-7b.txt))</sub>

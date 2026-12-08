@@ -6,7 +6,7 @@
 
 PRIME-RL · released 2024-12 · 7.62B params · apache-2.0
 
-**score 45.2** ±2.3 · #476 of 743 · from 4 benchmark results across 2 sources
+**score 45.0** ±2.3 · #480 of 746 · from 4 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others     rank  counts  tests
-math  █··········●   #1 of 2     63%      3
+math  █··········●   #1 of 2     62%      3
 </pre>
 
-<details><summary>math · #1 of 2 · 63% of its score</summary>
+<details><summary>math · #1 of 2 · 62% of its score</summary>
 
 <pre>
 test                  result  vs the others in its run  difficulty           counts  why
@@ -34,7 +34,7 @@ test                  result  vs the others in its run  difficulty           cou
 
 <pre>
 test          result  vs the others in its run   difficulty      counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>   33.9%  ▁▁▁▁●▃▅▄▄▆█▃ beats 25/221  hard · avg 39%     35%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>   33.9%  ▁▁▁▁●▃▅▄▄▆█▃ beats 25/221  hard · avg 39%     36%  sharp
 </pre>
 
 </details>
@@ -45,10 +45,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="first-party-prime-rl-scores"></a><a href="https://huggingface.co/PRIME-RL/Eurus-2-7B-PRIME/blob/2f47d199012a5d37d0dcedbeff1e2802a0ea443c/README.md#evaluation">PRIME-RL Eurus-2-7B-PRIME model card (s…</a>        3   63% ▇▇▇▇▇▇▇▇
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">Epoch AI</a>                                        1   35% ▇▇▇▇
+<a name="first-party-prime-rl-scores"></a><a href="https://huggingface.co/PRIME-RL/Eurus-2-7B-PRIME/blob/2f47d199012a5d37d0dcedbeff1e2802a0ea443c/README.md#evaluation">PRIME-RL Eurus-2-7B-PRIME model card (s…</a>        3   62% ▇▇▇▇▇▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">Epoch AI</a>                                        1   36% ▇▇▇▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 45.2
+weighted average                                   = 45.0
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

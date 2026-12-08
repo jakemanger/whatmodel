@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-03 · 0.87B params · apache-2.0
 
-**score 37.4** ±0.9 · #612 of 743 · from 56 benchmark results across 8 sources
+**score 37.2** ±0.9 · #615 of 746 · from 56 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,31 +16,31 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁●▃▆█▄▅▅▃▃▂▁   #312 of 319*    3.4%      2
-chat &amp; writing      ▁▁▁▃●▄▆█▇▇▇▃   #361 of 405*    1.3%      1
+agent tasks         ▁●▃▆█▄▅▆▃▃▃▁   #315 of 322*    3.4%      2
+chat &amp; writing      ▁▁▁▄●▄▆█▇▇█▄   #366 of 410*    1.4%      1
 math                ▁▁●▅█▆▅█▄▁▁▁    #393 of 440    5.9%      3
-vision &amp; documents  ▁▁●▂▁▃▄▂▆▇█▄    #141 of 154     25%     18
+vision &amp; documents  ▁▁●▃▁▃▄▂▅▇█▄    #144 of 157     25%     18
 </pre>
 
-<details><summary>agent tasks · #312 of 319 · 3.4% of its score</summary>
+<details><summary>agent tasks · #315 of 322 · 3.4% of its score</summary>
 
 Beats [QwQ-32B-Preview](qwq-32b-preview.md), [DeepSeek-Coder-V2 Lite Instruct (16B-A2.4B)](deepseek-coder-v2-lite-instruct.md), [Phi-4-mini 3.8B](phi-4-mini.md) here, though they rank higher overall. Trails [Granite 4.0 350M](granite-4-0-350m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen2.5 0.5B Instruct](qwen2-5-0-5b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">τ²-bench aggregate (maker)</a>           11.6%  ●▁▁·▁▁▃▃▃▄█▁ beats 0/39    medium · avg 46%    1.9%  small run
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">BFCL V4 (December 2025 archive) (…</a>   25.3%  ▁▁▁▂●▆▅▆█▂▄▃ beats 16/114  medium · avg 43%    1.6%  small run
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">τ²-bench aggregate (maker)</a>           11.6%  ●▁▁·▁▁▃▃▃▄█▁ beats 0/39    medium · avg 47%    1.9%  small run
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">BFCL V4 (December 2025 archive) (…</a>   25.3%  ▁▁▁▂●▆▅▆█▂▄▃ beats 16/114  medium · avg 44%    1.6%  small run
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #361 of 405 · 1.3% of its score</summary>
+<details><summary>chat &amp; writing · #366 of 410 · 1.4% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [Phi-3-mini-4k-instruct (June 2024 update)](phi-3-mini-4k-instruct-june-2024.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">IFEval (aggregation unspecified) …</a>   44.0%  ▁●▄▂▂▄▆██▅▂▁ beats 4/145  easy · avg 76%    1.3%  at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">IFEval (aggregation unspecified) …</a>   44.0%  ▁●▄▂▂▄▆██▅▂▁ beats 4/145  easy · avg 77%    1.4%  at its level · small run
 </pre>
 
 </details>
@@ -52,30 +52,30 @@ Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Comm
 <pre>
 test                          result  vs the others in its run  difficulty      counts  why
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MathVista (testmini) (maker)</a>   62.2%  ▁··▁▄▄▆●▄▅█▄ beats 17/48  easy · avg 75%    2.4%  at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">DynaMath (maker)</a>               49.9%  ●·····▂··█▄▆ beats 0/10   easy · avg 71%    1.7%  at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">PolyMATH (maker)</a>                8.2%  ●···▃▁·▇█▄▄▄ beats 0/23   hard · avg 29%    1.7%  small run
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">DynaMath (maker)</a>               49.9%  ●·····▂··█▄▆ beats 0/10   easy · avg 72%    1.7%  at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">PolyMATH (maker)</a>                8.2%  ●···▃▁·▇█▄▄▄ beats 0/23   hard · avg 30%    1.7%  small run
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #141 of 154 · 25% of its score</summary>
+<details><summary>vision &amp; documents · #144 of 157 · 25% of its score</summary>
 
-Beats [LLaVA-OneVision Qwen2 72B (ov-sft)](llava-onevision-qwen2-72b-ov.md), [Gemma 3 4B](gemma-3-4b.md), [Llama 3.2 11B Vision Instruct](llama-3-2-11b-vision.md) here, though they rank higher overall.
+Beats [LLaVA-OneVision Qwen2 72B (ov-sft)](llava-onevision-qwen2-72b-ov.md), [Gemma 3 4B](gemma-3-4b.md), [CogVLM2 Llama3 Chat 19B](cogvlm2-llama3-chat-19b.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">CharXiv (reasoning questions) (ma…</a>   41.3%  ▂▄▃●▅▅▅▅▅█▆▂ beats 20/105  medium · avg 59%       2.7%  at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MathVista (testmini) (maker)</a>         62.2%  ▁··▁▄▄▆●▄▅█▄ beats 17/48   easy · avg 75%         2.4%  at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">CharXiv (reasoning questions) (ma…</a>   41.3%  ▂▄▃●▅▅▅▅▅█▆▂ beats 20/105  medium · avg 60%       2.7%  at its level · small run
 <a href="https://arxiv.org/html/2606.01348v3">ChartArena chart parsing (English…</a>    9.8%  ●·▁·▃▃▁▇▃█·▄ beats 0/22    hard · avg 27%         2.4%  blunt
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MathVista (testmini) (maker)</a>         62.2%  ▁··▁▄▄▆●▄▅█▄ beats 17/48   easy · avg 75%         2.4%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MMMU (val) (maker)</a>                   49.0%  ▁····▁▁●█▆▆▅ beats 8/53    medium · avg 65%       2.3%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MMMU Pro (maker)</a>                     31.2%  ●▂▁▂▅▃▃▆▂█▄▃ beats 0/55    medium · avg 51%       2.0%  small run
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">OmniDocBench 1.5 overall (higher …</a>   61.0%  ●··▂▂▂··▂▂█▅ beats 0/13    easy · avg 76%         1.8%  at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MMStar (maker)</a>                       58.3%  ▃▅▂●▂▂▆██▆█▅ beats 7/35    medium · avg 70%       1.7%  at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">OmniDocBench 1.5 overall (higher …</a>   61.0%  ●··▂▂▂··▂▂█▅ beats 0/13    easy · avg 77%         1.8%  at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MMStar (maker)</a>                       58.3%  ▃▅▂●▂▂▆██▆█▅ beats 7/35    medium · avg 71%       1.7%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">CountBench (maker)</a>                   77.0%  ▂▂▃●·▂▂▃▃·▅█ beats 4/18    very easy · avg 90%    1.5%  small run
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">PMC-VQA (maker)</a>                      40.4%  ●···▃··▃▃·▃█ beats 0/7     medium · avg 50%       1.2%  at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">PMC-VQA (maker)</a>                      40.4%  ●···▃··▃▃·▃█ beats 0/7     medium · avg 51%       1.2%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MMBench-EN dev v1.1 (maker)</a>          69.9%  ●▄···▂··▄▂▄▆ beats 3/14    easy · avg 83%         1.2%  blunt · at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">SimpleVQA (maker)</a>                    31.3%  ●·▃·▃·▃·█▅▃▃ beats 0/10    medium · avg 41%       1.2%  blunt · small run
-<a href="https://arxiv.org/html/2608.17895v1">BEAR-Bench (bilingual RU/EN enter…</a>   10.6%  ●▃·▅·▃·█·█▅▅ beats 0/14    hard · avg 24%         1.1%  typical
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">SimpleVQA (maker)</a>                    31.3%  ●·▃·▃·▃·█▅▃▃ beats 0/10    medium · avg 42%       1.2%  blunt · small run
+<a href="https://arxiv.org/html/2608.17895v1">BEAR-Bench (bilingual RU/EN enter…</a>   10.6%  ●▃·▅·▃·█·█▅▅ beats 0/14    hard · avg 25%         1.1%  typical
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">HallusionBench (maker)</a>               53.1%  ▂▁·▂●▂▃▅▃█▅▅ beats 6/33    medium · avg 60%       0.8%  blunt · at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">RealWorldQA (maker)</a>                  63.4%  ▁▃▁●▃▇▇▅█▁▅▅ beats 6/39    easy · avg 73%         0.7%  blunt · at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">CC-OCR (maker)</a>                       63.2%  ●·▂··▂▂▃▃▂▆█ beats 0/26    easy · avg 73%         0.6%  blunt · at its level · small run
@@ -90,33 +90,33 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   56.3%  ●·▂▂·▂·▃▃·█▃ beats 0/14    easy · avg 80%         7.9%  at its level
+<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   56.3%  ●·▂▂·▂·▃▃·█▃ beats 0/14    easy · avg 81%         7.9%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3.5-0.8B/blob/2fc06364715b967f1860aea9cf38778875588b17/README.md">MMLU-Pro (maker)</a>                     42.3%  ▁▁·▁▁▁●▂▄▅█▁ beats 32/189  medium · avg 67%       4.6%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MMLU-Redux (maker)</a>                   59.5%  ●▁▃▁▂▄▄▅▇▅█▄ beats 0/64    easy · avg 81%         3.6%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">C-Eval (maker)</a>                       50.5%  ▁···▁▁▂●▂▂▃█ beats 7/33    easy · avg 75%         3.4%  at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">INCLUDE (maker)</a>                      40.6%  ▂····●▂▄▄▄█▄ beats 2/36    medium · avg 60%       3.2%  small run
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MMMLU (maker)</a>                        44.3%  ▂▁▁▂●▂▄▄▅██▃ beats 7/46    medium · avg 65%       3.0%  at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">INCLUDE (maker)</a>                      40.6%  ▂····●▂▄▄▄█▄ beats 2/36    medium · avg 60%       3.1%  small run
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MMMLU (maker)</a>                        44.3%  ▂▁▁▂●▂▄▄▅██▃ beats 7/46    medium · avg 66%       3.0%  at its level · small run
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), val…</a>   38.0%  ●··▂▂·▂▆▆█·▄ beats 0/15    medium · avg 64%       2.7%  at its level
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MAXIFE (maker)</a>                       39.2%  ●·▂·▂···▆·▄█ beats 0/11    medium · avg 63%       2.3%  at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MAXIFE (maker)</a>                       39.2%  ●·▂·▂···▆·▄█ beats 0/11    medium · avg 64%       2.2%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MMLU-ProX (maker)</a>                    34.6%  ●·▁▁▁▂▁▃▃█▅▄ beats 0/36    medium · avg 58%       2.2%  at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MultiChallenge (maker)</a>               18.9%  ●·▁·▁▅█▃▅▃█▃ beats 0/33    medium · avg 35%       2.1%  small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">SuperGPQA (maker)</a>                    21.3%  ●▁▂▂▅▆▃▇▇▇█▆ beats 0/48    medium · avg 40%       2.1%  small run
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MultiChallenge (maker)</a>               18.9%  ●·▁·▁▅█▃▅▃█▃ beats 0/33    medium · avg 36%       2.1%  small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">IFBench (aggregation unspecified)…</a>   21.0%  ▂●▂▃▄▄▂▃▄▆█▇ beats 8/88    medium · avg 41%       2.0%  small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">Global PIQA (maker)</a>                  59.4%  ●▃··▃··▃▃▅█▅ beats 0/11    medium · avg 70%       2.0%  small run
 <a href="https://arxiv.org/html/2606.05104v2">KINA (Knowledge Index of Noah's A…</a>   16.7%  ▁●▂▁▃▄█▆▄▅▂▃ beats 1/39    very hard · avg 22%    1.8%  too hard for it
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">VLMs Are Blind (maker)</a>               59.4%  ●·▂·····▃··█ beats 0/8     easy · avg 83%         1.7%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MedXPertQA MM (maker)</a>                17.1%  ●···▂·▃··▆▂█ beats 0/13    very hard · avg 28%    1.7%  sharp · too hard for it · small run
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">VLMs Are Blind (maker)</a>               59.4%  ●·▂·····▃··█ beats 0/8     easy · avg 83%         1.7%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">VideoMMMU (maker)</a>                    44.3%  ●···▂···▂▂█▆ beats 0/10    medium · avg 64%       1.7%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">Video-MME (with subtitles) (maker)</a>   63.8%  ▁▁▁●▁·▁▃▁▁▁█ beats 3/16    easy · avg 76%         1.6%  at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">SLAKE (maker)</a>                        62.6%  ●·····▄▄·██▄ beats 0/7     easy · avg 73%         1.5%  at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MLVU (maker)</a>                         65.6%  ●···▂···▂▄▄█ beats 0/10    easy · avg 76%         1.5%  at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">SLAKE (maker)</a>                        62.6%  ●·····▄▄·██▄ beats 0/7     easy · avg 74%         1.5%  at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MLVU (maker)</a>                         65.6%  ●···▂···▂▄▄█ beats 0/10    easy · avg 77%         1.5%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">LVBench (maker)</a>                      45.1%  ●·█▅▅▄▄··▃▁▁ beats 0/28    medium · avg 57%       1.5%  small run
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MMVU (maker)</a>                         34.3%  ●···▃···▃▃▅█ beats 0/8     medium · avg 52%       1.4%  at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">EmbSpatial-Bench (maker)</a>             68.6%  ●·····▁·▁·▃█ beats 0/10    easy · avg 76%         1.4%  at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">ERQA (maker)</a>                         34.5%  ●··▃··█·▃█▅▅ beats 0/12    medium · avg 45%       1.3%  at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">RefSpatial-Bench (maker)</a>             23.5%  ●·▃····▃▃▅▅█ beats 0/10    medium · avg 40%       1.3%  small run
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MMVU (maker)</a>                         34.3%  ●···▃···▃▃▅█ beats 0/8     medium · avg 53%       1.4%  at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">EmbSpatial-Bench (maker)</a>             68.6%  ●·····▁·▁·▃█ beats 0/10    easy · avg 77%         1.4%  blunt · at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">RefSpatial-Bench (maker)</a>             23.5%  ●·▃····▃▃▅▅█ beats 0/10    medium · avg 41%       1.3%  small run
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">ERQA (maker)</a>                         34.5%  ●··▃··█·▃█▅▅ beats 0/12    medium · avg 46%       1.3%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MMLongBench-Doc (maker)</a>              33.6%  ●···▃···▃▅█▅ beats 0/9     medium · avg 46%       1.3%  at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">NOVA-63 (maker)</a>                      42.4%  ▃●·▃···▃█▃▃█ beats 1/11    medium · avg 47%       1.2%  blunt · at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">NOVA-63 (maker)</a>                      42.4%  ▃●·▃···▃█▃▃█ beats 1/11    medium · avg 48%       1.2%  blunt · at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">Video-MME (without subtitles) (ma…</a>   57.7%  ▁▃●▃▁·█▄▄▅·▇ beats 3/27    medium · avg 69%       1.2%  blunt · at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">ZEROBench subquestions (maker)</a>       12.9%  ●·▄···▄·▄██▄ beats 0/8     hard · avg 20%         1.2%  small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">LongBench v2 (maker)</a>                 26.1%  ●·▁·▂▂▂▃▃▃█▃ beats 0/35    very hard · avg 35%    0.9%  too hard for it · noisy · small run
@@ -134,7 +134,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="card-qwen--qwen3.5-2b"></a><a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">Qwen/Qwen3.5-2B model card (submitted /…</a>       48   79% ▇▇▇▇▇▇▇▇▇
+<a name="card-qwen--qwen3.5-2b"></a><a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">Qwen/Qwen3.5-2B model card (submitted /…</a>       48   78% ▇▇▇▇▇▇▇▇▇
 <a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                           2   11% ▇
 <a name="card-qwen--qwen3.5-0.8b"></a><a href="https://huggingface.co/Qwen/Qwen3.5-0.8B/blob/2fc06364715b967f1860aea9cf38778875588b17/README.md">Qwen/Qwen3.5-0.8B model card (submitted…</a>        1    5% ▇
 <a name="paper-2606.01348v3-chartarena"></a><a href="https://arxiv.org/html/2606.01348v3">ChartArena: Benchmarking Chart Parsing …</a>        1    2% ▇
@@ -143,7 +143,7 @@ source                                    results  share of the score
 <a name="libra-leaderboard"></a><a href="https://huggingface.co/spaces/ai-forever/LIBRA-Leaderboard/blob/f5b4b2a59131f86a74af400036ff31b0aae74794/results/Qwen_Qwen3.5-0.8B.json">ai-forever LIBRA leaderboard</a>                    1    0% ▇
 <a name="paper-2605.07492v2-puredocbench"></a><a href="https://arxiv.org/html/2605.07492v2">How Far Is Document Parsing from Solved…</a>        1    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 37.4
+weighted average                                   = 37.2
 </pre>
 
 <sub>Licences: Qwen/Qwen3.5-2B model card ([apache-2.0](../../licenses/Qwen--Qwen3.5-2B.txt)) · EuroEval leaderboards ([MIT](https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/LICENSE)) · Qwen/Qwen3.5-0.8B model card ([apache-2.0](../../licenses/Qwen--Qwen3.5-0.8B.txt)) · ChartArena: Benchmarking Chart Parsing across Languages ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Knowledge Index of Noah's Ark ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · BEAR-Bench: A Bilingual Enterprise and Academic Reasoning Benchmark for Multimodal Models ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · ai-forever LIBRA leaderboard ([MIT](../../licenses/hf-leaderboard-spaces-MIT.txt)) · How Far Is Document Parsing from Solved? PureDocBench: A Source-Traceable Benchmark across Clean ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

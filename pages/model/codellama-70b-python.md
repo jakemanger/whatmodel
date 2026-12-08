@@ -6,7 +6,7 @@
 
 Meta · released 2024-01 · 68.98B params · llama2
 
-**score 45.0** ±0.9 · #486 of 743 · from 4 benchmark results across 2 sources
+**score 44.9** ±0.9 · #484 of 746 · from 4 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃▆●█▆▆▃▃▁   #348 of 474     74%      2
+coding  ▁▁▁▃▅●█▇▆▃▃▁   #352 of 478     74%      2
 </pre>
 
-<details><summary>coding · #348 of 474 · 74% of its score</summary>
+<details><summary>coding · #352 of 478 · 74% of its score</summary>
 
 Beats [Qwen3-VL 4B Instruct](qwen3-vl-4b-instruct.md), [LFM2.5 2.6B](lfm2-5-2-6b.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md) here, though they rank higher overall. Trails [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md) here, though they rank lower overall.
 
 <pre>
 test          result  vs the others in its run  difficulty      counts  why
 <a href="https://arxiv.org/html/2403.19114v1">HumanEval</a>      60.4%  ▁█▄▅▇█·●▇▅▄▄ beats 25/42  easy · avg 75%     63%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2308.12950v3">MBPP (maker)</a>   65.6%  ▃▃▃█··▃▅··▅● beats 11/11  easy · avg 71%     11%  at its level
+<a href="https://arxiv.org/html/2308.12950v3">MBPP (maker)</a>   65.6%  ▃▃▃█··▃▅··▅● beats 11/11  easy · avg 71%     10%  at its level
 </pre>
 
 </details>
@@ -35,7 +35,7 @@ test          result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test               result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>   40.1%  ▂▂▃▄▄█▁●▅▃▁▃ beats 26/42  medium · avg 52%     26%  at its level
+<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>   40.1%  ▂▂▃▄▄█▁●▅▃▁▃ beats 26/42  medium · avg 53%     26%  at its level
 </pre>
 
 </details>
@@ -49,7 +49,7 @@ source                                    results  share of the score
 <a name="paper-2403.19114v1"></a><a href="https://arxiv.org/html/2403.19114v1">Top Leaderboard Ranking = Top Coding Pr…</a>        2   66% ▇▇▇▇▇▇▇▇
 <a name="paper-2308.12950v3"></a><a href="https://arxiv.org/html/2308.12950v3">Code Llama: Open Foundation Models for …</a>        2   33% ▇▇▇▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 45.0
+weighted average                                   = 44.9
 </pre>
 
 <sub>Licences: Top Leaderboard Ranking = Top Coding Proficiency ([CC BY 4.0](../../licenses/paper-2403.19114v1-CC-BY-4.0.txt)) · Code Llama: Open Foundation Models for Code ([CC BY 4.0](../../licenses/paper-2308.12950v3-CC-BY-4.0.txt))</sub>

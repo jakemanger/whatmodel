@@ -6,7 +6,7 @@
 
 PixVerse · released 2025-12 · closed weights
 
-**score 51.3** ±9.9 · #49 of 94 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 51.1** ±10.0 · #49 of 95 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -14,12 +14,12 @@ PixVerse · released 2025-12 · closed weights
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▆▄▃▆▆●▇▂▄·▄▅   #33 of 70*     58%      1
+text to video  ▆▄▃▆▆●▇▂▄·▅▅   #33 of 71*     58%      1
 </pre>
 
-<details><summary>text to video · #33 of 70 · 58% of its score</summary>
+<details><summary>text to video · #33 of 71 · 58% of its score</summary>
 
-Beats [Kling 2.1 Master](kling-2-1-master.md) here, though they rank higher overall. Trails [Cosmos3-Nano](cosmos3-nano.md) here, though they rank lower overall.
+Beats [Kling 2.1 Master](kling-2-1-master.md) here, though they rank higher overall.
 
 <pre>
 test              result  vs the others in its run  difficulty      counts  why
@@ -36,7 +36,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="visual-humanscore"></a><a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore: Benchmarking Human Motions …</a>        1   58% ▇▇▇▇▇▇▇
 prior: pull toward the middle                       42% ▇▇▇▇▇
-weighted average                                   = 51.3
+weighted average                                   = 51.1
 </pre>
 
 <sub>Licences: HumanScore: Benchmarking Human Motions in Generated Videos ([CC-BY-4.0](../../licenses/visual-humanscore.txt))</sub>

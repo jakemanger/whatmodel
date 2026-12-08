@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-10 · 120B params (12B active) · open-mdw-1.1
 
-**score 66.3** ±1.0 · #127 of 743 · from 12 benchmark results across 3 sources
+**score 66.0** ±1.0 · #128 of 746 · from 12 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,77 +16,77 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▃▆█▄●▅▃▃▂▁    #117 of 319     54%      9
-coding              ▁▁▁▃▆▇█▆●▃▃▁     #98 of 474     29%      6
-chat &amp; writing      ▁▁▁▃▅▄▆█▇●▇▃   #101 of 405*     10%      1
-vision &amp; documents  ▁▁▂▂▁▃▄▂●▇█▄    #77 of 154*    6.9%      1
-web search          █··········●       #1 of 2*    2.7%      1
+agent tasks         ▁▁▃▆█▄▅●▃▃▃▁    #117 of 322     56%      9
+coding              ▁▁▁▃▅▆█▇●▃▃▁    #103 of 478     29%      6
+chat &amp; writing      ▁▁▁▄▆▄▆█▇●█▄   #105 of 410*    8.7%      1
+vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄    #80 of 157*    5.8%      1
+web search          █··········●       #1 of 2*    2.6%      1
 </pre>
 
-<details><summary>agent tasks · #117 of 319 · 54% of its score</summary>
+<details><summary>agent tasks · #117 of 322 · 56% of its score</summary>
 
-Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank lower overall.
+Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md) here, though they rank lower overall.
 
 <pre>
 test                                     result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.1599 IPS  ▁●▁▃▃█▂▁▁▁·▁ beats 3/63    avg -0.403 IPS           30%  sharp
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">SWE-bench Verified (maker)</a>                71.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 87/140  hard · avg 23%          7.9%  sharp · at its level · small run
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">Terminal-Bench 2.1 (maker)</a>                60.7%  ▁·▁·▁▁▄▃●█▆█ beats 27/68   hard · avg 17%          4.7%  sharp · at its level · small run
-<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-09-nemotron-default-mini-swe-agent.json">Terminal-Bench 4.0</a>                         0.3%  ●····▁▄▇▅▇██ beats 0/30    very hard · avg 0.7%    4.3%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-nemotron-3-5-super-vl-none-mini-swe-agent-regrade.json">Terminal-Bench 4.1</a>                         0.3%  ●▂▂··▅·▂▅█▃▆ beats 0/20    very hard · avg 1.0%    2.9%  sharp · noisy
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">BrowseComp (maker)</a>                        78.0%  ▁·▃▁▁▂▆▄█●▂▄ beats 39/48   hard · avg 33%          2.7%  at its level · small run
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">τ³-bench Banking (maker)</a>                  18.9%  ▂▂·▅█▂▃▃▃●▂▆ beats 17/25   very hard · avg 6.7%    1.4%  blunt · small run
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.2020 IPS  ▁●▁▃▃█▃▁▂▁▁▁ beats 4/75    avg -0.519 IPS           33%  sharp
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">SWE-bench Verified (maker)</a>                71.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 87/140  hard · avg 23%          7.6%  sharp · at its level · small run
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">Terminal-Bench 2.1 (maker)</a>                60.7%  ▁·▁·▁▁▄▃●█▆█ beats 27/68   hard · avg 18%          4.4%  sharp · at its level · small run
+<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-09-nemotron-default-mini-swe-agent.json">Terminal-Bench 4.0</a>                         0.3%  ●····▁▄▇▅▇██ beats 0/30    very hard · avg 0.6%    4.4%  sharp
+<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-nemotron-3-5-super-vl-none-mini-swe-agent-regrade.json">Terminal-Bench 4.1</a>                         0.3%  ●▂▂··▅·▂▅█▃▆ beats 0/20    very hard · avg 0.9%    3.2%  sharp · noisy
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">BrowseComp (maker)</a>                        78.0%  ▁·▃▁▁▂▆▄█●▂▄ beats 39/48   hard · avg 33%          2.6%  at its level · small run
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">τ³-bench Banking (maker)</a>                  18.9%  ▂▂·▅█▂▃▃▃●▂▆ beats 17/25   very hard · avg 6.8%    1.3%  blunt · small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">SWE-bench Multilingual (maker)</a>            67.7%  ▁··▂▂▃▆●▃▂▁▁ beats 35/69   hard · avg 18%             —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">SWE-bench Pro (split unspecified)…</a>        51.8%  ▁·▁▁▁▁▁▄●▁▁▁ beats 32/64   very hard · avg 4.0%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>coding · #98 of 474 · 29% of its score</summary>
+<details><summary>coding · #103 of 478 · 29% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [GPT-5.4 mini](gpt-5-4-mini.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [o4-mini](o4-mini.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1401.1  ▁▂▄▃▇●▅▇▇▅▂▁ beats 47/134  avg 996                  18%  sharp
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">SWE-bench Verified (maker)</a>           71.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 87/140  hard · avg 23%          7.9%  sharp · at its level · small run
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">SciCode subproblems (maker)</a>          47.1%  ▃··▃▃▃·▃●█·▅ beats 5/10    hard · avg 22%          2.8%  at its level · small run
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1402.2  ▁▂▃▂▅●▄▇█▅▂▂ beats 47/145  avg 995                  18%  sharp
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">SWE-bench Verified (maker)</a>           71.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 87/140  hard · avg 23%          7.6%  sharp · at its level · small run
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">SciCode subproblems (maker)</a>          47.1%  ▃··▃▃▃·▃●█·▅ beats 5/10    hard · avg 22%          2.6%  at its level · small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">SWE-bench Multilingual (maker)</a>       67.7%  ▁··▂▂▃▆●▃▂▁▁ beats 35/69   hard · avg 18%             —  not counted yet: no other model in the …
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">LiveCodeBench v6 (window unspecif…</a>   88.2%  ▂▃▄▄▅██▆▄▇●▆ beats 57/67   medium · avg 39%           —  not counted yet: no other model in the …
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">LiveCodeBench v6 (window unspecif…</a>   88.2%  ▂▃▄▄▅██▆▄▇●▆ beats 57/67   medium · avg 40%           —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">SWE-bench Pro (split unspecified)…</a>   51.8%  ▁·▁▁▁▁▁▄●▁▁▁ beats 32/64   very hard · avg 4.0%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #101 of 405 · 10% of its score</summary>
+<details><summary>chat &amp; writing · #105 of 410 · 8.7% of its score</summary>
 
-Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling Small (266B-A12B)](inkling-small.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Kimi K2 Instruct (0905)](kimi-k2-0905.md), [Claude Haiku 4.5](claude-haiku-4-5.md) here, though they rank lower overall.
+Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling Small (266B-A12B)](inkling-small.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Kimi K2 Instruct (0905)](kimi-k2-0905.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1414.4  ▁▁▁▂▃▂▃▆▆●█▃ beats 263/388  avg 1262       10%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1414.8  ▁▁▁▂▃▃▃▆▆●█▃ beats 268/394  avg 1264      8.7%  blunt
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #77 of 154 · 6.9% of its score</summary>
+<details><summary>vision &amp; documents · #80 of 157 · 5.8% of its score</summary>
 
-Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling Small (266B-A12B)](inkling-small.md), [GPT-5.4 nano](gpt-5-4-nano.md) here, though they rank higher overall. Trails [Qwen3.5 9B](qwen3-5-9b.md), [Gemma 4 12B](gemma-4-12b.md), [Claude Haiku 4.5](claude-haiku-4-5.md) here, though they rank lower overall.
+Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5.4 nano](gpt-5-4-nano.md), [Claude Sonnet 4.5](claude-sonnet-4-5.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Qwen3.5 9B](qwen3-5-9b.md), [Claude Haiku 4.5](claude-haiku-4-5.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4217986c2fa1163d072e7a3dda637bb56cce8d79/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1212.1  ▁▁▂▂▂▂▃▅▅●█▇ beats 78/152  avg 1064      6.9%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1209.5  ▁▁▂▂▂▂▃▅▅●██ beats 78/156  avg 1067      5.8%  blunt
 </pre>
 
 </details>
 
-<details><summary>web search · #1 of 2 · 2.7% of its score</summary>
+<details><summary>web search · #1 of 2 · 2.6% of its score</summary>
 
 Beats [Nemotron 3.5 Bolt 74B A9B](nemotron-3-5-bolt-74b-a9b.md) here, though they rank higher overall.
 
 <pre>
 test                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">BrowseComp (maker)</a>   78.0%  ▁·▃▁▁▂▆▄█●▂▄ beats 39/48  hard · avg 33%    2.7%  at its level · small run
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">BrowseComp (maker)</a>   78.0%  ▁·▃▁▁▂▆▄█●▂▄ beats 39/48  hard · avg 33%    2.6%  at its level · small run
 </pre>
 
 </details>
@@ -95,9 +95,9 @@ test                result  vs the others in its run  difficulty      counts  wh
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">GPQA Diamond (maker)</a>                 89.5%  ▁▁▁▁▂▃▅▆▇▇●▂ beats 278/336  hard · avg 49%      8.2%  sharp · small run
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">IFBench (aggregation unspecified)…</a>   70.9%  ▂▆▂▃▄▄▂▃▄●█▇ beats 58/88    medium · avg 44%       —  not counted yet: no other model in the …
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">MMLU-ProX (maker)</a>                    76.9%  ▁·▁▁▁▂▁▃●█▅▄ beats 15/36    medium · avg 59%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">GPQA Diamond (maker)</a>                 89.5%  ▁▁▁▁▂▃▅▆▇▇●▂ beats 278/336  hard · avg 49%      8.0%  sharp · small run
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">IFBench (aggregation unspecified)…</a>   70.9%  ▂▆▂▃▄▄▂▃▄●█▇ beats 58/88    medium · avg 45%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">MMLU-ProX (maker)</a>                    76.9%  ▁·▁▁▁▂▁▃●█▅▄ beats 15/36    medium · avg 60%       —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">MMLongBench-Doc (maker)</a>              62.8%  ▃···▃···▃▅█● beats 9/9                             —  not counted yet: no other model in the …
 </pre>
 
@@ -109,11 +109,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     4   65% ▇▇▇▇▇▇▇▇
-<a name="first-party-nvidia-scores"></a><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">NVIDIA vendor-reported benchmark scores…</a>        6   28% ▇▇▇
-<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-09-nemotron-default-mini-swe-agent.json">Terminal-Bench 4.0 official leaderboard…</a>        2    7% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     4   66% ▇▇▇▇▇▇▇▇
+<a name="first-party-nvidia-scores"></a><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">NVIDIA vendor-reported benchmark scores…</a>        6   26% ▇▇▇
+<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-09-nemotron-default-mini-swe-agent.json">Terminal-Bench 4.0 official leaderboard…</a>        2    8% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 66.3
+weighted average                                   = 66.0
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Terminal-Bench 4.0 official leaderboard submissions ([Apache-2.0](../../licenses/terminal-bench-leaderboard-submissions-Apache-2.0.txt))</sub>

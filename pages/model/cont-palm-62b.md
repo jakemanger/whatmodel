@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 62.5B params · proprietary
 
-**score 42.9** ±1.0 · comparison only: no current run option verified · from 15 benchmark results across 2 sources · † no independently run results verified
+**score 42.8** ±1.0 · comparison only: no current run option verified · from 15 benchmark results across 2 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -24,7 +24,7 @@ math    ▁▂▃▆█●▅▇▄▁▁▁   #303 of 540*     23%      2
 
 <pre>
 test               result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2204.02311v5">HumanEval (maker)</a>   23.7%  ▁▁▁▁▂●▆▆█▅▂▁ beats 34/205  medium · avg 46%     10%  sharp · at its level
+<a href="https://arxiv.org/html/2204.02311v5">HumanEval (maker)</a>   23.7%  ▁▁▁▁▂●▆▆█▅▂▁ beats 34/205  medium · avg 47%     10%  sharp · at its level
 <a href="https://arxiv.org/html/2204.02311v5">MBPP (maker)</a>        31.2%  ▁▁▁●▅█▆▅▄▁▂▁ beats 8/86    medium · avg 50%    4.5%  at its level · small run
 </pre>
 
@@ -36,7 +36,7 @@ Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command
 
 <pre>
 test           result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    32.0%  ▆·▂·▄▂▂▂▂●▄▆ beats 11/18   medium · avg 48%     13%  sharp · at its level
+<a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    32.0%  ▆·▂·▄▂▂▂▂●▄▆ beats 11/18   medium · avg 49%     13%  sharp · at its level
 <a href="https://arxiv.org/html/2204.02311v5">GSM8K (maker)</a>   48.7%  ▂▂▂▂▃▄▅●██▆▄ beats 84/206  easy · avg 70%       10%  sharp · at its level · small run
 </pre>
 
@@ -45,17 +45,17 @@ test           result  vs the others in its run   difficulty        counts  why
 <details><summary>other tests (10)</summary>
 
 <pre>
-test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         61.2%  ▁···▁··▃▁▅●█ beats 10/18    easy · avg 74%       22%  at its level · several runs
-<a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               41.7%  ▂▂▂▂·▅·●▂█▃▃ beats 8/18     medium · avg 60%     13%  sharp · at its level
-<a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   45.7%  ▂··▂·▂▄▄·●██ beats 10/18    medium · avg 61%    5.7%  at its level
-<a href="https://arxiv.org/html/2204.02311v5">TriviaQA (maker)</a>                     71.8%  ▁▁▂▂▄▄▃▆▅█●▂ beats 71/80    easy · avg 81%      4.4%  at its level
-<a href="https://arxiv.org/html/2204.02311v5">Natural Questions (closed book) (…</a>   21.8%  ▂▁▁▁▂▄▄▃▅●▅▁ beats 45/68    hard · avg 32%      4.4%  typical
-<a href="https://arxiv.org/html/2204.02311v5">WinoGrande (maker)</a>                   77.0%  ▁▁▁▁▂▁▁▅▇█●▁ beats 118/131  easy · avg 86%      4.3%  at its level
-<a href="https://arxiv.org/html/2204.02311v5">BoolQ (maker)</a>                        83.9%  ▁····▁▂█▆▅●▄ beats 87/103   easy · avg 89%      3.2%  at its level
-<a href="https://arxiv.org/html/2204.02311v5">HellaSwag (maker)</a>                    80.6%  ▁▁▁▂▂▂▄▆█●▄▂ beats 112/135  easy · avg 88%      2.9%  typical
-<a href="https://arxiv.org/html/2204.02311v5">LAMBADA (OpenAI version), last-wo…</a>   76.3%  ▁·····▁▁▃▃█● beats 81/86    easy · avg 85%      1.3%  blunt
-<a href="https://arxiv.org/html/2204.02311v5">PIQA (maker)</a>                         81.4%  ▁▁▁▂▂▃▅█●▃▁▁ beats 105/123  easy · avg 86%      1.1%  blunt · at its level
+test                                result  vs the others in its run    difficulty           counts  why
+<a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         61.2%  ▁···▁··▃▁▅●█ beats 10/18    easy · avg 75%          22%  at its level · several runs
+<a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               41.7%  ▂▂▂▂·▅·●▂█▃▃ beats 8/18     medium · avg 61%        13%  sharp · at its level
+<a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   45.7%  ▂··▂·▂▄▄·●██ beats 10/18    medium · avg 62%       5.7%  at its level
+<a href="https://arxiv.org/html/2204.02311v5">TriviaQA (maker)</a>                     71.8%  ▁▁▂▂▄▄▃▆▅█●▂ beats 71/80    easy · avg 81%         4.4%  at its level
+<a href="https://arxiv.org/html/2204.02311v5">Natural Questions (closed book) (…</a>   21.8%  ▂▁▁▁▂▄▄▃▅●▅▁ beats 45/68    hard · avg 32%         4.4%  typical
+<a href="https://arxiv.org/html/2204.02311v5">WinoGrande (maker)</a>                   77.0%  ▁▁▁▁▂▁▁▅▇█●▁ beats 118/131  easy · avg 86%         4.3%  at its level
+<a href="https://arxiv.org/html/2204.02311v5">BoolQ (maker)</a>                        83.9%  ▁····▁▂█▆▅●▄ beats 87/103   easy · avg 89%         3.2%  at its level
+<a href="https://arxiv.org/html/2204.02311v5">HellaSwag (maker)</a>                    80.6%  ▁▁▁▂▂▂▄▆█●▄▂ beats 112/135  easy · avg 88%         2.9%  typical
+<a href="https://arxiv.org/html/2204.02311v5">LAMBADA (OpenAI version), last-wo…</a>   76.3%  ▁·····▁▁▃▃█● beats 81/86    very easy · avg 85%    1.3%  blunt
+<a href="https://arxiv.org/html/2204.02311v5">PIQA (maker)</a>                         81.4%  ▁▁▁▂▂▃▅█●▃▁▁ beats 105/123  easy · avg 86%         1.1%  blunt · at its level
 </pre>
 
 </details>
@@ -69,7 +69,7 @@ source                                    results  share of the score
 <a name="paper-2204.02311v5"></a><a href="https://arxiv.org/html/2204.02311v5">PaLM: Scaling Language Modeling with Pa…</a>       11   52% ▇▇▇▇▇▇
 <a name="paper-2210.11416v5"></a><a href="https://arxiv.org/html/2210.11416v5">Scaling Instruction-Finetuned Language …</a>        4   48% ▇▇▇▇▇▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 42.9
+weighted average                                   = 42.8
 </pre>
 
 <sub>Licences: PaLM: Scaling Language Modeling with Pathways ([CC BY 4.0](../../licenses/paper-2204.02311v5-CC-BY-4-0.txt)) · Scaling Instruction-Finetuned Language Models ([CC BY 4.0](../../licenses/paper-2210.11416v5-CC-BY-4.0.txt))</sub>

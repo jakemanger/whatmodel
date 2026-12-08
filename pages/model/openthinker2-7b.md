@@ -6,7 +6,7 @@
 
 Open Thoughts · released 2025-04 · 7.62B params · apache-2.0
 
-**score 48.7** ±1.6 · #404 of 743 · from 5 benchmark results across 1 source · † no independently run results verified
+**score 48.5** ±1.6 · #407 of 746 · from 5 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃▆●█▆▆▃▃▁   #303 of 474*    6.4%      1
+coding  ▁▁▁▃▅▆●▇▆▃▃▁   #306 of 478*    6.4%      1
 math    ▁▁▃▅█●▅█▄▁▁▁    #205 of 440     57%      3
 </pre>
 
-<details><summary>coding · #303 of 474 · 6.4% of its score</summary>
+<details><summary>coding · #306 of 478 · 6.4% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3-VL 30B-A3B Instruct](qwen3-vl-30b-a3b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Yi 1.5 9B Chat](yi-1-5-9b-chat.md) here, though they rank lower overall.
 
@@ -37,8 +37,8 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), 
 
 <pre>
 test               result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">AIME 2025 (maker)</a>   33.3%  ▁·▁▁▁●▅▇█▆▃▁ beats 21/134  medium · avg 39%        28%  sharp · at its level · small run
-<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">AIME 2024 (maker)</a>   50.0%  ▁▂·▂▁▂●▄█▅▆▁ beats 22/86   medium · avg 55%        18%  sharp · at its level · small run
+<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">AIME 2025 (maker)</a>   33.3%  ▁·▁▁▁●▅▇█▆▃▁ beats 21/134  medium · avg 40%        28%  sharp · at its level · small run
+<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">AIME 2024 (maker)</a>   50.0%  ▁▂·▂▁▂●▄█▅▆▁ beats 22/86   medium · avg 56%        18%  sharp · at its level · small run
 <a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">MATH-500 (maker)</a>    88.4%  ▁▃▂▃▄●▅▇█▄▂▁ beats 35/85   very easy · avg 89%     11%  small run
 </pre>
 
@@ -48,7 +48,7 @@ test               result  vs the others in its run   difficulty           count
 
 <pre>
 test                  result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">GPQA Diamond (maker)</a>   49.3%  ▁▁▁▁▂▃●▆▇▇█▂ beats 85/336  medium · avg 52%     35%  sharp · at its level · small run
+<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">GPQA Diamond (maker)</a>   49.3%  ▁▁▁▁▂▃●▆▇▇█▂ beats 85/336  medium · avg 53%     35%  sharp · at its level · small run
 </pre>
 
 </details>
@@ -61,7 +61,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="card3-open-thoughts-openthinker2-7b"></a><a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">open-thoughts/OpenThinker2-7B model car…</a>        5   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 48.7
+weighted average                                   = 48.5
 </pre>
 
 <sub>Licences: open-thoughts/OpenThinker2-7B model card ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

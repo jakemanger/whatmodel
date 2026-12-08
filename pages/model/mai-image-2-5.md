@@ -6,7 +6,7 @@
 
 Microsoft AI · released 2026-06 · proprietary
 
-**score 72.8** ±2.0 · comparison only: no current run option verified · from 3 benchmark results across 2 sources
+**score 72.0** ±1.9 · comparison only: no current run option verified · from 3 benchmark results across 2 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,26 +16,28 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others         rank  counts  tests
-text to image           ▁▂█▇▇▅█▇▂●▁▂   #16 of 160*     66%      1
-image to image / edit…  ▁▁▁▃▃▃█▅▃●▂▁    #10 of 84*     23%      1
+text to image           ▁▂█▇▆▅█▇▂●▁▂   #17 of 163*     67%      1
+image to image / edit…  ▁▁▁▃▂▃█▄▂●▂▂    #13 of 87*     23%      1
 </pre>
 
-<details><summary>text to image · #16 of 160 · 66% of its score</summary>
+<details><summary>text to image · #17 of 163 · 67% of its score</summary>
+
+Beats [Nano Banana Pro (Gemini 3 Pro Image)](nano-banana-pro.md) here, though they rank higher overall.
 
 <pre>
 test                   result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>  1252.5  ▁▁▃▃▆█▄▂●▂▁▁ beats 65/78  avg 1030       66%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>  1252.5  ▁▁▃▃▇█▄▂●▂▁▁ beats 66/81  avg 1035       67%  typical
 </pre>
 
 </details>
 
-<details><summary>image to image / editing · #10 of 84 · 23% of its score</summary>
+<details><summary>image to image / editing · #13 of 87 · 23% of its score</summary>
 
 Beats [Reve 2.1](reve-2-1.md), [Nano Banana 2 (Gemini 3.1 Flash Image)](nano-banana-2.md), [Nano Banana Pro (Gemini 3 Pro Image)](nano-banana-pro.md) here, though they rank higher overall.
 
 <pre>
 test              result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>  1400.4  ▂▁▁▃▆█▅▇█●▃▃ beats 47/56  avg 1160       23%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>  1400.2  ▂▁▁▃▆█▅█▇●▄▃ beats 47/59  avg 1164       23%  typical
 </pre>
 
 </details>
@@ -44,7 +46,7 @@ test              result  vs the others in its run  difficulty  counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/Rapidata/text-to-image-human-preference-6M/blob/2f602f465ad418ac886f2fde92ba42b85e1369db/README.md#overall-ranking-elo-aggregated-across-all-four-leaderboards">Rapidata Benchmark.ai image bench…</a>  1042.1  ▁▁▁▄▂█●▁▁▂▁▁ beats 24/34  avg 879       9.5%  typical
+<a href="https://huggingface.co/datasets/Rapidata/text-to-image-human-preference-6M/blob/2f602f465ad418ac886f2fde92ba42b85e1369db/README.md#overall-ranking-elo-aggregated-across-all-four-leaderboards">Rapidata Benchmark.ai image bench…</a>  1042.1  ▁▁▁▄▂█●▁▁▂▁▁ beats 24/34  avg 883       8.8%  typical
 </pre>
 
 </details>
@@ -55,10 +57,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   89% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   90% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="visual-rapid-benchai-image"></a><a href="https://huggingface.co/datasets/Rapidata/text-to-image-human-preference-6M/blob/2f602f465ad418ac886f2fde92ba42b85e1369db/README.md#overall-ranking-elo-aggregated-across-all-four-leaderboards">Rapidata/text-to-image-human-preference…</a>        1    9% ▇
-prior: pull toward the middle                        2% ▇
-weighted average                                   = 72.8
+prior: pull toward the middle                        1% ▇
+weighted average                                   = 72.0
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Rapidata/text-to-image-human-preference-6M ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

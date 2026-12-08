@@ -6,7 +6,7 @@
 
 Nous Research · released 2024-07 · 8.03B params · llama3
 
-**score 43.5** ±1.1 · #517 of 743 · from 16 benchmark results across 4 sources
+**score 43.3** ±1.1 · #521 of 746 · from 16 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●▇█▆▆▃▃▁   #372 of 474*     24%      1
+coding          ▁▁▁▃▅●█▇▆▃▃▁   #376 of 478*     24%      1
 chat &amp; writing  ●········█·█       #3 of 3*    2.8%      1
 </pre>
 
-<details><summary>coding · #372 of 474 · 24% of its score</summary>
+<details><summary>coding · #376 of 478 · 24% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [Code Tulu 2 13B](code-tulu-2-13b.md), [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml">Aider code editing (133 Exercism …</a>   30.1%  ▁·▁●▄▁▆▄█▆▂▂ beats 2/62   medium · avg 51%     24%  sharp · at its level
+<a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml">Aider code editing (133 Exercism …</a>   30.1%  ▁·▁●▄▁▆▄█▆▂▂ beats 2/62   medium · avg 52%     24%  sharp · at its level
 </pre>
 
 </details>
@@ -44,12 +44,12 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://arxiv.org/pdf/2408.11857v1">BIG-Bench Hard (maker)</a>               52.9%  ▁▁▁▁▂▄▅●█▃▃▁ beats 73/155   medium · avg 68%     11%  sharp · at its level · small run
+<a href="https://arxiv.org/pdf/2408.11857v1">BIG-Bench Hard (maker)</a>               52.9%  ▁▁▁▁▂▄▅●█▃▃▁ beats 73/155   medium · avg 69%     11%  sharp · at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">MMLU (maker)</a>                         64.8%  ▁▁▁▁▁▂▂▅●█▆▄ beats 104/215  easy · avg 78%       10%  at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">ARC Challenge (maker)</a>                58.1%  ▄▁▁▂▁▄█●▃▂▃▂ beats 104/140  medium · avg 68%    8.3%  sharp · at its level · small run
-<a href="https://arxiv.org/pdf/2408.11857v1">GPQA (subset unspecified) (maker)</a>    29.4%  ▂▁▂▂●▃▆▃▅█▃▃ beats 17/106   hard · avg 38%      7.1%  sharp · small run
+<a href="https://arxiv.org/pdf/2408.11857v1">GPQA (subset unspecified) (maker)</a>    29.4%  ▂▁▂▂●▃▆▃▅█▃▃ beats 17/106   hard · avg 39%      7.1%  sharp · small run
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   50.4%  ▂▄▂▃●▄▃▆▃▅▂▂ beats 31/81    medium · avg 57%    6.5%  blunt · at its level
-<a href="https://arxiv.org/pdf/2408.11857v1">MMLU-Pro (maker)</a>                     32.1%  ▁▁·▁▁●▃▂▄▅█▁ beats 15/189   medium · avg 48%    6.1%  at its level · small run
+<a href="https://arxiv.org/pdf/2408.11857v1">MMLU-Pro (maker)</a>                     32.1%  ▁▁·▁▁●▃▂▄▅█▁ beats 15/189   medium · avg 49%    6.1%  at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">WinoGrande (maker)</a>                   77.7%  ▁▁▁▁▂▁▁▅▇█●▁ beats 123/131  easy · avg 84%      5.3%  at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">HellaSwag (maker)</a>                    82.8%  ▁▁▁▂▂▂▄▆█▇●▂ beats 120/135  easy · avg 88%      4.4%  small run
 <a href="https://arxiv.org/pdf/2408.11857v1">BoolQ (maker)</a>                        85.0%  ▁····▁▂█▆▅▆● beats 92/103   easy · avg 88%      4.0%  at its level · small run
@@ -73,7 +73,7 @@ source                                    results  share of the score
 <a name="open-persian-llm-leaderboard"></a><a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2</a>                 1    6% ▇
 <a name="open-pt-llm-leaderboard"></a><a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open Portuguese LLM Leaderboard</a>                 1    3% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 43.5
+weighted average                                   = 43.3
 </pre>
 
 <sub>Licences: Aider code editing benchmark runs ([Apache-2.0](../../licenses/aider-polyglot-runs-Apache-2.0.txt)) · Open Persian LLM Leaderboard v2 ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt))</sub>

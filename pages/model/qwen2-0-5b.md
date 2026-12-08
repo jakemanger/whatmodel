@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-06 · 0.49B params · apache-2.0
 
-**score 27.8** ±1.6 · #689 of 743 · from 8 benchmark results across 4 sources
+**score 27.7** ±1.6 · #692 of 746 · from 8 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ math            ▁▁●▅█▆▅█▄▁▁▁   #421 of 440*     17%     
 
 <pre>
 test               result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/Qwen/Qwen2-0.5B-Instruct/blob/c540970f9e29518b1d8f06ab8b24cba66ad77b6d/README.md#evaluation">HumanEval (maker)</a>   17.1%  ▁▁▁▁▂●▆▆█▅▂▁ beats 29/205  easy · avg 80%     14%  sharp · small run
+<a href="https://huggingface.co/Qwen/Qwen2-0.5B-Instruct/blob/c540970f9e29518b1d8f06ab8b24cba66ad77b6d/README.md#evaluation">HumanEval (maker)</a>   17.1%  ▁▁▁▁▂●▆▆█▅▂▁ beats 29/205  easy · avg 81%     14%  sharp · small run
 </pre>
 
 </details>
@@ -33,8 +33,8 @@ test               result  vs the others in its run   difficulty      counts  wh
 <details><summary>chat &amp; writing · #2 of 2 · 4.8% of its score</summary>
 
 <pre>
-test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/Qwen/Qwen2-0.5B-Instruct/blob/c540970f9e29518b1d8f06ab8b24cba66ad77b6d/README.md#evaluation">IFEval prompt-level strict (maker)</a>   20.0%  ●▁··▂··▂▇█▃▃ beats 0/26   medium · avg 65%    4.8%  at its level · small run
+test                                result  vs the others in its run  difficulty      counts  why
+<a href="https://huggingface.co/Qwen/Qwen2-0.5B-Instruct/blob/c540970f9e29518b1d8f06ab8b24cba66ad77b6d/README.md#evaluation">IFEval prompt-level strict (maker)</a>   20.0%  ●▁··▂··▂▇█▃▃ beats 0/26   easy · avg 65%    4.8%  at its level · small run
 </pre>
 
 </details>
@@ -57,7 +57,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                  7.7%  ▁●▁▂▂▃▂█▆▃▅▃ beats 2/61    medium · avg 39%     32%  too hard for it
 <a href="https://huggingface.co/Qwen/Qwen2-0.5B-Instruct/blob/c540970f9e29518b1d8f06ab8b24cba66ad77b6d/README.md#evaluation">MMLU (maker)</a>                         37.9%  ▁▁▁▁▁▂●▅██▆▄ beats 28/215  easy · avg 80%       10%  small run
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   30.6%  ●▄▂▃█▄▃▆▃▅▂▂ beats 1/81    medium · avg 57%     10%  blunt · at its level
-<a href="https://huggingface.co/Qwen/Qwen2-0.5B-Instruct/blob/c540970f9e29518b1d8f06ab8b24cba66ad77b6d/README.md#evaluation">C-Eval (maker)</a>                       45.2%  ▁···▁▁●▁▂▂▃█ beats 5/33    easy · avg 81%      7.1%  at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen2-0.5B-Instruct/blob/c540970f9e29518b1d8f06ab8b24cba66ad77b6d/README.md#evaluation">C-Eval (maker)</a>                       45.2%  ▁···▁▁●▁▂▂▃█ beats 5/33    easy · avg 81%      7.0%  at its level · small run
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   44.4%  ▃▁▁▁▁▁●▁▂█▅▁ beats 57/276  medium · avg 72%    3.6%  noisy
 </pre>
 
@@ -74,7 +74,7 @@ source                                    results  share of the score
 <a name="open-persian-llm-leaderboard"></a><a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2</a>                 1   10% ▇
 <a name="open-pt-llm-leaderboard"></a><a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open Portuguese LLM Leaderboard</a>                 1    4% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 27.8
+weighted average                                   = 27.7
 </pre>
 
 <sub>Licences: Qwen2-0.5B-Instruct model card ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · LiveBench model judgments ([Apache-2.0 (stated in the LiveBench datasheet)](https://www.apache.org/licenses/LICENSE-2.0)) · Open Persian LLM Leaderboard v2 ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt))</sub>

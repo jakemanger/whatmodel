@@ -6,7 +6,7 @@
 
 Sber · released 2026-09 · 438.09B params (28B active) · mit
 
-**score 65.4** ±1.3 · #142 of 743 · from 10 benchmark results across 1 source · † no independently run results verified
+**score 65.0** ±1.3 · #146 of 746 · from 10 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,32 +16,32 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▃▆█▄●▅▃▃▂▁    #142 of 319     27%      3
-coding       ▁▁▁▃▆▇█▆●▃▃▁   #127 of 474*     23%      2
+agent tasks  ▁▁▃▆█▄●▆▃▃▃▁    #145 of 322     27%      3
+coding       ▁▁▁▃▅▆█▇●▃▃▁   #129 of 478*     23%      2
 math         ▁▁▃▅█▆▅●▄▁▁▁    #100 of 440     41%      4
 </pre>
 
-<details><summary>agent tasks · #142 of 319 · 27% of its score</summary>
+<details><summary>agent tasks · #145 of 322 · 27% of its score</summary>
 
 Beats [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">SWE-bench Verified (maker)</a>   64.7%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 68/140  hard · avg 25%          14%  sharp · at its level · small run
-<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">Terminal-Bench 2.0 (maker)</a>   30.3%  ▁▁▄●▇█▇█▅▁▃▃ beats 5/38    very hard · avg 10%     10%  at its level · small run
-<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">τ³-bench (maker)</a>             47.8%  ▁▁▂▁·▁▁·●▁▂█ beats 9/26    hard · avg 35%         3.0%  at its level · small run
+<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">SWE-bench Verified (maker)</a>   64.7%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 68/140  hard · avg 26%          14%  sharp · at its level · small run
+<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">Terminal-Bench 2.0 (maker)</a>   30.3%  ▁▁▄●▇█▇█▅▁▃▃ beats 5/38    very hard · avg 11%     10%  at its level · small run
+<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">τ³-bench (maker)</a>             47.8%  ▁▁▂▁·▁▁·●▁▂█ beats 9/26    medium · avg 35%       3.0%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>coding · #127 of 474 · 23% of its score</summary>
+<details><summary>coding · #129 of 478 · 23% of its score</summary>
 
-Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Solar Pro 4](solar-pro-4.md), [Laguna XS 2.1 (33B-A3B)](laguna-xs-2-1.md) here, though they rank lower overall.
+Beats [Grok 4.3](grok-4-3.md), [DeepSeek V3.2](deepseek-v3-2.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Solar Pro 4](solar-pro-4.md), [Laguna XS 2.1 (33B-A3B)](laguna-xs-2-1.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">SWE-bench Verified (maker)</a>           64.7%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 68/140  hard · avg 25%       14%  sharp · at its level · small run
-<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">LiveCodeBench v6 (window unspecif…</a>   85.4%  ▂▃▄▄▅██▆▄●▄▆ beats 53/67   medium · avg 47%     10%  small run
+<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">SWE-bench Verified (maker)</a>           64.7%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 68/140  hard · avg 26%       14%  sharp · at its level · small run
+<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">LiveCodeBench v6 (window unspecif…</a>   85.4%  ▂▃▄▄▅██▆▄●▄▆ beats 53/67   medium · avg 48%     10%  small run
 </pre>
 
 </details>
@@ -52,10 +52,10 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">AIME 2025 (maker)</a>                    89.0%  ▁·▁▁▁▃▅▇█●▃▁ beats 110/134  medium · avg 49%     11%  sharp · small run
-<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">AIME 2026 (maker)</a>                    92.0%  ▁▁▁▂▂▂▆●▇▂·▁ beats 29/54    medium · avg 54%     11%  sharp · small run
-<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">HMMT 2025 (edition unspecified) (…</a>   83.1%  ▃█▇▅▇●▁·▁··▁ beats 26/32    hard · avg 32%       10%  sharp · small run
-<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">IMO-AnswerBench (maker)</a>              73.0%  ▁▁·▁▁▁●▆█▄▃▃ beats 12/45    hard · avg 31%      9.1%  at its level · small run
+<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">AIME 2025 (maker)</a>                    89.0%  ▁·▁▁▁▃▅▇█●▃▁ beats 110/134  medium · avg 50%     11%  sharp · small run
+<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">AIME 2026 (maker)</a>                    92.0%  ▁▁▁▂▂▂▆●▇▂·▁ beats 29/54    medium · avg 55%     11%  sharp · small run
+<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">HMMT 2025 (edition unspecified) (…</a>   83.1%  ▃█▇▅▇●▁·▁··▁ beats 26/32    hard · avg 33%       10%  sharp · small run
+<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">IMO-AnswerBench (maker)</a>              73.0%  ▁▁·▁▁▁●▆█▄▃▃ beats 12/45    hard · avg 32%      9.0%  at its level · small run
 </pre>
 
 </details>
@@ -64,7 +64,7 @@ test                                result  vs the others in its run    difficul
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">GPQA Diamond (maker)</a>                 82.3%  ▁▁▁▁▂▃▅▆▇●█▂ beats 218/336  hard · avg 45%       17%  sharp · small run
+<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">GPQA Diamond (maker)</a>                 82.3%  ▁▁▁▁▂▃▅▆▇●█▂ beats 218/336  hard · avg 46%       17%  sharp · small run
 <a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">IFBench (aggregation unspecified)…</a>   77.0%  ▂▆▂▃▄▄▂▃▄▆●▇ beats 75/88    medium · avg 41%    4.8%  at its level · small run
 </pre>
 
@@ -78,7 +78,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="card3-ai-sage-gigachat3-5-432b-a28b-reasoning"></a><a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">ai-sage/GigaChat3.5-432B-A28B-Reasoning…</a>       10   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 65.4
+weighted average                                   = 65.0
 </pre>
 
 <sub>Licences: ai-sage/GigaChat3.5-432B-A28B-Reasoning model card ([MIT](https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md))</sub>

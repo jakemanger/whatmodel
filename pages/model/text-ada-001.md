@@ -6,7 +6,7 @@
 
 OpenAI · released 2022-01 · proprietary
 
-**score 1.1** ±2.8 · comparison only: no current run option verified · from 12 benchmark results across 4 sources
+**score 1.2** ±2.7 · comparison only: no current run option verified · from 12 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -35,11 +35,11 @@ test   result  vs the others in its run  difficulty      counts  why
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2201.11903v6">MAWPS (CoT-paper union)</a>               1.1%  ●▃█···▅·▃▃▃▅ beats 1/12   very easy · avg 94%     27%  sharp · too hard for it
-<a href="https://arxiv.org/html/2201.11903v6">ASDiv</a>                                 0.8%  ●▃▃▅··▃▃·▃▃█ beats 1/12   easy · avg 83%          20%  sharp · too hard for it
+<a href="https://arxiv.org/html/2201.11903v6">ASDiv</a>                                 0.8%  ●▃▃▅··▃▃·▃▃█ beats 1/12   easy · avg 84%          20%  sharp · too hard for it
 <a href="https://arxiv.org/html/2201.11903v6">SVAMP</a>                                 0.8%  ●▅█···▅·▃▃▃▅ beats 0/12   easy · avg 82%          14%  sharp · too hard for it
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Date Understanding</a>          4.3%  ▃·●·▅▃▅·▃▃·█ beats 2/12   medium · avg 53%        12%  too hard for it
 <a href="https://arxiv.org/html/2201.11903v6">StrategyQA</a>                           20.6%  ●·····▅▃▃▅▃█ beats 2/12   medium · avg 70%       4.5%  too hard for it
-<a href="https://aclanthology.org/2023.acl-long.41.pdf">New Yorker Caption Contest matchi…</a>   20.1%  ●·····▃··▅·▃ beats 2/6    medium · avg 72%       3.9%  sharp · too hard for it
+<a href="https://aclanthology.org/2023.acl-long.41.pdf">New Yorker Caption Contest matchi…</a>   20.1%  ●·····▃··▅·▃ beats 2/6    easy · avg 72%         3.9%  sharp · too hard for it
 <a href="https://aclanthology.org/2023.findings-acl.666.pdf">LMentry accuracy (zero-shot)</a>         25.2%  ▂●·▄▄█▂·▂··▂ beats 1/14   medium · avg 65%       3.8%  blunt
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Sports Understanding</a>       33.8%  ●·····▃·▁·▄▁ beats 5/12   medium · avg 81%       2.7%  sharp · too hard for it
 <a href="https://arxiv.org/html/2201.11903v6">CommonsenseQA</a>                        14.7%  ●······▁·▁▁▃ beats 5/12   easy · avg 88%         2.7%  sharp · too hard for it
@@ -60,7 +60,7 @@ source                                    results  share of the score
 <a name="acl-2023-findings-acl-666"></a><a href="https://aclanthology.org/2023.findings-acl.666.pdf">LMentry: A Language Model Benchmark of …</a>        1    4% ▇
 <a name="acl-2023-emnlp-main-429"></a><a href="https://aclanthology.org/2023.emnlp-main.429.pdf">An Investigation of LLMs' Inefficacy in…</a>        1    2% ▇
 prior: pull toward the middle                        3% ▇
-weighted average                                   = 1.1
+weighted average                                   = 1.2
 </pre>
 
 <sub>Licences: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models ([CC BY 4.0](../../licenses/paper-2201.11903v6-CC-BY-4-0.txt)) · Do Androids Laugh at Electric Sheep? Humor \`\`Understanding'' Benchmarks from The New Yorker Caption Contest ([CC BY 4.0](../../licenses/acl-2023-acl-long-41-CC-BY-4-0.txt)) · LMentry: A Language Model Benchmark of Elementary Language Tasks ([CC BY 4.0](../../licenses/acl-2023-findings-acl-666-CC-BY-4-0.txt)) · An Investigation of LLMs' Inefficacy in Understanding Converse Relations ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-429-CC-BY-4-0.txt))</sub>

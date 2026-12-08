@@ -6,7 +6,7 @@
 
 Meta · released 2022-05 · 66B params · opt-175b-license-noncommercial
 
-**score 29.4** ±0.7 · #678 of 743 · from 37 benchmark results across 8 sources
+**score 29.4** ±0.7 · #681 of 746 · from 37 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B
 
 <pre>
 test   result  vs the others in its run  difficulty        counts  why
-<a href="https://aclanthology.org/2023.resourceful-1.13.pdf">GSM8K</a>    0.0%  ●▂▂▂▃▄▅▇██▆▄ beats 0/206  medium · avg 64%    1.3%  sharp · noisy
+<a href="https://aclanthology.org/2023.resourceful-1.13.pdf">GSM8K</a>    0.0%  ●▂▂▂▃▄▅▇██▆▄ beats 0/206  medium · avg 65%    1.3%  sharp · noisy
 </pre>
 
 </details>
@@ -34,7 +34,7 @@ test   result  vs the others in its run  difficulty        counts  why
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://arxiv.org/html/2304.01373v2">ARC Challenge</a>                        37.2%  █··▁·▁▁·▁▂▁● beats 19/19   easy · avg 81%          39%  sharp · several runs
+<a href="https://arxiv.org/html/2304.01373v2">ARC Challenge</a>                        37.2%  █··▁·▁▁·▁▂▁● beats 19/19   easy · avg 82%          39%  sharp · several runs
 <a href="https://arxiv.org/html/2304.01373v2">WinoGrande</a>                           68.7%  ▄····▄▆▂▄▆▆● beats 19/19   easy · avg 88%          16%  at its level · several runs
 <a href="https://arxiv.org/html/2304.01373v2">ARC Easy</a>                             71.7%  ▃·▅▃▃▅·██▃█● beats 19/19   easy · avg 87%          10%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2304.01373v2">PIQA</a>                                 78.8%  ▂·▄▄·▄▂▆▂▄█● beats 19/19   easy · avg 87%         7.5%  blunt · at its level · several runs

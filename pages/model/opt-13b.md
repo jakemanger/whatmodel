@@ -6,7 +6,7 @@
 
 Meta · released 2022-05 · 13B params · opt-175b-license-noncommercial
 
-**score 25.9** ±0.8 · #694 of 743 · from 37 benchmark results across 10 sources
+**score 25.9** ±0.8 · #697 of 746 · from 37 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://arxiv.org/html/2304.01373v2">ARC Challenge</a>                        32.9%  █··▁·▁▁·▁▂●▂ beats 17/19   easy · avg 81%          33%  sharp · several runs
+<a href="https://arxiv.org/html/2304.01373v2">ARC Challenge</a>                        32.9%  █··▁·▁▁·▁▂●▂ beats 17/19   easy · avg 82%          33%  sharp · several runs
 <a href="https://arxiv.org/html/2304.01373v2">WinoGrande</a>                           65.2%  ▄····▄▆▂▄▆▆● beats 16/19   easy · avg 88%          17%  at its level · several runs
 <a href="https://arxiv.org/html/2304.01373v2">ARC Easy</a>                             67.1%  ▃·▅▃▃▅·██▃●█ beats 15/19   easy · avg 87%          13%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2304.01373v2">PIQA</a>                                 76.0%  ▂·▄▄·▄▂▆▂▄●▄ beats 15/19   easy · avg 87%         8.8%  blunt · at its level · several runs

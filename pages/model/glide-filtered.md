@@ -16,10 +16,10 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others          rank  counts  tests
-text to image  ▁▂●▇▇▅█▇▂▃▁▂   #151 of 160*    6.5%      1
+text to image  ▁▂●▇▆▅█▇▂▃▁▂   #154 of 163*    6.5%      1
 </pre>
 
-<details><summary>text to image · #151 of 160 · 6.5% of its score</summary>
+<details><summary>text to image · #154 of 163 · 6.5% of its score</summary>
 
 Trails [CogView2](cogview2.md), [DALL·E Mega (minDALL-E)](dall-e-mega-min-dalle.md), [Versatile Diffusion v1.0](versatile-diffusion.md) here, though they rank lower overall.
 

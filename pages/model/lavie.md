@@ -6,7 +6,7 @@
 
 Shanghai AI Lab (Vchitect) · released 2023-09 · lavie-weights
 
-**score 31.9** ±1.8 · #82 of 94 · from 6 benchmark results across 4 sources
+**score 31.9** ±1.8 · #83 of 95 · from 6 benchmark results across 4 sources
 
 ## What it's good at
 
@@ -14,19 +14,19 @@ Shanghai AI Lab (Vchitect) · released 2023-09 · lavie-weights
 
 <pre>
 task           vs the others       rank  counts  tests
-text to video  ▆●▃▆▆█▇▂▄·▄▅   #58 of 70     99%      6
+text to video  ▆●▃▆▆█▇▂▄·▅▅   #59 of 71     99%      6
 </pre>
 
-<details><summary>text to video · #58 of 70 · 99% of its score</summary>
+<details><summary>text to video · #59 of 71 · 99% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/spaces/TIGER-Lab/GenAI-Arena/blob/4197b3a6b50aca8fae6c01d5968f08c3537024d1/arena_elo/results/20250322/video_generation_leaderboard.csv">GenAI-Arena text-to-video (anonym…</a>   964.0  ▃▃···●▃·▃▅·█ beats 3/10   avg 1231             30%  sharp
-<a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md#human-leaderboard-">VideoPhy (human, SA=1 &amp; PC=1)</a>        15.7%  ▄▄▄·●▄█····▄ beats 3/7    medium · avg 48%     22%  sharp
+<a href="https://huggingface.co/spaces/TIGER-Lab/GenAI-Arena/blob/4197b3a6b50aca8fae6c01d5968f08c3537024d1/arena_elo/results/20250322/video_generation_leaderboard.csv">GenAI-Arena text-to-video (anonym…</a>   964.0  ▃▃···●▃·▃▅·█ beats 3/10   avg 1233             30%  sharp
+<a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md#human-leaderboard-">VideoPhy (human, SA=1 &amp; PC=1)</a>        15.7%  ▄▄▄·●▄█····▄ beats 3/7    medium · avg 49%     21%  sharp
 <a href="https://arxiv.org/html/2505.12098v1#A6.T8">AIGVE-60K human perception MOS (L…</a>   49.3%  ▄▄·█··●▄▄▄▄▄ beats 5/10   easy · avg 74%       20%  at its level
 <a href="https://arxiv.org/html/2505.12098v1#A6.T9">AIGVE-60K human text-video corres…</a>   48.2%  ▄▄·█●█▄··▄▄▄ beats 4/10   easy · avg 70%       12%  at its level
-<a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md#automatic-leaderboard-">VideoPhy (auto-evaluator average)</a>    41.0%  ▅·▃▅··▃●···▃ beats 6/9    medium · avg 56%    8.0%  at its level
-<a href="https://arxiv.org/html/2406.18522v2#S5.T4">ChronoMagic-Bench-150 GPT4o-MTSco…</a>   50.0%  ▄·▄●▄▄▄·▄·▄█ beats 3/10   medium · avg 71%    6.6%  at its level
+<a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md#automatic-leaderboard-">VideoPhy (auto-evaluator average)</a>    41.0%  ▅·▃▅··▃●···▃ beats 6/9    medium · avg 57%    8.2%  at its level
+<a href="https://arxiv.org/html/2406.18522v2#S5.T4">ChronoMagic-Bench-150 GPT4o-MTSco…</a>   50.0%  ▄·▄●▄▄▄·▄·▄█ beats 3/10   medium · avg 72%    6.8%  at its level
 </pre>
 
 </details>

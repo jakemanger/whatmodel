@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 0.783B params · apache-2.0
 
-**score 31.5** ±1.1 · #664 of 743 · from 18 benchmark results across 11 sources
+**score 31.5** ±1.1 · #667 of 746 · from 18 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,7 +26,7 @@ Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B
 <pre>
 test          result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2301.12726v1">GSM8K</a>           6.9%  ▂▂▂●▃▄▅▇██▆▄ beats 28/206  medium · avg 50%     13%  sharp · too hard for it
-<a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    0.7%  ●·▂·▄▂▂▂▂█▄▆ beats 2/18    medium · avg 48%    5.4%  sharp · too hard for it
+<a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    0.7%  ●·▂·▄▂▂▂▂█▄▆ beats 2/18    medium · avg 49%    5.4%  sharp · too hard for it
 </pre>
 
 </details>
@@ -35,16 +35,16 @@ test          result  vs the others in its run   difficulty        counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         45.1%  ▁···▁··▃●▅▅█ beats 4/18   easy · avg 74%          32%  several runs
-<a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 8.3%  █·▆▂▄●▂····▂ beats 10/12  easy · avg 70%          16%  sharp
-<a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               37.5%  ▂▂▂▂·●·▃▂█▃▃ beats 6/18   medium · avg 60%       6.1%  sharp
-<a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   12.3%  ▂··▂·●▄▄·███ beats 2/18   medium · avg 61%       4.7%  typical
+<a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         45.1%  ▁···▁··▃●▅▅█ beats 4/18   easy · avg 75%          32%  several runs
+<a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 8.3%  █·▆▂▄●▂····▂ beats 10/12  easy · avg 71%          16%  sharp
+<a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               37.5%  ▂▂▂▂·●·▃▂█▃▃ beats 6/18   medium · avg 61%       6.1%  sharp
+<a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   12.3%  ▂··▂·●▄▄·███ beats 2/18   medium · avg 62%       4.7%  typical
 <a href="https://aclanthology.org/2023.findings-emnlp.504.pdf">POSQA general (yes/no) size quest…</a>   56.0%  █···█·····●█ beats 2/3    medium · avg 68%       4.0%  typical
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS QuALITY (zero-shot ac…</a>   62.4%  ▃····▃·▃●█▅▅ beats 3/10   easy · avg 82%         3.5%  at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS Qasper (zero-shot F1)</a>    33.6%  ▂▂··▂·●··▂█▄ beats 3/10   medium · avg 56%       3.0%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.483.pdf">SciTab 3-class claim verification…</a>   32.6%  █···▄●·▄▄▄·▄ beats 3/7    medium · avg 51%       2.7%  blunt · at its level
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   81.7%  ▁●▂▃▄▄█▆▃▂▂▁ beats 6/140  very easy · avg 94%    1.8%  blunt · noisy
-<a href="https://aclanthology.org/2023.acl-long.136.pdf">PopQA</a>                                 7.2%  ●▂▁▃▃█▂█▆▅▁▆ beats 0/40   hard · avg 31%         1.8%  typical
+<a href="https://aclanthology.org/2023.acl-long.136.pdf">PopQA</a>                                 7.2%  ●▂▁▃▃█▂█▆▅▁▆ beats 0/40   hard · avg 32%         1.8%  typical
 <a href="https://aclanthology.org/2023.findings-emnlp.700.pdf">HateCheck functional tests, zero-…</a>   70.9%  ●·····█·█··█ beats 0/3    easy · avg 84%         1.8%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.429.pdf">ConvRe Re2Text, normal relation, …</a>   71.5%  ▂▂▄··▂●█▄··▂ beats 5/12   easy · avg 90%         1.5%  at its level · noisy
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS NarrativeQA (zero-sho…</a>   20.1%  ▃··▃·●▃·█▃·▃ beats 4/10   hard · avg 29%         1.4%  blunt
@@ -64,7 +64,7 @@ source                                    results  share of the score
 <a name="paper-2301.12726v1-specializing"></a><a href="https://arxiv.org/html/2301.12726v1">Specializing Smaller Language Models to…</a>        1   13% ▇▇
 <a name="acl-2023-acl-long-724"></a><a href="https://aclanthology.org/2023.acl-long.724.pdf">Model-Generated Pretraining Signals Imp…</a>        1   10% ▇
 <a name="acl-2023-acl-long-136"></a><a href="https://aclanthology.org/2023.acl-long.136.pdf">Augmentation-Adapted Retriever Improves…</a>        2   10% ▇
-<a name="acl-2023-findings-emnlp-536"></a><a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS: A Zero-Shot Benchmark for …</a>        4    8% ▇
+<a name="acl-2023-findings-emnlp-536"></a><a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS: A Zero-Shot Benchmark for …</a>        4    9% ▇
 <a name="acl-2023-findings-emnlp-504"></a><a href="https://aclanthology.org/2023.findings-emnlp.504.pdf">POSQA: Probe the World Models of LLMs w…</a>        1    4% ▇
 <a name="acl-2023-emnlp-main-483"></a><a href="https://aclanthology.org/2023.emnlp-main.483.pdf">SCITAB: A Challenging Benchmark for Com…</a>        1    3% ▇
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard</a>               1    2% ▇

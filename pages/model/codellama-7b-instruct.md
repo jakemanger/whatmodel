@@ -6,7 +6,7 @@
 
 Meta · released 2023-08 · 6.74B params · llama2
 
-**score 37.7** ±0.7 · #610 of 743 · from 14 benchmark results across 5 sources
+**score 37.6** ±0.7 · #611 of 746 · from 14 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃●▇█▆▆▃▃▁    #410 of 474     64%      6
+coding  ▁▁▁▃●▆█▇▆▃▃▁    #414 of 478     64%      6
 math    ▁▁▃●█▆▅█▄▁▁▁   #363 of 440*    3.7%      1
 </pre>
 
-<details><summary>coding · #410 of 474 · 64% of its score</summary>
+<details><summary>coding · #414 of 478 · 64% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall.
 
@@ -28,8 +28,8 @@ Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2403.19114v1">HumanEval</a>                            43.3%  ▁█▄▅●█·▄▇▅▄▄ beats 15/42  easy · avg 75%       36%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   37.9%  ▁·▂▁▂▆●█▄▄▁▂ beats 16/35  medium · avg 62%    8.5%  at its level
-<a href="https://arxiv.org/html/2308.12950v3">MBPP (maker)</a>                         44.4%  ▃●▃█··▃▅··▅▃ beats 1/11   easy · avg 71%      6.5%  at its level
-<a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   25.1%  ▄▇█▃▄●▄▁▇▃·▁ beats 20/35  medium · avg 46%    4.6%  typical
+<a href="https://arxiv.org/html/2308.12950v3">MBPP (maker)</a>                         44.4%  ▃●▃█··▃▅··▅▃ beats 1/11   easy · avg 71%      6.4%  at its level
+<a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   25.1%  ▄▇█▃▄●▄▁▇▃·▁ beats 20/35  medium · avg 47%    4.6%  typical
 <a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   12.8%  ▁·▁▁▄●█▄█▁▅▅ beats 10/35  medium · avg 52%    4.0%  sharp
 <a href="https://arxiv.org/html/2311.10702v2">Tulu 2: CodexEval pass@10</a>            64.1%  ▃▃▃·▆▃●█▃▂▂▅ beats 12/25  easy · avg 84%      3.7%  sharp · at its level
 </pre>
@@ -42,7 +42,7 @@ Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instru
 
 <pre>
 test   result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2311.10702v2">GSM8K</a>   17.0%  ▆●▅█▅▅▃▆···▂ beats 4/25   easy · avg 72%    3.7%  sharp · at its level
+<a href="https://arxiv.org/html/2311.10702v2">GSM8K</a>   17.0%  ▆●▅█▅▅▃▆···▂ beats 4/25   easy · avg 73%    3.7%  sharp · at its level
 </pre>
 
 </details>
@@ -51,8 +51,8 @@ test   result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>                    27.9%  ▂▂▃▄●█▁▄▅▃▁▃ beats 12/42  medium · avg 52%     12%  at its level
-<a href="https://arxiv.org/html/2311.10702v2">BIG-Bench Hard</a>                       38.4%  ▁·····●█▂▅·▁ beats 1/25   easy · avg 74%      6.7%  sharp · at its level
+<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>                    27.9%  ▂▂▃▄●█▁▄▅▃▁▃ beats 12/42  medium · avg 53%     12%  at its level
+<a href="https://arxiv.org/html/2311.10702v2">BIG-Bench Hard</a>                       38.4%  ▁·····●█▂▅·▁ beats 1/25   easy · avg 75%      6.7%  sharp · at its level
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>              25.4%  ▂●▁▄▂▅▇█▆▂▂▂ beats 4/58   medium · avg 49%    5.2%  at its level
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Instruct)</a>              21.8%  ●▂·▆▆██▆▅▃▃▃ beats 0/33   medium · avg 39%    4.8%  typical
 <a href="https://arxiv.org/html/2311.10702v2">MMLU</a>                                 41.5%  ▁▁●▃▄█▄▁█··▁ beats 2/25   medium · avg 73%    3.0%  at its level
@@ -67,13 +67,13 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="paper-2403.19114v1"></a><a href="https://arxiv.org/html/2403.19114v1">Top Leaderboard Ranking = Top Coding Pr…</a>        2   35% ▇▇▇▇
+<a name="paper-2403.19114v1"></a><a href="https://arxiv.org/html/2403.19114v1">Top Leaderboard Ranking = Top Coding Pr…</a>        2   36% ▇▇▇▇
 <a name="paper-2308.12950v3"></a><a href="https://arxiv.org/html/2308.12950v3">Code Llama: Open Foundation Models for …</a>        2   19% ▇▇
 <a name="paper-tulu2-2311.10702v2"></a><a href="https://arxiv.org/html/2311.10702v2">Tulu 2</a>                                          5   18% ▇▇
 <a name="paper-2405.04324v1"></a><a href="https://arxiv.org/html/2405.04324v1">Granite Code Models: A Family of Open F…</a>        3   17% ▇▇
 <a name="paper-2406.15877v4-bigcodebench"></a><a href="https://arxiv.org/html/2406.15877v4">BigCodeBench paper</a>                              2   10% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 37.7
+weighted average                                   = 37.6
 </pre>
 
 <sub>Licences: Top Leaderboard Ranking = Top Coding Proficiency ([CC BY 4.0](../../licenses/paper-2403.19114v1-CC-BY-4.0.txt)) · Code Llama: Open Foundation Models for Code ([CC BY 4.0](../../licenses/paper-2308.12950v3-CC-BY-4.0.txt)) · Tulu 2 ([CC BY 4.0](../../licenses/CC-BY-4.0.txt)) · Granite Code Models: A Family of Open Foundation Models for Code Intelligence ([CC BY 4.0](../../licenses/paper-2405.04324v1-CC-BY-4.0.txt)) · BigCodeBench paper ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/))</sub>

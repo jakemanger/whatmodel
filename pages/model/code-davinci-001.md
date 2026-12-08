@@ -6,7 +6,7 @@
 
 OpenAI · released 2021-08 · proprietary
 
-**score 32.6** ±1.4 · comparison only: no current run option verified · from 9 benchmark results across 4 sources
+**score 32.5** ±1.4 · comparison only: no current run option verified · from 9 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -34,10 +34,10 @@ test   result  vs the others in its run   difficulty      counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://aclanthology.org/2023.ijcnlp-main.20.pdf">SVAMP</a>                                41.2%  █▆▆▅▂▅▂●▂▂▅▃ beats 23/30  easy · avg 84%       34%  sharp · at its level · several runs
-<a href="https://aclanthology.org/2023.ijcnlp-main.20.pdf">AQuA-RAT</a>                             22.4%  █··●▁▁··▁▁▁▁ beats 18/27  medium · avg 56%     16%  sharp · too hard for it · several runs
+<a href="https://aclanthology.org/2023.ijcnlp-main.20.pdf">SVAMP</a>                                41.2%  █▆▆▅▂▅▂●▂▂▅▃ beats 23/30  easy · avg 85%       34%  sharp · at its level · several runs
+<a href="https://aclanthology.org/2023.ijcnlp-main.20.pdf">AQuA-RAT</a>                             22.4%  █··●▁▁··▁▁▁▁ beats 18/27  medium · avg 57%     16%  sharp · too hard for it · several runs
 <a href="https://aclanthology.org/2023.findings-emnlp.167.pdf">CommonsenseQA</a>                        46.8%  █·····▂▂●▂▄▄ beats 21/38  easy · avg 87%       14%  sharp · at its level · small run
-<a href="https://aclanthology.org/2023.acl-long.855.pdf">CoNLL-2003 English NER, few-shot …</a>   61.9%  ▃···▅·▃●··▃█ beats 5/9    easy · avg 84%      5.3%  at its level · small run
+<a href="https://aclanthology.org/2023.acl-long.855.pdf">CoNLL-2003 English NER, few-shot …</a>   61.9%  ▃···▅·▃●··▃█ beats 5/9    easy · avg 85%      5.3%  at its level · small run
 <a href="https://aclanthology.org/2023.findings-emnlp.89.pdf">ODEX English pass@1 (zero-shot)</a>      33.6%  ▄●········▄█ beats 1/4    medium · avg 58%    3.2%  blunt · at its level
 </pre>
 
@@ -54,7 +54,7 @@ source                                    results  share of the score
 <a name="acl-2023-acl-long-855"></a><a href="https://aclanthology.org/2023.acl-long.855.pdf">CodeIE: Large Code Generation Models ar…</a>        1    5% ▇
 <a name="acl-2023-findings-emnlp-89"></a><a href="https://aclanthology.org/2023.findings-emnlp.89.pdf">Execution-Based Evaluation for Open-Dom…</a>        1    3% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 32.6
+weighted average                                   = 32.5
 </pre>
 
 <sub>Licences: Faithful Chain-of-Thought Reasoning ([CC BY 4.0](../../licenses/acl-2023-ijcnlp-main-20-CC-BY-4-0.txt)) · Large Language Models are Better Reasoners with Self-Verification ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-167-CC-BY-4-0.txt)) · CodeIE: Large Code Generation Models are Better Few-Shot Information Extractors ([CC BY 4.0](../../licenses/acl-2023-acl-long-855-CC-BY-4-0.txt)) · Execution-Based Evaluation for Open-Domain Code Generation ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-89-CC-BY-4-0.txt))</sub>

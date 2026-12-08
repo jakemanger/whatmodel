@@ -6,7 +6,7 @@
 
 Google · released 2025-01 · closed weights
 
-**score 51.3** ±2.0 · comparison only: no current run option verified · from 3 benchmark results across 2 sources
+**score 50.8** ±1.9 · comparison only: no current run option verified · from 3 benchmark results across 2 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others        rank  counts  tests
-text to image  ▁▂█▇▇●█▇▂▃▁▂   #78 of 160     98%      3
+text to image  ▁▂█▇▆●█▇▂▃▁▂   #81 of 163     98%      3
 </pre>
 
-<details><summary>text to image · #78 of 160 · 98% of its score</summary>
+<details><summary>text to image · #81 of 163 · 98% of its score</summary>
 
 Trails [FLUX.1 Kontext \[pro\]](flux-1-kontext-pro.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9041150e8a502da9f0e75c89824d34ad7dba7072/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>               1058.0  ▁▁▃●▆█▄▂▂▂▁▁ beats 17/78  avg 1030             69%  typical
-<a href="https://arxiv.org/html/2505.17613v2">GenEval</a>                              70.7%  ██·▄·●·█···▄ beats 5/8    easy · avg 72%       19%  at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>               1056.9  ▁▁▃●▇█▄▂▃▂▁▁ beats 16/81  avg 1035             71%  typical
+<a href="https://arxiv.org/html/2505.17613v2">GenEval</a>                              70.7%  ██·▄·●·█···▄ beats 5/8    easy · avg 72%       17%  at its level
 <a href="https://arxiv.org/html/2505.17613v2">MMMG image generation (average ov…</a>   47.4%  █··█●▄·▄▄·▄▄ beats 4/9    medium · avg 52%     11%  at its level
 </pre>
 
@@ -38,10 +38,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9041150e8a502da9f0e75c89824d34ad7dba7072/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   69% ▇▇▇▇▇▇▇▇
-<a name="paper-2505.17613v2-mmmg"></a><a href="https://arxiv.org/html/2505.17613v2">MMMG: a Comprehensive and Reliable Benc…</a>        2   30% ▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   71% ▇▇▇▇▇▇▇▇
+<a name="paper-2505.17613v2-mmmg"></a><a href="https://arxiv.org/html/2505.17613v2">MMMG: a Comprehensive and Reliable Benc…</a>        2   28% ▇▇▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 51.3
+weighted average                                   = 50.8
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · MMMG: a Comprehensive and Reliable Benchmark for Multitask Multimodal Generation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

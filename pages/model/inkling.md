@@ -6,7 +6,7 @@
 
 Thinking Machines · released 2026-07 · 975B params (41B active) · apache-2.0
 
-**score 67.3** ±0.6 · #114 of 743 · from 35 benchmark results across 6 sources
+**score 66.8** ±0.6 · #119 of 746 · from 35 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,56 +16,56 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▃▆█▄▅●▃▃▂▁    #97 of 319     26%     11
-coding              ▁▁▁▃▆▇█▆●▃▃▁    #91 of 474     12%      4
-chat &amp; writing      ▁▁▁▃▅▄▆█▇▇●▃   #64 of 405*    4.2%      1
+agent tasks         ▁▁▃▆█▄▅●▃▃▃▁   #105 of 322     27%     11
+coding              ▁▁▁▃▅▆█▇●▃▃▁    #96 of 478     12%      4
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #68 of 410*    3.7%      1
 math                ▁▁▃▅█▆▅●▄▁▁▁   #102 of 440     32%      5
-vision &amp; documents  ▁▁▂▂▁▃▄▂▆●█▄   #71 of 154*    2.7%      2
-web search          ●··········█      #2 of 2*    2.2%      2
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄   #72 of 157*    2.6%      2
+web search          ●··········█      #2 of 2*    2.1%      2
 </pre>
 
-<details><summary>agent tasks · #97 of 319 · 26% of its score</summary>
+<details><summary>agent tasks · #105 of 322 · 27% of its score</summary>
 
-Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [o3-pro](o3-pro.md) here, though they rank higher overall. Trails [Hy3 preview (295B-A21B)](hy3-preview.md), [MiniMax-M2.7](minimax-m2-7.md), [Step 3.5 Flash (196B-A11B)](step-3-5-flash.md) here, though they rank lower overall.
+Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [o3-pro](o3-pro.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Hy3 preview (295B-A21B)](hy3-preview.md), [MiniMax-M2.7](minimax-m2-7.md) here, though they rank lower overall.
 
 <pre>
 test                                     result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.1732 IPS  ▁●▁▃▃█▂▁▁▁·▁ beats 2/63     avg -0.403 IPS           13%  sharp
-<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">SWE-bench Verified (maker)</a>                77.6%  ▁▁▁▁▁▁▂▄█●▁▁ beats 121/140  hard · avg 29%          2.5%  sharp · small run
-<a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/inkling_sierra_2026-08-04/submission.json">τ³-bench banking_knowledge (v1.0.…</a>        25.0%  ▃▃▂▃·●▃▂█▅▅▂ beats 8/25     very hard · avg 4.5%    2.3%  typical
-<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">Terminal-Bench 2.1 (maker)</a>                63.8%  ▁·▁·▁▁▄▃▅●▆█ beats 30/68    hard · avg 20%          2.1%  sharp · at its level · small run
-<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">MCP-Atlas (public set) (maker)</a>            78.8%  ▂·▁▂▂·▁▃█▆●▃ beats 36/41    medium · avg 40%        1.3%  at its level · small run
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.2324 IPS  ●▁▁▃▃█▃▁▂▁▁▁ beats 2/75     avg -0.519 IPS           14%  sharp
+<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">SWE-bench Verified (maker)</a>                77.6%  ▁▁▁▁▁▁▂▄█●▁▁ beats 121/140  hard · avg 29%          2.4%  sharp · small run
+<a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/inkling_sierra_2026-08-04/submission.json">τ³-bench banking_knowledge (v1.0.…</a>        25.0%  ▃▃▂▃·●▃▂█▅▅▂ beats 8/25     very hard · avg 4.6%    2.2%  typical
+<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">Terminal-Bench 2.1 (maker)</a>                63.8%  ▁·▁·▁▁▄▃▅●▆█ beats 30/68    hard · avg 20%          2.0%  sharp · at its level · small run
+<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">MCP-Atlas (public set) (maker)</a>            78.8%  ▂·▁▂▂·▁▃█▆●▃ beats 36/41    medium · avg 41%        1.3%  at its level · small run
 <a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">Humanity's Last Exam with tools (…</a>        46.0%  ▁·▁▂▁▂▃▂●▅▄▁ beats 26/64    hard · avg 17%          1.2%  at its level · small run
-<a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">OSWorld-Verified</a>                          40.1%  ●▃·▂▅▂▅▂▅▃▆▆ beats 4/28     hard · avg 19%          1.0%  at its level · small run
-<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">BrowseComp with context managemen…</a>        77.1%  ▄·▄▂·●▂·▆▄·▂ beats 7/15     medium · avg 47%        1.0%  small run
+<a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">OSWorld-Verified</a>                          40.1%  ●▃·▂▅▂▅▂▅▃▆▆ beats 4/28     hard · avg 20%          1.0%  at its level · small run
+<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">BrowseComp with context managemen…</a>        77.1%  ▄·▄▂·●▂·▆▄·▂ beats 7/15     medium · avg 48%        1.0%  small run
 <a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">Toolathlon-Verified (maker)</a>               45.5%  ▂·▂▂●▃···▃██ beats 3/19     hard · avg 29%          0.7%  blunt · at its level · small run
 <a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">SWE-bench Pro (maker)</a>                     54.3%  ▄▂▂▂●▂▆█·▂·▂ beats 5/16     hard · avg 32%          0.6%  blunt · at its level · small run
-<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">τ³-bench Banking (maker)</a>                  23.7%  ▂▂·▅█▂▃▃▃●▂▆ beats 20/25    very hard · avg 6.7%    0.5%  blunt · small run
+<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">τ³-bench Banking (maker)</a>                  23.7%  ▂▂·▅█▂▃▃▃●▂▆ beats 20/25    very hard · avg 6.9%    0.5%  blunt · small run
 </pre>
 
 </details>
 
-<details><summary>coding · #91 of 474 · 12% of its score</summary>
+<details><summary>coding · #96 of 478 · 12% of its score</summary>
 
-Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [GPT-5.4 mini](gpt-5-4-mini.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md) here, though they rank lower overall.
+Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [GPT-5.4 mini](gpt-5-4-mini.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [o4-mini](o4-mini.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1414.2  ▁▂▄▃▇●▅▇▇▅▂▁ beats 49/134   avg 996           7.6%  sharp
-<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">SWE-bench Verified (maker)</a>           77.6%  ▁▁▁▁▁▁▂▄█●▁▁ beats 121/140  hard · avg 29%    2.5%  sharp · small run
-<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">SciCode (level unspecified) (make…</a>   46.1%  ▁····▃▃▄▄█●▃ beats 37/42    hard · avg 19%    1.1%  at its level · small run
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1414.2  ▁▂▃▂▅●▄▇█▅▂▂ beats 49/145   avg 995           7.9%  sharp
+<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">SWE-bench Verified (maker)</a>           77.6%  ▁▁▁▁▁▁▂▄█●▁▁ beats 121/140  hard · avg 29%    2.4%  sharp · small run
+<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">SciCode (level unspecified) (make…</a>   46.1%  ▁····▃▃▄▄█●▃ beats 37/42    hard · avg 19%    1.0%  at its level · small run
 <a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">SWE-bench Pro (maker)</a>                54.3%  ▄▂▂▂●▂▆█·▂·▂ beats 5/16     hard · avg 32%    0.6%  blunt · at its level · small run
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #64 of 405 · 4.2% of its score</summary>
+<details><summary>chat &amp; writing · #68 of 410 · 3.7% of its score</summary>
 
-Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank higher overall. Trails [Gemma 4 31B](gemma-4-31b.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Claude Sonnet 4.5](claude-sonnet-4-5.md) here, though they rank lower overall.
+Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-6 Luna](gpt-6-luna.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank higher overall. Trails [Gemma 4 31B](gemma-4-31b.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1442.5  ▁▁▁▂▃▂▃▆▆▇●▃ beats 308/388  avg 1262      4.2%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1443.4  ▁▁▁▂▃▃▃▆▆▇●▃ beats 311/394  avg 1264      3.7%  blunt
 </pre>
 
 </details>
@@ -77,32 +77,32 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4
 <pre>
 test                        result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>    33.3%  ▁··▁▁▂●▃█▅▄▂ beats 21/91    very hard · avg 1.4%     18%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>        4.9%  ▁▂●▁█▅▂▃▁▁▁▁ beats 10/72    very hard · avg 0.1%    6.6%  sharp
-<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">HMMT February 2026 (maker)</a>   86.3%  ▃▃▁▄▇▇▇●▅▃▃▃ beats 28/38    medium · avg 43%        2.5%  sharp · small run
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>        4.9%  ▁▂●▁█▅▂▃▁▁▁▁ beats 10/72    very hard · avg 0.1%    6.3%  sharp
+<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">HMMT February 2026 (maker)</a>   86.3%  ▃▃▁▄▇▇▇●▅▃▃▃ beats 28/38    medium · avg 44%        2.5%  sharp · small run
 <a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">AIME 2026 (maker)</a>            97.1%  ▁▁▁▂▂▂▆█▇●·▁ beats 52/54    easy · avg 71%          2.4%  sharp · maxed out · small run
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>     88.9%  ▃▃▄▃▃▃▇▆●▄▃▆ beats 140/207  very hard · avg 7.4%    2.1%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>     88.9%  ▃▃▄▃▃▃▇▆●▄▃▆ beats 140/207  very hard · avg 7.7%    2.0%  sharp · noisy
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #71 of 154 · 2.7% of its score</summary>
+<details><summary>vision &amp; documents · #72 of 157 · 2.6% of its score</summary>
 
-Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5](gpt-5.md), [o3](o3.md) here, though they rank higher overall. Trails [Claude Haiku 4.5](claude-haiku-4-5.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Qwen3.6 Flash](qwen3-6-flash.md) here, though they rank lower overall.
+Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5](gpt-5.md) here, though they rank higher overall. Trails [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Qwen3.6 Flash](qwen3-6-flash.md), [Qwen3.5 35B-A3B](qwen3-5-35b-a3b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">CharXiv (reasoning questions) (ma…</a>   78.1%  ▂▄▃▄▅▅▅▅●█▆▂ beats 73/105  medium · avg 41%    1.5%  small run
-<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">MMMU Pro (maker)</a>                     73.5%  ▁▂▁▂▅▃▃▆▂●▄▃ beats 35/55   medium · avg 45%    1.2%  at its level · small run
+<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">CharXiv (reasoning questions) (ma…</a>   78.1%  ▂▄▃▄▅▅▅▅●█▆▂ beats 73/105  medium · avg 42%    1.4%  small run
+<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">MMMU Pro (maker)</a>                     73.5%  ▁▂▁▂▅▃▃▆▂●▄▃ beats 35/55   medium · avg 46%    1.2%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>web search · #2 of 2 · 2.2% of its score</summary>
+<details><summary>web search · #2 of 2 · 2.1% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">Humanity's Last Exam with tools (…</a>   46.0%  ▁·▁▂▁▂▃▂●▅▄▁ beats 26/64  hard · avg 17%      1.2%  at its level · small run
-<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">BrowseComp with context managemen…</a>   77.1%  ▄·▄▂·●▂·▆▄·▂ beats 7/15   medium · avg 47%    1.0%  small run
+<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">BrowseComp with context managemen…</a>   77.1%  ▄·▄▂·●▂·▆▄·▂ beats 7/15   medium · avg 48%    1.0%  small run
 </pre>
 
 </details>
@@ -112,17 +112,17 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         88.3%  ▁▁▁▁▂▃▅▄▄▆●▃ beats 165/221  hard · avg 39%          8.9%  sharp · several runs
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                21.0%  █▁▁▁▁▂●▂▃▃▂▁ beats 91/157   very hard · avg 5.6%    3.7%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                21.0%  █▁▁▁▁▂●▂▃▃▂▁ beats 91/157   very hard · avg 5.6%    3.8%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    40.3%  ▁▂▂▂▅●▄▃▂··▁ beats 37/91    very hard · avg 7.4%    2.7%  at its level · several runs
 <a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/f8e42e15da1b985242bbb29eff139ec62405b53b/leaderboard.json">Icelandic LLM Leaderboard average…</a>   46.5%  ▂▂▄▂▃▃▂●▇█▇▁ beats 19/47    very hard · avg 14%     1.8%  at its level
-<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">Humanity's Last Exam (maker)</a>         29.7%  ▁▁▁▄▆▇▅●▆▁▂▁ beats 75/115   very hard · avg 6.4%    1.8%  at its level · small run
-<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">Global-MMLU-Lite (maker)</a>             88.7%  ▂···▂·▂▂▂·●█ beats 8/12     medium · avg 61%        1.6%  small run
-<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">CritPt (maker)</a>                        5.4%  ▄···▄▄▄●█▄▄▄ beats 4/9      very hard · avg 1.4%    1.3%  too hard for it · small run
+<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">Humanity's Last Exam (maker)</a>         29.7%  ▁▁▁▄▆▇▅●▆▁▂▁ beats 75/115   very hard · avg 6.5%    1.8%  at its level · small run
+<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">Global-MMLU-Lite (maker)</a>             88.7%  ▂···▂·▂▂▂·●█ beats 8/12     medium · avg 62%        1.5%  small run
+<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">CritPt (maker)</a>                        5.4%  ▄···▄▄▄●█▄▄▄ beats 4/9      very hard · avg 1.5%    1.3%  too hard for it · small run
 <a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">SimpleVQA with tools (search)</a>        52.3%  ●·········██ beats 0/2      hard · avg 28%          1.1%  at its level · small run
-<a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">Video-MME v2 (with subtitles)</a>        36.9%  ●·········██ beats 0/2      hard · avg 18%          1.1%  at its level · small run
-<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">IFBench (aggregation unspecified)…</a>   79.8%  ▂▆▂▃▄▄▂▃▄▆█● beats 82/88    medium · avg 48%        1.1%  small run
-<a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">IntPhys 2</a>                            55.2%  ●···█······█ beats 0/2      hard · avg 28%          0.9%  at its level · small run
-<a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">BabyVision with tools</a>                34.2%  ●·····▄··▄█▄ beats 0/5      hard · avg 31%          0.5%  at its level · noisy · small run
+<a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">Video-MME v2 (with subtitles)</a>        36.9%  ●·········██ beats 0/2      hard · avg 19%          1.0%  at its level · small run
+<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">IFBench (aggregation unspecified)…</a>   79.8%  ▂▆▂▃▄▄▂▃▄▆█● beats 82/88    medium · avg 49%        1.0%  small run
+<a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">IntPhys 2</a>                            55.2%  ●···█······█ beats 0/2      hard · avg 29%          0.8%  at its level · small run
+<a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">BabyVision with tools</a>                34.2%  ●·····▄··▄█▄ beats 0/5      hard · avg 32%          0.5%  at its level · noisy · small run
 <a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">ZeroBench main with tools (pass@5)</a>   14.0%  ●········█·▄ beats 0/3                                 —  not counted yet: no other model in the …
 <a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">MMAU (maker)</a>                         77.2%  █··········● beats 1/1                                 —  not counted yet: no other model in the …
 <a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">WorldVQA with tools</a>                  18.0%  ●··········█ beats 0/1                                 —  not counted yet: no other model in the …
@@ -137,13 +137,13 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">Epoch AI</a>                                        6   38% ▇▇▇▇▇
-<a name="card2-thinkingmachines-inkling-small"></a><a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">thinkingmachines/Inkling-Small model ca…</a>       19   29% ▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   24% ▇▇▇
-<a name="first-party-meta-scores"></a><a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">Meta vendor-reported benchmark scores f…</a>        5    5% ▇
+<a name="card2-thinkingmachines-inkling-small"></a><a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">thinkingmachines/Inkling-Small model ca…</a>       19   28% ▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   26% ▇▇▇
+<a name="first-party-meta-scores"></a><a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">Meta vendor-reported benchmark scores f…</a>        5    4% ▇
 <a name="tau2-bench-leaderboard-sierra"></a><a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/inkling_sierra_2026-08-04/submission.json">τ²/τ³-bench leaderboard: Sierra's own e…</a>        1    2% ▇
 <a name="mideind-icelandic-llm-leaderboard"></a><a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/f8e42e15da1b985242bbb29eff139ec62405b53b/leaderboard.json">Miðeind Icelandic LLM Leaderboard</a>               1    2% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 67.3
+weighted average                                   = 66.8
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · thinkingmachines/Inkling-Small model card ([Apache-2.0](../../licenses/thinkingmachines--Inkling-Small.txt)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · τ²/τ³-bench leaderboard: Sierra's own evaluation runs ([MIT](https://opensource.org/license/mit)) · Miðeind Icelandic LLM Leaderboard ([CC BY 4.0](../../licenses/mideind-icelandic-llm-leaderboard-CC-BY-4.0.txt))</sub>

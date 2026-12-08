@@ -6,7 +6,7 @@
 
 BAAI · released 2024-12 · 0.6B params · apache-2.0
 
-**score 29.3** ±3.2 · #85 of 94 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 29.4** ±3.1 · #86 of 95 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -14,10 +14,10 @@ BAAI · released 2024-12 · 0.6B params · apache-2.0
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▆●▃▆▆█▇▂▄·▄▅   #61 of 70*     96%      2
+text to video  ▆●▃▆▆█▇▂▄·▅▅   #62 of 71*     96%      2
 </pre>
 
-<details><summary>text to video · #61 of 70 · 96% of its score</summary>
+<details><summary>text to video · #62 of 71 · 96% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
@@ -35,7 +35,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="video-love-aigve60k"></a><a href="https://arxiv.org/html/2505.12098v1#A6.T8">LOVE: Benchmarking and Evaluating Text-…</a>        2   96% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        4% ▇
-weighted average                                   = 29.3
+weighted average                                   = 29.4
 </pre>
 
 <sub>Licences: LOVE: Benchmarking and Evaluating Text-to-Video Generation and Video-to-Text Interpretation ([CC-BY-4.0](../../licenses/video-love-aigve60k.txt))</sub>

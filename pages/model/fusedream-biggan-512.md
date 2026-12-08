@@ -16,10 +16,10 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others          rank  counts  tests
-text to image  ▁▂●▇▇▅█▇▂▃▁▂   #145 of 160*    6.5%      1
+text to image  ▁▂●▇▆▅█▇▂▃▁▂   #148 of 163*    6.5%      1
 </pre>
 
-<details><summary>text to image · #145 of 160 · 6.5% of its score</summary>
+<details><summary>text to image · #148 of 163 · 6.5% of its score</summary>
 
 Trails [CogView2](cogview2.md), [Versatile Diffusion v1.0](versatile-diffusion.md), [Dreamlike Photoreal 2.0](dreamlike-photoreal-2-0.md) here, though they rank lower overall.
 
@@ -36,8 +36,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                           results  share of the score
-<a name="visual-hpsv2-readme"></a><a href="https://github.com/tgxs002/HPSv2/blob/866735ecaae999fa714bd9edfa05aa2672669ee3/README.md">tgxs002/HPSv2 repository README</a>        1    6% ▇
-prior: pull toward the middle              94% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="visual-hpsv2-readme"></a><a href="https://github.com/tgxs002/HPSv2/blob/866735ecaae999fa714bd9edfa05aa2672669ee3/README.md">tgxs002/HPSv2 repository README</a>        1    7% ▇
+prior: pull toward the middle              93% ▇▇▇▇▇▇▇▇▇▇▇
 weighted average                          = 47.9
 </pre>
 

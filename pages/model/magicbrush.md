@@ -6,7 +6,7 @@
 
 Ohio State University (OSU NLP) · released 2023-07 · creativeml-openrail-m
 
-**score 28.5** ±7.0 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 28.2** ±6.9 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -33,9 +33,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="visual-edival"></a><a href="https://arxiv.org/html/2509.13399v3#S3.T3">EdiVal-Agent: An Object-Centric Framewo…</a>        1   79% ▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle                       21% ▇▇▇
-weighted average                                   = 28.5
+<a name="visual-edival"></a><a href="https://arxiv.org/html/2509.13399v3#S3.T3">EdiVal-Agent: An Object-Centric Framewo…</a>        1   79% ▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle                       21% ▇▇
+weighted average                                   = 28.2
 </pre>
 
 <sub>Licences: EdiVal-Agent: An Object-Centric Framework for Automated ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

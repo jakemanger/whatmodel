@@ -14,14 +14,14 @@ NVIDIA · released 2025-01 · 4B params · nvidia-open-model
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▆▅●█▆▇▆▂▅▁▄▃   #78 of 97*     91%      2
+text to video  ▆▅●█▆▇▆▂▅▁▅▃   #79 of 98*     91%      2
 </pre>
 
-<details><summary>text to video · #78 of 97 · 91% of its score</summary>
+<details><summary>text to video · #79 of 98 · 91% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2501.03575v3">Cosmos 3D consistency: camera-pos…</a>   35.6%  █·●·······██ beats 1/3    easy · avg 68%     87%  sharp · at its level
+<a href="https://arxiv.org/html/2501.03575v3">Cosmos 3D consistency: camera-pos…</a>   35.6%  █·●·······██ beats 1/3    easy · avg 69%     87%  sharp · at its level
 <a href="https://arxiv.org/html/2501.03575v3">Cosmos 3D consistency: Sampson ep…</a>  0.4330  █···●···█··█ beats 1/3    avg 0.385         4.2%  blunt · noisy
 </pre>
 

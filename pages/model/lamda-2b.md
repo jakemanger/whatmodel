@@ -6,7 +6,7 @@
 
 Google · released 2022-01 · 2B params · proprietary
 
-**score 10.0** ±1.8 · comparison only: no current run option verified · from 9 benchmark results across 1 source · † no independently run results verified
+**score 10.0** ±1.7 · comparison only: no current run option verified · from 9 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -35,7 +35,7 @@ test           result  vs the others in its run  difficulty      counts  why
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2201.11903v6">MAWPS (CoT-paper union) (maker)</a>       3.1%  ▅▃●···▅·▃▃▃▅ beats 3/12   very easy · avg 94%     37%  sharp · too hard for it
-<a href="https://arxiv.org/html/2201.11903v6">ASDiv (maker)</a>                         3.8%  ▅▃▃●··▃▃·▃▃█ beats 4/12   easy · avg 83%          21%  sharp · too hard for it
+<a href="https://arxiv.org/html/2201.11903v6">ASDiv (maker)</a>                         3.8%  ▅▃▃●··▃▃·▃▃█ beats 4/12   easy · avg 84%          21%  sharp · too hard for it
 <a href="https://arxiv.org/html/2201.11903v6">SVAMP (maker)</a>                         2.4%  ▃▅●···▅·▃▃▃▅ beats 3/12   easy · avg 82%          16%  sharp · too hard for it
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Date Understanding (mak…</a>    8.0%  ▃·▅·●▃▅·▃▃·█ beats 3/12   medium · avg 53%       8.5%  too hard for it
 <a href="https://arxiv.org/html/2201.11903v6">CommonsenseQA (maker)</a>                20.2%  ●······▁·▁▁▃ beats 1/12   easy · avg 88%         3.9%  sharp · too hard for it

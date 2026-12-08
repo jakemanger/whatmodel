@@ -6,7 +6,7 @@
 
 Google · released 2022-06 · 62.5B params · proprietary
 
-**score 46.2** ±1.7 · comparison only: no current run option verified · from 4 benchmark results across 1 source · † no independently run results verified
+**score 46.1** ±1.7 · comparison only: no current run option verified · from 4 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.m
 
 <pre>
 test                  result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2206.14858v2">GSM8K (maker)</a>          52.4%  ▃····▃··▃··● beats 3/5    easy · avg 66%     54%  sharp · at its level
+<a href="https://arxiv.org/html/2206.14858v2">GSM8K (maker)</a>          52.4%  ▃····▃··▃··● beats 3/5    easy · avg 67%     55%  sharp · at its level
 <a href="https://arxiv.org/html/2206.14858v2">Minerva MATH (maker)</a>   27.6%  ▄··▄··▄·▄··● beats 4/5    hard · avg 33%     11%  at its level
 </pre>
 
@@ -49,7 +49,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="paper-2206.14858v2"></a><a href="https://arxiv.org/html/2206.14858v2">Solving Quantitative Reasoning Problems…</a>        4   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 46.2
+weighted average                                   = 46.1
 </pre>
 
 <sub>Licences: Solving Quantitative Reasoning Problems with Language Models ([CC BY 4.0](../../licenses/paper-2206.14858v2-CC-BY-4-0.txt))</sub>

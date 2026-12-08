@@ -6,7 +6,7 @@
 
 ByteDance · released 2025-04 · cc-by-nc-4.0
 
-**score 42.9** ±3.9 · #99 of 147 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 42.5** ±3.9 · #101 of 149 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,22 +16,22 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others         rank  counts  tests
-text to image           ▂▅▅●▄▄█▃▂▁▁▁   #82 of 129*     79%      1
-image to image / edit…  ▁▁·●▂▃█▆▃▆▂▂    #61 of 65*     14%      1
+text to image           ▂▅▅●▄▄█▃▂▁▁▁   #83 of 130*     80%      1
+image to image / edit…  ▁▁·●▂▂█▄▂▅▂▁    #63 of 67*     14%      1
 </pre>
 
-<details><summary>text to image · #82 of 129 · 79% of its score</summary>
+<details><summary>text to image · #83 of 130 · 80% of its score</summary>
 
 Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md), [FLUX.1 Kontext \[dev\]](flux-1-kontext-dev.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2603.27862v1#S5.T3">ImagenWorld text-guided generatio…</a>   78.0%  ▄··█●·▄··▄·▄ beats 3/6    easy · avg 84%     79%  typical
+<a href="https://arxiv.org/html/2603.27862v1#S5.T3">ImagenWorld text-guided generatio…</a>   78.0%  ▄··█●·▄··▄·▄ beats 3/6    easy · avg 85%     80%  typical
 </pre>
 
 </details>
 
-<details><summary>image to image / editing · #61 of 65 · 14% of its score</summary>
+<details><summary>image to image / editing · #63 of 67 · 14% of its score</summary>
 
 Trails [OmniGen2](omnigen2.md), [Stable Diffusion 3.5 Large](sd-3-5-large.md), [BAGEL](bagel.md) here, though they rank lower overall.
 
@@ -48,10 +48,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="visual-imagenworld"></a><a href="https://arxiv.org/html/2603.27862v1#S5.T3">ImagenWorld: Stress-Testing Image Gener…</a>        1   79% ▇▇▇▇▇▇▇▇▇▇
+<a name="visual-imagenworld"></a><a href="https://arxiv.org/html/2603.27862v1#S5.T3">ImagenWorld: Stress-Testing Image Gener…</a>        1   80% ▇▇▇▇▇▇▇▇▇▇
 <a name="report-2506.18871v4"></a><a href="https://arxiv.org/html/2506.18871v4">BAAI</a>                                            1   14% ▇▇
-prior: pull toward the middle                        7% ▇
-weighted average                                   = 42.9
+prior: pull toward the middle                        6% ▇
+weighted average                                   = 42.5
 </pre>
 
 <sub>Licences: ImagenWorld: Stress-Testing Image Generation Models with Explainable Human Evaluation on Open-ended Real-World Tasks ([CC-BY-4.0](../../licenses/visual-imagenworld.txt)) · BAAI ([CC BY 4.0](../../licenses/report-2506.18871v4.txt))</sub>

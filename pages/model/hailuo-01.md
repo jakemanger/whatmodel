@@ -6,7 +6,7 @@
 
 MiniMax · released 2024-08 · closed weights
 
-**score 45.4** ±3.9 · #63 of 94 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 45.2** ±3.9 · #64 of 95 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -14,11 +14,11 @@ MiniMax · released 2024-08 · closed weights
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▆▄▃▆●█▇▂▄·▄▅   #42 of 70*     47%      1
-image to video  ▁▂·▂●█▅▄▅▅▃▅   #42 of 51*     47%      1
+text to video   ▆▄▃▆●█▇▂▄·▅▅   #43 of 71*     47%      1
+image to video  ▁▂·▂●█▅▃▆▅▃▆   #43 of 52*     47%      1
 </pre>
 
-<details><summary>text to video · #42 of 70 · 47% of its score</summary>
+<details><summary>text to video · #43 of 71 · 47% of its score</summary>
 
 Beats [Wan 2.2 TI2V 5B](wan-2-2-5b.md) here, though they rank higher overall.
 
@@ -29,7 +29,7 @@ test                               result  vs the others in its run  difficulty 
 
 </details>
 
-<details><summary>image to video · #42 of 51 · 47% of its score</summary>
+<details><summary>image to video · #43 of 52 · 47% of its score</summary>
 
 Beats [HunyuanVideo 1.5](hunyuanvideo-1-5.md), [Wan 2.2 A14B](wan-2-2-a14b.md), [LTX-2](ltx-2.md) here, though they rank higher overall.
 
@@ -48,7 +48,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="visual-skyreels-v2"></a><a href="https://arxiv.org/html/2504.13074v3#S5.T5">SkyReels-V2: Infinite-length Film Gener…</a>        2   94% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        6% ▇
-weighted average                                   = 45.4
+weighted average                                   = 45.2
 </pre>
 
 <sub>Licences: SkyReels-V2: Infinite-length Film Generative Model ([CC-BY-4.0](../../licenses/visual-skyreels-v2.txt))</sub>

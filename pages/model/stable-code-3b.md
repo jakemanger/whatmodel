@@ -6,7 +6,7 @@
 
 Stability AI · released 2024-01 · 2.8B params · stability-ai-community
 
-**score 34.5** ±0.6 · #643 of 743 · from 15 benchmark results across 4 sources
+**score 34.4** ±0.6 · #646 of 746 · from 15 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁●▆▇█▆▆▃▃▁    #436 of 474     91%     10
+coding  ▁▁▁●▅▆█▇▆▃▃▁    #441 of 478     91%     10
 math    ▁▁▃▅●▆▅█▄▁▁▁   #329 of 440*    2.8%      1
 </pre>
 
-<details><summary>coding · #436 of 474 · 91% of its score</summary>
+<details><summary>coding · #441 of 478 · 91% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md), [Mistral 7B Instruct v0.1](mistral-7b-instruct-v0-1.md) here, though they rank lower overall.
 
@@ -28,11 +28,11 @@ Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>                            29.3%  ▁·▁▁●▄▆▅█▃▁▁ beats 14/99  easy · avg 77%       46%  sharp · at its level · several runs
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           25.6%  ▁·▁▁▁●▄▄▄█▃▁ beats 14/99  easy · avg 71%       17%  sharp · at its level
-<a href="https://arxiv.org/html/2405.04324v1">MBPP</a>                                 34.8%  █·●▃▃▃▅▃▃▅·▅ beats 4/15   easy · avg 81%      7.3%  at its level · several runs
+<a href="https://arxiv.org/html/2405.04324v1">MBPP</a>                                 34.8%  █·●▃▃▃▅▃▃▅·▅ beats 4/15   easy · avg 81%      7.2%  at its level · several runs
 <a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   27.8%  ▁·▂▁●▆▅█▄▄▁▂ beats 5/35   medium · avg 62%    5.0%  at its level
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                45.8%  ▁···▁▁▂●▇█▆▂ beats 12/75  easy · avg 66%      4.0%  at its level
-<a href="https://arxiv.org/html/2402.19173v1">DS-1000</a>                              22.7%  ▄▄·▄●█▄█·█·▄ beats 4/12   medium · avg 49%    2.8%  typical
-<a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   12.3%  ▄●█▃▄▇▄▁▇▃·▁ beats 3/35   medium · avg 46%    2.5%  typical
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                45.8%  ▁···▁▁▂●▇█▆▂ beats 12/75  easy · avg 67%      4.0%  at its level
+<a href="https://arxiv.org/html/2402.19173v1">DS-1000</a>                              22.7%  ▄▄·▄●█▄█·█·▄ beats 4/12   medium · avg 50%    2.8%  typical
+<a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   12.3%  ▄●█▃▄▇▄▁▇▃·▁ beats 3/35   medium · avg 47%    2.4%  typical
 <a href="https://arxiv.org/html/2405.04324v1">CRUXEval-I</a>                           33.5%  ▃▅█●▃▅·▃▃▅·▅ beats 6/15   medium · avg 57%    2.3%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   10.5%  ▁·▁▁▄●█▄█▁▅▅ beats 7/35   medium · avg 52%    2.0%  sharp
 <a href="https://arxiv.org/html/2405.04324v1">CRUXEval-O</a>                           32.1%  ▃·▃●█▅▃·▃▃▅▃ beats 4/15   medium · avg 54%    1.9%  blunt · at its level
@@ -55,7 +55,7 @@ test   result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test               result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>   20.7%  ▂▂●▄▄█▁▄▅▃▁▃ beats 6/42   medium · avg 52%    6.5%  typical
+<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>   20.7%  ▂▂●▄▄█▁▄▅▃▁▃ beats 6/42   medium · avg 53%    6.5%  typical
 </pre>
 
 </details>
@@ -71,7 +71,7 @@ source                                    results  share of the score
 <a name="paper-2402.19173v1"></a><a href="https://arxiv.org/html/2402.19173v1">StarCoder 2 and The Stack v2: The Next …</a>        4   19% ▇▇
 <a name="paper-2405.04324v1"></a><a href="https://arxiv.org/html/2405.04324v1">Granite Code Models: A Family of Open F…</a>        6   17% ▇▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 34.5
+weighted average                                   = 34.4
 </pre>
 
 <sub>Licences: EvalPlus / EvalPerf published evaluation runs ([Apache-2.0](../../licenses/evalplus-published-runs-Apache-2.0.txt)) · Top Leaderboard Ranking = Top Coding Proficiency ([CC BY 4.0](../../licenses/paper-2403.19114v1-CC-BY-4.0.txt)) · StarCoder 2 and The Stack v2: The Next Generation ([CC BY-SA 4.0](../../licenses/paper-2402.19173v1-CC-BY-SA-4.0.txt)) · Granite Code Models: A Family of Open Foundation Models for Code Intelligence ([CC BY 4.0](../../licenses/paper-2405.04324v1-CC-BY-4.0.txt))</sub>

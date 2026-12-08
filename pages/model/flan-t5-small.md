@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 0.077B params · apache-2.0
 
-**score 16.3** ±2.6 · #719 of 743 · from 11 benchmark results across 5 sources
+**score 16.3** ±2.6 · #722 of 746 · from 11 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [Flan-T5 Base](flan-t5-base.md) here, though they rank higher overall. Tra
 
 <pre>
 test          result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    0.2%  ●·▂·▄▂▂▂▂█▄▆ beats 1/18   medium · avg 48%    3.9%  sharp · too hard for it
+<a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    0.2%  ●·▂·▄▂▂▂▂█▄▆ beats 1/18   medium · avg 49%    3.9%  sharp · too hard for it
 </pre>
 
 </details>
@@ -34,13 +34,13 @@ test          result  vs the others in its run  difficulty        counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 1.7%  █·●▂▄▂▂····▂ beats 5/12   easy · avg 70%       20%  sharp · too hard for it
-<a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         28.7%  ▁···●··▃▁▅▅█ beats 1/18   easy · avg 74%       20%  too hard for it
+<a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 1.7%  █·●▂▄▂▂····▂ beats 5/12   easy · avg 71%       20%  sharp · too hard for it
+<a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         28.7%  ▁···●··▃▁▅▅█ beats 1/18   easy · avg 75%       20%  too hard for it
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS Qasper (zero-shot F1)</a>    18.5%  ▂●··▂·▂··▂█▄ beats 1/10   medium · avg 56%     11%  blunt
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS QuALITY (zero-shot ac…</a>   34.6%  ▃····●·▃▃█▅▅ beats 1/10   easy · avg 82%       10%  typical
-<a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>    1.1%  ●··▂·▂▄▄·███ beats 0/18   medium · avg 61%    7.5%  too hard for it
-<a href="https://aclanthology.org/2023.findings-emnlp.504.pdf">POSQA general (yes/no) size quest…</a>   51.0%  █···●·····██ beats 1/3    medium · avg 68%    7.3%  too hard for it
-<a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               29.1%  ●▂▂▂·▅·▃▂█▃▃ beats 0/18   medium · avg 60%    5.7%  sharp · too hard for it
+<a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>    1.1%  ●··▂·▂▄▄·███ beats 0/18   medium · avg 62%    7.6%  too hard for it
+<a href="https://aclanthology.org/2023.findings-emnlp.504.pdf">POSQA general (yes/no) size quest…</a>   51.0%  █···●·····██ beats 1/3    medium · avg 68%    7.2%  too hard for it
+<a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               29.1%  ●▂▂▂·▅·▃▂█▃▃ beats 0/18   medium · avg 61%    5.6%  sharp · too hard for it
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS NarrativeQA (zero-sho…</a>   11.6%  ●··▃·█▃·█▃·▃ beats 0/10   hard · avg 29%      5.5%  blunt
 <a href="https://aclanthology.org/2023.emnlp-main.429.pdf">ConvRe Re2Text, normal relation, …</a>   51.8%  ▂●▄··▂▂█▄··▂ beats 1/12   easy · avg 90%      4.8%  noisy
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS MuSiQue (zero-shot F1)</a>   21.0%  ●·█··██·▄▄▄▄ beats 0/10   medium · avg 43%    2.1%  blunt

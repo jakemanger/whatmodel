@@ -6,7 +6,7 @@
 
 Allen Institute for AI · released 2024-02 · 6.89B params · apache-2.0
 
-**score 29.6** ±1.2 · #674 of 743 · from 13 benchmark results across 1 source · † no independently run results verified
+**score 29.6** ±1.2 · #676 of 746 · from 13 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others      rank  counts  tests
-coding  ●··········█   #2 of 2*    8.6%      1
+coding  ●··········█   #2 of 2*    8.5%      1
 math    ●··········█   #2 of 2*     11%      1
 </pre>
 
-<details><summary>coding · #2 of 2 · 8.6% of its score</summary>
+<details><summary>coding · #2 of 2 · 8.5% of its score</summary>
 
 <pre>
 test                               result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2402.00838v4#A5.T8">Tulu 2: CodexEval pass@10 (maker)</a>   21.4%  ●▃▄▁▄▃▃█▃▁▁▄ beats 0/27   easy · avg 79%    8.6%  sharp · small run
+<a href="https://arxiv.org/html/2402.00838v4#A5.T8">Tulu 2: CodexEval pass@10 (maker)</a>   21.4%  ●▃▄▁▄▃▃█▃▁▁▄ beats 0/27   easy · avg 79%    8.5%  sharp · small run
 </pre>
 
 </details>
@@ -45,10 +45,10 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2402.00838v4">ARC Challenge (maker)</a>                48.5%  ▃▃······▃▅▃● beats 7/8     easy · avg 86%          16%  sharp · at its level
 <a href="https://arxiv.org/html/2402.00838v4">WinoGrande (maker)</a>                   67.9%  ▂····▂·▂·▂●█ beats 4/8     easy · avg 87%          12%  at its level
 <a href="https://arxiv.org/html/2402.00838v4">OpenBookQA (maker)</a>                   50.4%  ▄·····▄▄▄█●▄ beats 6/8     easy · avg 81%          10%  at its level
-<a href="https://arxiv.org/html/2402.00838v4#A5.T8">BIG-Bench Hard (maker)</a>               31.7%  ▁▁▁▁●▄▅▆█▃▃▁ beats 16/155  medium · avg 68%       8.7%  sharp · small run
+<a href="https://arxiv.org/html/2402.00838v4#A5.T8">BIG-Bench Hard (maker)</a>               31.7%  ▁▁▁▁●▄▅▆█▃▃▁ beats 16/155  medium · avg 69%       8.7%  sharp · small run
 <a href="https://arxiv.org/html/2402.00838v4">HellaSwag (maker)</a>                    76.4%  ▂·····▂▂·▂·● beats 6/8     very easy · avg 91%    8.4%  at its level
-<a href="https://arxiv.org/html/2402.00838v4">BoolQ (maker)</a>                        73.4%  █····▃··●▃·▃ beats 4/8     easy · avg 88%         5.5%  at its level
 <a href="https://arxiv.org/html/2402.00838v4">ARC Easy (maker)</a>                     65.4%  ▃···▃·▃··●▅█ beats 3/8     easy · avg 85%         5.5%  blunt · at its level
+<a href="https://arxiv.org/html/2402.00838v4">BoolQ (maker)</a>                        73.4%  █····▃··●▃·▃ beats 4/8     easy · avg 89%         5.5%  at its level
 <a href="https://arxiv.org/html/2402.00838v4">SciQ (maker)</a>                         93.8%  ▂·▂···▂·▂·●▂ beats 5/8     very easy · avg 98%    5.1%  blunt
 <a href="https://arxiv.org/html/2402.00838v4#A5.T8">MMLU (maker)</a>                         28.3%  ▁▁▁●▁▂▂▅██▆▄ beats 11/215  medium · avg 72%       4.4%  noisy · small run
 <a href="https://arxiv.org/html/2402.00838v4">PIQA (maker)</a>                         78.4%  ▄····▄·▄▄▄█● beats 7/8     easy · avg 87%         3.4%  blunt · at its level

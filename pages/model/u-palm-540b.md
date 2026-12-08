@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 540B params · proprietary
 
-**score 47.8** ±0.9 · comparison only: no current run option verified · from 21 benchmark results across 2 sources · † no independently run results verified
+**score 47.7** ±0.9 · comparison only: no current run option verified · from 21 benchmark results across 2 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), 
 
 <pre>
 test           result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    49.9%  ▆·▂·▄▂▂▂▂█▄● beats 16/18   medium · avg 48%     18%  sharp · at its level · several runs
+<a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    49.9%  ▆·▂·▄▂▂▂▂█▄● beats 16/18   medium · avg 49%     18%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2210.11399v2">GSM8K (maker)</a>   58.5%  ▂▂▂▂▃▄▅●██▆▄ beats 98/206  easy · avg 68%      8.1%  sharp · at its level · small run
 </pre>
 
@@ -35,15 +35,15 @@ test           result  vs the others in its run   difficulty        counts  why
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               49.2%  ▂▂▂▂·▅·▃▂●▃▃ beats 13/18    medium · avg 60%        17%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         71.5%  ▁···▁··▃▁▅▅● beats 16/18    easy · avg 74%          16%  at its level · several runs
+<a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               49.2%  ▂▂▂▂·▅·▃▂●▃▃ beats 13/18    medium · avg 61%        17%  sharp · at its level · several runs
+<a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         71.5%  ▁···▁··▃▁▅▅● beats 16/18    easy · avg 75%          16%  at its level · several runs
 <a href="https://arxiv.org/html/2210.11399v2">CommonsenseQA (maker)</a>                80.1%  █·····▂▂▃▂▄● beats 36/38    easy · avg 83%         8.3%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   54.6%  ▂··▂·▂▄▄·█●█ beats 14/18    medium · avg 61%       4.4%  at its level
-<a href="https://arxiv.org/html/2210.11399v2">ARC Challenge (maker)</a>                60.3%  ▄▁▁▂▁▄█▇●▂▃▂ beats 107/140  medium · avg 65%       4.2%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   54.6%  ▂··▂·▂▄▄·█●█ beats 14/18    medium · avg 62%       4.4%  at its level
+<a href="https://arxiv.org/html/2210.11399v2">ARC Challenge (maker)</a>                60.3%  ▄▁▁▂▁▄█▇●▂▃▂ beats 107/140  medium · avg 66%       4.2%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2210.11399v2">Natural Questions (closed book) (…</a>   21.7%  ▂▁▁▁▂▄▄▃▅●▅▁ beats 44/68    hard · avg 30%         3.5%  at its level
 <a href="https://arxiv.org/html/2210.11399v2">WinoGrande (maker)</a>                   82.6%  ▁▁▁▁▂▁▁▅▇█▃● beats 127/131  easy · avg 85%         3.4%  at its level
 <a href="https://arxiv.org/html/2210.11399v2">TriviaQA (maker)</a>                     76.4%  ▁▁▂▂▄▄▃▆▅█●▂ beats 74/80    easy · avg 80%         3.1%  typical
-<a href="https://arxiv.org/html/2210.11399v2">OpenBookQA (maker)</a>                   53.6%  ▅▁▁▁▂▂▃█●▁▃▁ beats 84/107   medium · avg 55%       2.8%  at its level · small run
+<a href="https://arxiv.org/html/2210.11399v2">OpenBookQA (maker)</a>                   53.6%  ▅▁▁▁▂▂▃█●▁▃▁ beats 84/107   medium · avg 56%       2.8%  at its level · small run
 <a href="https://arxiv.org/html/2210.11399v2">BoolQ (maker)</a>                        88.8%  ▁····▁▂█▆▅▆● beats 101/103  easy · avg 90%         2.5%  typical
 <a href="https://arxiv.org/html/2210.11399v2">HellaSwag (maker)</a>                    84.1%  ▁▁▁▂▂▂▄▆█▇●▂ beats 123/135  easy · avg 87%         2.5%  typical
 <a href="https://arxiv.org/html/2210.11399v2">COPA (maker)</a>                         96.0%  ▁·▁▁▁▅▅█▆▂●▁ beats 64/67    very easy · avg 95%    1.4%  small run
@@ -64,7 +64,7 @@ source                                    results  share of the score
 <a name="paper-2210.11399v2"></a><a href="https://arxiv.org/html/2210.11399v2">Transcending Scaling Laws with 0.1% Ext…</a>       17   59% ▇▇▇▇▇▇▇
 <a name="paper-2210.11416v5"></a><a href="https://arxiv.org/html/2210.11416v5">Scaling Instruction-Finetuned Language …</a>        4   41% ▇▇▇▇▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 47.8
+weighted average                                   = 47.7
 </pre>
 
 <sub>Licences: Scaling Instruction-Finetuned Language Models ([CC BY 4.0](../../licenses/paper-2210.11416v5-CC-BY-4.0.txt))</sub>

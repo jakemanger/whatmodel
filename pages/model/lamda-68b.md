@@ -36,7 +36,7 @@ test           result  vs the others in its run  difficulty      counts  why
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2201.11903v6">MAWPS (CoT-paper union) (maker)</a>      30.6%  ▅▃█···●·▃▃▃▅ beats 7/12   very easy · avg 94%     37%  sharp · at its level
 <a href="https://arxiv.org/html/2201.11903v6">SVAMP (maker)</a>                        18.8%  ▃▅█···●·▃▃▃▅ beats 7/12   easy · avg 82%          18%  sharp
-<a href="https://arxiv.org/html/2201.11903v6">ASDiv (maker)</a>                        23.1%  ▅▃▃▅··●▃·▃▃█ beats 6/12   easy · avg 83%          17%  sharp
+<a href="https://arxiv.org/html/2201.11903v6">ASDiv (maker)</a>                        23.1%  ▅▃▃▅··●▃·▃▃█ beats 6/12   easy · avg 84%          17%  sharp
 <a href="https://arxiv.org/html/2201.11903v6">CommonsenseQA (maker)</a>                37.0%  █······●·▁▁▃ beats 7/12   easy · avg 88%         6.8%  sharp
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Date Understanding (mak…</a>   15.5%  ▃·▅·▅▃●·▃▃·█ beats 7/12   medium · avg 53%       4.1%  typical
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Sports Understanding (m…</a>   55.2%  █·····●·▁·▄▁ beats 7/12   medium · avg 81%       3.6%  sharp

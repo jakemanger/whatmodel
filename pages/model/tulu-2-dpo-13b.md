@@ -6,7 +6,7 @@
 
 Allen Institute for AI · released 2023-11 · 13B params · AI2 ImpACT Low-risk; Llama 2 base terms
 
-**score 39.3** ±1.3 · #584 of 743 · from 8 benchmark results across 3 sources
+**score 39.1** ±1.3 · #587 of 746 · from 8 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁●▆▇█▆▆▃▃▁   #443 of 474*     11%      1
-chat &amp; writing  ▁▁▁▃●▄▆█▇▇▇▃   #356 of 405*     38%      2
+coding          ▁▁▁●▅▆█▇▆▃▃▁   #447 of 478*     11%      1
+chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #361 of 410*     38%      2
 math            ▁▁▃▅●▆▅█▄▁▁▁   #281 of 440*     12%      1
 </pre>
 
-<details><summary>coding · #443 of 474 · 11% of its score</summary>
+<details><summary>coding · #447 of 478 · 11% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md), [Mistral 7B Instruct v0.1](mistral-7b-instruct-v0-1.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test                               result  vs the others in its run  difficulty 
 
 </details>
 
-<details><summary>chat &amp; writing · #356 of 405 · 38% of its score</summary>
+<details><summary>chat &amp; writing · #361 of 410 · 38% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [Phi-3-mini-4k-instruct (June 2024 update)](phi-3-mini-4k-instruct-june-2024.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank lower overall.
 
@@ -50,7 +50,7 @@ Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-
 
 <pre>
 test           result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2311.10702v2">GSM8K (maker)</a>   49.5%  ▆▂▅█▅●▃▆···▂ beats 16/25  easy · avg 72%     12%  sharp · at its level
+<a href="https://arxiv.org/html/2311.10702v2">GSM8K (maker)</a>   49.5%  ▆▂▅█▅●▃▆···▂ beats 16/25  easy · avg 73%     12%  sharp · at its level
 </pre>
 
 </details>
@@ -59,9 +59,9 @@ test           result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://arxiv.org/html/2311.10702v2">BIG-Bench Hard (maker)</a>               49.4%  ▁·····▂●▂▅·▁ beats 12/25    easy · avg 74%       22%  sharp · at its level
+<a href="https://arxiv.org/html/2311.10702v2">BIG-Bench Hard (maker)</a>               49.4%  ▁·····▂●▂▅·▁ beats 12/25    easy · avg 75%       22%  sharp · at its level
 <a href="https://arxiv.org/html/2311.10702v2">MMLU (maker)</a>                         55.3%  ▁▁▃▃▄█●▁█··▁ beats 15/25    medium · avg 73%     10%  at its level
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   65.8%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 120/276  medium · avg 72%    3.7%  at its level · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   65.8%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 120/276  medium · avg 72%    3.8%  at its level · noisy
 <a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>   39.7%  ▂··▁▃●▂▂█▅▁▂ beats 6/25     medium · avg 59%    2.5%  blunt · at its level
 </pre>
 
@@ -77,7 +77,7 @@ source                               results  share of the score
 <a name="alpaca-eval-leaderboard-apache"></a><a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 1.0 and 2.0 leaderboards</a>        2   38% ▇▇▇▇▇
 <a name="open-pt-llm-leaderboard"></a><a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open Portuguese LLM Leaderboard</a>            1    4% ▇
 prior: pull toward the middle                   1% ▇
-weighted average                              = 39.3
+weighted average                              = 39.1
 </pre>
 
 <sub>Licences: Tulu 2 ([CC BY 4.0](../../licenses/CC-BY-4.0.txt)) · AlpacaEval 1.0 and 2.0 leaderboards ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt))</sub>

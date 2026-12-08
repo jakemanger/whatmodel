@@ -6,7 +6,7 @@
 
 Google · released 2026-11 · proprietary
 
-**score 79.1** ±1.7 · #14 of 743 · from 3 benchmark results across 2 sources
+**score 80.3** ±1.2 · #11 of 746 · from 4 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,40 +16,41 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▃▆█▄▅▅▃▃▂●    #7 of 319*     21%      1
-coding          ▁▁▁▃▆▇█▆▆▃●▁    #9 of 474*     50%      1
-chat &amp; writing  ▁▁▁▃▅▄▆█▇▇▇●   #13 of 405*     27%      1
+agent tasks     ▁▁▃▆█▄▅▆▃▃▃●    #6 of 322*     60%      2
+coding          ▁▁▁▃▅▆█▇▆▃▃●   #12 of 478*     27%      1
+chat &amp; writing  ▁▁▁▄▆▄▆█▇▇█●   #16 of 410*     13%      1
 </pre>
 
-<details><summary>agent tasks · #7 of 319 · 21% of its score</summary>
+<details><summary>agent tasks · #6 of 322 · 60% of its score</summary>
 
-Beats [GPT-6 Astra](gpt-6-astra.md), [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Fable 5.1](claude-fable-5-1.md) here, though they rank higher overall. Trails [Kimi K3.1 Pro](kimi-k3-1-pro.md) here, though they rank lower overall.
+Beats [GPT-6 Astra](gpt-6-astra.md), [GPT-6.1 Sol](gpt-6-1-sol.md), [GPT-6.1 Terra](gpt-6-1-terra.md) here, though they rank higher overall.
 
 <pre>
-test                result  vs the others in its run  difficulty            counts  why
-<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-13-4-1-0-gemini-gemini-4-hydrogen-high-antigravity-cli.json">Terminal-Bench 4.1</a>   56.4%  ▂▂▂··▅·▂▅█▃● beats 18/20  very hard · avg 1.0%     21%  sharp · at its level · noisy
+test                                    result  vs the others in its run  difficulty            counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.1616 IPS  ▁▁▁▃▃█▃▁●▁▁▁ beats 68/75  avg -0.519 IPS           47%  sharp
+<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-13-4-1-0-gemini-gemini-4-hydrogen-high-antigravity-cli.json">Terminal-Bench 4.1</a>                       56.4%  ▂▂▂··▅·▂▅█▃● beats 18/20  very hard · avg 0.9%     13%  sharp · at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>coding · #9 of 474 · 50% of its score</summary>
+<details><summary>coding · #12 of 478 · 27% of its score</summary>
 
-Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Gemini 4 Argon](gemini-4-argon.md), [Claude Opus 5](claude-opus-5.md) here, though they rank higher overall.
+Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Gemini 4 Argon](gemini-4-argon.md) here, though they rank higher overall. Trails [GPT-6.2 Sol](gpt-6-2-sol.md), [Muse Wonder Full](muse-wonder-full.md), [GPT-6.2 Astra](gpt-6-2-astra.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1704.2  ▁▂▄▃▇█▅▇▇●▂▁ beats 126/134  avg 996        50%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1700.7  ▁▂▃▂▅█▄▇█▅●▂ beats 133/145  avg 995        27%  sharp
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #13 of 405 · 27% of its score</summary>
+<details><summary>chat &amp; writing · #16 of 410 · 13% of its score</summary>
 
-Beats [GPT-6 Astra](gpt-6-astra.md), [GPT-6.1 Sol](gpt-6-1-sol.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md) here, though they rank higher overall. Trails [Muse Spark 1.2](muse-spark-1-2.md), [Muse Spark 1.1](muse-spark-1-1.md), [Claude Opus 4.6](claude-opus-4-6.md) here, though they rank lower overall.
+Beats [GPT-6 Astra](gpt-6-astra.md), [GPT-6.1 Sol](gpt-6-1-sol.md), [GPT-6.1 Terra](gpt-6-1-terra.md) here, though they rank higher overall. Trails [Muse Spark 1.2](muse-spark-1-2.md), [Muse Spark 1.1](muse-spark-1-1.md), [Claude Opus 4.6](claude-opus-4-6.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1490.4  ▁▁▁▂▃▂▃▆▆▇█● beats 376/388  avg 1262       27%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1490.1  ▁▁▁▂▃▃▃▆▆▇█● beats 380/394  avg 1264       13%  blunt
 </pre>
 
 </details>
@@ -60,10 +61,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   77% ▇▇▇▇▇▇▇▇▇
-<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-13-4-1-0-gemini-gemini-4-hydrogen-high-antigravity-cli.json">Terminal-Bench 4.0 official leaderboard…</a>        1   21% ▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   87% ▇▇▇▇▇▇▇▇▇▇
+<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-13-4-1-0-gemini-gemini-4-hydrogen-high-antigravity-cli.json">Terminal-Bench 4.0 official leaderboard…</a>        1   13% ▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 79.1
+weighted average                                   = 80.3
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Terminal-Bench 4.0 official leaderboard submissions ([Apache-2.0](../../licenses/terminal-bench-leaderboard-submissions-Apache-2.0.txt))</sub>

@@ -6,7 +6,7 @@
 
 Meta / NYU · released 2025-04
 
-**score 46.7** ±6.3 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 46.4** ±6.3 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others         rank  counts  tests
-text to image  ▁▂█▇●▅█▇▂▃▁▂   #88 of 160*     83%      1
+text to image  ▁▂█▇●▅█▇▂▃▁▂   #90 of 163*     83%      1
 </pre>
 
-<details><summary>text to image · #88 of 160 · 83% of its score</summary>
+<details><summary>text to image · #90 of 163 · 83% of its score</summary>
 
-Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md), [Ovis-Image-7B](ovis-image-7b.md) here, though they rank higher overall.
+Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md), [Lucid Origin](lucid-origin.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2503.07265v4#S4.T1">WISE (WiScore overall, GPT-4o jud…</a>   55.0%  ▄·▆▂▆█▄●▂▄·▄ beats 16/22  medium · avg 60%     83%  at its level
+<a href="https://arxiv.org/html/2503.07265v4#S4.T1">WISE (WiScore overall, GPT-4o jud…</a>   55.0%  ▄·▆▂▆█▄●▂▄·▄ beats 16/22  medium · avg 61%     83%  at its level
 </pre>
 
 </details>
@@ -38,7 +38,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="visual-wise"></a><a href="https://arxiv.org/html/2503.07265v4#S4.T1">WISE: A World Knowledge-Informed Semant…</a>        1   83% ▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                       17% ▇▇
-weighted average                                   = 46.7
+weighted average                                   = 46.4
 </pre>
 
 <sub>Licences: WISE: A World Knowledge-Informed Semantic Evaluation for Text-to-Image Generation ([CC-BY-SA-4.0](../../licenses/visual-wise.txt))</sub>

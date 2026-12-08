@@ -6,7 +6,7 @@
 
 EleutherAI · released 2023-02 · 11.8B params · apache-2.0
 
-**score 24.7** ±0.9 · #699 of 743 · from 22 benchmark results across 7 sources
+**score 24.7** ±0.9 · #702 of 746 · from 22 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -31,7 +31,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   50.0%  ▂·▄·▂█▄▄●▄▂▆ beats 13/21   easy · avg 74%         5.2%  blunt · at its level
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_pythia-12b.json">HellaSwag</a>                            67.4%  ▃···▁▇●█▇▃▁▁ beats 10/26   very easy · avg 91%    4.6%  at its level
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_pythia-12b.json">LAMBADA (OpenAI version), last-wo…</a>   70.6%  ▁··▂▁▁▁▂▆●▅▃ beats 15/26   very easy · avg 87%    4.4%  blunt · at its level · several runs
-<a href="https://aclanthology.org/2023.emnlp-industry.17.pdf">F2WTQ free-form table QA, 2-shot …</a>    7.8%  ●···█·▄█··▄▄ beats 0/7     medium · avg 56%       3.6%  typical
+<a href="https://aclanthology.org/2023.emnlp-industry.17.pdf">F2WTQ free-form table QA, 2-shot …</a>    7.8%  ●···█·▄█··▄▄ beats 0/7     medium · avg 57%       3.6%  typical
 <a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   15.3%  ▅····▃●·██·█ beats 4/13    medium · avg 53%       2.2%  typical
 <a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   23.2%  ▃▅●··▅▃·█▃▃▅ beats 3/13    medium · avg 61%       1.8%  typical
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_pythia-12b.json">OpenBookQA</a>                           26.4%  █·▁▁●·▁▃▅▇▃▄ beats 9/26    hard · avg 49%         1.8%  too hard for it

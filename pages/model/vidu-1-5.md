@@ -6,7 +6,7 @@
 
 ShengShu (Vidu) · released 2024-11 · proprietary
 
-**score 37.8** ±3.2 · comparison only: no current run option verified · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 37.7** ±3.1 · comparison only: no current run option verified · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -14,10 +14,10 @@ ShengShu (Vidu) · released 2024-11 · proprietary
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▆▅▃●▆▇▆▂▅▁▄▃   #72 of 97*     96%      2
+text to video  ▆▅▃●▆▇▆▂▅▁▅▃   #73 of 98*     96%      2
 </pre>
 
-<details><summary>text to video · #72 of 97 · 96% of its score</summary>
+<details><summary>text to video · #73 of 98 · 96% of its score</summary>
 
 Trails [Pika 2.2](pika-2-2.md), [LTX-2.3](ltx-2-3.md), [T2V-Turbo (VC2)](t2v-turbo-vc2.md) here, though they rank lower overall.
 
@@ -37,7 +37,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="video-love-aigve60k"></a><a href="https://arxiv.org/html/2505.12098v1#A6.T8">LOVE: Benchmarking and Evaluating Text-…</a>        2   96% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        4% ▇
-weighted average                                   = 37.8
+weighted average                                   = 37.7
 </pre>
 
 <sub>Licences: LOVE: Benchmarking and Evaluating Text-to-Video Generation and Video-to-Text Interpretation ([CC-BY-4.0](../../licenses/video-love-aigve60k.txt))</sub>

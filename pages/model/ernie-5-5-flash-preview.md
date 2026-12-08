@@ -4,13 +4,44 @@
 
 # ERNIE 5.5 Flash Preview (280B-A14B)
 
-Baidu · released 2026-11
+Baidu · released 2026-11 · 280B params (14B active) · proprietary
 
-Baidu release post dated November 11, 2026: the first post-trained model built on ERNIE 5.5 Flash Base; API model ernie-5.5-flash-preview on Qianfan. Baidu says 'the weights will be open-sourced under Apache 2.0 soon'; no public repository existed on 2026-11-14, so it is recorded as closed until the weights are published. Qianfan lists its price only in CNY, so no USD price is recorded; the 1M-token context is stated in the post but not recorded because the post is not a reviewed context source. ERNIE-5.5-Flash-Base, the pretrain-only checkpoint, is a different artifact and is not in the catalogue.
+**score 75.0** ±2.2 · #37 of 983 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
-[Catalogue source](https://ernie.baidu.com/release/ernie-5-5-flash-preview/)
+Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
-No reviewed benchmark results yet. This catalogue entry has no score or rank.
+## What it's good at
+
+<sub>● marks ERNIE 5.5 Flash Preview (280B-A14B) among every model on that task or test, worst to best.</sub>
+
+<pre>
+task    vs the others         rank  counts  tests
+coding  ▁▁▁▃▅▆█▇▆▃●▁   #40 of 496*     98%      1
+</pre>
+
+<details><summary>coding · #40 of 496 · 98% of its score</summary>
+
+Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Grok 4.7](grok-4-7.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank lower overall.
+
+<pre>
+test                       result  vs the others in its run    difficulty  counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1613.0  ▁▂▃▂▅█▄▇●▅▂▂ beats 107/145  avg 995        98%  sharp
+</pre>
+
+</details>
+
+## How the score was worked out
+
+Each result implies a score on its own, after adjusting for how hard that test is and who ran it. The model's score is their weighted average, with a small pull toward the middle for thinly tested models. Each test's weight is its *counts* column above; here it is added up by who ran the tests. [Method](../method.md)
+
+<pre>
+source                         results  share of the score
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle             2% ▇
+weighted average                        = 75.0
+</pre>
+
+<sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>
 
 ## How to run it
 
@@ -18,4 +49,4 @@ No reviewed benchmark results yet. This catalogue entry has no score or rank.
 
 api (Baidu Qianfan) · price unknown · [cloud.baidu.com](https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya)
 
-[Sources and licences](../method.md#sources) · [raw data](../../data/results.json) · [interactive version](https://whatmodel.sh/model/ernie-5-5-flash-preview)
+[interactive version](https://whatmodel.sh/model/ernie-5-5-flash-preview) · [JSON](https://whatmodel.sh/api?format=json&all=1)

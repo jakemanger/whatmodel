@@ -6,7 +6,7 @@
 
 Google · released 2022-01 · 137B params · proprietary
 
-**score 33.8** ±0.6 · comparison only: no current run option verified · from 20 benchmark results across 3 sources · † no independently run results verified
+**score 33.7** ±0.6 · comparison only: no current run option verified · from 20 benchmark results across 3 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -24,7 +24,7 @@ math    ▁▂▃●█▇▅▇▄▁▁▁   #457 of 540*     13%      1
 
 <pre>
 test               result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2204.02311v5">HumanEval (maker)</a>   14.0%  ▁▁▁▁●▂▆▆█▅▂▁ beats 24/205  medium · avg 46%    1.9%  sharp
+<a href="https://arxiv.org/html/2204.02311v5">HumanEval (maker)</a>   14.0%  ▁▁▁▁●▂▆▆█▅▂▁ beats 24/205  medium · avg 47%    1.9%  sharp
 </pre>
 
 </details>
@@ -44,17 +44,17 @@ test           result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://arxiv.org/html/2201.11903v6">MAWPS (CoT-paper union) (maker)</a>      57.9%  ▅▃█···▅·●▃▃▅ beats 8/12    very easy · avg 94%     23%  sharp · at its level
+<a href="https://arxiv.org/html/2201.11903v6">MAWPS (CoT-paper union) (maker)</a>      57.9%  ▅▃█···▅·●▃▃▅ beats 8/12    very easy · avg 94%     22%  sharp · at its level
 <a href="https://arxiv.org/html/2201.11903v6">SVAMP (maker)</a>                        37.5%  ▃▅█···▅·●▃▃▅ beats 8/12    easy · avg 82%          18%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2201.11903v6">ASDiv (maker)</a>                        46.6%  ▅▃▃▅··▃▃·●▃█ beats 8/12    easy · avg 83%          15%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2201.11903v6">CommonsenseQA (maker)</a>                53.6%  █······▁·●▁▃ beats 8/12    easy · avg 88%         9.3%  sharp · at its level · several runs
+<a href="https://arxiv.org/html/2201.11903v6">ASDiv (maker)</a>                        46.6%  ▅▃▃▅··▃▃·●▃█ beats 8/12    easy · avg 84%          15%  sharp · at its level · several runs
+<a href="https://arxiv.org/html/2201.11903v6">CommonsenseQA (maker)</a>                53.6%  █······▁·●▁▃ beats 8/12    easy · avg 88%         9.4%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2201.11903v6">AQuA-RAT (maker)</a>                     20.6%  █●·▁▁·····▂▁ beats 7/12    medium · avg 49%       4.8%  sharp · too hard for it · several runs
 <a href="https://arxiv.org/html/2203.11171v4">ARC Challenge (maker)</a>                55.1%  ▄▁▁▂▁▄█●▃▂▃▂ beats 98/140  easy · avg 86%         3.6%  sharp · at its level
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Sports Understanding (m…</a>   59.5%  █·····▃·●·▄▁ beats 8/12    medium · avg 81%       3.6%  sharp
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Date Understanding (mak…</a>   21.5%  ▃·▅·▅▃▅·●▃·█ beats 8/12    medium · avg 53%       3.0%  at its level
 <a href="https://arxiv.org/html/2201.11903v6">StrategyQA (maker)</a>                   62.4%  █·····▅▃▃▅●█ beats 9/12    medium · avg 70%       2.0%  several runs
-<a href="https://arxiv.org/html/2203.11171v4">AddSub (maker)</a>                       52.9%  ●·········██ beats 0/2     very easy · avg 89%    1.3%  at its level · small run
-<a href="https://arxiv.org/html/2203.11171v4">MultiArith (maker)</a>                   51.8%  ●·········██ beats 0/2     very easy · avg 93%    1.2%  sharp · at its level · noisy · small run
+<a href="https://arxiv.org/html/2203.11171v4">AddSub (maker)</a>                       52.9%  ●·········██ beats 0/2     very easy · avg 90%    1.3%  at its level · small run
+<a href="https://arxiv.org/html/2203.11171v4">MultiArith (maker)</a>                   51.8%  ●·········██ beats 0/2     very easy · avg 93%    1.1%  at its level · noisy · small run
 <a href="https://arxiv.org/html/2203.11171v4">ARC Easy (maker)</a>                     75.3%  ▁▃▂▄▆█●▃▁··▁ beats 78/100  easy · avg 87%         0.3%  blunt · at its level
 </pre>
 
@@ -70,7 +70,7 @@ source                                    results  share of the score
 <a name="paper-2203.11171v4"></a><a href="https://arxiv.org/html/2203.11171v4">Self-Consistency Improves Chain of Thou…</a>       10   21% ▇▇▇
 <a name="paper-2204.02311v5"></a><a href="https://arxiv.org/html/2204.02311v5">PaLM: Scaling Language Modeling with Pa…</a>        1    2% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 33.8
+weighted average                                   = 33.7
 </pre>
 
 <sub>Licences: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models ([CC BY 4.0](../../licenses/paper-2201.11903v6-CC-BY-4-0.txt)) · Self-Consistency Improves Chain of Thought Reasoning in Language Models ([CC BY 4.0](../../licenses/paper-2203.11171v4-CC-BY-4-0.txt)) · PaLM: Scaling Language Modeling with Pathways ([CC BY 4.0](../../licenses/paper-2204.02311v5-CC-BY-4-0.txt))</sub>

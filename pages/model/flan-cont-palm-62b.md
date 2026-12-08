@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 62.5B params · proprietary
 
-**score 46.9** ±1.4 · comparison only: no current run option verified · from 4 benchmark results across 1 source · † no independently run results verified
+**score 46.8** ±1.4 · comparison only: no current run option verified · from 4 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), 
 
 <pre>
 test          result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>   40.3%  ▆·▂·▄▂▂▂▂█●▆ beats 14/18  medium · avg 48%     29%  sharp · at its level
+<a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>   40.3%  ▆·▂·▄▂▂▂▂█●▆ beats 14/18  medium · avg 49%     29%  sharp · at its level
 </pre>
 
 </details>
@@ -34,9 +34,9 @@ test          result  vs the others in its run  difficulty        counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         66.1%  ▁···▁··▃▁▅▅● beats 13/18  easy · avg 74%       31%  at its level
-<a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               51.0%  ▂▂▂▂·▅·▃▂█●▃ beats 15/18  medium · avg 60%     28%  sharp · at its level
-<a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   62.7%  ▂··▂·▂▄▄·██● beats 16/18  medium · avg 61%     11%  at its level
+<a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         66.1%  ▁···▁··▃▁▅▅● beats 13/18  easy · avg 75%       31%  at its level
+<a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               51.0%  ▂▂▂▂·▅·▃▂█●▃ beats 15/18  medium · avg 61%     28%  sharp · at its level
+<a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   62.7%  ▂··▂·▂▄▄·██● beats 16/18  medium · avg 62%     11%  at its level
 </pre>
 
 </details>
@@ -49,7 +49,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="paper-2210.11416v5"></a><a href="https://arxiv.org/html/2210.11416v5">Scaling Instruction-Finetuned Language …</a>        4   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 46.9
+weighted average                                   = 46.8
 </pre>
 
 <sub>Licences: Scaling Instruction-Finetuned Language Models ([CC BY 4.0](../../licenses/paper-2210.11416v5-CC-BY-4.0.txt))</sub>

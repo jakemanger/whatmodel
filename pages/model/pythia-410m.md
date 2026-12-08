@@ -6,7 +6,7 @@
 
 EleutherAI · released 2023-02 · 0.405B params · apache-2.0
 
-**score 7.7** ±1.8 · #731 of 743 · from 8 benchmark results across 3 sources
+**score 7.8** ±1.7 · #734 of 746 · from 8 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -27,8 +27,8 @@ test                                result  vs the others in its run  difficulty
 <a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   37.1%  ▂·▄·●█▄▄█▄▂▆ beats 3/21   easy · avg 74%          16%  blunt
 <a href="https://arxiv.org/html/2304.01373v2">PIQA (maker)</a>                         66.8%  ▂·▄▄·●▂▆▂▄█▄ beats 5/19   easy · avg 87%          13%  blunt · at its level
 <a href="https://arxiv.org/html/2304.01373v2">LAMBADA (OpenAI version), last-wo…</a>   51.6%  ▃··▅▃▃▅●▅███ beats 7/19   very easy · avg 87%     12%  blunt · at its level
-<a href="https://arxiv.org/html/2304.01373v2">WinoGrande (maker)</a>                   53.7%  ▄····▄●▂▄▆▆█ beats 6/19   easy · avg 87%          11%  typical
-<a href="https://arxiv.org/html/2304.01373v2">ARC Challenge (maker)</a>                21.3%  ●··▁·▁▁·▁▂▁▂ beats 7/19   medium · avg 71%       6.3%  sharp · too hard for it
+<a href="https://arxiv.org/html/2304.01373v2">WinoGrande (maker)</a>                   53.7%  ▄····▄●▂▄▆▆█ beats 6/19   easy · avg 88%          11%  typical
+<a href="https://arxiv.org/html/2304.01373v2">ARC Challenge (maker)</a>                21.3%  ●··▁·▁▁·▁▂▁▂ beats 7/19   medium · avg 72%       6.3%  sharp · too hard for it
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   26.4%  ●▁▁▁▁▁▁▁▂█▅▁ beats 7/276  medium · avg 72%       1.1%  too hard for it · noisy
 </pre>
 
@@ -44,7 +44,7 @@ source                                    results  share of the score
 <a name="acl-2023-findings-emnlp-133"></a><a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC: Zero- and Few-Shot Visual C…</a>        1   16% ▇▇
 <a name="open-pt-llm-leaderboard"></a><a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open Portuguese LLM Leaderboard</a>                 1    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 7.7
+weighted average                                   = 7.8
 </pre>
 
 <sub>Licences: Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling ([CC BY-SA 4.0](../../licenses/paper-2304.01373v2-CC-BY-SA-4.0.txt)) · ImageNetVC: Zero- and Few-Shot Visual Commonsense Evaluation on 1000 ImageNet Categories ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-133-CC-BY-4-0.txt)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt))</sub>

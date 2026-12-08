@@ -6,7 +6,7 @@
 
 CompVis · released 2022-04 · 1.45B params · apache-2.0
 
-**score 48.4** ±14.8 · #87 of 147 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 48.4** ±14.8 · #89 of 149 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others          rank  counts  tests
-text to image  ▂●▅▃▄▄█▃▂▁▁▁   #118 of 129*    6.5%      1
+text to image  ▂●▅▃▄▄█▃▂▁▁▁   #119 of 130*    6.5%      1
 </pre>
 
-<details><summary>text to image · #118 of 129 · 6.5% of its score</summary>
+<details><summary>text to image · #119 of 130 · 6.5% of its score</summary>
 
 Trails [CogView2](cogview2.md), [Versatile Diffusion v1.0](versatile-diffusion.md), [Dreamlike Photoreal 2.0](dreamlike-photoreal-2-0.md) here, though they rank lower overall.
 

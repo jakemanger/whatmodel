@@ -6,7 +6,7 @@
 
 DeepSeek · released 2024-10 · 1.3B params · deepseek
 
-**score 31.6** ±3.8 · #133 of 147 · from 3 benchmark results across 2 sources
+**score 31.5** ±3.8 · #135 of 149 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,18 +16,18 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others         rank  counts  tests
-text to image  ▂●▅▃▄▄█▃▂▁▁▁   #121 of 129     94%      3
+text to image  ▂●▅▃▄▄█▃▂▁▁▁   #122 of 130     94%      3
 </pre>
 
-<details><summary>text to image · #121 of 129 · 94% of its score</summary>
+<details><summary>text to image · #122 of 130 · 94% of its score</summary>
 
 Trails [CogView2](cogview2.md), [Versatile Diffusion v1.0](versatile-diffusion.md), [Dreamlike Photoreal 2.0](dreamlike-photoreal-2-0.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2501.17811v1">GenEval (maker)</a>                      61.0%  ▇▃▅●▁▄▅▃█▃▃▅ beats 13/39  easy · avg 83%          36%  at its level · small run
-<a href="https://arxiv.org/html/2501.17811v1">DPG-Bench (maker)</a>                    79.7%  ●·▂·▂▆█▄▂▄▂▂ beats 0/17   very easy · avg 89%     31%  at its level · small run
-<a href="https://arxiv.org/html/2503.07265v4#S4.T1">WISE (WiScore overall, GPT-4o jud…</a>   23.0%  ●·▆▂▆█▄▆▂▄·▄ beats 0/22   medium · avg 60%        27%  at its level
+<a href="https://arxiv.org/html/2501.17811v1">DPG-Bench (maker)</a>                    79.7%  ●·▂·▂▆█▄▂▄▂▂ beats 0/17   very easy · avg 90%     31%  at its level · small run
+<a href="https://arxiv.org/html/2503.07265v4#S4.T1">WISE (WiScore overall, GPT-4o jud…</a>   23.0%  ●·▆▂▆█▄▆▂▄·▄ beats 0/22   medium · avg 61%        27%  at its level
 </pre>
 
 </details>
@@ -41,7 +41,7 @@ source                                    results  share of the score
 <a name="report-2501.17811v1"></a><a href="https://arxiv.org/html/2501.17811v1">DeepSeek-AI (submitted / maker-reported)</a>        2   67% ▇▇▇▇▇▇▇▇
 <a name="visual-wise"></a><a href="https://arxiv.org/html/2503.07265v4#S4.T1">WISE: A World Knowledge-Informed Semant…</a>        1   27% ▇▇▇
 prior: pull toward the middle                        6% ▇
-weighted average                                   = 31.6
+weighted average                                   = 31.5
 </pre>
 
 <sub>Licences: DeepSeek-AI ([CC BY 4.0](../../licenses/report-2501.17811v1.txt)) · WISE: A World Knowledge-Informed Semantic Evaluation for Text-to-Image Generation ([CC-BY-SA-4.0](../../licenses/visual-wise.txt))</sub>

@@ -6,7 +6,7 @@
 
 Zhejiang University / NUS (AnyEdit) · released 2025-02 · apache-2.0
 
-**score 29.8** ±3.4 · comparison only: no current run option verified · from 3 benchmark results across 3 sources
+**score 29.5** ±3.3 · comparison only: no current run option verified · from 3 benchmark results across 3 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others        rank  counts  tests
-image to image / edit…  ▁●▁▃▃▃█▅▃▅▂▁   #82 of 84*     51%      1
+image to image / edit…  ▁●▁▃▂▃█▄▂▅▂▂   #85 of 87*     51%      1
 </pre>
 
-<details><summary>image to image / editing · #82 of 84 · 51% of its score</summary>
+<details><summary>image to image / editing · #85 of 87 · 51% of its score</summary>
 
 <pre>
 test                        result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2605.13062v1#S4.T3">Edit-Compass (EN, overall)</a>   26.2%  ▃●▂·▃▆▂█·▃·▃ beats 2/20   hard · avg 45%     51%  typical
+<a href="https://arxiv.org/html/2605.13062v1#S4.T3">Edit-Compass (EN, overall)</a>   26.2%  ▃●▂·▃▆▂█·▃·▃ beats 2/20   hard · avg 46%     51%  typical
 </pre>
 
 </details>
@@ -32,7 +32,7 @@ test                        result  vs the others in its run  difficulty      co
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2511.11434v1#S4.T2">WEAVEBench in-context multi-turn …</a>   47.2%  █▄●·▄▄▄▄█·▄█ beats 3/12   easy · avg 65%       25%  at its level
+<a href="https://arxiv.org/html/2511.11434v1#S4.T2">WEAVEBench in-context multi-turn …</a>   47.2%  █▄●·▄▄▄▄█·▄█ beats 3/12   easy · avg 66%       25%  at its level
 <a href="https://arxiv.org/html/2509.13399v3#S3.T3">EdiVal multi-turn editing overall…</a>   22.5%  ▂·▂●·▂·▃▂·▃█ beats 2/14   medium · avg 43%     19%  blunt
 </pre>
 
@@ -48,7 +48,7 @@ source                                    results  share of the score
 <a name="visual-weavebench"></a><a href="https://arxiv.org/html/2511.11434v1#S4.T2">WEAVE: Unleashing and Benchmarking the …</a>        1   25% ▇▇▇
 <a name="visual-edival"></a><a href="https://arxiv.org/html/2509.13399v3#S3.T3">EdiVal-Agent: An Object-Centric Framewo…</a>        1   19% ▇▇
 prior: pull toward the middle                        5% ▇
-weighted average                                   = 29.8
+weighted average                                   = 29.5
 </pre>
 
 <sub>Licences: Edit-Compass & EditReward-Compass: A Unified Benchmark for Image Editing and Reward Modeling ([CC-BY-4.0](../../licenses/visual-edit-compass.txt)) · WEAVE: Unleashing and Benchmarking the In-context Interleaved Comprehension and Generation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · EdiVal-Agent: An Object-Centric Framework for Automated ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

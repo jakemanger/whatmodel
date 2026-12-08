@@ -6,7 +6,7 @@
 
 Boogu project · released 2026-06 · apache-2.0
 
-**score 65.8** ±5.1 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 65.2** ±5.1 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others         rank  counts  tests
-text to image  ▁▂█▇▇▅█▇●▃▁▂   #23 of 160*     89%      1
+text to image  ▁▂█▇▆▅█▇●▃▁▂   #25 of 163*     89%      1
 </pre>
 
-<details><summary>text to image · #23 of 160 · 89% of its score</summary>
+<details><summary>text to image · #25 of 163 · 89% of its score</summary>
 
-Beats [Qwen-Image-2.0-Pro (2026-06-22)](qwen-image-2-0-pro-2026-06-22.md) here, though they rank higher overall. Trails [Ideogram 4.0](ideogram-4.md), [Qwen-Image 2.0 Pro](qwen-image-2-0-pro.md) here, though they rank lower overall.
+Trails [Ideogram 4.0](ideogram-4.md), [Qwen-Image 2.0 Pro](qwen-image-2-0-pro.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2610.09823v1">UltraText Bench (Composite, bilin…</a>   77.9%  ▁▂▂█▃▁●▃·▁·▁ beats 16/22  hard · avg 29%     89%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2610.09823v1">UltraText Bench (Composite, bilin…</a>   77.9%  ▁▂▂█▃▁●▃·▁·▁ beats 16/22  hard · avg 30%     89%  sharp · at its level · noisy
 </pre>
 
 </details>
@@ -38,7 +38,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="paper-2610.09823v1-ultratext"></a><a href="https://arxiv.org/html/2610.09823v1">UltraText Bench: A Comprehensive Biling…</a>        1   89% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                       11% ▇
-weighted average                                   = 65.8
+weighted average                                   = 65.2
 </pre>
 
 <sub>Licences: UltraText Bench: A Comprehensive Bilingual Benchmark for Evaluating Visual Text Rendering in Image Generation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

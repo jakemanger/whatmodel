@@ -6,7 +6,7 @@
 
 Unisound · released 2026-09 · proprietary
 
-**score 75.8** ±2.3 · #29 of 974 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 74.7** ±2.2 · #39 of 983 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others            rank  counts  tests
 agent tasks                 not ranked yet       —      3
-coding       ▁▁▁▃▆▇█▆▆▃●▁      #33 of 487*     98%      3
+coding       ▁▁▁▃▅▆█▇▆▃●▁      #43 of 496*     98%      3
 math                        not ranked yet       —      2
 </pre>
 
@@ -32,13 +32,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #33 of 487 · 98% of its score</summary>
+<details><summary>coding · #43 of 496 · 98% of its score</summary>
 
-Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Grok 4.7](grok-4-7.md), [Qwen3.8 Max (0902)](qwen3-8-max-0902.md) here, though they rank lower overall.
+Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Qwen3.8-Omni-Flash](qwen3-8-omni-flash.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1612.8  ▁▂▄▃▇█▅▇●▅▂▁ beats 103/134  avg 996                  98%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1606.0  ▁▂▃▂▅█▄▇●▅▂▂ beats 104/145  avg 995                  98%  sharp
 <a href="https://maas.unisound.com/models/u2-flash">SWE-bench Pro (split unspecified)…</a>   61.6%  ▁·▁▁▁▁▁▄●▁▁▁ beats 49/64    very hard · avg 4.0%       —  not counted yet: no other model in the …
 <a href="https://maas.unisound.com/models/u2-flash">DeepSWE v1.1 (resolved) (maker)</a>      64.6%  ▂····▃▁▁▄●▆█ beats 13/36                               —  not counted yet: no other model in the …
 </pre>
@@ -49,8 +49,8 @@ test                                result  vs the others in its run    difficul
 
 <pre>
 test                        result  vs the others in its run  difficulty        counts  why
-<a href="https://maas.unisound.com/models/u2-flash">IMO-AnswerBench (maker)</a>      90.3%  ▁▁·▁▁▁▄▆█▄●▃ beats 41/45  medium · avg 42%       —  not counted yet: no other model in the …
-<a href="https://maas.unisound.com/models/u2-flash">HMMT February 2026 (maker)</a>   97.1%  ▃▃▁▄▇▇▇█▅▃▃● beats 38/38  hard · avg 31%         —  not counted yet: no other model in the …
+<a href="https://maas.unisound.com/models/u2-flash">IMO-AnswerBench (maker)</a>      90.3%  ▁▁·▁▁▁▄▆█▄●▃ beats 41/45  medium · avg 44%       —  not counted yet: no other model in the …
+<a href="https://maas.unisound.com/models/u2-flash">HMMT February 2026 (maker)</a>   97.1%  ▃▃▁▄▇▇▇█▅▃▃● beats 38/38  hard · avg 32%         —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -70,9 +70,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             2% ▇
-weighted average                        = 75.8
+weighted average                        = 74.7
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

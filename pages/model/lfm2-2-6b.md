@@ -6,7 +6,7 @@
 
 Liquid AI · released 2025-09 · 2.57B params · lfm1.0
 
-**score 44.0** ±1.4 · #508 of 743 · from 13 benchmark results across 2 sources
+**score 43.8** ±1.4 · #512 of 746 · from 13 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▃▅▄●█▇▇▇▃   #253 of 405*     12%      1
+chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #257 of 410*     12%      1
 math            ▁▁▃▅●▆▅█▄▁▁▁   #310 of 440*    8.1%      2
 </pre>
 
-<details><summary>chat &amp; writing · #253 of 405 · 12% of its score</summary>
+<details><summary>chat &amp; writing · #257 of 410 · 12% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Instruct](qwen2-5-coder-32b.md), [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md) here, though they rank lower overall.
 
@@ -37,8 +37,8 @@ Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2511.23404v1">MATH-500 (maker)</a>                     63.6%  ▃····●·█···▃ beats 1/5    easy · avg 79%    6.9%  at its level
-<a href="https://arxiv.org/html/2511.23404v1">GSM8K loose substring accuracy (m…</a>   82.4%  █·█··█●█···█ beats 3/5    easy · avg 83%    1.1%  blunt
+<a href="https://arxiv.org/html/2511.23404v1">MATH-500 (maker)</a>                     63.6%  ▃····●·█···▃ beats 1/5    easy · avg 80%    6.9%  at its level
+<a href="https://arxiv.org/html/2511.23404v1">GSM8K loose substring accuracy (m…</a>   82.4%  █·█··█●█···█ beats 3/5    easy · avg 84%    1.1%  blunt
 </pre>
 
 </details>
@@ -47,16 +47,16 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://arxiv.org/html/2511.23404v1">MMLU (maker)</a>                         64.4%  ▄█···●·····▄ beats 3/5     medium · avg 74%        18%  at its level
+<a href="https://arxiv.org/html/2511.23404v1">MMLU (maker)</a>                         64.4%  ▄█···●·····▄ beats 3/5     easy · avg 74%          18%  at its level
 <a href="https://arxiv.org/html/2511.23404v1">GPQA Diamond (maker)</a>                 26.6%  █●····███··█ beats 1/5     very hard · avg 34%     11%  sharp · too hard for it
 <a href="https://arxiv.org/html/2511.23404v1">MMLU-Pro (maker)</a>                     26.0%  ██●···██···█ beats 2/5     medium · avg 43%        10%  typical
-<a href="https://arxiv.org/html/2511.23404v1">IFBench (aggregation unspecified)…</a>   22.2%  █··█●█··█··█ beats 2/5     hard · avg 32%         9.5%  typical
-<a href="https://arxiv.org/html/2511.23404v1">Multi-IF three-turn average (make…</a>   60.3%  ▄··█●··▄···▄ beats 3/5     easy · avg 70%         8.5%  at its level
+<a href="https://arxiv.org/html/2511.23404v1">IFBench (aggregation unspecified)…</a>   22.2%  █··█●█··█··█ beats 2/5     hard · avg 32%          10%  typical
+<a href="https://arxiv.org/html/2511.23404v1">Multi-IF three-turn average (make…</a>   60.3%  ▄··█●··▄···▄ beats 3/5     easy · avg 70%         8.4%  at its level
 <a href="https://arxiv.org/html/2511.23404v1">MMMLU seven languages (Liquid) (m…</a>   55.4%  ▄·█····●···▄ beats 4/5     medium · avg 59%       7.7%  at its level
 <a href="https://arxiv.org/html/2511.23404v1">MGSM six languages, loose (Liquid…</a>   74.3%  ▄·▄·●···▄··▄ beats 3/5     easy · avg 81%         5.7%  at its level
-<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   64.5%  ▃·▁▁▂▁▂●█▇▄▁ beats 39/100  medium · avg 67%       3.8%  sharp · at its level · noisy
+<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   64.5%  ▃·▁▁▂▁▂●█▇▄▁ beats 39/100  medium · avg 68%       3.8%  sharp · at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   76.3%  ▁▁▁▁▁▁▁▂●█▄▃ beats 54/146  easy · avg 82%         3.1%  at its level · noisy
-<a href="https://arxiv.org/html/2511.23404v1">GSM-Plus (maker)</a>                     60.8%  █·····██●·██ beats 3/5     easy · avg 71%         2.0%  blunt · at its level
+<a href="https://arxiv.org/html/2511.23404v1">GSM-Plus (maker)</a>                     60.8%  █·····██●·██ beats 3/5     easy · avg 72%         2.0%  blunt · at its level
 </pre>
 
 </details>
@@ -70,7 +70,7 @@ source                                    results  share of the score
 <a name="report-2511.23404v1"></a><a href="https://arxiv.org/html/2511.23404v1">LFM2 Technical Report (submitted / make…</a>       11   92% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                           2    7% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 44.0
+weighted average                                   = 43.8
 </pre>
 
 <sub>Licences: LFM2 Technical Report ([CC BY 4.0](../../licenses/cards-gap-NOTICE.txt)) · EuroEval leaderboards ([MIT](https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/LICENSE))</sub>

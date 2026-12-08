@@ -6,7 +6,7 @@
 
 Sber · released 2026-10 · 3B params · mit
 
-**score 50.6** ±7.2 · #51 of 94 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 50.3** ±7.2 · #52 of 95 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 ## What it's good at
 
@@ -36,7 +36,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="visual-kandinsky6-report"></a><a href="https://arxiv.org/html/2610.05608v1#S7.T11">Kandinsky 6.0 Video: Foundation Models …</a>        1   78% ▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                       22% ▇▇▇
-weighted average                                   = 50.6
+weighted average                                   = 50.3
 </pre>
 
 <sub>Licences: Kandinsky 6.0 Video: Foundation Models for Synchronized Video and Audio Generation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

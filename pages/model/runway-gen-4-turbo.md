@@ -6,7 +6,7 @@
 
 Runway · released 2025-04 · closed weights
 
-**score 36.5** ±2.9 · #75 of 94 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 36.2** ±2.8 · #76 of 95 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -14,14 +14,16 @@ Runway · released 2025-04 · closed weights
 
 <pre>
 task            vs the others        rank  counts  tests
-image to video  ▁●·▂▅█▅▄▅▅▃▅   #49 of 51*     96%      1
+image to video  ▁●·▂▅█▅▃▆▅▃▆   #51 of 52*     97%      1
 </pre>
 
-<details><summary>image to video · #49 of 51 · 96% of its score</summary>
+<details><summary>image to video · #51 of 52 · 97% of its score</summary>
+
+Trails [LTX-2.3](ltx-2-3.md) here, though they rank lower overall.
 
 <pre>
 test                  result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4217986c2fa1163d072e7a3dda637bb56cce8d79/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1053.6  ▁●▁▁▄▇▃▇▂▃▅█ beats 1/42   avg 1197       96%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1053.7  ▁●▁▂▃▇▄▆▂▃▆█ beats 1/43   avg 1201       97%  typical
 </pre>
 
 </details>
@@ -32,9 +34,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4217986c2fa1163d072e7a3dda637bb56cce8d79/image_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   96% ▇▇▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle             4% ▇
-weighted average                        = 36.5
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   97% ▇▇▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle             3% ▇
+weighted average                        = 36.2
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

@@ -6,7 +6,7 @@
 
 Recraft · released 2026-09 · closed weights
 
-**score 56.7** ±2.4 · #62 of 147 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 56.2** ±2.2 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others         rank  counts  tests
-text to image  ▂▅▅▃▄●█▃▂▁▁▁   #56 of 129*     98%      1
+text to image  ▁▂█▇▆▅●▇▂▃▁▂   #64 of 163*     98%      1
 </pre>
 
-<details><summary>text to image · #56 of 129 · 98% of its score</summary>
+<details><summary>text to image · #64 of 163 · 98% of its score</summary>
 
 Beats [HunyuanImage 2.1](hunyuanimage-2-1.md) here, though they rank higher overall. Trails [Qwen-Image-2512](qwen-image-2512.md) here, though they rank lower overall.
 
 <pre>
 test                   result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>  1099.1  ▁▁▃▃●█▄▂▂▂▁▁ beats 24/78  avg 1030       98%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>  1099.0  ▁▁▃▃●█▄▂▃▂▁▁ beats 25/81  avg 1035       98%  typical
 </pre>
 
 </details>
@@ -36,19 +36,15 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             2% ▇
-weighted average                        = 56.7
+weighted average                        = 56.2
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>
 
 ## How to run it
 
-### Through an API
-
-api (Recraft) · $0.0070/image · [recraft.ai](https://www.recraft.ai/docs/api-reference/pricing)
-
-<sub>[price source](https://www.recraft.ai/docs/api-reference/pricing): USD per generated raster image, Recraft V4.1 Flash. Billed as 7 API units per image from pre-purchased unit packages. Product: Recraft API raster image generation. API model: Recraft V4.1 Flash. Settings: raster, n=1. Price basis: published list rate. Currency: USD. Recraft official API pricing page, observed 2026-09-26.</sub>
+No verified API or local download yet.
 
 [interactive version](https://whatmodel.sh/model/recraft-v4-1-flash) · [JSON](https://whatmodel.sh/api?format=json&all=1)

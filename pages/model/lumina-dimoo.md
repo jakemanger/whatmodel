@@ -6,7 +6,7 @@
 
 Alpha-VLLM (Shanghai AI Lab) · released 2025-09 · 8B params · apache-2.0
 
-**score 32.2** ±4.1 · #131 of 147 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 31.9** ±4.0 · #134 of 149 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others        rank  counts  tests
-image to image / edit…  ▁●·▃▂▃█▆▃▆▂▂   #63 of 65*     84%      1
+image to image / edit…  ▁●·▃▂▂█▄▂▅▂▁   #65 of 67*     84%      1
 </pre>
 
-<details><summary>image to image / editing · #63 of 65 · 84% of its score</summary>
+<details><summary>image to image / editing · #65 of 67 · 84% of its score</summary>
 
 <pre>
 test                        result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2605.13062v1#S4.T3">Edit-Compass (EN, overall)</a>   26.6%  ▃●▂·▃▆▂█·▃·▃ beats 3/20   hard · avg 45%     84%  typical
+<a href="https://arxiv.org/html/2605.13062v1#S4.T3">Edit-Compass (EN, overall)</a>   26.6%  ▃●▂·▃▆▂█·▃·▃ beats 3/20   hard · avg 46%     84%  typical
 </pre>
 
 </details>
@@ -32,7 +32,7 @@ test                        result  vs the others in its run  difficulty      co
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench zero-shot visual reas…</a>   34.0%  ▂···▂·▂█●▅·▂ beats 10/15  hard · avg 31%    9.3%  typical
+<a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench zero-shot visual reas…</a>   34.0%  ▂···▂·▂█●▅·▂ beats 10/15  hard · avg 32%    9.4%  typical
 </pre>
 
 </details>
@@ -46,7 +46,7 @@ source                                    results  share of the score
 <a name="visual-edit-compass"></a><a href="https://arxiv.org/html/2605.13062v1#S4.T3">Edit-Compass &amp; EditReward-Compass: A Un…</a>        1   84% ▇▇▇▇▇▇▇▇▇▇
 <a name="visual-vigor-bench"></a><a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench: How Far Are Visual Generat…</a>        1    9% ▇
 prior: pull toward the middle                        7% ▇
-weighted average                                   = 32.2
+weighted average                                   = 31.9
 </pre>
 
 <sub>Licences: Edit-Compass & EditReward-Compass: A Unified Benchmark for Image Editing and Reward Modeling ([CC-BY-4.0](../../licenses/visual-edit-compass.txt)) · ViGoR-Bench: How Far Are Visual Generative Models From Zero-Shot Visual Reasoners? ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

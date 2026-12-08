@@ -6,7 +6,7 @@
 
 Google · released 2026-05 · proprietary
 
-**score 78.5** ±1.5 · #4 of 94 · from 5 benchmark results across 3 sources
+**score 78.2** ±1.5 · #5 of 95 · from 5 benchmark results across 3 sources
 
 ## What it's good at
 
@@ -14,29 +14,31 @@ Google · released 2026-05 · proprietary
 
 <pre>
 task            vs the others       rank  counts  tests
-text to video   ▆▄▃▆▆█▇▂▄·▄●   #3 of 70*     49%      2
-image to video  ▁▂·▂▅█▅▄▅▅▃●   #5 of 51*     40%      2
+text to video   ▆▄▃▆▆█▇▂▄·▅●   #3 of 71*     50%      2
+image to video  ▁▂·▂▅█▅▃▆▅▃●   #5 of 52*     39%      2
 video editing   ▃··▅·▃···●▃▅   #4 of 10*     10%      1
 </pre>
 
-<details><summary>text to video · #3 of 70 · 49% of its score</summary>
+<details><summary>text to video · #3 of 71 · 50% of its score</summary>
+
+Beats [Kling 4.0](kling-4-0.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4217986c2fa1163d072e7a3dda637bb56cce8d79/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1509.4  ▂▂▃▆█▃·▇▂▁█● beats 42/44  avg 1154           46%  typical
-<a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench testmini (expert human…</a>   63.6%  ▅·▃█▃·▅▃▅▃▃● beats 14/14  hard · avg 45%    3.8%  blunt · at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1510.8  ▂▂▃▆█▃·▇▂▁█● beats 43/45  avg 1158           47%  typical
+<a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench testmini (expert human…</a>   63.6%  ▅·▃█▃·▅▃▅▃▃● beats 14/14  hard · avg 45%    3.7%  blunt · at its level
 </pre>
 
 </details>
 
-<details><summary>image to video · #5 of 51 · 40% of its score</summary>
+<details><summary>image to video · #5 of 52 · 39% of its score</summary>
 
-Trails [MiniMax H3](minimax-h3.md), [Dreamina Seedance 2.0](seedance-2-0.md) here, though they rank lower overall.
+Trails [MiniMax H3](minimax-h3.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4217986c2fa1163d072e7a3dda637bb56cce8d79/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1462.8  ▁▁▁▁▄▇▃▇▂▃▅● beats 35/42  avg 1197       27%  typical
-<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>  1286.0  ▂··▂▂▆█▆▂▂●▄ beats 17/19  avg 764        13%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1466.1  ▁▁▁▂▃▇▄▆▂▃●█ beats 35/43  avg 1201       27%  typical
+<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>  1286.0  ▂··▂▂▆█▆▂▂●▄ beats 17/19  avg 773        12%  sharp
 </pre>
 
 </details>
@@ -47,7 +49,7 @@ Trails [Dreamina Seedance 2.5](seedance-2-5.md), [Wan 3.0](wan-3-0.md) here, tho
 
 <pre>
 test              result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4217986c2fa1163d072e7a3dda637bb56cce8d79/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1380.5  ▄··▂▂·▂··●▂▄ beats 8/11   avg 1119       10%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1380.5  ▄··▂▂·▂··●▂▄ beats 8/11   avg 1123       10%  typical
 </pre>
 
 </details>
@@ -58,11 +60,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4217986c2fa1163d072e7a3dda637bb56cce8d79/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   82% ▇▇▇▇▇▇▇▇▇▇
-<a name="visual-rapid-physics"></a><a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata/world-model-physics published …</a>        1   13% ▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   84% ▇▇▇▇▇▇▇▇▇▇
+<a name="visual-rapid-physics"></a><a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata/world-model-physics published …</a>        1   12% ▇
 <a name="visual-scivbench"></a><a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench: Evaluating Knowledge- and R…</a>        1    4% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 78.5
+weighted average                                   = 78.2
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Rapidata/world-model-physics published dataset-card rankings ([CC-BY-4.0](../../licenses/visual-rapid-physics.txt)) · Sci-VBench: Evaluating Knowledge- and Reasoning-Intensive Video Generation in Science Domains ([CC-BY-4.0](../../licenses/visual-scivbench.txt))</sub>

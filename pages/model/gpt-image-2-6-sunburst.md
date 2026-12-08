@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-11 · proprietary
 
-**score 86.6** ±2.1 · #3 of 147 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 86.3** ±1.9 · #2 of 149 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,26 +16,26 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others        rank  counts  tests
-text to image           ▂▅▅▃▄▄█▃▂▁▁●   #2 of 129*     73%      1
-image to image / edit…  ▁▁·▃▂▃█▆▃▆▂●    #3 of 65*     25%      1
+text to image           ▂▅▅▃▄▄█▃▂▁▁●   #2 of 130*     73%      1
+image to image / edit…  ▁▁·▃▂▂█▄▂▅▂●    #3 of 67*     25%      1
 </pre>
 
-<details><summary>text to image · #2 of 129 · 73% of its score</summary>
-
-Beats [GPT Image 2.5 Flare](gpt-image-2-5-flare.md) here, though they rank higher overall.
+<details><summary>text to image · #2 of 130 · 73% of its score</summary>
 
 <pre>
 test                   result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>  1405.6  ▁▁▃▃▆█▄▂▂▂▁● beats 77/78  avg 1030       73%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>  1413.8  ▁▁▃▃▇█▄▂▃▂▁● beats 80/81  avg 1035       73%  typical
 </pre>
 
 </details>
 
-<details><summary>image to image / editing · #3 of 65 · 25% of its score</summary>
+<details><summary>image to image / editing · #3 of 67 · 25% of its score</summary>
+
+Trails [GPT Image 2.5 Flare](gpt-image-2-5-flare.md) here, though they rank lower overall.
 
 <pre>
 test              result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>  1476.5  ▂▁▁▃▆█▅▇█▄▃● beats 54/56  avg 1160       25%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>  1480.4  ▂▁▁▃▆█▅█▇▆▄● beats 57/59  avg 1164       25%  typical
 </pre>
 
 </details>
@@ -46,9 +46,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             2% ▇
-weighted average                        = 86.6
+weighted average                        = 86.3
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

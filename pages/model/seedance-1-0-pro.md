@@ -6,7 +6,7 @@
 
 ByteDance Seed · released 2025-06 · closed weights
 
-**score 54.9** ±1.8 · #36 of 94 · from 3 benchmark results across 2 sources
+**score 54.5** ±1.7 · #37 of 95 · from 3 benchmark results across 2 sources
 
 ## What it's good at
 
@@ -14,28 +14,28 @@ ByteDance Seed · released 2025-06 · closed weights
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▆▄▃▆▆█●▂▄·▄▅   #28 of 70*     61%      1
-image to video  ▁▂·▂▅█●▄▅▅▃▅   #29 of 51*     36%      1
+text to video   ▆▄▃▆▆█●▂▄·▅▅   #29 of 71*     62%      1
+image to video  ▁▂·▂▅█●▃▆▅▃▆   #31 of 52*     36%      1
 </pre>
 
-<details><summary>text to video · #28 of 70 · 61% of its score</summary>
+<details><summary>text to video · #29 of 71 · 62% of its score</summary>
 
 Trails [Hailuo 2.3](hailuo-2-3.md), [P-Video](p-video.md), [Kling O1 Pro](kling-o1-pro.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4217986c2fa1163d072e7a3dda637bb56cce8d79/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1191.6  ▂▂▃▆●▃·▇▂▁█▃ beats 13/44  avg 1154       61%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1191.5  ▂▂▃▆●▃·▇▂▁█▄ beats 13/45  avg 1158       62%  typical
 </pre>
 
 </details>
 
-<details><summary>image to video · #29 of 51 · 36% of its score</summary>
+<details><summary>image to video · #31 of 52 · 36% of its score</summary>
 
-Beats [Seedance 1.5 Pro](seedance-1-5-pro.md), [Kling 2.5 Turbo Pro](kling-2-5-turbo-pro.md), [Wan 2.2 I2V A14B](wan-2-2-i2v-a14b.md) here, though they rank higher overall. Trails [Cosmos3-Nano](cosmos3-nano.md) here, though they rank lower overall.
+Beats [Seedance 1.5 Pro](seedance-1-5-pro.md), [Kling 2.5 Turbo Pro](kling-2-5-turbo-pro.md), [Wan 2.2 I2V A14B](wan-2-2-i2v-a14b.md) here, though they rank higher overall. Trails [Cosmos3-Nano](cosmos3-nano.md), [Wan 2.6 Flash](wan-2-6-flash.md) here, though they rank lower overall.
 
 <pre>
 test                  result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4217986c2fa1163d072e7a3dda637bb56cce8d79/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1273.8  ▁▁▁▁▄▇●▇▂▃▅█ beats 16/42  avg 1197       36%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1273.9  ▁▁▁▂▃▇●▆▂▃▆█ beats 16/43  avg 1201       36%  typical
 </pre>
 
 </details>
@@ -55,10 +55,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4217986c2fa1163d072e7a3dda637bb56cce8d79/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 <a name="visual-vigor-bench"></a><a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench: How Far Are Visual Generat…</a>        1    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 54.9
+weighted average                                   = 54.5
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · ViGoR-Bench: How Far Are Visual Generative Models From Zero-Shot Visual Reasoners? ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

@@ -6,7 +6,7 @@
 
 Google · released 2022-01 · 0.422B params · proprietary
 
-**score 0.7** ±3.0 · comparison only: no current run option verified · from 9 benchmark results across 1 source · † no independently run results verified
+**score 0.8** ±3.0 · comparison only: no current run option verified · from 9 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -35,7 +35,7 @@ test           result  vs the others in its run  difficulty      counts  why
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2201.11903v6">MAWPS (CoT-paper union) (maker)</a>       0.9%  ●▃█···▅·▃▃▃▅ beats 0/12   very easy · avg 94%     29%  sharp · too hard for it
-<a href="https://arxiv.org/html/2201.11903v6">ASDiv (maker)</a>                         0.8%  ●▃▃▅··▃▃·▃▃█ beats 0/12   easy · avg 83%          22%  sharp · too hard for it
+<a href="https://arxiv.org/html/2201.11903v6">ASDiv (maker)</a>                         0.8%  ●▃▃▅··▃▃·▃▃█ beats 0/12   easy · avg 84%          22%  sharp · too hard for it
 <a href="https://arxiv.org/html/2201.11903v6">SVAMP (maker)</a>                         1.6%  ▃●█···▅·▃▃▃▅ beats 1/12   easy · avg 82%          15%  sharp · too hard for it
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Date Understanding (mak…</a>    1.9%  ●·▅·▅▃▅·▃▃·█ beats 0/12   medium · avg 53%        14%  too hard for it
 <a href="https://arxiv.org/html/2201.11903v6">StrategyQA (maker)</a>                   46.4%  ●·····▅▃▃▅▃█ beats 0/12   medium · avg 70%       5.1%  too hard for it
@@ -54,7 +54,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="paper-2201.11903v6"></a><a href="https://arxiv.org/html/2201.11903v6">Chain-of-Thought Prompting Elicits Reas…</a>        9   96% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        4% ▇
-weighted average                                   = 0.7
+weighted average                                   = 0.8
 </pre>
 
 <sub>Licences: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models ([CC BY 4.0](../../licenses/paper-2201.11903v6-CC-BY-4-0.txt))</sub>

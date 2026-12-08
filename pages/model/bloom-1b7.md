@@ -6,7 +6,7 @@
 
 BigScience · released 2022-07 · 1.72B params · bigscience-bloom-rail-1.0
 
-**score 10.8** ±1.0 · #728 of 743 · from 37 benchmark results across 7 sources
+**score 10.8** ±1.0 · #731 of 746 · from 37 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -35,7 +35,7 @@ Beats [Flan-T5 Large](flan-t5-large.md), [OPT-66B](opt-66b.md), [Flan-T5 Base](f
 
 <pre>
 test   result  vs the others in its run  difficulty      counts  why
-<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-1b7/bloom-1b7_gsm8k_8-shot.json">GSM8K</a>    1.3%  ▄▄●▄···▄·▄·▄ beats 3/7    easy · avg 65%    2.0%  sharp · too hard for it
+<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-1b7/bloom-1b7_gsm8k_8-shot.json">GSM8K</a>    1.3%  ▄▄●▄···▄·▄·▄ beats 3/7    easy · avg 66%    2.0%  sharp · too hard for it
 </pre>
 
 </details>
@@ -46,7 +46,7 @@ test   result  vs the others in its run  difficulty      counts  why
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://arxiv.org/html/2304.01373v2">ARC Easy</a>                             56.2%  ▃·▅▃▃▅·●█▃██ beats 7/19    easy · avg 87%           17%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2304.01373v2">PIQA</a>                                 68.6%  ▂·▄▄·▄●▆▂▄█▄ beats 7/19    easy · avg 87%           11%  blunt · at its level · several runs
-<a href="https://arxiv.org/html/2304.01373v2">ARC Challenge</a>                        23.8%  ●··▁·▁▁·▁▂▁▂ beats 3/19    easy · avg 81%           10%  sharp · too hard for it · several runs
+<a href="https://arxiv.org/html/2304.01373v2">ARC Challenge</a>                        23.8%  ●··▁·▁▁·▁▂▁▂ beats 3/19    easy · avg 82%           10%  sharp · too hard for it · several runs
 <a href="https://arxiv.org/html/2304.01373v2">WinoGrande</a>                           57.2%  ▄····▄▆▂●▆▆█ beats 8/19    easy · avg 88%           10%  several runs
 <a href="https://arxiv.org/html/2304.01373v2">LAMBADA (OpenAI version), last-wo…</a>   46.2%  ▃··▅▃▃●▅▅███ beats 6/19    very easy · avg 87%     6.9%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2304.01373v2">SciQ</a>                                 85.1%  ▂··▂▃▂▂●▃▃█▂ beats 9/19    very easy · avg 98%     5.5%  blunt
@@ -58,12 +58,12 @@ test                                result  vs the others in its run   difficult
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-1b7/bloom-1b7_common_sense_reasoning_0-shot.json">Winograd Schema Challenge (WSC273)</a>   72.9%  ▄▄·●·▄··█··█ beats 2/7     very easy · avg 93%     2.8%  blunt · at its level
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/bigscience/bloom-1b7/results_2024-02-12%2000%3A59%3A11.499700.json">Natural Questions (closed book)</a>       3.5%  ▁·▁·▁●▁▂·▅▂█ beats 3/28    medium · avg 49%        2.2%  too hard for it
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-1b7/bloom-1b7_common_sense_reasoning_0-shot.json">BoolQ</a>                                61.8%  ▄··▄·●▄··█·▄ beats 3/7     easy · avg 87%          1.7%  typical
-<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-1b7/bloom-1b7_reading_comprehension_0-shot.json">RACE-high</a>                            33.2%  ▄···●··▄▄··█ beats 2/6     medium · avg 51%        1.3%  blunt
-<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-1b7/bloom-1b7_reading_comprehension_0-shot.json">DROP</a>                                  6.9%  ▄●···█·▄·▄·▄ beats 1/6     hard · avg 34%          1.2%  blunt
+<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-1b7/bloom-1b7_reading_comprehension_0-shot.json">RACE-high</a>                            33.2%  ▄···●··▄▄··█ beats 2/6     medium · avg 52%        1.3%  blunt
+<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-1b7/bloom-1b7_reading_comprehension_0-shot.json">DROP</a>                                  6.9%  ▄●···█·▄·▄·▄ beats 1/6     hard · avg 35%          1.2%  blunt
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-1b7/bloom-1b7_common_sense_reasoning_0-shot.json">OpenBookQA</a>                           21.4%  ●········▂▂▂ beats 2/7     hard · avg 40%          0.8%  too hard for it
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/bigscience/bloom-1b7/results_2024-03-15%2020%3A16%3A48.786685.json">TruthfulQA MC2</a>                       41.3%  ▅▃●▆▁▂▅···▁▁ beats 11/31   medium · avg 57%        0.5%  blunt · at its level · several runs
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   28.6%  ●▁▁▁▁▁▁▁▂█▅▁ beats 29/276  medium · avg 72%        0.4%  too hard for it · noisy
-<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-1b7/bloom-1b7_question_answering_0-shot.json">WebQuestions (closed book)</a>            1.3%  █···▄··●▄▄·▄ beats 3/6     very hard · avg 3.5%    0.1%  blunt · too hard for it
+<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-1b7/bloom-1b7_question_answering_0-shot.json">WebQuestions (closed book)</a>            1.3%  █···▄··●▄▄·▄ beats 3/6     very hard · avg 3.6%    0.1%  blunt · too hard for it
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/bigscience/bloom-1b7/results_2023-12-13%2014%3A06%3A29.091254.json">HaluEval QA hallucination detecti…</a>   49.5%  ●▁▁·▁▁·▁▁▁▁▁ beats 10/27   hard · avg 66%          0.1%  too hard for it · noisy
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-1b7/bloom-1b7_question_answering_0-shot.json">LogiQA (harness)</a>                     21.7%  ●··········▁ beats 11/14   very hard · avg 25%     0.0%  too hard for it · noisy
 </pre>

@@ -6,7 +6,7 @@
 
 StepFun · released 2025-04 · 12.43B params · apache-2.0
 
-**score 36.3** ±3.5 · comparison only: no current run option verified · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 35.9** ±3.3 · comparison only: no current run option verified · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others        rank  counts  tests
-image to image / edit…  ▁▁●▃▃▃█▅▃▅▂▁   #80 of 84*     72%      2
+image to image / edit…  ▁▁●▃▂▃█▄▂▅▂▂   #83 of 87*     74%      2
 </pre>
 
-<details><summary>image to image / editing · #80 of 84 · 72% of its score</summary>
+<details><summary>image to image / editing · #83 of 87 · 74% of its score</summary>
 
 Trails [OmniGen (v1)](omnigen-v1.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>                     996.1  ●▁▁▃▆█▅▇█▄▃▃ beats 0/56   avg 1160       72%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>                     996.0  ●▁▁▃▆█▅█▇▆▄▃ beats 0/59   avg 1164       74%  typical
 <a href="https://github.com/stepfun-ai/Step1X-Edit/blob/4cca05dfcd6c32dc810d0b4db84c2bf0682a5aeb/README.md">GEdit-Bench-EN overall (G_O, GPT-…</a>   64.4%  ▄·····●·▄▄·▄ beats 1/5                     —  not counted yet: no other model in the …
 </pre>
 
@@ -35,7 +35,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2509.13399v3#S3.T3">EdiVal multi-turn editing overall…</a>   39.0%  ▂·▂▃·▂·●▂·▃█ beats 6/14   medium · avg 43%     22%  blunt · at its level
+<a href="https://arxiv.org/html/2509.13399v3#S3.T3">EdiVal multi-turn editing overall…</a>   39.0%  ▂·▂▃·▂·●▂·▃█ beats 6/14   medium · avg 43%     21%  blunt · at its level
 </pre>
 
 </details>
@@ -46,10 +46,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/image_edit/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   72% ▇▇▇▇▇▇▇▇▇
-<a name="visual-edival"></a><a href="https://arxiv.org/html/2509.13399v3#S3.T3">EdiVal-Agent: An Object-Centric Framewo…</a>        1   22% ▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_edit/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   74% ▇▇▇▇▇▇▇▇▇
+<a name="visual-edival"></a><a href="https://arxiv.org/html/2509.13399v3#S3.T3">EdiVal-Agent: An Object-Centric Framewo…</a>        1   21% ▇▇▇
 prior: pull toward the middle                        5% ▇
-weighted average                                   = 36.3
+weighted average                                   = 35.9
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · EdiVal-Agent: An Object-Centric Framework for Automated ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

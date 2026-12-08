@@ -6,7 +6,7 @@
 
 Meta · released 2022-05 · 30B params · opt-175b-license-noncommercial
 
-**score 28.0** ±0.7 · #686 of 743 · from 48 benchmark results across 11 sources
+**score 28.0** ±0.7 · #689 of 746 · from 48 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -22,22 +22,22 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://arxiv.org/html/2304.01373v2">ARC Challenge</a>                        34.6%  █··▁·▁▁·▁▂▁● beats 18/19   easy · avg 81%          29%  sharp · several runs
+<a href="https://arxiv.org/html/2304.01373v2">ARC Challenge</a>                        34.6%  █··▁·▁▁·▁▂▁● beats 18/19   easy · avg 82%          29%  sharp · several runs
 <a href="https://arxiv.org/html/2304.01373v2">WinoGrande</a>                           68.2%  ▄····▄▆▂▄▆▆● beats 18/19   easy · avg 88%          16%  at its level · several runs
 <a href="https://arxiv.org/html/2304.01373v2">ARC Easy</a>                             70.0%  ▃·▅▃▃▅·██▃█● beats 17/19   easy · avg 87%          11%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2304.01373v2">PIQA</a>                                 77.6%  ▂·▄▄·▄▂▆▂▄█● beats 18/19   easy · avg 87%         6.5%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2210.17323v2">Story Cloze Test</a>                     77.3%  ▂▂▄▂·▂·▆·▂●▂ beats 12/14   easy · avg 89%         4.4%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2210.01296v2">TriviaQA</a>                             45.9%  ▁▁▂▂▄▄▃▆●█▅▂ beats 43/80   easy · avg 77%         4.0%  at its level · small run · several runs
 <a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   53.2%  ▂·▄·▂█▄▄●▄▂▆ beats 15/21   easy · avg 74%         3.7%  blunt · at its level
-<a href="https://aclanthology.org/2023.emnlp-main.522.pdf">MMLU</a>                                 25.9%  ▁●▁▁▁▂▂▅██▆▄ beats 4/215   medium · avg 59%       3.6%  too hard for it · small run · several r…
+<a href="https://aclanthology.org/2023.emnlp-main.522.pdf">MMLU</a>                                 25.9%  ▁●▁▁▁▂▂▅██▆▄ beats 4/215   medium · avg 60%       3.6%  too hard for it · small run · several r…
 <a href="https://arxiv.org/html/2304.01373v2">LAMBADA (OpenAI version), last-wo…</a>   71.5%  ▃··▅▃▃▅▅▅██● beats 18/19   very easy · avg 87%    3.1%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2304.01373v2">SciQ</a>                                 91.1%  ▂··▂▃▂▂▆▃▃●▂ beats 18/19   very easy · avg 98%    2.7%  blunt · several runs
 <a href="https://arxiv.org/html/2212.12017v3">COPA (maker)</a>                         84.0%  ▁·▁▁▁▅▅●▆▂▁▁ beats 39/67   very easy · avg 95%    2.4%  at its level · small run · several runs
 <a href="https://arxiv.org/html/2212.12017v3">BIG-Bench Hard (maker)</a>               28.4%  ▁▁▁●▂▄▅▆█▃▃▁ beats 7/155   medium · avg 60%       2.0%  sharp · too hard for it · noisy · small…
 <a href="https://arxiv.org/html/2212.12017v3">OpenBookQA (maker)</a>                   57.2%  ▅▁▁▁▂▂▃█●▁▃▁ beats 87/107  hard · avg 49%         1.9%  too hard for it · small run · several r…
 <a href="https://arxiv.org/html/2212.12017v3">RTE (prompted) (maker)</a>               58.1%  ▅▃·▃··▅·●▅▃█ beats 6/13    medium · avg 75%       1.6%  small run
-<a href="https://arxiv.org/html/2212.12017v3">WiC (prompted) (maker)</a>               50.2%  ●·▂▁······▁▁ beats 0/13    medium · avg 71%       1.3%  sharp · too hard for it · noisy · small…
 <a href="https://aclanthology.org/2023.emnlp-main.102.pdf">HellaSwag</a>                            54.3%  ●█······▃▃·▅ beats 1/8     easy · avg 86%         1.3%  at its level
+<a href="https://arxiv.org/html/2212.12017v3">WiC (prompted) (maker)</a>               50.2%  ●·▂▁······▁▁ beats 0/13    medium · avg 71%       1.3%  sharp · too hard for it · noisy · small…
 <a href="https://arxiv.org/html/2210.01296v2">Natural Questions (closed book)</a>      15.0%  ▂▁▁▁▂▄▄▃●█▅▁ beats 35/68   medium · avg 39%       1.1%  small run
 <a href="https://aclanthology.org/2023.emnlp-main.522.pdf">CommonsenseQA</a>                        53.2%  █·····▂▂▃●▄▄ beats 24/38   very easy · avg 92%    1.1%  sharp · noisy
 <a href="https://aclanthology.org/2023.findings-emnlp.152.pdf">12-dataset text classification, 4…</a>   57.0%  ▂▂··▂·●···▂▂ beats 4/8     easy · avg 79%         1.0%  blunt · at its level

@@ -6,7 +6,7 @@
 
 SimianLuo (LCM authors) · released 2023-10 · 0.86B params · mit
 
-**score 23.3** ±3.5 · #145 of 147 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 23.3** ±3.5 · #147 of 149 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others          rank  counts  tests
-text to image  ●▅▅▃▄▄█▃▂▁▁▁   #129 of 129*     95%      1
+text to image  ●▅▅▃▄▄█▃▂▁▁▁   #130 of 130*     95%      1
 </pre>
 
-<details><summary>text to image · #129 of 129 · 95% of its score</summary>
+<details><summary>text to image · #130 of 130 · 95% of its score</summary>
 
 Trails [CogView2](cogview2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2406.04485v3#S3.T5">GenAI-Arena text-to-image (Elo, 4…</a>   817.0  ●▃··▃·▃·█·▃▃ beats 0/8    avg 1237       95%  sharp
+<a href="https://arxiv.org/html/2406.04485v3#S3.T5">GenAI-Arena text-to-image (Elo, 4…</a>   817.0  ●▃··▃·▃·█·▃▃ beats 0/8    avg 1239       95%  sharp
 </pre>
 
 </details>

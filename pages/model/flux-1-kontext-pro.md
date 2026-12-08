@@ -6,7 +6,7 @@
 
 Black Forest Labs · released 2025-05 · closed weights
 
-**score 50.0** ±1.6 · #84 of 147 · from 6 benchmark results across 4 sources
+**score 49.7** ±1.6 · #85 of 149 · from 6 benchmark results across 4 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,33 +16,33 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others         rank  counts  tests
-text to image           ▂▅▅▃●▄█▃▂▁▁▁   #68 of 129*     58%      2
-image to image / edit…  ▁▁·▃●▃█▆▃▆▂▂     #53 of 65     54%      5
+text to image           ▂▅▅▃●▄█▃▂▁▁▁   #69 of 130*     59%      2
+image to image / edit…  ▁▁·▃●▂█▄▂▅▂▁     #55 of 67     52%      5
 </pre>
 
-<details><summary>text to image · #68 of 129 · 58% of its score</summary>
+<details><summary>text to image · #69 of 130 · 59% of its score</summary>
 
-Beats [FLUX.2 \[klein\] 4B](flux-2-klein-4b.md), [P-Image](p-image.md), [Photon](luma-photon.md) here, though they rank higher overall.
+Beats [FLUX.2 \[klein\] 4B](flux-2-klein-4b.md), [Photon](luma-photon.md), [P-Image](p-image.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>               1058.9  ▁▁▃●▆█▄▂▂▂▁▁ beats 18/78  avg 1030           45%  typical
-<a href="https://arxiv.org/html/2604.24023v2">ServImage task acceptance (human …</a>   16.5%  ▂▃··●··▃█··▂ beats 3/11   hard · avg 18%     13%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>               1058.8  ▁▁▃●▇█▄▂▃▂▁▁ beats 18/81  avg 1035           47%  typical
+<a href="https://arxiv.org/html/2604.24023v2">ServImage task acceptance (human …</a>   16.5%  ▂▃··●··▃█··▂ beats 3/11   hard · avg 19%     12%  sharp
 </pre>
 
 </details>
 
-<details><summary>image to image / editing · #53 of 65 · 54% of its score</summary>
+<details><summary>image to image / editing · #55 of 67 · 52% of its score</summary>
 
 Trails [GLM-Image](glm-image.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>                    1177.3  ▂▁▁▃●█▅▇█▄▃▃ beats 7/56   avg 1160             16%  typical
-<a href="https://arxiv.org/html/2604.24023v2">ServImage task acceptance (human …</a>   16.5%  ▂▃··●··▃█··▂ beats 3/11   hard · avg 18%       13%  sharp
-<a href="https://arxiv.org/html/2512.07584v1">CEdit-Bench-CN overall (G_O, GPT-…</a>   14.3%  ●·········█▂ beats 0/7    medium · avg 44%     12%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2512.07584v1">CEdit-Bench-EN overall (G_O, GPT-…</a>   65.3%  ▄·●···▄██··▄ beats 1/7    easy · avg 67%      8.6%  at its level
-<a href="https://arxiv.org/html/2603.26174v1">CREval-Bench creative image editi…</a>   74.9%  ▄█▄··●··▄·▄▄ beats 5/8    easy · avg 74%      4.8%  blunt · at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>                    1177.2  ▂▁▁▃●█▅█▇▆▄▃ beats 7/59   avg 1164             16%  typical
+<a href="https://arxiv.org/html/2604.24023v2">ServImage task acceptance (human …</a>   16.5%  ▂▃··●··▃█··▂ beats 3/11   hard · avg 19%       12%  sharp
+<a href="https://arxiv.org/html/2512.07584v1">CEdit-Bench-CN overall (G_O, GPT-…</a>   14.3%  ●·········█▂ beats 0/7    medium · avg 46%     11%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2512.07584v1">CEdit-Bench-EN overall (G_O, GPT-…</a>   65.3%  ▄·●···▄██··▄ beats 1/7    easy · avg 67%      8.1%  at its level
+<a href="https://arxiv.org/html/2603.26174v1">CREval-Bench creative image editi…</a>   74.9%  ▄█▄··●··▄·▄▄ beats 5/8    easy · avg 75%      4.5%  blunt · at its level
 </pre>
 
 </details>
@@ -53,12 +53,12 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   61% ▇▇▇▇▇▇▇
-<a name="report-2512.07584v1"></a><a href="https://arxiv.org/html/2512.07584v1">Meituan LongCat</a>                                 2   21% ▇▇
-<a name="paper-2604.24023v2-servimage"></a><a href="https://arxiv.org/html/2604.24023v2">ServImage: An Image Generation and Edit…</a>        1   13% ▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   64% ▇▇▇▇▇▇▇▇
+<a name="report-2512.07584v1"></a><a href="https://arxiv.org/html/2512.07584v1">Meituan LongCat</a>                                 2   19% ▇▇
+<a name="paper-2604.24023v2-servimage"></a><a href="https://arxiv.org/html/2604.24023v2">ServImage: An Image Generation and Edit…</a>        1   12% ▇
 <a name="paper-2603.26174v1-creval"></a><a href="https://arxiv.org/html/2603.26174v1">CREval: An Automated Interpretable Eval…</a>        1    5% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 50.0
+weighted average                                   = 49.7
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Meituan LongCat ([CC BY 4.0](../../licenses/report-2512.07584v1.txt)) · ServImage: An Image Generation and Editing Benchmark from Real-world Commercial Imaging Services ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · CREval: An Automated Interpretable Evaluation for Creative Image Manipulation under Complex Instructions ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>
