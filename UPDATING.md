@@ -48,7 +48,7 @@ fabricated accuracy or Elo conversion. Lower-is-better distances keep their raw 
    the PR if either moved a lot. Do not enable speed calibration merely because more reference measurements
    were added: exact model, download, hardware, engine and workload matching must first be established.
 6. Complete the website/RSS handoff after every search, even when no new data was found:
-   in the `whatmodel-site` checkout, follow its `AGENTS.md` data-update order, ensure its
+   in the website checkout, follow its `AGENTS.md` data-update order, ensure its
    `whatmodel/` submodule contains the reviewed data, then run `npm run sync-data` from
    the **website root**. This prepares scores before recording any new category or
    subcategory #1, with saved evidence and charts. Review the history and new images,

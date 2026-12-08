@@ -71,14 +71,25 @@
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/webdev/latest-00000-of-00001.parquet",
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/text_to_image/latest-00000-of-00001.parquet",
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/image_edit/latest-00000-of-00001.parquet",
-      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/agent/latest-00000-of-00001.parquet"
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/agent/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_edit/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/search_style_control/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_video/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_to_video/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/video_edit/latest-00000-of-00001.parquet"
     ],
     "name": "LMArena leaderboard dataset",
     "kind": "dataset",
     "license": "CC BY 4.0",
     "terms_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
     "verdict": "allowed",
-    "checked": "2026-11-14",
+    "checked": "2026-12-08",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "Arena Leaderboard Dataset by LMArena (lmarena-ai), CC BY 4.0. Selected snapshots; ratings rounded to one decimal and transformed into relative scores. No endorsement. Refreshed exact model/task rows from revision 46919c467f7f93d9609b668a283bcd20d87c28bc, observed 2026-10-06. Earlier rows are retained only when their exact entry is absent from the new snapshot. Agent aggregate IPS values from the October 2 snapshot retained in their original signed units; one highest available effort per model, with no component-signal duplication. Latent fit uses a fixed 0.1 IPS unit conversion.",
     "icon": "arena.ai",
@@ -3141,13 +3152,14 @@
       "aws.amazon.com/nova/pricing",
       "aws.amazon.com/polly/pricing",
       "docs.aws.amazon.com/nova/latest/userguide/what-is-nova.html",
-      "aws.amazon.com/about-aws/whats-new/2025/12/amazon-nova-2-omni-preview"
+      "aws.amazon.com/about-aws/whats-new/2025/12/amazon-nova-2-omni-preview",
+      "docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.md"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://aws.amazon.com/nova/pricing",
     "verdict": "allowed",
-    "checked": "2026-09-25",
+    "checked": "2026-12-08",
     "exact": true,
     "icon": "aws.amazon.com",
     "attribution": "Amazon Web Services official pricing/docs, observed 2026-09-25",
@@ -3189,13 +3201,14 @@
       "alibabacloud.com/help/en/model-studio/text-generation-model",
       "alibabacloud.com/help/en/model-studio/model-qwen3-max",
       "alibabacloud.com/help/en/model-studio/qwen-plus",
-      "alibabacloud.com/help/en/model-studio/qwen-omni"
+      "alibabacloud.com/help/en/model-studio/qwen-omni",
+      "alibabacloud.com/help/en/model-studio/qwen4-max"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
     "verdict": "allowed",
-    "checked": "2026-10-09",
+    "checked": "2026-12-08",
     "exact": true,
     "icon": "alibabacloud.com",
     "attribution": "Alibaba Cloud Model Studio official pricing/docs, observed 2026-09-25",
@@ -3356,13 +3369,15 @@
     "match": [
       "platform.minimax.io/docs/guides/pricing-paygo.md",
       "platform.minimax.io/docs/pricing/overview",
-      "www.minimax.io/blog/minimax-m31f"
+      "www.minimax.io/blog/minimax-m31f",
+      "platform.minimax.io/docs/guides/pricing-paygo",
+      "minimax.io/blog/m4"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://platform.minimax.io/docs/guides/pricing-paygo.md",
     "verdict": "allowed",
-    "checked": "2026-10-21",
+    "checked": "2026-12-08",
     "exact": true,
     "icon": "minimax.io",
     "attribution": "MiniMax official pricing/docs, observed 2026-09-25",
@@ -3663,13 +3678,14 @@
     "id": "first-party-kling",
     "name": "Kling AI official pricing and model documentation",
     "match": [
-      "kling.ai/dev/pricing"
+      "kling.ai/dev/pricing",
+      "kling.ai/document-api/pricing/base/video.md"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://kling.ai/dev/pricing",
     "verdict": "allowed",
-    "checked": "2026-09-25",
+    "checked": "2026-12-08",
     "exact": true,
     "icon": "kling.ai",
     "attribution": "Kling AI official pricing/docs, observed 2026-09-25",
@@ -3766,7 +3782,7 @@
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://www.recraft.ai/docs/api-reference/pricing",
     "verdict": "allowed",
-    "checked": "2026-09-25",
+    "checked": "2026-12-08",
     "exact": true,
     "icon": "recraft.ai",
     "attribution": "Recraft official pricing/docs, observed 2026-09-25",
@@ -3782,13 +3798,14 @@
       "huggingface.co/zai-org/GLM-4.6V/blob/4e2d47eb0b41c5280d8294b17cef9e94fdcfff46/README.md",
       "huggingface.co/zai-org/glm-4-9b-chat/blob/bd8234fe5e0c09c48637a92abb0c797cb5fa0e73/README.md",
       "huggingface.co/zai-org/chatglm3-6b-128k/blob/6381a643d74e3e6a1763580bb643e488dd278b98/config.json",
-      "huggingface.co/zai-org/glm-4-9b-chat-1m/blob/f8579ac096986e44ba24a5060d2fb79bedb56ef3/config.json"
+      "huggingface.co/zai-org/glm-4-9b-chat-1m/blob/f8579ac096986e44ba24a5060d2fb79bedb56ef3/config.json",
+      "docs.z.ai/guides/llm/glm-5.4"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://docs.z.ai/guides/overview/pricing",
     "verdict": "allowed",
-    "checked": "2026-10-09",
+    "checked": "2026-12-08",
     "exact": true,
     "icon": "z.ai",
     "attribution": "Z.ai official pricing/docs, observed 2026-09-25",
@@ -3798,13 +3815,14 @@
     "id": "first-party-byteplus",
     "name": "BytePlus ModelArk official pricing and model documentation",
     "match": [
-      "docs.byteplus.com/en/docs/ModelArk/1544106"
+      "docs.byteplus.com/en/docs/ModelArk/1544106",
+      "docs.byteplus.com/docs/en/modelark/model-pricing.md"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://docs.byteplus.com/en/docs/ModelArk/1544106",
     "verdict": "allowed",
-    "checked": "2026-09-25",
+    "checked": "2026-12-08",
     "exact": true,
     "icon": "byteplus.com",
     "attribution": "BytePlus ModelArk official pricing/docs, observed 2026-09-25",
@@ -7291,13 +7309,14 @@
     "name": "Krea official pricing and model documentation",
     "match": [
       "krea.ai/docs/api-reference/krea/krea-2-turbo.md",
-      "krea.ai/docs/developers/krea-2/overview.md"
+      "krea.ai/docs/developers/krea-2/overview.md",
+      "krea.ai/docs/developers/krea-3/overview.md"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://www.krea.ai/docs/developers/krea-2/overview.md",
     "verdict": "allowed",
-    "checked": "2026-09-25",
+    "checked": "2026-12-08",
     "exact": true,
     "icon": "krea.ai",
     "attribution": "Krea official pricing/docs, observed 2026-09-25",
@@ -7358,13 +7377,16 @@
       "developers.openai.com/api/docs/pricing",
       "developers.openai.com/api/docs/models/chatgpt-image-latest",
       "developers.openai.com/api/docs/models/gpt-4o-search-preview",
-      "openai.com/index/introducing-gpt-6-1-terra/"
+      "openai.com/index/introducing-gpt-6-1-terra/",
+      "developers.openai.com/api/docs/models/gpt-6.2-astra",
+      "developers.openai.com/api/docs/models/gpt-6.2-sol",
+      "openai.com/index/introducing-gpt-6-2-astra-sol"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://developers.openai.com/api/docs/models/gpt-5.5-pro",
     "verdict": "allowed",
-    "checked": "2026-10-29",
+    "checked": "2026-12-08",
     "exact": true,
     "icon": "openai.com",
     "attribution": "OpenAI official pricing/docs, observed 2026-09-25 GPT-6.1 Sol facts observed 2026-10-06. Additional own-model facts reviewed 2026-10-29; see docs/research/refresh-2026-10-29.md.",
@@ -8149,13 +8171,16 @@
       "ai.google.dev/gemini-api/docs/models/gemini-3-pro-preview",
       "ai.google.dev/gemini-api/docs/models/gemini-4-argon",
       "ai.google.dev/gemini-api/docs/models/gemini-4-carbon",
-      "ai.google.dev/gemini-api/docs/models/gemini-4-hydrogen"
+      "ai.google.dev/gemini-api/docs/models/gemini-4-hydrogen",
+      "ai.google.dev/gemini-api/docs/models/gemini-4-neon",
+      "ai.google.dev/gemini-api/docs/pricing",
+      "ai.google.dev/gemini-api/docs/changelog"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://ai.google.dev/gemini-api/docs/models/gemini-3-flash-preview",
     "verdict": "allowed",
-    "checked": "2026-11-14",
+    "checked": "2026-12-08",
     "exact": true,
     "icon": "ai.google.dev",
     "attribution": "Google Gemini API official model documentation, observed 2026-09-26",
@@ -11340,7 +11365,8 @@
       "huggingface.co/Qwen/Qwen2-Math-72B-Instruct/blob/5c267882f3377bcfc35882f8609098a894eeeaa8/config.json",
       "huggingface.co/Qwen/Qwen2.5-Math-1.5B-Instruct/blob/aafeb0fc6f22cbf0eaeed126eff8be45b0360a35/config.json",
       "huggingface.co/Qwen/Qwen2.5-Math-7B-Instruct/blob/ef9926d75ab1d54532f6a30dd5e760355eb9aa4d/config.json",
-      "huggingface.co/Qwen/Qwen2.5-Math-72B-Instruct/blob/8fcf92b1eac8eca48c3d49778ad3dd1b394c9a17/config.json"
+      "huggingface.co/Qwen/Qwen2.5-Math-72B-Instruct/blob/8fcf92b1eac8eca48c3d49778ad3dd1b394c9a17/config.json",
+      "huggingface.co/Qwen/Qwen4-35B-A3B/blob/e45bb9529f2e6c3f4c2c91984926a3e1619f296d/README.md"
     ],
     "exact": true,
     "license": "Factual first-party specification (not licensed content)",
@@ -11348,7 +11374,7 @@
     "quote": "Owner policy 2026-09-25: the vendor's own published list price/context limit for its own service, recorded manually as a fact with link and observation date; no page text or compilation reproduced; not scraped. Extended 2026-10-06 (llm-context lane) to the maker's own pinned model card / official technical report / official docs stating the context window of its own model; never used for benchmark scores.",
     "attribution": "Qwen (Alibaba) official model cards and technical reports, observed 2026-10-06",
     "verdict": "allowed",
-    "checked": "2026-10-09"
+    "checked": "2026-12-08"
   },
   {
     "id": "first-party-streamlake",
@@ -20237,6 +20263,22 @@
     "match": [
       "huggingface.co/maritaca-ai/S5-nano/blob/fe3a3581c33cb22917770ef1987b7c6e30929425/README.md"
     ]
+  },
+  {
+    "id": "first-party-thinking-machines",
+    "name": "Thinking Machines official model documentation",
+    "match": [
+      "thinkingmachines.ai/model-card/inkling-2-mini"
+    ],
+    "kind": "first-party",
+    "license": "Factual list price (not licensed content)",
+    "terms_url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+    "verdict": "allowed",
+    "checked": "2026-12-08",
+    "exact": true,
+    "icon": "thinkingmachines.ai",
+    "attribution": "Thinking Machines official model card, observed 2026-12-08",
+    "quote": "Owner policy 2026-09-25: the vendor's own published list price/context limit for its own service, recorded manually as a fact with link and observation date; no page text or compilation reproduced; not scraped."
   },
   {
     "id": "first-party-thinking-machines-scores",
