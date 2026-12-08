@@ -89172,5 +89172,35 @@
     },
     "local": null,
     "identity_note": "Kling API update 10/28/2026: 'Kling 4.0 API Is Now Fully Available, with Native Video Generation up to 30s', text-to-video, image-to-video and Omni paths /…/kling-4.0. Arena entry 'kling-4.0-20261103' (text-to-video and image-to-video) is taken as this model; its date suffix matches no Kling date. Kling 4.0 Flash is a separate model."
+  },
+  {
+    "id": "doubao-seed-evolving",
+    "name": "Doubao Seed Evolving",
+    "provider": "ByteDance Seed",
+    "category": "llm",
+    "released": "2026-06",
+    "released_source": "https://www.volcengine.com/docs/82379/2549861",
+    "source": "https://www.volcengine.com/docs/82379/2549861",
+    "open_weights": false,
+    "license": "proprietary",
+    "context_k": 1024,
+    "context_source": "https://www.volcengine.com/docs/82379/2549861",
+    "context_note": "Volcengine Ark Seed-Evolving page: '上下文窗口：1024K | 最大输入长度：1024K', '最大输出长度：256K'. Observed 2026-12-08.",
+    "api": {
+      "url": "https://www.volcengine.com/docs/82379/2549861",
+      "provider": "Volcengine Ark"
+    },
+    "local": null,
+    "identity_note": "Volcengine Ark model id 'doubao-seed-evolving', described as 'Seed 最新 Coding&Agent 模型 … 周级迭代' (a single id that is updated in place). Its version log lists first release 2026/06/23 and the latest update 2026/11/05. Epoch's 'doubao-seed-evolving_high' run (release date 2026-11-02) is the alias as served in November 2026; earlier or later snapshots may differ.",
+    "identity_sources": [
+      "https://www.volcengine.com/docs/82379/2549861",
+      "https://www.volcengine.com/docs/82379/1330310"
+    ],
+    "identity_evidence": [
+      {
+        "source": "https://epoch.ai/benchmarks/use-this-data",
+        "reported_label": "doubao-seed-evolving_high (ByteDance)"
+      }
+    ]
   }
 ]
