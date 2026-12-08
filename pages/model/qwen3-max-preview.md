@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-09 · closed weights
 
-**score 67.5** ±3.2 · #122 of 984 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 67.5** ±3.2 · #123 of 985 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆▅▇█▆▆●▃   #83 of 481*     92%      1
+chat &amp; writing  ▁▁▁▄▆▅▇█▇▆●▃   #83 of 482*     92%      1
 </pre>
 
-<details><summary>chat &amp; writing · #83 of 481 · 92% of its score</summary>
+<details><summary>chat &amp; writing · #83 of 482 · 92% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Nemotron Cascade 2 30B-A3B](nemotron-cascade-2-30b-a3b.md) here, though they rank lower overall.
 

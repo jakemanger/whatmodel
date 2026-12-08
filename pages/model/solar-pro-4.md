@@ -6,7 +6,7 @@
 
 Upstage · released 2026-08 · closed weights
 
-**score 62.7** ±1.4 · #180 of 751 · from 3 benchmark results across 1 source
+**score 62.7** ±1.4 · #181 of 752 · from 3 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆█▄●▆▃▃▃▁   #152 of 326*     49%      1
-coding          ▁▁▁▃▅▆█▇●▃▃▁   #126 of 482*     33%      1
-chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #136 of 410*     17%      1
+agent tasks     ▁▁▂▆█▄●▆▃▃▃▁   #153 of 327*     49%      1
+coding          ▁▁▁▃▅▆█▇●▃▃▁   #127 of 483*     33%      1
+chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #136 of 411*     17%      1
 </pre>
 
-<details><summary>agent tasks · #152 of 326 · 49% of its score</summary>
+<details><summary>agent tasks · #153 of 327 · 49% of its score</summary>
 
 Beats [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test                                     result  vs the others in its run  diffi
 
 </details>
 
-<details><summary>coding · #126 of 482 · 33% of its score</summary>
+<details><summary>coding · #127 of 483 · 33% of its score</summary>
 
 Beats [Grok 4.3](grok-4-3.md), [Muse Glimmer 30B](muse-glimmer-30b.md), [Qwen3.5 122B-A10B](qwen3-5-122b-a10b.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank lower overall.
 
@@ -43,9 +43,9 @@ test                       result  vs the others in its run   difficulty  counts
 
 </details>
 
-<details><summary>chat &amp; writing · #136 of 410 · 17% of its score</summary>
+<details><summary>chat &amp; writing · #136 of 411 · 17% of its score</summary>
 
-Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [o3-mini](o3-mini.md), [MiMo-V2-Flash (309B-A15B)](mimo-v2-flash.md) here, though they rank higher overall. Trails [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [DeepSeek V3 0324](deepseek-v3-0324.md) here, though they rank lower overall.
+Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [DeepSeek V3 0324](deepseek-v3-0324.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why

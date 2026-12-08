@@ -6,7 +6,7 @@
 
 Google · released 2024-04 · 2.51B params · gemma
 
-**score 30.5** ±0.9 · #677 of 751 · from 9 benchmark results across 7 sources
+**score 30.5** ±0.9 · #678 of 752 · from 9 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-coding          ▁▁▁●▅▆█▇▆▃▃▁   #461 of 482     79%      3
-chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄   #388 of 410     16%      3
+coding          ▁▁▁●▅▆█▇▆▃▃▁   #462 of 483     79%      3
+chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄   #389 of 411     16%      3
 </pre>
 
-<details><summary>coding · #461 of 482 · 79% of its score</summary>
+<details><summary>coding · #462 of 483 · 79% of its score</summary>
 
 Beats [Qwen3.5 2B](qwen3-5-2b.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7B](tulu-2-7b.md) here, though they rank higher overall. Trails [Falcon3 1B Instruct](falcon3-1b.md), [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test        result  vs the others in its run  difficulty      counts  why
 
 </details>
 
-<details><summary>chat &amp; writing · #388 of 410 · 16% of its score</summary>
+<details><summary>chat &amp; writing · #389 of 411 · 16% of its score</summary>
 
 Beats [Phi-2 (2.7B)](phi-2.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [Nous-Hermes-13b](nous-hermes-13b.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 350M](granite-4-0-350m.md) here, though they rank lower overall.
 

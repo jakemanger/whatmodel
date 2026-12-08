@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-03 · 33.5B params · apache-2.0
 
-**score 52.7** ±1.5 · #333 of 751 · from 16 benchmark results across 7 sources
+**score 52.7** ±1.5 · #334 of 752 · from 16 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-vision &amp; documents  ▁▁▂▃▁●▄▂▅▇█▄   #120 of 157     77%     11
+vision &amp; documents  ▁▁▂▃▁●▄▂▅▇█▄   #121 of 158     77%     11
 </pre>
 
-<details><summary>vision &amp; documents · #120 of 157 · 77% of its score</summary>
+<details><summary>vision &amp; documents · #121 of 158 · 77% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Pixtral Large (2411)](pixtral-large.md) here, though they rank higher overall.
 

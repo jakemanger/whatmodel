@@ -6,7 +6,7 @@
 
 DeepSeek · released 2025-09 · 671B params (37B active) · mit
 
-**score 65.2** ±1.3 · #145 of 751 · from 11 benchmark results across 2 sources
+**score 65.2** ±1.3 · #146 of 752 · from 11 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆█▄●▆▃▃▃▁    #148 of 326     31%      5
-coding          ▁▁▁▃▅▆█▇●▃▃▁    #121 of 482     44%      4
-chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #103 of 410*     14%      1
+agent tasks     ▁▁▂▆█▄●▆▃▃▃▁    #149 of 327     31%      5
+coding          ▁▁▁▃▅▆█▇●▃▃▁    #122 of 483     44%      4
+chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #103 of 411*     14%      1
 web search      █········█·●       #1 of 3*     11%      2
 </pre>
 
-<details><summary>agent tasks · #148 of 326 · 31% of its score</summary>
+<details><summary>agent tasks · #149 of 327 · 31% of its score</summary>
 
 Beats [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
@@ -37,7 +37,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #121 of 482 · 44% of its score</summary>
+<details><summary>coding · #122 of 483 · 44% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [Grok 4.3](grok-4-3.md), [Muse Glimmer 30B](muse-glimmer-30b.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Nemotron Cascade 2 30B-A3B](nemotron-cascade-2-30b-a3b.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank lower overall.
 
@@ -51,9 +51,9 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #103 of 410 · 14% of its score</summary>
+<details><summary>chat &amp; writing · #103 of 411 · 14% of its score</summary>
 
-Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling Small (266B-A12B)](inkling-small.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Kimi K2 Instruct (0905)](kimi-k2-0905.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md) here, though they rank lower overall.
+Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Kimi K2 Instruct (0905)](kimi-k2-0905.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why

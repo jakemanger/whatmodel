@@ -6,7 +6,7 @@
 
 Cohere · released 2026-05 · 218B params (25B active) · apache-2.0
 
-**score 62.9** ±0.9 · #178 of 751 · from 23 benchmark results across 3 sources
+**score 62.9** ±0.9 · #179 of 752 · from 23 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄●▆▃▃▃▁   #163 of 326     24%      6
-coding              ▁▁▁▃▅▆█●▆▃▃▁   #175 of 482    9.1%      3
-math                ▁▁▃▅█▆▅●▄▂▁▁   #144 of 449     16%      3
+agent tasks         ▁▁▂▆█▄●▆▃▃▃▁   #164 of 327     24%      6
+coding              ▁▁▁▃▅▆█●▆▃▃▁   #176 of 483    9.1%      3
+math                ▁▁▃▅█▆▅●▄▂▁▁   #145 of 450     16%      3
 vision &amp; documents  ······●·····      #1 of 1*    5.9%      2
 </pre>
 
-<details><summary>agent tasks · #163 of 326 · 24% of its score</summary>
+<details><summary>agent tasks · #164 of 327 · 24% of its score</summary>
 
 Beats [DeepSeek V3.2 Exp](deepseek-v3-2-exp.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md), [o4-mini](o4-mini.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -38,7 +38,7 @@ test                      result  vs the others in its run  difficulty          
 
 </details>
 
-<details><summary>coding · #175 of 482 · 9.1% of its score</summary>
+<details><summary>coding · #176 of 483 · 9.1% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
@@ -51,7 +51,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #144 of 449 · 16% of its score</summary>
+<details><summary>math · #145 of 450 · 16% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 30B-A3B Thinking](qwen3-vl-30b-a3b-thinking.md), [Falcon-H1R 7B](falcon-h1r-7b.md) here, though they rank lower overall.
 

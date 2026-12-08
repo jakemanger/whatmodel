@@ -6,7 +6,7 @@
 
 Cohere · released 2024-08 · 32.3B params · cc-by-nc-4.0
 
-**score 46.8** ±0.9 · #448 of 751 · from 16 benchmark results across 9 sources
+**score 46.8** ±0.9 · #449 of 752 · from 16 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●▆█▄▅▆▃▃▃▁   #307 of 326*    6.0%      1
-coding          ▁▁▁▃▅●█▇▆▃▃▁    #360 of 482     37%      6
-chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #290 of 410*    7.4%      1
+agent tasks     ▁▁●▆█▄▅▆▃▃▃▁   #308 of 327*    6.0%      1
+coding          ▁▁▁▃▅●█▇▆▃▃▁    #361 of 483     37%      6
+chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #291 of 411*    7.4%      1
 </pre>
 
-<details><summary>agent tasks · #307 of 326 · 6.0% of its score</summary>
+<details><summary>agent tasks · #308 of 327 · 6.0% of its score</summary>
 
 Beats [GLM-4 9B Chat](glm-4-9b-chat.md), [DBRX Instruct](dbrx-instruct.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen3 0.6B](qwen3-0-6b.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test                        result  vs the others in its run  difficulty      co
 
 </details>
 
-<details><summary>coding · #360 of 482 · 37% of its score</summary>
+<details><summary>coding · #361 of 483 · 37% of its score</summary>
 
 Beats [Qwen3-VL 4B Instruct](qwen3-vl-4b-instruct.md), [LFM2.5 2.6B](lfm2-5-2-6b.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md) here, though they rank higher overall. Trails [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md) here, though they rank lower overall.
 
@@ -48,7 +48,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #290 of 410 · 7.4% of its score</summary>
+<details><summary>chat &amp; writing · #291 of 411 · 7.4% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 14B](ministral-3-14b.md), [Ministral 3 8B](ministral-3-8b.md) here, though they rank higher overall. Trails [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [Flan-T5 XXL](flan-t5-xxl.md), [LFM2 1.2B](lfm2-1-2b.md) here, though they rank lower overall.
 

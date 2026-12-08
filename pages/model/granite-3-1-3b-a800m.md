@@ -6,7 +6,7 @@
 
 IBM · released 2024-12 · 3.3B params (0.8B active) · apache-2.0
 
-**score 36.5** ±1.6 · #631 of 751 · from 6 benchmark results across 1 source · † no independently run results verified
+**score 36.5** ±1.6 · #632 of 752 · from 6 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #331 of 410*    7.8%      1
-math            ▁▁▃●█▆▅█▄▂▁▁   #382 of 449*     35%      1
+chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #332 of 411*    7.8%      1
+math            ▁▁▃●█▆▅█▄▂▁▁   #383 of 450*     35%      1
 </pre>
 
-<details><summary>chat &amp; writing · #331 of 410 · 7.8% of its score</summary>
+<details><summary>chat &amp; writing · #332 of 411 · 7.8% of its score</summary>
 
 Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #382 of 449 · 35% of its score</summary>
+<details><summary>math · #383 of 450 · 35% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-11 · proprietary
 
-**score 82.5** ±0.7 · #8 of 751 · from 14 benchmark results across 2 sources
+**score 82.5** ±0.7 · #8 of 752 · from 14 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆█▄▅▆▃▃●▁   #15 of 326*     14%      1
-coding          ▁▁▁▃▅▆█▇▆▃▃●    #8 of 482*    9.2%      1
-chat &amp; writing  ▁▁▁▄▆▄▆█▇▇●▄   #48 of 410*    4.7%      1
-math            ▁▁▃▅█▆▅█▄▂●▁     #6 of 449     21%      3
+agent tasks     ▁▁▂▆█▄▅▆▃▃●▁   #15 of 327*     14%      1
+coding          ▁▁▁▃▅▆█▇▆▃▃●    #8 of 483*    9.2%      1
+chat &amp; writing  ▁▁▁▄▆▄▆█▇▇●▄   #48 of 411*    4.7%      1
+math            ▁▁▃▅█▆▅█▄▂●▁     #6 of 450     21%      3
 web search      ▁▁▁▅▄█●▃▁▁▁▁    #22 of 87*    1.7%      1
 </pre>
 
-<details><summary>agent tasks · #15 of 326 · 14% of its score</summary>
+<details><summary>agent tasks · #15 of 327 · 14% of its score</summary>
 
 Trails [Kimi K3.1 Pro](kimi-k3-1-pro.md), [Claude Opus 5](claude-opus-5.md), [Gemini 4 Argon](gemini-4-argon.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                                    result  vs the others in its run  diffic
 
 </details>
 
-<details><summary>coding · #8 of 482 · 9.2% of its score</summary>
+<details><summary>coding · #8 of 483 · 9.2% of its score</summary>
 
 Beats [GPT-6.1 Sol](gpt-6-1-sol.md) here, though they rank higher overall. Trails [Claude Sonnet 5.5](claude-sonnet-5-5.md) here, though they rank lower overall.
 
@@ -45,7 +45,7 @@ test                       result  vs the others in its run    difficulty  count
 
 </details>
 
-<details><summary>chat &amp; writing · #48 of 410 · 4.7% of its score</summary>
+<details><summary>chat &amp; writing · #48 of 411 · 4.7% of its score</summary>
 
 Trails [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [GLM-5.1](glm-5-1.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank lower overall.
 
@@ -56,7 +56,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #6 of 449 · 21% of its score</summary>
+<details><summary>math · #6 of 450 · 21% of its score</summary>
 
 Beats [Gemini 4 Carbon](gemini-4-carbon.md), [Claude Opus 5.5](claude-opus-5-5.md) here, though they rank higher overall.
 

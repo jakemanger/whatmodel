@@ -6,7 +6,7 @@
 
 Coqui · released 2023-11 · 0.482B params · coqui-public-model-license
 
-**score 29.9** ±1.8 · #106 of 119 · from 28 benchmark results across 13 sources
+**score 29.9** ±1.8 · #107 of 121 · from 28 benchmark results across 13 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

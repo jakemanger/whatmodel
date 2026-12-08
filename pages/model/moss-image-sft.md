@@ -20,6 +20,16 @@ No reviewed benchmark results yet. This catalogue entry has no score or rank.
 
 api (OpenMOSS) · price unknown · [platform.mosi.cn](https://platform.mosi.cn)
 
+### Other ways to run it
+
+1. Run it as published (gguf-q4_k + Qwen3.5 9B q4_k_m (sd.cpp), needs ~9.36 GB, from [github.com/leejet](https://github.com/leejet/stable-diffusion.cpp/blob/682da3a5331d58b9b2a42e5374cfef77227441b7/docs/models/moss_image.md))
+   
+   ```sh
+   sd-cli --diffusion-model models/MOSS-Image-SFT-Q4_K.gguf --llm models/Qwen3.5-9B-Q4_K_M.gguf --vae models/flux2-vae.safetensors --tokenizer models/tokenizer.json -p "a lovely cat holding a sign says 'moss-image.cpp'" --cfg-scale 3.0 -H 1024 -W 1024 --offload-to-cpu -v
+   ```
+
+Other versions: BF16 (DIFFUSERS) (~27.2 GB, NVIDIA only) `pip install "diffusers>=0.38" "transformers>=5.3" "accelerate>=1.10" "safetensors>=0.6" "Pillow>=10" && python -c "import torch; from diffusers import DiffusionPipeline; pipe = DiffusionPipeline.from_pretrained('OpenMOSS-Team/MOSS-Image-SFT', custom_pipeline='pipeline_moss_image', trust_remote_code=True, torch_dtype={'default': torch.bfloat16, 'vae': torch.float32}); pipe.scheduler = type(pipe.scheduler).from_config(pipe.scheduler.config); pipe.to('cuda'); pipe('A cat holding a sign that says hello world', height=1024, width=1024, num_inference_steps=50, guidance_scale=3.0, uncond_skip_layers=[22], generator=torch.Generator('cpu').manual_seed(42)).images[0].save('out.png')"` · BF16 (LOW-MEMORY MODE: DIT IN CPU RAM) (4.13 GB VRAM + 15.03 GB RAM, 4.13 GB download, NVIDIA only) `git clone https://github.com/OpenMOSS/MOSS-Image.git && cd MOSS-Image && git checkout a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484 && python -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt && pip install -e '.[ui]' && python gradio_app.py --profile minimal --model OpenMOSS-Team/MOSS-Image-SFT` · fp16 DiT + bf16 text encoder (MPS) (~32 GB, Mac only) `git clone https://github.com/OpenMOSS/MOSS-Image.git && cd MOSS-Image && git checkout a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484 && MOSS_PYTHON=python3.12 bash scripts/setup-mac.sh && .venv/bin/hf download OpenMOSS-Team/MOSS-Image-SFT --local-dir models/MOSS-Image-SFT && bash scripts/gradio-mac.sh`
+
 Model repository and documentation: [huggingface.co/OpenMOSS-Team](https://huggingface.co/OpenMOSS-Team/MOSS-Image-SFT)
 
 [Sources and licences](../method.md#sources) · [raw data](../../data/results.json) · [interactive version](https://whatmodel.sh/model/moss-image-sft)

@@ -6,7 +6,7 @@
 
 Meta · released 2026-10 · closed weights
 
-**score 79.9** ±1.4 · #14 of 751 · from 6 benchmark results across 2 sources
+**score 79.9** ±1.4 · #14 of 752 · from 6 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆█▄▅▆▃▃●▁    #17 of 326     59%      3
-coding       ▁▁▁▃▅▆█▇▆▃▃●   #12 of 482*     33%      1
+agent tasks  ▁▁▂▆█▄▅▆▃▃●▁    #17 of 327     59%      3
+coding       ▁▁▁▃▅▆█▇▆▃▃●   #12 of 483*     33%      1
 </pre>
 
-<details><summary>agent tasks · #17 of 326 · 59% of its score</summary>
+<details><summary>agent tasks · #17 of 327 · 59% of its score</summary>
 
 Trails [Kimi K3.1 Pro](kimi-k3-1-pro.md), [GPT-6 Sol](gpt-6-sol.md), [Claude Opus 5](claude-opus-5.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test                                    result  vs the others in its run  diffic
 
 </details>
 
-<details><summary>coding · #12 of 482 · 33% of its score</summary>
+<details><summary>coding · #12 of 483 · 33% of its score</summary>
 
 Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Gemini 4 Hydrogen](gemini-4-hydrogen.md), [Gemini 4 Argon](gemini-4-argon.md) here, though they rank higher overall. Trails [Qwen4-Max](qwen4-max.md) here, though they rank lower overall.
 

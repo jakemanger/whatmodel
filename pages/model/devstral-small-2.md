@@ -6,7 +6,7 @@
 
 Mistral · released 2025-12 · 24B params · apache-2.0
 
-**score 60.3** ±1.9 · #214 of 751 · from 6 benchmark results across 4 sources
+**score 60.3** ±1.9 · #215 of 752 · from 6 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆█▄●▆▃▃▃▁   #150 of 326     82%      3
-coding       ▁▁▁▃▅▆█●▆▃▃▁   #157 of 482     66%      2
+agent tasks  ▁▁▂▆█▄●▆▃▃▃▁   #151 of 327     82%      3
+coding       ▁▁▁▃▅▆█●▆▃▃▁   #158 of 483     66%      2
 </pre>
 
-<details><summary>agent tasks · #150 of 326 · 82% of its score</summary>
+<details><summary>agent tasks · #151 of 327 · 82% of its score</summary>
 
 Beats [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test                            result  vs the others in its run   difficulty   
 
 </details>
 
-<details><summary>coding · #157 of 482 · 66% of its score</summary>
+<details><summary>coding · #158 of 483 · 66% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 

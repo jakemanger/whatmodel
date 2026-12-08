@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-11 · 2400B params (71B active) · proprietary
 
-**score 75.9** ±0.6 · #26 of 751 · from 14 benchmark results across 3 sources
+**score 75.9** ±0.6 · #26 of 752 · from 14 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆█▄▅▆▃▃●▁   #21 of 326*     10%      3
-coding       ▁▁▁▃▅▆█▇▆▃▃●    #9 of 482*    6.7%      2
-math         ▁▁▃▅█▆▅█▄●▁▁    #28 of 449     40%      3
+agent tasks  ▁▁▂▆█▄▅▆▃▃●▁   #21 of 327*     10%      3
+coding       ▁▁▁▃▅▆█▇▆▃▃●    #9 of 483*    6.7%      2
+math         ▁▁▃▅█▆▅█▄●▁▁    #28 of 450     40%      3
 </pre>
 
-<details><summary>agent tasks · #21 of 326 · 10% of its score</summary>
+<details><summary>agent tasks · #21 of 327 · 10% of its score</summary>
 
 Beats [GPT-5.5 Pro](gpt-5-5-pro.md), [GPT-5.6 Sol](gpt-5-6-sol.md), [GPT-5.4 Pro](gpt-5-4-pro.md) here, though they rank higher overall.
 
@@ -34,7 +34,7 @@ test                                    result  vs the others in its run  diffic
 
 </details>
 
-<details><summary>coding · #9 of 482 · 6.7% of its score</summary>
+<details><summary>coding · #9 of 483 · 6.7% of its score</summary>
 
 Beats [GPT-6.1 Sol](gpt-6-1-sol.md), [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Fable 5.1](claude-fable-5-1.md) here, though they rank higher overall.
 
@@ -46,7 +46,7 @@ test                             result  vs the others in its run    difficulty 
 
 </details>
 
-<details><summary>math · #28 of 449 · 40% of its score</summary>
+<details><summary>math · #28 of 450 · 40% of its score</summary>
 
 Trails [GPT-5.6 Luna](gpt-5-6-luna.md), [GPT-6 Luna](gpt-6-luna.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank lower overall.
 

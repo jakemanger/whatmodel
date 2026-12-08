@@ -6,7 +6,7 @@
 
 OpenAI · released 2025-10 · proprietary
 
-**score 71.2** ±0.8 · #75 of 751 · from 8 benchmark results across 3 sources
+**score 71.2** ±0.8 · #75 of 752 · from 8 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆█▄▅●▃▃▃▁   #89 of 326*    4.3%      1
-math         ▁▁▃▅█▆▅█●▂▁▁   #66 of 449*     63%      2
+agent tasks  ▁▁▂▆█▄▅●▃▃▃▁   #90 of 327*    4.3%      1
+math         ▁▁▃▅█▆▅█●▂▁▁   #66 of 450*     63%      2
 web search   ▁▁▁●▄█▃▃▁▁▁▁    #64 of 87*    4.3%      1
 </pre>
 
-<details><summary>agent tasks · #89 of 326 · 4.3% of its score</summary>
+<details><summary>agent tasks · #90 of 327 · 4.3% of its score</summary>
 
 Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Beam 1.0 501B A23B](beam-1-0-501b-a23b.md), [MiniMax-M3](minimax-m3.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #66 of 449 · 63% of its score</summary>
+<details><summary>math · #66 of 450 · 63% of its score</summary>
 
 Beats [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md), [Doubao Seed 2.1 Turbo (260628)](doubao-seed-2-1-turbo-260628.md), [GPT-5](gpt-5.md) here, though they rank lower overall.
 

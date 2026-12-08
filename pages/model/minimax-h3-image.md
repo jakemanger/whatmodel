@@ -61,6 +61,16 @@ weighted average                        = 67.3
 
 api (MiniMax) · price unknown · [platform.minimax.io](https://platform.minimax.io/)
 
+### Other ways to run it
+
+1. Run it as published (BF16 (VLLM-OMNI), needs ~153 GB, NVIDIA only, from [huggingface.co/MiniMaxAI](https://huggingface.co/MiniMaxAI/MiniMax-H3-Image/blob/5f90473023975e6271b0ed1dd84c4e88e4bbc6d3/README.md#vllm-omni-deployment))
+   
+   ```sh
+   uv venv --python 3.12 --seed && source .venv/bin/activate && uv pip install vllm==0.33.0 --torch-backend=cu130 && git clone https://github.com/vllm-project/vllm-omni.git && (cd vllm-omni && uv pip install -e .) && vllm serve MiniMaxAI/MiniMax-H3-Image --omni --host 0.0.0.0 --port 8000
+   ```
+
+Other versions: BF16 (VLLM-OMNI LAYERWISE OFFLOAD) (16 GB VRAM + 133 GB RAM, 16 GB download, NVIDIA only) `uv venv --python 3.12 --seed && source .venv/bin/activate && uv pip install vllm==0.33.0 --torch-backend=cu130 && git clone https://github.com/vllm-project/vllm-omni.git && (cd vllm-omni && uv pip install -e .) && vllm serve MiniMaxAI/MiniMax-H3-Image --omni --host 0.0.0.0 --port 8000 --num-gpus 1 --usp 1 --text-encoder-tp-size 1 --diffusion-offload-config '{"mode":"layer","components":["dit","text_encoder"]}'` · BF16 (SGLANG) (~99.9 GB, NVIDIA only) `hf download MiniMaxAI/MiniMax-H3-Image && hf download MiniMaxAI/MiniMax-H3 --include "text_encoder/*" && sglang serve --model-path MiniMaxAI/MiniMax-H3-Image --host 0.0.0.0 --port 30000 --warmup-mode off`
+
 Model repository and documentation: [huggingface.co/MiniMaxAI](https://huggingface.co/MiniMaxAI/MiniMax-H3-Image)
 
 [interactive version](https://whatmodel.sh/model/minimax-h3-image) · [JSON](https://whatmodel.sh/api?format=json&all=1)

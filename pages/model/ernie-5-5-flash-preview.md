@@ -6,7 +6,7 @@
 
 Baidu · released 2026-11 · 280B params (14B active) · proprietary
 
-**score 74.9** ±2.4 · #36 of 984 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 74.9** ±2.4 · #36 of 985 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others            rank  counts  tests
 agent tasks                 not ranked yet       —      6
-coding       ▁▁▁▃▅▆█▇▆▃●▁      #40 of 496*     98%      2
+coding       ▁▁▁▃▅▆█▇▆▄●▁      #40 of 497*     98%      2
 web search                  not ranked yet       —      1
 </pre>
 
@@ -35,7 +35,7 @@ test                             result  vs the others in its run  difficulty   
 
 </details>
 
-<details><summary>coding · #40 of 496 · 98% of its score</summary>
+<details><summary>coding · #40 of 497 · 98% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Grok 4.7](grok-4-7.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank lower overall.
 

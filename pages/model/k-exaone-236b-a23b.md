@@ -6,7 +6,7 @@
 
 LG AI Research · released 2025-12 · 236B params (23B active) · k-exaone
 
-**score 63.6** ±0.9 · #171 of 751 · from 25 benchmark results across 3 sources
+**score 63.6** ±0.9 · #172 of 752 · from 25 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆█▄●▆▃▃▃▁    #143 of 326     24%      7
-coding          ▁▁▁▃▅▆█▇●▃▃▁    #145 of 482     13%      3
-chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #146 of 410*    4.1%      1
-math            ▁▁▃▅█▆▅●▄▂▁▁    #120 of 449     31%      5
+agent tasks     ▁▁▂▆█▄●▆▃▃▃▁    #144 of 327     24%      7
+coding          ▁▁▁▃▅▆█▇●▃▃▁    #146 of 483     13%      3
+chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #146 of 411*    4.1%      1
+math            ▁▁▃▅█▆▅●▄▂▁▁    #121 of 450     31%      5
 web search      ▁●▁▅▄█▃▃▁▁▁▁     #83 of 87*    3.4%      1
 </pre>
 
-<details><summary>agent tasks · #143 of 326 · 24% of its score</summary>
+<details><summary>agent tasks · #144 of 327 · 24% of its score</summary>
 
 Beats [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
@@ -40,7 +40,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #145 of 482 · 13% of its score</summary>
+<details><summary>coding · #146 of 483 · 13% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Seed-OSS 36B Instruct](seed-oss-36b.md), [Claude Haiku 4.5](claude-haiku-4-5.md) here, though they rank lower overall.
 
@@ -53,9 +53,9 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #146 of 410 · 4.1% of its score</summary>
+<details><summary>chat &amp; writing · #146 of 411 · 4.1% of its score</summary>
 
-Beats [o3-mini](o3-mini.md), [INTELLECT-3](intellect-3.md) here, though they rank higher overall. Trails [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md) here, though they rank lower overall.
+Beats [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md), [INTELLECT-3](intellect-3.md) here, though they rank higher overall. Trails [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
@@ -64,7 +64,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #120 of 449 · 31% of its score</summary>
+<details><summary>math · #121 of 450 · 31% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4-5.md), [MiniMax-M3](minimax-m3.md) here, though they rank higher overall. Trails [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md), [Gemini 2.5 Flash](gemini-2-5-flash.md), [GLM-4.5-Air](glm-4-5-air.md) here, though they rank lower overall.
 

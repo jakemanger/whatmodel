@@ -6,7 +6,7 @@
 
 Google · released 2026-09 · proprietary
 
-**score 80.0** ±0.6 · #13 of 751 · from 22 benchmark results across 7 sources
+**score 80.0** ±0.6 · #13 of 752 · from 22 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆█▄▅▆▃▃▃●    #10 of 326     19%      5
-coding          ▁▁▁▃▅▆█▇▆▃●▁   #17 of 482*    7.2%      2
-chat &amp; writing  ▁▁▁▄▆▄▆█▇▇█●    #2 of 410*    3.2%      1
-math            ▁▁▃▅█▆▅█▄●▁▁    #17 of 449     29%      6
+agent tasks     ▁▁▂▆█▄▅▆▃▃▃●    #10 of 327     19%      5
+coding          ▁▁▁▃▅▆█▇▆▃●▁   #17 of 483*    7.2%      2
+chat &amp; writing  ▁▁▁▄▆▄▆█▇▇█●    #2 of 411*    3.2%      1
+math            ▁▁▃▅█▆▅█▄●▁▁    #17 of 450     29%      6
 </pre>
 
-<details><summary>agent tasks · #10 of 326 · 19% of its score</summary>
+<details><summary>agent tasks · #10 of 327 · 19% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md) here, though they rank higher overall. Trails [Kimi K3.1 Pro](kimi-k3-1-pro.md) here, though they rank lower overall.
 
@@ -37,7 +37,7 @@ test                                    result  vs the others in its run  diffic
 
 </details>
 
-<details><summary>coding · #17 of 482 · 7.2% of its score</summary>
+<details><summary>coding · #17 of 483 · 7.2% of its score</summary>
 
 Trails [GLM-5.4](glm-5-4.md), [Qwen4-Max](qwen4-max.md), [Claude Opus 5](claude-opus-5.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ test                             result  vs the others in its run    difficulty 
 
 </details>
 
-<details><summary>chat &amp; writing · #2 of 410 · 3.2% of its score</summary>
+<details><summary>chat &amp; writing · #2 of 411 · 3.2% of its score</summary>
 
 Beats [Claude Fable 5.2](claude-fable-5-2.md), [Gemini 4 Neon](gemini-4-neon.md), [GPT-6.2 Astra](gpt-6-2-astra.md) here, though they rank higher overall.
 
@@ -60,7 +60,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #17 of 449 · 29% of its score</summary>
+<details><summary>math · #17 of 450 · 29% of its score</summary>
 
 Trails [Claude Fable 5](claude-fable-5.md), [Claude Mythos Preview (limited preview)](claude-mythos-preview.md), [GPT-5.6 Sol](gpt-5-6-sol.md) here, though they rank lower overall.
 

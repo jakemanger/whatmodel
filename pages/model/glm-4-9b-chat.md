@@ -6,7 +6,7 @@
 
 Zhipu AI (Z.ai) · released 2024-06 · 9.4B params · glm-4
 
-**score 48.0** ±1.6 · #422 of 751 · from 8 benchmark results across 7 sources
+**score 48.0** ±1.6 · #423 of 752 · from 8 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁●▆█▄▅▆▃▃▃▁   #309 of 326     19%      3
+agent tasks  ▁▁●▆█▄▅▆▃▃▃▁   #310 of 327     19%      3
 </pre>
 
-<details><summary>agent tasks · #309 of 326 · 19% of its score</summary>
+<details><summary>agent tasks · #310 of 327 · 19% of its score</summary>
 
 Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [ChatGLM3-6B](chatglm3-6b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 

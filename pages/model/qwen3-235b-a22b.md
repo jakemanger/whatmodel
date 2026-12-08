@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-04 · 235B params (22B active) · apache-2.0
 
-**score 59.0** ±0.4 · #228 of 751 · from 104 benchmark results across 20 sources
+**score 59.0** ±0.4 · #229 of 752 · from 104 benchmark results across 20 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #214 of 326     26%      6
-coding          ▁▁▁▃▅▆█●▆▃▃▁   #184 of 482     14%      5
-chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #147 of 410     10%      5
-math            ▁▁▃▅█●▅█▄▂▁▁   #231 of 449     15%      5
+agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #215 of 327     26%      6
+coding          ▁▁▁▃▅▆█●▆▃▃▁   #185 of 483     14%      5
+chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #147 of 411     10%      5
+math            ▁▁▃▅█●▅█▄▂▁▁   #232 of 450     15%      5
 </pre>
 
-<details><summary>agent tasks · #214 of 326 · 26% of its score</summary>
+<details><summary>agent tasks · #215 of 327 · 26% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -38,7 +38,7 @@ test                     result  vs the others in its run    difficulty         
 
 </details>
 
-<details><summary>coding · #184 of 482 · 14% of its score</summary>
+<details><summary>coding · #185 of 483 · 14% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Grok 4.1 Fast (Reasoning)](grok-4-1-fast-reasoning.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
@@ -53,9 +53,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #147 of 410 · 10% of its score</summary>
+<details><summary>chat &amp; writing · #147 of 411 · 10% of its score</summary>
 
-Beats [o3-mini](o3-mini.md), [INTELLECT-3](intellect-3.md), [MiniMax-M2](minimax-m2.md) here, though they rank higher overall. Trails [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md) here, though they rank lower overall.
+Beats [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md), [INTELLECT-3](intellect-3.md) here, though they rank higher overall. Trails [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
@@ -68,7 +68,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #231 of 449 · 15% of its score</summary>
+<details><summary>math · #232 of 450 · 15% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md) here, though they rank lower overall.
 

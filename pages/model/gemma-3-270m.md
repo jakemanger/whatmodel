@@ -6,7 +6,7 @@
 
 Google · released 2025-08 · 0.27B params · gemma
 
-**score 16.2** ±3.5 · #728 of 751 · from 5 benchmark results across 3 sources
+**score 16.2** ±3.5 · #729 of 752 · from 5 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #355 of 410*     44%      1
+chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #356 of 411*     44%      1
 </pre>
 
-<details><summary>chat &amp; writing · #355 of 410 · 44% of its score</summary>
+<details><summary>chat &amp; writing · #356 of 411 · 44% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank higher overall.
 

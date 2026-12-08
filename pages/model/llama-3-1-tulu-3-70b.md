@@ -6,7 +6,7 @@
 
 Ai2 · released 2024-11 · 70.6B params · llama3.1
 
-**score 54.4** ±1.4 · #303 of 751 · from 10 benchmark results across 2 sources
+**score 54.4** ±1.4 · #304 of 752 · from 10 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄    #254 of 410     34%      3
-math            ▁▁▃▅●▆▅█▄▂▁▁   #285 of 449*     27%      2
+chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄    #255 of 411     34%      3
+math            ▁▁▃▅●▆▅█▄▂▁▁   #286 of 450*     27%      2
 </pre>
 
-<details><summary>chat &amp; writing · #254 of 410 · 34% of its score</summary>
+<details><summary>chat &amp; writing · #255 of 411 · 34% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Instruct](qwen2-5-coder-32b.md), [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md), [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #285 of 449 · 27% of its score</summary>
+<details><summary>math · #286 of 450 · 27% of its score</summary>
 
 Beats [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Llama 3.1 405B Instruct](llama-3-1-405b.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
 

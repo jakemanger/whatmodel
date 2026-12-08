@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-02 · 27.8B params · apache-2.0
 
-**score 66.7** ±0.4 · #125 of 751 · from 141 benchmark results across 15 sources
+**score 66.7** ±0.4 · #126 of 752 · from 141 benchmark results across 15 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅●▃▃▃▁    #102 of 326     25%     18
-coding              ▁▁▁▃▅▆█▇●▃▃▁    #125 of 482     20%      7
-chat &amp; writing      ▁▁▁▄▆▄▆█▇●█▄   #114 of 410*    1.8%      2
-math                ▁▁▃▅█▆▅●▄▂▁▁    #122 of 449     17%     12
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄     #66 of 157     10%     21
+agent tasks         ▁▁▂▆█▄▅●▃▃▃▁    #103 of 327     25%     18
+coding              ▁▁▁▃▅▆█▇●▃▃▁    #126 of 483     20%      7
+chat &amp; writing      ▁▁▁▄▆▄▆█▇●█▄   #114 of 411*    1.8%      2
+math                ▁▁▃▅█▆▅●▄▂▁▁    #123 of 450     17%     12
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄     #66 of 158     10%     21
 web search          ▁▁▁●▄█▃▃▁▁▁▁      #71 of 87    3.3%      5
 </pre>
 
-<details><summary>agent tasks · #102 of 326 · 25% of its score</summary>
+<details><summary>agent tasks · #103 of 327 · 25% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [o3-pro](o3-pro.md) here, though they rank higher overall. Trails [Hy3 preview (295B-A21B)](hy3-preview.md), [MiniMax-M2.7](minimax-m2-7.md), [Step 3.5 Flash (196B-A11B)](step-3-5-flash.md) here, though they rank lower overall.
 
@@ -52,7 +52,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>coding · #125 of 482 · 20% of its score</summary>
+<details><summary>coding · #126 of 483 · 20% of its score</summary>
 
 Beats [Grok 4.3](grok-4-3.md), [Muse Glimmer 30B](muse-glimmer-30b.md), [Qwen3.5 122B-A10B](qwen3-5-122b-a10b.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Nemotron Cascade 2 30B-A3B](nemotron-cascade-2-30b-a3b.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank lower overall.
 
@@ -69,9 +69,9 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #114 of 410 · 1.8% of its score</summary>
+<details><summary>chat &amp; writing · #114 of 411 · 1.8% of its score</summary>
 
-Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling Small (266B-A12B)](inkling-small.md), [GPT-5.4 nano](gpt-5-4-nano.md) here, though they rank higher overall. Trails [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Gemma 4 12B](gemma-4-12b.md), [GPT-4.1](gpt-4-1.md) here, though they rank lower overall.
+Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Inkling Small (266B-A12B)](inkling-small.md) here, though they rank higher overall. Trails [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Gemma 4 12B](gemma-4-12b.md), [GPT-4.1](gpt-4-1.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
@@ -81,7 +81,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #122 of 449 · 17% of its score</summary>
+<details><summary>math · #123 of 450 · 17% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md), [Gemini 2.5 Flash](gemini-2-5-flash.md), [GLM-4.5-Air](glm-4-5-air.md) here, though they rank lower overall.
 
@@ -103,7 +103,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>vision &amp; documents · #66 of 157 · 10% of its score</summary>
+<details><summary>vision &amp; documents · #66 of 158 · 10% of its score</summary>
 
 Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5](gpt-5.md) here, though they rank higher overall. Trails [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Qwen3.6 Flash](qwen3-6-flash.md), [Qwen3.5 35B-A3B](qwen3-5-35b-a3b.md) here, though they rank lower overall.
 

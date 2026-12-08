@@ -6,7 +6,7 @@
 
 ByteDance Seed · released 2026-06 · proprietary
 
-**score 69.8** ±1.7 · #89 of 751 · from 4 benchmark results across 1 source
+**score 69.8** ±1.7 · #89 of 752 · from 4 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▁▃▅█▆▅█●▂▁▁   #65 of 449*    9.1%      1
+math  ▁▁▃▅█▆▅█●▂▁▁   #65 of 450*    9.1%      1
 </pre>
 
-<details><summary>math · #65 of 449 · 9.1% of its score</summary>
+<details><summary>math · #65 of 450 · 9.1% of its score</summary>
 
 Beats [GLM-5.3-Flash](glm-5-3-flash.md), [GPT-5 Pro](gpt-5-pro.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Poolside · released 2026-04 · 33B params (3B active) · apache-2.0
 
-**score 62.7** ±1.4 · #181 of 751 · from 8 benchmark results across 3 sources
+**score 62.7** ±1.4 · #182 of 752 · from 8 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others         rank  counts  tests
 agent tasks  ●···█······█       #3 of 3     65%      4
-coding       ▁▁▁▃▅▆█●▆▃▃▁   #151 of 482     81%      4
+coding       ▁▁▁▃▅▆█●▆▃▃▁   #152 of 483     81%      4
 </pre>
 
 <details><summary>agent tasks · #3 of 3 · 65% of its score</summary>
@@ -32,7 +32,7 @@ test                            result  vs the others in its run   difficulty   
 
 </details>
 
-<details><summary>coding · #151 of 482 · 81% of its score</summary>
+<details><summary>coding · #152 of 483 · 81% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Gemma 4 12B](gemma-4-12b.md), [Seed-OSS 36B Instruct](seed-oss-36b.md) here, though they rank lower overall.
 

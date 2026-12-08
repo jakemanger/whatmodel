@@ -6,7 +6,7 @@
 
 DeepSeek · released 2025-08 · 685B params (37B active) · mit
 
-**score 64.6** ±0.5 · #157 of 751 · from 66 benchmark results across 9 sources
+**score 64.6** ±0.5 · #158 of 752 · from 66 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆█●▅▆▃▃▃▁   #167 of 326     21%     11
-coding          ▁▁▁▃▅▆█▇●▃▃▁   #124 of 482     23%      7
-chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #108 of 410    4.9%      3
-math            ▁▁▃▅█▆▅●▄▂▁▁   #116 of 449     16%      4
+agent tasks     ▁▁▂▆█●▅▆▃▃▃▁   #168 of 327     21%     11
+coding          ▁▁▁▃▅▆█▇●▃▃▁   #125 of 483     23%      7
+chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #108 of 411    4.9%      3
+math            ▁▁▃▅█▆▅●▄▂▁▁   #117 of 450     16%      4
 web search      █········●·█       #2 of 3    4.7%      3
 </pre>
 
-<details><summary>agent tasks · #167 of 326 · 21% of its score</summary>
+<details><summary>agent tasks · #168 of 327 · 21% of its score</summary>
 
 Beats [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md), [o4-mini](o4-mini.md), [o1 (2024-12-17)](o1-2024-12-17.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -44,7 +44,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #124 of 482 · 23% of its score</summary>
+<details><summary>coding · #125 of 483 · 23% of its score</summary>
 
 Beats [Grok 4.3](grok-4-3.md), [Muse Glimmer 30B](muse-glimmer-30b.md), [Qwen3.5 122B-A10B](qwen3-5-122b-a10b.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Nemotron Cascade 2 30B-A3B](nemotron-cascade-2-30b-a3b.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank lower overall.
 
@@ -61,9 +61,9 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #108 of 410 · 4.9% of its score</summary>
+<details><summary>chat &amp; writing · #108 of 411 · 4.9% of its score</summary>
 
-Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling Small (266B-A12B)](inkling-small.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Claude Haiku 4.5](claude-haiku-4-5.md), [Kimi K2 Instruct (0905)](kimi-k2-0905.md) here, though they rank lower overall.
+Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Claude Haiku 4.5](claude-haiku-4-5.md), [Kimi K2 Instruct (0905)](kimi-k2-0905.md) here, though they rank lower overall.
 
 <pre>
 test                              result  vs the others in its run    difficulty      counts  why
@@ -74,7 +74,7 @@ test                              result  vs the others in its run    difficulty
 
 </details>
 
-<details><summary>math · #116 of 449 · 16% of its score</summary>
+<details><summary>math · #117 of 450 · 16% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4-5.md), [MiniMax-M3](minimax-m3.md) here, though they rank higher overall. Trails [Gemini 2.5 Flash](gemini-2-5-flash.md), [GLM-4.5-Air](glm-4-5-air.md), [Granite 4.2 30B](granite-4-2-30b.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Google · released 2025-12 · closed weights
 
-**score 70.2** ±0.6 · #83 of 751 · from 30 benchmark results across 14 sources
+**score 70.2** ±0.6 · #83 of 752 · from 30 benchmark results across 14 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅●▃▃▃▁    #94 of 326     14%      6
-coding              ▁▁▁▃▅▆█▇▆●▃▁    #87 of 482     14%      3
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #36 of 410*    3.0%      1
-math                ▁▁▃▅█▆▅●▄▂▁▁    #71 of 449     41%      6
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #31 of 157    8.6%      5
+agent tasks         ▁▁▂▆█▄▅●▃▃▃▁    #95 of 327     14%      6
+coding              ▁▁▁▃▅▆█▇▆●▃▁    #88 of 483     14%      3
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #36 of 411*    3.0%      1
+math                ▁▁▃▅█▆▅●▄▂▁▁    #71 of 450     41%      6
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #31 of 158    8.6%      5
 web search          ▁▁▁▅▄●▃▃▁▁▁▁    #45 of 87*    1.1%      1
 </pre>
 
-<details><summary>agent tasks · #94 of 326 · 14% of its score</summary>
+<details><summary>agent tasks · #95 of 327 · 14% of its score</summary>
 
 Beats [GPT-5](gpt-5.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Qwen3.6 27B](qwen3-6-27b.md), [Muse Glimmer 30B](muse-glimmer-30b.md) here, though they rank lower overall.
 
@@ -40,7 +40,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #87 of 482 · 14% of its score</summary>
+<details><summary>coding · #88 of 483 · 14% of its score</summary>
 
 Beats [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [Qwen3.6 Plus](qwen3-6-plus.md) here, though they rank lower overall.
 
@@ -53,7 +53,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #36 of 410 · 3.0% of its score</summary>
+<details><summary>chat &amp; writing · #36 of 411 · 3.0% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md) here, though they rank higher overall.
 
@@ -64,7 +64,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #71 of 449 · 41% of its score</summary>
+<details><summary>math · #71 of 450 · 41% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md), [DeepSeek V4 Flash (Preview, Apr 2026)](deepseek-v4-flash-preview.md), [Doubao Seed 2.1 Turbo (260628)](doubao-seed-2-1-turbo-260628.md) here, though they rank lower overall.
 
@@ -80,7 +80,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #31 of 157 · 8.6% of its score</summary>
+<details><summary>vision &amp; documents · #31 of 158 · 8.6% of its score</summary>
 
 Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md), [GPT-6 Sol](gpt-6-sol.md) here, though they rank higher overall. Trails [Qwen3.6 Plus](qwen3-6-plus.md) here, though they rank lower overall.
 

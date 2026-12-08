@@ -6,7 +6,7 @@
 
 Baidu · released 2025-06 · 300B params (47B active) · apache-2.0
 
-**score 59.6** ±1.3 · #217 of 751 · from 18 benchmark results across 1 source · † no independently run results verified
+**score 59.6** ±1.3 · #218 of 752 · from 18 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

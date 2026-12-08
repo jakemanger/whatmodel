@@ -6,7 +6,7 @@
 
 Allen Institute for AI · released 2024-12 · 7.3B params · apache-2.0
 
-**score 42.8** ±1.2 · #536 of 751 · from 14 benchmark results across 5 sources
+**score 42.8** ±1.2 · #537 of 752 · from 14 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #301 of 410*     11%      2
-math            ▁▁▃●█▆▅█▄▂▁▁    #387 of 449     26%      3
+chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #302 of 411*     11%      2
+math            ▁▁▃●█▆▅█▄▂▁▁    #388 of 450     26%      3
 </pre>
 
-<details><summary>chat &amp; writing · #301 of 410 · 11% of its score</summary>
+<details><summary>chat &amp; writing · #302 of 411 · 11% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank higher overall. Trails [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [LFM2 700M](lfm2-700m.md), [Flan-T5 XXL](flan-t5-xxl.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #387 of 449 · 26% of its score</summary>
+<details><summary>math · #388 of 450 · 26% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
 

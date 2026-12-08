@@ -6,7 +6,7 @@
 
 Korea University (Sang-Hoon Lee et al.) · released 2023-11 · 0.204B params · mit
 
-**score 39.2** ±3.4 · #88 of 119 · from 3 benchmark results across 2 sources
+**score 39.2** ±3.4 · #89 of 121 · from 3 benchmark results across 2 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

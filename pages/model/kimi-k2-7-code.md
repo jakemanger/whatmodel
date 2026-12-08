@@ -6,7 +6,7 @@
 
 Moonshot AI · released 2026-06 · 1000B params (32B active) · modified-mit
 
-**score 69.5** ±0.8 · #93 of 751 · from 7 benchmark results across 2 sources
+**score 69.5** ±0.8 · #93 of 752 · from 7 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃▅▆█▇▆●▃▁   #75 of 482*     12%      1
-math    ▁▁▃▅█▆▅●▄▂▁▁    #77 of 449     68%      3
+coding  ▁▁▁▃▅▆█▇▆●▃▁   #76 of 483*     12%      1
+math    ▁▁▃▅█▆▅●▄▂▁▁    #77 of 450     68%      3
 </pre>
 
-<details><summary>coding · #75 of 482 · 12% of its score</summary>
+<details><summary>coding · #76 of 483 · 12% of its score</summary>
 
-Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [MiniMax-M3](minimax-m3.md), [GLM-5.1](glm-5-1.md) here, though they rank lower overall.
+Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [MiniMax-M3](minimax-m3.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
@@ -31,7 +31,7 @@ test                       result  vs the others in its run   difficulty  counts
 
 </details>
 
-<details><summary>math · #77 of 449 · 68% of its score</summary>
+<details><summary>math · #77 of 450 · 68% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.6 Max Preview](qwen3-6-max-preview.md), [Qwen3.7 Plus](qwen3-7-plus.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [A.X K2 (688B-A33B)](ax-k2.md) here, though they rank lower overall.
 

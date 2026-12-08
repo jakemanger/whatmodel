@@ -6,7 +6,7 @@
 
 Hugging Face · released 2024-04 · 141B params (39B active) · apache-2.0
 
-**score 46.2** ±1.9 · #464 of 751 · from 4 benchmark results across 3 sources
+**score 46.2** ±1.9 · #465 of 752 · from 4 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #311 of 410     73%      3
+chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #312 of 411     73%      3
 </pre>
 
-<details><summary>chat &amp; writing · #311 of 410 · 73% of its score</summary>
+<details><summary>chat &amp; writing · #312 of 411 · 73% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [LFM2 700M](lfm2-700m.md) here, though they rank lower overall.
 

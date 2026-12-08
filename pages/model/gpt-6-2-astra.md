@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-11 · proprietary
 
-**score 84.5** ±0.8 · #3 of 751 · from 15 benchmark results across 2 sources
+**score 84.5** ±0.8 · #3 of 752 · from 15 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆█▄▅▆▃▃●▁   #11 of 326*     16%      1
-coding          ▁▁▁▃▅▆█▇▆▃▃●    #3 of 482*     10%      1
-chat &amp; writing  ▁▁▁▄▆▄▆█▇▇●▄   #44 of 410*    5.3%      1
-math            ▁▁▃▅█▆▅█▄▂▁●     #1 of 449     21%      4
+agent tasks     ▁▁▂▆█▄▅▆▃▃●▁   #11 of 327*     16%      1
+coding          ▁▁▁▃▅▆█▇▆▃▃●    #3 of 483*     10%      1
+chat &amp; writing  ▁▁▁▄▆▄▆█▇▇●▄   #44 of 411*    5.3%      1
+math            ▁▁▃▅█▆▅█▄▂▁●     #1 of 450     21%      4
 web search      ▁▁▁▅▄█▃●▁▁▁▁    #11 of 87*    1.9%      1
 </pre>
 
-<details><summary>agent tasks · #11 of 326 · 16% of its score</summary>
+<details><summary>agent tasks · #11 of 327 · 16% of its score</summary>
 
 Trails [Kimi K3.1 Pro](kimi-k3-1-pro.md), [Gemini 4 Argon](gemini-4-argon.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                                    result  vs the others in its run  diffic
 
 </details>
 
-<details><summary>coding · #3 of 482 · 10% of its score</summary>
+<details><summary>coding · #3 of 483 · 10% of its score</summary>
 
 Beats [Gemini 4 Neon](gemini-4-neon.md) here, though they rank higher overall. Trails [Claude Opus 5.5](claude-opus-5-5.md) here, though they rank lower overall.
 
@@ -45,7 +45,7 @@ test                       result  vs the others in its run    difficulty  count
 
 </details>
 
-<details><summary>chat &amp; writing · #44 of 410 · 5.3% of its score</summary>
+<details><summary>chat &amp; writing · #44 of 411 · 5.3% of its score</summary>
 
 Trails [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md), [Claude Opus 4.5](claude-opus-4-5.md) here, though they rank lower overall.
 
@@ -56,7 +56,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #1 of 449 · 21% of its score</summary>
+<details><summary>math · #1 of 450 · 21% of its score</summary>
 
 Beats [Claude Fable 5.2](claude-fable-5-2.md), [Gemini 4 Neon](gemini-4-neon.md) here, though they rank higher overall.
 

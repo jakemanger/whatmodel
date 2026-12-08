@@ -6,7 +6,7 @@
 
 Mistral · released 2024-05 · 7.25B params · apache-2.0
 
-**score 40.7** ±1.0 · #566 of 751 · from 15 benchmark results across 10 sources
+**score 40.7** ±1.0 · #567 of 752 · from 15 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 coding          ●··········█       #2 of 2*    7.7%      2
-chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #326 of 410*     28%      2
-math            ▁●▃▅█▆▅█▄▂▁▁    #429 of 449    7.7%      3
+chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #327 of 411*     28%      2
+math            ▁●▃▅█▆▅█▄▂▁▁    #430 of 450    7.7%      3
 </pre>
 
 <details><summary>coding · #2 of 2 · 7.7% of its score</summary>
@@ -31,7 +31,7 @@ test               result  vs the others in its run   difficulty      counts  wh
 
 </details>
 
-<details><summary>chat &amp; writing · #326 of 410 · 28% of its score</summary>
+<details><summary>chat &amp; writing · #327 of 411 · 28% of its score</summary>
 
 Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 
@@ -43,7 +43,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #429 of 449 · 7.7% of its score</summary>
+<details><summary>math · #430 of 450 · 7.7% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 

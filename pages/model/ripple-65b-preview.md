@@ -6,7 +6,7 @@
 
 Ricursive Intelligence · released 2026-11 · 65B params · apache-2.0
 
-**score 44.1** ±7.0 · #673 of 984 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 44.1** ±7.0 · #674 of 985 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

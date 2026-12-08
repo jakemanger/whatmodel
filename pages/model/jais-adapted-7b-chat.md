@@ -6,7 +6,7 @@
 
 Inception (G42) · released 2024-08 · 7B params · apache-2.0
 
-**score 42.0** ±3.8 · #731 of 984 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 42.0** ±3.8 · #732 of 985 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆●▇█▆▆▇▃   #362 of 481*     94%      1
+chat &amp; writing  ▁▁▁▄▆●▇█▇▆▇▃   #363 of 482*     94%      1
 </pre>
 
-<details><summary>chat &amp; writing · #362 of 481 · 94% of its score</summary>
+<details><summary>chat &amp; writing · #363 of 482 · 94% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [LFM2 700M](lfm2-700m.md) here, though they rank lower overall.
 

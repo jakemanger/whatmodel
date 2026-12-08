@@ -4,7 +4,7 @@
 
 [llm](../README.md) · [image](image.md) · [video](video.md) · **tts** · [stt](stt.md) · [decision](decision.md)
 
-updated 2026-12-08 07:18 UTC · 181 models · scores combine 102 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/tts)
+updated 2026-12-08 08:46 UTC · 181 models · scores combine 102 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/tts)
 
 <details><summary>Extra: filter models and choose a score scale</summary>
 
@@ -83,7 +83,7 @@ curl.exe "whatmodel.sh/tts?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory
        │  ∘            ∘       ∘         ∘          ∘
        │  ∘                          ∘                             ·            ·       ·
     20 ┤ · · · · · · · · · · · · · · · · · · · · · · ·∘· · · · · · · · · · · · · · · · · · · ·
-       │                                                           ·            ·       ·
+       │               ∘                                           ·            ·       ·
        │               ∘             ∘
        │                                                           ·            ·       ·
        └───────────────────────────────────────────────────────────┬────────────┬───────┬─────
@@ -204,7 +204,7 @@ curl.exe "whatmodel.sh/tts?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory
 108  <a href="model/ema-lightning.md">EMA Lightning</a>                             41±3*  local                 ~0GB         <a href="model/ema-lightning.md#run-it-on-your-own-machine">how to run ›</a>
 109  <a href="model/openaudio-s1-mini.md">OpenAudio S1 Mini</a>                         41±5   api price unknown…  ~1.7GB         <a href="https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits">fish.audio ↗</a>
 110  <a href="model/fish-speech-1-5.md">Fish Speech 1.5</a>                           40±3   local               ~1.5GB         <a href="model/fish-speech-1-5.md#run-it-on-your-own-machine">how to run ›</a>
-111  <a href="model/antalia-2-mini.md">Antalia-2 Mini</a>                           40±4*†  comparison only
+111  <a href="model/antalia-2-mini.md">Antalia-2 Mini</a>                           40±4*†  local                 ~0GB         <a href="model/antalia-2-mini.md#run-it-on-your-own-machine">how to run ›</a>
 112  <a href="model/trendyol-tts.md">Trendyol-TTS</a>                              40±3*  comparison only
 113  <a href="model/hierspeechpp-v1-1.md">HierSpeech++ v1.1</a>                         39±3   local               ~2.1GB         <a href="model/hierspeechpp-v1-1.md#run-it-on-your-own-machine">how to run ›</a>
 114  <a href="model/magpie-tts-multilingual-357m.md">Magpie TTS Multilingual 3…</a>                39±6*  local               ~0.7GB    ~1×  <a href="model/magpie-tts-multilingual-357m.md#run-it-on-your-own-machine">how to run ›</a>
@@ -239,7 +239,7 @@ curl.exe "whatmodel.sh/tts?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory
 143  <a href="model/tacotron2-hifigan-vctk-vits-study.md">Tacotron 2 + HiFi-GAN (VC…</a>                19±6*  comparison only
 144  <a href="model/mms-tts-tur.md">MMS TTS Turkish</a>                           18±4*  local               ~0.2GB         <a href="model/mms-tts-tur.md#run-it-on-your-own-machine">how to run ›</a>
 145  <a href="model/yourtts.md">YourTTS</a>                                   18±3   local               ~0.4GB         <a href="model/yourtts.md#run-it-on-your-own-machine">how to run ›</a>
-146  <a href="model/antalia-1.md">Antalia 1</a>                                 17±3*  comparison only
+146  <a href="model/antalia-1.md">Antalia 1</a>                                 17±3*  local               ~1.7GB         <a href="model/antalia-1.md#run-it-on-your-own-machine">how to run ›</a>
 147  <a href="model/amphion-naturalspeech2.md">Amphion NaturalSpeech 2 (…</a>                14±3   local               ~1.7GB         <a href="model/amphion-naturalspeech2.md#run-it-on-your-own-machine">how to run ›</a>
 148  <a href="model/coqui-tr-common-voice-glow-tts.md">Glow-TTS Common Voice (Tu…</a>                11±4*  local                 ~4GB         <a href="model/coqui-tr-common-voice-glow-tts.md#run-it-on-your-own-machine">how to run ›</a>
 149  <a href="model/freyatts-small.md">FreyaTTS-small</a>                             9±4*  comparison only

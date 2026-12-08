@@ -6,7 +6,7 @@
 
 Anthropic · released 2026-05 · closed weights
 
-**score 75.3** ±0.4 · #31 of 751 · from 63 benchmark results across 17 sources
+**score 75.3** ±0.4 · #31 of 752 · from 63 benchmark results across 17 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆▃●▃▁    #35 of 326     27%     19
-coding              ▁▁▁▃▅▆█▇▆●▃▁    #52 of 482     14%      7
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #28 of 410*    1.6%      2
-math                ▁▁▃▅█▆▅█▄●▁▁    #27 of 449     36%     16
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #19 of 157    3.2%      4
+agent tasks         ▁▁▂▆█▄▅▆▃●▃▁    #35 of 327     27%     19
+coding              ▁▁▁▃▅▆█▇▆●▃▁    #52 of 483     14%      7
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #28 of 411*    1.6%      2
+math                ▁▁▃▅█▆▅█▄●▁▁    #27 of 450     36%     16
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #19 of 158    3.2%      4
 web search          ▁▁▁▅▄●▃▃▁▁▁▁     #34 of 87    3.6%      5
 </pre>
 
-<details><summary>agent tasks · #35 of 326 · 27% of its score</summary>
+<details><summary>agent tasks · #35 of 327 · 27% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [Hy4 preview (770B-A49B)](hy4-preview.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [GLM-5.3](glm-5-3.md), [GLM-5.4](glm-5-4.md) here, though they rank lower overall.
 
@@ -53,7 +53,7 @@ test                                    result  vs the others in its run    diff
 
 </details>
 
-<details><summary>coding · #52 of 482 · 14% of its score</summary>
+<details><summary>coding · #52 of 483 · 14% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank higher overall. Trails [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
@@ -70,7 +70,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #28 of 410 · 1.6% of its score</summary>
+<details><summary>chat &amp; writing · #28 of 411 · 1.6% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md) here, though they rank higher overall. Trails [Gemini 3.6 Flash](gemini-3-6-flash.md), [Muse Spark 1.2](muse-spark-1-2.md), [Muse Spark 1.1](muse-spark-1-1.md) here, though they rank lower overall.
 
@@ -82,7 +82,7 @@ test                              result  vs the others in its run    difficulty
 
 </details>
 
-<details><summary>math · #27 of 449 · 36% of its score</summary>
+<details><summary>math · #27 of 450 · 36% of its score</summary>
 
 Beats [Qwen4-Max](qwen4-max.md), [DeepSeek V4.1 Flash 1017](deepseek-v4-1-flash-1017.md) here, though they rank higher overall. Trails [GPT-5.6 Luna](gpt-5-6-luna.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank lower overall.
 
@@ -108,7 +108,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #19 of 157 · 3.2% of its score</summary>
+<details><summary>vision &amp; documents · #19 of 158 · 3.2% of its score</summary>
 
 Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md), [GPT-6 Sol](gpt-6-sol.md) here, though they rank higher overall. Trails [Muse Spark 1.2](muse-spark-1-2.md), [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Claude Opus 4.7](claude-opus-4-7.md) here, though they rank lower overall.
 

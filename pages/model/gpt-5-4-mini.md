@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-03 · closed weights
 
-**score 68.9** ±0.6 · #98 of 751 · from 31 benchmark results across 13 sources
+**score 68.9** ±0.6 · #98 of 752 · from 31 benchmark results across 13 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅●▃▃▃▁     #90 of 326     17%     11
-coding              ▁▁▁▃▅▆█▇●▃▃▁   #108 of 482*    7.5%      2
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄    #65 of 410*    3.3%      1
-math                ▁▁▃▅█▆▅●▄▂▁▁     #82 of 449     35%      3
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄    #50 of 157*    5.3%      2
+agent tasks         ▁▁▂▆█▄▅●▃▃▃▁     #91 of 327     17%     11
+coding              ▁▁▁▃▅▆█▇●▃▃▁   #109 of 483*    7.5%      2
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄    #65 of 411*    3.3%      1
+math                ▁▁▃▅█▆▅●▄▂▁▁     #82 of 450     35%      3
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄    #50 of 158*    5.3%      2
 web search          ▁▁▁●▄█▃▃▁▁▁▁      #69 of 87    5.9%      3
 </pre>
 
-<details><summary>agent tasks · #90 of 326 · 17% of its score</summary>
+<details><summary>agent tasks · #91 of 327 · 17% of its score</summary>
 
 Beats [GPT-5](gpt-5.md), [Gemini 3 Flash (Preview)](gemini-3-flash-preview.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Beam 1.0 501B A23B](beam-1-0-501b-a23b.md), [MiniMax-M3](minimax-m3.md) here, though they rank lower overall.
 
@@ -45,7 +45,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #108 of 482 · 7.5% of its score</summary>
+<details><summary>coding · #109 of 483 · 7.5% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [o4-mini](o4-mini.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md) here, though they rank lower overall.
 
@@ -57,7 +57,7 @@ test                       result  vs the others in its run   difficulty      co
 
 </details>
 
-<details><summary>chat &amp; writing · #65 of 410 · 3.3% of its score</summary>
+<details><summary>chat &amp; writing · #65 of 411 · 3.3% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-6 Luna](gpt-6-luna.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank higher overall. Trails [Gemma 4 31B](gemma-4-31b.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md), [Claude Sonnet 4.5](claude-sonnet-4-5.md) here, though they rank lower overall.
 
@@ -68,7 +68,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #82 of 449 · 35% of its score</summary>
+<details><summary>math · #82 of 450 · 35% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.6 Max Preview](qwen3-6-max-preview.md), [Qwen3.7 Plus](qwen3-7-plus.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [GPT-5 mini](gpt-5-mini.md) here, though they rank lower overall.
 
@@ -81,7 +81,7 @@ test                       result  vs the others in its run    difficulty       
 
 </details>
 
-<details><summary>vision &amp; documents · #50 of 157 · 5.3% of its score</summary>
+<details><summary>vision &amp; documents · #50 of 158 · 5.3% of its score</summary>
 
 Beats [MiMo-V2.6-Pro](mimo-v2-6-pro.md), [GPT-6 Luna](gpt-6-luna.md), [MiMo-V2.6-Flash (309B-A15B)](mimo-v2-6-flash.md) here, though they rank higher overall. Trails [Qwen3.6 Flash](qwen3-6-flash.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md), [Kimi K2.5](kimi-k2-5.md) here, though they rank lower overall.
 

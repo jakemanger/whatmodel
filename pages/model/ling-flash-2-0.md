@@ -6,7 +6,7 @@
 
 inclusionAI (Ant Group) · released 2025-09 · 100B params (6.1B active) · mit
 
-**score 58.4** ±1.8 · #267 of 984 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 58.4** ±1.8 · #268 of 985 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆▅▇█●▆▇▃   #191 of 481*     31%      1
+chat &amp; writing  ▁▁▁▄▆▅▇█●▆▇▃   #192 of 482*     31%      1
 </pre>
 
-<details><summary>chat &amp; writing · #191 of 481 · 31% of its score</summary>
+<details><summary>chat &amp; writing · #192 of 482 · 31% of its score</summary>
 
 Beats [MiniCPM5 2B](minicpm5-2b.md), [Granite 4.2 30B](granite-4-2-30b.md), [Seed-OSS 36B Instruct](seed-oss-36b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Nous Research · released 2023-10 · 7.24B params · apache-2.0
 
-**score 41.3** ±0.9 · #556 of 751 · from 14 benchmark results across 8 sources
+**score 41.3** ±0.9 · #557 of 752 · from 14 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●▆█▇▆▃▃▁   #381 of 482*    6.7%      1
-chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄    #347 of 410     35%      3
+coding          ▁▁▁▃●▆█▇▆▃▃▁   #382 of 483*    6.7%      1
+chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄    #348 of 411     35%      3
 math            ●··········█       #2 of 2*    5.6%      1
 </pre>
 
-<details><summary>coding · #381 of 482 · 6.7% of its score</summary>
+<details><summary>coding · #382 of 483 · 6.7% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [Code Tulu 2 13B](code-tulu-2-13b.md), [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test       result  vs the others in its run   difficulty      counts  why
 
 </details>
 
-<details><summary>chat &amp; writing · #347 of 410 · 35% of its score</summary>
+<details><summary>chat &amp; writing · #348 of 411 · 35% of its score</summary>
 
 Beats [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md) here, though they rank lower overall.
 

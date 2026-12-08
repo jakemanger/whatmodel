@@ -6,7 +6,7 @@
 
 Mistral AI · released 2023-09 · 7.24B params · apache-2.0
 
-**score 37.1** ±0.4 · #623 of 751 · from 59 benchmark results across 10 sources
+**score 37.1** ±0.4 · #624 of 752 · from 59 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁●▅▆█▇▆▃▃▁   #446 of 482     41%      4
-math    ▁▁▃▅●▆▅█▄▂▁▁   #277 of 449    8.6%      2
+coding  ▁▁▁●▅▆█▇▆▃▃▁   #447 of 483     41%      4
+math    ▁▁▃▅●▆▅█▄▂▁▁   #278 of 450    8.6%      2
 </pre>
 
-<details><summary>coding · #446 of 482 · 41% of its score</summary>
+<details><summary>coding · #447 of 483 · 41% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md), [Mistral 7B Instruct v0.1](mistral-7b-instruct-v0-1.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test          result  vs the others in its run  difficulty      counts  why
 
 </details>
 
-<details><summary>math · #277 of 449 · 8.6% of its score</summary>
+<details><summary>math · #278 of 450 · 8.6% of its score</summary>
 
 Beats [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md), [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md) here, though they rank lower overall.
 

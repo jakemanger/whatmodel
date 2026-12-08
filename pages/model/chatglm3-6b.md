@@ -6,7 +6,7 @@
 
 Zhipu AI (THUDM) · released 2023-10 · 6.24B params · chatglm3-6b-license
 
-**score 29.7** ±2.1 · #680 of 751 · from 4 benchmark results across 4 sources
+**score 29.7** ±2.1 · #681 of 752 · from 4 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●▆█▄▅▆▃▃▃▁   #308 of 326*     11%      1
-chat &amp; writing  ▁▁●▄▆▄▆█▇▇█▄   #402 of 410*     80%      2
+agent tasks     ▁▁●▆█▄▅▆▃▃▃▁   #309 of 327*     11%      1
+chat &amp; writing  ▁▁●▄▆▄▆█▇▇█▄   #403 of 411*     80%      2
 </pre>
 
-<details><summary>agent tasks · #308 of 326 · 11% of its score</summary>
+<details><summary>agent tasks · #309 of 327 · 11% of its score</summary>
 
 Beats [GLM-4 9B Chat](glm-4-9b-chat.md), [DBRX Instruct](dbrx-instruct.md), [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test                               result  vs the others in its run  difficulty 
 
 </details>
 
-<details><summary>chat &amp; writing · #402 of 410 · 80% of its score</summary>
+<details><summary>chat &amp; writing · #403 of 411 · 80% of its score</summary>
 
 Beats [Phi-2 (2.7B)](phi-2.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 350M](granite-4-0-350m.md) here, though they rank lower overall.
 

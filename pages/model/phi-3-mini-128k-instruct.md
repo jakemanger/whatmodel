@@ -6,7 +6,7 @@
 
 Microsoft · released 2024-04 · 3.82B params · mit
 
-**score 41.0** ±1.5 · #562 of 751 · from 10 benchmark results across 7 sources
+**score 41.0** ±1.5 · #563 of 752 · from 10 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-coding          ▁▁▁▃▅●█▇▆▃▃▁   #350 of 482     14%      4
-chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄   #379 of 410     73%      3
+coding          ▁▁▁▃▅●█▇▆▃▃▁   #351 of 483     14%      4
+chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄   #380 of 411     73%      3
 </pre>
 
-<details><summary>coding · #350 of 482 · 14% of its score</summary>
+<details><summary>coding · #351 of 483 · 14% of its score</summary>
 
 Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507](qwen3-4b-instruct-2507.md), [Qwen3-VL 8B Instruct](qwen3-vl-8b-instruct.md) here, though they rank higher overall.
 
@@ -34,7 +34,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #379 of 410 · 73% of its score</summary>
+<details><summary>chat &amp; writing · #380 of 411 · 73% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 350M](granite-4-0-350m.md) here, though they rank lower overall.
 

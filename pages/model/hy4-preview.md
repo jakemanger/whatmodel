@@ -6,7 +6,7 @@
 
 Tencent · released 2026-08 · 770B params (49B active) · apache-2.0
 
-**score 75.6** ±1.0 · #28 of 751 · from 15 benchmark results across 2 sources
+**score 75.6** ±1.0 · #28 of 752 · from 15 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others        rank  counts  tests
-agent tasks  ▁▁▂▆█▄▅▆▃●▃▁   #39 of 326     58%      8
-coding       ▁▁▁▃▅▆█▇▆▃●▁   #32 of 482     31%      3
+agent tasks  ▁▁▂▆█▄▅▆▃●▃▁   #39 of 327     58%      8
+coding       ▁▁▁▃▅▆█▇▆▃●▁   #32 of 483     31%      3
 math         █····█·····●     #1 of 3*    1.9%      1
 web search   █·······█··●     #1 of 3*    5.4%      2
 </pre>
 
-<details><summary>agent tasks · #39 of 326 · 58% of its score</summary>
+<details><summary>agent tasks · #39 of 327 · 58% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [Grok 4.7](grok-4-7.md), [Qwen3.8 Max (0902)](qwen3-8-max-0902.md) here, though they rank lower overall.
 
@@ -40,7 +40,7 @@ test                                    result  vs the others in its run  diffic
 
 </details>
 
-<details><summary>coding · #32 of 482 · 31% of its score</summary>
+<details><summary>coding · #32 of 483 · 31% of its score</summary>
 
 Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [GPT-5.5](gpt-5-5.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md) here, though they rank higher overall. Trails [Grok 4.7](grok-4-7.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [Qwen3.8 Max (0902)](qwen3-8-max-0902.md) here, though they rank lower overall.
 

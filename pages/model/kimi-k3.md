@@ -6,7 +6,7 @@
 
 Moonshot AI · released 2026-07 · 2800B params (104B active) · kimi-k3-license
 
-**score 74.0** ±0.5 · #43 of 751 · from 34 benchmark results across 14 sources
+**score 74.0** ±0.5 · #43 of 752 · from 34 benchmark results across 14 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆▃●▃▁    #42 of 326     16%      7
-coding              ▁▁▁▃▅▆█▇▆▃●▁    #24 of 482    9.4%      4
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #18 of 410*    2.2%      1
-math                ▁▁▃▅█▆▅█●▂▁▁    #37 of 449     50%     11
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄   #27 of 157*    1.4%      1
+agent tasks         ▁▁▂▆█▄▅▆▃●▃▁    #42 of 327     16%      7
+coding              ▁▁▁▃▅▆█▇▆▃●▁    #24 of 483    9.4%      4
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #18 of 411*    2.2%      1
+math                ▁▁▃▅█▆▅█●▂▁▁    #37 of 450     50%     11
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄   #27 of 158*    1.4%      1
 </pre>
 
-<details><summary>agent tasks · #42 of 326 · 16% of its score</summary>
+<details><summary>agent tasks · #42 of 327 · 16% of its score</summary>
 
 Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.8 Flash](gemini-3-8-flash.md), [Muse Spark 1.3](muse-spark-1-3.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [Grok 4.7](grok-4-7.md), [Qwen3.8 Max (0902)](qwen3-8-max-0902.md) here, though they rank lower overall.
 
@@ -40,7 +40,7 @@ test                                     result  vs the others in its run  diffi
 
 </details>
 
-<details><summary>coding · #24 of 482 · 9.4% of its score</summary>
+<details><summary>coding · #24 of 483 · 9.4% of its score</summary>
 
 Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Fable 5](claude-fable-5.md), [Hy4](hy4.md) here, though they rank higher overall. Trails [Qwen3.8 Max (0902)](qwen3-8-max-0902.md) here, though they rank lower overall.
 
@@ -54,7 +54,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #18 of 410 · 2.2% of its score</summary>
+<details><summary>chat &amp; writing · #18 of 411 · 2.2% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.1 Sol](gpt-6-1-sol.md) here, though they rank higher overall. Trails [Muse Spark 1.2](muse-spark-1-2.md), [Muse Spark 1.1](muse-spark-1-1.md), [Claude Opus 4.6](claude-opus-4-6.md) here, though they rank lower overall.
 
@@ -65,7 +65,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #37 of 449 · 50% of its score</summary>
+<details><summary>math · #37 of 450 · 50% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md), [GLM-5.4](glm-5-4.md) here, though they rank higher overall. Trails [GPT-5.6 Luna](gpt-5-6-luna.md) here, though they rank lower overall.
 
@@ -86,7 +86,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #27 of 157 · 1.4% of its score</summary>
+<details><summary>vision &amp; documents · #27 of 158 · 1.4% of its score</summary>
 
 Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md), [GPT-6 Sol](gpt-6-sol.md) here, though they rank higher overall. Trails [Gemini 3.6 Flash](gemini-3-6-flash.md), [Muse Spark 1.2](muse-spark-1-2.md), [Gemini 3.5 Flash](gemini-3-5-flash.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Meta · released 2022-05 · 6.7B params · opt-175b-license-noncommercial
 
-**score 23.7** ±0.7 · #712 of 751 · from 40 benchmark results across 11 sources
+**score 23.7** ±0.7 · #713 of 752 · from 40 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ●▁▁▃▅▆█▇▆▃▃▁   #480 of 482*    1.8%      1
-math    ▁▁●▅█▆▅█▄▂▁▁   #424 of 449*    5.2%      1
+coding  ●▁▁▃▅▆█▇▆▃▃▁   #481 of 483*    1.8%      1
+math    ▁▁●▅█▆▅█▄▂▁▁   #425 of 450*    5.2%      1
 </pre>
 
-<details><summary>coding · #480 of 482 · 1.8% of its score</summary>
+<details><summary>coding · #481 of 483 · 1.8% of its score</summary>
 
 Trails [GPT-Neo 2.7B](gpt-neo-2-7b.md), [Phi-1 (1.3B)](phi-1.md), [Pythia 6.9B](pythia-6-9b.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test       result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>math · #424 of 449 · 5.2% of its score</summary>
+<details><summary>math · #425 of 450 · 5.2% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md), [Mistral 7B Instruct v0.3](mistral-7b-instruct-v0-3.md), [Llama-3-Instruct-8B-SimPO-v0.2](llama-3-instruct-8b-simpo-v0-2.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 

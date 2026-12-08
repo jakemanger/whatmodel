@@ -6,7 +6,7 @@
 
 Thinking Machines · released 2026-11 · 594B params (17B active) · apache-2.0
 
-**score 72.7** ±1.3 · #56 of 751 · from 5 benchmark results across 1 source
+**score 72.7** ±1.3 · #56 of 752 · from 5 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others            rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆▃●▃▁      #44 of 326*     41%      5
-coding              ▁▁▁▃▅▆█▇▆▃●▁      #29 of 482*     28%      3
-chat &amp; writing      ▁▁▁▄▆▄▆█▇●█▄     #111 of 410*     14%      1
+agent tasks         ▁▁▂▆█▄▅▆▃●▃▁      #44 of 327*     41%      5
+coding              ▁▁▁▃▅▆█▇▆▃●▁      #29 of 483*     28%      3
+chat &amp; writing      ▁▁▁▄▆▄▆█▇●█▄     #111 of 411*     14%      1
 math                               not ranked yet       —      1
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄      #73 of 157*     16%      4
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄      #73 of 158*     16%      4
 web search                         not ranked yet       —      1
 </pre>
 
-<details><summary>agent tasks · #44 of 326 · 41% of its score</summary>
+<details><summary>agent tasks · #44 of 327 · 41% of its score</summary>
 
 Beats [GPT-5.4](gpt-5-4.md), [Muse Spark 1.3](muse-spark-1-3.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [Grok 4.7](grok-4-7.md) here, though they rank lower overall.
 
@@ -39,7 +39,7 @@ test                                    result  vs the others in its run    diff
 
 </details>
 
-<details><summary>coding · #29 of 482 · 28% of its score</summary>
+<details><summary>coding · #29 of 483 · 28% of its score</summary>
 
 Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Fable 5](claude-fable-5.md), [GPT-5.5](gpt-5-5.md) here, though they rank higher overall. Trails [Grok 4.7](grok-4-7.md) here, though they rank lower overall.
 
@@ -52,7 +52,7 @@ test                            result  vs the others in its run    difficulty  
 
 </details>
 
-<details><summary>chat &amp; writing · #111 of 410 · 14% of its score</summary>
+<details><summary>chat &amp; writing · #111 of 411 · 14% of its score</summary>
 
 Trails [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Gemma 4 12B](gemma-4-12b.md), [Claude Haiku 4.5](claude-haiku-4-5.md) here, though they rank lower overall.
 
@@ -72,7 +72,7 @@ test                        result  vs the others in its run  difficulty      co
 
 </details>
 
-<details><summary>vision &amp; documents · #73 of 157 · 16% of its score</summary>
+<details><summary>vision &amp; documents · #73 of 158 · 16% of its score</summary>
 
 Trails [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Qwen3.6 Flash](qwen3-6-flash.md), [Qwen3.5 35B-A3B](qwen3-5-35b-a3b.md) here, though they rank lower overall.
 
@@ -144,6 +144,53 @@ Thinking Machines mod…  <a href="https://thinkingmachines.ai/model-card/inklin
 api (Thinking Machines (Tinker)) · price unknown · [tinker-docs.thinkingmachines.ai](https://tinker-docs.thinkingmachines.ai/tinker/models/models_and_pricing/)
 
 <sub>[context source](https://github.com/anomalyco/models.dev/blob/5056efa2c6c71c876eff9d3f299a4001601417bc/models/thinkingmachines/inkling-2-small.toml): models.dev limit.context = 1\_048\_576 (sources: TML announcement and model card). Model card: 'Inkling 2 Small supports a context window of up to 1M tokens.' The Tinker serverless endpoint serves the 256K variant thinkingmachines/Inkling-2-Small:peft:262144.</sub>
+
+### llama.cpp (recommended)
+
+1. Install llama.cpp. Homebrew and winget installs name the commands llama-cli and llama-server instead. [Other ways to install](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md)
+   
+   ```sh
+   # macOS / Linux
+   curl -LsSf https://llama.app/install.sh | sh
+   # Windows
+   irm https://llama.app/install.ps1 | iex
+   ```
+
+2. Run Inkling 2 Small (594B-A17B) (ud-q4_k_xl, needs 374 GB memory, 354.8 GB download, from [huggingface.co/unsloth](https://huggingface.co/unsloth/Inkling-2-Small-GGUF/tree/42593c63926d23380ea03d643ab2cde742427608))
+   
+   ```sh
+   llama cli -hf unsloth/Inkling-2-Small-GGUF:UD-Q4_K_XL
+   ```
+
+3. Or start a local server and open the address it prints (http://localhost:9931)
+   
+   ```sh
+   llama serve -hf unsloth/Inkling-2-Small-GGUF:UD-Q4_K_XL
+   ```
+
+Other versions: ud-q2_k_xl (217 GB memory, 205.6 GB download) `llama cli -hf unsloth/Inkling-2-Small-GGUF:UD-Q2_K_XL`
+
+### LM Studio
+
+1. Install LM Studio. Open the app once before using the lms command. [Download it (macOS / Windows / Linux)](https://lmstudio.ai/download)
+
+2. Run Inkling 2 Small (594B-A17B) (ud-q4_k_xl, needs 374 GB memory, 354.8 GB download, from [huggingface.co/unsloth](https://huggingface.co/unsloth/Inkling-2-Small-GGUF/tree/42593c63926d23380ea03d643ab2cde742427608))
+   
+   ```sh
+   lms get https://huggingface.co/unsloth/Inkling-2-Small-GGUF@UD-Q4_K_XL -y
+   ```
+
+3. Then run lms ls to see its name, and lms chat followed by that name
+
+Other versions: ud-q2_k_xl (217 GB memory, 205.6 GB download) `lms get https://huggingface.co/unsloth/Inkling-2-Small-GGUF@UD-Q2_K_XL -y`
+
+### Other ways to run it
+
+1. Run it as published (nvfp4, needs 415 GB memory, 393.5 GB download, NVIDIA only, from [recipes.vllm.ai/thinkingmachines](https://recipes.vllm.ai/thinkingmachines/Inkling-2-Small))
+   
+   ```sh
+   vllm serve thinkingmachines/Inkling-2-Small --tensor-parallel-size 4 --max-model-len 131072 --max-num-seqs 256 --enable-batch-sharded-sampling --reasoning-parser inkling --speculative-config '{"method":"dspark","num_speculative_tokens":7,"draft_sample_method":"probabilistic"}'
+   ```
 
 Model repository and documentation: [huggingface.co/thinkingmachines](https://huggingface.co/thinkingmachines/Inkling-2-Small)
 

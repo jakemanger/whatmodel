@@ -27,7 +27,67 @@ IFEval (aggregation unspecified)     95.1%  maker        <a href="https://huggin
 
 ## How to run it
 
-No verified API or local download yet.
+### llama.cpp (recommended)
+
+1. Install llama.cpp. Homebrew and winget installs name the commands llama-cli and llama-server instead. [Other ways to install](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md)
+   
+   ```sh
+   # macOS / Linux
+   curl -LsSf https://llama.app/install.sh | sh
+   # Windows
+   irm https://llama.app/install.ps1 | iex
+   ```
+
+2. Run Recursive Flint (Q4_K_M, needs 26.1 GB memory, 23.4 GB download, from [huggingface.co/ggml-org](https://huggingface.co/ggml-org/Flint-GGUF/tree/b6763353f6f47bb4ae94f9f57d2d36906d2e4543))
+   
+   ```sh
+   llama cli -hf ggml-org/Flint-GGUF:Q4_K_M
+   ```
+
+3. Or start a local server and open the address it prints (http://localhost:9931)
+   
+   ```sh
+   llama serve -hf ggml-org/Flint-GGUF:Q4_K_M
+   ```
+
+Other versions: Q8_0 (46 GB memory, 42.4 GB download) `llama cli -hf ggml-org/Flint-GGUF:Q8_0` · Q4_1 (28.8 GB memory, 26 GB download) `llama cli -hf RecursiveSI/flint-int4-gguf:Q4_1`
+
+### LM Studio
+
+1. Install LM Studio. Open the app once before using the lms command. [Download it (macOS / Windows / Linux)](https://lmstudio.ai/download)
+
+2. Run Recursive Flint (Q4_K_M, needs 26.1 GB memory, 23.4 GB download, from [huggingface.co/ggml-org](https://huggingface.co/ggml-org/Flint-GGUF/tree/b6763353f6f47bb4ae94f9f57d2d36906d2e4543))
+   
+   ```sh
+   lms get https://huggingface.co/ggml-org/Flint-GGUF@Q4_K_M -y
+   ```
+
+3. Then run lms ls to see its name, and lms chat followed by that name
+
+Other versions: Q8_0 (46 GB memory, 42.4 GB download) `lms get https://huggingface.co/ggml-org/Flint-GGUF@Q8_0 -y` · Q4_1 (28.8 GB memory, 26 GB download) `lms get https://huggingface.co/RecursiveSI/flint-int4-gguf@Q4_1 -y`
+
+### Ollama
+
+1. Install Ollama. [Download it (macOS / Windows)](https://ollama.com/download)
+   
+   ```sh
+   # Linux
+   curl -fsSL https://ollama.com/install.sh | sh
+   ```
+
+2. Run Recursive Flint (nvfp4, needs 25.5 GB memory, 22.9 GB download, from [ollama.com](https://ollama.com/library/flint/tags))
+   
+   ```sh
+   ollama run flint:40b-a2b
+   ```
+
+### Other ways to run it
+
+1. Run it as published (BF16, needs 85.1 GB memory, 79.6 GB download, NVIDIA only, from [huggingface.co/RecursiveSI](https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md))
+   
+   ```sh
+   hf download RecursiveSI/flint --local-dir flint && cd flint && docker build -t flint-sglang sglang && docker run -d --name flint --gpus '"device=0"' --ipc=host -p 127.0.0.1:30000:30000 -v "$PWD:/model" -e MODEL=/model flint-sglang bash /model/sglang/serve_b300.sh
+   ```
 
 Model repository and documentation: [huggingface.co/RecursiveSI](https://huggingface.co/RecursiveSI/flint)
 

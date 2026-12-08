@@ -6,7 +6,7 @@
 
 Google · released 2026-09 · closed weights
 
-**score 74.2** ±0.5 · #38 of 751 · from 36 benchmark results across 11 sources
+**score 74.2** ±0.5 · #38 of 752 · from 36 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆▃●▃▁    #43 of 326     17%      9
-coding              ▁▁▁▃▅▆█▇▆▃●▁    #45 of 482     10%      5
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #11 of 410*    2.1%      1
-math                ▁▁▃▅█▆▅█●▂▁▁    #52 of 449     47%     11
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●     #7 of 157    4.8%      3
+agent tasks         ▁▁▂▆█▄▅▆▃●▃▁    #43 of 327     17%      9
+coding              ▁▁▁▃▅▆█▇▆▃●▁    #45 of 483     10%      5
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #11 of 411*    2.1%      1
+math                ▁▁▃▅█▆▅█●▂▁▁    #52 of 450     47%     11
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●     #7 of 158    4.8%      3
 </pre>
 
-<details><summary>agent tasks · #43 of 326 · 17% of its score</summary>
+<details><summary>agent tasks · #43 of 327 · 17% of its score</summary>
 
 Beats [GPT-5.4](gpt-5-4.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [Grok 4.7](grok-4-7.md), [Qwen3.8 Max (0902)](qwen3-8-max-0902.md) here, though they rank lower overall.
 
@@ -42,7 +42,7 @@ test                                    result  vs the others in its run  diffic
 
 </details>
 
-<details><summary>coding · #45 of 482 · 10% of its score</summary>
+<details><summary>coding · #45 of 483 · 10% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen3.8-Flash-Next](qwen3-8-flash-next.md) here, though they rank lower overall.
 
@@ -57,7 +57,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #11 of 410 · 2.1% of its score</summary>
+<details><summary>chat &amp; writing · #11 of 411 · 2.1% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.1 Sol](gpt-6-1-sol.md) here, though they rank higher overall. Trails [Claude Opus 4.6](claude-opus-4-6.md), [Claude Opus 4.7](claude-opus-4-7.md) here, though they rank lower overall.
 
@@ -68,7 +68,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #52 of 449 · 47% of its score</summary>
+<details><summary>math · #52 of 450 · 47% of its score</summary>
 
 Trails [Mistral Large 4 (October 29 weights)](mistral-large-4-2610.md), [GPT-5.2](gpt-5-2.md), [Qwen3.7 Max](qwen3-7-max.md) here, though they rank lower overall.
 
@@ -89,7 +89,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #7 of 157 · 4.8% of its score</summary>
+<details><summary>vision &amp; documents · #7 of 158 · 4.8% of its score</summary>
 
 Beats [GPT-6 Astra](gpt-6-astra.md), [Claude Opus 5.5](claude-opus-5-5.md), [GPT-6.1 Sol](gpt-6-1-sol.md) here, though they rank higher overall. Trails [Claude Opus 4.7](claude-opus-4-7.md) here, though they rank lower overall.
 

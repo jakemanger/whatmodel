@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-07 · 235B params (22B active) · apache-2.0
 
-**score 63.6** ±0.5 · #169 of 751 · from 81 benchmark results across 9 sources
+**score 63.6** ±0.5 · #170 of 752 · from 81 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆█●▅▆▃▃▃▁   #182 of 326     25%     10
-coding          ▁▁▁▃▅▆█●▆▃▃▁   #180 of 482     18%      7
-chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄    #99 of 410    7.7%      3
-math            ▁▁▃▅█▆▅●▄▂▁▁    #91 of 449     11%      5
+agent tasks     ▁▁▂▆█●▅▆▃▃▃▁   #183 of 327     25%     10
+coding          ▁▁▁▃▅▆█●▆▃▃▁   #181 of 483     18%      7
+chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄    #99 of 411    7.7%      3
+math            ▁▁▃▅█▆▅●▄▂▁▁    #92 of 450     11%      5
 </pre>
 
-<details><summary>agent tasks · #182 of 326 · 25% of its score</summary>
+<details><summary>agent tasks · #183 of 327 · 25% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -42,7 +42,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>coding · #180 of 482 · 18% of its score</summary>
+<details><summary>coding · #181 of 483 · 18% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
@@ -59,9 +59,9 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #99 of 410 · 7.7% of its score</summary>
+<details><summary>chat &amp; writing · #99 of 411 · 7.7% of its score</summary>
 
-Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling Small (266B-A12B)](inkling-small.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md) here, though they rank lower overall.
+Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md) here, though they rank lower overall.
 
 <pre>
 test                              result  vs the others in its run    difficulty        counts  why
@@ -72,7 +72,7 @@ test                              result  vs the others in its run    difficulty
 
 </details>
 
-<details><summary>math · #91 of 449 · 11% of its score</summary>
+<details><summary>math · #92 of 450 · 11% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.7 Plus](qwen3-7-plus.md), [Claude Opus 4.5](claude-opus-4-5.md) here, though they rank higher overall. Trails [Granite 4.2 30B](granite-4-2-30b.md) here, though they rank lower overall.
 

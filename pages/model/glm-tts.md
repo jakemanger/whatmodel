@@ -6,7 +6,7 @@
 
 Z.ai · released 2025-12 · 1.55B params · mit
 
-**score 63.0** ±1.7 · #27 of 119 · from 9 benchmark results across 1 source
+**score 63.0** ±1.7 · #27 of 121 · from 9 benchmark results across 1 source
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

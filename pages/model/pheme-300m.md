@@ -6,7 +6,7 @@
 
 PolyAI · released 2024-01 · 0.3B params · cc-by-4.0
 
-**score 37.2** ±3.4 · #96 of 119 · from 4 benchmark results across 3 sources
+**score 37.2** ±3.4 · #97 of 121 · from 4 benchmark results across 3 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

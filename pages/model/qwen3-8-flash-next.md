@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-08 · 180B params (6B active) · qwen-community-1.0
 
-**score 72.3** ±0.9 · #62 of 751 · from 14 benchmark results across 5 sources
+**score 72.3** ±0.9 · #62 of 752 · from 14 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆●▃▃▁    #62 of 326     34%      4
-coding              ▁▁▁▃▅▆█▇▆▃●▁    #33 of 482     37%      6
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●   #14 of 157*     10%      2
+agent tasks         ▁▁▂▆█▄▅▆●▃▃▁    #62 of 327     34%      4
+coding              ▁▁▁▃▅▆█▇▆▃●▁    #33 of 483     37%      6
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●   #14 of 158*     10%      2
 </pre>
 
-<details><summary>agent tasks · #62 of 326 · 34% of its score</summary>
+<details><summary>agent tasks · #62 of 327 · 34% of its score</summary>
 
 Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md) here, though they rank higher overall. Trails [Claude Sonnet 4.6](claude-sonnet-4-6.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test                                     result  vs the others in its run  diffi
 
 </details>
 
-<details><summary>coding · #33 of 482 · 37% of its score</summary>
+<details><summary>coding · #33 of 483 · 37% of its score</summary>
 
 Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [GPT-5.5](gpt-5-5.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md) here, though they rank higher overall.
 
@@ -51,7 +51,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #14 of 157 · 10% of its score</summary>
+<details><summary>vision &amp; documents · #14 of 158 · 10% of its score</summary>
 
 Beats [GPT-6 Astra](gpt-6-astra.md), [GPT-6.1 Sol](gpt-6-1-sol.md), [GPT-6.1 Terra](gpt-6-1-terra.md) here, though they rank higher overall. Trails [Muse Spark 1.2](muse-spark-1-2.md) here, though they rank lower overall.
 

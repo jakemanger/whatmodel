@@ -6,7 +6,7 @@
 
 dots.tts · released 2026-06 · 2B params · apache-2.0
 
-**score 68.4** ±2.5 · #5 of 119 · from 7 benchmark results across 1 source · † no independently run results verified
+**score 68.4** ±2.5 · #5 of 121 · from 7 benchmark results across 1 source · † no independently run results verified
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

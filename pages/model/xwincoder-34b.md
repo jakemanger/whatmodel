@@ -6,7 +6,7 @@
 
 Xwin-LM · released 2023-11 · llama2
 
-**score 49.3** ±0.9 · #395 of 751 · from 3 benchmark results across 1 source
+**score 49.3** ±0.9 · #396 of 752 · from 3 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃▅▆●▇▆▃▃▁   #299 of 482    100%      3
+coding  ▁▁▁▃▅▆●▇▆▃▃▁   #300 of 483    100%      3
 </pre>
 
-<details><summary>coding · #299 of 482 · 100% of its score</summary>
+<details><summary>coding · #300 of 483 · 100% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [Yi 1.5 9B Chat](yi-1-5-9b-chat.md), [Mistral NeMo Instruct (2407)](mistral-nemo-instruct-2407.md) here, though they rank lower overall.
 

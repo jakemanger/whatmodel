@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-08 · 27.3B params · apache-2.0
 
-**score 70.9** ±0.7 · #77 of 751 · from 33 benchmark results across 9 sources
+**score 70.9** ±0.7 · #77 of 752 · from 33 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆●▃▃▁    #64 of 326     30%      8
-coding              ▁▁▁▃▅▆█▇▆▃●▁    #47 of 482     26%      6
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #79 of 410*    4.3%      1
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #42 of 157     15%      6
+agent tasks         ▁▁▂▆█▄▅▆●▃▃▁    #64 of 327     30%      8
+coding              ▁▁▁▃▅▆█▇▆▃●▁    #47 of 483     26%      6
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #79 of 411*    4.3%      1
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #42 of 158     15%      6
 </pre>
 
-<details><summary>agent tasks · #64 of 326 · 30% of its score</summary>
+<details><summary>agent tasks · #64 of 327 · 30% of its score</summary>
 
 Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Claude Opus 4.6](claude-opus-4-6.md), [Muse Spark 1.1](muse-spark-1-1.md) here, though they rank higher overall. Trails [Claude Sonnet 4.6](claude-sonnet-4-6.md) here, though they rank lower overall.
 
@@ -40,7 +40,7 @@ test                                     result  vs the others in its run  diffi
 
 </details>
 
-<details><summary>coding · #47 of 482 · 26% of its score</summary>
+<details><summary>coding · #47 of 483 · 26% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall.
 
@@ -56,7 +56,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #79 of 410 · 4.3% of its score</summary>
+<details><summary>chat &amp; writing · #79 of 411 · 4.3% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank higher overall. Trails [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Nemotron Cascade 2 30B-A3B](nemotron-cascade-2-30b-a3b.md), [Gemma 4 31B](gemma-4-31b.md) here, though they rank lower overall.
 
@@ -67,7 +67,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>vision &amp; documents · #42 of 157 · 15% of its score</summary>
+<details><summary>vision &amp; documents · #42 of 158 · 15% of its score</summary>
 
 Beats [GPT-6 Sol](gpt-6-sol.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank higher overall. Trails [Qwen3.6 Flash](qwen3-6-flash.md), [Qwen3.6 Plus](qwen3-6-plus.md), [Qwen3.7 Plus](qwen3-7-plus.md) here, though they rank lower overall.
 

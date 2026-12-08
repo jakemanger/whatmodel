@@ -6,7 +6,7 @@
 
 Inworld · released 2026-05 · proprietary
 
-**score 60.8** ±1.8 · #40 of 119 · from 8 benchmark results across 5 sources
+**score 60.8** ±1.8 · #40 of 121 · from 8 benchmark results across 5 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

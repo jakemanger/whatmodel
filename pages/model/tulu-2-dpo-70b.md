@@ -6,7 +6,7 @@
 
 Ai2 · released 2023-11 · 69B params · ai2-impact-low-risk
 
-**score 43.8** ±0.9 · #513 of 751 · from 12 benchmark results across 7 sources
+**score 43.8** ±0.9 · #514 of 752 · from 12 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●▆█▇▆▃▃▁   #396 of 482*    4.9%      1
-chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄    #333 of 410     58%      5
-math            ▁▁▃▅█●▅█▄▂▁▁   #219 of 449*    6.5%      1
+coding          ▁▁▁▃●▆█▇▆▃▃▁   #397 of 483*    4.9%      1
+chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄    #334 of 411     58%      5
+math            ▁▁▃▅█●▅█▄▂▁▁   #220 of 450*    6.5%      1
 </pre>
 
-<details><summary>coding · #396 of 482 · 4.9% of its score</summary>
+<details><summary>coding · #397 of 483 · 4.9% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Granite 3B Code Instruct (2K)](granite-3b-code-instruct-2k.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test                               result  vs the others in its run  difficulty 
 
 </details>
 
-<details><summary>chat &amp; writing · #333 of 410 · 58% of its score</summary>
+<details><summary>chat &amp; writing · #334 of 411 · 58% of its score</summary>
 
 Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 
@@ -47,7 +47,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #219 of 449 · 6.5% of its score</summary>
+<details><summary>math · #220 of 450 · 6.5% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall. Trails [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md) here, though they rank lower overall.
 

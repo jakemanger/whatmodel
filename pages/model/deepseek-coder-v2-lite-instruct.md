@@ -6,7 +6,7 @@
 
 DeepSeek · released 2024-06 · 15.71B params (2.4B active) · deepseek
 
-**score 45.9** ±1.1 · #468 of 751 · from 10 benchmark results across 7 sources
+**score 45.9** ±1.1 · #469 of 752 · from 10 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ●▁▂▆█▄▅▆▃▃▃▁   #323 of 326*    2.9%      1
-coding       ▁▁▁▃▅●█▇▆▃▃▁    #332 of 482     34%      6
+agent tasks  ●▁▂▆█▄▅▆▃▃▃▁   #324 of 327*    2.9%      1
+coding       ▁▁▁▃▅●█▇▆▃▃▁    #333 of 483     34%      6
 </pre>
 
-<details><summary>agent tasks · #323 of 326 · 2.9% of its score</summary>
+<details><summary>agent tasks · #324 of 327 · 2.9% of its score</summary>
 
 Beats [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank higher overall. Trails [Granite 4.0 350M](granite-4-0-350m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen2.5 0.5B Instruct](qwen2-5-0-5b.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test     result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #332 of 482 · 34% of its score</summary>
+<details><summary>coding · #333 of 483 · 34% of its score</summary>
 
 Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3-VL 30B-A3B Instruct](qwen3-vl-30b-a3b-instruct.md), [Qwen3 4B Instruct 2507](qwen3-4b-instruct-2507.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Phi-4-mini 3.8B](phi-4-mini.md) here, though they rank lower overall.
 

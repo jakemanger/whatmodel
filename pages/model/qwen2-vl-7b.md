@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-08 · 8.29B params · apache-2.0
 
-**score 46.1** ±0.9 · #465 of 751 · from 27 benchmark results across 6 sources
+**score 46.1** ±0.9 · #466 of 752 · from 27 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-coding              ▁▁▁▃▅●█▇▆▃▃▁   #339 of 482*    2.3%      1
-math                ▁▁▃●█▆▅█▄▂▁▁    #372 of 449     19%      3
-vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #137 of 157     79%     17
+coding              ▁▁▁▃▅●█▇▆▃▃▁   #340 of 483*    2.3%      1
+math                ▁▁▃●█▆▅█▄▂▁▁    #373 of 450     19%      3
+vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #138 of 158     79%     17
 </pre>
 
-<details><summary>coding · #339 of 482 · 2.3% of its score</summary>
+<details><summary>coding · #340 of 483 · 2.3% of its score</summary>
 
 Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507](qwen3-4b-instruct-2507.md), [Qwen3-VL 8B Instruct](qwen3-vl-8b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Llama 3.2 11B Vision Instruct](llama-3-2-11b-vision.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test       result  vs the others in its run    difficulty      counts  why
 
 </details>
 
-<details><summary>math · #372 of 449 · 19% of its score</summary>
+<details><summary>math · #373 of 450 · 19% of its score</summary>
 
 Beats [Athene-70B](athene-70b.md), [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 
@@ -45,7 +45,7 @@ test                          result  vs the others in its run  difficulty      
 
 </details>
 
-<details><summary>vision &amp; documents · #137 of 157 · 79% of its score</summary>
+<details><summary>vision &amp; documents · #138 of 158 · 79% of its score</summary>
 
 Beats [Nova Pro](nova-pro.md), [Nova Lite](nova-lite.md), [Gemma 4 E2B](gemma-4-e2b.md) here, though they rank higher overall.
 

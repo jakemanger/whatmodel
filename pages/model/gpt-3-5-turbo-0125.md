@@ -6,7 +6,7 @@
 
 OpenAI · released 2024-01 · proprietary
 
-**score 47.4** ±0.5 · #431 of 751 · from 35 benchmark results across 17 sources
+**score 47.4** ±0.5 · #432 of 752 · from 35 benchmark results across 17 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▆▃▃▃▁   #268 of 326*    0.6%      1
-coding          ▁▁▁▃▅▆●▇▆▃▃▁    #290 of 482     21%      3
-chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄    #306 of 410     12%      5
-math            ▁▁▃●█▆▅█▄▂▁▁    #393 of 449     13%      7
+agent tasks     ▁▁▂●█▄▅▆▃▃▃▁   #269 of 327*    0.6%      1
+coding          ▁▁▁▃▅▆●▇▆▃▃▁    #291 of 483     21%      3
+chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄    #307 of 411     12%      5
+math            ▁▁▃●█▆▅█▄▂▁▁    #394 of 450     13%      7
 </pre>
 
-<details><summary>agent tasks · #268 of 326 · 0.6% of its score</summary>
+<details><summary>agent tasks · #269 of 327 · 0.6% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Sky-T1 32B Preview](sky-t1-32b-preview.md), [Magistral Small 1.0 (2506)](magistral-small-2506.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3 1.7B](qwen3-1-7b.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test     result  vs the others in its run   difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #290 of 482 · 21% of its score</summary>
+<details><summary>coding · #291 of 483 · 21% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [Mistral NeMo Instruct (2407)](mistral-nemo-instruct-2407.md), [Phi-3 Medium 128K Instruct](phi-3-medium-128k-instruct.md) here, though they rank lower overall.
 
@@ -46,7 +46,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #306 of 410 · 12% of its score</summary>
+<details><summary>chat &amp; writing · #307 of 411 · 12% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank higher overall. Trails [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [LFM2 700M](lfm2-700m.md), [Flan-T5 XXL](flan-t5-xxl.md) here, though they rank lower overall.
 
@@ -61,7 +61,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #393 of 449 · 13% of its score</summary>
+<details><summary>math · #394 of 450 · 13% of its score</summary>
 
 Trails [GPT-Neo 1.3B](gpt-neo-1-3b.md), [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Cohere · released 2026-08 · 2.4B params · apache-2.0
 
-**score 41.3** ±1.7 · #559 of 751 · from 13 benchmark results across 1 source · † no independently run results verified
+**score 41.3** ±1.7 · #560 of 752 · from 13 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-chat &amp; writing      ▁▁▁▄▆▄●█▇▇█▄   #268 of 410*    6.6%      1
-vision &amp; documents  ▁▁●▃▁▃▄▂▅▇█▄    #146 of 157     55%      9
+chat &amp; writing      ▁▁▁▄▆▄●█▇▇█▄   #269 of 411*    6.6%      1
+vision &amp; documents  ▁▁●▃▁▃▄▂▅▇█▄    #147 of 158     55%      9
 </pre>
 
-<details><summary>chat &amp; writing · #268 of 410 · 6.6% of its score</summary>
+<details><summary>chat &amp; writing · #269 of 411 · 6.6% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Instruct](qwen2-5-coder-32b.md), [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>vision &amp; documents · #146 of 157 · 55% of its score</summary>
+<details><summary>vision &amp; documents · #147 of 158 · 55% of its score</summary>
 
 Beats [LLaVA-OneVision Qwen2 72B (ov-sft)](llava-onevision-qwen2-72b-ov.md), [Gemma 3 4B](gemma-3-4b.md), [CogVLM2 Llama3 Chat 19B](cogvlm2-llama3-chat-19b.md) here, though they rank higher overall. Trails [Qwen3.5 0.8B](qwen3-5-0-8b.md) here, though they rank lower overall.
 

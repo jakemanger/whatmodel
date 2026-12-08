@@ -6,7 +6,7 @@
 
 DeepReinforce · released 2026-08 · 35.95B params (3B active) · mit
 
-**score 68.2** ±1.4 · #104 of 751 · from 12 benchmark results across 1 source · † no independently run results verified
+**score 68.2** ±1.4 · #105 of 752 · from 12 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others        rank  counts  tests
-agent tasks  ▁▁▂▆█▄▅●▃▃▃▁   #88 of 326     68%      9
-coding       ▁▁▁▃▅▆█▇▆●▃▁   #78 of 482     33%      3
+agent tasks  ▁▁▂▆█▄▅●▃▃▃▁   #89 of 327     68%      9
+coding       ▁▁▁▃▅▆█▇▆●▃▁   #79 of 483     33%      3
 web search   █··········●      #1 of 2     16%      3
 </pre>
 
-<details><summary>agent tasks · #88 of 326 · 68% of its score</summary>
+<details><summary>agent tasks · #89 of 327 · 68% of its score</summary>
 
 Beats [GPT-5 Pro](gpt-5-pro.md), [GPT-5](gpt-5.md), [Gemini 3 Flash (Preview)](gemini-3-flash-preview.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Beam 1.0 501B A23B](beam-1-0-501b-a23b.md), [MiniMax-M3](minimax-m3.md) here, though they rank lower overall.
 
@@ -40,7 +40,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>coding · #78 of 482 · 33% of its score</summary>
+<details><summary>coding · #79 of 483 · 33% of its score</summary>
 
 Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [MiniMax-M3](minimax-m3.md) here, though they rank lower overall.
 

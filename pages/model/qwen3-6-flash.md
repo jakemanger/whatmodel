@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-04 · closed weights
 
-**score 64.1** ±1.1 · #163 of 751 · from 7 benchmark results across 2 sources
+**score 64.1** ±1.1 · #164 of 752 · from 7 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-math                ▁▁▃▅█▆●█▄▂▁▁   #160 of 449*     60%      2
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #35 of 157*    1.1%      1
+math                ▁▁▃▅█▆●█▄▂▁▁   #161 of 450*     60%      2
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #35 of 158*    1.1%      1
 </pre>
 
-<details><summary>math · #160 of 449 · 60% of its score</summary>
+<details><summary>math · #161 of 450 · 60% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3 32B Think](olmo-3-32b-think.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test                       result  vs the others in its run    difficulty       
 
 </details>
 
-<details><summary>vision &amp; documents · #35 of 157 · 1.1% of its score</summary>
+<details><summary>vision &amp; documents · #35 of 158 · 1.1% of its score</summary>
 
 Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md), [GPT-6 Sol](gpt-6-sol.md) here, though they rank higher overall.
 

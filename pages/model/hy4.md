@@ -6,7 +6,7 @@
 
 Tencent · released 2026-11 · proprietary
 
-**score 77.2** ±1.2 · #22 of 751 · from 4 benchmark results across 2 sources
+**score 77.2** ±1.2 · #22 of 752 · from 4 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆█▄▅▆▃▃●▁    #23 of 326     73%      3
-coding       ▁▁▁▃▅▆█▇▆▃●▁   #25 of 482*     26%      1
+agent tasks  ▁▁▂▆█▄▅▆▃▃●▁    #23 of 327     73%      3
+coding       ▁▁▁▃▅▆█▇▆▃●▁   #25 of 483*     26%      1
 </pre>
 
-<details><summary>agent tasks · #23 of 326 · 73% of its score</summary>
+<details><summary>agent tasks · #23 of 327 · 73% of its score</summary>
 
 Beats [GPT-5.5 Pro](gpt-5-5-pro.md), [GPT-5.6 Sol](gpt-5-6-sol.md), [GPT-5.4 Pro](gpt-5-4-pro.md) here, though they rank higher overall. Trails [GLM-5.4](glm-5-4.md), [Qwen4-Max](qwen4-max.md), [Kimi K3.1 Pro](kimi-k3-1-pro.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test                                    result  vs the others in its run  diffic
 
 </details>
 
-<details><summary>coding · #25 of 482 · 26% of its score</summary>
+<details><summary>coding · #25 of 483 · 26% of its score</summary>
 
 Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Fable 5](claude-fable-5.md) here, though they rank higher overall. Trails [Qwen3.8 Max (0902)](qwen3-8-max-0902.md), [Kimi K3](kimi-k3.md), [GLM-5.4](glm-5-4.md) here, though they rank lower overall.
 

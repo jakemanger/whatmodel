@@ -6,7 +6,7 @@
 
 DeepSeek · released 2026-07 · 284B params (13B active) · mit
 
-**score 71.4** ±0.6 · #71 of 751 · from 41 benchmark results across 8 sources
+**score 71.4** ±0.6 · #71 of 752 · from 41 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆█▄▅▆●▃▃▁    #65 of 326     13%      9
-coding          ▁▁▁▃▅▆█▇▆▃●▁    #49 of 482     12%      4
-chat &amp; writing  ▁▁▁▄▆▄▆█▇▇●▄   #78 of 410*    2.7%      1
-math            ▁▁▃▅█▆▅█●▂▁▁    #57 of 449     36%      4
+agent tasks     ▁▁▂▆█▄▅▆●▃▃▁    #65 of 327     13%      9
+coding          ▁▁▁▃▅▆█▇▆▃●▁    #49 of 483     12%      4
+chat &amp; writing  ▁▁▁▄▆▄▆█▇▇●▄   #78 of 411*    2.7%      1
+math            ▁▁▃▅█▆▅█●▂▁▁    #57 of 450     36%      4
 web search      ●█·········█      #3 of 3*    1.2%      1
 </pre>
 
-<details><summary>agent tasks · #65 of 326 · 13% of its score</summary>
+<details><summary>agent tasks · #65 of 327 · 13% of its score</summary>
 
 Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Claude Opus 4.6](claude-opus-4-6.md), [Muse Spark 1.1](muse-spark-1-1.md) here, though they rank higher overall. Trails [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md) here, though they rank lower overall.
 
@@ -42,7 +42,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #49 of 482 · 12% of its score</summary>
+<details><summary>coding · #49 of 483 · 12% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
@@ -56,7 +56,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #78 of 410 · 2.7% of its score</summary>
+<details><summary>chat &amp; writing · #78 of 411 · 2.7% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank higher overall. Trails [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Nemotron Cascade 2 30B-A3B](nemotron-cascade-2-30b-a3b.md), [Gemma 4 31B](gemma-4-31b.md) here, though they rank lower overall.
 
@@ -67,7 +67,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #57 of 449 · 36% of its score</summary>
+<details><summary>math · #57 of 450 · 36% of its score</summary>
 
 Beats [Grok 4.7](grok-4-7.md), [Gemini 3.5 Flash](gemini-3-5-flash.md) here, though they rank higher overall. Trails [Mistral Large 4 (October 29 weights)](mistral-large-4-2610.md) here, though they rank lower overall.
 

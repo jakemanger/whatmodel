@@ -6,7 +6,7 @@
 
 Anthropic · released 2026-09 · closed weights
 
-**score 82.6** ±0.6 · #6 of 751 · from 36 benchmark results across 9 sources
+**score 82.6** ±0.6 · #6 of 752 · from 36 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆▃▃▃●     #4 of 326     33%     10
-coding              ▁▁▁▃▅▆█▇▆▃▃●     #2 of 482     16%      5
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●    #5 of 410*    2.8%      1
-math                ▁▁▃▅█▆▅█▄▂●▁     #7 of 449     17%      6
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●   #10 of 157*    2.0%      1
+agent tasks         ▁▁▂▆█▄▅▆▃▃▃●     #4 of 327     33%     10
+coding              ▁▁▁▃▅▆█▇▆▃▃●     #2 of 483     16%      5
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●    #5 of 411*    2.8%      1
+math                ▁▁▃▅█▆▅█▄▂●▁     #7 of 450     17%      6
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●   #10 of 158*    2.0%      1
 web search          ▁▁▁▅▄█●▃▁▁▁▁    #18 of 87*    3.3%      2
 </pre>
 
-<details><summary>agent tasks · #4 of 326 · 33% of its score</summary>
+<details><summary>agent tasks · #4 of 327 · 33% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md) here, though they rank higher overall.
 
@@ -44,7 +44,7 @@ test                                    result  vs the others in its run  diffic
 
 </details>
 
-<details><summary>coding · #2 of 482 · 16% of its score</summary>
+<details><summary>coding · #2 of 483 · 16% of its score</summary>
 
 Beats [Gemini 4 Neon](gemini-4-neon.md), [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md) here, though they rank higher overall.
 
@@ -59,7 +59,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #5 of 410 · 2.8% of its score</summary>
+<details><summary>chat &amp; writing · #5 of 411 · 2.8% of its score</summary>
 
 Beats [Claude Fable 5.2](claude-fable-5-2.md), [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md) here, though they rank higher overall. Trails [Muse Wonder](muse-wonder.md), [Gemini 4 Argon](gemini-4-argon.md) here, though they rank lower overall.
 
@@ -70,7 +70,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #7 of 449 · 17% of its score</summary>
+<details><summary>math · #7 of 450 · 17% of its score</summary>
 
 Beats [Gemini 4 Carbon](gemini-4-carbon.md) here, though they rank higher overall. Trails [GPT-6.2 Sol](gpt-6-2-sol.md), [GPT-6.1 Sol](gpt-6-1-sol.md) here, though they rank lower overall.
 
@@ -86,7 +86,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #10 of 157 · 2.0% of its score</summary>
+<details><summary>vision &amp; documents · #10 of 158 · 2.0% of its score</summary>
 
 Beats [GPT-6 Astra](gpt-6-astra.md) here, though they rank higher overall. Trails [Claude Opus 4.7](claude-opus-4-7.md), [Gemini 3.7 Flash](gemini-3-7-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md) here, though they rank lower overall.
 

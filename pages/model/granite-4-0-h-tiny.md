@@ -6,7 +6,7 @@
 
 IBM · released 2025-09 · 6.94B params (1B active) · apache-2.0
 
-**score 48.2** ±0.9 · #417 of 751 · from 24 benchmark results across 3 sources
+**score 48.2** ±0.9 · #418 of 752 · from 24 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,8 +18,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 agent tasks     ▄·●········█       #3 of 4*    1.4%      1
 coding          █···●······▄        #2 of 4     32%      7
-chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #248 of 410*    4.7%      2
-math            ▁▁▃▅●▆▅█▄▂▁▁    #264 of 449     25%      5
+chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #249 of 411*    4.7%      2
+math            ▁▁▃▅●▆▅█▄▂▁▁    #265 of 450     25%      5
 </pre>
 
 <details><summary>agent tasks · #3 of 4 · 1.4% of its score</summary>
@@ -48,7 +48,7 @@ test                  result  vs the others in its run    difficulty           c
 
 </details>
 
-<details><summary>chat &amp; writing · #248 of 410 · 4.7% of its score</summary>
+<details><summary>chat &amp; writing · #249 of 411 · 4.7% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Instruct](qwen2-5-coder-32b.md), [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Gemma 3 4B](gemma-3-4b.md) here, though they rank lower overall.
 
@@ -60,7 +60,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #264 of 449 · 25% of its score</summary>
+<details><summary>math · #265 of 450 · 25% of its score</summary>
 
 Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md), [Command A (03-2025)](command-a.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 

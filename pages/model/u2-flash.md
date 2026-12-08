@@ -6,7 +6,7 @@
 
 Unisound · released 2026-09 · proprietary
 
-**score 74.6** ±2.4 · #38 of 984 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 74.6** ±2.4 · #38 of 985 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others            rank  counts  tests
 agent tasks                 not ranked yet       —      3
-coding       ▁▁▁▃▅▆█▇▆▃●▁      #43 of 496*     98%      3
+coding       ▁▁▁▃▅▆█▇▆▄●▁      #43 of 497*     98%      3
 math                        not ranked yet       —      2
 </pre>
 
@@ -32,7 +32,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #43 of 496 · 98% of its score</summary>
+<details><summary>coding · #43 of 497 · 98% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Grok 4.7](grok-4-7.md) here, though they rank lower overall.
 

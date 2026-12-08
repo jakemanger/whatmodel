@@ -6,7 +6,7 @@
 
 Anthropic · released 2025-09 · closed weights
 
-**score 66.7** ±0.5 · #124 of 751 · from 51 benchmark results across 25 sources
+**score 66.7** ±0.5 · #125 of 752 · from 51 benchmark results across 25 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅●▃▃▃▁   #107 of 326     22%     14
-coding              ▁▁▁▃▅▆█▇●▃▃▁   #114 of 482     22%      5
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #59 of 410*    2.4%      1
-math                ▁▁▃▅█▆▅●▄▂▁▁   #127 of 449     23%      6
-vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄    #81 of 157    4.0%      6
+agent tasks         ▁▁▂▆█▄▅●▃▃▃▁   #108 of 327     22%     14
+coding              ▁▁▁▃▅▆█▇●▃▃▁   #115 of 483     22%      5
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #59 of 411*    2.4%      1
+math                ▁▁▃▅█▆▅●▄▂▁▁   #128 of 450     23%      6
+vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄    #81 of 158    4.0%      6
 web search          ▁▁▁▅●█▃▃▁▁▁▁    #53 of 87*    0.9%      1
 </pre>
 
-<details><summary>agent tasks · #107 of 326 · 22% of its score</summary>
+<details><summary>agent tasks · #108 of 327 · 22% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [o3-pro](o3-pro.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Hy3 preview (295B-A21B)](hy3-preview.md), [MiniMax-M2.7](minimax-m2-7.md) here, though they rank lower overall.
 
@@ -48,7 +48,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #114 of 482 · 22% of its score</summary>
+<details><summary>coding · #115 of 483 · 22% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [Grok 4.3](grok-4-3.md), [o3](o3.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [o4-mini](o4-mini.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md) here, though they rank lower overall.
 
@@ -63,7 +63,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #59 of 410 · 2.4% of its score</summary>
+<details><summary>chat &amp; writing · #59 of 411 · 2.4% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-6 Luna](gpt-6-luna.md), [GPT-5.6 Luna](gpt-5-6-luna.md) here, though they rank higher overall. Trails [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md) here, though they rank lower overall.
 
@@ -74,7 +74,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #127 of 449 · 23% of its score</summary>
+<details><summary>math · #128 of 450 · 23% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md), [gpt-oss-120b](gpt-oss-120b.md) here, though they rank lower overall.
 
@@ -90,9 +90,9 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #81 of 157 · 4.0% of its score</summary>
+<details><summary>vision &amp; documents · #81 of 158 · 4.0% of its score</summary>
 
-Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5.4 nano](gpt-5-4-nano.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Qwen3.5 9B](qwen3-5-9b.md), [Claude Haiku 4.5](claude-haiku-4-5.md) here, though they rank lower overall.
+Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GPT-5.4 nano](gpt-5-4-nano.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Qwen3.5 9B](qwen3-5-9b.md), [Claude Haiku 4.5](claude-haiku-4-5.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why

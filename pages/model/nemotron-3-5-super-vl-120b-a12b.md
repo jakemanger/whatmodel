@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-10 · 120B params (12B active) · open-mdw-1.1
 
-**score 65.9** ±1.0 · #134 of 751 · from 12 benchmark results across 3 sources
+**score 65.9** ±1.0 · #135 of 752 · from 12 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅●▃▃▃▁    #121 of 326     54%      9
-coding              ▁▁▁▃▅▆█▇●▃▃▁    #107 of 482     30%      6
-chat &amp; writing      ▁▁▁▄▆▄▆█▇●█▄   #105 of 410*    9.3%      1
-vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄    #80 of 157*    6.6%      1
+agent tasks         ▁▁▂▆█▄▅●▃▃▃▁    #122 of 327     54%      9
+coding              ▁▁▁▃▅▆█▇●▃▃▁    #108 of 483     30%      6
+chat &amp; writing      ▁▁▁▄▆▄▆█▇●█▄   #105 of 411*    9.3%      1
+vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄    #80 of 158*    6.6%      1
 web search          █··········●       #1 of 2*    2.9%      1
 </pre>
 
-<details><summary>agent tasks · #121 of 326 · 54% of its score</summary>
+<details><summary>agent tasks · #122 of 327 · 54% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md) here, though they rank lower overall.
 
@@ -42,7 +42,7 @@ test                                     result  vs the others in its run   diff
 
 </details>
 
-<details><summary>coding · #107 of 482 · 30% of its score</summary>
+<details><summary>coding · #108 of 483 · 30% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [GPT-5.4 mini](gpt-5-4-mini.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [o4-mini](o4-mini.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md) here, though they rank lower overall.
 
@@ -58,9 +58,9 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #105 of 410 · 9.3% of its score</summary>
+<details><summary>chat &amp; writing · #105 of 411 · 9.3% of its score</summary>
 
-Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling Small (266B-A12B)](inkling-small.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Kimi K2 Instruct (0905)](kimi-k2-0905.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md) here, though they rank lower overall.
+Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Kimi K2 Instruct (0905)](kimi-k2-0905.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
@@ -69,9 +69,9 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>vision &amp; documents · #80 of 157 · 6.6% of its score</summary>
+<details><summary>vision &amp; documents · #80 of 158 · 6.6% of its score</summary>
 
-Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5.4 nano](gpt-5-4-nano.md), [Claude Sonnet 4.5](claude-sonnet-4-5.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Qwen3.5 9B](qwen3-5-9b.md), [Claude Haiku 4.5](claude-haiku-4-5.md) here, though they rank lower overall.
+Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GPT-5.4 nano](gpt-5-4-nano.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Qwen3.5 9B](qwen3-5-9b.md), [Claude Haiku 4.5](claude-haiku-4-5.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty  counts  why

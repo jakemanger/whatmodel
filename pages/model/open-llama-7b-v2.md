@@ -6,7 +6,7 @@
 
 OpenLM Research · released 2023-07 · apache-2.0
 
-**score 29.6** ±1.0 · #683 of 751 · from 12 benchmark results across 2 sources
+**score 29.6** ±1.0 · #684 of 752 · from 12 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

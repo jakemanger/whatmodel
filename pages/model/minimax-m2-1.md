@@ -6,7 +6,7 @@
 
 MiniMax · released 2025-12 · 228.7B params (10B active) · other
 
-**score 63.9** ±1.2 · #166 of 751 · from 12 benchmark results across 5 sources
+**score 63.9** ±1.2 · #167 of 752 · from 12 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆█▄▅●▃▃▃▁    #118 of 326     42%      4
-coding          ▁▁▁▃▅▆█▇●▃▃▁   #119 of 482*     26%      1
-chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #140 of 410*     13%      1
-math            ▁▁▃▅█●▅█▄▂▁▁    #260 of 449     10%      3
+agent tasks     ▁▁▂▆█▄▅●▃▃▃▁    #119 of 327     42%      4
+coding          ▁▁▁▃▅▆█▇●▃▃▁   #120 of 483*     26%      1
+chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #140 of 411*     13%      1
+math            ▁▁▃▅█●▅█▄▂▁▁    #261 of 450     10%      3
 web search      ●█···█····██       #5 of 5*    8.9%      1
 </pre>
 
-<details><summary>agent tasks · #118 of 326 · 42% of its score</summary>
+<details><summary>agent tasks · #119 of 327 · 42% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md) here, though they rank lower overall.
 
@@ -37,7 +37,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #119 of 482 · 26% of its score</summary>
+<details><summary>coding · #120 of 483 · 26% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [Grok 4.3](grok-4-3.md), [Muse Glimmer 30B](muse-glimmer-30b.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Nemotron Cascade 2 30B-A3B](nemotron-cascade-2-30b-a3b.md) here, though they rank lower overall.
 
@@ -48,9 +48,9 @@ test                       result  vs the others in its run   difficulty  counts
 
 </details>
 
-<details><summary>chat &amp; writing · #140 of 410 · 13% of its score</summary>
+<details><summary>chat &amp; writing · #140 of 411 · 13% of its score</summary>
 
-Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md) here, though they rank lower overall.
+Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
@@ -59,7 +59,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #260 of 449 · 10% of its score</summary>
+<details><summary>math · #261 of 450 · 10% of its score</summary>
 
 Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 DeepSeek · released 2026-04 · 1600B params (49B active) · mit
 
-**score 69.8** ±0.5 · #87 of 751 · from 45 benchmark results across 12 sources
+**score 69.8** ±0.5 · #87 of 752 · from 45 benchmark results across 12 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆█▄▅▆●▃▃▁    #77 of 326     21%     11
-coding          ▁▁▁▃▅▆█▇▆●▃▁    #77 of 482     18%      6
-chat &amp; writing  ▁▁▁▄▆▄▆█▇▇●▄   #60 of 410*    2.7%      2
-math            ▁▁▃▅█▆▅●▄▂▁▁    #85 of 449     42%     12
+agent tasks     ▁▁▂▆█▄▅▆●▃▃▁    #78 of 327     21%     11
+coding          ▁▁▁▃▅▆█▇▆●▃▁    #78 of 483     18%      6
+chat &amp; writing  ▁▁▁▄▆▄▆█▇▇●▄   #60 of 411*    2.7%      2
+math            ▁▁▃▅█▆▅●▄▂▁▁    #85 of 450     42%     12
 web search      ▁▁▁▅●█▃▃▁▁▁▁     #60 of 87    4.7%      4
 </pre>
 
-<details><summary>agent tasks · #77 of 326 · 21% of its score</summary>
+<details><summary>agent tasks · #78 of 327 · 21% of its score</summary>
 
-Beats [Gemini 3.6 Flash](gemini-3-6-flash.md), [GPT-5 Pro](gpt-5-pro.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md) here, though they rank higher overall. Trails [GLM-5.1](glm-5-1.md), [Claude Opus 4.5](claude-opus-4-5.md) here, though they rank lower overall.
+Beats [Gemini 3.6 Flash](gemini-3-6-flash.md), [GPT-5 Pro](gpt-5-pro.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md) here, though they rank higher overall. Trails [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GLM-5.1](glm-5-1.md), [Claude Opus 4.5](claude-opus-4-5.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
@@ -44,9 +44,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #77 of 482 · 18% of its score</summary>
+<details><summary>coding · #78 of 483 · 18% of its score</summary>
 
-Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [MiniMax-M3](minimax-m3.md), [GLM-5.1](glm-5-1.md) here, though they rank lower overall.
+Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [MiniMax-M3](minimax-m3.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
@@ -60,7 +60,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #60 of 410 · 2.7% of its score</summary>
+<details><summary>chat &amp; writing · #60 of 411 · 2.7% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-6 Luna](gpt-6-luna.md), [GPT-5.6 Luna](gpt-5-6-luna.md) here, though they rank higher overall. Trails [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md), [Claude Sonnet 4.5](claude-sonnet-4-5.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md) here, though they rank lower overall.
 
@@ -72,7 +72,7 @@ test                              result  vs the others in its run    difficulty
 
 </details>
 
-<details><summary>math · #85 of 449 · 42% of its score</summary>
+<details><summary>math · #85 of 450 · 42% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.7 Plus](qwen3-7-plus.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [GPT-5 mini](gpt-5-mini.md) here, though they rank lower overall.
 

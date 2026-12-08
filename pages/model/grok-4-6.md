@@ -6,7 +6,7 @@
 
 SpaceXAI (xAI) · released 2026-08 · closed weights
 
-**score 73.6** ±0.6 · #47 of 751 · from 19 benchmark results across 5 sources
+**score 73.6** ±0.6 · #47 of 752 · from 19 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆▃●▃▁    #45 of 326     13%      3
-coding              ▁▁▁▃▅▆█▇▆▃●▁   #37 of 482*    8.0%      2
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #53 of 410*    2.9%      1
-math                ▁▁▃▅█▆▅█●▂▁▁    #45 of 449     38%      3
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄   #38 of 157*    3.3%      2
+agent tasks         ▁▁▂▆█▄▅▆▃●▃▁    #45 of 327     13%      3
+coding              ▁▁▁▃▅▆█▇▆▃●▁   #37 of 483*    8.0%      2
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #53 of 411*    2.9%      1
+math                ▁▁▃▅█▆▅█●▂▁▁    #45 of 450     38%      3
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄   #38 of 158*    3.3%      2
 </pre>
 
-<details><summary>agent tasks · #45 of 326 · 13% of its score</summary>
+<details><summary>agent tasks · #45 of 327 · 13% of its score</summary>
 
 Beats [GPT-5.4](gpt-5-4.md), [Muse Spark 1.3](muse-spark-1-3.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [Grok 4.7](grok-4-7.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank lower overall.
 
@@ -36,7 +36,7 @@ test                                     result  vs the others in its run  diffi
 
 </details>
 
-<details><summary>coding · #37 of 482 · 8.0% of its score</summary>
+<details><summary>coding · #37 of 483 · 8.0% of its score</summary>
 
 Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank higher overall. Trails [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Grok 4.7](grok-4-7.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank lower overall.
 
@@ -48,7 +48,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #53 of 410 · 2.9% of its score</summary>
+<details><summary>chat &amp; writing · #53 of 411 · 2.9% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-6 Luna](gpt-6-luna.md), [GPT-5.6 Luna](gpt-5-6-luna.md) here, though they rank higher overall. Trails [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [GLM-5.1](glm-5-1.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank lower overall.
 
@@ -59,7 +59,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #45 of 449 · 38% of its score</summary>
+<details><summary>math · #45 of 450 · 38% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md) here, though they rank higher overall. Trails [Mistral Large 4 (October 29 weights)](mistral-large-4-2610.md), [Qwen3.7 Max](qwen3-7-max.md), [Qwen3.8 Max (0902)](qwen3-8-max-0902.md) here, though they rank lower overall.
 
@@ -72,7 +72,7 @@ test                       result  vs the others in its run    difficulty       
 
 </details>
 
-<details><summary>vision &amp; documents · #38 of 157 · 3.3% of its score</summary>
+<details><summary>vision &amp; documents · #38 of 158 · 3.3% of its score</summary>
 
 Beats [Claude Sonnet 5.5](claude-sonnet-5-5.md), [GPT-6 Sol](gpt-6-sol.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md) here, though they rank higher overall. Trails [Qwen3.6 Flash](qwen3-6-flash.md), [Qwen3.6 Plus](qwen3-6-plus.md), [Qwen3.7 Plus](qwen3-7-plus.md) here, though they rank lower overall.
 

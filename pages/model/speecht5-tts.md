@@ -6,7 +6,7 @@
 
 Microsoft · released 2023-02 · mit
 
-**score 22.9** ±3.4 · #114 of 119 · from 3 benchmark results across 2 sources
+**score 22.9** ±3.4 · #115 of 121 · from 3 benchmark results across 2 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

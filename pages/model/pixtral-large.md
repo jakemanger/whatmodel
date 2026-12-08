@@ -6,7 +6,7 @@
 
 Mistral · released 2024-11 · 124B params · mistral-research
 
-**score 54.2** ±2.7 · #306 of 751 · from 4 benchmark results across 2 sources
+**score 54.2** ±2.7 · #307 of 752 · from 4 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-math                ▁▁▃▅█●▅█▄▂▁▁   #257 of 449*     22%      1
-vision &amp; documents  ▁▁▂▃▁●▄▂▅▇█▄    #122 of 157     97%      4
+math                ▁▁▃▅█●▅█▄▂▁▁   #258 of 450*     22%      1
+vision &amp; documents  ▁▁▂▃▁●▄▂▅▇█▄    #123 of 158     97%      4
 </pre>
 
-<details><summary>math · #257 of 449 · 22% of its score</summary>
+<details><summary>math · #258 of 450 · 22% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test                          result  vs the others in its run  difficulty      
 
 </details>
 
-<details><summary>vision &amp; documents · #122 of 157 · 97% of its score</summary>
+<details><summary>vision &amp; documents · #123 of 158 · 97% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md) here, though they rank higher overall. Trails [Gemma 4 E4B](gemma-4-e4b.md), [Qwen2.5-VL 32B Instruct](qwen2-5-vl-32b.md), [Gemma 3 27B](gemma-3-27b.md) here, though they rank lower overall.
 

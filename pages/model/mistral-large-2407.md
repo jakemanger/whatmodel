@@ -6,7 +6,7 @@
 
 Mistral · released 2024-07 · 122.61B params · mistral-research
 
-**score 54.5** ±0.5 · #300 of 751 · from 34 benchmark results across 16 sources
+**score 54.5** ±0.5 · #301 of 752 · from 34 benchmark results across 16 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #246 of 326*    1.1%      2
-coding          ▁▁▁▃▅▆●▇▆▃▃▁    #238 of 482     16%      5
-chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄    #222 of 410    8.8%      3
-math            ▁▁▃▅●▆▅█▄▂▁▁    #301 of 449     19%      6
+agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #247 of 327*    1.1%      2
+coding          ▁▁▁▃▅▆●▇▆▃▃▁    #239 of 483     16%      5
+chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄    #223 of 411    8.8%      3
+math            ▁▁▃▅●▆▅█▄▂▁▁    #302 of 450     19%      6
 </pre>
 
-<details><summary>agent tasks · #246 of 326 · 1.1% of its score</summary>
+<details><summary>agent tasks · #247 of 327 · 1.1% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                       result  vs the others in its run   difficulty        
 
 </details>
 
-<details><summary>coding · #238 of 482 · 16% of its score</summary>
+<details><summary>coding · #239 of 483 · 16% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #222 of 410 · 8.8% of its score</summary>
+<details><summary>chat &amp; writing · #223 of 411 · 8.8% of its score</summary>
 
 Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Granite 4.0 H Micro 3B](granite-4-0-h-micro.md), [Gemma 3n E4B](gemma-3n-e4b.md) here, though they rank lower overall.
 
@@ -62,7 +62,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #301 of 449 · 19% of its score</summary>
+<details><summary>math · #302 of 450 · 19% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
 

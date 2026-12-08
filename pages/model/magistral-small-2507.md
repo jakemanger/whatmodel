@@ -6,7 +6,7 @@
 
 Mistral · released 2025-07 · 23.57B params · apache-2.0
 
-**score 53.8** ±1.4 · #316 of 751 · from 4 benchmark results across 1 source · † no independently run results verified
+**score 53.8** ±1.4 · #317 of 752 · from 4 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  █●········██       #3 of 4*    9.5%      1
-math    ▁▁▃▅█●▅█▄▂▁▁   #242 of 449*     57%      2
+math    ▁▁▃▅█●▅█▄▂▁▁   #243 of 450*     57%      2
 </pre>
 
 <details><summary>coding · #3 of 4 · 9.5% of its score</summary>
@@ -31,7 +31,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #242 of 449 · 57% of its score</summary>
+<details><summary>math · #243 of 450 · 57% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 

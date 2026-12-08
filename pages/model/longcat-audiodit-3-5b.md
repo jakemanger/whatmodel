@@ -6,7 +6,7 @@
 
 Meituan · released 2026-03 · 3.5B params · mit
 
-**score 66.0** ±2.0 · #9 of 119 · from 10 benchmark results across 2 sources
+**score 66.0** ±2.0 · #9 of 121 · from 10 benchmark results across 2 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

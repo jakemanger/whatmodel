@@ -6,7 +6,7 @@
 
 Upstage · released 2024-09 · 22.14B params · mit
 
-**score 50.8** ±5.9 · #460 of 984 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 50.8** ±5.9 · #461 of 985 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

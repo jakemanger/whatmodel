@@ -6,7 +6,7 @@
 
 Nous Research · released 2024-06 · 70.55B params · llama3
 
-**score 48.4** ±1.8 · #413 of 751 · from 3 benchmark results across 1 source
+**score 48.4** ±1.8 · #414 of 752 · from 3 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▁▃●█▆▅█▄▂▁▁   #364 of 449*     64%      2
+math  ▁▁▃●█▆▅█▄▂▁▁   #365 of 450*     64%      2
 </pre>
 
-<details><summary>math · #364 of 449 · 64% of its score</summary>
+<details><summary>math · #365 of 450 · 64% of its score</summary>
 
 Beats [Athene-70B](athene-70b.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Ai2 · released 2025-11 · 7.3B params · apache-2.0
 
-**score 52.5** ±0.8 · #336 of 751 · from 25 benchmark results across 5 sources
+**score 52.5** ±0.8 · #337 of 752 · from 25 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-coding          ▁▁▁▃▅▆●▇▆▃▃▁   #252 of 482    9.5%      4
-chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #209 of 410    4.8%      2
-math            ▁▁▃▅█▆●█▄▂▁▁   #173 of 449     27%      4
+coding          ▁▁▁▃▅▆●▇▆▃▃▁   #253 of 483    9.5%      4
+chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #210 of 411    4.8%      2
+math            ▁▁▃▅█▆●█▄▂▁▁   #174 of 450     27%      4
 </pre>
 
-<details><summary>coding · #252 of 482 · 9.5% of its score</summary>
+<details><summary>coding · #253 of 483 · 9.5% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [InternLM2.5 20B Chat](internlm2-5-20b-chat.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #209 of 410 · 4.8% of its score</summary>
+<details><summary>chat &amp; writing · #210 of 411 · 4.8% of its score</summary>
 
 Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [Gemma 3 12B](gemma-3-12b.md) here, though they rank lower overall.
 
@@ -47,7 +47,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #173 of 449 · 27% of its score</summary>
+<details><summary>math · #174 of 450 · 27% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall.
 

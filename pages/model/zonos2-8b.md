@@ -6,7 +6,7 @@
 
 Zyphra · released 2026-06 · 8B params (0.9B active) · apache-2.0
 
-**score 56.5** ±2.5 · #50 of 119 · from 5 benchmark results across 2 sources · † no independently run results verified
+**score 56.5** ±2.5 · #50 of 121 · from 5 benchmark results across 2 sources · † no independently run results verified
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

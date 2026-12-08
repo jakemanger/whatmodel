@@ -6,7 +6,7 @@
 
 Xiaomi · released 2025-12 · 309.8B params (15B active) · mit
 
-**score 64.2** ±1.2 · #160 of 751 · from 12 benchmark results across 3 sources
+**score 64.2** ±1.2 · #161 of 752 · from 12 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆█▄●▆▃▃▃▁   #125 of 326*     17%      2
-coding          ▁▁▁▃▅▆█●▆▃▃▁   #162 of 482*     33%      2
-chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #138 of 410*     13%      1
-math            ▁▁▃▅█▆▅●▄▂▁▁    #133 of 449     20%      4
+agent tasks     ▁▁▂▆█▄●▆▃▃▃▁   #126 of 327*     17%      2
+coding          ▁▁▁▃▅▆█●▆▃▃▁   #163 of 483*     33%      2
+chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #138 of 411*     13%      1
+math            ▁▁▃▅█▆▅●▄▂▁▁    #134 of 450     20%      4
 web search      █●···█····██       #4 of 5*    9.1%      1
 </pre>
 
-<details><summary>agent tasks · #125 of 326 · 17% of its score</summary>
+<details><summary>agent tasks · #126 of 327 · 17% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [Nova 2 Pro (Preview)](nova-2-pro.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test                result  vs the others in its run  difficulty        counts  
 
 </details>
 
-<details><summary>coding · #162 of 482 · 33% of its score</summary>
+<details><summary>coding · #163 of 483 · 33% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
@@ -47,9 +47,9 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #138 of 410 · 13% of its score</summary>
+<details><summary>chat &amp; writing · #138 of 411 · 13% of its score</summary>
 
-Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [DeepSeek V3 0324](deepseek-v3-0324.md) here, though they rank lower overall.
+Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [DeepSeek V3 0324](deepseek-v3-0324.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
@@ -58,7 +58,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #133 of 449 · 20% of its score</summary>
+<details><summary>math · #134 of 450 · 20% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md), [gpt-oss-120b](gpt-oss-120b.md) here, though they rank lower overall.
 

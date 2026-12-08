@@ -6,7 +6,7 @@
 
 SpaceXAI (xAI) · released 2026-04 · closed weights
 
-**score 69.5** ±0.7 · #92 of 751 · from 15 benchmark results across 6 sources
+**score 69.5** ±0.7 · #92 of 752 · from 15 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆█▄●▆▃▃▃▁   #129 of 326*    3.2%      1
-coding              ▁▁▁▃▅▆█▇●▃▃▁   #122 of 482*    8.8%      1
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄    #39 of 410*    4.5%      1
-math                ▁▁▃▅█▆▅●▄▂▁▁     #72 of 449     50%      3
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #47 of 157*    5.2%      2
+agent tasks         ▁▁▂▆█▄●▆▃▃▃▁   #130 of 327*    3.2%      1
+coding              ▁▁▁▃▅▆█▇●▃▃▁   #123 of 483*    8.8%      1
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄    #39 of 411*    4.5%      1
+math                ▁▁▃▅█▆▅●▄▂▁▁     #72 of 450     50%      3
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #47 of 158*    5.2%      2
 </pre>
 
-<details><summary>agent tasks · #129 of 326 · 3.2% of its score</summary>
+<details><summary>agent tasks · #130 of 327 · 3.2% of its score</summary>
 
 Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [Devstral 2 (2512)](devstral-2.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #122 of 482 · 8.8% of its score</summary>
+<details><summary>coding · #123 of 483 · 8.8% of its score</summary>
 
 Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Nemotron Cascade 2 30B-A3B](nemotron-cascade-2-30b-a3b.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank lower overall.
 
@@ -45,7 +45,7 @@ test                       result  vs the others in its run   difficulty  counts
 
 </details>
 
-<details><summary>chat &amp; writing · #39 of 410 · 4.5% of its score</summary>
+<details><summary>chat &amp; writing · #39 of 411 · 4.5% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md), [GPT-6 Sol](gpt-6-sol.md) here, though they rank higher overall.
 
@@ -56,7 +56,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #72 of 449 · 50% of its score</summary>
+<details><summary>math · #72 of 450 · 50% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.6 Max Preview](qwen3-6-max-preview.md), [Qwen3.7 Plus](qwen3-7-plus.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md), [DeepSeek V4 Flash (Preview, Apr 2026)](deepseek-v4-flash-preview.md) here, though they rank lower overall.
 
@@ -69,7 +69,7 @@ test                       result  vs the others in its run    difficulty       
 
 </details>
 
-<details><summary>vision &amp; documents · #47 of 157 · 5.2% of its score</summary>
+<details><summary>vision &amp; documents · #47 of 158 · 5.2% of its score</summary>
 
 Beats [MiMo-V2.6-Pro](mimo-v2-6-pro.md), [GPT-6 Luna](gpt-6-luna.md), [MiMo-V2.6-Flash (309B-A15B)](mimo-v2-6-flash.md) here, though they rank higher overall. Trails [Qwen3.6 Flash](qwen3-6-flash.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md), [Qwen3.6 Plus](qwen3-6-plus.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Meta · released 2026-08 · 29.8B params · apache-2.0
 
-**score 67.6** ±1.0 · #112 of 751 · from 21 benchmark results across 6 sources
+**score 67.6** ±1.0 · #113 of 752 · from 21 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others            rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅●▃▃▃▁       #92 of 326     32%      6
-coding              ▁▁▁▃▅▆█▇●▃▃▁      #132 of 482     49%      5
-chat &amp; writing      ▁▁▁▄▆▄▆█▇●█▄      #92 of 410*    9.2%      1
+agent tasks         ▁▁▂▆█▄▅●▃▃▃▁       #93 of 327     32%      6
+coding              ▁▁▁▃▅▆█▇●▃▃▁      #133 of 483     49%      5
+chat &amp; writing      ▁▁▁▄▆▄▆█▇●█▄      #92 of 411*    9.2%      1
 math                               not ranked yet       —      1
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄       #69 of 157    8.2%      3
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄       #69 of 158    8.2%      3
 web search          ▁▁▁▅●█▃▃▁▁▁▁       #52 of 87*    2.8%      1
 </pre>
 
-<details><summary>agent tasks · #92 of 326 · 32% of its score</summary>
+<details><summary>agent tasks · #93 of 327 · 32% of its score</summary>
 
 Beats [GPT-5](gpt-5.md), [Gemini 3 Flash (Preview)](gemini-3-flash-preview.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank lower overall.
 
@@ -40,7 +40,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>coding · #132 of 482 · 49% of its score</summary>
+<details><summary>coding · #133 of 483 · 49% of its score</summary>
 
 Beats [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Solar Pro 4](solar-pro-4.md), [Laguna XS 2.1 (33B-A3B)](laguna-xs-2-1.md) here, though they rank lower overall.
 
@@ -55,7 +55,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #92 of 410 · 9.2% of its score</summary>
+<details><summary>chat &amp; writing · #92 of 411 · 9.2% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md) here, though they rank lower overall.
 
@@ -75,7 +75,7 @@ test               result  vs the others in its run  difficulty        counts  w
 
 </details>
 
-<details><summary>vision &amp; documents · #69 of 157 · 8.2% of its score</summary>
+<details><summary>vision &amp; documents · #69 of 158 · 8.2% of its score</summary>
 
 Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5](gpt-5.md) here, though they rank higher overall. Trails [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Qwen3.6 Flash](qwen3-6-flash.md), [Qwen3.5 35B-A3B](qwen3-5-35b-a3b.md) here, though they rank lower overall.
 

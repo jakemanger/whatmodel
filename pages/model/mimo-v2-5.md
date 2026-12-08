@@ -6,7 +6,7 @@
 
 Xiaomi · released 2026-04 · 310B params (15B active) · mit
 
-**score 67.1** ±0.9 · #117 of 751 · from 23 benchmark results across 6 sources
+**score 67.1** ±0.9 · #118 of 752 · from 23 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆●▃▃▁     #81 of 326     26%      8
-coding              ▁▁▁▃▅▆█▇●▃▃▁     #89 of 482     23%      4
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄    #84 of 410*    6.5%      1
-math                ▁▁▃▅█▆●█▄▂▁▁   #196 of 449*    6.9%      2
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄     #68 of 157     15%      4
+agent tasks         ▁▁▂▆█▄▅▆●▃▃▁     #82 of 327     26%      8
+coding              ▁▁▁▃▅▆█▇●▃▃▁     #90 of 483     23%      4
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄    #84 of 411*    6.5%      1
+math                ▁▁▃▅█▆●█▄▂▁▁   #197 of 450*    6.9%      2
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄     #68 of 158     15%      4
 </pre>
 
-<details><summary>agent tasks · #81 of 326 · 26% of its score</summary>
+<details><summary>agent tasks · #82 of 327 · 26% of its score</summary>
 
 Beats [GPT-5 Pro](gpt-5-pro.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [GPT-5](gpt-5.md) here, though they rank higher overall.
 
@@ -41,7 +41,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #89 of 482 · 23% of its score</summary>
+<details><summary>coding · #90 of 483 · 23% of its score</summary>
 
 Beats [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [A.X K2 (688B-A33B)](ax-k2.md) here, though they rank lower overall.
 
@@ -55,7 +55,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #84 of 410 · 6.5% of its score</summary>
+<details><summary>chat &amp; writing · #84 of 411 · 6.5% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Nemotron Cascade 2 30B-A3B](nemotron-cascade-2-30b-a3b.md) here, though they rank lower overall.
 
@@ -66,7 +66,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #196 of 449 · 6.9% of its score</summary>
+<details><summary>math · #197 of 450 · 6.9% of its score</summary>
 
 Trails [OpenThinker3 7B](openthinker3-7b.md), [Olmo 3 7B Think](olmo-3-7b-think.md), [OpenThinker2 32B](openthinker2-32b.md) here, though they rank lower overall.
 
@@ -78,7 +78,7 @@ test                result  vs the others in its run  difficulty      counts  wh
 
 </details>
 
-<details><summary>vision &amp; documents · #68 of 157 · 15% of its score</summary>
+<details><summary>vision &amp; documents · #68 of 158 · 15% of its score</summary>
 
 Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5](gpt-5.md) here, though they rank higher overall. Trails [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Qwen3.6 Flash](qwen3-6-flash.md), [Qwen3.5 35B-A3B](qwen3-5-35b-a3b.md) here, though they rank lower overall.
 

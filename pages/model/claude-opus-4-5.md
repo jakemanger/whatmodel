@@ -6,7 +6,7 @@
 
 Anthropic · released 2025-11 · closed weights
 
-**score 69.6** ±0.5 · #90 of 751 · from 40 benchmark results across 20 sources
+**score 69.6** ±0.5 · #90 of 752 · from 40 benchmark results across 20 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆●▃▃▁    #73 of 326     22%     12
-coding              ▁▁▁▃▅▆█▇▆●▃▁    #76 of 482     13%      4
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #41 of 410*    2.5%      1
-math                ▁▁▃▅█▆▅●▄▂▁▁   #121 of 449     30%      5
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄    #64 of 157    4.5%      3
+agent tasks         ▁▁▂▆█▄▅▆●▃▃▁    #73 of 327     22%     12
+coding              ▁▁▁▃▅▆█▇▆●▃▁    #77 of 483     13%      4
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #41 of 411*    2.5%      1
+math                ▁▁▃▅█▆▅●▄▂▁▁   #122 of 450     30%      5
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄    #64 of 158    4.5%      3
 web search          ▁▁▁▅▄●▃▃▁▁▁▁    #46 of 87*    0.9%      1
 </pre>
 
-<details><summary>agent tasks · #73 of 326 · 22% of its score</summary>
+<details><summary>agent tasks · #73 of 327 · 22% of its score</summary>
 
 Beats [GPT-5.2](gpt-5-2.md), [Gemini 3.6 Flash](gemini-3-6-flash.md), [GPT-5 Pro](gpt-5-pro.md) here, though they rank higher overall.
 
@@ -46,9 +46,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #76 of 482 · 13% of its score</summary>
+<details><summary>coding · #77 of 483 · 13% of its score</summary>
 
-Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [MiniMax-M3](minimax-m3.md), [GLM-5.1](glm-5-1.md) here, though they rank lower overall.
+Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [MiniMax-M3](minimax-m3.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty      counts  why
@@ -60,7 +60,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #41 of 410 · 2.5% of its score</summary>
+<details><summary>chat &amp; writing · #41 of 411 · 2.5% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md), [GPT-6 Sol](gpt-6-sol.md) here, though they rank higher overall. Trails [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank lower overall.
 
@@ -71,7 +71,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #121 of 449 · 30% of its score</summary>
+<details><summary>math · #122 of 450 · 30% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md) here, though they rank higher overall. Trails [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md), [Gemini 2.5 Flash](gemini-2-5-flash.md), [GLM-4.5-Air](glm-4-5-air.md) here, though they rank lower overall.
 
@@ -86,7 +86,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #64 of 157 · 4.5% of its score</summary>
+<details><summary>vision &amp; documents · #64 of 158 · 4.5% of its score</summary>
 
 Beats [GPT-6 Luna](gpt-6-luna.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Qwen3.6 Flash](qwen3-6-flash.md), [Qwen3.5 35B-A3B](qwen3-5-35b-a3b.md) here, though they rank lower overall.
 

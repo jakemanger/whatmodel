@@ -6,7 +6,7 @@
 
 Anthropic · released 2026-11 · proprietary
 
-**score 85.7** ±0.7 · #1 of 751 · from 24 benchmark results across 5 sources
+**score 85.7** ±0.7 · #1 of 752 · from 24 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others        rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆▃▃▃●    #1 of 326     35%      8
-coding              ▁▁▁▃▅▆█▇▆▃▃●    #1 of 482     18%      4
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #8 of 410*    3.9%      1
-math                ▁▁▃▅█▆▅█▄▂▁●    #4 of 449     13%      4
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●   #5 of 157*    2.8%      1
+agent tasks         ▁▁▂▆█▄▅▆▃▃▃●    #1 of 327     35%      8
+coding              ▁▁▁▃▅▆█▇▆▃▃●    #1 of 483     18%      4
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #8 of 411*    3.9%      1
+math                ▁▁▃▅█▆▅█▄▂▁●    #4 of 450     13%      4
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●   #5 of 158*    2.8%      1
 web search          ▁▁▁▅▄█▃▃●▁▁▁    #7 of 87*    3.0%      1
 </pre>
 
-<details><summary>agent tasks · #1 of 326 · 35% of its score</summary>
+<details><summary>agent tasks · #1 of 327 · 35% of its score</summary>
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
@@ -40,7 +40,7 @@ test                                    result  vs the others in its run  diffic
 
 </details>
 
-<details><summary>coding · #1 of 482 · 18% of its score</summary>
+<details><summary>coding · #1 of 483 · 18% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
@@ -52,7 +52,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #8 of 410 · 3.9% of its score</summary>
+<details><summary>chat &amp; writing · #8 of 411 · 3.9% of its score</summary>
 
 Trails [Claude Opus 4.6](claude-opus-4-6.md), [Muse Wonder](muse-wonder.md), [Claude Fable 5](claude-fable-5.md) here, though they rank lower overall.
 
@@ -63,7 +63,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #4 of 449 · 13% of its score</summary>
+<details><summary>math · #4 of 450 · 13% of its score</summary>
 
 Trails [GPT-6.1 Sol](gpt-6-1-sol.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.2 Astra](gpt-6-2-astra.md) here, though they rank lower overall.
 
@@ -77,7 +77,7 @@ test                          result  vs the others in its run    difficulty    
 
 </details>
 
-<details><summary>vision &amp; documents · #5 of 157 · 2.8% of its score</summary>
+<details><summary>vision &amp; documents · #5 of 158 · 2.8% of its score</summary>
 
 Trails [Qwen3.8 Max (2.4T-A95B)](qwen3-8-2-4t-a95b.md), [Kimi K3.1 Pro](kimi-k3-1-pro.md), [Claude Fable 5](claude-fable-5.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 BAAI · released 2024-07 · 70.55B params · apache-2.0
 
-**score 50.7** ±1.5 · #465 of 984 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 50.7** ±1.5 · #466 of 985 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆▅●█▆▆▇▃   #295 of 481*     99%      1
+chat &amp; writing  ▁▁▁▄▆▅●█▇▆▇▃   #296 of 482*     99%      1
 </pre>
 
-<details><summary>chat &amp; writing · #295 of 481 · 99% of its score</summary>
+<details><summary>chat &amp; writing · #296 of 482 · 99% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 14B](ministral-3-14b.md), [OpenThinker2 32B](openthinker2-32b.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [North Micro Vision Instruct (2.4B)](north-micro-vision-instruct.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md) here, though they rank lower overall.
 

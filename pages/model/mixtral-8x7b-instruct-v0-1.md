@@ -6,7 +6,7 @@
 
 Mistral · released 2023-12 · 46.7B params (12.9B active) · apache-2.0
 
-**score 41.9** ±0.4 · #549 of 751 · from 32 benchmark results across 21 sources
+**score 41.9** ±0.4 · #550 of 752 · from 32 benchmark results across 21 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●▆█▄▅▆▃▃▃▁   #300 of 326*    0.4%      1
-coding          ▁▁▁▃●▆█▇▆▃▃▁    #405 of 482     53%      8
-chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄    #321 of 410     12%      6
-math            ▁▁●▅█▆▅█▄▂▁▁   #404 of 449*    5.8%      2
+agent tasks     ▁▁●▆█▄▅▆▃▃▃▁   #301 of 327*    0.4%      1
+coding          ▁▁▁▃●▆█▇▆▃▃▁    #406 of 483     53%      8
+chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄    #322 of 411     12%      6
+math            ▁▁●▅█▆▅█▄▂▁▁   #405 of 450*    5.8%      2
 </pre>
 
-<details><summary>agent tasks · #300 of 326 · 0.4% of its score</summary>
+<details><summary>agent tasks · #301 of 327 · 0.4% of its score</summary>
 
 Beats [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Bielik 11B v2.3 Instruct](bielik-11b-v2-3-instruct.md), [Mixtral 8x22B Instruct v0.1](mixtral-8x22b-instruct-v0-1.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen3 0.6B](qwen3-0-6b.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test     result  vs the others in its run   difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #405 of 482 · 53% of its score</summary>
+<details><summary>coding · #406 of 483 · 53% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Falcon3 3B Instruct](falcon3-3b.md) here, though they rank lower overall.
 
@@ -51,7 +51,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #321 of 410 · 12% of its score</summary>
+<details><summary>chat &amp; writing · #322 of 411 · 12% of its score</summary>
 
 Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 
@@ -67,7 +67,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #404 of 449 · 5.8% of its score</summary>
+<details><summary>math · #405 of 450 · 5.8% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 

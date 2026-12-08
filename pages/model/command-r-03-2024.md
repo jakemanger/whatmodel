@@ -6,7 +6,7 @@
 
 Cohere · released 2024-03 · 35B params · cc-by-nc-4.0
 
-**score 42.9** ±0.7 · #532 of 751 · from 15 benchmark results across 12 sources
+**score 42.9** ±0.7 · #533 of 752 · from 15 benchmark results across 12 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄    #307 of 410     18%      3
-math            ▁●▃▅█▆▅█▄▂▁▁   #433 of 449*     12%      1
+chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄    #308 of 411     18%      3
+math            ▁●▃▅█▆▅█▄▂▁▁   #434 of 450*     12%      1
 </pre>
 
-<details><summary>chat &amp; writing · #307 of 410 · 18% of its score</summary>
+<details><summary>chat &amp; writing · #308 of 411 · 18% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank higher overall. Trails [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [LFM2 700M](lfm2-700m.md), [Flan-T5 XXL](flan-t5-xxl.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #433 of 449 · 12% of its score</summary>
+<details><summary>math · #434 of 450 · 12% of its score</summary>
 
 Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 

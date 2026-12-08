@@ -6,7 +6,7 @@
 
 Princeton NLP · released 2024-07 · 9.24B params · mit
 
-**score 59.6** ±1.2 · #218 of 751 · from 4 benchmark results across 4 sources
+**score 59.6** ±1.2 · #219 of 752 · from 4 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #233 of 410*     80%      2
+chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #234 of 411*     80%      2
 </pre>
 
-<details><summary>chat &amp; writing · #233 of 410 · 80% of its score</summary>
+<details><summary>chat &amp; writing · #234 of 411 · 80% of its score</summary>
 
 Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Olmo 3 7B Instruct](olmo-3-7b-instruct.md), [Granite 4.0 H Micro 3B](granite-4-0-h-micro.md) here, though they rank lower overall.
 

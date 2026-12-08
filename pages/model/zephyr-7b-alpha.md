@@ -6,7 +6,7 @@
 
 Hugging Face · released 2023-10 · 7.24B params · mit
 
-**score 38.1** ±1.1 · #607 of 751 · from 10 benchmark results across 6 sources
+**score 38.1** ±1.1 · #608 of 752 · from 10 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄   #381 of 410     49%      4
+chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄   #382 of 411     49%      4
 </pre>
 
-<details><summary>chat &amp; writing · #381 of 410 · 49% of its score</summary>
+<details><summary>chat &amp; writing · #382 of 411 · 49% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 350M](granite-4-0-350m.md) here, though they rank lower overall.
 

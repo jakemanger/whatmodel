@@ -6,7 +6,7 @@
 
 LAION (OpenAssistant) · released 2023-04 · 12B params · apache-2.0
 
-**score 25.0** ±1.3 · #704 of 751 · from 11 benchmark results across 7 sources
+**score 25.0** ±1.3 · #705 of 752 · from 11 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁●▃▅▆█▇▆▃▃▁   #469 of 482*     12%      1
-chat &amp; writing  ▁●▁▄▆▄▆█▇▇█▄    #407 of 410     60%      6
+coding          ▁▁●▃▅▆█▇▆▃▃▁   #470 of 483*     12%      1
+chat &amp; writing  ▁●▁▄▆▄▆█▇▇█▄    #408 of 411     60%      6
 </pre>
 
-<details><summary>coding · #469 of 482 · 12% of its score</summary>
+<details><summary>coding · #470 of 483 · 12% of its score</summary>
 
 Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank higher overall.
 
@@ -31,7 +31,7 @@ test       result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>chat &amp; writing · #407 of 410 · 60% of its score</summary>
+<details><summary>chat &amp; writing · #408 of 411 · 60% of its score</summary>
 
 Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 StepFun · released 2026-05 · 198B params (11B active) · apache-2.0
 
-**score 64.8** ±1.0 · #154 of 751 · from 13 benchmark results across 2 sources
+**score 64.8** ±1.0 · #155 of 752 · from 13 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task         vs the others            rank  counts  tests
 agent tasks                 not ranked yet       —      3
 coding                      not ranked yet       —      1
-math         ▁▁▃▅█▆▅●▄▂▁▁      #132 of 449     93%     11
+math         ▁▁▃▅█▆▅●▄▂▁▁      #133 of 450     93%     11
 </pre>
 
 <details><summary>agent tasks · 0.0% of its score</summary>
@@ -41,7 +41,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #132 of 449 · 93% of its score</summary>
+<details><summary>math · #133 of 450 · 93% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md), [gpt-oss-120b](gpt-oss-120b.md) here, though they rank lower overall.
 

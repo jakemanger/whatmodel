@@ -6,7 +6,7 @@
 
 TII · released 2025-05 · 33.64B params · other (falcon-llm-license)
 
-**score 54.5** ±2.6 · #302 of 751 · from 3 benchmark results across 2 sources
+**score 54.5** ±2.6 · #303 of 752 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

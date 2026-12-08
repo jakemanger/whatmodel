@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-05 · closed weights
 
-**score 71.7** ±0.6 · #68 of 751 · from 17 benchmark results across 6 sources
+**score 71.7** ±0.6 · #68 of 752 · from 17 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆█▄▅▆●▃▃▁    #72 of 326     24%      6
-coding       ▁▁▁▃▅▆█▇▆●▃▁   #65 of 482*     13%      2
-math         ▁▁▃▅█▆▅█●▂▁▁    #43 of 449     43%      3
+agent tasks  ▁▁▂▆█▄▅▆●▃▃▁    #72 of 327     24%      6
+coding       ▁▁▁▃▅▆█▇▆●▃▁   #66 of 483*     13%      2
+math         ▁▁▃▅█▆▅█●▂▁▁    #43 of 450     43%      3
 web search   ▁▁▁▅●█▃▃▁▁▁▁    #54 of 87*    1.3%      1
 </pre>
 
-<details><summary>agent tasks · #72 of 326 · 24% of its score</summary>
+<details><summary>agent tasks · #72 of 327 · 24% of its score</summary>
 
 Trails [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md) here, though they rank lower overall.
 
@@ -38,9 +38,9 @@ test                                     result  vs the others in its run  diffi
 
 </details>
 
-<details><summary>coding · #65 of 482 · 13% of its score</summary>
+<details><summary>coding · #66 of 483 · 13% of its score</summary>
 
-Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md) here, though they rank lower overall.
+Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty      counts  why
@@ -50,7 +50,7 @@ test                       result  vs the others in its run   difficulty      co
 
 </details>
 
-<details><summary>math · #43 of 449 · 43% of its score</summary>
+<details><summary>math · #43 of 450 · 43% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md), [Grok 4.6](grok-4-6.md) here, though they rank higher overall. Trails [Mistral Large 4 (October 29 weights)](mistral-large-4-2610.md) here, though they rank lower overall.
 

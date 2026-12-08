@@ -6,7 +6,7 @@
 
 Open Home Foundation (Piper) · released 2023-06 · mit
 
-**score 26.6** ±3.9 · #111 of 119 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 26.6** ±3.9 · #112 of 121 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

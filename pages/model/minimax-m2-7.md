@@ -6,7 +6,7 @@
 
 MiniMax · released 2026-03 · 230B params (10B active) · minimax-non-commercial
 
-**score 65.7** ±0.7 · #136 of 751 · from 31 benchmark results across 8 sources
+**score 65.7** ±0.7 · #137 of 752 · from 31 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆█▄▅●▃▃▃▁     #98 of 326     22%      7
-coding          ▁▁▁▃▅▆█▇●▃▃▁    #112 of 482     29%      7
-chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #104 of 410*    3.9%      1
-math            ▁▁▃▅█▆●█▄▂▁▁   #193 of 449*    4.7%      2
+agent tasks     ▁▁▂▆█▄▅●▃▃▃▁     #99 of 327     22%      7
+coding          ▁▁▁▃▅▆█▇●▃▃▁    #113 of 483     29%      7
+chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #104 of 411*    3.9%      1
+math            ▁▁▃▅█▆●█▄▂▁▁   #194 of 450*    4.7%      2
 web search      ▁▁▁●▄█▃▃▁▁▁▁     #75 of 87*    2.0%      1
 </pre>
 
-<details><summary>agent tasks · #98 of 326 · 22% of its score</summary>
+<details><summary>agent tasks · #99 of 327 · 22% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [o3-pro](o3-pro.md) here, though they rank higher overall.
 
@@ -40,7 +40,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #112 of 482 · 29% of its score</summary>
+<details><summary>coding · #113 of 483 · 29% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [Grok 4.3](grok-4-3.md), [o3](o3.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [o4-mini](o4-mini.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md) here, though they rank lower overall.
 
@@ -57,9 +57,9 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #104 of 410 · 3.9% of its score</summary>
+<details><summary>chat &amp; writing · #104 of 411 · 3.9% of its score</summary>
 
-Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling Small (266B-A12B)](inkling-small.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Kimi K2 Instruct (0905)](kimi-k2-0905.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md) here, though they rank lower overall.
+Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Kimi K2 Instruct (0905)](kimi-k2-0905.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
@@ -68,7 +68,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #193 of 449 · 4.7% of its score</summary>
+<details><summary>math · #194 of 450 · 4.7% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [OpenThinker3 7B](openthinker3-7b.md), [Olmo 3 7B Think](olmo-3-7b-think.md), [OpenThinker2 32B](openthinker2-32b.md) here, though they rank lower overall.
 

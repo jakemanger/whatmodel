@@ -6,7 +6,7 @@
 
 Allen Institute for AI · released 2024-12 · 13.72B params · apache-2.0
 
-**score 47.0** ±1.3 · #438 of 751 · from 11 benchmark results across 3 sources
+**score 47.0** ±1.3 · #439 of 752 · from 11 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #262 of 410*     14%      2
-math            ▁▁▃●█▆▅█▄▂▁▁   #366 of 449*     19%      2
+chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #263 of 411*     14%      2
+math            ▁▁▃●█▆▅█▄▂▁▁   #367 of 450*     19%      2
 </pre>
 
-<details><summary>chat &amp; writing · #262 of 410 · 14% of its score</summary>
+<details><summary>chat &amp; writing · #263 of 411 · 14% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Instruct](qwen2-5-coder-32b.md), [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md), [Granite 4.0 1B](granite-4-0-1b.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #366 of 449 · 19% of its score</summary>
+<details><summary>math · #367 of 450 · 19% of its score</summary>
 
 Beats [Athene-70B](athene-70b.md), [Gemma 2 9B IT](gemma-2-9b.md), [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 

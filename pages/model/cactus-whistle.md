@@ -28,7 +28,13 @@ TED-LIUM test WER (short-form)        7.6%  maker        <a href="https://huggin
 
 ## How to run it
 
-No verified API or local download yet.
+### Other ways to run it
+
+1. Run it as published (cactus-4bit (.cact, 2-4 bit), needs ~0.0169 GB, from [huggingface.co/Cactus-Compute](https://huggingface.co/Cactus-Compute/whistle/blob/88cb00eeb8928ddbcd410b491584f938ba030b07/README.md))
+   
+   ```sh
+   pip install -U cactus-compute && python -c "import cactus; print(cactus.transcribe('clip.wav')['text'])"
+   ```
 
 Model repository and documentation: [huggingface.co/Cactus-Compute](https://huggingface.co/Cactus-Compute/whistle)
 

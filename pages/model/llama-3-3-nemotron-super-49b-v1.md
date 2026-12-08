@@ -6,7 +6,7 @@
 
 NVIDIA · released 2025-03 · 49.9B params · nvidia-open-model-license
 
-**score 57.7** ±1.6 · #240 of 751 · from 7 benchmark results across 2 sources
+**score 57.7** ±1.6 · #241 of 752 · from 7 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others            rank  counts  tests
 agent tasks                    not ranked yet       —      1
 coding                         not ranked yet       —      1
-chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄      #196 of 410     36%      3
+chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄      #197 of 411     36%      3
 math            █··········●          #1 of 2     41%      3
 </pre>
 
@@ -40,7 +40,7 @@ test                                result  vs the others in its run  counts  wh
 
 </details>
 
-<details><summary>chat &amp; writing · #196 of 410 · 36% of its score</summary>
+<details><summary>chat &amp; writing · #197 of 411 · 36% of its score</summary>
 
 Beats [Seed-OSS 36B Instruct](seed-oss-36b.md), [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Nemotron-Cascade-14B-Thinking](nemotron-cascade-14b-thinking.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [Gemma 3 12B](gemma-3-12b.md) here, though they rank lower overall.
 

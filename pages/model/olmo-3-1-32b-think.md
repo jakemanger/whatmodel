@@ -6,7 +6,7 @@
 
 Ai2 · released 2025-12 · 32.2B params · apache-2.0
 
-**score 57.7** ±0.9 · #239 of 751 · from 21 benchmark results across 5 sources
+**score 57.7** ±0.9 · #240 of 752 · from 21 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-coding          ▁▁▁▃▅▆●▇▆▃▃▁   #224 of 482    7.0%      3
-chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #245 of 410     12%      3
-math            ▁▁▃▅█▆▅●▄▂▁▁   #123 of 449     20%      4
+coding          ▁▁▁▃▅▆●▇▆▃▃▁   #225 of 483    7.0%      3
+chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #246 of 411     12%      3
+math            ▁▁▃▅█▆▅●▄▂▁▁   #124 of 450     20%      4
 </pre>
 
-<details><summary>coding · #224 of 482 · 7.0% of its score</summary>
+<details><summary>coding · #225 of 483 · 7.0% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md), [Falcon-H1R 7B](falcon-h1r-7b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                      result  vs the others in its run  difficulty        co
 
 </details>
 
-<details><summary>chat &amp; writing · #245 of 410 · 12% of its score</summary>
+<details><summary>chat &amp; writing · #246 of 411 · 12% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Gemma 3 4B](gemma-3-4b.md) here, though they rank lower overall.
 
@@ -47,7 +47,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #123 of 449 · 20% of its score</summary>
+<details><summary>math · #124 of 450 · 20% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall.
 

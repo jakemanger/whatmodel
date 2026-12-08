@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-12 · 35B params (3B active) · apache-2.0
 
-**score 72.4** ±1.3 · #61 of 751 · from 4 benchmark results across 2 sources
+**score 72.4** ±1.3 · #61 of 752 · from 4 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆█▄▅▆▃●▃▁   #47 of 326*     48%      2
-coding       ▁▁▁▃▅▆█▇▆●▃▁   #51 of 482*     32%      2
+agent tasks  ▁▁▂▆█▄▅▆▃●▃▁   #47 of 327*     48%      2
+coding       ▁▁▁▃▅▆█▇▆●▃▁   #51 of 483*     32%      2
 </pre>
 
-<details><summary>agent tasks · #47 of 326 · 48% of its score</summary>
+<details><summary>agent tasks · #47 of 327 · 48% of its score</summary>
 
 Beats [GPT-5.4](gpt-5-4.md), [Muse Spark 1.3](muse-spark-1-3.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test                                     result  vs the others in its run  diffi
 
 </details>
 
-<details><summary>coding · #51 of 482 · 32% of its score</summary>
+<details><summary>coding · #51 of 483 · 32% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
@@ -84,6 +84,91 @@ Qwen    <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/c93e56b88723044c
 api (Alibaba Cloud Model Studio) · $0.14/M blended · $0.06 in / $0.36 out per 1M tokens · [alibabacloud.com](https://www.alibabacloud.com/help/en/model-studio/model-pricing)
 
 <sub>[price source](https://www.alibabacloud.com/help/en/model-studio/model-pricing): USD per 1M tokens, qwen4-35b-a3b, International deployment (Singapore), thinking and non-thinking modes, 0\<tokens≤1M tier; original list price. Alibaba Cloud official pricing page, observed 2026-12-08. · [context source](https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/e45bb9529f2e6c3f4c2c91984926a3e1619f296d/README.md): Model card: 'Context Length: 1,048,576 natively.'</sub>
+
+### llama.cpp (recommended)
+
+1. Install llama.cpp. Homebrew and winget installs name the commands llama-cli and llama-server instead. [Other ways to install](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md)
+   
+   ```sh
+   # macOS / Linux
+   curl -LsSf https://llama.app/install.sh | sh
+   # Windows
+   irm https://llama.app/install.ps1 | iex
+   ```
+
+2. Run Qwen4-35B-A3B (Q4_K_M, needs 36.7 GB memory, 33.5 GB download, from [huggingface.co/ggml-org](https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF/tree/a13293c9b6e09d4a3d767b3f5cad8e0b8491eb11))
+   
+   ```sh
+   llama cli -hf ggml-org/Qwen4-35B-A3B-GGUF:Q4_K_M
+   ```
+
+3. Or start a local server and open the address it prints (http://localhost:9931)
+   
+   ```sh
+   llama serve -hf ggml-org/Qwen4-35B-A3B-GGUF:Q4_K_M
+   ```
+
+Other versions: ud-q2_k_xl (31.5 GB memory, 28.6 GB download) `llama cli -hf unsloth/Qwen4-35B-A3B-GGUF:UD-Q2_K_XL`
+
+### LM Studio
+
+1. Install LM Studio. Open the app once before using the lms command. [Download it (macOS / Windows / Linux)](https://lmstudio.ai/download)
+
+2. Run Qwen4-35B-A3B (Q4_K_M, needs 36.7 GB memory, 33.5 GB download, from [huggingface.co/ggml-org](https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF/tree/a13293c9b6e09d4a3d767b3f5cad8e0b8491eb11))
+   
+   ```sh
+   lms get https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF@Q4_K_M -y
+   ```
+
+3. Then run lms ls to see its name, and lms chat followed by that name
+
+Other versions: ud-q2_k_xl (31.5 GB memory, 28.6 GB download) `lms get https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF@UD-Q2_K_XL -y` · 4bit (35.3 GB memory, 32.2 GB download, Mac only) `lms get https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit -y`
+
+### Ollama
+
+1. Install Ollama. [Download it (macOS / Windows)](https://ollama.com/download)
+   
+   ```sh
+   # Linux
+   curl -fsSL https://ollama.com/install.sh | sh
+   ```
+
+2. Run Qwen4-35B-A3B (Q4_K_M, needs 40.4 GB memory, 37 GB download, from [ollama.com](https://ollama.com/library/qwen4/tags))
+   
+   ```sh
+   ollama run qwen4:35b-a3b
+   ```
+
+### MLX (Mac)
+
+1. Install MLX (Mac). Apple silicon Macs only, text only.
+   
+   ```sh
+   # with uv
+   uv tool install mlx-lm
+   # or
+   pip install mlx-lm
+   ```
+
+2. Run Qwen4-35B-A3B (4bit, needs 35.3 GB memory, 32.2 GB download, Mac only, from [huggingface.co/mlx-community](https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit/tree/8f55c0174eea7d6ee46ccaefdc1b59b219800209))
+   
+   ```sh
+   mlx_lm.chat --model mlx-community/Qwen4-35B-A3B-4bit
+   ```
+
+3. Or start an OpenAI-compatible server at http://localhost:8080/v1
+   
+   ```sh
+   mlx_lm.server --model mlx-community/Qwen4-35B-A3B-4bit
+   ```
+
+### Other ways to run it
+
+1. Run it as published (fp8, needs 64.7 GB memory, 60.2 GB download, NVIDIA only, from [recipes.vllm.ai/Qwen](https://recipes.vllm.ai/Qwen/Qwen4-35B-A3B))
+   
+   ```sh
+   VLLM_USE_RUST_FRONTEND=1 vllm serve Qwen/Qwen4-35B-A3B-FP8 --trust-remote-code --enable-prefix-caching --tensor-parallel-size 1 --max-model-len auto --disable-flashinfer-autotune --kv-cache-dtype nvfp4 --attention-config.indexer_kv_dtype fp8 --enable-auto-tool-choice --tool-call-parser qwen4 --reasoning-parser qwen4 --speculative-config '{"method":"mtp","num_speculative_tokens":3,"index_share_for_mtp_iteration":true}'
+   ```
 
 Model repository and documentation: [huggingface.co/Qwen](https://huggingface.co/Qwen/Qwen4-35B-A3B)
 

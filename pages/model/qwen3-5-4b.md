@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-03 · 4.66B params · apache-2.0
 
-**score 59.4** ±0.5 · #220 of 751 · from 130 benchmark results across 17 sources
+**score 59.4** ±0.5 · #221 of 752 · from 130 benchmark results across 17 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█●▅▆▃▃▃▁   #183 of 326     11%     13
-coding              ▁▁▁▃▅▆●▇▆▃▃▁   #262 of 482     13%      9
-chat &amp; writing      ▁▁▁▄▆▄▆█●▇█▄   #175 of 410    0.9%      1
-math                ▁▁▃▅█▆●█▄▂▁▁   #175 of 449     22%     13
-vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄    #94 of 157    9.5%     21
+agent tasks         ▁▁▂▆█●▅▆▃▃▃▁   #184 of 327     11%     13
+coding              ▁▁▁▃▅▆●▇▆▃▃▁   #263 of 483     13%      9
+chat &amp; writing      ▁▁▁▄▆▄▆█●▇█▄   #176 of 411    0.9%      1
+math                ▁▁▃▅█▆●█▄▂▁▁   #176 of 450     22%     13
+vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄    #94 of 158    9.5%     21
 web search          ▅·▅▅█·●▃▃·▅▃     #6 of 15*    1.2%      2
 </pre>
 
-<details><summary>agent tasks · #183 of 326 · 11% of its score</summary>
+<details><summary>agent tasks · #184 of 327 · 11% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -47,7 +47,7 @@ test                               result  vs the others in its run    difficult
 
 </details>
 
-<details><summary>coding · #262 of 482 · 13% of its score</summary>
+<details><summary>coding · #263 of 483 · 13% of its score</summary>
 
 Trails [QwQ-32B-Preview](qwq-32b-preview.md), [InternLM2.5 20B Chat](internlm2-5-20b-chat.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md) here, though they rank lower overall.
 
@@ -66,7 +66,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #175 of 410 · 0.9% of its score</summary>
+<details><summary>chat &amp; writing · #176 of 411 · 0.9% of its score</summary>
 
 Beats [MiniMax-M2](minimax-m2.md), [MiniCPM5 2B](minicpm5-2b.md), [Granite 4.2 30B](granite-4-2-30b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
@@ -77,7 +77,7 @@ test                              result  vs the others in its run  difficulty  
 
 </details>
 
-<details><summary>math · #175 of 449 · 22% of its score</summary>
+<details><summary>math · #176 of 450 · 22% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md), [Qwen3-VL 4B Thinking](qwen3-vl-4b-thinking.md), [Nemotron 3 Nano 30B-A3B](nemotron-3-nano-30b-a3b.md) here, though they rank lower overall.
 
@@ -100,9 +100,9 @@ test                          result  vs the others in its run   difficulty     
 
 </details>
 
-<details><summary>vision &amp; documents · #94 of 157 · 9.5% of its score</summary>
+<details><summary>vision &amp; documents · #94 of 158 · 9.5% of its score</summary>
 
-Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5 mini](gpt-5-mini.md), [GLM-4.6V](glm-4-6v.md) here, though they rank higher overall.
+Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GPT-5 mini](gpt-5-mini.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why

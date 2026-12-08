@@ -6,7 +6,7 @@
 
 Moonshot AI · released 2026-10 · 2800B params (104B active) · kimi-k3.1-pro-license
 
-**score 77.0** ±0.6 · #25 of 751 · from 16 benchmark results across 4 sources
+**score 77.0** ±0.6 · #25 of 752 · from 16 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others            rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆▃▃▃●        #8 of 326     16%      7
-coding              ▁▁▁▃▅▆█▇▆▃●▁      #18 of 482*    5.9%      2
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●      #22 of 410*    3.0%      1
-math                ▁▁▃▅█▆▅█▄●▁▁       #23 of 449     34%      3
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●       #3 of 157*    1.6%      2
+agent tasks         ▁▁▂▆█▄▅▆▃▃▃●        #8 of 327     16%      7
+coding              ▁▁▁▃▅▆█▇▆▃●▁      #18 of 483*    5.9%      2
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●      #22 of 411*    3.0%      1
+math                ▁▁▃▅█▆▅█▄●▁▁       #23 of 450     34%      3
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●       #3 of 158*    1.6%      2
 web search                         not ranked yet       —      1
 </pre>
 
-<details><summary>agent tasks · #8 of 326 · 16% of its score</summary>
+<details><summary>agent tasks · #8 of 327 · 16% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md) here, though they rank higher overall.
 
@@ -41,7 +41,7 @@ test                                    result  vs the others in its run  diffic
 
 </details>
 
-<details><summary>coding · #18 of 482 · 5.9% of its score</summary>
+<details><summary>coding · #18 of 483 · 5.9% of its score</summary>
 
 Beats [GPT-6 Sol](gpt-6-sol.md), [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Mythos Preview (limited preview)](claude-mythos-preview.md) here, though they rank higher overall. Trails [GLM-5.4](glm-5-4.md), [Qwen4-Max](qwen4-max.md) here, though they rank lower overall.
 
@@ -53,7 +53,7 @@ test                             result  vs the others in its run    difficulty 
 
 </details>
 
-<details><summary>chat &amp; writing · #22 of 410 · 3.0% of its score</summary>
+<details><summary>chat &amp; writing · #22 of 411 · 3.0% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.1 Sol](gpt-6-1-sol.md) here, though they rank higher overall. Trails [Muse Spark 1.2](muse-spark-1-2.md), [Muse Spark 1.1](muse-spark-1-1.md), [Claude Opus 4.6](claude-opus-4-6.md) here, though they rank lower overall.
 
@@ -64,7 +64,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #23 of 449 · 34% of its score</summary>
+<details><summary>math · #23 of 450 · 34% of its score</summary>
 
 Beats [GPT-5.4 Pro](gpt-5-4-pro.md) here, though they rank higher overall. Trails [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank lower overall.
 
@@ -77,7 +77,7 @@ test                       result  vs the others in its run    difficulty       
 
 </details>
 
-<details><summary>vision &amp; documents · #3 of 157 · 1.6% of its score</summary>
+<details><summary>vision &amp; documents · #3 of 158 · 1.6% of its score</summary>
 
 Beats [Claude Fable 5.2](claude-fable-5-2.md), [GPT-6 Astra](gpt-6-astra.md), [Claude Opus 5.5](claude-opus-5-5.md) here, though they rank higher overall.
 
@@ -159,6 +159,16 @@ Moonshot AI vendor-re…  <a href="https://huggingface.co/moonshotai/Kimi-K3.1-P
 api (Moonshot AI) · price unknown · [platform.kimi.ai](https://platform.kimi.ai/)
 
 <sub>[context source](https://platform.kimi.ai/docs/pricing/chat): Official pricing documentation: all K3 series models support 1,048,576 tokens. Observed 2026-10-29.</sub>
+
+### Other ways to run it
+
+1. Run it as published (mxfp4, needs 1641 GB memory, 1561.3 GB download, NVIDIA only, from [huggingface.co/moonshotai](https://huggingface.co/moonshotai/Kimi-K3.1-Pro/tree/80aff651e9b2d2f5b9f70f92a0a7a77054418e16))
+   
+   ```sh
+   VLLM_ENGINE_READY_TIMEOUT_S=3600 vllm serve moonshotai/Kimi-K3.1-Pro --trust-remote-code --override-generation-config '{"temperature":1.0,"top_p":0.95}' --tensor-parallel-size 8 --load-format fastsafetensors --max-num-seqs 128 --no-enable-flashinfer-autotune --enable-auto-tool-choice --tool-call-parser kimi_k3 --reasoning-parser kimi_k3
+   ```
+
+Other versions: nvfp4 (1687 GB memory, 1605.1 GB download, NVIDIA only) `vllm serve nvidia/Kimi-K3.1-Pro-NVFP4 --port 8000 --tensor-parallel-size 8 --max-model-len 1048576 --max-num-seqs 256 --load-format fastsafetensors --trust-remote-code --reasoning-parser kimi_k3 --enable-auto-tool-choice --tool-call-parser kimi_k3`
 
 Model repository and documentation: [huggingface.co/moonshotai](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)
 

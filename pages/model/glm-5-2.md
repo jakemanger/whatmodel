@@ -6,7 +6,7 @@
 
 Z.ai · released 2026-06 · 753B params (40B active) · mit
 
-**score 71.0** ±0.5 · #76 of 751 · from 53 benchmark results across 12 sources
+**score 71.0** ±0.5 · #76 of 752 · from 53 benchmark results across 12 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆█▄▅▆●▃▃▁    #58 of 326     21%     14
-coding          ▁▁▁▃▅▆█▇▆▃●▁    #42 of 482     13%      7
-chat &amp; writing  ▁▁▁▄▆▄▆█▇▇●▄   #32 of 410*    1.9%      1
-math            ▁▁▃▅█▆▅█●▂▁▁    #61 of 449     51%     18
+agent tasks     ▁▁▂▆█▄▅▆●▃▃▁    #58 of 327     21%     14
+coding          ▁▁▁▃▅▆█▇▆▃●▁    #42 of 483     13%      7
+chat &amp; writing  ▁▁▁▄▆▄▆█▇▇●▄   #32 of 411*    1.9%      1
+math            ▁▁▃▅█▆▅█●▂▁▁    #61 of 450     51%     18
 web search      ▁▁▁▅▄●▃▃▁▁▁▁     #47 of 87    2.0%      2
 </pre>
 
-<details><summary>agent tasks · #58 of 326 · 21% of its score</summary>
+<details><summary>agent tasks · #58 of 327 · 21% of its score</summary>
 
 Beats [Gemini 3.7 Flash](gemini-3-7-flash.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Qwen3.8-Omni-Flash](qwen3-8-omni-flash.md) here, though they rank higher overall.
 
@@ -47,7 +47,7 @@ test                                     result  vs the others in its run  diffi
 
 </details>
 
-<details><summary>coding · #42 of 482 · 13% of its score</summary>
+<details><summary>coding · #42 of 483 · 13% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall.
 
@@ -64,7 +64,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #32 of 410 · 1.9% of its score</summary>
+<details><summary>chat &amp; writing · #32 of 411 · 1.9% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md), [GPT-6.1 Terra](gpt-6-1-terra.md) here, though they rank higher overall.
 
@@ -75,7 +75,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #61 of 449 · 51% of its score</summary>
+<details><summary>math · #61 of 450 · 51% of its score</summary>
 
 Beats [Gemini 3.5 Flash](gemini-3-5-flash.md), [GLM-5.3-Flash](glm-5-3-flash.md), [Gemini 3.6 Flash](gemini-3-6-flash.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md), [Kimi K2.6](kimi-k2-6.md), [Mistral Large 4 (October 29 weights)](mistral-large-4-2610.md) here, though they rank lower overall.
 

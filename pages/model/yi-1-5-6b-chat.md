@@ -6,7 +6,7 @@
 
 01.AI · released 2024-05 · 6.06B params · apache-2.0
 
-**score 38.0** ±1.6 · #612 of 751 · from 6 benchmark results across 5 sources
+**score 38.0** ±1.6 · #613 of 752 · from 6 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

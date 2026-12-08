@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-09 · proprietary
 
-**score 69.0** ±2.0 · #3 of 119 · from 8 benchmark results across 1 source · † no independently run results verified
+**score 69.0** ±2.0 · #3 of 121 · from 8 benchmark results across 1 source · † no independently run results verified
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

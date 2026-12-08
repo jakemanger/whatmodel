@@ -6,7 +6,7 @@
 
 TII · released 2023-05 · 41.8B params · apache-2.0
 
-**score 36.2** ±1.1 · #633 of 751 · from 16 benchmark results across 8 sources
+**score 36.2** ±1.1 · #634 of 752 · from 16 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁●▅▆█▇▆▃▃▁   #456 of 482*     17%      2
-math    ▁▁▃▅●▆▅█▄▂▁▁   #336 of 449*     10%      1
+coding  ▁▁▁●▅▆█▇▆▃▃▁   #457 of 483*     17%      2
+math    ▁▁▃▅●▆▅█▄▂▁▁   #337 of 450*     10%      1
 </pre>
 
-<details><summary>coding · #456 of 482 · 17% of its score</summary>
+<details><summary>coding · #457 of 483 · 17% of its score</summary>
 
 Beats [Qwen3.5 2B](qwen3-5-2b.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7B](tulu-2-7b.md) here, though they rank higher overall. Trails [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md), [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test       result  vs the others in its run   difficulty      counts  why
 
 </details>
 
-<details><summary>math · #336 of 449 · 10% of its score</summary>
+<details><summary>math · #337 of 450 · 10% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [GPT-4 (0613)](gpt-4-0613.md), [Llama 3.1 Nemotron 70B Instruct](llama-3-1-nemotron-70b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 

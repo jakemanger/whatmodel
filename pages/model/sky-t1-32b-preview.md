@@ -6,7 +6,7 @@
 
 NovaSky (UC Berkeley) · released 2025-01 · 32.76B params · apache-2.0
 
-**score 56.2** ±4.3 · #268 of 751 · from 3 benchmark results across 2 sources
+**score 56.2** ±4.3 · #269 of 752 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▂●█▄▅▆▃▃▃▁   #269 of 326*     44%      1
+agent tasks  ▁▁▂●█▄▅▆▃▃▃▁   #270 of 327*     44%      1
 </pre>
 
-<details><summary>agent tasks · #269 of 326 · 44% of its score</summary>
+<details><summary>agent tasks · #270 of 327 · 44% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3 1.7B](qwen3-1-7b.md) here, though they rank lower overall.
 

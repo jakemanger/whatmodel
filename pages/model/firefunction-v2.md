@@ -6,7 +6,7 @@
 
 Fireworks AI · released 2024-06 · 70.55B params · llama3
 
-**score 50.6** ±5.9 · #468 of 984 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 50.6** ±5.9 · #469 of 985 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▂●█▄▅▅▃▃▂▁   #299 of 363*     84%      1
+agent tasks  ▁▁▂●█▄▅▅▃▃▂▁   #300 of 364*     84%      1
 </pre>
 
-<details><summary>agent tasks · #299 of 363 · 84% of its score</summary>
+<details><summary>agent tasks · #300 of 364 · 84% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Sky-T1 32B Preview](sky-t1-32b-preview.md), [Magistral Small 1.0 (2506)](magistral-small-2506.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3 1.7B](qwen3-1-7b.md) here, though they rank lower overall.
 

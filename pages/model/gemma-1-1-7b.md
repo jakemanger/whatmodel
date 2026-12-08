@@ -6,7 +6,7 @@
 
 Google · released 2024-04 · 8.54B params · gemma
 
-**score 38.4** ±0.7 · #601 of 751 · from 12 benchmark results across 8 sources
+**score 38.4** ±0.7 · #602 of 752 · from 12 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-coding          ▁▁▁▃●▆█▇▆▃▃▁   #424 of 482     68%      3
-chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #339 of 410     12%      3
+coding          ▁▁▁▃●▆█▇▆▃▃▁   #425 of 483     68%      3
+chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #340 of 411     12%      3
 </pre>
 
-<details><summary>coding · #424 of 482 · 68% of its score</summary>
+<details><summary>coding · #425 of 483 · 68% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [Code Llama 7B Instruct](codellama-7b-instruct.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test        result  vs the others in its run  difficulty      counts  why
 
 </details>
 
-<details><summary>chat &amp; writing · #339 of 410 · 12% of its score</summary>
+<details><summary>chat &amp; writing · #340 of 411 · 12% of its score</summary>
 
 Beats [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 

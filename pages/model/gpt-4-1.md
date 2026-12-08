@@ -6,7 +6,7 @@
 
 OpenAI · released 2025-04 · closed weights
 
-**score 61.5** ±0.4 · #197 of 751 · from 69 benchmark results across 23 sources
+**score 61.5** ±0.4 · #198 of 752 · from 69 benchmark results across 23 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█●▅▆▃▃▃▁   #177 of 326     26%     11
-coding              ▁▁▁▃▅▆█●▆▃▃▁   #163 of 482     18%      7
-chat &amp; writing      ▁▁▁▄▆▄▆█▇●█▄   #113 of 410    5.9%      4
-math                ▁▁▃▅█●▅█▄▂▁▁   #205 of 449     15%      9
-vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄    #82 of 157    4.0%      3
+agent tasks         ▁▁▂▆█●▅▆▃▃▃▁   #178 of 327     26%     11
+coding              ▁▁▁▃▅▆█●▆▃▃▁   #164 of 483     18%      7
+chat &amp; writing      ▁▁▁▄▆▄▆█▇●█▄   #113 of 411    5.9%      4
+math                ▁▁▃▅█●▅█▄▂▁▁   #206 of 450     15%      9
+vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄    #82 of 158    4.0%      3
 web search          ▁▁▁▅▄█▃▃▁▁●▁     #3 of 87*    1.4%      1
 </pre>
 
-<details><summary>agent tasks · #177 of 326 · 26% of its score</summary>
+<details><summary>agent tasks · #178 of 327 · 26% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -45,7 +45,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>coding · #163 of 482 · 18% of its score</summary>
+<details><summary>coding · #164 of 483 · 18% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
@@ -62,9 +62,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #113 of 410 · 5.9% of its score</summary>
+<details><summary>chat &amp; writing · #113 of 411 · 5.9% of its score</summary>
 
-Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling Small (266B-A12B)](inkling-small.md), [GPT-5.4 nano](gpt-5-4-nano.md) here, though they rank higher overall. Trails [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Gemma 4 12B](gemma-4-12b.md) here, though they rank lower overall.
+Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Inkling Small (266B-A12B)](inkling-small.md) here, though they rank higher overall. Trails [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Gemma 4 12B](gemma-4-12b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
@@ -76,7 +76,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #205 of 449 · 15% of its score</summary>
+<details><summary>math · #206 of 450 · 15% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank lower overall.
 
@@ -95,9 +95,9 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>vision &amp; documents · #82 of 157 · 4.0% of its score</summary>
+<details><summary>vision &amp; documents · #82 of 158 · 4.0% of its score</summary>
 
-Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5.4 nano](gpt-5-4-nano.md), [GPT-5 mini](gpt-5-mini.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Qwen3.5 9B](qwen3-5-9b.md) here, though they rank lower overall.
+Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GPT-5.4 nano](gpt-5-4-nano.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Qwen3.5 9B](qwen3-5-9b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty      counts  why

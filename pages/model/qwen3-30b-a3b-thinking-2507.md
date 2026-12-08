@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-07 · 30.5B params (3.3B active) · apache-2.0
 
-**score 59.6** ±0.5 · #216 of 751 · from 93 benchmark results across 14 sources
+**score 59.6** ±0.5 · #217 of 752 · from 93 benchmark results across 14 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #198 of 326     21%     10
-coding          ▁▁▁▃▅▆█●▆▃▃▁   #211 of 482    4.4%      3
-chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #161 of 410    5.0%      2
-math            ▁▁▃▅█▆●█▄▂▁▁   #184 of 449     19%     10
+agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #199 of 327     21%     10
+coding          ▁▁▁▃▅▆█●▆▃▃▁   #212 of 483    4.4%      3
+chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #162 of 411    5.0%      2
+math            ▁▁▃▅█▆●█▄▂▁▁   #185 of 450     19%     10
 </pre>
 
-<details><summary>agent tasks · #198 of 326 · 21% of its score</summary>
+<details><summary>agent tasks · #199 of 327 · 21% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -42,7 +42,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>coding · #211 of 482 · 4.4% of its score</summary>
+<details><summary>coding · #212 of 483 · 4.4% of its score</summary>
 
 Beats [Gemini 2.5 Flash](gemini-2-5-flash.md), [Devstral 2 (2512)](devstral-2.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md) here, though they rank lower overall.
 
@@ -55,7 +55,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #161 of 410 · 5.0% of its score</summary>
+<details><summary>chat &amp; writing · #162 of 411 · 5.0% of its score</summary>
 
 Beats [INTELLECT-3](intellect-3.md), [MiniMax-M2](minimax-m2.md), [Nemotron 3 Super 120B-A12B](nemotron-3-super-120b-a12b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
@@ -67,7 +67,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #184 of 449 · 19% of its score</summary>
+<details><summary>math · #185 of 450 · 19% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md), [Nemotron Nano 9B v2](nemotron-nano-9b-v2.md), [Qwen3-VL 4B Thinking](qwen3-vl-4b-thinking.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Patientdesk.ai · released 2026-09 · 0.305B params · openrail
 
-**score 17.0** ±3.0 · comparison only: no current run option verified · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 17.0** ±3.0 · #119 of 121 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 
@@ -43,7 +43,13 @@ weighted average                                   = 17.0
 
 ## How to run it
 
-No verified API or local download yet.
+### Other ways to run it
+
+1. Run it as published (fp32 (+ BigVGAN v2 vocoder), needs ~1.67 GB, NVIDIA only, from [huggingface.co/cloud0day3](https://huggingface.co/cloud0day3/antalia-1/blob/eaec2aad2da8c0db5fc359734470874dae82c603/README.md#quick-start))
+   
+   ```sh
+   git clone https://github.com/0daycloud/antalia && cd antalia && git checkout 44965f1a7070ec574d5e8f0a04e11ed08401003f && pip install -e . && git clone https://github.com/NVIDIA/BigVGAN /opt/bigvgan && git -C /opt/bigvgan checkout 7d2b454564a6c7d014227f635b7423881f14bdac && patch -d /opt/bigvgan -p4 < scripts/patches/bigvgan-huggingface-hub-1.patch && export PYTHONPATH=/opt/bigvgan && python scripts/synthesize-crossflow.py --checkpoint cloud0day3/antalia-1 --vocoder nvidia/bigvgan_v2_24khz_100band_256x --speaker voicedata-candidate-b --prosody -1.2398956 1.1943912 -2.1267404 -0.9549347 0.9637866 0.5145879 --text-guidance 4.0 --sway -0.8 --steps 32 --mel-clamp 5.0 --min-seconds-per-char 0.085 --chunk-chars 120 --text "Merhaba, randevunuzu yarın saat on dört otuz için yeniden planladım." --output merhaba.wav
+   ```
 
 Model repository and documentation: [huggingface.co/cloud0day3](https://huggingface.co/cloud0day3/antalia-1)
 

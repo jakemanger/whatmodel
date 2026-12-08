@@ -6,7 +6,7 @@
 
 Meta · released 2026-10 · closed weights
 
-**score 77.0** ±0.6 · #23 of 751 · from 16 benchmark results across 4 sources
+**score 77.0** ±0.6 · #23 of 752 · from 16 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆█▄▅▆▃▃●▁    #18 of 326     20%      5
-coding          ▁▁▁▃▅▆█▇▆▃●▁   #27 of 482*    6.4%      1
-chat &amp; writing  ▁▁▁▄▆▄▆█▇▇█●    #3 of 410*    3.3%      1
-math            ▁▁▃▅█▆▅█▄●▁▁    #22 of 449     37%      3
+agent tasks     ▁▁▂▆█▄▅▆▃▃●▁    #18 of 327     20%      5
+coding          ▁▁▁▃▅▆█▇▆▃●▁   #27 of 483*    6.4%      1
+chat &amp; writing  ▁▁▁▄▆▄▆█▇▇█●    #3 of 411*    3.3%      1
+math            ▁▁▃▅█▆▅█▄●▁▁    #22 of 450     37%      3
 </pre>
 
-<details><summary>agent tasks · #18 of 326 · 20% of its score</summary>
+<details><summary>agent tasks · #18 of 327 · 20% of its score</summary>
 
 Beats [GPT-5.5 Pro](gpt-5-5-pro.md), [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Mythos Preview (limited preview)](claude-mythos-preview.md) here, though they rank higher overall. Trails [Kimi K3.1 Pro](kimi-k3-1-pro.md) here, though they rank lower overall.
 
@@ -37,7 +37,7 @@ test                                    result  vs the others in its run  diffic
 
 </details>
 
-<details><summary>coding · #27 of 482 · 6.4% of its score</summary>
+<details><summary>coding · #27 of 483 · 6.4% of its score</summary>
 
 Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Fable 5](claude-fable-5.md) here, though they rank higher overall. Trails [Qwen3.8 Max (0902)](qwen3-8-max-0902.md), [Kimi K3](kimi-k3.md), [GLM-5.4](glm-5-4.md) here, though they rank lower overall.
 
@@ -48,7 +48,7 @@ test                       result  vs the others in its run    difficulty  count
 
 </details>
 
-<details><summary>chat &amp; writing · #3 of 410 · 3.3% of its score</summary>
+<details><summary>chat &amp; writing · #3 of 411 · 3.3% of its score</summary>
 
 Beats [Claude Fable 5.2](claude-fable-5-2.md), [Gemini 4 Neon](gemini-4-neon.md), [GPT-6.2 Astra](gpt-6-2-astra.md) here, though they rank higher overall.
 
@@ -59,7 +59,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #22 of 449 · 37% of its score</summary>
+<details><summary>math · #22 of 450 · 37% of its score</summary>
 
 Beats [GPT-5.4 Pro](gpt-5-4-pro.md) here, though they rank higher overall. Trails [GPT-5.6 Terra](gpt-5-6-terra.md), [GPT-5.5](gpt-5-5.md) here, though they rank lower overall.
 

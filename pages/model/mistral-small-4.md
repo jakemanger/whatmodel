@@ -6,7 +6,7 @@
 
 Mistral · released 2026-03 · 119B params (6.5B active) · apache-2.0
 
-**score 58.7** ±1.5 · #231 of 751 · from 10 benchmark results across 4 sources
+**score 58.7** ±1.5 · #232 of 752 · from 10 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others            rank  counts  tests
-agent tasks         ▁▁▂▆█●▅▆▃▃▃▁     #164 of 326*     18%      1
+agent tasks         ▁▁▂▆█●▅▆▃▃▃▁     #165 of 327*     18%      1
 coding              ██········█●         #1 of 4*    7.2%      1
-chat &amp; writing      ▁▁▁▄▆▄●█▇▇█▄     #271 of 410*    7.3%      1
+chat &amp; writing      ▁▁▁▄▆▄●█▇▇█▄     #272 of 411*    7.3%      1
 math                               not ranked yet       —      1
-vision &amp; documents  ▁▁▂▃▁▃▄●▅▇█▄      #97 of 157*    7.9%      1
+vision &amp; documents  ▁▁▂▃▁▃▄●▅▇█▄      #97 of 158*    7.9%      1
 </pre>
 
-<details><summary>agent tasks · #164 of 326 · 18% of its score</summary>
+<details><summary>agent tasks · #165 of 327 · 18% of its score</summary>
 
 Beats [DeepSeek V3.2 Exp](deepseek-v3-2-exp.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md), [o4-mini](o4-mini.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -43,7 +43,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #271 of 410 · 7.3% of its score</summary>
+<details><summary>chat &amp; writing · #272 of 411 · 7.3% of its score</summary>
 
 Trails [Flan-T5 XXL](flan-t5-xxl.md), [North Micro Vision Instruct (2.4B)](north-micro-vision-instruct.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md) here, though they rank lower overall.
 
@@ -63,9 +63,9 @@ test               result  vs the others in its run   difficulty        counts  
 
 </details>
 
-<details><summary>vision &amp; documents · #97 of 157 · 7.9% of its score</summary>
+<details><summary>vision &amp; documents · #97 of 158 · 7.9% of its score</summary>
 
-Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GLM-4.6V](glm-4-6v.md), [GPT-5 nano](gpt-5-nano.md) here, though they rank higher overall.
+Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GLM-4.6V](glm-4-6v.md) here, though they rank higher overall.
 
 <pre>
 test              result  vs the others in its run  difficulty      counts  why

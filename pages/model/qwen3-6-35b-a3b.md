@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-04 · 35.5B params (3B active) · apache-2.0
 
-**score 65.9** ±0.5 · #133 of 751 · from 89 benchmark results across 11 sources
+**score 65.9** ±0.5 · #134 of 752 · from 89 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅●▃▃▃▁   #109 of 326     22%     12
-coding              ▁▁▁▃▅▆█▇●▃▃▁   #110 of 482     19%      7
-math                ▁▁▃▅█▆●█▄▂▁▁   #153 of 449     37%     13
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄    #61 of 157    5.6%     15
+agent tasks         ▁▁▂▆█▄▅●▃▃▃▁   #110 of 327     22%     12
+coding              ▁▁▁▃▅▆█▇●▃▃▁   #111 of 483     19%      7
+math                ▁▁▃▅█▆●█▄▂▁▁   #154 of 450     37%     13
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄    #61 of 158    5.6%     15
 web search          ▁▁●▅▄█▃▃▁▁▁▁    #79 of 87*    1.5%      2
 </pre>
 
-<details><summary>agent tasks · #109 of 326 · 22% of its score</summary>
+<details><summary>agent tasks · #110 of 327 · 22% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [o3-pro](o3-pro.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Hy3 preview (295B-A21B)](hy3-preview.md), [MiniMax-M2.7](minimax-m2-7.md) here, though they rank lower overall.
 
@@ -45,7 +45,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #110 of 482 · 19% of its score</summary>
+<details><summary>coding · #111 of 483 · 19% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [o4-mini](o4-mini.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md) here, though they rank lower overall.
 
@@ -62,7 +62,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #153 of 449 · 37% of its score</summary>
+<details><summary>math · #154 of 450 · 37% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3 32B Think](olmo-3-32b-think.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md) here, though they rank lower overall.
 
@@ -85,7 +85,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #61 of 157 · 5.6% of its score</summary>
+<details><summary>vision &amp; documents · #61 of 158 · 5.6% of its score</summary>
 
 Beats [GPT-6 Luna](gpt-6-luna.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [Qwen3.6 Flash](qwen3-6-flash.md), [Qwen3.5 35B-A3B](qwen3-5-35b-a3b.md), [Gemma 4 31B](gemma-4-31b.md) here, though they rank lower overall.
 

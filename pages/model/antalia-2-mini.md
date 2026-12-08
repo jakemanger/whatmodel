@@ -6,7 +6,7 @@
 
 Patientdesk.ai · released 2026-10 · 0.0076B params · apache-2.0
 
-**score 40.3** ±3.9 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 40.3** ±3.9 · #88 of 121 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 
@@ -42,7 +42,13 @@ weighted average                                   = 40.3
 
 ## How to run it
 
-No verified API or local download yet.
+### Other ways to run it
+
+1. Run it as published (fp32 (antalia-mini 1.0.0), needs ~0.0305 GB, from [huggingface.co/cloud0day3](https://huggingface.co/cloud0day3/antalia-mini/blob/1e8166a7436f3e11f7f03b339258ec30f366db60/README.md#quickstart))
+   
+   ```sh
+   pip install antalia-mini==1.0.0 && antalia-mini "Merhaba, size nasıl yardımcı olabilirim?" -o merhaba.wav
+   ```
 
 Model repository and documentation: [huggingface.co/cloud0day3](https://huggingface.co/cloud0day3/antalia-mini)
 

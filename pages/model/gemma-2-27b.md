@@ -6,7 +6,7 @@
 
 Google · released 2024-06 · 27.23B params · gemma
 
-**score 50.5** ±0.5 · #367 of 751 · from 34 benchmark results across 16 sources
+**score 50.5** ±0.5 · #368 of 752 · from 34 benchmark results across 16 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-coding          ▁▁▁▃▅▆●▇▆▃▃▁   #247 of 482     11%      5
-chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #251 of 410     18%      6
-math            ▁▁▃●█▆▅█▄▂▁▁   #351 of 449     18%      7
+coding          ▁▁▁▃▅▆●▇▆▃▃▁   #248 of 483     11%      5
+chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #252 of 411     18%      6
+math            ▁▁▃●█▆▅█▄▂▁▁   #352 of 450     18%      7
 </pre>
 
-<details><summary>coding · #247 of 482 · 11% of its score</summary>
+<details><summary>coding · #248 of 483 · 11% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md) here, though they rank lower overall.
 
@@ -36,7 +36,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #251 of 410 · 18% of its score</summary>
+<details><summary>chat &amp; writing · #252 of 411 · 18% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Instruct](qwen2-5-coder-32b.md), [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Gemma 3 4B](gemma-3-4b.md) here, though they rank lower overall.
 
@@ -52,7 +52,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #351 of 449 · 18% of its score</summary>
+<details><summary>math · #352 of 450 · 18% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md) here, though they rank higher overall. Trails [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md) here, though they rank lower overall.
 

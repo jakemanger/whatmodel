@@ -30,7 +30,52 @@ MultiChallenge                      69.7%  maker        <a href="https://hugging
 
 ## How to run it
 
-No verified API or local download yet.
+### llama.cpp (recommended)
+
+1. Install llama.cpp. Homebrew and winget installs name the commands llama-cli and llama-server instead. [Other ways to install](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md)
+   
+   ```sh
+   # macOS / Linux
+   curl -LsSf https://llama.app/install.sh | sh
+   # Windows
+   irm https://llama.app/install.ps1 | iex
+   ```
+
+2. Run Ling 3.1 Flash 1019 (Q4_K_M, needs 377 GB memory, 358 GB download, from [huggingface.co/bartowski](https://huggingface.co/bartowski/Ling-3.1-flash-1019-GGUF/tree/bd3b910caa2b39f7e4d4f9c5bb973ba30630482d))
+   
+   ```sh
+   llama cli -hf bartowski/Ling-3.1-flash-1019-GGUF:Q4_K_M
+   ```
+
+3. Or start a local server and open the address it prints (http://localhost:9931)
+   
+   ```sh
+   llama serve -hf bartowski/Ling-3.1-flash-1019-GGUF:Q4_K_M
+   ```
+
+Other versions: IQ2_XXS (181 GB memory, 170.8 GB download) `llama cli -hf bartowski/Ling-3.1-flash-1019-GGUF:IQ2_XXS`
+
+### LM Studio
+
+1. Install LM Studio. Open the app once before using the lms command. [Download it (macOS / Windows / Linux)](https://lmstudio.ai/download)
+
+2. Run Ling 3.1 Flash 1019 (Q4_K_M, needs 377 GB memory, 358 GB download, from [huggingface.co/bartowski](https://huggingface.co/bartowski/Ling-3.1-flash-1019-GGUF/tree/bd3b910caa2b39f7e4d4f9c5bb973ba30630482d))
+   
+   ```sh
+   lms get https://huggingface.co/bartowski/Ling-3.1-flash-1019-GGUF@Q4_K_M -y
+   ```
+
+3. Then run lms ls to see its name, and lms chat followed by that name
+
+Other versions: IQ2_XXS (181 GB memory, 170.8 GB download) `lms get https://huggingface.co/bartowski/Ling-3.1-flash-1019-GGUF@IQ2_XXS -y`
+
+### Other ways to run it
+
+1. Run it as published (fp8, needs 604 GB memory, 573.8 GB download, NVIDIA only, from [huggingface.co/inclusionAI](https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/tree/2109a6863fb14361eecc346ef98b3db88b8cdaee))
+   
+   ```sh
+   vllm serve inclusionAI/Ling-3.1-flash-1019 --trust-remote-code --served-model-name auto --tensor-parallel-size 8 --gpu-memory-utilization 0.85 --enable-prefix-caching --enable-expert-parallel --mamba-cache-mode align --enable-auto-tool-choice --tool-call-parser ling3 --reasoning-parser ling3 --speculative-config '{"method":"mtp","num_speculative_tokens":3}'
+   ```
 
 Model repository and documentation: [huggingface.co/inclusionAI](https://huggingface.co/inclusionAI/Ling-3.1-flash-1019)
 

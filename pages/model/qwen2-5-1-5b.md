@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-09 · 1.54B params · apache-2.0
 
-**score 37.7** ±0.9 · #615 of 751 · from 29 benchmark results across 12 sources
+**score 37.7** ±0.9 · #616 of 752 · from 29 benchmark results across 12 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▆▃▃▃▁   #289 of 326*    1.8%      1
-coding          ▁▁▁▃▅●█▇▆▃▃▁    #379 of 482    9.2%      5
-chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄    #391 of 410    6.4%      3
-math            ▁▁▃●█▆▅█▄▂▁▁    #383 of 449     23%      2
+agent tasks     ▁▁▂●█▄▅▆▃▃▃▁   #290 of 327*    1.8%      1
+coding          ▁▁▁▃▅●█▇▆▃▃▁    #380 of 483    9.2%      5
+chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄    #392 of 411    6.4%      3
+math            ▁▁▃●█▆▅█▄▂▁▁    #384 of 450     23%      2
 </pre>
 
-<details><summary>agent tasks · #289 of 326 · 1.8% of its score</summary>
+<details><summary>agent tasks · #290 of 327 · 1.8% of its score</summary>
 
 Beats [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md), [Phi-4 14B](phi-4.md) here, though they rank higher overall.
 
@@ -33,7 +33,7 @@ test     result  vs the others in its run   difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #379 of 482 · 9.2% of its score</summary>
+<details><summary>coding · #380 of 483 · 9.2% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall.
 
@@ -48,7 +48,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #391 of 410 · 6.4% of its score</summary>
+<details><summary>chat &amp; writing · #392 of 411 · 6.4% of its score</summary>
 
 Beats [Phi-2 (2.7B)](phi-2.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 350M](granite-4-0-350m.md) here, though they rank lower overall.
 
@@ -61,7 +61,7 @@ test                              result  vs the others in its run  difficulty  
 
 </details>
 
-<details><summary>math · #383 of 449 · 23% of its score</summary>
+<details><summary>math · #384 of 450 · 23% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
 

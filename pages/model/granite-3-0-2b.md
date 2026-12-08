@@ -6,7 +6,7 @@
 
 IBM · released 2024-10 · 2.63B params · apache-2.0
 
-**score 40.4** ±0.8 · #572 of 751 · from 22 benchmark results across 5 sources
+**score 40.4** ±0.8 · #573 of 752 · from 22 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●▆█▇▆▃▃▁    #387 of 482     18%      6
-chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #356 of 410*    9.1%      2
-math            ▁▁▃●█▆▅█▄▂▁▁   #386 of 449*     16%      2
+coding          ▁▁▁▃●▆█▇▆▃▃▁    #388 of 483     18%      6
+chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #357 of 411*    9.1%      2
+math            ▁▁▃●█▆▅█▄▂▁▁   #387 of 450*     16%      2
 </pre>
 
-<details><summary>coding · #387 of 482 · 18% of its score</summary>
+<details><summary>coding · #388 of 483 · 18% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md) here, though they rank lower overall.
 
@@ -37,7 +37,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #356 of 410 · 9.1% of its score</summary>
+<details><summary>chat &amp; writing · #357 of 411 · 9.1% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md), [LFM2 350M](lfm2-350m.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #386 of 449 · 16% of its score</summary>
+<details><summary>math · #387 of 450 · 16% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
 

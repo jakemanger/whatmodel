@@ -62,7 +62,7 @@ test                      result  vs the others in its run   difficulty         
 
 <details><summary>vision &amp; documents · #112 of 194 · 4.5% of its score</summary>
 
-Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GLM-4.6V](glm-4-6v.md), [GPT-5 nano](gpt-5-nano.md) here, though they rank higher overall.
+Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GLM-4.6V](glm-4-6v.md) here, though they rank higher overall.
 
 <pre>
 test                                 result  vs the others in its run   difficulty  counts  why

@@ -6,7 +6,7 @@
 
 Zhipu AI (THUDM) · released 2023-03 · 6.2B params · chatglm-6b-license
 
-**score 24.5** ±1.5 · #710 of 751 · from 11 benchmark results across 9 sources
+**score 24.5** ±1.5 · #711 of 752 · from 11 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁●▁▃▅▆█▇▆▃▃▁   #479 of 482*     14%      1
-chat &amp; writing  ●▁▁▄▆▄▆█▇▇█▄    #408 of 410     55%      4
+coding          ▁●▁▃▅▆█▇▆▃▃▁   #480 of 483*     14%      1
+chat &amp; writing  ●▁▁▄▆▄▆█▇▇█▄    #409 of 411     55%      4
 </pre>
 
-<details><summary>coding · #479 of 482 · 14% of its score</summary>
+<details><summary>coding · #480 of 483 · 14% of its score</summary>
 
 Trails [GPT-Neo 2.7B](gpt-neo-2-7b.md), [Phi-1 (1.3B)](phi-1.md), [Pythia 6.9B](pythia-6-9b.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test       result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>chat &amp; writing · #408 of 410 · 55% of its score</summary>
+<details><summary>chat &amp; writing · #409 of 411 · 55% of its score</summary>
 
 Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md) here, though they rank lower overall.
 

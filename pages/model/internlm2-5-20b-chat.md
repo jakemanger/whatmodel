@@ -6,7 +6,7 @@
 
 Shanghai AI Laboratory (InternLM) · released 2024-08 · 19.9B params · other
 
-**score 46.8** ±1.5 · #447 of 751 · from 7 benchmark results across 4 sources
+**score 46.8** ±1.5 · #448 of 752 · from 7 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅▆●▇▆▃▃▁    #248 of 482     20%      4
-chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #324 of 410*     73%      2
+coding          ▁▁▁▃▅▆●▇▆▃▃▁    #249 of 483     20%      4
+chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #325 of 411*     73%      2
 </pre>
 
-<details><summary>coding · #248 of 482 · 20% of its score</summary>
+<details><summary>coding · #249 of 483 · 20% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #324 of 410 · 73% of its score</summary>
+<details><summary>chat &amp; writing · #325 of 411 · 73% of its score</summary>
 
 Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 

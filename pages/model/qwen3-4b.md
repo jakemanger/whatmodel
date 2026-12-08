@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-04 · 4.02B params · apache-2.0
 
-**score 50.7** ±0.5 · #364 of 751 · from 81 benchmark results across 14 sources
+**score 50.7** ±0.5 · #365 of 752 · from 81 benchmark results across 14 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #238 of 326     16%      8
-coding          ▁▁▁▃▅●█▇▆▃▃▁   #328 of 482    7.5%      4
-chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #260 of 410    8.9%      5
-math            ▁▁▃▅█●▅█▄▂▁▁   #245 of 449     14%      5
+agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #239 of 327     16%      8
+coding          ▁▁▁▃▅●█▇▆▃▃▁   #329 of 483    7.5%      4
+chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #261 of 411    8.9%      5
+math            ▁▁▃▅█●▅█▄▂▁▁   #246 of 450     14%      5
 </pre>
 
-<details><summary>agent tasks · #238 of 326 · 16% of its score</summary>
+<details><summary>agent tasks · #239 of 327 · 16% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -40,7 +40,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #328 of 482 · 7.5% of its score</summary>
+<details><summary>coding · #329 of 483 · 7.5% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3-VL 30B-A3B Instruct](qwen3-vl-30b-a3b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Yi 1.5 9B Chat](yi-1-5-9b-chat.md) here, though they rank lower overall.
 
@@ -54,7 +54,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #260 of 410 · 8.9% of its score</summary>
+<details><summary>chat &amp; writing · #261 of 411 · 8.9% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Instruct](qwen2-5-coder-32b.md), [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md), [LFM2 2.6B](lfm2-2-6b.md) here, though they rank lower overall.
 
@@ -69,7 +69,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #245 of 449 · 14% of its score</summary>
+<details><summary>math · #246 of 450 · 14% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Amazon · released 2025-10 · closed weights
 
-**score 57.2** ±1.4 · #249 of 751 · from 7 benchmark results across 5 sources
+**score 57.2** ±1.4 · #250 of 752 · from 7 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▆▃▃▃▁   #253 of 326*     14%      2
-chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #192 of 410*     17%      1
+agent tasks     ▁▁▂●█▄▅▆▃▃▃▁   #254 of 327*     14%      2
+chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #193 of 411*     17%      1
 </pre>
 
-<details><summary>agent tasks · #253 of 326 · 14% of its score</summary>
+<details><summary>agent tasks · #254 of 327 · 14% of its score</summary>
 
 Beats [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Phi-3.5-mini-instruct](phi-3-5-mini-instruct.md), [Jamba 1.5 Mini](jamba-1-5-mini.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #192 of 410 · 17% of its score</summary>
+<details><summary>chat &amp; writing · #193 of 411 · 17% of its score</summary>
 
 Beats [Seed-OSS 36B Instruct](seed-oss-36b.md), [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Nemotron-Cascade-14B-Thinking](nemotron-cascade-14b-thinking.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [Gemma 3 12B](gemma-3-12b.md) here, though they rank lower overall.
 

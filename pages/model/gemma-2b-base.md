@@ -6,7 +6,7 @@
 
 Google · released 2024-02 · 2.51B params · gemma
 
-**score 30.8** ±0.6 · #675 of 751 · from 37 benchmark results across 9 sources
+**score 30.8** ±0.6 · #676 of 752 · from 37 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁●▅▆█▇▆▃▃▁    #459 of 482     67%      7
-math    ▁▁▃▅●▆▅█▄▂▁▁   #346 of 449*    3.9%      2
+coding  ▁▁▁●▅▆█▇▆▃▃▁    #460 of 483     67%      7
+math    ▁▁▃▅●▆▅█▄▂▁▁   #347 of 450*    3.9%      2
 </pre>
 
-<details><summary>coding · #459 of 482 · 67% of its score</summary>
+<details><summary>coding · #460 of 483 · 67% of its score</summary>
 
 Beats [Qwen3.5 2B](qwen3-5-2b.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7B](tulu-2-7b.md) here, though they rank higher overall. Trails [Falcon3 1B Instruct](falcon3-1b.md), [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md) here, though they rank lower overall.
 
@@ -37,7 +37,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #346 of 449 · 3.9% of its score</summary>
+<details><summary>math · #347 of 450 · 3.9% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall.
 

@@ -27,7 +27,69 @@ CharXiv descriptive questions   87.5%  maker        <a href="https://huggingface
 
 ## How to run it
 
-No verified API or local download yet.
+### llama.cpp (recommended)
+
+1. Install llama.cpp. Homebrew and winget installs name the commands llama-cli and llama-server instead. [Other ways to install](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md)
+   
+   ```sh
+   # macOS / Linux
+   curl -LsSf https://llama.app/install.sh | sh
+   # Windows
+   irm https://llama.app/install.ps1 | iex
+   ```
+
+2. Run LFM3 VL 2B (Q4_K_M, needs 2.9 GB memory, 1.3 GB download, from [huggingface.co/LiquidAI](https://huggingface.co/LiquidAI/LFM3-VL-2B-GGUF/tree/1add221a5ea6c047fcf1eaaf2d247939d7cf8849))
+   
+   ```sh
+   llama cli -hf LiquidAI/LFM3-VL-2B-GGUF:Q4_K_M
+   ```
+
+3. Or start a local server and open the address it prints (http://localhost:9931)
+   
+   ```sh
+   llama serve -hf LiquidAI/LFM3-VL-2B-GGUF:Q4_K_M
+   ```
+
+Other versions: Q8_0 (3.7 GB memory, 2.05 GB download) `llama cli -hf LiquidAI/LFM3-VL-2B-GGUF:Q8_0`
+
+### LM Studio
+
+1. Install LM Studio. Open the app once before using the lms command. [Download it (macOS / Windows / Linux)](https://lmstudio.ai/download)
+
+2. Run LFM3 VL 2B (Q4_K_M, needs 2.9 GB memory, 1.3 GB download, from [huggingface.co/LiquidAI](https://huggingface.co/LiquidAI/LFM3-VL-2B-GGUF/tree/1add221a5ea6c047fcf1eaaf2d247939d7cf8849))
+   
+   ```sh
+   lms get https://huggingface.co/LiquidAI/LFM3-VL-2B-GGUF@Q4_K_M -y
+   ```
+
+3. Then run lms ls to see its name, and lms chat followed by that name
+
+Other versions: Q8_0 (3.7 GB memory, 2.05 GB download) `lms get https://huggingface.co/LiquidAI/LFM3-VL-2B-GGUF@Q8_0 -y`
+
+### Ollama
+
+1. Install Ollama. [Download it (macOS / Windows)](https://ollama.com/download)
+   
+   ```sh
+   # Linux
+   curl -fsSL https://ollama.com/install.sh | sh
+   ```
+
+2. Run LFM3 VL 2B (Q4_K_M, needs 3.1 GB memory, 1.48 GB download, from [ollama.com](https://ollama.com/library/lfm3-vl/tags))
+   
+   ```sh
+   ollama run lfm3-vl:2b
+   ```
+
+Other versions: Q8_0 (3.8 GB memory, 2.23 GB download) `ollama run lfm3-vl:2b-q8_0`
+
+### Other ways to run it
+
+1. Run it as published (8bit, needs 3.8 GB memory, 2.22 GB download, Mac only, from [huggingface.co/LiquidAI](https://huggingface.co/LiquidAI/LFM3-VL-2B-MLX-8bit/tree/6990b981e8235d1a41a3aa3c50b3402631659abb))
+   
+   ```sh
+   pip install -U "mlx-vlm>=0.7.11" && python -m mlx_vlm.generate --model LiquidAI/LFM3-VL-2B-MLX-8bit --image /path/to/image.jpg --prompt "Describe this image." --max-tokens 16384
+   ```
 
 Model repository and documentation: [huggingface.co/LiquidAI](https://huggingface.co/LiquidAI/LFM3-VL-2B)
 

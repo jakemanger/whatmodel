@@ -6,7 +6,7 @@
 
 BigScience · released 2022-07 · 7.07B params · bigscience-bloom-rail-1.0
 
-**score 20.6** ±0.7 · #719 of 751 · from 56 benchmark results across 13 sources
+**score 20.6** ±0.7 · #720 of 752 · from 56 benchmark results across 13 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  █··█·█·█●··█       #2 of 6*    5.1%      1
-math    ▁●▃▅█▆▅█▄▂▁▁   #435 of 449*    5.4%      1
+math    ▁●▃▅█▆▅█▄▂▁▁   #436 of 450*    5.4%      1
 </pre>
 
 <details><summary>coding · #2 of 6 · 5.1% of its score</summary>
@@ -29,7 +29,7 @@ test               result  vs the others in its run  difficulty      counts  why
 
 </details>
 
-<details><summary>math · #435 of 449 · 5.4% of its score</summary>
+<details><summary>math · #436 of 450 · 5.4% of its score</summary>
 
 Beats [Llama 2 13B Chat](llama-2-13b-chat.md), [Flan-T5 Large](flan-t5-large.md), [OPT-66B](opt-66b.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 

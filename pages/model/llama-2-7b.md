@@ -6,7 +6,7 @@
 
 Meta · released 2023-07 · 6.74B params · llama2
 
-**score 31.7** ±0.5 · #670 of 751 · from 73 benchmark results across 12 sources
+**score 31.7** ±0.5 · #671 of 752 · from 73 benchmark results across 12 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁●▃▅▆█▇▆▃▃▁   #472 of 482     11%      3
-math    ▁▁▃●█▆▅█▄▂▁▁   #391 of 449    8.4%      2
+coding  ▁▁●▃▅▆█▇▆▃▃▁   #473 of 483     11%      3
+math    ▁▁▃●█▆▅█▄▂▁▁   #392 of 450    8.4%      2
 </pre>
 
-<details><summary>coding · #472 of 482 · 11% of its score</summary>
+<details><summary>coding · #473 of 483 · 11% of its score</summary>
 
 Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank higher overall. Trails [Phi-1 (1.3B)](phi-1.md), [GPT-J 6B](gpt-j-6b.md), [OpenAssistant SFT-4 Pythia 12B](oasst-sft-4-pythia-12b.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test                       result  vs the others in its run  difficulty        c
 
 </details>
 
-<details><summary>math · #391 of 449 · 8.4% of its score</summary>
+<details><summary>math · #392 of 450 · 8.4% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [GPT-Neo 1.3B](gpt-neo-1-3b.md), [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md) here, though they rank lower overall.
 

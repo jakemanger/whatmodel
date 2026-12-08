@@ -6,7 +6,7 @@
 
 JetBrains · released 2026-09 · 12.15B params (2.5B active) · apache-2.0
 
-**score 59.3** ±1.4 · #223 of 751 · from 11 benchmark results across 1 source · † no independently run results verified
+**score 59.3** ±1.4 · #224 of 752 · from 11 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆█●▅▆▃▃▃▁    #170 of 326     35%      4
-coding          ▁▁▁▃▅▆█●▆▃▃▁    #182 of 482     41%      5
-chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #177 of 410*    3.3%      1
+agent tasks     ▁▁▂▆█●▅▆▃▃▃▁    #171 of 327     35%      4
+coding          ▁▁▁▃▅▆█●▆▃▃▁    #183 of 483     41%      5
+chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #178 of 411*    3.3%      1
 </pre>
 
-<details><summary>agent tasks · #170 of 326 · 35% of its score</summary>
+<details><summary>agent tasks · #171 of 327 · 35% of its score</summary>
 
 Beats [o4-mini](o4-mini.md), [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #182 of 482 · 41% of its score</summary>
+<details><summary>coding · #183 of 483 · 41% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
@@ -50,7 +50,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #177 of 410 · 3.3% of its score</summary>
+<details><summary>chat &amp; writing · #178 of 411 · 3.3% of its score</summary>
 
 Beats [MiniMax-M2](minimax-m2.md), [MiniCPM5 2B](minicpm5-2b.md), [Granite 4.2 30B](granite-4-2-30b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md) here, though they rank lower overall.
 

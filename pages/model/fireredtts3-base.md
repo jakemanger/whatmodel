@@ -6,7 +6,7 @@
 
 FireRedTeam (Xiaohongshu) · released 2026-08 · 2.12B params · apache-2.0
 
-**score 67.3** ±2.6 · #7 of 119 · from 5 benchmark results across 1 source
+**score 67.3** ±2.6 · #7 of 121 · from 5 benchmark results across 1 source
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

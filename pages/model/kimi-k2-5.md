@@ -6,7 +6,7 @@
 
 Moonshot AI · released 2026-01 · 1000B params (32B active) · modified-mit
 
-**score 67.9** ±0.7 · #108 of 751 · from 36 benchmark results across 21 sources
+**score 67.9** ±0.7 · #109 of 752 · from 36 benchmark results across 21 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅●▃▃▃▁   #104 of 326     28%      7
-coding              ▁▁▁▃▅▆█▇●▃▃▁    #93 of 482     21%      4
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #63 of 410*    4.0%      1
-math                ▁▁▃▅█▆▅●▄▂▁▁    #94 of 449     12%      5
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #48 of 157     15%      7
+agent tasks         ▁▁▂▆█▄▅●▃▃▃▁   #105 of 327     28%      7
+coding              ▁▁▁▃▅▆█▇●▃▃▁    #94 of 483     21%      4
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #63 of 411*    4.0%      1
+math                ▁▁▃▅█▆▅●▄▂▁▁    #95 of 450     12%      5
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #48 of 158     15%      7
 web search          ██···●····██      #3 of 5*    2.6%      1
 </pre>
 
-<details><summary>agent tasks · #104 of 326 · 28% of its score</summary>
+<details><summary>agent tasks · #105 of 327 · 28% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [o3-pro](o3-pro.md) here, though they rank higher overall. Trails [Hy3 preview (295B-A21B)](hy3-preview.md), [MiniMax-M2.7](minimax-m2-7.md), [Step 3.5 Flash (196B-A11B)](step-3-5-flash.md) here, though they rank lower overall.
 
@@ -41,7 +41,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #93 of 482 · 21% of its score</summary>
+<details><summary>coding · #94 of 483 · 21% of its score</summary>
 
 Beats [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md), [A.X K2 (688B-A33B)](ax-k2.md) here, though they rank lower overall.
 
@@ -55,7 +55,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #63 of 410 · 4.0% of its score</summary>
+<details><summary>chat &amp; writing · #63 of 411 · 4.0% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-6 Luna](gpt-6-luna.md), [MiMo-V2.6-Flash (309B-A15B)](mimo-v2-6-flash.md) here, though they rank higher overall. Trails [Gemma 4 31B](gemma-4-31b.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md), [Claude Sonnet 4.5](claude-sonnet-4-5.md) here, though they rank lower overall.
 
@@ -66,7 +66,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #94 of 449 · 12% of its score</summary>
+<details><summary>math · #95 of 450 · 12% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.7 Plus](qwen3-7-plus.md), [Claude Opus 4.5](claude-opus-4-5.md) here, though they rank higher overall. Trails [Granite 4.2 30B](granite-4-2-30b.md), [Qwen3-Next 80B-A3B Instruct](qwen3-next-80b-a3b-instruct.md), [Qwen3 235B-A22B Instruct 2507](qwen3-235b-a22b-instruct-2507.md) here, though they rank lower overall.
 
@@ -81,7 +81,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #48 of 157 · 15% of its score</summary>
+<details><summary>vision &amp; documents · #48 of 158 · 15% of its score</summary>
 
 Beats [MiMo-V2.6-Pro](mimo-v2-6-pro.md), [GPT-6 Luna](gpt-6-luna.md), [MiMo-V2.6-Flash (309B-A15B)](mimo-v2-6-flash.md) here, though they rank higher overall. Trails [Qwen3.6 Flash](qwen3-6-flash.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md) here, though they rank lower overall.
 

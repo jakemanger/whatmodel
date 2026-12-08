@@ -6,7 +6,7 @@
 
 Mistral · released 2025-12 · 123B params · modified-mit
 
-**score 60.7** ±1.6 · #209 of 751 · from 5 benchmark results across 3 sources
+**score 60.7** ±1.6 · #210 of 752 · from 5 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆█▄●▆▃▃▃▁   #127 of 326     36%      3
-coding       ▁▁▁▃▅▆█●▆▃▃▁   #214 of 482     69%      3
+agent tasks  ▁▁▂▆█▄●▆▃▃▃▁   #128 of 327     36%      3
+coding       ▁▁▁▃▅▆█●▆▃▃▁   #215 of 483     69%      3
 </pre>
 
-<details><summary>agent tasks · #127 of 326 · 36% of its score</summary>
+<details><summary>agent tasks · #128 of 327 · 36% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test                            result  vs the others in its run   difficulty   
 
 </details>
 
-<details><summary>coding · #214 of 482 · 69% of its score</summary>
+<details><summary>coding · #215 of 483 · 69% of its score</summary>
 
 Beats [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md) here, though they rank lower overall.
 

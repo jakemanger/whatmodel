@@ -4,7 +4,7 @@
 
 [llm](../README.md) · [image](image.md) · [video](video.md) · [tts](tts.md) · **stt** · [decision](decision.md)
 
-updated 2026-12-08 07:18 UTC · 183 models · scores combine 87 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/stt)
+updated 2026-12-08 08:46 UTC · 184 models · scores combine 87 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/stt)
 
 <details><summary>Extra: filter models and choose a score scale</summary>
 
@@ -274,15 +274,16 @@ curl.exe "whatmodel.sh/stt?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory
 178  <a href="model/wav2vec2-base-960h.md">wav2vec 2.0 Base 960h</a>                      1±4   local                 ~1GB         <a href="model/wav2vec2-base-960h.md#run-it-on-your-own-machine">how to run ›</a>
 179  <a href="model/mms-1b-fl102.md">MMS-1B-FL102</a>                             -10±5   local               ~5.1GB         <a href="model/mms-1b-fl102.md#run-it-on-your-own-machine">how to run ›</a>
 180  <a href="model/medasr.md">MedASR</a>                                   -15±4*  local               ~0.1GB         <a href="model/medasr.md#run-it-on-your-own-machine">how to run ›</a>
+  —  <a href="model/cactus-whistle.md">Cactus Whistle</a>                   not scored yet  local                 ~0GB         <a href="model/cactus-whistle.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/mai-transcribe-2.md">MAI-Transcribe-2</a>            no reviewed results  api $0.0017/audio…                 <a href="https://azure.microsoft.com/en-us/pricing/details/speech">azure.microsoft…</a>
   —  <a href="model/gladia-solaria-3.md">Solaria-3</a>                   no reviewed results  api $0.010/audio …                 <a href="https://www.gladia.io/pricing">gladia.io ↗</a>
   —  <a href="model/voxtral-mini-transcribe-realtime-3.md">Voxtral Mini Transcribe R…</a>  no reviewed results  api $0.0080/audio…                 <a href="https://mistral.ai/news/voxtral-3">mistral.ai ↗</a>
 </pre>
 
-\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 183 of 187 catalogue models listed here · [sources and licences](method.md#sources)
+\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 184 of 187 catalogue models listed here · [sources and licences](method.md#sources)
 
-<details><summary>Models without a score (2)</summary>
+<details><summary>Models without a score (1)</summary>
 
-Raw results, insufficient overlap for an overall score: [AuroraASR-1M](model/aurora-asr-1m.md) · [Cactus Whistle](model/cactus-whistle.md)
+Raw results, insufficient overlap for an overall score: [AuroraASR-1M](model/aurora-asr-1m.md)
 
 </details>

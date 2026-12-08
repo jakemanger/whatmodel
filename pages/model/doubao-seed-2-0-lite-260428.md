@@ -6,7 +6,7 @@
 
 ByteDance Seed · released 2026-04 · proprietary
 
-**score 68.6** ±1.1 · #100 of 751 · from 15 benchmark results across 2 sources
+**score 68.6** ±1.1 · #100 of 752 · from 15 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task                vs the others         rank  counts  tests
 agent tasks         ●··········█       #2 of 2     23%      4
 coding              ●··········█      #2 of 2*     14%      2
-math                ▁▁▃▅█▆▅●▄▂▁▁   #86 of 449*    4.8%      1
+math                ▁▁▃▅█▆▅●▄▂▁▁   #86 of 450*    4.8%      1
 vision &amp; documents  █··········●       #1 of 2     13%      3
 web search          ●··········█      #2 of 2*    3.3%      1
 </pre>
@@ -45,7 +45,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #86 of 449 · 4.8% of its score</summary>
+<details><summary>math · #86 of 450 · 4.8% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.7 Plus](qwen3-7-plus.md), [Claude Opus 4.5](claude-opus-4-5.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [GPT-5 mini](gpt-5-mini.md) here, though they rank lower overall.
 

@@ -4,7 +4,7 @@
 
 [llm](../README.md) · **image** · [video](video.md) · [tts](tts.md) · [stt](stt.md) · [decision](decision.md)
 
-updated 2026-12-08 07:18 UTC · 210 models · scores combine 73 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/image)
+updated 2026-12-08 08:46 UTC · 211 models · scores combine 73 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/image)
 
 <details><summary>Extra: filter models and choose a score scale</summary>
 
@@ -69,7 +69,7 @@ curl.exe "whatmodel.sh/image?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemo
   score vs memory to run it (GB, log)
   ─┘ best for the memory
        │
-       │                                  ● Qwen-Image-2.1        ·           ·      ·    ·
+       │                                  ● Qwen-Image-2.1        ·           ·    ∘ ·    ·
        │                     ●─Ideogram 4.0
     60 ┤ · · · · · · · · · HiDream-O1-Image· · ·∘· · · · · · · · ··· · · · ∘ ··· · · ·∘· ··∘ ·
        │                  ●──┘    ∘   ∘ ∘  ∘      ∘ ∘  ∘∘    ∘    ∘    ∘   ∘
@@ -117,7 +117,7 @@ curl.exe "whatmodel.sh/image?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemo
  21  <a href="model/nano-banana-2-lite.md">Nano Banana 2 Lite (Gemin…</a>                71±2   api $0.034/image                         <a href="https://ai.google.dev/gemini-api/docs/pricing">google.dev ↗</a>
  22  <a href="model/gpt-image-1-5.md">GPT Image 1.5</a>                             69±1   api $0.034/image                         <a href="https://developers.openai.com/api/docs/models/gpt-image-1.5">openai.com ↗</a>
  23  <a href="model/qwen-image-2-1.md">Qwen-Image-2.1</a>                            68±2   local                ~12GB               <a href="model/qwen-image-2-1.md#run-it-on-your-own-machine">how to run ›</a>
- 24  <a href="model/minimax-h3-image.md">MiniMax H3-Image</a>                          67±2*  api price unknown                        <a href="https://platform.minimax.io/">minimax.io ↗</a>
+ 24  <a href="model/minimax-h3-image.md">MiniMax H3-Image</a>                          67±2*  api price unknown…  ~133GB               <a href="https://platform.minimax.io/">minimax.io ↗</a>
  25  <a href="model/ideogram-4-5.md">Ideogram 4.5</a>                              66±3*  comparison only
  26  <a href="model/boogu-image-0-1-base.md">Boogu-Image-0.1 Base</a>                      65±5*  comparison only
  27  <a href="model/qwen-image-2-0-pro-2026-06-22.md">Qwen-Image-2.0-Pro (2026-…</a>                65±2*  api $0.075/image                         <a href="https://www.alibabacloud.com/help/en/model-studio/image-model">alibabacloud.co…</a>
@@ -298,20 +298,19 @@ curl.exe "whatmodel.sh/image?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemo
 202  <a href="model/x-lxmert.md">X-LXMERT</a>                                  17±4*  comparison only
 203  <a href="model/attngan-coco.md">AttnGAN (COCO)</a>                            17±4*  comparison only
 204  <a href="model/cogview2.md">CogView2</a>                                   2±4   local                ~14GB               <a href="model/cogview2.md#run-it-on-your-own-machine">how to run ›</a>
-  —  <a href="model/flux-3-image-klein.md">FLUX.3 Image Klein</a>          no reviewed results  api price unknown                        <a href="https://bfl.ai">bfl.ai ↗</a>
+  —  <a href="model/flux-3-image-klein.md">FLUX.3 Image Klein</a>          no reviewed results  api price unknown…  ~6.4GB               <a href="https://bfl.ai">bfl.ai ↗</a>
   —  <a href="model/kandinsky-2-1.md">Kandinsky 2.1</a>                    not scored yet  local                ~12GB               <a href="model/kandinsky-2-1.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/mage-flow.md">Mage-Flow</a>                    not yet calibrated  local               ~8.9GB               <a href="model/mage-flow.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/mage-flow-base.md">Mage-Flow-Base</a>               not yet calibrated  local                ~14GB               <a href="model/mage-flow-base.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/mage-flow-turbo.md">Mage-Flow-Turbo</a>              not yet calibrated  local               ~8.9GB               <a href="model/mage-flow-turbo.md#run-it-on-your-own-machine">how to run ›</a>
-  —  <a href="model/moss-image-sft.md">MOSS-Image SFT</a>              no reviewed results  api price unknown                        <a href="https://platform.mosi.cn">mosi.cn ↗</a>
+  —  <a href="model/moss-image-sft.md">MOSS-Image SFT</a>              no reviewed results  api price unknown…   ~15GB               <a href="https://platform.mosi.cn">mosi.cn ↗</a>
+  —  <a href="model/qwen-image-2-1-turbo.md">Qwen-Image 2.1 Turbo</a>        no reviewed results  local               ~9.9GB               <a href="model/qwen-image-2-1-turbo.md#run-it-on-your-own-machine">how to run ›</a>
 </pre>
 
-\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 210 of 212 catalogue models listed here · [sources and licences](method.md#sources)
+\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 211 of 212 catalogue models listed here · [sources and licences](method.md#sources)
 
-<details><summary>Models without a score (2)</summary>
+<details><summary>Models without a score (1)</summary>
 
 Raw results, insufficient overlap for an overall score: [Kandinsky 2.0](model/kandinsky-2-0.md)
-
-No reviewed benchmark results yet: Qwen-Image 2.1 Turbo
 
 </details>

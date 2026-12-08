@@ -6,7 +6,7 @@
 
 Google · released 2026-11 · proprietary
 
-**score 84.8** ±0.8 · #2 of 751 · from 14 benchmark results across 2 sources
+**score 84.8** ±0.8 · #2 of 752 · from 14 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others        rank  counts  tests
-agent tasks     ▁▁▂▆█▄▅▆▃▃▃●   #2 of 326*     16%      1
-coding          ▁▁▁▃▅▆█▇▆▃▃●   #7 of 482*     11%      1
-chat &amp; writing  ▁▁▁▄▆▄▆█▇▇█●   #4 of 410*    5.6%      1
-math            ▁▁▃▅█▆▅█▄▂▁●    #5 of 449     21%      4
+agent tasks     ▁▁▂▆█▄▅▆▃▃▃●   #2 of 327*     16%      1
+coding          ▁▁▁▃▅▆█▇▆▃▃●   #7 of 483*     11%      1
+chat &amp; writing  ▁▁▁▄▆▄▆█▇▇█●   #4 of 411*    5.6%      1
+math            ▁▁▃▅█▆▅█▄▂▁●    #5 of 450     21%      4
 </pre>
 
-<details><summary>agent tasks · #2 of 326 · 16% of its score</summary>
+<details><summary>agent tasks · #2 of 327 · 16% of its score</summary>
 
 <pre>
 test                                    result  vs the others in its run  difficulty      counts  why
@@ -31,7 +31,7 @@ test                                    result  vs the others in its run  diffic
 
 </details>
 
-<details><summary>coding · #7 of 482 · 11% of its score</summary>
+<details><summary>coding · #7 of 483 · 11% of its score</summary>
 
 Trails [Claude Sonnet 5.5](claude-sonnet-5-5.md), [Claude Opus 5.5](claude-opus-5-5.md), [Gemini 4 Carbon](gemini-4-carbon.md) here, though they rank lower overall.
 
@@ -42,7 +42,7 @@ test                       result  vs the others in its run    difficulty  count
 
 </details>
 
-<details><summary>chat &amp; writing · #4 of 410 · 5.6% of its score</summary>
+<details><summary>chat &amp; writing · #4 of 411 · 5.6% of its score</summary>
 
 Beats [Claude Fable 5.2](claude-fable-5-2.md) here, though they rank higher overall. Trails [Muse Wonder](muse-wonder.md), [Gemini 4 Argon](gemini-4-argon.md), [Gemini 4 Carbon](gemini-4-carbon.md) here, though they rank lower overall.
 
@@ -53,7 +53,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #5 of 449 · 21% of its score</summary>
+<details><summary>math · #5 of 450 · 21% of its score</summary>
 
 Trails [GPT-6.1 Sol](gpt-6-1-sol.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.2 Astra](gpt-6-2-astra.md) here, though they rank lower overall.
 

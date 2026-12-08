@@ -6,7 +6,7 @@
 
 Cohere
 
-**score 53.8** ±2.0 · #315 of 751 · from 6 benchmark results across 2 sources
+**score 53.8** ±2.0 · #316 of 752 · from 6 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▂▆█●▅▆▃▃▃▁    #176 of 326     59%      3
-coding       ▁▁▁▃▅▆█●▆▃▃▁   #208 of 482*    9.1%      1
-math         ▁▁▃▅█●▅█▄▂▁▁   #253 of 449*     24%      1
+agent tasks  ▁▁▂▆█●▅▆▃▃▃▁    #177 of 327     59%      3
+coding       ▁▁▁▃▅▆█●▆▃▃▁   #209 of 483*    9.1%      1
+math         ▁▁▃▅█●▅█▄▂▁▁   #254 of 450*     24%      1
 </pre>
 
-<details><summary>agent tasks · #176 of 326 · 59% of its score</summary>
+<details><summary>agent tasks · #177 of 327 · 59% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                             result  vs the others in its run  difficulty   
 
 </details>
 
-<details><summary>coding · #208 of 482 · 9.1% of its score</summary>
+<details><summary>coding · #209 of 483 · 9.1% of its score</summary>
 
 Beats [Gemini 2.5 Flash](gemini-2-5-flash.md), [Devstral 2 (2512)](devstral-2.md), [Qwen3 30B-A3B Thinking 2507](qwen3-30b-a3b-thinking-2507.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md) here, though they rank lower overall.
 
@@ -45,7 +45,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #253 of 449 · 24% of its score</summary>
+<details><summary>math · #254 of 450 · 24% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 

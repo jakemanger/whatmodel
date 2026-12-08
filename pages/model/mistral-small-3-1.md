@@ -6,7 +6,7 @@
 
 Mistral · released 2025-03 · 24.01B params · apache-2.0
 
-**score 54.1** ±0.8 · #307 of 751 · from 28 benchmark results across 13 sources
+**score 54.1** ±0.8 · #308 of 752 · from 28 benchmark results across 13 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others            rank  counts  tests
-agent tasks         ▁▁▂▆●▄▅▆▃▃▃▁      #242 of 326    5.6%      3
+agent tasks         ▁▁▂▆●▄▅▆▃▃▃▁      #243 of 327    5.6%      3
 coding                             not ranked yet       —      2
-chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄     #236 of 410*    9.4%      2
-math                ▁▁▃▅●▆▅█▄▂▁▁      #299 of 449     27%      4
-vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄      #115 of 157     13%      5
+chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄     #237 of 411*    9.4%      2
+math                ▁▁▃▅●▆▅█▄▂▁▁      #300 of 450     27%      4
+vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄      #116 of 158     13%      5
 web search          ▁▁▁▅▄█▃●▁▁▁▁       #14 of 87*    2.6%      1
 </pre>
 
-<details><summary>agent tasks · #242 of 326 · 5.6% of its score</summary>
+<details><summary>agent tasks · #243 of 327 · 5.6% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
 
@@ -47,7 +47,7 @@ test                       result  vs the others in its run  counts  why
 
 </details>
 
-<details><summary>chat &amp; writing · #236 of 410 · 9.4% of its score</summary>
+<details><summary>chat &amp; writing · #237 of 411 · 9.4% of its score</summary>
 
 Beats [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Gemma 3 4B](gemma-3-4b.md), [Olmo 3 7B Instruct](olmo-3-7b-instruct.md) here, though they rank lower overall.
 
@@ -59,7 +59,7 @@ test                             result  vs the others in its run    difficulty 
 
 </details>
 
-<details><summary>math · #299 of 449 · 27% of its score</summary>
+<details><summary>math · #300 of 450 · 27% of its score</summary>
 
 Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
 
@@ -73,7 +73,7 @@ test                               result  vs the others in its run   difficulty
 
 </details>
 
-<details><summary>vision &amp; documents · #115 of 157 · 13% of its score</summary>
+<details><summary>vision &amp; documents · #116 of 158 · 13% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md) here, though they rank higher overall.
 

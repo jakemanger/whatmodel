@@ -6,7 +6,7 @@
 
 Ai2 · released 2025-12 · 8.66B params · apache-2.0
 
-**score 54.9** ±1.7 · #289 of 751 · from 15 benchmark results across 2 sources
+**score 54.9** ±1.7 · #290 of 752 · from 15 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄   #212 of 410*     27%      1
-math                ▁▁▃▅●▆▅█▄▂▁▁   #338 of 449*    8.9%      1
-vision &amp; documents  ▁▁▂▃▁●▄▂▅▇█▄    #119 of 157     72%     14
+chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄   #213 of 411*     27%      1
+math                ▁▁▃▅●▆▅█▄▂▁▁   #339 of 450*    8.9%      1
+vision &amp; documents  ▁▁▂▃▁●▄▂▅▇█▄    #120 of 158     72%     14
 </pre>
 
-<details><summary>chat &amp; writing · #212 of 410 · 27% of its score</summary>
+<details><summary>chat &amp; writing · #213 of 411 · 27% of its score</summary>
 
 Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [Gemma 3 12B](gemma-3-12b.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #338 of 449 · 8.9% of its score</summary>
+<details><summary>math · #339 of 450 · 8.9% of its score</summary>
 
 Trails [Stable Code 3B](stable-code-3b.md), [Falcon 40B (base)](falcon-40b.md), [StarCoder2 7B](starcoder2-7b.md) here, though they rank lower overall.
 
@@ -43,7 +43,7 @@ test                          result  vs the others in its run  difficulty      
 
 </details>
 
-<details><summary>vision &amp; documents · #119 of 157 · 72% of its score</summary>
+<details><summary>vision &amp; documents · #120 of 158 · 72% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md) here, though they rank higher overall. Trails [Gemma 3 27B](gemma-3-27b.md), [Mistral Small 3.1 24B (2503)](mistral-small-3-1.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank lower overall.
 

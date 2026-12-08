@@ -6,7 +6,7 @@
 
 IBM · released 2025-09 · 3.4B params · apache-2.0
 
-**score 46.6** ±0.8 · #454 of 751 · from 27 benchmark results across 4 sources
+**score 46.6** ±0.8 · #455 of 752 · from 27 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,8 +18,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 agent tasks     ▄·▄········●       #2 of 4*    1.3%      1
 coding          ●···▄······▄        #3 of 4     30%      7
-chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #238 of 410*    4.5%      2
-math            ▁▁▃▅●▆▅█▄▂▁▁    #298 of 449     24%      6
+chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #239 of 411*    4.5%      2
+math            ▁▁▃▅●▆▅█▄▂▁▁    #299 of 450     24%      6
 </pre>
 
 <details><summary>agent tasks · #2 of 4 · 1.3% of its score</summary>
@@ -50,7 +50,7 @@ test                  result  vs the others in its run    difficulty           c
 
 </details>
 
-<details><summary>chat &amp; writing · #238 of 410 · 4.5% of its score</summary>
+<details><summary>chat &amp; writing · #239 of 411 · 4.5% of its score</summary>
 
 Beats [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Gemma 3 4B](gemma-3-4b.md) here, though they rank lower overall.
 
@@ -62,7 +62,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #298 of 449 · 24% of its score</summary>
+<details><summary>math · #299 of 450 · 24% of its score</summary>
 
 Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Sber · released 2026-07 · 433.77B params (28B active) · mit
 
-**score 54.1** ±1.2 · #312 of 751 · from 10 benchmark results across 1 source · † no independently run results verified
+**score 54.1** ±1.2 · #313 of 752 · from 10 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▂▆●▄▅▆▃▃▃▁    #195 of 326     21%      3
-coding       ▁▁▁▃▅▆●▇▆▃▃▁   #267 of 482*     23%      2
-math         ▁▁▃▅█●▅█▄▂▁▁    #244 of 449     46%      4
+agent tasks  ▁▁▂▆●▄▅▆▃▃▃▁    #196 of 327     21%      3
+coding       ▁▁▁▃▅▆●▇▆▃▃▁   #268 of 483*     23%      2
+math         ▁▁▃▅█●▅█▄▂▁▁    #245 of 450     46%      4
 </pre>
 
-<details><summary>agent tasks · #195 of 326 · 21% of its score</summary>
+<details><summary>agent tasks · #196 of 327 · 21% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                        result  vs the others in its run   difficulty       
 
 </details>
 
-<details><summary>coding · #267 of 482 · 23% of its score</summary>
+<details><summary>coding · #268 of 483 · 23% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [QwQ-32B-Preview](qwq-32b-preview.md), [InternLM2.5 20B Chat](internlm2-5-20b-chat.md) here, though they rank lower overall.
 
@@ -46,7 +46,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #244 of 449 · 46% of its score</summary>
+<details><summary>math · #245 of 450 · 46% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 

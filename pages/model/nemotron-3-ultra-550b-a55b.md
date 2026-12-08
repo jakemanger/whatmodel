@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-06 · 550B params (55B active) · openmdw
 
-**score 66.8** ±0.6 · #123 of 751 · from 33 benchmark results across 5 sources
+**score 66.8** ±0.6 · #124 of 752 · from 33 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆█▄▅●▃▃▃▁   #114 of 326     30%      8
-coding          ▁▁▁▃▅▆█▇●▃▃▁   #104 of 482     18%      6
-chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #90 of 410*    3.4%      1
-math            ▁▁▃▅█▆▅●▄▂▁▁   #130 of 449    5.8%      3
+agent tasks     ▁▁▂▆█▄▅●▃▃▃▁   #115 of 327     30%      8
+coding          ▁▁▁▃▅▆█▇●▃▃▁   #105 of 483     18%      6
+chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #90 of 411*    3.4%      1
+math            ▁▁▃▅█▆▅●▄▂▁▁   #131 of 450    5.8%      3
 web search      ▁▁●▅▄█▃▃▁▁▁▁    #78 of 87*    4.0%      2
 </pre>
 
-<details><summary>agent tasks · #114 of 326 · 30% of its score</summary>
+<details><summary>agent tasks · #115 of 327 · 30% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md), [Hy3 preview (295B-A21B)](hy3-preview.md) here, though they rank lower overall.
 
@@ -41,7 +41,7 @@ test                                     result  vs the others in its run  diffi
 
 </details>
 
-<details><summary>coding · #104 of 482 · 18% of its score</summary>
+<details><summary>coding · #105 of 483 · 18% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [GPT-5.4 mini](gpt-5-4-mini.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [o4-mini](o4-mini.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md) here, though they rank lower overall.
 
@@ -57,7 +57,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #90 of 410 · 3.4% of its score</summary>
+<details><summary>chat &amp; writing · #90 of 411 · 3.4% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Nemotron Cascade 2 30B-A3B](nemotron-cascade-2-30b-a3b.md) here, though they rank lower overall.
 
@@ -68,7 +68,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #130 of 449 · 5.8% of its score</summary>
+<details><summary>math · #131 of 450 · 5.8% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md), [gpt-oss-120b](gpt-oss-120b.md) here, though they rank lower overall.
 

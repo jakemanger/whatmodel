@@ -6,7 +6,7 @@
 
 DeepReinforce · released 2026-06 · 35B params (3B active) · mit
 
-**score 65.7** ±1.0 · #137 of 751 · from 17 benchmark results across 2 sources
+**score 65.7** ±1.0 · #138 of 752 · from 17 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆█▄▅●▃▃▃▁   #116 of 326     78%      9
-coding       ▁▁▁▃▅▆█▇●▃▃▁   #123 of 482     53%      4
+agent tasks  ▁▁▂▆█▄▅●▃▃▃▁   #117 of 327     78%      9
+coding       ▁▁▁▃▅▆█▇●▃▃▁   #124 of 483     53%      4
 web search   ●··········█       #2 of 2    8.2%      3
 </pre>
 
-<details><summary>agent tasks · #116 of 326 · 78% of its score</summary>
+<details><summary>agent tasks · #117 of 327 · 78% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md), [Hy3 preview (295B-A21B)](hy3-preview.md) here, though they rank lower overall.
 
@@ -40,7 +40,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #123 of 482 · 53% of its score</summary>
+<details><summary>coding · #124 of 483 · 53% of its score</summary>
 
 Beats [Grok 4.3](grok-4-3.md), [Muse Glimmer 30B](muse-glimmer-30b.md), [Qwen3.5 122B-A10B](qwen3-5-122b-a10b.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Nemotron Cascade 2 30B-A3B](nemotron-cascade-2-30b-a3b.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank lower overall.
 

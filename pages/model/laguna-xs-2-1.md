@@ -6,7 +6,7 @@
 
 Poolside · released 2026-06 · 33B params (3B active) · openmdw-1.1
 
-**score 63.6** ±2.3 · #170 of 751 · from 4 benchmark results across 1 source · † no independently run results verified
+**score 63.6** ±2.3 · #171 of 752 · from 4 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others         rank  counts  tests
 agent tasks  █···●······█       #2 of 3     98%      4
-coding       ▁▁▁▃▅▆█▇●▃▃▁   #130 of 482     73%      3
+coding       ▁▁▁▃▅▆█▇●▃▃▁   #131 of 483     73%      3
 </pre>
 
 <details><summary>agent tasks · #2 of 3 · 98% of its score</summary>
@@ -32,7 +32,7 @@ test                            result  vs the others in its run   difficulty   
 
 </details>
 
-<details><summary>coding · #130 of 482 · 73% of its score</summary>
+<details><summary>coding · #131 of 483 · 73% of its score</summary>
 
 Beats [Grok 4.3](grok-4-3.md), [Muse Glimmer 30B](muse-glimmer-30b.md), [DeepSeek V3.2](deepseek-v3-2.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Solar Pro 4](solar-pro-4.md) here, though they rank lower overall.
 

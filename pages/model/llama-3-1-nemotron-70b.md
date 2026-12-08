@@ -6,7 +6,7 @@
 
 NVIDIA · released 2024-10 · 70.6B params · llama3.1
 
-**score 52.2** ±0.9 · #342 of 751 · from 19 benchmark results across 10 sources
+**score 52.2** ±0.9 · #343 of 752 · from 19 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅▆●▇▆▃▃▁   #291 of 482*     20%      2
-chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄    #228 of 410     40%      6
-math            ▁▁▃▅●▆▅█▄▂▁▁   #337 of 449*     11%      2
+coding          ▁▁▁▃▅▆●▇▆▃▃▁   #292 of 483*     20%      2
+chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄    #229 of 411     40%      6
+math            ▁▁▃▅●▆▅█▄▂▁▁   #338 of 450*     11%      2
 </pre>
 
-<details><summary>coding · #291 of 482 · 20% of its score</summary>
+<details><summary>coding · #292 of 483 · 20% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [Mistral NeMo Instruct (2407)](mistral-nemo-instruct-2407.md), [Phi-3 Medium 128K Instruct](phi-3-medium-128k-instruct.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #228 of 410 · 40% of its score</summary>
+<details><summary>chat &amp; writing · #229 of 411 · 40% of its score</summary>
 
 Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Granite 4.0 H Micro 3B](granite-4-0-h-micro.md), [Gemma 3n E4B](gemma-3n-e4b.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #337 of 449 · 11% of its score</summary>
+<details><summary>math · #338 of 450 · 11% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [Falcon 40B (base)](falcon-40b.md), [StarCoder2 7B](starcoder2-7b.md) here, though they rank lower overall.
 

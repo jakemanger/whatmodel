@@ -6,7 +6,7 @@
 
 Prime Intellect · released 2025-11 · 106B params (12B active) · mit
 
-**score 63.7** ±1.0 · #168 of 751 · from 9 benchmark results across 3 sources
+**score 63.7** ±1.0 · #169 of 752 · from 9 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅▆█●▆▃▃▁   #169 of 482*    3.9%      1
-chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #167 of 410*     10%      1
-math            ▁▁▃▅█▆▅●▄▂▁▁     #74 of 449     22%      3
+coding          ▁▁▁▃▅▆█●▆▃▃▁   #170 of 483*    3.9%      1
+chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #168 of 411*     10%      1
+math            ▁▁▃▅█▆▅●▄▂▁▁     #74 of 450     22%      3
 </pre>
 
-<details><summary>coding · #169 of 482 · 3.9% of its score</summary>
+<details><summary>coding · #170 of 483 · 3.9% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #167 of 410 · 10% of its score</summary>
+<details><summary>chat &amp; writing · #168 of 411 · 10% of its score</summary>
 
 Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
@@ -43,7 +43,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #74 of 449 · 22% of its score</summary>
+<details><summary>math · #74 of 450 · 22% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.6 Max Preview](qwen3-6-max-preview.md), [Qwen3.7 Plus](qwen3-7-plus.md) here, though they rank higher overall.
 

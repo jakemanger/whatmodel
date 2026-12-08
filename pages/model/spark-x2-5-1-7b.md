@@ -6,7 +6,7 @@
 
 iFLYTEK (SparkLLM) · released 2026-08 · 1.71B params · apache-2.0
 
-**score 54.1** ±0.7 · #311 of 751 · from 34 benchmark results across 2 sources · † no independently run results verified
+**score 54.1** ±0.7 · #312 of 752 · from 34 benchmark results across 2 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁    #230 of 326     32%     10
-coding          ▁▁▁▃▅●█▇▆▃▃▁    #334 of 482     20%      4
-chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #149 of 410*    2.1%      1
-math            ▁▁▃▅█●▅█▄▂▁▁    #225 of 449     32%      3
+agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁    #231 of 327     32%     10
+coding          ▁▁▁▃▅●█▇▆▃▃▁    #335 of 483     20%      4
+chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #149 of 411*    2.1%      1
+math            ▁▁▃▅█●▅█▄▂▁▁    #226 of 450     32%      3
 web search      ▅·▅▅█·▃▃●·▅▃       #4 of 15    4.0%      2
 </pre>
 
-<details><summary>agent tasks · #230 of 326 · 32% of its score</summary>
+<details><summary>agent tasks · #231 of 327 · 32% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -43,7 +43,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #334 of 482 · 20% of its score</summary>
+<details><summary>coding · #335 of 483 · 20% of its score</summary>
 
 Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507](qwen3-4b-instruct-2507.md), [Qwen3-VL 8B Instruct](qwen3-vl-8b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Phi-4-mini 3.8B](phi-4-mini.md) here, though they rank lower overall.
 
@@ -57,9 +57,9 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #149 of 410 · 2.1% of its score</summary>
+<details><summary>chat &amp; writing · #149 of 411 · 2.1% of its score</summary>
 
-Beats [o3-mini](o3-mini.md), [INTELLECT-3](intellect-3.md), [MiniMax-M2](minimax-m2.md) here, though they rank higher overall. Trails [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
+Beats [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md), [INTELLECT-3](intellect-3.md) here, though they rank higher overall. Trails [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
@@ -68,7 +68,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #225 of 449 · 32% of its score</summary>
+<details><summary>math · #226 of 450 · 32% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall. Trails [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md) here, though they rank lower overall.
 

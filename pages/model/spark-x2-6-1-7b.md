@@ -6,7 +6,7 @@
 
 iFLYTEK (SparkLLM) · released 2026-10 · 1.708B params · apache-2.0
 
-**score 58.0** ±0.9 · #236 of 751 · from 17 benchmark results across 1 source · † no independently run results verified
+**score 58.0** ±0.9 · #237 of 752 · from 17 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆█▄●▆▃▃▃▁    #153 of 326     30%      7
-coding          ▁▁▁▃▅▆█●▆▃▃▁    #187 of 482     20%      4
-chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #156 of 410*    2.8%      1
-math            ▁▁▃▅█●▅█▄▂▁▁    #226 of 449     24%      3
+agent tasks     ▁▁▂▆█▄●▆▃▃▃▁    #154 of 327     30%      7
+coding          ▁▁▁▃▅▆█●▆▃▃▁    #188 of 483     20%      4
+chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #157 of 411*    2.8%      1
+math            ▁▁▃▅█●▅█▄▂▁▁    #227 of 450     24%      3
 web search      ▅·▅▅█·▃▃▃·●▃      #3 of 15*    6.4%      2
 </pre>
 
-<details><summary>agent tasks · #153 of 326 · 30% of its score</summary>
+<details><summary>agent tasks · #154 of 327 · 30% of its score</summary>
 
 Beats [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
@@ -40,7 +40,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #187 of 482 · 20% of its score</summary>
+<details><summary>coding · #188 of 483 · 20% of its score</summary>
 
 Beats [Gemini 2.5 Pro](gemini-2-5-pro.md), [Grok 4.1 Fast (Reasoning)](grok-4-1-fast-reasoning.md), [Qwen3.5 Flash](qwen3-5-flash.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
@@ -54,7 +54,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #156 of 410 · 2.8% of its score</summary>
+<details><summary>chat &amp; writing · #157 of 411 · 2.8% of its score</summary>
 
 Beats [INTELLECT-3](intellect-3.md), [MiniMax-M2](minimax-m2.md), [Nemotron 3 Super 120B-A12B](nemotron-3-super-120b-a12b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
@@ -65,7 +65,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #226 of 449 · 24% of its score</summary>
+<details><summary>math · #227 of 450 · 24% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall. Trails [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md) here, though they rank lower overall.
 

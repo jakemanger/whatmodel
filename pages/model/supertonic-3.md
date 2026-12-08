@@ -6,7 +6,7 @@
 
 Supertone · released 2026-05 · 0.099B params · openrail-m
 
-**score 54.9** ±9.7 · #52 of 119 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 54.9** ±9.7 · #52 of 121 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

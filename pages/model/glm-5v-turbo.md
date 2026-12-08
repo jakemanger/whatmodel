@@ -6,7 +6,7 @@
 
 Z.ai · released 2026-04 · closed weights
 
-**score 66.9** ±1.6 · #122 of 751 · from 4 benchmark results across 1 source
+**score 66.9** ±1.6 · #123 of 752 · from 4 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-coding              ▁▁▁▃▅▆█▇●▃▃▁   #109 of 482*     47%      1
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄    #85 of 410*     24%      1
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄    #71 of 157*     28%      2
+coding              ▁▁▁▃▅▆█▇●▃▃▁   #110 of 483*     47%      1
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄    #85 of 411*     24%      1
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄    #71 of 158*     28%      2
 </pre>
 
-<details><summary>coding · #109 of 482 · 47% of its score</summary>
+<details><summary>coding · #110 of 483 · 47% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [o4-mini](o4-mini.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test                       result  vs the others in its run   difficulty  counts
 
 </details>
 
-<details><summary>chat &amp; writing · #85 of 410 · 24% of its score</summary>
+<details><summary>chat &amp; writing · #85 of 411 · 24% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Nemotron Cascade 2 30B-A3B](nemotron-cascade-2-30b-a3b.md) here, though they rank lower overall.
 
@@ -43,7 +43,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>vision &amp; documents · #71 of 157 · 28% of its score</summary>
+<details><summary>vision &amp; documents · #71 of 158 · 28% of its score</summary>
 
 Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5](gpt-5.md) here, though they rank higher overall. Trails [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Qwen3.6 Flash](qwen3-6-flash.md), [Qwen3.5 35B-A3B](qwen3-5-35b-a3b.md) here, though they rank lower overall.
 

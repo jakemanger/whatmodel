@@ -6,7 +6,7 @@
 
 Upstage · released 2025-12 · 102.6B params (12B active) · upstage-solar-license
 
-**score 58.6** ±1.1 · #232 of 751 · from 14 benchmark results across 2 sources · † no independently run results verified
+**score 58.6** ±1.1 · #233 of 752 · from 14 benchmark results across 2 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▂▆●▄▅▆▃▃▃▁    #194 of 326     20%      6
-coding       ▁▁▁▃▅●█▇▆▃▃▁   #352 of 482*    9.3%      2
-math         ▁▁▃▅█●▅█▄▂▁▁   #202 of 449*     19%      2
+agent tasks  ▁▁▂▆●▄▅▆▃▃▃▁    #195 of 327     20%      6
+coding       ▁▁▁▃▅●█▇▆▃▃▁   #353 of 483*    9.3%      2
+math         ▁▁▃▅█●▅█▄▂▁▁   #203 of 450*     19%      2
 </pre>
 
-<details><summary>agent tasks · #194 of 326 · 20% of its score</summary>
+<details><summary>agent tasks · #195 of 327 · 20% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -37,7 +37,7 @@ test                            result  vs the others in its run  difficulty    
 
 </details>
 
-<details><summary>coding · #352 of 482 · 9.3% of its score</summary>
+<details><summary>coding · #353 of 483 · 9.3% of its score</summary>
 
 Trails [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #202 of 449 · 19% of its score</summary>
+<details><summary>math · #203 of 450 · 19% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md), [GPT-4.1](gpt-4-1.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank lower overall.
 

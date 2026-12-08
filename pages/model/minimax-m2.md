@@ -6,7 +6,7 @@
 
 MiniMax · released 2025-10 · 230B params (10B active) · modified-mit
 
-**score 63.1** ±1.1 · #175 of 751 · from 7 benchmark results across 5 sources
+**score 63.1** ±1.1 · #176 of 752 · from 7 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆█▄●▆▃▃▃▁    #128 of 326     30%      3
-coding          ▁▁▁▃▅▆█●▆▃▃▁   #156 of 482*     22%      1
-chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #181 of 410*     11%      1
+agent tasks     ▁▁▂▆█▄●▆▃▃▃▁    #129 of 327     30%      3
+coding          ▁▁▁▃▅▆█●▆▃▃▁   #157 of 483*     22%      1
+chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #182 of 411*     11%      1
 </pre>
 
-<details><summary>agent tasks · #128 of 326 · 30% of its score</summary>
+<details><summary>agent tasks · #129 of 327 · 30% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [Devstral 2 (2512)](devstral-2.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #156 of 482 · 22% of its score</summary>
+<details><summary>coding · #157 of 483 · 22% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Phi-4-reasoning 14B](phi-4-reasoning.md), [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Gemma 4 12B](gemma-4-12b.md) here, though they rank lower overall.
 
@@ -45,7 +45,7 @@ test                       result  vs the others in its run   difficulty  counts
 
 </details>
 
-<details><summary>chat &amp; writing · #181 of 410 · 11% of its score</summary>
+<details><summary>chat &amp; writing · #182 of 411 · 11% of its score</summary>
 
 Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-07 · 30.5B params (3.3B active) · apache-2.0
 
-**score 59.4** ±0.6 · #221 of 751 · from 60 benchmark results across 10 sources
+**score 59.4** ±0.6 · #222 of 752 · from 60 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #226 of 326     19%      7
-coding          ▁▁▁▃▅▆●▇▆▃▃▁   #234 of 482     16%      3
-chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #141 of 410    8.0%      3
-math            ▁▁▃▅█▆●█▄▂▁▁   #152 of 449     12%      4
+agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #227 of 327     19%      7
+coding          ▁▁▁▃▅▆●▇▆▃▃▁   #235 of 483     16%      3
+chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #141 of 411    8.0%      3
+math            ▁▁▃▅█▆●█▄▂▁▁   #153 of 450     12%      4
 </pre>
 
-<details><summary>agent tasks · #226 of 326 · 19% of its score</summary>
+<details><summary>agent tasks · #227 of 327 · 19% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -39,7 +39,7 @@ test                             result  vs the others in its run    difficulty 
 
 </details>
 
-<details><summary>coding · #234 of 482 · 16% of its score</summary>
+<details><summary>coding · #235 of 483 · 16% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
 
@@ -52,9 +52,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #141 of 410 · 8.0% of its score</summary>
+<details><summary>chat &amp; writing · #141 of 411 · 8.0% of its score</summary>
 
-Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [o3-mini](o3-mini.md), [INTELLECT-3](intellect-3.md) here, though they rank higher overall. Trails [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md) here, though they rank lower overall.
+Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
@@ -65,7 +65,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #152 of 449 · 12% of its score</summary>
+<details><summary>math · #153 of 450 · 12% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3 32B Think](olmo-3-32b-think.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md) here, though they rank lower overall.
 

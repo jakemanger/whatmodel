@@ -6,7 +6,7 @@
 
 Mistral · released 2026-10 · 1000B params (52B active) · Mistral Ecosystem Open-Weight License
 
-**score 70.9** ±1.1 · #78 of 751 · from 7 benchmark results across 1 source
+**score 70.9** ±1.1 · #78 of 752 · from 7 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▁▃▅█▆▅█●▂▁▁   #39 of 449*    2.9%      1
+math  ▁▁▃▅█▆▅█●▂▁▁   #39 of 450*    2.9%      1
 </pre>
 
-<details><summary>math · #39 of 449 · 2.9% of its score</summary>
+<details><summary>math · #39 of 450 · 2.9% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md), [Gemini 3.7 Flash](gemini-3-7-flash.md) here, though they rank higher overall.
 

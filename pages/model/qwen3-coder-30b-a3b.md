@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-07 · 30.5B params (3.3B active) · apache-2.0
 
-**score 56.8** ±1.1 · #258 of 751 · from 13 benchmark results across 3 sources
+**score 56.8** ±1.1 · #259 of 752 · from 13 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆●▄▅▆▃▃▃▁   #199 of 326     59%      8
-coding       ▁▁▁▃▅▆●▇▆▃▃▁   #245 of 482     73%      7
+agent tasks  ▁▁▂▆●▄▅▆▃▃▃▁   #200 of 327     59%      8
+coding       ▁▁▁▃▅▆●▇▆▃▃▁   #246 of 483     73%      7
 </pre>
 
-<details><summary>agent tasks · #199 of 326 · 59% of its score</summary>
+<details><summary>agent tasks · #200 of 327 · 59% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -38,7 +38,7 @@ test                               result  vs the others in its run    difficult
 
 </details>
 
-<details><summary>coding · #245 of 482 · 73% of its score</summary>
+<details><summary>coding · #246 of 483 · 73% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank lower overall.
 

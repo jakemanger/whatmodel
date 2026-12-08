@@ -6,7 +6,7 @@
 
 Kyutai · released 2025-07 · 1.8B params · cc-by-4.0
 
-**score 46.8** ±5.2 · #75 of 119 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 46.8** ±5.2 · #75 of 121 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

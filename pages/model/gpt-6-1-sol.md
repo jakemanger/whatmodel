@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-09 · proprietary
 
-**score 82.5** ±0.6 · #7 of 751 · from 29 benchmark results across 7 sources
+**score 82.5** ±0.6 · #7 of 752 · from 29 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆▃▃▃●    #7 of 326*     15%      2
-coding              ▁▁▁▃▅▆█▇▆▃▃●   #10 of 482*    7.8%      2
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #24 of 410*    3.3%      1
-math                ▁▁▃▅█▆▅█▄▂▁●     #2 of 449     31%     10
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●   #16 of 157*    2.3%      1
+agent tasks         ▁▁▂▆█▄▅▆▃▃▃●    #7 of 327*     15%      2
+coding              ▁▁▁▃▅▆█▇▆▃▃●   #10 of 483*    7.8%      2
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #24 of 411*    3.3%      1
+math                ▁▁▃▅█▆▅█▄▂▁●     #2 of 450     31%     10
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●   #16 of 158*    2.3%      1
 web search          ▁▁▁▅▄█▃●▁▁▁▁    #10 of 87*    1.2%      1
 </pre>
 
-<details><summary>agent tasks · #7 of 326 · 15% of its score</summary>
+<details><summary>agent tasks · #7 of 327 · 15% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md) here, though they rank higher overall. Trails [Claude Sonnet 5.5](claude-sonnet-5-5.md), [Gemini 4 Hydrogen](gemini-4-hydrogen.md) here, though they rank lower overall.
 
@@ -36,7 +36,7 @@ test                                    result  vs the others in its run  diffic
 
 </details>
 
-<details><summary>coding · #10 of 482 · 7.8% of its score</summary>
+<details><summary>coding · #10 of 483 · 7.8% of its score</summary>
 
 Trails [Qwen4-Max](qwen4-max.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md), [GPT-6.2 Sol](gpt-6-2-sol.md) here, though they rank lower overall.
 
@@ -48,7 +48,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #24 of 410 · 3.3% of its score</summary>
+<details><summary>chat &amp; writing · #24 of 411 · 3.3% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md) here, though they rank higher overall. Trails [Gemini 3.6 Flash](gemini-3-6-flash.md), [Muse Spark 1.2](muse-spark-1-2.md), [Muse Spark 1.1](muse-spark-1-1.md) here, though they rank lower overall.
 
@@ -59,7 +59,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #2 of 449 · 31% of its score</summary>
+<details><summary>math · #2 of 450 · 31% of its score</summary>
 
 Beats [Claude Fable 5.2](claude-fable-5-2.md), [Gemini 4 Neon](gemini-4-neon.md), [GPT-6 Astra](gpt-6-astra.md) here, though they rank higher overall.
 
@@ -79,7 +79,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #16 of 157 · 2.3% of its score</summary>
+<details><summary>vision &amp; documents · #16 of 158 · 2.3% of its score</summary>
 
 Trails [Muse Spark 1.2](muse-spark-1-2.md), [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Claude Opus 4.7](claude-opus-4-7.md) here, though they rank lower overall.
 

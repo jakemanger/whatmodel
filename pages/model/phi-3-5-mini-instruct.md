@@ -6,7 +6,7 @@
 
 Microsoft · released 2024-08 · 3.82B params · mit
 
-**score 44.3** ±0.5 · #502 of 751 · from 38 benchmark results across 10 sources
+**score 44.3** ±0.5 · #503 of 752 · from 38 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #251 of 326*    0.4%      1
-coding          ▁▁▁▃▅●█▇▆▃▃▁    #349 of 482     12%      5
+agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #252 of 327*    0.4%      1
+coding          ▁▁▁▃▅●█▇▆▃▃▁    #350 of 483     12%      5
 chat &amp; writing  ●··········█       #2 of 2*    0.4%      1
-math            ▁▁▃●█▆▅█▄▂▁▁    #384 of 449     21%      5
+math            ▁▁▃●█▆▅█▄▂▁▁    #385 of 450     21%      5
 </pre>
 
-<details><summary>agent tasks · #251 of 326 · 0.4% of its score</summary>
+<details><summary>agent tasks · #252 of 327 · 0.4% of its score</summary>
 
 Beats [o3-mini](o3-mini.md), [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Nova 2 Lite](nova-2-lite.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test                               result  vs the others in its run  difficulty 
 
 </details>
 
-<details><summary>coding · #349 of 482 · 12% of its score</summary>
+<details><summary>coding · #350 of 483 · 12% of its score</summary>
 
 Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507](qwen3-4b-instruct-2507.md), [Qwen3-VL 8B Instruct](qwen3-vl-8b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Llama 3.2 11B Vision Instruct](llama-3-2-11b-vision.md) here, though they rank lower overall.
 
@@ -57,7 +57,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #384 of 449 · 21% of its score</summary>
+<details><summary>math · #385 of 450 · 21% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
 

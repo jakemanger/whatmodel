@@ -6,7 +6,7 @@
 
 BigCode · released 2023-07 · 7.53B params · bigcode-openrail-m
 
-**score 32.5** ±0.7 · #665 of 751 · from 16 benchmark results across 4 sources
+**score 32.5** ±0.7 · #666 of 752 · from 16 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁●▅▆█▇▆▃▃▁   #457 of 482     94%      9
-math    ▁▁●▅█▆▅█▄▂▁▁   #409 of 449    5.8%      2
+coding  ▁▁▁●▅▆█▇▆▃▃▁   #458 of 483     94%      9
+math    ▁▁●▅█▆▅█▄▂▁▁   #410 of 450    5.8%      2
 </pre>
 
-<details><summary>coding · #457 of 482 · 94% of its score</summary>
+<details><summary>coding · #458 of 483 · 94% of its score</summary>
 
 Beats [Qwen3.5 2B](qwen3-5-2b.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7B](tulu-2-7b.md) here, though they rank higher overall. Trails [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md), [Llama 3.2 1B Instruct](llama-3-2-1b.md) here, though they rank lower overall.
 
@@ -39,7 +39,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #409 of 449 · 5.8% of its score</summary>
+<details><summary>math · #410 of 450 · 5.8% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Mistral · released 2025-12 · 3.8B params · apache-2.0
 
-**score 49.6** ±1.0 · #388 of 751 · from 12 benchmark results across 4 sources
+**score 49.6** ±1.0 · #389 of 752 · from 12 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃▅▆█●▆▃▃▁   #215 of 482*    8.1%      1
+coding  ▁▁▁▃▅▆█●▆▃▃▁   #216 of 483*    8.1%      1
 math    ●·····█····█        #3 of 3     39%      2
 </pre>
 
-<details><summary>coding · #215 of 482 · 8.1% of its score</summary>
+<details><summary>coding · #216 of 483 · 8.1% of its score</summary>
 
 Beats [Gemini 2.5 Flash](gemini-2-5-flash.md), [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank lower overall.
 

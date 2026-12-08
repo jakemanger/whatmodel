@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-10 · 33.4B params · apache-2.0
 
-**score 61.0** ±0.7 · #207 of 751 · from 35 benchmark results across 3 sources
+**score 61.0** ±0.7 · #208 of 752 · from 35 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆█●▅▆▃▃▃▁    #178 of 326     21%      5
-coding              ▁▁▁▃▅▆█●▆▃▃▁   #201 of 482*    3.5%      1
-chat &amp; writing      ▁▁▁▄▆▄▆█●▇█▄   #166 of 410*    2.1%      1
-math                ▁▁▃▅█▆▅●▄▂▁▁    #118 of 449    8.7%      4
-vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄     #93 of 157     38%     13
+agent tasks         ▁▁▂▆█●▅▆▃▃▃▁    #179 of 327     21%      5
+coding              ▁▁▁▃▅▆█●▆▃▃▁   #202 of 483*    3.5%      1
+chat &amp; writing      ▁▁▁▄▆▄▆█●▇█▄   #167 of 411*    2.1%      1
+math                ▁▁▃▅█▆▅●▄▂▁▁    #119 of 450    8.7%      4
+vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄     #93 of 158     38%     13
 </pre>
 
-<details><summary>agent tasks · #178 of 326 · 21% of its score</summary>
+<details><summary>agent tasks · #179 of 327 · 21% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -38,7 +38,7 @@ test                      result  vs the others in its run  difficulty          
 
 </details>
 
-<details><summary>coding · #201 of 482 · 3.5% of its score</summary>
+<details><summary>coding · #202 of 483 · 3.5% of its score</summary>
 
 Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [OpenThinker 32B](openthinker-32b.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #166 of 410 · 2.1% of its score</summary>
+<details><summary>chat &amp; writing · #167 of 411 · 2.1% of its score</summary>
 
 Beats [INTELLECT-3](intellect-3.md), [MiniMax-M2](minimax-m2.md), [MiniCPM5 2B](minicpm5-2b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
@@ -60,7 +60,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #118 of 449 · 8.7% of its score</summary>
+<details><summary>math · #119 of 450 · 8.7% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4-5.md), [MiniMax-M3](minimax-m3.md) here, though they rank higher overall.
 
@@ -74,9 +74,9 @@ test                          result  vs the others in its run  difficulty      
 
 </details>
 
-<details><summary>vision &amp; documents · #93 of 157 · 38% of its score</summary>
+<details><summary>vision &amp; documents · #93 of 158 · 38% of its score</summary>
 
-Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5 mini](gpt-5-mini.md), [GLM-4.6V](glm-4-6v.md) here, though they rank higher overall. Trails [GPT-4.1 mini](gpt-4-1-mini.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md) here, though they rank lower overall.
+Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GPT-5 mini](gpt-5-mini.md) here, though they rank higher overall. Trails [GPT-4.1 mini](gpt-4-1-mini.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why

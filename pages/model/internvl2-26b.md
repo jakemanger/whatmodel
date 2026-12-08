@@ -6,7 +6,7 @@
 
 Shanghai AI Laboratory (OpenGVLab) · released 2024-07 · 25.5B params · mit
 
-**score 47.4** ±1.4 · #432 of 751 · from 17 benchmark results across 5 sources
+**score 47.4** ±1.4 · #433 of 752 · from 17 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-math                ▁▁▃▅●▆▅█▄▂▁▁   #281 of 449*    5.8%      1
-vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #136 of 157     90%     14
+math                ▁▁▃▅●▆▅█▄▂▁▁   #282 of 450*    5.8%      1
+vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #137 of 158     90%     14
 </pre>
 
-<details><summary>math · #281 of 449 · 5.8% of its score</summary>
+<details><summary>math · #282 of 450 · 5.8% of its score</summary>
 
 Beats [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Mistral Large 2 (2411)](mistral-large-2.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test                          result  vs the others in its run  difficulty      
 
 </details>
 
-<details><summary>vision &amp; documents · #136 of 157 · 90% of its score</summary>
+<details><summary>vision &amp; documents · #137 of 158 · 90% of its score</summary>
 
 Beats [Nova Pro](nova-pro.md), [Nova Lite](nova-lite.md) here, though they rank higher overall. Trails [Qwen3.5 2B](qwen3-5-2b.md) here, though they rank lower overall.
 

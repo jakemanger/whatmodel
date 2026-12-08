@@ -6,7 +6,7 @@
 
 Google · released 2026-02 · closed weights
 
-**score 72.8** ±0.4 · #54 of 751 · from 63 benchmark results across 29 sources
+**score 72.8** ±0.4 · #54 of 752 · from 63 benchmark results across 29 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆●▃▃▁    #71 of 326     13%     10
-coding              ▁▁▁▃▅▆█▇▆●▃▁    #85 of 482    6.2%      4
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #19 of 410*    1.8%      2
-math                ▁▁▃▅█▆▅█●▂▁▁    #46 of 449     46%     20
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #23 of 157    5.7%      7
+agent tasks         ▁▁▂▆█▄▅▆●▃▃▁    #71 of 327     13%     10
+coding              ▁▁▁▃▅▆█▇▆●▃▁    #86 of 483    6.2%      4
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #19 of 411*    1.8%      2
+math                ▁▁▃▅█▆▅█●▂▁▁    #46 of 450     46%     20
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #23 of 158    5.7%      7
 web search          ▁▁▁▅●█▃▃▁▁▁▁     #56 of 87    1.8%      3
 </pre>
 
-<details><summary>agent tasks · #71 of 326 · 13% of its score</summary>
+<details><summary>agent tasks · #71 of 327 · 13% of its score</summary>
 
 Trails [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md) here, though they rank lower overall.
 
@@ -44,7 +44,7 @@ test                                     result  vs the others in its run  diffi
 
 </details>
 
-<details><summary>coding · #85 of 482 · 6.2% of its score</summary>
+<details><summary>coding · #86 of 483 · 6.2% of its score</summary>
 
 Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [Qwen3.6 Plus](qwen3-6-plus.md) here, though they rank lower overall.
 
@@ -58,7 +58,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #19 of 410 · 1.8% of its score</summary>
+<details><summary>chat &amp; writing · #19 of 411 · 1.8% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.1 Sol](gpt-6-1-sol.md) here, though they rank higher overall. Trails [Muse Spark 1.2](muse-spark-1-2.md), [Muse Spark 1.1](muse-spark-1-1.md), [Claude Opus 4.6](claude-opus-4-6.md) here, though they rank lower overall.
 
@@ -70,7 +70,7 @@ test                              result  vs the others in its run    difficulty
 
 </details>
 
-<details><summary>math · #46 of 449 · 46% of its score</summary>
+<details><summary>math · #46 of 450 · 46% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md), [GLM-5.3](glm-5-3.md) here, though they rank higher overall. Trails [Mistral Large 4 (October 29 weights)](mistral-large-4-2610.md), [Qwen3.7 Max](qwen3-7-max.md) here, though they rank lower overall.
 
@@ -100,7 +100,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #23 of 157 · 5.7% of its score</summary>
+<details><summary>vision &amp; documents · #23 of 158 · 5.7% of its score</summary>
 
 Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md), [GPT-6 Sol](gpt-6-sol.md) here, though they rank higher overall. Trails [Muse Spark 1.2](muse-spark-1-2.md), [Gemini 3.5 Flash](gemini-3-5-flash.md), [Claude Opus 4.6](claude-opus-4-6.md) here, though they rank lower overall.
 

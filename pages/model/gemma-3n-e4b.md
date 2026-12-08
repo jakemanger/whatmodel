@@ -6,7 +6,7 @@
 
 Google · released 2025-06 · 7.85B params (4B active) · gemma
 
-**score 48.4** ±1.3 · #412 of 751 · from 12 benchmark results across 4 sources
+**score 48.4** ±1.3 · #413 of 752 · from 12 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 coding          █··········●        #1 of 2     21%      3
-chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #216 of 410*     16%      1
+chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #217 of 411*     16%      1
 math            █··········●       #1 of 2*     26%      2
 </pre>
 
@@ -32,7 +32,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #216 of 410 · 16% of its score</summary>
+<details><summary>chat &amp; writing · #217 of 411 · 16% of its score</summary>
 
 Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md) here, though they rank lower overall.
 

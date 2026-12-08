@@ -6,7 +6,7 @@
 
 Ai2 · released 2024-02 · 6.89B params · apache-2.0
 
-**score 31.7** ±1.5 · #671 of 751 · from 7 benchmark results across 3 sources
+**score 31.7** ±1.5 · #672 of 752 · from 7 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 coding          █··········●       #1 of 2*     13%      1
-chat &amp; writing  ▁▁●▄▆▄▆█▇▇█▄   #399 of 410*     44%      2
+chat &amp; writing  ▁▁●▄▆▄▆█▇▇█▄   #400 of 411*     44%      2
 math            █··········●       #1 of 2*     17%      1
 </pre>
 
@@ -30,7 +30,7 @@ test                               result  vs the others in its run  difficulty 
 
 </details>
 
-<details><summary>chat &amp; writing · #399 of 410 · 44% of its score</summary>
+<details><summary>chat &amp; writing · #400 of 411 · 44% of its score</summary>
 
 Beats [Phi-2 (2.7B)](phi-2.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 350M](granite-4-0-350m.md) here, though they rank lower overall.
 

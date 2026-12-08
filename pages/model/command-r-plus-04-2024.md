@@ -6,7 +6,7 @@
 
 Cohere · released 2024-04 · 104B params · cc-by-nc-4.0
 
-**score 45.6** ±0.5 · #474 of 751 · from 20 benchmark results across 12 sources
+**score 45.6** ±0.5 · #475 of 752 · from 20 benchmark results across 12 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▆▃▃▃▁   #288 of 326*    0.6%      1
-coding          ▁▁▁▃▅●█▇▆▃▃▁    #359 of 482     46%      5
-chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄    #282 of 410     10%      3
-math            ▁▁●▅█▆▅█▄▂▁▁   #400 of 449*    8.9%      2
+agent tasks     ▁▁▂●█▄▅▆▃▃▃▁   #289 of 327*    0.6%      1
+coding          ▁▁▁▃▅●█▇▆▃▃▁    #360 of 483     46%      5
+chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄    #283 of 411     10%      3
+math            ▁▁●▅█▆▅█▄▂▁▁   #401 of 450*    8.9%      2
 </pre>
 
-<details><summary>agent tasks · #288 of 326 · 0.6% of its score</summary>
+<details><summary>agent tasks · #289 of 327 · 0.6% of its score</summary>
 
 Beats [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md), [Phi-4 14B](phi-4.md) here, though they rank higher overall. Trails [Granite 4.0 H 1B](granite-4-0-h-1b.md), [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test     result  vs the others in its run   difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #359 of 482 · 46% of its score</summary>
+<details><summary>coding · #360 of 483 · 46% of its score</summary>
 
 Beats [Qwen3-VL 4B Instruct](qwen3-vl-4b-instruct.md), [LFM2.5 2.6B](lfm2-5-2-6b.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md) here, though they rank higher overall. Trails [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md) here, though they rank lower overall.
 
@@ -48,7 +48,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #282 of 410 · 10% of its score</summary>
+<details><summary>chat &amp; writing · #283 of 411 · 10% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 14B](ministral-3-14b.md), [Phi-4 14B](phi-4.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [LFM2 1.2B](lfm2-1-2b.md), [North Micro Vision Instruct (2.4B)](north-micro-vision-instruct.md) here, though they rank lower overall.
 
@@ -61,7 +61,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #400 of 449 · 8.9% of its score</summary>
+<details><summary>math · #401 of 450 · 8.9% of its score</summary>
 
 Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 

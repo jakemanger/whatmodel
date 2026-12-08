@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-04 · 14.8B params · apache-2.0
 
-**score 57.5** ±1.0 · #243 of 751 · from 18 benchmark results across 13 sources
+**score 57.5** ±1.0 · #244 of 752 · from 18 benchmark results across 13 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▂▆█●▅▆▃▃▃▁    #191 of 326     28%      3
-math         ▁▁▃▅█▆●█▄▂▁▁   #178 of 449*     10%      2
+agent tasks  ▁▁▂▆█●▅▆▃▃▃▁    #192 of 327     28%      3
+math         ▁▁▃▅█▆●█▄▂▁▁   #179 of 450*     10%      2
 </pre>
 
-<details><summary>agent tasks · #191 of 326 · 28% of its score</summary>
+<details><summary>agent tasks · #192 of 327 · 28% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test                             result  vs the others in its run    difficulty 
 
 </details>
 
-<details><summary>math · #178 of 449 · 10% of its score</summary>
+<details><summary>math · #179 of 450 · 10% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md), [Qwen3-VL 4B Thinking](qwen3-vl-4b-thinking.md), [Nemotron 3 Nano 30B-A3B](nemotron-3-nano-30b-a3b.md) here, though they rank lower overall.
 

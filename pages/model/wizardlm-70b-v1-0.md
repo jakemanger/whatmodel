@@ -6,7 +6,7 @@
 
 Microsoft · released 2023-08 · 70B params · llama2
 
-**score 43.6** ±1.0 · #521 of 751 · from 14 benchmark results across 6 sources
+**score 43.6** ±1.0 · #522 of 752 · from 14 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅▆●▇▆▃▃▁    #305 of 482    7.6%      4
-chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄    #330 of 410     50%      3
-math            ▁▁▃●█▆▅█▄▂▁▁   #361 of 449*    8.4%      1
+coding          ▁▁▁▃▅▆●▇▆▃▃▁    #306 of 483    7.6%      4
+chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄    #331 of 411     50%      3
+math            ▁▁▃●█▆▅█▄▂▁▁   #362 of 450*    8.4%      1
 </pre>
 
-<details><summary>coding · #305 of 482 · 7.6% of its score</summary>
+<details><summary>coding · #306 of 483 · 7.6% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3-VL 30B-A3B Instruct](qwen3-vl-30b-a3b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #330 of 410 · 50% of its score</summary>
+<details><summary>chat &amp; writing · #331 of 411 · 50% of its score</summary>
 
 Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 
@@ -48,7 +48,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #361 of 449 · 8.4% of its score</summary>
+<details><summary>math · #362 of 450 · 8.4% of its score</summary>
 
 Beats [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md), [Hermes 2 Theta Llama-3 70B](hermes-2-theta-llama-3-70b.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 

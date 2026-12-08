@@ -6,7 +6,7 @@
 
 Nexusflow · released 2024-07 · 70.6B params · nexusflow-research
 
-**score 51.2** ±0.8 · #357 of 751 · from 8 benchmark results across 4 sources
+**score 51.2** ±0.8 · #358 of 752 · from 8 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅●█▇▆▃▃▁   #320 of 482*     18%      1
-chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #225 of 410*     22%      2
-math            ▁▁▃●█▆▅█▄▂▁▁   #373 of 449*     15%      2
+coding          ▁▁▁▃▅●█▇▆▃▃▁   #321 of 483*     18%      1
+chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #226 of 411*     22%      2
+math            ▁▁▃●█▆▅█▄▂▁▁   #374 of 450*     15%      2
 </pre>
 
-<details><summary>coding · #320 of 482 · 18% of its score</summary>
+<details><summary>coding · #321 of 483 · 18% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3-VL 30B-A3B Instruct](qwen3-vl-30b-a3b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Yi 1.5 9B Chat](yi-1-5-9b-chat.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test                               result  vs the others in its run  difficulty 
 
 </details>
 
-<details><summary>chat &amp; writing · #225 of 410 · 22% of its score</summary>
+<details><summary>chat &amp; writing · #226 of 411 · 22% of its score</summary>
 
 Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Granite 4.0 H Micro 3B](granite-4-0-h-micro.md), [Gemma 3n E4B](gemma-3n-e4b.md) here, though they rank lower overall.
 
@@ -44,7 +44,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #373 of 449 · 15% of its score</summary>
+<details><summary>math · #374 of 450 · 15% of its score</summary>
 
 Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 

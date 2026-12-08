@@ -6,7 +6,7 @@
 
 OpenChat · released 2024-01 · 7.24B params · apache-2.0
 
-**score 46.9** ±0.6 · #440 of 751 · from 10 benchmark results across 7 sources
+**score 46.9** ±0.6 · #441 of 752 · from 10 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅●█▇▆▃▃▁    #315 of 482     74%      3
-chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #332 of 410*    7.3%      2
+coding          ▁▁▁▃▅●█▇▆▃▃▁    #316 of 483     74%      3
+chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #333 of 411*    7.3%      2
 </pre>
 
-<details><summary>coding · #315 of 482 · 74% of its score</summary>
+<details><summary>coding · #316 of 483 · 74% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3-VL 30B-A3B Instruct](qwen3-vl-30b-a3b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Yi 1.5 9B Chat](yi-1-5-9b-chat.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test        result  vs the others in its run  difficulty      counts  why
 
 </details>
 
-<details><summary>chat &amp; writing · #332 of 410 · 7.3% of its score</summary>
+<details><summary>chat &amp; writing · #333 of 411 · 7.3% of its score</summary>
 
 Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 

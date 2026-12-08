@@ -6,7 +6,7 @@
 
 Meta · released 2023-07 · 13.02B params · llama2
 
-**score 35.2** ±0.8 · #641 of 751 · from 30 benchmark results across 16 sources
+**score 35.2** ±0.8 · #642 of 752 · from 30 benchmark results across 16 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁●▃▅▆█▇▆▃▃▁   #468 of 482*    4.8%      1
-chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄    #373 of 410     32%      6
-math            ▁●▃▅█▆▅█▄▂▁▁   #436 of 449*     10%      1
+coding          ▁▁●▃▅▆█▇▆▃▃▁   #469 of 483*    4.8%      1
+chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄    #374 of 411     32%      6
+math            ▁●▃▅█▆▅█▄▂▁▁   #437 of 450*     10%      1
 </pre>
 
-<details><summary>coding · #468 of 482 · 4.8% of its score</summary>
+<details><summary>coding · #469 of 483 · 4.8% of its score</summary>
 
 Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank higher overall. Trails [Falcon3 1B Instruct](falcon3-1b.md), [Gemma 2B IT](gemma-2b.md), [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test                       result  vs the others in its run  difficulty      cou
 
 </details>
 
-<details><summary>chat &amp; writing · #373 of 410 · 32% of its score</summary>
+<details><summary>chat &amp; writing · #374 of 411 · 32% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [Code Llama 34B Instruct](codellama-34b-instruct.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank lower overall.
 
@@ -48,7 +48,7 @@ test                                                      result  vs the others 
 
 </details>
 
-<details><summary>math · #436 of 449 · 10% of its score</summary>
+<details><summary>math · #437 of 450 · 10% of its score</summary>
 
 Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 

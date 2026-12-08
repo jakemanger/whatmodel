@@ -6,7 +6,7 @@
 
 Google · released 2024-06 · 9.24B params · gemma
 
-**score 48.1** ±0.5 · #419 of 751 · from 56 benchmark results across 20 sources
+**score 48.1** ±0.5 · #420 of 752 · from 56 benchmark results across 20 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-coding          ▁▁▁▃▅▆●▇▆▃▃▁   #283 of 482    8.1%      5
-chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #273 of 410    8.1%      6
-math            ▁▁▃●█▆▅█▄▂▁▁   #370 of 449     23%      8
+coding          ▁▁▁▃▅▆●▇▆▃▃▁   #284 of 483    8.1%      5
+chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #274 of 411    8.1%      6
+math            ▁▁▃●█▆▅█▄▂▁▁   #371 of 450     23%      8
 </pre>
 
-<details><summary>coding · #283 of 482 · 8.1% of its score</summary>
+<details><summary>coding · #284 of 483 · 8.1% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [Phi-3 Medium 128K Instruct](phi-3-medium-128k-instruct.md), [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank lower overall.
 
@@ -36,7 +36,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #273 of 410 · 8.1% of its score</summary>
+<details><summary>chat &amp; writing · #274 of 411 · 8.1% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 14B](ministral-3-14b.md), [OpenThinker2 32B](openthinker2-32b.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [North Micro Vision Instruct (2.4B)](north-micro-vision-instruct.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md) here, though they rank lower overall.
 
@@ -52,7 +52,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #370 of 449 · 23% of its score</summary>
+<details><summary>math · #371 of 450 · 23% of its score</summary>
 
 Beats [Athene-70B](athene-70b.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 

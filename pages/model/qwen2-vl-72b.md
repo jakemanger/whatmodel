@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-09 · 73.4B params · tongyi-qianwen
 
-**score 53.0** ±0.9 · #327 of 751 · from 29 benchmark results across 6 sources
+**score 53.0** ±0.9 · #328 of 752 · from 29 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-math                ▁▁▃▅█●▅█▄▂▁▁   #261 of 449     16%      2
-vision &amp; documents  ▁▁▂▃▁●▄▂▅▇█▄   #127 of 157     87%     18
+math                ▁▁▃▅█●▅█▄▂▁▁   #262 of 450     16%      2
+vision &amp; documents  ▁▁▂▃▁●▄▂▅▇█▄   #128 of 158     87%     18
 </pre>
 
-<details><summary>math · #261 of 449 · 16% of its score</summary>
+<details><summary>math · #262 of 450 · 16% of its score</summary>
 
 Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md), [Command A (03-2025)](command-a.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test                          result  vs the others in its run  difficulty      
 
 </details>
 
-<details><summary>vision &amp; documents · #127 of 157 · 87% of its score</summary>
+<details><summary>vision &amp; documents · #128 of 158 · 87% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md) here, though they rank higher overall. Trails [Qwen3.5 2B](qwen3-5-2b.md), [Qwen3-VL 4B Instruct](qwen3-vl-4b-instruct.md), [Gemma 4 E4B](gemma-4-e4b.md) here, though they rank lower overall.
 

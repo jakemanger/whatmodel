@@ -6,7 +6,7 @@
 
 Hugging Face · released 2024-10 · 1.71B params · apache-2.0
 
-**score 32.7** ±1.0 · #662 of 751 · from 18 benchmark results across 5 sources
+**score 32.7** ±1.0 · #663 of 752 · from 18 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●▆█▇▆▃▃▁   #428 of 482*    6.5%      1
-chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄    #389 of 410     17%      4
-math            ▁▁●▅█▆▅█▄▂▁▁    #410 of 449     30%      2
+coding          ▁▁▁▃●▆█▇▆▃▃▁   #429 of 483*    6.5%      1
+chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄    #390 of 411     17%      4
+math            ▁▁●▅█▆▅█▄▂▁▁    #411 of 450     30%      2
 </pre>
 
-<details><summary>coding · #428 of 482 · 6.5% of its score</summary>
+<details><summary>coding · #429 of 483 · 6.5% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall.
 
@@ -32,7 +32,7 @@ test               result  vs the others in its run   difficulty      counts  wh
 
 </details>
 
-<details><summary>chat &amp; writing · #389 of 410 · 17% of its score</summary>
+<details><summary>chat &amp; writing · #390 of 411 · 17% of its score</summary>
 
 Beats [Phi-2 (2.7B)](phi-2.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [Nous-Hermes-13b](nous-hermes-13b.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 350M](granite-4-0-350m.md) here, though they rank lower overall.
 
@@ -46,7 +46,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #410 of 449 · 30% of its score</summary>
+<details><summary>math · #411 of 450 · 30% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 OpenBMB · released 2025-09 · 0.5B params · apache-2.0
 
-**score 64.3** ±1.2 · #19 of 119 · from 22 benchmark results across 3 sources
+**score 64.3** ±1.2 · #19 of 121 · from 22 benchmark results across 3 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

@@ -6,7 +6,7 @@
 
 Microsoft · released 2025-04 · 14.7B params · mit
 
-**score 57.1** ±0.9 · #251 of 751 · from 24 benchmark results across 5 sources
+**score 57.1** ±0.9 · #252 of 752 · from 24 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅▆█●▆▃▃▁   #153 of 482*     12%      3
-chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄    #189 of 410     10%      3
-math            ▁▁▃▅█▆●█▄▂▁▁    #194 of 449     19%      3
+coding          ▁▁▁▃▅▆█●▆▃▃▁   #154 of 483*     12%      3
+chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄    #190 of 411     10%      3
+math            ▁▁▃▅█▆●█▄▂▁▁    #195 of 450     19%      3
 </pre>
 
-<details><summary>coding · #153 of 482 · 12% of its score</summary>
+<details><summary>coding · #154 of 483 · 12% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall.
 
@@ -34,7 +34,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #189 of 410 · 10% of its score</summary>
+<details><summary>chat &amp; writing · #190 of 411 · 10% of its score</summary>
 
 Beats [Seed-OSS 36B Instruct](seed-oss-36b.md), [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Nemotron-Cascade-14B-Thinking](nemotron-cascade-14b-thinking.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [Gemma 3 12B](gemma-3-12b.md) here, though they rank lower overall.
 
@@ -47,7 +47,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #194 of 449 · 19% of its score</summary>
+<details><summary>math · #195 of 450 · 19% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.1](minimax-m2-1.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md) here, though they rank higher overall. Trails [OpenThinker3 7B](openthinker3-7b.md), [Olmo 3 7B Think](olmo-3-7b-think.md), [OpenThinker2 32B](openthinker2-32b.md) here, though they rank lower overall.
 

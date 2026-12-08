@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-08 · 2400B params (95B active) · qwen3.8-max-license
 
-**score 75.2** ±0.5 · #32 of 751 · from 25 benchmark results across 8 sources
+**score 75.2** ±0.5 · #32 of 752 · from 25 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆▃●▃▁    #32 of 326     12%      3
-coding              ▁▁▁▃▅▆█▇▆▃●▁    #20 of 482    9.2%      3
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #21 of 410*    2.6%      1
-math                ▁▁▃▅█▆▅█●▂▁▁    #31 of 449     54%      9
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●    #4 of 157*    4.5%      2
+agent tasks         ▁▁▂▆█▄▅▆▃●▃▁    #32 of 327     12%      3
+coding              ▁▁▁▃▅▆█▇▆▃●▁    #20 of 483    9.2%      3
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #21 of 411*    2.6%      1
+math                ▁▁▃▅█▆▅█●▂▁▁    #31 of 450     54%      9
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●    #4 of 158*    4.5%      2
 web search          ▁▁▁▅▄█●▃▁▁▁▁    #24 of 87*    0.9%      1
 </pre>
 
-<details><summary>agent tasks · #32 of 326 · 12% of its score</summary>
+<details><summary>agent tasks · #32 of 327 · 12% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md), [Hy4 preview (770B-A49B)](hy4-preview.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [GLM-5.3](glm-5-3.md), [GLM-5.4](glm-5-4.md) here, though they rank lower overall.
 
@@ -37,7 +37,7 @@ test                                     result  vs the others in its run  diffi
 
 </details>
 
-<details><summary>coding · #20 of 482 · 9.2% of its score</summary>
+<details><summary>coding · #20 of 483 · 9.2% of its score</summary>
 
 Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Mythos Preview (limited preview)](claude-mythos-preview.md), [Claude Fable 5](claude-fable-5.md) here, though they rank higher overall. Trails [GLM-5.4](glm-5-4.md) here, though they rank lower overall.
 
@@ -50,7 +50,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #21 of 410 · 2.6% of its score</summary>
+<details><summary>chat &amp; writing · #21 of 411 · 2.6% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.1 Sol](gpt-6-1-sol.md) here, though they rank higher overall. Trails [Muse Spark 1.2](muse-spark-1-2.md), [Muse Spark 1.1](muse-spark-1-1.md), [Claude Opus 4.6](claude-opus-4-6.md) here, though they rank lower overall.
 
@@ -61,7 +61,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #31 of 449 · 54% of its score</summary>
+<details><summary>math · #31 of 450 · 54% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash 1017](deepseek-v4-1-flash-1017.md) here, though they rank higher overall. Trails [GPT-5.6 Luna](gpt-5-6-luna.md), [GPT-6 Luna](gpt-6-luna.md), [Amazon Ergo 1.0](amazon-ergo-1-0.md) here, though they rank lower overall.
 
@@ -80,7 +80,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #4 of 157 · 4.5% of its score</summary>
+<details><summary>vision &amp; documents · #4 of 158 · 4.5% of its score</summary>
 
 Beats [Claude Fable 5.2](claude-fable-5-2.md), [GPT-6 Astra](gpt-6-astra.md), [Claude Opus 5.5](claude-opus-5-5.md) here, though they rank higher overall.
 

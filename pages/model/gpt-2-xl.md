@@ -6,7 +6,7 @@
 
 OpenAI · released 2019-11 · 1.558B params · mit
 
-**score 6.7** ±0.9 · #741 of 751 · from 52 benchmark results across 15 sources
+**score 6.7** ±0.9 · #742 of 752 · from 52 benchmark results across 15 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▁●▅█▆▅█▄▂▁▁   #399 of 449*    0.7%      1
+math  ▁▁●▅█▆▅█▄▂▁▁   #400 of 450*    0.7%      1
 </pre>
 
-<details><summary>math · #399 of 449 · 0.7% of its score</summary>
+<details><summary>math · #400 of 450 · 0.7% of its score</summary>
 
 Beats [Command R Plus (04-2024)](command-r-plus-04-2024.md), [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md) here, though they rank lower overall.
 

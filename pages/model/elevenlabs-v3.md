@@ -6,7 +6,7 @@
 
 ElevenLabs · released 2026-02 · proprietary
 
-**score 65.1** ±1.3 · #16 of 119 · from 20 benchmark results across 8 sources
+**score 65.1** ±1.3 · #16 of 121 · from 20 benchmark results across 8 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

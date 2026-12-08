@@ -6,7 +6,7 @@
 
 Mistral · released 2025-12 · 675B params (41B active) · apache-2.0
 
-**score 60.6** ±1.2 · #210 of 751 · from 15 benchmark results across 7 sources
+**score 60.6** ±1.2 · #211 of 752 · from 15 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆●▄▅▆▃▃▃▁   #245 of 326*    4.1%      1
-coding              ▁▁▁▃▅▆█●▆▃▃▁   #197 of 482*     26%      1
-chat &amp; writing      ▁▁▁▄▆▄▆█▇●█▄   #109 of 410*     18%      2
-vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄    #90 of 157*     15%      2
+agent tasks         ▁▁▂▆●▄▅▆▃▃▃▁   #246 of 327*    4.1%      1
+coding              ▁▁▁▃▅▆█●▆▃▃▁   #198 of 483*     26%      1
+chat &amp; writing      ▁▁▁▄▆▄▆█▇●█▄   #109 of 411*     18%      2
+vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄    #90 of 158*     15%      2
 </pre>
 
-<details><summary>agent tasks · #245 of 326 · 4.1% of its score</summary>
+<details><summary>agent tasks · #246 of 327 · 4.1% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #197 of 482 · 26% of its score</summary>
+<details><summary>coding · #198 of 483 · 26% of its score</summary>
 
 Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md), [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [OpenThinker 32B](openthinker-32b.md) here, though they rank lower overall.
 
@@ -44,9 +44,9 @@ test                       result  vs the others in its run  difficulty  counts 
 
 </details>
 
-<details><summary>chat &amp; writing · #109 of 410 · 18% of its score</summary>
+<details><summary>chat &amp; writing · #109 of 411 · 18% of its score</summary>
 
-Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling Small (266B-A12B)](inkling-small.md) here, though they rank higher overall.
+Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
@@ -56,9 +56,9 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #90 of 157 · 15% of its score</summary>
+<details><summary>vision &amp; documents · #90 of 158 · 15% of its score</summary>
 
-Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5 mini](gpt-5-mini.md), [o1 (2024-12-17)](o1-2024-12-17.md) here, though they rank higher overall. Trails [GPT-4.1 mini](gpt-4-1-mini.md) here, though they rank lower overall.
+Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GPT-5 mini](gpt-5-mini.md) here, though they rank higher overall. Trails [GPT-4.1 mini](gpt-4-1-mini.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty      counts  why

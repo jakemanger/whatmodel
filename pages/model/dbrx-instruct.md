@@ -6,7 +6,7 @@
 
 Databricks · released 2024-03 · 132B params (36B active) · databricks-open-model
 
-**score 46.8** ±0.6 · #446 of 751 · from 13 benchmark results across 9 sources
+**score 46.8** ±0.6 · #447 of 752 · from 13 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●▆█▄▅▆▃▃▃▁   #311 of 326*    1.0%      1
-coding          ▁▁▁▃▅▆●▇▆▃▃▁    #302 of 482     58%      3
-chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄    #323 of 410     24%      4
-math            ▁▁▃●█▆▅█▄▂▁▁   #396 of 449*    5.6%      1
+agent tasks     ▁▁●▆█▄▅▆▃▃▃▁   #312 of 327*    1.0%      1
+coding          ▁▁▁▃▅▆●▇▆▃▃▁    #303 of 483     58%      3
+chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄    #324 of 411     24%      4
+math            ▁▁▃●█▆▅█▄▂▁▁   #397 of 450*    5.6%      1
 </pre>
 
-<details><summary>agent tasks · #311 of 326 · 1.0% of its score</summary>
+<details><summary>agent tasks · #312 of 327 · 1.0% of its score</summary>
 
 Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [ChatGLM3-6B](chatglm3-6b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test     result  vs the others in its run   difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #302 of 482 · 58% of its score</summary>
+<details><summary>coding · #303 of 483 · 58% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3-VL 30B-A3B Instruct](qwen3-vl-30b-a3b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [Yi 1.5 9B Chat](yi-1-5-9b-chat.md), [Mistral NeMo Instruct (2407)](mistral-nemo-instruct-2407.md) here, though they rank lower overall.
 
@@ -46,7 +46,7 @@ test        result  vs the others in its run  difficulty      counts  why
 
 </details>
 
-<details><summary>chat &amp; writing · #323 of 410 · 24% of its score</summary>
+<details><summary>chat &amp; writing · #324 of 411 · 24% of its score</summary>
 
 Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 
@@ -60,7 +60,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #396 of 449 · 5.6% of its score</summary>
+<details><summary>math · #397 of 450 · 5.6% of its score</summary>
 
 Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md), [OPT-1.3B](opt-1-3b.md) here, though they rank lower overall.
 

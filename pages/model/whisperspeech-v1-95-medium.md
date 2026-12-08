@@ -6,7 +6,7 @@
 
 Collabora · released 2024-05 · mit
 
-**score 27.7** ±3.3 · #109 of 119 · from 3 benchmark results across 2 sources
+**score 27.7** ±3.3 · #110 of 121 · from 3 benchmark results across 2 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

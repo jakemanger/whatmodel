@@ -6,7 +6,7 @@
 
 Anthropic · released 2026-04 · proprietary
 
-**score 78.1** ±1.0 · #19 of 751 · from 12 benchmark results across 1 source · † no independently run results verified
+**score 78.1** ±1.0 · #19 of 752 · from 12 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆▃▃●▁    #20 of 326     67%      7
-coding              ▁▁▁▃▅▆█▇▆▃●▁    #22 of 482     44%      3
-math                ▁▁▃▅█▆▅█▄●▁▁   #16 of 449*    1.9%      1
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●    #1 of 157*    5.6%      1
+agent tasks         ▁▁▂▆█▄▅▆▃▃●▁    #20 of 327     67%      7
+coding              ▁▁▁▃▅▆█▇▆▃●▁    #22 of 483     44%      3
+math                ▁▁▃▅█▆▅█▄●▁▁   #16 of 450*    1.9%      1
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●    #1 of 158*    5.6%      1
 web search          ▁▁▁▅▄█●▃▁▁▁▁    #26 of 87*     12%      2
 </pre>
 
-<details><summary>agent tasks · #20 of 326 · 67% of its score</summary>
+<details><summary>agent tasks · #20 of 327 · 67% of its score</summary>
 
 Beats [GPT-5.5 Pro](gpt-5-5-pro.md), [GPT-5.6 Sol](gpt-5-6-sol.md) here, though they rank higher overall. Trails [Kimi K3.1 Pro](kimi-k3-1-pro.md), [Muse Wonder](muse-wonder.md), [Claude Fable 5](claude-fable-5.md) here, though they rank lower overall.
 
@@ -40,7 +40,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>coding · #22 of 482 · 44% of its score</summary>
+<details><summary>coding · #22 of 483 · 44% of its score</summary>
 
 Beats [GPT-5.6 Sol](gpt-5-6-sol.md) here, though they rank higher overall. Trails [Qwen3.8 Max (0902)](qwen3-8-max-0902.md), [GLM-5.4](glm-5-4.md), [Qwen3.8 Max (2.4T-A95B)](qwen3-8-2-4t-a95b.md) here, though they rank lower overall.
 
@@ -53,7 +53,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #16 of 449 · 1.9% of its score</summary>
+<details><summary>math · #16 of 450 · 1.9% of its score</summary>
 
 Beats [Gemini 4 Argon](gemini-4-argon.md), [Claude Opus 5](claude-opus-5.md), [GPT-5.5 Pro](gpt-5-5-pro.md) here, though they rank higher overall. Trails [Claude Fable 5](claude-fable-5.md) here, though they rank lower overall.
 
@@ -64,7 +64,7 @@ test                result  vs the others in its run  difficulty      counts  wh
 
 </details>
 
-<details><summary>vision &amp; documents · #1 of 157 · 5.6% of its score</summary>
+<details><summary>vision &amp; documents · #1 of 158 · 5.6% of its score</summary>
 
 Beats [Claude Fable 5.2](claude-fable-5-2.md), [GPT-6 Astra](gpt-6-astra.md), [Claude Opus 5.5](claude-opus-5-5.md) here, though they rank higher overall.
 

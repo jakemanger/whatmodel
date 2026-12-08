@@ -6,7 +6,7 @@
 
 Google · released 2026-11 · proprietary
 
-**score 80.3** ±0.6 · #11 of 751 · from 14 benchmark results across 3 sources
+**score 80.3** ±0.6 · #11 of 752 · from 14 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆█▄▅▆▃▃▃●    #6 of 326*     15%      2
-coding          ▁▁▁▃▅▆█▇▆▃▃●   #13 of 482*    7.4%      1
-chat &amp; writing  ▁▁▁▄▆▄▆█▇▇█●   #16 of 410*    3.8%      1
-math            ▁▁▃▅█▆▅█▄▂●▁    #12 of 449     28%      4
+agent tasks     ▁▁▂▆█▄▅▆▃▃▃●    #6 of 327*     15%      2
+coding          ▁▁▁▃▅▆█▇▆▃▃●   #13 of 483*    7.4%      1
+chat &amp; writing  ▁▁▁▄▆▄▆█▇▇█●   #16 of 411*    3.8%      1
+math            ▁▁▃▅█▆▅█▄▂●▁    #12 of 450     28%      4
 </pre>
 
-<details><summary>agent tasks · #6 of 326 · 15% of its score</summary>
+<details><summary>agent tasks · #6 of 327 · 15% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.1 Sol](gpt-6-1-sol.md) here, though they rank higher overall. Trails [Claude Sonnet 5.5](claude-sonnet-5-5.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                                    result  vs the others in its run  diffic
 
 </details>
 
-<details><summary>coding · #13 of 482 · 7.4% of its score</summary>
+<details><summary>coding · #13 of 483 · 7.4% of its score</summary>
 
 Beats [GPT-6.1 Terra](gpt-6-1-terra.md) here, though they rank higher overall. Trails [Qwen4-Max](qwen4-max.md), [Muse Wonder Full](muse-wonder-full.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md) here, though they rank lower overall.
 
@@ -45,7 +45,7 @@ test                       result  vs the others in its run    difficulty  count
 
 </details>
 
-<details><summary>chat &amp; writing · #16 of 410 · 3.8% of its score</summary>
+<details><summary>chat &amp; writing · #16 of 411 · 3.8% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.1 Sol](gpt-6-1-sol.md) here, though they rank higher overall. Trails [Muse Spark 1.2](muse-spark-1-2.md), [Muse Spark 1.1](muse-spark-1-1.md), [Claude Opus 4.6](claude-opus-4-6.md) here, though they rank lower overall.
 
@@ -56,7 +56,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #12 of 449 · 28% of its score</summary>
+<details><summary>math · #12 of 450 · 28% of its score</summary>
 
 Trails [GPT-6 Sol](gpt-6-sol.md) here, though they rank lower overall.
 

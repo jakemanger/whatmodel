@@ -6,7 +6,7 @@
 
 Meta · released 2024-07 · 8.03B params · llama3.1
 
-**score 45.8** ±0.3 · #470 of 751 · from 87 benchmark results across 31 sources
+**score 45.8** ±0.3 · #471 of 752 · from 87 benchmark results across 31 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▆▃▃▃▁   #286 of 326    1.5%      4
-coding          ▁▁▁▃▅●█▇▆▃▃▁   #336 of 482     28%     13
-chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #312 of 410    5.7%      6
-math            ▁▁▃●█▆▅█▄▂▁▁   #367 of 449     14%      8
+agent tasks     ▁▁▂●█▄▅▆▃▃▃▁   #287 of 327    1.5%      4
+coding          ▁▁▁▃▅●█▇▆▃▃▁   #337 of 483     28%     13
+chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #313 of 411    5.7%      6
+math            ▁▁▃●█▆▅█▄▂▁▁   #368 of 450     14%      8
 </pre>
 
-<details><summary>agent tasks · #286 of 326 · 1.5% of its score</summary>
+<details><summary>agent tasks · #287 of 327 · 1.5% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank higher overall. Trails [Granite 4.0 H 1B](granite-4-0-h-1b.md), [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
@@ -36,7 +36,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #336 of 482 · 28% of its score</summary>
+<details><summary>coding · #337 of 483 · 28% of its score</summary>
 
 Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507](qwen3-4b-instruct-2507.md), [Qwen3-VL 8B Instruct](qwen3-vl-8b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Phi-4-mini 3.8B](phi-4-mini.md) here, though they rank lower overall.
 
@@ -59,7 +59,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #312 of 410 · 5.7% of its score</summary>
+<details><summary>chat &amp; writing · #313 of 411 · 5.7% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [LFM2 700M](lfm2-700m.md) here, though they rank lower overall.
 
@@ -75,7 +75,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #367 of 449 · 14% of its score</summary>
+<details><summary>math · #368 of 450 · 14% of its score</summary>
 
 Beats [Athene-70B](athene-70b.md), [Gemma 2 9B IT](gemma-2-9b.md), [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 

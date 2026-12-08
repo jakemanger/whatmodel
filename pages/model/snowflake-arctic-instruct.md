@@ -6,7 +6,7 @@
 
 Snowflake · released 2024-04 · 480B params (17B active) · apache-2.0
 
-**score 42.8** ±1.6 · #535 of 751 · from 5 benchmark results across 4 sources
+**score 42.8** ±1.6 · #536 of 752 · from 5 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #334 of 410     96%      3
+chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #335 of 411     96%      3
 </pre>
 
-<details><summary>chat &amp; writing · #334 of 410 · 96% of its score</summary>
+<details><summary>chat &amp; writing · #335 of 411 · 96% of its score</summary>
 
 Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 

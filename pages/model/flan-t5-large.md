@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 0.783B params · apache-2.0
 
-**score 31.4** ±1.1 · #672 of 751 · from 18 benchmark results across 11 sources
+**score 31.4** ±1.1 · #673 of 752 · from 18 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁●▃▅█▆▅█▄▂▁▁   #441 of 449*     19%      2
+math  ▁●▃▅█▆▅█▄▂▁▁   #442 of 450*     19%      2
 </pre>
 
-<details><summary>math · #441 of 449 · 19% of its score</summary>
+<details><summary>math · #442 of 450 · 19% of its score</summary>
 
 Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 

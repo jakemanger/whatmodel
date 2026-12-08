@@ -6,7 +6,7 @@
 
 LMSYS · released 2023-08 · 13B params · llama2
 
-**score 38.0** ±1.4 · #611 of 751 · from 5 benchmark results across 5 sources
+**score 38.0** ±1.4 · #612 of 752 · from 5 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄   #372 of 410     94%      4
+chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄   #373 of 411     94%      4
 </pre>
 
-<details><summary>chat &amp; writing · #372 of 410 · 94% of its score</summary>
+<details><summary>chat &amp; writing · #373 of 411 · 94% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [Code Llama 34B Instruct](codellama-34b-instruct.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank lower overall.
 

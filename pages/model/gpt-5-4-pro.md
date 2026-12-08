@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-03 · proprietary
 
-**score 77.3** ±0.8 · #21 of 751 · from 12 benchmark results across 5 sources
+**score 77.3** ±0.8 · #21 of 752 · from 12 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆█▄▅▆▃▃●▁   #29 of 326*    8.6%      2
-math         ▁▁▃▅█▆▅█▄●▁▁    #24 of 449     63%      3
+agent tasks  ▁▁▂▆█▄▅▆▃▃●▁   #29 of 327*    8.6%      2
+math         ▁▁▃▅█▆▅█▄●▁▁    #24 of 450     63%      3
 web search   ▁▁▁▅▄█▃●▁▁▁▁    #17 of 87*    8.6%      2
 </pre>
 
-<details><summary>agent tasks · #29 of 326 · 8.6% of its score</summary>
+<details><summary>agent tasks · #29 of 327 · 8.6% of its score</summary>
 
 Trails [GLM-5.3](glm-5-3.md), [GLM-5.4](glm-5-4.md), [Claude Haiku 5.5](claude-haiku-5-5.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #24 of 449 · 63% of its score</summary>
+<details><summary>math · #24 of 450 · 63% of its score</summary>
 
 Trails [GPT-5.6 Terra](gpt-5-6-terra.md), [Kimi K3.1 Pro](kimi-k3-1-pro.md), [GPT-5.5](gpt-5-5.md) here, though they rank lower overall.
 

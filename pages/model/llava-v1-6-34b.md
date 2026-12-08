@@ -6,7 +6,7 @@
 
 LLaVA · released 2024-01 · 34.8B params · apache-2.0
 
-**score 40.7** ±1.5 · #567 of 751 · from 8 benchmark results across 5 sources
+**score 40.7** ±1.5 · #568 of 752 · from 8 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-vision &amp; documents  ▁●▂▃▁▃▄▂▅▇█▄   #153 of 157     99%      8
+vision &amp; documents  ▁●▂▃▁▃▄▂▅▇█▄   #154 of 158     99%      8
 </pre>
 
-<details><summary>vision &amp; documents · #153 of 157 · 99% of its score</summary>
+<details><summary>vision &amp; documents · #154 of 158 · 99% of its score</summary>
 
 Beats [Gemma 3 4B](gemma-3-4b.md), [Phi-3-vision-128k-instruct](phi-3-vision-128k-instruct.md) here, though they rank higher overall. Trails [Qwen3.5 0.8B](qwen3-5-0-8b.md) here, though they rank lower overall.
 

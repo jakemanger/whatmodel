@@ -6,7 +6,7 @@
 
 Amphion (CUHK-Shenzhen) · released 2024-12 · 1.32B params · cc-by-nc-4.0
 
-**score 46.2** ±3.1 · #78 of 119 · from 9 benchmark results across 4 sources
+**score 46.2** ±3.1 · #78 of 121 · from 9 benchmark results across 4 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

@@ -6,7 +6,7 @@
 
 EleutherAI · released 2021-03 · 0.125B params · mit
 
-**score -3.1** ±2.2 · #748 of 751 · from 20 benchmark results across 6 sources
+**score -3.1** ±2.2 · #749 of 752 · from 20 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▁▃●█▆▅█▄▂▁▁   #394 of 449*    3.5%      1
+math  ▁▁▃●█▆▅█▄▂▁▁   #395 of 450*    3.5%      1
 </pre>
 
-<details><summary>math · #394 of 449 · 3.5% of its score</summary>
+<details><summary>math · #395 of 450 · 3.5% of its score</summary>
 
 Beats [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md), [Mistral NeMo Instruct (2407)](mistral-nemo-instruct-2407.md) here, though they rank higher overall.
 

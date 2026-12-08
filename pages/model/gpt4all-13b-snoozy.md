@@ -6,7 +6,7 @@
 
 Nomic AI · released 2023-04 · 13B params · gpl
 
-**score 28.9** ±1.9 · #690 of 751 · from 3 benchmark results across 3 sources
+**score 28.9** ±1.9 · #691 of 752 · from 3 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-chat &amp; writing  ▁▁●▄▆▄▆█▇▇█▄   #400 of 410     98%      3
+chat &amp; writing  ▁▁●▄▆▄▆█▇▇█▄   #401 of 411     98%      3
 </pre>
 
-<details><summary>chat &amp; writing · #400 of 410 · 98% of its score</summary>
+<details><summary>chat &amp; writing · #401 of 411 · 98% of its score</summary>
 
 Beats [Phi-2 (2.7B)](phi-2.md), [Falcon 40B Instruct](falcon-40b-instruct.md), [ChatGLM3-6B](chatglm3-6b.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 350M](granite-4-0-350m.md) here, though they rank lower overall.
 

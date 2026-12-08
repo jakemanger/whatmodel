@@ -6,7 +6,7 @@
 
 Hugging Face (Parler-TTS) · released 2024-04 · 0.647B params · apache-2.0
 
-**score 48.9** ±14.5 · #69 of 119 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 48.9** ±14.5 · #69 of 121 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

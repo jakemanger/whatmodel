@@ -6,7 +6,7 @@
 
 Microsoft · released 2024-08 · 4.15B params · mit
 
-**score 38.4** ±1.5 · #602 of 751 · from 21 benchmark results across 5 sources
+**score 38.4** ±1.5 · #603 of 752 · from 21 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-chat &amp; writing      ▁▁▁▄▆●▆█▇▇█▄   #320 of 410*    5.0%      1
-math                ▁▁▃▅●▆▅█▄▂▁▁   #344 of 449*    2.8%      1
-vision &amp; documents  ●▁▂▃▁▃▄▂▅▇█▄    #154 of 157     70%     15
+chat &amp; writing      ▁▁▁▄▆●▆█▇▇█▄   #321 of 411*    5.0%      1
+math                ▁▁▃▅●▆▅█▄▂▁▁   #345 of 450*    2.8%      1
+vision &amp; documents  ●▁▂▃▁▃▄▂▅▇█▄    #155 of 158     70%     15
 </pre>
 
-<details><summary>chat &amp; writing · #320 of 410 · 5.0% of its score</summary>
+<details><summary>chat &amp; writing · #321 of 411 · 5.0% of its score</summary>
 
 Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test                              result  vs the others in its run  difficulty  
 
 </details>
 
-<details><summary>math · #344 of 449 · 2.8% of its score</summary>
+<details><summary>math · #345 of 450 · 2.8% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md), [Falcon 40B (base)](falcon-40b.md) here, though they rank lower overall.
 
@@ -43,7 +43,7 @@ test                          result  vs the others in its run  difficulty      
 
 </details>
 
-<details><summary>vision &amp; documents · #154 of 157 · 70% of its score</summary>
+<details><summary>vision &amp; documents · #155 of 158 · 70% of its score</summary>
 
 Beats [Gemma 3 4B](gemma-3-4b.md), [Phi-3-vision-128k-instruct](phi-3-vision-128k-instruct.md) here, though they rank higher overall. Trails [Qwen3.5 0.8B](qwen3-5-0-8b.md) here, though they rank lower overall.
 

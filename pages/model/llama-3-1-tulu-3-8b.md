@@ -6,7 +6,7 @@
 
 Ai2 · released 2024-11 · 8.03B params · llama3.1
 
-**score 45.3** ±0.7 · #477 of 751 · from 26 benchmark results across 4 sources
+**score 45.3** ±0.7 · #478 of 752 · from 26 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #305 of 410    8.3%      3
-math            ▁▁▃●█▆▅█▄▂▁▁   #359 of 449     29%      4
+chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #306 of 411    8.3%      3
+math            ▁▁▃●█▆▅█▄▂▁▁   #360 of 450     29%      4
 </pre>
 
-<details><summary>chat &amp; writing · #305 of 410 · 8.3% of its score</summary>
+<details><summary>chat &amp; writing · #306 of 411 · 8.3% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank higher overall. Trails [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [LFM2 700M](lfm2-700m.md), [Flan-T5 XXL](flan-t5-xxl.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #359 of 449 · 29% of its score</summary>
+<details><summary>math · #360 of 450 · 29% of its score</summary>
 
 Beats [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md), [OLMo 2 32B Instruct (0325)](olmo-2-32b.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 

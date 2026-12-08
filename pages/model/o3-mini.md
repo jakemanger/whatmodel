@@ -6,7 +6,7 @@
 
 OpenAI · released 2025-01 · proprietary
 
-**score 64.3** ±0.5 · #159 of 751 · from 50 benchmark results across 19 sources
+**score 64.3** ±0.5 · #160 of 752 · from 50 benchmark results across 19 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▆▃▃▃▁   #263 of 326    8.2%      7
-coding          ▁▁▁▃▅▆█▇●▃▃▁   #137 of 482     26%     10
-chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #154 of 410    7.7%      5
-math            ▁▁▃▅█▆▅●▄▂▁▁   #141 of 449     24%      9
+agent tasks     ▁▁▂●█▄▅▆▃▃▃▁   #264 of 327    8.2%      7
+coding          ▁▁▁▃▅▆█▇●▃▃▁   #138 of 483     26%     10
+chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #154 of 411    7.7%      5
+math            ▁▁▃▅█▆▅●▄▂▁▁   #142 of 450     24%      9
 web search      ▁▁▁▅▄█▃●▁▁▁▁     #9 of 87*    2.1%      1
 </pre>
 
-<details><summary>agent tasks · #263 of 326 · 8.2% of its score</summary>
+<details><summary>agent tasks · #264 of 327 · 8.2% of its score</summary>
 
 Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3 1.7B](qwen3-1-7b.md) here, though they rank lower overall.
 
@@ -40,7 +40,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #137 of 482 · 26% of its score</summary>
+<details><summary>coding · #138 of 483 · 26% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Solar Pro 4](solar-pro-4.md), [Laguna XS 2.1 (33B-A3B)](laguna-xs-2-1.md) here, though they rank lower overall.
 
@@ -60,9 +60,9 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #154 of 410 · 7.7% of its score</summary>
+<details><summary>chat &amp; writing · #154 of 411 · 7.7% of its score</summary>
 
-Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
+Beats [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
@@ -75,7 +75,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #141 of 449 · 24% of its score</summary>
+<details><summary>math · #142 of 450 · 24% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 30B-A3B Thinking](qwen3-vl-30b-a3b-thinking.md), [Granite 4.2 8B](granite-4-2-8b.md) here, though they rank lower overall.
 

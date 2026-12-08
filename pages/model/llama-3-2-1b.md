@@ -6,7 +6,7 @@
 
 Meta · released 2024-09 · 1.24B params · llama3.2
 
-**score 32.3** ±0.6 · #667 of 751 · from 65 benchmark results across 19 sources
+**score 32.3** ±0.6 · #668 of 752 · from 65 benchmark results across 19 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ●▁▂▆█▄▅▆▃▃▃▁   #322 of 326    2.3%      3
-coding          ▁▁▁▃●▆█▇▆▃▃▁   #430 of 482    8.6%      6
-chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄   #385 of 410     11%      6
-math            ▁▁●▅█▆▅█▄▂▁▁   #412 of 449     28%      6
+agent tasks     ●▁▂▆█▄▅▆▃▃▃▁   #323 of 327    2.3%      3
+coding          ▁▁▁▃●▆█▇▆▃▃▁   #431 of 483    8.6%      6
+chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄   #386 of 411     11%      6
+math            ▁▁●▅█▆▅█▄▂▁▁   #413 of 450     28%      6
 </pre>
 
-<details><summary>agent tasks · #322 of 326 · 2.3% of its score</summary>
+<details><summary>agent tasks · #323 of 327 · 2.3% of its score</summary>
 
 Beats [QwQ-32B-Preview](qwq-32b-preview.md), [DeepSeek-Coder-V2 Lite Instruct (16B-A2.4B)](deepseek-coder-v2-lite-instruct.md), [Gemma 3 1B](gemma-3-1b.md) here, though they rank higher overall. Trails [Granite 4.0 350M](granite-4-0-350m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen2.5 0.5B Instruct](qwen2-5-0-5b.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #430 of 482 · 8.6% of its score</summary>
+<details><summary>coding · #431 of 483 · 8.6% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall.
 
@@ -51,7 +51,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #385 of 410 · 11% of its score</summary>
+<details><summary>chat &amp; writing · #386 of 411 · 11% of its score</summary>
 
 Beats [Phi-2 (2.7B)](phi-2.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [Nous-Hermes-13b](nous-hermes-13b.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 350M](granite-4-0-350m.md) here, though they rank lower overall.
 
@@ -67,7 +67,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #412 of 449 · 28% of its score</summary>
+<details><summary>math · #413 of 450 · 28% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Command R (03-2024)](command-r-03-2024.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Z.ai · released 2026-02 · 744B params (40B active) · mit
 
-**score 67.6** ±0.6 · #111 of 751 · from 59 benchmark results across 17 sources
+**score 67.6** ±0.6 · #112 of 752 · from 59 benchmark results across 17 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆█▄▅●▃▃▃▁    #91 of 326     37%     18
-coding          ▁▁▁▃▅▆█▇●▃▃▁    #90 of 482     20%      6
-chat &amp; writing  ▁▁▁▄▆▄▆█▇▇●▄   #54 of 410*    2.8%      1
-math            ▁▁▃▅█▆▅●▄▂▁▁    #98 of 449     22%     13
+agent tasks     ▁▁▂▆█▄▅●▃▃▃▁    #92 of 327     37%     18
+coding          ▁▁▁▃▅▆█▇●▃▃▁    #91 of 483     20%      6
+chat &amp; writing  ▁▁▁▄▆▄▆█▇▇●▄   #54 of 411*    2.8%      1
+math            ▁▁▃▅█▆▅●▄▂▁▁    #99 of 450     22%     13
 web search      ▁▁▁▅●█▃▃▁▁▁▁     #61 of 87    5.4%      4
 </pre>
 
-<details><summary>agent tasks · #91 of 326 · 37% of its score</summary>
+<details><summary>agent tasks · #92 of 327 · 37% of its score</summary>
 
 Beats [GPT-5](gpt-5.md), [Gemini 3 Flash (Preview)](gemini-3-flash-preview.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank lower overall.
 
@@ -51,7 +51,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #90 of 482 · 20% of its score</summary>
+<details><summary>coding · #91 of 483 · 20% of its score</summary>
 
 Beats [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [A.X K2 (688B-A33B)](ax-k2.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank lower overall.
 
@@ -67,7 +67,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #54 of 410 · 2.8% of its score</summary>
+<details><summary>chat &amp; writing · #54 of 411 · 2.8% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-6 Luna](gpt-6-luna.md), [GPT-5.6 Luna](gpt-5-6-luna.md) here, though they rank higher overall. Trails [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md) here, though they rank lower overall.
 
@@ -78,7 +78,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #98 of 449 · 22% of its score</summary>
+<details><summary>math · #99 of 450 · 22% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.7 Plus](qwen3-7-plus.md), [Claude Opus 4.5](claude-opus-4-5.md) here, though they rank higher overall. Trails [Gemini 2.5 Flash](gemini-2-5-flash.md), [Granite 4.2 30B](granite-4-2-30b.md), [Qwen3-Next 80B-A3B Instruct](qwen3-next-80b-a3b-instruct.md) here, though they rank lower overall.
 

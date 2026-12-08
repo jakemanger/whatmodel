@@ -6,7 +6,7 @@
 
 Cartesia · released 2025-10 · proprietary
 
-**score 57.6** ±2.2 · #47 of 119 · from 5 benchmark results across 4 sources
+**score 57.6** ±2.2 · #47 of 121 · from 5 benchmark results across 4 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

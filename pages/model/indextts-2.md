@@ -6,7 +6,7 @@
 
 IndexTeam (bilibili) · released 2025-09 · bilibili-model-use-license
 
-**score 63.4** ±1.3 · #24 of 119 · from 28 benchmark results across 8 sources
+**score 63.4** ±1.3 · #24 of 121 · from 28 benchmark results across 8 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

@@ -6,7 +6,7 @@
 
 Tencent · released 2026-04 · 295B params (21B active) · tencent-hy-community
 
-**score 65.5** ±1.0 · #140 of 751 · from 24 benchmark results across 2 sources
+**score 65.5** ±1.0 · #141 of 752 · from 24 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆█▄▅●▃▃▃▁    #100 of 326     40%     11
-coding          ▁▁▁▃▅▆█▇●▃▃▁    #131 of 482     34%      4
-chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #116 of 410*    8.8%      1
+agent tasks     ▁▁▂▆█▄▅●▃▃▃▁    #101 of 327     40%     11
+coding          ▁▁▁▃▅▆█▇●▃▃▁    #132 of 483     34%      4
+chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #116 of 411*    8.8%      1
 math            ●····█·····█        #3 of 3     10%      3
 web search      ●·······█··█        #3 of 3    9.4%      4
 </pre>
 
-<details><summary>agent tasks · #100 of 326 · 40% of its score</summary>
+<details><summary>agent tasks · #101 of 327 · 40% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [o3-pro](o3-pro.md) here, though they rank higher overall.
 
@@ -44,7 +44,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>coding · #131 of 482 · 34% of its score</summary>
+<details><summary>coding · #132 of 483 · 34% of its score</summary>
 
 Beats [Grok 4.3](grok-4-3.md), [Muse Glimmer 30B](muse-glimmer-30b.md), [DeepSeek V3.2](deepseek-v3-2.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Solar Pro 4](solar-pro-4.md), [Laguna XS 2.1 (33B-A3B)](laguna-xs-2-1.md) here, though they rank lower overall.
 
@@ -58,9 +58,9 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #116 of 410 · 8.8% of its score</summary>
+<details><summary>chat &amp; writing · #116 of 411 · 8.8% of its score</summary>
 
-Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling Small (266B-A12B)](inkling-small.md), [GPT-5.4 nano](gpt-5-4-nano.md) here, though they rank higher overall. Trails [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Gemma 4 12B](gemma-4-12b.md), [GPT-4.1](gpt-4-1.md) here, though they rank lower overall.
+Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Inkling Small (266B-A12B)](inkling-small.md) here, though they rank higher overall. Trails [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Gemma 4 12B](gemma-4-12b.md), [GPT-4.1](gpt-4-1.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why

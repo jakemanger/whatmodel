@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-01 · 8.29B params · apache-2.0
 
-**score 49.5** ±1.0 · #391 of 751 · from 14 benchmark results across 2 sources
+**score 49.5** ±1.0 · #392 of 752 · from 14 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-math                ▁▁▃▅●▆▅█▄▂▁▁   #269 of 449*     11%      1
-vision &amp; documents  ▁▁▂▃●▃▄▂▅▇█▄    #129 of 157    100%     14
+math                ▁▁▃▅●▆▅█▄▂▁▁   #270 of 450*     11%      1
+vision &amp; documents  ▁▁▂▃●▃▄▂▅▇█▄    #130 of 158    100%     14
 </pre>
 
-<details><summary>math · #269 of 449 · 11% of its score</summary>
+<details><summary>math · #270 of 450 · 11% of its score</summary>
 
 Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md), [Command A (03-2025)](command-a.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test                          result  vs the others in its run  difficulty      
 
 </details>
 
-<details><summary>vision &amp; documents · #129 of 157 · 100% of its score</summary>
+<details><summary>vision &amp; documents · #130 of 158 · 100% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Gemma 3 12B](gemma-3-12b.md), [Llama 3.2 90B Vision Instruct](llama-3-2-90b-vision.md) here, though they rank higher overall. Trails [Qwen3.5 2B](qwen3-5-2b.md) here, though they rank lower overall.
 

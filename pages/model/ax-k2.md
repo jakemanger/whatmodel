@@ -6,7 +6,7 @@
 
 SK Telecom · released 2026-07 · 691.69B params (33B active) · apache-2.0
 
-**score 67.1** ±1.3 · #118 of 751 · from 7 benchmark results across 1 source · † no independently run results verified
+**score 67.1** ±1.3 · #119 of 752 · from 7 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃▅▆█▇●▃▃▁   #88 of 482*     17%      2
-math    ▁▁▃▅█▆▅█●▂▁▁   #60 of 449*    7.9%      1
+coding  ▁▁▁▃▅▆█▇●▃▃▁   #89 of 483*     17%      2
+math    ▁▁▃▅█▆▅█●▂▁▁   #60 of 450*    7.9%      1
 </pre>
 
-<details><summary>coding · #88 of 482 · 17% of its score</summary>
+<details><summary>coding · #89 of 483 · 17% of its score</summary>
 
 Beats [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #60 of 449 · 7.9% of its score</summary>
+<details><summary>math · #60 of 450 · 7.9% of its score</summary>
 
 Beats [Gemini 3.5 Flash](gemini-3-5-flash.md), [GLM-5.3-Flash](glm-5-3-flash.md), [Gemini 3.6 Flash](gemini-3-6-flash.md) here, though they rank higher overall.
 

@@ -6,7 +6,7 @@
 
 NVIDIA · released 2025-04 · 253B params · nvidia-open-model
 
-**score 60.3** ±1.4 · #213 of 751 · from 10 benchmark results across 5 sources
+**score 60.3** ±1.4 · #214 of 752 · from 10 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #252 of 326*    4.6%      3
-coding          ▁▁▁▃▅▆█▇▆●▃▁    #80 of 482*    2.1%      2
-chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄    #173 of 410     29%      3
+agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #253 of 327*    4.6%      3
+coding          ▁▁▁▃▅▆█▇▆●▃▁    #81 of 483*    2.1%      2
+chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄    #174 of 411     29%      3
 math            ●··········█        #2 of 2     32%      3
 </pre>
 
-<details><summary>agent tasks · #252 of 326 · 4.6% of its score</summary>
+<details><summary>agent tasks · #253 of 327 · 4.6% of its score</summary>
 
 Beats [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Phi-3.5-mini-instruct](phi-3-5-mini-instruct.md), [Jamba 1.5 Mini](jamba-1-5-mini.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test                             result  vs the others in its run   difficulty  
 
 </details>
 
-<details><summary>coding · #80 of 482 · 2.1% of its score</summary>
+<details><summary>coding · #81 of 483 · 2.1% of its score</summary>
 
 Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5.2](gpt-5-2.md) here, though they rank higher overall.
 
@@ -47,7 +47,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #173 of 410 · 29% of its score</summary>
+<details><summary>chat &amp; writing · #174 of 411 · 29% of its score</summary>
 
 Beats [MiniMax-M2](minimax-m2.md), [MiniCPM5 2B](minicpm5-2b.md), [Granite 4.2 30B](granite-4-2-30b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 

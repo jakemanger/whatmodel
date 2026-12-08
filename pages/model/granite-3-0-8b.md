@@ -6,7 +6,7 @@
 
 IBM · released 2024-10 · 8.17B params · apache-2.0
 
-**score 44.9** ±0.8 · #488 of 751 · from 22 benchmark results across 5 sources
+**score 44.9** ±0.8 · #489 of 752 · from 22 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅●█▇▆▃▃▁    #340 of 482     17%      6
-chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #335 of 410*    8.3%      2
-math            ▁▁▃●█▆▅█▄▂▁▁   #368 of 449*     15%      2
+coding          ▁▁▁▃▅●█▇▆▃▃▁    #341 of 483     17%      6
+chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #336 of 411*    8.3%      2
+math            ▁▁▃●█▆▅█▄▂▁▁   #369 of 450*     15%      2
 </pre>
 
-<details><summary>coding · #340 of 482 · 17% of its score</summary>
+<details><summary>coding · #341 of 483 · 17% of its score</summary>
 
 Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507](qwen3-4b-instruct-2507.md), [Qwen3-VL 8B Instruct](qwen3-vl-8b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Llama 3.2 11B Vision Instruct](llama-3-2-11b-vision.md) here, though they rank lower overall.
 
@@ -37,7 +37,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #335 of 410 · 8.3% of its score</summary>
+<details><summary>chat &amp; writing · #336 of 411 · 8.3% of its score</summary>
 
 Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #368 of 449 · 15% of its score</summary>
+<details><summary>math · #369 of 450 · 15% of its score</summary>
 
 Beats [Athene-70B](athene-70b.md), [Gemma 2 9B IT](gemma-2-9b.md), [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 

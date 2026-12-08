@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-03 · 3.97B params · nvidia-open-model
 
-**score 53.5** ±0.8 · #322 of 751 · from 26 benchmark results across 2 sources
+**score 53.5** ±0.8 · #323 of 752 · from 26 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▆▃▃▃▁    #271 of 326     22%      7
-coding          ▁▁▁▃▅●█▇▆▃▃▁    #312 of 482     18%      6
-chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #174 of 410*    0.3%      2
-math            ▁▁▃▅█●▅█▄▂▁▁    #213 of 449     38%      4
+agent tasks     ▁▁▂●█▄▅▆▃▃▃▁    #272 of 327     22%      7
+coding          ▁▁▁▃▅●█▇▆▃▃▁    #313 of 483     18%      6
+chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #175 of 411*    0.3%      2
+math            ▁▁▃▅█●▅█▄▂▁▁    #214 of 450     38%      4
 web search      ●·▅▅█·▃▃▃·▅▃     #15 of 15*    2.0%      1
 </pre>
 
-<details><summary>agent tasks · #271 of 326 · 22% of its score</summary>
+<details><summary>agent tasks · #272 of 327 · 22% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall. Trails [Granite 4.0 H 1B](granite-4-0-h-1b.md), [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
@@ -40,7 +40,7 @@ test                               result  vs the others in its run    difficult
 
 </details>
 
-<details><summary>coding · #312 of 482 · 18% of its score</summary>
+<details><summary>coding · #313 of 483 · 18% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3-VL 30B-A3B Instruct](qwen3-vl-30b-a3b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Yi 1.5 9B Chat](yi-1-5-9b-chat.md) here, though they rank lower overall.
 
@@ -56,7 +56,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #174 of 410 · 0.3% of its score</summary>
+<details><summary>chat &amp; writing · #175 of 411 · 0.3% of its score</summary>
 
 Beats [MiniMax-M2](minimax-m2.md), [MiniCPM5 2B](minicpm5-2b.md), [Granite 4.2 30B](granite-4-2-30b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
@@ -68,7 +68,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #213 of 449 · 38% of its score</summary>
+<details><summary>math · #214 of 450 · 38% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md) here, though they rank higher overall. Trails [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md) here, though they rank lower overall.
 

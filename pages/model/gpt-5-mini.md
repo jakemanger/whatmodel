@@ -6,7 +6,7 @@
 
 OpenAI · released 2025-08 · closed weights
 
-**score 66.0** ±0.5 · #131 of 751 · from 53 benchmark results across 22 sources
+**score 66.0** ±0.5 · #132 of 752 · from 53 benchmark results across 22 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆█▄●▆▃▃▃▁    #141 of 326     33%     17
-coding              ▁▁▁▃▅▆█▇●▃▃▁    #129 of 482     18%      5
-chat &amp; writing      ▁▁▁▄▆▄▆█▇●█▄   #135 of 410*    2.5%      1
-math                ▁▁▃▅█▆▅●▄▂▁▁     #79 of 449     24%      7
-vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄     #95 of 157    7.2%      7
+agent tasks         ▁▁▂▆█▄●▆▃▃▃▁    #142 of 327     33%     17
+coding              ▁▁▁▃▅▆█▇●▃▃▁    #130 of 483     18%      5
+chat &amp; writing      ▁▁▁▄▆▄▆█▇●█▄   #135 of 411*    2.5%      1
+math                ▁▁▃▅█▆▅●▄▂▁▁     #79 of 450     24%      7
+vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄     #95 of 158    7.2%      7
 web search          ▁▁●▅▄█▃▃▁▁▁▁     #80 of 87*    1.9%      1
 </pre>
 
-<details><summary>agent tasks · #141 of 326 · 33% of its score</summary>
+<details><summary>agent tasks · #142 of 327 · 33% of its score</summary>
 
 Beats [o3-pro](o3-pro.md), [o3](o3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
@@ -51,7 +51,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #129 of 482 · 18% of its score</summary>
+<details><summary>coding · #130 of 483 · 18% of its score</summary>
 
 Beats [Grok 4.3](grok-4-3.md), [Muse Glimmer 30B](muse-glimmer-30b.md), [DeepSeek V3.2](deepseek-v3-2.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Solar Pro 4](solar-pro-4.md), [Nemotron Cascade 2 30B-A3B](nemotron-cascade-2-30b-a3b.md) here, though they rank lower overall.
 
@@ -66,9 +66,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #135 of 410 · 2.5% of its score</summary>
+<details><summary>chat &amp; writing · #135 of 411 · 2.5% of its score</summary>
 
-Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md) here, though they rank higher overall. Trails [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [DeepSeek V3 0324](deepseek-v3-0324.md) here, though they rank lower overall.
+Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank higher overall. Trails [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [DeepSeek V3 0324](deepseek-v3-0324.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
@@ -77,7 +77,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #79 of 449 · 24% of its score</summary>
+<details><summary>math · #79 of 450 · 24% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.6 Max Preview](qwen3-6-max-preview.md), [Qwen3.7 Plus](qwen3-7-plus.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md) here, though they rank lower overall.
 
@@ -94,9 +94,9 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #95 of 157 · 7.2% of its score</summary>
+<details><summary>vision &amp; documents · #95 of 158 · 7.2% of its score</summary>
 
-Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [Qwen3.5 4B](qwen3-5-4b.md), [GPT-4.1 mini](gpt-4-1-mini.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md) here, though they rank lower overall.
+Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank higher overall. Trails [Qwen3.5 4B](qwen3-5-4b.md), [GPT-4.1 mini](gpt-4-1-mini.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why

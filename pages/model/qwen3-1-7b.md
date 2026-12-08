@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-04 · 2.03B params · apache-2.0
 
-**score 44.0** ±0.5 · #507 of 751 · from 73 benchmark results across 17 sources
+**score 44.0** ±0.5 · #508 of 752 · from 73 benchmark results across 17 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▆▃▃▃▁    #259 of 326    4.5%      4
-coding          ▁▁▁▃●▆█▇▆▃▃▁   #389 of 482*    2.4%      2
-chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄    #289 of 410    3.0%      2
-math            ▁▁▃▅●▆▅█▄▂▁▁    #279 of 449     29%     11
+agent tasks     ▁▁▂●█▄▅▆▃▃▃▁    #260 of 327    4.5%      4
+coding          ▁▁▁▃●▆█▇▆▃▃▁   #390 of 483*    2.4%      2
+chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄    #290 of 411    3.0%      2
+math            ▁▁▃▅●▆▅█▄▂▁▁    #280 of 450     29%     11
 </pre>
 
-<details><summary>agent tasks · #259 of 326 · 4.5% of its score</summary>
+<details><summary>agent tasks · #260 of 327 · 4.5% of its score</summary>
 
 Beats [o3-mini](o3-mini.md), [Llama 4 Maverick (402B-A17B)](llama-4-maverick.md), [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
@@ -36,7 +36,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #389 of 482 · 2.4% of its score</summary>
+<details><summary>coding · #390 of 483 · 2.4% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Granite 3.0 2B Instruct](granite-3-0-2b.md) here, though they rank lower overall.
 
@@ -48,7 +48,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #289 of 410 · 3.0% of its score</summary>
+<details><summary>chat &amp; writing · #290 of 411 · 3.0% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 14B](ministral-3-14b.md), [Ministral 3 8B](ministral-3-8b.md) here, though they rank higher overall. Trails [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [Flan-T5 XXL](flan-t5-xxl.md), [LFM2 1.2B](lfm2-1-2b.md) here, though they rank lower overall.
 
@@ -60,7 +60,7 @@ test                              result  vs the others in its run  difficulty  
 
 </details>
 
-<details><summary>math · #279 of 449 · 29% of its score</summary>
+<details><summary>math · #280 of 450 · 29% of its score</summary>
 
 Beats [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md), [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
 

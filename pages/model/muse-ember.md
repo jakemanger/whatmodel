@@ -6,7 +6,7 @@
 
 Meta · released 2026-11 · proprietary
 
-**score 74.2** ±0.6 · #40 of 751 · from 11 benchmark results across 3 sources
+**score 74.2** ±0.6 · #40 of 752 · from 11 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆█▄▅▆▃●▃▁   #36 of 326*     13%      2
-coding       ▁▁▁▃▅▆█▇▆▃●▁   #48 of 482*    6.6%      1
-math         ▁▁▃▅█▆▅█●▂▁▁    #36 of 449     45%      3
+agent tasks  ▁▁▂▆█▄▅▆▃●▃▁   #36 of 327*     13%      2
+coding       ▁▁▁▃▅▆█▇▆▃●▁   #48 of 483*    6.6%      1
+math         ▁▁▃▅█▆▅█●▂▁▁    #36 of 450     45%      3
 </pre>
 
-<details><summary>agent tasks · #36 of 326 · 13% of its score</summary>
+<details><summary>agent tasks · #36 of 327 · 13% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [Hy4 preview (770B-A49B)](hy4-preview.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [GLM-5.3](glm-5-3.md), [GLM-5.4](glm-5-4.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test                                     result  vs the others in its run  diffi
 
 </details>
 
-<details><summary>coding · #48 of 482 · 6.6% of its score</summary>
+<details><summary>coding · #48 of 483 · 6.6% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
@@ -44,7 +44,7 @@ test                       result  vs the others in its run    difficulty  count
 
 </details>
 
-<details><summary>math · #36 of 449 · 45% of its score</summary>
+<details><summary>math · #36 of 450 · 45% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md) here, though they rank higher overall. Trails [GPT-5.6 Luna](gpt-5-6-luna.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank lower overall.
 

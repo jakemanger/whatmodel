@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-03 · closed weights
 
-**score 67.2** ±0.7 · #116 of 751 · from 23 benchmark results across 7 sources
+**score 67.2** ±0.7 · #117 of 752 · from 23 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅●▃▃▃▁    #115 of 326     15%      7
-coding              ▁▁▁▃▅▆█▇●▃▃▁   #101 of 482*    6.0%      2
-chat &amp; writing      ▁▁▁▄▆▄▆█▇●█▄   #122 of 410*    4.2%      1
-math                ▁▁▃▅█▆▅●▄▂▁▁     #81 of 449     39%      3
-vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄    #89 of 157*    7.0%      2
+agent tasks         ▁▁▂▆█▄▅●▃▃▃▁    #116 of 327     15%      7
+coding              ▁▁▁▃▅▆█▇●▃▃▁   #102 of 483*    6.0%      2
+chat &amp; writing      ▁▁▁▄▆▄▆█▇●█▄   #122 of 411*    4.2%      1
+math                ▁▁▃▅█▆▅●▄▂▁▁     #81 of 450     39%      3
+vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄    #89 of 158*    7.0%      2
 web search          ▁▁▁●▄█▃▃▁▁▁▁     #74 of 87*    3.4%      1
 </pre>
 
-<details><summary>agent tasks · #115 of 326 · 15% of its score</summary>
+<details><summary>agent tasks · #116 of 327 · 15% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md), [Hy3 preview (295B-A21B)](hy3-preview.md) here, though they rank lower overall.
 
@@ -41,7 +41,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #101 of 482 · 6.0% of its score</summary>
+<details><summary>coding · #102 of 483 · 6.0% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [GPT-5.4 mini](gpt-5-4-mini.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [o4-mini](o4-mini.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md) here, though they rank lower overall.
 
@@ -53,9 +53,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #122 of 410 · 4.2% of its score</summary>
+<details><summary>chat &amp; writing · #122 of 411 · 4.2% of its score</summary>
 
-Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md) here, though they rank higher overall. Trails [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank lower overall.
+Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank higher overall. Trails [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
@@ -64,7 +64,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #81 of 449 · 39% of its score</summary>
+<details><summary>math · #81 of 450 · 39% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.6 Max Preview](qwen3-6-max-preview.md), [Qwen3.7 Plus](qwen3-7-plus.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [GPT-5 mini](gpt-5-mini.md) here, though they rank lower overall.
 
@@ -77,9 +77,9 @@ test                       result  vs the others in its run    difficulty       
 
 </details>
 
-<details><summary>vision &amp; documents · #89 of 157 · 7.0% of its score</summary>
+<details><summary>vision &amp; documents · #89 of 158 · 7.0% of its score</summary>
 
-Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [GPT-4.1 mini](gpt-4-1-mini.md), [Gemini 2.5 Flash](gemini-2-5-flash.md), [Gemma 4 12B](gemma-4-12b.md) here, though they rank lower overall.
+Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank higher overall. Trails [GPT-4.1 mini](gpt-4-1-mini.md), [Gemini 2.5 Flash](gemini-2-5-flash.md), [Gemma 4 12B](gemma-4-12b.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty      counts  why

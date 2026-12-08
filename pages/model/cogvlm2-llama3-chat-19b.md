@@ -6,7 +6,7 @@
 
 Zhipu AI (THUDM) · released 2024-05 · 19.5B params · cogvlm2
 
-**score 44.0** ±2.7 · #508 of 751 · from 5 benchmark results across 3 sources
+**score 44.0** ±2.7 · #509 of 752 · from 5 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-vision &amp; documents  ▁●▂▃▁▃▄▂▅▇█▄   #150 of 157     97%      5
+vision &amp; documents  ▁●▂▃▁▃▄▂▅▇█▄   #151 of 158     97%      5
 </pre>
 
-<details><summary>vision &amp; documents · #150 of 157 · 97% of its score</summary>
+<details><summary>vision &amp; documents · #151 of 158 · 97% of its score</summary>
 
 Beats [Gemma 3 4B](gemma-3-4b.md) here, though they rank higher overall. Trails [Qwen3.5 0.8B](qwen3-5-0-8b.md), [North Micro Vision Instruct (2.4B)](north-micro-vision-instruct.md), [Molmo 7B-D (0924)](molmo-7b-d.md) here, though they rank lower overall.
 

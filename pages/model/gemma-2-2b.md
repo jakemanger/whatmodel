@@ -6,7 +6,7 @@
 
 Google · released 2024-07 · 2.61B params · gemma
 
-**score 38.8** ±0.6 · #598 of 751 · from 29 benchmark results across 10 sources
+**score 38.8** ±0.6 · #599 of 752 · from 29 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●▆█▇▆▃▃▁    #425 of 482     15%      3
-chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #322 of 410*    4.8%      2
-math            ▁▁●▅█▆▅█▄▂▁▁    #428 of 449     20%      4
+coding          ▁▁▁▃●▆█▇▆▃▃▁    #426 of 483     15%      3
+chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #323 of 411*    4.8%      2
+math            ▁▁●▅█▆▅█▄▂▁▁    #429 of 450     20%      4
 </pre>
 
-<details><summary>coding · #425 of 482 · 15% of its score</summary>
+<details><summary>coding · #426 of 483 · 15% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [Code Llama 7B Instruct](codellama-7b-instruct.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                               result  vs the others in its run  difficulty 
 
 </details>
 
-<details><summary>chat &amp; writing · #322 of 410 · 4.8% of its score</summary>
+<details><summary>chat &amp; writing · #323 of 411 · 4.8% of its score</summary>
 
 Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 
@@ -46,7 +46,7 @@ test                              result  vs the others in its run   difficulty 
 
 </details>
 
-<details><summary>math · #428 of 449 · 20% of its score</summary>
+<details><summary>math · #429 of 450 · 20% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md), [Mistral 7B Instruct v0.3](mistral-7b-instruct-v0-3.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 

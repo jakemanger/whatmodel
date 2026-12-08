@@ -6,7 +6,7 @@
 
 MiniMax · released 2026-06 · 428B params (23B active) · minimax-community
 
-**score 67.9** ±0.9 · #106 of 751 · from 17 benchmark results across 9 sources
+**score 67.9** ±0.9 · #107 of 752 · from 17 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆●▃▃▁     #78 of 326     37%      6
-coding              ▁▁▁▃▅▆█▇▆●▃▁    #73 of 482*     18%      2
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄    #83 of 410*    6.7%      1
-math                ▁▁▃▅█▆●█▄▂▁▁   #162 of 449*    3.3%      1
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄     #70 of 157    8.0%      3
+agent tasks         ▁▁▂▆█▄▅▆●▃▃▁     #79 of 327     37%      6
+coding              ▁▁▁▃▅▆█▇▆●▃▁    #74 of 483*     18%      2
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄    #83 of 411*    6.7%      1
+math                ▁▁▃▅█▆●█▄▂▁▁   #163 of 450*    3.3%      1
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄     #70 of 158    8.0%      3
 web search          ▁▁▁▅●█▃▃▁▁▁▁     #51 of 87*    2.3%      1
 </pre>
 
-<details><summary>agent tasks · #78 of 326 · 37% of its score</summary>
+<details><summary>agent tasks · #79 of 327 · 37% of its score</summary>
 
 Beats [Gemini 3.6 Flash](gemini-3-6-flash.md), [GPT-5 Pro](gpt-5-pro.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md) here, though they rank higher overall.
 
@@ -40,7 +40,7 @@ test                                     result  vs the others in its run  diffi
 
 </details>
 
-<details><summary>coding · #73 of 482 · 18% of its score</summary>
+<details><summary>coding · #74 of 483 · 18% of its score</summary>
 
 Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall.
 
@@ -52,7 +52,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #83 of 410 · 6.7% of its score</summary>
+<details><summary>chat &amp; writing · #83 of 411 · 6.7% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Nemotron Cascade 2 30B-A3B](nemotron-cascade-2-30b-a3b.md) here, though they rank lower overall.
 
@@ -63,7 +63,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #162 of 449 · 3.3% of its score</summary>
+<details><summary>math · #163 of 450 · 3.3% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md) here, though they rank higher overall. Trails [Olmo 3 32B Think](olmo-3-32b-think.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md) here, though they rank lower overall.
 
@@ -74,7 +74,7 @@ test                      result  vs the others in its run    difficulty        
 
 </details>
 
-<details><summary>vision &amp; documents · #70 of 157 · 8.0% of its score</summary>
+<details><summary>vision &amp; documents · #70 of 158 · 8.0% of its score</summary>
 
 Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5](gpt-5.md) here, though they rank higher overall. Trails [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Qwen3.6 Flash](qwen3-6-flash.md), [Qwen3.5 35B-A3B](qwen3-5-35b-a3b.md) here, though they rank lower overall.
 

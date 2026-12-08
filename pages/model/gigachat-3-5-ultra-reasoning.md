@@ -6,7 +6,7 @@
 
 Sber · released 2026-09 · 438.09B params (28B active) · mit
 
-**score 65.0** ±1.3 · #149 of 751 · from 10 benchmark results across 1 source · † no independently run results verified
+**score 65.0** ±1.3 · #150 of 752 · from 10 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▂▆█▄●▆▃▃▃▁    #149 of 326     27%      3
-coding       ▁▁▁▃▅▆█▇●▃▃▁   #133 of 482*     23%      2
-math         ▁▁▃▅█▆▅●▄▂▁▁    #108 of 449     41%      4
+agent tasks  ▁▁▂▆█▄●▆▃▃▃▁    #150 of 327     27%      3
+coding       ▁▁▁▃▅▆█▇●▃▃▁   #134 of 483*     23%      2
+math         ▁▁▃▅█▆▅●▄▂▁▁    #109 of 450     41%      4
 </pre>
 
-<details><summary>agent tasks · #149 of 326 · 27% of its score</summary>
+<details><summary>agent tasks · #150 of 327 · 27% of its score</summary>
 
 Beats [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                        result  vs the others in its run   difficulty       
 
 </details>
 
-<details><summary>coding · #133 of 482 · 23% of its score</summary>
+<details><summary>coding · #134 of 483 · 23% of its score</summary>
 
 Beats [Grok 4.3](grok-4-3.md), [DeepSeek V3.2](deepseek-v3-2.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Solar Pro 4](solar-pro-4.md), [Laguna XS 2.1 (33B-A3B)](laguna-xs-2-1.md) here, though they rank lower overall.
 
@@ -46,7 +46,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #108 of 449 · 41% of its score</summary>
+<details><summary>math · #109 of 450 · 41% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4-5.md), [MiniMax-M3](minimax-m3.md) here, though they rank higher overall. Trails [Gemini 2.5 Flash](gemini-2-5-flash.md), [Granite 4.2 30B](granite-4-2-30b.md), [Qwen3-Next 80B-A3B Instruct](qwen3-next-80b-a3b-instruct.md) here, though they rank lower overall.
 

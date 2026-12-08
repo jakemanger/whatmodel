@@ -6,7 +6,7 @@
 
 ServiceNow · released 2025-11 · 14.9B params · mit
 
-**score 60.8** ±1.4 · #208 of 751 · from 7 benchmark results across 1 source · † no independently run results verified
+**score 60.8** ±1.4 · #209 of 752 · from 7 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆●▄▅▆▃▃▃▁    #221 of 326     31%      3
-coding              ▁▁▁▃▅▆█●▆▃▃▁   #204 of 482*     60%      2
-vision &amp; documents  ▁▁▂▃▁▃▄●▅▇█▄    #99 of 157*     12%      2
+agent tasks         ▁▁▂▆●▄▅▆▃▃▃▁    #222 of 327     31%      3
+coding              ▁▁▁▃▅▆█●▆▃▃▁   #205 of 483*     60%      2
+vision &amp; documents  ▁▁▂▃▁▃▄●▅▇█▄   #100 of 158*     12%      2
 </pre>
 
-<details><summary>agent tasks · #221 of 326 · 31% of its score</summary>
+<details><summary>agent tasks · #222 of 327 · 31% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                        result  vs the others in its run  difficulty        
 
 </details>
 
-<details><summary>coding · #204 of 482 · 60% of its score</summary>
+<details><summary>coding · #205 of 483 · 60% of its score</summary>
 
 Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [OpenThinker 32B](openthinker-32b.md) here, though they rank lower overall.
 
@@ -46,7 +46,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>vision &amp; documents · #99 of 157 · 12% of its score</summary>
+<details><summary>vision &amp; documents · #100 of 158 · 12% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5 nano](gpt-5-nano.md) here, though they rank higher overall. Trails [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Qwen3.5 4B](qwen3-5-4b.md) here, though they rank lower overall.
 

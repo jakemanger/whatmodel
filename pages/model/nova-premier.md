@@ -6,7 +6,7 @@
 
 Amazon · released 2025-04 · closed weights
 
-**score 54.6** ±1.5 · #298 of 751 · from 9 benchmark results across 2 sources · † no independently run results verified
+**score 54.6** ±1.5 · #299 of 752 · from 9 benchmark results across 2 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆█●▅▆▃▃▃▁   #179 of 326*     24%      2
-coding              ▁▁▁▃▅▆●▇▆▃▃▁   #269 of 482*    5.9%      1
+agent tasks         ▁▁▂▆█●▅▆▃▃▃▁   #180 of 327*     24%      2
+coding              ▁▁▁▃▅▆●▇▆▃▃▁   #270 of 483*    5.9%      1
 math                █··········●       #1 of 2*     23%      2
-vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄   #118 of 157*     16%      2
+vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄   #119 of 158*     16%      2
 </pre>
 
-<details><summary>agent tasks · #179 of 326 · 24% of its score</summary>
+<details><summary>agent tasks · #180 of 327 · 24% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>coding · #269 of 482 · 5.9% of its score</summary>
+<details><summary>coding · #270 of 483 · 5.9% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [QwQ-32B-Preview](qwq-32b-preview.md), [InternLM2.5 20B Chat](internlm2-5-20b-chat.md) here, though they rank lower overall.
 
@@ -55,7 +55,7 @@ test               result  vs the others in its run  difficulty           counts
 
 </details>
 
-<details><summary>vision &amp; documents · #118 of 157 · 16% of its score</summary>
+<details><summary>vision &amp; documents · #119 of 158 · 16% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-2-8b.md) here, though they rank higher overall. Trails [Gemma 3 27B](gemma-3-27b.md), [Mistral Small 3.1 24B (2503)](mistral-small-3-1.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank lower overall.
 

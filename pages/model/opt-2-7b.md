@@ -6,7 +6,7 @@
 
 Meta · released 2022-05 · 2.7B params · opt-175b-license-noncommercial
 
-**score 18.6** ±0.7 · #723 of 751 · from 40 benchmark results across 9 sources
+**score 18.6** ±0.7 · #724 of 752 · from 40 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▁▃●█▆▅█▄▂▁▁   #355 of 449*    0.7%      1
+math  ▁▁▃●█▆▅█▄▂▁▁   #356 of 450*    0.7%      1
 </pre>
 
-<details><summary>math · #355 of 449 · 0.7% of its score</summary>
+<details><summary>math · #356 of 450 · 0.7% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall.
 

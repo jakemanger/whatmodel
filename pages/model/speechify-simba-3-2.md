@@ -6,7 +6,7 @@
 
 Speechify · released 2026-07 · proprietary
 
-**score 66.7** ±3.2 · #8 of 119 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 66.7** ±3.2 · #8 of 121 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

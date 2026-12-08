@@ -6,7 +6,7 @@
 
 Amazon · released 2024-12 · closed weights
 
-**score 50.1** ±1.1 · #375 of 751 · from 17 benchmark results across 6 sources
+**score 50.1** ±1.1 · #376 of 752 · from 17 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆●▄▅▆▃▃▃▁    #235 of 326     15%      4
-coding              ▁▁▁▃▅▆●▇▆▃▃▁   #282 of 482*     29%      2
-chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄   #249 of 410*     11%      1
+agent tasks         ▁▁▂▆●▄▅▆▃▃▃▁    #236 of 327     15%      4
+coding              ▁▁▁▃▅▆●▇▆▃▃▁   #283 of 483*     29%      2
+chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄   #250 of 411*     11%      1
 math                ●··········█       #2 of 2*     12%      2
-vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #138 of 157     17%      3
+vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #139 of 158     17%      3
 </pre>
 
-<details><summary>agent tasks · #235 of 326 · 15% of its score</summary>
+<details><summary>agent tasks · #236 of 327 · 15% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -37,7 +37,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #282 of 482 · 29% of its score</summary>
+<details><summary>coding · #283 of 483 · 29% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [Phi-3 Medium 128K Instruct](phi-3-medium-128k-instruct.md), [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #249 of 410 · 11% of its score</summary>
+<details><summary>chat &amp; writing · #250 of 411 · 11% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Instruct](qwen2-5-coder-32b.md), [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Gemma 3 4B](gemma-3-4b.md) here, though they rank lower overall.
 
@@ -70,7 +70,7 @@ test               result  vs the others in its run  difficulty           counts
 
 </details>
 
-<details><summary>vision &amp; documents · #138 of 157 · 17% of its score</summary>
+<details><summary>vision &amp; documents · #139 of 158 · 17% of its score</summary>
 
 Trails [Qwen2-VL 7B Instruct](qwen2-vl-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [InternVL2-26B](internvl2-26b.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 IBM · released 2025-09 · 3.19B params · apache-2.0
 
-**score 47.1** ±0.9 · #437 of 751 · from 24 benchmark results across 3 sources
+**score 47.1** ±0.9 · #438 of 752 · from 24 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,8 +18,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 agent tasks     ●·▄········█       #4 of 4*    1.4%      1
 coding          ●···▄······▄        #4 of 4     32%      7
-chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #220 of 410*    4.8%      2
-math            ▁▁▃▅●▆▅█▄▂▁▁    #291 of 449     25%      5
+chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #221 of 411*    4.8%      2
+math            ▁▁▃▅●▆▅█▄▂▁▁    #292 of 450     25%      5
 </pre>
 
 <details><summary>agent tasks · #4 of 4 · 1.4% of its score</summary>
@@ -50,7 +50,7 @@ test                  result  vs the others in its run    difficulty           c
 
 </details>
 
-<details><summary>chat &amp; writing · #220 of 410 · 4.8% of its score</summary>
+<details><summary>chat &amp; writing · #221 of 411 · 4.8% of its score</summary>
 
 Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md) here, though they rank lower overall.
 
@@ -62,7 +62,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #291 of 449 · 25% of its score</summary>
+<details><summary>math · #292 of 450 · 25% of its score</summary>
 
 Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
 

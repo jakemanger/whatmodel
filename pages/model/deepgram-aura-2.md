@@ -6,7 +6,7 @@
 
 Deepgram · released 2025-04 · closed weights
 
-**score 56.5** ±3.1 · #49 of 119 · from 6 benchmark results across 4 sources
+**score 56.5** ±3.1 · #49 of 121 · from 6 benchmark results across 4 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

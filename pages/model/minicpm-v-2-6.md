@@ -6,7 +6,7 @@
 
 OpenBMB · released 2024-08 · 8.1B params · minicpm-model-license
 
-**score 43.9** ±1.7 · #511 of 751 · from 5 benchmark results across 4 sources
+**score 43.9** ±1.7 · #512 of 752 · from 5 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-vision &amp; documents  ▁●▂▃▁▃▄▂▅▇█▄   #151 of 157     99%      5
+vision &amp; documents  ▁●▂▃▁▃▄▂▅▇█▄   #152 of 158     99%      5
 </pre>
 
-<details><summary>vision &amp; documents · #151 of 157 · 99% of its score</summary>
+<details><summary>vision &amp; documents · #152 of 158 · 99% of its score</summary>
 
 Beats [Gemma 3 4B](gemma-3-4b.md) here, though they rank higher overall. Trails [Qwen3.5 0.8B](qwen3-5-0-8b.md), [North Micro Vision Instruct (2.4B)](north-micro-vision-instruct.md), [Molmo 7B-D (0924)](molmo-7b-d.md) here, though they rank lower overall.
 

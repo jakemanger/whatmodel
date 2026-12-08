@@ -6,7 +6,7 @@
 
 Cohere · released 2025-03 · 33.1B params · cc-by-nc-4.0
 
-**score 43.0** ±3.0 · #530 of 751 · from 3 benchmark results across 3 sources
+**score 43.0** ±3.0 · #531 of 752 · from 3 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-vision &amp; documents  ▁▁●▃▁▃▄▂▅▇█▄   #145 of 157     96%      3
+vision &amp; documents  ▁▁●▃▁▃▄▂▅▇█▄   #146 of 158     96%      3
 </pre>
 
-<details><summary>vision &amp; documents · #145 of 157 · 96% of its score</summary>
+<details><summary>vision &amp; documents · #146 of 158 · 96% of its score</summary>
 
 Beats [LLaVA-OneVision Qwen2 72B (ov-sft)](llava-onevision-qwen2-72b-ov.md), [Gemma 3 4B](gemma-3-4b.md), [CogVLM2 Llama3 Chat 19B](cogvlm2-llama3-chat-19b.md) here, though they rank higher overall. Trails [Qwen3.5 0.8B](qwen3-5-0-8b.md) here, though they rank lower overall.
 

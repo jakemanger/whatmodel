@@ -6,7 +6,7 @@
 
 Google · released 2026-07 · closed weights
 
-**score 66.5** ±0.8 · #127 of 751 · from 11 benchmark results across 4 sources
+**score 66.5** ±0.8 · #128 of 752 · from 11 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-coding              ▁▁▁▃▅▆█▇●▃▃▁   #92 of 482*     11%      1
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #55 of 410*    5.6%      1
-math                ▁▁▃▅█▆●█▄▂▁▁   #169 of 449     48%      3
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄   #43 of 157*     13%      2
+coding              ▁▁▁▃▅▆█▇●▃▃▁   #93 of 483*     11%      1
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #55 of 411*    5.6%      1
+math                ▁▁▃▅█▆●█▄▂▁▁   #170 of 450     48%      3
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄   #43 of 158*     13%      2
 </pre>
 
-<details><summary>coding · #92 of 482 · 11% of its score</summary>
+<details><summary>coding · #93 of 483 · 11% of its score</summary>
 
 Beats [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test                       result  vs the others in its run   difficulty  counts
 
 </details>
 
-<details><summary>chat &amp; writing · #55 of 410 · 5.6% of its score</summary>
+<details><summary>chat &amp; writing · #55 of 411 · 5.6% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-6 Luna](gpt-6-luna.md), [GPT-5.6 Luna](gpt-5-6-luna.md) here, though they rank higher overall.
 
@@ -44,7 +44,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #169 of 449 · 48% of its score</summary>
+<details><summary>math · #170 of 450 · 48% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Qwen3-VL 8B Thinking](qwen3-vl-8b-thinking.md), [Olmo 3 32B Think](olmo-3-32b-think.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md) here, though they rank lower overall.
 
@@ -57,7 +57,7 @@ test                       result  vs the others in its run    difficulty       
 
 </details>
 
-<details><summary>vision &amp; documents · #43 of 157 · 13% of its score</summary>
+<details><summary>vision &amp; documents · #43 of 158 · 13% of its score</summary>
 
 Beats [GPT-6 Sol](gpt-6-sol.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank higher overall. Trails [Qwen3.6 Flash](qwen3-6-flash.md) here, though they rank lower overall.
 

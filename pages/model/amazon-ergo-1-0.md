@@ -6,7 +6,7 @@
 
 Amazon · released 2026-12 · 1100B params (55B active) · amazon-ergo-open-weights
 
-**score 74.6** ±0.7 · #36 of 751 · from 10 benchmark results across 3 sources
+**score 74.6** ±0.7 · #36 of 752 · from 10 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆█▄▅▆▃●▃▁   #33 of 326*     15%      4
-coding       ▁▁▁▃▅▆█▇▆▃●▁   #39 of 482*    7.8%      2
-math         ▁▁▃▅█▆▅█●▂▁▁    #30 of 449     53%      3
+agent tasks  ▁▁▂▆█▄▅▆▃●▃▁   #33 of 327*     15%      4
+coding       ▁▁▁▃▅▆█▇▆▃●▁   #39 of 483*    7.8%      2
+math         ▁▁▃▅█▆▅█●▂▁▁    #30 of 450     53%      3
 </pre>
 
-<details><summary>agent tasks · #33 of 326 · 15% of its score</summary>
+<details><summary>agent tasks · #33 of 327 · 15% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md), [Hy4 preview (770B-A49B)](hy4-preview.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [GLM-5.3](glm-5-3.md), [GLM-5.4](glm-5-4.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test                                     result  vs the others in its run  diffi
 
 </details>
 
-<details><summary>coding · #39 of 482 · 7.8% of its score</summary>
+<details><summary>coding · #39 of 483 · 7.8% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Grok 4.7](grok-4-7.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank lower overall.
 
@@ -47,7 +47,7 @@ test                             result  vs the others in its run    difficulty 
 
 </details>
 
-<details><summary>math · #30 of 449 · 53% of its score</summary>
+<details><summary>math · #30 of 450 · 53% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash 1017](deepseek-v4-1-flash-1017.md), [Qwen3.8 Max (2.4T-A95B)](qwen3-8-2-4t-a95b.md), [GPT-5.2 Pro](gpt-5-2-pro.md) here, though they rank higher overall. Trails [GPT-5.6 Luna](gpt-5-6-luna.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank lower overall.
 
@@ -106,6 +106,51 @@ Amazon vendor-reporte…  <a href="https://huggingface.co/Amazon-FMR/Ergo/blob/6
 api (Amazon Bedrock) · $1.50/M blended · $1 in / $3 out per 1M tokens · [docs.aws.amazon.com](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.md)
 
 <sub>[price source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.md): USD per 1M tokens, amazon.ergo-1.0 via the Global cross-region inference profile (global.amazon.ergo-1.0), Standard tier. US profile $1.10 / $3.30. Cache read $0.03 and cache write $1.25 excluded. AWS official Bedrock model card, observed 2026-12-08. · [context source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.md): Bedrock model card: 'Context window: 1M tokens / Max output tokens: 128K tokens (131,072)'. Observed 2026-12-08.</sub>
+
+### llama.cpp (recommended)
+
+1. Install llama.cpp. Homebrew and winget installs name the commands llama-cli and llama-server instead. [Other ways to install](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md)
+   
+   ```sh
+   # macOS / Linux
+   curl -LsSf https://llama.app/install.sh | sh
+   # Windows
+   irm https://llama.app/install.ps1 | iex
+   ```
+
+2. Run Amazon Ergo 1.0 (mxfp4, needs 655 GB memory, 622 GB download, from [huggingface.co/ggml-org](https://huggingface.co/ggml-org/Ergo-GGUF/tree/ca71aedd45c61c8e1348ba5e03140a8a8f882b02))
+   
+   ```sh
+   llama cli -hf ggml-org/Ergo-GGUF:MXFP4
+   ```
+
+3. Or start a local server and open the address it prints (http://localhost:9931)
+   
+   ```sh
+   llama serve -hf ggml-org/Ergo-GGUF:MXFP4
+   ```
+
+### LM Studio
+
+1. Install LM Studio. Open the app once before using the lms command. [Download it (macOS / Windows / Linux)](https://lmstudio.ai/download)
+
+2. Run Amazon Ergo 1.0 (mxfp4, needs 655 GB memory, 622 GB download, from [huggingface.co/ggml-org](https://huggingface.co/ggml-org/Ergo-GGUF/tree/ca71aedd45c61c8e1348ba5e03140a8a8f882b02))
+   
+   ```sh
+   lms get https://huggingface.co/ggml-org/Ergo-GGUF@MXFP4 -y
+   ```
+
+3. Then run lms ls to see its name, and lms chat followed by that name
+
+### Other ways to run it
+
+1. Run it as published (mxfp4, needs 659 GB memory, 626.1 GB download, NVIDIA only, from [huggingface.co/Amazon-FMR](https://huggingface.co/Amazon-FMR/Ergo/tree/6c3135eb42c8ef2ae46eb693e1a503f57432ff26))
+   
+   ```sh
+   VLLM_USE_RUST_FRONTEND=1 vllm serve Amazon-FMR/Ergo --max-model-len 1048576 --override-generation-config '{"max_new_tokens": 131072}' --enable-prefix-caching --async-scheduling --enable-expert-parallel --tensor-parallel-size 4
+   ```
+
+Other versions: mxfp8 (1227 GB memory, 1167.2 GB download, NVIDIA only) `VLLM_USE_RUST_FRONTEND=1 VLLM_ENGINE_READY_TIMEOUT_S=1800 VLLM_ERGO_SP_FUSED_ALL_GATHER_MIN_ROWS=2048 VLLM_ENABLE_GEMM_RS=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True vllm serve Amazon-FMR/Ergo-mxfp8 --max-model-len 1048576 --override-generation-config '{"max_new_tokens": 131072}' --enable-prefix-caching --async-scheduling --enable-expert-parallel --tensor-parallel-size 8 --data-parallel-size 1 --moe-backend deep_gemm_mega_moe --attention-backend FLASHINFER --kv-cache-dtype fp8 --kv-cache-dtype-skip-layers sliding_window --enable-batch-sharded-sampling --max-num-seqs 64 --max-num-batched-tokens 8192 --attention-config '{"disable_flashinfer_q_quantization":true,"use_trtllm_attention":true,"flashinfer_balanced_decode":true,"flash_attn_balanced_decode":true}'`
 
 Model repository and documentation: [huggingface.co/Amazon-FMR](https://huggingface.co/Amazon-FMR/Ergo)
 

@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-01 · 73.4B params · qwen
 
-**score 55.3** ±0.8 · #281 of 751 · from 29 benchmark results across 9 sources
+**score 55.3** ±0.8 · #282 of 752 · from 29 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-math                ▁▁▃▅█●▅█▄▂▁▁   #212 of 449*    7.5%      1
-vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄    #113 of 157     92%     20
+math                ▁▁▃▅█●▅█▄▂▁▁   #213 of 450*    7.5%      1
+vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄    #114 of 158     92%     20
 </pre>
 
-<details><summary>math · #212 of 449 · 7.5% of its score</summary>
+<details><summary>math · #213 of 450 · 7.5% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md) here, though they rank higher overall. Trails [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test                          result  vs the others in its run  difficulty      
 
 </details>
 
-<details><summary>vision &amp; documents · #113 of 157 · 92% of its score</summary>
+<details><summary>vision &amp; documents · #114 of 158 · 92% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md) here, though they rank higher overall. Trails [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank lower overall.
 

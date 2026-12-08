@@ -16,7 +16,15 @@ No reviewed benchmark results yet. This catalogue entry has no score or rank.
 
 ## How to run it
 
-No verified API or local download yet.
+### Other ways to run it
+
+1. Run it as published (gguf-q4_k_m + Qwen3-VL 8B q4_k_m (sd.cpp), needs ~9.9 GB, from [github.com/leejet](https://github.com/leejet/stable-diffusion.cpp/blob/682da3a5331d58b9b2a42e5374cfef77227441b7/docs/models/qwen_image_2.1.md))
+   
+   ```sh
+   sd-cli --diffusion-model models/qwen-image-2.1-turbo-Q4_K_M.gguf --vae models/qwen_image_2.1_vae_bf16.safetensors --llm models/Qwen3VL-8B-Instruct-Q4_K_M.gguf -p "a lovely cat holding a sign says 'qwen2.1.cpp'" --sigmas qwen-image-2.1-turbo --steps 8 --cfg-scale 1.0 --sampling-method euler --offload-to-cpu -v -o qwen_image_2.1.png
+   ```
+
+Other versions: BF16 (~32.44 GB, NVIDIA only) `pip install git+https://github.com/huggingface/diffusers.git "transformers>=5.17.0" accelerate pillow && python -c "import torch; from diffusers import QwenImage21Pipeline; pipe = QwenImage21Pipeline.from_pretrained('Qwen/Qwen-Image-2.1-Turbo', dtype=torch.bfloat16).to('cuda'); pipe(prompt='A cat holding a sign that says hello world', width=2048, height=2048, use_kv_cache=True, generator=torch.Generator('cpu').manual_seed(42)).images[0].save('t2i.png')"`
 
 Model repository and documentation: [huggingface.co/Qwen](https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo)
 

@@ -6,7 +6,7 @@
 
 Google · released 2026-07 · closed weights
 
-**score 71.4** ±0.5 · #73 of 751 · from 28 benchmark results across 8 sources
+**score 71.4** ±0.5 · #73 of 752 · from 28 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆●▃▃▁    #80 of 326     13%      4
-coding              ▁▁▁▃▅▆█▇▆●▃▁   #58 of 482*    6.5%      2
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #23 of 410*    2.5%      1
-math                ▁▁▃▅█▆▅█●▂▁▁    #64 of 449     51%      8
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #24 of 157    7.3%      5
+agent tasks         ▁▁▂▆█▄▅▆●▃▃▁    #81 of 327     13%      4
+coding              ▁▁▁▃▅▆█▇▆●▃▁   #59 of 483*    6.5%      2
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #23 of 411*    2.5%      1
+math                ▁▁▃▅█▆▅█●▂▁▁    #64 of 450     51%      8
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #24 of 158    7.3%      5
 </pre>
 
-<details><summary>agent tasks · #80 of 326 · 13% of its score</summary>
+<details><summary>agent tasks · #81 of 327 · 13% of its score</summary>
 
-Trails [MiniMax-M3](minimax-m3.md), [GLM-5.1](glm-5-1.md), [Claude Opus 4.5](claude-opus-4-5.md) here, though they rank lower overall.
+Trails [MiniMax-M3](minimax-m3.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GLM-5.1](glm-5-1.md) here, though they rank lower overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty            counts  why
@@ -37,9 +37,9 @@ test                                     result  vs the others in its run  diffi
 
 </details>
 
-<details><summary>coding · #58 of 482 · 6.5% of its score</summary>
+<details><summary>coding · #59 of 483 · 6.5% of its score</summary>
 
-Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [GPT-5.4](gpt-5-4.md) here, though they rank higher overall. Trails [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md) here, though they rank lower overall.
+Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [GPT-5.4](gpt-5-4.md) here, though they rank higher overall. Trails [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
@@ -49,7 +49,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #23 of 410 · 2.5% of its score</summary>
+<details><summary>chat &amp; writing · #23 of 411 · 2.5% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.1 Sol](gpt-6-1-sol.md) here, though they rank higher overall.
 
@@ -60,7 +60,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #64 of 449 · 51% of its score</summary>
+<details><summary>math · #64 of 450 · 51% of its score</summary>
 
 Beats [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md), [GPT-5](gpt-5.md), [Kimi K2.6](kimi-k2-6.md) here, though they rank lower overall.
 
@@ -78,7 +78,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #24 of 157 · 7.3% of its score</summary>
+<details><summary>vision &amp; documents · #24 of 158 · 7.3% of its score</summary>
 
 Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md), [GPT-6 Sol](gpt-6-sol.md) here, though they rank higher overall.
 

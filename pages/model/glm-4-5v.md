@@ -6,7 +6,7 @@
 
 Z.ai · released 2025-08 · 106B params (12B active) · mit
 
-**score 60.6** ±1.5 · #211 of 751 · from 12 benchmark results across 4 sources
+**score 60.6** ±1.5 · #212 of 752 · from 12 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-chat &amp; writing      ▁▁▁▄▆▄▆█●▇█▄   #172 of 410*     20%      1
-vision &amp; documents  ▁▁▂▃▁▃▄●▅▇█▄    #100 of 157     70%      8
+chat &amp; writing      ▁▁▁▄▆▄▆█●▇█▄   #173 of 411*     20%      1
+vision &amp; documents  ▁▁▂▃▁▃▄●▅▇█▄    #101 of 158     70%      8
 </pre>
 
-<details><summary>chat &amp; writing · #172 of 410 · 20% of its score</summary>
+<details><summary>chat &amp; writing · #173 of 411 · 20% of its score</summary>
 
 Beats [MiniMax-M2](minimax-m2.md), [MiniCPM5 2B](minicpm5-2b.md), [Granite 4.2 30B](granite-4-2-30b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>vision &amp; documents · #100 of 157 · 70% of its score</summary>
+<details><summary>vision &amp; documents · #101 of 158 · 70% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5 nano](gpt-5-nano.md) here, though they rank higher overall. Trails [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Qwen3.5 4B](qwen3-5-4b.md) here, though they rank lower overall.
 

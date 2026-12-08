@@ -6,7 +6,7 @@
 
 Mistral · released 2025-09 · 24B params · apache-2.0
 
-**score 56.9** ±1.0 · #253 of 751 · from 14 benchmark results across 6 sources
+**score 56.9** ±1.0 · #254 of 752 · from 14 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 coding              ██········●█       #2 of 4*    8.0%      2
-math                ▁▁▃▅█●▅█▄▂▁▁    #204 of 449     34%      3
-vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄   #107 of 157*    8.7%      2
+math                ▁▁▃▅█●▅█▄▂▁▁    #205 of 450     34%      3
+vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄   #108 of 158*    8.7%      2
 </pre>
 
 <details><summary>coding · #2 of 4 · 8.0% of its score</summary>
@@ -31,7 +31,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #204 of 449 · 34% of its score</summary>
+<details><summary>math · #205 of 450 · 34% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4.1](gpt-4-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank lower overall.
 
@@ -44,7 +44,7 @@ test                      result  vs the others in its run   difficulty         
 
 </details>
 
-<details><summary>vision &amp; documents · #107 of 157 · 8.7% of its score</summary>
+<details><summary>vision &amp; documents · #108 of 158 · 8.7% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Llama 4 Maverick (402B-A17B)](llama-4-maverick.md), [Qwen3-VL 8B Thinking](qwen3-vl-8b-thinking.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Alibaba (FunAudioLLM) · released 2024-12 · 0.5B params · apache-2.0
 
-**score 61.2** ±1.1 · #39 of 119 · from 31 benchmark results across 7 sources
+**score 61.2** ±1.1 · #39 of 121 · from 31 benchmark results across 7 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

@@ -6,7 +6,7 @@
 
 Fish Audio · released 2026-10 · 35B params (3B active) · fish-audio-research-license
 
-**score 48.5** ±12.7 · #71 of 119 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 48.5** ±12.7 · #71 of 121 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

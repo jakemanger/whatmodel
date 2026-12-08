@@ -6,7 +6,7 @@
 
 Moonshot AI · released 2026-04 · 1000B params (32B active) · modified-mit
 
-**score 70.5** ±0.5 · #80 of 751 · from 56 benchmark results across 17 sources
+**score 70.5** ±0.5 · #80 of 752 · from 56 benchmark results across 17 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆●▃▃▁    #74 of 326     18%     13
-coding              ▁▁▁▃▅▆█▇▆●▃▁    #67 of 482     16%      7
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #49 of 410*    1.8%      1
-math                ▁▁▃▅█▆▅█●▂▁▁    #59 of 449     32%     11
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #39 of 157    3.5%      4
+agent tasks         ▁▁▂▆█▄▅▆●▃▃▁    #74 of 327     18%     13
+coding              ▁▁▁▃▅▆█▇▆●▃▁    #68 of 483     16%      7
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #49 of 411*    1.8%      1
+math                ▁▁▃▅█▆▅█●▂▁▁    #59 of 450     32%     11
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #39 of 158    3.5%      4
 web search          ▁▁▁●▄█▃▃▁▁▁▁     #63 of 87    2.8%      3
 </pre>
 
-<details><summary>agent tasks · #74 of 326 · 18% of its score</summary>
+<details><summary>agent tasks · #74 of 327 · 18% of its score</summary>
 
 Beats [GPT-5.2](gpt-5-2.md), [Gemini 3.6 Flash](gemini-3-6-flash.md), [GPT-5 Pro](gpt-5-pro.md) here, though they rank higher overall. Trails [Claude Opus 4.5](claude-opus-4-5.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md) here, though they rank lower overall.
 
@@ -47,9 +47,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #67 of 482 · 16% of its score</summary>
+<details><summary>coding · #68 of 483 · 16% of its score</summary>
 
-Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [Qwen3.7 Plus](qwen3-7-plus.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md) here, though they rank lower overall.
+Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Qwen3.7 Plus](qwen3-7-plus.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
@@ -64,7 +64,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #49 of 410 · 1.8% of its score</summary>
+<details><summary>chat &amp; writing · #49 of 411 · 1.8% of its score</summary>
 
 Beats [GPT-6 Sol](gpt-6-sol.md), [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank higher overall. Trails [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [GLM-5.1](glm-5-1.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank lower overall.
 
@@ -75,7 +75,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #59 of 449 · 32% of its score</summary>
+<details><summary>math · #59 of 450 · 32% of its score</summary>
 
 Beats [Gemini 3.5 Flash](gemini-3-5-flash.md), [GLM-5.3-Flash](glm-5-3-flash.md), [Gemini 3.6 Flash](gemini-3-6-flash.md) here, though they rank higher overall.
 
@@ -96,7 +96,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #39 of 157 · 3.5% of its score</summary>
+<details><summary>vision &amp; documents · #39 of 158 · 3.5% of its score</summary>
 
 Beats [Claude Sonnet 5.5](claude-sonnet-5-5.md), [GPT-6 Sol](gpt-6-sol.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md) here, though they rank higher overall. Trails [Qwen3.6 Flash](qwen3-6-flash.md), [Qwen3.6 Plus](qwen3-6-plus.md), [Qwen3.7 Plus](qwen3-7-plus.md) here, though they rank lower overall.
 

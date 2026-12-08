@@ -6,7 +6,7 @@
 
 Alibaba (Qwen) · released 2026-01 · 1.7B params · apache-2.0
 
-**score 64.9** ±1.0 · #18 of 119 · from 38 benchmark results across 9 sources
+**score 64.9** ±1.0 · #18 of 121 · from 38 benchmark results across 9 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

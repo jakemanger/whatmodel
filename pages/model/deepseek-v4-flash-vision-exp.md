@@ -6,7 +6,7 @@
 
 DeepSeek · released 2026-08 · 304.6B params · mit
 
-**score 72.5** ±2.3 · #58 of 751 · from 8 benchmark results across 2 sources
+**score 72.5** ±2.3 · #58 of 752 · from 8 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆▃●▃▁     #50 of 326     59%      4
-coding              ▁▁▁▃▅▆█▇▆●▃▁    #84 of 482*     12%      1
-vision &amp; documents  ▁▁▂▃●▃▄▂▅▇█▄   #131 of 157*    1.1%      1
+agent tasks         ▁▁▂▆█▄▅▆▃●▃▁     #50 of 327     59%      4
+coding              ▁▁▁▃▅▆█▇▆●▃▁    #85 of 483*     12%      1
+vision &amp; documents  ▁▁▂▃●▃▄▂▅▇█▄   #132 of 158*    1.1%      1
 </pre>
 
-<details><summary>agent tasks · #50 of 326 · 59% of its score</summary>
+<details><summary>agent tasks · #50 of 327 · 59% of its score</summary>
 
 Beats [Muse Spark 1.3](muse-spark-1-3.md), [GPT-6 Luna](gpt-6-luna.md), [GPT-5.6 Luna](gpt-5-6-luna.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Grok 4.7](grok-4-7.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #84 of 482 · 12% of its score</summary>
+<details><summary>coding · #85 of 483 · 12% of its score</summary>
 
 Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [Qwen3.6 Plus](qwen3-6-plus.md) here, though they rank lower overall.
 
@@ -46,7 +46,7 @@ test                             result  vs the others in its run  difficulty   
 
 </details>
 
-<details><summary>vision &amp; documents · #131 of 157 · 1.1% of its score</summary>
+<details><summary>vision &amp; documents · #132 of 158 · 1.1% of its score</summary>
 
 Trails [Qwen3.5 2B](qwen3-5-2b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [Qwen2.5-VL 7B Instruct](qwen2-5-vl-7b.md) here, though they rank lower overall.
 

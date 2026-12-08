@@ -6,7 +6,7 @@
 
 Z.ai · released 2026-11 · proprietary
 
-**score 74.1** ±0.6 · #41 of 751 · from 11 benchmark results across 3 sources
+**score 74.1** ±0.6 · #41 of 752 · from 11 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆█▄▅▆▃▃●▁   #22 of 326*     14%      2
-coding       ▁▁▁▃▅▆█▇▆▃●▁   #15 of 482*    6.9%      1
-math         ▁▁▃▅█▆▅█●▂▁▁    #38 of 449     47%      3
+agent tasks  ▁▁▂▆█▄▅▆▃▃●▁   #22 of 327*     14%      2
+coding       ▁▁▁▃▅▆█▇▆▃●▁   #15 of 483*    6.9%      1
+math         ▁▁▃▅█▆▅█●▂▁▁    #38 of 450     47%      3
 </pre>
 
-<details><summary>agent tasks · #22 of 326 · 14% of its score</summary>
+<details><summary>agent tasks · #22 of 327 · 14% of its score</summary>
 
 Beats [GPT-5.5 Pro](gpt-5-5-pro.md), [GPT-5.6 Sol](gpt-5-6-sol.md), [GPT-5.4 Pro](gpt-5-4-pro.md) here, though they rank higher overall.
 
@@ -33,7 +33,7 @@ test                                    result  vs the others in its run  diffic
 
 </details>
 
-<details><summary>coding · #15 of 482 · 6.9% of its score</summary>
+<details><summary>coding · #15 of 483 · 6.9% of its score</summary>
 
 Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Gemini 4 Argon](gemini-4-argon.md), [GPT-6 Sol](gpt-6-sol.md) here, though they rank higher overall.
 
@@ -44,7 +44,7 @@ test                       result  vs the others in its run    difficulty  count
 
 </details>
 
-<details><summary>math · #38 of 449 · 47% of its score</summary>
+<details><summary>math · #38 of 450 · 47% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md) here, though they rank higher overall. Trails [GPT-5.6 Luna](gpt-5-6-luna.md), [Kimi K3](kimi-k3.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank lower overall.
 

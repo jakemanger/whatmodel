@@ -20,6 +20,16 @@ No reviewed benchmark results yet. This catalogue entry has no score or rank.
 
 api (Black Forest Labs) · price unknown · [bfl.ai](https://bfl.ai)
 
+### Other ways to run it
+
+1. Run it as published (BF16 + QWEN3-VL 4B Q4_K_M (SD.CPP), needs ~13.93 GB, from [github.com/leejet](https://github.com/leejet/stable-diffusion.cpp/blob/682da3a5331d58b9b2a42e5374cfef77227441b7/docs/models/flux3.md))
+   
+   ```sh
+   sd-cli --diffusion-model models/flux-3-image-klein.safetensors --llm models/Qwen3VL-4B-Instruct-Q4_K_M.gguf --vae models/ae.safetensors -p "a lovely cat holding a sign says 'flux3.cpp'" --cfg-scale 1.0 --steps 16 --sampling-method euler --offload-to-cpu -v
+   ```
+
+Other versions: BF16 (DIFFUSERS MODULARPIPELINE, WITH 9B PROMPT UPSAMPLER) (~39 GB, NVIDIA only) `uv run --with 'diffusers>=0.42.1' --with transformers --with accelerate --with torch python -c "import torch; from diffusers import ModularPipeline; pipe = ModularPipeline.from_pretrained('black-forest-labs/flux-3-image-klein'); pipe.load_components(dtype=torch.bfloat16); pipe.to('cuda'); pipe(prompt='A red fox in a snow-covered forest clearing at golden hour', generator=torch.Generator().manual_seed(0), output='images')[0].save('fox.png')"` · gguf-q4_k + Qwen3-VL 4B q4_k_m (sd.cpp) (~6.35 GB) `sd-cli --diffusion-model models/flux3-image-klein-Q4_K.gguf --llm models/Qwen3VL-4B-Instruct-Q4_K_M.gguf --vae models/ae.safetensors -p "a lovely cat holding a sign says 'flux3.cpp'" --cfg-scale 1.0 --steps 16 --sampling-method euler --offload-to-cpu -v`
+
 Model repository and documentation: [huggingface.co/black-forest-labs](https://huggingface.co/black-forest-labs/flux-3-image-klein)
 
 [Sources and licences](../method.md#sources) · [raw data](../../data/results.json) · [interactive version](https://whatmodel.sh/model/flux-3-image-klein)

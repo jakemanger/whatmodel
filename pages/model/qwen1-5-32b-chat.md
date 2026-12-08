@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-04 · 32.51B params · tongyi-qianwen
 
-**score 45.2** ±1.3 · #480 of 751 · from 7 benchmark results across 6 sources
+**score 45.2** ±1.3 · #481 of 752 · from 7 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #318 of 410*     31%      2
+chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #319 of 411*     31%      2
 </pre>
 
-<details><summary>chat &amp; writing · #318 of 410 · 31% of its score</summary>
+<details><summary>chat &amp; writing · #319 of 411 · 31% of its score</summary>
 
 Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 

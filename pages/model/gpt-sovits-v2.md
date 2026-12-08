@@ -6,7 +6,7 @@
 
 RVC-Boss · released 2024-08 · 0.2B params · mit
 
-**score 43.9** ±3.5 · #81 of 119 · from 3 benchmark results across 2 sources
+**score 43.9** ±3.5 · #81 of 121 · from 3 benchmark results across 2 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

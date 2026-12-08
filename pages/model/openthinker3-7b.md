@@ -6,7 +6,7 @@
 
 Open Thoughts · released 2025-05 · 7.62B params · apache-2.0
 
-**score 50.1** ±0.9 · #376 of 751 · from 17 benchmark results across 3 sources
+**score 50.1** ±0.9 · #377 of 752 · from 17 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅▆●▇▆▃▃▁    #280 of 482     10%      3
-chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #353 of 410*    5.4%      2
-math            ▁▁▃▅█▆●█▄▂▁▁    #187 of 449     37%      4
+coding          ▁▁▁▃▅▆●▇▆▃▃▁    #281 of 483     10%      3
+chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #354 of 411*    5.4%      2
+math            ▁▁▃▅█▆●█▄▂▁▁    #188 of 450     37%      4
 </pre>
 
-<details><summary>coding · #280 of 482 · 10% of its score</summary>
+<details><summary>coding · #281 of 483 · 10% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [Phi-3 Medium 128K Instruct](phi-3-medium-128k-instruct.md), [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test              result  vs the others in its run  difficulty        counts  wh
 
 </details>
 
-<details><summary>chat &amp; writing · #353 of 410 · 5.4% of its score</summary>
+<details><summary>chat &amp; writing · #354 of 411 · 5.4% of its score</summary>
 
 Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md) here, though they rank lower overall.
 
@@ -46,7 +46,7 @@ test                              result  vs the others in its run  difficulty  
 
 </details>
 
-<details><summary>math · #187 of 449 · 37% of its score</summary>
+<details><summary>math · #188 of 450 · 37% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall.
 

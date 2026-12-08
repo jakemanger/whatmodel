@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-09 · proprietary
 
-**score 72.7** ±1.4 · #55 of 751 · from 8 benchmark results across 1 source · † no independently run results verified
+**score 72.7** ±1.4 · #55 of 752 · from 8 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆●▃▃▁    #60 of 326     23%      3
-coding              ▁▁▁▃▅▆█▇▆▃●▁    #41 of 482     31%      4
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄   #20 of 157*     21%      1
+agent tasks         ▁▁▂▆█▄▅▆●▃▃▁    #60 of 327     23%      3
+coding              ▁▁▁▃▅▆█▇▆▃●▁    #41 of 483     31%      4
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄   #20 of 158*     21%      1
 </pre>
 
-<details><summary>agent tasks · #60 of 326 · 23% of its score</summary>
+<details><summary>agent tasks · #60 of 327 · 23% of its score</summary>
 
 Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md) here, though they rank higher overall. Trails [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #41 of 482 · 31% of its score</summary>
+<details><summary>coding · #41 of 483 · 31% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Grok 4.7](grok-4-7.md) here, though they rank lower overall.
 
@@ -48,7 +48,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>vision &amp; documents · #20 of 157 · 21% of its score</summary>
+<details><summary>vision &amp; documents · #20 of 158 · 21% of its score</summary>
 
 Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md), [GPT-6 Sol](gpt-6-sol.md) here, though they rank higher overall. Trails [Muse Spark 1.2](muse-spark-1-2.md), [Qwen3.8-Flash-Next](qwen3-8-flash-next.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 MiniMax · released 2026-12 · 2740B params (66B active) · proprietary
 
-**score 78.6** ±1.9 · #18 of 984 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 78.6** ±1.9 · #18 of 985 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆█▄▅▅▃▃●▁   #20 of 363*     98%      3
+agent tasks  ▁▁▂▆█▄▅▅▃▃●▁   #20 of 364*     98%      3
 </pre>
 
-<details><summary>agent tasks · #20 of 363 · 98% of its score</summary>
+<details><summary>agent tasks · #20 of 364 · 98% of its score</summary>
 
 Beats [GPT-5.5 Pro](gpt-5-5-pro.md) here, though they rank higher overall. Trails [Kimi K3.1 Pro](kimi-k3-1-pro.md), [Muse Wonder](muse-wonder.md), [Claude Fable 5](claude-fable-5.md) here, though they rank lower overall.
 

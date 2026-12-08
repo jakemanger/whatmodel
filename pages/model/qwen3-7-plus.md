@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-06 · closed weights
 
-**score 69.8** ±0.6 · #86 of 751 · from 33 benchmark results across 6 sources
+**score 69.8** ±0.6 · #86 of 752 · from 33 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆●▃▃▁     #79 of 326     21%      7
-coding              ▁▁▁▃▅▆█▇▆●▃▁     #66 of 482     11%      4
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄    #57 of 410*    3.3%      1
-math                ▁▁▃▅█▆▅●▄▂▁▁   #100 of 449*     23%      2
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄     #32 of 157     13%      7
+agent tasks         ▁▁▂▆█▄▅▆●▃▃▁     #80 of 327     21%      7
+coding              ▁▁▁▃▅▆█▇▆●▃▁     #67 of 483     11%      4
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄    #57 of 411*    3.3%      1
+math                ▁▁▃▅█▆▅●▄▂▁▁   #101 of 450*     23%      2
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄     #32 of 158     13%      7
 </pre>
 
-<details><summary>agent tasks · #79 of 326 · 21% of its score</summary>
+<details><summary>agent tasks · #80 of 327 · 21% of its score</summary>
 
-Beats [Gemini 3.6 Flash](gemini-3-6-flash.md), [GPT-5 Pro](gpt-5-pro.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md) here, though they rank higher overall. Trails [MiniMax-M3](minimax-m3.md), [GLM-5.1](glm-5-1.md), [Claude Opus 4.5](claude-opus-4-5.md) here, though they rank lower overall.
+Beats [Gemini 3.6 Flash](gemini-3-6-flash.md), [GPT-5 Pro](gpt-5-pro.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md) here, though they rank higher overall. Trails [MiniMax-M3](minimax-m3.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GLM-5.1](glm-5-1.md) here, though they rank lower overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty      counts  why
@@ -40,9 +40,9 @@ test                                     result  vs the others in its run  diffi
 
 </details>
 
-<details><summary>coding · #66 of 482 · 11% of its score</summary>
+<details><summary>coding · #67 of 483 · 11% of its score</summary>
 
-Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall.
+Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
@@ -54,7 +54,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #57 of 410 · 3.3% of its score</summary>
+<details><summary>chat &amp; writing · #57 of 411 · 3.3% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-6 Luna](gpt-6-luna.md), [GPT-5.6 Luna](gpt-5-6-luna.md) here, though they rank higher overall. Trails [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [GLM-5](glm-5.md) here, though they rank lower overall.
 
@@ -65,7 +65,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #100 of 449 · 23% of its score</summary>
+<details><summary>math · #101 of 450 · 23% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md) here, though they rank higher overall. Trails [Gemini 2.5 Flash](gemini-2-5-flash.md), [Granite 4.2 30B](granite-4-2-30b.md), [Qwen3-Next 80B-A3B Instruct](qwen3-next-80b-a3b-instruct.md) here, though they rank lower overall.
 
@@ -77,7 +77,7 @@ test                       result  vs the others in its run    difficulty       
 
 </details>
 
-<details><summary>vision &amp; documents · #32 of 157 · 13% of its score</summary>
+<details><summary>vision &amp; documents · #32 of 158 · 13% of its score</summary>
 
 Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md), [GPT-6 Sol](gpt-6-sol.md) here, though they rank higher overall. Trails [Qwen3.6 Plus](qwen3-6-plus.md) here, though they rank lower overall.
 

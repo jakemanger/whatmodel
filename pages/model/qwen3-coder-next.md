@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-02 · 79.7B params (3B active) · apache-2.0
 
-**score 66.0** ±1.7 · #132 of 751 · from 5 benchmark results across 2 sources
+**score 66.0** ±1.7 · #133 of 752 · from 5 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others            rank  counts  tests
 agent tasks                 not ranked yet       —      4
-coding       ▁▁▁▃▅▆█●▆▃▃▁     #185 of 482*    9.0%      4
-math         ▁▁▃▅█▆▅●▄▂▁▁      #76 of 449*     16%      1
+coding       ▁▁▁▃▅▆█●▆▃▃▁     #186 of 483*    9.0%      4
+math         ▁▁▃▅█▆▅●▄▂▁▁      #76 of 450*     16%      1
 </pre>
 
 <details><summary>agent tasks · 0.0% of its score</summary>
@@ -33,7 +33,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #185 of 482 · 9.0% of its score</summary>
+<details><summary>coding · #186 of 483 · 9.0% of its score</summary>
 
 Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
@@ -47,7 +47,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #76 of 449 · 16% of its score</summary>
+<details><summary>math · #76 of 450 · 16% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.6 Max Preview](qwen3-6-max-preview.md), [Qwen3.7 Plus](qwen3-7-plus.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 LG AI Research · released 2025-07 · 1.28B params · exaone
 
-**score 46.6** ±1.4 · #455 of 751 · from 9 benchmark results across 1 source · † no independently run results verified
+**score 46.6** ±1.4 · #456 of 752 · from 9 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▆▃▃▃▁    #296 of 326     15%      3
-chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #298 of 410*    6.3%      1
-math            ▁▁▃▅●▆▅█▄▂▁▁   #305 of 449*     34%      2
+agent tasks     ▁▁▂●█▄▅▆▃▃▃▁    #297 of 327     15%      3
+chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #299 of 411*    6.3%      1
+math            ▁▁▃▅●▆▅█▄▂▁▁   #306 of 450*     34%      2
 </pre>
 
-<details><summary>agent tasks · #296 of 326 · 15% of its score</summary>
+<details><summary>agent tasks · #297 of 327 · 15% of its score</summary>
 
 Beats [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md), [Bielik 11B v2.3 Instruct](bielik-11b-v2-3-instruct.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen3 0.6B](qwen3-0-6b.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                     result  vs the others in its run   difficulty        co
 
 </details>
 
-<details><summary>chat &amp; writing · #298 of 410 · 6.3% of its score</summary>
+<details><summary>chat &amp; writing · #299 of 411 · 6.3% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 8B](ministral-3-8b.md), [Gemma 4 E4B](gemma-4-e4b.md) here, though they rank higher overall. Trails [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [LFM2 700M](lfm2-700m.md), [Flan-T5 XXL](flan-t5-xxl.md) here, though they rank lower overall.
 
@@ -45,7 +45,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #305 of 449 · 34% of its score</summary>
+<details><summary>math · #306 of 450 · 34% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md), [DeepSeek-V2.5](deepseek-v2-5.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
 

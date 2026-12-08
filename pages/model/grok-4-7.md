@@ -6,7 +6,7 @@
 
 SpaceXAI (xAI) · released 2026-09 · closed weights
 
-**score 72.4** ±0.6 · #59 of 751 · from 22 benchmark results across 5 sources
+**score 72.4** ±0.6 · #59 of 752 · from 22 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆▃●▃▁   #37 of 326*    9.0%      2
-coding              ▁▁▁▃▅▆█▇▆▃●▁   #28 of 482*    5.4%      1
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #67 of 410*    2.7%      1
-math                ▁▁▃▅█▆▅█●▂▁▁    #58 of 449     56%     10
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄   #51 of 157*    2.0%      1
+agent tasks         ▁▁▂▆█▄▅▆▃●▃▁   #37 of 327*    9.0%      2
+coding              ▁▁▁▃▅▆█▇▆▃●▁   #28 of 483*    5.4%      1
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #67 of 411*    2.7%      1
+math                ▁▁▃▅█▆▅█●▂▁▁    #58 of 450     56%     10
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄   #51 of 158*    2.0%      1
 </pre>
 
-<details><summary>agent tasks · #37 of 326 · 9.0% of its score</summary>
+<details><summary>agent tasks · #37 of 327 · 9.0% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [Hy4 preview (770B-A49B)](hy4-preview.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test                                    result  vs the others in its run  diffic
 
 </details>
 
-<details><summary>coding · #28 of 482 · 5.4% of its score</summary>
+<details><summary>coding · #28 of 483 · 5.4% of its score</summary>
 
 Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Fable 5](claude-fable-5.md), [GPT-5.5](gpt-5-5.md) here, though they rank higher overall.
 
@@ -46,7 +46,7 @@ test                       result  vs the others in its run    difficulty  count
 
 </details>
 
-<details><summary>chat &amp; writing · #67 of 410 · 2.7% of its score</summary>
+<details><summary>chat &amp; writing · #67 of 411 · 2.7% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-6 Luna](gpt-6-luna.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank higher overall. Trails [Gemma 4 31B](gemma-4-31b.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md) here, though they rank lower overall.
 
@@ -57,7 +57,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #58 of 449 · 56% of its score</summary>
+<details><summary>math · #58 of 450 · 56% of its score</summary>
 
 Trails [Mistral Large 4 (October 29 weights)](mistral-large-4-2610.md), [DeepSeek V4 Flash (0731)](deepseek-v4-flash.md), [GPT-5.2](gpt-5-2.md) here, though they rank lower overall.
 
@@ -77,7 +77,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #51 of 157 · 2.0% of its score</summary>
+<details><summary>vision &amp; documents · #51 of 158 · 2.0% of its score</summary>
 
 Beats [MiMo-V2.6-Pro](mimo-v2-6-pro.md), [GPT-6 Luna](gpt-6-luna.md), [MiMo-V2.6-Flash (309B-A15B)](mimo-v2-6-flash.md) here, though they rank higher overall. Trails [Qwen3.6 Flash](qwen3-6-flash.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md), [Kimi K2.5](kimi-k2-5.md) here, though they rank lower overall.
 

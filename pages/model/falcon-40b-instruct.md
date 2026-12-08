@@ -6,7 +6,7 @@
 
 TII · released 2023-05 · 41.8B params · apache-2.0
 
-**score 31.0** ±2.0 · #673 of 751 · from 7 benchmark results across 6 sources
+**score 31.0** ±2.0 · #674 of 752 · from 7 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-chat &amp; writing  ▁▁●▄▆▄▆█▇▇█▄   #401 of 410     85%      3
+chat &amp; writing  ▁▁●▄▆▄▆█▇▇█▄   #402 of 411     85%      3
 </pre>
 
-<details><summary>chat &amp; writing · #401 of 410 · 85% of its score</summary>
+<details><summary>chat &amp; writing · #402 of 411 · 85% of its score</summary>
 
 Beats [Phi-2 (2.7B)](phi-2.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 350M](granite-4-0-350m.md) here, though they rank lower overall.
 

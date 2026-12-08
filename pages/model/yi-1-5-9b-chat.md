@@ -6,7 +6,7 @@
 
 01.AI · released 2024-05 · 8.83B params · apache-2.0
 
-**score 45.3** ±0.8 · #478 of 751 · from 15 benchmark results across 7 sources
+**score 45.3** ±0.8 · #479 of 752 · from 15 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃▅▆●▇▆▃▃▁    #296 of 482     22%      5
-math    ▁▁▃●█▆▅█▄▂▁▁   #392 of 449*     17%      2
+coding  ▁▁▁▃▅▆●▇▆▃▃▁    #297 of 483     22%      5
+math    ▁▁▃●█▆▅█▄▂▁▁   #393 of 450*     17%      2
 </pre>
 
-<details><summary>coding · #296 of 482 · 22% of its score</summary>
+<details><summary>coding · #297 of 483 · 22% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #392 of 449 · 17% of its score</summary>
+<details><summary>math · #393 of 450 · 17% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [GPT-Neo 1.3B](gpt-neo-1-3b.md), [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md) here, though they rank lower overall.
 

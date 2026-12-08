@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-04 · 0.75B params · apache-2.0
 
-**score 35.6** ±0.8 · #638 of 751 · from 27 benchmark results across 11 sources
+**score 35.6** ±0.8 · #639 of 752 · from 27 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▆▃▃▃▁   #292 of 326*    3.2%      2
-coding          ▁●▁▃▅▆█▇▆▃▃▁   #475 of 482*    6.9%      2
-chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #316 of 410*    3.4%      1
-math            ▁▁▃●█▆▅█▄▂▁▁    #348 of 449     35%      4
+agent tasks     ▁▁▂●█▄▅▆▃▃▃▁   #293 of 327*    3.2%      2
+coding          ▁●▁▃▅▆█▇▆▃▃▁   #476 of 483*    6.9%      2
+chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #317 of 411*    3.4%      1
+math            ▁▁▃●█▆▅█▄▂▁▁    #349 of 450     35%      4
 </pre>
 
-<details><summary>agent tasks · #292 of 326 · 3.2% of its score</summary>
+<details><summary>agent tasks · #293 of 327 · 3.2% of its score</summary>
 
 Beats [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md), [Bielik 11B v2.3 Instruct](bielik-11b-v2-3-instruct.md) here, though they rank higher overall.
 
@@ -34,7 +34,7 @@ test                             result  vs the others in its run   difficulty  
 
 </details>
 
-<details><summary>coding · #475 of 482 · 6.9% of its score</summary>
+<details><summary>coding · #476 of 483 · 6.9% of its score</summary>
 
 Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank higher overall. Trails [Phi-1 (1.3B)](phi-1.md), [Pythia 6.9B](pythia-6-9b.md), [GPT-J 6B](gpt-j-6b.md) here, though they rank lower overall.
 
@@ -46,7 +46,7 @@ test              result  vs the others in its run  difficulty      counts  why
 
 </details>
 
-<details><summary>chat &amp; writing · #316 of 410 · 3.4% of its score</summary>
+<details><summary>chat &amp; writing · #317 of 411 · 3.4% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md) here, though they rank lower overall.
 
@@ -57,7 +57,7 @@ test                              result  vs the others in its run  difficulty  
 
 </details>
 
-<details><summary>math · #348 of 449 · 35% of its score</summary>
+<details><summary>math · #349 of 450 · 35% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md) here, though they rank lower overall.
 

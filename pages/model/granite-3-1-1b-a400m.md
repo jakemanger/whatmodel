@@ -6,7 +6,7 @@
 
 IBM · released 2024-12 · 1.3B params (0.4B active) · apache-2.0
 
-**score 30.9** ±1.7 · #674 of 751 · from 6 benchmark results across 1 source · † no independently run results verified
+**score 30.9** ±1.7 · #675 of 752 · from 6 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #362 of 410*    9.1%      1
-math            ▁▁●▅█▆▅█▄▂▁▁   #405 of 449*     36%      1
+chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #363 of 411*    9.1%      1
+math            ▁▁●▅█▆▅█▄▂▁▁   #406 of 450*     36%      1
 </pre>
 
-<details><summary>chat &amp; writing · #362 of 410 · 9.1% of its score</summary>
+<details><summary>chat &amp; writing · #363 of 411 · 9.1% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [Phi-3-mini-4k-instruct (June 2024 update)](phi-3-mini-4k-instruct-june-2024.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #405 of 449 · 36% of its score</summary>
+<details><summary>math · #406 of 450 · 36% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 

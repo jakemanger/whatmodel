@@ -6,7 +6,7 @@
 
 Z.ai · released 2026-08 · 753B params (40B active) · glm-5.3-license
 
-**score 73.4** ±0.6 · #48 of 751 · from 13 benchmark results across 4 sources
+**score 73.4** ±0.6 · #48 of 752 · from 13 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆█▄▅▆▃▃●▁   #25 of 326*     15%      2
-coding          ▁▁▁▃▅▆█▇▆▃●▁   #36 of 482*     10%      2
-chat &amp; writing  ▁▁▁▄▆▄▆█▇▇█●   #25 of 410*    3.6%      1
-math            ▁▁▃▅█▆▅█●▂▁▁    #47 of 449     49%      3
+agent tasks     ▁▁▂▆█▄▅▆▃▃●▁   #25 of 327*     15%      2
+coding          ▁▁▁▃▅▆█▇▆▃●▁   #36 of 483*     10%      2
+chat &amp; writing  ▁▁▁▄▆▄▆█▇▇█●   #25 of 411*    3.6%      1
+math            ▁▁▃▅█▆▅█●▂▁▁    #47 of 450     49%      3
 </pre>
 
-<details><summary>agent tasks · #25 of 326 · 15% of its score</summary>
+<details><summary>agent tasks · #25 of 327 · 15% of its score</summary>
 
 Beats [GPT-5.5 Pro](gpt-5-5-pro.md), [GPT-5.6 Sol](gpt-5-6-sol.md), [GPT-5.4 Pro](gpt-5-4-pro.md) here, though they rank higher overall.
 
@@ -34,7 +34,7 @@ test                                     result  vs the others in its run  diffi
 
 </details>
 
-<details><summary>coding · #36 of 482 · 10% of its score</summary>
+<details><summary>coding · #36 of 483 · 10% of its score</summary>
 
 Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank higher overall. Trails [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Grok 4.7](grok-4-7.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank lower overall.
 
@@ -46,7 +46,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #25 of 410 · 3.6% of its score</summary>
+<details><summary>chat &amp; writing · #25 of 411 · 3.6% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md) here, though they rank higher overall. Trails [Gemini 3.6 Flash](gemini-3-6-flash.md), [Muse Spark 1.2](muse-spark-1-2.md), [Muse Spark 1.1](muse-spark-1-1.md) here, though they rank lower overall.
 
@@ -57,7 +57,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #47 of 449 · 49% of its score</summary>
+<details><summary>math · #47 of 450 · 49% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md) here, though they rank higher overall. Trails [Mistral Large 4 (October 29 weights)](mistral-large-4-2610.md), [Qwen3.7 Max](qwen3-7-max.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md) here, though they rank lower overall.
 

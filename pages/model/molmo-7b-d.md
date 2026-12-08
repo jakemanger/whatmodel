@@ -6,7 +6,7 @@
 
 Ai2 · released 2024-09 · 8.02B params · apache-2.0
 
-**score 41.3** ±1.4 · #557 of 751 · from 21 benchmark results across 5 sources
+**score 41.3** ±1.4 · #558 of 752 · from 21 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-coding              ▁●▁▃▅▆█▇▆▃▃▁   #476 of 482*    5.3%      1
-math                ▁▁●▅█▆▅█▄▂▁▁    #420 of 449     14%      2
-vision &amp; documents  ▁▁●▃▁▃▄▂▅▇█▄    #147 of 157     74%     14
+coding              ▁●▁▃▅▆█▇▆▃▃▁   #477 of 483*    5.3%      1
+math                ▁▁●▅█▆▅█▄▂▁▁    #421 of 450     14%      2
+vision &amp; documents  ▁▁●▃▁▃▄▂▅▇█▄    #148 of 158     74%     14
 </pre>
 
-<details><summary>coding · #476 of 482 · 5.3% of its score</summary>
+<details><summary>coding · #477 of 483 · 5.3% of its score</summary>
 
 Trails [Phi-1 (1.3B)](phi-1.md), [Pythia 6.9B](pythia-6-9b.md), [GPT-J 6B](gpt-j-6b.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test       result  vs the others in its run  difficulty      counts  why
 
 </details>
 
-<details><summary>math · #420 of 449 · 14% of its score</summary>
+<details><summary>math · #421 of 450 · 14% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -44,7 +44,7 @@ test                       result  vs the others in its run  difficulty        c
 
 </details>
 
-<details><summary>vision &amp; documents · #147 of 157 · 74% of its score</summary>
+<details><summary>vision &amp; documents · #148 of 158 · 74% of its score</summary>
 
 Beats [LLaVA-OneVision Qwen2 72B (ov-sft)](llava-onevision-qwen2-72b-ov.md), [Gemma 3 4B](gemma-3-4b.md), [CogVLM2 Llama3 Chat 19B](cogvlm2-llama3-chat-19b.md) here, though they rank higher overall. Trails [Qwen3.5 0.8B](qwen3-5-0-8b.md), [North Micro Vision Instruct (2.4B)](north-micro-vision-instruct.md) here, though they rank lower overall.
 

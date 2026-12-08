@@ -6,7 +6,7 @@
 
 Anthropic · released 2026-06 · closed weights
 
-**score 77.8** ±0.4 · #20 of 751 · from 48 benchmark results across 11 sources
+**score 77.8** ±0.4 · #20 of 752 · from 48 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others        rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆▃▃●▁   #19 of 326     30%     15
-coding              ▁▁▁▃▅▆█▇▆▃●▁   #31 of 482     15%      7
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #6 of 410*    1.7%      1
-math                ▁▁▃▅█▆▅█▄▂●▁   #13 of 449     32%     11
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●    #2 of 157    3.1%      4
+agent tasks         ▁▁▂▆█▄▅▆▃▃●▁   #19 of 327     30%     15
+coding              ▁▁▁▃▅▆█▇▆▃●▁   #31 of 483     15%      7
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #6 of 411*    1.7%      1
+math                ▁▁▃▅█▆▅█▄▂●▁   #13 of 450     32%     11
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●    #2 of 158    3.1%      4
 web search          ▁▁▁▅▄█●▃▁▁▁▁    #25 of 87    2.9%      3
 </pre>
 
-<details><summary>agent tasks · #19 of 326 · 30% of its score</summary>
+<details><summary>agent tasks · #19 of 327 · 30% of its score</summary>
 
 Beats [GPT-5.5 Pro](gpt-5-5-pro.md), [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Mythos Preview (limited preview)](claude-mythos-preview.md) here, though they rank higher overall. Trails [Kimi K3.1 Pro](kimi-k3-1-pro.md), [Muse Wonder](muse-wonder.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ test                                    result  vs the others in its run    diff
 
 </details>
 
-<details><summary>coding · #31 of 482 · 15% of its score</summary>
+<details><summary>coding · #31 of 483 · 15% of its score</summary>
 
 Beats [GPT-5.6 Sol](gpt-5-6-sol.md) here, though they rank higher overall. Trails [Grok 4.7](grok-4-7.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [Qwen3.8 Max (0902)](qwen3-8-max-0902.md) here, though they rank lower overall.
 
@@ -66,7 +66,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #6 of 410 · 1.7% of its score</summary>
+<details><summary>chat &amp; writing · #6 of 411 · 1.7% of its score</summary>
 
 Beats [Claude Fable 5.2](claude-fable-5-2.md), [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md) here, though they rank higher overall. Trails [Muse Wonder](muse-wonder.md) here, though they rank lower overall.
 
@@ -77,7 +77,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #13 of 449 · 32% of its score</summary>
+<details><summary>math · #13 of 450 · 32% of its score</summary>
 
 Beats [Claude Sonnet 5.5](claude-sonnet-5-5.md), [Gemini 4 Argon](gemini-4-argon.md), [Claude Opus 5](claude-opus-5.md) here, though they rank higher overall.
 
@@ -98,7 +98,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #2 of 157 · 3.1% of its score</summary>
+<details><summary>vision &amp; documents · #2 of 158 · 3.1% of its score</summary>
 
 Beats [Claude Fable 5.2](claude-fable-5-2.md), [GPT-6 Astra](gpt-6-astra.md), [Claude Opus 5.5](claude-opus-5-5.md) here, though they rank higher overall.
 

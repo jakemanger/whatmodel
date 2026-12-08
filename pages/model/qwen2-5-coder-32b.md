@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-11 · 32.8B params · apache-2.0
 
-**score 56.8** ±0.7 · #256 of 751 · from 25 benchmark results across 11 sources
+**score 56.8** ±0.7 · #257 of 752 · from 25 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅▆█●▆▃▃▁    #198 of 482     88%     17
-chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #269 of 410*    3.9%      1
+coding          ▁▁▁▃▅▆█●▆▃▃▁    #199 of 483     88%     17
+chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #270 of 411*    3.9%      1
 </pre>
 
-<details><summary>coding · #198 of 482 · 88% of its score</summary>
+<details><summary>coding · #199 of 483 · 88% of its score</summary>
 
 Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md), [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [OpenThinker 32B](openthinker-32b.md) here, though they rank lower overall.
 
@@ -47,7 +47,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #269 of 410 · 3.9% of its score</summary>
+<details><summary>chat &amp; writing · #270 of 411 · 3.9% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [North Micro Vision Instruct (2.4B)](north-micro-vision-instruct.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md) here, though they rank lower overall.
 

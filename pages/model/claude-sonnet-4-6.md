@@ -6,7 +6,7 @@
 
 Anthropic · released 2026-02 · closed weights
 
-**score 70.2** ±0.6 · #82 of 751 · from 44 benchmark results across 24 sources
+**score 70.2** ±0.6 · #82 of 752 · from 44 benchmark results across 24 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆●▃▃▁    #61 of 326     38%     12
-coding              ▁▁▁▃▅▆█▇▆●▃▁    #63 of 482     27%      5
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #38 of 410*    3.0%      1
-math                ▁▁▃▅█▆●█▄▂▁▁   #168 of 449    2.7%      3
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #34 of 157     11%      7
+agent tasks         ▁▁▂▆█▄▅▆●▃▃▁    #61 of 327     38%     12
+coding              ▁▁▁▃▅▆█▇▆●▃▁    #64 of 483     27%      5
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #38 of 411*    3.0%      1
+math                ▁▁▃▅█▆●█▄▂▁▁   #169 of 450    2.7%      3
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #34 of 158     11%      7
 web search          ▁▁▁▅▄●▃▃▁▁▁▁     #40 of 87    5.1%      3
 </pre>
 
-<details><summary>agent tasks · #61 of 326 · 38% of its score</summary>
+<details><summary>agent tasks · #61 of 327 · 38% of its score</summary>
 
 Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Claude Opus 4.6](claude-opus-4-6.md) here, though they rank higher overall.
 
@@ -46,9 +46,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #63 of 482 · 27% of its score</summary>
+<details><summary>coding · #64 of 483 · 27% of its score</summary>
 
-Beats [GPT-5.5](gpt-5-5.md), [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md) here, though they rank higher overall.
+Beats [GPT-5.5](gpt-5-5.md), [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md) here, though they rank higher overall. Trails [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
@@ -61,7 +61,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #38 of 410 · 3.0% of its score</summary>
+<details><summary>chat &amp; writing · #38 of 411 · 3.0% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md), [GPT-6 Sol](gpt-6-sol.md) here, though they rank higher overall. Trails [Gemini 3 Flash (Preview)](gemini-3-flash-preview.md) here, though they rank lower overall.
 
@@ -72,7 +72,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #168 of 449 · 2.7% of its score</summary>
+<details><summary>math · #169 of 450 · 2.7% of its score</summary>
 
 Trails [Qwen3-VL 8B Thinking](qwen3-vl-8b-thinking.md), [Olmo 3 32B Think](olmo-3-32b-think.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md) here, though they rank lower overall.
 
@@ -85,7 +85,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #34 of 157 · 11% of its score</summary>
+<details><summary>vision &amp; documents · #34 of 158 · 11% of its score</summary>
 
 Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md), [GPT-6 Sol](gpt-6-sol.md) here, though they rank higher overall. Trails [Qwen3.6 Plus](qwen3-6-plus.md), [Qwen3.7 Plus](qwen3-7-plus.md), [Gemini 3 Flash (Preview)](gemini-3-flash-preview.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Mistral · released 2024-04 · 141B params (39B active) · apache-2.0
 
-**score 49.6** ±0.6 · #389 of 751 · from 20 benchmark results across 15 sources
+**score 49.6** ±0.6 · #390 of 752 · from 20 benchmark results across 15 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●▆█▄▅▆▃▃▃▁   #303 of 326*    0.8%      1
-coding          ▁▁▁▃▅▆●▇▆▃▃▁    #289 of 482     57%      8
-chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄    #303 of 410     28%      4
+agent tasks     ▁▁●▆█▄▅▆▃▃▃▁   #304 of 327*    0.8%      1
+coding          ▁▁▁▃▅▆●▇▆▃▃▁    #290 of 483     57%      8
+chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄    #304 of 411     28%      4
 </pre>
 
-<details><summary>agent tasks · #303 of 326 · 0.8% of its score</summary>
+<details><summary>agent tasks · #304 of 327 · 0.8% of its score</summary>
 
 Beats [Bielik 11B v2.3 Instruct](bielik-11b-v2-3-instruct.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen3 0.6B](qwen3-0-6b.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test     result  vs the others in its run   difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #289 of 482 · 57% of its score</summary>
+<details><summary>coding · #290 of 483 · 57% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [Mistral NeMo Instruct (2407)](mistral-nemo-instruct-2407.md), [Phi-3 Medium 128K Instruct](phi-3-medium-128k-instruct.md) here, though they rank lower overall.
 
@@ -50,7 +50,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #303 of 410 · 28% of its score</summary>
+<details><summary>chat &amp; writing · #304 of 411 · 28% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank higher overall. Trails [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [LFM2 700M](lfm2-700m.md), [Flan-T5 XXL](flan-t5-xxl.md) here, though they rank lower overall.
 

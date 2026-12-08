@@ -6,7 +6,7 @@
 
 TeleAI (ZJared) · released 2025-01 · 7.62B params · apache-2.0
 
-**score 54.1** ±6.0 · #374 of 984 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 54.1** ±6.0 · #375 of 985 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▂▆●▄▅▅▃▃▂▁   #275 of 363*     84%      1
+agent tasks  ▁▁▂▆●▄▅▅▃▃▂▁   #276 of 364*     84%      1
 </pre>
 
-<details><summary>agent tasks · #275 of 363 · 84% of its score</summary>
+<details><summary>agent tasks · #276 of 364 · 84% of its score</summary>
 
 Beats [o3-mini](o3-mini.md), [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Nova 2 Lite](nova-2-lite.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Phi-3.5-mini-instruct](phi-3-5-mini-instruct.md), [Jamba 1.5 Mini](jamba-1-5-mini.md) here, though they rank lower overall.
 

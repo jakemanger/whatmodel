@@ -6,7 +6,7 @@
 
 Stability AI · released 2023-04 · 7.9B params · cc-by-sa-4.0
 
-**score 8.4** ±1.4 · #738 of 751 · from 16 benchmark results across 4 sources
+**score 8.4** ±1.4 · #739 of 752 · from 16 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ●▁▁▃▅▆█▇▆▃▃▁   #481 of 482     18%      2
+coding  ●▁▁▃▅▆█▇▆▃▃▁   #482 of 483     18%      2
 </pre>
 
-<details><summary>coding · #481 of 482 · 18% of its score</summary>
+<details><summary>coding · #482 of 483 · 18% of its score</summary>
 
 Beats [Zyte-1B](zyte-1b.md) here, though they rank higher overall.
 

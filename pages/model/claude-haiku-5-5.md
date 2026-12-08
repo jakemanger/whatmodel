@@ -6,7 +6,7 @@
 
 Anthropic · released 2026-10 · proprietary
 
-**score 74.9** ±0.5 · #34 of 751 · from 23 benchmark results across 5 sources
+**score 74.9** ±0.5 · #34 of 752 · from 23 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆█▄▅▆▃▃●▁    #26 of 326     30%      7
-coding          ▁▁▁▃▅▆█▇▆▃●▁    #43 of 482     15%      3
-chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #98 of 410*    2.2%      1
-math            ▁▁▃▅█▆▅█●▂▁▁    #32 of 449     29%      3
+agent tasks     ▁▁▂▆█▄▅▆▃▃●▁    #26 of 327     30%      7
+coding          ▁▁▁▃▅▆█▇▆▃●▁    #43 of 483     15%      3
+chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #98 of 411*    2.2%      1
+math            ▁▁▃▅█▆▅█●▂▁▁    #32 of 450     29%      3
 web search      ▁▁▁▅▄●▃▃▁▁▁▁    #36 of 87*    2.2%      1
 </pre>
 
-<details><summary>agent tasks · #26 of 326 · 30% of its score</summary>
+<details><summary>agent tasks · #26 of 327 · 30% of its score</summary>
 
 Beats [GPT-5.5 Pro](gpt-5-5-pro.md), [GPT-5.6 Sol](gpt-5-6-sol.md), [GPT-5.4 Pro](gpt-5-4-pro.md) here, though they rank higher overall. Trails [GLM-5.3](glm-5-3.md), [GLM-5.4](glm-5-4.md) here, though they rank lower overall.
 
@@ -40,7 +40,7 @@ test                                    result  vs the others in its run  diffic
 
 </details>
 
-<details><summary>coding · #43 of 482 · 15% of its score</summary>
+<details><summary>coding · #43 of 483 · 15% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen3.8-Flash-Next](qwen3-8-flash-next.md) here, though they rank lower overall.
 
@@ -53,7 +53,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #98 of 410 · 2.2% of its score</summary>
+<details><summary>chat &amp; writing · #98 of 411 · 2.2% of its score</summary>
 
 Trails [Gemma 4 12B](gemma-4-12b.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md) here, though they rank lower overall.
 
@@ -64,7 +64,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #32 of 449 · 29% of its score</summary>
+<details><summary>math · #32 of 450 · 29% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash 1017](deepseek-v4-1-flash-1017.md), [GPT-5.2 Pro](gpt-5-2-pro.md) here, though they rank higher overall. Trails [GPT-5.6 Luna](gpt-5-6-luna.md), [GPT-6 Luna](gpt-6-luna.md), [Amazon Ergo 1.0](amazon-ergo-1-0.md) here, though they rank lower overall.
 

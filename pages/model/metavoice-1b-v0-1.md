@@ -6,7 +6,7 @@
 
 MetaVoice · released 2024-02 · 1.2B params · apache-2.0
 
-**score 19.4** ±3.1 · #115 of 119 · from 9 benchmark results across 5 sources
+**score 19.4** ±3.1 · #116 of 121 · from 9 benchmark results across 5 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

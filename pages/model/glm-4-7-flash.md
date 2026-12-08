@@ -6,7 +6,7 @@
 
 Z.ai · released 2026-01 · 31.2B params (3B active) · mit
 
-**score 57.6** ±1.1 · #242 of 751 · from 11 benchmark results across 7 sources
+**score 57.6** ±1.1 · #243 of 752 · from 11 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others            rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁     #213 of 326*     10%      3
-coding          ▁▁▁▃▅▆●▇▆▃▃▁     #301 of 482*     22%      3
-chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄     #157 of 410*     11%      1
-math            ▁▁▃▅█▆●█▄▂▁▁     #185 of 449*     11%      2
+agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁     #214 of 327*     10%      3
+coding          ▁▁▁▃▅▆●▇▆▃▃▁     #302 of 483*     22%      3
+chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄     #158 of 411*     11%      1
+math            ▁▁▃▅█▆●█▄▂▁▁     #186 of 450*     11%      2
 web search                     not ranked yet       —      1
 </pre>
 
-<details><summary>agent tasks · #213 of 326 · 10% of its score</summary>
+<details><summary>agent tasks · #214 of 327 · 10% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -36,7 +36,7 @@ test                        result  vs the others in its run   difficulty       
 
 </details>
 
-<details><summary>coding · #301 of 482 · 22% of its score</summary>
+<details><summary>coding · #302 of 483 · 22% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [Yi 1.5 9B Chat](yi-1-5-9b-chat.md), [Mistral NeMo Instruct (2407)](mistral-nemo-instruct-2407.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #157 of 410 · 11% of its score</summary>
+<details><summary>chat &amp; writing · #158 of 411 · 11% of its score</summary>
 
 Beats [INTELLECT-3](intellect-3.md), [MiniMax-M2](minimax-m2.md), [Nemotron 3 Super 120B-A12B](nemotron-3-super-120b-a12b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
@@ -60,7 +60,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #185 of 449 · 11% of its score</summary>
+<details><summary>math · #186 of 450 · 11% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md), [Nemotron Nano 9B v2](nemotron-nano-9b-v2.md), [Qwen3-VL 4B Thinking](qwen3-vl-4b-thinking.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-09 · closed weights
 
-**score 73.0** ±0.7 · #52 of 751 · from 11 benchmark results across 4 sources
+**score 73.0** ±0.7 · #52 of 752 · from 11 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆█▄▅▆▃●▃▁   #38 of 326*    7.0%      2
-coding       ▁▁▁▃▅▆█▇▆▃●▁   #21 of 482*    8.2%      1
-math         ▁▁▃▅█▆▅█●▂▁▁    #42 of 449     56%      3
+agent tasks  ▁▁▂▆█▄▅▆▃●▃▁   #38 of 327*    7.0%      2
+coding       ▁▁▁▃▅▆█▇▆▃●▁   #21 of 483*    8.2%      1
+math         ▁▁▃▅█▆▅█●▂▁▁    #42 of 450     56%      3
 </pre>
 
-<details><summary>agent tasks · #38 of 326 · 7.0% of its score</summary>
+<details><summary>agent tasks · #38 of 327 · 7.0% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [Hy4 preview (770B-A49B)](hy4-preview.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [Grok 4.7](grok-4-7.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #21 of 482 · 8.2% of its score</summary>
+<details><summary>coding · #21 of 483 · 8.2% of its score</summary>
 
 Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Mythos Preview (limited preview)](claude-mythos-preview.md), [Claude Fable 5](claude-fable-5.md) here, though they rank higher overall.
 
@@ -44,7 +44,7 @@ test                       result  vs the others in its run    difficulty  count
 
 </details>
 
-<details><summary>math · #42 of 449 · 56% of its score</summary>
+<details><summary>math · #42 of 450 · 56% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md), [Grok 4.6](grok-4-6.md) here, though they rank higher overall. Trails [Mistral Large 4 (October 29 weights)](mistral-large-4-2610.md) here, though they rank lower overall.
 

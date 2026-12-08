@@ -6,7 +6,7 @@
 
 Mistral · released 2023-12 · 7.24B params · apache-2.0
 
-**score 37.5** ±0.5 · #618 of 751 · from 24 benchmark results across 15 sources
+**score 37.5** ±0.5 · #619 of 752 · from 24 benchmark results across 15 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-coding          ▁▁▁▃●▆█▇▆▃▃▁   #427 of 482     62%      6
-chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #360 of 410     11%      4
+coding          ▁▁▁▃●▆█▇▆▃▃▁   #428 of 483     62%      6
+chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #361 of 411     11%      4
 </pre>
 
-<details><summary>coding · #427 of 482 · 62% of its score</summary>
+<details><summary>coding · #428 of 483 · 62% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [DeepSeek LLM 7B Chat](deepseek-llm-7b-chat.md), [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md) here, though they rank lower overall.
 
@@ -36,7 +36,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #360 of 410 · 11% of its score</summary>
+<details><summary>chat &amp; writing · #361 of 411 · 11% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [Phi-3-mini-4k-instruct (June 2024 update)](phi-3-mini-4k-instruct-june-2024.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank lower overall.
 

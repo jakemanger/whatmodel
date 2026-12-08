@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 11.3B params · apache-2.0
 
-**score 38.8** ±0.9 · #597 of 751 · from 26 benchmark results across 18 sources
+**score 38.8** ±0.9 · #598 of 752 · from 26 benchmark results across 18 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #237 of 410*    0.0%      1
-math            ▁▁●▅█▆▅█▄▂▁▁    #415 of 449     24%      2
+chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #238 of 411*    0.0%      1
+math            ▁▁●▅█▆▅█▄▂▁▁    #416 of 450     24%      2
 </pre>
 
-<details><summary>chat &amp; writing · #237 of 410 · 0.0% of its score</summary>
+<details><summary>chat &amp; writing · #238 of 411 · 0.0% of its score</summary>
 
 Beats [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md) here, though they rank higher overall.
 
@@ -31,7 +31,7 @@ test                                                 result  vs the others in it
 
 </details>
 
-<details><summary>math · #415 of 449 · 24% of its score</summary>
+<details><summary>math · #416 of 450 · 24% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Command R (03-2024)](command-r-03-2024.md), [Molmo 7B-D (0924)](molmo-7b-d.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 

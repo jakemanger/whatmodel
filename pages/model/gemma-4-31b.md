@@ -6,7 +6,7 @@
 
 Google · released 2026-04 · 30.7B params · apache-2.0
 
-**score 65.3** ±0.5 · #141 of 751 · from 75 benchmark results across 27 sources
+**score 65.3** ±0.5 · #142 of 752 · from 75 benchmark results across 27 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄●▆▃▃▃▁   #132 of 326     34%     17
-coding              ▁▁▁▃▅▆█▇●▃▃▁   #127 of 482     25%      9
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #62 of 410*    2.6%      2
-math                ▁▁▃▅█▆▅●▄▂▁▁   #140 of 449    3.5%      3
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄    #52 of 157     11%     11
+agent tasks         ▁▁▂▆█▄●▆▃▃▃▁   #133 of 327     34%     17
+coding              ▁▁▁▃▅▆█▇●▃▃▁   #128 of 483     25%      9
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #62 of 411*    2.6%      2
+math                ▁▁▃▅█▆▅●▄▂▁▁   #141 of 450    3.5%      3
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄    #52 of 158     11%     11
 web search          ▁▁▁●▄█▃▃▁▁▁▁     #73 of 87    2.8%      3
 </pre>
 
-<details><summary>agent tasks · #132 of 326 · 34% of its score</summary>
+<details><summary>agent tasks · #133 of 327 · 34% of its score</summary>
 
 Beats [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md), [Qwen3.6 Plus](qwen3-6-plus.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [Devstral 2 (2512)](devstral-2.md) here, though they rank lower overall.
 
@@ -51,7 +51,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #127 of 482 · 25% of its score</summary>
+<details><summary>coding · #128 of 483 · 25% of its score</summary>
 
 Beats [Grok 4.3](grok-4-3.md), [Muse Glimmer 30B](muse-glimmer-30b.md), [Qwen3.5 122B-A10B](qwen3-5-122b-a10b.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Solar Pro 4](solar-pro-4.md), [Nemotron Cascade 2 30B-A3B](nemotron-cascade-2-30b-a3b.md) here, though they rank lower overall.
 
@@ -70,7 +70,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #62 of 410 · 2.6% of its score</summary>
+<details><summary>chat &amp; writing · #62 of 411 · 2.6% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-6 Luna](gpt-6-luna.md), [MiMo-V2.6-Flash (309B-A15B)](mimo-v2-6-flash.md) here, though they rank higher overall.
 
@@ -82,7 +82,7 @@ test            result  vs the others in its run    difficulty           counts 
 
 </details>
 
-<details><summary>math · #140 of 449 · 3.5% of its score</summary>
+<details><summary>math · #141 of 450 · 3.5% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 30B-A3B Thinking](qwen3-vl-30b-a3b-thinking.md), [Granite 4.2 8B](granite-4-2-8b.md) here, though they rank lower overall.
 
@@ -95,7 +95,7 @@ test                      result  vs the others in its run    difficulty        
 
 </details>
 
-<details><summary>vision &amp; documents · #52 of 157 · 11% of its score</summary>
+<details><summary>vision &amp; documents · #52 of 158 · 11% of its score</summary>
 
 Beats [MiMo-V2.6-Pro](mimo-v2-6-pro.md), [GPT-6 Luna](gpt-6-luna.md), [MiMo-V2.6-Flash (309B-A15B)](mimo-v2-6-flash.md) here, though they rank higher overall. Trails [Qwen3.6 Flash](qwen3-6-flash.md) here, though they rank lower overall.
 

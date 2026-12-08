@@ -6,7 +6,7 @@
 
 Mann-E · released 2025-02 · 8.03B params · mit
 
-**score 47.1** ±4.2 · #571 of 984 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 47.1** ±4.2 · #572 of 985 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

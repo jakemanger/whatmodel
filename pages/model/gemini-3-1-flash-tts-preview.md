@@ -6,7 +6,7 @@
 
 Google · released 2026-04 · closed weights
 
-**score 68.5** ±1.9 · #4 of 119 · from 14 benchmark results across 7 sources
+**score 68.5** ±1.9 · #4 of 121 · from 14 benchmark results across 7 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

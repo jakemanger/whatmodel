@@ -6,7 +6,7 @@
 
 Nous Research · released 2024-05 · 8.03B params · apache-2.0
 
-**score 44.6** ±2.2 · #499 of 751 · from 3 benchmark results across 3 sources
+**score 44.6** ±2.2 · #500 of 752 · from 3 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

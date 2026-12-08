@@ -6,7 +6,7 @@
 
 OpenAI · released 2025-08 · closed weights
 
-**score 61.1** ±0.7 · #204 of 751 · from 26 benchmark results across 13 sources
+**score 61.1** ±0.7 · #205 of 752 · from 26 benchmark results across 13 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆●▄▅▆▃▃▃▁    #197 of 326     18%      6
-chat &amp; writing      ▁▁▁▄▆▄▆█●▇█▄   #188 of 410*    5.0%      1
-math                ▁▁▃▅█▆●█▄▂▁▁    #155 of 449     35%      7
-vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄   #103 of 157*    5.4%      2
+agent tasks         ▁▁▂▆●▄▅▆▃▃▃▁    #198 of 327     18%      6
+chat &amp; writing      ▁▁▁▄▆▄▆█●▇█▄   #189 of 411*    5.0%      1
+math                ▁▁▃▅█▆●█▄▂▁▁    #156 of 450     35%      7
+vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄   #104 of 158*    5.4%      2
 </pre>
 
-<details><summary>agent tasks · #197 of 326 · 18% of its score</summary>
+<details><summary>agent tasks · #198 of 327 · 18% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -38,7 +38,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #188 of 410 · 5.0% of its score</summary>
+<details><summary>chat &amp; writing · #189 of 411 · 5.0% of its score</summary>
 
 Beats [Seed-OSS 36B Instruct](seed-oss-36b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [Gemma 3 12B](gemma-3-12b.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #155 of 449 · 35% of its score</summary>
+<details><summary>math · #156 of 450 · 35% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3 32B Think](olmo-3-32b-think.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md) here, though they rank lower overall.
 
@@ -66,7 +66,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #103 of 157 · 5.4% of its score</summary>
+<details><summary>vision &amp; documents · #104 of 158 · 5.4% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [Qwen3-VL 30B-A3B Thinking](qwen3-vl-30b-a3b-thinking.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank lower overall.
 

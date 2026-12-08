@@ -6,7 +6,7 @@
 
 Meta · released 2026-10 · 816B params (42B active) · muse-model-license
 
-**score 73.2** ±0.8 · #51 of 751 · from 12 benchmark results across 4 sources
+**score 73.2** ±0.8 · #51 of 752 · from 12 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others            rank  counts  tests
-agent tasks  ▁▁▂▆█▄▅▆▃●▃▁      #55 of 326*    1.3%      2
-coding       ▁▁▁▃▅▆█▇▆●▃▁      #62 of 482*     11%      1
-math         ▁▁▃▅█▆▅█●▂▁▁       #44 of 449     72%      3
+agent tasks  ▁▁▂▆█▄▅▆▃●▃▁      #55 of 327*    1.3%      2
+coding       ▁▁▁▃▅▆█▇▆●▃▁      #63 of 483*     11%      1
+math         ▁▁▃▅█▆▅█●▂▁▁       #44 of 450     72%      3
 web search                  not ranked yet       —      1
 </pre>
 
-<details><summary>agent tasks · #55 of 326 · 1.3% of its score</summary>
+<details><summary>agent tasks · #55 of 327 · 1.3% of its score</summary>
 
 Beats [Gemini 3.7 Flash](gemini-3-7-flash.md), [DeepSeek V4 Pro (0813)](deepseek-v4-pro.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Grok 4.7](grok-4-7.md) here, though they rank lower overall.
 
@@ -34,9 +34,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #62 of 482 · 11% of its score</summary>
+<details><summary>coding · #63 of 483 · 11% of its score</summary>
 
-Beats [GPT-5.5](gpt-5-5.md), [GPT-5.4](gpt-5-4.md) here, though they rank higher overall. Trails [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md), [Gemini 3.6 Flash](gemini-3-6-flash.md) here, though they rank lower overall.
+Beats [GPT-5.5](gpt-5-5.md), [GPT-5.4](gpt-5-4.md) here, though they rank higher overall. Trails [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
@@ -45,7 +45,7 @@ test                       result  vs the others in its run   difficulty  counts
 
 </details>
 
-<details><summary>math · #44 of 449 · 72% of its score</summary>
+<details><summary>math · #44 of 450 · 72% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md), [Grok 4.6](grok-4-6.md) here, though they rank higher overall. Trails [Mistral Large 4 (October 29 weights)](mistral-large-4-2610.md), [Qwen3.7 Max](qwen3-7-max.md), [Qwen3.8 Max (0902)](qwen3-8-max-0902.md) here, though they rank lower overall.
 

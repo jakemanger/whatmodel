@@ -6,7 +6,7 @@
 
 Meituan · released 2026-06 · 1600B params (48B active) · mit
 
-**score 70.7** ±1.8 · #79 of 751 · from 7 benchmark results across 2 sources
+**score 70.7** ±1.8 · #79 of 752 · from 7 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others            rank  counts  tests
-agent tasks     ▁▁▂▆█▄▅●▃▃▃▁      #82 of 326*     23%      6
+agent tasks     ▁▁▂▆█▄▅●▃▃▃▁      #83 of 327*     23%      6
 coding                         not ranked yet       —      2
-chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄     #145 of 410*    5.2%      1
-math            ▁▁▃▅█▆▅█●▂▁▁      #67 of 449*     15%      1
+chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄     #145 of 411*    5.2%      1
+math            ▁▁▃▅█▆▅█●▂▁▁      #67 of 450*     15%      1
 web search      ▁▁▁▅▄●▃▃▁▁▁▁       #44 of 87*     12%      2
 </pre>
 
-<details><summary>agent tasks · #82 of 326 · 23% of its score</summary>
+<details><summary>agent tasks · #83 of 327 · 23% of its score</summary>
 
-Beats [GPT-5 Pro](gpt-5-pro.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M3](minimax-m3.md), [GLM-5.1](glm-5-1.md) here, though they rank lower overall.
+Beats [GPT-5 Pro](gpt-5-pro.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M3](minimax-m3.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
@@ -49,7 +49,7 @@ test                            result  vs the others in its run  difficulty    
 
 </details>
 
-<details><summary>chat &amp; writing · #145 of 410 · 5.2% of its score</summary>
+<details><summary>chat &amp; writing · #145 of 411 · 5.2% of its score</summary>
 
 Trails [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md) here, though they rank lower overall.
 
@@ -60,7 +60,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #67 of 449 · 15% of its score</summary>
+<details><summary>math · #67 of 450 · 15% of its score</summary>
 
 Beats [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md), [Doubao Seed 2.1 Turbo (260628)](doubao-seed-2-1-turbo-260628.md), [GPT-5](gpt-5.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Princeton NLP · released 2024-07 · 8.03B params
 
-**score 40.0** ±1.0 · #580 of 751 · from 4 benchmark results across 3 sources
+**score 40.0** ±1.0 · #581 of 752 · from 4 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▁●▅█▆▅█▄▂▁▁   #425 of 449*     29%      1
+math  ▁▁●▅█▆▅█▄▂▁▁   #426 of 450*     29%      1
 </pre>
 
-<details><summary>math · #425 of 449 · 29% of its score</summary>
+<details><summary>math · #426 of 450 · 29% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md), [Mistral 7B Instruct v0.3](mistral-7b-instruct-v0-3.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 

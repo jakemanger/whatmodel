@@ -6,7 +6,7 @@
 
 SWivid (SJTU X-LANCE) · released 2024-10 · 0.3358B params · cc-by-nc-4.0
 
-**score 57.1** ±2.4 · #48 of 119 · from 10 benchmark results across 3 sources
+**score 57.1** ±2.4 · #48 of 121 · from 10 benchmark results across 3 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

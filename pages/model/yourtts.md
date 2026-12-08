@@ -6,7 +6,7 @@
 
 Coqui / Edresson Casanova et al. · released 2021-12 · cc-by-nc-nd-4.0
 
-**score 17.9** ±2.7 · #117 of 119 · from 7 benchmark results across 3 sources
+**score 17.9** ±2.7 · #118 of 121 · from 7 benchmark results across 3 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

@@ -6,7 +6,7 @@
 
 Meituan · released 2026-03 · 1B params · mit
 
-**score 66.0** ±4.1 · #10 of 119 · from 4 benchmark results across 1 source · † no independently run results verified
+**score 66.0** ±4.1 · #10 of 121 · from 4 benchmark results across 1 source · † no independently run results verified
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

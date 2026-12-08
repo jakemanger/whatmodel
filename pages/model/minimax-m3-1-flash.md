@@ -6,7 +6,7 @@
 
 MiniMax · released 2026-10 · proprietary
 
-**score 72.5** ±1.5 · #62 of 984 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 72.5** ±1.5 · #62 of 985 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆█▄▅▅●▃▂▁   #65 of 363*     59%      2
-coding       ▁▁▁▃▅▆█▇▆▃●▁   #50 of 496*     40%      2
+agent tasks  ▁▁▂▆█▄▅▅●▃▂▁   #65 of 364*     59%      2
+coding       ▁▁▁▃▅▆█▇▆▄●▁   #50 of 497*     40%      2
 </pre>
 
-<details><summary>agent tasks · #65 of 363 · 59% of its score</summary>
+<details><summary>agent tasks · #65 of 364 · 59% of its score</summary>
 
 Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md) here, though they rank higher overall. Trails [Claude Sonnet 4.6](claude-sonnet-4-6.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test                                     result  vs the others in its run  diffi
 
 </details>
 
-<details><summary>coding · #50 of 496 · 40% of its score</summary>
+<details><summary>coding · #50 of 497 · 40% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 

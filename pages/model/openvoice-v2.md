@@ -6,7 +6,7 @@
 
 MyShell · released 2024-04 · mit
 
-**score 25.4** ±3.0 · #112 of 119 · from 7 benchmark results across 4 sources
+**score 25.4** ±3.0 · #113 of 121 · from 7 benchmark results across 4 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

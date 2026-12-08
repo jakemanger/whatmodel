@@ -6,7 +6,7 @@
 
 Anthropic · released 2026-06 · closed weights
 
-**score 72.5** ±0.5 · #57 of 751 · from 43 benchmark results across 11 sources
+**score 72.5** ±0.5 · #57 of 752 · from 43 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆▃●▃▁    #54 of 326     35%     14
-coding              ▁▁▁▃▅▆█▇▆●▃▁    #57 of 482     21%      7
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #50 of 410*    1.9%      1
-math                ▁▁▃▅█▆▅█●▂▁▁    #50 of 449     26%      4
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #37 of 157    4.0%      4
+agent tasks         ▁▁▂▆█▄▅▆▃●▃▁    #54 of 327     35%     14
+coding              ▁▁▁▃▅▆█▇▆●▃▁    #58 of 483     21%      7
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #50 of 411*    1.9%      1
+math                ▁▁▃▅█▆▅█●▂▁▁    #50 of 450     26%      4
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #37 of 158    4.0%      4
 web search          ▁▁▁▅▄●▃▃▁▁▁▁     #38 of 87    3.7%      3
 </pre>
 
-<details><summary>agent tasks · #54 of 326 · 35% of its score</summary>
+<details><summary>agent tasks · #54 of 327 · 35% of its score</summary>
 
 Beats [Gemini 3.7 Flash](gemini-3-7-flash.md), [DeepSeek V4 Pro (0813)](deepseek-v4-pro.md), [Muse Spark Open](muse-spark-open.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Grok 4.7](grok-4-7.md) here, though they rank lower overall.
 
@@ -48,9 +48,9 @@ test                                    result  vs the others in its run    diff
 
 </details>
 
-<details><summary>coding · #57 of 482 · 21% of its score</summary>
+<details><summary>coding · #58 of 483 · 21% of its score</summary>
 
-Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [GPT-5.4](gpt-5-4.md) here, though they rank higher overall. Trails [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
+Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [GPT-5.4](gpt-5-4.md) here, though they rank higher overall. Trails [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
@@ -65,7 +65,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #50 of 410 · 1.9% of its score</summary>
+<details><summary>chat &amp; writing · #50 of 411 · 1.9% of its score</summary>
 
 Beats [GPT-6 Sol](gpt-6-sol.md), [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank higher overall. Trails [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [GLM-5.1](glm-5-1.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank lower overall.
 
@@ -76,7 +76,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #50 of 449 · 26% of its score</summary>
+<details><summary>math · #50 of 450 · 26% of its score</summary>
 
 Beats [Gemini 3.8 Flash](gemini-3-8-flash.md), [DeepSeek V4 Pro (0813)](deepseek-v4-pro.md), [Claude Opus 4.7](claude-opus-4-7.md) here, though they rank higher overall. Trails [Mistral Large 4 (October 29 weights)](mistral-large-4-2610.md), [GPT-5.2](gpt-5-2.md), [Qwen3.7 Max](qwen3-7-max.md) here, though they rank lower overall.
 
@@ -90,7 +90,7 @@ test                       result  vs the others in its run    difficulty       
 
 </details>
 
-<details><summary>vision &amp; documents · #37 of 157 · 4.0% of its score</summary>
+<details><summary>vision &amp; documents · #37 of 158 · 4.0% of its score</summary>
 
 Beats [Claude Sonnet 5.5](claude-sonnet-5-5.md), [GPT-6 Sol](gpt-6-sol.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md) here, though they rank higher overall. Trails [Qwen3.6 Flash](qwen3-6-flash.md), [Qwen3.6 Plus](qwen3-6-plus.md), [Qwen3.7 Plus](qwen3-7-plus.md) here, though they rank lower overall.
 

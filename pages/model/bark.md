@@ -6,7 +6,7 @@
 
 Suno · released 2023-04 · 0.9B params · mit
 
-**score 25.1** ±2.9 · #113 of 119 · from 7 benchmark results across 5 sources
+**score 25.1** ±2.9 · #114 of 121 · from 7 benchmark results across 5 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

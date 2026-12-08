@@ -6,7 +6,7 @@
 
 Mistral · released 2025-12 · 8.92B params · apache-2.0
 
-**score 52.4** ±0.8 · #338 of 751 · from 23 benchmark results across 9 sources
+**score 52.4** ±0.8 · #339 of 752 · from 23 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #240 of 326*    3.5%      1
-chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #300 of 410*    2.8%      1
-math            ▁▁▃▅█●▅█▄▂▁▁    #238 of 449     23%      4
+agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #241 of 327*    3.5%      1
+chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #301 of 411*    2.8%      1
+math            ▁▁▃▅█●▅█▄▂▁▁    #239 of 450     23%      4
 </pre>
 
-<details><summary>agent tasks · #240 of 326 · 3.5% of its score</summary>
+<details><summary>agent tasks · #241 of 327 · 3.5% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #300 of 410 · 2.8% of its score</summary>
+<details><summary>chat &amp; writing · #301 of 411 · 2.8% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md) here, though they rank higher overall. Trails [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [LFM2 700M](lfm2-700m.md), [Flan-T5 XXL](flan-t5-xxl.md) here, though they rank lower overall.
 
@@ -43,7 +43,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #238 of 449 · 23% of its score</summary>
+<details><summary>math · #239 of 450 · 23% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Liquid AI · released 2026-05 · 8.47B params (1.5B active) · lfm1.0
 
-**score 51.8** ±0.9 · #351 of 751 · from 29 benchmark results across 2 sources
+**score 51.8** ±0.9 · #352 of 752 · from 29 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁    #249 of 326     17%      8
-coding          ▁▁▁▃●▆█▇▆▃▃▁    #411 of 482     18%      5
-chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #139 of 410*    1.7%      1
-math            ▁▁▃▅█●▅█▄▂▁▁    #247 of 449     42%      4
+agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁    #250 of 327     17%      8
+coding          ▁▁▁▃●▆█▇▆▃▃▁    #412 of 483     18%      5
+chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #139 of 411*    1.7%      1
+math            ▁▁▃▅█●▅█▄▂▁▁    #248 of 450     42%      4
 web search      ▅·▅●█·▃▃▃·▅▃     #11 of 15*    2.3%      1
 </pre>
 
-<details><summary>agent tasks · #249 of 326 · 17% of its score</summary>
+<details><summary>agent tasks · #250 of 327 · 17% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
 
@@ -41,7 +41,7 @@ test                               result  vs the others in its run    difficult
 
 </details>
 
-<details><summary>coding · #411 of 482 · 18% of its score</summary>
+<details><summary>coding · #412 of 483 · 18% of its score</summary>
 
 Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Falcon3 3B Instruct](falcon3-3b.md) here, though they rank lower overall.
 
@@ -56,9 +56,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #139 of 410 · 1.7% of its score</summary>
+<details><summary>chat &amp; writing · #139 of 411 · 1.7% of its score</summary>
 
-Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [o3-mini](o3-mini.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall.
+Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md) here, though they rank higher overall.
 
 <pre>
 test                              result  vs the others in its run  difficulty      counts  why
@@ -67,7 +67,7 @@ test                              result  vs the others in its run  difficulty  
 
 </details>
 
-<details><summary>math · #247 of 449 · 42% of its score</summary>
+<details><summary>math · #248 of 450 · 42% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 LLaVA · released 2024-01 · 13.35B params · llama2
 
-**score 33.9** ±5.4 · #868 of 984 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 33.9** ±5.4 · #869 of 985 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-vision &amp; documents  ▁●▂▃▁▃▄▂▅▇█▄   #154 of 160*     87%      2
+vision &amp; documents  ▁●▂▃▁▃▄▂▅▇█▄   #155 of 161*     87%      2
 </pre>
 
-<details><summary>vision &amp; documents · #154 of 160 · 87% of its score</summary>
+<details><summary>vision &amp; documents · #155 of 161 · 87% of its score</summary>
 
 Beats [Gemma 3 4B](gemma-3-4b.md), [Phi-3-vision-128k-instruct](phi-3-vision-128k-instruct.md), [InternVL2-4B](internvl2-4b.md) here, though they rank higher overall.
 

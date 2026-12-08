@@ -6,7 +6,7 @@
 
 Gradium · released 2025-12 · proprietary
 
-**score 50.8** ±2.6 · #63 of 119 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 50.8** ±2.6 · #63 of 121 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

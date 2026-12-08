@@ -6,7 +6,7 @@
 
 Meta · released 2023-07 · 13B params · llama2
 
-**score 35.4** ±0.6 · #640 of 751 · from 55 benchmark results across 10 sources
+**score 35.4** ±0.6 · #641 of 752 · from 55 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁●▃▅▆█▇▆▃▃▁   #465 of 482     15%      3
-math    ▁▁▃▅●▆▅█▄▂▁▁   #347 of 449     12%      2
+coding  ▁▁●▃▅▆█▇▆▃▃▁   #466 of 483     15%      3
+math    ▁▁▃▅●▆▅█▄▂▁▁   #348 of 450     12%      2
 </pre>
 
-<details><summary>coding · #465 of 482 · 15% of its score</summary>
+<details><summary>coding · #466 of 483 · 15% of its score</summary>
 
 Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7B](tulu-2-7b.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank higher overall. Trails [Falcon3 1B Instruct](falcon3-1b.md), [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md), [StarCoderBase 3B](starcoderbase-3b.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test                       result  vs the others in its run  difficulty        c
 
 </details>
 
-<details><summary>math · #347 of 449 · 12% of its score</summary>
+<details><summary>math · #348 of 450 · 12% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md) here, though they rank lower overall.
 

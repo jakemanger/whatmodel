@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-08 · 31.6B params (3.6B active) · openmdw-1.1
 
-**score 61.6** ±2.0 · #196 of 751 · from 3 benchmark results across 2 sources
+**score 61.6** ±2.0 · #197 of 752 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅▆█▇●▃▃▁   #146 of 482*     41%      1
-chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #171 of 410*     36%      1
+coding          ▁▁▁▃▅▆█▇●▃▃▁   #147 of 483*     41%      1
+chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #172 of 411*     36%      1
 </pre>
 
-<details><summary>coding · #146 of 482 · 41% of its score</summary>
+<details><summary>coding · #147 of 483 · 41% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Seed-OSS 36B Instruct](seed-oss-36b.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #171 of 410 · 36% of its score</summary>
+<details><summary>chat &amp; writing · #172 of 411 · 36% of its score</summary>
 
 Beats [MiniMax-M2](minimax-m2.md), [MiniCPM5 2B](minicpm5-2b.md), [Granite 4.2 30B](granite-4-2-30b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 OpenAI · released 2025-06 · proprietary
 
-**score 68.8** ±1.5 · #99 of 751 · from 5 benchmark results across 4 sources
+**score 68.8** ±1.5 · #99 of 752 · from 5 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▂▆█▄●▆▃▃▃▁   #142 of 326*     10%      1
-coding       ▁▁▁▃▅▆█▇▆●▃▁    #81 of 482*     40%      1
-math         ▁▁▃▅█▆▅●▄▂▁▁    #87 of 449*     13%      1
+agent tasks  ▁▁▂▆█▄●▆▃▃▃▁   #143 of 327*     10%      1
+coding       ▁▁▁▃▅▆█▇▆●▃▁    #82 of 483*     40%      1
+math         ▁▁▃▅█▆▅●▄▂▁▁    #87 of 450*     13%      1
 </pre>
 
-<details><summary>agent tasks · #142 of 326 · 10% of its score</summary>
+<details><summary>agent tasks · #143 of 327 · 10% of its score</summary>
 
 Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #81 of 482 · 40% of its score</summary>
+<details><summary>coding · #82 of 483 · 40% of its score</summary>
 
 Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5.2](gpt-5-2.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [MiniMax-M3](minimax-m3.md) here, though they rank lower overall.
 
@@ -43,7 +43,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #87 of 449 · 13% of its score</summary>
+<details><summary>math · #87 of 450 · 13% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.7 Plus](qwen3-7-plus.md), [Claude Opus 4.5](claude-opus-4-5.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [GPT-5 mini](gpt-5-mini.md) here, though they rank lower overall.
 

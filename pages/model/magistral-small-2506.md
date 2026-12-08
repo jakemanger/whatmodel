@@ -6,7 +6,7 @@
 
 Mistral · released 2025-06 · 23.57B params · apache-2.0
 
-**score 54.7** ±1.1 · #293 of 751 · from 8 benchmark results across 4 sources
+**score 54.7** ±1.1 · #294 of 752 · from 8 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁●▆█▄▅▆▃▃▃▁   #301 of 326*    2.4%      1
+agent tasks  ▁▁●▆█▄▅▆▃▃▃▁   #302 of 327*    2.4%      1
 coding       ●█········██       #4 of 4*    5.8%      1
-math         ▁▁▃▅█●▅█▄▂▁▁    #233 of 449     42%      3
+math         ▁▁▃▅█●▅█▄▂▁▁    #234 of 450     42%      3
 </pre>
 
-<details><summary>agent tasks · #301 of 326 · 2.4% of its score</summary>
+<details><summary>agent tasks · #302 of 327 · 2.4% of its score</summary>
 
 Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen3 0.6B](qwen3-0-6b.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
 
@@ -43,7 +43,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #233 of 449 · 42% of its score</summary>
+<details><summary>math · #234 of 450 · 42% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md) here, though they rank lower overall.
 

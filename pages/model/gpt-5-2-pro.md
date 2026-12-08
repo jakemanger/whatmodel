@@ -6,7 +6,7 @@
 
 OpenAI · released 2025-12 · proprietary
 
-**score 75.0** ±0.8 · #33 of 751 · from 5 benchmark results across 2 sources
+**score 75.0** ±0.8 · #33 of 752 · from 5 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▁▃▅█▆▅█●▂▁▁   #33 of 449*     77%      2
+math  ▁▁▃▅█▆▅█●▂▁▁   #33 of 450*     77%      2
 </pre>
 
-<details><summary>math · #33 of 449 · 77% of its score</summary>
+<details><summary>math · #33 of 450 · 77% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash 1017](deepseek-v4-1-flash-1017.md) here, though they rank higher overall. Trails [GPT-5.6 Luna](gpt-5-6-luna.md), [GPT-6 Luna](gpt-6-luna.md), [Amazon Ergo 1.0](amazon-ergo-1-0.md) here, though they rank lower overall.
 

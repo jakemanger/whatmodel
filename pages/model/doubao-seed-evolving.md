@@ -6,7 +6,7 @@
 
 ByteDance Seed · released 2026-06 · proprietary
 
-**score 73.4** ±1.7 · #49 of 751 · from 4 benchmark results across 1 source
+**score 73.4** ±1.7 · #49 of 752 · from 4 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▁▃▅█▆▅█●▂▁▁   #40 of 449*    4.3%      1
+math  ▁▁▃▅█▆▅█●▂▁▁   #40 of 450*    4.3%      1
 </pre>
 
-<details><summary>math · #40 of 449 · 4.3% of its score</summary>
+<details><summary>math · #40 of 450 · 4.3% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md), [Gemini 3.7 Flash](gemini-3-7-flash.md) here, though they rank higher overall. Trails [Mistral Large 4 (October 29 weights)](mistral-large-4-2610.md) here, though they rank lower overall.
 

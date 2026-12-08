@@ -6,7 +6,7 @@
 
 Nous Research · released 2024-12 · 3.21B params · llama3
 
-**score 39.7** ±3.3 · #782 of 984 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 39.7** ±3.3 · #783 of 985 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

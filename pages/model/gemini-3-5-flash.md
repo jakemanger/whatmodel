@@ -6,7 +6,7 @@
 
 Google · released 2026-05 · closed weights
 
-**score 71.7** ±0.5 · #67 of 751 · from 30 benchmark results across 9 sources
+**score 71.7** ±0.5 · #67 of 752 · from 30 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆●▃▃▁    #68 of 326    7.4%      4
-coding              ▁▁▁▃▅▆█▇▆●▃▁   #70 of 482*     10%      2
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #29 of 410*    2.4%      1
-math                ▁▁▃▅█▆▅█●▂▁▁    #62 of 449     59%     13
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #22 of 157    6.3%      4
+agent tasks         ▁▁▂▆█▄▅▆●▃▃▁    #68 of 327    7.4%      4
+coding              ▁▁▁▃▅▆█▇▆●▃▁   #71 of 483*     10%      2
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #29 of 411*    2.4%      1
+math                ▁▁▃▅█▆▅█●▂▁▁    #62 of 450     59%     13
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #22 of 158    6.3%      4
 web search          ▁▁▁▅▄●▃▃▁▁▁▁    #50 of 87*    0.9%      1
 </pre>
 
-<details><summary>agent tasks · #68 of 326 · 7.4% of its score</summary>
+<details><summary>agent tasks · #68 of 327 · 7.4% of its score</summary>
 
 Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Muse Spark 1.1](muse-spark-1-1.md) here, though they rank higher overall. Trails [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md) here, though they rank lower overall.
 
@@ -38,9 +38,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #70 of 482 · 10% of its score</summary>
+<details><summary>coding · #71 of 483 · 10% of its score</summary>
 
-Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [Qwen3.7 Plus](qwen3-7-plus.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Kimi K2.6](kimi-k2-6.md) here, though they rank lower overall.
+Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Qwen3.7 Plus](qwen3-7-plus.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty      counts  why
@@ -50,7 +50,7 @@ test                       result  vs the others in its run   difficulty      co
 
 </details>
 
-<details><summary>chat &amp; writing · #29 of 410 · 2.4% of its score</summary>
+<details><summary>chat &amp; writing · #29 of 411 · 2.4% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md) here, though they rank higher overall. Trails [Gemini 3.6 Flash](gemini-3-6-flash.md), [Muse Spark 1.2](muse-spark-1-2.md) here, though they rank lower overall.
 
@@ -61,7 +61,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #62 of 449 · 59% of its score</summary>
+<details><summary>math · #62 of 450 · 59% of its score</summary>
 
 Trails [A.X K2 (688B-A33B)](ax-k2.md), [Kimi K2.6](kimi-k2-6.md), [Mistral Large 4 (October 29 weights)](mistral-large-4-2610.md) here, though they rank lower overall.
 
@@ -84,7 +84,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #22 of 157 · 6.3% of its score</summary>
+<details><summary>vision &amp; documents · #22 of 158 · 6.3% of its score</summary>
 
 Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md), [GPT-6 Sol](gpt-6-sol.md) here, though they rank higher overall. Trails [Muse Spark 1.2](muse-spark-1-2.md) here, though they rank lower overall.
 

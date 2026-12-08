@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-09 · closed weights
 
-**score 78.8** ±0.6 · #16 of 751 · from 28 benchmark results across 8 sources
+**score 78.8** ±0.6 · #16 of 752 · from 28 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆▃▃●▁    #16 of 326     15%      4
-coding              ▁▁▁▃▅▆█▇▆▃●▁    #19 of 482    8.7%      3
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #52 of 410*    2.8%      1
-math                ▁▁▃▅█▆▅█▄▂●▁    #10 of 449     30%      6
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄   #46 of 157*    2.0%      1
+agent tasks         ▁▁▂▆█▄▅▆▃▃●▁    #16 of 327     15%      4
+coding              ▁▁▁▃▅▆█▇▆▃●▁    #19 of 483    8.7%      3
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #52 of 411*    2.8%      1
+math                ▁▁▃▅█▆▅█▄▂●▁    #10 of 450     30%      6
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄   #46 of 158*    2.0%      1
 web search          ▁▁▁▅▄█●▃▁▁▁▁    #21 of 87*    1.0%      1
 </pre>
 
-<details><summary>agent tasks · #16 of 326 · 15% of its score</summary>
+<details><summary>agent tasks · #16 of 327 · 15% of its score</summary>
 
 Beats [Muse Wonder Full](muse-wonder-full.md) here, though they rank higher overall. Trails [Kimi K3.1 Pro](kimi-k3-1-pro.md) here, though they rank lower overall.
 
@@ -38,7 +38,7 @@ test                                    result  vs the others in its run  diffic
 
 </details>
 
-<details><summary>coding · #19 of 482 · 8.7% of its score</summary>
+<details><summary>coding · #19 of 483 · 8.7% of its score</summary>
 
 Trails [GLM-5.4](glm-5-4.md), [Qwen4-Max](qwen4-max.md), [Kimi K3.1 Pro](kimi-k3-1-pro.md) here, though they rank lower overall.
 
@@ -51,7 +51,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #52 of 410 · 2.8% of its score</summary>
+<details><summary>chat &amp; writing · #52 of 411 · 2.8% of its score</summary>
 
 Trails [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [GLM-5.1](glm-5-1.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank lower overall.
 
@@ -62,7 +62,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #10 of 449 · 30% of its score</summary>
+<details><summary>math · #10 of 450 · 30% of its score</summary>
 
 Beats [Claude Fable 5.1](claude-fable-5-1.md), [Gemini 4 Hydrogen](gemini-4-hydrogen.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md) here, though they rank higher overall.
 
@@ -78,7 +78,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #46 of 157 · 2.0% of its score</summary>
+<details><summary>vision &amp; documents · #46 of 158 · 2.0% of its score</summary>
 
 Trails [Qwen3.6 Flash](qwen3-6-flash.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md), [Qwen3.6 Plus](qwen3-6-plus.md) here, though they rank lower overall.
 

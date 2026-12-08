@@ -6,7 +6,7 @@
 
 Amazon · released 2024-12 · closed weights
 
-**score 46.8** ±2.0 · #444 of 751 · from 7 benchmark results across 5 sources
+**score 46.8** ±2.0 · #445 of 752 · from 7 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▆▃▃▃▁    #277 of 326     58%      4
-chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #295 of 410*     37%      1
+agent tasks     ▁▁▂●█▄▅▆▃▃▃▁    #278 of 327     58%      4
+chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #296 of 411*     37%      1
 </pre>
 
-<details><summary>agent tasks · #277 of 326 · 58% of its score</summary>
+<details><summary>agent tasks · #278 of 327 · 58% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank higher overall. Trails [Granite 4.0 H 1B](granite-4-0-h-1b.md), [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #295 of 410 · 37% of its score</summary>
+<details><summary>chat &amp; writing · #296 of 411 · 37% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 8B](ministral-3-8b.md), [Gemma 4 E4B](gemma-4-e4b.md) here, though they rank higher overall. Trails [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [LFM2 700M](lfm2-700m.md), [Flan-T5 XXL](flan-t5-xxl.md) here, though they rank lower overall.
 

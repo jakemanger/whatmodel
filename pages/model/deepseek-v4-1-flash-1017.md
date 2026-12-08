@@ -6,7 +6,7 @@
 
 DeepSeek · released 2026-10 · mit
 
-**score 75.4** ±0.6 · #30 of 751 · from 20 benchmark results across 5 sources
+**score 75.4** ±0.6 · #30 of 752 · from 20 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆█▄▅▆▃▃●▁    #24 of 326     25%      6
-coding       ▁▁▁▃▅▆█▇▆▃●▁   #23 of 482*    7.2%      2
-math         ▁▁▃▅█▆▅█●▂▁▁    #34 of 449     41%      3
+agent tasks  ▁▁▂▆█▄▅▆▃▃●▁    #24 of 327     25%      6
+coding       ▁▁▁▃▅▆█▇▆▃●▁   #23 of 483*    7.2%      2
+math         ▁▁▃▅█▆▅█●▂▁▁    #34 of 450     41%      3
 </pre>
 
-<details><summary>agent tasks · #24 of 326 · 25% of its score</summary>
+<details><summary>agent tasks · #24 of 327 · 25% of its score</summary>
 
 Beats [GPT-5.5 Pro](gpt-5-5-pro.md), [GPT-5.6 Sol](gpt-5-6-sol.md), [GPT-5.4 Pro](gpt-5-4-pro.md) here, though they rank higher overall. Trails [GLM-5.4](glm-5-4.md) here, though they rank lower overall.
 
@@ -37,7 +37,7 @@ test                                    result  vs the others in its run  diffic
 
 </details>
 
-<details><summary>coding · #23 of 482 · 7.2% of its score</summary>
+<details><summary>coding · #23 of 483 · 7.2% of its score</summary>
 
 Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Fable 5](claude-fable-5.md), [Hy4](hy4.md) here, though they rank higher overall. Trails [Qwen3.8 Max (0902)](qwen3-8-max-0902.md), [GLM-5.4](glm-5-4.md), [Qwen3.8 Max (2.4T-A95B)](qwen3-8-2-4t-a95b.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ test                             result  vs the others in its run    difficulty 
 
 </details>
 
-<details><summary>math · #34 of 449 · 41% of its score</summary>
+<details><summary>math · #34 of 450 · 41% of its score</summary>
 
 Trails [GPT-5.6 Luna](gpt-5-6-luna.md), [GPT-6 Luna](gpt-6-luna.md), [Amazon Ergo 1.0](amazon-ergo-1-0.md) here, though they rank lower overall.
 
@@ -103,6 +103,53 @@ weighted average                                   = 75.4
 api (DeepSeek) · $0.26/M blended · $0.15 in / $0.6 out per 1M tokens · [api-docs.deepseek.com](https://api-docs.deepseek.com/quick_start/pricing)
 
 <sub>[price source](https://api-docs.deepseek.com/quick_start/pricing): USD per 1M tokens, off-peak uncached input/output. Peak rates are $0.30/$1.20, 01:00–04:00 and 06:00–10:00 UTC weekdays excluding Chinese public holidays. Cached input excluded. API deepseek-flash serves the 1017 checkpoint; old Flash aliases also route here. Observed 2026-10-21. · [context source](https://api-docs.deepseek.com/quick_start/pricing): 1M tokens per official API pricing/specification, observed 2026-10-21.</sub>
+
+### llama.cpp (recommended)
+
+1. Install llama.cpp. Homebrew and winget installs name the commands llama-cli and llama-server instead. [Other ways to install](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md)
+   
+   ```sh
+   # macOS / Linux
+   curl -LsSf https://llama.app/install.sh | sh
+   # Windows
+   irm https://llama.app/install.ps1 | iex
+   ```
+
+2. Run DeepSeek V4.1 Flash 1017 (ud-q4_k_xl, needs 528 GB memory, 501.7 GB download, from [huggingface.co/unsloth](https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF/tree/dfcee0ec8d6b874c6663eca0fc55d90ab32534c8))
+   
+   ```sh
+   llama cli -hf unsloth/DeepSeek-V4.1-Flash-1017-GGUF:UD-Q4_K_XL
+   ```
+
+3. Or start a local server and open the address it prints (http://localhost:9931)
+   
+   ```sh
+   llama serve -hf unsloth/DeepSeek-V4.1-Flash-1017-GGUF:UD-Q4_K_XL
+   ```
+
+Other versions: ud-q2_k_xl (354 GB memory, 335.8 GB download) `llama cli -hf unsloth/DeepSeek-V4.1-Flash-1017-GGUF:UD-Q2_K_XL`
+
+### LM Studio
+
+1. Install LM Studio. Open the app once before using the lms command. [Download it (macOS / Windows / Linux)](https://lmstudio.ai/download)
+
+2. Run DeepSeek V4.1 Flash 1017 (ud-q4_k_xl, needs 528 GB memory, 501.7 GB download, from [huggingface.co/unsloth](https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF/tree/dfcee0ec8d6b874c6663eca0fc55d90ab32534c8))
+   
+   ```sh
+   lms get https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF@UD-Q4_K_XL -y
+   ```
+
+3. Then run lms ls to see its name, and lms chat followed by that name
+
+Other versions: ud-q2_k_xl (354 GB memory, 335.8 GB download) `lms get https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF@UD-Q2_K_XL -y`
+
+### Other ways to run it
+
+1. Run it as published (fp8 + fp4 experts, needs 537 GB memory, 510.3 GB download, NVIDIA only, from [recipes.vllm.ai/deepseek-ai](https://recipes.vllm.ai/deepseek-ai/DeepSeek-V4.1-Flash-1017))
+   
+   ```sh
+   VLLM_ENGINE_READY_TIMEOUT_S=3600 VLLM_USE_RUST_FRONTEND=1 vllm serve deepseek-ai/DeepSeek-V4.1-Flash-1017 --tokenizer-mode deepseek_v41 --tensor-parallel-size 2 --attention-config '{"backend":"FLASHINFER_MLA_SPARSE_DSV41","indexer_kv_dtype":"mxfp4","indexer_sparse_logits":true}' --kv-cache-dtype fp8 --max-num-seqs 128 --engram-config '{"cpu_offload":true}' --tool-call-parser deepseek_v41 --enable-auto-tool-choice --reasoning-parser deepseek_v41 --mm-encoder-tp-mode data
+   ```
 
 Model repository and documentation: [huggingface.co/deepseek-ai](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017)
 

@@ -6,7 +6,7 @@
 
 Z.ai · released 2026-08 · 320B params (18B active) · mit
 
-**score 71.4** ±0.6 · #72 of 751 · from 22 benchmark results across 8 sources
+**score 71.4** ±0.6 · #72 of 752 · from 22 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆▃●▃▁    #31 of 326     22%      8
-coding              ▁▁▁▃▅▆█▇▆▃●▁    #40 of 482     11%      3
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #31 of 410*    3.4%      1
-math                ▁▁▃▅█▆▅█●▂▁▁    #70 of 449     43%      3
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄   #29 of 157*    2.5%      2
+agent tasks         ▁▁▂▆█▄▅▆▃●▃▁    #31 of 327     22%      8
+coding              ▁▁▁▃▅▆█▇▆▃●▁    #40 of 483     11%      3
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #31 of 411*    3.4%      1
+math                ▁▁▃▅█▆▅█●▂▁▁    #70 of 450     43%      3
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄   #29 of 158*    2.5%      2
 web search          ▁▁▁▅▄●▃▃▁▁▁▁    #42 of 87*    1.2%      1
 </pre>
 
-<details><summary>agent tasks · #31 of 326 · 22% of its score</summary>
+<details><summary>agent tasks · #31 of 327 · 22% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md), [Hy4 preview (770B-A49B)](hy4-preview.md) here, though they rank higher overall.
 
@@ -42,7 +42,7 @@ test                                     result  vs the others in its run  diffi
 
 </details>
 
-<details><summary>coding · #40 of 482 · 11% of its score</summary>
+<details><summary>coding · #40 of 483 · 11% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall.
 
@@ -55,7 +55,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #31 of 410 · 3.4% of its score</summary>
+<details><summary>chat &amp; writing · #31 of 411 · 3.4% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md), [GPT-6.1 Terra](gpt-6-1-terra.md) here, though they rank higher overall. Trails [Gemini 3.6 Flash](gemini-3-6-flash.md) here, though they rank lower overall.
 
@@ -66,7 +66,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #70 of 449 · 43% of its score</summary>
+<details><summary>math · #70 of 450 · 43% of its score</summary>
 
 Trails [A.X K2 (688B-A33B)](ax-k2.md), [DeepSeek V4 Flash (Preview, Apr 2026)](deepseek-v4-flash-preview.md), [Doubao Seed 2.1 Turbo (260628)](doubao-seed-2-1-turbo-260628.md) here, though they rank lower overall.
 
@@ -79,7 +79,7 @@ test                       result  vs the others in its run    difficulty       
 
 </details>
 
-<details><summary>vision &amp; documents · #29 of 157 · 2.5% of its score</summary>
+<details><summary>vision &amp; documents · #29 of 158 · 2.5% of its score</summary>
 
 Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md), [GPT-6 Sol](gpt-6-sol.md) here, though they rank higher overall. Trails [Gemini 3.6 Flash](gemini-3-6-flash.md) here, though they rank lower overall.
 

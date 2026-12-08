@@ -6,7 +6,7 @@
 
 Z.ai · released 2025-07 · 355B params (32B active) · mit
 
-**score 63.4** ±0.6 · #174 of 751 · from 52 benchmark results across 9 sources
+**score 63.4** ±0.6 · #175 of 752 · from 52 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆█▄●▆▃▃▃▁   #146 of 326     18%     11
-coding          ▁▁▁▃▅▆█●▆▃▃▁   #166 of 482     10%      6
-chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #115 of 410    5.0%      2
-math            ▁▁▃▅█▆▅●▄▂▁▁   #134 of 449     26%      4
+agent tasks     ▁▁▂▆█▄●▆▃▃▃▁   #147 of 327     18%     11
+coding          ▁▁▁▃▅▆█●▆▃▃▁   #167 of 483     10%      6
+chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #115 of 411    5.0%      2
+math            ▁▁▃▅█▆▅●▄▂▁▁   #135 of 450     26%      4
 web search      ●▁▁▅▄█▃▃▁▁▁▁    #85 of 87*    1.9%      1
 </pre>
 
-<details><summary>agent tasks · #146 of 326 · 18% of its score</summary>
+<details><summary>agent tasks · #147 of 327 · 18% of its score</summary>
 
 Beats [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
@@ -44,7 +44,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>coding · #166 of 482 · 10% of its score</summary>
+<details><summary>coding · #167 of 483 · 10% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
@@ -60,9 +60,9 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #115 of 410 · 5.0% of its score</summary>
+<details><summary>chat &amp; writing · #115 of 411 · 5.0% of its score</summary>
 
-Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling Small (266B-A12B)](inkling-small.md), [GPT-5.4 nano](gpt-5-4-nano.md) here, though they rank higher overall. Trails [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Gemma 4 12B](gemma-4-12b.md), [GPT-4.1](gpt-4-1.md) here, though they rank lower overall.
+Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Inkling Small (266B-A12B)](inkling-small.md) here, though they rank higher overall. Trails [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Gemma 4 12B](gemma-4-12b.md), [GPT-4.1](gpt-4-1.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run    difficulty      counts  why
@@ -72,7 +72,7 @@ test                        result  vs the others in its run    difficulty      
 
 </details>
 
-<details><summary>math · #134 of 449 · 26% of its score</summary>
+<details><summary>math · #135 of 450 · 26% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md), [gpt-oss-120b](gpt-oss-120b.md) here, though they rank lower overall.
 

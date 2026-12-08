@@ -6,7 +6,7 @@
 
 Microsoft · released 2024-05 · 4.15B params · mit
 
-**score 43.0** ±1.7 · #529 of 751 · from 9 benchmark results across 4 sources
+**score 43.0** ±1.7 · #530 of 752 · from 9 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-math                ▁▁▃▅●▆▅█▄▂▁▁   #329 of 449*    6.1%      1
-vision &amp; documents  ●▁▂▃▁▃▄▂▅▇█▄    #157 of 157     99%      9
+math                ▁▁▃▅●▆▅█▄▂▁▁   #330 of 450*    6.1%      1
+vision &amp; documents  ●▁▂▃▁▃▄▂▅▇█▄    #158 of 158     99%      9
 </pre>
 
-<details><summary>math · #329 of 449 · 6.1% of its score</summary>
+<details><summary>math · #330 of 450 · 6.1% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [GPT-4 (0613)](gpt-4-0613.md), [Llama 3.1 Nemotron 70B Instruct](llama-3-1-nemotron-70b.md) here, though they rank higher overall. Trails [StarCoder2 7B](starcoder2-7b.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test                          result  vs the others in its run  difficulty      
 
 </details>
 
-<details><summary>vision &amp; documents · #157 of 157 · 99% of its score</summary>
+<details><summary>vision &amp; documents · #158 of 158 · 99% of its score</summary>
 
 Trails [Qwen3.5 0.8B](qwen3-5-0-8b.md), [Qwen2-VL 2B Instruct](qwen2-vl-2b.md), [Phi-3.5-vision-instruct](phi-3-5-vision-instruct.md) here, though they rank lower overall.
 

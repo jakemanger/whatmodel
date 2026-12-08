@@ -6,7 +6,7 @@
 
 DeepSeek · released 2026-09 · 552B params (16B active) · mit
 
-**score 74.3** ±0.5 · #37 of 751 · from 39 benchmark results across 6 sources
+**score 74.3** ±0.5 · #37 of 752 · from 39 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆▃▃●▁    #30 of 326     21%     10
-coding              ▁▁▁▃▅▆█▇▆▃●▁    #35 of 482    5.9%      2
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #34 of 410*    2.4%      1
-math                ▁▁▃▅█▆▅█●▂▁▁    #49 of 449     36%      6
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄   #41 of 157*    1.7%      1
+agent tasks         ▁▁▂▆█▄▅▆▃▃●▁    #30 of 327     21%     10
+coding              ▁▁▁▃▅▆█▇▆▃●▁    #35 of 483    5.9%      2
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #34 of 411*    2.4%      1
+math                ▁▁▃▅█▆▅█●▂▁▁    #49 of 450     36%      6
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄   #41 of 158*    1.7%      1
 web search          ██·········●      #1 of 3*    1.0%      1
 </pre>
 
-<details><summary>agent tasks · #30 of 326 · 21% of its score</summary>
+<details><summary>agent tasks · #30 of 327 · 21% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md), [Hy4 preview (770B-A49B)](hy4-preview.md) here, though they rank higher overall. Trails [GLM-5.3](glm-5-3.md), [GLM-5.4](glm-5-4.md) here, though they rank lower overall.
 
@@ -44,7 +44,7 @@ test                                    result  vs the others in its run  diffic
 
 </details>
 
-<details><summary>coding · #35 of 482 · 5.9% of its score</summary>
+<details><summary>coding · #35 of 483 · 5.9% of its score</summary>
 
 Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank higher overall. Trails [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Grok 4.7](grok-4-7.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank lower overall.
 
@@ -56,7 +56,7 @@ test                             result  vs the others in its run    difficulty 
 
 </details>
 
-<details><summary>chat &amp; writing · #34 of 410 · 2.4% of its score</summary>
+<details><summary>chat &amp; writing · #34 of 411 · 2.4% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md), [GPT-6.1 Terra](gpt-6-1-terra.md) here, though they rank higher overall. Trails [GLM-5.2](glm-5-2.md), [Gemini 3.6 Flash](gemini-3-6-flash.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
@@ -67,7 +67,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #49 of 449 · 36% of its score</summary>
+<details><summary>math · #49 of 450 · 36% of its score</summary>
 
 Trails [Mistral Large 4 (October 29 weights)](mistral-large-4-2610.md), [GPT-5.2](gpt-5-2.md), [Qwen3.7 Max](qwen3-7-max.md) here, though they rank lower overall.
 
@@ -83,7 +83,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #41 of 157 · 1.7% of its score</summary>
+<details><summary>vision &amp; documents · #41 of 158 · 1.7% of its score</summary>
 
 Beats [GPT-6 Sol](gpt-6-sol.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md) here, though they rank higher overall. Trails [Qwen3.6 Flash](qwen3-6-flash.md), [Qwen3.6 Plus](qwen3-6-plus.md), [Qwen3.7 Plus](qwen3-7-plus.md) here, though they rank lower overall.
 

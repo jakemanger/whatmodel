@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-06 · 75.35B params (9.3B active) · openmdw-1.1
 
-**score 62.4** ±1.1 · #191 of 751 · from 12 benchmark results across 1 source · † no independently run results verified
+**score 62.4** ±1.1 · #192 of 752 · from 12 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▂▆█▄●▆▃▃▃▁    #162 of 326     52%      5
-coding       ▁▁▁▃▅▆█●▆▃▃▁   #154 of 482*     15%      3
-math         ▁▁▃▅█▆▅●▄▂▁▁   #148 of 449*     15%      2
+agent tasks  ▁▁▂▆█▄●▆▃▃▃▁    #163 of 327     52%      5
+coding       ▁▁▁▃▅▆█●▆▃▃▁   #155 of 483*     15%      3
+math         ▁▁▃▅█▆▅●▄▂▁▁   #149 of 450*     15%      2
 </pre>
 
-<details><summary>agent tasks · #162 of 326 · 52% of its score</summary>
+<details><summary>agent tasks · #163 of 327 · 52% of its score</summary>
 
 Beats [DeepSeek V3.2 Exp](deepseek-v3-2-exp.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md), [o4-mini](o4-mini.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -36,7 +36,7 @@ test                         result  vs the others in its run   difficulty      
 
 </details>
 
-<details><summary>coding · #154 of 482 · 15% of its score</summary>
+<details><summary>coding · #155 of 483 · 15% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Phi-4-reasoning 14B](phi-4-reasoning.md), [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Gemma 4 12B](gemma-4-12b.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #148 of 449 · 15% of its score</summary>
+<details><summary>math · #149 of 450 · 15% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3 32B Think](olmo-3-32b-think.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 30B-A3B Thinking](qwen3-vl-30b-a3b-thinking.md) here, though they rank lower overall.
 

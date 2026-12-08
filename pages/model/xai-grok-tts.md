@@ -6,7 +6,7 @@
 
 xAI · released 2026-04 · proprietary
 
-**score 67.5** ±2.5 · #6 of 119 · from 3 benchmark results across 3 sources
+**score 67.5** ±2.5 · #6 of 121 · from 3 benchmark results across 3 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

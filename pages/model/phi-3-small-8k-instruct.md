@@ -6,7 +6,7 @@
 
 Microsoft · released 2024-05 · 7.39B params · mit
 
-**score 43.9** ±1.6 · #510 of 751 · from 4 benchmark results across 4 sources
+**score 43.9** ±1.6 · #511 of 752 · from 4 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #341 of 410     93%      3
+chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #342 of 411     93%      3
 </pre>
 
-<details><summary>chat &amp; writing · #341 of 410 · 93% of its score</summary>
+<details><summary>chat &amp; writing · #342 of 411 · 93% of its score</summary>
 
 Beats [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 

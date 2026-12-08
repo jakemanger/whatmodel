@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-04 · closed weights
 
-**score 78.8** ±0.9 · #17 of 751 · from 6 benchmark results across 2 sources
+**score 78.8** ±0.9 · #17 of 752 · from 6 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆█▄▅▆▃▃●▁   #28 of 326*     11%      2
-math         ▁▁▃▅█▆▅█▄●▁▁   #18 of 449*     62%      2
+agent tasks  ▁▁▂▆█▄▅▆▃▃●▁   #28 of 327*     11%      2
+math         ▁▁▃▅█▆▅█▄●▁▁   #18 of 450*     62%      2
 web search   ▁▁▁▅▄█▃●▁▁▁▁    #16 of 87*     11%      2
 </pre>
 
-<details><summary>agent tasks · #28 of 326 · 11% of its score</summary>
+<details><summary>agent tasks · #28 of 327 · 11% of its score</summary>
 
 Trails [GLM-5.3](glm-5-3.md), [GLM-5.4](glm-5-4.md), [Claude Haiku 5.5](claude-haiku-5-5.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #18 of 449 · 62% of its score</summary>
+<details><summary>math · #18 of 450 · 62% of its score</summary>
 
 Beats [Claude Opus 5](claude-opus-5.md) here, though they rank higher overall. Trails [Claude Fable 5](claude-fable-5.md), [Claude Mythos Preview (limited preview)](claude-mythos-preview.md), [GPT-5.6 Sol](gpt-5-6-sol.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Meta · released 2024-09 · 10.7B params · llama3.2
 
-**score 43.8** ±1.7 · #514 of 751 · from 11 benchmark results across 4 sources
+**score 43.8** ±1.7 · #515 of 752 · from 11 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-coding              ▁▁▁▃▅●█▇▆▃▃▁   #337 of 482*    7.8%      1
-math                ▁▁▃▅●▆▅█▄▂▁▁   #331 of 449*     14%      2
-vision &amp; documents  ▁▁●▃▁▃▄▂▅▇█▄    #149 of 157     44%      6
+coding              ▁▁▁▃▅●█▇▆▃▃▁   #338 of 483*    7.8%      1
+math                ▁▁▃▅●▆▅█▄▂▁▁   #332 of 450*     14%      2
+vision &amp; documents  ▁▁●▃▁▃▄▂▅▇█▄    #150 of 158     44%      6
 </pre>
 
-<details><summary>coding · #337 of 482 · 7.8% of its score</summary>
+<details><summary>coding · #338 of 483 · 7.8% of its score</summary>
 
 Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507](qwen3-4b-instruct-2507.md), [Qwen3-VL 8B Instruct](qwen3-vl-8b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test       result  vs the others in its run    difficulty      counts  why
 
 </details>
 
-<details><summary>math · #331 of 449 · 14% of its score</summary>
+<details><summary>math · #332 of 450 · 14% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [GPT-4 (0613)](gpt-4-0613.md), [Llama 3.1 Nemotron 70B Instruct](llama-3-1-nemotron-70b.md) here, though they rank higher overall. Trails [StarCoder2 7B](starcoder2-7b.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md) here, though they rank lower overall.
 
@@ -44,7 +44,7 @@ test                       result  vs the others in its run  difficulty        c
 
 </details>
 
-<details><summary>vision &amp; documents · #149 of 157 · 44% of its score</summary>
+<details><summary>vision &amp; documents · #150 of 158 · 44% of its score</summary>
 
 Beats [Gemma 3 4B](gemma-3-4b.md), [CogVLM2 Llama3 Chat 19B](cogvlm2-llama3-chat-19b.md), [MiniCPM-V 2.6](minicpm-v-2-6.md) here, though they rank higher overall. Trails [Qwen3.5 0.8B](qwen3-5-0-8b.md), [North Micro Vision Instruct (2.4B)](north-micro-vision-instruct.md), [Molmo 7B-D (0924)](molmo-7b-d.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 DeepSeek · released 2025-01 · 1.78B params · mit
 
-**score 36.6** ±1.7 · #629 of 751 · from 16 benchmark results across 7 sources
+**score 36.6** ±1.7 · #630 of 752 · from 16 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁●▁▃▅▆█▇▆▃▃▁   #478 of 482     27%      5
-math    ▁▁▃▅●▆▅█▄▂▁▁   #273 of 449     31%      4
+coding  ▁●▁▃▅▆█▇▆▃▃▁   #479 of 483     27%      5
+math    ▁▁▃▅●▆▅█▄▂▁▁   #274 of 450     31%      4
 </pre>
 
-<details><summary>coding · #478 of 482 · 27% of its score</summary>
+<details><summary>coding · #479 of 483 · 27% of its score</summary>
 
 Trails [GPT-Neo 2.7B](gpt-neo-2-7b.md), [Phi-1 (1.3B)](phi-1.md), [Pythia 6.9B](pythia-6-9b.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #273 of 449 · 31% of its score</summary>
+<details><summary>math · #274 of 450 · 31% of its score</summary>
 
 Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md), [Command A (03-2025)](command-a.md) here, though they rank higher overall.
 

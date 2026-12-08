@@ -6,7 +6,7 @@
 
 Thinking Machines · released 2026-11 · 26.4B params (3.4B active) · apache-2.0
 
-**score 68.4** ±0.7 · comparison only: no current run option verified · from 12 benchmark results across 2 sources
+**score 68.4** ±0.7 · #104 of 752 · from 12 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▅●▃▂▁    #77 of 368*     13%      1
-coding              ▁▁▁▂▄▆█▇▆●▃▁    #56 of 553*    8.7%      1
-chat &amp; writing      ▁▁▁▃▅▄▇█●▇█▃   #181 of 483*    4.4%      1
-math                ▁▂▃▆█▇▅●▃▁▁▁     #95 of 550     45%      3
-vision &amp; documents  ▁▁▂▃▂▃▅●▆▇█▄   #115 of 194*    5.1%      2
+agent tasks         ▁▁▂▆█▄▅▆●▃▃▁    #75 of 327*     13%      1
+coding              ▁▁▁▃▅▆█▇▆●▃▁    #54 of 483*    8.7%      1
+chat &amp; writing      ▁▁▁▄▆▄▆█●▇█▄   #156 of 411*    4.4%      1
+math                ▁▁▃▅█▆▅●▄▂▁▁     #91 of 450     45%      3
+vision &amp; documents  ▁▁▂▃▁▃▄●▅▇█▄    #98 of 158*    5.1%      2
 </pre>
 
-<details><summary>agent tasks · #77 of 368 · 13% of its score</summary>
+<details><summary>agent tasks · #75 of 327 · 13% of its score</summary>
 
 Beats [GPT-5.2](gpt-5-2.md), [Gemini 3.6 Flash](gemini-3-6-flash.md), [GPT-5 Pro](gpt-5-pro.md) here, though they rank higher overall.
 
@@ -34,7 +34,7 @@ test                                     result  vs the others in its run  diffi
 
 </details>
 
-<details><summary>coding · #56 of 553 · 8.7% of its score</summary>
+<details><summary>coding · #54 of 483 · 8.7% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [GPT-5.4](gpt-5-4.md) here, though they rank higher overall.
 
@@ -45,7 +45,7 @@ test                       result  vs the others in its run   difficulty  counts
 
 </details>
 
-<details><summary>chat &amp; writing · #181 of 483 · 4.4% of its score</summary>
+<details><summary>chat &amp; writing · #156 of 411 · 4.4% of its score</summary>
 
 Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
@@ -56,7 +56,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #95 of 550 · 45% of its score</summary>
+<details><summary>math · #91 of 450 · 45% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.7 Plus](qwen3-7-plus.md), [Claude Opus 4.5](claude-opus-4-5.md) here, though they rank higher overall. Trails [Granite 4.2 30B](granite-4-2-30b.md), [INTELLECT-3](intellect-3.md), [DeepSeek V3.2 Exp](deepseek-v3-2-exp.md) here, though they rank lower overall.
 
@@ -69,7 +69,7 @@ test                       result  vs the others in its run    difficulty       
 
 </details>
 
-<details><summary>vision &amp; documents · #115 of 194 · 5.1% of its score</summary>
+<details><summary>vision &amp; documents · #98 of 158 · 5.1% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Qwen3.5 4B](qwen3-5-4b.md) here, though they rank lower overall.
 
@@ -109,7 +109,90 @@ weighted average                        = 68.4
 
 ## How to run it
 
-No verified API or local download yet.
+### llama.cpp (recommended)
+
+1. Install llama.cpp. Homebrew and winget installs name the commands llama-cli and llama-server instead. [Other ways to install](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md)
+   
+   ```sh
+   # macOS / Linux
+   curl -LsSf https://llama.app/install.sh | sh
+   # Windows
+   irm https://llama.app/install.ps1 | iex
+   ```
+
+2. Run Inkling 2 Mini (26.4B-A3.4B) (nvfp4, needs 20.4 GB memory, 18 GB download, from [huggingface.co/ggml-org](https://huggingface.co/ggml-org/Inkling-2-Mini-GGUF/tree/0bdc580634ceac4c4d921f452777bf44228de9af))
+   
+   ```sh
+   llama cli -hf ggml-org/Inkling-2-Mini-GGUF:NVFP4
+   ```
+
+3. Or start a local server and open the address it prints (http://localhost:9931)
+   
+   ```sh
+   llama serve -hf ggml-org/Inkling-2-Mini-GGUF:NVFP4
+   ```
+
+Other versions: Q8_0 (31.1 GB memory, 28.2 GB download) `llama cli -hf ggml-org/Inkling-2-Mini-GGUF:Q8_0`
+
+### LM Studio
+
+1. Install LM Studio. Open the app once before using the lms command. [Download it (macOS / Windows / Linux)](https://lmstudio.ai/download)
+
+2. Run Inkling 2 Mini (26.4B-A3.4B) (nvfp4, needs 20.4 GB memory, 18 GB download, from [huggingface.co/ggml-org](https://huggingface.co/ggml-org/Inkling-2-Mini-GGUF/tree/0bdc580634ceac4c4d921f452777bf44228de9af))
+   
+   ```sh
+   lms get https://huggingface.co/ggml-org/Inkling-2-Mini-GGUF@NVFP4 -y
+   ```
+
+3. Then run lms ls to see its name, and lms chat followed by that name
+
+Other versions: Q8_0 (31.1 GB memory, 28.2 GB download) `lms get https://huggingface.co/ggml-org/Inkling-2-Mini-GGUF@Q8_0 -y` · nvfp4 (19.7 GB memory, 17.3 GB download, Mac only) `lms get https://huggingface.co/mlx-community/Inkling-2-Mini-4bit -y`
+
+### Ollama
+
+1. Install Ollama. [Download it (macOS / Windows)](https://ollama.com/download)
+   
+   ```sh
+   # Linux
+   curl -fsSL https://ollama.com/install.sh | sh
+   ```
+
+2. Run Inkling 2 Mini (26.4B-A3.4B) (IQ4_NL, needs 21.5 GB memory, 19 GB download, from [ollama.com](https://ollama.com/library/inkling-2-mini/tags))
+   
+   ```sh
+   ollama run inkling-2-mini:26b-a5b
+   ```
+
+### MLX (Mac)
+
+1. Install MLX (Mac). Apple silicon Macs only, text only.
+   
+   ```sh
+   # with uv
+   uv tool install mlx-lm
+   # or
+   pip install mlx-lm
+   ```
+
+2. Run Inkling 2 Mini (26.4B-A3.4B) (nvfp4, needs 19.7 GB memory, 17.3 GB download, Mac only, from [huggingface.co/mlx-community](https://huggingface.co/mlx-community/Inkling-2-Mini-4bit/tree/9c0e2960609ba7cb40daf92c6f7bf8ed56e1dd62))
+   
+   ```sh
+   mlx_lm.chat --model mlx-community/Inkling-2-Mini-4bit
+   ```
+
+3. Or start an OpenAI-compatible server at http://localhost:8080/v1
+   
+   ```sh
+   mlx_lm.server --model mlx-community/Inkling-2-Mini-4bit
+   ```
+
+### Other ways to run it
+
+1. Run it as published (nvfp4 + mxfp8, needs 22.7 GB memory, 20.2 GB download, NVIDIA only, from [recipes.vllm.ai/thinkingmachines](https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini))
+   
+   ```sh
+   vllm serve thinkingmachines/Inkling-2-Mini --tensor-parallel-size 1 --reasoning-parser inkling --speculative-config '{"method":"dspark","num_speculative_tokens":7,"draft_sample_method":"probabilistic"}'
+   ```
 
 Model repository and documentation: [huggingface.co/thinkingmachines](https://huggingface.co/thinkingmachines/Inkling-2-Mini)
 

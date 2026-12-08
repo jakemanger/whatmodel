@@ -6,7 +6,7 @@
 
 LMSYS · released 2023-04 · 3B params · apache-2.0
 
-**score 20.8** ±1.9 · #718 of 751 · from 3 benchmark results across 3 sources
+**score 20.8** ±1.9 · #719 of 752 · from 3 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-chat &amp; writing  ●▁▁▄▆▄▆█▇▇█▄   #409 of 410     98%      3
+chat &amp; writing  ●▁▁▄▆▄▆█▇▇█▄   #410 of 411     98%      3
 </pre>
 
-<details><summary>chat &amp; writing · #409 of 410 · 98% of its score</summary>
+<details><summary>chat &amp; writing · #410 of 411 · 98% of its score</summary>
 
 Trails [Gemma 3 270M IT](gemma-3-270m.md) here, though they rank lower overall.
 

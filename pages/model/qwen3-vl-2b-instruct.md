@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-10 · 2.13B params · apache-2.0
 
-**score 44.1** ±0.6 · #506 of 751 · from 41 benchmark results across 5 sources
+**score 44.1** ±0.6 · #507 of 752 · from 41 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂●█▄▅▆▃▃▃▁   #260 of 326*    1.9%      1
-coding              ▁▁▁●▅▆█▇▆▃▃▁   #439 of 482*    2.5%      1
-chat &amp; writing      ▁▁▁▄▆▄●█▇▇█▄   #294 of 410*    4.3%      1
-math                ▁▁▃▅●▆▅█▄▂▁▁   #326 of 449*    8.8%      2
-vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #141 of 157     54%     19
+agent tasks         ▁▁▂●█▄▅▆▃▃▃▁   #261 of 327*    1.9%      1
+coding              ▁▁▁●▅▆█▇▆▃▃▁   #440 of 483*    2.5%      1
+chat &amp; writing      ▁▁▁▄▆▄●█▇▇█▄   #295 of 411*    4.3%      1
+math                ▁▁▃▅●▆▅█▄▂▁▁   #327 of 450*    8.8%      2
+vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #142 of 158     54%     19
 </pre>
 
-<details><summary>agent tasks · #260 of 326 · 1.9% of its score</summary>
+<details><summary>agent tasks · #261 of 327 · 1.9% of its score</summary>
 
 Beats [o3-mini](o3-mini.md), [Llama 4 Maverick (402B-A17B)](llama-4-maverick.md), [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3 1.7B](qwen3-1-7b.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test             result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #439 of 482 · 2.5% of its score</summary>
+<details><summary>coding · #440 of 483 · 2.5% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md), [Granite 3B Code Base (2K)](granite-3b-code-base-2k.md) here, though they rank lower overall.
 
@@ -45,7 +45,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #294 of 410 · 4.3% of its score</summary>
+<details><summary>chat &amp; writing · #295 of 411 · 4.3% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 8B](ministral-3-8b.md), [Gemma 4 E4B](gemma-4-e4b.md) here, though they rank higher overall. Trails [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [LFM2 700M](lfm2-700m.md), [Flan-T5 XXL](flan-t5-xxl.md) here, though they rank lower overall.
 
@@ -56,7 +56,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #326 of 449 · 8.8% of its score</summary>
+<details><summary>math · #327 of 450 · 8.8% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank higher overall. Trails [StarCoder2 7B](starcoder2-7b.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md) here, though they rank lower overall.
 
@@ -68,7 +68,7 @@ test                          result  vs the others in its run  difficulty      
 
 </details>
 
-<details><summary>vision &amp; documents · #141 of 157 · 54% of its score</summary>
+<details><summary>vision &amp; documents · #142 of 158 · 54% of its score</summary>
 
 Beats [Gemma 4 E2B](gemma-4-e2b.md), [LLaVA-OneVision Qwen2 72B (ov-sft)](llava-onevision-qwen2-72b-ov.md), [Gemma 3 4B](gemma-3-4b.md) here, though they rank higher overall.
 

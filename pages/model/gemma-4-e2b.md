@@ -6,7 +6,7 @@
 
 Google · released 2026-04 · 5.1B params (2.3B active) · apache-2.0
 
-**score 46.5** ±0.6 · #458 of 751 · from 78 benchmark results across 12 sources
+**score 46.5** ±0.6 · #459 of 752 · from 78 benchmark results across 12 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁●▆█▄▅▆▃▃▃▁   #302 of 326     14%     15
-coding              ▁▁▁▃▅●█▇▆▃▃▁   #376 of 482     10%      8
-chat &amp; writing      ▁▁▁●▆▄▆█▇▇█▄   #383 of 410    1.7%      2
-math                ▁▁▃▅●▆▅█▄▂▁▁   #323 of 449     24%      6
-vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄   #142 of 157     12%     13
+agent tasks         ▁▁●▆█▄▅▆▃▃▃▁   #303 of 327     14%     15
+coding              ▁▁▁▃▅●█▇▆▃▃▁   #377 of 483     10%      8
+chat &amp; writing      ▁▁▁●▆▄▆█▇▇█▄   #384 of 411    1.7%      2
+math                ▁▁▃▅●▆▅█▄▂▁▁   #324 of 450     24%      6
+vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄   #143 of 158     12%     13
 web search          ●·▅▅█·▃▃▃·▅▃    #14 of 15*    0.9%      2
 </pre>
 
-<details><summary>agent tasks · #302 of 326 · 14% of its score</summary>
+<details><summary>agent tasks · #303 of 327 · 14% of its score</summary>
 
 Beats [Bielik 11B v2.3 Instruct](bielik-11b-v2-3-instruct.md), [Mixtral 8x22B Instruct v0.1](mixtral-8x22b-instruct-v0-1.md), [GLM-4 9B Chat](glm-4-9b-chat.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen3 0.6B](qwen3-0-6b.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #376 of 482 · 10% of its score</summary>
+<details><summary>coding · #377 of 483 · 10% of its score</summary>
 
 Beats [LFM2.5 2.6B](lfm2-5-2-6b.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md) here, though they rank higher overall. Trails [Code Tulu 2 13B](code-tulu-2-13b.md), [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md), [Code Llama 34B Python](codellama-34b-python.md) here, though they rank lower overall.
 
@@ -67,7 +67,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #383 of 410 · 1.7% of its score</summary>
+<details><summary>chat &amp; writing · #384 of 411 · 1.7% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 350M](granite-4-0-350m.md) here, though they rank lower overall.
 
@@ -79,7 +79,7 @@ test                              result  vs the others in its run  difficulty  
 
 </details>
 
-<details><summary>math · #323 of 449 · 24% of its score</summary>
+<details><summary>math · #324 of 450 · 24% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank higher overall. Trails [StarCoder2 7B](starcoder2-7b.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md) here, though they rank lower overall.
 
@@ -95,7 +95,7 @@ test                 result  vs the others in its run  difficulty           coun
 
 </details>
 
-<details><summary>vision &amp; documents · #142 of 157 · 12% of its score</summary>
+<details><summary>vision &amp; documents · #143 of 158 · 12% of its score</summary>
 
 Trails [Qwen3-VL 2B Instruct](qwen3-vl-2b-instruct.md), [Ministral 3 3B](ministral-3-3b.md), [Qwen2-VL 7B Instruct](qwen2-vl-7b.md) here, though they rank lower overall.
 

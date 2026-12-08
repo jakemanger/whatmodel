@@ -6,7 +6,7 @@
 
 DeepSeek · released 2025-01 · 7.62B params · mit
 
-**score 47.5** ±0.8 · #428 of 751 · from 32 benchmark results across 13 sources
+**score 47.5** ±0.8 · #429 of 752 · from 32 benchmark results across 13 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁●▅▆█▇▆▃▃▁   #454 of 482     15%      6
-math    ▁▁▃▅█●▅█▄▂▁▁   #209 of 449     48%      7
+coding  ▁▁▁●▅▆█▇▆▃▃▁   #455 of 483     15%      6
+math    ▁▁▃▅█●▅█▄▂▁▁   #210 of 450     48%      7
 </pre>
 
-<details><summary>coding · #454 of 482 · 15% of its score</summary>
+<details><summary>coding · #455 of 483 · 15% of its score</summary>
 
 Trails [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md), [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md) here, though they rank lower overall.
 
@@ -36,7 +36,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #209 of 449 · 48% of its score</summary>
+<details><summary>math · #210 of 450 · 48% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-03 · closed weights
 
-**score 74.7** ±0.4 · #35 of 751 · from 55 benchmark results across 20 sources
+**score 74.7** ±0.4 · #35 of 752 · from 55 benchmark results across 20 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆▃●▃▁    #49 of 326     22%     16
-coding              ▁▁▁▃▅▆█▇▆●▃▁    #79 of 482    7.7%      4
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #33 of 410*    1.7%      1
-math                ▁▁▃▅█▆▅█▄●▁▁    #29 of 449     32%     10
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #28 of 157    3.6%      4
+agent tasks         ▁▁▂▆█▄▅▆▃●▃▁    #49 of 327     22%     16
+coding              ▁▁▁▃▅▆█▇▆●▃▁    #80 of 483    7.7%      4
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #33 of 411*    1.7%      1
+math                ▁▁▃▅█▆▅█▄●▁▁    #29 of 450     32%     10
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #28 of 158    3.6%      4
 web search          ▁▁▁▅▄●▃▃▁▁▁▁     #32 of 87    3.7%      3
 </pre>
 
-<details><summary>agent tasks · #49 of 326 · 22% of its score</summary>
+<details><summary>agent tasks · #49 of 327 · 22% of its score</summary>
 
 Trails [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Grok 4.7](grok-4-7.md) here, though they rank lower overall.
 
@@ -50,7 +50,7 @@ test                                     result  vs the others in its run  diffi
 
 </details>
 
-<details><summary>coding · #79 of 482 · 7.7% of its score</summary>
+<details><summary>coding · #80 of 483 · 7.7% of its score</summary>
 
 Trails [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [MiniMax-M3](minimax-m3.md), [Ornith 1.5 35B-A3B](ornith-1-5-35b-a3b.md) here, though they rank lower overall.
 
@@ -64,7 +64,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #33 of 410 · 1.7% of its score</summary>
+<details><summary>chat &amp; writing · #33 of 411 · 1.7% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md), [GPT-6.1 Terra](gpt-6-1-terra.md) here, though they rank higher overall. Trails [GLM-5.2](glm-5-2.md), [Gemini 3.6 Flash](gemini-3-6-flash.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
@@ -75,7 +75,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #29 of 449 · 32% of its score</summary>
+<details><summary>math · #29 of 450 · 32% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash 1017](deepseek-v4-1-flash-1017.md), [Qwen3.8 Max (2.4T-A95B)](qwen3-8-2-4t-a95b.md), [GPT-5.2 Pro](gpt-5-2-pro.md) here, though they rank higher overall. Trails [GPT-5.6 Luna](gpt-5-6-luna.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank lower overall.
 
@@ -95,7 +95,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>vision &amp; documents · #28 of 157 · 3.6% of its score</summary>
+<details><summary>vision &amp; documents · #28 of 158 · 3.6% of its score</summary>
 
 Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md), [GPT-6 Sol](gpt-6-sol.md) here, though they rank higher overall. Trails [Gemini 3.6 Flash](gemini-3-6-flash.md), [Muse Spark 1.2](muse-spark-1-2.md), [Gemini 3.5 Flash](gemini-3-5-flash.md) here, though they rank lower overall.
 

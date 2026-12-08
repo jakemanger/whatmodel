@@ -6,7 +6,7 @@
 
 Google · released 2025-06 · closed weights
 
-**score 65.6** ±0.5 · #138 of 751 · from 52 benchmark results across 22 sources
+**score 65.6** ±0.5 · #139 of 752 · from 52 benchmark results across 22 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄●▆▃▃▃▁   #160 of 326     20%     12
-coding              ▁▁▁▃▅▆█●▆▃▃▁   #195 of 482     16%      4
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #66 of 410*    3.3%      2
-math                ▁▁▃▅█▆●█▄▂▁▁   #151 of 449     28%      7
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄    #58 of 157     11%      9
+agent tasks         ▁▁▂▆█▄●▆▃▃▃▁   #161 of 327     20%     12
+coding              ▁▁▁▃▅▆█●▆▃▃▁   #196 of 483     16%      4
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #66 of 411*    3.3%      2
+math                ▁▁▃▅█▆●█▄▂▁▁   #152 of 450     28%      7
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄    #58 of 158     11%      9
 web search          ▁▁▁●▄█▃▃▁▁▁▁    #66 of 87*    0.9%      1
 </pre>
 
-<details><summary>agent tasks · #160 of 326 · 20% of its score</summary>
+<details><summary>agent tasks · #161 of 327 · 20% of its score</summary>
 
 Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
@@ -46,7 +46,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>coding · #195 of 482 · 16% of its score</summary>
+<details><summary>coding · #196 of 483 · 16% of its score</summary>
 
 Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [OpenThinker 32B](openthinker-32b.md) here, though they rank lower overall.
 
@@ -60,7 +60,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #66 of 410 · 3.3% of its score</summary>
+<details><summary>chat &amp; writing · #66 of 411 · 3.3% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-6 Luna](gpt-6-luna.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank higher overall. Trails [Gemma 4 31B](gemma-4-31b.md) here, though they rank lower overall.
 
@@ -72,7 +72,7 @@ test                        result  vs the others in its run    difficulty      
 
 </details>
 
-<details><summary>math · #151 of 449 · 28% of its score</summary>
+<details><summary>math · #152 of 450 · 28% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3 32B Think](olmo-3-32b-think.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md) here, though they rank lower overall.
 
@@ -89,7 +89,7 @@ test                             result  vs the others in its run    difficulty 
 
 </details>
 
-<details><summary>vision &amp; documents · #58 of 157 · 11% of its score</summary>
+<details><summary>vision &amp; documents · #58 of 158 · 11% of its score</summary>
 
 Beats [GPT-6 Luna](gpt-6-luna.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [Qwen3.6 Flash](qwen3-6-flash.md), [Gemma 4 31B](gemma-4-31b.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Google · released 2024-02 · 2.51B params · gemma
 
-**score 28.4** ±0.8 · #693 of 751 · from 12 benchmark results across 9 sources
+**score 28.4** ±0.8 · #694 of 752 · from 12 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-coding          ▁▁●▃▅▆█▇▆▃▃▁   #466 of 482     70%      5
-chat &amp; writing  ▁▁●▄▆▄▆█▇▇█▄   #398 of 410     20%      4
+coding          ▁▁●▃▅▆█▇▆▃▃▁   #467 of 483     70%      5
+chat &amp; writing  ▁▁●▄▆▄▆█▇▇█▄   #399 of 411     20%      4
 </pre>
 
-<details><summary>coding · #466 of 482 · 70% of its score</summary>
+<details><summary>coding · #467 of 483 · 70% of its score</summary>
 
 Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7B](tulu-2-7b.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank higher overall. Trails [Falcon3 1B Instruct](falcon3-1b.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #398 of 410 · 20% of its score</summary>
+<details><summary>chat &amp; writing · #399 of 411 · 20% of its score</summary>
 
 Beats [Phi-2 (2.7B)](phi-2.md), [OLMo 7B Instruct](olmo-7b-instruct.md), [Falcon 40B Instruct](falcon-40b-instruct.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 350M](granite-4-0-350m.md) here, though they rank lower overall.
 

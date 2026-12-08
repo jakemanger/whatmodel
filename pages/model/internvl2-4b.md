@@ -6,7 +6,7 @@
 
 Shanghai AI Laboratory (OpenGVLab) · released 2024-07 · 4.15B params · mit
 
-**score 42.1** ±1.9 · #546 of 751 · from 19 benchmark results across 4 sources
+**score 42.1** ±1.9 · #547 of 752 · from 19 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-math                ▁▁▃▅●▆▅█▄▂▁▁   #275 of 449*     15%      1
-vision &amp; documents  ▁●▂▃▁▃▄▂▅▇█▄    #152 of 157     84%     13
+math                ▁▁▃▅●▆▅█▄▂▁▁   #276 of 450*     15%      1
+vision &amp; documents  ▁●▂▃▁▃▄▂▅▇█▄    #153 of 158     84%     13
 </pre>
 
-<details><summary>math · #275 of 449 · 15% of its score</summary>
+<details><summary>math · #276 of 450 · 15% of its score</summary>
 
 Beats [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md), [Command A (03-2025)](command-a.md), [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test                  result  vs the others in its run  difficulty        counts
 
 </details>
 
-<details><summary>vision &amp; documents · #152 of 157 · 84% of its score</summary>
+<details><summary>vision &amp; documents · #153 of 158 · 84% of its score</summary>
 
 Beats [Gemma 3 4B](gemma-3-4b.md), [Phi-3-vision-128k-instruct](phi-3-vision-128k-instruct.md) here, though they rank higher overall. Trails [Qwen3.5 0.8B](qwen3-5-0-8b.md), [North Micro Vision Instruct (2.4B)](north-micro-vision-instruct.md), [Molmo 7B-D (0924)](molmo-7b-d.md) here, though they rank lower overall.
 

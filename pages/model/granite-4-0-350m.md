@@ -6,7 +6,7 @@
 
 IBM · released 2025-10 · 0.352B params · apache-2.0
 
-**score 27.8** ±1.0 · #695 of 751 · from 24 benchmark results across 3 sources
+**score 27.8** ±1.0 · #696 of 752 · from 24 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●▆█▄▅▆▃▃▃▁   #312 of 326*    3.6%      2
+agent tasks     ▁▁●▆█▄▅▆▃▃▃▁   #313 of 327*    3.6%      2
 coding          ●··········█        #3 of 4     39%      7
-chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄   #374 of 410*    7.3%      2
-math            ▁●▃▅█▆▅█▄▂▁▁    #434 of 449     26%      6
+chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄   #375 of 411*    7.3%      2
+math            ▁●▃▅█▆▅█▄▂▁▁    #435 of 450     26%      6
 </pre>
 
-<details><summary>agent tasks · #312 of 326 · 3.6% of its score</summary>
+<details><summary>agent tasks · #313 of 327 · 3.6% of its score</summary>
 
 Beats [QwQ-32B-Preview](qwq-32b-preview.md), [DeepSeek-Coder-V2 Lite Instruct (16B-A2.4B)](deepseek-coder-v2-lite-instruct.md), [Olmo 3 7B Instruct](olmo-3-7b-instruct.md) here, though they rank higher overall.
 
@@ -51,7 +51,7 @@ test                  result  vs the others in its run   difficulty           co
 
 </details>
 
-<details><summary>chat &amp; writing · #374 of 410 · 7.3% of its score</summary>
+<details><summary>chat &amp; writing · #375 of 411 · 7.3% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [Code Llama 34B Instruct](codellama-34b-instruct.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md) here, though they rank lower overall.
 
@@ -63,7 +63,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #434 of 449 · 26% of its score</summary>
+<details><summary>math · #435 of 450 · 26% of its score</summary>
 
 Beats [Llama 2 13B Chat](llama-2-13b-chat.md), [Flan-T5 Large](flan-t5-large.md), [OPT-66B](opt-66b.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
