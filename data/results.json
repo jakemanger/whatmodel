@@ -471837,5 +471837,1445 @@
     "date": "2026-11-30",
     "note": "Arena CC BY 4.0 dataset revision 64c90b10290ee75663109b4d4e5cecea5b1c0fed, image_to_video, overall, entry \"kling-4.0-20261103\"; published 2026-11-30. Highest available reviewed effort; no averaging across variants. Votes 1380; rating CI [1478.0383270498837, 1517.6562601039534].",
     "source_id": "lmarena-dataset"
+  },
+  {
+    "model": "qwen4-max",
+    "bench": "deepswe-v1-1",
+    "score": 0.757,
+    "source": "https://qwen.ai/blog?id=qwen4-max",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Qwen4-Max launch post 'Qwen4-Max: Your New Teammate Has Arrived' (Qwen Team, dated 2026-11-16 in the article API; read via qwen.ai/api/v2/article/?language=en-US&path=qwen4-max&type=qwen_ai), performance-comparison chart image (img.alicdn.com O1CN01d8WOyjWDWEKAxlwO, 5400x3600; legend Qwen4-Max | Qwen3.8-Max-0902 | Opus5.5 | GPT6.1-Sol | GPT6-Astra | Kimi K3.1), visually read; panel 'DeepSWE v1.1' (Agentic coding), Qwen4-Max bar = 75.7. Harness not stated in the post. Reasoning effort not printed on the chart (the post's token-efficiency text mentions Xhigh and High effort runs; Arena lists the model as xHigh). Only the Qwen4-Max bar used; other labs' bars and the cells the footnotes credit to Mercor, Artificial Analysis, Arena, Vals and Agents' Last Exam are excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-qwen-scores"
+  },
+  {
+    "model": "qwen4-max",
+    "bench": "terminal-bench-4",
+    "score": 0.485,
+    "source": "https://qwen.ai/blog?id=qwen4-max",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Qwen4-Max launch post 'Qwen4-Max: Your New Teammate Has Arrived' (Qwen Team, dated 2026-11-16 in the article API; read via qwen.ai/api/v2/article/?language=en-US&path=qwen4-max&type=qwen_ai), performance-comparison chart image (img.alicdn.com O1CN01d8WOyjWDWEKAxlwO, 5400x3600; legend Qwen4-Max | Qwen3.8-Max-0902 | Opus5.5 | GPT6.1-Sol | GPT6-Astra | Kimi K3.1), visually read; panel 'Terminal-Bench 4.0' (Agentic terminal coding), Qwen4-Max bar = 48.5 (also stated in the post text as the benchmark of the token-reduction claim). Harness not stated. Reasoning effort not printed on the chart (the post's token-efficiency text mentions Xhigh and High effort runs; Arena lists the model as xHigh). Only the Qwen4-Max bar used; other labs' bars and the cells the footnotes credit to Mercor, Artificial Analysis, Arena, Vals and Agents' Last Exam are excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-qwen-scores"
+  },
+  {
+    "model": "qwen4-max",
+    "bench": "hle",
+    "score": 0.517,
+    "source": "https://qwen.ai/blog?id=qwen4-max",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Qwen4-Max launch post 'Qwen4-Max: Your New Teammate Has Arrived' (Qwen Team, dated 2026-11-16 in the article API; read via qwen.ai/api/v2/article/?language=en-US&path=qwen4-max&type=qwen_ai), performance-comparison chart image (img.alicdn.com O1CN01d8WOyjWDWEKAxlwO, 5400x3600; legend Qwen4-Max | Qwen3.8-Max-0902 | Opus5.5 | GPT6.1-Sol | GPT6-Astra | Kimi K3.1), visually read; panel \"Humanity's Last Exam\" (Multidisciplinary reasoning), Qwen4-Max bar = 51.7. Tool use and text-only vs full set not stated; no tool footnote. Reasoning effort not printed on the chart (the post's token-efficiency text mentions Xhigh and High effort runs; Arena lists the model as xHigh). Only the Qwen4-Max bar used; other labs' bars and the cells the footnotes credit to Mercor, Artificial Analysis, Arena, Vals and Agents' Last Exam are excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-qwen-scores"
+  },
+  {
+    "model": "qwen4-35b-a3b",
+    "bench": "deepswe-v1-1",
+    "score": 0.618,
+    "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/c93e56b88723044caa5fb44d752795e41f7a0cc8/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Pinned Qwen/Qwen4-35B-A3B model card (commit c93e56b; the e45bb95 card carries the same chart), 'Benchmark Results' chart image (qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png, 5400x3600; legend Qwen4-35B-A3B | Qwen3.8-Flash-Next | Qwen3.8-27B | Inkling2 Mini), visually read; panel 'DeepSWE v1.1' (Software Engineering), Qwen4-35B-A3B bar = 61.8. Harness not stated. Reasoning effort not printed. Only the Qwen4-35B-A3B bar used; the footnote says Terminal Bench 4.1, FrontierCode-AA 2.0, AA-Briefcase v1.1 and AutomationBench-AA are cited from Artificial Analysis and APEX-Agents v1.1 from Mercor, so those panels are excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-qwen-scores"
+  },
+  {
+    "model": "qwen4-35b-a3b",
+    "bench": "nl2repo",
+    "score": 0.517,
+    "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/c93e56b88723044caa5fb44d752795e41f7a0cc8/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Pinned Qwen/Qwen4-35B-A3B model card (commit c93e56b; the e45bb95 card carries the same chart), 'Benchmark Results' chart image (qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png, 5400x3600; legend Qwen4-35B-A3B | Qwen3.8-Flash-Next | Qwen3.8-27B | Inkling2 Mini), visually read; panel 'NL2Repo' (Repository Development), Qwen4-35B-A3B bar = 51.7. Harness not stated. Reasoning effort not printed. Only the Qwen4-35B-A3B bar used; the footnote says Terminal Bench 4.1, FrontierCode-AA 2.0, AA-Briefcase v1.1 and AutomationBench-AA are cited from Artificial Analysis and APEX-Agents v1.1 from Mercor, so those panels are excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-qwen-scores"
+  },
+  {
+    "model": "qwen4-35b-a3b",
+    "bench": "gpqa-diamond",
+    "score": 0.869,
+    "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/c93e56b88723044caa5fb44d752795e41f7a0cc8/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Pinned Qwen/Qwen4-35B-A3B model card (commit c93e56b; the e45bb95 card carries the same chart), 'Benchmark Results' chart image (qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png, 5400x3600; legend Qwen4-35B-A3B | Qwen3.8-Flash-Next | Qwen3.8-27B | Inkling2 Mini), visually read; panel 'GPQA' (Graduate-Level Reasoning), Qwen4-35B-A3B bar = 86.9. Mapped to GPQA Diamond: the same panel's Qwen3.8-Flash-Next (91.7) and Qwen3.8-27B (89.2) bars equal those models' 'GPQA Diamond' cells in Qwen's qwen3.8-omni-flash post already in the catalogue. Reasoning effort not printed. Only the Qwen4-35B-A3B bar used; the footnote says Terminal Bench 4.1, FrontierCode-AA 2.0, AA-Briefcase v1.1 and AutomationBench-AA are cited from Artificial Analysis and APEX-Agents v1.1 from Mercor, so those panels are excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-qwen-scores"
+  },
+  {
+    "model": "ernie-5-5-flash-preview",
+    "bench": "terminal-bench-4",
+    "score": 0.465,
+    "source": "https://ernie.baidu.com/release/ernie-5-5-flash-preview/",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Baidu release post 'Introducing ERNIE 5.5 Flash Preview' (2026-11-11), 'Appendix: Benchmarks' table image (ernie.baidu.com/research-assets/ernie-5-5-flash-preview/benchmark-table-final.png, 4800x6578), visually read; column 'ERNIE 5.5 Flash Preview'. Table notes: 'All models are evaluated at their highest available reasoning setting'; unannotated cells are from the model's official report (here Baidu's own), * marks Baidu's runs of other models. Row 'Terminal-Bench 4.0' = 46.5. Footnote 1: evaluated with the Claude Code 2.1.246 harness. Only the ERNIE column used; Hy4, DeepSeek, GLM, GPT and Claude columns excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-baidu-ernie-scores"
+  },
+  {
+    "model": "ernie-5-5-flash-preview",
+    "bench": "deepswe-v1-1",
+    "score": 0.712,
+    "source": "https://ernie.baidu.com/release/ernie-5-5-flash-preview/",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Baidu release post 'Introducing ERNIE 5.5 Flash Preview' (2026-11-11), 'Appendix: Benchmarks' table image (ernie.baidu.com/research-assets/ernie-5-5-flash-preview/benchmark-table-final.png, 4800x6578), visually read; column 'ERNIE 5.5 Flash Preview'. Table notes: 'All models are evaluated at their highest available reasoning setting'; unannotated cells are from the model's official report (here Baidu's own), * marks Baidu's runs of other models. Row 'DeepSWE v1.1' = 71.2. Footnote 2: mini-swe-agent 2.4.6 with anti-hacking policies, sandbox 8 CPU / 16 GB. Only the ERNIE column used; Hy4, DeepSeek, GLM, GPT and Claude columns excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-baidu-ernie-scores"
+  },
+  {
+    "model": "ernie-5-5-flash-preview",
+    "bench": "programbench-almost1",
+    "score": 0.295,
+    "source": "https://ernie.baidu.com/release/ernie-5-5-flash-preview/",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Baidu release post 'Introducing ERNIE 5.5 Flash Preview' (2026-11-11), 'Appendix: Benchmarks' table image (ernie.baidu.com/research-assets/ernie-5-5-flash-preview/benchmark-table-final.png, 4800x6578), visually read; column 'ERNIE 5.5 Flash Preview'. Table notes: 'All models are evaluated at their highest available reasoning setting'; unannotated cells are from the model's official report (here Baidu's own), * marks Baidu's runs of other models. Row 'ProgramBench (Almost Solved)' = 29.5. Footnote 3: Almost Solved score with the Claude Code 2.1.246 harness. Only the ERNIE column used; Hy4, DeepSeek, GLM, GPT and Claude columns excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-baidu-ernie-scores"
+  },
+  {
+    "model": "ernie-5-5-flash-preview",
+    "bench": "nl2repo",
+    "score": 0.648,
+    "source": "https://ernie.baidu.com/release/ernie-5-5-flash-preview/",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Baidu release post 'Introducing ERNIE 5.5 Flash Preview' (2026-11-11), 'Appendix: Benchmarks' table image (ernie.baidu.com/research-assets/ernie-5-5-flash-preview/benchmark-table-final.png, 4800x6578), visually read; column 'ERNIE 5.5 Flash Preview'. Table notes: 'All models are evaluated at their highest available reasoning setting'; unannotated cells are from the model's official report (here Baidu's own), * marks Baidu's runs of other models. Row 'NL2Repo-Bench' = 64.8. Footnote 4: Claude Code 2.1.226; suspicious tool calls blocked by rules and an LLM judge. Only the ERNIE column used; Hy4, DeepSeek, GLM, GPT and Claude columns excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-baidu-ernie-scores"
+  },
+  {
+    "model": "ernie-5-5-flash-preview",
+    "bench": "apex-agents",
+    "score": 0.642,
+    "source": "https://ernie.baidu.com/release/ernie-5-5-flash-preview/",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Baidu release post 'Introducing ERNIE 5.5 Flash Preview' (2026-11-11), 'Appendix: Benchmarks' table image (ernie.baidu.com/research-assets/ernie-5-5-flash-preview/benchmark-table-final.png, 4800x6578), visually read; column 'ERNIE 5.5 Flash Preview'. Table notes: 'All models are evaluated at their highest available reasoning setting'; unannotated cells are from the model's official report (here Baidu's own), * marks Baidu's runs of other models. Row 'APEX-Agents 1.1' = 64.2. Footnote 9: official agent harness, at most 100 steps per trial, 10,800 s agent timeout; for text-only models multimodal tool results are replaced with placeholder text. pass@k not printed. Only the ERNIE column used; Hy4, DeepSeek, GLM, GPT and Claude columns excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-baidu-ernie-scores"
+  },
+  {
+    "model": "ernie-5-5-flash-preview",
+    "bench": "toolathlon-verified",
+    "score": 0.75,
+    "source": "https://ernie.baidu.com/release/ernie-5-5-flash-preview/",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Baidu release post 'Introducing ERNIE 5.5 Flash Preview' (2026-11-11), 'Appendix: Benchmarks' table image (ernie.baidu.com/research-assets/ernie-5-5-flash-preview/benchmark-table-final.png, 4800x6578), visually read; column 'ERNIE 5.5 Flash Preview'. Table notes: 'All models are evaluated at their highest available reasoning setting'; unannotated cells are from the model's official report (here Baidu's own), * marks Baidu's runs of other models. Row 'Toolathlon-Verified' = 75.0. Footnote 15: max_step 200, 7,200 s per-task timeout, anti-hacking strategy. Only the ERNIE column used; Hy4, DeepSeek, GLM, GPT and Claude columns excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-baidu-ernie-scores"
+  },
+  {
+    "model": "ernie-5-5-flash-preview",
+    "bench": "mcp-atlas",
+    "score": 0.846,
+    "source": "https://ernie.baidu.com/release/ernie-5-5-flash-preview/",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Baidu release post 'Introducing ERNIE 5.5 Flash Preview' (2026-11-11), 'Appendix: Benchmarks' table image (ernie.baidu.com/research-assets/ernie-5-5-flash-preview/benchmark-table-final.png, 4800x6578), visually read; column 'ERNIE 5.5 Flash Preview'. Table notes: 'All models are evaluated at their highest available reasoning setting'; unannotated cells are from the model's official report (here Baidu's own), * marks Baidu's runs of other models. Row 'MCP-Atlas' = 84.6. Footnote 16: public set of the official April release (500 tasks), official harness and default settings; judge not stated, so not mapped to mcp-atlas-v1-500. Only the ERNIE column used; Hy4, DeepSeek, GLM, GPT and Claude columns excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-baidu-ernie-scores"
+  },
+  {
+    "model": "ernie-5-5-flash-preview",
+    "bench": "browsecomp",
+    "score": 0.874,
+    "source": "https://ernie.baidu.com/release/ernie-5-5-flash-preview/",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Baidu release post 'Introducing ERNIE 5.5 Flash Preview' (2026-11-11), 'Appendix: Benchmarks' table image (ernie.baidu.com/research-assets/ernie-5-5-flash-preview/benchmark-table-final.png, 4800x6578), visually read; column 'ERNIE 5.5 Flash Preview'. Table notes: 'All models are evaluated at their highest available reasoning setting'; unannotated cells are from the model's official report (here Baidu's own), * marks Baidu's runs of other models. Row 'BrowseComp' = 87.4. Footnote 17: Claude Code 2.1.296 harness, each task capped at four hours and 1,000 agent turns, judge DeepSeek-V4.1-Flash-1017. Only the ERNIE column used; Hy4, DeepSeek, GLM, GPT and Claude columns excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-baidu-ernie-scores"
+  },
+  {
+    "model": "ernie-5-5-flash-preview",
+    "bench": "hle",
+    "score": 0.464,
+    "source": "https://ernie.baidu.com/release/ernie-5-5-flash-preview/",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Baidu release post 'Introducing ERNIE 5.5 Flash Preview' (2026-11-11), 'Appendix: Benchmarks' table image (ernie.baidu.com/research-assets/ernie-5-5-flash-preview/benchmark-table-final.png, 4800x6578), visually read; column 'ERNIE 5.5 Flash Preview'. Table notes: 'All models are evaluated at their highest available reasoning setting'; unannotated cells are from the model's official report (here Baidu's own), * marks Baidu's runs of other models. Row 'HLE (w/o tools)' = 46.4 with dagger: text-only subset, no tools. Footnote 18: judge Gemini 3.1 Flash-Lite. Only the ERNIE column used; Hy4, DeepSeek, GLM, GPT and Claude columns excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-baidu-ernie-scores"
+  },
+  {
+    "model": "ling-3-1-flash-1019",
+    "bench": "swe-bench-pro-split-unspecified",
+    "score": 0.6717,
+    "source": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/2109a6863fb14361eecc346ef98b3db88b8cdaee/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Pinned inclusionAI/Ling-3.1-flash-1019 model card (commit 2109a68, license: mit), results table image embedded in the card (cdn-uploads.huggingface.co .../HyR08GrR2dKmPC68di84A.png, 7558x8033), visually read; column 'Ling-3.1-flash-1019' (not Ling-3.1-flash). Reasoning setting not printed in the table; card recommends enable_thinking true, temperature 1.0, top_p 0.95, top_k 20. Row 'SWE-bench Pro' = 67.17; split not stated. Note: evaluated using LingCode, a harness extensively customized from Pi. The table note says HLE, CritPt, SciCode, AutomationBench-AA, GDPval-AA v2.1 and AA-Briefcase v1.1 are sourced from Artificial Analysis, so those rows are excluded; other labs' columns excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-inclusionai-ling-scores"
+  },
+  {
+    "model": "ling-3-1-flash-1019",
+    "bench": "deepswe-v1-1",
+    "score": 0.597,
+    "source": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/2109a6863fb14361eecc346ef98b3db88b8cdaee/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Pinned inclusionAI/Ling-3.1-flash-1019 model card (commit 2109a68, license: mit), results table image embedded in the card (cdn-uploads.huggingface.co .../HyR08GrR2dKmPC68di84A.png, 7558x8033), visually read; column 'Ling-3.1-flash-1019' (not Ling-3.1-flash). Reasoning setting not printed in the table; card recommends enable_thinking true, temperature 1.0, top_p 0.95, top_k 20. Row 'DeepSWE' = 59.70; version not printed, mapped to v1.1 because the table's DeepSeek-V4.1-Flash cell (74.20) equals DeepSeek's own DeepSWE v1.1 figure already in the catalogue. Evaluated with LingCode (harness customized from Pi). The table note says HLE, CritPt, SciCode, AutomationBench-AA, GDPval-AA v2.1 and AA-Briefcase v1.1 are sourced from Artificial Analysis, so those rows are excluded; other labs' columns excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-inclusionai-ling-scores"
+  },
+  {
+    "model": "ling-3-1-flash-1019",
+    "bench": "terminal-bench-2.1",
+    "score": 0.8427,
+    "source": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/2109a6863fb14361eecc346ef98b3db88b8cdaee/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Pinned inclusionAI/Ling-3.1-flash-1019 model card (commit 2109a68, license: mit), results table image embedded in the card (cdn-uploads.huggingface.co .../HyR08GrR2dKmPC68di84A.png, 7558x8033), visually read; column 'Ling-3.1-flash-1019' (not Ling-3.1-flash). Reasoning setting not printed in the table; card recommends enable_thinking true, temperature 1.0, top_p 0.95, top_k 20. Row 'Terminal-Bench-2.1' = 84.27. Harness not stated for this row. The table note says HLE, CritPt, SciCode, AutomationBench-AA, GDPval-AA v2.1 and AA-Briefcase v1.1 are sourced from Artificial Analysis, so those rows are excluded; other labs' columns excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-inclusionai-ling-scores"
+  },
+  {
+    "model": "ling-3-1-flash-1019",
+    "bench": "terminal-bench-4",
+    "score": 0.4127,
+    "source": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/2109a6863fb14361eecc346ef98b3db88b8cdaee/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Pinned inclusionAI/Ling-3.1-flash-1019 model card (commit 2109a68, license: mit), results table image embedded in the card (cdn-uploads.huggingface.co .../HyR08GrR2dKmPC68di84A.png, 7558x8033), visually read; column 'Ling-3.1-flash-1019' (not Ling-3.1-flash). Reasoning setting not printed in the table; card recommends enable_thinking true, temperature 1.0, top_p 0.95, top_k 20. Row 'Terminal-Bench-4.0' = 41.27. Evaluated with LingCode (harness customized from Pi). The table note says HLE, CritPt, SciCode, AutomationBench-AA, GDPval-AA v2.1 and AA-Briefcase v1.1 are sourced from Artificial Analysis, so those rows are excluded; other labs' columns excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-inclusionai-ling-scores"
+  },
+  {
+    "model": "ling-3-1-flash-1019",
+    "bench": "cybergym",
+    "score": 0.9084,
+    "source": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/2109a6863fb14361eecc346ef98b3db88b8cdaee/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Pinned inclusionAI/Ling-3.1-flash-1019 model card (commit 2109a68, license: mit), results table image embedded in the card (cdn-uploads.huggingface.co .../HyR08GrR2dKmPC68di84A.png, 7558x8033), visually read; column 'Ling-3.1-flash-1019' (not Ling-3.1-flash). Reasoning setting not printed in the table; card recommends enable_thinking true, temperature 1.0, top_p 0.95, top_k 20. Row 'CyberGym' = 90.84. The table note says HLE, CritPt, SciCode, AutomationBench-AA, GDPval-AA v2.1 and AA-Briefcase v1.1 are sourced from Artificial Analysis, so those rows are excluded; other labs' columns excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-inclusionai-ling-scores"
+  },
+  {
+    "model": "ling-3-1-flash-1019",
+    "bench": "tau3-banking",
+    "score": 0.5237,
+    "source": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/2109a6863fb14361eecc346ef98b3db88b8cdaee/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Pinned inclusionAI/Ling-3.1-flash-1019 model card (commit 2109a68, license: mit), results table image embedded in the card (cdn-uploads.huggingface.co .../HyR08GrR2dKmPC68di84A.png, 7558x8033), visually read; column 'Ling-3.1-flash-1019' (not Ling-3.1-flash). Reasoning setting not printed in the table; card recommends enable_thinking true, temperature 1.0, top_p 0.95, top_k 20. Row 'TAU3-Banking' = 52.37; tau2-bench version and user simulator not stated. The table note says HLE, CritPt, SciCode, AutomationBench-AA, GDPval-AA v2.1 and AA-Briefcase v1.1 are sourced from Artificial Analysis, so those rows are excluded; other labs' columns excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-inclusionai-ling-scores"
+  },
+  {
+    "model": "ling-3-1-flash-1019",
+    "bench": "mcp-atlas",
+    "score": 0.834,
+    "source": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/2109a6863fb14361eecc346ef98b3db88b8cdaee/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Pinned inclusionAI/Ling-3.1-flash-1019 model card (commit 2109a68, license: mit), results table image embedded in the card (cdn-uploads.huggingface.co .../HyR08GrR2dKmPC68di84A.png, 7558x8033), visually read; column 'Ling-3.1-flash-1019' (not Ling-3.1-flash). Reasoning setting not printed in the table; card recommends enable_thinking true, temperature 1.0, top_p 0.95, top_k 20. Row 'Mcp-altas' [sic] = 83.40; release/judge not stated. The table note says HLE, CritPt, SciCode, AutomationBench-AA, GDPval-AA v2.1 and AA-Briefcase v1.1 are sourced from Artificial Analysis, so those rows are excluded; other labs' columns excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-inclusionai-ling-scores"
+  },
+  {
+    "model": "ling-3-1-flash-1019",
+    "bench": "browsecomp",
+    "score": 0.9313,
+    "source": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/2109a6863fb14361eecc346ef98b3db88b8cdaee/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Pinned inclusionAI/Ling-3.1-flash-1019 model card (commit 2109a68, license: mit), results table image embedded in the card (cdn-uploads.huggingface.co .../HyR08GrR2dKmPC68di84A.png, 7558x8033), visually read; column 'Ling-3.1-flash-1019' (not Ling-3.1-flash). Reasoning setting not printed in the table; card recommends enable_thinking true, temperature 1.0, top_p 0.95, top_k 20. Row 'Browsecomp' = 93.13; harness/context management not stated. The table note says HLE, CritPt, SciCode, AutomationBench-AA, GDPval-AA v2.1 and AA-Briefcase v1.1 are sourced from Artificial Analysis, so those rows are excluded; other labs' columns excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-inclusionai-ling-scores"
+  },
+  {
+    "model": "ling-3-1-flash-1019",
+    "bench": "widesearch",
+    "score": 0.8328,
+    "source": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/2109a6863fb14361eecc346ef98b3db88b8cdaee/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Pinned inclusionAI/Ling-3.1-flash-1019 model card (commit 2109a68, license: mit), results table image embedded in the card (cdn-uploads.huggingface.co .../HyR08GrR2dKmPC68di84A.png, 7558x8033), visually read; column 'Ling-3.1-flash-1019' (not Ling-3.1-flash). Reasoning setting not printed in the table; card recommends enable_thinking true, temperature 1.0, top_p 0.95, top_k 20. Row 'WideSearch' = 83.28; metric (F1 vs success) and harness not stated. The table note says HLE, CritPt, SciCode, AutomationBench-AA, GDPval-AA v2.1 and AA-Briefcase v1.1 are sourced from Artificial Analysis, so those rows are excluded; other labs' columns excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-inclusionai-ling-scores"
+  },
+  {
+    "model": "ling-3-1-flash-1019",
+    "bench": "multichallenge",
+    "score": 0.6974,
+    "source": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/2109a6863fb14361eecc346ef98b3db88b8cdaee/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Pinned inclusionAI/Ling-3.1-flash-1019 model card (commit 2109a68, license: mit), results table image embedded in the card (cdn-uploads.huggingface.co .../HyR08GrR2dKmPC68di84A.png, 7558x8033), visually read; column 'Ling-3.1-flash-1019' (not Ling-3.1-flash). Reasoning setting not printed in the table; card recommends enable_thinking true, temperature 1.0, top_p 0.95, top_k 20. Row 'MultiChallenge' = 69.74. The table note says HLE, CritPt, SciCode, AutomationBench-AA, GDPval-AA v2.1 and AA-Briefcase v1.1 are sourced from Artificial Analysis, so those rows are excluded; other labs' columns excluded. Vendor-reported (rule b).",
+    "source_id": "first-party-inclusionai-ling-scores"
+  },
+  {
+    "model": "glm-5-4",
+    "bench": "terminal-bench-4-1",
+    "score": 0.4424,
+    "source": "https://github.com/harbor-framework/terminal-bench/blob/9e0eb83d84c68ae926184f8922112411b15c7692/leaderboard/submissions/2026-12-03-4-1-0-openrouter-z-ai-glm-5-4-max-claude-code.json",
+    "by": "independent",
+    "date": "2026-12-03",
+    "note": "Official Terminal-Bench 4.1 leaderboard submission file (leaderboard '4-1-0'), repo commit 9e0eb83 (2026-12-07). source_filter model_name 'openrouter/z-ai/glm-5.4' (display 'GLM 5.4', org Z.ai; served through the OpenRouter route, no OpenRouter data used), agent Claude Code (claude-code 2.1.311), reasoning_effort max. metrics.accuracy 44.24% ± 3.36 (95% CI half-width); 146/330 trials, 0 disqualified; metadata date 2026-12-02. Harness differs by vendor (agent per note). Date = submission file date. file sha256 4e90bf9f5744b90d49775f64ab16edf1c938863501b3c7be2eb10be2cffdf9ff.",
+    "source_id": "terminal-bench-leaderboard-submissions"
+  },
+  {
+    "model": "minimax-m4",
+    "bench": "terminal-bench-4-1",
+    "score": 0.566,
+    "source": "https://minimax.io/blog/m4",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "MiniMax own result in the 'MiniMax M4' launch post benchmark table (image m4-bench-merged-en-hd.png on the page; same figures as Table 2 of the MiniMax-M4 Technical Report, github.com/MiniMax-AI/MiniMax-M4 commit d9eb072), column 'MiniMax-M4'. Table note: 'MiniMax-M4 uses Max thinking effort across all evaluations in this document.' Row 'Terminal Bench 4.1' = 56.6. Footnote: 'Competitor scores come from Artificial Analysis'; MiniMax's own harness for M4 is not stated. Other columns (AA-sourced) not used.",
+    "source_id": "first-party-minimax"
+  },
+  {
+    "model": "minimax-m4",
+    "bench": "programbench-almost1",
+    "score": 0.4,
+    "source": "https://minimax.io/blog/m4",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "MiniMax own result in the 'MiniMax M4' launch post benchmark table (image m4-bench-merged-en-hd.png on the page; same figures as Table 2 of the MiniMax-M4 Technical Report, github.com/MiniMax-AI/MiniMax-M4 commit d9eb072), column 'MiniMax-M4'. Table note: 'MiniMax-M4 uses Max thinking effort across all evaluations in this document.' Row 'ProgramBench' = 40.0. Footnote: 'MiniMax-M4 is evaluated internally using OpenCode v2.2.7.' Metric not named on the page; mapped to Almost@1 because the table's Kimi K3.1 Pro cell (31.5, 'from vendor technical blogs') equals Kimi's own Almost@1 figure already in the catalogue.",
+    "source_id": "first-party-minimax"
+  },
+  {
+    "model": "minimax-m4",
+    "bench": "osworld-2-1",
+    "score": 0.8,
+    "source": "https://minimax.io/blog/m4",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "MiniMax own result in the 'MiniMax M4' launch post benchmark table (image m4-bench-merged-en-hd.png on the page; same figures as Table 2 of the MiniMax-M4 Technical Report, github.com/MiniMax-AI/MiniMax-M4 commit d9eb072), column 'MiniMax-M4'. Table note: 'MiniMax-M4 uses Max thinking effort across all evaluations in this document.' Row 'OSWorld v2.1' = 80.0. Footnote: 'MiniMax-M4 is evaluated internally on the Full Set using Claude Code and MiniMax's Computer-Use MCP.' Metric not named; the table's Claude Opus 5.5 cell (81.8, from K3.1 Pro's report) equals Anthropic's own OSWorld 2.1 partial-score figure, so same metric assumed.",
+    "source_id": "first-party-minimax"
+  },
+  {
+    "model": "minimax-m3-1-flash",
+    "bench": "deepswe-v1-1",
+    "score": 0.737,
+    "source": "https://www.minimax.io/blog/minimax-m31f",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "MiniMax own result in the 'MiniMax M3.1 Flash' launch post (2026-10-19). Text: 'It achieves 73.7% on DeepSWE v1.1'; chart 'DeepSWE v1.1 Score vs. Cost per Task' labels MiniMax-M3.1-Flash max 73.7% (xhigh 72.1%, high 68.1%); footer: 'evaluation harness: mini-swe-agent'. Max effort recorded. Other models' points (from the DeepSWE leaderboard) not used.",
+    "source_id": "first-party-minimax"
+  },
+  {
+    "model": "minimax-m3-1-flash",
+    "bench": "automationbench-v1-0-6",
+    "score": 0.628,
+    "source": "https://www.minimax.io/blog/minimax-m31f",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "MiniMax own result in the 'MiniMax M3.1 Flash' launch post (2026-10-19). Chart 'Automation-Bench Score vs. Cost per Task' labels MiniMax-M3.1-Flash max 62.8% (xhigh 61.2, high 59.2, medium 57.7, low 52.8); footer: 'Automation-Bench v1.0.6, evaluation harness: Claude Code.' Max effort recorded. Other models' points not used.",
+    "source_id": "first-party-minimax"
+  },
+  {
+    "model": "minimax-m3-1-flash",
+    "bench": "cybergym",
+    "score": 0.82,
+    "source": "https://www.minimax.io/blog/minimax-m31f",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "MiniMax own result in the 'MiniMax M3.1 Flash' launch post (2026-10-19). Text: 'It achieves a strong score of 82% on CyberGym'. Effort, harness and run count not stated.",
+    "source_id": "first-party-minimax"
+  },
+  {
+    "model": "recursive-flint",
+    "bench": "livecodebench-v6-window-unspecified",
+    "score": 0.803,
+    "source": "https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Recursive own BF16 figure in the 'Flint benchmark performance' chart embedded in the pinned card (assets/flint_benchmarks_nvfp4.png, same commit), bar 'Flint BF16'. Card: temperature 1.0, top-p 0.95, top-k 20. Recursive's launch post (recursive.com/updates/introducing-recursive-flint) adds: 'LiveCodeBench v6 / IFBench / IFEval: single-turn, average pass@1 across 5 attempts.' NVFP4 bar and other models not used. Panel 'LiveCodeBench v6' = 80.3. Date window not stated.",
+    "source_id": "flint-card"
+  },
+  {
+    "model": "recursive-flint",
+    "bench": "ifbench-unspecified",
+    "score": 0.892,
+    "source": "https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Recursive own BF16 figure in the 'Flint benchmark performance' chart embedded in the pinned card (assets/flint_benchmarks_nvfp4.png, same commit), bar 'Flint BF16'. Card: temperature 1.0, top-p 0.95, top-k 20. Recursive's launch post (recursive.com/updates/introducing-recursive-flint) adds: 'LiveCodeBench v6 / IFBench / IFEval: single-turn, average pass@1 across 5 attempts.' NVFP4 bar and other models not used. Panel 'IFBench' = 89.2. Prompt/instruction-level and strict/loose aggregation not stated.",
+    "source_id": "flint-card"
+  },
+  {
+    "model": "recursive-flint",
+    "bench": "ifeval-unspecified",
+    "score": 0.951,
+    "source": "https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Recursive own BF16 figure in the 'Flint benchmark performance' chart embedded in the pinned card (assets/flint_benchmarks_nvfp4.png, same commit), bar 'Flint BF16'. Card: temperature 1.0, top-p 0.95, top-k 20. Recursive's launch post (recursive.com/updates/introducing-recursive-flint) adds: 'LiveCodeBench v6 / IFBench / IFEval: single-turn, average pass@1 across 5 attempts.' NVFP4 bar and other models not used. Panel 'IFEval' = 95.1. Aggregation not stated.",
+    "source_id": "flint-card"
+  },
+  {
+    "model": "amazon-ergo-1-0",
+    "bench": "terminal-bench-4",
+    "score": 0.462,
+    "source": "https://huggingface.co/Amazon-FMR/Ergo/blob/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Amazon's official Amazon-FMR/Ergo model card (pinned 6c3135e), benchmark table, section 'Agentic coding (public)', row 'Terminal-Bench 4.0' (metric 'pass@1'), column 'Ergo' = 46.2. Unmarked cell = 'our runs' (Amazon's own run; the † marker for independently run leaderboard results is not on this cell). Recommended sampling on the card: temperature 1.0, top_p 0.99, max_tokens up to 131,072; harness and reasoning setting not printed. The same figure appears in the launch post https://www.aboutamazon.com/amazon-ergo ('Terminal-Bench 4.0 : 46.2%').",
+    "source_id": "first-party-amazon-scores"
+  },
+  {
+    "model": "amazon-ergo-1-0",
+    "bench": "programbench-almost1",
+    "score": 0.235,
+    "source": "https://huggingface.co/Amazon-FMR/Ergo/blob/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Amazon's official Amazon-FMR/Ergo model card (pinned 6c3135e), benchmark table, section 'Agentic coding (public)', row 'ProgramBench' (metric printed as 'Almost resolved'), column 'Ergo' = 23.5. Unmarked cell = Amazon's own run. 'Almost resolved' taken as the ProgramBench Almost@1 metric; harness and reasoning setting not printed.",
+    "source_id": "first-party-amazon-scores"
+  },
+  {
+    "model": "amazon-ergo-1-0",
+    "bench": "deepswe-v1-1",
+    "score": 0.742,
+    "source": "https://huggingface.co/Amazon-FMR/Ergo/blob/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Amazon's official Amazon-FMR/Ergo model card (pinned 6c3135e), benchmark table, section 'Agentic coding (public)', row 'DeepSWE' (metric 'pass@1'), column 'Ergo' = 74.2. Unmarked cell = Amazon's own run. DeepSWE version not printed on the card or launch post; mapped to v1.1, the current DeepSWE revision since before the 2026-12-01 release (as for the unversioned DeepSWE rows of the DeepSeek-V4-Flash-Vision-Exp card). Harness and reasoning setting not printed.",
+    "source_id": "first-party-amazon-scores"
+  },
+  {
+    "model": "amazon-ergo-1-0",
+    "bench": "terminal-bench-4-1",
+    "score": 0.3394,
+    "source": "https://github.com/harbor-framework/terminal-bench/blob/9e0eb83d84c68ae926184f8922112411b15c7692/leaderboard/submissions/2026-12-03-4-1-0-bedrock-global-amazon-ergo-1-0-max-mini-swe-agent.json",
+    "by": "independent",
+    "date": "2026-12-03",
+    "note": "Official Terminal-Bench 4.1 leaderboard submission file (leaderboard '4-1-0'; dataset terminal-bench/terminal-bench@4.1.0 per the v4.1.0 release), as for the other terminal-bench-4-1 rows. source_filter model_name 'bedrock/global.amazon.ergo-1.0' (display 'Amazon Ergo 1.0', org Amazon), agent mini-swe-agent 2.4.6, reasoning_effort 'max'. metrics.accuracy 33.94% ± 3.8 (95% CI half-width); 112/330 trials, 3 disqualified trials listed. metadata.date 2026-12-01 is the model release date; date = submission file date. file sha256 93d22a3eeb4b201e0e87a79d0a5d9c5252f192f7f3342c3a8ac7ed34bca74b23.",
+    "source_id": "terminal-bench-leaderboard-submissions"
+  },
+  {
+    "model": "voxtral-small-transcribe-3",
+    "bench": "danish-asr-5set-mean-wer",
+    "score": 0.1539,
+    "source": "https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/ed00839c67fe9763f85e49cc4f2a3b239f4d77de/data/results.parquet",
+    "by": "independent",
+    "date": "2026-12-08",
+    "note": "Danish ASR Leaderboard results dataset (RyeAI/danish-asr-leaderboard @ed00839, MIT), data/results.parquet row 'voxtral-small-transcribe-3-0' (access proprietary): mean_wer 15.39% = macro-average of corpus WER on the five core Danish test sets (CoRal conversation 33.17, CoRal read-aloud 17.64, FT Speech 12.68, Common Voice 17 da 9.02, FLEURS da 4.44). Harness: github.com/Rye-A1/danish-asr-leaderboard (MIT), identical Danish normalisation (NFKC, numeral handling, lowercasing, punctuation and filler removal) for every system; per-sample hypotheses published as outputs/voxtral-small-transcribe-3-0.parquet in the same dataset revision. Identity: API model name linked to docs.mistral.ai/models/voxtral-small-transcribe-3-0; submitted 2026-10-21.",
+    "source_id": "speech-stt-danish-asr-ryeai-mit"
+  },
+  {
+    "model": "voxtral-mini-transcribe-3",
+    "bench": "danish-asr-5set-mean-wer",
+    "score": 0.1698,
+    "source": "https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/ed00839c67fe9763f85e49cc4f2a3b239f4d77de/data/results.parquet",
+    "by": "independent",
+    "date": "2026-12-08",
+    "note": "Danish ASR Leaderboard results dataset (RyeAI/danish-asr-leaderboard @ed00839, MIT), data/results.parquet row 'voxtral-mini-transcribe-3-0' (access proprietary): mean_wer 16.98% = macro-average of corpus WER on the five core Danish test sets (CoRal conversation 35.10, CoRal read-aloud 21.25, FT Speech 12.20, Common Voice 17 da 10.45, FLEURS da 5.88). Harness: github.com/Rye-A1/danish-asr-leaderboard (MIT), identical Danish normalisation (NFKC, numeral handling, lowercasing, punctuation and filler removal) for every system; per-sample hypotheses published as outputs/voxtral-mini-transcribe-3-0.parquet in the same dataset revision. Identity: API model name linked to docs.mistral.ai/models/voxtral-mini-transcribe-3-0; submitted 2026-10-21.",
+    "source_id": "speech-stt-danish-asr-ryeai-mit"
+  },
+  {
+    "model": "voxtral-small-transcribe-3",
+    "bench": "fleurs-en-wer",
+    "score": 0.025,
+    "source": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Voxtral Transcribe 3 tech deep dive (Mistral AI, published 2026-12-01), table 'Voxtral Transcribe 3 - multilingual FLEURS benchmark' (53 languages, language forcing used), row 'Voxtral Small Transcribe 3', column 'EN WER' = 2.5%. Mistral's own run of its own model via API; transcripts normalised with Mistral's open-sourced normaliser derived from the Whisper normaliser (removes punctuation, casing, English fillers; keeps parenthesised text; digits to ASCII). Other rows of the table (Microsoft, Gemini, Scribe, GPT, Whisper) not imported.",
+    "source_id": "first-party-mistral-scores"
+  },
+  {
+    "model": "voxtral-mini-transcribe-3",
+    "bench": "fleurs-en-wer",
+    "score": 0.025,
+    "source": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Voxtral Transcribe 3 tech deep dive (Mistral AI, published 2026-12-01), table 'Voxtral Transcribe 3 - multilingual FLEURS benchmark' (53 languages, language forcing used), row 'Voxtral Mini Transcribe 3', column 'EN WER' = 2.5%. Mistral's own run of its own model via API; transcripts normalised with Mistral's open-sourced normaliser derived from the Whisper normaliser (removes punctuation, casing, English fillers; keeps parenthesised text; digits to ASCII). Other rows of the table (Microsoft, Gemini, Scribe, GPT, Whisper) not imported.",
+    "source_id": "first-party-mistral-scores"
+  },
+  {
+    "model": "voxtral-small-transcribe-3",
+    "bench": "fleurs-zh-err",
+    "score": 0.067,
+    "source": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Voxtral Transcribe 3 tech deep dive (Mistral AI, published 2026-12-01), table 'Voxtral Transcribe 3 - multilingual FLEURS benchmark' (53 languages, language forcing used), row 'Voxtral Small Transcribe 3', column 'ZH CER' = 6.7%. Mistral's own run of its own model via API; transcripts normalised with Mistral's open-sourced normaliser derived from the Whisper normaliser (removes punctuation, casing, English fillers; keeps parenthesised text; digits to ASCII). Other rows of the table (Microsoft, Gemini, Scribe, GPT, Whisper) not imported. Chinese scored as character error rate.",
+    "source_id": "first-party-mistral-scores"
+  },
+  {
+    "model": "voxtral-mini-transcribe-3",
+    "bench": "fleurs-zh-err",
+    "score": 0.068,
+    "source": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Voxtral Transcribe 3 tech deep dive (Mistral AI, published 2026-12-01), table 'Voxtral Transcribe 3 - multilingual FLEURS benchmark' (53 languages, language forcing used), row 'Voxtral Mini Transcribe 3', column 'ZH CER' = 6.8%. Mistral's own run of its own model via API; transcripts normalised with Mistral's open-sourced normaliser derived from the Whisper normaliser (removes punctuation, casing, English fillers; keeps parenthesised text; digits to ASCII). Other rows of the table (Microsoft, Gemini, Scribe, GPT, Whisper) not imported. Chinese scored as character error rate.",
+    "source_id": "first-party-mistral-scores"
+  },
+  {
+    "model": "cactus-whistle",
+    "bench": "spgispeech-wer",
+    "score": 0.0765,
+    "source": "https://huggingface.co/Cactus-Compute/whistle/blob/741118687e1f008f06d1351a402a731274789790/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Cactus Whistle pinned card, labelled own-model figure assets/whistle-benchmarks.svg (same values on cactuscompute.com/blog/whistle): 'SPGISpeech' = 7.65% WER. Full test splits, Whisper normalizers; Whistle native C++ engine, 2-4 bit weights, 5 beams; no test audio in training per the card. Competitor bars (Whisper, Moonshine) not imported.",
+    "source_id": "cactus-whistle-card"
+  },
+  {
+    "model": "cactus-whistle",
+    "bench": "earnings22-wer",
+    "score": 0.1901,
+    "source": "https://huggingface.co/Cactus-Compute/whistle/blob/741118687e1f008f06d1351a402a731274789790/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Cactus Whistle pinned card, labelled own-model figure assets/whistle-benchmarks.svg (same values on cactuscompute.com/blog/whistle): 'Earnings-22' = 19.01% WER. Full test splits, Whisper normalizers; short-form test split as compared against Moonshine's Open ASR figures; Whistle native C++ engine, 2-4 bit weights, 5 beams; no test audio in training per the card. Competitor bars (Whisper, Moonshine) not imported.",
+    "source_id": "cactus-whistle-card"
+  },
+  {
+    "model": "cactus-whistle",
+    "bench": "ami-wer",
+    "score": 0.2607,
+    "source": "https://huggingface.co/Cactus-Compute/whistle/blob/741118687e1f008f06d1351a402a731274789790/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Cactus Whistle pinned card, labelled own-model figure assets/whistle-benchmarks.svg (same values on cactuscompute.com/blog/whistle): 'AMI' = 26.07% WER. Full test splits, Whisper normalizers; 'AMI includes empty references, per the Open ASR Leaderboard convention' (card); the separate 'AMI cleaned' bar (22.87%) is not used; Whistle native C++ engine, 2-4 bit weights, 5 beams; no test audio in training per the card. Competitor bars (Whisper, Moonshine) not imported.",
+    "source_id": "cactus-whistle-card"
+  },
+  {
+    "model": "cactus-whistle",
+    "bench": "tedlium-wer",
+    "score": 0.0761,
+    "source": "https://huggingface.co/Cactus-Compute/whistle/blob/741118687e1f008f06d1351a402a731274789790/README.md",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Cactus Whistle pinned card, labelled own-model figure assets/whistle-benchmarks.svg (same values on cactuscompute.com/blog/whistle): 'TED-LIUM' = 7.61% WER. Full test splits, Whisper normalizers; 'TED-LIUM excludes the corpus's ignore_time_segment_in_scoring regions' (card); release not stated; Whistle native C++ engine, 2-4 bit weights, 5 beams; no test audio in training per the card. Competitor bars (Whisper, Moonshine) not imported.",
+    "source_id": "cactus-whistle-card"
+  },
+  {
+    "model": "fish-audio-drama-3",
+    "bench": "seed-tts-en-whisper-v3-wer",
+    "score": 0.0154,
+    "source": "https://arxiv.org/html/2610.18010v1",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Fish Audio Drama 3 technical report (arXiv:2610.18010v1, CC BY 4.0), Table 4 'SFT checkpoint and Drama 3 on Seed-TTS-Eval', row 'Fish Audio Drama 3', test-en WER (%) column 'Final' = 1.54 (Whisper-large-v3 per section 5.1). Final = after the section 5.1 regeneration of takes failing signal checks (silence, too little speech, runaway length, long noise); first-take WER 2.20, 1.84% of first takes flagged. Temperature 0.7, top-p 0.7, top-k 30. Same released model as the card. SFT-checkpoint row not imported.",
+    "source_id": "fish-drama3-report"
+  },
+  {
+    "model": "fish-audio-drama-3",
+    "bench": "seed-tts-zh-paraformer-cer",
+    "score": 0.0083,
+    "source": "https://arxiv.org/html/2610.18010v1",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Fish Audio Drama 3 technical report (arXiv:2610.18010v1, CC BY 4.0), Table 4, row 'Fish Audio Drama 3', test-zh CER (%) column 'Final' = 0.83 (Paraformer-zh per section 5.1). Final = after the section 5.1 signal-check regeneration; first-take CER 1.00, 1.24% of first takes flagged. Temperature 0.7, top-p 0.7, top-k 30. SFT-checkpoint row not imported.",
+    "source_id": "fish-drama3-report"
+  },
+  {
+    "model": "fish-audio-drama-3",
+    "bench": "librispeech-pc-test-clean-f5subset-wavlm-sim",
+    "score": 0.605,
+    "source": "https://arxiv.org/html/2610.18010v1",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Fish Audio Drama 3 technical report (arXiv:2610.18010v1, CC BY 4.0), Table 5 'Cloning from one or three references on LibriSpeech-PC test-clean' (F5-TTS test-clean list, 1,127 sentences, 39 speakers as printed), row 'Fish Audio Drama 3, one reference', SIM = 0.605: SIM to the reference clip, scored as in OmniVoice; section 5.1 speaker model WavLM-large + ECAPA-TDNN. Three-reference row (0.633) and OmniVoice/Qwen3-TTS/CosyVoice 3 rows (quoted from OmniVoice) not imported.",
+    "source_id": "fish-drama3-report"
+  },
+  {
+    "model": "fish-audio-drama-3",
+    "bench": "librispeech-pc-test-clean-f5subset-utmos",
+    "score": 0.8275,
+    "source": "https://arxiv.org/html/2610.18010v1",
+    "by": "lab",
+    "date": "2026-12-08",
+    "note": "Fish Audio Drama 3 technical report (arXiv:2610.18010v1, CC BY 4.0), Table 5, row 'Fish Audio Drama 3, one reference', UTMOS = 4.31 (Saeki et al. 2022 predictor), scored as in OmniVoice on the F5-TTS LibriSpeech-PC test-clean list; score = (4.31 - 1) / 4 per the benchmark's scale_transform. The table's WER column uses HuBERT-large, not Whisper-large-v3, so it is not mapped. Quoted baseline rows not imported.",
+    "source_id": "fish-drama3-report"
+  },
+  {
+    "model": "glm-5-4",
+    "bench": "gpqa-diamond",
+    "score": 0.9053030303030303,
+    "source": "https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv",
+    "by": "independent",
+    "date": "2026-11-23",
+    "note": "Epoch AI internal evaluation; file gpqa_diamond.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'glm-5.4_max'; run id iX99FekibijLF69a6xSPvf; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.01756678119996584. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "amazon-ergo-1-0",
+    "bench": "gpqa-diamond",
+    "score": 0.9154040404040404,
+    "source": "https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv",
+    "by": "independent",
+    "date": "2026-12-01",
+    "note": "Epoch AI internal evaluation; file gpqa_diamond.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'Ergo'; run id KnePW5CKfnPUogPwmptYFa; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.01671314675301234. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-2-sol",
+    "bench": "gpqa-diamond",
+    "score": 0.9621212121212122,
+    "source": "https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv",
+    "by": "independent",
+    "date": "2026-11-17",
+    "note": "Epoch AI internal evaluation; file gpqa_diamond.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gpt-6.2-sol_max'; run id D2iF9SqjZaKyP3dyi7vHDq; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.013273360634005173. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "inkling-2-mini",
+    "bench": "gpqa-diamond",
+    "score": 0.8680555555555556,
+    "source": "https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv",
+    "by": "independent",
+    "date": "2026-11-20",
+    "note": "Epoch AI internal evaluation; file gpqa_diamond.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'inkling-2-mini_xhigh'; run id BprTp4gfi2vmANoqed5g9C; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.020018371035584865. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "qwen4-max",
+    "bench": "gpqa-diamond",
+    "score": 0.9400252525252525,
+    "source": "https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv",
+    "by": "independent",
+    "date": "2026-11-16",
+    "note": "Epoch AI internal evaluation; file gpqa_diamond.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'qwen4-max_xhigh'; run id JymHNEjNLezBkB7xketUQW; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.015752033742797628. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gemini-4-neon",
+    "bench": "gpqa-diamond",
+    "score": 0.9627525252525253,
+    "source": "https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv",
+    "by": "independent",
+    "date": "2026-11-18",
+    "note": "Epoch AI internal evaluation; file gpqa_diamond.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gemini-4-neon_xhigh'; run id oRxFiWKdd7DmcfFkg999ph; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.012868846530972452. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gemini-4-hydrogen",
+    "bench": "gpqa-diamond",
+    "score": 0.9678030303030303,
+    "source": "https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv",
+    "by": "independent",
+    "date": "2026-11-12",
+    "note": "Epoch AI internal evaluation; file gpqa_diamond.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gemini-4-hydrogen_xhigh'; run id XRQWGQeJDNvVcvSYCn247P; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.011702287369004602. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-2-astra",
+    "bench": "gpqa-diamond",
+    "score": 0.9684343434343434,
+    "source": "https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv",
+    "by": "independent",
+    "date": "2026-11-17",
+    "note": "Epoch AI internal evaluation; file gpqa_diamond.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gpt-6.2-astra_max'; run id 5pwqFHZQ8GvuPUqnDYZuaV; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.01226242169221459. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "glm-5-4",
+    "bench": "otis-mock-aime",
+    "score": 0.9722222222222222,
+    "source": "https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv",
+    "by": "independent",
+    "date": "2026-11-23",
+    "note": "Epoch AI internal evaluation; file otis_mock_aime_2024_2025.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'glm-5.4_max'; run id fzUyoADBkyjvbCA9uBYHCU; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.013109441770118595. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "amazon-ergo-1-0",
+    "bench": "otis-mock-aime",
+    "score": 0.9722222222222222,
+    "source": "https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv",
+    "by": "independent",
+    "date": "2026-12-01",
+    "note": "Epoch AI internal evaluation; file otis_mock_aime_2024_2025.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'Ergo'; run id 79Q2QUT6JgPFvfsiHdjtoW; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.0136981857122379. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-2-sol",
+    "bench": "otis-mock-aime",
+    "score": 1,
+    "source": "https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv",
+    "by": "independent",
+    "date": "2026-11-17",
+    "note": "Epoch AI internal evaluation; file otis_mock_aime_2024_2025.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gpt-6.2-sol_max'; run id ZA6kkyfAkRdACfwiGPgab8; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.0. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "inkling-2-mini",
+    "bench": "otis-mock-aime",
+    "score": 0.925,
+    "source": "https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv",
+    "by": "independent",
+    "date": "2026-11-20",
+    "note": "Epoch AI internal evaluation; file otis_mock_aime_2024_2025.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'inkling-2-mini_xhigh'; run id hhJkmDbRiebqzHeRLuardV; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.03356924097137049. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "qwen4-max",
+    "bench": "otis-mock-aime",
+    "score": 1,
+    "source": "https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv",
+    "by": "independent",
+    "date": "2026-11-16",
+    "note": "Epoch AI internal evaluation; file otis_mock_aime_2024_2025.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'qwen4-max_xhigh'; run id KLBQVMFLGR3k2FuoHcKho8; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.0. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gemini-4-neon",
+    "bench": "otis-mock-aime",
+    "score": 1,
+    "source": "https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv",
+    "by": "independent",
+    "date": "2026-11-18",
+    "note": "Epoch AI internal evaluation; file otis_mock_aime_2024_2025.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gemini-4-neon_xhigh'; run id YsAqrfCM6uNnSuhZn6VWg5; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.0. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "muse-ember",
+    "bench": "otis-mock-aime",
+    "score": 0.9888888888888889,
+    "source": "https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv",
+    "by": "independent",
+    "date": "2026-11-09",
+    "note": "Epoch AI internal evaluation; file otis_mock_aime_2024_2025.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'muse-ember-1.0_max'; run id nZUF7ahsSbH2hAZGWixCza; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.005362818328685681. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gemini-4-hydrogen",
+    "bench": "otis-mock-aime",
+    "score": 1,
+    "source": "https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv",
+    "by": "independent",
+    "date": "2026-11-12",
+    "note": "Epoch AI internal evaluation; file otis_mock_aime_2024_2025.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gemini-4-hydrogen_xhigh'; run id 4UjF9rJBYSXuztFtjTmPWS; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.0. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-2-astra",
+    "bench": "otis-mock-aime",
+    "score": 1,
+    "source": "https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv",
+    "by": "independent",
+    "date": "2026-11-17",
+    "note": "Epoch AI internal evaluation; file otis_mock_aime_2024_2025.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gpt-6.2-astra_max'; run id J455wFSNJfJKkdiG4vqWoq; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.0. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "glm-5-4",
+    "bench": "frontiermath",
+    "score": 0.6736842105263158,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv",
+    "by": "independent",
+    "date": "2026-11-23",
+    "note": "Epoch AI internal evaluation; file frontiermath_tiers_1_3_v2.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'glm-5.4_max'; run id cJL5pNvVoEe42U7YgC5PvM; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.027821981570324446. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "amazon-ergo-1-0",
+    "bench": "frontiermath",
+    "score": 0.6982456140350877,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv",
+    "by": "independent",
+    "date": "2026-12-01",
+    "note": "Epoch AI internal evaluation; file frontiermath_tiers_1_3_v2.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'Ergo'; run id 4wdT6wckQPaqATuWBP2tKJ; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.027237781633151586. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "inkling-2-mini",
+    "bench": "frontiermath",
+    "score": 0.4105263157894737,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv",
+    "by": "independent",
+    "date": "2026-11-20",
+    "note": "Epoch AI internal evaluation; file frontiermath_tiers_1_3_v2.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'inkling-2-mini_xhigh'; run id DNXscVmMTKEhSg8PQDKK3J; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.02919063494391404. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "muse-ember",
+    "bench": "frontiermath",
+    "score": 0.7263157894736842,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv",
+    "by": "independent",
+    "date": "2026-11-09",
+    "note": "Epoch AI internal evaluation; file frontiermath_tiers_1_3_v2.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'muse-ember-1.0_max'; run id ZzzwMaWVbrajhuFpSdjWub; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.026456259638629187. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-2-sol",
+    "bench": "frontiermath",
+    "score": 0.9263157894736842,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv",
+    "by": "independent",
+    "date": "2026-11-17",
+    "note": "Epoch AI internal evaluation; file frontiermath_tiers_1_3_v2.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gpt-6.2-sol_max'; run id aFs8aX6YYtnKPYFXJK9umt; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.015502708491824831. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "qwen4-max",
+    "bench": "frontiermath",
+    "score": 0.7859649122807018,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv",
+    "by": "independent",
+    "date": "2026-11-16",
+    "note": "Epoch AI internal evaluation; file frontiermath_tiers_1_3_v2.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'qwen4-max_xhigh'; run id ZUTEQztvH2dfhDZ2gPSCaq; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.02433800055326239. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gemini-4-neon",
+    "bench": "frontiermath",
+    "score": 0.9122807017543859,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv",
+    "by": "independent",
+    "date": "2026-11-18",
+    "note": "Epoch AI internal evaluation; file frontiermath_tiers_1_3_v2.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gemini-4-neon_xhigh'; run id QyysSvXXsJYV5iW59pXS6M; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.016786209858442095. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gemini-4-hydrogen",
+    "bench": "frontiermath",
+    "score": 0.8807017543859649,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv",
+    "by": "independent",
+    "date": "2026-11-12",
+    "note": "Epoch AI internal evaluation; file frontiermath_tiers_1_3_v2.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gemini-4-hydrogen_xhigh'; run id PUv4VMj5JrczVYaVqeumJb; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.019234118582140972. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-2-astra",
+    "bench": "frontiermath",
+    "score": 0.9263157894736842,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv",
+    "by": "independent",
+    "date": "2026-11-17",
+    "note": "Epoch AI internal evaluation; file frontiermath_tiers_1_3_v2.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gpt-6.2-astra_max'; run id 9akcP9ojXwGgazjxrWQYmK; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.015502708491824831. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "glm-5-4",
+    "bench": "simpleqa-verified",
+    "score": 0.37,
+    "source": "https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv",
+    "by": "independent",
+    "date": "2026-11-23",
+    "note": "Epoch AI internal evaluation; file simpleqa_verified.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'glm-5.4_max'; run id JjagkYRRaBuoTJpLYDh9De; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.015275252316519466. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "amazon-ergo-1-0",
+    "bench": "simpleqa-verified",
+    "score": 0.393,
+    "source": "https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv",
+    "by": "independent",
+    "date": "2026-12-01",
+    "note": "Epoch AI internal evaluation; file simpleqa_verified.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'Ergo'; run id auEB5bUpZzBCWLUf9rJyfv; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.015452824654081527. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-2-sol",
+    "bench": "simpleqa-verified",
+    "score": 0.708,
+    "source": "https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv",
+    "by": "independent",
+    "date": "2026-11-17",
+    "note": "Epoch AI internal evaluation; file simpleqa_verified.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gpt-6.2-sol_max'; run id F59Jq8ubsUwmvwK7q7xUfq; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.014385511563477433. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "inkling-2-mini",
+    "bench": "simpleqa-verified",
+    "score": 0.09,
+    "source": "https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv",
+    "by": "independent",
+    "date": "2026-11-20",
+    "note": "Epoch AI internal evaluation; file simpleqa_verified.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'inkling-2-mini_xhigh'; run id iknVxrjw7i3eAx5FyBzmXU; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.009054390204866477. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "qwen4-max",
+    "bench": "simpleqa-verified",
+    "score": 0.541,
+    "source": "https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv",
+    "by": "independent",
+    "date": "2026-11-16",
+    "note": "Epoch AI internal evaluation; file simpleqa_verified.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'qwen4-max_xhigh'; run id kJsZPr4qVFgYzKv39fBRk6; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.015766025737882314. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gemini-4-neon",
+    "bench": "simpleqa-verified",
+    "score": 0.752,
+    "source": "https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv",
+    "by": "independent",
+    "date": "2026-11-18",
+    "note": "Epoch AI internal evaluation; file simpleqa_verified.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gemini-4-neon_xhigh'; run id oNv3qiZwkezTmFHngNKsne; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.01366318713487752. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gemini-4-hydrogen",
+    "bench": "simpleqa-verified",
+    "score": 0.709,
+    "source": "https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv",
+    "by": "independent",
+    "date": "2026-11-12",
+    "note": "Epoch AI internal evaluation; file simpleqa_verified.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gemini-4-hydrogen_xhigh'; run id BTWvEjbekh8TC7kWurJnrR; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.014370995982378034. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-2-astra",
+    "bench": "simpleqa-verified",
+    "score": 0.785,
+    "source": "https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv",
+    "by": "independent",
+    "date": "2026-11-17",
+    "note": "Epoch AI internal evaluation; file simpleqa_verified.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gpt-6.2-astra_max'; run id kErTfQGFajG4FTzYgrEysk; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.012997843819031832. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "glm-5-4",
+    "bench": "epoch-chess",
+    "score": 0.39,
+    "source": "https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv",
+    "by": "independent",
+    "date": "2026-11-23",
+    "note": "Epoch AI internal evaluation; file chess_puzzles.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'glm-5.4_max'; run id T2gPwXWBsr8KH6qL6Z47LM; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.04902071300001973. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "amazon-ergo-1-0",
+    "bench": "epoch-chess",
+    "score": 0.4,
+    "source": "https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv",
+    "by": "independent",
+    "date": "2026-12-01",
+    "note": "Epoch AI internal evaluation; file chess_puzzles.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'Ergo'; run id 89SAmEChCeW3z3evyYMbgd; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.0492365963917331. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-2-sol",
+    "bench": "epoch-chess",
+    "score": 0.78,
+    "source": "https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv",
+    "by": "independent",
+    "date": "2026-11-17",
+    "note": "Epoch AI internal evaluation; file chess_puzzles.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gpt-6.2-sol_max'; run id DeAusSXgZktLhMLY6BisnQ; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.04163331998932266. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "inkling-2-mini",
+    "bench": "epoch-chess",
+    "score": 0.39,
+    "source": "https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv",
+    "by": "independent",
+    "date": "2026-11-20",
+    "note": "Epoch AI internal evaluation; file chess_puzzles.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'inkling-2-mini_xhigh'; run id SCas4rmf3i7hksNRnbiPc7; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.04902071300001973. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "qwen4-max",
+    "bench": "epoch-chess",
+    "score": 0.36,
+    "source": "https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv",
+    "by": "independent",
+    "date": "2026-11-16",
+    "note": "Epoch AI internal evaluation; file chess_puzzles.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'qwen4-max_xhigh'; run id fkbBqRDJusguA3zFh6vsu7; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.048241815132442176. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gemini-4-neon",
+    "bench": "epoch-chess",
+    "score": 0.83,
+    "source": "https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv",
+    "by": "independent",
+    "date": "2026-11-18",
+    "note": "Epoch AI internal evaluation; file chess_puzzles.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gemini-4-neon_xhigh'; run id fFyrzqsFMrDAqvwRpBvJga; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.03775251680686369. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "muse-ember",
+    "bench": "epoch-chess",
+    "score": 0.43,
+    "source": "https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv",
+    "by": "independent",
+    "date": "2026-11-09",
+    "note": "Epoch AI internal evaluation; file chess_puzzles.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'muse-ember-1.0_max'; run id kyJEu8dSd6wXiVaRdJjh4b; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.0497569851956243. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gemini-4-hydrogen",
+    "bench": "epoch-chess",
+    "score": 0.6,
+    "source": "https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv",
+    "by": "independent",
+    "date": "2026-11-12",
+    "note": "Epoch AI internal evaluation; file chess_puzzles.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gemini-4-hydrogen_xhigh'; run id SnB9m45ECMFY69gqyZDvWh; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.0492365963917331. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-2-astra",
+    "bench": "epoch-chess",
+    "score": 0.78,
+    "source": "https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv",
+    "by": "independent",
+    "date": "2026-11-17",
+    "note": "Epoch AI internal evaluation; file chess_puzzles.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gpt-6.2-astra_max'; run id W62ovvthGRnWaKoNnXZbqH; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.041633319989322654. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-1-terra",
+    "bench": "epoch-chess",
+    "score": 0.66,
+    "source": "https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv",
+    "by": "independent",
+    "date": "2026-10-26",
+    "note": "Epoch AI internal evaluation; file chess_puzzles.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gpt-6.1-terra_max'; run id TW6X3wzd6gh9uRJ3AcPpQm; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.04760952285695234. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-2-sol",
+    "bench": "epoch-ebr",
+    "score": 0.6761904761904762,
+    "source": "https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv",
+    "by": "independent",
+    "date": "2026-11-17",
+    "note": "Epoch AI internal evaluation; file ebr_bench.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gpt-6.2-sol_max'; run id ji8jgMXrA6Qi5xb3kLBcy9; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.027766437594501422. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "qwen4-max",
+    "bench": "epoch-ebr",
+    "score": 0.39999999999999997,
+    "source": "https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv",
+    "by": "independent",
+    "date": "2026-11-16",
+    "note": "Epoch AI internal evaluation; file ebr_bench.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'qwen4-max_xhigh'; run id ABXhrAyb7iy97kejN8U5jr; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.02857142857142857. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gemini-4-neon",
+    "bench": "epoch-ebr",
+    "score": 0.980952380952381,
+    "source": "https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv",
+    "by": "independent",
+    "date": "2026-11-18",
+    "note": "Epoch AI internal evaluation; file ebr_bench.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gemini-4-neon_xhigh'; run id GZkNcLrqhgysFJgkGAofNw; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.011664236870396099. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "muse-ember",
+    "bench": "epoch-ebr",
+    "score": 0.17142857142857143,
+    "source": "https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv",
+    "by": "independent",
+    "date": "2026-11-09",
+    "note": "Epoch AI internal evaluation; file ebr_bench.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'muse-ember-1.0_max'; run id G5dYmKPxTmbQiqPR397pxU; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.024281045302822782. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gemini-4-hydrogen",
+    "bench": "epoch-ebr",
+    "score": 0.7047619047619047,
+    "source": "https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv",
+    "by": "independent",
+    "date": "2026-11-12",
+    "note": "Epoch AI internal evaluation; file ebr_bench.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gemini-4-hydrogen_xhigh'; run id Z923wraUNYhNREbtTVUCfZ; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.0628138378965377. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "kimi-k3-1-pro",
+    "bench": "epoch-ebr",
+    "score": 0.37142857142857144,
+    "source": "https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv",
+    "by": "independent",
+    "date": "2026-10-23",
+    "note": "Epoch AI internal evaluation; file ebr_bench.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'kimi-k3.1-pro-together_max'; run id RuhrCzBZPkPERc5woJoUcA; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.02776643759450143. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-2-astra",
+    "bench": "epoch-ebr",
+    "score": 0.9238095238095237,
+    "source": "https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv",
+    "by": "independent",
+    "date": "2026-11-17",
+    "note": "Epoch AI internal evaluation; file ebr_bench.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gpt-6.2-astra_max'; run id oXYpYLShvXTC3GT2GWfJ2z; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.0490268101951762. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "glm-5-4",
+    "bench": "frontiermath-tier-4-v2",
+    "score": 0.4146341463414634,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv",
+    "by": "independent",
+    "date": "2026-11-23",
+    "note": "Epoch AI internal evaluation; file frontiermath_tier_4_v2.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'glm-5.4_max'; run id 4qfzhLiUVyPFTZFJpsWz6h; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.07789619230571372. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "amazon-ergo-1-0",
+    "bench": "frontiermath-tier-4-v2",
+    "score": 0.5121951219512195,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv",
+    "by": "independent",
+    "date": "2026-12-01",
+    "note": "Epoch AI internal evaluation; file frontiermath_tier_4_v2.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'Ergo'; run id 89yZKyWVXdkuF9D5E4wStK; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.07903342315131538. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "inkling-2-mini",
+    "bench": "frontiermath-tier-4-v2",
+    "score": 0.0975609756097561,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv",
+    "by": "independent",
+    "date": "2026-11-20",
+    "note": "Epoch AI internal evaluation; file frontiermath_tier_4_v2.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'inkling-2-mini_xhigh'; run id BvL6KrM4tdRx89WLAjdYBe; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.04691557088212523. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "muse-ember",
+    "bench": "frontiermath-tier-4-v2",
+    "score": 0.43902439024390244,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv",
+    "by": "independent",
+    "date": "2026-11-09",
+    "note": "Epoch AI internal evaluation; file frontiermath_tier_4_v2.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'muse-ember-1.0_max'; run id W5qUduWkhGPEDD5jrBffmu; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.07846686801046544. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-2-sol",
+    "bench": "frontiermath-tier-4-v2",
+    "score": 0.9512195121951219,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv",
+    "by": "independent",
+    "date": "2026-11-17",
+    "note": "Epoch AI internal evaluation; file frontiermath_tier_4_v2.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gpt-6.2-sol_max'; run id YXwLdffUTKP2fTnUs8JuVv; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.03405912205797303. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "qwen4-max",
+    "bench": "frontiermath-tier-4-v2",
+    "score": 0.5365853658536586,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv",
+    "by": "independent",
+    "date": "2026-11-16",
+    "note": "Epoch AI internal evaluation; file frontiermath_tier_4_v2.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'qwen4-max_xhigh'; run id 2toDZjjqhYrKfjvZsBXb9n; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.07884502378168105. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gemini-4-neon",
+    "bench": "frontiermath-tier-4-v2",
+    "score": 0.975609756097561,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv",
+    "by": "independent",
+    "date": "2026-11-18",
+    "note": "Epoch AI internal evaluation; file frontiermath_tier_4_v2.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gemini-4-neon_xhigh'; run id ggBaj5NDWieo5AzqCGA8DL; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.024390243902439025. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gemini-4-hydrogen",
+    "bench": "frontiermath-tier-4-v2",
+    "score": 0.8780487804878049,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv",
+    "by": "independent",
+    "date": "2026-11-12",
+    "note": "Epoch AI internal evaluation; file frontiermath_tier_4_v2.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gemini-4-hydrogen_xhigh'; run id 97JLAf5nxpCG4VtCjAw2dd; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.051739520574625435. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-2-astra",
+    "bench": "frontiermath-tier-4-v2",
+    "score": 1,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv",
+    "by": "independent",
+    "date": "2026-11-17",
+    "note": "Epoch AI internal evaluation; file frontiermath_tier_4_v2.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gpt-6.2-astra_max'; run id Sxo2MMHrVfRG7Mk9s46vCj; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.0. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-2-sol",
+    "bench": "epoch-mirrorcode",
+    "score": 0.7,
+    "source": "https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv",
+    "by": "independent",
+    "date": "2026-11-17",
+    "note": "Epoch AI internal evaluation; file mirrorcode.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gpt-6.2-sol_max'; run id AysxiyQVs8SxyfUpr6ASfJ; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.11055415967851333. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "qwen4-max",
+    "bench": "epoch-mirrorcode",
+    "score": 0.4777777777777778,
+    "source": "https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv",
+    "by": "independent",
+    "date": "2026-11-16",
+    "note": "Epoch AI internal evaluation; file mirrorcode.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'qwen4-max_xhigh'; run id 44TVnFtXhLtSszbkuZaduk; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.11253061507788. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gemini-4-neon",
+    "bench": "epoch-mirrorcode",
+    "score": 0.6111111111111112,
+    "source": "https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv",
+    "by": "independent",
+    "date": "2026-11-18",
+    "note": "Epoch AI internal evaluation; file mirrorcode.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gemini-4-neon_xhigh'; run id 4pEFntTpg9QGnuJyumkKdp; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.1180380472544648. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "muse-ember",
+    "bench": "epoch-mirrorcode",
+    "score": 0.4,
+    "source": "https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv",
+    "by": "independent",
+    "date": "2026-11-09",
+    "note": "Epoch AI internal evaluation; file mirrorcode.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'muse-ember-1.0_max'; run id d2xo2DpHpiLLCze3CZUqjA; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.10640841753710711. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "kimi-k3-1-pro",
+    "bench": "epoch-mirrorcode",
+    "score": 0.43333333333333335,
+    "source": "https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv",
+    "by": "independent",
+    "date": "2026-10-23",
+    "note": "Epoch AI internal evaluation; file mirrorcode.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'kimi-k3.1-pro-together_max'; run id S2mVtBattZSe5WZPkXNicA; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.10389249632986394. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "qwen3-7-max",
+    "bench": "epoch-mirrorcode",
+    "score": 0.1111111111111111,
+    "source": "https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv",
+    "by": "independent",
+    "date": "2026-05-19",
+    "note": "Epoch AI internal evaluation; file mirrorcode.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'qwen3.7-max'; run id B8PMWVKx7beYecNLQ5MczJ; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.07213058900001121. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-2-astra",
+    "bench": "epoch-mirrorcode",
+    "score": 0.6777777777777778,
+    "source": "https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv",
+    "by": "independent",
+    "date": "2026-11-17",
+    "note": "Epoch AI internal evaluation; file mirrorcode.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gpt-6.2-astra_max'; run id R7MHmgZqxmYVVTvzpjvc5k; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.11668556158405784. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "glm-5-4",
+    "bench": "epoch-mystery-games",
+    "score": 0.43,
+    "source": "https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv",
+    "by": "independent",
+    "date": "2026-11-23",
+    "note": "Epoch AI internal evaluation; file mystery_game_puzzles.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'glm-5.4_max'; run id HG9zJiQg8vf4vhQUt2DF5y; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.0497569851956243. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "amazon-ergo-1-0",
+    "bench": "epoch-mystery-games",
+    "score": 0.41,
+    "source": "https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv",
+    "by": "independent",
+    "date": "2026-12-01",
+    "note": "Epoch AI internal evaluation; file mystery_game_puzzles.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'Ergo'; run id RmNZHmtYQnqtBn4ChmKA72; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.04943110704237103. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-2-sol",
+    "bench": "epoch-mystery-games",
+    "score": 0.93,
+    "source": "https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv",
+    "by": "independent",
+    "date": "2026-11-17",
+    "note": "Epoch AI internal evaluation; file mystery_game_puzzles.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gpt-6.2-sol_max'; run id m32RDVeTqTBFgagpQpz826; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.02564323999762428. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "qwen4-max",
+    "bench": "epoch-mystery-games",
+    "score": 0.36,
+    "source": "https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv",
+    "by": "independent",
+    "date": "2026-11-16",
+    "note": "Epoch AI internal evaluation; file mystery_game_puzzles.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'qwen4-max_xhigh'; run id 8simJX6sBUqgsZDwjw3o68; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.048241815132442176. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gemini-4-neon",
+    "bench": "epoch-mystery-games",
+    "score": 0.85,
+    "source": "https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv",
+    "by": "independent",
+    "date": "2026-11-18",
+    "note": "Epoch AI internal evaluation; file mystery_game_puzzles.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gemini-4-neon_xhigh'; run id mJRYugfe4i489xxrkjRLtK; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.03588702812826367. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "muse-ember",
+    "bench": "epoch-mystery-games",
+    "score": 0.28,
+    "source": "https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv",
+    "by": "independent",
+    "date": "2026-11-09",
+    "note": "Epoch AI internal evaluation; file mystery_game_puzzles.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'muse-ember-1.0_max'; run id GzfUepSXaYVHs4BpSDeXLo; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.04512608598542129. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gemini-4-hydrogen",
+    "bench": "epoch-mystery-games",
+    "score": 0.65,
+    "source": "https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv",
+    "by": "independent",
+    "date": "2026-11-12",
+    "note": "Epoch AI internal evaluation; file mystery_game_puzzles.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gemini-4-hydrogen_xhigh'; run id CqK8FKrkxDUUkLG5tjwrLo; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.047937248544110224. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-2-astra",
+    "bench": "epoch-mystery-games",
+    "score": 0.95,
+    "source": "https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv",
+    "by": "independent",
+    "date": "2026-11-17",
+    "note": "Epoch AI internal evaluation; file mystery_game_puzzles.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gpt-6.2-astra_max'; run id D4NL69H6YLLnWHWPasQrBR; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.021904291355759033. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "glm-5-4",
+    "bench": "epoch-furniture",
+    "score": 0.23333333333333334,
+    "source": "https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv",
+    "by": "independent",
+    "date": "2026-11-23",
+    "note": "Epoch AI internal evaluation; file furniture_assembly.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'glm-5.4_max'; run id XXmgPUoYCR4wfao87v8Fmo; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.05376590116477416. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "inkling-2-mini",
+    "bench": "epoch-furniture",
+    "score": 0.175,
+    "source": "https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv",
+    "by": "independent",
+    "date": "2026-11-20",
+    "note": "Epoch AI internal evaluation; file furniture_assembly.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'inkling-2-mini_xhigh'; run id gvUq8yZQshp46c9sQAHwtK; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.048748460789839625. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-2-sol",
+    "bench": "epoch-furniture",
+    "score": 0.9083333333333333,
+    "source": "https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv",
+    "by": "independent",
+    "date": "2026-11-17",
+    "note": "Epoch AI internal evaluation; file furniture_assembly.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gpt-6.2-sol_max'; run id 93DuzfVqt2cCFSshduufMX; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.03661462665551036. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "qwen4-max",
+    "bench": "epoch-furniture",
+    "score": 0.3416666666666667,
+    "source": "https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv",
+    "by": "independent",
+    "date": "2026-11-16",
+    "note": "Epoch AI internal evaluation; file furniture_assembly.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'qwen4-max_xhigh'; run id kMmqVC2ykQbP458ZheJkuv; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.06000431560123094. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gemini-4-neon",
+    "bench": "epoch-furniture",
+    "score": 0.8916666666666667,
+    "source": "https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv",
+    "by": "independent",
+    "date": "2026-11-18",
+    "note": "Epoch AI internal evaluation; file furniture_assembly.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gemini-4-neon_xhigh'; run id YPjCpLePrMUYrSLAUtKcVb; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.03958054554560084. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "muse-ember",
+    "bench": "epoch-furniture",
+    "score": 0.48333333333333334,
+    "source": "https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv",
+    "by": "independent",
+    "date": "2026-11-09",
+    "note": "Epoch AI internal evaluation; file furniture_assembly.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'muse-ember-1.0_max'; run id BkQafyqYdLPVwUUL5YBaeK; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.06396356071867541. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gemini-4-hydrogen",
+    "bench": "epoch-furniture",
+    "score": 0.575,
+    "source": "https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv",
+    "by": "independent",
+    "date": "2026-11-12",
+    "note": "Epoch AI internal evaluation; file furniture_assembly.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gemini-4-hydrogen_xhigh'; run id gJMGUs7E6wPwrgqQ9i4KaU; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.06269038798542174. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-2-astra",
+    "bench": "epoch-furniture",
+    "score": 0.8916666666666667,
+    "source": "https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv",
+    "by": "independent",
+    "date": "2026-11-17",
+    "note": "Epoch AI internal evaluation; file furniture_assembly.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gpt-6.2-astra_max'; run id YWwmXc47wsUBGk6KtAV3tr; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.03775416066918023. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gemini-4-neon",
+    "bench": "frontiermath-erdos",
+    "score": 0.07352941176470588,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_erdos.csv",
+    "by": "independent",
+    "date": "2026-11-18",
+    "note": "Epoch AI internal evaluation; file frontiermath_erdos.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gemini-4-neon_xhigh'; run id gem4neon-xh-bloom68-72owyabc3jtrx646; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.03188665499421401. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gemini-4-hydrogen",
+    "bench": "frontiermath-erdos",
+    "score": 0.029411764705882353,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_erdos.csv",
+    "by": "independent",
+    "date": "2026-11-12",
+    "note": "Epoch AI internal evaluation; file frontiermath_erdos.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gemini-4-hydrogen_xhigh'; run id gem4hydrogen-xh-bloom68-4xocsoq6ac9ylwg4; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.020641471370515793. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "claude-fable-5-2",
+    "bench": "frontiermath-erdos",
+    "score": 0.029411764705882353,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_erdos.csv",
+    "by": "independent",
+    "date": "2026-11-09",
+    "note": "Epoch AI internal evaluation; file frontiermath_erdos.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'claude-fable-5-2_max'; run id bloom68-fable52-max-fixup-0p4ltj2uinh0u864; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.020641471370515793. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-2-astra",
+    "bench": "frontiermath-erdos",
+    "score": 0.10294117647058823,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_erdos.csv",
+    "by": "independent",
+    "date": "2026-11-17",
+    "note": "Epoch AI internal evaluation; file frontiermath_erdos.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'gpt-6.2-astra_max'; run id b68p-ep-01-hownocyynwpj07cl; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.03712509925760679. Date = Epoch 'Release date' column.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "doubao-seed-evolving",
+    "bench": "gpqa-diamond",
+    "score": 0.9311868686868687,
+    "source": "https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv",
+    "by": "independent",
+    "date": "2026-11-02",
+    "note": "Epoch AI internal evaluation; file gpqa_diamond.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'doubao-seed-evolving_high' (only Seed Evolving entry; 'high' is the API default effort); run id KWK3fWVchTtVXd4kAEhwK5; published 'Best score (across scorers)' column; stderr 0.015670135540928182. Date = Epoch 'Release date' column. doubao-seed-evolving is a rolling alias; this run started 2026-11-02.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "doubao-seed-evolving",
+    "bench": "epoch-chess",
+    "score": 0.4,
+    "source": "https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv",
+    "by": "independent",
+    "date": "2026-11-02",
+    "note": "Epoch AI internal evaluation; file chess_puzzles.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'doubao-seed-evolving_high' (only Seed Evolving entry; 'high' is the API default effort); run id DDxB37H4uXfuBeSeD3UJWJ; published 'Best score (across scorers)' column; stderr 0.0492365963917331. Date = Epoch 'Release date' column. doubao-seed-evolving is a rolling alias; this run started 2026-11-02.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "doubao-seed-evolving",
+    "bench": "otis-mock-aime",
+    "score": 0.9916666666666667,
+    "source": "https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv",
+    "by": "independent",
+    "date": "2026-11-02",
+    "note": "Epoch AI internal evaluation; file otis_mock_aime_2024_2025.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'doubao-seed-evolving_high' (only Seed Evolving entry; 'high' is the API default effort); run id RG3zEJdwgXxoYZjFkHc6pa; published 'Best score (across scorers)' column; stderr 0.004700633956814717. Date = Epoch 'Release date' column. doubao-seed-evolving is a rolling alias; this run started 2026-11-02.",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "doubao-seed-evolving",
+    "bench": "simpleqa-verified",
+    "score": 0.419,
+    "source": "https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv",
+    "by": "independent",
+    "date": "2026-11-02",
+    "note": "Epoch AI internal evaluation; file simpleqa_verified.csv; snapshot 2026-12-08 SHA256 f238df53146c7db430c2daf0afaddd533a018a738ad5c74fb942b2c5237bd65a; exact model version 'doubao-seed-evolving_high' (only Seed Evolving entry; 'high' is the API default effort); run id PWieWgMJqvCcm7zkN9iYqH; published 'Best score (across scorers)' column; stderr 0.015610338967577953. Date = Epoch 'Release date' column. doubao-seed-evolving is a rolling alias; this run started 2026-11-02.",
+    "source_id": "epoch-internal"
   }
 ]

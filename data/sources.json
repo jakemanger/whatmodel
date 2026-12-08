@@ -11728,7 +11728,8 @@
     "kind": "leaderboard",
     "match": [
       "github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/leaderboard/submissions",
-      "github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions"
+      "github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions",
+      "github.com/harbor-framework/terminal-bench/blob/9e0eb83d84c68ae926184f8922112411b15c7692/leaderboard/submissions"
     ],
     "license": "Apache-2.0",
     "terms_url": "https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/LICENSE",
@@ -12282,7 +12283,8 @@
     "id": "first-party-amazon-scores",
     "name": "Amazon vendor-reported benchmark scores for its own Nova models (Amazon Science technical reports)",
     "match": [
-      "cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf"
+      "cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf",
+      "huggingface.co/Amazon-FMR/Ergo/blob/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/README.md"
     ],
     "kind": "first-party",
     "license": "Factual vendor-reported score (not licensed content)",
@@ -12319,7 +12321,8 @@
       "huggingface.co/mistralai/Mathstral-7B-v0.1/blob/ec3a48484ef241dfe03282edcb0f25e564923823/README.md#evaluation",
       "huggingface.co/mistralai/Pixtral-Large-Instruct-2411/blob/c1e51f6f11974a1199685d35c62f5a425c2d001e/README.md#metrics",
       "huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/blob/68faf511d618ef198fef186659617cfd2eb8e33a/README.md#vision",
-      "huggingface.co/mistralai/Mistral-Medium-3.5-128B/blob/22b2b868a15677cfa6061277ed2f653d1349a9ab/README.md#agentic-benchmarks"
+      "huggingface.co/mistralai/Mistral-Medium-3.5-128B/blob/22b2b868a15677cfa6061277ed2f653d1349a9ab/README.md#agentic-benchmarks",
+      "mistral.ai/news/voxtral-transcribe-3-tech-deep-dive"
     ],
     "kind": "first-party",
     "license": "Factual vendor-reported score (not licensed content)",
@@ -14195,7 +14198,8 @@
       "huggingface.co/Qwen/Qwen3.8-Flash-Next/blob/de4b8e4d43b917e7706784d8bb445c9af86a3540/README.md",
       "arxiv.org/html/2409.12186v3",
       "arxiv.org/html/2409.12191v2",
-      "arxiv.org/html/2409.12122v1"
+      "arxiv.org/html/2409.12122v1",
+      "huggingface.co/Qwen/Qwen4-35B-A3B/blob/c93e56b88723044caa5fb44d752795e41f7a0cc8/README.md"
     ],
     "exact": true,
     "license": "Factual vendor-reported score (not licensed content)",
@@ -14701,7 +14705,8 @@
     "name": "Danish Speech-to-Text Leaderboard (RyeAI) · results dataset",
     "kind": "leaderboard",
     "match": [
-      "huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet"
+      "huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet",
+      "huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/ed00839c67fe9763f85e49cc4f2a3b239f4d77de/data/results.parquet"
     ],
     "exact": true,
     "license": "MIT",
@@ -20343,5 +20348,72 @@
       "huggingface.co/api/models/",
       "registry.ollama.ai/v2/"
     ]
+  },
+  {
+    "id": "first-party-baidu-ernie-scores",
+    "name": "Baidu ERNIE release posts (lab-reported scores)",
+    "match": [
+      "ernie.baidu.com/release/ernie-5-5-flash-preview"
+    ],
+    "kind": "first-party",
+    "license": "Factual vendor-reported score (not licensed content)",
+    "terms_url": "https://ernie.baidu.com/release/ernie-5-5-flash-preview/",
+    "verdict": "allowed",
+    "checked": "2026-12-08",
+    "exact": false,
+    "attribution": "Baidu, benchmark results it published for its own model in 'Introducing ERNIE 5.5 Flash Preview' (https://ernie.baidu.com/release/ernie-5-5-flash-preview/, appendix table image), observed 2026-12-08. Individual figures were read from the table and converted to fractions, with the printed settings in each row's note. Lab-reported, not independent. Not licensed or endorsed by Baidu.",
+    "quote": "Owner rule (b), 2026-10-07 (docs/research/vendor-terms-2026-10-07.md). A vendor's own published score for its own model may be recorded from its announcement page, model card or docs, one figure at a time, with the exact page, date and printed settings. Only the maker's own models' cells are used: other labs' columns and cells the page credits to a third party (including Artificial Analysis) are excluded. The page footer reads '(c) 2026 Baidu. All rights reserved.'; only individual factual figures are recorded, no table or image is reproduced. 'exact' is false only because lib/sources.ts never matches an exact entry against a URL whose path ends in '/'; the path is page-specific. Remove these rows if the maker objects.",
+    "icon": "ernie.baidu.com"
+  },
+  {
+    "id": "first-party-inclusionai-ling-scores",
+    "name": "inclusionAI Ling-3.1-flash-1019 model card (lab-reported scores)",
+    "match": [
+      "huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/2109a6863fb14361eecc346ef98b3db88b8cdaee/README.md"
+    ],
+    "kind": "first-party",
+    "license": "Factual vendor-reported score (not licensed content)",
+    "terms_url": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019/blob/2109a6863fb14361eecc346ef98b3db88b8cdaee/README.md",
+    "verdict": "allowed",
+    "checked": "2026-12-08",
+    "exact": true,
+    "attribution": "inclusionAI (Ant Group), benchmark results it published for its own model in the pinned Ling-3.1-flash-1019 model card (results table image embedded in the card), observed 2026-12-08. Individual figures converted to fractions; settings in each row's note. Lab-reported, not independent. Not endorsed by inclusionAI.",
+    "quote": "Owner rule (b), 2026-10-07 (docs/research/vendor-terms-2026-10-07.md). A vendor's own published score for its own model may be recorded from its announcement page, model card or docs, one figure at a time, with the exact page, date and printed settings. Only the maker's own models' cells are used: other labs' columns and cells the page credits to a third party (including Artificial Analysis) are excluded. The card front matter declares 'license: mit', but the table is an image hosted outside the repository (cdn-uploads.huggingface.co), so no open-licence claim is made for it and the rows rest on rule (b). The table note credits HLE, CritPt, SciCode, AutomationBench-AA, GDPval-AA v2.1 and AA-Briefcase v1.1 to Artificial Analysis; those rows are not used. Remove these rows if the maker objects.",
+    "icon": "huggingface.co"
+  },
+  {
+    "id": "first-party-minimax-blog-scores",
+    "name": "MiniMax launch posts (lab-reported scores for its own models)",
+    "match": [
+      "minimax.io/blog/m4",
+      "www.minimax.io/blog/minimax-m31f"
+    ],
+    "kind": "first-party",
+    "license": "Factual vendor-reported score (not licensed content)",
+    "terms_url": "https://minimax.io/blog/m4",
+    "verdict": "allowed",
+    "checked": "2026-12-08",
+    "exact": true,
+    "attribution": "MiniMax, benchmark results it published for its own models in its MiniMax M4 and MiniMax M3.1 Flash launch posts, observed 2026-12-08. Individual figures reviewed against the saved pages and converted to fractions, with the printed settings in each row's note. Lab-reported, not independent. Not licensed or endorsed by MiniMax.",
+    "quote": "Owner rule (b), 2026-10-07 (docs/research/vendor-terms-2026-10-07.md). A vendor's own published score for its own model may be recorded from its announcement page, model card or docs, one figure at a time, with the exact page, date and printed settings. Only the maker's own models' cells are used: other labs' columns and cells the page credits to a third party (Artificial Analysis, Arena, Vals.ai, SemiAnalysis, Abundant, Tokenwave, official leaderboards) are excluded. The maker's terms were not separately reviewed for this entry: remove these rows if the maker objects.",
+    "scope": "minimax.io/blog/m4: MiniMax-M4 cells for Terminal Bench 4.1, ProgramBench, OSWorld v2.1. www.minimax.io/blog/minimax-m31f: MiniMax-M3.1-Flash DeepSWE v1.1, Automation-Bench v1.0.6, CyberGym.",
+    "icon": "minimax.io"
+  },
+  {
+    "id": "first-party-volcengine",
+    "name": "Volcengine Ark official model documentation",
+    "match": [
+      "www.volcengine.com/docs/82379/2549861",
+      "www.volcengine.com/docs/82379/1330310"
+    ],
+    "kind": "first-party",
+    "license": "Factual list price (not licensed content)",
+    "terms_url": "https://www.volcengine.com/docs/82379/2549861",
+    "verdict": "allowed",
+    "checked": "2026-12-08",
+    "exact": true,
+    "icon": "volcengine.com",
+    "attribution": "Volcengine Ark official model documentation, observed 2026-12-08",
+    "quote": "Owner policy 2026-09-25: the vendor's own published list price/context limit for its own service, recorded manually as a fact with link and observation date; no page text or compilation reproduced; not scraped."
   }
 ]
