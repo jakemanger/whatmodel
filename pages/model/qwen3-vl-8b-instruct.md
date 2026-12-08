@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-10 · 8.77B params · apache-2.0
 
-**score 54.5** ±0.7 · #302 of 752 · from 31 benchmark results across 5 sources
+**score 54.5** ±0.7 · #304 of 754 · from 31 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,9 +17,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 agent tasks         ▁▁▂▆●▄▅▆▃▃▃▁   #216 of 327*    3.0%      2
-coding              ▁▁▁▃▅●█▇▆▃▃▁   #355 of 483*    3.9%      1
+coding              ▁▁▁▃▅●█▇▆▃▃▁   #355 of 483*    3.8%      1
 chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄   #204 of 411*    2.8%      1
-math                ▁▁▃▅█●▅█▄▂▁▁    #207 of 450     12%      4
+math                ▁▁▃▅█●▅█▄▁▁▁    #210 of 453     12%      4
 vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄    #115 of 158     50%     16
 </pre>
 
@@ -35,13 +35,13 @@ test                       result  vs the others in its run  difficulty        c
 
 </details>
 
-<details><summary>coding · #355 of 483 · 3.9% of its score</summary>
+<details><summary>coding · #355 of 483 · 3.8% of its score</summary>
 
 Trails [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=23">LiveCodeBench v6 (window unspecif…</a>   39.3%  ▃▅●▅▅▃▅···▃█ beats 5/16   medium · avg 36%    3.9%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=23">LiveCodeBench v6 (window unspecif…</a>   39.3%  ▃▅●▅▅▃▅···▃█ beats 5/16   medium · avg 36%    3.8%  at its level
 </pre>
 
 </details>
@@ -57,9 +57,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #207 of 450 · 12% of its score</summary>
+<details><summary>math · #210 of 453 · 12% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank lower overall.
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
@@ -77,7 +77,7 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4o
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=18">CharXiv (reasoning questions) (ma…</a>   46.4%  ▄▂▄●▄▄▆··▄█▂ beats 5/21   medium · avg 39%       9.2%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=18">CharXiv (reasoning questions) (ma…</a>   46.4%  ▄▂▄●▄▄▆··▄█▂ beats 5/21   medium · avg 39%       9.1%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MMMU (val) (maker)</a>                   69.6%  ▂···▆▂▂▂●▄▄█ beats 8/16   medium · avg 62%       7.3%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">CharXiv descriptive questions (ma…</a>   83.0%  ▄··▂▂▂·●▄▄▂█ beats 5/14   easy · avg 75%         6.4%  typical
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MathVista (testmini) (maker)</a>         77.2%  ▃··▃▅·▃█●▅▅█ beats 9/16   medium · avg 69%       5.0%  at its level
@@ -105,8 +105,8 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">MMLU-Pro (maker)</a>                     71.6%  ▄·▄·▄▄▄●█▄██ beats 5/12   medium · avg 64%    6.9%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">MMLU-Redux (maker)</a>                   84.9%  ▃··▃·▃·●▃▅▃▅ beats 4/11   easy · avg 80%      5.2%  typical
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">SuperGPQA (maker)</a>                    44.5%  ▄··▄·▄▄●█▄██ beats 4/11   medium · avg 38%    3.8%  at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=18">AndroidWorld (maker)</a>                 47.6%  ▃··▃●▃▃▃▃▃·█ beats 3/11   medium · avg 43%    2.9%  at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=18">LVBench (maker)</a>                      58.0%  ▅··▃·▅●▃·█·▃ beats 5/10   hard · avg 51%      2.7%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=18">AndroidWorld (maker)</a>                 47.6%  ▃··▃●▃▃▃▃▃·█ beats 3/11   medium · avg 44%    2.9%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=18">LVBench (maker)</a>                      58.0%  ▅··▃·▅●▃·█·▃ beats 5/10   medium · avg 51%    2.7%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">Video-MME (without subtitles) (ma…</a>   71.4%  ▃··█··▅●▃▃▅▃ beats 7/13   medium · avg 67%    2.7%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MVBench (maker)</a>                      68.7%  ▂▂▂·▂●··▆▄·▂ beats 4/13   medium · avg 67%    1.1%  blunt · at its level
 </pre>

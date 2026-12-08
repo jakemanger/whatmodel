@@ -6,7 +6,7 @@
 
 Mistral · released 2025-07 · 24.3B params · apache-2.0
 
-**score 60.6** ±1.5 · #30 of 165 · from 18 benchmark results across 7 sources
+**score 60.6** ±1.5 · #30 of 166 · from 18 benchmark results across 7 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -36,14 +36,14 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/voxtral-small-24b-2507.json">LibriSpeech test-clean WER</a>            1.6%  ▁···▁▁▂·▄▄█● beats 45/56  avg 2.3%       11%  blunt · several runs
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    6.6%  ▁▁▁▃··▁▁▂█●▆ beats 68/86  avg 8.2%      7.3%  blunt
-<a href="https://arxiv.org/html/2507.13264v1">SPGISpeech test WER (maker)</a>           1.9%  ▃···▃▃·▅█·█● beats 12/12  avg 5.3%      6.2%  sharp
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    6.6%  ▁▁▁▃··▁▁▂█●▆ beats 68/86  avg 8.1%      7.3%  blunt
+<a href="https://arxiv.org/html/2507.13264v1">SPGISpeech test WER (maker)</a>           1.9%  ▃···▃▃·▅█·█● beats 12/12  avg 5.2%      6.3%  sharp
 <a href="https://arxiv.org/html/2507.13264v1">SwitchBoard WER (maker)</a>              11.1%  ▄······▄···● beats 3/3    avg 22%       5.7%  typical
 <a href="https://arxiv.org/html/2507.13264v1">CHiME-4 WER (maker)</a>                   9.6%  █··█·█·····● beats 3/3    avg 18%       5.3%  typical
 <a href="https://arxiv.org/html/2507.13264v1">Earnings-21 10-minute long-form W…</a>    9.6%  █···█·····█● beats 3/3    avg 16%       4.9%  typical
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/voxtral-small-24b-2507.json">FLEURS English test WER</a>               3.5%  ▁··▁▁▁▁▁▁▃█● beats 55/56  avg 5.8%      4.8%  blunt · several runs
 <a href="https://arxiv.org/html/2507.13264v1">Earnings-22 10-minute long-form W…</a>   12.5%  █····●·█···█ beats 1/3    avg 20%       4.8%  typical
-<a href="https://arxiv.org/html/2507.13264v1">GigaSpeech test WER (maker)</a>          10.3%  ▁····▁··▁●█▂ beats 5/17   avg 19%       4.6%  typical
+<a href="https://arxiv.org/html/2507.13264v1">GigaSpeech test WER (maker)</a>          10.3%  ▁····▁··▁●█▂ beats 5/17   avg 18%       4.6%  typical
 <a href="https://arxiv.org/html/2507.13264v1">LibriSpeech test-other WER (maker)</a>    3.1%  ▁···▁▁▁▆▆█●▁ beats 53/56  avg 5.9%      4.1%  typical
 <a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   20.8%  ▂▂···▃▂▅█●▃▃ beats 14/18  avg 31%       3.3%  blunt
 <a href="https://arxiv.org/html/2507.13264v1">VoxPopuli English test WER (maker)</a>    6.6%  █▄▄··██●█▄██ beats 8/16   avg 11%       2.4%  typical

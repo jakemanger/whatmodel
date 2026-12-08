@@ -6,7 +6,7 @@
 
 LG AI Research · released 2024-12 · 32B params · exaone
 
-**score 54.2** ±3.8 · #371 of 985 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 54.2** ±3.8 · #373 of 987 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

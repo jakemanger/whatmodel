@@ -6,7 +6,7 @@
 
 UIUC (ise-uiuc) · released 2023-12 · 6.74B params · llama2
 
-**score 47.8** ±0.8 · #426 of 752 · from 3 benchmark results across 1 source
+**score 47.8** ±0.8 · #427 of 754 · from 3 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-03 · 3.97B params · nvidia-open-model
 
-**score 53.5** ±0.8 · #323 of 752 · from 26 benchmark results across 2 sources
+**score 53.5** ±0.8 · #324 of 754 · from 26 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁▁▂●█▄▅▆▃▃▃▁    #272 of 327     22%      7
 coding          ▁▁▁▃▅●█▇▆▃▃▁    #313 of 483     18%      6
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #175 of 411*    0.3%      2
-math            ▁▁▃▅█●▅█▄▂▁▁    #214 of 450     38%      4
+math            ▁▁▃▅█●▅█▄▁▁▁    #217 of 453     38%      4
 web search      ●·▅▅█·▃▃▃·▅▃     #15 of 15*    2.0%      1
 </pre>
 
@@ -68,15 +68,15 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #214 of 450 · 38% of its score</summary>
+<details><summary>math · #217 of 453 · 38% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md) here, though they rank higher overall. Trails [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall. Trails [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md) here, though they rank lower overall.
 
 <pre>
 test                result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">AIME 2025</a>            56.3%  █▄▄▄●····█·▄ beats 5/8    medium · avg 62%        16%  sharp · at its level · several runs
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">HMMT February 2026</a>   51.3%  ▅··▃▃·▃··●·█ beats 5/8    hard · avg 32%          10%  sharp · at its level
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">AIME 2026</a>            62.1%  ▄·▄█·▄●···█▄ beats 5/8    medium · avg 49%       6.8%  sharp · at its level
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">AIME 2026</a>            62.1%  ▄·▄█·▄●···█▄ beats 5/8    medium · avg 50%       6.8%  sharp · at its level
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">MATH-500</a>             91.6%  ██●▄▄··▄···▄ beats 4/8    very easy · avg 89%    5.6%  maxed out · several runs
 </pre>
 
@@ -102,7 +102,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">MMLU-Redux</a>                           79.8%  ▂···●··▂▂··▂ beats 2/8     easy · avg 77%         3.6%  typical
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">OJBench</a>                              20.0%  ▃····▃▅··●▃▃ beats 5/8     very hard · avg 13%    2.8%  typical
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SuperGPQA</a>                            37.8%  ▃·▃·▃●█····▃ beats 3/8     hard · avg 33%         2.4%  at its level
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LongBench v2</a>                         32.0%  ▃······▅●▃·█ beats 3/8     very hard · avg 32%    2.2%  typical
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LongBench v2</a>                         32.0%  ▃······▅●▃·█ beats 3/8     very hard · avg 33%    2.2%  typical
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">IFBench (aggregation unspecified)</a>    58.3%  ▅····▃▃·●·▃▃ beats 4/8     medium · avg 45%       1.7%  at its level
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">Multi-IF (aggregation unspecified)</a>   65.9%  ▄▄···▄·●·▄██ beats 3/8     medium · avg 60%       1.2%  at its level
 </pre>

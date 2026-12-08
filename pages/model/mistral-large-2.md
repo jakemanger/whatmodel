@@ -6,7 +6,7 @@
 
 Mistral · released 2024-11 · 123B params · mistral-research
 
-**score 55.3** ±0.9 · #281 of 752 · from 18 benchmark results across 14 sources
+**score 55.3** ±0.9 · #282 of 754 · from 18 benchmark results across 14 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁    #245 of 327    7.0%      3
 coding          ▁▁▁▃▅▆●▇▆▃▃▁   #230 of 483*     15%      1
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #232 of 411*    7.0%      1
-math            ▁▁▃▅●▆▅█▄▂▁▁   #285 of 450*     24%      2
+math            ▁▁▃▅●▆▅█▄▁▁▁   #289 of 453*     24%      2
 </pre>
 
 <details><summary>agent tasks · #245 of 327 · 7.0% of its score</summary>
@@ -37,7 +37,7 @@ test                                result  vs the others in its run   difficult
 
 <details><summary>coding · #230 of 483 · 15% of its score</summary>
 
-Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md), [Falcon-H1R 7B](falcon-h1r-7b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
+Beats [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md), [Qwen3.5 4B](qwen3-5-4b.md), [Falcon-H1R 7B](falcon-h1r-7b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
@@ -57,14 +57,14 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #285 of 450 · 24% of its score</summary>
+<details><summary>math · #289 of 453 · 24% of its score</summary>
 
 Beats [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run   difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>               50.3%  ▂▂▅▆▄●▆▃▅▂▃▄ beats 43/92   hard · avg 30%           18%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    7.8%  ▃▃▄●▃▃▇▆█▄▃█ beats 44/217  very hard · avg 7.6%    5.3%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    7.8%  ▃▃▄●▃▃▆▇█▄▃█ beats 44/220  very hard · avg 7.7%    5.4%  sharp · noisy
 </pre>
 
 </details>
@@ -73,10 +73,10 @@ test                      result  vs the others in its run   difficulty         
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         51.3%  ▁▁▁▁▂▃●▅▅██▃ beats 72/230  hard · avg 39%          14%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         51.3%  ▁▁▁▁▂▃●▅▅██▃ beats 72/233  hard · avg 39%          14%  sharp · at its level
 <a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   80.1%  ▁▂▂▂▃█▃▆▅●▂▃ beats 81/95   easy · avg 65%         5.4%  at its level
-<a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   42.3%  ▁▁▁▁▁▂▂▃▄▆●▃ beats 87/97   hard · avg 32%         5.2%  blunt · at its level
-<a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1108.9  ▁·▂▁▄●▅▃█▄▁▁ beats 13/62   avg 1040               5.2%  typical
+<a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   42.3%  ▁▁▁▁▁▂▂▃▄▆●▃ beats 87/97   hard · avg 32%         5.3%  blunt · at its level
+<a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1108.9  ▁·▂▁▄●▅▃█▄▁▁ beats 13/62   avg 1041               5.1%  typical
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   52.0%  ▁▁·▁▂▂▄█▄●▄▄ beats 47/66   hard · avg 30%         5.1%  at its level
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>      77.3%  ▁··▁▁▂▂▆▅▆█● beats 68/70   medium · avg 63%       4.1%  at its level
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   64.3%  ▂▄▂▃█▄▃▆●▅▂▂ beats 61/81   medium · avg 57%       3.7%  blunt · at its level

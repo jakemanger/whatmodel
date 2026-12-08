@@ -6,7 +6,7 @@
 
 OpenAI · released 2025-03 · proprietary
 
-**score 55.4** ±1.8 · #66 of 165 · from 16 benchmark results across 4 sources
+**score 55.3** ±1.8 · #69 of 166 · from 16 benchmark results across 4 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -48,14 +48,14 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run   difficulty  counts  why
-<a href="https://arxiv.org/html/2507.13264v1">SPGISpeech test WER</a>                   4.5%  ▃···●▃·▅█·█▅ beats 1/12    avg 5.3%      9.5%  sharp
+<a href="https://arxiv.org/html/2507.13264v1">SPGISpeech test WER</a>                   4.5%  ▃···●▃·▅█·█▅ beats 1/12    avg 5.2%       10%  sharp
 <a href="https://arxiv.org/html/2507.13264v1">SwitchBoard WER</a>                      17.3%  ●······▄···█ beats 0/3     avg 22%       8.6%  typical
 <a href="https://arxiv.org/html/2507.13264v1">CHiME-4 WER</a>                          11.3%  ●··█·█·····█ beats 0/3     avg 18%       8.0%  typical
 <a href="https://arxiv.org/html/2507.13264v1">Earnings-21 10-minute long-form W…</a>   10.1%  ●···█·····██ beats 0/3     avg 16%       7.5%  typical
-<a href="https://arxiv.org/html/2602.11298v1">Voxtral report · English short-fo…</a>    7.9%  █··█·●·····█ beats 2/3     avg 12%       7.3%  typical
+<a href="https://arxiv.org/html/2602.11298v1">Voxtral report · English short-fo…</a>    7.9%  █··█·●·····█ beats 2/3     avg 12%       7.4%  typical
 <a href="https://arxiv.org/html/2507.13264v1">Earnings-22 10-minute long-form W…</a>   12.3%  █····█·●···█ beats 2/3     avg 20%       7.2%  typical
-<a href="https://arxiv.org/html/2507.13264v1">GigaSpeech test WER</a>                  14.8%  ▁····●··▁▄█▂ beats 1/17    avg 19%       7.0%  typical
-<a href="https://arxiv.org/html/2507.13264v1">LibriSpeech test-other WER</a>            4.7%  ▁···▁▁▁▆●█▆▁ beats 29/56   avg 5.9%      6.2%  typical
+<a href="https://arxiv.org/html/2507.13264v1">GigaSpeech test WER</a>                  14.8%  ▁····●··▁▄█▂ beats 1/17    avg 18%       7.0%  typical
+<a href="https://arxiv.org/html/2507.13264v1">LibriSpeech test-other WER</a>            4.7%  ▁···▁▁▁▆●█▆▁ beats 29/56   avg 5.9%      6.1%  typical
 <a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   22.2%  ▂▂···▃▂▅█●▃▃ beats 13/18   avg 31%       5.0%  blunt
 <a href="https://arxiv.org/html/2507.13264v1">VoxPopuli English test WER</a>            7.3%  █▄▄··●███▄██ beats 4/16    avg 11%       3.7%  typical
 <a href="https://arxiv.org/html/2507.13264v1">LibriSpeech test-clean WER</a>            1.9%  ▁·▁·▁▁▁▁▃▇●▆ beats 62/102  avg 2.3%      1.9%  blunt
@@ -75,7 +75,7 @@ source                                    results  share of the score
 <a name="speech-stt-danish-asr-ryeai-mit"></a><a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish Speech-to-Text Leaderboard</a>               1    5% ▇
 <a name="speech-stt-mu-bench-ccby"></a><a href="https://arxiv.org/html/2609.32082v1">mu-bench: A Multilingual Utterance Tran…</a>        1    5% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 55.4
+weighted average                                   = 55.3
 </pre>
 
 <sub>Licences: Mistral AI ([CC BY 4.0](../../licenses/report-2507.13264v1.txt)) · Voxtral Realtime ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Danish Speech-to-Text Leaderboard ([MIT](https://github.com/Rye-A1/danish-asr-leaderboard/blob/f4a0ddc2d6703c43130788507a89231a44f32d1d/LICENSE)) · mu-bench: A Multilingual Utterance Transcription Benchmark ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

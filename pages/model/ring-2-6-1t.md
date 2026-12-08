@@ -57,14 +57,14 @@ test                        result  vs the others in its run  difficulty        
 <details><summary>other tests (7)</summary>
 
 <pre>
-test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">Humanity's Last Exam (maker)</a>         18.3%  ▁▁▁▄▆●▅█▆▂▂▁ beats 50/117  very hard · avg 4.0%     10%  small run
-<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">SkillsBench 87-task subset (maker)</a>   11.9%  ●··▄▄▄···█·█ beats 0/7     very hard · avg 9.9%    6.5%  at its level
-<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">WideSearch corrected dataset (mak…</a>   62.2%  ▃······▃●▃█▃ beats 2/7     hard · avg 24%          6.2%  at its level · noisy
-<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">SysBench (aggregation unspecified…</a>   86.5%  █··█····●··█ beats 2/3     medium · avg 65%        4.2%  small run
-<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">Multi-IF (aggregation unspecified…</a>   89.3%  ▁▁▁▁▁▁▃▄█▄▁● beats 41/41   easy · avg 67%          3.9%  small run
-<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">IFBench (aggregation unspecified)…</a>   44.6%  ▅▃▁▄●▁▃▅█▇▁▁ beats 31/89   hard · avg 34%          3.2%  at its level · noisy · small run
-<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">MCP-Atlas v1 public500 (maker)</a>       61.2%  ●··········█ beats 0/1                                —  not counted yet: no other model in the …
+test                                result  vs the others in its run   difficulty             counts  why
+<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">Humanity's Last Exam (maker)</a>         18.3%  ▁▁▁▄▆●▅█▆▂▂▁ beats 50/118  very hard · avg 4.0%      10%  small run
+<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">SkillsBench 87-task subset (maker)</a>   11.9%  ●··▄▄▄···█·█ beats 0/7     very hard · avg 10.0%    6.5%  at its level
+<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">WideSearch corrected dataset (mak…</a>   62.2%  ▃······▃●▃█▃ beats 2/7     hard · avg 24%           6.2%  at its level · noisy
+<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">SysBench (aggregation unspecified…</a>   86.5%  █··█····●··█ beats 2/3     medium · avg 65%         4.2%  small run
+<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">Multi-IF (aggregation unspecified…</a>   89.3%  ▁▁▁▁▁▁▃▄█▄▁● beats 41/41   easy · avg 67%           3.9%  small run
+<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">IFBench (aggregation unspecified)…</a>   44.6%  ▅▃▁▄●▁▃▅█▇▁▁ beats 31/89   hard · avg 34%           3.2%  at its level · noisy · small run
+<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">MCP-Atlas v1 public500 (maker)</a>       61.2%  ●··········█ beats 0/1                                 —  not counted yet: no other model in the …
 </pre>
 
 </details>

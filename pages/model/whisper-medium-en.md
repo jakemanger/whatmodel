@@ -6,7 +6,7 @@
 
 OpenAI · released 2022-09 · 0.769B params · apache-2.0
 
-**score 47.6** ±2.9 · #111 of 165 · from 6 benchmark results across 5 sources
+**score 47.6** ±2.9 · #112 of 166 · from 6 benchmark results across 5 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -23,10 +23,10 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/whisper-medium.en.json">LibriSpeech test-clean WER</a>            2.7%  ▁···▁▁▂·●▄██ beats 12/56  avg 2.3%       39%  blunt · several runs
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    8.1%  ▁▁▁▃··▁▁▂●█▆ beats 35/86  avg 8.2%       29%  blunt
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    8.1%  ▁▁▁▃··▁▁▂●█▆ beats 35/86  avg 8.1%       29%  blunt
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/whisper-medium.en.json">FLEURS English test WER</a>               4.9%  ▁··▁▁▁▁▁▁▃●▁ beats 27/56  avg 5.8%       15%  blunt
 <a href="https://github.com/Picovoice/speech-to-text-benchmark/blob/43e7689f013694e9ba9910695643af9c579ca8d2/README.md">Picovoice STT benchmark · English…</a>    6.1%  ▄···▄···▄··● beats 3/4    avg 5.6%      8.5%  blunt
-<a href="https://arxiv.org/html/2310.00274v1">AfriSpeech-200 test (108 African …</a>   35.8%  ███····██●██ beats 5/7    avg 30%       4.7%  blunt
+<a href="https://arxiv.org/html/2310.00274v1">AfriSpeech-200 test (108 African …</a>   35.8%  ███····██●██ beats 5/7    avg 30%       4.8%  blunt
 </pre>
 
 </details>
@@ -37,7 +37,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="speech-stt-transcribecpp-mit"></a><a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/whisper-medium.en.json">transcribe.cpp model catalog · LibriSpe…</a>        2   53% ▇▇▇▇▇▇
+<a name="speech-stt-transcribecpp-mit"></a><a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/whisper-medium.en.json">transcribe.cpp model catalog · LibriSpe…</a>        2   52% ▇▇▇▇▇▇
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                            1   29% ▇▇▇▇
 <a name="speech-stt-picovoice-apache"></a><a href="https://github.com/Picovoice/speech-to-text-benchmark/blob/43e7689f013694e9ba9910695643af9c579ca8d2/README.md">Picovoice speech-to-text-benchmark · En…</a>        1    8% ▇
 <a name="speech-stt-afrispeech200-report-ccby"></a><a href="https://arxiv.org/html/2310.00274v1">AfriSpeech-200</a>                                  1    5% ▇

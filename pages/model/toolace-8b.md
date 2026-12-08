@@ -6,7 +6,7 @@
 
 Team-ACE (Huawei Noah's Ark & USTC) · released 2024-08 · 8.03B params · apache-2.0
 
-**score 54.8** ±6.0 · #350 of 985 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 54.8** ±6.0 · #351 of 987 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

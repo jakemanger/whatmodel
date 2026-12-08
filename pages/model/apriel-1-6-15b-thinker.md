@@ -6,7 +6,7 @@
 
 ServiceNow · released 2025-11 · 14.9B params · mit
 
-**score 60.8** ±1.4 · #209 of 752 · from 7 benchmark results across 1 source · † no independently run results verified
+**score 60.8** ±1.4 · #211 of 754 · from 7 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -27,8 +27,8 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (
 
 <pre>
 test                        result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">τ²-bench Retail (maker)</a>      66.7%  █▄··●··▄·▄·▄ beats 3/6    medium · avg 37%        13%  at its level
-<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">SWE-bench Verified (maker)</a>   23.0%  ●·█▄·······█ beats 1/6    very hard · avg 11%    9.5%  sharp · at its level
+<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">τ²-bench Retail (maker)</a>      66.7%  █▄··●··▄·▄·▄ beats 3/6    medium · avg 38%        13%  at its level
+<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">SWE-bench Verified (maker)</a>   23.0%  ●·█▄·······█ beats 1/6    very hard · avg 11%    9.4%  sharp · at its level
 <a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">τ²-bench Airline (maker)</a>     58.0%  ▄▄······▄●▄▄ beats 4/6    hard · avg 29%         9.3%  at its level
 </pre>
 
@@ -40,8 +40,8 @@ Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md) here,
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">Aider polyglot (225 exercises, tw…</a>   37.7%  ●▄····▄··█·▄ beats 0/6    very hard · avg 8.1%     50%  sharp · at its level
-<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">SWE-bench Verified (maker)</a>           23.0%  ●·█▄·······█ beats 1/6    very hard · avg 11%     9.5%  sharp · at its level
+<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">Aider polyglot (225 exercises, tw…</a>   37.7%  ●▄····▄··█·▄ beats 0/6    very hard · avg 8.2%     50%  sharp · at its level
+<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">SWE-bench Verified (maker)</a>           23.0%  ●·█▄·······█ beats 1/6    very hard · avg 11%     9.4%  sharp · at its level
 </pre>
 
 </details>
@@ -52,7 +52,7 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5 
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">CharXiv (reasoning questions) (ma…</a>   56.0%  ▄·····●▄·▄·█ beats 1/5    hard · avg 32%    7.7%  at its level
+<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">CharXiv (reasoning questions) (ma…</a>   56.0%  ▄·····●▄·▄·█ beats 1/5    hard · avg 32%    7.8%  at its level
 <a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">CharXiv descriptive questions (ma…</a>   89.8%  ▄····▄···●▄▄ beats 2/5    easy · avg 68%    4.6%  noisy
 </pre>
 

@@ -6,7 +6,7 @@
 
 Meta · released 2021-06 · 0.32B params · apache-2.0
 
-**score 14.9** ±4.4 · #155 of 165 · from 4 benchmark results across 3 sources
+**score 14.9** ±4.4 · #156 of 166 · from 4 benchmark results across 3 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>   22.7%  ▁▁▁●··▁▁▂██▆ beats 8/86   avg 8.2%       64%  blunt
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>   22.7%  ▁▁▁●··▁▁▂██▆ beats 8/86   avg 8.1%       64%  blunt
 <a href="https://arxiv.org/html/2403.07937v3">LibriSpeech test-clean WER</a>            2.1%  ▂··▂·▃▂█▂▃●▃ beats 14/16  avg 0.4%       24%  blunt · several runs
 <a href="https://arxiv.org/html/2403.07937v3">TED-LIUM test WER (short-form)</a>       14.7%  ▂····▂▂▂●▃▃▂ beats 5/13   avg 9.1%      4.7%  blunt
 </pre>

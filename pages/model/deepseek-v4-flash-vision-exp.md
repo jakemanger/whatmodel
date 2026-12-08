@@ -6,7 +6,7 @@
 
 DeepSeek · released 2026-08 · 304.6B params · mit
 
-**score 72.5** ±2.3 · #58 of 752 · from 8 benchmark results across 2 sources
+**score 72.5** ±2.3 · #57 of 754 · from 8 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -28,9 +28,9 @@ Beats [Muse Spark 1.3](muse-spark-1-3.md), [GPT-6 Luna](gpt-6-luna.md), [GPT-5.6
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">Terminal-Bench 2.1 (maker)</a>           83.9%  ▁·▁·▁▁▄▃▅█●█ beats 52/69  hard · avg 26%           26%  sharp · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">DeepSWE v1.1 (resolved) (maker)</a>      59.3%  ▁····▂▁▁●▆▅█ beats 10/42  hard · avg 22%           12%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">DeepSWE v1.1 (resolved) (maker)</a>      59.3%  ▁····▂▁▁●▆▆█ beats 10/43  hard · avg 22%           12%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">Agents' Last Exam (metric/harness…</a>   27.3%  ▂·▂·●▄▂▂▂▂▄▄ beats 4/15   very hard · avg 7.8%     11%  at its level · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">Toolathlon-Verified (maker)</a>          75.9%  ▁·▁▁▄▃···▃●▇ beats 14/20  medium · avg 36%        9.1%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">Toolathlon-Verified (maker)</a>          75.9%  ▁·▁▁▄▃···▃●▇ beats 14/20  medium · avg 36%        9.0%  at its level · small run
 </pre>
 
 </details>
@@ -41,7 +41,7 @@ Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md) here, though they rank highe
 
 <pre>
 test                             result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">DeepSWE v1.1 (resolved) (maker)</a>   59.3%  ▁····▂▁▁●▆▅█ beats 10/42  hard · avg 22%     12%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">DeepSWE v1.1 (resolved) (maker)</a>   59.3%  ▁····▂▁▁●▆▆█ beats 10/43  hard · avg 22%     12%  at its level · small run
 </pre>
 
 </details>
@@ -61,7 +61,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                              result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">NL2Repo (maker)</a>                    57.7%  ▂▂▂·▃▃▅█▃▅●▅ beats 20/26  very hard · avg 15%      16%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">NL2Repo (maker)</a>                    57.7%  ▂▂▂·▃▃▅█▃▅●▅ beats 20/26  very hard · avg 15%      17%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">CyberGym (maker)</a>                   75.3%  ▃··▃··▃●▅█▃▃ beats 3/10   medium · avg 36%         12%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">AutomationBench (Public) (maker)</a>   25.7%  ●····▄··▄·▄▄ beats 1/5    very hard · avg 7.4%     10%  at its level · small run
 </pre>

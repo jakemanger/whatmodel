@@ -6,7 +6,7 @@
 
 Cartesia · released 2025-06 · proprietary
 
-**score 54.5** ±2.9 · #78 of 165 · from 3 benchmark results across 2 sources
+**score 54.4** ±2.9 · #80 of 166 · from 3 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -38,7 +38,7 @@ source                                    results  share of the score
 <a name="speech-stt-pipecat-bsd2"></a><a href="https://github.com/pipecat-ai/stt-benchmark/blob/94f567299a21f8d617039bc69f137a131f5dedd5/README.md">Pipecat STT Benchmark · semantic WER re…</a>        1   72% ▇▇▇▇▇▇▇▇▇
 <a name="speech-stt-verli-mit"></a><a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_librispeech.json">verliapp/stt-benchmark · independent ST…</a>        2   24% ▇▇▇
 prior: pull toward the middle                        3% ▇
-weighted average                                   = 54.5
+weighted average                                   = 54.4
 </pre>
 
 <sub>Licences: Pipecat STT Benchmark · semantic WER results table ([BSD-2-Clause](https://github.com/pipecat-ai/stt-benchmark/blob/94f567299a21f8d617039bc69f137a131f5dedd5/LICENSE)) · verliapp/stt-benchmark · independent STT accuracy benchmark ([MIT](../../licenses/speech-stt-verli-mit.txt))</sub>

@@ -6,7 +6,7 @@
 
 Google · released 2025-02 · proprietary
 
-**score 60.0** ±1.3 · comparison only: no current run option verified · from 4 benchmark results across 3 sources
+**score 60.0** ±1.2 · comparison only: no current run option verified · from 4 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁▂▄▆█●▆▃▃▁   #223 of 553*     43%      1
-math    ▁▂▃▆█▇●▇▃▁▁▁   #225 of 550*     25%      1
+math    ▁▂▃▆█▆●▇▃▁▁▁   #228 of 553*     25%      1
 </pre>
 
 <details><summary>coding · #223 of 553 · 43% of its score</summary>
@@ -26,12 +26,12 @@ Beats [Trinity-Large-Thinking](trinity-large-thinking.md), [Qwen3.5 9B](qwen3-5-
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, tw…</a>   35.6%  ▂·▂▃▅▂●█▆▄▂▂ beats 18/49  very hard · avg 8.4%     43%  sharp · at its level
+<a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, tw…</a>   35.6%  ▂·▂▃▅▂●█▆▄▂▂ beats 18/49  very hard · avg 8.5%     43%  sharp · at its level
 </pre>
 
 </details>
 
-<details><summary>math · #225 of 550 · 25% of its score</summary>
+<details><summary>math · #228 of 553 · 25% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md), [GPT-4.1](gpt-4-1.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank lower overall.
 
@@ -46,8 +46,8 @@ test          result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         65.7%  ▁▁▁▁▂▃▆●▅██▃ beats 96/230   hard · avg 39%          30%  sharp · at its level
-<a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   99.2%  ▁▁▂▃▄▄█▆▃▂▂● beats 139/140  very easy · avg 94%    0.7%  blunt · maxed out · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         65.7%  ▁▁▁▁▂▃▆●▅██▃ beats 96/233   hard · avg 39%          31%  sharp · at its level
+<a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   99.2%  ▁▁▂▃▄▄█▆▃▂▂● beats 139/140  very easy · avg 94%    0.6%  blunt · maxed out · noisy
 </pre>
 
 </details>
@@ -58,7 +58,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                             results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">Epoch AI</a>                                 2   55% ▇▇▇▇▇▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">Epoch AI</a>                                 2   56% ▇▇▇▇▇▇▇
 <a name="aider-polyglot-runs"></a><a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot benchmark runs</a>            1   43% ▇▇▇▇▇
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard</a>        1    1% ▇
 prior: pull toward the middle                 1% ▇

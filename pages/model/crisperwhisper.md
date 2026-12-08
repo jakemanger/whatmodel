@@ -6,7 +6,7 @@
 
 Nyra Health · released 2024-08 · 1.61B params · cc-by-nc-4.0
 
-**score 46.9** ±2.5 · #115 of 165 · from 3 benchmark results across 2 sources
+**score 46.9** ±2.5 · #115 of 166 · from 3 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -24,7 +24,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · 7-region …</a>   66.2%  ●····▂···▂▆█ beats 0/11   avg 45%        41%  typical
 <a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · Parliamen…</a>   79.3%  ●▂····▂·▅·▃█ beats 0/12   avg 51%        35%  sharp
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    6.7%  ▁▁▁▃··▁▁▂█●▆ beats 65/86  avg 8.2%       22%  blunt
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    6.7%  ▁▁▁▃··▁▁▂█●▆ beats 65/86  avg 8.1%       22%  blunt
 </pre>
 
 </details>

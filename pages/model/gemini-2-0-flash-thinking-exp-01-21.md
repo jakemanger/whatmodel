@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task         vs the others          rank  counts  tests
 agent tasks  ▁▁▂▆●▄▅▅▃▃▂▁   #272 of 368*    4.4%      1
 coding       ▁▁▁▂▄▆●▇▆▃▃▁   #294 of 553*     43%      1
-math         ▁▂▃▆█▇●▇▃▁▁▁   #204 of 550*     16%      1
+math         ▁▂▃▆█▆●▇▃▁▁▁   #207 of 553*     16%      1
 </pre>
 
 <details><summary>agent tasks · #272 of 368 · 4.4% of its score</summary>
@@ -38,18 +38,18 @@ Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, tw…</a>   18.2%  ▂·▂▃●▂▃█▆▄▂▂ beats 9/49   very hard · avg 8.4%     43%  sharp · at its level
+<a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, tw…</a>   18.2%  ▂·▂▃●▂▃█▆▄▂▂ beats 9/49   very hard · avg 8.5%     43%  sharp · at its level
 </pre>
 
 </details>
 
-<details><summary>math · #204 of 550 · 16% of its score</summary>
+<details><summary>math · #207 of 553 · 16% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md), [Nemotron Nano 9B v2](nemotron-nano-9b-v2.md), [Qwen3-VL 4B Thinking](qwen3-vl-4b-thinking.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   57.8%  ▃▃▄▃▃▃●▆█▄▃█ beats 86/217  very hard · avg 7.6%     16%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   57.8%  ▃▃▄▃▃▃●▇█▄▃█ beats 86/220  very hard · avg 7.7%     16%  sharp · at its level · noisy
 </pre>
 
 </details>
@@ -58,7 +58,7 @@ test                      result  vs the others in its run   difficulty         
 
 <pre>
 test          result  vs the others in its run   difficulty      counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>   57.1%  ▁▁▁▁▂▃▆●▅██▃ beats 85/230  hard · avg 39%     36%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>   57.1%  ▁▁▁▁▂▃▆●▅██▃ beats 85/233  hard · avg 39%     36%  sharp · at its level
 </pre>
 
 </details>
@@ -69,7 +69,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">Epoch AI</a>                                        2   51% ▇▇▇▇▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">Epoch AI</a>                                        2   52% ▇▇▇▇▇▇
 <a name="aider-polyglot-runs"></a><a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot benchmark runs</a>                   1   43% ▇▇▇▇▇
 <a name="bfcl-result-archive-v4"></a><a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">Berkeley Function Calling Leaderboard r…</a>        1    4% ▇
 prior: pull toward the middle                        1% ▇

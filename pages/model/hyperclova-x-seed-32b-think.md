@@ -51,7 +51,7 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test               result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">HellaSwag (maker)</a>   57.2%  ▁▁▁▂▂▂●▆█▇▄▂ beats 36/135   medium · avg 64%    6.2%  at its level · small run
-<a href="https://arxiv.org/html/2601.03286v1#S5.T5">MMLU (maker)</a>        87.7%  ▁▁▁▁▁▂▂▅██▆● beats 202/215  medium · avg 69%    5.8%  noisy · small run
+<a href="https://arxiv.org/html/2601.03286v1#S5.T5">MMLU (maker)</a>        87.7%  ▁▁▁▁▁▂▂▆█▇▆● beats 202/216  medium · avg 69%    5.8%  noisy · small run
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">PIQA (maker)</a>        76.7%  ▁▁▁▂▂▃▅●▅▃▁▁ beats 59/123   easy · avg 83%      1.5%  blunt · small run
 </pre>
 

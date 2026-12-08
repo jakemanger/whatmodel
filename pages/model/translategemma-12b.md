@@ -6,7 +6,7 @@
 
 Google · released 2026-01 · 13.19B params · gemma
 
-**score 62.8** ±9.6 · #196 of 985 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 62.7** ±9.6 · #198 of 987 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -35,7 +35,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="paper-2601.09012v2-translategemma"></a><a href="https://arxiv.org/pdf/2601.09012v2">TranslateGemma Technical Report (submit…</a>        1   59% ▇▇▇▇▇▇▇
 prior: pull toward the middle                       41% ▇▇▇▇▇
-weighted average                                   = 62.8
+weighted average                                   = 62.7
 </pre>
 
 <sub>Licences: TranslateGemma Technical Report ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/))</sub>

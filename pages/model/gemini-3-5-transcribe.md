@@ -6,7 +6,7 @@
 
 Google · released 2026-08 · proprietary
 
-**score 66.7** ±6.0 · #9 of 165 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 66.6** ±6.0 · #9 of 166 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -35,7 +35,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                 results  share of the score
 <a name="speech-stt-persian-triple-threat-apache"></a><a href="https://huggingface.co/spaces/Reza2kn/PersianASR-TrippleThreat/blob/63e7e3f8b3754a92d6c0ac2a9db84344cf7e49bb/gemini35_transcribe_scores.json">Persian ASR Triple Threat Leaderboard</a>        1   86% ▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                    14% ▇▇
-weighted average                                = 66.7
+weighted average                                = 66.6
 </pre>
 
 <sub>Licences: Persian ASR Triple Threat Leaderboard ([Apache-2.0](../../licenses/speech-stt-persian-triple-threat-apache.txt))</sub>

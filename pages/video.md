@@ -4,7 +4,7 @@
 
 [llm](../README.md) · [image](image.md) · **video** · [tts](tts.md) · [stt](stt.md) · [decision](decision.md)
 
-updated 2026-12-08 08:46 UTC · 145 models · scores combine 55 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/video)
+updated 2026-12-08 22:19 UTC · 147 models · scores combine 55 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/video)
 
 Run `curl "whatmodel.sh/video?mac=$(sysctl -n hw.memsize)"` to see what your Mac can run, or `curl whatmodel.sh/video` for this list in your terminal.
 
@@ -229,8 +229,10 @@ curl.exe "whatmodel.sh/video?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemo
 141  <a href="model/zeroscope-v2-xl.md">ZeroScope v2 XL (576w → X…</a>                24±2   local                ~15GB                 <a href="model/zeroscope-v2-xl.md#run-it-on-your-own-machine">how to run ›</a>
 142  <a href="model/cogvideo-9b.md">CogVideo 9B (original)</a>                    24±7*  local                ~52GB                 <a href="model/cogvideo-9b.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/animatediff-v1-5-2.md">AnimateDiff SD 1.5 v2 mot…</a>  no reviewed results  local               ~7.8GB                 <a href="model/animatediff-v1-5-2.md#run-it-on-your-own-machine">how to run ›</a>
+  —  <a href="model/happywan.md">HappyWan</a>                    no reviewed results  api $0.10/sec                              <a href="https://www.alibabacloud.com/help/en/model-studio/happywan">alibabacloud.co…</a>
+  —  <a href="model/happywan-prime.md">HappyWan Prime</a>              no reviewed results  api $0.14/sec                              <a href="https://www.alibabacloud.com/help/en/model-studio/happywan-prime">alibabacloud.co…</a>
   —  <a href="model/stable-video-diffusion.md">Stable Video Diffusion (S…</a>  no reviewed results  local                 ~8GB                 <a href="model/stable-video-diffusion.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/stable-video-diffusion-xt.md">Stable Video Diffusion XT…</a>  no reviewed results  local                 ~8GB                 <a href="model/stable-video-diffusion-xt.md#run-it-on-your-own-machine">how to run ›</a>
 </pre>
 
-\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 145 of 145 catalogue models listed here · [sources and licences](method.md#sources)
+\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 147 of 147 catalogue models listed here · [sources and licences](method.md#sources)

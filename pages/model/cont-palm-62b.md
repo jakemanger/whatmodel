@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 62.5B params · proprietary
 
-**score 42.8** ±1.0 · comparison only: no current run option verified · from 15 benchmark results across 2 sources · † no independently run results verified
+**score 42.7** ±1.0 · comparison only: no current run option verified · from 15 benchmark results across 2 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,27 +17,27 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  █·█······●·█       #2 of 4*     14%      2
-math    ▁▂▃▆█●▅▇▃▁▁▁   #307 of 550*     23%      2
+math    ▁▂▃▆█●▅▇▃▁▁▁   #310 of 553*     23%      2
 </pre>
 
 <details><summary>coding · #2 of 4 · 14% of its score</summary>
 
 <pre>
 test               result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2204.02311v5">HumanEval (maker)</a>   23.7%  ▁▁▁▁▂●▆▆█▅▂▁ beats 34/205  medium · avg 47%     10%  sharp · at its level
-<a href="https://arxiv.org/html/2204.02311v5">MBPP (maker)</a>        31.2%  ▁▁▁●▅█▆▅▄▁▂▁ beats 8/86    medium · avg 50%    4.5%  at its level · small run
+<a href="https://arxiv.org/html/2204.02311v5">HumanEval (maker)</a>   23.7%  ▁▁▁▁▂●▆▆█▅▂▁ beats 34/206  medium · avg 47%     10%  sharp · at its level
+<a href="https://arxiv.org/html/2204.02311v5">MBPP (maker)</a>        31.2%  ▁▁▁●▅█▆▅▄▁▂▁ beats 8/87    medium · avg 50%    4.5%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>math · #307 of 550 · 23% of its score</summary>
+<details><summary>math · #310 of 553 · 23% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    32.0%  ▆·▂·▄▂▂▂▂●▄▆ beats 11/18   medium · avg 49%     13%  sharp · at its level
-<a href="https://arxiv.org/html/2204.02311v5">GSM8K (maker)</a>   48.7%  ▂▂▂▂▃▄▅●██▆▄ beats 84/206  easy · avg 70%       10%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2204.02311v5">GSM8K (maker)</a>   48.7%  ▂▂▂▂▃▄▅●██▇▄ beats 84/207  easy · avg 70%       10%  sharp · at its level · small run
 </pre>
 
 </details>
@@ -50,7 +50,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               41.7%  ▂▂▂▂·▅·●▂█▃▃ beats 8/18     medium · avg 61%        12%  sharp · at its level
 <a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   45.7%  ▂··▂·▂▄▄·●██ beats 10/18    medium · avg 62%       5.7%  at its level
 <a href="https://arxiv.org/html/2204.02311v5">TriviaQA (maker)</a>                     71.8%  ▁▁▂▂▄▄▃▆▅█●▂ beats 71/80    easy · avg 81%         4.4%  at its level
-<a href="https://arxiv.org/html/2204.02311v5">Natural Questions (closed book) (…</a>   21.8%  ▂▁▁▁▂▄▄▃▅●▅▁ beats 45/68    hard · avg 32%         4.4%  typical
+<a href="https://arxiv.org/html/2204.02311v5">Natural Questions (closed book) (…</a>   21.8%  ▂▁▁▁▂▄▄▃▅●▅▁ beats 45/68    hard · avg 33%         4.4%  typical
 <a href="https://arxiv.org/html/2204.02311v5">WinoGrande (maker)</a>                   77.0%  ▁▁▁▁▂▁▁▅▇█●▁ beats 118/131  easy · avg 86%         4.3%  at its level
 <a href="https://arxiv.org/html/2204.02311v5">BoolQ (maker)</a>                        83.9%  ▁····▁▂█▆▅●▄ beats 87/103   easy · avg 89%         3.2%  at its level
 <a href="https://arxiv.org/html/2204.02311v5">HellaSwag (maker)</a>                    80.6%  ▁▁▁▂▂▂▄▆█●▄▂ beats 112/135  easy · avg 88%         2.9%  typical
@@ -69,7 +69,7 @@ source                                    results  share of the score
 <a name="paper-2204.02311v5"></a><a href="https://arxiv.org/html/2204.02311v5">PaLM: Scaling Language Modeling with Pa…</a>       11   52% ▇▇▇▇▇▇
 <a name="paper-2210.11416v5"></a><a href="https://arxiv.org/html/2210.11416v5">Scaling Instruction-Finetuned Language …</a>        4   48% ▇▇▇▇▇▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 42.8
+weighted average                                   = 42.7
 </pre>
 
 <sub>Licences: PaLM: Scaling Language Modeling with Pathways ([CC BY 4.0](../../licenses/paper-2204.02311v5-CC-BY-4-0.txt)) · Scaling Instruction-Finetuned Language Models ([CC BY 4.0](../../licenses/paper-2210.11416v5-CC-BY-4.0.txt))</sub>

@@ -6,7 +6,7 @@
 
 StepFun · released 2025-07 · 321B params (38B active) · apache-2.0
 
-**score 58.8** ±2.5 · #263 of 985 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 58.8** ±2.5 · #264 of 987 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 chat &amp; writing      ▁▁▁▄▆▅▇█●▆▇▃   #184 of 482*     57%      1
-vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄   #108 of 161*     41%      1
+vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄   #108 of 161*     40%      1
 </pre>
 
 <details><summary>chat &amp; writing · #184 of 482 · 57% of its score</summary>
@@ -31,13 +31,13 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>vision &amp; documents · #108 of 161 · 41% of its score</summary>
+<details><summary>vision &amp; documents · #108 of 161 · 40% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [Llama 4 Maverick (402B-A17B)](llama-4-maverick.md), [Qwen3-VL 8B Thinking](qwen3-vl-8b-thinking.md), [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1143.8  ▁▁▂▂▂▂▃●▅▆██ beats 44/156  avg 1067       41%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1143.8  ▁▁▂▂▂▂▃●▅▆██ beats 44/156  avg 1067       40%  blunt
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-02 · 14.2B params · tongyi-qianwen
 
-**score 42.5** ±0.8 · #539 of 752 · from 11 benchmark results across 9 sources
+**score 42.5** ±0.8 · #541 of 754 · from 11 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,7 +26,7 @@ Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thin
 
 <pre>
 test       result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2403.19114v1">HumanEval</a>   50.0%  ▁█▄▅▇●·▄▇▅▄▄ beats 20/42  easy · avg 75%     30%  sharp · at its level
+<a href="https://arxiv.org/html/2403.19114v1">HumanEval</a>   50.0%  ▁█▄▅▇●·▄▇▅▄▄ beats 20/42  easy · avg 76%     30%  sharp · at its level
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 IBM · released 2024-12 · 8.17B params · apache-2.0
 
-**score 44.0** ±0.9 · #510 of 752 · from 19 benchmark results across 6 sources
+**score 44.0** ±0.9 · #512 of 754 · from 19 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 agent tasks     ▁▁▂●█▄▅▆▃▃▃▁   #283 of 327*    3.2%      1
 chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄    #314 of 411     17%      3
-math            ▁▁▃▅●▆▅█▄▂▁▁    #335 of 450     34%      3
+math            ▁▁▃▅●▆▅█▄▁▁▁    #338 of 453     34%      3
 </pre>
 
 <details><summary>agent tasks · #283 of 327 · 3.2% of its score</summary>
@@ -45,7 +45,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #335 of 450 · 34% of its score</summary>
+<details><summary>math · #338 of 453 · 34% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [GPT-4 (0613)](gpt-4-0613.md), [Llama 3.1 Nemotron 70B Instruct](llama-3-1-nemotron-70b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [StarCoder2 7B](starcoder2-7b.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 

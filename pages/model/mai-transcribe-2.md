@@ -4,9 +4,41 @@
 
 # MAI-Transcribe-2
 
-Microsoft AI · released 2026-09
+Microsoft AI · released 2026-09 · proprietary
 
-No reviewed benchmark results yet. This catalogue entry has no score or rank.
+**score 62.6** ±7.5 · #17 of 166 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+
+Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
+
+## What it's good at
+
+<sub>● marks MAI-Transcribe-2 among every model on that task or test, worst to best.</sub>
+
+<pre>
+
+</pre>
+
+<details><summary>other tests (1)</summary>
+
+<pre>
+test                                result  vs the others in its run  difficulty  counts  why
+<a href="https://huggingface.co/datasets/koedesk/stt-bench/blob/466321ffc93aefcb82ca55e8b701a08ae734d400/scores.json">koedesk FLEURS first-200 · 9-lang…</a>    3.5%  ▄····▄···█▄● beats 6/6    avg 7.7%       78%  typical
+</pre>
+
+</details>
+
+## How the score was worked out
+
+Each result implies a score on its own, after adjusting for how hard that test is and who ran it. The model's score is their weighted average, with a small pull toward the middle for thinly tested models. Each test's weight is its *counts* column above; here it is added up by who ran the tests. [Method](../method.md)
+
+<pre>
+source                         results  share of the score
+<a name="speech-stt-koedesk-ccby"></a><a href="https://huggingface.co/datasets/koedesk/stt-bench/blob/466321ffc93aefcb82ca55e8b701a08ae734d400/scores.json">koedesk STT Bench v1</a>                 1   78% ▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle            22% ▇▇▇
+weighted average                        = 62.6
+</pre>
+
+<sub>Licences: koedesk STT Bench v1 ([CC BY 4.0](../../licenses/speech-stt-koedesk-ccby.txt))</sub>
 
 ## How to run it
 
@@ -16,4 +48,4 @@ api (Microsoft Azure) · $0.0017/audio min · [azure.microsoft.com](https://azur
 
 <sub>[price source](https://azure.microsoft.com/en-us/pricing/details/speech): USD per input audio minute: Azure Speech lists MAI Transcribe-2 at $0.10 per hour (÷60), US East standard pay-as-you-go; the page marks this as a limited-time promotional offer until 12/31/2026. Product: Azure AI Speech speech to text. API model: MAI-Transcribe-2. Settings: S0 pay-as-you-go, region=us-east. Price basis: published (promotional) list rate, per-hour to per-minute scaling only. Exclusions: add-ons, commitment tiers. Currency: USD. Microsoft Azure official pricing page, observed 2026-09-25.</sub>
 
-[Sources and licences](../method.md#sources) · [raw data](../../data/results.json) · [interactive version](https://whatmodel.sh/model/mai-transcribe-2)
+[interactive version](https://whatmodel.sh/model/mai-transcribe-2) · [JSON](https://whatmodel.sh/api?format=json&all=1)

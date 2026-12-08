@@ -6,7 +6,7 @@
 
 Meta · released 2025-12 · 6.5B params · apache-2.0
 
-**score 52.0** ±2.6 · #90 of 165 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 52.0** ±2.6 · #91 of 166 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 task                    vs the others        rank  counts  tests
-multilingual transcri…  ▂··▃▄█●▅▄▂·▂   #18 of 36*     75%      1
+multilingual transcri…  ▂··▃▄█●▅▄▂·▂   #18 of 36*     76%      1
 </pre>
 
-<details><summary>multilingual transcription · #18 of 36 · 75% of its score</summary>
+<details><summary>multilingual transcription · #18 of 36 · 76% of its score</summary>
 
 Beats [Qwen3-ASR-1.7B](qwen3-asr-1-7b.md), [Voxtral Mini Transcribe V2](voxtral-mini-transcribe-2.md), [Canary-1B-v2](canary-1b-v2.md) here, though they rank higher overall. Trails [Omnilingual ASR CTC 1B v2](omniasr-ctc-1b-v2.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>    5.8%  ▂··▂▃▂●▃█▂▁▁ beats 15/29  avg 8.7%       75%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>    5.8%  ▂··▂▃▂●▃█▂▁▁ beats 15/29  avg 8.7%       76%  typical
 </pre>
 
 </details>
@@ -34,7 +34,7 @@ test                       result  vs the others in its run  difficulty  counts 
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>   10.7%  ▁▁▁▃··▁▁●██▆ beats 17/86  avg 8.2%       22%  blunt
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>   10.7%  ▁▁▁▃··▁▁●██▆ beats 17/86  avg 8.1%       22%  blunt
 </pre>
 
 </details>

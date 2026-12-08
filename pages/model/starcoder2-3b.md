@@ -6,7 +6,7 @@
 
 BigCode · released 2024-02 · 3.03B params · bigcode-openrail-m
 
-**score 34.9** ±0.6 · #645 of 752 · from 17 benchmark results across 5 sources
+**score 34.9** ±0.6 · #647 of 754 · from 17 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁●▅▆█▇▆▃▃▁    #441 of 483     88%      9
-math    ▁▁▃●█▆▅█▄▂▁▁   #370 of 450*    2.8%      1
+math    ▁▁▃●█▆▅█▄▁▁▁   #373 of 453*    2.8%      1
 </pre>
 
 <details><summary>coding · #441 of 483 · 88% of its score</summary>
@@ -39,7 +39,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #370 of 450 · 2.8% of its score</summary>
+<details><summary>math · #373 of 453 · 2.8% of its score</summary>
 
 Beats [Athene-70B](athene-70b.md), [Gemma 2 9B IT](gemma-2-9b.md), [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 

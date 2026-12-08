@@ -6,7 +6,7 @@
 
 DeepSeek · released 2024-05 · 15.71B params (2.4B active) · deepseek
 
-**score 39.5** ±1.1 · #591 of 752 · from 15 benchmark results across 5 sources
+**score 39.4** ±1.1 · #593 of 754 · from 15 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -27,8 +27,8 @@ Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [DeepSeek R1 Distill Qwen 7B](deepseek-
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/aa37a9f8317713b146ff5ada8ab8b2513bb20b70/src/mocks/performances_generation.json">LiveCodeBench official (Jan 1–Nov…</a>    3.6%  ●▁·▁▂▄▆█▅▂·▂ beats 0/31     hard · avg 24%       10%  sharp
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">HumanEval (maker)</a>                    57.3%  ▁▁▁▁▂▂▆●█▅▂▁ beats 111/205  easy · avg 82%      7.8%  sharp · at its level · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">MBPP (maker)</a>                         45.8%  ▁▁▁▄▅●▆▅▄▁▂▁ beats 27/86    easy · avg 69%      3.9%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">HumanEval (maker)</a>                    57.3%  ▁▁▁▁▂▂▆●█▅▂▁ beats 111/206  easy · avg 82%      7.8%  sharp · at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">MBPP (maker)</a>                         45.8%  ▁▁▁▄▅●▆▅▄▁▂▁ beats 27/87    easy · avg 69%      3.9%  at its level · small run
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   20.5%  ▃··▁▂▂●▂█▃▄▂ beats 15/47    medium · avg 53%    2.5%  sharp · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   15.0%  ▁▁▁▁▁▁●▂▃█▅▄ beats 10/47    hard · avg 32%      2.2%  typical
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    6.9%  █▂▁▁▂●▂▃▅▅▅▇ beats 16/47    hard · avg 34%      1.8%  sharp · noisy
@@ -41,8 +41,8 @@ test                                result  vs the others in its run    difficul
 
 <pre>
 test           result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">GSM8K (maker)</a>   72.0%  ▂▂▂▂▃▄▅▇●█▆▄ beats 121/206  very easy · avg 90%    8.3%  sharp · at its level · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">MATH (maker)</a>    27.9%  ▃▅▂▆▅▃●▅█▃▃▂ beats 16/30    medium · avg 45%       4.6%  small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">GSM8K (maker)</a>   72.0%  ▂▂▂▂▃▄▅▇●█▇▄ beats 121/207  very easy · avg 90%    8.3%  sharp · at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">MATH (maker)</a>    27.9%  ▃▅▂▆▅▃●▅█▃▃▂ beats 16/30    medium · avg 46%       4.6%  small run
 </pre>
 
 </details>
@@ -53,7 +53,7 @@ test           result  vs the others in its run    difficulty           counts  
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                 17.7%  ▁▁▁▂●▃▂█▆▃▅▃ beats 11/61    medium · avg 39%     35%  typical
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">BIG-Bench Hard (maker)</a>               48.1%  ▁▁▁▁▂▄●▆█▃▃▁ beats 55/155   medium · avg 72%    7.5%  sharp · at its level · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">MMLU (maker)</a>                         55.7%  ▁▁▁▁▁▂▂▅●█▆▄ beats 71/215   easy · avg 76%      6.1%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">MMLU (maker)</a>                         55.7%  ▁▁▁▁▁▂▂●█▇▆▃ beats 71/216   easy · avg 77%      6.1%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">C-Eval (maker)</a>                       60.1%  ▁···▁▁▂▁●▂▃█ beats 8/33     medium · avg 73%    3.6%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">CMMLU (maker)</a>                        62.5%  ▅·●····█▃▅█▅ beats 3/14     easy · avg 75%      3.2%  at its level · small run
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   63.3%  ▃▁▁▁▁▁▁▁●█▅▁ beats 102/276  medium · avg 72%    2.9%  at its level · noisy
@@ -73,7 +73,7 @@ source                                    results  share of the score
 <a name="paper-2503.16167v2-codereviewqa"></a><a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: The Code Review Comprehen…</a>        4    7% ▇
 <a name="open-pt-llm-leaderboard"></a><a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open Portuguese LLM Leaderboard</a>                 1    3% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 39.5
+weighted average                                   = 39.4
 </pre>
 
 <sub>Licences: LiveBench model judgments ([Apache-2.0 (stated in the LiveBench datasheet)](https://www.apache.org/licenses/LICENSE-2.0)) · LiveCodeBench official website results ([CC-BY-SA-4.0](../../licenses/lcb-sharealike-NOTICE.txt)) · CodeReviewQA: The Code Review Comprehension Assessment for Large Language Models ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt))</sub>

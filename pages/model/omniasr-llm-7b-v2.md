@@ -6,7 +6,7 @@
 
 Meta · released 2025-12 · 7.8B params · apache-2.0
 
-**score 57.4** ±2.6 · #52 of 165 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 57.4** ±2.6 · #53 of 166 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 task                    vs the others       rank  counts  tests
-multilingual transcri…  ▂··▃▄█▆●▄▂·▂   #9 of 36*     75%      1
+multilingual transcri…  ▂··▃▄█▆●▄▂·▂   #9 of 36*     76%      1
 </pre>
 
-<details><summary>multilingual transcription · #9 of 36 · 75% of its score</summary>
+<details><summary>multilingual transcription · #9 of 36 · 76% of its score</summary>
 
 Beats [Cohere Transcribe Arabic (07-2026)](cohere-transcribe-arabic-07-2026.md), [Nova-3](deepgram-nova-3.md), [Qwen3-ASR-1.7B](qwen3-asr-1-7b.md) here, though they rank higher overall. Trails [SeamlessM4T v2 Large](seamless-m4t-v2-large.md), [Whisper large-v3](whisper-large-v3.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>    4.4%  ▂··▂▃▂█▃●▂▁▁ beats 24/29  avg 8.7%       75%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>    4.4%  ▂··▂▃▂█▃●▂▁▁ beats 24/29  avg 8.7%       76%  typical
 </pre>
 
 </details>
@@ -34,7 +34,7 @@ test                       result  vs the others in its run  difficulty  counts 
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    8.1%  ▁▁▁▃··▁▁▂●█▆ beats 33/86  avg 8.2%       22%  blunt
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    8.1%  ▁▁▁▃··▁▁▂●█▆ beats 33/86  avg 8.1%       22%  blunt
 </pre>
 
 </details>

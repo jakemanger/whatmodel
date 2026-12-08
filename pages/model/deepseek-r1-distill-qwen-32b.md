@@ -6,7 +6,7 @@
 
 DeepSeek · released 2025-01 · 32.8B params · mit
 
-**score 55.2** ±0.8 · #285 of 752 · from 28 benchmark results across 11 sources
+**score 55.2** ±0.8 · #287 of 754 · from 28 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  ▁▁▁▃▅▆●▇▆▃▃▁   #269 of 483     21%      8
-math    ▁▁▃▅█▆●█▄▂▁▁   #193 of 450     36%      7
+math    ▁▁▃▅█▆●█▄▁▁▁   #197 of 453     36%      7
 </pre>
 
 <details><summary>coding · #269 of 483 · 21% of its score</summary>
@@ -38,16 +38,16 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #193 of 450 · 36% of its score</summary>
+<details><summary>math · #197 of 453 · 36% of its score</summary>
 
-Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [OpenThinker3 7B](openthinker3-7b.md), [Olmo 3 7B Think](olmo-3-7b-think.md), [OpenThinker2 32B](openthinker2-32b.md) here, though they rank lower overall.
+Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.1](minimax-m2-1.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md) here, though they rank higher overall. Trails [OpenThinker3 7B](openthinker3-7b.md), [Olmo 3 7B Think](olmo-3-7b-think.md), [OpenThinker2 32B](openthinker2-32b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">AIME 2024 (maker)</a>                    72.6%  ▃·▃·▃▃···●·▃ beats 6/7     medium · avg 58%         13%  sharp · at its level · several runs
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MATH-500 (maker)</a>                     94.3%  ▄·▄▄·▄▄●···▄ beats 5/7     very easy · avg 86%     7.8%  several runs
-<a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">AIME 2025</a>                            50.0%  ▁·▁▁▁▃●▇█▆▃▁ beats 36/134  medium · avg 38%        7.0%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             55.6%  ▃▃▄▃▃▃●▆█▄▃█ beats 83/217  very hard · avg 7.6%    4.4%  sharp · noisy
+<a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">AIME 2025</a>                            50.0%  ▁·▁▁▁▃●▇█▆▃▁ beats 36/135  medium · avg 38%        7.0%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             55.6%  ▃▃▄▃▃▃●▇█▄▃█ beats 83/220  very hard · avg 7.7%    4.5%  sharp · noisy
 <a href="https://huggingface.co/allenai/Olmo-3.1-32B-Think/blob/832c3f543499af8fe68b88359501de9cb7840544/README.md">OMEGA (math generalisation)</a>          38.9%  ▅···▃▃···●▃█ beats 4/8     hard · avg 24%          1.7%  at its level
 <a href="https://arxiv.org/html/2505.22113v1">THINK-Bench final-answer accuracy…</a>   75.9%  ▄█·●····▄▄·█ beats 3/7     easy · avg 77%          1.2%  typical
 <a href="https://huggingface.co/allenai/Olmo-3.1-32B-Think/blob/832c3f543499af8fe68b88359501de9cb7840544/README.md">MATH (subset unspecified)</a>            92.6%  ▅····▃▃··●▃█ beats 4/8     easy · avg 74%          1.0%  noisy
@@ -59,11 +59,11 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         64.1%  ▁▁▁▁▂▃▆●▅██▃ beats 93/230  hard · avg 39%           34%  sharp · at its level · several runs
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         64.1%  ▁▁▁▁▂▃▆●▅██▃ beats 93/233  hard · avg 39%           34%  sharp · at its level · several runs
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   39.8%  ▁▁▁▁▁▂▂▃▄▆●▃ beats 69/97   hard · avg 32%          4.3%  blunt · at its level
 <a href="https://arxiv.org/html/2606.08071v1">SurgiQ surgical MCQ (zero-shot, l…</a>   60.4%  ▂···▂▂·▃▂▃●█ beats 12/17   medium · avg 53%        1.7%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   79.5%  ▃·▁▁▂▁▂▅█●▄▁ beats 70/100  medium · avg 68%        1.1%  sharp · at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 1.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 30/168  very hard · avg 5.6%    1.0%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 1.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 30/170  very hard · avg 5.6%    1.0%  sharp · too hard for it · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   74.5%  ▁▁▁▁▁▁▁▂●█▄▃ beats 48/146  easy · avg 82%          0.6%  noisy
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   26.2%  ▃▁▁▁▁▁▁▁▂█▅▁ beats 0/276   medium · avg 72%           —  failed run: Failed run: several task sc…
 </pre>

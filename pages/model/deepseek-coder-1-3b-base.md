@@ -6,7 +6,7 @@
 
 DeepSeek · released 2023-10 · 1.3B params · deepseek
 
-**score 34.1** ±0.6 · #654 of 752 · from 12 benchmark results across 5 sources
+**score 34.1** ±0.6 · #656 of 754 · from 12 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁●▅▆█▇▆▃▃▁    #445 of 483     86%      7
-math    ▁▁●▅█▆▅█▄▂▁▁   #409 of 450*    3.1%      1
+math    ▁▁●▅█▆▅█▄▁▁▁   #410 of 453*    3.1%      1
 </pre>
 
 <details><summary>coding · #445 of 483 · 86% of its score</summary>
@@ -37,7 +37,7 @@ test        result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>math · #409 of 450 · 3.1% of its score</summary>
+<details><summary>math · #410 of 453 · 3.1% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 

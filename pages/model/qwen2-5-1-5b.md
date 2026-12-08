@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-09 · 1.54B params · apache-2.0
 
-**score 37.7** ±0.9 · #616 of 752 · from 29 benchmark results across 12 sources
+**score 37.7** ±0.9 · #617 of 754 · from 29 benchmark results across 12 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁▁▂●█▄▅▆▃▃▃▁   #290 of 327*    1.8%      1
 coding          ▁▁▁▃▅●█▇▆▃▃▁    #380 of 483    9.2%      5
 chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄    #392 of 411    6.4%      3
-math            ▁▁▃●█▆▅█▄▂▁▁    #384 of 450     23%      2
+math            ▁▁▃●█▆▅█▄▁▁▁    #388 of 453     23%      2
 </pre>
 
 <details><summary>agent tasks · #290 of 327 · 1.8% of its score</summary>
@@ -39,7 +39,7 @@ Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thin
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2502.02737v1">HumanEval</a>                            30.5%  ▁▁▁▁▂▂●▆█▅▂▁ beats 49/205  easy · avg 77%      5.5%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2502.02737v1">HumanEval</a>                            30.5%  ▁▁▁▁▂▂●▆█▅▂▁ beats 49/206  easy · avg 77%      5.4%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   37.8%  ▃··▁▂▂▃●█▃▄▂ beats 20/47   medium · avg 53%    1.4%  sharp · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   20.0%  ▁▁▁▁▁▁▂●▃█▅▄ beats 11/47   hard · avg 32%      1.3%  typical
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    1.2%  █●▁▁▂▂▂▃▅▅▅▇ beats 10/47   hard · avg 34%      0.9%  sharp · too hard for it · noisy
@@ -56,12 +56,12 @@ Beats [Phi-2 (2.7B)](phi-2.md) here, though they rank higher overall. Trails [Ge
 test                              result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2501.00656v3">AlpacaEval 2 length-controlled</a>      7.4%  ●▃·▁▁█▇▅·▁·▁ beats 1/22   medium · avg 41%    2.8%  sharp
 <a href="https://arxiv.org/html/2501.00656v3">IFEval prompt-level loose</a>          44.2%  ●▃▁▃▁▄▁▁█▃▃▁ beats 0/22   easy · avg 79%      2.2%  at its level
-<a href="https://arxiv.org/html/2502.02737v1">IFEval (aggregation unspecified)</a>   47.4%  ▁●▄▂▂▄▆██▅▂▁ beats 7/146  easy · avg 77%      1.5%  at its level · small run
+<a href="https://arxiv.org/html/2502.02737v1">IFEval (aggregation unspecified)</a>   47.4%  ▁●▄▂▂▅▆██▅▂▁ beats 7/147  easy · avg 77%      1.5%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>math · #384 of 450 · 23% of its score</summary>
+<details><summary>math · #388 of 453 · 23% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
 
@@ -79,7 +79,7 @@ test                       result  vs the others in its run  difficulty         
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://arxiv.org/html/2501.00656v3">BIG-Bench Hard</a>                       45.8%  ▁▄·●▁·▅█·▄▄▁ beats 4/22     medium · avg 73%        15%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2501.00656v3">MMLU</a>                                 59.7%  ▁▂·▁·●▁█·▃▃▅ beats 4/22     easy · avg 76%          13%  at its level
-<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   35.2%  ▁●▂▂▃█▃▆▅▄▂▃ beats 4/95     easy · avg 65%         6.9%  at its level
+<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   35.2%  ▁●▂▂▃█▃▆▅▄▂▃ beats 4/95     easy · avg 65%         6.8%  at its level
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>      27.8%  ▁··▁▁●▂▆▅▆█▆ beats 6/70     medium · avg 63%       4.7%  at its level
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   36.8%  ▂●▂▃█▄▃▆▃▅▂▂ beats 9/81     medium · avg 57%       3.9%  blunt · at its level
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   22.2%  ▁▁▁▁▁●▂▃▄▆█▃ beats 15/97    hard · avg 32%         3.7%  blunt

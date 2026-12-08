@@ -6,7 +6,7 @@
 
 DeepSeek · released 2023-10 · 1.35B params · deepseek
 
-**score 43.7** ±0.6 · #519 of 752 · from 14 benchmark results across 6 sources
+**score 43.7** ±0.6 · #521 of 754 · from 14 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

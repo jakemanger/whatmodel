@@ -6,7 +6,7 @@
 
 Open Thoughts · released 2025-05 · 7.62B params · apache-2.0
 
-**score 50.1** ±0.9 · #377 of 752 · from 17 benchmark results across 3 sources
+**score 50.0** ±0.9 · #381 of 754 · from 17 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▁▁▁▃▅▆●▇▆▃▃▁    #281 of 483     10%      3
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #354 of 411*    5.4%      2
-math            ▁▁▃▅█▆●█▄▂▁▁    #188 of 450     37%      4
+math            ▁▁▃▅█▆●█▄▁▁▁    #191 of 453     36%      4
 </pre>
 
 <details><summary>coding · #281 of 483 · 10% of its score</summary>
@@ -46,7 +46,7 @@ test                              result  vs the others in its run  difficulty  
 
 </details>
 
-<details><summary>math · #188 of 450 · 37% of its score</summary>
+<details><summary>math · #191 of 453 · 36% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall.
 
@@ -67,7 +67,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2512.13961v2">BIG-Bench Hard</a>                       77.1%  ▄·····▄·●·██ beats 2/6    easy · avg 78%       12%  sharp · at its level
 <a href="https://arxiv.org/html/2512.13961v2">GPQA (subset unspecified)</a>            47.6%  ▃······▃·●·█ beats 3/6    hard · avg 44%       10%  sharp · at its level
 <a href="https://arxiv.org/html/2512.13961v2">MMLU</a>                                 77.4%  ▄···▄··●··▄█ beats 2/6    easy · avg 77%      8.4%  at its level
-<a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   19.8%  ▁▁▁▁●▂▂▃▄▆█▃ beats 8/97   hard · avg 32%      4.7%  blunt · at its level
+<a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   19.8%  ▁▁▁▁●▂▂▃▄▆█▃ beats 8/97   hard · avg 32%      4.8%  blunt · at its level
 <a href="https://arxiv.org/html/2512.13961v2">AGIEval English</a>                      78.6%  ▄····●·▄▄··█ beats 1/5    easy · avg 77%      4.6%  typical
 <a href="https://arxiv.org/html/2512.13961v2">ZebraLogic</a>                           34.9%  █●····▄·▄·▄▄ beats 2/6    medium · avg 53%    3.6%  at its level
 <a href="https://arxiv.org/html/2512.13961v2">PopQA</a>                                18.0%  ▄··●···▄···█ beats 2/5    hard · avg 21%      2.5%  typical
@@ -86,7 +86,7 @@ source                              results  share of the score
 <a name="card2-allenai-olmo-3-7b-think"></a><a href="https://huggingface.co/allenai/Olmo-3-7B-Think/blob/d97e442d7cc678210054dbcc9b440894d62c89a4/README.md">allenai/Olmo-3-7B-Think model card</a>        2   13% ▇▇
 <a name="bridge-medical-leaderboard"></a><a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE Medical Leaderboard</a>                1    5% ▇
 prior: pull toward the middle                  0% ▇
-weighted average                             = 50.1
+weighted average                             = 50.0
 </pre>
 
 <sub>Licences: Olmo 3 ([CC BY 4.0](../../licenses/report-2512.13961v2.txt)) · allenai/Olmo-3-7B-Think model card ([Apache-2.0](../../licenses/allenai--Olmo-3-7B-Think.txt)) · BRIDGE Medical Leaderboard ([MIT](../../licenses/bridge-medical-leaderboard-MIT.txt))</sub>

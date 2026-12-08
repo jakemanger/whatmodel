@@ -6,7 +6,7 @@
 
 Meta · released 2022-04 · 0.62B params · apache-2.0
 
-**score 13.2** ±3.6 · #158 of 165 · from 3 benchmark results across 2 sources
+**score 13.2** ±3.6 · #159 of 166 · from 3 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>   23.3%  ▁▁▁●··▁▁▂██▆ beats 4/86   avg 8.2%       43%  blunt
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>   23.3%  ▁▁▁●··▁▁▂██▆ beats 4/86   avg 8.1%       43%  blunt
 <a href="https://huggingface.co/facebook/wav2vec2-conformer-rel-pos-large-960h-ft/blob/ca7f36f527f234b3cd4f05ecee30361f971e8e33/README.md#evaluation">LibriSpeech test-other WER (maker)</a>    3.8%  ▂·▂·▂······● beats 6/6    avg 0.2%       39%  typical
 <a href="https://huggingface.co/facebook/wav2vec2-conformer-rel-pos-large-960h-ft/blob/ca7f36f527f234b3cd4f05ecee30361f971e8e33/README.md#evaluation">LibriSpeech test-clean WER (maker)</a>    1.8%  ▂··▂▂·····▂● beats 7/8    avg 0.4%       13%  blunt
 </pre>

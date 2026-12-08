@@ -17,20 +17,20 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  █·●······█·█      #3 of 4*    2.6%      2
-math    ▁▂▃▆●▇▅▇▃▁▁▁   #383 of 550     18%      3
+math    ▁▂▃▆●▆▅▇▃▁▁▁   #385 of 553     18%      3
 </pre>
 
 <details><summary>coding · #3 of 4 · 2.6% of its score</summary>
 
 <pre>
 test               result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2204.02311v5">HumanEval (maker)</a>   15.9%  ▁▁▁▁●▂▆▆█▅▂▁ beats 27/205  medium · avg 47%    1.7%  sharp
-<a href="https://arxiv.org/html/2204.02311v5">MBPP (maker)</a>        21.4%  ▁●▁▄▅█▆▅▄▁▂▁ beats 3/86    medium · avg 50%    0.9%  at its level · small run
+<a href="https://arxiv.org/html/2204.02311v5">HumanEval (maker)</a>   15.9%  ▁▁▁▁●▂▆▆█▅▂▁ beats 27/206  medium · avg 47%    1.7%  sharp
+<a href="https://arxiv.org/html/2204.02311v5">MBPP (maker)</a>        21.4%  ▁●▁▄▅█▆▅▄▁▂▁ beats 3/87    medium · avg 50%    0.9%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>math · #383 of 550 · 18% of its score</summary>
+<details><summary>math · #385 of 553 · 18% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md), [Gemma 7B (base)](gemma-7b-base.md) here, though they rank lower overall.
 
@@ -50,7 +50,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2201.11903v6">MAWPS (CoT-paper union) (maker)</a>      80.3%  ▅▃█···▅·▃●▃▅ beats 9/12     very easy · avg 94%      10%  sharp
 <a href="https://arxiv.org/html/2201.11903v6">SVAMP (maker)</a>                        46.7%  ▃▅█···▅·▃●▃▅ beats 9/12     easy · avg 82%          9.2%  sharp · at its level
 <a href="https://arxiv.org/html/2201.11903v6">ASDiv (maker)</a>                        61.9%  ▅▃▃▅··▃▃·▃●█ beats 9/12     easy · avg 84%          7.2%  sharp · at its level
-<a href="https://arxiv.org/html/2201.11903v6">CommonsenseQA (maker)</a>                65.4%  █······▁·▁●▃ beats 9/12     easy · avg 88%          6.0%  sharp · at its level · several runs
+<a href="https://arxiv.org/html/2201.11903v6">CommonsenseQA (maker)</a>                65.4%  █······▁·▁●▃ beats 9/12     very easy · avg 88%     6.0%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2201.11903v6">AQuA-RAT (maker)</a>                     22.4%  █▁·▁●·····▂▁ beats 9/12     medium · avg 49%        4.5%  sharp · too hard for it
 <a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         55.1%  ▁···▁··▃▁●▅█ beats 7/18     easy · avg 75%          4.4%  at its level · several runs
 <a href="https://aclanthology.org/2023.eacl-main.7.pdf">WinoGrande (maker)</a>                   76.6%  ▄····▄··▄·█● beats 5/6      easy · avg 85%          3.3%  at its level · several runs
@@ -59,7 +59,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               37.4%  ▂▂▂▂·●·▃▂█▃▃ beats 5/18     medium · avg 61%        2.1%  sharp
 <a href="https://arxiv.org/html/2204.02311v5">BoolQ (maker)</a>                        84.8%  ▁····▁▂█▆▅●▄ beats 90/103   easy · avg 90%          2.0%  at its level · several runs
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Date Understanding (mak…</a>   29.8%  ▃·▅·▅▃▅·▃●·█ beats 9/12     medium · avg 53%        2.0%  at its level
-<a href="https://arxiv.org/html/2204.02311v5">Natural Questions (closed book) (…</a>   18.1%  ▂▁▁▁▂▄▄▃●█▅▁ beats 40/68    hard · avg 32%          2.0%  several runs
+<a href="https://arxiv.org/html/2204.02311v5">Natural Questions (closed book) (…</a>   18.1%  ▂▁▁▁▂▄▄▃●█▅▁ beats 40/68    hard · avg 33%          2.0%  several runs
 <a href="https://arxiv.org/html/2204.02311v5">ARC Challenge (maker)</a>                52.5%  ▄▁▁▂▁▄█●▃▂▃▂ beats 91/140   medium · avg 67%        1.6%  sharp · at its level · small run · seve…
 <a href="https://arxiv.org/html/2204.02311v5">HellaSwag (maker)</a>                    79.7%  ▁▁▁▂▂▂▄▆█●▄▂ beats 109/135  easy · avg 87%          1.5%  at its level · several runs
 <a href="https://arxiv.org/html/2206.14858v2">MMLU-STEM (Minerva subset) (maker)</a>   39.1%  ▄······▄●·▄█ beats 2/5      medium · avg 63%        1.4%  sharp
@@ -85,7 +85,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2204.02311v5">Winograd Schema Challenge (WSC273…</a>   87.5%  █▃·▅▃▃█▅██●▃ beats 20/21    easy · avg 92%          0.3%  blunt · small run
 <a href="https://arxiv.org/html/2204.02311v5">SuperGLUE WSC (prompted) (maker)</a>     86.3%  █··▁·▃·▄▂▁▅● beats 25/26    medium · avg 82%        0.3%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2204.02311v5">ANLI Round 3 (prompted) (maker)</a>      36.7%  ▂·▆▂██·●··▂▂ beats 13/16    hard · avg 44%          0.3%  small run
-<a href="https://arxiv.org/html/2204.02311v5">OpenBookQA (maker)</a>                   50.4%  ▅▁▁▁▂▂▃●▃▁▃▁ beats 74/107   medium · avg 59%        0.3%  noisy · small run
+<a href="https://arxiv.org/html/2204.02311v5">OpenBookQA (maker)</a>                   50.4%  ▅▁▁▁▂▂▃●▃▁▃▁ beats 74/107   medium · avg 60%        0.3%  noisy · small run
 <a href="https://arxiv.org/html/2204.02311v5">RACE-middle (maker)</a>                  64.3%  ▄▄····▄█·█●█ beats 8/10     easy · avg 74%          0.2%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2204.02311v5">ReCoRD (SuperGLUE, prompted) (mak…</a>   91.4%  ▄·▄···▄███●▄ beats 9/10     very easy · avg 95%     0.2%  blunt · maxed out · small run
 <a href="https://arxiv.org/html/2204.02311v5">QuAC (prompted, F1) (maker)</a>          40.0%  ▅··▃▃█··▃●·▃ beats 8/10     medium · avg 54%        0.2%  blunt · at its level · small run

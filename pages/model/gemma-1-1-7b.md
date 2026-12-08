@@ -6,7 +6,7 @@
 
 Google · released 2024-04 · 8.54B params · gemma
 
-**score 38.4** ±0.7 · #602 of 752 · from 12 benchmark results across 8 sources
+**score 38.4** ±0.7 · #604 of 754 · from 12 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -51,8 +51,8 @@ test                                result  vs the others in its run   difficult
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                 18.8%  ▁▁▁▂▂●▂█▆▃▅▃ beats 14/61   medium · avg 39%        12%  typical
-<a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/google/gemma-1.1-7b-it/results_2024-05-16%2018%3A07%3A15.583932.json">MedQA (USMLE, 4 options)</a>             45.7%  ▁▁··▄▁▁··●▃█ beats 9/17    medium · avg 72%       3.6%  sharp · at its level
-<a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/google/gemma-1.1-7b-it/results_2024-05-16%2018%3A07%3A15.583932.json">MedMCQA</a>                              44.4%  ▂▂··▄▄▂▂·●██ beats 8/17    medium · avg 64%       1.7%  at its level
+<a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/google/gemma-1.1-7b-it/results_2024-05-16%2018%3A07%3A15.583932.json">MedQA (USMLE, 4 options)</a>             45.7%  ▁▁··▄▁▁··●▃█ beats 9/17    medium · avg 72%       3.5%  sharp · at its level
+<a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/google/gemma-1.1-7b-it/results_2024-05-16%2018%3A07%3A15.583932.json">MedMCQA</a>                              44.4%  ▂▂··▄▄▂▂·●██ beats 8/17    medium · avg 64%       1.6%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   53.9%  ▃▁▁▁▁▁▁●▂█▅▁ beats 73/276  medium · avg 72%       1.0%  at its level · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   83.0%  ▁▁●▃▄▄█▆▃▂▂▁ beats 8/140   very easy · avg 94%    0.5%  blunt · noisy
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/google/gemma-1.1-7b-it/results_2024-05-16%2018%3A07%3A15.583932.json">PubMedQA</a>                             70.8%  ▂·▂▆·▄▂▄●▂█▂ beats 10/17   medium · avg 75%       0.2%  blunt · at its level

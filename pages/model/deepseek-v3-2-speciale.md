@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▂▃▆█▇▅▇●▁▁▁   #38 of 550*     66%      2
+math  ▁▂▃▆█▆▅▇●▁▁▁   #39 of 553*     66%      2
 </pre>
 
-<details><summary>math · #38 of 550 · 66% of its score</summary>
+<details><summary>math · #39 of 553 · 66% of its score</summary>
 
-Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md), [GLM-5.4](glm-5-4.md) here, though they rank higher overall.
+Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md), [Gemini 3.7 Flash](gemini-3-7-flash.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.2/blob/a7e62ac04ecb2c0a54d736dc46601c5606cf10a6/README.md">AIME 2025 (maker)</a>                    96.0%  ▁·▁▁▁▃▅▇█▆●▁ beats 131/134  medium · avg 55%     37%  sharp · maxed out · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.2/blob/a7e62ac04ecb2c0a54d736dc46601c5606cf10a6/README.md">AIME 2025 (maker)</a>                    96.0%  ▁·▁▁▁▃▅▇█▆●▁ beats 132/135  medium · avg 55%     37%  sharp · maxed out · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.2/blob/a7e62ac04ecb2c0a54d736dc46601c5606cf10a6/README.md">HMMT 2025 (edition unspecified) (…</a>   99.2%  ▃█▇▅▇▅▁·▁··● beats 32/32    medium · avg 50%     29%  sharp · maxed out · small run
 </pre>
 
@@ -35,7 +35,7 @@ test                                result  vs the others in its run    difficul
 
 <pre>
 test                          result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.2/blob/a7e62ac04ecb2c0a54d736dc46601c5606cf10a6/README.md">Humanity's Last Exam (maker)</a>   30.6%  ▁▁▁▄▆▇▅●▆▂▂▁ beats 79/117  very hard · avg 4.6%     31%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.2/blob/a7e62ac04ecb2c0a54d736dc46601c5606cf10a6/README.md">Humanity's Last Exam (maker)</a>   30.6%  ▁▁▁▄▆▇▅●▆▂▂▁ beats 80/118  very hard · avg 4.7%     31%  at its level · small run
 </pre>
 
 </details>

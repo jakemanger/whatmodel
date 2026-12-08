@@ -6,7 +6,7 @@
 
 uukuguy · released 2024-03 · 7.17B params · apache-2.0
 
-**score 42.9** ±0.8 · #534 of 752 · from 3 benchmark results across 1 source
+**score 42.9** ±0.8 · #536 of 754 · from 3 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

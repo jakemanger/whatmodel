@@ -6,7 +6,7 @@
 
 Nous Research · released 2024-08 · 405.85B params · llama3
 
-**score 53.0** ±1.2 · #329 of 752 · from 14 benchmark results across 2 sources
+**score 53.0** ±1.2 · #330 of 754 · from 14 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -35,7 +35,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/pdf/2408.11857v1">IFEval (aggregation unspecified) …</a>   84.9%  ▁▂▄▂▂▄▆●█▅▂▁ beats 72/146  easy · avg 78%    2.4%  small run
+<a href="https://arxiv.org/pdf/2408.11857v1">IFEval (aggregation unspecified) …</a>   84.9%  ▁▂▄▂▂▅▆●█▅▂▁ beats 73/147  easy · avg 78%    2.4%  small run
 </pre>
 
 </details>
@@ -47,8 +47,8 @@ test                               result  vs the others in its run    difficult
 <a href="https://arxiv.org/pdf/2408.11857v1">GPQA (subset unspecified) (maker)</a>   44.8%  ▂▁▂▂▄▃▆●▅█▃▃ beats 48/106   hard · avg 39%       13%  sharp · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">BIG-Bench Hard (maker)</a>              75.4%  ▁▁▁▁▂▄▅▆█●▃▁ beats 129/155  medium · avg 69%     12%  sharp · at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">ARC Challenge (maker)</a>               69.5%  ▄▁▁▂▁▄█▇●▂▃▂ beats 117/140  medium · avg 68%    8.6%  sharp · at its level · small run
-<a href="https://arxiv.org/pdf/2408.11857v1">MMLU (maker)</a>                        85.0%  ▁▁▁▁▁▂▂▅██●▄ beats 186/215  easy · avg 78%      8.3%  small run
-<a href="https://arxiv.org/pdf/2408.11857v1">MMLU-Pro (maker)</a>                    54.1%  ▁▁·▁▁▁▃●▄▅█▁ beats 53/189   medium · avg 49%    7.5%  at its level · small run
+<a href="https://arxiv.org/pdf/2408.11857v1">MMLU (maker)</a>                        85.0%  ▁▁▁▁▁▂▂▆█▇●▃ beats 186/216  easy · avg 78%      8.3%  small run
+<a href="https://arxiv.org/pdf/2408.11857v1">MMLU-Pro (maker)</a>                    54.1%  ▁▁·▁▁▁▃●▄▅█▁ beats 53/190   medium · avg 49%    7.5%  at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">OpenBookQA (maker)</a>                  48.8%  ▅▁▁▁▂▂▃●▃▁▃▁ beats 66/107   hard · avg 50%      5.0%  at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">WinoGrande (maker)</a>                  86.3%  ▁▁▁▁▂▁▁▅▇█▃● beats 131/131  easy · avg 84%      4.9%  at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">HellaSwag (maker)</a>                   90.2%  ▁▁▁▂▂▂▄▆█▇▄● beats 135/135  easy · avg 88%      3.5%  small run

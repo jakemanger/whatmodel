@@ -6,7 +6,7 @@
 
 Upstage · released 2026-07 · 250.29B params (15B active) · upstage-solar-license
 
-**score 69.5** ±1.2 · #94 of 752 · from 13 benchmark results across 1 source · † no independently run results verified
+**score 69.5** ±1.2 · #94 of 754 · from 13 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,18 +18,18 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task         vs the others         rank  counts  tests
 agent tasks  ▁▁▂▆█▄▅●▃▃▃▁    #85 of 327     28%      5
 coding       ▁▁▁▃▅▆█▇▆●▃▁   #83 of 483*    8.3%      2
-math         ▁▁▃▅█▆▅●▄▂▁▁   #80 of 450*     11%      2
+math         ▁▁▃▅█▆▅●▄▁▁▁   #81 of 453*     11%      2
 </pre>
 
 <details><summary>agent tasks · #85 of 327 · 28% of its score</summary>
 
-Beats [GPT-5 Pro](gpt-5-pro.md), [GPT-5](gpt-5.md), [Gemini 3 Flash (Preview)](gemini-3-flash-preview.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M3](minimax-m3.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank lower overall.
+Beats [GPT-5 Pro](gpt-5-pro.md), [GPT-5](gpt-5.md), [Gemini 3 Flash (Preview)](gemini-3-flash-preview.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M3](minimax-m3.md), [GLM-5.1](glm-5-1.md) here, though they rank lower overall.
 
 <pre>
 test                            result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">Terminal-Bench Hard (maker)</a>      28.3%  ▄········●█▄ beats 2/5    very hard · avg 5.0%    9.2%  sharp · at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">APEX-Agents (pass@1) (maker)</a>     16.6%  ▄▄····▄···█● beats 5/5    very hard · avg 2.1%    8.4%  typical
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">MCP-Atlas (public set) (maker)</a>   58.2%  ▄▄▄·······●▄ beats 3/5    hard · avg 20%          4.9%  at its level
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">MCP-Atlas (public set) (maker)</a>   58.2%  ▄▄▄·······●▄ beats 3/5    hard · avg 21%          4.9%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">SWE-bench Verified (maker)</a>       70.4%  ▄··········● beats 3/5    hard · avg 16%          3.8%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">τ³-bench Banking (maker)</a>         19.6%  █·▄▄······●▄ beats 4/5    very hard · avg 5.5%    1.9%  blunt
 </pre>
@@ -48,9 +48,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #80 of 450 · 11% of its score</summary>
+<details><summary>math · #81 of 453 · 11% of its score</summary>
 
-Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.6 Max Preview](qwen3-6-max-preview.md), [Qwen3.7 Plus](qwen3-7-plus.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [GPT-5 mini](gpt-5-mini.md) here, though they rank lower overall.
+Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.6 Max Preview](qwen3-6-max-preview.md), [Qwen3.8 27B](qwen3-8-27b.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [GPT-5 mini](gpt-5-mini.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run  difficulty      counts  why

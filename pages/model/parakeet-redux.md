@@ -6,7 +6,7 @@
 
 Moondream · released 2026-09 · cc-by-4.0
 
-**score 56.4** ±3.3 · #62 of 165 · from 4 benchmark results across 2 sources
+**score 56.3** ±3.3 · #64 of 166 · from 4 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -23,8 +23,8 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://huggingface.co/moondream/parakeet-redux/blob/2bf128600aac4b16946f7ed8372e56117fe5e23b/README.md">TED-LIUM long-form WER (maker)</a>        2.5%  █····█·███●█ beats 5/6    avg 4.4%       27%  sharp · small run
-<a href="https://huggingface.co/moondream/parakeet-redux/blob/2bf128600aac4b16946f7ed8372e56117fe5e23b/README.md">FLEURS 25 European languages, mea…</a>   10.6%  █····●·····█ beats 1/2    avg 17%        24%  small run
-<a href="https://huggingface.co/moondream/parakeet-redux/blob/2bf128600aac4b16946f7ed8372e56117fe5e23b/README.md">Granite 5.0 report · Open ASR pub…</a>    6.6%  ●···█······█ beats 0/2    avg 10%        23%  small run
+<a href="https://huggingface.co/moondream/parakeet-redux/blob/2bf128600aac4b16946f7ed8372e56117fe5e23b/README.md">FLEURS 25 European languages, mea…</a>   10.6%  ▄·█··●··▄··▄ beats 3/5    avg 17%        24%  small run
+<a href="https://huggingface.co/moondream/parakeet-redux/blob/2bf128600aac4b16946f7ed8372e56117fe5e23b/README.md">Granite 5.0 report · Open ASR pub…</a>    6.6%  ●···█······█ beats 0/2    avg 10%        22%  small run
 <a href="https://huggingface.co/FermionResearch/Phonon-2/blob/fb09063c9dc8e130d97b3a2191ed5aed6b71bb31/README.md">Open ASR seven English sets (Ferm…</a>    5.7%  █······●···█ beats 1/2    avg 8.3%       22%  small run
 </pre>
 
@@ -39,7 +39,7 @@ source                                    results  share of the score
 <a name="card3-moondream-parakeet-cards"></a><a href="https://huggingface.co/moondream/parakeet-redux/blob/2bf128600aac4b16946f7ed8372e56117fe5e23b/README.md">Moondream parakeet-ultra and parakeet-r…</a>        3   74% ▇▇▇▇▇▇▇▇▇
 <a name="phonon-2-card"></a><a href="https://huggingface.co/FermionResearch/Phonon-2/blob/fb09063c9dc8e130d97b3a2191ed5aed6b71bb31/README.md">Phonon-2 model card</a>                             1   22% ▇▇▇
 prior: pull toward the middle                        4% ▇
-weighted average                                   = 56.4
+weighted average                                   = 56.3
 </pre>
 
 <sub>Licences: Moondream parakeet-ultra and parakeet-redux model cards ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Phonon-2 model card ([cc-by-4.0](../../licenses/CC-BY-4.0.txt))</sub>

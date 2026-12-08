@@ -6,7 +6,7 @@
 
 Allen Institute for AI · released 2024-02 · 6.89B params · apache-2.0
 
-**score 29.6** ±1.2 · #682 of 752 · from 13 benchmark results across 1 source · † no independently run results verified
+**score 29.6** ±1.2 · #684 of 754 · from 13 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -33,7 +33,7 @@ test                               result  vs the others in its run  difficulty 
 
 <pre>
 test           result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2402.00838v4#A5.T8">GSM8K (maker)</a>    8.5%  ▂▂▂▂●▄▅▇██▆▄ beats 32/206  medium · avg 64%     11%  sharp · small run
+<a href="https://arxiv.org/html/2402.00838v4#A5.T8">GSM8K (maker)</a>    8.5%  ▂▂▂▂●▄▅▇██▇▄ beats 32/207  medium · avg 65%     11%  sharp · small run
 </pre>
 
 </details>
@@ -50,7 +50,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2402.00838v4">ARC Easy (maker)</a>                     65.4%  ▃···▃·▃··●▅█ beats 3/8     easy · avg 85%         5.5%  blunt · at its level
 <a href="https://arxiv.org/html/2402.00838v4">BoolQ (maker)</a>                        73.4%  █····▃··●▃·▃ beats 4/8     easy · avg 89%         5.5%  at its level
 <a href="https://arxiv.org/html/2402.00838v4">SciQ (maker)</a>                         93.8%  ▂·▂···▂·▂·●▂ beats 5/8     very easy · avg 98%    5.1%  blunt
-<a href="https://arxiv.org/html/2402.00838v4#A5.T8">MMLU (maker)</a>                         28.3%  ▁▁▁●▁▂▂▅██▆▄ beats 11/215  medium · avg 72%       4.4%  noisy · small run
+<a href="https://arxiv.org/html/2402.00838v4#A5.T8">MMLU (maker)</a>                         28.3%  ▁▁▁●▁▂▂▆█▇▆▃ beats 11/216  medium · avg 72%       4.4%  noisy · small run
 <a href="https://arxiv.org/html/2402.00838v4">PIQA (maker)</a>                         78.4%  ▄····▄·▄▄▄█● beats 7/8     easy · avg 87%         3.4%  blunt · at its level
 <a href="https://arxiv.org/html/2402.00838v4#A5.T8">Tulu 2: TyDiQA gold passage, 1-sh…</a>   32.3%  ▃··●▂▃▂▂█▅▁▂ beats 4/27    medium · avg 54%       1.5%  blunt · at its level · small run
 </pre>

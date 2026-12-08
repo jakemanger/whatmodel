@@ -6,7 +6,7 @@
 
 MediaTek Research · released 2025-06 · 1.543B params · apache-2.0
 
-**score 54.2** ±3.5 · #81 of 165 · from 3 benchmark results across 1 source
+**score 54.2** ±3.5 · #81 of 166 · from 3 benchmark results across 1 source
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -24,7 +24,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 test                             result  vs the others in its run  difficulty  counts  why
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/breeze-asr-25.json">LibriSpeech test-clean WER</a>         2.3%  ▁···▁▁▂·▄●██ beats 19/56  avg 2.3%       54%  blunt
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/breeze-asr-25.json">FLEURS English test WER</a>            4.1%  ▁··▁▁▁▁▁▁▃●▁ beats 48/56  avg 5.8%       21%  blunt
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/breeze-asr-25.json">FLEURS Mandarin test error rate</a>    8.1%  ▂▂··▂▄▂▂·▆█● beats 14/17  avg 12%        20%  typical
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/breeze-asr-25.json">FLEURS Mandarin test error rate</a>    8.1%  ▂▂··▂▄▂▂·▆█● beats 14/17  avg 12%        20%  blunt
 </pre>
 
 </details>

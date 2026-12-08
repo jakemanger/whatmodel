@@ -6,7 +6,7 @@
 
 Ai2 · released 2024-11 · 70.6B params · llama3.1
 
-**score 54.4** ±1.4 · #304 of 752 · from 10 benchmark results across 2 sources
+**score 54.3** ±1.4 · #306 of 754 · from 10 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄    #255 of 411     34%      3
-math            ▁▁▃▅●▆▅█▄▂▁▁   #286 of 450*     27%      2
+math            ▁▁▃▅●▆▅█▄▁▁▁   #290 of 453*     27%      2
 </pre>
 
 <details><summary>chat &amp; writing · #255 of 411 · 34% of its score</summary>
@@ -33,14 +33,14 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #286 of 450 · 27% of its score</summary>
+<details><summary>math · #290 of 453 · 27% of its score</summary>
 
 Beats [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Llama 3.1 405B Instruct](llama-3-1-405b.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run    difficulty           counts  why
-<a href="https://arxiv.org/html/2411.15124v5">GSM8K (maker)</a>                       93.5%  ▂▂▂▂▃▄▅▇██▆● beats 191/206  very easy · avg 85%     14%  sharp · small run
-<a href="https://arxiv.org/html/2411.15124v5">MATH (subset unspecified) (maker)</a>   63.0%  ▂▄▄▃█●▅▆▄▃▄▁ beats 37/80    medium · avg 55%        13%  at its level · small run
+<a href="https://arxiv.org/html/2411.15124v5">GSM8K (maker)</a>                       93.5%  ▂▂▂▂▃▄▅▇██▇● beats 192/207  very easy · avg 85%     14%  sharp · small run
+<a href="https://arxiv.org/html/2411.15124v5">MATH (subset unspecified) (maker)</a>   63.0%  ▂▄▃▃█●▅▅▃▃▄▁ beats 38/81    medium · avg 55%        13%  at its level · small run
 </pre>
 
 </details>
@@ -50,7 +50,7 @@ test                               result  vs the others in its run    difficult
 <pre>
 test                    result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2411.15124v5">BIG-Bench Hard (maker)</a>   85.0%  ▁▁▁▁▂▄▅▆█▃●▁ beats 145/155  easy · avg 76%       17%  sharp · small run
-<a href="https://arxiv.org/html/2411.15124v5">MMLU (maker)</a>             83.1%  ▁▁▁▁▁▂▂▅██●▄ beats 178/215  easy · avg 78%       14%  small run
+<a href="https://arxiv.org/html/2411.15124v5">MMLU (maker)</a>             83.1%  ▁▁▁▁▁▂▂▆█▇●▃ beats 178/216  easy · avg 78%       14%  small run
 <a href="https://arxiv.org/html/2411.15124v5">PopQA (maker)</a>            46.5%  ▁▂▁▃▃█▂█▆▅▁● beats 38/40    medium · avg 35%    5.3%  at its level · small run
 <a href="https://arxiv.org/html/2411.15124v5">DROP (maker)</a>             74.3%  ▃▅█▅·▃·▆●▂▁▃ beats 38/44    medium · avg 62%    2.0%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2411.15124v5">TruthfulQA MC2 (maker)</a>   67.6%  █▇▇▄▂▄▁▆●▄▁▁ beats 69/79    medium · avg 60%    0.6%  blunt · at its level · small run
@@ -67,7 +67,7 @@ source                                    results  share of the score
 <a name="paper-2411.15124v5"></a><a href="https://arxiv.org/html/2411.15124v5">Tülu 3: Pushing Frontiers in Open Langu…</a>        9   80% ▇▇▇▇▇▇▇▇▇▇
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   19% ▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 54.4
+weighted average                                   = 54.3
 </pre>
 
 <sub>Licences: Tülu 3: Pushing Frontiers in Open Language Model Post-Training ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

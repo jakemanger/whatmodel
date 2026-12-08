@@ -6,7 +6,7 @@
 
 Useful Sensors (Moonshine AI) · released 2026-01 · 0.27B params · mit
 
-**score 50.1** ±2.9 · #100 of 165 · from 4 benchmark results across 3 sources
+**score 50.1** ±3.0 · #101 of 166 · from 4 benchmark results across 3 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -23,7 +23,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/moonshine-streaming-medium.json">LibriSpeech test-clean WER</a>            2.2%  ▁···▁▁▂·▄●██ beats 22/56  avg 2.3%       38%  blunt
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    6.7%  ▁▁▁▃··▁▁▂█●▆ beats 66/86  avg 8.2%       29%  blunt
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    6.7%  ▁▁▁▃··▁▁▂█●▆ beats 66/86  avg 8.1%       29%  blunt
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/moonshine-streaming-medium.json">FLEURS English test WER</a>               7.9%  ▁··▁▁▁▁●▁▃█▁ beats 9/56   avg 5.8%       15%  blunt
 <a href="https://github.com/Picovoice/speech-to-text-benchmark/blob/43e7689f013694e9ba9910695643af9c579ca8d2/README.md">Picovoice STT benchmark · English…</a>   10.6%  █·█···▄▄●··▄ beats 6/7    avg 8.2%       15%  typical
 </pre>

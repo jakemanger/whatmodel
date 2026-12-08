@@ -6,7 +6,7 @@
 
 NVIDIA · released 2025-08 · 0.98B params · cc-by-4.0
 
-**score 57.7** ±1.3 · #49 of 165 · from 22 benchmark results across 8 sources
+**score 57.8** ±1.3 · #48 of 166 · from 23 benchmark results across 8 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 task                    vs the others        rank  counts  tests
-multilingual transcri…  ▂··▃▄●▆▅▄▂·▂   #25 of 36*     22%      2
+multilingual transcri…  ▂··▃▄●▆▅▄▂·▂   #25 of 36*     21%      2
 </pre>
 
-<details><summary>multilingual transcription · #25 of 36 · 22% of its score</summary>
+<details><summary>multilingual transcription · #25 of 36 · 21% of its score</summary>
 
 Beats [Voxtral Mini Transcribe V2](voxtral-mini-transcribe-2.md) here, though they rank higher overall. Trails [Omnilingual ASR CTC 1B v2](omniasr-ctc-1b-v2.md), [Omnilingual ASR CTC 7B v2](omniasr-ctc-7b-v2.md), [SeamlessM4T v2 Large](seamless-m4t-v2-large.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>             4.6%  ▂··▂▃▂█▃●▂▁▁ beats 22/29  avg 8.7%       21%  typical
-<a href="https://arxiv.org/html/2609.36920v1">Iberian ASR benchmark · 7-languag…</a>   62.1%  ●▃▃··▅▃▃··▃▃ beats 0/10   avg 38%       1.0%  noisy
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>             4.6%  ▂··▂▃▂█▃●▂▁▁ beats 22/29  avg 8.7%       20%  typical
+<a href="https://arxiv.org/html/2609.36920v1">Iberian ASR benchmark · 7-languag…</a>   62.1%  ●▃▃··▅▃▃··▃▃ beats 0/10   avg 37%       0.9%  noisy
 </pre>
 
 </details>
@@ -35,21 +35,21 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/canary-1b-v2.json">LibriSpeech test-clean WER</a>            1.9%  ▁···▁▁▂·▄▄●█ beats 29/56  avg 2.3%      9.1%  blunt · several runs
-<a href="https://arxiv.org/html/2605.19833v1">Mega-ASR adverse-condition suite …</a>   11.8%  ▄····●▄▄···▄ beats 2/5    avg 19%       7.0%  typical
-<a href="https://huggingface.co/nvidia/canary-1b-v2/blob/d455706339a6b32e1aa40f82c713a482a0c938e2/README.md">SPGISpeech test WER (maker)</a>           2.3%  ▃···▃▃·▅█·●▅ beats 8/12   avg 5.3%      6.4%  sharp
-<a href="https://arxiv.org/html/2509.14128v2#A2.T11">FLEURS 25 European languages, mea…</a>    8.4%  ██·········● beats 2/2    avg 18%       6.3%  small run · several runs
-<a href="https://arxiv.org/html/2509.14128v2#A2.T13">CoVoST 2 source speech, 13 langua…</a>    8.9%  █·····█····● beats 2/2    avg 17%       6.3%  small run · several runs
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    7.1%  ▁▁▁▃··▁▁▂█●▆ beats 55/86  avg 8.2%      6.2%  blunt
-<a href="https://arxiv.org/html/2509.14128v2#A2.T12">Multilingual LibriSpeech 6 langua…</a>    7.3%  █·●········▄ beats 2/3    avg 11%       5.6%  several runs
-<a href="https://huggingface.co/nvidia/canary-1b-v2/blob/d455706339a6b32e1aa40f82c713a482a0c938e2/README.md">Earnings-22 WER (short-form, Open…</a>   11.8%  ▂····▂···●█▂ beats 2/9    avg 21%       5.3%  typical
-<a href="https://huggingface.co/nvidia/canary-1b-v2/blob/d455706339a6b32e1aa40f82c713a482a0c938e2/README.md">AMI WER (Open ASR / ESB test spli…</a>   16.0%  ▂····▂●▂··▄▂ beats 3/9    avg 23%       5.0%  typical
-<a href="https://huggingface.co/nvidia/canary-1b-v2/blob/d455706339a6b32e1aa40f82c713a482a0c938e2/README.md">GigaSpeech test WER (maker)</a>          10.8%  ▁····▁··▁●█▂ beats 3/17   avg 17%       4.6%  typical
-<a href="https://huggingface.co/nvidia/canary-1b-v2/blob/d455706339a6b32e1aa40f82c713a482a0c938e2/README.md">LibriSpeech test-other WER (maker)</a>    3.6%  ▁···▁▁▁▆▆█●▁ beats 50/56  avg 5.3%      3.8%  typical
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/canary-1b-v2.json">FLEURS English test WER</a>               4.5%  ▁··▁▁▁▁▁▁▃●▁ beats 36/56  avg 5.8%      3.2%  blunt
-<a href="https://huggingface.co/spaces/idsudd/open_asr_leaderboard_cl/blob/7dfb852bee82c9b602548abb33213449c360e31b/results.csv">Open ASR Leaderboard – Chilean Sp…</a>    9.8%  ▂▂·····●▂·█▂ beats 2/8    avg 13%       2.9%  typical
-<a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   24.7%  ▂▂···▃▂▅●▃▃▃ beats 11/18  avg 31%       2.8%  blunt
-<a href="https://huggingface.co/nvidia/canary-1b-v2/blob/d455706339a6b32e1aa40f82c713a482a0c938e2/README.md">VoxPopuli English test WER (maker)</a>    6.3%  █▄▄··███●▄██ beats 10/16  avg 8.9%      2.5%  typical
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/canary-1b-v2.json">FLEURS 25 European languages, mea…</a>    9.4%  █···█·█····● beats 3/3    avg 19%        11%  several runs
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/canary-1b-v2.json">LibriSpeech test-clean WER</a>            1.9%  ▁···▁▁▂·▄▄●█ beats 29/56  avg 2.3%      8.6%  blunt · several runs
+<a href="https://arxiv.org/html/2605.19833v1">Mega-ASR adverse-condition suite …</a>   11.8%  ▄····●▄▄···▄ beats 2/5    avg 19%       6.6%  typical
+<a href="https://huggingface.co/nvidia/canary-1b-v2/blob/d455706339a6b32e1aa40f82c713a482a0c938e2/README.md">SPGISpeech test WER (maker)</a>           2.3%  ▃···▃▃·▅█·●▅ beats 8/12   avg 5.3%      6.2%  sharp
+<a href="https://arxiv.org/html/2509.14128v2#A2.T13">CoVoST 2 source speech, 13 langua…</a>    8.9%  █·····█····● beats 2/2    avg 17%       6.0%  small run · several runs
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    7.1%  ▁▁▁▃··▁▁▂█●▆ beats 55/86  avg 8.1%      5.9%  blunt
+<a href="https://arxiv.org/html/2509.14128v2#A2.T12">Multilingual LibriSpeech 6 langua…</a>    7.3%  █·●········▄ beats 2/3    avg 11%       5.3%  several runs
+<a href="https://huggingface.co/nvidia/canary-1b-v2/blob/d455706339a6b32e1aa40f82c713a482a0c938e2/README.md">Earnings-22 WER (short-form, Open…</a>   11.8%  ▂····▂···●█▂ beats 2/9    avg 21%       5.0%  typical
+<a href="https://huggingface.co/nvidia/canary-1b-v2/blob/d455706339a6b32e1aa40f82c713a482a0c938e2/README.md">AMI WER (Open ASR / ESB test spli…</a>   16.0%  ▂····▂●▂··▄▂ beats 3/9    avg 23%       4.7%  typical
+<a href="https://huggingface.co/nvidia/canary-1b-v2/blob/d455706339a6b32e1aa40f82c713a482a0c938e2/README.md">GigaSpeech test WER (maker)</a>          10.8%  ▁····▁··▁●█▂ beats 3/17   avg 17%       4.4%  typical
+<a href="https://huggingface.co/nvidia/canary-1b-v2/blob/d455706339a6b32e1aa40f82c713a482a0c938e2/README.md">LibriSpeech test-other WER (maker)</a>    3.6%  ▁···▁▁▁▆▆█●▁ beats 50/56  avg 5.3%      3.6%  typical
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/canary-1b-v2.json">FLEURS English test WER</a>               4.5%  ▁··▁▁▁▁▁▁▃●▁ beats 36/56  avg 5.8%      3.0%  blunt
+<a href="https://huggingface.co/spaces/idsudd/open_asr_leaderboard_cl/blob/7dfb852bee82c9b602548abb33213449c360e31b/results.csv">Open ASR Leaderboard – Chilean Sp…</a>    9.8%  ▂▂·····●▂·█▂ beats 2/8    avg 13%       2.8%  typical
+<a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   24.7%  ▂▂···▃▂▅●▃▃▃ beats 11/18  avg 31%       2.6%  blunt
+<a href="https://huggingface.co/nvidia/canary-1b-v2/blob/d455706339a6b32e1aa40f82c713a482a0c938e2/README.md">VoxPopuli English test WER (maker)</a>    6.3%  █▄▄··███●▄██ beats 10/16  avg 8.9%      2.4%  typical
 <a href="https://huggingface.co/nvidia/canary-1b-v2/blob/d455706339a6b32e1aa40f82c713a482a0c938e2/README.md">TED-LIUM test WER (short-form) (m…</a>    4.3%  ▁·▁▇█▃·▃▁●█▄ beats 19/28  avg 5.0%      0.2%  blunt
 <a href="https://huggingface.co/nvidia/canary-1b-v2/blob/d455706339a6b32e1aa40f82c713a482a0c938e2/README.md">Earnings-22 long-form WER (maker)</a>    13.8%  █······█·█●█ beats 3/4    avg 20%          —  not counted yet: no other model in the …
 </pre>
@@ -62,16 +62,16 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="first-party-nvidia-asr-cards"></a><a href="https://huggingface.co/nvidia/canary-1b-v2/blob/d455706339a6b32e1aa40f82c713a482a0c938e2/README.md">NVIDIA ASR model cards (submitted / mak…</a>       11   36% ▇▇▇▇
-<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR Leaderboard</a>                            2   27% ▇▇▇
-<a name="speech-stt-transcribecpp-mit"></a><a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/canary-1b-v2.json">transcribe.cpp model catalog · LibriSpe…</a>        2   11% ▇
-<a name="paper-2509.14128v2-canary-parakeet"></a><a href="https://arxiv.org/html/2509.14128v2#A2.T13">Canary-1B-v2 &amp; Parakeet-TDT-0.6B-v3: Ef…</a>        3   11% ▇
+<a name="first-party-nvidia-asr-cards"></a><a href="https://huggingface.co/nvidia/canary-1b-v2/blob/d455706339a6b32e1aa40f82c713a482a0c938e2/README.md">NVIDIA ASR model cards (submitted / mak…</a>       11   35% ▇▇▇▇
+<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR Leaderboard</a>                            2   26% ▇▇▇
+<a name="speech-stt-transcribecpp-mit"></a><a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/canary-1b-v2.json">transcribe.cpp model catalog · LibriSpe…</a>        3   15% ▇▇
+<a name="paper-2509.14128v2-canary-parakeet"></a><a href="https://arxiv.org/html/2509.14128v2#A2.T11">Canary-1B-v2 &amp; Parakeet-TDT-0.6B-v3: Ef…</a>        3   11% ▇
 <a name="speech-stt-megaasr-report"></a><a href="https://arxiv.org/html/2605.19833v1">Mega-ASR</a>                                        1    7% ▇
 <a name="speech-stt-cl-spanish-asr-apache"></a><a href="https://huggingface.co/spaces/idsudd/open_asr_leaderboard_cl/blob/7dfb852bee82c9b602548abb33213449c360e31b/results.csv">Open ASR Leaderboard – Chilean Spanish</a>          1    3% ▇
 <a name="speech-stt-danish-asr-ryeai-mit"></a><a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish Speech-to-Text Leaderboard</a>               1    3% ▇
 <a name="speech-stt-iberian-bench-ccby"></a><a href="https://arxiv.org/html/2609.36920v1">Benchmarking Automatic Speech Recogniti…</a>        1    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 57.7
+weighted average                                   = 57.8
 </pre>
 
 <sub>Licences: NVIDIA ASR model cards ([CC BY 4.0](../../licenses/nvidia--parakeet-tdt-0.6b-v2.txt)) · Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · transcribe.cpp model catalog · LibriSpeech test-clean WER of validated full-precision ports ([MIT](../../licenses/speech-stt-transcribecpp-mit.txt)) · Canary-1B-v2 & Parakeet-TDT-0.6B-v3: Efficient and High-Performance Models for Multilingual ASR and AST ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) · Mega-ASR ([CC BY 4.0](../../licenses/speech-stt-megaasr-report.txt)) · Open ASR Leaderboard – Chilean Spanish ([Apache-2.0](../../licenses/speech-stt-cl-spanish-asr-apache.txt)) · Danish Speech-to-Text Leaderboard ([MIT](https://github.com/Rye-A1/danish-asr-leaderboard/blob/f4a0ddc2d6703c43130788507a89231a44f32d1d/LICENSE)) · Benchmarking Automatic Speech Recognition Tools for Iberian Languages ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

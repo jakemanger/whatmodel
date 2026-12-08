@@ -6,7 +6,7 @@
 
 Poolside · released 2026-04 · 33B params (3B active) · apache-2.0
 
-**score 62.7** ±1.4 · #182 of 752 · from 8 benchmark results across 3 sources
+**score 62.7** ±1.4 · #182 of 754 · from 8 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -24,9 +24,9 @@ coding       ▁▁▁▃▅▆█●▆▃▃▁   #152 of 483     81%      4
 
 <pre>
 test                            result  vs the others in its run   difficulty           counts  why
-<a href="https://arxiv.org/html/2605.27605v1">SWE-bench Verified (maker)</a>       69.9%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 79/140  hard · avg 30%          24%  sharp · at its level · small run · seve…
+<a href="https://arxiv.org/html/2605.27605v1">SWE-bench Verified (maker)</a>       69.9%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 79/141  hard · avg 30%          24%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/poolside/Laguna-XS-2.1/blob/c5f36269bbdbd3f27fddc9a9f9dbae0cf2cf57db/README.md#benchmark-results">SWE-bench Multilingual (maker)</a>   57.7%  ▁··▂▂▃●█▃▂▁▁ beats 20/69   hard · avg 29%          20%  at its level · small run · several runs
-<a href="https://arxiv.org/html/2605.27605v1">Terminal-Bench 2.0 (maker)</a>       35.7%  ▁▁▄▄●█▇█▅▁▃▃ beats 8/38    very hard · avg 13%     18%  at its level · small run · several runs
+<a href="https://arxiv.org/html/2605.27605v1">Terminal-Bench 2.0 (maker)</a>       35.7%  ▁▁▃▃●█▆▇▅▁▂▂ beats 8/39    very hard · avg 13%     18%  at its level · small run · several runs
 <a href="https://huggingface.co/poolside/Laguna-XS-2.1/blob/c5f36269bbdbd3f27fddc9a9f9dbae0cf2cf57db/README.md#benchmark-results">SWE-bench Pro (maker)</a>            46.3%  ●▂▂▂▄▂▆█·▂·▂ beats 1/16    hard · avg 31%         3.5%  blunt · at its level · small run
 </pre>
 
@@ -38,8 +38,8 @@ Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-
 
 <pre>
 test                            result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>       1303.0  ▁▂▃●▅█▄▇█▅▂▂ beats 21/145  avg 1004           34%  sharp
-<a href="https://arxiv.org/html/2605.27605v1">SWE-bench Verified (maker)</a>       69.9%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 79/140  hard · avg 30%     24%  sharp · at its level · small run · seve…
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>       1303.0  ▁▂▃●▅█▄▇█▅▂▂ beats 21/145  avg 1005           34%  sharp
+<a href="https://arxiv.org/html/2605.27605v1">SWE-bench Verified (maker)</a>       69.9%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 79/141  hard · avg 30%     24%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/poolside/Laguna-XS-2.1/blob/c5f36269bbdbd3f27fddc9a9f9dbae0cf2cf57db/README.md#benchmark-results">SWE-bench Multilingual (maker)</a>   57.7%  ▁··▂▂▃●█▃▂▁▁ beats 20/69   hard · avg 29%     20%  at its level · small run · several runs
 <a href="https://huggingface.co/poolside/Laguna-XS-2.1/blob/c5f36269bbdbd3f27fddc9a9f9dbae0cf2cf57db/README.md#benchmark-results">SWE-bench Pro (maker)</a>            46.3%  ●▂▂▂▄▂▆█·▂·▂ beats 1/16    hard · avg 31%    3.5%  blunt · at its level · small run
 </pre>
@@ -54,7 +54,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="first-party-poolside-scores"></a><a href="https://huggingface.co/poolside/Laguna-XS-2.1/blob/c5f36269bbdbd3f27fddc9a9f9dbae0cf2cf57db/README.md#benchmark-results">Poolside vendor-reported benchmark scor…</a>        4   36% ▇▇▇▇
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   34% ▇▇▇▇
-<a name="report-2605.27605v1"></a><a href="https://arxiv.org/html/2605.27605v1">Poolside (submitted / maker-reported)</a>           3   29% ▇▇▇
+<a name="report-2605.27605v1"></a><a href="https://arxiv.org/html/2605.27605v1">Poolside (submitted / maker-reported)</a>           3   29% ▇▇▇▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 62.7
 </pre>

@@ -6,7 +6,7 @@
 
 Google · released 2026-04 · 5.1B params (2.3B active) · apache-2.0
 
-**score 46.5** ±0.6 · #459 of 752 · from 78 benchmark results across 12 sources
+**score 46.5** ±0.6 · #459 of 754 · from 78 benchmark results across 12 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -19,7 +19,7 @@ task                vs the others         rank  counts  tests
 agent tasks         ▁▁●▆█▄▅▆▃▃▃▁   #303 of 327     14%     15
 coding              ▁▁▁▃▅●█▇▆▃▃▁   #377 of 483     10%      8
 chat &amp; writing      ▁▁▁●▆▄▆█▇▇█▄   #384 of 411    1.7%      2
-math                ▁▁▃▅●▆▅█▄▂▁▁   #324 of 450     24%      6
+math                ▁▁▃▅●▆▅█▄▁▁▁   #328 of 453     24%      6
 vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄   #143 of 158     12%     13
 web search          ●·▅▅█·▃▃▃·▅▃    #14 of 15*    0.9%      2
 </pre>
@@ -79,15 +79,15 @@ test                              result  vs the others in its run  difficulty  
 
 </details>
 
-<details><summary>math · #324 of 450 · 24% of its score</summary>
+<details><summary>math · #328 of 453 · 24% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank higher overall. Trails [StarCoder2 7B](starcoder2-7b.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md) here, though they rank lower overall.
 
 <pre>
 test                 result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">HMMT February 2026</a>    17.8%  ●··▃▃·▃··▃·█ beats 0/8    hard · avg 34%         7.9%  sharp · several runs
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">HMMT February 2026</a>    17.8%  ●··▃▃·▃··▃·█ beats 0/8    hard · avg 34%         7.8%  sharp · several runs
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">AIME 2025</a>             31.7%  ●▄▄▄▄····█·▄ beats 1/8    medium · avg 43%       5.3%  sharp · at its level · several runs
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">AIME 2026</a>             39.8%  ▄·●█·▄▄···█▄ beats 1/8    medium · avg 49%       4.8%  sharp · at its level · several runs
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">AIME 2026</a>             39.8%  ▄·●█·▄▄···█▄ beats 1/8    medium · avg 50%       4.8%  sharp · at its level · several runs
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">MATH-500</a>              85.4%  ●█▄▄▄··▄···▄ beats 0/8    very easy · avg 89%    2.5%  typical
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">IMO-AnswerBench</a>       22.6%  ●▄···▄·▄··█▄ beats 0/6    hard · avg 34%         2.2%  at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>   52.4%  █●·█·····███ beats 1/5    medium · avg 54%       1.6%  at its level
@@ -145,7 +145,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct/blob/fa548d9aa62c1220bfd21fc6cfc465f1bd2a1a40/README.md">MMLU</a>                                 69.2%  ▄·····▄▄··▄● beats 5/5    medium · avg 70%        1.9%  at its level
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   50.5%  ▂▄▂▃●▄▃▆▃▅▂▂ beats 34/81  medium · avg 57%        1.7%  blunt · at its level
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">Multi-IF (aggregation unspecified)</a>   40.3%  ●▄···▄·▄·▄██ beats 0/8    medium · avg 58%        1.6%  at its level · several runs
-<a href="https://arxiv.org/html/2607.02770v1#S2.T5">IFBench (maker)</a>                      38.0%  ▄●·▄······▄█ beats 1/5    medium · avg 41%        1.4%  at its level
+<a href="https://arxiv.org/html/2607.02770v1#S2.T5">IFBench (maker)</a>                      38.0%  ▄●·▄······▄█ beats 1/5    medium · avg 42%        1.4%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), val…</a>   53.6%  ▂··●▂·▂▆▆█·▄ beats 1/15   medium · avg 64%        1.4%  at its level
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">Humanity's Last Exam</a>                  2.5%  ▄●·▄··▄·▄·▄█ beats 1/7    very hard · avg 3.9%    1.4%  too hard for it
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">MedXPertQA MM (maker)</a>                23.5%  ▂···●·▃··▆▂█ beats 1/13   very hard · avg 31%     1.2%  sharp
@@ -154,7 +154,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">Big Bench Extra Hard micro avg (m…</a>   21.9%  ●··▄···▄·▄·▄ beats 1/5    hard · avg 29%          1.0%  typical
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">OJBench</a>                              11.6%  ▃····▃●··█▃▃ beats 3/8    very hard · avg 13%     0.9%  typical
 <a href="https://huggingface.co/LiquidAI/LFM2.5-2.6B/blob/654f9463ce32b05d0429d76fe1f580b27d4c1ac0/README.md#benchmarks">Claw-Eval average score</a>              53.1%  ●·▄··█▄▄▄▄▄▄ beats 0/9    medium · avg 54%        0.7%  blunt · at its level
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LongBench v2</a>                         33.2%  ▃······▅●▃·█ beats 4/8    very hard · avg 32%     0.6%  too hard for it
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LongBench v2</a>                         33.2%  ▃······▅●▃·█ beats 4/8    very hard · avg 33%     0.6%  too hard for it
 </pre>
 
 </details>

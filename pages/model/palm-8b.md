@@ -6,7 +6,7 @@
 
 Google · released 2022-04 · 8.63B params · proprietary
 
-**score 25.7** ±0.7 · comparison only: no current run option verified · from 51 benchmark results across 6 sources · † no independently run results verified
+**score 25.6** ±0.7 · comparison only: no current run option verified · from 51 benchmark results across 6 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▂●▆█▇▅▇▃▁▁▁   #519 of 550    9.4%      3
+math  ▁▂●▆█▆▅▇▃▁▁▁   #522 of 553    9.4%      3
 </pre>
 
-<details><summary>math · #519 of 550 · 9.4% of its score</summary>
+<details><summary>math · #522 of 553 · 9.4% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md), [Mistral 7B Instruct v0.3](mistral-7b-instruct-v0-3.md), [Gemma 2 2B IT](gemma-2-2b.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -40,7 +40,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2201.11903v6">SVAMP (maker)</a>                        16.8%  ▃▅█···●·▃▃▃▅ beats 6/12    easy · avg 82%           11%  sharp
 <a href="https://arxiv.org/html/2201.11903v6">ASDiv (maker)</a>                        25.2%  ▅▃▃▅··▃●·▃▃█ beats 7/12    easy · avg 84%           11%  sharp
 <a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         24.3%  ●···▁··▃▁▅▅█ beats 0/18    easy · avg 75%          4.2%  several runs
-<a href="https://arxiv.org/html/2201.11903v6">CommonsenseQA (maker)</a>                19.8%  ●······▁·▁▁▃ beats 6/12    easy · avg 88%          4.2%  sharp
+<a href="https://arxiv.org/html/2201.11903v6">CommonsenseQA (maker)</a>                19.8%  ●······▁·▁▁▃ beats 6/12    very easy · avg 88%     4.2%  sharp
 <a href="https://aclanthology.org/2023.eacl-main.7.pdf">WinoGrande (maker)</a>                   69.3%  ▄····▄··▄·●█ beats 3/6     easy · avg 86%          2.7%  at its level · several runs
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Date Understanding (mak…</a>   12.9%  ▃·▅·▅▃●·▃▃·█ beats 6/12    medium · avg 53%        2.7%  typical
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Sports Understanding (m…</a>   55.1%  █·····●·▁·▄▁ beats 6/12    medium · avg 81%        2.2%  sharp
@@ -58,7 +58,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2212.13138v1">MedMCQA (few-shot prompted) (make…</a>   26.7%  ●·····▄··█·█ beats 0/5     medium · avg 56%        1.0%  too hard for it
 <a href="https://arxiv.org/html/2212.13138v1">MedQA USMLE 4-option (few-shot pr…</a>   25.7%  ●······▄▄▄·█ beats 0/5     medium · avg 58%        1.0%  too hard for it
 <a href="https://arxiv.org/html/2204.02311v5">CoQA (maker)</a>                         66.0%  ▂···▃▂▂·●▅▂█ beats 8/17    very easy · avg 88%     0.8%  at its level · small run
-<a href="https://arxiv.org/html/2204.02311v5">Natural Questions (closed book) (…</a>    8.4%  ▂▁▁▁▂▄●▃▅█▅▁ beats 21/68   hard · avg 32%          0.8%  too hard for it
+<a href="https://arxiv.org/html/2204.02311v5">Natural Questions (closed book) (…</a>    8.4%  ▂▁▁▁▂▄●▃▅█▅▁ beats 21/68   hard · avg 33%          0.8%  too hard for it
 <a href="https://arxiv.org/html/2204.02311v5">RTE (prompted) (maker)</a>               54.2%  ▅▃·▃··●·▅▅▃█ beats 5/13    medium · avg 75%        0.8%  small run
 <a href="https://arxiv.org/html/2204.02311v5">Winograd Schema Challenge (WSC273…</a>   80.6%  █▃·▅▃▃●▅██▅▃ beats 9/21    easy · avg 92%          0.8%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2204.02311v5">ARC Challenge (maker)</a>                39.2%  ▄▁▁▂▁▄●▇▃▂▃▂ beats 48/140  medium · avg 72%        0.7%  sharp · noisy · small run
@@ -79,7 +79,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2204.02311v5">RACE-high (maker)</a>                    42.3%  ▂▄·▂▂▂▂▂▆●▂█ beats 11/17   medium · avg 53%        0.3%  blunt · small run
 <a href="https://arxiv.org/html/2204.02311v5">ANLI Round 3 (prompted) (maker)</a>      34.5%  ▂·▆●██·▄··▂▂ beats 4/16    hard · avg 44%          0.3%  too hard for it · small run
 <a href="https://arxiv.org/html/2204.02311v5">CommitmentBank (prompted) (maker)</a>    41.1%  ▂▃·▂●▂▂▂·▂·▂ beats 5/13    medium · avg 60%        0.2%  blunt · at its level · small run
-<a href="https://arxiv.org/html/2204.02311v5">OpenBookQA (maker)</a>                   48.4%  ▅▁▁▁▂▂▃●▃▁▃▁ beats 63/107  medium · avg 59%        0.2%  noisy · small run
+<a href="https://arxiv.org/html/2204.02311v5">OpenBookQA (maker)</a>                   48.4%  ▅▁▁▁▂▂▃●▃▁▃▁ beats 63/107  medium · avg 60%        0.2%  noisy · small run
 <a href="https://arxiv.org/html/2204.02311v5">WebQuestions (closed book) (maker)</a>    6.7%  ▅▅▃▅▃·▃▃●█▅▃ beats 10/17   very hard · avg 4.1%    0.0%  blunt · too hard for it · small run
 </pre>
 
@@ -98,7 +98,7 @@ source                                    results  share of the score
 <a name="paper-2212.13138v1"></a><a href="https://arxiv.org/html/2212.13138v1">Large Language Models Encode Clinical K…</a>        3    2% ▇
 <a name="acl-2023-eacl-main-7"></a><a href="https://aclanthology.org/2023.eacl-main.7.pdf">WinoDict: Probing language models for i…</a>        1    1% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 25.7
+weighted average                                   = 25.6
 </pre>
 
 <sub>Licences: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models ([CC BY 4.0](../../licenses/paper-2201.11903v6-CC-BY-4-0.txt)) · PaLM: Scaling Language Modeling with Pathways ([CC BY 4.0](../../licenses/paper-2204.02311v5-CC-BY-4-0.txt)) · Scaling Instruction-Finetuned Language Models ([CC BY 4.0](../../licenses/paper-2210.11416v5-CC-BY-4.0.txt)) · Solving Quantitative Reasoning Problems with Language Models ([CC BY 4.0](../../licenses/paper-2206.14858v2-CC-BY-4-0.txt)) · Large Language Models Encode Clinical Knowledge ([CC BY 4.0](../../licenses/paper-2212.13138v1-CC-BY-4-0.txt)) · WinoDict: Probing language models for in-context word acquisition ([CC BY 4.0](../../licenses/acl-2023-eacl-main-7-CC-BY-4-0.txt))</sub>

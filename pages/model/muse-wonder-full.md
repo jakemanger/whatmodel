@@ -6,7 +6,7 @@
 
 Meta · released 2026-10 · closed weights
 
-**score 79.9** ±1.4 · #14 of 752 · from 6 benchmark results across 2 sources
+**score 79.8** ±1.4 · #14 of 754 · from 6 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,9 +26,9 @@ Trails [Kimi K3.1 Pro](kimi-k3-1-pro.md), [GPT-6 Sol](gpt-6-sol.md), [Claude Opu
 
 <pre>
 test                                    result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0990 IPS  ▁▁▁▃▃█▃●▂▁▁▁ beats 62/75  avg -0.499 IPS     50%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0990 IPS  ▁▁▁▃▃█▃●▂▁▁▁ beats 62/75  avg -0.497 IPS     50%  sharp
 <a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">JobBench (maker)</a>                         75.3%  █·█····█···● beats 3/3    hard · avg 27%    5.7%  at its level
-<a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">OSWorld 2.1 (partial score) (make…</a>       78.4%  ██·····●·███ beats 2/5    hard · avg 30%    3.6%  small run
+<a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">OSWorld 2.1 (partial score) (make…</a>       78.4%  ██·····●·███ beats 2/5    hard · avg 30%    3.7%  small run
 </pre>
 
 </details>
@@ -39,7 +39,7 @@ Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Gemini 4 Hydrogen](gemini-4-hydrogen.m
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1723.5  ▁▂▃▂▅█▄▇█▅●▂ beats 134/145  avg 1004       33%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1723.5  ▁▂▃▂▅█▄▇█▅●▂ beats 134/145  avg 1005       33%  sharp
 </pre>
 
 </details>
@@ -48,8 +48,8 @@ test                       result  vs the others in its run    difficulty  count
 
 <pre>
 test                              result  vs the others in its run  difficulty           counts  why
-<a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">ProgramBench (Almost@1) (maker)</a>    59.0%  ▄▄·█▄▄·▄·▄·● beats 8/8    very hard · avg 11%    3.5%  at its level · small run
-<a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">HealthBench Professional (maker)</a>   62.3%  ▂·▂··▂▂▂█●▂▄ beats 10/13  hard · avg 22%         3.0%  blunt · at its level · small run
+<a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">ProgramBench (Almost@1) (maker)</a>    59.0%  ▄▄·█▄▄·▄·▄·● beats 8/8    very hard · avg 11%    3.6%  at its level · small run
+<a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">HealthBench Professional (maker)</a>   62.3%  ▂·▂··▂▂▂█●▂▄ beats 10/13  hard · avg 22%         3.1%  blunt · at its level · small run
 </pre>
 
 </details>
@@ -63,7 +63,7 @@ source                                    results  share of the score
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   83% ▇▇▇▇▇▇▇▇▇▇
 <a name="first-party-meta-scores"></a><a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">Meta vendor-reported benchmark scores f…</a>        4   16% ▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 79.9
+weighted average                                   = 79.8
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

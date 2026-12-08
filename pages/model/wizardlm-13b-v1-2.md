@@ -6,7 +6,7 @@
 
 Microsoft · released 2023-07 · 13B params · llama2
 
-**score 37.8** ±1.1 · #614 of 752 · from 14 benchmark results across 5 sources
+**score 37.7** ±1.1 · #616 of 754 · from 14 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▁▁▁▃●▆█▇▆▃▃▁    #385 of 483    5.9%      4
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄    #360 of 411     49%      4
-math            ▁▁●▅█▆▅█▄▂▁▁   #408 of 450*     11%      1
+math            ▁▁●▅█▆▅█▄▁▁▁   #412 of 453*     11%      1
 </pre>
 
 <details><summary>coding · #385 of 483 · 5.9% of its score</summary>
@@ -49,13 +49,13 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #408 of 450 · 11% of its score</summary>
+<details><summary>math · #412 of 453 · 11% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/html/2311.11045v2">GSM8K</a>   48.6%  ▂▂▂▂▃▄▅●██▆▄ beats 83/206  easy · avg 81%     11%  sharp · at its level
+<a href="https://arxiv.org/html/2311.11045v2">GSM8K</a>   48.6%  ▂▂▂▂▃▄▅●██▇▄ beats 83/207  easy · avg 81%     11%  sharp · at its level
 </pre>
 
 </details>
@@ -65,8 +65,8 @@ test   result  vs the others in its run   difficulty      counts  why
 <pre>
 test             result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2311.11045v2">BIG-Bench Hard</a>    38.5%  ▁▁▁▁▂●▅▆█▃▃▁ beats 33/155  medium · avg 64%     11%  sharp
-<a href="https://arxiv.org/html/2311.11045v2">ARC Challenge</a>     50.4%  ▄▁▁▂▁▄█●▃▂▃▂ beats 88/140  easy · avg 82%      7.8%  sharp · at its level
-<a href="https://arxiv.org/html/2311.11045v2">MMLU</a>              42.8%  ▁▁▁▁▁▂●▅██▆▄ beats 34/215  medium · avg 73%    7.0%  at its level
+<a href="https://arxiv.org/html/2311.11045v2">ARC Challenge</a>     50.4%  ▄▁▁▂▁▄█●▃▂▃▂ beats 88/140  easy · avg 83%      7.8%  sharp · at its level
+<a href="https://arxiv.org/html/2311.11045v2">MMLU</a>              42.8%  ▁▁▁▁▁▂●▆█▇▆▃ beats 34/216  medium · avg 73%    7.0%  at its level
 <a href="https://arxiv.org/html/2311.11045v2">AGIEval English</a>   38.3%  ●▄▄··▄··▄█·█ beats 0/9     easy · avg 66%      5.4%  at its level
 <a href="https://arxiv.org/html/2311.11045v2">ARC Easy</a>          69.0%  ▁▃▂▄▆●▅▃▁··▁ beats 60/100  easy · avg 86%      1.9%  blunt · at its level
 </pre>
@@ -85,7 +85,7 @@ source                                    results  share of the score
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   11% ▇
 <a name="paper-2503.16167v2-codereviewqa"></a><a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: The Code Review Comprehen…</a>        4    6% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 37.8
+weighted average                                   = 37.7
 </pre>
 
 <sub>Licences: Orca 2: Teaching Small Language Models How to Reason ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · AlpacaEval 1.0 and 2.0 leaderboards ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · Polyrating: A Cost-Effective and Bias-Aware Rating System for LLM Evaluation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · CodeReviewQA: The Code Review Comprehension Assessment for Large Language Models ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

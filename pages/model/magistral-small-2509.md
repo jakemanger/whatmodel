@@ -6,7 +6,7 @@
 
 Mistral · released 2025-09 · 24B params · apache-2.0
 
-**score 56.9** ±1.0 · #254 of 752 · from 14 benchmark results across 6 sources
+**score 56.9** ±1.0 · #256 of 754 · from 14 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 coding              ██········●█       #2 of 4*    8.0%      2
-math                ▁▁▃▅█●▅█▄▂▁▁    #205 of 450     34%      3
+math                ▁▁▃▅█●▅█▄▁▁▁    #208 of 453     34%      3
 vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄   #108 of 158*    8.7%      2
 </pre>
 
@@ -31,7 +31,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #205 of 450 · 34% of its score</summary>
+<details><summary>math · #208 of 453 · 34% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4.1](gpt-4-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank lower overall.
 
@@ -39,7 +39,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4.1](gpt-4-1.md), [DeepSeek V3 0324]
 test                      result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">AIME 2025 (maker)</a>          77.3%  █▃·····●···▃ beats 4/5     medium · avg 50%         15%  sharp · at its level
 <a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">AIME 2024 (maker)</a>          86.1%  █▃·····●···▃ beats 4/5     medium · avg 62%         11%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   28.1%  ▃▃▄▃●▃▇▆█▄▃█ beats 62/217  very hard · avg 7.6%    8.4%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   28.1%  ▃▃▄▃●▃▆▇█▄▃█ beats 62/220  very hard · avg 7.7%    8.5%  sharp · at its level · noisy
 </pre>
 
 </details>
@@ -50,7 +50,7 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4o
 
 <pre>
 test                           result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/abs/2510.01141v1">CharXiv (reasoning questions)</a>   52.9%  ▂▄▃▄●▅▅▅▅█▆▂ beats 33/105  medium · avg 37%    4.8%  at its level · small run
+<a href="https://arxiv.org/abs/2510.01141v1">CharXiv (reasoning questions)</a>   52.9%  ▂▄▃▄●▅▅▅▅█▆▂ beats 33/105  medium · avg 38%    4.8%  at its level · small run
 <a href="https://arxiv.org/abs/2510.01141v1">CharXiv descriptive questions</a>   82.3%  ▂▄▄▅▇●██▇▃▂▂ beats 28/61   easy · avg 72%      3.9%  small run
 </pre>
 
@@ -60,10 +60,10 @@ test                           result  vs the others in its run   difficulty    
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         47.6%  ▁▁▁▁▂▃●▅▅██▃ beats 60/230   hard · avg 39%           35%  sharp · at its level · several runs
-<a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   32.3%  ▁▁·▁▂▂▄●▄▅▄▄ beats 29/66    hard · avg 30%          6.8%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 3.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 41/168   very hard · avg 5.6%    2.1%  sharp · too hard for it · noisy
-<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">COLLIE (constrained text generati…</a>   60.3%  ▄·▄█▄··▄▄·●▄ beats 7/8      medium · avg 43%        1.9%  at its level · small run
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         47.6%  ▁▁▁▁▂▃●▅▅██▃ beats 60/233   hard · avg 39%           35%  sharp · at its level · several runs
+<a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   32.3%  ▁▁·▁▂▂▄●▄▅▄▄ beats 29/66    hard · avg 30%          6.7%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 3.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 41/170   very hard · avg 5.6%    2.1%  sharp · too hard for it · noisy
+<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">COLLIE (constrained text generati…</a>   60.3%  ▄·▄█▄··▄▄·●▄ beats 7/8      medium · avg 43%        1.8%  at its level · small run
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   89.4%  ▃·▁▁▂▁▂▅█▇●▁ beats 90/100   medium · avg 68%        1.6%  sharp · at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   95.5%  ▁▁▁▁▁▁▁▂▄█▄● beats 142/146  easy · avg 82%          0.9%  noisy
 </pre>
@@ -81,7 +81,7 @@ source                                    results  share of the score
 <a name="paper-2510.01141v1-apriel-1-5"></a><a href="https://arxiv.org/abs/2510.01141v1">Apriel-1.5-15b-Thinker</a>                          2    9% ▇
 <a name="inception-leaderboards-space"></a><a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">Inception Arabic/Hindi leaderboards</a>             1    7% ▇
 <a name="card-mistralai-mistral-small-4-119b-2603"></a><a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">mistralai/Mistral-Small-4-119B-2603 mod…</a>        2    5% ▇
-<a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                           2    3% ▇
+<a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                           2    2% ▇
 prior: pull toward the middle                        0% ▇
 weighted average                                   = 56.9
 </pre>

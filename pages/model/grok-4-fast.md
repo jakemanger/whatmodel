@@ -17,10 +17,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 agent tasks         ▁▁▂▆█▄●▅▃▃▂▁   #150 of 368*    7.1%      1
-coding              ▁▁▁▂▄▆●▇▆▃▃▁   #290 of 553*     37%      1
+coding              ▁▁▁▂▄▆●▇▆▃▃▁   #290 of 553*     36%      1
 chat &amp; writing      ▁▁▁▃▅▄▇█▇●█▃   #135 of 483*     19%      1
 vision &amp; documents  ▁▁▂●▂▃▅▃▆▇█▄   #166 of 194*     15%      2
-web search          ▂·▂▆●█▅▅▁▂▁▁     #65 of 99*    6.7%      1
+web search          ▂·▂▆●█▅▅▁▂▁▁     #65 of 99*    6.8%      1
 </pre>
 
 <details><summary>agent tasks · #150 of 368 · 7.1% of its score</summary>
@@ -34,13 +34,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #290 of 553 · 37% of its score</summary>
+<details><summary>coding · #290 of 553 · 36% of its score</summary>
 
 Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1158.2  ▁●▃▂▅█▄▇█▅▂▂ beats 1/145  avg 1004       37%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1158.2  ▁●▃▂▅█▄▇█▅▂▂ beats 1/145  avg 1005       36%  sharp
 </pre>
 
 </details>
@@ -62,19 +62,19 @@ Trails [Qwen3.5 2B](qwen3-5-2b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.
 
 <pre>
 test                           result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">CharXiv (reasoning questions)</a>   33.5%  ●·····▄▄·▄·█ beats 0/5    hard · avg 32%    8.9%  at its level
+<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">CharXiv (reasoning questions)</a>   33.5%  ●·····▄▄·▄·█ beats 0/5    hard · avg 32%    9.0%  at its level
 <a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">CharXiv descriptive questions</a>   68.2%  ●····▄···█▄▄ beats 0/5    easy · avg 68%    5.7%  noisy
 </pre>
 
 </details>
 
-<details><summary>web search · #65 of 99 · 6.7% of its score</summary>
+<details><summary>web search · #65 of 99 · 6.8% of its score</summary>
 
 Beats [GPT-5.2](gpt-5-2.md), [GPT-5 Pro](gpt-5-pro.md), [Kimi K2.6](kimi-k2-6.md) here, though they rank higher overall. Trails [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md), [Mistral Small 3.1 24B (2503)](mistral-small-3-1.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/search_style_control/latest-00000-of-00001.parquet">Arena search systems (style contr…</a>  1162.4  ▁▁·▁▁▂●▄█▅▆▃ beats 8/41   avg 1085      6.7%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/search_style_control/latest-00000-of-00001.parquet">Arena search systems (style contr…</a>  1162.4  ▁▁·▁▁▂●▄█▅▆▃ beats 8/41   avg 1085      6.8%  blunt
 </pre>
 
 </details>

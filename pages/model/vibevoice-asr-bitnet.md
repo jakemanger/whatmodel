@@ -6,7 +6,7 @@
 
 Microsoft · released 2026-07 · 2.81B params · mit
 
-**score 50.1** ±4.0 · #101 of 165 · from 5 benchmark results across 1 source · † no independently run results verified
+**score 50.0** ±4.0 · #102 of 166 · from 5 benchmark results across 1 source · † no independently run results verified
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -22,10 +22,10 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">LibriSpeech test-other WER (maker)</a>    6.3%  █●█·····██·█ beats 1/5    avg 5.7%       41%  typical
+<a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">LibriSpeech test-other WER (maker)</a>    6.3%  █●█·····██·█ beats 1/5    avg 5.6%       41%  typical
 <a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">VoxPopuli English test WER (maker)</a>    5.2%  ▄··▄··▄···●▄ beats 4/5    avg 7.4%       19%  typical
 <a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">LibriSpeech test-clean WER (maker)</a>    2.4%  █·●·█·█···██ beats 1/5    avg 2.2%       12%  blunt
-<a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">FLEURS Mandarin test error rate (…</a>    8.3%  ▃·▁▃▁▃▅●▁▁·▄ beats 12/22  avg 7.4%       11%  typical
+<a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">FLEURS Mandarin test error rate (…</a>    8.3%  ▃·▁▃▁▃▅●▁▁·▄ beats 12/22  avg 7.4%       11%  blunt
 <a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">FLEURS English test WER (maker)</a>       5.2%  ▄·····●▄▄··█ beats 1/5    avg 5.4%       11%  blunt
 </pre>
 
@@ -39,7 +39,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="card3-microsoft-vibevoice-asr-bitnet"></a><a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">microsoft/VibeVoice-ASR-BitNet model ca…</a>        5   94% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        6% ▇
-weighted average                                   = 50.1
+weighted average                                   = 50.0
 </pre>
 
 <sub>Licences: microsoft/VibeVoice-ASR-BitNet model card ([MIT](https://opensource.org/licenses/MIT))</sub>

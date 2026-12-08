@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁●▃▅▄▇█▇▇█▃    #466 of 483     68%      3
-math            ▁▂▃●█▇▅▇▃▁▁▁   #483 of 550*     31%      1
+math            ▁▂▃●█▆▅▇▃▁▁▁   #486 of 553*     31%      1
 </pre>
 
 <details><summary>chat &amp; writing · #466 of 483 · 68% of its score</summary>
@@ -28,12 +28,12 @@ Beats [Phi-2 (2.7B)](phi-2.md), [Falcon 40B Instruct](falcon-40b-instruct.md), [
 test                                                      result  vs the others in its run   difficulty                counts  why
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>                         955.0  ▂▁●▁▃▇█▆▇▄▂▂ beats 10/95   avg 1192                     25%  typical
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                                            1070.3  ▁▁●▂▃▃▃▆▆▇█▃ beats 11/394  avg 1264                     23%  blunt
-<a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  4.5300 MT-Bench score (1-10)  ▆▂▂●▆▄██▂▄▄▆ beats 7/28    avg 8.603 MT-Bench scor…     19%  sharp · noisy
+<a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  4.5300 MT-Bench score (1-10)  ▆▂▂●▆▄██▂▄▄▆ beats 7/28    avg 8.608 MT-Bench scor…     19%  sharp · noisy
 </pre>
 
 </details>
 
-<details><summary>math · #483 of 550 · 31% of its score</summary>
+<details><summary>math · #486 of 553 · 31% of its score</summary>
 
 Beats [Command R Plus (04-2024)](command-r-plus-04-2024.md), [Phi-3-mini-4k-instruct (June 2024 update)](phi-3-mini-4k-instruct-june-2024.md), [Yi 34B Chat](yi-34b-chat.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md), [OPT-1.3B](opt-1-3b.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 NVIDIA · released 2025-03 · 49.9B params · nvidia-open-model-license
 
-**score 57.7** ±1.6 · #241 of 752 · from 7 benchmark results across 2 sources
+**score 57.7** ±1.6 · #243 of 754 · from 7 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -48,7 +48,7 @@ Beats [Seed-OSS 36B Instruct](seed-oss-36b.md), [Gemma 2 9B IT SimPO](gemma-2-9b
 test                                result  vs the others in its run    difficulty      counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1327.7  ▁▁▁▂▃▃▃●▆▇█▃ beats 166/394  avg 1264           22%  blunt
 <a href="https://arxiv.org/html/2505.00949v5">Arena-Hard (version/judge unspeci…</a>   88.3%  ▃▃▂▅▃▆▅█▅▅▂● beats 30/30    easy · avg 71%    8.1%  small run
-<a href="https://arxiv.org/html/2505.00949v5">IFEval (aggregation unspecified) …</a>   89.2%  ▁▂▄▂▂▄▆█●▅▂▁ beats 108/146  easy · avg 80%    5.1%  small run
+<a href="https://arxiv.org/html/2505.00949v5">IFEval (aggregation unspecified) …</a>   89.2%  ▁▂▄▂▂▅▆█●▅▂▁ beats 109/147  easy · avg 80%    5.1%  small run
 </pre>
 
 </details>
@@ -59,7 +59,7 @@ Beats [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here,
 
 <pre>
 test               result  vs the others in its run   difficulty           counts  why
-<a href="https://arxiv.org/html/2505.00949v5">AIME 2025 (maker)</a>   60.0%  ▁·▁▁▁▃▅●█▆▃▁ beats 47/134  medium · avg 39%        17%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2505.00949v5">AIME 2025 (maker)</a>   60.0%  ▁·▁▁▁▃▅●█▆▃▁ beats 47/135  medium · avg 39%        17%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2505.00949v5">AIME 2024 (maker)</a>   67.5%  ▁▂·▂▁▂▂●█▅▆▁ beats 32/86   medium · avg 49%        15%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2505.00949v5">MATH-500 (maker)</a>    96.6%  ▁▃▂▃▄▇▅▇●▄▂▁ beats 63/85   very easy · avg 91%    9.3%  maxed out · small run
 </pre>
@@ -70,7 +70,7 @@ test               result  vs the others in its run   difficulty           count
 
 <pre>
 test                  result  vs the others in its run    difficulty      counts  why
-<a href="https://arxiv.org/html/2505.00949v5">GPQA Diamond (maker)</a>   66.7%  ▁▁▁▁▂▃▅●▇██▂ beats 143/346  hard · avg 47%     22%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2505.00949v5">GPQA Diamond (maker)</a>   66.7%  ▁▁▁▁▂▃▅●▇██▂ beats 143/349  hard · avg 47%     22%  sharp · at its level · small run
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 Kyutai · released 2025-06 · 2.6B params · cc-by-4.0
 
-**score 56.7** ±3.5 · #58 of 165 · from 3 benchmark results across 2 sources
+**score 56.6** ±3.5 · #59 of 166 · from 3 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -34,8 +34,8 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    6.4%  ▁▁▁▃··▁▁▂██● beats 72/86  avg 8.2%       42%  blunt
-<a href="https://arxiv.org/html/2602.11298v1">Voxtral report · English short-fo…</a>    8.1%  █··●·█·····█ beats 1/3    avg 12%        27%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    6.4%  ▁▁▁▃··▁▁▂██● beats 72/86  avg 8.1%       41%  blunt
+<a href="https://arxiv.org/html/2602.11298v1">Voxtral report · English short-fo…</a>    8.1%  █··●·█·····█ beats 1/3    avg 12%        28%  typical
 </pre>
 
 </details>
@@ -47,9 +47,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                         results  share of the score
 <a name="speech-voxtral-realtime-report"></a><a href="https://arxiv.org/html/2602.11298v1">Voxtral Realtime</a>                     2   54% ▇▇▇▇▇▇
-<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                 1   42% ▇▇▇▇▇
+<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                 1   41% ▇▇▇▇▇
 prior: pull toward the middle             5% ▇
-weighted average                        = 56.7
+weighted average                        = 56.6
 </pre>
 
 <sub>Licences: Voxtral Realtime ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt))</sub>

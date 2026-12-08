@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-08 · 31.6B params (3.6B active) · openmdw-1.1
 
-**score 61.6** ±2.0 · #197 of 752 · from 3 benchmark results across 2 sources
+**score 61.6** ±2.0 · #198 of 754 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅▆█▇●▃▃▁   #147 of 483*     41%      1
+coding          ▁▁▁▃▅▆█▇●▃▃▁   #147 of 483*     42%      1
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #172 of 411*     36%      1
 </pre>
 
-<details><summary>coding · #147 of 483 · 41% of its score</summary>
+<details><summary>coding · #147 of 483 · 42% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Seed-OSS 36B Instruct](seed-oss-36b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   52.9%  ▁▁▁▁·▁▂●▅▃█▇ beats 11/49  hard · avg 18%     41%  sharp · at its level
+<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   52.9%  ▁▁▁▁·▁▂●▅▃█▇ beats 11/49  hard · avg 18%     42%  sharp · at its level
 </pre>
 
 </details>

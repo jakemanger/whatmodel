@@ -6,7 +6,7 @@
 
 SpeechBrain · released 2022-06 · 0.32B params · apache-2.0
 
-**score 34.7** ±4.4 · #146 of 165 · from 3 benchmark results across 2 sources
+**score 34.7** ±4.4 · #147 of 166 · from 3 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 test                                result  vs the others in its run   difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>   14.3%  ▁▁▁▃··●▁▂██▆ beats 12/86   avg 8.2%       65%  blunt
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>   14.3%  ▁▁▁▃··●▁▂██▆ beats 12/86   avg 8.1%       65%  blunt
 <a href="https://huggingface.co/speechbrain/asr-wav2vec2-librispeech/blob/356e347b73885161e8996d9a79b6588dc8bf9f9b/README.md">LibriSpeech test-other WER (maker)</a>    4.0%  ▁···▁▁▁▆▆●▆▁ beats 41/56   avg 2.8%       21%  small run
 <a href="https://huggingface.co/speechbrain/asr-wav2vec2-librispeech/blob/356e347b73885161e8996d9a79b6588dc8bf9f9b/README.md">LibriSpeech test-clean WER (maker)</a>    1.9%  ▁·▁·▁▁▁▁▃▇●▆ beats 64/102  avg 1.6%      6.7%  blunt · small run
 </pre>

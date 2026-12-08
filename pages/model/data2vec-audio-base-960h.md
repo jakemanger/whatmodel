@@ -6,7 +6,7 @@
 
 Meta · released 2022-02 · 0.093B params · apache-2.0
 
-**score 3.9** ±3.6 · #162 of 165 · from 3 benchmark results across 2 sources
+**score 3.9** ±3.6 · #163 of 166 · from 3 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>   28.3%  ▁▁●▃··▁▁▂██▆ beats 2/86   avg 8.2%       43%  blunt
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>   28.3%  ▁▁●▃··▁▁▂██▆ beats 2/86   avg 8.1%       43%  blunt
 <a href="https://huggingface.co/facebook/data2vec-audio-base-960h/blob/32331f3123e703528918aa688a9a38232d58c872/README.md#evaluation">LibriSpeech test-other WER (maker)</a>    7.1%  ▂·●·▂······█ beats 1/6    avg 0.2%       39%  typical
 <a href="https://huggingface.co/facebook/data2vec-audio-base-960h/blob/32331f3123e703528918aa688a9a38232d58c872/README.md#evaluation">LibriSpeech test-clean WER (maker)</a>    2.8%  ▂··▂●·····▂█ beats 2/8    avg 0.4%       13%  blunt
 </pre>

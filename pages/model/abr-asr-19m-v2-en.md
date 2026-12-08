@@ -6,7 +6,7 @@
 
 Applied Brain Research · released 2025-11 · 0.019B params · applied-brain-research-open-license
 
-**score 40.6** ±5.1 · #139 of 165 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 40.5** ±5.2 · #140 of 166 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>   10.6%  ▁▁▁▃··▁▁●██▆ beats 18/86  avg 8.2%       90%  blunt
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>   10.6%  ▁▁▁▃··▁▁●██▆ beats 18/86  avg 8.1%       90%  blunt
 </pre>
 
 </details>
@@ -35,7 +35,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                 1   90% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle            10% ▇
-weighted average                        = 40.6
+weighted average                        = 40.5
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt))</sub>

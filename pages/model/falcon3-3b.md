@@ -6,7 +6,7 @@
 
 TII · released 2024-12 · 3.23B params · falcon-llm
 
-**score 38.1** ±2.8 · #610 of 752 · from 7 benchmark results across 3 sources
+**score 38.1** ±2.8 · #611 of 754 · from 7 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

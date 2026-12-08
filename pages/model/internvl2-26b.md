@@ -6,7 +6,7 @@
 
 Shanghai AI Laboratory (OpenGVLab) · released 2024-07 · 25.5B params · mit
 
-**score 47.4** ±1.4 · #433 of 752 · from 17 benchmark results across 5 sources
+**score 47.4** ±1.4 · #434 of 754 · from 17 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-math                ▁▁▃▅●▆▅█▄▂▁▁   #282 of 450*    5.8%      1
+math                ▁▁▃▅●▆▅█▄▁▁▁   #285 of 453*    5.8%      1
 vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #137 of 158     90%     14
 </pre>
 
-<details><summary>math · #282 of 450 · 5.8% of its score</summary>
+<details><summary>math · #285 of 453 · 5.8% of its score</summary>
 
 Beats [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Mistral Large 2 (2411)](mistral-large-2.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
 
@@ -40,11 +40,11 @@ test                                 result  vs the others in its run   difficul
 <a href="https://github.com/princeton-nlp/CharXiv/blob/7ebe88f78dee387691551f071abcb2b9e1a8025b/README.md">CharXiv descriptive questions</a>         62.4%  ▄█▄●▄·██·▄·█ beats 4/12    easy · avg 70%          28%  at its level
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>      1025.4  ▁▁▂▂●▂▃▅▅▆██ beats 16/156  avg 1067                13%  blunt
 <a href="https://github.com/princeton-nlp/CharXiv/blob/7ebe88f78dee387691551f071abcb2b9e1a8025b/README.md">CharXiv (reasoning questions)</a>         33.4%  ▂▂▂●▃▂·▂▂··▂ beats 7/13    medium · avg 35%        13%  at its level
-<a href="https://arxiv.org/html/2503.12329v1">CapArena-Auto detailed image capt…</a>  13.0000  ▃▃▃·▃█·●▃▃▃▃ beats 8/12    avg -2.571              10%  typical
+<a href="https://arxiv.org/html/2503.12329v1">CapArena-Auto detailed image capt…</a>  13.0000  ▃▃▃·▃█·●▃▃▃▃ beats 8/12    avg -2.447              10%  typical
 <a href="https://huggingface.co/OpenGVLab/InternVL2-26B/blob/46f37972e05604cc44a59f72334df220fa197a7b/README.md#evaluation">MMMU (val) (maker)</a>                    51.2%  ▁····▁▁▃●▆▆▅ beats 11/53   medium · avg 57%       6.3%  at its level · small run
 <a href="https://huggingface.co/OpenGVLab/InternVL2-26B/blob/46f37972e05604cc44a59f72334df220fa197a7b/README.md#evaluation">MathVista (testmini) (maker)</a>          59.4%  ▁··▁▄▄●▇▄▅█▄ beats 15/48   medium · avg 66%       5.8%  at its level · small run
 <a href="https://arxiv.org/html/2501.16411v2">PhysBench physical-world understa…</a>    43.5%  ▅▃█··●▃····▃ beats 7/9     hard · avg 42%         2.6%  blunt
-<a href="https://huggingface.co/OpenGVLab/InternVL2-26B/blob/46f37972e05604cc44a59f72334df220fa197a7b/README.md#evaluation">HallusionBench (maker)</a>                50.7%  ▂▁·●▂▂▃▅▃█▅▅ beats 4/33    medium · avg 55%       2.3%  blunt · at its level · small run
+<a href="https://huggingface.co/OpenGVLab/InternVL2-26B/blob/46f37972e05604cc44a59f72334df220fa197a7b/README.md#evaluation">HallusionBench (maker)</a>                50.7%  ▂▁·●▂▂▃▅▃█▅▅ beats 4/33    medium · avg 56%       2.3%  blunt · at its level · small run
 <a href="https://huggingface.co/OpenGVLab/InternVL2-26B/blob/46f37972e05604cc44a59f72334df220fa197a7b/README.md#evaluation">DocVQA (maker)</a>                        92.9%  ▁··▃▁▁▁●█▇▄▅ beats 7/28    very easy · avg 93%    2.0%  blunt · maxed out · small run
 <a href="https://huggingface.co/OpenGVLab/InternVL2-26B/blob/46f37972e05604cc44a59f72334df220fa197a7b/README.md#evaluation">ChartQA (maker)</a>                       84.9%  ▁··▁▁▁▁▁▂▅●█ beats 24/44   easy · avg 82%         2.0%  blunt · small run
 <a href="https://huggingface.co/OpenGVLab/InternVL2-26B/blob/46f37972e05604cc44a59f72334df220fa197a7b/README.md#evaluation">RealWorldQA (maker)</a>                   68.3%  ▁▃▁▇●▇▇▅█▁▅▅ beats 9/39    easy · avg 71%         1.7%  blunt · at its level · small run

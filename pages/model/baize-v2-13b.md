@@ -6,7 +6,7 @@
 
 Project Baize · released 2023-05 · cc-by-nc-4.0
 
-**score 33.5** ±2.5 · #873 of 985 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 33.5** ±2.5 · #875 of 987 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

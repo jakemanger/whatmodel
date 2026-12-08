@@ -6,7 +6,7 @@
 
 IBM · released 2025-04 · 8.17B params · apache-2.0
 
-**score 46.4** ±1.2 · #462 of 752 · from 13 benchmark results across 4 sources
+**score 46.4** ±1.2 · #463 of 754 · from 13 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #278 of 411*     12%      2
-math            ▁▁▃▅●▆▅█▄▂▁▁    #269 of 450     46%      5
+math            ▁▁▃▅●▆▅█▄▁▁▁    #272 of 453     46%      5
 </pre>
 
 <details><summary>chat &amp; writing · #278 of 411 · 12% of its score</summary>
@@ -32,9 +32,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #269 of 450 · 46% of its score</summary>
+<details><summary>math · #272 of 453 · 46% of its score</summary>
 
-Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md), [Command A (03-2025)](command-a.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
+Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
 <pre>
 test                         result  vs the others in its run  difficulty            counts  why

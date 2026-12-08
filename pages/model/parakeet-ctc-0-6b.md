@@ -6,7 +6,7 @@
 
 NVIDIA · released 2024-01 · 0.61B params · cc-by-4.0
 
-**score 53.8** ±2.7 · #82 of 165 · from 4 benchmark results across 2 sources
+**score 53.8** ±2.8 · #83 of 166 · from 4 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -35,7 +35,7 @@ test                            result  vs the others in its run  difficulty  co
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/parakeet-ctc-0.6b.json">LibriSpeech test-clean WER</a>            1.9%  ▁···▁▁▂·▄▄●█ beats 32/56  avg 2.3%       33%  blunt
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    7.7%  ▁▁▁▃··▁▁▂●█▆ beats 44/86  avg 8.2%       26%  blunt
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    7.7%  ▁▁▁▃··▁▁▂●█▆ beats 44/86  avg 8.1%       26%  blunt
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/parakeet-ctc-0.6b.json">FLEURS English test WER</a>               5.5%  ▁··▁▁▁▁▁▁●█▁ beats 20/56  avg 5.8%       13%  blunt
 </pre>
 

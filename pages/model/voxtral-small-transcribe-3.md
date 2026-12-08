@@ -6,7 +6,7 @@
 
 Mistral AI · released 2026-10 · proprietary
 
-**score 65.4** ±6.0 · #11 of 165 · from 3 benchmark results across 2 sources
+**score 65.3** ±6.0 · #11 of 166 · from 3 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -23,7 +23,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/ed00839c67fe9763f85e49cc4f2a3b239f4d77de/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   15.4%  ▂▂···▃▂▅█▃▃● beats 17/18  avg 31%        55%  blunt
-<a href="https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive">FLEURS Mandarin test error rate (…</a>    6.7%  ▃·▁▃▁▃▅●▁▁·▄ beats 17/22  avg 10%        20%  small run
+<a href="https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive">FLEURS Mandarin test error rate (…</a>    6.7%  ▃·▁▃▁▃▅●▁▁·▄ beats 17/22  avg 10%        20%  blunt · small run
 <a href="https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive">FLEURS English test WER (maker)</a>       2.5%  ▁··▁▁▁▁▂▃█▂● beats 65/66  avg 4.7%       12%  blunt · small run
 </pre>
 
@@ -36,9 +36,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="speech-stt-danish-asr-ryeai-mit"></a><a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/ed00839c67fe9763f85e49cc4f2a3b239f4d77de/data/results.parquet">Danish Speech-to-Text Leaderboard</a>               1   55% ▇▇▇▇▇▇▇
-<a name="first-party-mistral-scores"></a><a href="https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive">Mistral AI vendor-reported benchmark sc…</a>        2   31% ▇▇▇▇
+<a name="first-party-mistral-scores"></a><a href="https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive">Mistral AI vendor-reported benchmark sc…</a>        2   32% ▇▇▇▇
 prior: pull toward the middle                       14% ▇▇
-weighted average                                   = 65.4
+weighted average                                   = 65.3
 </pre>
 
 <sub>Licences: Danish Speech-to-Text Leaderboard ([MIT](https://github.com/Rye-A1/danish-asr-leaderboard/blob/f4a0ddc2d6703c43130788507a89231a44f32d1d/LICENSE))</sub>

@@ -6,7 +6,7 @@
 
 Meta · released 2023-08 · 13.02B params · llama2
 
-**score 39.9** ±0.7 · #584 of 752 · from 14 benchmark results across 5 sources
+**score 39.9** ±0.7 · #585 of 754 · from 14 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁▃●▆█▇▆▃▃▁    #400 of 483     63%      6
-math    ▁▁▃●█▆▅█▄▂▁▁   #354 of 450*    3.7%      1
+math    ▁▁▃●█▆▅█▄▁▁▁   #355 of 453*    3.7%      1
 </pre>
 
 <details><summary>coding · #400 of 483 · 63% of its score</summary>
@@ -26,7 +26,7 @@ Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thin
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2403.19114v1">HumanEval</a>                            48.8%  ▁█▄▅▇●·▄▇▅▄▄ beats 19/42  easy · avg 75%       36%  sharp · at its level · several runs
+<a href="https://arxiv.org/html/2403.19114v1">HumanEval</a>                            48.8%  ▁█▄▅▇●·▄▇▅▄▄ beats 19/42  easy · avg 76%       36%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   39.4%  ▁·▂▁▂▆▅●▄▄▁▂ beats 17/35  medium · avg 62%    8.4%  at its level
 <a href="https://arxiv.org/html/2308.12950v3">MBPP (maker)</a>                         49.4%  ▃▃▃●··▃▅··▅▃ beats 5/11   easy · avg 71%      6.1%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   27.7%  ▄▇█▃▄●▄▁▇▃·▁ beats 23/35  medium · avg 47%    4.9%  typical
@@ -36,7 +36,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #354 of 450 · 3.7% of its score</summary>
+<details><summary>math · #355 of 453 · 3.7% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall. Trails [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md) here, though they rank lower overall.
 

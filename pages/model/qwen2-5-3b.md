@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-09 · 3.09B params · qwen-research
 
-**score 43.9** ±0.6 · #513 of 752 · from 32 benchmark results across 11 sources
+**score 43.9** ±0.6 · #515 of 754 · from 32 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁▁▂●█▄▅▆▃▃▃▁   #280 of 327*    0.8%      1
 coding          ▁▁▁▃▅●█▇▆▃▃▁    #349 of 483     13%      5
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #288 of 411*    2.5%      1
-math            ▁▁▃●█▆▅█▄▂▁▁    #366 of 450     20%      4
+math            ▁▁▃●█▆▅█▄▁▁▁    #369 of 453     20%      4
 </pre>
 
 <details><summary>agent tasks · #280 of 327 · 0.8% of its score</summary>
@@ -59,7 +59,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #366 of 450 · 20% of its score</summary>
+<details><summary>math · #369 of 453 · 20% of its score</summary>
 
 Beats [Athene-70B](athene-70b.md), [Gemma 2 9B IT](gemma-2-9b.md), [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 
@@ -68,7 +68,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MGSM</a>                                 53.5%  ▅▃●█·▅···▃·▃ beats 3/10   easy · avg 73%         7.9%  sharp · at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GSM8K</a>                                80.6%  █·●▄▄█···█·▄ beats 3/10   very easy · avg 90%    7.1%  sharp
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/math-l5.summary.json">MATH Level 5 (ZeroEval, 721 probl…</a>   25.5%  ▁▁▁▆●▂▇▇▄··▂ beats 14/38  hard · avg 32%         2.7%  sharp
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MATH</a>                                 61.7%  █▄██···▄●▄·▄ beats 8/10   medium · avg 62%       2.6%  at its level
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MATH</a>                                 61.7%  █▄██···▄●▄·▄ beats 8/10   medium · avg 63%       2.6%  at its level
 </pre>
 
 </details>
@@ -82,17 +82,17 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU</a>                                 65.0%  █▄●▄▄▄·▄▄··▄ beats 4/10     easy · avg 76%         5.7%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BIG-Bench Hard</a>                       56.2%  ██●·█▄·▄▄··▄ beats 4/10     medium · avg 72%       4.6%  sharp · at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">OpenBookQA</a>                           79.3%  ▂··●█▂·▂···▄ beats 2/10     easy · avg 86%         3.7%  at its level
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU-Pro</a>                             44.7%  █▄▄·●▄▄▄·▄·▄ beats 5/10     medium · avg 55%       3.2%  at its level
-<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   50.1%  ▁▂▂●▃█▃▆▅▄▂▃ beats 16/95    easy · avg 65%         3.1%  at its level
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU-Pro</a>                             44.7%  █▄▄·●▄▄▄·▄·▄ beats 5/10     medium · avg 56%       3.2%  at its level
+<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   50.1%  ▁▂▂●▃█▃▆▅▄▂▃ beats 16/95    easy · avg 65%         3.0%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Multilingual MMLU (Microsoft)</a>        55.9%  █▄▄█●··█···▄ beats 6/10     medium · avg 64%       2.8%  at its level
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>    4.8%  ▁●▃▆██▁▁·▁▁▁ beats 2/57     hard · avg 16%         2.3%  sharp · too hard for it
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>      36.1%  ▁··▁▁▂●▆▅▆█▆ beats 9/70     medium · avg 63%       2.3%  at its level
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   26.6%  ▁▁▁▁▁▂●▃▄▆█▃ beats 23/97    hard · avg 32%         1.9%  blunt · at its level
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   43.5%  ▂▄▂●█▄▃▆▃▅▂▂ beats 16/81    medium · avg 57%       1.8%  blunt · at its level
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">HellaSwag</a>                            74.6%  ▃▅●·▃▃▃···▃▃ beats 5/10     easy · avg 82%         1.4%  at its level
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">HellaSwag</a>                            74.6%  ▃▅●·▃▃▃···▃▃ beats 5/10     easy · avg 83%         1.4%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">WinoGrande</a>                           63.3%  ▃····▃▃●▃·▅▅ beats 3/10     medium · avg 72%       1.2%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Social IQA</a>                           75.3%  ▃·▃▅▅●·▃···▃ beats 8/10     medium · avg 76%       1.1%  blunt · at its level
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BoolQ</a>                                65.4%  ●··▃··██▃·▃▃ beats 0/10     easy · avg 83%         1.0%  at its level
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BoolQ</a>                                65.4%  ●··▃··██▃·▃▃ beats 0/10     easy · avg 84%         1.0%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   70.8%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 174/276  medium · avg 72%       0.9%  at its level · noisy
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GPQA (subset unspecified)</a>            23.4%  ●··▄▂··▂▂··▄ beats 1/10     very hard · avg 32%    0.7%  sharp · too hard for it · noisy
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">PIQA</a>                                 72.6%  ▃·●·▃█·▃▅··▃ beats 1/10     medium · avg 82%       0.3%  blunt · at its level

@@ -6,7 +6,7 @@
 
 inclusionAI (Ant Group) · released 2025-05 · 16.8B params (2.75B active) · mit
 
-**score 52.1** ±5.9 · #431 of 985 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 52.1** ±5.9 · #433 of 987 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

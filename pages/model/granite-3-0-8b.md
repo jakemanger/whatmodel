@@ -6,7 +6,7 @@
 
 IBM · released 2024-10 · 8.17B params · apache-2.0
 
-**score 44.9** ±0.8 · #489 of 752 · from 22 benchmark results across 5 sources
+**score 44.9** ±0.8 · #490 of 754 · from 22 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▁▁▁▃▅●█▇▆▃▃▁    #341 of 483     17%      6
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #336 of 411*    8.3%      2
-math            ▁▁▃●█▆▅█▄▂▁▁   #369 of 450*     15%      2
+math            ▁▁▃●█▆▅█▄▁▁▁   #372 of 453*     15%      2
 </pre>
 
 <details><summary>coding · #341 of 483 · 17% of its score</summary>
@@ -49,7 +49,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #369 of 450 · 15% of its score</summary>
+<details><summary>math · #372 of 453 · 15% of its score</summary>
 
 Beats [Athene-70B](athene-70b.md), [Gemma 2 9B IT](gemma-2-9b.md), [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 
@@ -67,13 +67,13 @@ test                               result  vs the others in its run  difficulty 
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">BIG-Bench Hard (maker)</a>               51.5%  ▃▃···▃··█··● beats 7/7     medium · avg 64%        15%  sharp · at its level
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">GPQA (subset unspecified) (maker)</a>    33.8%  ▄·▄··▄··▄█·● beats 7/7     hard · avg 37%          11%  sharp
-<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">MMLU (maker)</a>                         65.8%  ▄····▄·▄▄█·● beats 6/7     easy · avg 76%         7.8%  at its level
+<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">MMLU (maker)</a>                         65.8%  ▄····▄·▄▄█·● beats 6/7     easy · avg 77%         7.9%  at its level
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">MMLU-Pro (maker)</a>                     34.4%  ▄·····█··█▄● beats 6/7     medium · avg 45%       6.7%  at its level
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">WinoGrande (maker)</a>                   77.5%  █···▄▄▄▄···● beats 6/7     medium · avg 81%       5.0%  at its level
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">OpenBookQA (maker)</a>                   46.6%  ▄▄··▄··▄·█▄● beats 7/7     medium · avg 55%       3.6%  at its level
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">ARC Challenge (maker)</a>                64.2%  ▄····█··▄▄▄● beats 7/7     medium · avg 73%       3.2%  sharp · at its level
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">HellaSwag (maker)</a>                    82.6%  ▄·▄··█▄·▄·▄● beats 7/7     easy · avg 85%         2.9%  at its level
-<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">BoolQ (maker)</a>                        88.6%  ▄▄····▄▄·█·● beats 7/7     easy · avg 88%         1.8%  at its level
+<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">BoolQ (maker)</a>                        88.6%  ▄▄····▄▄·█·● beats 7/7     easy · avg 89%         1.8%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   80.6%  ▁▁▁▁▁▁▁▂▄●▄▃ beats 70/146  easy · avg 82%         1.0%  at its level · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   93.5%  ▁▁▂▃▄●█▆▃▂▂▁ beats 48/140  very easy · avg 94%    0.5%  blunt · maxed out · noisy
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">Social IQA (maker)</a>                   71.2%  ▃·····▃··█▃● beats 7/7     medium · avg 66%       0.5%  blunt · at its level

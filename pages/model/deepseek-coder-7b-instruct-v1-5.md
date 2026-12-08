@@ -6,7 +6,7 @@
 
 DeepSeek · released 2024-01 · 6.91B params · deepseek
 
-**score 48.6** ±0.7 · #409 of 752 · from 9 benchmark results across 3 sources
+**score 48.6** ±0.7 · #410 of 754 · from 9 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -28,9 +28,9 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>                            75.6%  ▁·▁▁▃▄▆▅●▃▁▁ beats 74/99  easy · avg 77%       49%  sharp · at its level · several runs
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           71.3%  ▁·▁▁▁▃▄▄▄●▃▁ beats 75/99  easy · avg 71%       27%  sharp · at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                62.2%  ▁···▁▁▂▅▇●▆▂ beats 42/75  easy · avg 67%      5.4%  at its level
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    4.6%  █▂▁▁●▂▂▃▅▅▅▇ beats 14/47  hard · avg 34%      1.7%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    4.6%  █▂▁▁●▂▂▃▅▅▅▇ beats 14/47  hard · avg 34%      1.6%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   11.4%  ▃··▁▂●▃▂█▃▄▂ beats 9/47   medium · avg 53%    1.6%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   36.3%  ▁▁▁▁▁▁▂▂▃█●▄ beats 35/47  hard · avg 32%      1.3%  at its level
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   36.3%  ▁▁▁▁▁▁▂▂▃█●▄ beats 35/47  hard · avg 32%      1.2%  at its level
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   58.1%  ▁▁▁······▁●█ beats 9/47   easy · avg 67%      0.0%  blunt · at its level · noisy
 </pre>
 

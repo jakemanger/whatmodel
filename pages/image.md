@@ -4,7 +4,7 @@
 
 [llm](../README.md) · **image** · [video](video.md) · [tts](tts.md) · [stt](stt.md) · [decision](decision.md)
 
-updated 2026-12-08 08:46 UTC · 211 models · scores combine 73 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/image)
+updated 2026-12-08 22:19 UTC · 212 models · scores combine 73 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/image)
 
 <details><summary>Extra: filter models and choose a score scale</summary>
 
@@ -304,10 +304,11 @@ curl.exe "whatmodel.sh/image?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemo
   —  <a href="model/mage-flow-base.md">Mage-Flow-Base</a>               not yet calibrated  local                ~14GB               <a href="model/mage-flow-base.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/mage-flow-turbo.md">Mage-Flow-Turbo</a>              not yet calibrated  local               ~8.9GB               <a href="model/mage-flow-turbo.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/moss-image-sft.md">MOSS-Image SFT</a>              no reviewed results  api price unknown…   ~15GB               <a href="https://platform.mosi.cn">mosi.cn ↗</a>
+  —  <a href="model/nano-banana-3.md">Nano Banana 3</a>               no reviewed results  api $0.034/image                         <a href="https://aistudio.google.com/docs/models/gemini-nano-banana-3">aistudio.google…</a>
   —  <a href="model/qwen-image-2-1-turbo.md">Qwen-Image 2.1 Turbo</a>        no reviewed results  local               ~9.9GB               <a href="model/qwen-image-2-1-turbo.md#run-it-on-your-own-machine">how to run ›</a>
 </pre>
 
-\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 211 of 212 catalogue models listed here · [sources and licences](method.md#sources)
+\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 212 of 213 catalogue models listed here · [sources and licences](method.md#sources)
 
 <details><summary>Models without a score (1)</summary>
 

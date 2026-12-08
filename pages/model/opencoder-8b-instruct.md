@@ -6,7 +6,7 @@
 
 INF (infly) · released 2024-11 · 7.77B params · other (inf)
 
-**score 52.0** ±0.9 · #350 of 752 · from 5 benchmark results across 2 sources
+**score 52.0** ±0.9 · #351 of 754 · from 5 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

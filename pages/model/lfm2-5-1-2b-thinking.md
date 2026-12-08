@@ -6,7 +6,7 @@
 
 Liquid AI · released 2026-01 · 1.17B params · lfm1.0
 
-**score 49.1** ±1.7 · #404 of 752 · from 10 benchmark results across 2 sources
+**score 49.1** ±1.7 · #406 of 754 · from 10 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #240 of 327*    3.1%      1
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #152 of 411*    8.2%      1
-math            ▁▁▃▅█●▅█▄▂▁▁    #236 of 450     38%      3
+math            ▁▁▃▅█●▅█▄▁▁▁    #239 of 453     38%      3
 </pre>
 
 <details><summary>agent tasks · #240 of 327 · 3.1% of its score</summary>
@@ -43,7 +43,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #236 of 450 · 38% of its score</summary>
+<details><summary>math · #239 of 453 · 38% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md) here, though they rank lower overall.
 

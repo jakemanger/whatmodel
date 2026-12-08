@@ -6,7 +6,7 @@
 
 Mistral · released 2025-12 · 24B params · apache-2.0
 
-**score 60.3** ±1.9 · #215 of 752 · from 6 benchmark results across 4 sources
+**score 60.3** ±1.9 · #216 of 754 · from 6 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,8 +26,8 @@ Beats [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](
 
 <pre>
 test                            result  vs the others in its run   difficulty           counts  why
-<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>               59.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 73/140  hard · avg 24%          51%  sharp · at its level · small run · seve…
-<a href="https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512/blob/55c5b41e98c2dbd21b0c8afffc540dcfc9eb5128/README.md">Terminal-Bench 2.0 (maker)</a>       22.5%  ▁▁●▄▇█▇█▅▁▃▃ beats 3/38    very hard · avg 12%     16%  at its level · small run
+<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>               59.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 73/141  hard · avg 24%          51%  sharp · at its level · small run · seve…
+<a href="https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512/blob/55c5b41e98c2dbd21b0c8afffc540dcfc9eb5128/README.md">Terminal-Bench 2.0 (maker)</a>       22.5%  ▁▁●▃▆█▆▇▅▁▂▂ beats 3/39    very hard · avg 12%     16%  at its level · small run
 <a href="https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512/blob/55c5b41e98c2dbd21b0c8afffc540dcfc9eb5128/README.md">SWE-bench Multilingual (maker)</a>   55.7%  ▁··▂▂▃●█▃▂▁▁ beats 17/69   hard · avg 31%          15%  at its level · small run
 </pre>
 
@@ -35,11 +35,11 @@ test                            result  vs the others in its run   difficulty   
 
 <details><summary>coding · #158 of 483 · 66% of its score</summary>
 
-Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
+Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Phi-4-reasoning 14B](phi-4-reasoning.md), [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank lower overall.
 
 <pre>
 test                            result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>               59.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 73/140  hard · avg 24%     51%  sharp · at its level · small run · seve…
+<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>               59.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 73/141  hard · avg 24%     51%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512/blob/55c5b41e98c2dbd21b0c8afffc540dcfc9eb5128/README.md">SWE-bench Multilingual (maker)</a>   55.7%  ▁··▂▂▃●█▃▂▁▁ beats 17/69   hard · avg 31%     15%  at its level · small run
 </pre>
 

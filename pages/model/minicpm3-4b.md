@@ -6,7 +6,7 @@
 
 OpenBMB · released 2024-09 · minicpm-model-license
 
-**score 48.2** ±2.0 · #415 of 752 · from 3 benchmark results across 2 sources
+**score 48.2** ±2.0 · #417 of 754 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

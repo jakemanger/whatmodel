@@ -6,7 +6,7 @@
 
 IBM · released 2026-08 · 0.473B params · cc-by-nc-sa-4.0
 
-**score 63.3** ±3.9 · #15 of 165 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 63.3** ±3.9 · #15 of 166 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 

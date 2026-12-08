@@ -6,7 +6,7 @@
 
 Mistral · released 2023-09 · 7.24B params · apache-2.0
 
-**score 33.8** ±1.0 · #657 of 752 · from 13 benchmark results across 9 sources
+**score 33.8** ±1.0 · #659 of 754 · from 13 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,7 +26,7 @@ Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B
 
 <pre>
 test       result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2403.19114v1">HumanEval</a>   28.7%  ▁●▄▅▇█·▄▇▅▄▄ beats 3/42   easy · avg 75%     36%  sharp · at its level
+<a href="https://arxiv.org/html/2403.19114v1">HumanEval</a>   28.7%  ▁●▄▅▇█·▄▇▅▄▄ beats 3/42   easy · avg 76%     36%  sharp · at its level
 </pre>
 
 </details>

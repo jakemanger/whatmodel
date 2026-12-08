@@ -6,7 +6,7 @@
 
 Tencent · released 2026-11 · proprietary
 
-**score 77.2** ±1.2 · #22 of 752 · from 4 benchmark results across 2 sources
+**score 77.2** ±1.2 · #22 of 754 · from 4 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,8 +26,8 @@ Beats [GPT-5.5 Pro](gpt-5-5-pro.md), [GPT-5.6 Sol](gpt-5-6-sol.md), [GPT-5.4 Pro
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0663 IPS  ▁▁▁▃▃█●▁▂▁▁▁ beats 55/75  avg -0.499 IPS           39%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-10-openrouter-tencent-hy4-max-claude-code.json">Terminal-Bench 4.0</a>                       39.1%  ▁····▁▄▇▅●██ beats 16/30  very hard · avg 0.6%     20%  sharp · at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0663 IPS  ▁▁▁▃▃█●▁▂▁▁▁ beats 55/75  avg -0.497 IPS           39%  sharp
+<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-10-openrouter-tencent-hy4-max-claude-code.json">Terminal-Bench 4.0</a>                       39.1%  ▁····▁▄▇▅●██ beats 16/30  very hard · avg 0.6%     21%  sharp · at its level
 <a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-hy4-max-claude-code-regrade.json">Terminal-Bench 4.1</a>                       37.9%  ▁▁▁··▄·▁▄●▄▅ beats 13/22  very hard · avg 1.0%     13%  sharp · at its level · noisy
 </pre>
 
@@ -39,7 +39,7 @@ Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Fable 5](claude-fable-5.md) here, t
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1657.0  ▁▂▃▂▅█▄▇█●▂▂ beats 122/145  avg 1004       26%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1657.0  ▁▂▃▂▅█▄▇█●▂▂ beats 122/145  avg 1005       26%  sharp
 </pre>
 
 </details>
@@ -50,7 +50,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   66% ▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   65% ▇▇▇▇▇▇▇▇
 <a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-10-openrouter-tencent-hy4-max-claude-code.json">Terminal-Bench 4.0 official leaderboard…</a>        2   34% ▇▇▇▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 77.2

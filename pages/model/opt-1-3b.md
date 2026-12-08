@@ -6,7 +6,7 @@
 
 Meta · released 2022-05 · 1.3B params · opt-175b-license-noncommercial
 
-**score 14.3** ±0.8 · #731 of 752 · from 61 benchmark results across 11 sources
+**score 14.3** ±0.8 · #733 of 754 · from 61 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▁▃●█▆▅█▄▂▁▁   #376 of 450*    0.7%      1
+math  ▁▁▃●█▆▅█▄▁▁▁   #378 of 453*    0.7%      1
 </pre>
 
-<details><summary>math · #376 of 450 · 0.7% of its score</summary>
+<details><summary>math · #378 of 453 · 0.7% of its score</summary>
 
-Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall.
+Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Phi-3 Medium 128K Instruct](phi-3-medium-128k-instruct.md) here, though they rank higher overall.
 
 <pre>
 test    result  vs the others in its run  difficulty      counts  why
@@ -49,7 +49,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.acl-long.150.pdf">CommonsenseQA</a>                        17.9%  ●·····▂▂▃▂▄▄ beats 5/38    easy · avg 84%         1.2%  sharp · too hard for it · small run
 <a href="https://arxiv.org/html/2212.12017v3">RTE (prompted) (maker)</a>               54.2%  ▅▃·▃··●·▅▅▃█ beats 4/13    medium · avg 75%       1.1%  too hard for it · small run
 <a href="https://arxiv.org/html/2212.12017v3">Winograd Schema Challenge (WSC273…</a>   73.3%  █▃·●▃▃█▅██▅▃ beats 5/21    easy · avg 92%         1.0%  blunt · at its level · small run
-<a href="https://arxiv.org/html/2212.12017v3">MMLU (maker)</a>                         25.9%  ▁●▁▁▁▂▂▅██▆▄ beats 3/215   medium · avg 60%       0.9%  too hard for it · small run
+<a href="https://arxiv.org/html/2212.12017v3">MMLU (maker)</a>                         25.9%  ▁●▁▁▁▂▂▆█▇▆▃ beats 3/216   medium · avg 60%       0.9%  too hard for it · small run
 <a href="https://aclanthology.org/2023.emnlp-main.726.pdf">VEC embodied concepts, zero-shot …</a>   51.3%  ▁····●▁·▁·▃█ beats 1/11    hard · avg 63%         0.8%  too hard for it
 <a href="https://arxiv.org/html/2212.12017v3">BIG-Bench Hard (maker)</a>               27.9%  ▁▁●▁▂▄▅▆█▃▃▁ beats 5/155   medium · avg 60%       0.6%  sharp · too hard for it · noisy · small…
 <a href="https://arxiv.org/html/2212.12017v3">WiC (prompted) (maker)</a>               50.5%  █·●▁······▁▁ beats 9/13    medium · avg 71%       0.4%  sharp · too hard for it · noisy · small…

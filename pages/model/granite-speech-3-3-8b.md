@@ -6,7 +6,7 @@
 
 IBM · released 2025-06 · 8.65B params · apache-2.0
 
-**score 59.2** ±4.9 · #39 of 165 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 59.1** ±4.9 · #40 of 166 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    5.7%  ▁▁▁▃··▁▁▂██● beats 82/86  avg 8.2%       81%  blunt
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    5.7%  ▁▁▁▃··▁▁▂██● beats 82/86  avg 8.1%       81%  blunt
 <a href="https://arxiv.org/html/2605.02782v2">Speech Accessibility Project dysa…</a>   23.7%  ▂·▂··●····▆█ beats 2/9    avg 18%       9.5%  blunt
 </pre>
 
@@ -37,7 +37,7 @@ source                                    results  share of the score
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                            1   81% ▇▇▇▇▇▇▇▇▇▇
 <a name="speech-stt-sap-dysarthric-report"></a><a href="https://arxiv.org/html/2605.02782v2">Dysarthric ASR with clinical context on…</a>        1    9% ▇
 prior: pull toward the middle                        9% ▇
-weighted average                                   = 59.2
+weighted average                                   = 59.1
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · Dysarthric ASR with clinical context on the Speech Accessibility Project ([CC BY 4.0](../../licenses/speech-stt-sap-dysarthric-report.txt))</sub>

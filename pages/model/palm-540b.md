@@ -17,20 +17,20 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  █·█······█·●      #1 of 4*    2.5%      2
-math    ▁▂▃▆█●▅▇▃▁▁▁   #277 of 550     21%      3
+math    ▁▂▃▆█●▅▇▃▁▁▁   #279 of 553     21%      3
 </pre>
 
 <details><summary>coding · #1 of 4 · 2.5% of its score</summary>
 
 <pre>
 test               result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2204.02311v5">HumanEval (maker)</a>   26.2%  ▁▁▁▁▂●▆▆█▅▂▁ beats 39/205  medium · avg 47%    1.8%  sharp · at its level
-<a href="https://arxiv.org/html/2204.02311v5">MBPP (maker)</a>        36.8%  ▁▁▁●▅█▆▅▄▁▂▁ beats 14/86   medium · avg 50%    0.8%  at its level · small run
+<a href="https://arxiv.org/html/2204.02311v5">HumanEval (maker)</a>   26.2%  ▁▁▁▁▂●▆▆█▅▂▁ beats 39/206  medium · avg 47%    1.8%  sharp · at its level
+<a href="https://arxiv.org/html/2204.02311v5">MBPP (maker)</a>        36.8%  ▁▁▁●▅█▆▅▄▁▂▁ beats 14/87   medium · avg 50%    0.8%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>math · #277 of 550 · 21% of its score</summary>
+<details><summary>math · #279 of 553 · 21% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ test                  result  vs the others in its run  difficulty        counts
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://arxiv.org/html/2201.11903v6">AQuA-RAT (maker)</a>                     35.8%  █▁·▁▁·····●▁ beats 10/12    medium · avg 49%         10%  sharp · several runs
 <a href="https://arxiv.org/html/2201.11903v6">SVAMP (maker)</a>                        79.0%  ▃▅█···▅·▃▃▃● beats 12/12    easy · avg 82%          7.2%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2201.11903v6">CommonsenseQA (maker)</a>                78.1%  █······▁·▁▁● beats 10/12    easy · avg 88%          6.9%  sharp · several runs
+<a href="https://arxiv.org/html/2201.11903v6">CommonsenseQA (maker)</a>                78.1%  █······▁·▁▁● beats 10/12    very easy · avg 88%     6.9%  sharp · several runs
 <a href="https://arxiv.org/html/2201.11903v6">ASDiv (maker)</a>                        73.9%  ▅▃▃▅··▃▃·▃▃● beats 11/12    easy · avg 84%          5.4%  sharp · several runs
 <a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               49.1%  ▂▂▂▂·▅·▃▂●▃▃ beats 12/18    medium · avg 61%        4.7%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         71.3%  ▁···▁··▃▁▅▅● beats 15/18    easy · avg 75%          4.5%  at its level · several runs
@@ -57,7 +57,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2203.11171v4">ARC Challenge (maker)</a>                85.2%  ▄▁▁▂▁▄█▇▃▂●▂ beats 132/140  easy · avg 86%          3.8%  sharp · at its level · several runs
 <a href="https://aclanthology.org/2023.eacl-main.7.pdf">WinoGrande (maker)</a>                   80.1%  ▄····▄··▄·█● beats 6/6      easy · avg 85%          2.4%  at its level · several runs
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Sports Understanding (m…</a>   80.5%  █·····▃·▁·▄● beats 12/12    medium · avg 81%        2.4%  sharp · at its level
-<a href="https://arxiv.org/html/2204.02311v5">Natural Questions (closed book) (…</a>   21.2%  ▂▁▁▁▂▄▄▃▅●▅▁ beats 43/68    hard · avg 32%          2.0%  at its level · several runs
+<a href="https://arxiv.org/html/2204.02311v5">Natural Questions (closed book) (…</a>   21.2%  ▂▁▁▁▂▄▄▃▅●▅▁ beats 43/68    hard · avg 33%          2.0%  at its level · several runs
 <a href="https://arxiv.org/html/2204.02311v5">TriviaQA (maker)</a>                     76.9%  ▁▁▂▂▄▄▃▆▅█●▂ beats 75/80    easy · avg 80%          1.8%  several runs
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Date Understanding (mak…</a>   49.0%  ▃·▅·▅▃▅·▃▃·● beats 11/12    medium · avg 53%        1.7%  at its level
 <a href="https://arxiv.org/html/2204.02311v5">BoolQ (maker)</a>                        88.0%  ▁····▁▂█▆▅▆● beats 97/103   easy · avg 90%          1.4%  several runs

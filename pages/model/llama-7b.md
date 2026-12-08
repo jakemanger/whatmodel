@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  ▁▁●▂▄▆█▇▆▃▃▁   #539 of 553    6.3%      2
-math    ▁▂▃●█▇▅▇▃▁▁▁   #478 of 550     11%      3
+math    ▁▂▃●█▆▅▇▃▁▁▁   #481 of 553     11%      3
 </pre>
 
 <details><summary>coding · #539 of 553 · 6.3% of its score</summary>
@@ -27,14 +27,14 @@ Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepse
 <pre>
 test          result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/declare-lab/instruct-eval/blob/49bbd2ce7e3a5bdc4024ba62a5c9c68c107ee966/README.md">HumanEval</a>      10.3%  ▄··▄····▄▄●▄ beats 4/6    medium · avg 64%    5.4%  sharp · several runs
-<a href="https://arxiv.org/html/2302.13971v1">MBPP (maker)</a>   17.7%  ●▁▁▄▅█▆▅▄▁▂▁ beats 2/86   medium · avg 59%    1.0%  typical
+<a href="https://arxiv.org/html/2302.13971v1">MBPP (maker)</a>   17.7%  ●▁▁▄▅█▆▅▄▁▂▁ beats 2/87   medium · avg 59%    1.0%  typical
 </pre>
 
 </details>
 
-<details><summary>math · #478 of 550 · 11% of its score</summary>
+<details><summary>math · #481 of 553 · 11% of its score</summary>
 
-Beats [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md), [Mistral NeMo Instruct (2407)](mistral-nemo-instruct-2407.md) here, though they rank higher overall. Trails [GPT-Neo 1.3B](gpt-neo-1-3b.md), [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md) here, though they rank lower overall.
+Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md), [OPT-1.3B](opt-1-3b.md) here, though they rank lower overall.
 
 <pre>
 test          result  vs the others in its run  difficulty      counts  why
@@ -72,7 +72,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://aclanthology.org/2023.wmt-1.44.pdf">DiBiMT lexical-ambiguity translat…</a>   50.2%  ██···█●···██ beats 3/5    easy · avg 74%          0.5%  blunt · at its level
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-7B/llama-7B_common_sense_reasoning_0-shot.json">Winograd Schema Challenge (WSC273)</a>   81.0%  ▄▄·▄·▄··●··█ beats 4/7    very easy · avg 93%     0.5%  blunt · at its level
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/huggyllama-llama-7b.json">LAMBADA (OpenAI version), last-wo…</a>   73.5%  ▁··▂▁▁▁▂▆█●▃ beats 22/26  very easy · avg 86%     0.5%  blunt · at its level · several runs
-<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-7B/llama-7B_reading_comprehension_0-shot.json">RACE-high</a>                            39.9%  ▄···█··▄▄··● beats 6/6    medium · avg 51%        0.4%  blunt
+<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-7B/llama-7B_reading_comprehension_0-shot.json">RACE-high</a>                            39.9%  ▄···█··▄▄··● beats 6/6    medium · avg 52%        0.4%  blunt
 <a href="https://aclanthology.org/2023.emnlp-main.483.pdf">SciTab 3-class claim verification…</a>   32.3%  █···●▄·▄▄▄·▄ beats 2/7    medium · avg 51%        0.4%  blunt · at its level
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-7B/llama-7B_reading_comprehension_0-shot.json">DROP</a>                                 11.3%  ▄▄···█·▄·●·▄ beats 5/6    hard · avg 35%          0.4%  blunt
 <a href="https://aclanthology.org/2023.findings-emnlp.750.pdf">Spider dev execution accuracy, ze…</a>    4.1%  ●·█▄··▄····▄ beats 0/6    medium · avg 54%        0.3%  sharp · noisy

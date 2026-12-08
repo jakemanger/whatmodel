@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-10 · 8B params (4B active) · open-mdw-1.1
 
-**score 56.0** ±7.2 · #321 of 985 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 56.0** ±7.2 · #322 of 987 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -34,7 +34,7 @@ test             result  vs the others in its run    difficulty        counts  w
 
 <pre>
 test                    result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/blob/1db54d5b12533ff1bcaa8e42cf4c667988a1f1be/README.md#benchmarks">MultiChallenge (maker)</a>   55.6%  ▁·▁·▁▅█▃●▃█▅ beats 20/34  hard · avg 29%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/blob/1db54d5b12533ff1bcaa8e42cf4c667988a1f1be/README.md#benchmarks">MultiChallenge (maker)</a>   55.6%  ▁·▁·▁▅█▃●▃█▆ beats 20/35  hard · avg 29%       —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/blob/1db54d5b12533ff1bcaa8e42cf4c667988a1f1be/README.md#benchmarks">RULER 64k (maker)</a>        85.8%  ▁▁·▂·▂▃▄●▂▁▁ beats 19/26  easy · avg 82%       —  not counted yet: no other model in the …
 </pre>
 

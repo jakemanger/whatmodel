@@ -6,7 +6,7 @@
 
 Open Thoughts · released 2025-04 · 7.62B params · apache-2.0
 
-**score 48.5** ±1.6 · #412 of 752 · from 5 benchmark results across 1 source · † no independently run results verified
+**score 48.5** ±1.6 · #413 of 754 · from 5 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁▃▅▆●▇▆▃▃▁   #311 of 483*    6.4%      1
-math    ▁▁▃▅█●▅█▄▂▁▁    #218 of 450     57%      3
+math    ▁▁▃▅█●▅█▄▁▁▁    #221 of 453     57%      3
 </pre>
 
 <details><summary>coding · #311 of 483 · 6.4% of its score</summary>
@@ -31,13 +31,13 @@ test                      result  vs the others in its run  difficulty        co
 
 </details>
 
-<details><summary>math · #218 of 450 · 57% of its score</summary>
+<details><summary>math · #221 of 453 · 57% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall. Trails [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md) here, though they rank higher overall. Trails [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md) here, though they rank lower overall.
 
 <pre>
 test               result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">AIME 2025 (maker)</a>   33.3%  ▁·▁▁▁●▅▇█▆▃▁ beats 21/134  medium · avg 40%        28%  sharp · at its level · small run
+<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">AIME 2025 (maker)</a>   33.3%  ▁·▁▁▁●▅▇█▆▃▁ beats 21/135  medium · avg 40%        28%  sharp · at its level · small run
 <a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">AIME 2024 (maker)</a>   50.0%  ▁▂·▂▁▂●▄█▅▆▁ beats 22/86   medium · avg 55%        18%  sharp · at its level · small run
 <a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">MATH-500 (maker)</a>    88.4%  ▁▃▂▃▄●▅▇█▄▂▁ beats 35/85   very easy · avg 89%     11%  small run
 </pre>
@@ -48,7 +48,7 @@ test               result  vs the others in its run   difficulty           count
 
 <pre>
 test                  result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">GPQA Diamond (maker)</a>   49.3%  ▁▁▁▁▂▃●▆▇██▂ beats 85/346  medium · avg 53%     35%  sharp · at its level · small run
+<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">GPQA Diamond (maker)</a>   49.3%  ▁▁▁▁▂▃●▆▇██▂ beats 85/349  medium · avg 53%     35%  sharp · at its level · small run
 </pre>
 
 </details>

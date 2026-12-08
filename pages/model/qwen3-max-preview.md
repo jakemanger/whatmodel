@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-09 · closed weights
 
-**score 67.5** ±3.2 · #123 of 985 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 67.5** ±3.2 · #122 of 987 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

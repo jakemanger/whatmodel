@@ -6,7 +6,7 @@
 
 IBM · released 2024-12 · 1.3B params (0.4B active) · apache-2.0
 
-**score 30.9** ±1.7 · #675 of 752 · from 6 benchmark results across 1 source · † no independently run results verified
+**score 30.8** ±1.7 · #677 of 754 · from 6 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #363 of 411*    9.1%      1
-math            ▁▁●▅█▆▅█▄▂▁▁   #406 of 450*     36%      1
+math            ▁▁●▅█▆▅█▄▁▁▁   #409 of 453*     36%      1
 </pre>
 
 <details><summary>chat &amp; writing · #363 of 411 · 9.1% of its score</summary>
@@ -26,18 +26,18 @@ Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">IFEval (aggregation unspecified) …</a>   46.9%  ▁●▄▂▂▄▆██▅▂▁ beats 6/146  easy · avg 77%    9.1%  at its level
+<a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">IFEval (aggregation unspecified) …</a>   46.9%  ▁●▄▂▂▅▆██▅▂▁ beats 6/147  easy · avg 77%    9.1%  at its level
 </pre>
 
 </details>
 
-<details><summary>math · #406 of 450 · 36% of its score</summary>
+<details><summary>math · #409 of 453 · 36% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">GSM8K (maker)</a>   33.9%  ▂▂▂▂▃▄●▇██▆▄ beats 65/206  very easy · avg 85%     36%  sharp · at its level
+<a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">GSM8K (maker)</a>   33.9%  ▂▂▂▂▃▄●▇██▇▄ beats 65/207  very easy · avg 86%     36%  sharp · at its level
 </pre>
 
 </details>
@@ -49,7 +49,7 @@ test                   result  vs the others in its run   difficulty        coun
 <a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">ARC Challenge (maker)</a>   42.7%  ▄▁▁▂▁▄●▇▃▂▃▂ beats 62/140  easy · avg 78%       22%  sharp
 <a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">WinoGrande (maker)</a>      62.4%  ▁▁▁▁▂▁▁▅●█▃▁ beats 46/131  medium · avg 81%     12%  at its level
 <a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">HellaSwag (maker)</a>       66.0%  ▁▁▁▂▂▂▄●█▇▄▂ beats 57/135  easy · avg 87%       12%  at its level
-<a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">MMLU (maker)</a>            26.1%  ▁●▁▁▁▂▂▅██▆▄ beats 5/215   easy · avg 74%      8.5%  typical
+<a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">MMLU (maker)</a>            26.1%  ▁●▁▁▁▂▂▆█▇▆▃ beats 5/216   easy · avg 74%      8.5%  typical
 </pre>
 
 </details>
@@ -62,7 +62,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="card3-ibm-granite-granite-3-1-3b-a800m-instruct"></a><a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">ibm-granite/granite-3.1-3b-a800m-instru…</a>        6   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 30.9
+weighted average                                   = 30.8
 </pre>
 
 <sub>Licences: ibm-granite/granite-3.1-3b-a800m-instruct model card ([Apache-2.0](https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md))</sub>

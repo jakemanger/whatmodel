@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 540B params · proprietary
 
-**score 47.7** ±0.9 · comparison only: no current run option verified · from 21 benchmark results across 2 sources · † no independently run results verified
+**score 47.6** ±0.9 · comparison only: no current run option verified · from 21 benchmark results across 2 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▂▃▆█●▅▇▃▁▁▁   #235 of 550     26%      2
+math  ▁▂▃▆█●▅▇▃▁▁▁   #238 of 553     26%      2
 </pre>
 
-<details><summary>math · #235 of 550 · 26% of its score</summary>
+<details><summary>math · #238 of 553 · 26% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    49.9%  ▆·▂·▄▂▂▂▂█▄● beats 16/18   medium · avg 49%     18%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2210.11399v2">GSM8K (maker)</a>   58.5%  ▂▂▂▂▃▄▅●██▆▄ beats 98/206  easy · avg 68%      8.1%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2210.11399v2">GSM8K (maker)</a>   58.5%  ▂▂▂▂▃▄▅●██▇▄ beats 98/207  easy · avg 68%      8.1%  sharp · at its level · small run
 </pre>
 
 </details>
@@ -64,7 +64,7 @@ source                                    results  share of the score
 <a name="paper-2210.11399v2"></a><a href="https://arxiv.org/html/2210.11399v2">Transcending Scaling Laws with 0.1% Ext…</a>       17   59% ▇▇▇▇▇▇▇
 <a name="paper-2210.11416v5"></a><a href="https://arxiv.org/html/2210.11416v5">Scaling Instruction-Finetuned Language …</a>        4   41% ▇▇▇▇▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 47.7
+weighted average                                   = 47.6
 </pre>
 
 <sub>Licences: Scaling Instruction-Finetuned Language Models ([CC BY 4.0](../../licenses/paper-2210.11416v5-CC-BY-4.0.txt))</sub>

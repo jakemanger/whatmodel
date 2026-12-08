@@ -6,7 +6,7 @@
 
 Google · released 2024-03 · 8.54B params · gemma
 
-**score 39.7** ±0.6 · #589 of 752 · from 14 benchmark results across 4 sources
+**score 39.7** ±0.6 · #591 of 754 · from 14 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁▃●▆█▇▆▃▃▁    #416 of 483     93%      9
-math    ▁▁▃▅█●▅█▄▂▁▁   #240 of 450*    3.0%      2
+math    ▁▁▃▅█●▅█▄▁▁▁   #243 of 453*    3.0%      2
 </pre>
 
 <details><summary>coding · #416 of 483 · 93% of its score</summary>
@@ -39,7 +39,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #240 of 450 · 3.0% of its score</summary>
+<details><summary>math · #243 of 453 · 3.0% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md) here, though they rank lower overall.
 

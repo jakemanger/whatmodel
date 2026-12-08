@@ -19,14 +19,14 @@ task            vs the others            rank  counts  tests
 agent tasks                    not ranked yet       —      1
 coding          ▁▁▁▂▄▆█▇●▃▃▁      #162 of 553     43%     11
 chat &amp; writing  ▁▁▁▃▅▄▇█▇●█▃     #154 of 483*    6.6%      2
-math            ▁▂▃▆█▇●▇▃▁▁▁      #226 of 550     14%      5
+math            ▁▂▃▆█●▅▇▃▁▁▁      #229 of 553     14%      5
 </pre>
 
 <details><summary>agent tasks · 0.0% of its score</summary>
 
 <pre>
 test                        result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/html/2412.16720v2#S5.SS8.SSS2">SWE-bench Verified (maker)</a>   41.3%  ▁▁▁▁▁▁▂●█▆▁▁ beats 28/140  hard · avg 20%       —  not counted yet: no other model in the …
+<a href="https://arxiv.org/html/2412.16720v2#S5.SS8.SSS2">SWE-bench Verified (maker)</a>   41.3%  ▁▁▁▁▁▁▂●█▆▁▁ beats 28/141  hard · avg 20%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -39,15 +39,15 @@ Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/aa37a9f8317713b146ff5ada8ab8b2513bb20b70/src/mocks/performances_generation.json">LiveCodeBench official (Jan 1–Nov…</a>   52.5%  ▁▁·▁▂▄▆█▅●·▂ beats 29/31   hard · avg 24%           10%  sharp · at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           89.0%  ▁·▁▁▁▃▄▄▄█▃● beats 99/99   easy · avg 71%          7.0%  sharp · maxed out
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>                            96.3%  ▁·▁▁▃▄▆▅█▃▁● beats 99/99   easy · avg 77%          6.4%  sharp · maxed out
-<a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml">Aider code editing (133 Exercism …</a>   79.7%  ▁·▁▂▄▁▆▄█▆●▂ beats 59/62   medium · avg 52%        4.6%  sharp
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>                            96.3%  ▁·▁▁▃▄▆▅█▃▁● beats 99/99   easy · avg 77%          6.3%  sharp · maxed out
+<a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml">Aider code editing (133 Exercism …</a>   79.7%  ▁·▁▂▄▁▆▄█▆●▂ beats 59/62   medium · avg 52%        4.5%  sharp
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/crux.summary.json">CRUXEval (ZeroEval, 800 problems)</a>    95.9%  ▁▂▆▃▆█▆▃▂·▁● beats 47/47   medium · avg 59%        4.5%  sharp
 <a href="https://github.com/scicode-bench/SciCode/blob/e3158ea011d4235245a547460d3688d7ccbf9900/README.md">SciCode main problems (official l…</a>    7.7%  ▃···█··▂·▃·● beats 16/17   very hard · avg 1.1%    4.1%  sharp · too hard for it
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                80.2%  ▁···▁▁▂▅▇█▆● beats 75/75   easy · avg 67%          2.7%  typical
 <a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results_duo.csv">WebApp1K-Duo-React pass@1 (onekq-…</a>   65.2%  ▁··▁·▁▁▁▆●▇█ beats 21/45   hard · avg 31%          2.2%  at its level
 <a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results.csv">WebApp1K-React pass@1 (onekq-ai)</a>     95.2%  ▃▁▁█▁▄▅▃▄▇▁● beats 30/31   medium · avg 42%        0.9%  sharp · noisy
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">HumanEval (simple-evals) (maker)</a>     92.4%  ▆█▆●▂··▂···▂ beats 11/15   easy · avg 84%          0.8%  maxed out
-<a href="https://arxiv.org/html/2412.16720v2#S5.SS8.SSS2">SWE-bench Verified (maker)</a>           41.3%  ▁▁▁▁▁▁▂●█▆▁▁ beats 28/140  hard · avg 20%             —  not counted yet: no other model in the …
+<a href="https://arxiv.org/html/2412.16720v2#S5.SS8.SSS2">SWE-bench Verified (maker)</a>           41.3%  ▁▁▁▁▁▁▂●█▆▁▁ beats 28/141  hard · avg 20%             —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -64,15 +64,15 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #226 of 550 · 14% of its score</summary>
+<details><summary>math · #229 of 553 · 14% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                         81.6%  ▂▂▅▆▄█▆●▅▂▃▄ beats 67/92   hard · avg 30%          4.0%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                         81.6%  ▂▂▅▆▄█▆●▅▂▃▄ beats 67/92   hard · avg 30%          4.1%  sharp
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/math-l5.summary.json">MATH Level 5 (ZeroEval, 721 probl…</a>   84.5%  ▁▁▁▆█▂▇▇▄··● beats 37/38   hard · avg 32%          4.0%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             31.1%  ▃▃▄▃▃●▇▆█▄▃█ beats 66/217  very hard · avg 7.6%    3.2%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             31.1%  ▃▃▄▃▃●▆▇█▄▃█ beats 66/220  very hard · avg 7.7%    3.3%  sharp · at its level · noisy
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">MATH-500 (simple-evals) (maker)</a>      85.5%  ▃··▅●▃···▃·█ beats 3/9     medium · avg 63%        2.0%  sharp
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">MGSM (simple-evals) (maker)</a>          90.8%  ▁····▁▅▁█●▃▁ beats 13/16   easy · avg 81%          1.1%  typical
 </pre>
@@ -85,8 +85,8 @@ test                                result  vs the others in its run   difficult
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>   71.4%  ▁▁▃▆██▁▁·●▁▁ beats 54/57   hard · avg 16%         8.9%  sharp · at its level
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">MMLU-Redux (ZeroEval, 2,778 quest…</a>   92.8%  ▁·▁▁▄▄▄▅█▄▂● beats 53/53   easy · avg 76%         7.7%  typical
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         50.3%  ▁▁▁▁▂▃●▅▅██▃ beats 70/233  hard · avg 39%         6.8%  sharp · at its level
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">GPQA Diamond (simple-evals) (make…</a>   73.3%  █▃▃█·▃▃▅●▃▃▅ beats 12/16   hard · avg 39%         6.7%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         50.3%  ▁▁▁▁▂▃●▅▅██▃ beats 70/230  hard · avg 39%         6.7%  sharp · at its level
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">MMLU (simple-evals, zero-shot CoT…</a>   90.8%  ▂▂·█▄▄▂·●▂·▂ beats 14/16   easy · avg 80%         2.1%  typical
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-08-31</a>                 66.0%  ▄█·▄·▄▄·▄··● beats 7/7     medium · avg 41%       2.0%  at its level
 <a href="https://arxiv.org/html/2412.16720v2#S6.T17">MMMLU (maker)</a>                        86.7%  ▂▁▁▂▃▂▄▄▅█●▃ beats 39/46   medium · avg 65%       1.3%  small run

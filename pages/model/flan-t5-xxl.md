@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 11.3B params · apache-2.0
 
-**score 38.8** ±0.9 · #598 of 752 · from 26 benchmark results across 18 sources
+**score 38.8** ±0.9 · #599 of 754 · from 26 benchmark results across 18 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #238 of 411*    0.0%      1
-math            ▁▁●▅█▆▅█▄▂▁▁    #416 of 450     24%      2
+math            ▁▁●▅█▆▅█▄▁▁▁    #419 of 453     24%      2
 </pre>
 
 <details><summary>chat &amp; writing · #238 of 411 · 0.0% of its score</summary>
@@ -31,13 +31,13 @@ test                                                 result  vs the others in it
 
 </details>
 
-<details><summary>math · #416 of 450 · 24% of its score</summary>
+<details><summary>math · #419 of 453 · 24% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Command R (03-2024)](command-r-03-2024.md), [Molmo 7B-D (0924)](molmo-7b-d.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
 <pre>
 test          result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2305.17306v1">GSM8K</a>          16.1%  ▂▂▂▂▃●▅▇██▆▄ beats 44/206  medium · avg 50%     16%  sharp · several runs
+<a href="https://arxiv.org/html/2305.17306v1">GSM8K</a>          16.1%  ▂▂▂▂▃●▅▇██▇▄ beats 44/207  medium · avg 50%     16%  sharp · several runs
 <a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    4.9%  ▆·▂·●▂▂▂▂█▄▆ beats 5/18    medium · avg 49%    7.2%  sharp
 </pre>
 

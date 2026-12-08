@@ -6,7 +6,7 @@
 
 Ai2 · released 2024-11 · 70.55B params · llama3.1
 
-**score 53.6** ±1.1 · #319 of 752 · from 12 benchmark results across 2 sources
+**score 53.6** ±1.1 · #321 of 754 · from 12 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #245 of 411*    8.6%      2
-math            ▁▁▃▅●▆▅█▄▂▁▁    #308 of 450     50%      4
+math            ▁▁▃▅●▆▅█▄▁▁▁    #311 of 453     50%      4
 </pre>
 
 <details><summary>chat &amp; writing · #245 of 411 · 8.6% of its score</summary>
@@ -26,22 +26,22 @@ Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Olmo 3.1 32B Think](o
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://arxiv.org/html/2411.15124v5">AlpacaEval 2 length-controlled (m…</a>   49.6%  ▁▁▃▄▆██●▃▃▁▁ beats 127/155  medium · avg 45%    5.6%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2411.15124v5">AlpacaEval 2 length-controlled (m…</a>   49.6%  ▁▁▃▄▆██●▃▃▁▁ beats 127/155  medium · avg 45%    5.5%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2411.15124v5">IFEval prompt-level loose (maker)</a>    82.6%  ▁▂▁▂▁▃▁▂●▂▂▁ beats 16/25    easy · avg 78%      3.0%  small run
 </pre>
 
 </details>
 
-<details><summary>math · #308 of 450 · 50% of its score</summary>
+<details><summary>math · #311 of 453 · 50% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md), [DeepSeek-V2.5](deepseek-v2-5.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                        42.7%  ▂▂▅▆▄●▆▃▅▂▃▄ beats 35/92    hard · avg 30%           28%  sharp · at its level
-<a href="https://arxiv.org/html/2411.15124v5">GSM8K (maker)</a>                       93.5%  ▂▂▂▂▃▄▅▇██▆● beats 190/206  very easy · avg 85%     8.3%  sharp · small run
-<a href="https://arxiv.org/html/2411.15124v5">MATH (subset unspecified) (maker)</a>   62.3%  ▂▄▄▃█●▅▆▄▃▄▁ beats 36/80    medium · avg 55%        7.1%  at its level · small run
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             4.4%  ▃▃●▃▃▃▇▆█▄▃█ beats 29/217   very hard · avg 7.6%    6.3%  sharp · noisy
+<a href="https://arxiv.org/html/2411.15124v5">GSM8K (maker)</a>                       93.5%  ▂▂▂▂▃▄▅▇██▇● beats 191/207  very easy · avg 85%     8.2%  sharp · small run
+<a href="https://arxiv.org/html/2411.15124v5">MATH (subset unspecified) (maker)</a>   62.3%  ▂▄▃▃█●▅▅▃▃▄▁ beats 37/81    medium · avg 55%        7.1%  at its level · small run
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             4.4%  ▃▃●▃▃▃▆▇█▄▃█ beats 29/220   very hard · avg 7.7%    6.4%  sharp · noisy
 </pre>
 
 </details>
@@ -50,9 +50,9 @@ test                               result  vs the others in its run    difficult
 
 <pre>
 test                    result  vs the others in its run    difficulty        counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>             46.3%  ▁▁▁▁▂▃●▅▅██▃ beats 54/230   hard · avg 39%       19%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>             46.3%  ▁▁▁▁▂▃●▅▅██▃ beats 54/233   hard · avg 39%       19%  sharp · at its level
 <a href="https://arxiv.org/html/2411.15124v5">BIG-Bench Hard (maker)</a>   84.8%  ▁▁▁▁▂▄▅▆█▃●▁ beats 144/155  easy · avg 76%       10%  sharp · small run
-<a href="https://arxiv.org/html/2411.15124v5">MMLU (maker)</a>             83.3%  ▁▁▁▁▁▂▂▅██●▄ beats 180/215  easy · avg 78%      7.8%  small run
+<a href="https://arxiv.org/html/2411.15124v5">MMLU (maker)</a>             83.3%  ▁▁▁▁▁▂▂▆█▇●▃ beats 180/216  easy · avg 78%      7.8%  small run
 <a href="https://arxiv.org/html/2411.15124v5">PopQA (maker)</a>            46.3%  ▁▂▁▃▃█▂█▆▅▁● beats 37/40    medium · avg 35%    3.0%  at its level · small run
 <a href="https://arxiv.org/html/2411.15124v5">DROP (maker)</a>             74.1%  ▃▅█▅·▃·▆●▂▁▃ beats 37/44    medium · avg 62%    1.1%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2411.15124v5">TruthfulQA MC2 (maker)</a>   67.9%  █▇▇▄▂▄▁▆●▄▁▁ beats 70/79    medium · avg 60%    0.3%  blunt · at its level · small run
@@ -66,7 +66,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">Epoch AI</a>                                        3   53% ▇▇▇▇▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">Epoch AI</a>                                        3   54% ▇▇▇▇▇▇
 <a name="paper-2411.15124v5"></a><a href="https://arxiv.org/html/2411.15124v5">Tülu 3: Pushing Frontiers in Open Langu…</a>        9   46% ▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 53.6

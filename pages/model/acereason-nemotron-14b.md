@@ -6,7 +6,7 @@
 
 NVIDIA · released 2025-05 · 14.77B params · nvidia-open-model-license
 
-**score 49.5** ±1.8 · #393 of 752 · from 3 benchmark results across 1 source · † no independently run results verified
+**score 49.5** ±1.8 · #395 of 754 · from 3 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,7 +26,7 @@ Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Easy) (…</a>   47.9%  ▄·●····▄▄▄█▄ beats 1/7    medium · avg 48%         44%  at its level
-<a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Medium)…</a>    2.2%  ▃●····▃·█·▃▃ beats 1/7    very hard · avg 2.7%     35%  sharp · too hard for it
+<a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Medium)…</a>    2.2%  ▃●····▃·█·▃▃ beats 1/7    very hard · avg 2.8%     35%  sharp · too hard for it
 <a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench v6 (Aug 2024–May 20…</a>   58.7%  ▄●···▄·▄▄█·▄ beats 1/7    medium · avg 59%         20%  at its level
 </pre>
 

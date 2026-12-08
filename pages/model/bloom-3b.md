@@ -6,7 +6,7 @@
 
 BigScience · released 2022-07 · 3B params · bigscience-bloom-rail-1.0
 
-**score 16.1** ±0.7 · #730 of 752 · from 47 benchmark results across 8 sources
+**score 16.1** ±0.7 · #732 of 754 · from 47 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,19 +17,19 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  █··█·█·●█··█       #3 of 6*    4.1%      1
-math    ▁●▃▅█▆▅█▄▂▁▁   #441 of 450*    2.3%      1
+math    ▁●▃▅█▆▅█▄▁▁▁   #444 of 453*    2.3%      1
 </pre>
 
 <details><summary>coding · #3 of 6 · 4.1% of its score</summary>
 
 <pre>
 test               result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2211.05100v4">HumanEval (maker)</a>    6.5%  ▄···▄·▄·●··▄ beats 3/5    easy · avg 79%    4.1%  sharp · too hard for it
+<a href="https://arxiv.org/html/2211.05100v4">HumanEval (maker)</a>    6.5%  ▄···▄·▄·●··▄ beats 3/5    easy · avg 80%    4.1%  sharp · too hard for it
 </pre>
 
 </details>
 
-<details><summary>math · #441 of 450 · 2.3% of its score</summary>
+<details><summary>math · #444 of 453 · 2.3% of its score</summary>
 
 Beats [Flan-T5 Large](flan-t5-large.md), [OPT-66B](opt-66b.md), [Flan-T5 Base](flan-t5-base.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -59,7 +59,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/bigscience/bloom-3b/results_2024-05-19%2014%3A27%3A27.344882.json">Natural Questions (closed book)</a>       4.8%  ▁·▁·▁●▁▂·▅▂█ beats 5/28    medium · avg 49%        1.8%  too hard for it
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-3b/bloom-3b_common_sense_reasoning_0-shot.json">Winograd Schema Challenge (WSC273)</a>   76.9%  ▄▄·▄·●··█··█ beats 3/7     very easy · avg 93%     1.6%  blunt · at its level
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/bigscience-bloom-3b.json">OpenBookQA</a>                           21.8%  ●·▁▁▃·▁▃▅▇▃▄ beats 3/26    hard · avg 40%          1.4%  too hard for it · several runs
-<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-3b/bloom-3b_reading_comprehension_0-shot.json">RACE-high</a>                            35.2%  ▄···█··●▄··█ beats 3/6     medium · avg 51%        0.9%  blunt
+<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-3b/bloom-3b_reading_comprehension_0-shot.json">RACE-high</a>                            35.2%  ▄···█··●▄··█ beats 3/6     medium · avg 52%        0.9%  blunt
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/bigscience-bloom-3b.json">Social IQA</a>                           40.2%  ▁···▁●█▁▁▁·▁ beats 2/26    hard · avg 56%          0.8%  blunt
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-3b/bloom-3b_reading_comprehension_0-shot.json">DROP</a>                                  8.9%  ▄▄···●·▄·▄·▄ beats 3/6     hard · avg 35%          0.8%  blunt
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   33.5%  ▃●▁▁▁▁▁▁▂█▅▁ beats 38/276  medium · avg 72%        0.4%  too hard for it · noisy

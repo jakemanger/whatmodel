@@ -6,7 +6,7 @@
 
 BitAgent (Bittensor) · released 2025-07 · 8.03B params · apache-2.0
 
-**score 58.4** ±4.3 · #269 of 985 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 58.4** ±4.3 · #271 of 987 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

@@ -6,7 +6,7 @@
 
 UIUC (ise-uiuc) · released 2023-12 · 6.74B params · deepseek
 
-**score 49.5** ±0.7 · #391 of 752 · from 10 benchmark results across 4 sources
+**score 49.5** ±0.7 · #393 of 754 · from 10 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

@@ -6,7 +6,7 @@
 
 NVIDIA · released 2025-07 · 2.56B params · cc-by-4.0
 
-**score 61.0** ±1.5 · #26 of 165 · from 16 benchmark results across 6 sources
+**score 61.0** ±1.5 · #26 of 166 · from 16 benchmark results across 6 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -37,13 +37,13 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · 7-region …</a>   22.4%  ▂····▂···▂▆● beats 9/11   avg 45%        14%  typical
 <a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · Parliamen…</a>   18.2%  ▂▂····▂·▅·▃● beats 11/12  avg 51%        12%  sharp
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/canary-qwen-2.5b.json">LibriSpeech test-clean WER</a>            1.6%  ▁···▁▁▂·▄▄█● beats 40/56  avg 2.3%       11%  blunt · several runs
-<a href="https://huggingface.co/nvidia/canary-qwen-2.5b/blob/b1469e1bba1cfe140205529c79c434ca47180960/README.md">SPGISpeech test WER (maker)</a>           1.9%  ▃···▃▃·▅█·█● beats 11/12  avg 5.3%      7.6%  sharp
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    5.6%  ▁▁▁▃··▁▁▂██● beats 83/86  avg 8.2%      7.3%  blunt
-<a href="https://huggingface.co/nvidia/canary-qwen-2.5b/blob/b1469e1bba1cfe140205529c79c434ca47180960/README.md">Earnings-22 WER (short-form, Open…</a>   10.4%  ▂····▂···▆█● beats 9/9    avg 21%       6.2%  typical
+<a href="https://huggingface.co/nvidia/canary-qwen-2.5b/blob/b1469e1bba1cfe140205529c79c434ca47180960/README.md">SPGISpeech test WER (maker)</a>           1.9%  ▃···▃▃·▅█·█● beats 11/12  avg 5.3%      7.7%  sharp
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    5.6%  ▁▁▁▃··▁▁▂██● beats 83/86  avg 8.1%      7.3%  blunt
+<a href="https://huggingface.co/nvidia/canary-qwen-2.5b/blob/b1469e1bba1cfe140205529c79c434ca47180960/README.md">Earnings-22 WER (short-form, Open…</a>   10.4%  ▂····▂···▆█● beats 9/9    avg 21%       6.3%  typical
 <a href="https://huggingface.co/nvidia/canary-qwen-2.5b/blob/b1469e1bba1cfe140205529c79c434ca47180960/README.md">AMI WER (Open ASR / ESB test spli…</a>   10.2%  ▂····▂█▂··▄● beats 9/9    avg 23%       5.9%  typical
 <a href="https://arxiv.org/html/2607.14846v1/avg_wer_bar_top10.svg">RW-Voice-EQ ASR · 4 real-world En…</a>    9.2%  █●▃▅▃···▃··▃ beats 3/9    avg 15%       5.8%  typical
-<a href="https://arxiv.org/html/2609.11786v1">AfriCodeSwitch English-Yoruba cod…</a>   70.0%  █··█·●···█·█ beats 2/4    avg 129%      5.5%  typical
-<a href="https://huggingface.co/nvidia/canary-qwen-2.5b/blob/b1469e1bba1cfe140205529c79c434ca47180960/README.md">GigaSpeech test WER (maker)</a>           9.4%  ▁····▁··▁▄●▂ beats 15/17  avg 17%       5.5%  typical
+<a href="https://arxiv.org/html/2609.11786v1">AfriCodeSwitch English-Yoruba cod…</a>   70.0%  █··█·●···█·█ beats 2/4    avg 128%      5.5%  typical
+<a href="https://huggingface.co/nvidia/canary-qwen-2.5b/blob/b1469e1bba1cfe140205529c79c434ca47180960/README.md">GigaSpeech test WER (maker)</a>           9.4%  ▁····▁··▁▄●▂ beats 15/17  avg 17%       5.4%  typical
 <a href="https://huggingface.co/nvidia/canary-qwen-2.5b/blob/b1469e1bba1cfe140205529c79c434ca47180960/README.md">LibriSpeech test-other WER (maker)</a>    3.1%  ▁···▁▁▁▆▆█●▁ beats 55/56  avg 5.3%      4.5%  typical
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/canary-qwen-2.5b.json">FLEURS English test WER</a>               3.6%  ▁··▁▁▁▁▁▁▃█● beats 54/56  avg 5.8%      3.7%  blunt
 <a href="https://huggingface.co/nvidia/canary-qwen-2.5b/blob/b1469e1bba1cfe140205529c79c434ca47180960/README.md">VoxPopuli English test WER (maker)</a>    5.7%  █▄▄··████●██ beats 12/16  avg 8.9%      3.0%  typical

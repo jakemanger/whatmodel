@@ -6,7 +6,7 @@
 
 Allen Institute for AI · released 2025-04 · 1.48B params · apache-2.0
 
-**score 34.5** ±1.4 · #649 of 752 · from 9 benchmark results across 2 sources
+**score 34.5** ±1.4 · #651 of 754 · from 9 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #352 of 411*     11%      2
-math            ▁▁●▅█▆▅█▄▂▁▁   #404 of 450*     30%      2
+math            ▁▁●▅█▆▅█▄▁▁▁   #407 of 453*     30%      2
 </pre>
 
 <details><summary>chat &amp; writing · #352 of 411 · 11% of its score</summary>
@@ -32,7 +32,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #404 of 450 · 30% of its score</summary>
+<details><summary>math · #407 of 453 · 30% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 

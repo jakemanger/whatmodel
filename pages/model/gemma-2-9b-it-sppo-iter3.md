@@ -6,7 +6,7 @@
 
 UCLA AGI (SPPO) · released 2024-06 · 9.24B params · gemma
 
-**score 55.9** ±1.4 · #324 of 985 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 55.9** ±1.4 · #325 of 987 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

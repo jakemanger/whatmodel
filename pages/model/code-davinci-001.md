@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▂▃●█▇▅▇▃▁▁▁   #471 of 550*     28%      1
+math  ▁▂▃●█▆▅▇▃▁▁▁   #474 of 553*     28%      1
 </pre>
 
-<details><summary>math · #471 of 550 · 28% of its score</summary>
+<details><summary>math · #474 of 553 · 28% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [GPT-Neo 1.3B](gpt-neo-1-3b.md), [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run   difficulty      counts  why
-<a href="https://aclanthology.org/2023.ijcnlp-main.20.pdf">GSM8K</a>   14.7%  ▂▂▂▂●▄▅▇██▆▄ beats 41/206  easy · avg 70%     28%  sharp · several runs
+<a href="https://aclanthology.org/2023.ijcnlp-main.20.pdf">GSM8K</a>   14.7%  ▂▂▂▂●▄▅▇██▇▄ beats 41/207  easy · avg 70%     28%  sharp · several runs
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 Google · released 2025-07 · closed weights
 
-**score 56.7** ±1.7 · #260 of 752 · from 8 benchmark results across 7 sources
+**score 56.7** ±1.7 · #262 of 754 · from 8 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 agent tasks         ▁▁▂▆●▄▅▆▃▃▃▁   #217 of 327*     19%      2
-math                ▁▁▃▅●▆▅█▄▂▁▁   #266 of 450*    9.4%      1
+math                ▁▁▃▅●▆▅█▄▁▁▁   #267 of 453*    9.3%      1
 vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄   #110 of 158*     63%      2
 </pre>
 
@@ -33,13 +33,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #266 of 450 · 9.4% of its score</summary>
+<details><summary>math · #267 of 453 · 9.3% of its score</summary>
 
-Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md), [Command A (03-2025)](command-a.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
+Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
 <pre>
 test         result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/Qwen/Qwen3.5-4B/blob/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/README.md">MATH-Vision</a>   52.1%  ▁▁·▁··●▁▃▇▇█ beats 4/24   medium · avg 48%    9.4%  at its level
+<a href="https://huggingface.co/Qwen/Qwen3.5-4B/blob/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/README.md">MATH-Vision</a>   52.1%  ▁▁·▁··●▁▃▇▇█ beats 4/24   medium · avg 48%    9.3%  at its level
 </pre>
 
 </details>
@@ -51,7 +51,7 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4o
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://deepmind.google/models/model-cards/gemini-3-1-flash-lite/#evaluation">CharXiv (reasoning questions) (ma…</a>   55.5%  ●·▃·▃▃▃·▃▃█▅ beats 0/11   medium · avg 39%     54%  at its level
-<a href="https://huggingface.co/Qwen/Qwen3.5-4B/blob/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/README.md">MATH-Vision</a>                          52.1%  ▁▁·▁··●▁▃▇▇█ beats 4/24   medium · avg 48%    9.4%  at its level
+<a href="https://huggingface.co/Qwen/Qwen3.5-4B/blob/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/README.md">MATH-Vision</a>                          52.1%  ▁▁·▁··●▁▃▇▇█ beats 4/24   medium · avg 48%    9.3%  at its level
 </pre>
 
 </details>
@@ -62,7 +62,7 @@ test                                result  vs the others in its run  difficulty
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/f8e42e15da1b985242bbb29eff139ec62405b53b/leaderboard.json">Icelandic LLM Leaderboard average…</a>   26.2%  ▂▂▄▂●▃▂▇▇█▇▁ beats 11/47    very hard · avg 14%    9.0%  typical
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   82.3%  ▃▁▁▁▁▁▁▁▂█▅● beats 269/276  medium · avg 72%       5.8%  at its level · noisy
-<a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   97.1%  ▁▁▂▃▄▄█●▃▂▂▁ beats 107/140  very easy · avg 94%    1.4%  blunt · maxed out · noisy
+<a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   97.1%  ▁▁▂▃▄▄█●▃▂▂▁ beats 107/140  very easy · avg 94%    1.3%  blunt · maxed out · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   96.7%  ▁▂▁▂▅█▂▃▃▃▁● beats 99/100   very easy · avg 90%    0.0%  blunt
 </pre>
 

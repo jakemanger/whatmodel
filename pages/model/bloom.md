@@ -6,7 +6,7 @@
 
 BigScience · released 2022-07 · 176.2B params · bigscience-bloom-rail-1.0
 
-**score 28.5** ±1.1 · #693 of 752 · from 16 benchmark results across 7 sources
+**score 28.5** ±1.1 · #695 of 754 · from 16 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -23,7 +23,7 @@ coding  █··█·█·██··●   #1 of 6*     20%      1
 
 <pre>
 test               result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2211.05100v4">HumanEval (maker)</a>   15.5%  ▄···▄·▄·█··● beats 5/5    easy · avg 79%     20%  sharp
+<a href="https://arxiv.org/html/2211.05100v4">HumanEval (maker)</a>   15.5%  ▄···▄·▄·█··● beats 5/5    easy · avg 80%     20%  sharp
 </pre>
 
 </details>

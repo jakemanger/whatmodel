@@ -6,7 +6,7 @@
 
 Xwin-LM · released 2023-11 · llama2
 
-**score 49.3** ±0.9 · #396 of 752 · from 3 benchmark results across 1 source
+**score 49.3** ±0.9 · #397 of 754 · from 3 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

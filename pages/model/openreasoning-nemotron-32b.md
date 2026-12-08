@@ -6,7 +6,7 @@
 
 NVIDIA · released 2025-07 · 32.76B params · cc-by-4.0
 
-**score 58.2** ±1.5 · #235 of 752 · from 3 benchmark results across 1 source · † no independently run results verified
+**score 58.2** ±1.5 · #237 of 754 · from 3 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md), [Apr
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Medium)…</a>    8.3%  ▃▃····▃·█·●▃ beats 6/7    very hard · avg 2.7%     61%  sharp · too hard for it
+<a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Medium)…</a>    8.3%  ▃▃····▃·█·●▃ beats 6/7    very hard · avg 2.8%     61%  sharp · too hard for it
 <a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Easy) (…</a>   66.2%  ▄·▄····▄▄▄●▄ beats 6/7    medium · avg 48%         27%  at its level
 <a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench v6 (Aug 2024–May 20…</a>   70.2%  ▄▄···▄·▄●█·▄ beats 4/7    medium · avg 59%         12%  at its level
 </pre>

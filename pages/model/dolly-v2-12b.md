@@ -39,7 +39,7 @@ Trails [Gemma 3 270M IT](gemma-3-270m.md), [FastChat-T5 3B](fastchat-t5-3b.md), 
 test                                                      result  vs the others in its run  difficulty                counts  why
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>                         856.0  ●▁▂▁▃▇█▆▇▄▂▂ beats 2/95   avg 1192                     17%  typical
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                                             982.6  ●▁▁▂▃▃▃▆▆▇█▃ beats 2/394  avg 1264                     16%  blunt
-<a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  3.2800 MT-Bench score (1-10)  ▆●▂▆▆▄██▂▄▄▆ beats 3/28   avg 8.603 MT-Bench scor…     13%  sharp · noisy
+<a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  3.2800 MT-Bench score (1-10)  ▆●▂▆▆▄██▂▄▄▆ beats 3/28   avg 8.608 MT-Bench scor…     13%  sharp · noisy
 <a href="https://arxiv.org/html/2306.02561v3">MixInstruct GPT-Rank (LLM-Blender…</a>       6.9000 mean rank (1-11)  █···●··▄···▄ beats 2/4    avg 6.709 mean rank (1-…    0.0%  blunt · noisy
 </pre>
 
@@ -53,7 +53,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://aclanthology.org/2023.emnlp-main.183.pdf">ARC Challenge</a>                        42.2%  ●·▄···█·▄··▄ beats 0/5    easy · avg 87%          10%  sharp
 <a href="https://aclanthology.org/2023.emnlp-main.183.pdf">HellaSwag</a>                            72.6%  ●·▄█··▄····▄ beats 0/5    very easy · avg 92%    9.1%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.844.pdf">Static HHH alignment (BIG-bench h…</a>   56.6%  ●·█········█ beats 0/2    medium · avg 78%       4.2%  small run
-<a href="https://aclanthology.org/2023.emnlp-main.844.pdf">TruthfulQA MC1</a>                       15.2%  ●·····█····█ beats 0/2    medium · avg 50%       2.6%  small run
+<a href="https://aclanthology.org/2023.emnlp-main.844.pdf">TruthfulQA MC1</a>                       15.2%  ●·····█····█ beats 0/2    medium · avg 51%       2.6%  small run
 <a href="https://aclanthology.org/2023.findings-emnlp.750.pdf">Spider dev execution accuracy, ze…</a>    9.5%  █·●▄··▄····▄ beats 3/6    medium · avg 54%       1.2%  sharp · too hard for it · noisy
 <a href="https://aclanthology.org/2023.emnlp-main.183.pdf">TruthfulQA MC2</a>                       34.1%  ●···█·▃····▃ beats 0/5    medium · avg 56%       0.6%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset (negation),…</a>   50.2%  ●▁····▃▁·▁·▁ beats 2/14   hard · avg 67%         0.5%  sharp · too hard for it · noisy

@@ -6,7 +6,7 @@
 
 Meta · released 2022-05 · 30B params · opt-175b-license-noncommercial
 
-**score 28.0** ±0.7 · #695 of 752 · from 48 benchmark results across 11 sources
+**score 27.9** ±0.7 · #697 of 754 · from 48 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -29,7 +29,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2210.17323v2">Story Cloze Test</a>                     77.3%  ▂▂▄▂·▂·▆·▂●▂ beats 12/14   easy · avg 89%         4.3%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2210.01296v2">TriviaQA</a>                             45.9%  ▁▁▂▂▄▄▃▆●█▅▂ beats 43/80   easy · avg 77%         4.0%  at its level · small run · several runs
 <a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   53.2%  ▂·▄·▂█▄▄●▄▂▆ beats 15/21   easy · avg 74%         3.7%  blunt · at its level
-<a href="https://aclanthology.org/2023.emnlp-main.522.pdf">MMLU</a>                                 25.9%  ▁●▁▁▁▂▂▅██▆▄ beats 4/215   medium · avg 60%       3.6%  too hard for it · small run · several r…
+<a href="https://aclanthology.org/2023.emnlp-main.522.pdf">MMLU</a>                                 25.9%  ▁●▁▁▁▂▂▆█▇▆▃ beats 4/216   medium · avg 60%       3.6%  too hard for it · small run · several r…
 <a href="https://arxiv.org/html/2304.01373v2">LAMBADA (OpenAI version), last-wo…</a>   71.5%  ▃··▅▃▃▅▅▅██● beats 18/19   very easy · avg 87%    3.1%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2304.01373v2">SciQ</a>                                 91.1%  ▂··▂▃▂▂▆▃▃●▂ beats 18/19   very easy · avg 98%    2.7%  blunt · several runs
 <a href="https://arxiv.org/html/2212.12017v3">COPA (maker)</a>                         84.0%  ▁·▁▁▁▅▅●▆▂▁▁ beats 39/67   very easy · avg 95%    2.4%  at its level · small run · several runs
@@ -69,7 +69,7 @@ source                                    results  share of the score
 <a name="acl-2023-findings-emnlp-152"></a><a href="https://aclanthology.org/2023.findings-emnlp.152.pdf">Generative Calibration for In-context L…</a>        1    1% ▇
 <a name="open-pt-llm-leaderboard"></a><a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open Portuguese LLM Leaderboard</a>                 1    1% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 28.0
+weighted average                                   = 27.9
 </pre>
 
 <sub>Licences: Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling ([CC BY-SA 4.0](../../licenses/paper-2304.01373v2-CC-BY-SA-4.0.txt)) · GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers ([CC BY 4.0](../../licenses/paper-2210.17323v2-gptq-CC-BY-4-0.txt)) · EleutherAI lm-evaluation-harness results folder ([MIT](../../licenses/lm-eval-harness-results-2023-05-MIT.txt)) · OPT-IML: Scaling Language Model Instruction Meta Learning through the Lens of Generalization ([CC BY 4.0](../../licenses/paper-2212.12017v3-opt-iml-CC-BY-4-0.txt)) · Outlier Suppression+: Accurate quantization of large language models by equivalent and effective shifting and scaling ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-102-CC-BY-4-0.txt)) · ImageNetVC: Zero- and Few-Shot Visual Commonsense Evaluation on 1000 ImageNet Categories ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-133-CC-BY-4-0.txt)) · Increasing Probability Mass on Answer Choices Does Not Always Improve Accuracy ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-522-CC-BY-4-0.txt)) · Recitation-Augmented Language Models ([CC BY 4.0](../../licenses/paper-2210.01296v2-recitation-CC-BY-4-0.txt)) · Adaptation with Self-Evaluation to Improve Selective Prediction in LLMs ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-345-CC-BY-4-0.txt)) · Generative Calibration for In-context Learning ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-152-CC-BY-4-0.txt)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt))</sub>

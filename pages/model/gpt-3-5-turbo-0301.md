@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others         rank  counts  tests
 coding          ▁▁▁▂▄▆●▇▆▃▃▁   #365 of 553     33%      5
 chat &amp; writing  ▁▁▁▃●▄▇█▇▇█▃   #400 of 483     14%      3
-math            ▁▂▃▆█●▅▇▃▁▁▁   #241 of 550    7.9%      3
+math            ▁▂▃▆█●▅▇▃▁▁▁   #244 of 553    7.9%      3
 </pre>
 
 <details><summary>coding · #365 of 553 · 33% of its score</summary>
@@ -31,7 +31,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           66.5%  ▁·▁▁▁▃▄▄▄●▃▁ beats 63/99  easy · avg 71%       13%  sharp · at its level
 <a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml">Aider code editing (133 Exercism …</a>   57.9%  ▁·▁▂▄▁▆●█▆▂▂ beats 27/62  medium · avg 52%    4.4%  sharp · at its level
 <a href="https://arxiv.org/html/2311.10702v2">Tulu 2: CodexEval pass@10</a>            88.4%  ▃▃▃·▆▃▃█▃▂▂● beats 25/25  easy · avg 84%      1.0%  sharp
-<a href="https://aclanthology.org/2023.emnlp-industry.73.pdf">MBPP</a>                                 59.7%  ▁▁▁▄▅█▆▅●▁▂▁ beats 77/86  easy · avg 68%         —  not counted yet: no other model in the …
+<a href="https://aclanthology.org/2023.emnlp-industry.73.pdf">MBPP</a>                                 59.7%  ▁▁▁▄▅█▆▅●▁▂▁ beats 78/87  easy · avg 68%         —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -49,15 +49,15 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #241 of 550 · 7.9% of its score</summary>
+<details><summary>math · #244 of 553 · 7.9% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2311.10702v2">GSM8K</a>   76.0%  ▆▂▅█▅▅▃●···▂ beats 23/25  easy · avg 73%      7.9%  sharp · at its level · several runs
 <a href="https://aclanthology.org/2023.findings-acl.29.pdf">MGSM</a>    57.2%  ▂·▁▁▁▁▁▂▅●▃▂ beats 32/42  medium · avg 49%       —  not counted yet: no other model in the …
-<a href="https://aclanthology.org/2023.findings-acl.29.pdf">MATH</a>    34.1%  ▃▅▂▆▅▃▅●█▃▃▂ beats 18/30  medium · avg 62%       —  not counted yet: no other model in the …
+<a href="https://aclanthology.org/2023.findings-acl.29.pdf">MATH</a>    34.1%  ▃▅▂▆▅▃▅●█▃▃▂ beats 18/30  medium · avg 63%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -73,7 +73,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2311.10702v2">BIG-Bench Hard</a>                       66.1%  ▁·····▂█▂●·▁ beats 22/25    easy · avg 75%         3.2%  sharp · at its level
 <a href="https://aclanthology.org/2023.emnlp-industry.17.pdf">F2WTQ free-form table QA, 2-shot …</a>   51.8%  ▄···█·▄█··●▄ beats 6/7      medium · avg 57%       2.1%  at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.508.pdf">StrategyQA</a>                           69.2%  █····▂▂▁▂▂●▂ beats 22/25    medium · avg 72%       1.6%  at its level · small run · several runs
-<a href="https://aclanthology.org/2023.emnlp-main.927.pdf">DMath (English) few-shot CoT accu…</a>   61.0%  █·▄······●·▄ beats 3/4      medium · avg 64%       1.5%  at its level
+<a href="https://aclanthology.org/2023.emnlp-main.927.pdf">DMath (English) few-shot CoT accu…</a>   61.0%  █·▄······●·▄ beats 3/4      medium · avg 65%       1.5%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.392.pdf">OpenBookQA</a>                           80.0%  ▅▁▁▁▂▂▃█▃▁●▁ beats 101/107  easy · avg 78%         1.5%  at its level · small run · several runs
 <a href="https://arxiv.org/html/2311.10702v2">MMLU</a>                                 67.9%  ▁▁▃▃▄█▄▁●··▁ beats 24/25    medium · avg 73%       1.4%  at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.743.pdf">COPA</a>                                 96.3%  ▁·▁▁▁▅▅█▆▂▁● beats 65/67    very easy · avg 96%    1.1%  several runs

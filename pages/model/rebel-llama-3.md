@@ -6,7 +6,7 @@
 
 Cornell AGI (REBEL) · released 2024-05 · apache-2.0
 
-**score 48.2** ±1.6 · #544 of 985 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 48.2** ±1.6 · #543 of 987 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

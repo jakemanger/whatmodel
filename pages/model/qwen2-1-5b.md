@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-06 · 1.54B params · apache-2.0
 
-**score 33.2** ±0.8 · #659 of 752 · from 14 benchmark results across 7 sources
+**score 33.2** ±0.8 · #661 of 754 · from 14 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁●▂▆█▄▅▆▃▃▃▁   #322 of 327*    1.3%      1
 coding          █··········●       #1 of 2*    3.9%      1
 chat &amp; writing  █··········●       #1 of 2*    1.3%      1
-math            ▁●▃▅█▆▅█▄▂▁▁    #431 of 450     45%      4
+math            ▁●▃▅█▆▅█▄▁▁▁    #435 of 453     45%      4
 </pre>
 
 <details><summary>agent tasks · #322 of 327 · 1.3% of its score</summary>
@@ -37,7 +37,7 @@ test     result  vs the others in its run  difficulty        counts  why
 
 <pre>
 test               result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/Qwen/Qwen2-0.5B-Instruct/blob/c540970f9e29518b1d8f06ab8b24cba66ad77b6d/README.md#evaluation">HumanEval (maker)</a>   37.8%  ▁▁▁▁▂▂●▆█▅▂▁ beats 60/205  easy · avg 81%    3.9%  sharp · at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen2-0.5B-Instruct/blob/c540970f9e29518b1d8f06ab8b24cba66ad77b6d/README.md#evaluation">HumanEval (maker)</a>   37.8%  ▁▁▁▁▂▂●▆█▅▂▁ beats 60/206  easy · avg 81%    3.9%  sharp · at its level · small run
 </pre>
 
 </details>
@@ -51,7 +51,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #431 of 450 · 45% of its score</summary>
+<details><summary>math · #435 of 453 · 45% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md), [Llama 2 13B Chat](llama-2-13b-chat.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -59,7 +59,7 @@ Beats [Command R (03-2024)](command-r-03-2024.md), [Llama 2 13B Chat](llama-2-13
 test                               result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2409.12122v1">GSM8K (maker)</a>                       64.1%  ●···█▄▄·▄·▄█ beats 0/8    very easy · avg 92%     20%  sharp · at its level · several runs
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/gsm.summary.json">GSM8K (ZeroEval, zero-shot)</a>         43.4%  ●▄·▁▄█▅▅▅███ beats 0/43   very easy · avg 88%     17%  sharp · at its level
-<a href="https://arxiv.org/html/2409.12122v1">MATH (subset unspecified) (maker)</a>   25.1%  ●····▃·▅·▅·█ beats 0/8    easy · avg 74%         4.3%  at its level
+<a href="https://arxiv.org/html/2409.12122v1">MATH (subset unspecified) (maker)</a>   25.1%  ●····▃·▅·▅·█ beats 0/8    easy · avg 75%         4.3%  at its level
 <a href="https://arxiv.org/html/2409.12122v1">Minerva MATH (maker)</a>                 5.5%  ●·····▃··█▅▅ beats 0/8    hard · avg 35%         2.7%  typical
 </pre>
 
@@ -72,7 +72,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">MMLU-Redux (ZeroEval, 2,778 quest…</a>   41.1%  ●·▁▁▄▄▄▅█▄▂▁ beats 0/53    easy · avg 76%       26%  at its level
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                 10.3%  ▁▁●▂▂▃▂█▆▃▅▃ beats 4/61    medium · avg 39%     12%  typical
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>      15.3%  ▁··●▁▂▂▆▅▆█▆ beats 1/70    medium · avg 63%    3.1%  typical
-<a href="https://huggingface.co/Qwen/Qwen2-0.5B-Instruct/blob/c540970f9e29518b1d8f06ab8b24cba66ad77b6d/README.md#evaluation">MMLU (maker)</a>                         52.4%  ▁▁▁▁▁▂▂●██▆▄ beats 58/215  easy · avg 80%      3.0%  at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen2-0.5B-Instruct/blob/c540970f9e29518b1d8f06ab8b24cba66ad77b6d/README.md#evaluation">MMLU (maker)</a>                         52.4%  ▁▁▁▁▁▂▂●█▇▆▃ beats 58/216  easy · avg 80%      3.0%  at its level · small run
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   36.8%  ▂●▂▃█▄▃▆▃▅▂▂ beats 10/81   medium · avg 57%    2.9%  blunt · at its level
 <a href="https://huggingface.co/Qwen/Qwen2-0.5B-Instruct/blob/c540970f9e29518b1d8f06ab8b24cba66ad77b6d/README.md#evaluation">C-Eval (maker)</a>                       63.8%  ▁···▁▁▂▁●▂▃█ beats 9/33    easy · avg 81%      1.9%  at its level · small run
 </pre>

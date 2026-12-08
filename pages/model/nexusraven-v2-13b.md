@@ -6,7 +6,7 @@
 
 Nexusflow · released 2023-12 · 13.02B params · other
 
-**score 30.1** ±2.9 · #680 of 752 · from 5 benchmark results across 2 sources
+**score 30.1** ±2.9 · #682 of 754 · from 5 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

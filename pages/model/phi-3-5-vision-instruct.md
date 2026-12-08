@@ -6,7 +6,7 @@
 
 Microsoft · released 2024-08 · 4.15B params · mit
 
-**score 38.4** ±1.5 · #603 of 752 · from 21 benchmark results across 5 sources
+**score 38.4** ±1.5 · #605 of 754 · from 21 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 chat &amp; writing      ▁▁▁▄▆●▆█▇▇█▄   #321 of 411*    5.0%      1
-math                ▁▁▃▅●▆▅█▄▂▁▁   #345 of 450*    2.8%      1
+math                ▁▁▃▅●▆▅█▄▁▁▁   #348 of 453*    2.8%      1
 vision &amp; documents  ●▁▂▃▁▃▄▂▅▇█▄    #155 of 158     70%     15
 </pre>
 
@@ -32,9 +32,9 @@ test                              result  vs the others in its run  difficulty  
 
 </details>
 
-<details><summary>math · #345 of 450 · 2.8% of its score</summary>
+<details><summary>math · #348 of 453 · 2.8% of its score</summary>
 
-Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md), [Falcon 40B (base)](falcon-40b.md) here, though they rank lower overall.
+Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md), [Falcon 40B (base)](falcon-40b.md) here, though they rank lower overall.
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why

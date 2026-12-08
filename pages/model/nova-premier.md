@@ -6,7 +6,7 @@
 
 Amazon · released 2025-04 · closed weights
 
-**score 54.6** ±1.5 · #299 of 752 · from 9 benchmark results across 2 sources · † no independently run results verified
+**score 54.6** ±1.5 · #300 of 754 · from 9 benchmark results across 2 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -29,7 +29,7 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://aclanthology.org/2025.findings-emnlp.1099.pdf">MASSIVE-Agents AST (10k, zero-sho…</a>   34.0%  █····███·██● beats 6/6      hard · avg 15%       21%  sharp
-<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">BFCL v3 (maker)</a>                      63.7%  ▁▁▁▁▁▃▅█●▅▄▁ beats 115/171  medium · avg 59%    2.9%  blunt · at its level · small run
+<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">BFCL v3 (maker)</a>                      63.7%  ▁▁▁▁▁▃▅█●▅▄▁ beats 115/171  medium · avg 59%    2.8%  blunt · at its level · small run
 </pre>
 
 </details>
@@ -49,7 +49,7 @@ test                  result  vs the others in its run  difficulty      counts  
 
 <pre>
 test               result  vs the others in its run  difficulty           counts  why
-<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">AIME 2025 (maker)</a>   16.0%  ▁·▁▁●▃▅▇█▆▃▁ beats 9/134  very hard · avg 13%     16%  sharp · small run
+<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">AIME 2025 (maker)</a>   16.0%  ▁·▁▁●▃▅▇█▆▃▁ beats 9/135  very hard · avg 13%     16%  sharp · small run
 <a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">MATH-500 (maker)</a>    82.0%  ▁▃▂▃▄●▅▇█▄▂▁ beats 23/85  easy · avg 80%         7.7%  small run
 </pre>
 
@@ -71,8 +71,8 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                  result  vs the others in its run    difficulty      counts  why
-<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">GPQA Diamond (maker)</a>   57.1%  ▁▁▁▁▂▃▅●▇██▂ beats 106/346  hard · avg 47%     20%  sharp · at its level · small run
-<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">MMLU (maker)</a>           87.4%  ▁▁▁▁▁▂▂▅██▆● beats 199/215  easy · avg 82%     10%  small run
+<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">GPQA Diamond (maker)</a>   57.1%  ▁▁▁▁▂▃▅●▇██▂ beats 106/349  hard · avg 47%     20%  sharp · at its level · small run
+<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">MMLU (maker)</a>           87.4%  ▁▁▁▁▁▂▂▆█▇▆● beats 199/216  easy · avg 82%     10%  small run
 </pre>
 
 </details>

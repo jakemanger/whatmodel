@@ -6,7 +6,7 @@
 
 SK Telecom · released 2025-12 · 518.98B params (33B active) · apache-2.0
 
-**score 60.5** ±1.2 · #213 of 752 · from 7 benchmark results across 1 source · † no independently run results verified
+**score 60.5** ±1.2 · #215 of 754 · from 7 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁▃▅▆█●▆▃▃▁   #174 of 483*     15%      2
-math    ▁▁▃▅█▆▅●▄▂▁▁   #146 of 450*     11%      1
+math    ▁▁▃▅█▆▅●▄▁▁▁   #148 of 453*     11%      1
 </pre>
 
 <details><summary>coding · #174 of 483 · 15% of its score</summary>
@@ -32,9 +32,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #146 of 450 · 11% of its score</summary>
+<details><summary>math · #148 of 453 · 11% of its score</summary>
 
-Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 30B-A3B Thinking](qwen3-vl-30b-a3b-thinking.md), [Falcon-H1R 7B](falcon-h1r-7b.md) here, though they rank lower overall.
+Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 30B-A3B Thinking](qwen3-vl-30b-a3b-thinking.md), [Granite 4.2 8B](granite-4-2-8b.md) here, though they rank lower overall.
 
 <pre>
 test               result  vs the others in its run  difficulty        counts  why

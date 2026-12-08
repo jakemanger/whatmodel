@@ -6,7 +6,7 @@
 
 NVIDIA · released 2025-08 · 8.89B params · nvidia-open-model
 
-**score 54.9** ±0.7 · #289 of 752 · from 34 benchmark results across 5 sources
+**score 54.9** ±0.7 · #291 of 754 · from 34 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #201 of 327*    1.3%      1
 coding          ▁▁▁▃▅▆●▇▆▃▃▁    #247 of 483     22%      7
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄    #196 of 411    3.7%      4
-math            ▁▁▃▅█▆●█▄▂▁▁    #184 of 450     33%      5
+math            ▁▁▃▅█▆●█▄▁▁▁    #186 of 453     33%      5
 </pre>
 
 <details><summary>agent tasks · #201 of 327 · 1.3% of its score</summary>
@@ -39,7 +39,7 @@ Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Medium)…</a>    4.8%  ▃▃····●·█·▃▃ beats 2/7    very hard · avg 2.7%    8.3%  sharp · too hard for it
+<a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Medium)…</a>    4.8%  ▃▃····●·█·▃▃ beats 2/7    very hard · avg 2.8%    8.3%  sharp · too hard for it
 <a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Easy) (…</a>   59.3%  ▄·▄····●▄▄█▄ beats 2/7    medium · avg 48%        5.4%  at its level
 <a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench v6 (Aug 2024–May 20…</a>   65.3%  ▄▄···●·▄▄█·▄ beats 2/7    medium · avg 59%        2.4%  at its level
 <a href="https://arxiv.org/html/2512.13961v2">MBPP+</a>                                66.1%  ▄▄····▄·●··█ beats 3/5    medium · avg 61%        1.7%  at its level
@@ -64,7 +64,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #184 of 450 · 33% of its score</summary>
+<details><summary>math · #186 of 453 · 33% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md) here, though they rank lower overall.
 
@@ -85,16 +85,16 @@ test                         result  vs the others in its run  difficulty       
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://arxiv.org/html/2512.13961v2">GPQA (subset unspecified)</a>            56.2%  ▃······▃·▅·● beats 4/6      hard · avg 44%           12%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2512.13961v2">MMLU</a>                                 84.3%  ▄···▄··█··●█ beats 4/6      easy · avg 77%          6.8%  several runs
-<a href="https://arxiv.org/html/2512.13607v2">GPQA Diamond (maker)</a>                 64.0%  ▁▁▁▁▂▃▅●▇██▂ beats 127/346  hard · avg 47%          5.1%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2512.13607v2">GPQA Diamond (maker)</a>                 64.0%  ▁▁▁▁▂▃▅●▇██▂ beats 127/349  hard · avg 47%          5.1%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2512.13961v2">BIG-Bench Hard</a>                       86.2%  ▄·····▄·▄·●█ beats 3/6      easy · avg 78%          5.0%  sharp
 <a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified)</a>    34.6%  █·█●·██····█ beats 2/5      hard · avg 31%          2.5%  at its level · small run · several runs
-<a href="https://arxiv.org/html/2512.13607v2">MMLU-Pro (maker)</a>                     73.3%  ▁▁·▁▁▁▃▂▄●█▁ beats 95/189   medium · avg 61%        2.4%  at its level · small run
+<a href="https://arxiv.org/html/2512.13607v2">MMLU-Pro (maker)</a>                     73.3%  ▁▁·▁▁▁▃▂▄●█▁ beats 95/190   medium · avg 61%        2.4%  at its level · small run
 <a href="https://arxiv.org/html/2512.13961v2">AGIEval English</a>                      83.1%  ▄····▄·▄●··█ beats 3/5      easy · avg 77%          2.1%  typical
 <a href="https://arxiv.org/html/2512.13961v2">ZebraLogic</a>                           60.8%  █▄····●·▄·▄▄ beats 3/6      medium · avg 53%        1.9%  at its level
 <a href="https://arxiv.org/html/2512.13961v2">PopQA</a>                                17.9%  ▄··●···▄···█ beats 1/5      hard · avg 21%          1.6%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   62.4%  ▃·▁▁▂▁▂●█▇▄▁ beats 37/100   medium · avg 68%        0.8%  sharp · at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   92.1%  ▁▁▁▁▁▁▁▂▄█●▃ beats 125/146  easy · avg 82%          0.4%  noisy
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md">Humanity's Last Exam (maker)</a>          6.5%  ▁▁●▄▆▇▅█▆▂▂▁ beats 7/117    very hard · avg 3.9%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md">Humanity's Last Exam (maker)</a>          6.5%  ▁▁●▄▆▇▅█▆▂▂▁ beats 7/118    very hard · avg 3.9%       —  not counted yet: no other model in the …
 </pre>
 
 </details>

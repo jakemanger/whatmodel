@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-06 · 550B params (55B active) · openmdw
 
-**score 66.8** ±0.6 · #124 of 752 · from 33 benchmark results across 5 sources
+**score 66.8** ±0.6 · #124 of 754 · from 33 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -19,7 +19,7 @@ task            vs the others         rank  counts  tests
 agent tasks     ▁▁▂▆█▄▅●▃▃▃▁   #115 of 327     30%      8
 coding          ▁▁▁▃▅▆█▇●▃▃▁   #105 of 483     18%      6
 chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #90 of 411*    3.4%      1
-math            ▁▁▃▅█▆▅●▄▂▁▁   #131 of 450    5.8%      3
+math            ▁▁▃▅█▆▅●▄▁▁▁   #135 of 453    5.8%      3
 web search      ▁▁●▅▄█▃▃▁▁▁▁    #78 of 87*    4.0%      2
 </pre>
 
@@ -29,11 +29,11 @@ Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3
 
 <pre>
 test                                     result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.2300 IPS  ●▁▁▃▃█▃▁▂▁▁▁ beats 3/75   avg -0.499 IPS          10%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.2300 IPS  ●▁▁▃▃█▃▁▂▁▁▁ beats 3/75   avg -0.497 IPS          10%  sharp
 <a href="https://arxiv.org/html/2606.15007v1">SWE-bench Verified (maker)</a>                70.7%  ●····██·████ beats 0/6    hard · avg 23%         5.5%  sharp · at its level
-<a href="https://arxiv.org/html/2606.15007v1">SWE-bench Multilingual (maker)</a>            67.7%  ●··▄▄···▄▄·█ beats 0/6    hard · avg 30%         4.2%  at its level
+<a href="https://arxiv.org/html/2606.15007v1">SWE-bench Multilingual (maker)</a>            67.7%  ●··▄▄···▄▄·█ beats 0/6    hard · avg 30%         4.3%  at its level
 <a href="https://arxiv.org/html/2606.15007v1">Terminal-Bench 2.1 (maker)</a>                56.4%  █··▄●·▄····▄ beats 4/6    very hard · avg 14%    3.5%  sharp · at its level
-<a href="https://arxiv.org/html/2606.15007v1">Humanity's Last Exam with tools (…</a>        37.4%  ●····▄·█·▄·▄ beats 0/5    hard · avg 15%         2.3%  at its level
+<a href="https://arxiv.org/html/2606.15007v1">Humanity's Last Exam with tools (…</a>        37.4%  ●····▄·█·▄·▄ beats 0/5    hard · avg 16%         2.3%  at its level
 <a href="https://arxiv.org/html/2606.15007v1">BrowseComp (maker)</a>                        44.4%  ▄·●▄···▄··█▄ beats 1/6    hard · avg 20%         1.7%  at its level
 <a href="https://arxiv.org/html/2606.15007v1">τ³-bench (maker)</a>                          70.9%  ▄····▄·●·▄·█ beats 2/6    medium · avg 43%       1.7%  at its level
 <a href="https://arxiv.org/html/2606.15007v1">τ³-bench telecom (tau2-bench ≥ v1…</a>        92.9%  ▄·●···▄·▄·█▄ beats 1/6    easy · avg 81%         1.0%  maxed out
@@ -48,7 +48,7 @@ Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [GPT-5.
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2606.15007v1">SWE-bench Verified (maker)</a>           70.7%  ●····██·████ beats 0/6    hard · avg 23%      5.5%  sharp · at its level
-<a href="https://arxiv.org/html/2606.15007v1">SWE-bench Multilingual (maker)</a>       67.7%  ●··▄▄···▄▄·█ beats 0/6    hard · avg 30%      4.2%  at its level
+<a href="https://arxiv.org/html/2606.15007v1">SWE-bench Multilingual (maker)</a>       67.7%  ●··▄▄···▄▄·█ beats 0/6    hard · avg 30%      4.3%  at its level
 <a href="https://arxiv.org/html/2606.15007v1">LiveCodeBench v6 (window unspecif…</a>   89.0%  ██···█··●███ beats 3/6    medium · avg 48%    2.4%  typical
 <a href="https://arxiv.org/html/2606.15007v1">SciCode subproblems (maker)</a>          44.6%  ▃····●··█·▃▃ beats 1/6    hard · avg 20%      2.0%  at its level
 <a href="https://arxiv.org/html/2608.30181v1">SciCode (level unspecified)</a>          39.9%  ▄·····●█▄▄·▄ beats 1/6    hard · avg 17%      1.9%  at its level
@@ -68,13 +68,13 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #131 of 450 · 5.8% of its score</summary>
+<details><summary>math · #135 of 453 · 5.8% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md), [gpt-oss-120b](gpt-oss-120b.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   86.7%  ▃▃▄▃▃▃▇▆●▄▃█ beats 135/217  very hard · avg 7.6%    2.0%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   86.7%  ▃▃▄▃▃▃▆▇●▄▃█ beats 137/220  very hard · avg 7.7%    2.1%  sharp · noisy
 <a href="https://arxiv.org/html/2606.15007v1">IMO-AnswerBench (maker)</a>    88.6%  ▄····▄·▄●·█▄ beats 3/6      medium · avg 44%        2.0%  typical
 <a href="https://arxiv.org/html/2608.30181v1">AIME 2026</a>                  85.4%  ●·▄·▄▄··█··▄ beats 0/6      medium · avg 59%        1.8%  sharp · maxed out · noisy
 </pre>
@@ -87,7 +87,7 @@ Trails [GPT-4.1 nano](gpt-4-1-nano-2025-04-14.md), [GPT-4o mini (2024-07-18)](gp
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2606.15007v1">Humanity's Last Exam with tools (…</a>   37.4%  ●····▄·█·▄·▄ beats 0/5    hard · avg 15%    2.3%  at its level
+<a href="https://arxiv.org/html/2606.15007v1">Humanity's Last Exam with tools (…</a>   37.4%  ●····▄·█·▄·▄ beats 0/5    hard · avg 16%    2.3%  at its level
 <a href="https://arxiv.org/html/2606.15007v1">BrowseComp (maker)</a>                   44.4%  ▄·●▄···▄··█▄ beats 1/6    hard · avg 20%    1.7%  at its level
 </pre>
 
@@ -97,14 +97,14 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         85.4%  ▁▁▁▁▂▃▆▅▅●█▃ beats 147/230  hard · avg 45%           13%  sharp · several runs
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         85.4%  ▁▁▁▁▂▃▆▅▅●█▃ beats 149/233  hard · avg 45%           14%  sharp · several runs
 <a href="https://arxiv.org/html/2606.15007v1">Humanity's Last Exam (maker)</a>         26.7%  ▄··●▄··▄·▄·▄ beats 1/6      very hard · avg 5.8%    7.7%  at its level · several runs
 <a href="https://arxiv.org/html/2606.15007v1">GPQA (subset unspecified) (maker)</a>    87.0%  ▄●▄▄·▄·····▄ beats 2/6      hard · avg 49%          6.7%  sharp
-<a href="https://arxiv.org/html/2606.15007v1">MMLU-Pro (maker)</a>                     86.8%  ▄·····▄▄●·▄█ beats 3/6      medium · avg 54%        4.0%  typical
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                12.0%  █▁▁▁●▂▄▂▆▂▁▁ beats 64/168   very hard · avg 5.6%    3.8%  sharp · noisy
+<a href="https://arxiv.org/html/2606.15007v1">MMLU-Pro (maker)</a>                     86.8%  ▄·····▄▄●·▄█ beats 3/6      medium · avg 55%        4.0%  typical
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                12.0%  █▁▁▁●▂▄▂▆▂▁▁ beats 64/170   very hard · avg 5.6%    3.7%  sharp · noisy
 <a href="https://arxiv.org/html/2608.30181v1">Global-MMLU-Lite</a>                     90.9%  ▃······▅··●▃ beats 5/6      medium · avg 63%        3.3%  typical
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         20.0%  █·▂▁●▆█▄▃▁▁▁ beats 37/91    very hard · avg 9.4%    2.6%  sharp · too hard for it · noisy
-<a href="https://arxiv.org/html/2606.15007v1">LongBench v2 (maker)</a>                 61.9%  ▂·▁·▂▂▂▃▃▃●▃ beats 30/35    very hard · avg 35%     2.0%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         20.0%  █·▂▁●▆█▄▃▁▁▁ beats 39/93    very hard · avg 9.3%    2.6%  sharp · too hard for it · noisy
+<a href="https://arxiv.org/html/2606.15007v1">LongBench v2 (maker)</a>                 61.9%  ▂·▁·▂▂▂▃▃▃●▄ beats 30/36    very hard · avg 35%     2.0%  at its level
 <a href="https://arxiv.org/html/2606.15007v1">MMLU-ProX (maker)</a>                    83.0%  ▄·····●·▄▄█▄ beats 1/6      medium · avg 60%        2.0%  typical
 <a href="https://arxiv.org/html/2608.30181v1">IFBench (aggregation unspecified)</a>    81.4%  ▃······█▃▃·● beats 6/6      medium · avg 46%        2.0%  typical
 <a href="https://arxiv.org/html/2606.15007v1">IFBench prompt-level (loose) (mak…</a>   81.7%  ▄▄·▄··▄▄···● beats 5/6      medium · avg 49%        1.6%  typical

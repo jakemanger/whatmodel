@@ -6,7 +6,7 @@
 
 Ai2 · released 2025-12 · 8.66B params · apache-2.0
 
-**score 54.9** ±1.7 · #290 of 752 · from 15 benchmark results across 2 sources
+**score 54.9** ±1.7 · #292 of 754 · from 15 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄   #213 of 411*     27%      1
-math                ▁▁▃▅●▆▅█▄▂▁▁   #339 of 450*    8.9%      1
+math                ▁▁▃▅●▆▅█▄▁▁▁   #343 of 453*    8.9%      1
 vision &amp; documents  ▁▁▂▃▁●▄▂▅▇█▄    #120 of 158     72%     14
 </pre>
 
@@ -32,7 +32,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #339 of 450 · 8.9% of its score</summary>
+<details><summary>math · #343 of 453 · 8.9% of its score</summary>
 
 Trails [Stable Code 3B](stable-code-3b.md), [Falcon 40B (base)](falcon-40b.md), [StarCoder2 7B](starcoder2-7b.md) here, though they rank lower overall.
 

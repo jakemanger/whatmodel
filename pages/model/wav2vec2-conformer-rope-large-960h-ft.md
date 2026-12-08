@@ -6,7 +6,7 @@
 
 Meta · released 2022-04 · 0.59B params · apache-2.0
 
-**score 12.7** ±3.6 · #159 of 165 · from 3 benchmark results across 2 sources
+**score 12.6** ±3.6 · #161 of 166 · from 3 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>   23.3%  ▁▁▁●··▁▁▂██▆ beats 5/86   avg 8.2%       43%  blunt
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>   23.3%  ▁▁▁●··▁▁▂██▆ beats 5/86   avg 8.1%       43%  blunt
 <a href="https://huggingface.co/facebook/wav2vec2-conformer-rope-large-960h-ft/blob/6b36ef01c6443c67ae7ed0822876d091ab50e4aa/README.md#evaluation">LibriSpeech test-other WER (maker)</a>    4.0%  ▂·▂·▂······● beats 4/6    avg 0.2%       39%  typical
 <a href="https://huggingface.co/facebook/wav2vec2-conformer-rope-large-960h-ft/blob/6b36ef01c6443c67ae7ed0822876d091ab50e4aa/README.md#evaluation">LibriSpeech test-clean WER (maker)</a>    2.0%  ▂··▂▂·····●█ beats 3/8    avg 0.4%       13%  blunt
 </pre>
@@ -38,7 +38,7 @@ source                             results  share of the score
 <a name="first-party-meta-asr-cards"></a><a href="https://huggingface.co/facebook/wav2vec2-conformer-rope-large-960h-ft/blob/6b36ef01c6443c67ae7ed0822876d091ab50e4aa/README.md#evaluation">Meta (submitted / maker-reported)</a>        2   52% ▇▇▇▇▇▇
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                     1   43% ▇▇▇▇▇
 prior: pull toward the middle                 5% ▇
-weighted average                            = 12.7
+weighted average                            = 12.6
 </pre>
 
 <sub>Licences: Meta ([Apache-2.0](https://huggingface.co/facebook/wav2vec2-base-960h/blob/22aad52d435eb6dbaf354bdad9b0da84ce7d6156/README.md)) · Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt))</sub>

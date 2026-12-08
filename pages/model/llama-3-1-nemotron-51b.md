@@ -6,7 +6,7 @@
 
 NVIDIA · released 2024-09 · 51.5B params · nvidia-open-model-license
 
-**score 52.1** ±1.8 · #345 of 752 · from 6 benchmark results across 2 sources
+**score 52.1** ±1.8 · #347 of 754 · from 6 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #256 of 411*     27%      1
-math            ▁▁▃▅●▆▅█▄▂▁▁   #294 of 450*     22%      1
+math            ▁▁▃▅●▆▅█▄▁▁▁   #298 of 453*     22%      1
 </pre>
 
 <details><summary>chat &amp; writing · #256 of 411 · 27% of its score</summary>
@@ -31,13 +31,13 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #294 of 450 · 22% of its score</summary>
+<details><summary>math · #298 of 453 · 22% of its score</summary>
 
 Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run    difficulty           counts  why
-<a href="https://arxiv.org/html/2411.19146v5">GSM8K (maker)</a>   91.4%  ▂▂▂▂▃▄▅▇██●▄ beats 183/206  very easy · avg 87%     22%  sharp · small run
+<a href="https://arxiv.org/html/2411.19146v5">GSM8K (maker)</a>   91.4%  ▂▂▂▂▃▄▅▇██●▄ beats 184/207  very easy · avg 87%     22%  sharp · small run
 </pre>
 
 </details>
@@ -47,7 +47,7 @@ test           result  vs the others in its run    difficulty           counts  
 <pre>
 test                   result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2411.19146v5">ARC Challenge (maker)</a>   69.2%  ▄▁▁▂▁▄█▇●▂▃▂ beats 116/140  medium · avg 67%     17%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2411.19146v5">MMLU (maker)</a>            80.2%  ▁▁▁▁▁▂▂▅██●▄ beats 168/215  easy · avg 76%       16%  at its level · small run
+<a href="https://arxiv.org/html/2411.19146v5">MMLU (maker)</a>            80.2%  ▁▁▁▁▁▂▂▆█▇●▃ beats 168/216  easy · avg 76%       16%  at its level · small run
 <a href="https://arxiv.org/html/2411.19146v5">WinoGrande (maker)</a>      84.5%  ▁▁▁▁▂▁▁▅▇█▃● beats 129/131  easy · avg 83%      9.1%  at its level · small run
 <a href="https://arxiv.org/html/2411.19146v5">HellaSwag (maker)</a>       85.6%  ▁▁▁▂▂▂▄▆█▇●▂ beats 128/135  easy · avg 85%      7.3%  small run
 </pre>

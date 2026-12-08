@@ -6,7 +6,7 @@
 
 Mistral · released 2024-07 · 122.61B params · mistral-research
 
-**score 54.5** ±0.5 · #301 of 752 · from 34 benchmark results across 16 sources
+**score 54.5** ±0.5 · #303 of 754 · from 34 benchmark results across 16 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #247 of 327*    1.1%      2
 coding          ▁▁▁▃▅▆●▇▆▃▃▁    #239 of 483     16%      5
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄    #223 of 411    8.8%      3
-math            ▁▁▃▅●▆▅█▄▂▁▁    #302 of 450     19%      6
+math            ▁▁▃▅●▆▅█▄▁▁▁    #305 of 453     19%      6
 </pre>
 
 <details><summary>agent tasks · #247 of 327 · 1.1% of its score</summary>
@@ -55,25 +55,25 @@ Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   70.4%  ▂▁▁▅█▅▄▃●▅▃▁ beats 46/60    medium · avg 49%    6.0%  sharp · at its level
+<a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   70.4%  ▂▁▁▅█▅▄▃●▅▃▁ beats 46/60    medium · avg 49%    5.9%  sharp · at its level
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1314.4  ▁▁▁▂▃▃▃●▆▇█▃ beats 145/394  avg 1264            2.3%  blunt
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">IFEval (aggregation unspecified)</a>     87.8%  ▁▂▄▂▂▄▆●█▅▂▁ beats 91/146   easy · avg 80%      0.6%  small run
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">IFEval (aggregation unspecified)</a>     87.8%  ▁▂▄▂▂▅▆●█▅▂▁ beats 92/147   easy · avg 80%      0.5%  small run
 </pre>
 
 </details>
 
-<details><summary>math · #302 of 450 · 19% of its score</summary>
+<details><summary>math · #305 of 453 · 19% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                         44.8%  ▂▂▅▆▄●▆▃▅▂▃▄ beats 37/92    hard · avg 30%          6.1%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                         44.8%  ▂▂▅▆▄●▆▃▅▂▃▄ beats 37/92    hard · avg 30%          6.2%  sharp · at its level
 <a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">MATH (Vector Institute, Inspect E…</a>   65.7%  ▄··█●▄··▄·▄█ beats 3/9      medium · avg 52%        4.0%  sharp · at its level
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/math-l5.summary.json">MATH Level 5 (ZeroEval, 721 probl…</a>   48.5%  ▁▁▁▆█▂●▇▄··▂ beats 25/38    hard · avg 32%          3.7%  sharp · at its level
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/gsm.summary.json">GSM8K (ZeroEval, zero-shot)</a>          95.5%  ▁▄·▁▄█▅▅▅█●█ beats 37/43    very easy · avg 88%     2.0%  sharp · maxed out
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">GSM8K</a>                                91.0%  ▂▂▂▂▃▄▅▇██●▄ beats 181/206  easy · avg 83%          2.0%  sharp · small run
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>              8.5%  ▃▃▄●▃▃▇▆█▄▃█ beats 48/217   very hard · avg 7.6%    1.6%  sharp · noisy
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">GSM8K</a>                                91.0%  ▂▂▂▂▃▄▅▇██●▄ beats 182/207  easy · avg 83%          2.0%  sharp · small run
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>              8.5%  ▃▃▄●▃▃▆▇█▄▃█ beats 48/220   very hard · avg 7.7%    1.6%  sharp · noisy
 </pre>
 
 </details>
@@ -85,15 +85,15 @@ test                                          result  vs the others in its run  
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                           48.0%  ▁▁▁▂▂▃▂█▆▃●▃ beats 50/61    medium · avg 39%        12%  at its level
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">MMLU-Redux (ZeroEval, 2,778 quest…</a>             83.0%  ▁·▁▁▄▄▄▅●▄▂▁ beats 39/53    easy · avg 76%          10%  typical
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>             29.0%  ▁▁▃▆█●▁▁·▁▁▁ beats 47/57    hard · avg 16%         5.3%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                                   49.0%  ▁▁▁▁▂▃●▅▅██▃ beats 66/230   hard · avg 39%         4.4%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                                   49.0%  ▁▁▁▁▂▃●▅▅██▃ beats 66/233   hard · avg 39%         4.4%  sharp · at its level
 <a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">GPQA Diamond (Vector Institute, I…</a>             47.3%  ▃··▃▃●▃·▃·▃█ beats 3/9      hard · avg 41%         3.1%  sharp · at its level
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  55.5683 WB-Score  ▁·▁▁·▃█▄▇▆▅● beats 49/52    avg 43.758 WB-Score    2.9%  sharp
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  55.5683 WB-Score  ▁·▁▁·▃█▄▇▆▅● beats 49/52    avg 43.809 WB-Score    2.9%  sharp
 <a href="https://arxiv.org/html/2408.12570v1#S6.T2">GPQA (subset unspecified)</a>                      40.7%  ▂▁▂▂▄▃●▃▅█▃▃ beats 41/106   very hard · avg 36%    2.7%  sharp · small run
 <a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">MMLU-Pro (Vector Institute, Inspe…</a>             69.4%  ▃····▃●·▃▅·█ beats 3/9      medium · avg 59%       2.4%  at its level
 <a href="https://arxiv.org/html/2408.12570v1#S6.T2">BIG-Bench Hard</a>                                 70.8%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 117/155  medium · avg 62%       2.2%  sharp · at its level · small run
 <a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>             78.7%  ▁▂▂▂▃█▃▆▅●▂▃ beats 78/95    easy · avg 65%         1.8%  at its level
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">MMLU</a>                                           82.5%  ▁▁▁▁▁▂▂▅██●▄ beats 177/215  easy · avg 76%         1.6%  small run
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">MMLU-Pro</a>                                       54.2%  ▁▁·▁▁▁▃●▄▅█▁ beats 54/189   medium · avg 47%       1.4%  at its level · small run
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">MMLU</a>                                           82.5%  ▁▁▁▁▁▂▂▆█▇●▃ beats 177/216  easy · avg 76%         1.6%  small run
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">MMLU-Pro</a>                                       54.2%  ▁▁·▁▁▁▃●▄▅█▁ beats 54/190   medium · avg 47%       1.4%  at its level · small run
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>                78.1%  ▁··▁▁▂▂▆▅▆█● beats 70/70    medium · avg 63%       1.4%  at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results/evalperf/mistralai--Mistral-Large-Instruct-2407_vllm_temp_1.0_evalperf_results.brief.json">EvalPerf correctness (118 tasks, …</a>             82.4%  ▂·▂▂▂▆▅▆▆●▃█ beats 19/29    easy · avg 75%         1.3%  typical
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>             64.8%  ▂▄▂▃█▄▃▆●▅▂▂ beats 63/81    medium · avg 57%       1.2%  blunt · at its level

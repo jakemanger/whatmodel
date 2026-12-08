@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ●▂▃▆█▇▅▇▃▁▁▁   #548 of 550*    4.7%      1
+math  ●▂▃▆█▆▅▇▃▁▁▁   #551 of 553*    4.7%      1
 </pre>
 
-<details><summary>math · #548 of 550 · 4.7% of its score</summary>
+<details><summary>math · #551 of 553 · 4.7% of its score</summary>
 
 Trails [GPT-2 Small (124M)](gpt-2-small.md), [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md) here, though they rank lower overall.
 
@@ -40,7 +40,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Date Understanding (mak…</a>    1.9%  ●·▅·▅▃▅·▃▃·█ beats 0/12   medium · avg 53%        14%  too hard for it
 <a href="https://arxiv.org/html/2201.11903v6">StrategyQA (maker)</a>                   46.4%  ●·····▅▃▃▅▃█ beats 0/12   medium · avg 70%       5.1%  too hard for it
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Sports Understanding (m…</a>   50.0%  ●·····▃·▁·▄▁ beats 2/12   medium · avg 81%       3.0%  sharp · too hard for it
-<a href="https://arxiv.org/html/2201.11903v6">CommonsenseQA (maker)</a>                20.1%  ●······▁·▁▁▃ beats 2/12   easy · avg 88%         2.9%  sharp · too hard for it
+<a href="https://arxiv.org/html/2201.11903v6">CommonsenseQA (maker)</a>                20.1%  ●······▁·▁▁▃ beats 2/12   very easy · avg 88%    2.9%  sharp · too hard for it
 <a href="https://arxiv.org/html/2201.11903v6">AQuA-RAT (maker)</a>                      8.3%  ●▁·▁▁·····▂▁ beats 3/12   medium · avg 49%       0.3%  sharp · too hard for it
 </pre>
 

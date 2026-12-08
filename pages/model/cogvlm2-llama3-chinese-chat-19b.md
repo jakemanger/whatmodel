@@ -6,7 +6,7 @@
 
 Zhipu AI (THUDM) · released 2024-05 · 19.5B params · cogvlm2
 
-**score 47.0** ±6.5 · comparison only: no current run option verified · from 3 benchmark results across 1 source · † no independently run results verified
+**score 46.9** ±6.5 · comparison only: no current run option verified · from 3 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -40,7 +40,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                 results  share of the score
 <a name="first-party-zai-cogvlm2-scores"></a><a href="https://huggingface.co/zai-org/cogvlm2-llama3-chat-19B/blob/f592f291cf528389b2e4776b1e84ecdf6d71fbe3/README.md#benchmark">Zhipu AI (submitted / maker-reported)</a>        3   81% ▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                    19% ▇▇
-weighted average                                = 47.0
+weighted average                                = 46.9
 </pre>
 
 ## How to run it

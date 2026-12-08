@@ -6,7 +6,7 @@
 
 Upstage · released 2023-12 · 10.7B params · cc-by-nc-4.0
 
-**score 38.9** ±0.7 · #596 of 752 · from 13 benchmark results across 8 sources
+**score 38.9** ±0.7 · #597 of 754 · from 13 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

@@ -6,7 +6,7 @@
 
 Katanemo · released 2025-06 · 3.09B params · other (katanemo-research)
 
-**score 52.3** ±4.4 · #422 of 985 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 52.3** ±4.4 · #424 of 987 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

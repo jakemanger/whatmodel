@@ -24,7 +24,7 @@ vision &amp; documents  ●··········█   #2 of 2*     94%      2
 <pre>
 test                                result  vs the others in its run   difficulty      counts  why
 <a href="https://cohere.com/blog/command-a-plus">CharXiv descriptive questions (ma…</a>   82.0%  ▂▄▄▅▇●██▇▃▂▂ beats 27/61   easy · avg 71%     50%  small run
-<a href="https://cohere.com/blog/command-a-plus">CharXiv (reasoning questions) (ma…</a>   46.9%  ▂▄▃●▅▅▅▅▅█▆▂ beats 25/105  hard · avg 33%     44%  at its level · small run
+<a href="https://cohere.com/blog/command-a-plus">CharXiv (reasoning questions) (ma…</a>   46.9%  ▂▄▃●▅▅▅▅▅█▆▂ beats 25/105  hard · avg 33%     45%  at its level · small run
 </pre>
 
 </details>

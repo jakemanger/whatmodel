@@ -6,7 +6,7 @@
 
 BigScience · released 2022-07 · 0.559B params · bigscience-bloom-rail-1.0
 
-**score 0.2** ±1.2 · #745 of 752 · from 38 benchmark results across 7 sources
+**score 0.2** ±1.2 · #747 of 754 · from 38 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,19 +17,19 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ●··█·█·██··█       #6 of 6*    1.6%      1
-math    ●▁▃▅█▆▅█▄▂▁▁   #445 of 450*    0.7%      1
+math    ●▁▃▅█▆▅█▄▁▁▁   #448 of 453*    0.7%      1
 </pre>
 
 <details><summary>coding · #6 of 6 · 1.6% of its score</summary>
 
 <pre>
 test               result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2211.05100v4">HumanEval (maker)</a>    0.8%  ●···▄·▄·█··▄ beats 0/5    easy · avg 79%    1.6%  sharp · too hard for it
+<a href="https://arxiv.org/html/2211.05100v4">HumanEval (maker)</a>    0.8%  ●···▄·▄·█··▄ beats 0/5    easy · avg 80%    1.6%  sharp · too hard for it
 </pre>
 
 </details>
 
-<details><summary>math · #445 of 450 · 0.7% of its score</summary>
+<details><summary>math · #448 of 453 · 0.7% of its score</summary>
 
 Beats [Flan-T5 Base](flan-t5-base.md), [Flan-T5 Small](flan-t5-small.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md) here, though they rank lower overall.
 
@@ -57,7 +57,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/bigscience/bloom-560m/results_2024-02-12%2012%3A17%3A00.645926.json">TriviaQA</a>                              5.7%  ▁··●█▃▃▁▄▅▄█ beats 1/28    medium · avg 45%        3.6%  too hard for it · several runs
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-560m/bloom-560m_common_sense_reasoning_0-shot.json">Winograd Schema Challenge (WSC273)</a>   66.7%  ●▄·▄·▄··█··█ beats 0/7     very easy · avg 93%     3.5%  blunt · at its level
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/bigscience/bloom-560m/results_2024-02-12%2009%3A30%3A18.175863.json">Natural Questions (closed book)</a>       1.6%  ▁·●·▁▂▁▂·▅▂█ beats 1/28    medium · avg 49%        1.5%  too hard for it
-<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-560m/bloom-560m_reading_comprehension_0-shot.json">RACE-high</a>                            30.2%  ●···█··▄▄··█ beats 0/6     medium · avg 51%        1.4%  blunt · too hard for it
+<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-560m/bloom-560m_reading_comprehension_0-shot.json">RACE-high</a>                            30.2%  ●···█··▄▄··█ beats 0/6     medium · avg 52%        1.4%  blunt · too hard for it
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-560m/bloom-560m_common_sense_reasoning_0-shot.json">BoolQ</a>                                55.1%  ●··▄·█▄··█·▄ beats 0/7     easy · avg 87%          1.4%  typical
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-560m/bloom-560m_reading_comprehension_0-shot.json">DROP</a>                                  6.2%  ●▄···█·▄·▄·▄ beats 0/6     hard · avg 35%          1.2%  blunt · too hard for it
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/bigscience/bloom-560m/results_2023-12-08%2022%3A05%3A34.909248.json">TruthfulQA MC2</a>                       42.4%  ▅▃●▆▁▂▅···▁▁ beats 14/31   medium · avg 57%        0.7%  blunt · at its level · several runs

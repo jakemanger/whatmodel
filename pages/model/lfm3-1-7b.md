@@ -27,7 +27,7 @@ web search                     not ranked yet       —      1
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#performance">WebArena-Verified (maker)</a>            38.4%  █··●···█·█·█ beats 1/4     hard · avg 32%       27%  sharp · small run
-<a href="https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#performance">SWE-bench Verified (maker)</a>           43.4%  ▁▁▁▁▁▁▂●█▆▁▁ beats 33/140  medium · avg 47%    4.1%  at its level · small run
+<a href="https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#performance">SWE-bench Verified (maker)</a>           43.4%  ▁▁▁▁▁▁▂●█▆▁▁ beats 33/141  medium · avg 47%    4.1%  at its level · small run
 <a href="https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#performance">SWE-bench Multilingual (maker)</a>       23.0%  ▁··●▂▃▆█▃▂▁▁ beats 1/69                           —  not counted yet: no other model in the …
 <a href="https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#performance">Terminal-Bench 2.1 (maker)</a>           12.9%  ▁·▁·▁●▄▃▅█▆█ beats 3/69                           —  not counted yet: no other model in the …
 <a href="https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#performance">Humanity's Last Exam with tools (…</a>   13.9%  ▁·●▂▁▂▃▂█▅▄▁ beats 1/64                           —  not counted yet: no other model in the …
@@ -41,9 +41,9 @@ test                                result  vs the others in its run   difficult
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#performance">SciCode (level unspecified) (make…</a>   28.5%  ▁····▃▃●▄█▆▃ beats 11/42   hard · avg 30%      5.8%  at its level · small run
-<a href="https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#performance">SWE-bench Verified (maker)</a>           43.4%  ▁▁▁▁▁▁▂●█▆▁▁ beats 33/140  medium · avg 47%    4.1%  at its level · small run
+<a href="https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#performance">SWE-bench Verified (maker)</a>           43.4%  ▁▁▁▁▁▁▂●█▆▁▁ beats 33/141  medium · avg 47%    4.1%  at its level · small run
+<a href="https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#performance">LiveCodeBench v6 (window unspecif…</a>   73.5%  ▂▃▄▄▅██●▅▇▄▆ beats 40/69                          —  not counted yet: no other model in the …
 <a href="https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#performance">SWE-bench Multilingual (maker)</a>       23.0%  ▁··●▂▃▆█▃▂▁▁ beats 1/69                           —  not counted yet: no other model in the …
-<a href="https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#performance">LiveCodeBench v6 (window unspecif…</a>   73.5%  ▂▃▄▄▅██●▄▇▄▆ beats 40/68                          —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -52,7 +52,7 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#performance">IFEval (aggregation unspecified) …</a>   96.7%  ▁▂▄▂▂▄▆██▅▂● beats 145/146  very easy · avg 97%    8.9%  maxed out · small run
+<a href="https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#performance">IFEval (aggregation unspecified) …</a>   96.7%  ▁▂▄▂▂▅▆██▅▂● beats 146/147  very easy · avg 97%    8.9%  maxed out · small run
 </pre>
 
 </details>
@@ -70,10 +70,10 @@ test                                result  vs the others in its run  counts  wh
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#performance">Humanity's Last Exam (maker)</a>          7.2%  ▁▁▁●▆▇▅█▆▂▂▁ beats 8/117    very hard · avg 7.0%    8.9%  too hard for it · small run
+<a href="https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#performance">Humanity's Last Exam (maker)</a>          7.2%  ▁▁▁●▆▇▅█▆▂▂▁ beats 8/118    very hard · avg 7.0%    8.9%  too hard for it · small run
 <a href="https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#performance">IFBench (aggregation unspecified)…</a>   73.0%  ▅▃▁▄▅▁▃▅●▇▁▁ beats 62/89    easy · avg 74%          8.0%  at its level · small run
-<a href="https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#performance">GPQA Diamond (maker)</a>                 63.4%  ▁▁▁▁▂▃▅●▇██▂ beats 124/346  medium · avg 69%        0.8%  blunt · at its level · small run
-<a href="https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#performance">RULER 128k (maker)</a>                   65.6%  ▃··▅▄●▅█▇·▃▃ beats 12/33                               —  not counted yet: no other model in the …
+<a href="https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#performance">GPQA Diamond (maker)</a>                 63.4%  ▁▁▁▁▂▃▅●▇██▂ beats 124/349  medium · avg 69%        0.8%  blunt · at its level · small run
+<a href="https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#performance">RULER 128k (maker)</a>                   65.6%  ▂·▃▄●▇█·▂▂·▁ beats 12/34                               —  not counted yet: no other model in the …
 <a href="https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#performance">AutomationBench (Public) (maker)</a>     41.3%  █····▄··▄·▄● beats 5/5                                 —  not counted yet: no other model in the …
 </pre>
 

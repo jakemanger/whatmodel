@@ -6,7 +6,7 @@
 
 Google · released 2019-10 · 0.223B params · apache-2.0
 
-**score 14.1** ±2.6 · #732 of 752 · from 8 benchmark results across 2 sources
+**score 14.1** ±2.6 · #734 of 754 · from 8 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁●▃▅█▆▅█▄▂▁▁   #439 of 450*     15%      1
+math  ▁●▃▅█▆▅█▄▁▁▁   #442 of 453*     15%      1
 </pre>
 
-<details><summary>math · #439 of 450 · 15% of its score</summary>
+<details><summary>math · #442 of 453 · 15% of its score</summary>
 
 Beats [Flan-T5 Large](flan-t5-large.md), [OPT-66B](opt-66b.md), [Flan-T5 Base](flan-t5-base.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 

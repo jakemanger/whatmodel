@@ -6,7 +6,7 @@
 
 Deepgram · released 2023-09 · closed weights
 
-**score 59.5** ±4.2 · #38 of 165 · from 3 benchmark results across 1 source
+**score 59.4** ±4.2 · #39 of 166 · from 3 benchmark results across 1 source
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -39,7 +39,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                           results  share of the score
 <a name="speech-stt-ru-mit"></a><a href="https://github.com/vakovalskii/stt-ru-benchmark/blob/387548b8d9fdf51791a837b0c42059d2c2ebcaa9/README.md">Russian STT benchmark by domain</a>        3   93% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle               7% ▇
-weighted average                          = 59.5
+weighted average                          = 59.4
 </pre>
 
 <sub>Licences: Russian STT benchmark by domain ([MIT](../../licenses/speech-stt-ru-mit.txt))</sub>

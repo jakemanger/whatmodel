@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-02 · proprietary
 
-**score 63.0** ±1.0 · #177 of 752 · from 9 benchmark results across 3 sources
+**score 63.0** ±1.0 · #178 of 754 · from 9 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 coding          ▁▁▁▃▅▆█●▆▃▃▁   #194 of 483*     17%      1
-chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #128 of 411*    8.8%      1
-math            ▁▁▃▅█▆●█▄▂▁▁   #175 of 450*     44%      2
+chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #128 of 411*    8.7%      1
+math            ▁▁▃▅█▆●█▄▁▁▁   #178 of 453*     44%      2
 </pre>
 
 <details><summary>coding · #194 of 483 · 17% of its score</summary>
@@ -27,30 +27,30 @@ Beats [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1243.1  ▁▂●▂▅█▄▇█▅▂▂ beats 11/145  avg 1004       17%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1243.1  ▁▂●▂▅█▄▇█▅▂▂ beats 11/145  avg 1005       17%  sharp
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #128 of 411 · 8.8% of its score</summary>
+<details><summary>chat &amp; writing · #128 of 411 · 8.7% of its score</summary>
 
 Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Step 3.5 Flash (196B-A11B)](step-3-5-flash.md) here, though they rank higher overall. Trails [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1396.1  ▁▁▁▂▃▃▃▆▆●█▃ beats 243/394  avg 1264      8.8%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1396.1  ▁▁▁▂▃▃▃▆▆●█▃ beats 243/394  avg 1264      8.7%  blunt
 </pre>
 
 </details>
 
-<details><summary>math · #175 of 450 · 44% of its score</summary>
+<details><summary>math · #178 of 453 · 44% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md), [Qwen3-VL 4B Thinking](qwen3-vl-4b-thinking.md), [Nemotron 3 Nano 30B-A3B](nemotron-3-nano-30b-a3b.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>    9.5%  ▁··▁●▂▄▄█▅▄▃ beats 6/100    very hard · avg 1.4%     35%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    84.4%  ▃▃▄▃▃▃▇●█▄▃█ beats 123/217  very hard · avg 7.6%    8.4%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>    9.5%  ▁··▁●▂▄▄█▅▄▃ beats 6/100    very hard · avg 1.4%     36%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    84.4%  ▃▃▄▃▃▃▆●█▄▃█ beats 124/220  very hard · avg 7.7%    8.5%  sharp · at its level · noisy
 </pre>
 
 </details>
@@ -59,10 +59,10 @@ test                       result  vs the others in its run    difficulty       
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         82.3%  ▁▁▁▁▂▃▆▅▅●█▃ beats 132/230  hard · avg 39%           18%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                14.0%  █▁▁▁▂●▄▂▆▂▁▁ beats 67/168   very hard · avg 5.6%    5.6%  sharp · too hard for it · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    20.3%  ▁▂▁●▅█▄▄▂··▁ beats 14/100   very hard · avg 7.0%    3.6%  typical
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         20.0%  █·▂▁●▆█▄▃▁▁▁ beats 35/91    very hard · avg 9.4%    3.0%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         82.3%  ▁▁▁▁▂▃▆▅▅●█▃ beats 134/233  hard · avg 39%           18%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                14.0%  █▁▁▁▂●▄▂▆▂▁▁ beats 67/170   very hard · avg 5.6%    5.5%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    20.3%  ▁▂▁●▅█▄▄▂··▁ beats 16/103   very hard · avg 6.4%    3.4%  typical
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         20.0%  █·▂▁●▆█▄▃▁▁▁ beats 37/93    very hard · avg 9.3%    3.0%  sharp · too hard for it · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   89.5%  ▁▂▁▂▅●▂▃▃▃▁▁ beats 42/100   very easy · avg 90%     0.0%  blunt
 </pre>
 

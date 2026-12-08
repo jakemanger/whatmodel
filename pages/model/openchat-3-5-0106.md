@@ -6,7 +6,7 @@
 
 OpenChat · released 2024-01 · 7.24B params · apache-2.0
 
-**score 46.9** ±0.6 · #441 of 752 · from 10 benchmark results across 7 sources
+**score 46.9** ±0.6 · #443 of 754 · from 10 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

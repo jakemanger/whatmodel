@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-04 · 0.618B params · nvidia-open-model-license
 
-**score 60.2** ±3.9 · #33 of 165 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 60.2** ±3.9 · #34 of 166 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 

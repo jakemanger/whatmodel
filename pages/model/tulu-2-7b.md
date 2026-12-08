@@ -6,7 +6,7 @@
 
 Allen Institute for AI · released 2023-11 · 7B params · AI2 ImpACT Low-risk; Llama 2 base terms
 
-**score 37.6** ±1.6 · #618 of 752 · from 6 benchmark results across 2 sources
+**score 37.6** ±1.6 · #620 of 754 · from 6 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁●▃▅▆█▇▆▃▃▁   #468 of 483*     19%      1
-math    ▁▁▃▅●▆▅█▄▂▁▁   #319 of 450*     19%      1
+math    ▁▁▃▅●▆▅█▄▁▁▁   #322 of 453*     19%      1
 </pre>
 
 <details><summary>coding · #468 of 483 · 19% of its score</summary>
@@ -31,7 +31,7 @@ test                               result  vs the others in its run  difficulty 
 
 </details>
 
-<details><summary>math · #319 of 450 · 19% of its score</summary>
+<details><summary>math · #322 of 453 · 19% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md), [Gemma 7B (base)](gemma-7b-base.md) here, though they rank lower overall.
 

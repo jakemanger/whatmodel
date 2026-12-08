@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-09 · 0.49B params · apache-2.0
 
-**score 29.6** ±1.6 · #683 of 752 · from 12 benchmark results across 7 sources
+**score 29.6** ±1.6 · #685 of 754 · from 12 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -39,7 +39,7 @@ Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/ifeval_results.jsonl">Arabic IFEval prompt-level (Incep…</a>   13.9%  ▁·▁▁▂▁●▄▆▄█▄ beats 7/38   medium · avg 47%    5.4%  sharp · too hard for it
-<a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">IFEval (aggregation unspecified)</a>     31.6%  ●▂▄▂▂▄▆██▅▂▁ beats 0/146  easy · avg 76%      3.9%  at its level · small run
+<a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">IFEval (aggregation unspecified)</a>     31.6%  ●▂▄▂▂▅▆██▅▂▁ beats 0/147  easy · avg 76%      3.9%  at its level · small run
 </pre>
 
 </details>
@@ -48,7 +48,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test   result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">GSM8K</a>   26.8%  ▂▂▂▂▃●▅▇██▆▄ beats 56/206  easy · avg 83%     18%  sharp · small run
+<a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">GSM8K</a>   26.8%  ▂▂▂▂▃●▅▇██▇▄ beats 56/207  easy · avg 83%     18%  sharp · small run
 </pre>
 
 </details>

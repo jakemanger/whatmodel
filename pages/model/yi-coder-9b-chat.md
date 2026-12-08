@@ -6,7 +6,7 @@
 
 01.AI · released 2024-08 · 8.83B params · apache-2.0
 
-**score 49.2** ±1.3 · #399 of 752 · from 8 benchmark results across 5 sources
+**score 49.2** ±1.3 · #400 of 754 · from 8 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -29,7 +29,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/aa37a9f8317713b146ff5ada8ab8b2513bb20b70/src/mocks/performances_generation.json">LiveCodeBench official (Jan 1–Nov…</a>   23.5%  ▁▁·▁▂●▆█▅▂·▂ beats 8/31   hard · avg 24%       32%  sharp
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    3.9%  █▂▁▁●▂▂▃▅▅▅▇ beats 13/47  hard · avg 34%      6.1%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   33.0%  ▃··▁▂▂▃●█▃▄▂ beats 18/47  medium · avg 53%    5.6%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   32.4%  ▁▁▁▁▁▁▂▂▃●▅▄ beats 27/47  hard · avg 32%      4.6%  at its level
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   32.4%  ▁▁▁▁▁▁▂▂▃●▅▄ beats 27/47  hard · avg 32%      4.5%  at its level
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   52.1%  ▁▁▁······●▃█ beats 6/47   easy · avg 67%      0.2%  blunt · at its level · noisy
 </pre>
 

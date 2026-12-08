@@ -6,7 +6,7 @@
 
 Baichuan · released 2023-08 · other
 
-**score 30.3** ±1.0 · #679 of 752 · from 11 benchmark results across 2 sources
+**score 30.3** ±1.0 · #681 of 754 · from 11 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

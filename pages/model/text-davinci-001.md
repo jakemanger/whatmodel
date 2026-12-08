@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ●▁▁▃▅▄▇█▇▇█▃   #478 of 483*     18%      2
-math            ▁▂▃●█▇▅▇▃▁▁▁   #433 of 550*     10%      1
+math            ▁▂▃●█▆▅▇▃▁▁▁   #432 of 553*     10%      1
 </pre>
 
 <details><summary>chat &amp; writing · #478 of 483 · 18% of its score</summary>
@@ -32,13 +32,13 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #433 of 550 · 10% of its score</summary>
+<details><summary>math · #432 of 553 · 10% of its score</summary>
 
-Beats [Athene-70B](athene-70b.md), [Hermes 2 Theta Llama-3 70B](hermes-2-theta-llama-3-70b.md), [Gemma 2 9B IT](gemma-2-9b.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
+Beats [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md), [OLMo 2 32B Instruct (0325)](olmo-2-32b.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/html/2211.10435v2">GSM8K</a>   26.5%  ▂▂▂▂▃●▅▇██▆▄ beats 55/206  easy · avg 76%     10%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2211.10435v2">GSM8K</a>   26.5%  ▂▂▂▂▃●▅▇██▇▄ beats 55/207  easy · avg 76%     10%  sharp · at its level · small run
 </pre>
 
 </details>

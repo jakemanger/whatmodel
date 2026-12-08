@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 chat &amp; writing      ▁▁▁▃▅▅▆●▇▇▇▃   #289 of 596*     57%      1
-vision &amp; documents  ▁▁▂▃▂▃▅●▆▇█▄   #132 of 211*     41%      1
+vision &amp; documents  ▁▁▂▃▂▃▅●▆▇█▄   #132 of 211*     40%      1
 </pre>
 
 <details><summary>chat &amp; writing · #289 of 596 · 57% of its score</summary>
@@ -31,13 +31,13 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>vision &amp; documents · #132 of 211 · 41% of its score</summary>
+<details><summary>vision &amp; documents · #132 of 211 · 40% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Hunyuan-Vision-1.5-Thinking](hunyuan-vision-1-5-thinking.md), [GPT-5 nano](gpt-5-nano.md) here, though they rank higher overall. Trails [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1154.5  ▁▁▂▂▂▂▃●▅▆██ beats 51/156  avg 1067       41%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1154.5  ▁▁▂▂▂▂▃●▅▆██ beats 51/156  avg 1067       40%  blunt
 </pre>
 
 </details>

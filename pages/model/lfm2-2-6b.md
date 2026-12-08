@@ -6,7 +6,7 @@
 
 Liquid AI · released 2025-09 · 2.57B params · lfm1.0
 
-**score 43.8** ±1.4 · #518 of 752 · from 13 benchmark results across 2 sources
+**score 43.8** ±1.4 · #519 of 754 · from 13 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #258 of 411*     12%      1
-math            ▁▁▃▅●▆▅█▄▂▁▁   #323 of 450*    8.2%      2
+math            ▁▁▃▅●▆▅█▄▁▁▁   #327 of 453*    8.2%      2
 </pre>
 
 <details><summary>chat &amp; writing · #258 of 411 · 12% of its score</summary>
@@ -31,7 +31,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #323 of 450 · 8.2% of its score</summary>
+<details><summary>math · #327 of 453 · 8.2% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank higher overall. Trails [StarCoder2 7B](starcoder2-7b.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md) here, though they rank lower overall.
 
@@ -52,7 +52,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2511.23404v1">MMLU-Pro (maker)</a>                     26.0%  ██●···██···█ beats 2/5     medium · avg 44%        10%  typical
 <a href="https://arxiv.org/html/2511.23404v1">IFBench (aggregation unspecified)…</a>   22.2%  █··█●█··█··█ beats 2/5     hard · avg 32%         9.5%  typical
 <a href="https://arxiv.org/html/2511.23404v1">Multi-IF three-turn average (make…</a>   60.3%  ▄··█●··▄···▄ beats 3/5     easy · avg 70%         8.4%  at its level
-<a href="https://arxiv.org/html/2511.23404v1">MMMLU seven languages (Liquid) (m…</a>   55.4%  ▄·█····●···▄ beats 4/5     medium · avg 59%       7.7%  at its level
+<a href="https://arxiv.org/html/2511.23404v1">MMMLU seven languages (Liquid) (m…</a>   55.4%  ▄·█····●···▄ beats 4/5     medium · avg 60%       7.7%  at its level
 <a href="https://arxiv.org/html/2511.23404v1">MGSM six languages, loose (Liquid…</a>   74.3%  ▄·▄·●···▄··▄ beats 3/5     easy · avg 81%         5.6%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   64.5%  ▃·▁▁▂▁▂●█▇▄▁ beats 39/100  medium · avg 68%       3.8%  sharp · at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   76.3%  ▁▁▁▁▁▁▁▂●█▄▃ beats 54/146  easy · avg 82%         3.1%  at its level · noisy

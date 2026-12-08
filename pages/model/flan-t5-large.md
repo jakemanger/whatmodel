@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 0.783B params · apache-2.0
 
-**score 31.4** ±1.1 · #673 of 752 · from 18 benchmark results across 11 sources
+**score 31.4** ±1.1 · #675 of 754 · from 18 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁●▃▅█▆▅█▄▂▁▁   #442 of 450*     19%      2
+math  ▁●▃▅█▆▅█▄▁▁▁   #445 of 453*     19%      2
 </pre>
 
-<details><summary>math · #442 of 450 · 19% of its score</summary>
+<details><summary>math · #445 of 453 · 19% of its score</summary>
 
 Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
 <pre>
 test          result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2301.12726v1">GSM8K</a>           6.9%  ▂▂▂●▃▄▅▇██▆▄ beats 28/206  medium · avg 50%     13%  sharp · too hard for it
+<a href="https://arxiv.org/html/2301.12726v1">GSM8K</a>           6.9%  ▂▂▂●▃▄▅▇██▇▄ beats 28/207  medium · avg 50%     13%  sharp · too hard for it
 <a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    0.7%  ●·▂·▄▂▂▂▂█▄▆ beats 2/18    medium · avg 49%    5.4%  sharp · too hard for it
 </pre>
 

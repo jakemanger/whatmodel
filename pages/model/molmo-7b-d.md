@@ -6,7 +6,7 @@
 
 Ai2 · released 2024-09 · 8.02B params · apache-2.0
 
-**score 41.3** ±1.4 · #558 of 752 · from 21 benchmark results across 5 sources
+**score 41.3** ±1.4 · #559 of 754 · from 21 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 coding              ▁●▁▃▅▆█▇▆▃▃▁   #477 of 483*    5.3%      1
-math                ▁▁●▅█▆▅█▄▂▁▁    #421 of 450     14%      2
+math                ▁▁●▅█▆▅█▄▁▁▁    #424 of 453     14%      2
 vision &amp; documents  ▁▁●▃▁▃▄▂▅▇█▄    #148 of 158     74%     14
 </pre>
 
@@ -27,19 +27,19 @@ Trails [Phi-1 (1.3B)](phi-1.md), [Pythia 6.9B](pythia-6-9b.md), [GPT-J 6B](gpt-j
 
 <pre>
 test       result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2410.07073v2#S3.T3">HumanEval</a>    3.7%  ▁▁●▁▂▂▆▆█▅▂▁ beats 8/205  easy · avg 68%    5.3%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2410.07073v2#S3.T3">HumanEval</a>    3.7%  ▁▁●▁▂▂▆▆█▅▂▁ beats 8/206  easy · avg 68%    5.3%  sharp · at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>math · #421 of 450 · 14% of its score</summary>
+<details><summary>math · #424 of 453 · 14% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">MathVista (testmini)</a>        12.3%  ●····▂···▂█▆ beats 0/9    medium · avg 60%    8.9%  at its level · small run · several runs
-<a href="https://arxiv.org/html/2410.07073v2#S3.T3">MATH (subset unspecified)</a>   10.2%  ●▄▄▃█▇▅▆▄▃▄▁ beats 0/80   medium · avg 52%    5.6%  at its level
+<a href="https://arxiv.org/html/2410.07073v2#S3.T3">MATH (subset unspecified)</a>   10.2%  ●▄▃▃█▆▅▅▃▃▄▁ beats 0/81   medium · avg 52%    5.6%  at its level
 </pre>
 
 </details>
@@ -55,8 +55,8 @@ test                                                         result  vs the othe
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">MMMU (val)</a>                                                    24.3%  ▂·●······█▄▄ beats 1/9    medium · avg 54%            8.8%  small run · several runs
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">VQAv2 (val)</a>                                                   57.1%  ●···█▃··▅▃▃▃ beats 0/9    easy · avg 73%              6.9%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2504.07072v2">Kaleidoscope (in-language multimo…</a>                            32.9%  ●·█···█·█·██ beats 0/5    medium · avg 47%            6.8%  at its level
-<a href="https://arxiv.org/html/2601.10611v4#S4.T6">InfographicVQA (maker)</a>                                        72.6%  ▃·▃▅●▃▃▃▃▃▃▃ beats 6/13   easy · avg 79%              6.4%  at its level · small run
-<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MM-MT-Bench (Mistral, GPT-4o judg…</a>  3.7200 MM-MT-Bench score (1-10)  ●··▃·█·▃▃··▅ beats 1/9    avg 5.673 MM-MT-Bench s…    6.1%  sharp · noisy
+<a href="https://arxiv.org/html/2601.10611v4#S4.T6">InfographicVQA (maker)</a>                                        72.6%  ▃·▃▅●▃▃▃▃▃▃▃ beats 6/13   easy · avg 79%              6.5%  at its level · small run
+<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MM-MT-Bench (Mistral, GPT-4o judg…</a>  3.7200 MM-MT-Bench score (1-10)  ●··▃·█·▃▃··▅ beats 1/9    avg 5.677 MM-MT-Bench s…    6.1%  sharp · noisy
 <a href="https://arxiv.org/html/2601.10611v4#S4.T6">CountBench (maker)</a>                                            88.5%  ▂▂▃▂·▂●▃▃·▅█ beats 6/18   very easy · avg 92%         5.8%  small run
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">ChartQA</a>                                                       27.0%  ▄·●▄▄··▄▄▄▄█ beats 1/9    easy · avg 83%              2.9%  blunt · small run · several runs
 <a href="https://arxiv.org/html/2601.10611v4#S4.T6">DocVQA (maker)</a>                                                92.2%  ▁··▃▁▁●▇█▇▄▅ beats 5/28   very easy · avg 93%         2.8%  blunt · small run
@@ -72,7 +72,7 @@ test                                                         result  vs the othe
 
 <pre>
 test  result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/html/2410.07073v2#S3.T3">MMLU</a>   61.2%  ▁▁▁▁▁▂▂▅●█▆▄ beats 91/215  easy · avg 76%     14%  at its level
+<a href="https://arxiv.org/html/2410.07073v2#S3.T3">MMLU</a>   61.2%  ▁▁▁▁▁▂▂▆●▇▆▃ beats 91/216  easy · avg 76%     14%  at its level
 </pre>
 
 </details>

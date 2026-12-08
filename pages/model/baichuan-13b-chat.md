@@ -6,7 +6,7 @@
 
 Baichuan · released 2023-07
 
-**score 22.6** ±3.7 · #944 of 985 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 22.6** ±3.7 · #946 of 987 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

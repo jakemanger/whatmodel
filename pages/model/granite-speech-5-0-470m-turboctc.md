@@ -6,7 +6,7 @@
 
 IBM · released 2026-08 · 0.47B params · apache-2.0
 
-**score 62.0** ±3.9 · #21 of 165 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 62.0** ±3.9 · #20 of 166 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 

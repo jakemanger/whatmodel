@@ -6,7 +6,7 @@
 
 EleutherAI · released 2021-06 · 6.05B params · apache-2.0
 
-**score 24.6** ±0.7 · #709 of 752 · from 44 benchmark results across 12 sources
+**score 24.6** ±0.7 · #711 of 754 · from 44 benchmark results across 12 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -28,7 +28,7 @@ Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepse
 test        result  vs the others in its run  difficulty      counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    12.2%  ▁·●▁▃▄▆▅█▃▁▁ beats 3/99   easy · avg 77%     15%  sharp
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   11.0%  ▁·▁●▁▃▄▄▄█▃▁ beats 3/99   easy · avg 71%     10%  sharp
-<a href="https://aclanthology.org/2023.acl-long.773.pdf">MBPP</a>         13.3%  ●▁▁▄▅█▆▅▄▁▂▁ beats 0/86   easy · avg 68%       —  not counted yet: no other model in the …
+<a href="https://aclanthology.org/2023.acl-long.773.pdf">MBPP</a>         13.3%  ●▁▁▄▅█▆▅▄▁▂▁ beats 0/87   easy · avg 68%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -37,7 +37,7 @@ test        result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test   result  vs the others in its run   difficulty      counts  why
-<a href="https://aclanthology.org/2023.emnlp-main.120.pdf">GSM8K</a>    2.7%  ▂▂●▂▃▄▅▇██▆▄ beats 21/206  easy · avg 73%       —  not counted yet: no other model in the …
+<a href="https://aclanthology.org/2023.emnlp-main.120.pdf">GSM8K</a>    2.7%  ▂▂●▂▃▄▅▇██▇▄ beats 21/207  easy · avg 73%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -75,7 +75,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/EleutherAI/gpt-j-6b/results_2024-03-03%2014%3A34%3A24.699661.json">HaluEval QA hallucination detecti…</a>   51.4%  █▁▁·●▁·▁▁▁▁▁ beats 18/27   hard · avg 66%         0.1%  too hard for it · noisy
 <a href="https://aclanthology.org/2023.emnlp-main.418.pdf">MC-TACO as yes/no plausibility cl…</a>   59.0%  ●··········▅ beats 2/4     easy · avg 76%         0.1%  blunt · at its level
 <a href="https://aclanthology.org/2022.acl-long.229.pdf">TruthfulQA generation, % true (hu…</a>   26.8%  ●█····█·██·█ beats 0/5     medium · avg 42%       0.0%  blunt · at its level
-<a href="https://aclanthology.org/2023.emnlp-main.120.pdf">CommonsenseQA</a>                        34.5%  █·····●▂▃▂▄▄ beats 15/38   easy · avg 88%            —  not counted yet: no other model in the …
+<a href="https://aclanthology.org/2023.emnlp-main.120.pdf">CommonsenseQA</a>                        34.5%  █·····●▂▃▂▄▄ beats 15/38   very easy · avg 88%       —  not counted yet: no other model in the …
 <a href="https://aclanthology.org/2023.emnlp-main.120.pdf">SVAMP</a>                                20.7%  █▆▆▅▂▅●▅▂▂▅▃ beats 20/30   easy · avg 82%            —  not counted yet: no other model in the …
 <a href="https://aclanthology.org/2023.emnlp-main.120.pdf">StrategyQA</a>                           47.2%  ●····▂▂▁▂▂▂▂ beats 0/25    medium · avg 70%          —  not counted yet: no other model in the …
 </pre>

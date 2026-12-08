@@ -6,7 +6,7 @@
 
 xAI · released 2026-09 · proprietary
 
-**score 70.2** ±3.3 · #2 of 165 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 70.2** ±3.4 · #2 of 166 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 

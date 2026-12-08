@@ -6,7 +6,7 @@
 
 Amazon · released 2025-11 · closed weights
 
-**score 62.4** ±1.9 · #190 of 752 · from 3 benchmark results across 2 sources
+**score 62.4** ±1.9 · #191 of 754 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

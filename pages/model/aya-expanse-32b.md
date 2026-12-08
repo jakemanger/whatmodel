@@ -6,7 +6,7 @@
 
 Cohere · released 2024-10 · 32.3B params · cc-by-nc-4.0
 
-**score 52.1** ±1.6 · #346 of 752 · from 10 benchmark results across 7 sources
+**score 52.1** ±1.6 · #348 of 754 · from 10 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -37,7 +37,7 @@ test                                result  vs the others in its run    difficul
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://aclanthology.org/2026.eacl-short.17.pdf">KCL-Essay vanilla</a>                    20.2%  ▁···▁●▂█▂▃▃▂ beats 2/23     hard · avg 17%          15%  typical
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   62.9%  ▂▄▂▃█▄▃●▃▅▂▂ beats 59/81    medium · avg 57%        13%  blunt · at its level
-<a href="https://aclanthology.org/2026.eacl-short.17.pdf">KCL-MCQA vanilla</a>                     28.4%  ▂···●▂▆▆██▆▂ beats 2/23     very hard · avg 30%    6.6%  typical
+<a href="https://aclanthology.org/2026.eacl-short.17.pdf">KCL-MCQA vanilla</a>                     28.4%  ▂···●▂▆▆██▆▂ beats 2/23     very hard · avg 30%    6.5%  typical
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   73.0%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 201/276  medium · avg 72%       6.5%  at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   88.1%  ▃·▁▁▂▁▂▅█▇●▁ beats 88/100   medium · avg 68%       5.3%  sharp · at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   86.7%  ▁▁▁▁▁▁▁▂▄●▄▃ beats 104/146  easy · avg 82%         3.1%  noisy

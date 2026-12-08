@@ -6,7 +6,7 @@
 
 Cohere
 
-**score 53.8** ±2.0 · #316 of 752 · from 6 benchmark results across 2 sources
+**score 53.8** ±2.0 · #318 of 754 · from 6 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task         vs the others          rank  counts  tests
 agent tasks  ▁▁▂▆█●▅▆▃▃▃▁    #177 of 327     59%      3
 coding       ▁▁▁▃▅▆█●▆▃▃▁   #209 of 483*    9.1%      1
-math         ▁▁▃▅█●▅█▄▂▁▁   #254 of 450*     24%      1
+math         ▁▁▃▅█●▅█▄▁▁▁   #257 of 453*     24%      1
 </pre>
 
 <details><summary>agent tasks · #177 of 327 · 59% of its score</summary>
@@ -45,13 +45,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #254 of 450 · 24% of its score</summary>
+<details><summary>math · #257 of 453 · 24% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
 <pre>
 test               result  vs the others in its run   difficulty        counts  why
-<a href="https://cohere.com/blog/command-a-plus">AIME 2025 (maker)</a>   57.0%  ▁·▁▁▁▃▅●█▆▃▁ beats 43/134  medium · avg 49%     24%  sharp · at its level · small run
+<a href="https://cohere.com/blog/command-a-plus">AIME 2025 (maker)</a>   57.0%  ▁·▁▁▁▃▅●█▆▃▁ beats 43/135  medium · avg 49%     24%  sharp · at its level · small run
 </pre>
 
 </details>

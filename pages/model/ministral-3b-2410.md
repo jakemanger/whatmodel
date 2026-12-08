@@ -18,15 +18,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▄··········●       #2 of 3*    4.4%      2
 chat &amp; writing  ▁▁▁▃▅▄●█▇▇█▃   #303 of 483*    1.8%      1
-math            ▁▂▃●█▇▅▇▃▁▁▁    #465 of 550     36%      5
+math            ▁▂▃●█▆▅▇▃▁▁▁    #468 of 553     36%      5
 </pre>
 
 <details><summary>coding · #2 of 3 · 4.4% of its score</summary>
 
 <pre>
 test               result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">HumanEval (maker)</a>   77.4%  ▁▁▁▁▂▂▆▆█●▂▁ beats 168/205  easy · avg 81%    2.4%  sharp · at its level · noisy · small run
-<a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">MBPP (maker)</a>        67.7%  ▁▁▁▄▅█▆●▄▁▂▁ beats 65/86    easy · avg 75%    2.1%  at its level · small run
+<a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">HumanEval (maker)</a>   77.4%  ▁▁▁▁▂▂▆▆█●▂▁ beats 169/206  easy · avg 81%    2.4%  sharp · at its level · noisy · small run
+<a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">MBPP (maker)</a>        67.7%  ▁▁▁▄▅█▆●▄▁▂▁ beats 66/87    easy · avg 75%    2.1%  at its level · small run
 </pre>
 
 </details>
@@ -42,7 +42,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #465 of 550 · 36% of its score</summary>
+<details><summary>math · #468 of 553 · 36% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
 
@@ -50,9 +50,9 @@ Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instru
 test                               result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MGSM</a>                                44.6%  ●▃▃█·▅···▃·▃ beats 0/10   easy · avg 73%          13%  sharp · at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GSM8K</a>                               80.1%  █·●▄▄█···█·▄ beats 2/10   very easy · avg 90%     13%  sharp
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MATH</a>                                41.8%  ●▄██···▄▄▄·▄ beats 1/10   medium · avg 62%       4.3%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                        14.4%  ▂▂●▆▄█▆▃▅▂▃▄ beats 11/92  hard · avg 30%         4.0%  sharp · too hard for it
-<a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">MATH (subset unspecified) (maker)</a>   51.7%  ▂▄▄▃●▇▅▆▄▃▄▁ beats 28/80  medium · avg 64%       1.6%  at its level · noisy
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MATH</a>                                41.8%  ●▄██···▄▄▄·▄ beats 1/10   medium · avg 63%       4.3%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                        14.4%  ▂▂●▆▄█▆▃▅▂▃▄ beats 11/92  hard · avg 30%         4.1%  sharp · too hard for it
+<a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">MATH (subset unspecified) (maker)</a>   51.7%  ▂▄▃▃●▆▅▅▃▃▄▁ beats 29/81  medium · avg 64%       1.6%  at its level · noisy
 </pre>
 
 </details>
@@ -65,13 +65,13 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU</a>                                 60.8%  ●▄█▄▄▄·▄▄··▄ beats 0/10    easy · avg 76%         9.4%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BIG-Bench Hard</a>                       51.2%  ●█▄·█▄·▄▄··▄ beats 0/10    medium · avg 72%       7.3%  sharp · at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">OpenBookQA</a>                           79.8%  ▂··▄●▂·▂···▄ beats 3/10    easy · avg 86%         6.3%  at its level
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU-Pro</a>                             35.3%  ●▄▄·█▄▄▄·▄·▄ beats 0/10    medium · avg 55%       5.1%  at its level
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU-Pro</a>                             35.3%  ●▄▄·█▄▄▄·▄·▄ beats 0/10    medium · avg 56%       5.1%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Multilingual MMLU (Microsoft)</a>        46.4%  ●▄▄██··█···▄ beats 0/10    medium · avg 64%       4.6%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         25.3%  ●▁▁▁▂▃▆▅▅██▃ beats 0/230   hard · avg 39%         3.0%  sharp · too hard for it
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">HellaSwag</a>                            74.6%  ▃▅●·▃▃▃···▃▃ beats 4/10    easy · avg 82%         2.4%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         25.3%  ●▁▁▁▂▃▆▅▅██▃ beats 0/233   hard · avg 39%         3.0%  sharp · too hard for it
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">HellaSwag</a>                            74.6%  ▃▅●·▃▃▃···▃▃ beats 4/10    easy · avg 83%         2.4%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">WinoGrande</a>                           59.8%  ▃····●▃█▃·▅▅ beats 1/10    medium · avg 72%       1.9%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Social IQA</a>                           73.9%  ▃·▃▅●█·▃···▃ beats 4/10    medium · avg 76%       1.8%  blunt · at its level
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BoolQ</a>                                79.4%  ▃··▃··●█▃·▃▃ beats 4/10    easy · avg 83%         1.6%  at its level
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BoolQ</a>                                79.4%  ▃··▃··●█▃·▃▃ beats 4/10    easy · avg 84%         1.6%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GPQA (subset unspecified)</a>            24.4%  ●··▄▂··▂▂··▄ beats 0/10    very hard · avg 32%    1.0%  sharp · too hard for it · noisy
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">PIQA</a>                                 73.2%  ▃·●·▃█·▃▅··▃ beats 2/10    medium · avg 82%       0.6%  blunt · at its level
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   91.7%  ▁▁▂▃●▄█▆▃▂▂▁ beats 35/140  very easy · avg 94%    0.5%  blunt · noisy

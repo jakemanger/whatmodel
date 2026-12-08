@@ -6,7 +6,7 @@
 
 Ai2 · released 2025-12 · 32.2B params · apache-2.0
 
-**score 57.7** ±0.9 · #240 of 752 · from 21 benchmark results across 5 sources
+**score 57.7** ±0.9 · #242 of 754 · from 21 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,12 +18,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others         rank  counts  tests
 coding          ▁▁▁▃▅▆●▇▆▃▃▁   #225 of 483    7.0%      3
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #246 of 411     12%      3
-math            ▁▁▃▅█▆▅●▄▂▁▁   #124 of 450     20%      4
+math            ▁▁▃▅█▆▅●▄▁▁▁   #126 of 453     20%      4
 </pre>
 
 <details><summary>coding · #225 of 483 · 7.0% of its score</summary>
 
-Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md), [Falcon-H1R 7B](falcon-h1r-7b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
+Beats [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md), [Qwen3.5 4B](qwen3-5-4b.md), [Falcon-H1R 7B](falcon-h1r-7b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run  difficulty        counts  why
@@ -47,7 +47,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #124 of 450 · 20% of its score</summary>
+<details><summary>math · #126 of 453 · 20% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall.
 
@@ -65,7 +65,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.5067  ▁▄▃▃▇▄●▃▅▁▁▁ beats 18/30    avg 0.423            15%  sharp
+<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.5067  ▁▄▃▃▇▄●▃▅▁▁▁ beats 18/30    avg 0.424            15%  sharp
 <a href="https://arxiv.org/html/2512.13961v2">GPQA (subset unspecified) (maker)</a>    56.7%  ▃······▃·▅·● beats 5/6      hard · avg 44%       13%  sharp · at its level
 <a href="https://arxiv.org/html/2512.13961v2">BIG-Bench Hard (maker)</a>               88.6%  ▄·····▄·▄·█● beats 5/6      easy · avg 78%      7.2%  sharp
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   50.7%  ▂▃▅▂▆▃█●█▅▃▆ beats 18/34    medium · avg 42%    6.7%  blunt · at its level

@@ -23,7 +23,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://arxiv.org/html/2609.07549v2">Qwen-Audio-3.0-ASR report · Chine…</a>    3.0%  ▄········●·█ beats 1/3    avg 6.6%       55%  sharp
-<a href="https://arxiv.org/html/2609.07549v2">Qwen-Audio-3.0-ASR report · Engli…</a>    2.9%  █···█··●···█ beats 2/3    avg 5.6%       38%  typical
+<a href="https://arxiv.org/html/2609.07549v2">Qwen-Audio-3.0-ASR report · Engli…</a>    2.9%  █···█··●···█ beats 2/3    avg 5.5%       38%  typical
 </pre>
 
 </details>

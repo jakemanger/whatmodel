@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-03 · 33.5B params · apache-2.0
 
-**score 52.7** ±1.5 · #334 of 752 · from 16 benchmark results across 7 sources
+**score 52.7** ±1.5 · #336 of 754 · from 16 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -27,7 +27,7 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4 
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1117.8  ▁▁▂▂▂▂●▅▅▆██ beats 33/156  avg 1067                14%  blunt
 <a href="https://arxiv.org/html/2606.01348v3">ChartArena chart parsing (English…</a>   31.8%  ▁·▁·▃▃●▇▃█·▄ beats 6/22    hard · avg 27%          11%  blunt · at its level
-<a href="https://arxiv.org/abs/2510.01141v1">CharXiv (reasoning questions)</a>        39.1%  ▂▄●▄▅▅▅▅▅█▆▂ beats 16/105  medium · avg 37%        10%  at its level · small run
+<a href="https://arxiv.org/abs/2510.01141v1">CharXiv (reasoning questions)</a>        39.1%  ▂▄●▄▅▅▅▅▅█▆▂ beats 16/105  medium · avg 38%        10%  at its level · small run
 <a href="https://arxiv.org/abs/2510.01141v1">CharXiv descriptive questions</a>        72.5%  ▂▄▄●▇▄██▇▃▂▂ beats 16/61   easy · avg 72%         9.3%  small run
 <a href="https://arxiv.org/html/2504.07072v2">Kaleidoscope (in-language multimo…</a>   48.2%  █·█···●·█·██ beats 2/5     medium · avg 47%       8.2%  at its level
 <a href="https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct/blob/7cfb30d71a1f4f49a57592323337a4a4727301da/README.md#evaluation">MMMU Pro (maker)</a>                     49.5%  ▁▂▁▂●▃▃▆▂█▄▃ beats 10/55   medium · avg 44%       7.9%  at its level · small run
@@ -48,7 +48,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   80.9%  ▃▁▁▁▁▁▁▁▂█●▁ beats 263/276  medium · avg 72%    5.0%  at its level · noisy
 <a href="https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct/blob/7cfb30d71a1f4f49a57592323337a4a4727301da/README.md#evaluation">LVBench (maker)</a>                      49.0%  ●·█▅▅▄▄··▃▁▁ beats 4/28     hard · avg 48%      4.1%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct/blob/7cfb30d71a1f4f49a57592323337a4a4727301da/README.md#evaluation">Video-MME (without subtitles) (ma…</a>   70.5%  ▁▃▁▃▁·●▄▄▅·▇ beats 10/27    medium · avg 68%    4.1%  blunt · at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct/blob/7cfb30d71a1f4f49a57592323337a4a4727301da/README.md#evaluation">AndroidWorld (maker)</a>                 22.0%  ●·▁▁▂▃█▅▂▂·▂ beats 0/24     hard · avg 33%      3.5%  at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct/blob/7cfb30d71a1f4f49a57592323337a4a4727301da/README.md#evaluation">AndroidWorld (maker)</a>                 22.0%  ●·▁▁▂▃█▅▂▂·▂ beats 0/24     hard · avg 33%      3.4%  at its level · small run
 </pre>
 
 </details>

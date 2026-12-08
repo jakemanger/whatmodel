@@ -6,7 +6,7 @@
 
 Anthropic · released 2023-08 · proprietary
 
-**score 43.8** ±0.7 · comparison only: no current run option verified · from 5 benchmark results across 3 sources
+**score 43.7** ±0.7 · comparison only: no current run option verified · from 5 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▁▁▁▂▄●█▇▆▃▃▁    #434 of 553     78%      2
 chat &amp; writing  ▁▁▁▃▅●▇█▇▇█▃   #365 of 483*     16%      1
-math            ▁▂▃▆●▇▅▇▃▁▁▁   #357 of 550*    5.6%      1
+math            ▁▂▃▆●▆▅▇▃▁▁▁   #357 of 553*    5.6%      1
 </pre>
 
 <details><summary>coding · #434 of 553 · 78% of its score</summary>
@@ -44,13 +44,13 @@ test                            result  vs the others in its run   difficulty   
 
 </details>
 
-<details><summary>math · #357 of 550 · 5.6% of its score</summary>
+<details><summary>math · #357 of 553 · 5.6% of its score</summary>
 
 Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run    difficulty           counts  why
-<a href="https://www.anthropic.com/news/releasing-claude-instant-1-2">GSM8K (maker)</a>   86.7%  ▂▂▂▂▃▄▅▇█●▆▄ beats 159/206  very easy · avg 90%    5.6%  sharp
+<a href="https://www.anthropic.com/news/releasing-claude-instant-1-2">GSM8K (maker)</a>   86.7%  ▂▂▂▂▃▄▅▇█●▇▄ beats 159/207  very easy · avg 90%    5.6%  sharp
 </pre>
 
 </details>
@@ -65,7 +65,7 @@ source                                    results  share of the score
 <a name="alpaca-eval-leaderboard-apache"></a><a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 1.0 and 2.0 leaderboards</a>             1   16% ▇▇
 <a name="first-party-anthropic-scores"></a><a href="https://www.anthropic.com/news/releasing-claude-instant-1-2">Anthropic system cards and model announ…</a>        2   10% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 43.8
+weighted average                                   = 43.7
 </pre>
 
 <sub>Licences: EvalPlus / EvalPerf published evaluation runs ([Apache-2.0](../../licenses/evalplus-published-runs-Apache-2.0.txt)) · AlpacaEval 1.0 and 2.0 leaderboards ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

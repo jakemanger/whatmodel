@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-11 · 3.09B params · qwen-research
 
-**score 48.2** ±1.1 · #419 of 752 · from 9 benchmark results across 2 sources
+**score 48.2** ±1.1 · #421 of 754 · from 9 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

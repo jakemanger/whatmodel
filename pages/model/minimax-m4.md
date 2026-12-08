@@ -6,7 +6,7 @@
 
 MiniMax · released 2026-12 · 2740B params (66B active) · proprietary
 
-**score 78.6** ±1.9 · #18 of 985 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 78.6** ±1.9 · #18 of 987 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [GPT-5.5 Pro](gpt-5-5-pro.md) here, though they rank higher overall. Trail
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0935 IPS  ▁▁▁▃▃█▃●▂▁▁▁ beats 61/75  avg -0.499 IPS           98%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0935 IPS  ▁▁▁▃▃█▃●▂▁▁▁ beats 61/75  avg -0.497 IPS           98%  sharp
 <a href="https://minimax.io/blog/m4">Terminal-Bench 4.1 (maker)</a>               56.6%  ▁▁▁··▄·▁▄█▄● beats 21/23  very hard · avg 1.0%       —  not counted yet: no other model in the …
 <a href="https://minimax.io/blog/m4">OSWorld 2.1 (partial score) (make…</a>       80.0%  ██·····█·●██ beats 3/5                               —  not counted yet: no other model in the …
 </pre>

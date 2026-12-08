@@ -6,7 +6,7 @@
 
 TII · released 2023-05 · 41.8B params · apache-2.0
 
-**score 36.2** ±1.1 · #634 of 752 · from 16 benchmark results across 8 sources
+**score 36.2** ±1.1 · #636 of 754 · from 16 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁●▅▆█▇▆▃▃▁   #457 of 483*     17%      2
-math    ▁▁▃▅●▆▅█▄▂▁▁   #337 of 450*     10%      1
+math    ▁▁▃▅●▆▅█▄▁▁▁   #339 of 453*     10%      1
 </pre>
 
 <details><summary>coding · #457 of 483 · 17% of its score</summary>
@@ -26,19 +26,19 @@ Beats [Qwen3.5 2B](qwen3-5-2b.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7
 
 <pre>
 test       result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/html/2404.06395v3">HumanEval</a>   24.4%  ▁▁▁▁▂●▆▆█▅▂▁ beats 36/205  easy · avg 68%     11%  sharp · at its level
-<a href="https://arxiv.org/html/2404.06395v3">MBPP</a>        36.5%  ▁▁▁●▅█▆▅▄▁▂▁ beats 13/86   easy · avg 69%    6.3%  at its level
+<a href="https://arxiv.org/html/2404.06395v3">HumanEval</a>   24.4%  ▁▁▁▁▂●▆▆█▅▂▁ beats 36/206  easy · avg 68%     11%  sharp · at its level
+<a href="https://arxiv.org/html/2404.06395v3">MBPP</a>        36.5%  ▁▁▁●▅█▆▅▄▁▂▁ beats 13/87   easy · avg 69%    6.3%  at its level
 </pre>
 
 </details>
 
-<details><summary>math · #337 of 450 · 10% of its score</summary>
+<details><summary>math · #339 of 453 · 10% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [GPT-4 (0613)](gpt-4-0613.md), [Llama 3.1 Nemotron 70B Instruct](llama-3-1-nemotron-70b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/html/2404.06395v3">GSM8K</a>   22.4%  ▂▂▂▂▃●▅▇██▆▄ beats 51/206  easy · avg 74%     10%  sharp · at its level
+<a href="https://arxiv.org/html/2404.06395v3">GSM8K</a>   22.4%  ▂▂▂▂▃●▅▇██▇▄ beats 51/207  easy · avg 74%     10%  sharp · at its level
 </pre>
 
 </details>
@@ -51,7 +51,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-40b/results_2024-01-10%2008%3A05%3A28.458205.json">Natural Questions (closed book)</a>      32.0%  ▁·▁·▁▂▁▂·▅▂● beats 27/28    medium · avg 49%     12%  typical
 <a href="https://arxiv.org/html/2404.06395v3">ARC Challenge</a>                        57.7%  ▄▁▁▂▁▄█●▃▂▃▂ beats 102/140  easy · avg 85%      9.1%  sharp · at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   61.7%  ▂·▄·▂█▄▄█▄▂● beats 20/21    easy · avg 74%      9.0%  blunt · at its level
-<a href="https://arxiv.org/html/2404.06395v3">MMLU</a>                                 53.5%  ▁▁▁▁▁▂▂●██▆▄ beats 62/215   easy · avg 80%      8.3%  at its level
+<a href="https://arxiv.org/html/2404.06395v3">MMLU</a>                                 53.5%  ▁▁▁▁▁▂▂●█▇▆▃ beats 62/216   easy · avg 80%      8.3%  at its level
 <a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   26.6%  ▅····▃▅·█●·█ beats 8/13     medium · avg 53%    6.6%  at its level
 <a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   42.3%  ▃▅▃··▅▃·●▃▃▅ beats 9/13     medium · avg 61%    3.9%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   60.3%  ▃▁▁▁▁▁▁▁●█▅▁ beats 91/276   medium · avg 72%    2.6%  at its level · noisy

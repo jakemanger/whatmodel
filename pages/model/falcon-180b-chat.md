@@ -6,7 +6,7 @@
 
 TII · released 2023-09 · 180B params · falcon-180b-tii-license
 
-**score 39.9** ±1.9 · #582 of 752 · from 4 benchmark results across 3 sources
+**score 39.9** ±1.9 · #583 of 754 · from 4 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
