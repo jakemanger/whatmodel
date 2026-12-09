@@ -39,7 +39,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2210.17323v2">Story Cloze Test</a>                     76.9%  ▂▂▄▂·▂·▆·▂●▂ beats 11/14  easy · avg 89%         6.3%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2210.17323v2">PIQA</a>                                 79.2%  ▄·█▄·█▄▄▄█●█ beats 12/14  easy · avg 88%         6.1%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2210.17323v2">LAMBADA (OpenAI version), last-wo…</a>   67.4%  ▄▄▄█▄·█·▄●██ beats 9/14   very easy · avg 87%    4.7%  blunt · at its level · several runs
-<a href="https://aclanthology.org/2023.wmt-1.44.pdf">DiBiMT lexical-ambiguity translat…</a>   49.3%  ██···●█···██ beats 2/5    easy · avg 74%         3.1%  blunt · at its level
+<a href="https://aclanthology.org/2023.wmt-1.44.pdf">DiBiMT lexical-ambiguity translat…</a>   49.3%  ██···●█···██ beats 2/5    easy · avg 74%         3.0%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.102.pdf">HellaSwag</a>                            55.9%  ▅●······▃▃·▅ beats 2/8    easy · avg 86%         3.0%  at its level
 <a href="https://aclanthology.org/2023.acl-long.891.pdf">COPA (maker)</a>                         55.0%  ▃··●▅▃▃▅·▃▃▃ beats 2/12   easy · avg 91%         1.7%  at its level · noisy · several runs
 </pre>

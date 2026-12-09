@@ -6,7 +6,7 @@
 
 Cohere · released 2024-08 · 32.3B params · cc-by-nc-4.0
 
-**score 46.8** ±0.9 · #450 of 754 · from 16 benchmark results across 9 sources
+**score 46.8** ±0.9 · #449 of 754 · from 16 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●▆█▄▅▆▃▃▃▁   #308 of 327*    6.0%      1
+agent tasks     ▁▁●██▅▆▄▅▂▁▁   #307 of 327*    6.0%      1
 coding          ▁▁▁▃▅●█▇▆▃▃▁    #361 of 483     37%      6
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #291 of 411*    7.4%      1
 </pre>
 
-<details><summary>agent tasks · #308 of 327 · 6.0% of its score</summary>
+<details><summary>agent tasks · #307 of 327 · 6.0% of its score</summary>
 
 Beats [GLM-4 9B Chat](glm-4-9b-chat.md), [DBRX Instruct](dbrx-instruct.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen3 0.6B](qwen3-0-6b.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
 
@@ -41,9 +41,9 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml">Aider code editing (133 Exercism …</a>   38.3%  ▁·▁▂●▁▆▄█▆▂▂ beats 9/62   medium · avg 52%         17%  sharp · at its level
 <a href="https://arxiv.org/pdf/2504.00698v2">SWE-bench Verified (maker)</a>           11.6%  ▃···●·▃·▃█·▃ beats 1/7    hard · avg 18%          6.0%  sharp
 <a href="https://arxiv.org/pdf/2504.00698v2">MBPP+ (maker)</a>                        74.3%  █●·██···████ beats 1/7    easy · avg 79%          5.0%  typical
-<a href="https://arxiv.org/pdf/2504.00698v2">LiveCodeBench v5 (Oct 2024–Feb 20…</a>   11.0%  ▄●·▄·····█▄█ beats 1/7    hard · avg 18%          3.9%  typical
+<a href="https://arxiv.org/pdf/2504.00698v2">LiveCodeBench v5 (Oct 2024–Feb 20…</a>   11.0%  ▄●·▄·····█▄█ beats 1/7    hard · avg 19%          3.9%  typical
 <a href="https://arxiv.org/pdf/2504.00698v2">BIRD-SQL (dev) (maker)</a>               47.3%  ▄··●·▄·█··▄█ beats 1/7    medium · avg 48%        3.0%  at its level
-<a href="https://arxiv.org/pdf/2504.00698v2">Aider polyglot (225 exercises, tw…</a>    1.8%  ●▄··█·█····▄ beats 0/7    very hard · avg 6.1%    2.5%  sharp · too hard for it · noisy
+<a href="https://arxiv.org/pdf/2504.00698v2">Aider polyglot (225 exercises, tw…</a>    1.8%  ●▄··█·█····▄ beats 0/7    very hard · avg 6.2%    2.5%  sharp · too hard for it · noisy
 </pre>
 
 </details>

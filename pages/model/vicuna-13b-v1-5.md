@@ -6,7 +6,7 @@
 
 LMSYS · released 2023-08 · 13B params · llama2
 
-**score 38.0** ±1.4 · #614 of 754 · from 5 benchmark results across 5 sources
+**score 38.0** ±1.4 · #613 of 754 · from 5 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -28,7 +28,7 @@ test                                                      result  vs the others 
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>                             10.5%  ▁▂▂▃●▆█▆▄▄▁▁ beats 24/122  medium · avg 36%             42%  sharp
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>                        1077.0  ▂▁▂▁▃▇●▆▇▄▂▂ beats 36/95   avg 1192                     20%  typical
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                                            1141.7  ▁▁▁●▃▃▃▆▆▇█▃ beats 34/394  avg 1264                     18%  blunt
-<a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  6.5700 MT-Bench score (1-10)  ▆▂▂▆▆▄█●▂▄▄▆ beats 18/28   avg 8.608 MT-Bench scor…     15%  sharp · noisy
+<a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  6.5700 MT-Bench score (1-10)  ▆▂▂▆▆▄█●▂▄▄▆ beats 18/28   avg 8.611 MT-Bench scor…     15%  sharp · noisy
 </pre>
 
 </details>

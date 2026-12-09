@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆█●▅▆▃▃▃▁    #179 of 327     21%      5
+agent tasks         ▁▁▄█●▅▆▄▅▂▁▁    #178 of 327     21%      5
 coding              ▁▁▁▃▅▆█●▆▃▃▁   #202 of 483*    3.4%      1
 chat &amp; writing      ▁▁▁▄▆▄▆█●▇█▄   #167 of 411*    2.1%      1
 math                ▁▁▃▅█▆▅●▄▁▁▁    #121 of 453    8.7%      4
 vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄     #93 of 158     38%     13
 </pre>
 
-<details><summary>agent tasks · #179 of 327 · 21% of its score</summary>
+<details><summary>agent tasks · #178 of 327 · 21% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test                      result  vs the others in its run  difficulty          
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">τ²-bench Telecom (maker)</a>   46.9%  ▃·█········● beats 6/6    very hard · avg 11%      11%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">Terminal-Bench Hard</a>         6.9%  ▂▅▆▂●▆▂▂█▅▅▂ beats 9/27   very hard · avg 2.2%    3.6%  sharp · small run
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">τ²-bench Retail</a>            57.0%  ▁····▂▁●▆█▃▁ beats 7/44   medium · avg 38%        2.4%  at its level
-<a href="https://arxiv.org/html/2601.03286v1#S5.T5">τ²-bench Airline</a>           54.4%  ▁▁·▂▁▃▂●█▅▂▃ beats 15/42  hard · avg 29%          2.0%  at its level
+<a href="https://arxiv.org/html/2601.03286v1#S5.T5">τ²-bench Airline</a>           54.4%  ▁▁·▂▁▃▂●█▅▂▃ beats 15/42  hard · avg 30%          2.0%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">BFCL v3 (maker)</a>            71.7%  █▄··▄█·█▄█▄● beats 12/13  medium · avg 60%        1.8%  blunt · at its level
 </pre>
 
@@ -66,7 +66,7 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=16">MathVista (testmini) (maker)</a>   85.9%  ▃··▃▅·▃█▅▅▅● beats 16/16  medium · avg 69%    3.8%  typical
+<a href="https://arxiv.org/pdf/2511.21631v2#page=16">MathVista (testmini) (maker)</a>   85.9%  ▃··▃▅·▃█▅▅▅● beats 16/16  medium · avg 70%    3.8%  typical
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">AIME 2025 (maker)</a>              83.7%  ▃·▃▃█··▃▅▃·● beats 12/12  medium · avg 46%    3.2%  sharp
 <a href="https://huggingface.co/allenai/Olmo-3.1-32B-Think/blob/832c3f543499af8fe68b88359501de9cb7840544/README.md">OMEGA (math generalisation)</a>    50.8%  ▅···▃▃···▃▃● beats 6/8    hard · avg 24%      1.3%  at its level
 <a href="https://huggingface.co/allenai/Olmo-3.1-32B-Think/blob/832c3f543499af8fe68b88359501de9cb7840544/README.md">MATH (subset unspecified)</a>      96.7%  ▅····▃▃··▃▃● beats 8/8    easy · avg 74%      0.5%  noisy
@@ -80,16 +80,16 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inklin
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=16">CharXiv (reasoning questions) (ma…</a>   65.2%  ▄▂▄▆▄▄●··▄█▂ beats 13/21  medium · avg 39%       8.3%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=16">CharXiv (reasoning questions) (ma…</a>   65.2%  ▄▂▄▆▄▄●··▄█▂ beats 13/21  medium · avg 40%       8.3%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">MMMU (val) (maker)</a>                   78.1%  ▂···▆▂▂▂▄▄▄● beats 15/16  medium · avg 62%       6.1%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">CharXiv descriptive questions (ma…</a>   90.2%  ▄··▂▂▂·▂▄▄▂● beats 12/14  easy · avg 75%         4.2%  typical
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">MMStar (maker)</a>                       79.4%  ▂··▄▂▂·▄█▂▄● beats 16/16  medium · avg 65%       4.1%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">MMMU Pro (maker)</a>                     68.1%  ▃·█·▅▃▃▃▅▅▃● beats 15/16  medium · avg 47%       3.9%  at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=16">MathVista (testmini) (maker)</a>         85.9%  ▃··▃▅·▃█▅▅▅● beats 16/16  medium · avg 69%       3.8%  typical
+<a href="https://arxiv.org/pdf/2511.21631v2#page=16">MathVista (testmini) (maker)</a>         85.9%  ▃··▃▅·▃█▅▅▅● beats 16/16  medium · avg 70%       3.8%  typical
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">HallusionBench (maker)</a>               67.4%  ▃·▃·▅▃▅▅▃▅█● beats 16/16  medium · avg 55%       1.8%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">RealWorldQA (maker)</a>                  78.4%  ▅▃·▃▅▅·█·▃▅● beats 14/16  easy · avg 71%         1.2%  blunt
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">ChartQA (maker)</a>                      89.0%  ▂··▂·▂▃·▅▂●█ beats 12/17  easy · avg 85%         1.2%  blunt
-<a href="https://arxiv.org/pdf/2511.21631v2#page=16">ScreenSpot-Pro (maker)</a>               57.1%  ▂····▂▄··▂●▆ beats 5/11   medium · avg 46%       1.1%  blunt · at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=16">ScreenSpot-Pro (maker)</a>               57.1%  ▂····▂▄··▂●▆ beats 5/11   medium · avg 47%       1.1%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">DocVQA (maker)</a>                       96.1%  ▃··▅▃▅▃█▃●▅▅ beats 12/17  very easy · avg 94%    1.0%  blunt · maxed out
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">CC-OCR (maker)</a>                       79.6%  ▃··▃▅·▅▅·●▅▃ beats 8/13   easy · avg 74%         0.8%  blunt
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">OCRBench (maker)</a>                     85.5%  ▅█·▃●█▃▅▅▃·▃ beats 6/16   easy · avg 84%         0.4%  blunt
@@ -109,9 +109,9 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">LVBench (maker)</a>                      62.6%  ▅··▃·▅▃▃·●·▃ beats 8/10     medium · avg 51%    2.7%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">Video-MME (without subtitles) (ma…</a>   77.3%  ▃··█··▅█▃▃●▃ beats 12/13    medium · avg 67%    2.4%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">MVBench (maker)</a>                      73.2%  ▂▂▂·▂█··▆●·▂ beats 11/13    medium · avg 67%    1.0%  blunt · at its level
-<a href="https://arxiv.org/html/2601.03286v1#S5.T5">HellaSwag</a>                            62.1%  ▁▁▁▂▂▂▄●█▇▄▂ beats 44/135   medium · avg 64%    0.9%  at its level · small run
-<a href="https://arxiv.org/html/2601.03286v1#S5.T5">MMLU</a>                                 71.5%  ▁▁▁▁▁▂▂▆█●▆▃ beats 145/216  medium · avg 69%    0.9%  noisy · small run
-<a href="https://arxiv.org/html/2601.03286v1#S5.T5">PIQA</a>                                 88.0%  ▁▁▁▂▂▃▅█▅▃▁● beats 122/123  easy · avg 83%      0.2%  blunt · small run
+<a href="https://arxiv.org/html/2601.03286v1#S5.T5">HellaSwag</a>                            62.1%  ▁▁▁▂▂▂▄●██▄▂ beats 44/136   medium · avg 64%    0.9%  at its level · small run
+<a href="https://arxiv.org/html/2601.03286v1#S5.T5">MMLU</a>                                 71.5%  ▁▁▁▁▁▂▂▆█●▆▃ beats 146/218  medium · avg 69%    0.9%  noisy · small run
+<a href="https://arxiv.org/html/2601.03286v1#S5.T5">PIQA</a>                                 88.0%  ▁▁▂▂▄▆█▄▁●·▁ beats 123/125  easy · avg 83%      0.2%  blunt · small run
 </pre>
 
 </details>

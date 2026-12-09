@@ -6,7 +6,7 @@
 
 Mistral AI · released 2023-09 · 7.24B params · apache-2.0
 
-**score 37.0** ±0.4 · #627 of 754 · from 59 benchmark results across 10 sources
+**score 37.0** ±0.4 · #626 of 754 · from 59 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -27,7 +27,7 @@ Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B
 <pre>
 test          result  vs the others in its run  difficulty      counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>      28.7%  ▁·▁▁●▄▆▅█▃▁▁ beats 11/99  easy · avg 77%     22%  sharp · at its level · several runs
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>     23.8%  ▁·▁▁▁●▄▄▄█▃▁ beats 12/99  easy · avg 71%     12%  sharp · at its level
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>     23.8%  ▁·▁▁▁●▄▄▄█▃▁ beats 12/99  easy · avg 72%     12%  sharp · at its level
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">MBPP (maker)</a>   50.2%  ▄··▄·▄··●··▄ beats 4/5    easy · avg 69%    3.9%  at its level · several runs
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>          42.1%  ▁···▁▁●▅▇█▆▂ beats 8/75   easy · avg 67%    2.5%  at its level
 </pre>
@@ -51,7 +51,7 @@ test           result  vs the others in its run  difficulty      counts  why
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/kittn_mistral-7B-v0.1-hf.json">ARC Challenge</a>                        54.4%  ▁·▁··▁▁▇▂█▆● beats 26/26   easy · avg 82%          17%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2401.04088v1#S3.T2">MMLU (maker)</a>                         62.5%  ▄····▄▄·●··█ beats 3/5     easy · avg 82%         4.5%  at its level · several runs
+<a href="https://arxiv.org/html/2401.04088v1#S3.T2">MMLU (maker)</a>                         62.5%  ▄····▄▄·●··█ beats 3/5     easy · avg 83%         4.5%  at its level · several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/kittn_mistral-7B-v0.1-hf.json">WinoGrande</a>                           74.0%  ▁····▁··▁▂█● beats 26/26   easy · avg 87%         4.2%  at its level · several runs
 <a href="https://arxiv.org/html/2404.06395v3">BIG-Bench Hard</a>                       41.1%  ▁▁▁▁▂▄▅●█▃▃▁ beats 78/155  medium · avg 65%       4.1%  sharp · several runs
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/mistralai/Mistral-7B-v0.1/results_2024-02-12%2009%3A16%3A34.131422.json">Natural Questions (closed book)</a>      30.1%  ▁·▁·▁▂▁▂·▅▂● beats 26/28   medium · avg 49%       3.5%  at its level · several runs

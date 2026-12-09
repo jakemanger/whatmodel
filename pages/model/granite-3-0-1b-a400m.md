@@ -68,7 +68,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">GPQA (subset unspecified) (maker)</a>    23.1%  ●·▄··▄··▄█·█ beats 0/7     hard · avg 37%      4.4%  sharp · too hard for it
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">BoolQ (maker)</a>                        70.1%  ▄●····▄▄·█·█ beats 1/7     easy · avg 89%      4.3%  at its level
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">ARC Challenge (maker)</a>                41.2%  ▄····●··▄▄▄█ beats 1/7     medium · avg 73%    3.3%  sharp
-<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">OpenBookQA (maker)</a>                   38.4%  ▄▄··●··▄·█▄▄ beats 2/7     medium · avg 55%    3.3%  typical
+<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">OpenBookQA (maker)</a>                   38.4%  ▄▄··●··▄·█▄▄ beats 2/7     medium · avg 56%    3.3%  typical
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   34.8%  ▁▁▁▁●▁▁▂▄█▄▃ beats 10/146  easy · avg 82%      2.0%  at its level · noisy
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">Social IQA (maker)</a>                   47.5%  ▃·····●··█▃▅ beats 1/7     medium · avg 66%    0.9%  blunt · at its level
 </pre>

@@ -6,7 +6,7 @@
 
 Thinking Machines · released 2026-11 · 26.4B params (3.4B active) · apache-2.0
 
-**score 68.5** ±0.7 · #102 of 754 · from 12 benchmark results across 2 sources
+**score 68.5** ±0.7 · #101 of 754 · from 12 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,31 +16,31 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆●▃▃▁    #75 of 327*     13%      1
-coding              ▁▁▁▃▅▆█▇▆●▃▁    #54 of 483*    8.5%      1
+agent tasks         ▁▁▄██▅▆●▅▂▁▁    #72 of 327*     12%      1
+coding              ▁▁▁▃▅▆█▇▆●▃▁    #54 of 483*    8.6%      1
 chat &amp; writing      ▁▁▁▄▆▄▆█●▇█▄   #156 of 411*    4.4%      1
 math                ▁▁▃▅█▆▅●▄▁▁▁     #91 of 453     46%      3
 vision &amp; documents  ▁▁▂▃▁▃▄●▅▇█▄    #98 of 158*    5.1%      2
 </pre>
 
-<details><summary>agent tasks · #75 of 327 · 13% of its score</summary>
+<details><summary>agent tasks · #72 of 327 · 12% of its score</summary>
 
-Beats [GPT-5.2](gpt-5-2.md), [Gemini 3.6 Flash](gemini-3-6-flash.md), [GPT-5 Pro](gpt-5-pro.md) here, though they rank higher overall.
+Beats [Muse Spark 1.1](muse-spark-1-1.md), [GPT-5.2](gpt-5-2.md), [Qwen3.7 Max](qwen3-7-max.md) here, though they rank higher overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0979 IPS  ▁▁▁●▃█▃▁▂▁▁▁ beats 14/75  avg -0.497 IPS     13%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0887 IPS  ▁▁▂●▄█▃▂▁▁▁▁ beats 15/75  avg -0.496 IPS     12%  sharp
 </pre>
 
 </details>
 
-<details><summary>coding · #54 of 483 · 8.5% of its score</summary>
+<details><summary>coding · #54 of 483 · 8.6% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [GPT-5.4](gpt-5-4.md) here, though they rank higher overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1560.0  ▁▂▃▂▅█▄●█▅▂▂ beats 91/145  avg 1005      8.5%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1559.5  ▁▂▃▂▅█▄●▇▆▂▂ beats 91/146  avg 1006      8.6%  sharp
 </pre>
 
 </details>
@@ -58,7 +58,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 <details><summary>math · #91 of 453 · 46% of its score</summary>
 
-Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [Claude Opus 4.5](claude-opus-4-5.md) here, though they rank higher overall. Trails [Granite 4.2 30B](granite-4-2-30b.md), [INTELLECT-3](intellect-3.md), [DeepSeek V3.2 Exp](deepseek-v3-2-exp.md) here, though they rank lower overall.
+Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [Qwen3.7 Plus](qwen3-7-plus.md) here, though they rank higher overall. Trails [Granite 4.2 30B](granite-4-2-30b.md), [INTELLECT-3](intellect-3.md), [DeepSeek V3.2 Exp](deepseek-v3-2-exp.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty            counts  why
@@ -85,8 +85,8 @@ test                               result  vs the others in its run   difficulty
 
 <pre>
 test                        result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>   17.5%  ●▇▆█▆▄▃▁▃▄·▄ beats 1/47     very hard · avg 0.7%    8.7%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                 86.9%  ▁▁▁▁▂▃▆▅▅●█▃ beats 157/233  hard · avg 39%          6.3%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>   17.5%  ●▇▆█▆▄▃▁▃▄·▄ beats 1/47     very hard · avg 0.7%    8.8%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                 86.9%  ▁▁▁▁▂▃▆▅▅●█▃ beats 157/233  hard · avg 39%          6.2%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>        42.0%  █▁▁▁▂▂▄▂●▂▁▁ beats 130/170  very hard · avg 5.6%    6.0%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>             8.6%  ●▂▁▂▅█▄▄▂··▁ beats 3/103    very hard · avg 6.4%    2.3%  at its level
 </pre>
@@ -99,8 +99,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">Epoch AI</a>                             7   69% ▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          5   31% ▇▇▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">Epoch AI</a>                             7   70% ▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          5   30% ▇▇▇▇
 prior: pull toward the middle             0% ▇
 weighted average                        = 68.5
 </pre>

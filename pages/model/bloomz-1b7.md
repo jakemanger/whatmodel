@@ -32,7 +32,7 @@ test               result  vs the others in its run  difficulty        counts  w
 
 <pre>
 test                      result  vs the others in its run  difficulty        counts  why
-<a href="https://aclanthology.org/2023.acl-long.891.pdf">WinoGrande (maker)</a>         50.7%  █··●▃·▁··▁·▃ beats 6/12   medium · avg 68%     11%  too hard for it · noisy
+<a href="https://aclanthology.org/2023.acl-long.891.pdf">WinoGrande (maker)</a>         50.7%  █··●▃·▁··▁·▃ beats 6/12   medium · avg 69%     11%  too hard for it · noisy
 <a href="https://aclanthology.org/2023.acl-long.891.pdf">COPA (maker)</a>               66.0%  ▃··█▅▃●▅·▃▃▃ beats 7/12   easy · avg 91%      5.8%  at its level · noisy
 <a href="https://aclanthology.org/2023.acl-long.891.pdf">Story Cloze Test (maker)</a>   79.6%  █·▂··▃··●▂▂▃ beats 8/12   easy · avg 88%      1.3%  blunt · at its level · noisy
 <a href="https://aclanthology.org/2023.emnlp-main.760.pdf">IndoMMLU (zero-shot)</a>       34.4%  ▅▃▅··▃···▃●█ beats 7/10   hard · avg 37%      1.1%  blunt · too hard for it · noisy

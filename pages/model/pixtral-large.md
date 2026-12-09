@@ -26,7 +26,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.m
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/mistralai/Pixtral-Large-Instruct-2411/blob/c1e51f6f11974a1199685d35c62f5a425c2d001e/README.md#metrics">MathVista (testmini) (maker)</a>   69.4%  ▁··▁▄▄▆▇●▅█▄ beats 25/48  medium · avg 62%     22%  at its level · small run
+<a href="https://huggingface.co/mistralai/Pixtral-Large-Instruct-2411/blob/c1e51f6f11974a1199685d35c62f5a425c2d001e/README.md#metrics">MathVista (testmini) (maker)</a>   69.4%  ▁··▁▄▄▆▇●▅█▄ beats 25/48  medium · avg 63%     22%  at its level · small run
 </pre>
 
 </details>
@@ -38,7 +38,7 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4 
 <pre>
 test                             result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1095.7  ▁▁▂▂▂▂●▅▅▆██ beats 29/156  avg 1067             46%  blunt
-<a href="https://huggingface.co/mistralai/Pixtral-Large-Instruct-2411/blob/c1e51f6f11974a1199685d35c62f5a425c2d001e/README.md#metrics">MathVista (testmini) (maker)</a>      69.4%  ▁··▁▄▄▆▇●▅█▄ beats 25/48   medium · avg 62%     22%  at its level · small run
+<a href="https://huggingface.co/mistralai/Pixtral-Large-Instruct-2411/blob/c1e51f6f11974a1199685d35c62f5a425c2d001e/README.md#metrics">MathVista (testmini) (maker)</a>      69.4%  ▁··▁▄▄▆▇●▅█▄ beats 25/48   medium · avg 63%     22%  at its level · small run
 <a href="https://huggingface.co/mistralai/Pixtral-Large-Instruct-2411/blob/c1e51f6f11974a1199685d35c62f5a425c2d001e/README.md#metrics">MMMU (val) (maker)</a>                64.0%  ▁····▁▁▃█●▆▅ beats 26/53   medium · avg 57%     22%  at its level · small run
 <a href="https://huggingface.co/mistralai/Pixtral-Large-Instruct-2411/blob/c1e51f6f11974a1199685d35c62f5a425c2d001e/README.md#metrics">ChartQA (maker)</a>                   88.1%  ▁··▁▁▁▁▁▂▅▅● beats 34/44   easy · avg 82%      7.2%  blunt · small run
 </pre>

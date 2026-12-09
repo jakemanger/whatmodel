@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▂▄▆█●▆▃▃▁   #242 of 553*     17%      1
+coding  ▁▁▁▂▄▆█●▆▃▃▁   #244 of 553*     17%      1
 math    ▁▂▃▆●▆▅▇▃▁▁▁   #335 of 553*    5.1%      1
 </pre>
 
-<details><summary>coding · #242 of 553 · 17% of its score</summary>
+<details><summary>coding · #244 of 553 · 17% of its score</summary>
 
 Beats [Gemini 2.5 Flash](gemini-2-5-flash.md), [Devstral 2 (2512)](devstral-2.md), [Qwen3 30B-A3B Thinking 2507](qwen3-30b-a3b-thinking-2507.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md) here, though they rank lower overall.
 

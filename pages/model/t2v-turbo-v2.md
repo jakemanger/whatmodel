@@ -23,7 +23,7 @@ Beats [Open-Sora 2.0](open-sora-2-0.md), [Wan 2.1 T2V 1.3B](wan-2-1-1-3b.md), [M
 
 <pre>
 test                        result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2410.05677v3#S4.T1">VBench (T2V total) (maker)</a>   83.5%  █···▄●▄····▄ beats 3/5    very easy · avg 90%     47%  small run
+<a href="https://arxiv.org/html/2410.05677v3#S4.T1">VBench (T2V total) (maker)</a>   83.5%  █···▄●▄···▄▄ beats 3/6    very easy · avg 90%     47%  small run
 </pre>
 
 </details>

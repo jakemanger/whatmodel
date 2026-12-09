@@ -55,7 +55,7 @@ Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Comm
 
 <pre>
 test   result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/html/2311.11045v2">GSM8K</a>   48.6%  ▂▂▂▂▃▄▅●██▇▄ beats 83/207  easy · avg 81%     11%  sharp · at its level
+<a href="https://arxiv.org/html/2311.11045v2">GSM8K</a>   48.6%  ▂▂▂▂▃▄▅●██▇▄ beats 83/209  easy · avg 81%     11%  sharp · at its level
 </pre>
 
 </details>
@@ -65,10 +65,10 @@ test   result  vs the others in its run   difficulty      counts  why
 <pre>
 test             result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2311.11045v2">BIG-Bench Hard</a>    38.5%  ▁▁▁▁▂●▅▆█▃▃▁ beats 33/155  medium · avg 64%     11%  sharp
-<a href="https://arxiv.org/html/2311.11045v2">ARC Challenge</a>     50.4%  ▄▁▁▂▁▄█●▃▂▃▂ beats 88/140  easy · avg 83%      7.8%  sharp · at its level
-<a href="https://arxiv.org/html/2311.11045v2">MMLU</a>              42.8%  ▁▁▁▁▁▂●▆█▇▆▃ beats 34/216  medium · avg 73%    7.0%  at its level
+<a href="https://arxiv.org/html/2311.11045v2">ARC Challenge</a>     50.4%  ▄▁▁▁▃▆●▄▂▃▁▁ beats 88/142  easy · avg 83%      7.8%  sharp · at its level
+<a href="https://arxiv.org/html/2311.11045v2">MMLU</a>              42.8%  ▁▁▁▁▁▂●▆█▇▆▃ beats 34/218  medium · avg 73%    7.0%  at its level
 <a href="https://arxiv.org/html/2311.11045v2">AGIEval English</a>   38.3%  ●▄▄··▄··▄█·█ beats 0/9     easy · avg 66%      5.4%  at its level
-<a href="https://arxiv.org/html/2311.11045v2">ARC Easy</a>          69.0%  ▁▃▂▄▆●▅▃▁··▁ beats 60/100  easy · avg 86%      1.9%  blunt · at its level
+<a href="https://arxiv.org/html/2311.11045v2">ARC Easy</a>          69.0%  ▁▃▄█●▄▁·▁▁·▁ beats 60/101  easy · avg 86%      1.9%  blunt · at its level
 </pre>
 
 </details>

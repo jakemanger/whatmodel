@@ -46,15 +46,15 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Sports Understanding</a>       69.6%  █·····▃·▁·●▁ beats 9/12     medium · avg 81%       2.6%  sharp · at its level
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Date Understanding</a>         43.8%  ▃·▅·▅▃▅·▃▃·● beats 10/12    medium · avg 53%       2.2%  at its level · several runs
 <a href="https://arxiv.org/html/2201.11903v6">StrategyQA</a>                           65.9%  █·····▅▃▃▅▃● beats 10/12    medium · avg 70%       2.0%  at its level · several runs
-<a href="https://aclanthology.org/2023.emnlp-main.392.pdf">OpenBookQA</a>                           75.4%  ▅▁▁▁▂▂▃█▃▁●▁ beats 95/107   easy · avg 78%         1.3%  at its level · small run · several runs
+<a href="https://aclanthology.org/2023.emnlp-main.392.pdf">OpenBookQA</a>                           75.4%  ▅▁▁▁▃▃▆█▁●▁▁ beats 95/108   easy · avg 78%         1.3%  at its level · small run · several runs
 <a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   41.1%  ▂··▂·▂▄▄·●██ beats 8/18     medium · avg 62%       1.0%  at its level
 <a href="https://arxiv.org/html/2312.06281v2">EQ-Bench v1 (60 questions, paper …</a>   39.4%  ▂··▄·▂●▄▂█·▂ beats 6/14     medium · avg 54%       0.8%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.397.pdf">HaluEval knowledge-grounded dialo…</a>   60.8%  █·········●▄ beats 2/3      medium · avg 68%       0.8%  sharp · noisy
 <a href="https://arxiv.org/html/2210.00720v2">MultiArith</a>                           90.8%  █·······●·██ beats 1/3      very easy · avg 95%    0.7%  small run
-<a href="https://aclanthology.org/2023.nlrse-1.2.pdf">WinoGrande</a>                           62.8%  ▁▁▁▁▂▁▁▅▇●▃▁ beats 104/131  medium · avg 74%       0.7%  at its level · several runs
-<a href="https://aclanthology.org/2023.emnlp-main.81.pdf">ARC Challenge</a>                        68.9%  ▄▁▁▂▁▄█▇●▂▃▂ beats 115/140  medium · avg 73%       0.7%  sharp · at its level · small run
-<a href="https://aclanthology.org/2023.findings-emnlp.743.pdf">COPA</a>                                 94.4%  ▁·▁▁▁▅▅█▆▂●▁ beats 62/67    very easy · avg 96%    0.5%  several runs
-<a href="https://aclanthology.org/2023.nlrse-1.2.pdf">HellaSwag</a>                            71.7%  ▁▁▁▂▂▂▄▆●▇▄▂ beats 74/135   easy · avg 77%         0.5%  at its level · several runs
+<a href="https://aclanthology.org/2023.nlrse-1.2.pdf">WinoGrande</a>                           62.8%  ▁▁▁▁▂▁▁▄▇●▃▁ beats 105/132  medium · avg 74%       0.7%  at its level · several runs
+<a href="https://aclanthology.org/2023.emnlp-main.81.pdf">ARC Challenge</a>                        68.9%  ▄▁▁▁▃▆█▄●▃▁▁ beats 116/142  medium · avg 73%       0.7%  sharp · at its level · small run
+<a href="https://aclanthology.org/2023.findings-emnlp.743.pdf">COPA</a>                                 94.4%  ▁·▁▁▁▅▄█▆▂●▁ beats 63/68    very easy · avg 96%    0.5%  several runs
+<a href="https://aclanthology.org/2023.nlrse-1.2.pdf">HellaSwag</a>                            71.7%  ▁▁▁▂▂▂▄▆●█▄▂ beats 74/136   easy · avg 77%         0.5%  at its level · several runs
 <a href="https://aclanthology.org/2023.emnlp-main.530.pdf">Anthropic HH helpful preference c…</a>   61.0%  █········●·█ beats 1/2      hard · avg 65%         0.4%  small run
 <a href="https://aclanthology.org/2023.acl-long.202.pdf">ACE05-E event argument extraction…</a>   56.5%  ●·····█····█ beats 0/2      easy · avg 65%         0.4%  at its level · small run
 <a href="https://aclanthology.org/2023.emnlp-main.392.pdf">BoolQ</a>                                58.8%  ▁····▁●█▆▅▆▄ beats 8/103    medium · avg 75%       0.4%  at its level · small run
@@ -65,12 +65,12 @@ test                                result  vs the others in its run    difficul
 <a href="https://aclanthology.org/2023.findings-acl.551.pdf">SelfAware unanswerable-question d…</a>   47.5%  ●▄▄▄·······▄ beats 1/5      medium · avg 63%       0.3%  blunt · at its level
 <a href="https://aclanthology.org/2023.findings-acl.50.pdf">Zero-shot relation extraction, va…</a>   43.2%  █····●····█▄ beats 2/5      medium · avg 51%       0.2%  blunt · at its level
 <a href="https://aclanthology.org/2023.findings-eacl.31.pdf">CREPE event likelihood change (3-…</a>   53.3%  ██····█····● beats 3/3      medium · avg 52%       0.2%  blunt · at its level
-<a href="https://aclanthology.org/2023.emnlp-main.397.pdf">HaluEval QA hallucination recogni…</a>   60.1%  █··········● beats 3/3      very hard · avg 56%    0.1%  too hard for it · noisy
 <a href="https://aclanthology.org/2023.emnlp-main.81.pdf">Social IQA</a>                           65.3%  ▁·▁██▄▅▁●▃▇▁ beats 44/59    medium · avg 65%       0.1%  blunt · at its level · small run
+<a href="https://aclanthology.org/2023.emnlp-main.397.pdf">HaluEval QA hallucination recogni…</a>   60.1%  █··········● beats 3/3      very hard · avg 56%    0.1%  too hard for it · noisy
 <a href="https://aclanthology.org/2023.findings-acl.666.pdf">LMentry accuracy (zero-shot)</a>         80.6%  ▂▆·▄▄█▂·▂··● beats 14/14    medium · avg 65%       0.1%  blunt · at its level
-<a href="https://aclanthology.org/2023.emnlp-main.81.pdf">ARC Easy</a>                             85.8%  ▁▃▂▄▆█▅▃●··▁ beats 96/100   easy · avg 85%         0.1%  blunt · at its level · noisy · small run
+<a href="https://aclanthology.org/2023.emnlp-main.81.pdf">ARC Easy</a>                             85.8%  ▁▃▄█▆▄●·▁▁·▁ beats 96/101   easy · avg 85%         0.1%  blunt · at its level · noisy · small run
 <a href="https://aclanthology.org/2023.emnlp-main.81.pdf">Story Cloze Test</a>                     95.6%  ▃▃▃▂▅█▅▂▁··● beats 49/50    easy · avg 90%         0.1%  blunt · at its level · noisy · small run
-<a href="https://aclanthology.org/2023.emnlp-main.81.pdf">PIQA</a>                                 84.2%  ▁▁▁▂▂▃▅█▅●▁▁ beats 118/123  easy · avg 85%         0.1%  blunt · at its level · noisy · small run
+<a href="https://aclanthology.org/2023.emnlp-main.81.pdf">PIQA</a>                                 84.2%  ▁▁▂▂▄▆█▄●▁·▁ beats 119/125  easy · avg 85%         0.1%  blunt · at its level · noisy · small run
 <a href="https://aclanthology.org/2023.emnlp-main.81.pdf">SciQ</a>                                 86.0%  ▂·▁▂▂▃●▃▇▆█▂ beats 15/51    very easy · avg 97%    0.0%  blunt · maxed out · noisy · small run
 <a href="https://aclanthology.org/2023.emnlp-main.397.pdf">HaluEval summarization hallucinat…</a>   47.8%  ●··········▃ beats 2/3      very hard · avg 50%    0.0%  blunt · too hard for it · noisy
 </pre>

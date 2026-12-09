@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-07 · closed weights
 
-**score 75.5** ±0.5 · #29 of 754 · from 40 benchmark results across 11 sources
+**score 75.5** ±0.5 · #28 of 754 · from 40 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆▃●▃▁    #40 of 327     19%     10
+agent tasks         ▁▁▄██▅▆▄●▂▁▁    #51 of 327     19%     10
 coding              ▁▁▁▃▅▆█▇▆●▃▁    #61 of 483     10%      5
 chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #42 of 411*    1.9%      1
 math                ▁▁▃▅█▆▅█▄●▁▁    #21 of 453     40%      3
@@ -24,19 +24,19 @@ vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #33 of 158    4.
 web search          ▁▁▁▅▄█▃●▁▁▁▁    #15 of 87*    1.6%      1
 </pre>
 
-<details><summary>agent tasks · #40 of 327 · 19% of its score</summary>
+<details><summary>agent tasks · #51 of 327 · 19% of its score</summary>
 
-Beats [GPT-5.5](gpt-5-5.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [Grok 4.7](grok-4-7.md), [Qwen3.8 Max (0902)](qwen3-8-max-0902.md) here, though they rank lower overall.
+Trails [GLM-5.2](glm-5-2.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Grok 4.5](grok-4-5.md) here, though they rank lower overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0370 IPS  ▁▁▁▃●█▃▁▂▁▁▁ beats 26/75  avg -0.497 IPS          5.5%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0369 IPS  ▁▁▂▃●█▃▂▁▁▁▁ beats 26/75  avg -0.496 IPS          5.2%  sharp
 <a href="https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/leaderboard/submissions/2026-08-26-openai-gpt-5-6-terra-max-codex.json">Terminal-Bench 4.0</a>                        21.5%  ▁····▁▄▇●▇██ beats 10/30  very hard · avg 0.6%    2.6%  sharp · at its level
-<a href="https://openai.com/index/gpt-5-6">SWE-bench Pro (split unspecified)…</a>        63.4%  ▁·▁▁▁▁▁▄●▁▁▁ beats 53/65  very hard · avg 4.6%    2.3%  sharp · at its level
-<a href="https://openai.com/index/gpt-5-6">Terminal-Bench 2.1 (maker)</a>                87.4%  ▁·▁·▁▁▄▃▅█▆● beats 61/69  hard · avg 25%          1.9%  sharp
+<a href="https://openai.com/index/gpt-5-6">SWE-bench Pro (split unspecified)…</a>        63.4%  ▁·▁▁▁▁▁▄●▁▁▁ beats 53/66  very hard · avg 4.6%    2.3%  sharp · at its level
+<a href="https://openai.com/index/gpt-5-6">Terminal-Bench 2.1 (maker)</a>                87.4%  ▁·▁·▁▁▄▃▆█▇● beats 65/73  hard · avg 25%          1.9%  sharp
 <a href="https://openai.com/index/gpt-5-6">BrowseComp (maker)</a>                        87.5%  ▄··█▄··●·▄█▄ beats 4/8    medium · avg 40%        1.6%  typical
 <a href="https://openai.com/index/gpt-5-6">Toolathlon (Tool Decathlon) (make…</a>        53.1%  ▃··▃··▃··▃●▅ beats 4/8    very hard · avg 13%     1.5%  at its level
-<a href="https://arxiv.org/html/2609.38335v1">E2E-SWE (build a working codebase…</a>        51.8%  ▃··▅··▃█▃●▃▅ beats 8/12   very hard · avg 4.3%    1.3%  sharp · at its level
+<a href="https://arxiv.org/html/2609.38335v1">E2E-SWE (build a working codebase…</a>        51.8%  ▃··▅··▃█▃●▃▅ beats 8/12   very hard · avg 4.4%    1.3%  sharp · at its level
 <a href="https://openai.com/index/gpt-5-6">DeepSWE v1.1 (resolved) (maker)</a>           69.6%  █··▃●····▃·▃ beats 4/6    hard · avg 24%          1.2%  at its level
 <a href="https://openai.com/index/gpt-5-6">Agents' Last Exam (metric/harness…</a>        50.4%  ▂·▂·█▄▂▂▂▂●▄ beats 13/15  very hard · avg 13%     0.8%  at its level
 <a href="https://arxiv.org/html/2609.38480v2">KlinikeBench strict pass@1 (333 i…</a>         8.4%  ▁▁·▁▁▁▁●▃█▅█ beats 8/27   very hard · avg 2.4%    0.8%  typical
@@ -50,10 +50,10 @@ Beats [GPT-5.5](gpt-5-5.md) here, though they rank higher overall. Trails [Inkli
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1520.4  ▁▂▃▂▅█▄●█▅▂▂ beats 80/145  avg 1005                3.6%  sharp
-<a href="https://openai.com/index/gpt-5-6">SWE-bench Pro (split unspecified)…</a>   63.4%  ▁·▁▁▁▁▁▄●▁▁▁ beats 53/65   very hard · avg 4.6%    2.3%  sharp · at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1520.6  ▁▂▃▂▅█▄●▇▆▂▂ beats 80/146  avg 1006                3.7%  sharp
+<a href="https://openai.com/index/gpt-5-6">SWE-bench Pro (split unspecified)…</a>   63.4%  ▁·▁▁▁▁▁▄●▁▁▁ beats 53/66   very hard · avg 4.6%    2.3%  sharp · at its level
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   81.3%  ▁▁▁▁·▁▂▃▅▃●▇ beats 36/49   hard · avg 18%          1.4%  sharp
-<a href="https://arxiv.org/html/2609.38335v1">E2E-SWE (build a working codebase…</a>   51.8%  ▃··▅··▃█▃●▃▅ beats 8/12    very hard · avg 4.3%    1.3%  sharp · at its level
+<a href="https://arxiv.org/html/2609.38335v1">E2E-SWE (build a working codebase…</a>   51.8%  ▃··▅··▃█▃●▃▅ beats 8/12    very hard · avg 4.4%    1.3%  sharp · at its level
 <a href="https://openai.com/index/gpt-5-6">DeepSWE v1.1 (resolved) (maker)</a>      69.6%  █··▃●····▃·▃ beats 4/6     hard · avg 24%          1.2%  at its level
 </pre>
 
@@ -77,7 +77,7 @@ Beats [GPT-5.4 Pro](gpt-5-4-pro.md), [Muse Wonder](muse-wonder.md), [Kimi K3.1 P
 <pre>
 test                       result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      70.7%  ▁▂▁▂█▆▃●▂▁▁▁ beats 62/81    very hard · avg 0.1%     25%  sharp · at its level · several runs
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   86.0%  ▁··▁▁▂▄▄█▅●▃ beats 84/100   very hard · avg 1.4%     14%  sharp · several runs
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   86.0%  ▁··▁▁▂▄▄█▅●▃ beats 84/100   very hard · avg 1.4%     15%  sharp · several runs
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    99.7%  ▃▃▄▃▃▃▆▇█▄▃● beats 217/220  very hard · avg 7.7%    0.2%  sharp · maxed out · noisy
 </pre>
 
@@ -127,9 +127,9 @@ test                                result  vs the others in its run    difficul
 <a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/RESULTS.md">KMMLU-Pro (Daekeun Kim)</a>              84.4%  ▄·●█·····▄·▄ beats 1/5      medium · avg 46%        0.8%  typical
 <a href="https://github.com/zapier/AutomationBench/blob/4a8e1061254004d9dac807054eed33fad7d1ff14/README.md">AutomationBench public set (Zapie…</a>   37.2%  ●······▄█··▄ beats 0/4      very hard · avg 12%     0.7%  at its level
 <a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/RESULTS.md">MuSR Korean (Daekeun Kim)</a>            83.2%  █·····██●·██ beats 3/5      medium · avg 46%        0.6%  typical
-<a href="https://deploymentsafety.openai.com/gpt-5-6#healthbench">HealthBench (maker)</a>                  58.7%  ▃·▃·····█▃▃● beats 8/8      hard · avg 24%          0.5%  blunt · at its level
 <a href="https://deploymentsafety.openai.com/gpt-5-6#healthbench">HealthBench Hard (maker)</a>             34.3%  ▂··▂····▂▄·● beats 8/8      very hard · avg 10%     0.5%  blunt · at its level
-<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">RobloxQA v2.0 multiple choice (To…</a>   95.8%  ▁▁▃▁█▄▃●▆▂▂▂ beats 31/49    easy · avg 77%          0.5%  maxed out
+<a href="https://deploymentsafety.openai.com/gpt-5-6#healthbench">HealthBench (maker)</a>                  58.7%  ▃·▃·····█▃▃● beats 8/8      hard · avg 24%          0.5%  blunt · at its level
+<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">RobloxQA v2.0 multiple choice (To…</a>   95.8%  ▁▁▃▁█▄▃●▆▂▂▂ beats 31/49    easy · avg 78%          0.5%  maxed out
 </pre>
 
 </details>
@@ -142,7 +142,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        9   43% ▇▇▇▇▇
 <a name="first-party-openai-scores"></a><a href="https://openai.com/index/gpt-5-6">OpenAI vendor-reported benchmark scores…</a>       12   28% ▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     5   13% ▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     5   13% ▇▇
 <a name="korean-personal-benchmark-runs"></a><a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/RESULTS.md">Daekeun Kim Korean LLM benchmark runs</a>           6    7% ▇
 <a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/leaderboard/submissions/2026-08-26-openai-gpt-5-6-terra-max-codex.json">Terminal-Bench 4.0 official leaderboard…</a>        1    3% ▇
 <a name="roblox-llm-leaderboard"></a><a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Roblox LLM Leaderboard</a>                          2    2% ▇

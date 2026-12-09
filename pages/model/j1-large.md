@@ -22,14 +22,14 @@ Score within the [ARC Challenge](https://whatmodel.sh/?set=arc-challenge%40first
 
 <pre>
 test                      result  vs the others in its run   difficulty        counts  why
-<a href="https://ai21.com/wp-content/uploads/2024/10/jurassic-1-technical-details-and-evaluation.pdf">PIQA (maker)</a>               78.8%  ▁▁▁▂▂▃▅●▅▃▁▁ beats 83/123  medium · avg 80%    9.4%  sharp · at its level · small run
+<a href="https://ai21.com/wp-content/uploads/2024/10/jurassic-1-technical-details-and-evaluation.pdf">PIQA (maker)</a>               78.8%  ▁▁▂▂▄▆●▄▁▁·▁ beats 83/125  medium · avg 80%    9.4%  sharp · at its level · small run
 <a href="https://ai21.com/wp-content/uploads/2024/10/jurassic-1-technical-details-and-evaluation.pdf">Story Cloze Test (maker)</a>   80.2%  ▃▃▃▂▅█▅●▁··▂ beats 43/50   medium · avg 82%    8.4%  sharp · at its level · small run
-<a href="https://ai21.com/wp-content/uploads/2024/10/jurassic-1-technical-details-and-evaluation.pdf">ARC Easy (maker)</a>           62.2%  ▁▃▂▄●█▅▃▁··▁ beats 37/100  medium · avg 65%    8.1%  at its level · small run
-<a href="https://ai21.com/wp-content/uploads/2024/10/jurassic-1-technical-details-and-evaluation.pdf">WinoGrande (maker)</a>         64.4%  ▁▁▁▁▂▁▁▅●█▃▁ beats 54/131  hard · avg 67%      4.5%  at its level · small run
-<a href="https://ai21.com/wp-content/uploads/2024/10/jurassic-1-technical-details-and-evaluation.pdf">ARC Challenge (maker)</a>      41.7%  ▄▁▁▂▁▄●▇▃▂▃▂ beats 58/140  hard · avg 45%      3.9%  small run
-<a href="https://ai21.com/wp-content/uploads/2024/10/jurassic-1-technical-details-and-evaluation.pdf">HellaSwag (maker)</a>          71.9%  ▁▁▁▂▂▂▄▆●▇▄▂ beats 76/135  easy · avg 75%      3.7%  at its level · small run
+<a href="https://ai21.com/wp-content/uploads/2024/10/jurassic-1-technical-details-and-evaluation.pdf">ARC Easy (maker)</a>           62.2%  ▁▃▄●▆▄▁·▁▁·▁ beats 37/101  medium · avg 65%    8.1%  at its level · small run
+<a href="https://ai21.com/wp-content/uploads/2024/10/jurassic-1-technical-details-and-evaluation.pdf">WinoGrande (maker)</a>         64.4%  ▁▁▁▁▂▁▁▄●█▃▁ beats 54/132  hard · avg 67%      4.5%  at its level · small run
+<a href="https://ai21.com/wp-content/uploads/2024/10/jurassic-1-technical-details-and-evaluation.pdf">ARC Challenge (maker)</a>      41.7%  ▄▁▁▁▃●█▄▂▃▁▁ beats 58/142  hard · avg 45%      3.9%  small run
+<a href="https://ai21.com/wp-content/uploads/2024/10/jurassic-1-technical-details-and-evaluation.pdf">HellaSwag (maker)</a>          71.9%  ▁▁▁▂▂▂▄▆●█▄▂ beats 76/136  easy · avg 75%      3.7%  at its level · small run
 <a href="https://ai21.com/wp-content/uploads/2024/10/jurassic-1-technical-details-and-evaluation.pdf">BoolQ (maker)</a>              65.0%  ▁····▁▂●▆▅▆▄ beats 36/103  medium · avg 70%    0.4%  blunt · at its level · small run
-<a href="https://aclanthology.org/2023.acl-long.352.pdf">OpenBookQA (maker)</a>         46.0%  ▅▁▁▁▂▂▃●▃▁▃▁ beats 53/107                         —  not counted yet: no other model in the …
+<a href="https://aclanthology.org/2023.acl-long.352.pdf">OpenBookQA (maker)</a>         46.0%  ▅▁▁▁▃▃●█▁▃▁▁ beats 53/108                         —  not counted yet: no other model in the …
 </pre>
 
 </details>

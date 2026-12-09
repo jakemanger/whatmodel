@@ -6,7 +6,7 @@
 
 ajibawa-2023 · released 2023-12 · cc-by-nc-nd-4.0
 
-**score 42.9** ±0.8 · #712 of 987 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 42.9** ±0.8 · #712 of 988 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃▅●█▇▆▄▄▁   #382 of 497*    100%      2
+coding  ▁▁▁▃▅●█▇▆▄▄▁   #383 of 498*    100%      2
 </pre>
 
-<details><summary>coding · #382 of 497 · 100% of its score</summary>
+<details><summary>coding · #383 of 498 · 100% of its score</summary>
 
 Beats [LFM2.5 2.6B](lfm2-5-2-6b.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md) here, though they rank higher overall. Trails [Code Tulu 2 13B](code-tulu-2-13b.md), [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md) here, though they rank lower overall.
 
 <pre>
 test        result  vs the others in its run  difficulty      counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    56.1%  ▁·▁▁▃▄●▅█▃▁▁ beats 43/99  easy · avg 77%     55%  sharp · at its level
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   52.4%  ▁·▁▁▁▃▄▄●█▃▁ beats 46/99  easy · avg 71%     45%  sharp · at its level
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   52.4%  ▁·▁▁▁▃▄▄●█▃▁ beats 46/99  easy · avg 72%     45%  sharp · at its level
 </pre>
 
 </details>

@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #238 of 327*    6.0%      2
-coding          ▁▁▁▃▅▆●▇▆▃▃▁    #258 of 483     17%      7
+agent tasks     ▁▁▄●█▅▆▄▅▂▁▁   #238 of 327*    6.0%      2
+coding          ▁▁▁▃▅▆●▇▆▃▃▁    #257 of 483     17%      7
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄    #264 of 411    8.8%      4
 math            ▁▁▃▅●▆▅█▄▁▁▁    #276 of 453     13%      4
 </pre>
@@ -34,13 +34,13 @@ test              result  vs the others in its run   difficulty           counts
 
 </details>
 
-<details><summary>coding · #258 of 483 · 17% of its score</summary>
+<details><summary>coding · #257 of 483 · 17% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [InternLM2.5 20B Chat](internlm2-5-20b-chat.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://arxiv.org/html/2412.08905v1">HumanEval+</a>                           79.1%  ▁·▁▁▂▃▄▄█●▄▃ beats 107/146  easy · avg 73%      5.9%  sharp
+<a href="https://arxiv.org/html/2412.08905v1">HumanEval+</a>                           79.1%  ▁·▁▁▂▃▄▄█●▄▃ beats 107/147  easy · avg 73%      5.9%  sharp
 <a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">HumanEval</a>                            72.1%  ▁▁▁▁▂▂▆▆●▅▂▁ beats 147/206  easy · avg 72%      3.3%  sharp · small run
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   57.1%  █▂▁▁▂▂▂▃▅▅●▇ beats 39/47    hard · avg 34%      2.3%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   81.9%  ▃··▁▂▂▃▂█▃●▂ beats 44/47    medium · avg 53%    1.8%  sharp · at its level · noisy
@@ -72,7 +72,7 @@ Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command
 <pre>
 test                       result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2501.00656v3">MATH (subset unspecified)</a>   70.6%  ▃▃█▂▂●·····▁ beats 17/22  easy · avg 73%         4.6%  small run · several runs
-<a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">MGSM</a>                        79.6%  ▂·▁▁▁▁▁▂▅█▃● beats 40/42  easy · avg 74%         4.2%  sharp · small run
+<a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">MGSM</a>                        79.6%  ▂·▁▁▁▁▁▂▅█▃● beats 41/43  easy · avg 74%         4.2%  sharp · small run
 <a href="https://arxiv.org/html/2501.00656v3">GSM8K</a>                       83.9%  ▂▃··▃▂▅●▆▃▂▃ beats 12/22  very easy · avg 88%    2.5%  sharp
 <a href="https://arxiv.org/html/2412.08905v1">MGSM (simple-evals)</a>         79.6%  ▁·●▁·▁▇▃█▁▃▁ beats 1/20   easy · avg 81%         1.7%  typical
 </pre>
@@ -86,8 +86,8 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2501.00656v3">MMLU</a>                                 81.1%  ▁▂·▁·▁▁█·●▃▅ beats 15/22    easy · avg 76%           11%  at its level · several runs
 <a href="https://arxiv.org/html/2501.00656v3">BIG-Bench Hard</a>                       78.4%  ▁▄·▁▁·▅█·●▄▁ beats 16/22    medium · avg 73%        7.3%  sharp · at its level
 <a href="https://arxiv.org/html/2412.08905v1">GPQA Diamond (simple-evals)</a>          42.9%  ▁·····●█▂▂▃▃ beats 4/22     hard · avg 40%          4.6%  sharp
-<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   70.9%  ▁▂▂▂▃█▃●▅▄▂▃ beats 56/95    easy · avg 65%          4.4%  at its level
-<a href="https://arxiv.org/html/2412.08905v1">MMLU-Pro</a>                             63.2%  ▁▁·▁▁▁▃▂●▅█▁ beats 67/190   medium · avg 59%        4.0%  at its level
+<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   70.9%  ▁▂▂▂▃█▃●▅▄▂▃ beats 56/95    easy · avg 66%          4.4%  at its level
+<a href="https://arxiv.org/html/2412.08905v1">MMLU-Pro</a>                             63.2%  ▁▁·▁▁▁▃▂●▅█▁ beats 68/194   medium · avg 59%        4.0%  at its level
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   36.9%  ▁▁·▁▂▂▄█●▅▄▄ beats 35/66    hard · avg 30%          3.4%  at its level
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>      69.6%  ▁··▁▁▂▂▆▅▆●▆ beats 52/70    medium · avg 63%        3.4%  at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results/evalperf/Qwen--Qwen2.5-14B-Instruct_vllm_temp_1.0_evalperf_results.brief.json">EvalPerf correctness (118 tasks, …</a>   82.5%  ▂·▂▂▂▆▅▆▆●▃█ beats 20/29    easy · avg 75%          3.3%  typical

@@ -6,7 +6,7 @@
 
 Cohere · released 2025-03 · 33.1B params · cc-by-nc-4.0
 
-**score 42.9** ±3.0 · #535 of 754 · from 3 benchmark results across 3 sources
+**score 42.9** ±3.0 · #534 of 754 · from 3 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

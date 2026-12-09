@@ -6,7 +6,7 @@
 
 Stability AI · released 2024-06 · 2B params · stabilityai-community
 
-**score 39.1** ±2.3 · #114 of 149 · from 4 benchmark results across 4 sources
+**score 39.1** ±2.2 · #115 of 150 · from 4 benchmark results across 4 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,19 +16,19 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others        rank  counts  tests
-text to image  ▂▅●▃▄▄█▃▂▁▁▁   #98 of 130     98%      4
+text to image  ▂▅●▃▄▄█▃▂▁▁▁   #99 of 131     98%      4
 </pre>
 
-<details><summary>text to image · #98 of 130 · 98% of its score</summary>
+<details><summary>text to image · #99 of 131 · 98% of its score</summary>
 
 Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md), [Stable Diffusion XL 0.9 (base)](sdxl-0-9.md) here, though they rank higher overall. Trails [SDXL-Lightning (4-step UNet)](sdxl-lightning-4-step.md), [Stable Cascade](stable-cascade.md) here, though they rank lower overall.
 
 <pre>
 test                                  result  vs the others in its run  difficulty           counts  why
-<a href="https://aclanthology.org/2026.findings-acl.433.pdf#page=6">T2I-ReasonBench (overall)</a>              52.1%  ▅▂●▂▂▂····▂▂ beats 4/13   easy · avg 70%          47%  at its level
-<a href="https://arxiv.org/html/2412.18150v2#S9.T10">EvalMuse-40K model ranking (FGA-B…</a>  3.27 / 5  █▄·▄██▄▄●▄▄▄ beats 11/14  easy · avg 3.85 / 5     38%  at its level
+<a href="https://aclanthology.org/2026.findings-acl.433.pdf#page=6">T2I-ReasonBench (overall)</a>              52.1%  ▅▂●▂▂▂····▂▂ beats 4/13   easy · avg 71%          47%  at its level
+<a href="https://arxiv.org/html/2412.18150v2#S9.T10">EvalMuse-40K model ranking (FGA-B…</a>  3.27 / 5  █▄·▄██▄▄●▄▄▄ beats 11/14  easy · avg 3.86 / 5     38%  at its level
 <a href="https://arxiv.org/html/2503.07265v4#S4.T1">WISE (WiScore overall, GPT-4o jud…</a>     42.0%  ▄·▆▂●█▄▆▂▄·▄ beats 8/22   medium · avg 61%        11%  at its level
-<a href="https://github.com/MizzenAI/HPSv3/blob/bd0c5fcb5f587617b0169c07222ab78d01e2f3c2/README.md">HPSv3 image generation benchmark …</a>    5.3100  ●·····▃··▃·█ beats 0/5    avg 10.100             1.7%  sharp · noisy
+<a href="https://github.com/MizzenAI/HPSv3/blob/bd0c5fcb5f587617b0169c07222ab78d01e2f3c2/README.md">HPSv3 image generation benchmark …</a>    5.3100  ●·····▃··▃·█ beats 0/5    avg 10.106             1.7%  sharp · noisy
 </pre>
 
 </details>

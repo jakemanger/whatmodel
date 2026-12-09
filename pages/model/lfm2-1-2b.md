@@ -38,7 +38,7 @@ Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-
 <pre>
 test           result  vs the others in its run  difficulty      counts  why
 <a href="https://huggingface.co/LiquidAI/LFM2-1.2B/blob/40f3da0d0164913923aee9462c23077868b816a3/README.md">MGSM (maker)</a>    55.0%  █···█▄··●··▄ beats 5/6    easy · avg 83%     28%  sharp · at its level
-<a href="https://huggingface.co/LiquidAI/LFM2-1.2B/blob/40f3da0d0164913923aee9462c23077868b816a3/README.md">GSM8K (maker)</a>   58.3%  ▄·█···▄·▄··● beats 5/6    easy · avg 83%     10%  sharp · at its level
+<a href="https://huggingface.co/LiquidAI/LFM2-1.2B/blob/40f3da0d0164913923aee9462c23077868b816a3/README.md">GSM8K (maker)</a>   58.3%  ▄·█···▄·▄··● beats 5/6    easy · avg 84%     10%  sharp · at its level
 </pre>
 
 </details>

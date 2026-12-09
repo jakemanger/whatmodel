@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-09 · proprietary
 
-**score 89.5** ±1.6 · #1 of 149 · from 5 benchmark results across 4 sources
+**score 88.9** ±1.6 · #1 of 150 · from 5 benchmark results across 4 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,25 +16,25 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others        rank  counts  tests
-text to image           ▂▅▅▃▄▄█▃▂▁▁●   #1 of 130*     52%      2
-image to image / edit…  ▁▁·▃▂▂█▄▂▅▂●    #1 of 67*     17%      1
+text to image           ▂▅▅▃▄▄█▃▂▁▁●   #1 of 131*     52%      2
+image to image / edit…  ▁▁·▄▂▂█▅▃▅▃●    #1 of 68*     17%      1
 </pre>
 
-<details><summary>text to image · #1 of 130 · 52% of its score</summary>
+<details><summary>text to image · #1 of 131 · 52% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>               1429.7  ▁▁▃▃▇█▄▂▃▂▁● beats 81/81  avg 1035           49%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>               1429.0  ▁▁▃▃▇█▄▂▃▂▂● beats 82/82  avg 1037           50%  typical
 <a href="https://github.com/OpenGVLab/GenExam/blob/1f820dbdb3fa802c2ea893acbf5ce5ada9d766d1/README.md">GenExam (relaxed overall, GPT-5 j…</a>   95.3%  ▆▆·▂▂····▂▂● beats 13/13  hard · avg 22%    2.1%  sharp · maxed out · noisy
 </pre>
 
 </details>
 
-<details><summary>image to image / editing · #1 of 67 · 17% of its score</summary>
+<details><summary>image to image / editing · #1 of 68 · 17% of its score</summary>
 
 <pre>
 test              result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>  1519.0  ▂▁▁▃▆█▅█▇▆▄● beats 59/59  avg 1164       17%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>  1518.4  ▂▁▁▂▆▇▄█▆▆▃● beats 60/60  avg 1166       17%  typical
 </pre>
 
 </details>
@@ -43,8 +43,8 @@ test              result  vs the others in its run  difficulty  counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2609.35641v1#S3.F2.fig2">VVRBench-Challenge accuracy (720 …</a>   21.4%  ▄·▄···█·▄▄·● beats 6/6    very hard · avg 0.7%     24%  sharp
-<a href="https://huggingface.co/datasets/Rapidata/text-to-image-human-preference-6M/blob/2f602f465ad418ac886f2fde92ba42b85e1369db/README.md#overall-ranking-elo-aggregated-across-all-four-leaderboards">Rapidata Benchmark.ai image bench…</a>  1238.3  ▁▁▁▄▂█▂▁▁▂▁● beats 34/34  avg 883                 6.5%  typical
+<a href="https://arxiv.org/html/2609.35641v1#S3.F2.fig2">VVRBench-Challenge accuracy (720 …</a>   21.4%  ▄·▄···█·▄▄·● beats 6/6    very hard · avg 0.7%     23%  sharp
+<a href="https://huggingface.co/datasets/Rapidata/text-to-image-human-preference-6M/blob/2f602f465ad418ac886f2fde92ba42b85e1369db/README.md#overall-ranking-elo-aggregated-across-all-four-leaderboards">Rapidata Benchmark.ai image bench…</a>  1238.3  ▁▁▁▄▂█▂▁▁▂▁● beats 34/34  avg 884                 6.4%  typical
 </pre>
 
 </details>
@@ -55,12 +55,12 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   67% ▇▇▇▇▇▇▇▇
-<a name="visual-vvrbench"></a><a href="https://arxiv.org/html/2609.35641v1#S3.F2.fig2">Verifiable Visual Rewards Transfer from…</a>        1   24% ▇▇▇
-<a name="visual-rapid-benchai-image"></a><a href="https://huggingface.co/datasets/Rapidata/text-to-image-human-preference-6M/blob/2f602f465ad418ac886f2fde92ba42b85e1369db/README.md#overall-ranking-elo-aggregated-across-all-four-leaderboards">Rapidata/text-to-image-human-preference…</a>        1    7% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   67% ▇▇▇▇▇▇▇▇
+<a name="visual-vvrbench"></a><a href="https://arxiv.org/html/2609.35641v1#S3.F2.fig2">Verifiable Visual Rewards Transfer from…</a>        1   23% ▇▇▇
+<a name="visual-rapid-benchai-image"></a><a href="https://huggingface.co/datasets/Rapidata/text-to-image-human-preference-6M/blob/2f602f465ad418ac886f2fde92ba42b85e1369db/README.md#overall-ranking-elo-aggregated-across-all-four-leaderboards">Rapidata/text-to-image-human-preference…</a>        1    6% ▇
 <a name="genexam-readme-mit"></a><a href="https://github.com/OpenGVLab/GenExam/blob/1f820dbdb3fa802c2ea893acbf5ce5ada9d766d1/README.md">GenExam leaderboard</a>                             1    2% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 89.5
+weighted average                                   = 88.9
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Verifiable Visual Rewards Transfer from Synthetic Scenes to Natural Prompts ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Rapidata/text-to-image-human-preference-6M ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · GenExam leaderboard ([MIT](https://github.com/OpenGVLab/GenExam/blob/1f820dbdb3fa802c2ea893acbf5ce5ada9d766d1/LICENSE))</sub>

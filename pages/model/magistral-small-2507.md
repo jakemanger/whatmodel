@@ -6,7 +6,7 @@
 
 Mistral · released 2025-07 · 23.57B params · apache-2.0
 
-**score 53.8** ±1.4 · #319 of 754 · from 4 benchmark results across 1 source · † no independently run results verified
+**score 53.8** ±1.4 · #318 of 754 · from 4 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

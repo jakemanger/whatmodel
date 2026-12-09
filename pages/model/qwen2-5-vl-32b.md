@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-03 · 33.5B params · apache-2.0
 
-**score 52.7** ±1.5 · #336 of 754 · from 16 benchmark results across 7 sources
+**score 52.6** ±1.5 · #337 of 754 · from 16 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -31,7 +31,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/abs/2510.01141v1">CharXiv descriptive questions</a>        72.5%  ▂▄▄●▇▄██▇▃▂▂ beats 16/61   easy · avg 72%         9.3%  small run
 <a href="https://arxiv.org/html/2504.07072v2">Kaleidoscope (in-language multimo…</a>   48.2%  █·█···●·█·██ beats 2/5     medium · avg 47%       8.2%  at its level
 <a href="https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct/blob/7cfb30d71a1f4f49a57592323337a4a4727301da/README.md#evaluation">MMMU Pro (maker)</a>                     49.5%  ▁▂▁▂●▃▃▆▂█▄▃ beats 10/55   medium · avg 44%       7.9%  at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct/blob/7cfb30d71a1f4f49a57592323337a4a4727301da/README.md#evaluation">MMStar (maker)</a>                       69.5%  ▃▅▂▃▂▂●██▆█▅ beats 12/35   medium · avg 65%       6.2%  at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct/blob/7cfb30d71a1f4f49a57592323337a4a4727301da/README.md#evaluation">MMStar (maker)</a>                       69.5%  ▃▅▂▃▂▂●██▆█▅ beats 12/35   medium · avg 65%       6.1%  at its level · small run
 <a href="https://arxiv.org/html/2508.13680v5">VMMU (Vietnamese multimodal under…</a>   52.1%  ▅······▃·▅·● beats 7/7     very hard · avg 37%    4.0%  noisy
 <a href="https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct/blob/7cfb30d71a1f4f49a57592323337a4a4727301da/README.md#evaluation">ScreenSpot-Pro (maker)</a>               39.4%  ▂●▅▆██▅▂▂··▂ beats 1/25    medium · avg 43%       2.9%  blunt · at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct/blob/7cfb30d71a1f4f49a57592323337a4a4727301da/README.md#evaluation">DocVQA (maker)</a>                       94.8%  ▁··▃▁▁▁▇●▇▄▅ beats 15/28   very easy · avg 94%    2.7%  blunt · maxed out · small run
@@ -67,7 +67,7 @@ source                                    results  share of the score
 <a name="open-pt-llm-leaderboard"></a><a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open Portuguese LLM Leaderboard</a>                 1    5% ▇
 <a name="paper-2508.13680v5-vmmu"></a><a href="https://arxiv.org/html/2508.13680v5">VMMU: A Vietnamese Multitask Multimodal…</a>        1    4% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 52.7
+weighted average                                   = 52.6
 </pre>
 
 <sub>Licences: Qwen2.5-VL-32B-Instruct model card ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · Apriel-1.5-15b-Thinker ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · ChartArena: Benchmarking Chart Parsing across Languages ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Kaleidoscope: In-language Exams for Massively Multilingual Vision Evaluation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · VMMU: A Vietnamese Multitask Multimodal Understanding and Reasoning Benchmark ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

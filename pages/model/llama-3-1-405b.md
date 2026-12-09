@@ -6,7 +6,7 @@
 
 Meta · released 2024-07 · 405B params · llama-3.1
 
-**score 55.2** ±0.5 · #286 of 754 · from 36 benchmark results across 19 sources
+**score 55.2** ±0.5 · #284 of 754 · from 36 benchmark results across 19 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #228 of 327     12%      8
-coding          ▁▁▁▃▅▆●▇▆▃▃▁   #236 of 483     30%     10
+agent tasks     ▁▁▄●█▅▆▄▅▂▁▁   #228 of 327     12%      8
+coding          ▁▁▁▃▅▆●▇▆▃▃▁   #235 of 483     30%     10
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #201 of 411     10%      3
 math            ▁▁▃▅●▆▅█▄▁▁▁   #292 of 453     12%      4
 </pre>
@@ -40,9 +40,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #236 of 483 · 30% of its score</summary>
+<details><summary>coding · #235 of 483 · 30% of its score</summary>
 
-Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
+Beats [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md), [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
@@ -50,8 +50,8 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/crux.summary.json">CRUXEval (ZeroEval, 800 problems)</a>    73.5%  ▁▂▆▃▆█●▃▂·▁▁ beats 32/47  medium · avg 59%        5.9%  sharp · at its level
 <a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml">Aider code editing (133 Exercism …</a>   66.2%  ▁·▁▂▄▁▆▄●▆▂▂ beats 39/62  medium · avg 52%        4.8%  sharp · at its level
 <a href="https://arxiv.org/pdf/2504.00698v2">SWE-bench Verified</a>                   33.4%  ▃···▃·▃·▃●·▃ beats 6/7    hard · avg 18%          3.2%  sharp · at its level
-<a href="https://arxiv.org/pdf/2504.00698v2">Aider polyglot (225 exercises, tw…</a>   13.8%  █▄··█·●····▄ beats 5/7    very hard · avg 6.1%    2.8%  sharp · noisy
-<a href="https://arxiv.org/pdf/2504.00698v2">LiveCodeBench v5 (Oct 2024–Feb 20…</a>   29.3%  ▄▄·▄·····█●█ beats 5/7    hard · avg 18%          1.8%  at its level
+<a href="https://arxiv.org/pdf/2504.00698v2">Aider polyglot (225 exercises, tw…</a>   13.8%  █▄··█·●····▄ beats 5/7    very hard · avg 6.2%    2.8%  sharp · noisy
+<a href="https://arxiv.org/pdf/2504.00698v2">LiveCodeBench v5 (Oct 2024–Feb 20…</a>   29.3%  ▄▄·▄·····█●█ beats 5/7    hard · avg 19%          1.8%  at its level
 <a href="https://github.com/scicode-bench/SciCode/blob/e3158ea011d4235245a547460d3688d7ccbf9900/README.md">SciCode main problems (official l…</a>    1.5%  ▃···●··▂·▃·▂ beats 10/17  very hard · avg 1.1%    1.3%  sharp · too hard for it
 <a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results.csv">WebApp1K-React pass@1 (onekq-ai)</a>     30.2%  ▃▁▁●▁▄▅▃▄▇▁▄ beats 5/31   medium · avg 42%        1.2%  sharp · at its level · noisy
 <a href="https://arxiv.org/pdf/2504.00698v2">MBPP+</a>                                87.0%  ██·██···█●██ beats 5/7    easy · avg 79%          1.2%  typical

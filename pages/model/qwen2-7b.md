@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-06 · 7.62B params · apache-2.0
 
-**score 45.0** ±0.6 · #489 of 754 · from 22 benchmark results across 10 sources
+**score 45.0** ±0.6 · #488 of 754 · from 22 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●▆█▄▅▆▃▃▃▁   #305 of 327*    0.9%      1
+agent tasks     ▁▁●██▅▆▄▅▂▁▁   #304 of 327*    0.9%      1
 coding          ▁▁▁▃▅●█▇▆▃▃▁   #366 of 483*     11%      1
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #289 of 411*    2.8%      1
 math            ▁▁▃●█▆▅█▄▁▁▁    #382 of 453     28%      5
 </pre>
 
-<details><summary>agent tasks · #305 of 327 · 0.9% of its score</summary>
+<details><summary>agent tasks · #304 of 327 · 0.9% of its score</summary>
 
 Beats [Bielik 11B v2.3 Instruct](bielik-11b-v2-3-instruct.md), [GLM-4 9B Chat](glm-4-9b-chat.md), [DBRX Instruct](dbrx-instruct.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen3 0.6B](qwen3-0-6b.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
 
@@ -80,12 +80,12 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Instruct) (maker)</a>      28.0%  ▃▂·●▆██▆▅▃▃▃ beats 3/33     medium · avg 40%    4.2%  at its level
 <a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">BIG-Bench Hard</a>                       65.0%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 96/155   medium · avg 73%    3.0%  sharp · at its level · small run
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>    8.4%  ▁▁●▆██▁▁·▁▁▁ beats 5/57     hard · avg 16%      2.8%  sharp
-<a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">MMLU</a>                                 70.8%  ▁▁▁▁▁▂▂▆█●▆▃ beats 141/216  easy · avg 77%      2.8%  at its level
+<a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">MMLU</a>                                 70.8%  ▁▁▁▁▁▂▂▆█●▆▃ beats 142/218  easy · avg 77%      2.8%  at its level
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>      53.7%  ▁··▁▁▂▂▆●▆█▆ beats 28/70    medium · avg 63%    2.4%  at its level
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   50.0%  ▂▄▂▃●▄▃▆▃▅▂▂ beats 28/81    medium · avg 57%    1.9%  blunt · at its level
 <a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">GPQA (subset unspecified)</a>            38.4%  ▂▁▂▂▄▃●▃▅█▃▃ beats 34/106   hard · avg 39%      1.6%  sharp
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   72.1%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 192/276  medium · avg 72%    0.9%  at its level · noisy
-<a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">CMMLU</a>                                80.9%  ▅·▅····█●▅█▅ beats 7/14     medium · avg 74%    0.7%  at its level · noisy
+<a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">CMMLU</a>                                80.9%  ▄·▄····▆●▄█▄ beats 7/15     medium · avg 74%    0.7%  at its level · noisy
 </pre>
 
 </details>

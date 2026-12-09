@@ -6,7 +6,7 @@
 
 Liquid AI · released 2026-01 · 1.17B params · lfm1.0
 
-**score 44.1** ±1.6 · #509 of 754 · from 10 benchmark results across 2 sources
+**score 44.1** ±1.6 · #508 of 754 · from 10 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▆▃▃▃▁   #275 of 327*    3.1%      1
+agent tasks     ▁▁▄●█▅▆▄▅▂▁▁   #274 of 327*    3.1%      1
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #177 of 411*     10%      1
 math            ▁▁▃▅●▆▅█▄▁▁▁    #346 of 453     44%      3
 </pre>
 
-<details><summary>agent tasks · #275 of 327 · 3.1% of its score</summary>
+<details><summary>agent tasks · #274 of 327 · 3.1% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank higher overall. Trails [Granite 4.0 H 1B](granite-4-0-h-1b.md), [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
@@ -45,12 +45,12 @@ test                                result  vs the others in its run  difficulty
 
 <details><summary>math · #346 of 453 · 44% of its score</summary>
 
-Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md), [Falcon 40B (base)](falcon-40b.md) here, though they rank lower overall.
+Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md), [Falcon 40B (base)](falcon-40b.md) here, though they rank lower overall.
 
 <pre>
 test               result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">GSM8K (maker)</a>       64.5%  █····●▄▄···█ beats 2/6    very easy · avg 87%     28%  sharp
-<a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">AIME 2025 (maker)</a>   14.0%  ▄█··▄···●··█ beats 4/6    hard · avg 31%         9.5%  sharp · noisy
+<a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">AIME 2025 (maker)</a>   14.0%  ▄█··▄···●··█ beats 4/6    hard · avg 32%         9.5%  sharp · noisy
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">MATH-500 (maker)</a>    63.2%  ▄··█▄·●···▄▄ beats 4/6    easy · avg 78%         6.5%  at its level · noisy
 </pre>
 

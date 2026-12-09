@@ -6,7 +6,7 @@
 
 Baidu · released 2026-11 · 280B params (14B active) · proprietary
 
-**score 74.9** ±2.4 · #36 of 987 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 74.9** ±2.3 · #36 of 988 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others            rank  counts  tests
 agent tasks                 not ranked yet       —      6
-coding       ▁▁▁▃▅▆█▇▆▄●▁      #40 of 497*     97%      2
+coding       ▁▁▁▃▅▇█▇▆▄●▁      #41 of 498*     98%      2
 web search                  not ranked yet       —      1
 </pre>
 
@@ -25,24 +25,24 @@ web search                  not ranked yet       —      1
 
 <pre>
 test                             result  vs the others in its run  difficulty            counts  why
-<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">BrowseComp (maker)</a>                87.4%  ▁·▃▁▁▃▇█▄▄●▄ beats 45/51  very hard · avg 12%        —  not counted yet: no other model in the …
-<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">Terminal-Bench 4.0 (maker)</a>        46.5%  ▁·▁··▁▄▄▄█●▃ beats 32/45  very hard · avg 0.6%       —  not counted yet: no other model in the …
-<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">DeepSWE v1.1 (resolved) (maker)</a>   71.2%  ▁····▂▁▁▅▆●█ beats 28/43                             —  not counted yet: no other model in the …
+<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">BrowseComp (maker)</a>                87.4%  ▁·▃▁▁▃▇█▄▄●▄ beats 46/52  very hard · avg 12%        —  not counted yet: no other model in the …
+<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">Terminal-Bench 4.0 (maker)</a>        46.5%  ▁·▁··▁▄▄▅█●▃ beats 33/46  very hard · avg 0.6%       —  not counted yet: no other model in the …
+<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">DeepSWE v1.1 (resolved) (maker)</a>   71.2%  ▁····▂▁▁▅▆●█ beats 29/44                             —  not counted yet: no other model in the …
 <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">MCP-Atlas (public set) (maker)</a>    84.6%  ▁·▁▂▁·▂▁█▅▅● beats 43/43  hard · avg 32%             —  not counted yet: no other model in the …
-<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">Toolathlon-Verified (maker)</a>       75.0%  ▁·▁▁▄▃···▃●▇ beats 13/20  hard · avg 24%             —  not counted yet: no other model in the …
+<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">Toolathlon-Verified (maker)</a>       75.0%  ▁·▁▁▄▃··▁▃●▇ beats 14/21  hard · avg 24%             —  not counted yet: no other model in the …
 <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">APEX-Agents (pass@1) (maker)</a>      64.2%  ▃▃·▃·█▃▃·▃·● beats 9/9    very hard · avg 2.1%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>coding · #40 of 497 · 97% of its score</summary>
+<details><summary>coding · #41 of 498 · 98% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Grok 4.7](grok-4-7.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1613.0  ▁▂▃▂▅█▄▇●▅▂▂ beats 107/145  avg 1005       97%  sharp
-<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">DeepSWE v1.1 (resolved) (maker)</a>   71.2%  ▁····▂▁▁▅▆●█ beats 28/43                     —  not counted yet: no other model in the …
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1612.8  ▁▂▃▂▅█▄▇●▆▂▂ beats 107/146  avg 1006       98%  sharp
+<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">DeepSWE v1.1 (resolved) (maker)</a>   71.2%  ▁····▂▁▁▅▆●█ beats 29/44                     —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -51,7 +51,7 @@ test                             result  vs the others in its run    difficulty 
 
 <pre>
 test                result  vs the others in its run  difficulty           counts  why
-<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">BrowseComp (maker)</a>   87.4%  ▁·▃▁▁▃▇█▄▄●▄ beats 45/51  very hard · avg 12%       —  not counted yet: no other model in the …
+<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">BrowseComp (maker)</a>   87.4%  ▁·▃▁▁▃▇█▄▄●▄ beats 46/52  very hard · avg 12%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -61,7 +61,7 @@ test                result  vs the others in its run  difficulty           count
 <pre>
 test                             result  vs the others in its run    difficulty            counts  why
 <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">Humanity's Last Exam (maker)</a>      46.4%  ▁▁▁▄▆▇▅█▆●▂▁ beats 108/118  very hard · avg 3.9%       —  not counted yet: no other model in the …
-<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">NL2Repo (maker)</a>                   64.8%  ▂▂▂·▃▃▅█▃▅▆● beats 24/26    very hard · avg 9.6%       —  not counted yet: no other model in the …
+<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">NL2Repo (maker)</a>                   64.8%  ▂▂▂·▅▃▆█▃▆▆● beats 27/29    very hard · avg 9.6%       —  not counted yet: no other model in the …
 <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">ProgramBench (Almost@1) (maker)</a>   29.5%  ▄▄·█●▄·▄·▄·▄ beats 4/8                                 —  not counted yet: no other model in the …
 </pre>
 
@@ -73,8 +73,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   97% ▇▇▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle             3% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle             2% ▇
 weighted average                        = 74.9
 </pre>
 

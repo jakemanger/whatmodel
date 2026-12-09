@@ -37,9 +37,9 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), 
 
 <pre>
 test               result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">AIME 2025 (maker)</a>   33.3%  ▁·▁▁▁●▅▇█▆▃▁ beats 21/135  medium · avg 40%        28%  sharp · at its level · small run
+<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">AIME 2025 (maker)</a>   33.3%  ▁·▁▁▁●▅▇█▆▃▁ beats 21/136  medium · avg 40%        28%  sharp · at its level · small run
 <a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">AIME 2024 (maker)</a>   50.0%  ▁▂·▂▁▂●▄█▅▆▁ beats 22/86   medium · avg 55%        18%  sharp · at its level · small run
-<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">MATH-500 (maker)</a>    88.4%  ▁▃▂▃▄●▅▇█▄▂▁ beats 35/85   very easy · avg 89%     11%  small run
+<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">MATH-500 (maker)</a>    88.4%  ▁▃▂▃▄●▅▇█▄▂▁ beats 36/86   very easy · avg 89%     11%  small run
 </pre>
 
 </details>
@@ -48,7 +48,7 @@ test               result  vs the others in its run   difficulty           count
 
 <pre>
 test                  result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">GPQA Diamond (maker)</a>   49.3%  ▁▁▁▁▂▃●▆▇██▂ beats 85/349  medium · avg 53%     35%  sharp · at its level · small run
+<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">GPQA Diamond (maker)</a>   49.3%  ▁▁▁▁▂▃●▆▇██▂ beats 85/353  medium · avg 53%     35%  sharp · at its level · small run
 </pre>
 
 </details>

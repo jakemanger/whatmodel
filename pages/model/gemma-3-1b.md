@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ●▁▂▆█▄▅▆▃▃▃▁   #327 of 327    2.3%      2
+agent tasks     ●▁▄██▅▆▄▅▂▁▁   #327 of 327    2.3%      2
 coding          ▁▁▁●▅▆█▇▆▃▃▁   #461 of 483     10%      4
 chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #316 of 411    7.5%      4
 math            ▁▁▃●█▆▅█▄▁▁▁   #392 of 453     34%      6
@@ -41,7 +41,7 @@ Beats [Qwen3.5 2B](qwen3-5-2b.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">HumanEval (maker)</a>                    41.5%  ▁▁▁▁▂▂●▆█▅▂▁ beats 70/206  easy · avg 84%      5.8%  sharp · at its level
-<a href="https://ai.google.dev/gemma/docs/core/model_card_3">MBPP (maker)</a>                         35.2%  ▁▁▁●▅█▆▅▄▁▂▁ beats 10/87   easy · avg 71%      2.4%  at its level
+<a href="https://ai.google.dev/gemma/docs/core/model_card_3">MBPP (maker)</a>                         35.2%  ▁▁▁●▅█▆▅▄▁▂▁ beats 10/88   easy · avg 71%      2.4%  at its level
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">LiveCodeBench (version unspecifie…</a>    1.9%  ●···▁▁▁█▇▃▄▁ beats 0/38    hard · avg 24%      0.9%  too hard for it
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">BIRD-SQL (dev) (maker)</a>                6.4%  ●·······▂▂█▆ beats 0/11    medium · avg 44%    0.6%  typical
 </pre>
@@ -72,7 +72,7 @@ test                       result  vs the others in its run   difficulty        
 <a href="https://huggingface.co/LiquidAI/LFM2-1.2B/blob/40f3da0d0164913923aee9462c23077868b816a3/README.md">MGSM</a>                        43.6%  █···●▄··▄··▄ beats 3/6     easy · avg 83%          6.5%  sharp · at its level
 <a href="https://arxiv.org/html/2501.00656v3">MATH (subset unspecified)</a>   40.3%  ▃▃●▂▂▆·····▁ beats 8/22    easy · avg 83%          5.1%  at its level · several runs
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">MATH-500</a>                    45.2%  ▄··●▄·▄···▄▄ beats 2/6     easy · avg 78%          1.1%  at its level · noisy
-<a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">AIME 2025</a>                    1.0%  ▄●··▄···▄··█ beats 2/6     hard · avg 31%          0.5%  sharp · too hard for it · noisy
+<a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">AIME 2025</a>                    1.0%  ▄●··▄···▄··█ beats 2/6     hard · avg 32%          0.5%  sharp · too hard for it · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>     1.1%  ●▃▄▃▃▃▆▇█▄▃█ beats 10/220  very hard · avg 7.7%    0.0%  sharp · too hard for it · noisy
 </pre>
 
@@ -117,7 +117,7 @@ source                                    results  share of the score
 <a name="gap-google-gemma3"></a><a href="https://ai.google.dev/gemma/docs/core/model_card_3">Google DeepMind Gemma 3 270M IT model c…</a>       13   33% ▇▇▇▇
 <a name="paper-2501.00656v3"></a><a href="https://arxiv.org/html/2501.00656v3">2 OLMo 2 Furious</a>                                8   19% ▇▇
 <a name="card3-liquidai-lfm2-1-2b"></a><a href="https://huggingface.co/LiquidAI/LFM2-1.2B/blob/40f3da0d0164913923aee9462c23077868b816a3/README.md">LiquidAI/LFM2-1.2B model card</a>                   7   19% ▇▇
-<a name="card-liquidai-lfm2-5-1-2b-thinking"></a><a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">LiquidAI/LFM2.5-1.2B-Thinking model card</a>        8   13% ▇▇
+<a name="card-liquidai-lfm2-5-1-2b-thinking"></a><a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">LiquidAI/LFM2.5-1.2B-Thinking model card</a>        8   12% ▇
 <a name="report-2503.19786v1"></a><a href="https://arxiv.org/html/2503.19786v1">Gemma Team (submitted / maker-reported)</a>         3    4% ▇
 <a name="mimic-cdm-leaderboard"></a><a href="https://huggingface.co/spaces/MIMIC-CDM/leaderboard/blob/43e1ef313f61a726cfa30655284333ce7cfa641c/data/leaderboards.json">MIMIC Clinical Decision Making leaderbo…</a>        2    4% ▇
 <a name="open-persian-llm-leaderboard"></a><a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2</a>                 1    2% ▇

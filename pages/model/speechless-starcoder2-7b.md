@@ -6,7 +6,7 @@
 
 uukuguy · released 2024-03 · 7.17B params · apache-2.0
 
-**score 42.9** ±0.8 · #536 of 754 · from 3 benchmark results across 1 source
+**score 42.9** ±0.8 · #535 of 754 · from 3 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,7 +26,7 @@ Beats [LFM2.5 2.6B](lfm2-5-2-6b.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-V
 <pre>
 test        result  vs the others in its run  difficulty      counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    56.1%  ▁·▁▁▃▄●▅█▃▁▁ beats 42/99  easy · avg 77%     51%  sharp · at its level
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   51.8%  ▁·▁▁▁▃▄▄●█▃▁ beats 44/99  easy · avg 71%     41%  sharp · at its level
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   51.8%  ▁·▁▁▁▃▄▄●█▃▁ beats 44/99  easy · avg 72%     41%  sharp · at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>        56.3%  ▁···▁▁▂▅●█▆▂ beats 31/75  easy · avg 67%    7.8%  at its level
 </pre>
 

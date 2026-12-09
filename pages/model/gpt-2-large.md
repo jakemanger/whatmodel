@@ -34,17 +34,17 @@ test   result  vs the others in its run  difficulty        counts  why
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://aclanthology.org/2021.emnlp-main.564.pdf">OpenBookQA</a>                           19.4%  ●▁▁▁▂▂▃█▃▁▃▁ beats 11/107  very hard · avg 26%     20%  too hard for it · small run · several r…
-<a href="https://aclanthology.org/2021.emnlp-main.564.pdf">ARC Challenge</a>                        23.1%  ●▁▁▂▁▄█▇▃▂▃▂ beats 3/140   very hard · avg 27%     19%  sharp · too hard for it · several runs
-<a href="https://aclanthology.org/2021.emnlp-main.564.pdf">COPA</a>                                 69.8%  ▁·▁▁▁●▅█▆▂▁▁ beats 16/67   very easy · avg 97%     13%  at its level · several runs
-<a href="https://aclanthology.org/2021.emnlp-main.564.pdf">HellaSwag</a>                            35.0%  ▁▁▁●▂▂▄▆█▇▄▂ beats 8/135   easy · avg 88%          10%  several runs
-<a href="https://aclanthology.org/2021.emnlp-main.564.pdf">ARC Easy</a>                             52.7%  ▁▃▂●▆█▅▃▁··▁ beats 18/100  very easy · avg 90%    9.1%  blunt · at its level · several runs
+<a href="https://aclanthology.org/2021.emnlp-main.564.pdf">OpenBookQA</a>                           19.4%  ●▁▁▁▃▃▆█▁▃▁▁ beats 11/108  very hard · avg 26%     20%  too hard for it · small run · several r…
+<a href="https://aclanthology.org/2021.emnlp-main.564.pdf">ARC Challenge</a>                        23.1%  ●▁▁▁▃▆█▄▂▃▁▁ beats 3/142   very hard · avg 27%     19%  sharp · too hard for it · several runs
+<a href="https://aclanthology.org/2021.emnlp-main.564.pdf">COPA</a>                                 69.8%  ▁·▁▁▁●▄█▆▂▁▁ beats 16/68   very easy · avg 97%     13%  at its level · several runs
+<a href="https://aclanthology.org/2021.emnlp-main.564.pdf">HellaSwag</a>                            35.0%  ▁▁▁●▂▂▄▆██▄▂ beats 8/136   easy · avg 88%          10%  several runs
+<a href="https://aclanthology.org/2021.emnlp-main.564.pdf">ARC Easy</a>                             52.7%  ▁▃●█▆▄▁·▁▁·▁ beats 18/101  very easy · avg 90%    9.1%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2021.emnlp-main.564.pdf">Story Cloze Test</a>                     66.1%  ▃▃●▂▅█▅▂▁··▂ beats 10/50   easy · avg 91%         8.4%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2021.findings-acl.404.pdf">PROST physical reasoning (zero-sh…</a>   26.4%  █···█●·█···█ beats 2/4     easy · avg 86%         5.4%  too hard for it
 <a href="https://aclanthology.org/2022.emnlp-main.335.pdf">COPEN concept identification in c…</a>   33.8%  ▃···▃▃·●·▃·█ beats 3/7     easy · avg 81%         3.8%  too hard for it
 <a href="https://aclanthology.org/2023.findings-emnlp.152.pdf">12-dataset text classification, 4…</a>   36.4%  ●▂··▂·█···▂▂ beats 0/8     easy · avg 79%         2.8%  blunt · at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.180.pdf">Social IQA</a>                           42.0%  ▁·▁█●▄▅▁▂▃▇▁ beats 17/59   medium · avg 72%       2.3%  blunt
-<a href="https://aclanthology.org/2022.acl-long.565.pdf">PIQA</a>                                 70.3%  ▁▁▁▂●▃▅█▅▃▁▁ beats 20/123  easy · avg 89%         1.8%  blunt · at its level
+<a href="https://aclanthology.org/2022.acl-long.565.pdf">PIQA</a>                                 70.3%  ▁▁▂●▄▆█▄▁▁·▁ beats 20/125  easy · avg 89%         1.8%  blunt · at its level
 <a href="https://aclanthology.org/2022.acl-long.565.pdf">BoolQ</a>                                61.2%  ▁····▁▂●▆▅▆▄ beats 19/103  easy · avg 91%         1.7%  noisy
 <a href="https://aclanthology.org/2022.emnlp-main.335.pdf">COPEN conceptual similarity judgm…</a>   11.3%  ▄···█···█●·▄ beats 5/7     hard · avg 22%         0.5%  blunt · too hard for it
 <a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 0.0%  ●·▆▂▄▂▂····▂ beats 0/12    easy · avg 71%         0.5%  sharp · too hard for it

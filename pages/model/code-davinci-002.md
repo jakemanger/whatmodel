@@ -6,7 +6,7 @@
 
 OpenAI · released 2022-03 · proprietary
 
-**score 47.0** ±0.4 · comparison only: no current run option verified · from 64 benchmark results across 26 sources
+**score 46.9** ±0.4 · comparison only: no current run option verified · from 64 benchmark results across 26 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ math    ▁▂▃▆█●▅▇▃▁▁▁    #275 of 553     27%      2
 
 <details><summary>coding · #466 of 553 · 1.0% of its score</summary>
 
-Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Falcon3 3B Instruct](falcon3-3b.md) here, though they rank lower overall.
+Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Tulu 2 70B](tulu-2-70b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Falcon3 3B Instruct](falcon3-3b.md) here, though they rank lower overall.
 
 <pre>
 test       result  vs the others in its run   difficulty      counts  why
@@ -57,22 +57,22 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Sports Understanding</a>       71.7%  █·····▃·▁·●▁ beats 10/12    medium · avg 81%       2.5%  sharp · at its level
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Date Understanding</a>         49.0%  ▃·▅·▅▃▅·▃▃·● beats 12/12    medium · avg 53%       2.2%  at its level · several runs
 <a href="https://arxiv.org/html/2201.11903v6">StrategyQA</a>                           67.1%  █·····▅▃▃▅▃● beats 11/12    medium · avg 70%       2.0%  at its level · several runs
-<a href="https://arxiv.org/html/2203.11171v4">ARC Challenge</a>                        83.6%  ▄▁▁▂▁▄█▇▃▂●▂ beats 128/140  easy · avg 86%         1.5%  sharp
+<a href="https://arxiv.org/html/2203.11171v4">ARC Challenge</a>                        83.6%  ▄▁▁▁▃▆█▄▂●▁▁ beats 129/142  easy · avg 86%         1.5%  sharp
 <a href="https://arxiv.org/html/2203.11171v4">MultiArith</a>                           96.2%  █·········█● beats 2/2      very easy · avg 95%    1.0%  maxed out · small run · several runs
 <a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   48.1%  ▂··▂·▂▄▄·█●█ beats 12/18    medium · avg 62%       1.0%  at its level
 <a href="https://aclanthology.org/2023.acl-long.855.pdf">CoNLL-2003 English NER, few-shot …</a>   82.3%  ▃···▅·▃▅··▃● beats 8/9      easy · avg 83%         0.8%  small run · several runs
 <a href="https://arxiv.org/html/2210.01296v2">Natural Questions (closed book)</a>      31.4%  ▂▁▁▁▂▄▄▃▅█●▁ beats 63/68    medium · avg 39%       0.7%  at its level · small run
-<a href="https://arxiv.org/html/2210.01296v2">TriviaQA</a>                             81.8%  ▁▁▂▂▄▄▃▆▅█▅● beats 77/80    easy · avg 82%         0.5%  small run
+<a href="https://arxiv.org/html/2210.01296v2">TriviaQA</a>                             81.8%  ▁▁▂▂▄▄▃▆▅█▅● beats 77/81    easy · avg 82%         0.5%  small run
 <a href="https://arxiv.org/html/2203.11171v4">AddSub</a>                               89.4%  █·········●█ beats 1/2      very easy · avg 90%    0.5%  small run
 <a href="https://aclanthology.org/2023.acl-long.9.pdf">ARCADE New Tasks pass@1 (notebook…</a>   23.4%  █·█········● beats 2/2      hard · avg 23%         0.5%  small run
-<a href="https://aclanthology.org/2023.acl-long.150.pdf">OpenBookQA</a>                           71.8%  ▅▁▁▁▂▂▃█▃●▃▁ beats 93/107   medium · avg 62%       0.4%  at its level · noisy · small run
-<a href="https://aclanthology.org/2023.nlrse-1.2.pdf">WinoGrande</a>                           60.7%  ▁▁▁▁▂▁▁●▇█▃▁ beats 36/131   medium · avg 74%       0.4%  at its level
+<a href="https://aclanthology.org/2023.acl-long.150.pdf">OpenBookQA</a>                           71.8%  ▅▁▁▁▃▃▆█●▃▁▁ beats 93/108   medium · avg 62%       0.4%  at its level · noisy · small run
+<a href="https://aclanthology.org/2023.nlrse-1.2.pdf">WinoGrande</a>                           60.7%  ▁▁▁▁▂▁▁●▇█▃▁ beats 36/132   medium · avg 74%       0.4%  at its level
 <a href="https://aclanthology.org/2023.acl-long.202.pdf">ACE05-E event argument extraction…</a>   58.5%  █·····●····█ beats 1/2      easy · avg 65%         0.4%  at its level · small run
 <a href="https://aclanthology.org/2023.acl-long.550.pdf">CSK-PN boolean commonsense QA (10…</a>   84.9%  ▃·▃·····▃▃▃● beats 7/7      easy · avg 87%         0.3%  blunt · at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.89.pdf">ODEX English pass@1 (zero-shot)</a>      47.1%  ▄▄········▄● beats 4/4      medium · avg 58%       0.3%  blunt · at its level
-<a href="https://aclanthology.org/2023.nlrse-1.2.pdf">HellaSwag</a>                            65.2%  ▁▁▁▂▂▂▄●█▇▄▂ beats 53/135   easy · avg 77%         0.3%  at its level
+<a href="https://aclanthology.org/2023.nlrse-1.2.pdf">HellaSwag</a>                            65.2%  ▁▁▁▂▂▂▄●██▄▂ beats 53/136   easy · avg 77%         0.3%  at its level
 <a href="https://aclanthology.org/2023.findings-acl.50.pdf">Zero-shot relation extraction, va…</a>   39.8%  ●····▄····█▄ beats 0/5      medium · avg 51%       0.2%  blunt · at its level
-<a href="https://arxiv.org/html/2203.11171v4">ARC Easy</a>                             94.0%  ▁▃▂▄▆█▅▃▁··● beats 99/100   easy · avg 87%         0.1%  blunt
+<a href="https://arxiv.org/html/2203.11171v4">ARC Easy</a>                             94.0%  ▁▃▄█▆▄▁·●▁·▁ beats 99/101   easy · avg 87%         0.1%  blunt
 </pre>
 
 </details>
@@ -110,7 +110,7 @@ source                                    results  share of the score
 <a name="acl-2023-findings-emnlp-89"></a><a href="https://aclanthology.org/2023.findings-emnlp.89.pdf">Execution-Based Evaluation for Open-Dom…</a>        1    0% ▇
 <a name="acl-2023-findings-acl-50"></a><a href="https://aclanthology.org/2023.findings-acl.50.pdf">Aligning Instruction Tasks Unlocks Larg…</a>        1    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 47.0
+weighted average                                   = 46.9
 </pre>
 
 <sub>Licences: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models ([CC BY 4.0](../../licenses/paper-2201.11903v6-CC-BY-4-0.txt)) · Self-Consistency Improves Chain of Thought Reasoning in Language Models ([CC BY 4.0](../../licenses/paper-2203.11171v4-CC-BY-4-0.txt)) · Scaling Instruction-Finetuned Language Models ([CC BY 4.0](../../licenses/paper-2210.11416v5-CC-BY-4.0.txt)) · Faithful Chain-of-Thought Reasoning ([CC BY 4.0](../../licenses/acl-2023-ijcnlp-main-20-CC-BY-4-0.txt)) · Large Language Models are Better Reasoners with Self-Verification ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-167-CC-BY-4-0.txt)) · Batch Prompting: Efficient Inference with Large Language Model APIs ([CC BY 4.0](../../licenses/acl-2023-emnlp-industry-74-CC-BY-4-0.txt)) · Coverage-based Example Selection for In-Context Learning ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-930-CC-BY-4-0.txt)) · Making Language Models Better Reasoners with Step-Aware Verifier ([CC BY 4.0](../../licenses/acl-2023-acl-long-291-CC-BY-4-0.txt)) · Tab-CoT: Zero-shot Tabular Chain of Thought ([CC BY 4.0](../../licenses/acl-2023-findings-acl-651-CC-BY-4-0.txt)) · Automatic Model Selection with Large Language Models for Reasoning ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-55-CC-BY-4-0.txt)) · Complexity-Based Prompting for Multi-Step Reasoning ([CC BY 4.0](../../licenses/paper-2210.00720v2-CC-BY-4-0.txt)) · PAL: Program-aided Language Models ([CC0 1.0](../../licenses/paper-2211.10435v2-pal-CC0-1-0.txt)) · Explanation Selection Using Unlabeled Data for Chain-of-Thought Prompting ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-41-CC-BY-4-0.txt)) · Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them ([CC BY 4.0](../../licenses/acl-2023-findings-acl-824-bbh-CC-BY-4-0.txt)) · Symbolic Chain-of-Thought Distillation: Small Models Can Also \`\`Think'' Step-by-Step ([CC BY 4.0](../../licenses/acl-2023-acl-long-150-CC-BY-4-0.txt)) · Recitation-Augmented Language Models ([CC BY 4.0](../../licenses/paper-2210.01296v2-recitation-CC-BY-4-0.txt)) · StarCoder: may the source be with you! ([CC BY-SA 4.0](../../licenses/paper-2305.06161v2-starcoder-CC-BY-SA-4-0.txt)) · Improving Mathematics Tutoring With A Code Scratchpad ([CC BY 4.0](../../licenses/acl-2023-bea-1-2-CC-BY-4-0.txt)) · Exploring the Curious Case of Code Prompts ([CC BY 4.0](../../licenses/acl-2023-nlrse-1-2-CC-BY-4-0.txt)) · Natural Language to Code Generation in Interactive Data Science Notebooks ([CC BY 4.0](../../licenses/acl-2023-acl-long-9-CC-BY-4-0.txt)) · Large Language Model Is Not a Good Few-shot Information Extractor ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-710-CC-BY-4-0.txt)) · Code4Struct: Code Generation for Few-Shot Event Structure Prediction ([CC BY 4.0](../../licenses/acl-2023-acl-long-202-CC-BY-4-0.txt)) · CodeIE: Large Code Generation Models are Better Few-Shot Information Extractors ([CC BY 4.0](../../licenses/acl-2023-acl-long-855-CC-BY-4-0.txt)) · Say What You Mean! Large Language Models Speak Too Positively about Negative Commonsense Knowledge ([CC BY 4.0](../../licenses/acl-2023-acl-long-550-CC-BY-4-0.txt)) · Execution-Based Evaluation for Open-Domain Code Generation ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-89-CC-BY-4-0.txt)) · Aligning Instruction Tasks Unlocks Large Language Models as Zero-Shot Relation Extractors ([CC BY 4.0](../../licenses/acl-2023-findings-acl-50-CC-BY-4-0.txt))</sub>

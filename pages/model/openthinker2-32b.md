@@ -6,7 +6,7 @@
 
 Open Thoughts · released 2025-04 · 32.76B params · apache-2.0
 
-**score 54.1** ±1.4 · #312 of 754 · from 6 benchmark results across 2 sources
+**score 54.1** ±1.4 · #311 of 754 · from 6 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -38,9 +38,9 @@ Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [M
 
 <pre>
 test               result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">AIME 2025 (maker)</a>   58.7%  ▁·▁▁▁▃▅●█▆▃▁ beats 45/135  medium · avg 38%        20%  sharp · at its level
+<a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">AIME 2025 (maker)</a>   58.7%  ▁·▁▁▁▃▅●█▆▃▁ beats 45/136  medium · avg 38%        20%  sharp · at its level
 <a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">AIME 2024 (maker)</a>   76.7%  ▁▂·▂▁▂▂▄●▅▆▁ beats 47/86   medium · avg 58%        17%  sharp · at its level
-<a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">MATH-500 (maker)</a>    90.8%  ▁▃▂▃▄▇●▇█▄▂▁ beats 42/85   very easy · avg 86%     11%  typical
+<a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">MATH-500 (maker)</a>    90.8%  ▁▃▂▃▄▇●▇█▄▂▁ beats 43/86   very easy · avg 86%     11%  typical
 </pre>
 
 </details>
@@ -49,7 +49,7 @@ test               result  vs the others in its run   difficulty           count
 
 <pre>
 test                  result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">GPQA Diamond (maker)</a>   64.1%  ▁▁▁▁▂▃▅●▇██▂ beats 128/349  medium · avg 52%     30%  sharp · at its level
+<a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">GPQA Diamond (maker)</a>   64.1%  ▁▁▁▁▂▃▅●▇██▂ beats 128/353  medium · avg 52%     30%  sharp · at its level
 </pre>
 
 </details>

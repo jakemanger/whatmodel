@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▆▃▃▃▁   #268 of 327    6.0%      7
+agent tasks     ▁▁▄●█▅▆▄▅▂▁▁   #267 of 327    6.0%      7
 coding          ▁▁▁▃▅▆●▇▆▃▃▁   #264 of 483     19%     10
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #254 of 411     10%      5
 math            ▁▁▃▅●▆▅█▄▁▁▁   #318 of 453     16%      7
 </pre>
 
-<details><summary>agent tasks · #268 of 327 · 6.0% of its score</summary>
+<details><summary>agent tasks · #267 of 327 · 6.0% of its score</summary>
 
-Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Sky-T1 32B Preview](sky-t1-32b-preview.md), [Magistral Small 1.0 (2506)](magistral-small-2506.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3 1.7B](qwen3-1-7b.md) here, though they rank lower overall.
+Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Sky-T1 32B Preview](sky-t1-32b-preview.md), [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3-VL 2B Instruct](qwen3-vl-2b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
@@ -104,19 +104,19 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2501.00656v3">BIG-Bench Hard</a>                       83.0%  ▁▄·▁▁·▅█·▄●▁ beats 19/22    medium · avg 73%       2.3%  sharp · at its level
 <a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">GPQA Diamond (Vector Institute, I…</a>   43.2%  ▃··▃●▃▃·▃·▃█ beats 2/9      hard · avg 41%         2.1%  sharp · at its level
 <a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">MMLU-Pro (Vector Institute, Inspe…</a>   66.9%  ▃····▃●·▃▅·█ beats 2/9      medium · avg 59%       1.8%  at its level
-<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   72.5%  ▁▂▂▂▃█▃●▅▄▂▃ beats 59/95    easy · avg 65%         1.4%  at its level
+<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   72.5%  ▁▂▂▂▃█▃●▅▄▂▃ beats 59/95    easy · avg 66%         1.4%  at its level
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   39.1%  ▁▁▁▁▁▂▂▃▄▆●▃ beats 64/97    hard · avg 32%         1.3%  blunt · at its level
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   50.0%  ▁▁·▁▂▂▄█▄●▄▄ beats 42/66    hard · avg 30%         1.2%  at its level
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/hindigen_v1_results.json">HindiGen-v1 3C3H score (Inception…</a>   70.5%  ▁▁▁▁·▂·█▆●▇▁ beats 19/31    medium · avg 47%       1.1%  at its level
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>      72.5%  ▁··▁▁▂▂▆▅▆█● beats 61/70    medium · avg 63%       1.1%  at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results/evalperf/meta-llama--Llama-3.1-70B-Instruct_vllm_temp_1.0_evalperf_results.brief.json">EvalPerf correctness (118 tasks, …</a>   77.3%  ▂·▂▂▂▆▅●▆▆▃█ beats 12/29    easy · avg 75%         1.1%  typical
-<a href="https://arxiv.org/html/2411.19146v5">ARC Challenge (maker)</a>                70.4%  ▄▁▁▂▁▄█▇●▂▃▂ beats 118/140  medium · avg 67%       1.1%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2411.19146v5">ARC Challenge (maker)</a>                70.4%  ▄▁▁▁▃▆█▄●▃▁▁ beats 119/142  medium · avg 67%       1.1%  sharp · at its level · small run
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   68.0%  ▂▄▂▃█▄▃▆▃●▂▂ beats 67/81    medium · avg 57%       0.9%  blunt · at its level
 <a href="https://arxiv.org/html/2501.00656v3">PopQA</a>                                46.5%  ▁▁▁▃▃▃▁█▁▃·● beats 20/21    hard · avg 31%         0.7%  at its level
-<a href="https://arxiv.org/html/2411.19146v5">WinoGrande (maker)</a>                   85.1%  ▁▁▁▁▂▁▁▅▇█▃● beats 130/131  easy · avg 83%         0.6%  at its level · small run
+<a href="https://arxiv.org/html/2411.19146v5">WinoGrande (maker)</a>                   85.1%  ▁▁▁▁▂▁▁▄▇█▃● beats 131/132  easy · avg 83%         0.6%  at its level · small run
 <a href="https://arxiv.org/html/2610.04118v1">LongSocialBench (full-context, 4-…</a>   38.0%  ▆●·▄█·▂▂·▄▄▂ beats 3/16     very hard · avg 36%    0.5%  blunt
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   79.3%  ▃▁▁▁▁▁▁▁▂█●▁ beats 255/276  medium · avg 72%       0.5%  at its level · noisy
-<a href="https://arxiv.org/html/2411.19146v5">HellaSwag (maker)</a>                    86.4%  ▁▁▁▂▂▂▄▆█▇▄● beats 130/135  easy · avg 85%         0.4%  small run
+<a href="https://arxiv.org/html/2411.19146v5">HellaSwag (maker)</a>                    86.4%  ▁▁▁▂▂▂▄▆██▄● beats 131/136  easy · avg 85%         0.4%  small run
 <a href="https://github.com/NVIDIA/RULER/blob/c3f5e3b4f87f97e048793bb510a3a6b19a46bf3a/README.md">RULER 64k</a>                            88.4%  ▁▁·▁·▂▃▄█●·▁ beats 21/22    easy · avg 82%         0.4%  typical
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   93.9%  ▁▁▁▁▁▁▁▂▄█▄● beats 133/146  easy · avg 82%         0.2%  noisy
 <a href="https://github.com/NVIDIA/RULER/blob/c3f5e3b4f87f97e048793bb510a3a6b19a46bf3a/README.md">RULER 128k</a>                           66.6%  ▄··▂▄▂▆●█▄▄▂ beats 9/21     easy · avg 68%         0.1%  at its level · noisy

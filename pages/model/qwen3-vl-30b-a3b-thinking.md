@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆●▄▅▆▃▃▃▁   #207 of 327*     10%      2
+agent tasks         ▁▁▄█●▅▆▄▅▂▁▁   #200 of 327*     10%      2
 coding              ▁▁▁▃▅▆█●▆▃▃▁   #210 of 483*    3.8%      1
 chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄   #225 of 411*    2.5%      1
 math                ▁▁▃▅█▆▅●▄▁▁▁   #141 of 453*    8.4%      2
 vision &amp; documents  ▁▁▂▃▁▃▄●▅▇█▄    #103 of 158     43%     13
 </pre>
 
-<details><summary>agent tasks · #207 of 327 · 10% of its score</summary>
+<details><summary>agent tasks · #200 of 327 · 10% of its score</summary>
 
-Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
+Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run  difficulty           counts  why
@@ -63,7 +63,7 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [M
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=16">MathVista (testmini) (maker)</a>   81.9%  ▃··▃▅·▃█▅▅●█ beats 13/16  medium · avg 69%    4.5%  typical
+<a href="https://arxiv.org/pdf/2511.21631v2#page=16">MathVista (testmini) (maker)</a>   81.9%  ▃··▃▅·▃█▅▅●█ beats 13/16  medium · avg 70%    4.4%  typical
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">AIME 2025 (maker)</a>              83.1%  ▃·▃▃█··▃▅▃·● beats 11/12  medium · avg 46%    3.9%  sharp · at its level
 </pre>
 
@@ -75,17 +75,17 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5 
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=16">CharXiv (reasoning questions) (ma…</a>   56.6%  ▄▂▄▆▄●▆··▄█▂ beats 10/21  medium · avg 39%       9.2%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=16">CharXiv (reasoning questions) (ma…</a>   56.6%  ▄▂▄▆▄●▆··▄█▂ beats 10/21  medium · avg 40%       9.2%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">MMMU (val) (maker)</a>                   76.0%  ▂···▆▂▂▂▄▄▄● beats 14/16  medium · avg 62%       6.9%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">CharXiv descriptive questions (ma…</a>   86.9%  ▄··▂▂▂·▂▄●▂█ beats 9/14   easy · avg 75%         5.2%  typical
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">MMStar (maker)</a>                       75.5%  ▂··▄▂▂·▄█▂●▆ beats 13/16  medium · avg 65%       4.6%  at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=16">MathVista (testmini) (maker)</a>         81.9%  ▃··▃▅·▃█▅▅●█ beats 13/16  medium · avg 69%       4.5%  typical
+<a href="https://arxiv.org/pdf/2511.21631v2#page=16">MathVista (testmini) (maker)</a>         81.9%  ▃··▃▅·▃█▅▅●█ beats 13/16  medium · avg 70%       4.4%  typical
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">MMMU Pro (maker)</a>                     63.0%  ▃·█·▅▃▃▃▅▅●█ beats 13/16  medium · avg 47%       4.3%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">HallusionBench (maker)</a>               66.0%  ▃·▃·▅▃▅▅▃▅█● beats 15/16  medium · avg 55%       2.0%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">ChartQA (maker)</a>                      89.4%  ▂··▂·▂▃·▅▂▆● beats 13/17  easy · avg 85%         1.4%  blunt
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">RealWorldQA (maker)</a>                  77.4%  ▅▃·▃▅▅·█·▃●█ beats 12/16  easy · avg 71%         1.4%  blunt
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">DocVQA (maker)</a>                       95.5%  ▃··▅▃▅▃●▃█▅▅ beats 9/17   very easy · avg 94%    1.2%  blunt · maxed out
-<a href="https://arxiv.org/pdf/2511.21631v2#page=16">ScreenSpot-Pro (maker)</a>               57.3%  ▂····▂▄··▂●▆ beats 6/11   medium · avg 46%       1.2%  blunt · at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=16">ScreenSpot-Pro (maker)</a>               57.3%  ▂····▂▄··▂●▆ beats 6/11   medium · avg 47%       1.2%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">CC-OCR (maker)</a>                       77.8%  ▃··▃▅·▅●·█▅▃ beats 6/13   easy · avg 74%         0.9%  blunt
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">OCRBench (maker)</a>                     83.9%  ▅█·●▃█▃▅▅▃·▃ beats 5/16   easy · avg 84%         0.5%  blunt
 </pre>

@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-04 · proprietary
 
-**score 82.2** ±1.2 · #5 of 149 · from 13 benchmark results across 11 sources
+**score 81.7** ±1.1 · #5 of 150 · from 13 benchmark results across 11 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,31 +16,31 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others       rank  counts  tests
-text to image           ▂▅▅▃▄▄█▃▂▁●▁   #5 of 130     36%      6
-image to image / edit…  ▁▁·▃▂▂█▄▂▅●▁   #4 of 67*    9.0%      1
+text to image           ▂▅▅▃▄▄█▃▂▁●▁   #5 of 131     37%      6
+image to image / edit…  ▁▁·▄▂▂█▅▃▅●▂   #5 of 68*    9.2%      1
 </pre>
 
-<details><summary>text to image · #5 of 130 · 36% of its score</summary>
+<details><summary>text to image · #5 of 131 · 37% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>               1381.8  ▁▁▃▃▇█▄▂▃▂●▁ beats 78/81  avg 1035             26%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>               1380.8  ▁▁▃▃▇█▄▂▃▂●▁ beats 79/82  avg 1037             26%  typical
 <a href="https://arxiv.org/html/2606.10620v1#S5.T5">ImageTime (prompt-only, overall)</a>     78.6%  ▄·····▄█▄·▄● beats 7/7    medium · avg 43%    2.5%  typical
-<a href="https://arxiv.org/html/2606.05949v2#S4.T2">FEPBench instruction faithfulness</a>    66.4%  ▄·█···▄▄▄▄▄● beats 8/8    medium · avg 37%    2.4%  blunt · at its level
+<a href="https://arxiv.org/html/2606.05949v2#S4.T2">FEPBench instruction faithfulness</a>    66.4%  ▄·█···▄▄▄▄▄● beats 8/8    medium · avg 37%    2.4%  at its level
 <a href="https://github.com/OpenGVLab/GenExam/blob/1f820dbdb3fa802c2ea893acbf5ce5ada9d766d1/README.md">GenExam (relaxed overall, GPT-5 j…</a>   93.8%  ▆▆·▂▂····▂▂● beats 11/13  hard · avg 22%      2.3%  sharp · maxed out · noisy
 <a href="https://arxiv.org/html/2605.28091v1#S4.T2">Qwen-Image-Bench (Q-Judger, v1)</a>      64.7%  █▅▅·▅▅█·█··● beats 17/17  medium · avg 46%    2.2%  blunt · at its level
-<a href="https://arxiv.org/html/2610.09823v1">UltraText Bench (Composite, bilin…</a>   99.4%  ▁▂▂█▃▁▂▃·▁·● beats 22/22  hard · avg 30%      1.0%  sharp · maxed out · noisy
+<a href="https://arxiv.org/html/2610.09823v1">UltraText Bench (Composite, bilin…</a>   99.4%  ▁▂▂█▃▁▂▃·▁·● beats 22/22  hard · avg 31%      1.0%  sharp · maxed out · noisy
 </pre>
 
 </details>
 
-<details><summary>image to image / editing · #4 of 67 · 9.0% of its score</summary>
+<details><summary>image to image / editing · #5 of 68 · 9.2% of its score</summary>
 
-Beats [GPT-Image-2.6 Flare](gpt-image-2-6-flare.md) here, though they rank higher overall.
+Beats [GPT-Image-2.6 Flare](gpt-image-2-6-flare.md) here, though they rank higher overall. Trails [Nano Banana 3](nano-banana-3.md) here, though they rank lower overall.
 
 <pre>
 test              result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>  1460.9  ▂▁▁▃▆█▅█▇▆●▃ beats 55/59  avg 1164      9.0%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>  1460.8  ▂▁▁▂▆▇▄█▆▆●▃ beats 55/60  avg 1166      9.2%  typical
 </pre>
 
 </details>
@@ -49,11 +49,11 @@ test              result  vs the others in its run  difficulty  counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2609.35641v1#S3.T3">VVRBench accuracy (10,000 verifia…</a>   86.9%  ▃·█▅▃·▅▃···● beats 10/10  very hard · avg 8.6%     18%  sharp
-<a href="https://arxiv.org/html/2609.33286v1#S3.T2">InfoEdit infographic editing (ave…</a>   62.0%  ▄··▄█····▄▄● beats 6/6    very hard · avg 1.7%     17%  sharp · at its level
-<a href="https://arxiv.org/html/2609.35641v1#S3.F2.fig2">VVRBench-Challenge accuracy (720 …</a>   10.3%  ▄·▄···█·▄●·▄ beats 5/6    very hard · avg 0.7%    9.5%  sharp
+<a href="https://arxiv.org/html/2609.35641v1#S3.T3">VVRBench accuracy (10,000 verifia…</a>   86.9%  ▃·█▅▃·▅▃···● beats 10/10  very hard · avg 8.8%     18%  sharp
+<a href="https://arxiv.org/html/2609.33286v1#S3.T2">InfoEdit infographic editing (ave…</a>   62.0%  ▄··▄█····▄▄● beats 6/6    very hard · avg 1.8%     16%  sharp · at its level
+<a href="https://arxiv.org/html/2609.35641v1#S3.F2.fig2">VVRBench-Challenge accuracy (720 …</a>   10.3%  ▄·▄···█·▄●·▄ beats 5/6    very hard · avg 0.7%    9.4%  sharp
 <a href="https://arxiv.org/html/2606.00188v1#S4.T1">PaintBench precise editing (mIoU,…</a>   16.3%  ▃·····█▅▃·▃● beats 8/9    very hard · avg 4.6%    4.1%  typical
-<a href="https://huggingface.co/datasets/Rapidata/text-to-image-human-preference-6M/blob/2f602f465ad418ac886f2fde92ba42b85e1369db/README.md#overall-ranking-elo-aggregated-across-all-four-leaderboards">Rapidata Benchmark.ai image bench…</a>  1167.3  ▁▁▁▄▂█▂▁▁▂●▁ beats 32/34  avg 883                 3.4%  typical
+<a href="https://huggingface.co/datasets/Rapidata/text-to-image-human-preference-6M/blob/2f602f465ad418ac886f2fde92ba42b85e1369db/README.md#overall-ranking-elo-aggregated-across-all-four-leaderboards">Rapidata Benchmark.ai image bench…</a>  1167.3  ▁▁▁▄▂█▂▁▁▂●▁ beats 32/34  avg 884                 3.4%  typical
 <a href="https://arxiv.org/html/2607.10301v1#S4.T2">ChartSync chart editing (Overall)</a>    81.8%  ▂··▂█▂▄▂▂·●▂ beats 11/12  medium · avg 43%        2.8%  typical
 </pre>
 
@@ -65,19 +65,19 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   35% ▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   36% ▇▇▇▇
 <a name="visual-vvrbench"></a><a href="https://arxiv.org/html/2609.35641v1#S3.T3">Verifiable Visual Rewards Transfer from…</a>        2   27% ▇▇▇
-<a name="visual-infoedit"></a><a href="https://arxiv.org/html/2609.33286v1#S3.T2">InfoEdit: Probing Global Layout Reasoni…</a>        1   17% ▇▇
+<a name="visual-infoedit"></a><a href="https://arxiv.org/html/2609.33286v1#S3.T2">InfoEdit: Probing Global Layout Reasoni…</a>        1   16% ▇▇
 <a name="visual-paintbench"></a><a href="https://arxiv.org/html/2606.00188v1#S4.T1">PaintBench: Deterministic Evaluation of…</a>        1    4% ▇
 <a name="visual-rapid-benchai-image"></a><a href="https://huggingface.co/datasets/Rapidata/text-to-image-human-preference-6M/blob/2f602f465ad418ac886f2fde92ba42b85e1369db/README.md#overall-ranking-elo-aggregated-across-all-four-leaderboards">Rapidata/text-to-image-human-preference…</a>        1    3% ▇
 <a name="visual-chartsync"></a><a href="https://arxiv.org/html/2607.10301v1#S4.T2">ChartSync: A Benchmark for Visuo-Logica…</a>        1    3% ▇
-<a name="visual-imagetime"></a><a href="https://arxiv.org/html/2606.10620v1#S5.T5">Can Image Models Imagine Time? ImageTim…</a>        1    2% ▇
+<a name="visual-imagetime"></a><a href="https://arxiv.org/html/2606.10620v1#S5.T5">Can Image Models Imagine Time? ImageTim…</a>        1    3% ▇
 <a name="visual-fepbench"></a><a href="https://arxiv.org/html/2606.05949v2#S4.T2">Faithful</a>                                        1    2% ▇
 <a name="genexam-readme-mit"></a><a href="https://github.com/OpenGVLab/GenExam/blob/1f820dbdb3fa802c2ea893acbf5ce5ada9d766d1/README.md">GenExam leaderboard</a>                             1    2% ▇
 <a name="visual-qwenbench"></a><a href="https://arxiv.org/html/2605.28091v1#S4.T2">Qwen-Image-Bench: From Generation to Cr…</a>        1    2% ▇
 <a name="paper-2610.09823v1-ultratext"></a><a href="https://arxiv.org/html/2610.09823v1">UltraText Bench: A Comprehensive Biling…</a>        1    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 82.2
+weighted average                                   = 81.7
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Verifiable Visual Rewards Transfer from Synthetic Scenes to Natural Prompts ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · InfoEdit: Probing Global Layout Reasoning in Infographic Editing ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · PaintBench: Deterministic Evaluation of Precise Visual Editing ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Rapidata/text-to-image-human-preference-6M ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · ChartSync: A Benchmark for Visuo-Logical Cascading Chart Editing ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Can Image Models Imagine Time? ImageTime: A Novel Benchmark for Probing Visual World Modeling Through Spatiotemporal Consistency ([CC-BY-4.0](../../licenses/visual-imagetime.txt)) · Faithful ([CC0-1.0](../../licenses/visual-fepbench.txt)) · GenExam leaderboard ([MIT](https://github.com/OpenGVLab/GenExam/blob/1f820dbdb3fa802c2ea893acbf5ce5ada9d766d1/LICENSE)) · Qwen-Image-Bench: From Generation to Creation in Text-to-Image Evaluation ([CC-BY-4.0](../../licenses/visual-qwenbench.txt)) · UltraText Bench: A Comprehensive Bilingual Benchmark for Evaluating Visual Text Rendering in Image Generation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

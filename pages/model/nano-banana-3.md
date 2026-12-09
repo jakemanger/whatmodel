@@ -4,11 +4,54 @@
 
 # Nano Banana 3
 
-Google · released 2026-12
+Google · released 2026-12 · proprietary
 
-Google's Gemini Nano Banana 3, API model gemini-nano-banana-3, generally available on the Gemini API on 8 Dec 2026 (paid tier only); successor to gemini-nano-banana-2.1, which remains available. Distinct from nano-banana-2-1, nano-banana-2 and nano-banana-pro.
+**score 81.6** ±1.9 · #6 of 150 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
-No reviewed benchmark results yet. This catalogue entry has no score or rank.
+Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
+
+## What it's good at
+
+<sub>● marks Nano Banana 3 among every model on that task or test, worst to best.</sub>
+
+<pre>
+task                    vs the others        rank  counts  tests
+text to image           ▂▅▅▃▄▄█▃▂▁●▁   #6 of 131*     73%      1
+image to image / edit…  ▁▁·▄▂▂█▅▃▅▃●    #4 of 68*     26%      1
+</pre>
+
+<details><summary>text to image · #6 of 131 · 73% of its score</summary>
+
+<pre>
+test                   result  vs the others in its run  difficulty  counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>  1355.5  ▁▁▃▃▇█▄▂▃▂●▁ beats 76/82  avg 1037       73%  typical
+</pre>
+
+</details>
+
+<details><summary>image to image / editing · #4 of 68 · 26% of its score</summary>
+
+Beats [GPT-Image-2.6 Flare](gpt-image-2-6-flare.md), [GPT Image 2](gpt-image-2.md) here, though they rank higher overall.
+
+<pre>
+test              result  vs the others in its run  difficulty  counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>  1480.4  ▂▁▁▂▆▇▄█▆▆▃● beats 57/60  avg 1166       26%  typical
+</pre>
+
+</details>
+
+## How the score was worked out
+
+Each result implies a score on its own, after adjusting for how hard that test is and who ran it. The model's score is their weighted average, with a small pull toward the middle for thinly tested models. Each test's weight is its *counts* column above; here it is added up by who ran the tests. [Method](../method.md)
+
+<pre>
+source                         results  share of the score
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle             2% ▇
+weighted average                        = 81.6
+</pre>
+
+<sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>
 
 ## How to run it
 
@@ -18,4 +61,4 @@ api (Google) · $0.034/image · [aistudio.google.com](https://aistudio.google.co
 
 <sub>[price source](https://ai.google.dev/gemini-api/docs/pricing): USD per 1K (1024x1024) generated image on the Gemini Developer API Standard paid tier: image output $30.00 per 1M tokens; Google prints '$0.0336 per 1K image' (2K $0.0504, 4K $0.113, 8K $0.3402; Batch $0.0168 per 1K image); 1K images use 1,120 output tokens. Input ($1.50 per 1M text/image/video) and text/thinking output ($7.50 per 1M) are additional; free tier not available. Product: Gemini Developer API. API model: gemini-nano-banana-3. Settings: tier=Standard paid, resolution=1K, batch=no, n=1. Price basis: provider-published per-image equivalent. Currency: USD. Google pricing page (ai.google.dev/gemini-api/docs/pricing now 301-redirects to aistudio.google.com/docs/pricing), observed 2026-12-08.</sub>
 
-[Sources and licences](../method.md#sources) · [raw data](../../data/results.json) · [interactive version](https://whatmodel.sh/model/nano-banana-3)
+[interactive version](https://whatmodel.sh/model/nano-banana-3) · [JSON](https://whatmodel.sh/api?format=json&all=1)

@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 2.85B params · apache-2.0
 
-**score 37.0** ±0.9 · #628 of 754 · from 22 benchmark results across 14 sources
+**score 37.0** ±0.9 · #627 of 754 · from 22 benchmark results across 14 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [Command R (03-2024)](command-r-03-2024.md), [Mistral 7B Instruct v0.3](mi
 
 <pre>
 test          result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2305.17306v1">GSM8K</a>          13.5%  ▂▂▂▂●▄▅▇██▇▄ beats 40/207  medium · avg 50%     17%  sharp · several runs
+<a href="https://arxiv.org/html/2305.17306v1">GSM8K</a>          13.5%  ▂▂▂▂●▄▅▇██▇▄ beats 40/209  medium · avg 50%     17%  sharp · several runs
 <a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    1.9%  ▆·●·▄▂▂▂▂█▄▆ beats 3/18    medium · avg 49%    6.9%  sharp
 </pre>
 

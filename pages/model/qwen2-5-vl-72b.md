@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-01 · 73.4B params · qwen
 
-**score 55.3** ±0.8 · #283 of 754 · from 29 benchmark results across 9 sources
+**score 55.3** ±0.8 · #282 of 754 · from 29 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,7 +26,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), 
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2502.13923v1">MathVista (testmini) (maker)</a>   74.8%  ▃··▃▅·▃█●▅▅█ beats 8/16   medium · avg 69%    7.5%  at its level
+<a href="https://arxiv.org/html/2502.13923v1">MathVista (testmini) (maker)</a>   74.8%  ▃··▃▅·▃█●▅▅█ beats 8/16   medium · avg 70%    7.5%  at its level
 </pre>
 
 </details>
@@ -37,15 +37,15 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4o
 
 <pre>
 test                                 result  vs the others in its run   difficulty           counts  why
-<a href="https://arxiv.org/html/2502.13923v1#S3.T5">CharXiv (reasoning questions) (ma…</a>    49.7%  ▄▂▄●▄▄▆··▄█▂ beats 7/21    medium · avg 39%        14%  at its level
+<a href="https://arxiv.org/html/2502.13923v1#S3.T5">CharXiv (reasoning questions) (ma…</a>    49.7%  ▄▂▄●▄▄▆··▄█▂ beats 7/21    medium · avg 40%        14%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">MMMU (val) (maker)</a>                    70.2%  ▂···▆▂▂▂▄●▄█ beats 9/16    medium · avg 62%        11%  at its level
 <a href="https://arxiv.org/html/2502.13923v1#S3.T5">CharXiv descriptive questions (ma…</a>    87.4%  ▄··▂▂▂·▂▄▄●█ beats 10/14   easy · avg 75%         9.5%  typical
 <a href="https://arxiv.org/html/2502.13923v1">MMStar (maker)</a>                        70.8%  ▂··▄▂▂·▄●▂▄▆ beats 8/16    medium · avg 65%       9.4%  at its level · several runs
 <a href="https://arxiv.org/html/2502.13923v1">MMMU Pro (maker)</a>                      51.1%  ▃·█·▅▃●▃▅▅▃█ beats 7/16    medium · avg 47%       9.2%  at its level · several runs
-<a href="https://arxiv.org/html/2502.13923v1">MathVista (testmini) (maker)</a>          74.8%  ▃··▃▅·▃█●▅▅█ beats 8/16    medium · avg 69%       7.5%  at its level
+<a href="https://arxiv.org/html/2502.13923v1">MathVista (testmini) (maker)</a>          74.8%  ▃··▃▅·▃█●▅▅█ beats 8/16    medium · avg 70%       7.5%  at its level
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>      1121.5  ▁▁▂▂▂▂●▅▅▆██ beats 36/156  avg 1067               4.6%  blunt
 <a href="https://arxiv.org/html/2606.01348v3">ChartArena chart parsing (English…</a>    36.6%  ▁·▁·▃▃▁●▃█·▄ beats 10/22   hard · avg 27%         3.8%  blunt · at its level
-<a href="https://arxiv.org/html/2503.12329v1">CapArena-Auto detailed image capt…</a>  35.3300  ▃▃▃·▃█·▅▃●▃▃ beats 10/12   avg -2.447             3.3%  typical
+<a href="https://arxiv.org/html/2503.12329v1">CapArena-Auto detailed image capt…</a>  35.3300  ▃▃▃·▃█·▅▃●▃▃ beats 10/12   avg -2.338             3.3%  typical
 <a href="https://arxiv.org/html/2502.13923v1">HallusionBench (maker)</a>                55.2%  ▃·▃·▅▃●▅▃▅█▅ beats 6/16    medium · avg 55%       3.0%  blunt · at its level
 <a href="https://arxiv.org/html/2502.13923v1">DocVQA (maker)</a>                        96.4%  ▃··▅▃▅▃█▃●▅▅ beats 13/17   very easy · avg 94%    2.9%  blunt · maxed out · several runs
 <a href="https://arxiv.org/html/2504.07072v2">Kaleidoscope (in-language multimo…</a>    52.9%  █·█···█·●·██ beats 3/5     medium · avg 47%       2.8%  at its level

@@ -6,7 +6,7 @@
 
 NVIDIA · released 2025-03 · 49.9B params · nvidia-open-model-license
 
-**score 57.7** ±1.6 · #243 of 754 · from 7 benchmark results across 2 sources
+**score 57.6** ±1.6 · #244 of 754 · from 7 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -59,9 +59,9 @@ Beats [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here,
 
 <pre>
 test               result  vs the others in its run   difficulty           counts  why
-<a href="https://arxiv.org/html/2505.00949v5">AIME 2025 (maker)</a>   60.0%  ▁·▁▁▁▃▅●█▆▃▁ beats 47/135  medium · avg 39%        17%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2505.00949v5">AIME 2025 (maker)</a>   60.0%  ▁·▁▁▁▃▅●█▆▃▁ beats 47/136  medium · avg 39%        17%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2505.00949v5">AIME 2024 (maker)</a>   67.5%  ▁▂·▂▁▂▂●█▅▆▁ beats 32/86   medium · avg 49%        15%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2505.00949v5">MATH-500 (maker)</a>    96.6%  ▁▃▂▃▄▇▅▇●▄▂▁ beats 63/85   very easy · avg 91%    9.3%  maxed out · small run
+<a href="https://arxiv.org/html/2505.00949v5">MATH-500 (maker)</a>    96.6%  ▁▃▂▃▄▇▅▇●▄▂▁ beats 64/86   very easy · avg 91%    9.3%  maxed out · small run
 </pre>
 
 </details>
@@ -70,7 +70,7 @@ test               result  vs the others in its run   difficulty           count
 
 <pre>
 test                  result  vs the others in its run    difficulty      counts  why
-<a href="https://arxiv.org/html/2505.00949v5">GPQA Diamond (maker)</a>   66.7%  ▁▁▁▁▂▃▅●▇██▂ beats 143/349  hard · avg 47%     22%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2505.00949v5">GPQA Diamond (maker)</a>   66.7%  ▁▁▁▁▂▃▅●▇██▂ beats 143/353  hard · avg 47%     22%  sharp · at its level · small run
 </pre>
 
 </details>
@@ -84,7 +84,7 @@ source                               results  share of the score
 <a name="report-2505.00949v5"></a><a href="https://arxiv.org/html/2505.00949v5">NVIDIA (submitted / maker-reported)</a>        6   76% ▇▇▇▇▇▇▇▇▇
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                1   22% ▇▇▇
 prior: pull toward the middle                   1% ▇
-weighted average                              = 57.7
+weighted average                              = 57.6
 </pre>
 
 <sub>Licences: NVIDIA ([CC BY 4.0](../../licenses/report-2505.00949v5.txt)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

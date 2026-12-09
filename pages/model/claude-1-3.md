@@ -6,7 +6,7 @@
 
 Anthropic · released 2023-05 · proprietary
 
-**score 48.4** ±1.2 · comparison only: no current run option verified · from 15 benchmark results across 7 sources
+**score 48.3** ±1.2 · comparison only: no current run option verified · from 15 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -37,7 +37,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), 
 
 <pre>
 test   result  vs the others in its run    difficulty           counts  why
-<a href="https://arxiv.org/html/2305.17306v1">GSM8K</a>   81.8%  ▂▂▂▂▃▄▅▇█●▇▄ beats 154/207  very easy · avg 90%     30%  sharp · several runs
+<a href="https://arxiv.org/html/2305.17306v1">GSM8K</a>   81.8%  ▂▂▂▂▃▄▅▇█●▇▄ beats 155/209  very easy · avg 90%     30%  sharp · several runs
 </pre>
 
 </details>
@@ -46,11 +46,11 @@ test   result  vs the others in its run    difficulty           counts  why
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">ARC Challenge (maker)</a>                90.0%  ▄▁▁▂▁▄█▇▃▂▃● beats 136/140  very easy · avg 90%     10%  sharp · small run
-<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">MMLU (maker)</a>                         77.0%  ▁▁▁▁▁▂▂▆█●▆▃ beats 158/216  easy · avg 81%          10%  at its level · small run
+<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">ARC Challenge (maker)</a>                90.0%  ▄▁▁▁▃▆█▄▂▃●▁ beats 137/142  very easy · avg 91%     10%  sharp · small run
+<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">MMLU (maker)</a>                         77.0%  ▁▁▁▁▁▂▂▆█●▆▃ beats 159/218  easy · avg 81%          10%  at its level · small run
 <a href="https://arxiv.org/html/2305.17306v1">BIG-Bench Hard</a>                       67.3%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 106/155  medium · avg 70%       9.5%  sharp · at its level · small run
 <a href="https://aclanthology.org/2023.emnlp-main.689.pdf">clembench v1.0 clemscore (self-pl…</a>   37.1%  ▄······▄·●·▄ beats 3/4      medium · avg 39%       7.5%  at its level
-<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">TriviaQA (maker)</a>                     86.7%  ▁▁▂▂▄▄▃▆▅█▅● beats 79/80    very easy · avg 85%    4.8%  small run
+<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">TriviaQA (maker)</a>                     86.7%  ▁▁▂▂▄▄▃▆▅█▅● beats 80/81    very easy · avg 85%    4.8%  small run
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS Qasper (zero-shot F1)</a>    52.3%  ▂▂··▂·▂··▂●▄ beats 8/10     medium · avg 56%       4.2%  blunt · at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS QuALITY (zero-shot ac…</a>   84.8%  ▃····▃·▃▃█▅● beats 9/10     easy · avg 82%         3.7%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.600.pdf">SummEdits factual-consistency det…</a>   59.8%  ▄····▄·●···▄ beats 2/4      hard · avg 65%         3.6%  at its level · noisy
@@ -75,7 +75,7 @@ source                                    results  share of the score
 <a name="acl-2023-emnlp-main-600"></a><a href="https://aclanthology.org/2023.emnlp-main.600.pdf">SummEdits: Measuring LLM Ability at Fac…</a>        1    4% ▇
 <a name="acl-2023-emnlp-main-429"></a><a href="https://aclanthology.org/2023.emnlp-main.429.pdf">An Investigation of LLMs' Inefficacy in…</a>        1    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 48.4
+weighted average                                   = 48.3
 </pre>
 
 <sub>Licences: Chain-of-Thought Hub: A Continuous Effort to Measure Large Language Models' Reasoning Performance ([CC BY 4.0](../../licenses/paper-2305.17306v1-CC-BY-4-0.txt)) · ZeroSCROLLS: A Zero-Shot Benchmark for Long Text Understanding ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-536-CC-BY-4-0.txt)) · LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-825-CC-BY-4-0.txt)) · clembench: Using Game Play to Evaluate Chat-Optimized Language Models as Conversational Agents ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-689-CC-BY-4-0.txt)) · SummEdits: Measuring LLM Ability at Factual Reasoning Through The Lens of Summarization ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-600-CC-BY-4-0.txt)) · An Investigation of LLMs' Inefficacy in Understanding Converse Relations ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-429-CC-BY-4-0.txt))</sub>

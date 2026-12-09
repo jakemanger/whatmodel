@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-10 · 2.13B params · apache-2.0
 
-**score 44.1** ±0.6 · #508 of 754 · from 41 benchmark results across 5 sources
+**score 44.0** ±0.6 · #511 of 754 · from 41 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂●█▄▅▆▃▃▃▁   #261 of 327*    1.9%      1
+agent tasks         ▁▁▄●█▅▆▄▅▂▁▁   #261 of 327*    1.9%      1
 coding              ▁▁▁●▅▆█▇▆▃▃▁   #440 of 483*    2.4%      1
 chat &amp; writing      ▁▁▁▄▆▄●█▇▇█▄   #295 of 411*    4.3%      1
 math                ▁▁▃▅●▆▅█▄▁▁▁   #330 of 453*    8.8%      2
@@ -25,7 +25,7 @@ vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #142 of 158     
 
 <details><summary>agent tasks · #261 of 327 · 1.9% of its score</summary>
 
-Beats [o3-mini](o3-mini.md), [Llama 4 Maverick (402B-A17B)](llama-4-maverick.md), [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3 1.7B](qwen3-1-7b.md) here, though they rank lower overall.
+Beats [o3-mini](o3-mini.md), [Llama 4 Maverick (402B-A17B)](llama-4-maverick.md), [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
 <pre>
 test             result  vs the others in its run  difficulty        counts  why
@@ -62,7 +62,7 @@ Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=18">MathVista (testmini) (maker)</a>   61.3%  ▃··▃●·▃█▅▅▅█ beats 2/16   medium · avg 69%    5.3%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=18">MathVista (testmini) (maker)</a>   61.3%  ▃··▃●·▃█▅▅▅█ beats 2/16   medium · avg 70%    5.3%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">AIME 2025 (maker)</a>              22.2%  ●·▃▃█··▃▅▃·█ beats 0/12   medium · avg 46%    3.4%  sharp · at its level
 </pre>
 
@@ -75,10 +75,10 @@ Beats [Gemma 4 E2B](gemma-4-e2b.md), [LLaVA-OneVision Qwen2 72B (ov-sft)](llava-
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">CharXiv descriptive questions (ma…</a>   62.3%  ●··▂▂▂·▂▄▄▂█ beats 1/14   easy · avg 75%          11%  at its level · several runs
-<a href="https://arxiv.org/pdf/2511.21631v2#page=18">CharXiv (reasoning questions) (ma…</a>   26.8%  ●▂▄▆▄▄▆··▄█▂ beats 0/21   medium · avg 39%       6.5%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=18">CharXiv (reasoning questions) (ma…</a>   26.8%  ●▂▄▆▄▄▆··▄█▂ beats 0/21   medium · avg 40%       6.5%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MMMU (val) (maker)</a>                   53.4%  ▂···●▂▂▂▄▄▄█ beats 2/16   medium · avg 62%       6.4%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MMStar (maker)</a>                       58.3%  ▂··●▂▂·▄█▂▄▆ beats 2/16   medium · avg 65%       6.1%  at its level · several runs
-<a href="https://arxiv.org/pdf/2511.21631v2#page=18">MathVista (testmini) (maker)</a>         61.3%  ▃··▃●·▃█▅▅▅█ beats 2/16   medium · avg 69%       5.3%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=18">MathVista (testmini) (maker)</a>         61.3%  ▃··▃●·▃█▅▅▅█ beats 2/16   medium · avg 70%       5.3%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MMMU Pro (maker)</a>                     36.5%  ▃·●·▅▃▃▃▅▅▃█ beats 1/16   medium · avg 47%       3.1%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">HallusionBench (maker)</a>               51.4%  ▃·▃·●▃▅▅▃▅█▅ beats 3/16   medium · avg 55%       2.6%  blunt · at its level · several runs
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">ChartQA (maker)</a>                      79.1%  ▂··●·▂▃·▅▂▆█ beats 1/17   easy · avg 85%         1.9%  blunt · several runs
@@ -86,7 +86,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">DocVQA (maker)</a>                       93.3%  ▃··●▃▅▃█▃█▅▅ beats 2/17   very easy · avg 94%    1.8%  blunt · maxed out
 <a href="https://arxiv.org/html/2606.01348v3">ChartArena chart parsing (English…</a>   27.0%  ▁·▁·▃●▁▇▃█·▄ beats 5/22   hard · avg 27%         1.6%  blunt
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">CC-OCR (maker)</a>                       72.8%  ▃··●▅·▅▅·█▅▃ beats 1/13   easy · avg 74%         1.0%  blunt · at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=18">ScreenSpot-Pro (maker)</a>               48.5%  ▂····▂●··▂█▆ beats 2/11   medium · avg 46%       1.0%  blunt · at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=18">ScreenSpot-Pro (maker)</a>               48.5%  ▂····▂●··▂█▆ beats 2/11   medium · avg 47%       1.0%  blunt · at its level
 <a href="https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct/blob/fa548d9aa62c1220bfd21fc6cfc465f1bd2a1a40/README.md">MMBench-EN dev v1.1</a>                  74.4%  █·····▃··●·▃ beats 4/5    easy · avg 79%         0.9%  blunt · at its level
 <a href="https://arxiv.org/html/2608.17895v1">BEAR-Bench (bilingual RU/EN enter…</a>   14.3%  ▃●·▅·▃·█·█▅▅ beats 1/14   hard · avg 25%         0.9%  typical
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">OCRBench (maker)</a>                     85.8%  ▅█·▃▃●▃▅▅▃·▃ beats 7/16   easy · avg 84%         0.8%  blunt · several runs
@@ -127,7 +127,7 @@ source                                    results  share of the score
 <a name="paper-2608.17895v1-bear-bench"></a><a href="https://arxiv.org/html/2608.17895v1">BEAR-Bench: A Bilingual Enterprise and …</a>        1    1% ▇
 <a name="paper-2605.07492v2-puredocbench"></a><a href="https://arxiv.org/html/2605.07492v2">How Far Is Document Parsing from Solved…</a>        1    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 44.1
+weighted average                                   = 44.0
 </pre>
 
 <sub>Licences: CohereLabs/North-Micro-Vision-Instruct model card ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · ChartArena: Benchmarking Chart Parsing across Languages ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · BEAR-Bench: A Bilingual Enterprise and Academic Reasoning Benchmark for Multimodal Models ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · How Far Is Document Parsing from Solved? PureDocBench: A Source-Traceable Benchmark across Clean ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

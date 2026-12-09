@@ -6,7 +6,7 @@
 
 Luma AI · closed weights
 
-**score 49.8** ±1.8 · #83 of 149 · from 4 benchmark results across 3 sources
+**score 49.7** ±1.8 · #84 of 150 · from 4 benchmark results across 3 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,18 +16,18 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others        rank  counts  tests
-text to image  ▂▅▅▃●▄█▃▂▁▁▁   #70 of 130     86%      3
+text to image  ▂▅▅▃●▄█▃▂▁▁▁   #71 of 131     87%      3
 </pre>
 
-<details><summary>text to image · #70 of 130 · 86% of its score</summary>
+<details><summary>text to image · #71 of 131 · 87% of its score</summary>
 
 Beats [FLUX.2 \[klein\] 4B](flux-2-klein-4b.md) here, though they rank higher overall. Trails [FLUX.1 Kontext \[pro\]](flux-1-kontext-pro.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>               1035.7  ▁▁▃●▇█▄▂▃▂▁▁ beats 14/81  avg 1035             61%  typical
-<a href="https://arxiv.org/html/2505.17613v2">GenEval</a>                              73.8%  ██·▄·▄·●···▄ beats 7/8    easy · avg 72%       16%  at its level
-<a href="https://arxiv.org/html/2505.17613v2">MMMG image generation (average ov…</a>   58.7%  █··█▄▄·●▄·▄▄ beats 6/9    medium · avg 52%    9.2%  at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>               1035.7  ▁▁▃●▇█▄▂▃▂▂▁ beats 14/82  avg 1037             62%  typical
+<a href="https://arxiv.org/html/2505.17613v2">GenEval</a>                              73.8%  ██·▄·▄·●···▄ beats 7/8    easy · avg 73%       15%  at its level
+<a href="https://arxiv.org/html/2505.17613v2">MMMG image generation (average ov…</a>   58.7%  █··█▄▄·●▄·▄▄ beats 6/9    medium · avg 53%    9.1%  at its level
 </pre>
 
 </details>
@@ -36,7 +36,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/Rapidata/Face_Generation_Benchmark/blob/c6ed7eab14620db5daa77aec0feda5992091f5b3/README.md#the-resulting-leaderboard">Rapidata human-face generation al…</a>   955.5  ▃··●▃··▃▃··█ beats 1/8    avg 1023       12%  typical
+<a href="https://huggingface.co/datasets/Rapidata/Face_Generation_Benchmark/blob/c6ed7eab14620db5daa77aec0feda5992091f5b3/README.md#the-resulting-leaderboard">Rapidata human-face generation al…</a>   955.5  ▃··●▃··▃▃··█ beats 1/8    avg 1025       12%  typical
 </pre>
 
 </details>
@@ -47,11 +47,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   61% ▇▇▇▇▇▇▇
-<a name="paper-2505.17613v2-mmmg"></a><a href="https://arxiv.org/html/2505.17613v2">MMMG: a Comprehensive and Reliable Benc…</a>        2   25% ▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   62% ▇▇▇▇▇▇▇
+<a name="paper-2505.17613v2-mmmg"></a><a href="https://arxiv.org/html/2505.17613v2">MMMG: a Comprehensive and Reliable Benc…</a>        2   24% ▇▇▇
 <a name="visual-rapid-face"></a><a href="https://huggingface.co/datasets/Rapidata/Face_Generation_Benchmark/blob/c6ed7eab14620db5daa77aec0feda5992091f5b3/README.md#the-resulting-leaderboard">Rapidata/Face_Generation_Benchmark</a>              1   12% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 49.8
+weighted average                                   = 49.7
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · MMMG: a Comprehensive and Reliable Benchmark for Multitask Multimodal Generation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Rapidata/Face\_Generation\_Benchmark ([CDLA-Permissive-2.0](../../licenses/visual-rapid-face-CDLA-Permissive-2.0.txt))</sub>

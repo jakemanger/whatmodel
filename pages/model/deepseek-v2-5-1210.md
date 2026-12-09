@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▁▁▁▃▅▆█●▆▃▃▁   #214 of 483*     68%      2
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #209 of 411*     24%      2
-math            ▁▁▃▅█●▅█▄▁▁▁   #262 of 453*    5.7%      1
+math            ▁▁▃▅█●▅█▄▁▁▁   #262 of 453*    5.6%      1
 </pre>
 
 <details><summary>coding · #214 of 483 · 68% of its score</summary>
@@ -45,13 +45,13 @@ test                        result  vs the others in its run    difficulty      
 
 </details>
 
-<details><summary>math · #262 of 453 · 5.7% of its score</summary>
+<details><summary>math · #262 of 453 · 5.6% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
 <pre>
 test              result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2.5-1210/blob/6f134cbe88cb9284a8ce696e8ac8eefd0bc24ede/README.md#1-introduction">MATH-500 (maker)</a>   82.8%  ▁▃▂▃▄●▅▇█▄▂▁ beats 24/85  easy · avg 77%    5.7%  small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2.5-1210/blob/6f134cbe88cb9284a8ce696e8ac8eefd0bc24ede/README.md#1-introduction">MATH-500 (maker)</a>   82.8%  ▁▃▂▃▄●▅▇█▄▂▁ beats 25/86  easy · avg 77%    5.6%  small run
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 Alpha-VLLM (Shanghai AI Lab) · released 2025-01 · 2.6B params · apache-2.0
 
-**score 42.0** ±3.5 · #103 of 149 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 41.9** ±3.5 · #104 of 150 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others         rank  counts  tests
-text to image  ▂▅▅●▄▄█▃▂▁▁▁   #87 of 130*     95%      1
+text to image  ▂▅▅●▄▄█▃▂▁▁▁   #89 of 131*     95%      1
 </pre>
 
-<details><summary>text to image · #87 of 130 · 95% of its score</summary>
+<details><summary>text to image · #89 of 131 · 95% of its score</summary>
 
-Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md), [FLUX.1 Kontext \[dev\]](flux-1-kontext-dev.md) here, though they rank higher overall. Trails [FLUX.1 \[schnell\]](flux-1-schnell.md), [Playground v2 (1024px aesthetic)](playground-v2.md) here, though they rank lower overall.
+Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md), [FLUX.1 Kontext \[dev\]](flux-1-kontext-dev.md) here, though they rank higher overall. Trails [Show-o2 7B](show-o2-7b.md), [FLUX.1 \[schnell\]](flux-1-schnell.md), [Playground v2 (1024px aesthetic)](playground-v2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2506.02161v3#S4.T2">TIIF-Bench v3 (short prompts, TII…</a>   71.2%  ▂●····▄▄▄··▂ beats 2/11   easy · avg 80%     95%  at its level
+<a href="https://arxiv.org/html/2506.02161v3#S4.T2">TIIF-Bench v3 (short prompts, TII…</a>   71.2%  ▂●····▄▄▄··▂ beats 2/11   easy · avg 81%     95%  at its level
 </pre>
 
 </details>
@@ -38,7 +38,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="visual-tiif-bench"></a><a href="https://arxiv.org/html/2506.02161v3#S4.T2">TIIF-Bench: How Does Your T2I Model Fol…</a>        1   95% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        5% ▇
-weighted average                                   = 42.0
+weighted average                                   = 41.9
 </pre>
 
 <sub>Licences: TIIF-Bench: How Does Your T2I Model Follow Your Instructions? ([CC-BY-4.0](../../licenses/visual-tiif-bench.txt))</sub>

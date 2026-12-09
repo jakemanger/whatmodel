@@ -23,7 +23,7 @@ Beats [Mochi 1](mochi-1.md) here, though they rank higher overall. Trails [LTX-2
 
 <pre>
 test                        result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2405.18750v2">VBench (T2V total) (maker)</a>   80.6%  ●···▄▄▄····▄ beats 0/5    very easy · avg 90%     83%  small run
+<a href="https://arxiv.org/html/2405.18750v2">VBench (T2V total) (maker)</a>   80.6%  ●···▄▄▄···▄▄ beats 0/6    very easy · avg 90%     83%  small run
 </pre>
 
 </details>

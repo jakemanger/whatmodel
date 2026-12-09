@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▆▃▃▃▁    #297 of 327     15%      3
+agent tasks     ▁▁●██▅▆▄▅▂▁▁    #297 of 327     15%      3
 chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #299 of 411*    6.3%      1
 math            ▁▁▃▅●▆▅█▄▁▁▁   #309 of 453*     34%      2
 </pre>
@@ -62,8 +62,8 @@ test                        result  vs the others in its run  difficulty        
 <pre>
 test                             result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">GPQA Diamond (maker)</a>              52.0%  ●···▄▄···▄·█ beats 0/6     medium · avg 52%     23%  sharp · at its level
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">MMLU-Pro (maker)</a>                  59.3%  ▁▁·▁▁▁▃●▄▅█▁ beats 60/190  medium · avg 64%     14%  at its level
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">MMLU-Redux (maker)</a>                71.5%  ▁▁●▁▂▄▄▅▇▅█▄ beats 3/64    easy · avg 80%      6.0%  at its level · small run
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">MMLU-Pro (maker)</a>                  59.3%  ▁▁·▁▁▁▃●▄▅█▁ beats 61/194  medium · avg 64%     14%  at its level
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">MMLU-Redux (maker)</a>                71.5%  ▁▁●▁▂▄▄▄▆▆█▄ beats 3/66    easy · avg 80%      6.0%  at its level · small run
 <a href="https://aclanthology.org/2026.findings-acl.324.pdf">Thunder-KoNUBench symbol 0-shot</a>   26.5%  ●··········█ beats 0/1                            —  not counted yet: no other model in the …
 </pre>
 

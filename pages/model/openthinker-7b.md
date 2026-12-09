@@ -37,9 +37,9 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.m
 
 <pre>
 test               result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">AIME 2025 (maker)</a>   23.3%  ▁·▁▁▁●▅▇█▆▃▁ beats 13/135  medium · avg 40%        22%  sharp · small run
+<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">AIME 2025 (maker)</a>   23.3%  ▁·▁▁▁●▅▇█▆▃▁ beats 13/136  medium · avg 40%        22%  sharp · small run
 <a href="https://huggingface.co/open-thoughts/OpenThinker-7B/blob/4ba9dee9b7e6e4796c6bccf6e15c2f5b60843e1e/README.md">AIME 2024 (maker)</a>   31.3%  ▁▂·▂▁●▂▄█▅▆▁ beats 17/86   medium · avg 55%        18%  sharp · at its level · small run · seve…
-<a href="https://huggingface.co/open-thoughts/OpenThinker-7B/blob/4ba9dee9b7e6e4796c6bccf6e15c2f5b60843e1e/README.md">MATH-500 (maker)</a>    83.0%  ▁▃▂▃▄●▅▇█▄▂▁ beats 25/85   very easy · avg 89%     15%  small run · several runs
+<a href="https://huggingface.co/open-thoughts/OpenThinker-7B/blob/4ba9dee9b7e6e4796c6bccf6e15c2f5b60843e1e/README.md">MATH-500 (maker)</a>    83.0%  ▁▃▂▃▄●▅▇█▄▂▁ beats 26/86   very easy · avg 89%     15%  small run · several runs
 </pre>
 
 </details>
@@ -48,7 +48,7 @@ test               result  vs the others in its run   difficulty           count
 
 <pre>
 test                  result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/open-thoughts/OpenThinker-7B/blob/4ba9dee9b7e6e4796c6bccf6e15c2f5b60843e1e/README.md">GPQA Diamond (maker)</a>   42.4%  ▁▁▁▁▂●▅▆▇██▂ beats 60/349  medium · avg 53%     32%  sharp · small run · several runs
+<a href="https://huggingface.co/open-thoughts/OpenThinker-7B/blob/4ba9dee9b7e6e4796c6bccf6e15c2f5b60843e1e/README.md">GPQA Diamond (maker)</a>   42.4%  ▁▁▁▁▂●▅▆▇██▂ beats 60/353  medium · avg 53%     33%  sharp · small run · several runs
 </pre>
 
 </details>

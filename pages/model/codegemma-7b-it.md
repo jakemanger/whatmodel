@@ -6,7 +6,7 @@
 
 Google · released 2024-03 · 8.54B params · gemma
 
-**score 43.7** ±0.6 · #520 of 754 · from 10 benchmark results across 4 sources
+**score 43.7** ±0.6 · #519 of 754 · from 10 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,12 +26,12 @@ Beats [LFM2.5 2.6B](lfm2-5-2-6b.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-V
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>                            60.4%  ▁·▁▁▃▄▆●█▃▁▁ beats 46/99  easy · avg 77%       39%  sharp · at its level · several runs
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           51.8%  ▁·▁▁▁▃▄▄●█▃▁ beats 45/99  easy · avg 71%       27%  sharp · at its level
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           51.8%  ▁·▁▁▁▃▄▄●█▃▁ beats 45/99  easy · avg 72%       27%  sharp · at its level
 <a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   41.6%  ▁·▂▁▂▆▅●▄▄▁▂ beats 21/35  medium · avg 62%    7.4%  at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                56.9%  ▁···▁▁▂▅●█▆▂ beats 33/75  easy · avg 67%      5.2%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   38.4%  ▄▇█▃▄▇▄▁●▃·▁ beats 30/35  medium · avg 47%    4.9%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   45.8%  ▁·▁▁▄██▄█▁●▅ beats 31/35  medium · avg 52%    4.8%  sharp · at its level
-<a href="https://arxiv.org/html/2406.11409v2">MBPP (maker)</a>                         54.2%  ▁▁▁▄▅●▆▅▄▁▂▁ beats 44/87  easy · avg 72%      2.2%  at its level
+<a href="https://arxiv.org/html/2406.11409v2">MBPP (maker)</a>                         54.2%  ▁▁▁▃▅●▆▅▄▁▂▁ beats 45/88  easy · avg 72%      2.2%  at its level
 </pre>
 
 </details>

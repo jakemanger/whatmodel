@@ -6,7 +6,7 @@
 
 DeepSeek · released 2024-09 · 235.74B params (21B active) · other (deepseek-license)
 
-**score 53.5** ±0.9 · #326 of 754 · from 6 benchmark results across 3 sources
+**score 53.5** ±0.9 · #325 of 754 · from 6 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▂●█▄▅▆▃▃▃▁   #259 of 327*    2.1%      1
+agent tasks  ▁▁▄●█▅▆▄▅▂▁▁   #259 of 327*    2.1%      1
 coding       ▁▁▁▃▅▆█●▆▃▃▁   #207 of 483*     40%      2
 math         ▁▁▃▅●▆▅█▄▁▁▁   #332 of 453*    7.4%      1
 </pre>

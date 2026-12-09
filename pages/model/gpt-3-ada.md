@@ -48,7 +48,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 2.0%  █·●▂▄▂▂····▂ beats 6/12   easy · avg 71%         2.2%  sharp · too hard for it
 <a href="https://arxiv.org/html/2204.06745v1">QA4MRE 2013 (harness)</a>                32.0%  ●····▄█▄···▄ beats 0/5    medium · avg 57%       2.0%  blunt
 <a href="https://arxiv.org/html/2204.06745v1">OpenBookQA</a>                           17.2%  ●·······█··▃ beats 1/5    hard · avg 50%         1.9%  too hard for it
-<a href="https://arxiv.org/html/2204.06745v1">HEAD-QA (English, harness)</a>           24.5%  ●··█····█··█ beats 0/3    medium · avg 58%       1.7%  blunt
+<a href="https://arxiv.org/html/2204.06745v1">HEAD-QA (English, harness)</a>           24.5%  ●··█····█··█ beats 0/3    medium · avg 59%       1.7%  blunt
 <a href="https://arxiv.org/html/2204.06745v1">ANLI Round 3 (prompted)</a>              35.4%  ▃······▃●··▃ beats 2/5    hard · avg 44%         1.3%  too hard for it
 <a href="https://aclanthology.org/2023.findings-acl.666.pdf">LMentry accuracy (zero-shot)</a>         20.3%  ●▆·▄▄█▂·▂··▂ beats 0/14   medium · avg 65%       1.1%  blunt · at its level
 <a href="https://arxiv.org/html/2204.06745v1">PROST (harness, micro accuracy)</a>      25.4%  ●······█···▅ beats 0/5    very hard · avg 35%    1.1%  blunt · too hard for it

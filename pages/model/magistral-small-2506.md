@@ -6,7 +6,7 @@
 
 Mistral · released 2025-06 · 23.57B params · apache-2.0
 
-**score 54.7** ±1.1 · #296 of 754 · from 8 benchmark results across 4 sources
+**score 54.7** ±1.1 · #295 of 754 · from 8 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁●▆█▄▅▆▃▃▃▁   #302 of 327*    2.4%      1
+agent tasks  ▁▁●██▅▆▄▅▂▁▁   #302 of 327*    2.4%      1
 coding       ●█········██       #4 of 4*    5.8%      1
 math         ▁▁▃▅█●▅█▄▁▁▁    #237 of 453     42%      3
 </pre>

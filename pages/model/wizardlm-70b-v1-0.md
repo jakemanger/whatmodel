@@ -6,7 +6,7 @@
 
 Microsoft · released 2023-08 · 70B params · llama2
 
-**score 43.5** ±1.0 · #525 of 754 · from 14 benchmark results across 6 sources
+**score 43.5** ±1.0 · #524 of 754 · from 14 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -54,7 +54,7 @@ Beats [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md), [Herm
 
 <pre>
 test   result  vs the others in its run    difficulty      counts  why
-<a href="https://arxiv.org/html/2311.11045v2">GSM8K</a>   73.2%  ▂▂▂▂▃▄▅▇●█▇▄ beats 125/207  easy · avg 81%    8.4%  sharp · at its level
+<a href="https://arxiv.org/html/2311.11045v2">GSM8K</a>   73.2%  ▂▂▂▂▃▄▅▇●█▇▄ beats 126/209  easy · avg 81%    8.4%  sharp · at its level
 </pre>
 
 </details>
@@ -64,11 +64,11 @@ test   result  vs the others in its run    difficulty      counts  why
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2311.11045v2">BIG-Bench Hard</a>                       51.1%  ▁▁▁▁▂▄▅●█▃▃▁ beats 68/155   medium · avg 64%     12%  sharp · at its level
-<a href="https://arxiv.org/html/2311.11045v2">MMLU</a>                                 55.0%  ▁▁▁▁▁▂▂●█▇▆▃ beats 65/216   medium · avg 73%    6.4%  at its level
-<a href="https://arxiv.org/html/2311.11045v2">ARC Challenge</a>                        71.9%  ▄▁▁▂▁▄█▇▃●▃▂ beats 121/140  easy · avg 83%      6.3%  sharp · at its level
+<a href="https://arxiv.org/html/2311.11045v2">MMLU</a>                                 55.0%  ▁▁▁▁▁▂▂●█▇▆▃ beats 65/218   medium · avg 73%    6.4%  at its level
+<a href="https://arxiv.org/html/2311.11045v2">ARC Challenge</a>                        71.9%  ▄▁▁▁▃▆█▄●▃▁▁ beats 122/142  easy · avg 83%      6.3%  sharp · at its level
 <a href="https://arxiv.org/html/2311.11045v2">AGIEval English</a>                      48.7%  █▄●··▄··▄█·█ beats 3/9      easy · avg 66%      4.5%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   71.1%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 180/276  medium · avg 72%    2.6%  at its level · noisy
-<a href="https://arxiv.org/html/2311.11045v2">ARC Easy</a>                             80.7%  ▁▃▂▄▆█▅●▁··▁ beats 92/100   easy · avg 86%      1.4%  blunt · at its level
+<a href="https://arxiv.org/html/2311.11045v2">ARC Easy</a>                             80.7%  ▁▃▄█▆●▁·▁▁·▁ beats 92/101   easy · avg 86%      1.4%  blunt · at its level
 </pre>
 
 </details>

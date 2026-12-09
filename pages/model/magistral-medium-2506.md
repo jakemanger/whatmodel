@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▅▃▃▂▁   #258 of 368*    3.3%      1
-coding          ▃●······▃·▃▃       #4 of 7*    7.9%      1
+agent tasks     ▁▁▄●▇▅▅▃▄▂▁▁   #259 of 368*    3.3%      1
+coding          ▃●······▃·▃▃       #4 of 7*    7.8%      1
 chat &amp; writing  ▁▁▁▃▅▄▇●▇▇█▃   #274 of 483*     15%      1
 math            ▁▂▃▆█●▅▇▃▁▁▁   #268 of 553*     46%      2
 </pre>
 
-<details><summary>agent tasks · #258 of 368 · 3.3% of its score</summary>
+<details><summary>agent tasks · #259 of 368 · 3.3% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -33,11 +33,11 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #4 of 7 · 7.9% of its score</summary>
+<details><summary>coding · #4 of 7 · 7.8% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">LiveCodeBench v5 (window unspecif…</a>   59.4%  ▄█●······▄·▄ beats 3/5    medium · avg 51%    7.9%  at its level
+<a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">LiveCodeBench v5 (window unspecif…</a>   59.4%  ▄█●······▄·▄ beats 3/5    medium · avg 51%    7.8%  at its level
 </pre>
 
 </details>

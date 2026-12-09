@@ -6,7 +6,7 @@
 
 Liquid AI · released 2025-10 · 8.3B params (1.5B active) · lfm1.0
 
-**score 46.1** ±0.8 · comparison only: no current run option verified · from 31 benchmark results across 3 sources
+**score 46.0** ±0.8 · comparison only: no current run option verified · from 31 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●▆█▄▅▅▃▃▂▁    #356 of 368    3.8%      4
+agent tasks     ▁●▄█▇▅▅▃▄▂▁▁    #358 of 368    3.8%      4
 chat &amp; writing  ▁▁▁▃▅▄●█▇▇█▃   #300 of 483*    4.9%      2
 math            ▁▂▃▆●▆▅▇▃▁▁▁    #321 of 553     30%      7
 </pre>
 
-<details><summary>agent tasks · #356 of 368 · 3.8% of its score</summary>
+<details><summary>agent tasks · #358 of 368 · 3.8% of its score</summary>
 
-Beats [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank higher overall. Trails [Granite 4.0 350M](granite-4-0-350m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md), [ChatGLM3-6B](chatglm3-6b.md) here, though they rank lower overall.
+Beats [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank higher overall. Trails [Granite 4.0 350M](granite-4-0-350m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen2.5 0.5B Instruct](qwen2-5-0-5b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
@@ -56,7 +56,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2604.25578v1">GSM8K</a>                                84.6%  █····●··▄·▄█ beats 3/7     very easy · avg 86%     11%  sharp
 <a href="https://arxiv.org/html/2604.25578v1">MATH (subset unspecified)</a>            82.6%  █▄··●█▄····▄ beats 3/7     easy · avg 81%         5.1%  at its level
 <a href="https://arxiv.org/html/2511.23404v1">MATH-500 (maker)</a>                     74.2%  ▃····▃·●···▃ beats 4/5     easy · avg 80%         4.4%  at its level · several runs
-<a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">AIME 2025 (maker)</a>                    20.0%  ▁·▁▁▁●▅▇█▆▃▁ beats 11/135  medium · avg 36%       4.0%  sharp · small run
+<a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">AIME 2025 (maker)</a>                    20.0%  ▁·▁▁▁●▅▇█▆▃▁ beats 11/136  medium · avg 36%       4.0%  sharp · small run
 <a href="https://arxiv.org/html/2604.25578v1">MGSM (Marco evaluation)</a>              56.5%  ▄·●·▄▄▄·▄··█ beats 1/7     easy · avg 70%         2.8%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">PolyMath (Marco evaluation)</a>          26.5%  ▄··▄●█··▄··▄ beats 3/7     hard · avg 29%         2.4%  typical
 <a href="https://arxiv.org/html/2511.23404v1">GSM8K loose substring accuracy (m…</a>   84.4%  █·█··██●···█ beats 4/5     easy · avg 84%         0.4%  blunt
@@ -79,7 +79,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2604.25578v1">MMMLU (Marco evaluation)</a>             56.5%  ▄···▄·●·▄·▄█ beats 3/7    medium · avg 60%    2.5%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">AGIEval (Marco suite unspecified)</a>    45.2%  ▄··▄█●··▄··█ beats 4/7    medium · avg 47%    2.1%  blunt · at its level
 <a href="https://arxiv.org/html/2511.23404v1">MGSM six languages, loose (Liquid…</a>   72.4%  ▄·▄·●···▄··▄ beats 2/5    easy · avg 81%      1.8%  typical
-<a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">Multi-IF (aggregation unspecified…</a>   58.5%  ▁▁▁▁●▁▃▄█▄▁▂ beats 5/41   easy · avg 66%      1.0%  at its level · small run
+<a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">Multi-IF (aggregation unspecified…</a>   58.5%  ▁▁▁▁●▁▃▄█▅▁▂ beats 5/42   easy · avg 66%      1.0%  at its level · small run
 <a href="https://arxiv.org/html/2511.23404v1">GSM-Plus (maker)</a>                     64.8%  █·····███·●█ beats 4/5    easy · avg 72%      0.7%  blunt · at its level
 </pre>
 
@@ -95,7 +95,7 @@ source                                    results  share of the score
 <a name="report-2511.23404v1"></a><a href="https://arxiv.org/html/2511.23404v1">LFM2 Technical Report (submitted / make…</a>       11   32% ▇▇▇▇
 <a name="card-liquidai-lfm2-5-8b-a1b"></a><a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">LiquidAI/LFM2.5-8B-A1B model card (subm…</a>        9   13% ▇▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 46.1
+weighted average                                   = 46.0
 </pre>
 
 <sub>Licences: Marco-MoE: Open Multilingual Mixture-of-Expert Language Models with Efficient Upcycling ([CC BY 4.0](../../licenses/cards-final-NOTICE.txt)) · LFM2 Technical Report ([CC BY 4.0](../../licenses/cards-gap-NOTICE.txt)) · LiquidAI/LFM2.5-8B-A1B model card ([LFM Open License v1.0](../../licenses/cards-gap-NOTICE.txt))</sub>

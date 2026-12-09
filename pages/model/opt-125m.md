@@ -41,7 +41,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2304.01373v2">WinoGrande</a>                           50.3%  ●····▄▆▂▄▆▆█ beats 0/19    easy · avg 88%         7.0%  too hard for it · several runs
 <a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   28.5%  ●·▄·▂█▄▄█▄▂▆ beats 0/21    easy · avg 74%         5.3%  blunt
 <a href="https://arxiv.org/html/2210.17323v2">Story Cloze Test</a>                     60.0%  ●▂▄▂·▂·▆·▂█▂ beats 0/14    easy · avg 89%         5.1%  blunt
-<a href="https://aclanthology.org/2023.emnlp-main.265.pdf">COPA</a>                                 66.0%  ▁·▁▁▁●▅█▆▂▁▁ beats 8/67    very easy · avg 96%    4.2%  at its level
+<a href="https://aclanthology.org/2023.emnlp-main.265.pdf">COPA</a>                                 66.0%  ▁·▁▁▁●▄█▆▂▁▁ beats 8/68    very easy · avg 96%    4.2%  at its level
 <a href="https://arxiv.org/html/2304.01373v2">ARC Challenge</a>                        18.9%  ●··▁·▁▁·▁▂▁▂ beats 2/19    easy · avg 82%         4.0%  sharp · too hard for it · several runs
 <a href="https://aclanthology.org/2023.emnlp-main.265.pdf">HellaSwag</a>                            29.2%  ●·······▄·█▄ beats 1/5     easy · avg 83%         3.5%  too hard for it
 <a href="https://aclanthology.org/2023.emnlp-main.726.pdf">VEC embodied concepts, zero-shot …</a>   50.2%  ●····▁▁·▁·▃█ beats 0/11    hard · avg 63%         0.6%  too hard for it

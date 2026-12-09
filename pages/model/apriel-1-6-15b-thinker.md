@@ -16,19 +16,19 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆●▄▅▆▃▃▃▁    #222 of 327     31%      3
+agent tasks         ▁▁▄█●▅▆▄▅▂▁▁    #220 of 327     31%      3
 coding              ▁▁▁▃▅▆█●▆▃▃▁   #205 of 483*     60%      2
 vision &amp; documents  ▁▁▂▃▁▃▄●▅▇█▄   #100 of 158*     12%      2
 </pre>
 
-<details><summary>agent tasks · #222 of 327 · 31% of its score</summary>
+<details><summary>agent tasks · #220 of 327 · 31% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">τ²-bench Retail (maker)</a>      66.7%  █▄··●··▄·▄·▄ beats 3/6    medium · avg 38%        13%  at its level
-<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">SWE-bench Verified (maker)</a>   23.0%  ●·█▄·······█ beats 1/6    very hard · avg 11%    9.4%  sharp · at its level
+<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">SWE-bench Verified (maker)</a>   23.0%  ●·█▄·······█ beats 1/6    very hard · avg 11%    9.5%  sharp · at its level
 <a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">τ²-bench Airline (maker)</a>     58.0%  ▄▄······▄●▄▄ beats 4/6    hard · avg 29%         9.3%  at its level
 </pre>
 
@@ -41,7 +41,7 @@ Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md) here,
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">Aider polyglot (225 exercises, tw…</a>   37.7%  ●▄····▄··█·▄ beats 0/6    very hard · avg 8.2%     50%  sharp · at its level
-<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">SWE-bench Verified (maker)</a>           23.0%  ●·█▄·······█ beats 1/6    very hard · avg 11%     9.4%  sharp · at its level
+<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">SWE-bench Verified (maker)</a>           23.0%  ●·█▄·······█ beats 1/6    very hard · avg 11%     9.5%  sharp · at its level
 </pre>
 
 </details>

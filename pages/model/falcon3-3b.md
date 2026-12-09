@@ -6,7 +6,7 @@
 
 TII · released 2024-12 · 3.23B params · falcon-llm
 
-**score 38.1** ±2.8 · #611 of 754 · from 7 benchmark results across 3 sources
+**score 38.1** ±2.8 · #610 of 754 · from 7 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁●▂▆█▄▅▆▃▃▃▁   #319 of 327*     40%      2
-coding       ▁▁▁▃●▆█▇▆▃▃▁    #401 of 483     39%      4
+agent tasks  ▁●▄██▅▆▄▅▂▁▁   #319 of 327*     40%      2
+coding       ▁▁▁▃●▆█▇▆▃▃▁    #400 of 483     39%      4
 </pre>
 
 <details><summary>agent tasks · #319 of 327 · 40% of its score</summary>
@@ -32,7 +32,7 @@ test                             result  vs the others in its run  difficulty   
 
 </details>
 
-<details><summary>coding · #401 of 483 · 39% of its score</summary>
+<details><summary>coding · #400 of 483 · 39% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md) here, though they rank lower overall.
 

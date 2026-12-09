@@ -6,7 +6,7 @@
 
 NVIDIA · released 2025-12 · 8.19B params · nvidia-open-model-license
 
-**score 57.4** ±1.0 · #250 of 754 · from 12 benchmark results across 1 source · † no independently run results verified
+**score 57.4** ±1.0 · #248 of 754 · from 12 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,33 +16,33 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #221 of 327*    7.7%      2
-coding          ▁▁▁▃▅▆█●▆▃▃▁    #219 of 483     50%      4
+agent tasks     ▁▁▄█●▅▆▄▅▂▁▁   #224 of 327*    7.7%      2
+coding          ▁▁▁▃▅▆█●▆▃▃▁    #220 of 483     50%      4
 chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #120 of 411*    1.9%      1
 math            ▁▁▃▅█▆●█▄▁▁▁   #154 of 453*     19%      2
 </pre>
 
-<details><summary>agent tasks · #221 of 327 · 7.7% of its score</summary>
+<details><summary>agent tasks · #224 of 327 · 7.7% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run    difficulty        counts  why
-<a href="https://arxiv.org/html/2512.13607v2">SWE-bench Verified (maker)</a>   37.2%  ▁▁▁▁▁▁●▄█▆▁▁ beats 26/141   hard · avg 20%      6.2%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2512.13607v2">SWE-bench Verified (maker)</a>   37.2%  ▁▁▁▁▁▁●▄█▆▁▁ beats 26/142   hard · avg 20%      6.2%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2512.13607v2">BFCL v3 (maker)</a>              64.4%  ▁▁▁▁▁▃▅█●▅▄▁ beats 122/171  medium · avg 58%    1.5%  blunt · at its level · small run
 </pre>
 
 </details>
 
-<details><summary>coding · #219 of 483 · 50% of its score</summary>
+<details><summary>coding · #220 of 483 · 50% of its score</summary>
 
-Beats [Gemini 2.5 Flash](gemini-2-5-flash.md), [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md), [Qwen3.5 4B](qwen3-5-4b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md) here, though they rank lower overall.
+Beats [Gemini 2.5 Flash](gemini-2-5-flash.md), [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md), [Qwen3.5 4B](qwen3-5-4b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Medium)…</a>    6.4%  ▃▃····▃·●·▃▃ beats 5/7     very hard · avg 2.8%     26%  sharp · too hard for it
 <a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Easy) (…</a>   65.7%  ▄·▄····▄▄▄●▄ beats 5/7     medium · avg 48%         12%  at its level
-<a href="https://arxiv.org/html/2512.13607v2">SWE-bench Verified (maker)</a>           37.2%  ▁▁▁▁▁▁●▄█▆▁▁ beats 26/141  hard · avg 20%          6.2%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2512.13607v2">SWE-bench Verified (maker)</a>           37.2%  ▁▁▁▁▁▁●▄█▆▁▁ beats 26/142  hard · avg 20%          6.2%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench v6 (Aug 2024–May 20…</a>   71.1%  ▄▄···▄·▄▄●·▄ beats 5/7     medium · avg 59%        5.4%  at its level
 </pre>
 
@@ -61,11 +61,11 @@ test                                result  vs the others in its run  difficulty
 
 <details><summary>math · #154 of 453 · 19% of its score</summary>
 
-Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall.
+Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3 32B Think](olmo-3-32b-think.md) here, though they rank lower overall.
 
 <pre>
 test               result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2512.13607v2">AIME 2025 (maker)</a>   80.1%  ▁·▁▁▁▃▅▇●▆▃▁ beats 85/135  medium · avg 57%     10%  sharp · small run
+<a href="https://arxiv.org/html/2512.13607v2">AIME 2025 (maker)</a>   80.1%  ▁·▁▁▁▃▅▇●▆▃▁ beats 85/136  medium · avg 57%     10%  sharp · small run
 <a href="https://arxiv.org/html/2512.13607v2">AIME 2024 (maker)</a>   89.5%  ▁▂·▂▁▂▂▄█▅●▁ beats 70/86   easy · avg 71%      8.6%  sharp · small run
 </pre>
 
@@ -75,10 +75,10 @@ test               result  vs the others in its run   difficulty        counts  
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://arxiv.org/html/2512.13607v2">GPQA Diamond (maker)</a>                 66.5%  ▁▁▁▁▂▃▅●▇██▂ beats 141/349  hard · avg 47%       12%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2512.13607v2">MMLU (maker)</a>                         83.7%  ▁▁▁▁▁▂▂▆█▇●▃ beats 181/216  medium · avg 72%    6.8%  small run
-<a href="https://arxiv.org/html/2512.13607v2">MMLU-Pro (maker)</a>                     75.7%  ▁▁·▁▁▁▃▂▄●█▁ beats 104/190  medium · avg 61%    5.3%  at its level · small run
-<a href="https://arxiv.org/html/2512.13607v2">IFBench (aggregation unspecified)…</a>   40.8%  ▅▃▁▄●▁▃▅█▇▁▁ beats 27/89    hard · avg 31%      3.4%  at its level · small run
+<a href="https://arxiv.org/html/2512.13607v2">GPQA Diamond (maker)</a>                 66.5%  ▁▁▁▁▂▃▅●▇██▂ beats 141/353  hard · avg 47%       12%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2512.13607v2">MMLU (maker)</a>                         83.7%  ▁▁▁▁▁▂▂▆█▇●▃ beats 182/218  medium · avg 72%    6.8%  small run
+<a href="https://arxiv.org/html/2512.13607v2">MMLU-Pro (maker)</a>                     75.7%  ▁▁·▁▁▁▃▂▄●█▁ beats 106/194  medium · avg 61%    5.3%  at its level · small run
+<a href="https://arxiv.org/html/2512.13607v2">IFBench (aggregation unspecified)…</a>   40.8%  ▅▃▁▄●▁▃▅█▇▁▁ beats 27/90    hard · avg 31%      3.4%  at its level · small run
 </pre>
 
 </details>

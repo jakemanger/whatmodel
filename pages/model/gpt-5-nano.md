@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆●▄▅▆▃▃▃▁    #198 of 327     18%      6
+agent tasks         ▁▁▄█●▅▆▄▅▂▁▁    #196 of 327     18%      6
 chat &amp; writing      ▁▁▁▄▆▄▆█●▇█▄   #189 of 411*    5.0%      1
 math                ▁▁▃▅█▆●█▄▁▁▁    #159 of 453     35%      7
 vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄   #104 of 158*    5.3%      2
 </pre>
 
-<details><summary>agent tasks · #198 of 327 · 18% of its score</summary>
+<details><summary>agent tasks · #196 of 327 · 18% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -51,11 +51,11 @@ test            result  vs the others in its run    difficulty  counts  why
 
 <details><summary>math · #159 of 453 · 35% of its score</summary>
 
-Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Olmo 3 32B Think](olmo-3-32b-think.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md) here, though they rank lower overall.
+Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3 32B Think](olmo-3-32b-think.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>            20.0%  ▁··▁▁●▄▄█▅▄▃ beats 14/100   very hard · avg 1.4%     15%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>            20.0%  ▁··▁▁●▄▄█▅▄▃ beats 14/100   very hard · avg 1.4%     16%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                         94.9%  ▂▂▅▆▄█▆▃▅▂●▄ beats 82/92    hard · avg 30%          7.7%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             81.1%  ▃▃▄▃▃▃▆●█▄▃█ beats 116/220  very hard · avg 7.7%    5.4%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>                2.4%  ▁●▁▂█▆▃▃▂▁▁▁ beats 7/81     very hard · avg 0.1%    2.3%  sharp · too hard for it

@@ -64,11 +64,11 @@ test                       result  vs the others in its run  difficulty         
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2501.00656v3">BIG-Bench Hard</a>                       39.8%  ▁●·▁▁·▅█·▄▄▁ beats 2/22    medium · avg 73%     15%  sharp · several runs
 <a href="https://arxiv.org/html/2501.00656v3">MMLU</a>                                 34.3%  ●▂·▁·▁▁█·▃▃▅ beats 0/22    easy · avg 76%       14%  typical
-<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   29.9%  ●▂▂▂▃█▃▆▅▄▂▃ beats 1/95    easy · avg 65%      8.7%  at its level
-<a href="https://arxiv.org/html/2502.02737v1">HellaSwag (maker)</a>                    66.1%  ▁▁▁▂▂▂▄●█▇▄▂ beats 58/135  easy · avg 83%      2.6%  at its level · small run
+<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   29.9%  ●▂▂▂▃█▃▆▅▄▂▃ beats 1/95    easy · avg 66%      8.7%  at its level
+<a href="https://arxiv.org/html/2502.02737v1">HellaSwag (maker)</a>                    66.1%  ▁▁▁▂▂▂▄●██▄▂ beats 58/136  easy · avg 83%      2.6%  at its level · small run
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   50.2%  ▁▁▁▁▁▁●▂▄█▄▃ beats 19/146  easy · avg 82%      1.8%  at its level · noisy
 <a href="https://arxiv.org/html/2501.00656v3">PopQA</a>                                16.4%  ▁▁▁●▃▃▁█▁▃·▄ beats 4/21    hard · avg 31%      1.8%  typical
-<a href="https://arxiv.org/html/2502.02737v1">PIQA (maker)</a>                         74.4%  ▁▁▁▂▂▃●█▅▃▁▁ beats 42/123  easy · avg 84%      1.1%  blunt · at its level · small run
+<a href="https://arxiv.org/html/2502.02737v1">PIQA (maker)</a>                         74.4%  ▁▁▂▂▄●█▄▁▁·▁ beats 42/125  easy · avg 84%      1.1%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2501.00656v3">TruthfulQA MC2</a>                       45.3%  ▃●▂·▃▃·▅█▂▅▂ beats 2/21    medium · avg 61%    0.5%  blunt · at its level
 </pre>
 

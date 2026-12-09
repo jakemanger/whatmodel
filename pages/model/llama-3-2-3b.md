@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▆▃▃▃▁   #299 of 327    2.1%      3
-coding          ▁▁▁▃●▆█▇▆▃▃▁   #395 of 483     10%      7
+agent tasks     ▁▁●██▅▆▄▅▂▁▁   #299 of 327    2.1%      3
+coding          ▁▁▁▃●▆█▇▆▃▃▁   #394 of 483     10%      7
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #350 of 411    6.2%      4
 math            ▁▁▃●█▆▅█▄▁▁▁   #394 of 453     22%      7
 </pre>
@@ -35,9 +35,9 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #395 of 483 · 10% of its score</summary>
+<details><summary>coding · #394 of 483 · 10% of its score</summary>
 
-Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Granite 3B Code Instruct (2K)](granite-3b-code-instruct-2k.md) here, though they rank lower overall.
+Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
@@ -96,7 +96,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2511.23404v1">GPQA Diamond</a>                         30.6%  ██····██●··█ beats 4/5      medium · avg 54%       3.0%  sharp · several runs
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">WinoGrande</a>                           53.2%  ●····▃▃█▃·▅▅ beats 0/10     medium · avg 81%       2.6%  at its level · several runs
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">HellaSwag</a>                            77.2%  ▃▅█·●▃▃···▃▃ beats 6/10     easy · avg 85%         2.3%  at its level · several runs
-<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   40.0%  ▁▂●▂▃█▃▆▅▄▂▃ beats 8/95     easy · avg 65%         2.1%  at its level
+<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   40.0%  ▁▂●▂▃█▃▆▅▄▂▃ beats 8/95     easy · avg 66%         2.1%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Multilingual MMLU (Microsoft)</a>        48.1%  ●▄▄██··█···▄ beats 1/10     medium · avg 64%       1.9%  at its level
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>      46.5%  ▁··▁▁▂▂●▅▆█▆ beats 22/70    medium · avg 63%       1.5%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BoolQ</a>                                71.4%  ▃··●··██▃·▃▃ beats 1/10     easy · avg 89%         1.4%  at its level · several runs
@@ -104,7 +104,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2511.23404v1">Multi-IF three-turn average</a>          50.9%  ●··█▄··▄···▄ beats 0/5      easy · avg 70%         1.1%  at its level
 <a href="https://arxiv.org/html/2511.23404v1">IFBench (aggregation unspecified)</a>    20.8%  █··●██··█··█ beats 1/5      hard · avg 32%         1.1%  typical
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>    7.4%  ▁▁●▆██▁▁·▁▁▁ beats 4/57     hard · avg 16%         1.0%  sharp · too hard for it
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Social IQA</a>                           68.3%  ●·▃▅▅█·▃···▃ beats 0/10     medium · avg 76%       1.0%  blunt · at its level · several runs
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Social IQA</a>                           68.3%  ●·▃▅▅█·▃···▃ beats 0/10     medium · avg 77%       1.0%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2511.23404v1">MMMLU seven languages (Liquid)</a>       47.9%  ●·█····█···▄ beats 0/5      medium · avg 60%       0.9%  at its level
 <a href="https://arxiv.org/html/2511.23404v1">MGSM six languages, loose (Liquid)</a>   61.7%  ●·▄·█···▄··▄ beats 0/5      easy · avg 81%         0.8%  at its level
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   15.0%  ▁▁·▁▂▂●█▄▅▄▄ beats 10/66    hard · avg 30%         0.7%  typical

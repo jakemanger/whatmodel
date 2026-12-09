@@ -6,7 +6,7 @@
 
 Show Lab, NUS · released 2024-10 · 1.3B params · apache-2.0
 
-**score 35.7** ±3.2 · #123 of 149 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 35.7** ±3.2 · #124 of 150 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others          rank  counts  tests
-text to image  ▂▅●▃▄▄█▃▂▁▁▁   #106 of 130*     96%      1
+text to image  ▂▅●▃▄▄█▃▂▁▁▁   #107 of 131*     96%      1
 </pre>
 
-<details><summary>text to image · #106 of 130 · 96% of its score</summary>
+<details><summary>text to image · #107 of 131 · 96% of its score</summary>
 
 Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md), [Stable Diffusion XL 0.9 (base)](sdxl-0-9.md) here, though they rank higher overall. Trails [PixArt-α (PixArt-XL-2-1024-MS)](pixart-alpha.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run  difficulty      counts  why
-<a href="https://aclanthology.org/2026.findings-acl.433.pdf#page=6">T2I-ReasonBench (overall)</a>   42.8%  ●▂█▂▂▂····▂▂ beats 2/13   easy · avg 70%     96%  at its level
+<a href="https://aclanthology.org/2026.findings-acl.433.pdf#page=6">T2I-ReasonBench (overall)</a>   42.8%  ●▂█▂▂▂····▂▂ beats 2/13   easy · avg 71%     96%  at its level
 </pre>
 
 </details>

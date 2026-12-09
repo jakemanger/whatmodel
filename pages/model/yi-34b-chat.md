@@ -52,7 +52,7 @@ test          result  vs the others in its run  difficulty      counts  why
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2312.06281v2">EQ-Bench v1 (60 questions, paper …</a>   51.0%  ▂··▄·▂▆▄▂●·▂ beats 11/14    medium · avg 54%    5.0%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   70.8%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 173/276  medium · avg 72%    2.8%  at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         14.7%  ▁▁▁▁▂▃▅▆▇██▂ beats 0/349    hard · avg 39%         —  failed run: Well below the 25% guess ra…
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         14.7%  ▁▁▁▁▂▃▅▆▇██▂ beats 0/353    hard · avg 39%         —  failed run: Well below the 25% guess ra…
 </pre>
 
 </details>

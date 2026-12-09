@@ -37,7 +37,7 @@ Beats [Command R (03-2024)](command-r-03-2024.md), [Mistral 7B Instruct v0.3](mi
 
 <pre>
 test   result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2306.04751v2">GSM8K</a>    3.0%  ●···▄▄····▄▄ beats 0/5    easy · avg 67%    5.2%  sharp · too hard for it · several runs
+<a href="https://arxiv.org/html/2306.04751v2">GSM8K</a>    3.0%  ●···▄▄····▄▄ beats 0/5    easy · avg 68%    5.2%  sharp · too hard for it · several runs
 </pre>
 
 </details>
@@ -61,7 +61,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/facebook-opt-6.7b.json">OpenBookQA</a>                           27.6%  █·▁▁▃·●▃▅▇▃▄ beats 10/26   hard · avg 49%         1.1%  too hard for it
 <a href="https://arxiv.org/html/2306.04751v2">MMLU</a>                                 24.6%  ●·▄····▄·▄·█ beats 0/5     easy · avg 76%         1.0%  noisy
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/facebook-opt-6.7b.json">Social IQA</a>                           42.6%  ▁···▁▃●▁▁▁·▁ beats 18/26   hard · avg 56%         0.9%  blunt
-<a href="https://aclanthology.org/2023.emnlp-main.617.pdf">COPA</a>                                 81.0%  ▁·▁▁▁▅▅●▆▂▁▁ beats 33/67   very easy · avg 96%    0.7%  at its level · small run
+<a href="https://aclanthology.org/2023.emnlp-main.617.pdf">COPA</a>                                 81.0%  ▁·▁▁▁▅▄●▆▂▁▁ beats 33/68   very easy · avg 96%    0.7%  at its level · small run
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   28.6%  ●▁▁▁▁▁▁▁▂█▅▁ beats 12/276  medium · avg 72%       0.5%  noisy
 <a href="https://aclanthology.org/2023.nlrse-1.7.pdf">Mintaka (English) closed-book zer…</a>   27.2%  ▄····▄···▄·● beats 4/4     medium · avg 48%       0.5%  blunt
 <a href="https://aclanthology.org/2023.findings-emnlp.100.pdf">MenatQA (all factors), exact matc…</a>   16.1%  ▂····▂··●·█▄ beats 2/8     medium · avg 36%       0.3%  blunt

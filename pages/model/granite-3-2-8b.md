@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▆▃▃▃▁   #286 of 327*    5.6%      1
+agent tasks     ▁▁●██▅▆▄▅▂▁▁   #285 of 327*    5.6%      1
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #285 of 411*     12%      2
 math            ▁▁▃▅●▆▅█▄▁▁▁    #335 of 453     41%      3
 </pre>
 
-<details><summary>agent tasks · #286 of 327 · 5.6% of its score</summary>
+<details><summary>agent tasks · #285 of 327 · 5.6% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank higher overall. Trails [Granite 4.0 H 1B](granite-4-0-h-1b.md), [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
@@ -65,7 +65,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/ibm-granite/granite-3.3-8b-instruct/blob/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b/README.md">MMLU (maker)</a>                         66.8%  ▄█········▄● beats 5/5     easy · avg 77%          15%  at its level
 <a href="https://huggingface.co/ibm-granite/granite-3.3-8b-instruct/blob/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b/README.md">PopQA (maker)</a>                        28.0%  ▄·█······▄·● beats 4/5     hard · avg 34%         6.4%  at its level
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   91.3%  ▁▁▂▃●▄█▆▃▂▂▁ beats 29/140  very easy · avg 94%    1.3%  blunt · noisy
-<a href="https://huggingface.co/ibm-granite/granite-3.3-8b-instruct/blob/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b/README.md">DROP (maker)</a>                         58.3%  ▃▃·····▃···● beats 3/5     medium · avg 54%       0.7%  blunt · at its level
+<a href="https://huggingface.co/ibm-granite/granite-3.3-8b-instruct/blob/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b/README.md">DROP (maker)</a>                         58.3%  ▃▃·····▃···● beats 3/5     medium · avg 55%       0.7%  blunt · at its level
 </pre>
 
 </details>

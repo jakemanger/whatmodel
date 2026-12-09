@@ -6,7 +6,7 @@
 
 Tencent · released 2026-01 · 80B params · tencent-hunyuan-community
 
-**score 60.9** ±2.9 · #36 of 149 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 60.7** ±2.9 · #37 of 150 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others        rank  counts  tests
-image to image / edit…  ▁▁·▃▂▂█●▂▅▂▁   #28 of 67*     58%      1
+image to image / edit…  ▁▁·▄▂▂█●▃▅▃▂   #28 of 68*     59%      1
 </pre>
 
-<details><summary>image to image / editing · #28 of 67 · 58% of its score</summary>
+<details><summary>image to image / editing · #28 of 68 · 59% of its score</summary>
 
-Beats [Seedream 4.5](seedream-4-5.md), [FLUX.2 \[max\]](flux-2-max.md), [FLUX.2 \[pro\]](flux-2-pro.md) here, though they rank higher overall.
+Beats [Seedream 5.0 Lite](seedream-5-0-lite.md), [Seedream 4.5](seedream-4-5.md), [FLUX.2 \[max\]](flux-2-max.md) here, though they rank higher overall.
 
 <pre>
 test              result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>  1301.4  ▂▁▁▃▆█▅●▇▆▄▃ beats 29/59  avg 1164       58%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>  1301.3  ▂▁▁▂▆▇▄●▆▆▃▃ beats 29/60  avg 1166       59%  typical
 </pre>
 
 </details>
@@ -34,7 +34,7 @@ test              result  vs the others in its run  difficulty  counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2609.33286v1#S3.T2">InfoEdit infographic editing (ave…</a>    3.2%  ▄··●█····▄▄▄ beats 1/6    very hard · avg 1.7%     39%  sharp · too hard for it
+<a href="https://arxiv.org/html/2609.33286v1#S3.T2">InfoEdit infographic editing (ave…</a>    3.2%  ▄··●█····▄▄▄ beats 1/6    very hard · avg 1.8%     38%  sharp · too hard for it
 </pre>
 
 </details>
@@ -45,10 +45,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_edit/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   58% ▇▇▇▇▇▇▇
-<a name="visual-infoedit"></a><a href="https://arxiv.org/html/2609.33286v1#S3.T2">InfoEdit: Probing Global Layout Reasoni…</a>        1   39% ▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/image_edit/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   59% ▇▇▇▇▇▇▇
+<a name="visual-infoedit"></a><a href="https://arxiv.org/html/2609.33286v1#S3.T2">InfoEdit: Probing Global Layout Reasoni…</a>        1   38% ▇▇▇▇▇
 prior: pull toward the middle                        4% ▇
-weighted average                                   = 60.9
+weighted average                                   = 60.7
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · InfoEdit: Probing Global Layout Reasoning in Infographic Editing ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

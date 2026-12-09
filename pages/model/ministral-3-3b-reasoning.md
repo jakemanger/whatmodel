@@ -35,7 +35,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test               result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/mistralai/Ministral-3-3B-Reasoning-2512/blob/4a36357c811bf511a7b625d132e12f22408aac91/README.md">AIME 2025 (maker)</a>   72.1%  ▁·▁▁▁▃▅▇●▆▃▁ beats 68/135  easy · avg 69%     20%  sharp · at its level · small run · seve…
+<a href="https://huggingface.co/mistralai/Ministral-3-3B-Reasoning-2512/blob/4a36357c811bf511a7b625d132e12f22408aac91/README.md">AIME 2025 (maker)</a>   72.1%  ▁·▁▁▁▃▅▇●▆▃▁ beats 68/136  easy · avg 69%     20%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/mistralai/Ministral-3-3B-Reasoning-2512/blob/4a36357c811bf511a7b625d132e12f22408aac91/README.md">AIME 2024 (maker)</a>   77.5%  ▁▂·▂▁▂▂▄●▅▆▁ beats 50/86   easy · avg 77%     19%  sharp · small run · several runs
 </pre>
 
@@ -45,9 +45,9 @@ test               result  vs the others in its run   difficulty      counts  wh
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/mistralai/Ministral-3-3B-Reasoning-2512/blob/4a36357c811bf511a7b625d132e12f22408aac91/README.md">GPQA Diamond (maker)</a>                 53.4%  ▁▁▁▁▂▃●▆▇██▂ beats 95/349  medium · avg 54%     23%  sharp · at its level · small run · seve…
+<a href="https://huggingface.co/mistralai/Ministral-3-3B-Reasoning-2512/blob/4a36357c811bf511a7b625d132e12f22408aac91/README.md">GPQA Diamond (maker)</a>                 53.4%  ▁▁▁▁▂▃●▆▇██▂ beats 95/353  medium · avg 54%     23%  sharp · at its level · small run · seve…
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.3741  ▁●▃▃▇▄█▃▅▁▁▁ beats 3/30    avg 0.424            18%  sharp
-<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   37.4%  ▂▃●▂▆▃█▅█▅▃▆ beats 3/34    medium · avg 42%    7.9%  blunt · at its level
+<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   37.4%  ▂▃●▂▆▃█▅█▅▃▆ beats 3/34    medium · avg 42%    8.0%  blunt · at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   75.6%  ▃·▁▁▂▁▂▅●▇▄▁ beats 61/100  medium · avg 68%    1.9%  sharp · at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   78.1%  ▁▁▁▁▁▁▁▂●█▄▃ beats 60/146  easy · avg 82%      1.2%  noisy
 </pre>

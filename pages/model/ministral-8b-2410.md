@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▆▃▃▃▁   #279 of 327*    1.9%      3
+agent tasks     ▁▁▄●█▅▆▄▅▂▁▁   #279 of 327*    1.9%      3
 coding          █··········●       #1 of 2*    2.9%      2
 chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄    #300 of 411    7.8%      4
 math            ▁▁▃●█▆▅█▄▁▁▁    #385 of 453     29%      5
@@ -40,7 +40,7 @@ test                                result  vs the others in its run   difficult
 <pre>
 test               result  vs the others in its run    difficulty      counts  why
 <a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">HumanEval (maker)</a>   76.8%  ▁▁▁▁▂▂▆▆█●▂▁ beats 164/206  easy · avg 81%    1.5%  sharp · at its level · noisy · small run
-<a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">MBPP (maker)</a>        70.0%  ▁▁▁▄▅█▆●▄▁▂▁ beats 69/87    easy · avg 75%    1.4%  at its level · small run
+<a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">MBPP (maker)</a>        70.0%  ▁▁▁▃▅█▆●▄▁▂▁ beats 70/88    easy · avg 75%    1.4%  at its level · small run
 </pre>
 
 </details>
@@ -89,7 +89,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   17.6%  ▁▁·▁▂▂●█▄▅▄▄ beats 15/66    hard · avg 30%         1.6%  typical
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">HellaSwag</a>                            73.5%  ▃▅●·▃▃▃···▃▃ beats 3/10     easy · avg 83%         1.5%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">WinoGrande</a>                           63.1%  ▃····▃●█▃·▅▅ beats 2/10     medium · avg 72%       1.4%  at its level
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Social IQA</a>                           77.6%  ▃·▃▅▅█·●···▃ beats 9/10     medium · avg 76%       1.2%  blunt · at its level
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Social IQA</a>                           77.6%  ▃·▃▅▅█·●···▃ beats 9/10     medium · avg 77%       1.2%  blunt · at its level
 <a href="https://arxiv.org/html/2501.00656v3">PopQA</a>                                20.2%  ▁▁▁▃●▃▁█▁▃·▄ beats 6/21     hard · avg 31%         1.1%  typical
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BoolQ</a>                                80.5%  ▃··▃··█●▃·▃▃ beats 6/10     easy · avg 84%         1.1%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   71.3%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 181/276  medium · avg 72%       1.0%  at its level · noisy

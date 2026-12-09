@@ -6,7 +6,7 @@
 
 AI4Bharat · released 2024-01 · 6.87B params · llama2
 
-**score 30.1** ±5.6 · #905 of 987 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 30.0** ±5.6 · #907 of 988 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -35,7 +35,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                               results  share of the score
 <a name="inception-leaderboards-space"></a><a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/hindigen_v1_results.json">Inception Arabic/Hindi leaderboards</a>        1   86% ▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                  14% ▇▇
-weighted average                              = 30.1
+weighted average                              = 30.0
 </pre>
 
 <sub>Licences: Inception Arabic/Hindi leaderboards ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt))</sub>

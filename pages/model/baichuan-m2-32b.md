@@ -6,7 +6,7 @@
 
 Baichuan · released 2025-08 · 32.76B params · apache-2.0
 
-**score 55.5** ±3.7 · #332 of 987 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 55.5** ±3.7 · #333 of 988 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

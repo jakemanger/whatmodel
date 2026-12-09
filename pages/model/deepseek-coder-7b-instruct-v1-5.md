@@ -26,8 +26,8 @@ Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>                            75.6%  ▁·▁▁▃▄▆▅●▃▁▁ beats 74/99  easy · avg 77%       49%  sharp · at its level · several runs
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           71.3%  ▁·▁▁▁▃▄▄▄●▃▁ beats 75/99  easy · avg 71%       27%  sharp · at its level
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                62.2%  ▁···▁▁▂▅▇●▆▂ beats 42/75  easy · avg 67%      5.4%  at its level
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           71.3%  ▁·▁▁▁▃▄▄▄●▃▁ beats 75/99  easy · avg 72%       27%  sharp · at its level
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                62.2%  ▁···▁▁▂▅▇●▆▂ beats 42/75  easy · avg 67%      5.5%  at its level
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    4.6%  █▂▁▁●▂▂▃▅▅▅▇ beats 14/47  hard · avg 34%      1.6%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   11.4%  ▃··▁▂●▃▂█▃▄▂ beats 9/47   medium · avg 53%    1.6%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   36.3%  ▁▁▁▁▁▁▂▂▃█●▄ beats 35/47  hard · avg 32%      1.2%  at its level

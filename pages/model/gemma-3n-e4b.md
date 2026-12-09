@@ -26,7 +26,7 @@ math            █··········●       #1 of 2*     26%      2
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
 <a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">HumanEval (maker)</a>                    75.0%  ▁▁▁▁▂▂▆▆●▅▂▁ beats 159/206  easy · avg 79%     11%  sharp · small run
-<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MBPP (maker)</a>                         63.6%  ▁▁▁▄▅█▆●▄▁▂▁ beats 60/87    easy · avg 69%    5.8%  at its level · small run
+<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MBPP (maker)</a>                         63.6%  ▁▁▁▃▅█▆●▄▁▂▁ beats 61/88    easy · avg 69%    5.8%  at its level · small run
 <a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">LiveCodeBench v5 (window unspecif…</a>   25.7%  ▃●·····▃█··▅ beats 1/7      hard · avg 33%    4.2%  at its level · small run
 </pre>
 
@@ -47,8 +47,8 @@ test            result  vs the others in its run    difficulty  counts  why
 
 <pre>
 test               result  vs the others in its run  difficulty      counts  why
-<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">AIME 2025 (maker)</a>   11.6%  ▁·▁▁●▃▅▇█▆▃▁ beats 6/135  hard · avg 19%     13%  sharp · small run
-<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MGSM (maker)</a>        60.7%  ▂·▁▁▁▁▁▂▅█●▂ beats 35/42  easy · avg 69%     13%  sharp · at its level · small run
+<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">AIME 2025 (maker)</a>   11.6%  ▁·▁▁●▃▅▇█▆▃▁ beats 6/136  hard · avg 19%     13%  sharp · small run
+<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MGSM (maker)</a>        60.7%  ▂·▁▁▁▁▁▂▅█●▂ beats 36/43  easy · avg 69%     13%  sharp · at its level · small run
 </pre>
 
 </details>
@@ -58,9 +58,9 @@ test               result  vs the others in its run  difficulty      counts  why
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   55.0%  ▂▄▂▃█●▃▆▃▅▂▂ beats 40/81    medium · avg 57%    9.2%  blunt · at its level
-<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MMLU (maker)</a>                         64.9%  ▁▁▁▁▁▂▂▆●▇▆▃ beats 105/216  medium · avg 71%    8.9%  at its level · small run
-<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MMLU-Pro (maker)</a>                     50.6%  ▁▁·▁▁▁▃●▄▅█▁ beats 51/190   medium · avg 55%    7.2%  at its level · small run
-<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">Global-MMLU (maker)</a>                  60.3%  ▃●·▃···▅·▅█▃ beats 1/12     medium · avg 64%    4.4%  at its level · small run
+<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MMLU (maker)</a>                         64.9%  ▁▁▁▁▁▂▂▆●▇▆▃ beats 106/218  medium · avg 72%    8.9%  at its level · small run
+<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MMLU-Pro (maker)</a>                     50.6%  ▁▁·▁▁▁▃●▄▅█▁ beats 52/194   medium · avg 55%    7.2%  at its level · small run
+<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">Global-MMLU (maker)</a>                  60.3%  ▅●▃▃···▃▃▅█▃ beats 2/13     medium · avg 64%    4.4%  at its level · small run
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   71.3%  ▃·▁▁▂▁▂▅●▇▄▁ beats 54/100   medium · avg 68%    3.8%  sharp · at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   80.2%  ▁▁▁▁▁▁▁▂▄●▄▃ beats 66/146   easy · avg 82%      2.5%  at its level · noisy
 <a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">Codegolf v2.2 (maker)</a>                16.8%  █··········● beats 1/1                             —  not counted yet: no other model in the …

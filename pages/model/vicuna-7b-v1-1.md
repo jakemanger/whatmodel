@@ -22,9 +22,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://aclanthology.org/2023.findings-emnlp.242.pdf">CommonsenseQA</a>                        44.9%  █·····▂▂●▂▄▄ beats 20/38   easy · avg 80%       41%  sharp · at its level · small run
-<a href="https://aclanthology.org/2023.findings-emnlp.242.pdf">ARC Challenge</a>                        40.5%  ▄▁▁▂▁▄●▇▃▂▃▂ beats 51/140  medium · avg 71%     29%  sharp · small run
-<a href="https://aclanthology.org/2023.findings-emnlp.242.pdf">OpenBookQA</a>                           37.2%  ▅▁▁▁▂▂●█▃▁▃▁ beats 40/107  medium · avg 56%     17%  small run
+<a href="https://aclanthology.org/2023.findings-emnlp.242.pdf">CommonsenseQA</a>                        44.9%  █·····▂▂●▂▄▄ beats 20/38   easy · avg 81%       41%  sharp · at its level · small run
+<a href="https://aclanthology.org/2023.findings-emnlp.242.pdf">ARC Challenge</a>                        40.5%  ▄▁▁▁▃●█▄▂▃▁▁ beats 51/142  medium · avg 71%     29%  sharp · small run
+<a href="https://aclanthology.org/2023.findings-emnlp.242.pdf">OpenBookQA</a>                           37.2%  ▅▁▁▁▃●▆█▁▃▁▁ beats 40/108  medium · avg 56%     17%  small run
 <a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset (negation),…</a>   52.4%  █▁····●▁·▁·▁ beats 9/14    hard · avg 67%       11%  sharp · too hard for it · noisy
 </pre>
 

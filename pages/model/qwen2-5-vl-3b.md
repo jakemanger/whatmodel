@@ -26,7 +26,7 @@ Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2502.13923v1">MathVista (testmini) (maker)</a>   62.3%  ▃··▃●·▃█▅▅▅█ beats 3/16   medium · avg 69%     12%  at its level
+<a href="https://arxiv.org/html/2502.13923v1">MathVista (testmini) (maker)</a>   62.3%  ▃··▃●·▃█▅▅▅█ beats 3/16   medium · avg 70%     12%  at its level
 </pre>
 
 </details>
@@ -38,9 +38,9 @@ Beats [LLaVA-OneVision Qwen2 72B (ov-sft)](llava-onevision-qwen2-72b-ov.md), [Ge
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2502.13923v1">CharXiv descriptive questions (ma…</a>   58.6%  ●··▂▂▂·▂▄▄▂█ beats 0/14   easy · avg 75%          19%  at its level
-<a href="https://arxiv.org/html/2502.13923v1">CharXiv (reasoning questions) (ma…</a>   31.3%  ●▂▄▆▄▄▆··▄█▂ beats 1/21   medium · avg 39%        15%  at its level
+<a href="https://arxiv.org/html/2502.13923v1">CharXiv (reasoning questions) (ma…</a>   31.3%  ●▂▄▆▄▄▆··▄█▂ beats 1/21   medium · avg 40%        15%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">MMMU (val) (maker)</a>                   53.1%  ▂···●▂▂▂▄▄▄█ beats 1/16   medium · avg 62%        14%  at its level
-<a href="https://arxiv.org/html/2502.13923v1">MathVista (testmini) (maker)</a>         62.3%  ▃··▃●·▃█▅▅▅█ beats 3/16   medium · avg 69%        12%  at its level
+<a href="https://arxiv.org/html/2502.13923v1">MathVista (testmini) (maker)</a>         62.3%  ▃··▃●·▃█▅▅▅█ beats 3/16   medium · avg 70%        12%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">MMStar (maker)</a>                       55.9%  ▂··●▂▂·▄█▂▄▆ beats 1/16   medium · avg 65%        10%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">MMMU Pro (maker)</a>                     31.6%  ●·█·▅▃▃▃▅▅▃█ beats 0/16   medium · avg 47%       6.9%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">HallusionBench (maker)</a>               46.3%  ▃·●·▅▃▅▅▃▅█▅ beats 1/16   medium · avg 55%       4.1%  blunt · at its level

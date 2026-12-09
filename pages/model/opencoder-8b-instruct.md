@@ -6,7 +6,7 @@
 
 INF (infly) · released 2024-11 · 7.77B params · other (inf)
 
-**score 52.0** ±0.9 · #351 of 754 · from 5 benchmark results across 2 sources
+**score 52.0** ±0.9 · #350 of 754 · from 5 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,7 +26,7 @@ Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct
 <pre>
 test        result  vs the others in its run  difficulty      counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    81.7%  ▁·▁▁▃▄▆▅●▃▁▁ beats 86/99  easy · avg 77%     43%  sharp
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   77.4%  ▁·▁▁▁▃▄▄▄█●▁ beats 87/99  easy · avg 71%     41%  sharp
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   77.4%  ▁·▁▁▁▃▄▄▄█●▁ beats 87/99  easy · avg 72%     41%  sharp
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>        71.4%  ▁···▁▁▂▅▇█●▂ beats 66/75  easy · avg 67%    9.2%  at its level
 </pre>
 

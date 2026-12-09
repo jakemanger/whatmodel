@@ -6,7 +6,7 @@
 
 Meituan · released 2025-12 · 6.27B params · apache-2.0
 
-**score 55.0** ±1.8 · #66 of 149 · from 7 benchmark results across 6 sources
+**score 54.7** ±1.8 · #67 of 150 · from 7 benchmark results across 6 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others       rank  counts  tests
-image to image / edit…  ▁▁·▃▂▂●▄▂▅▂▁   #40 of 67     73%      6
+image to image / edit…  ▁▁·▄▂▂●▅▃▅▃▂   #41 of 68     73%      6
 </pre>
 
-<details><summary>image to image / editing · #40 of 67 · 73% of its score</summary>
+<details><summary>image to image / editing · #41 of 68 · 73% of its score</summary>
 
 Beats [FLUX.2 \[flex\]](flux-2-flex.md), [GPT Image 1](gpt-image-1.md), [Imagen 4](imagen-4.md) here, though they rank higher overall. Trails [FLUX.2 \[klein\] 9B](flux-2-klein-9b.md) here, though they rank lower overall.
 
@@ -28,7 +28,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2605.13062v1#S4.T3">Edit-Compass (EN, overall)</a>           53.0%  ▃▃▂·▃▆▂●·▃·▃ beats 14/20  hard · avg 46%       41%  at its level
 <a href="https://arxiv.org/html/2512.07584v1">CEdit-Bench-CN overall (G_O, GPT-…</a>   76.5%  ▃·········●▂ beats 6/7    medium · avg 46%     14%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2512.07584v1">CEdit-Bench-EN overall (G_O, GPT-…</a>   76.7%  ▄·▄···▄█●··▄ beats 6/7    easy · avg 67%       10%  at its level
-<a href="https://arxiv.org/html/2603.28547v1#S5.T3">GEditBench v2 (overall Elo)</a>         1001.0  ▃▂····▂●▂▃▂▃ beats 5/14   avg 965             8.3%  blunt
+<a href="https://arxiv.org/html/2603.28547v1#S5.T3">GEditBench v2 (overall Elo)</a>         1001.0  ▃▂····▂●▂▃▂▃ beats 5/14   avg 966             8.4%  blunt
 <a href="https://arxiv.org/html/2512.07584v1">GEdit-Bench-EN overall (G_O, GPT-…</a>   76.4%  ▄·····█·▄▄·● beats 5/5                           —  not counted yet: no other model in the …
 <a href="https://arxiv.org/html/2512.07584v1">ImgEdit-Bench overall (GPT-4.1 ju…</a>   90.0%  no other model yet                               —  not counted yet: no other model in the …
 </pre>
@@ -59,7 +59,7 @@ source                                    results  share of the score
 <a name="visual-paintbench"></a><a href="https://arxiv.org/html/2606.00188v1#S4.T1">PaintBench: Deterministic Evaluation of…</a>        1    4% ▇
 <a name="visual-vigor-bench"></a><a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench: How Far Are Visual Generat…</a>        1    3% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 55.0
+weighted average                                   = 54.7
 </pre>
 
 <sub>Licences: Edit-Compass & EditReward-Compass: A Unified Benchmark for Image Editing and Reward Modeling ([CC-BY-4.0](../../licenses/visual-edit-compass.txt)) · Meituan LongCat ([CC BY 4.0](../../licenses/report-2512.07584v1.txt)) · ChartSync: A Benchmark for Visuo-Logical Cascading Chart Editing ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · GEditBench v2: A Human-Aligned Benchmark for General Image Editing ([CC-BY-4.0](../../licenses/visual-geditbench-v2.txt)) · PaintBench: Deterministic Evaluation of Precise Visual Editing ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · ViGoR-Bench: How Far Are Visual Generative Models From Zero-Shot Visual Reasoners? ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

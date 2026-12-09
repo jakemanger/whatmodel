@@ -6,7 +6,7 @@
 
 Z.ai · released 2026-08 · 320B params (18B active) · mit
 
-**score 71.3** ±0.6 · #73 of 754 · from 22 benchmark results across 8 sources
+**score 71.3** ±0.6 · #72 of 754 · from 22 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆▃●▃▁    #31 of 327     22%      8
+agent tasks         ▁▁▄██▅▆●▅▂▁▁    #60 of 327     21%      8
 coding              ▁▁▁▃▅▆█▇▆▃●▁    #40 of 483     11%      3
 chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #31 of 411*    3.4%      1
 math                ▁▁▃▅█▆▅█●▁▁▁    #70 of 453     43%      3
@@ -24,20 +24,20 @@ vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄   #29 of 158*    2.
 web search          ▁▁▁▅▄●▃▃▁▁▁▁    #42 of 87*    1.2%      1
 </pre>
 
-<details><summary>agent tasks · #31 of 327 · 22% of its score</summary>
+<details><summary>agent tasks · #60 of 327 · 21% of its score</summary>
 
-Beats [GPT-5.5](gpt-5-5.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md), [Hy4 preview (770B-A49B)](hy4-preview.md) here, though they rank higher overall.
+Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Qwen3.8-Omni-Flash](qwen3-8-omni-flash.md), [Claude Opus 4.6](claude-opus-4-6.md) here, though they rank higher overall. Trails [Claude Sonnet 4.6](claude-sonnet-4-6.md), [GLM-5.2](glm-5-2.md) here, though they rank lower overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0525 IPS  ▁▁▁▃●█▃▁▂▁▁▁ beats 23/75  avg -0.497 IPS           10%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0556 IPS  ▁▁▂▃●█▃▂▁▁▁▁ beats 22/75  avg -0.496 IPS          9.4%  sharp
 <a href="https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/leaderboard/submissions/2026-10-06-z-ai-glm-5-3-flash-none-claude-code.json">Terminal-Bench 4.0</a>                        35.8%  ▁····▁▄▇▅●██ beats 14/30  very hard · avg 0.6%    3.4%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-glm-5-3-flash-max-claude-code-regrade.json">Terminal-Bench 4.1</a>                        37.0%  ▁▁▁··▄·▁▄●▄▅ beats 12/22  very hard · avg 1.0%    2.4%  sharp · noisy
-<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">Terminal-Bench 2.1 (maker)</a>                84.3%  ▁·▁·▁▁▄▃▅█▆● beats 56/69  hard · avg 27%          1.9%  sharp · small run
-<a href="https://arxiv.org/html/2610.04432v2">Video2World V2WScore (coding agen…</a>        25.7%  ●··▄█·▄····▄ beats 0/6    very hard · avg 7.8%    1.5%  at its level
-<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">Humanity's Last Exam with tools (…</a>        55.3%  ▁·▁▂▁▂▃▂█●▄▁ beats 45/64  hard · avg 16%          1.2%  at its level · small run
-<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">Agents' Last Exam (metric/harness…</a>        26.3%  ▂·▂·●▄▂▂▂▂▄▄ beats 3/15   very hard · avg 7.4%    0.8%  at its level · small run
-<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">DeepSWE v1.1 (resolved) (maker)</a>           63.4%  ▁····▂▁▁▅●▆█ beats 14/43  hard · avg 22%          0.7%  at its level · small run
+<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-glm-5-3-flash-max-claude-code-regrade.json">Terminal-Bench 4.1</a>                        37.0%  ▁▁▁··▄·▁▄●▄▅ beats 12/22  very hard · avg 1.1%    2.4%  sharp · noisy
+<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">Terminal-Bench 2.1 (maker)</a>                84.3%  ▁·▁·▁▁▄▃▆█▇● beats 60/73  hard · avg 28%          1.9%  sharp · small run
+<a href="https://arxiv.org/html/2610.04432v2">Video2World V2WScore (coding agen…</a>        25.7%  ●··▄█·▄····▄ beats 0/6    very hard · avg 7.9%    1.5%  at its level
+<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">Humanity's Last Exam with tools (…</a>        55.3%  ▁·▁▂▁▂▃▃█●▄▁ beats 47/66  hard · avg 16%          1.2%  at its level · small run
+<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">Agents' Last Exam (metric/harness…</a>        26.3%  ▂·▂·●▄▂▂▂▂▄▄ beats 3/15   very hard · avg 7.5%    0.8%  at its level · small run
+<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">DeepSWE v1.1 (resolved) (maker)</a>           63.4%  ▁····▂▁▁▅●▆█ beats 15/44  hard · avg 22%          0.7%  at its level · small run
 </pre>
 
 </details>
@@ -48,16 +48,16 @@ Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1612.5  ▁▂▃▂▅█▄▇●▅▂▂ beats 106/145  avg 1005          6.5%  sharp
-<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   68.8%  ▁▁▁▁·▁▂▃●▃█▇ beats 22/49    hard · avg 18%    3.2%  sharp · at its level
-<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">DeepSWE v1.1 (resolved) (maker)</a>      63.4%  ▁····▂▁▁▅●▆█ beats 14/43    hard · avg 22%    0.7%  at its level · small run
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1612.4  ▁▂▃▂▅█▄▇●▆▂▂ beats 106/146  avg 1006          6.7%  sharp
+<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   68.8%  ▁▁▁▁·▁▂▃●▃█▇ beats 22/49    hard · avg 18%    3.3%  sharp · at its level
+<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">DeepSWE v1.1 (resolved) (maker)</a>      63.4%  ▁····▂▁▁▅●▆█ beats 15/44    hard · avg 22%    0.7%  at its level · small run
 </pre>
 
 </details>
 
 <details><summary>chat &amp; writing · #31 of 411 · 3.4% of its score</summary>
 
-Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md), [GPT-6.1 Terra](gpt-6-1-terra.md) here, though they rank higher overall.
+Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md), [GPT-6.1 Terra](gpt-6-1-terra.md) here, though they rank higher overall. Trails [Gemini 3.6 Flash](gemini-3-6-flash.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
@@ -81,7 +81,7 @@ test                       result  vs the others in its run    difficulty       
 
 <details><summary>vision &amp; documents · #29 of 158 · 2.5% of its score</summary>
 
-Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md), [GPT-6 Sol](gpt-6-sol.md) here, though they rank higher overall.
+Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md), [GPT-6 Sol](gpt-6-sol.md) here, though they rank higher overall. Trails [Gemini 3.6 Flash](gemini-3-6-flash.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
@@ -97,7 +97,7 @@ Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [GPT-5.2](gpt-5-2.md), [Gem
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">Humanity's Last Exam with tools (…</a>   55.3%  ▁·▁▂▁▂▃▂█●▄▁ beats 45/64  hard · avg 16%    1.2%  at its level · small run
+<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">Humanity's Last Exam with tools (…</a>   55.3%  ▁·▁▂▁▂▃▃█●▄▁ beats 47/66  hard · avg 16%    1.2%  at its level · small run
 </pre>
 
 </details>
@@ -106,12 +106,12 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                21.0%  █▁▁▁▂▂●▂▆▂▁▁ beats 91/170   very hard · avg 5.6%    6.1%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                21.0%  █▁▁▁▂▂●▂▆▂▁▁ beats 91/170   very hard · avg 5.6%    6.2%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>          8.0%  ●·▂▁█▆█▄▃▁▁▁ beats 16/93    very hard · avg 9.3%    5.8%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         90.2%  ▁▁▁▁▂▃▆▅▅█●▃ beats 185/233  hard · avg 39%          3.7%  sharp
 <a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/f8e42e15da1b985242bbb29eff139ec62405b53b/leaderboard.json">Icelandic LLM Leaderboard average…</a>   27.9%  ▂▂▄▂●▃▂▇▇█▇▁ beats 12/47    very hard · avg 14%     1.8%  at its level
-<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">RobloxQA v2.0 multiple choice (To…</a>   94.6%  ▁▁▃▁█▄●▃▆▂▂▂ beats 28/49    easy · avg 77%          1.1%  maxed out
-<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">AutomationBench v1.0.6 (maker)</a>       48.8%  ▁···▁·▁▁··●▃ beats 4/11     very hard · avg 8.3%    0.9%  at its level · small run
+<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">RobloxQA v2.0 multiple choice (To…</a>   94.6%  ▁▁▃▁█▄●▃▆▂▂▂ beats 28/49    easy · avg 78%          1.1%  typical
+<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">AutomationBench v1.0.6 (maker)</a>       48.8%  ▁···▁·▁▁··●▂ beats 4/12     very hard · avg 8.4%    0.9%  at its level · small run
 </pre>
 
 </details>
@@ -123,7 +123,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">Epoch AI</a>                                        6   59% ▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     4   22% ▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     4   22% ▇▇▇
 <a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/leaderboard/submissions/2026-10-06-z-ai-glm-5-3-flash-none-claude-code.json">Terminal-Bench 4.0 official leaderboard…</a>        2    6% ▇
 <a name="card2-zai-org-glm-5-3-flash"></a><a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">zai-org/GLM-5.3-Flash model card (submi…</a>        5    5% ▇
 <a name="roblox-llm-leaderboard"></a><a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Roblox LLM Leaderboard</a>                          2    4% ▇

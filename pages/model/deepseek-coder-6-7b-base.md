@@ -27,7 +27,7 @@ Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [DeepSeek R1 Distill Qwen 7B](deepseek-
 <pre>
 test        result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    47.6%  ▁·▁▁▃▄●▅█▃▁▁ beats 32/99  easy · avg 77%       51%  sharp · at its level · several runs
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   39.6%  ▁·▁▁▁▃▄●▄█▃▁ beats 30/99  easy · avg 71%       20%  sharp · at its level
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   39.6%  ▁·▁▁▁▃▄●▄█▃▁ beats 30/99  easy · avg 72%       20%  sharp · at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>        58.7%  ▁···▁▁▂▅●█▆▂ beats 34/75  easy · avg 67%      4.0%  at its level
 <a href="https://arxiv.org/html/2402.19173v1">MBPP</a>         70.2%  ▄▄▄██▄·▄█·●▄ beats 11/12  easy · avg 81%      3.6%  at its level
 <a href="https://arxiv.org/html/2402.19173v1">DS-1000</a>      28.9%  ▄▄·▄██▄●·█·▄ beats 9/12   medium · avg 50%    3.3%  at its level

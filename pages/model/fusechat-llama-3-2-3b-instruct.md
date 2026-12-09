@@ -6,7 +6,7 @@
 
 FuseAI · released 2024-12 · 3.21B params
 
-**score 56.1** ±1.5 · #319 of 987 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 56.1** ±1.4 · #319 of 988 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

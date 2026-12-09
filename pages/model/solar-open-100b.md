@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▂▆●▄▅▆▃▃▃▁    #195 of 327     20%      6
+agent tasks  ▁▁▄█●▅▆▄▅▂▁▁    #202 of 327     20%      6
 coding       ▁▁▁▃▅●█▇▆▃▃▁   #353 of 483*    9.3%      2
 math         ▁▁▃▅█●▅█▄▁▁▁   #206 of 453*     19%      2
 </pre>
 
-<details><summary>agent tasks · #195 of 327 · 20% of its score</summary>
+<details><summary>agent tasks · #202 of 327 · 20% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -82,7 +82,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="paper-2607.20062v2-solar-open-2"></a><a href="https://arxiv.org/html/2607.20062v2#S5.T3">Solar Open 2 Technical Report (submitte…</a>       13   94% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="report-2601.07022v1"></a><a href="https://arxiv.org/html/2601.07022v1">Solar Open Technical Report (submitted …</a>        1    5% ▇
-prior: pull toward the middle                        1% ▇
+prior: pull toward the middle                        0% ▇
 weighted average                                   = 58.6
 </pre>
 

@@ -25,7 +25,7 @@ Beats [Yi 34B Chat](yi-34b-chat.md), [Command R (03-2024)](command-r-03-2024.md)
 
 <pre>
 test   result  vs the others in its run   difficulty        counts  why
-<a href="https://aclanthology.org/2023.resourceful-1.13.pdf">GSM8K</a>    0.0%  ▂▂▂▂●▄▅▇██▇▄ beats 34/207  medium · avg 63%    4.4%  sharp · small run · several runs
+<a href="https://aclanthology.org/2023.resourceful-1.13.pdf">GSM8K</a>    0.0%  ▂▂▂▂●▄▅▇██▇▄ beats 34/209  medium · avg 63%    4.4%  sharp · small run · several runs
 <a href="https://arxiv.org/html/2210.11416v5">MGSM</a>     5.7%  ▆·▂·▄●▂▂▂█▄▆ beats 6/18    medium · avg 49%    2.2%  sharp · too hard for it
 </pre>
 
@@ -52,7 +52,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2204.06745v1">ANLI Round 1 (prompted)</a>              36.3%  █··▂·······● beats 5/5     hard · avg 46%         2.0%  sharp · too hard for it · noisy
 <a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   21.6%  ▂··▂·▂▄●·███ beats 5/18    medium · avg 62%       1.9%  typical
 <a href="https://huggingface.co/EleutherAI/gpt-j-6b/blob/47e169305d2e8376be1d31e765533382721b2cc1/README.md">PIQA</a>                                 80.0%  █··▃··▃▃·▃·● beats 7/7     easy · avg 88%         1.7%  blunt · at its level · several runs
-<a href="https://aclanthology.org/2023.emnlp-main.758.pdf">COPA</a>                                 80.0%  ▁·▁▁▁▅▅●▆▂▁▁ beats 30/67   easy · avg 92%         1.6%  at its level
+<a href="https://aclanthology.org/2023.emnlp-main.758.pdf">COPA</a>                                 80.0%  ▁·▁▁▁▅▄●▆▂▁▁ beats 30/68   easy · avg 92%         1.6%  at its level
 <a href="https://aclanthology.org/2023.blackboxnlp-1.7.pdf">Integer-sequence explanation as P…</a>    6.0%  ●······█··██ beats 0/3     medium · avg 47%       1.2%  typical
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">Natural Questions (closed book)</a>       0.0%  ●▁▁▁▂▄▄▃▅█▅▁ beats 0/68    very hard · avg 13%    1.2%  too hard for it
 <a href="https://arxiv.org/html/2204.06745v1">ANLI Round 3 (prompted)</a>              36.9%  ▃······▃█··● beats 5/5     hard · avg 44%         1.1%  too hard for it
@@ -66,7 +66,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2204.06745v1">PROST (harness, micro accuracy)</a>      26.7%  ▃······●···▅ beats 1/5     very hard · avg 35%    0.8%  blunt · too hard for it
 <a href="https://aclanthology.org/2023.findings-acl.551.pdf">SelfAware unanswerable-question d…</a>   45.7%  ●▄▄▄·······▄ beats 0/5     medium · avg 63%       0.8%  blunt · at its level
 <a href="https://aclanthology.org/2023.acl-long.754.pdf">Super-NaturalInstructions English…</a>    6.8%  ●·▄······▄▄█ beats 0/5     medium · avg 64%       0.6%  at its level · noisy · small run
-<a href="https://arxiv.org/html/2204.06745v1">HEAD-QA (English, harness)</a>           35.6%  █··█····█··● beats 3/3     medium · avg 58%       0.6%  blunt · at its level
+<a href="https://arxiv.org/html/2204.06745v1">HEAD-QA (English, harness)</a>           35.6%  █··█····█··● beats 3/3     medium · avg 59%       0.6%  blunt · at its level
 <a href="https://arxiv.org/html/2204.06745v1">SuperGLUE WSC (prompted)</a>             54.8%  █··········● beats 4/5     hard · avg 62%         0.5%  blunt
 <a href="https://aclanthology.org/2023.findings-acl.666.pdf">LMentry accuracy (zero-shot)</a>         38.0%  ▂▆·●▄█▂·▂··▂ beats 5/14    medium · avg 65%       0.3%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.397.pdf">HaluEval QA hallucination recogni…</a>   49.2%  ●··········▃ beats 2/3     very hard · avg 56%    0.2%  too hard for it · noisy

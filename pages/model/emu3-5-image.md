@@ -6,7 +6,7 @@
 
 BAAI · released 2025-10 · 34.1B params · apache-2.0
 
-**score 59.2** ±4.6 · #46 of 149 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 59.0** ±4.6 · #48 of 150 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others         rank  counts  tests
-text to image  ▂▅▅▃▄▄●▃▂▁▁▁   #43 of 130*     91%      1
+text to image  ▂▅▅▃▄▄●▃▂▁▁▁   #44 of 131*     91%      1
 </pre>
 
-<details><summary>text to image · #43 of 130 · 91% of its score</summary>
+<details><summary>text to image · #44 of 131 · 91% of its score</summary>
 
-Beats [Wan 2.7 Image Pro](wan-2-7-image-pro.md), [Wan 2.7 Image](wan-2-7-image.md) here, though they rank higher overall. Trails [ERNIE-Image](ernie-image.md), [Krea 2 Medium](krea-2-medium.md) here, though they rank lower overall.
+Beats [Wan 2.7 Image Pro](wan-2-7-image-pro.md), [Wan 2.7 Image](wan-2-7-image.md) here, though they rank higher overall. Trails [ERNIE-Image](ernie-image.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2506.02161v3#S4.T2">TIIF-Bench v3 (short prompts, TII…</a>   88.4%  ▂█····▄▄●··▂ beats 9/11   easy · avg 80%     91%  typical
+<a href="https://arxiv.org/html/2506.02161v3#S4.T2">TIIF-Bench v3 (short prompts, TII…</a>   88.4%  ▂█····▄▄●··▂ beats 9/11   easy · avg 81%     91%  typical
 </pre>
 
 </details>
@@ -38,7 +38,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="visual-tiif-bench"></a><a href="https://arxiv.org/html/2506.02161v3#S4.T2">TIIF-Bench: How Does Your T2I Model Fol…</a>        1   91% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        9% ▇
-weighted average                                   = 59.2
+weighted average                                   = 59.0
 </pre>
 
 <sub>Licences: TIIF-Bench: How Does Your T2I Model Follow Your Instructions? ([CC-BY-4.0](../../licenses/visual-tiif-bench.txt))</sub>

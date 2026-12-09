@@ -6,7 +6,7 @@
 
 Mistral AI · released 2024-07 · 7.25B params · apache-2.0
 
-**score 43.5** ±1.3 · #526 of 754 · from 4 benchmark results across 4 sources
+**score 43.5** ±1.3 · #525 of 754 · from 4 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

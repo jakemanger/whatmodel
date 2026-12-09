@@ -6,7 +6,7 @@
 
 JetBrains · released 2026-05 · 12.15B params (2.5B active) · apache-2.0
 
-**score 49.9** ±1.6 · #387 of 754 · from 8 benchmark results across 1 source · † no independently run results verified
+**score 49.9** ±1.6 · #386 of 754 · from 8 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #204 of 327*     10%      2
+agent tasks     ▁▁▄█●▅▆▄▅▂▁▁   #204 of 327*     10%      2
 coding          ▁▁▁▃▅●█▇▆▃▃▁   #348 of 483*     25%      2
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #257 of 411*    4.0%      1
 </pre>
@@ -39,7 +39,7 @@ Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">LiveCodeBench v6 (window unspecif…</a>   37.2%  ▂▃●▄▅██▆▅▇▄▆ beats 6/69   hard · avg 35%       20%  at its level
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">LiveCodeBench v6 (window unspecif…</a>   37.2%  ▂▃●▄▅██▆▇▇▄▆ beats 6/72   hard · avg 35%       20%  at its level
 <a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">MultiPL-E (maker)</a>                    67.1%  ▃··▄·▅▅●▄█▃▄ beats 17/31  medium · avg 55%    4.8%  at its level
 </pre>
 
@@ -60,8 +60,8 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                  result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">GPQA Diamond (maker)</a>   40.9%  ▁▁▁▁▂●▅▆▇██▂ beats 53/349  hard · avg 47%     36%  sharp · at its level
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">MMLU-Redux (maker)</a>     78.1%  ▁▁▃▁●▄▄▅▇▅█▄ beats 8/64    easy · avg 79%     19%  at its level
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">GPQA Diamond (maker)</a>   40.9%  ▁▁▁▁▂●▅▆▇██▂ beats 53/353  hard · avg 47%     36%  sharp · at its level
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">MMLU-Redux (maker)</a>     78.1%  ▁▁▂▁●▄▄▄▆▆█▄ beats 8/66    easy · avg 79%     19%  at its level
 <a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">GSM-Plus (maker)</a>       80.5%  ▁··▁▁▁·●▁▄█▁ beats 5/16    easy · avg 82%    3.9%  blunt
 </pre>
 

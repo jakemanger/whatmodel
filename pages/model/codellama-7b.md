@@ -27,7 +27,7 @@ Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>                            37.8%  ▁·▁▁▃●▆▅█▃▁▁ beats 22/99  easy · avg 77%       35%  sharp · at its level · several runs
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           35.4%  ▁·▁▁▁▃●▄▄█▃▁ beats 23/99  easy · avg 71%       14%  sharp · at its level
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           35.4%  ▁·▁▁▁▃●▄▄█▃▁ beats 23/99  easy · avg 72%       14%  sharp · at its level
 <a href="https://arxiv.org/html/2405.04324v1">MBPP</a>                                 39.0%  █·▅▃▃●▅▃▃▅·▅ beats 7/15   easy · avg 81%       10%  at its level · several runs
 <a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   31.2%  ▁·▂▁▂●▅█▄▄▁▂ beats 8/35   medium · avg 62%    4.0%  at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                46.8%  ▁···▁▁▂●▇█▆▂ beats 16/75  easy · avg 67%      3.2%  at its level
@@ -60,14 +60,14 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2311.10702v2">BIG-Bench Hard</a>                       43.4%  ▁·····▂●▂▅·▁ beats 4/25    easy · avg 75%      3.0%  sharp
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>              28.7%  ▂▁▁●▂▅▇█▆▂▂▂ beats 8/58    medium · avg 49%    2.5%  at its level
 <a href="https://arxiv.org/html/2311.10702v2">MMLU</a>                                 33.8%  ●▁▃▃▄█▄▁█··▁ beats 0/25    medium · avg 73%    2.5%  at its level · several runs
-<a href="https://arxiv.org/html/2310.06825v1#S3.T2">ARC Challenge</a>                        34.5%  ▄▁▁▂▁●█▇▃▂▃▂ beats 35/140  easy · avg 76%      1.2%  sharp · at its level
-<a href="https://arxiv.org/html/2310.06825v1#S3.T2">WinoGrande</a>                           62.3%  ▁▁▁▁▂▁▁●▇█▃▁ beats 45/131  easy · avg 85%      0.7%  at its level
+<a href="https://arxiv.org/html/2310.06825v1#S3.T2">ARC Challenge</a>                        34.5%  ▄▁▁▁●▆█▄▂▃▁▁ beats 35/142  easy · avg 76%      1.2%  sharp · at its level
+<a href="https://arxiv.org/html/2310.06825v1#S3.T2">WinoGrande</a>                           62.3%  ▁▁▁▁▂▁▁●▇█▃▁ beats 45/132  easy · avg 85%      0.7%  at its level
 <a href="https://arxiv.org/html/2310.06825v1#S3.T2">Natural Questions (closed book)</a>      11.0%  ▂▁▁▁▂▄▄●▅█▅▁ beats 28/68   medium · avg 45%    0.6%  typical
-<a href="https://arxiv.org/html/2310.06825v1#S3.T2">HellaSwag</a>                            62.9%  ▁▁▁▂▂▂▄●█▇▄▂ beats 49/135  easy · avg 88%      0.5%  at its level
-<a href="https://arxiv.org/html/2310.06825v1#S3.T2">TriviaQA</a>                             34.9%  ▁▁▂▂▄▄▃●▅█▅▂ beats 31/80   easy · avg 81%      0.4%  at its level · noisy
+<a href="https://arxiv.org/html/2310.06825v1#S3.T2">HellaSwag</a>                            62.9%  ▁▁▁▂▂▂▄●██▄▂ beats 49/136  easy · avg 88%      0.5%  at its level
+<a href="https://arxiv.org/html/2310.06825v1#S3.T2">TriviaQA</a>                             34.9%  ▁▁▂▂▄▄▃●▅█▅▃ beats 31/81   easy · avg 81%      0.4%  at its level · noisy
 <a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>   47.6%  ▂··▁▃▂▂●█▅▁▂ beats 11/25   medium · avg 59%    0.4%  blunt · at its level
-<a href="https://arxiv.org/html/2310.06825v1#S3.T2">ARC Easy</a>                             59.4%  ▁▃▂▄●█▅▃▁··▁ beats 28/100  easy · avg 85%      0.3%  blunt · at its level
-<a href="https://arxiv.org/html/2310.06825v1#S3.T2">PIQA</a>                                 72.8%  ▁▁▁▂▂●▅█▅▃▁▁ beats 31/123  easy · avg 86%      0.2%  blunt · at its level
+<a href="https://arxiv.org/html/2310.06825v1#S3.T2">ARC Easy</a>                             59.4%  ▁▃▄●▆▄▁·▁▁·▁ beats 28/101  easy · avg 85%      0.3%  blunt · at its level
+<a href="https://arxiv.org/html/2310.06825v1#S3.T2">PIQA</a>                                 72.8%  ▁▁▂▂●▆█▄▁▁·▁ beats 31/125  easy · avg 86%      0.2%  blunt · at its level
 </pre>
 
 </details>

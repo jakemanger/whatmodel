@@ -16,19 +16,19 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▆▃▃▃▁   #293 of 327*    3.2%      2
+agent tasks     ▁▁●██▅▆▄▅▂▁▁   #292 of 327*    3.2%      2
 coding          ▁●▁▃▅▆█▇▆▃▃▁   #476 of 483*    6.9%      2
 chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #317 of 411*    3.4%      1
 math            ▁▁▃●█▆▅█▄▁▁▁    #352 of 453     35%      4
 </pre>
 
-<details><summary>agent tasks · #293 of 327 · 3.2% of its score</summary>
+<details><summary>agent tasks · #292 of 327 · 3.2% of its score</summary>
 
 Beats [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md), [Bielik 11B v2.3 Instruct](bielik-11b-v2-3-instruct.md) here, though they rank higher overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty        counts  why
-<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>   23.9%  ▁▁▁▂●█▅▅▆▂▂▂ beats 12/77   hard · avg 32%      1.8%  typical
+<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>   23.9%  ▁▁▁▂●█▅▅▆▂▂▂ beats 12/77   hard · avg 32%      1.7%  typical
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                           47.3%  ▁▁▁▁▁▃●█▅▄▁▁ beats 29/114  medium · avg 52%    1.5%  blunt · at its level
 </pre>
 
@@ -59,14 +59,14 @@ test                              result  vs the others in its run  difficulty  
 
 <details><summary>math · #352 of 453 · 35% of its score</summary>
 
-Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall. Trails [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md) here, though they rank lower overall.
+Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md) here, though they rank lower overall.
 
 <pre>
 test       result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2604.19444v1">GSM8K</a>       80.9%  ●··▃··▃▃·▃·█ beats 0/7    very easy · avg 93%     12%  sharp · at its level · noisy · several …
 <a href="https://huggingface.co/LiquidAI/LFM2-1.2B/blob/40f3da0d0164913923aee9462c23077868b816a3/README.md">MGSM</a>        41.3%  █···●▄··▄··▄ beats 2/6    easy · avg 83%          11%  sharp · at its level
 <a href="https://arxiv.org/html/2512.13961v2">AIME 2024</a>   11.2%  ●·····▄··▄██ beats 0/6    medium · avg 59%       6.4%  sharp
-<a href="https://arxiv.org/html/2512.13961v2">AIME 2025</a>   15.2%  ●··▄····█▄▄▄ beats 0/6    medium · avg 51%       5.7%  sharp
+<a href="https://arxiv.org/html/2512.13961v2">AIME 2025</a>   15.2%  ●··▄····█▄▄▄ beats 0/6    medium · avg 52%       5.7%  sharp
 </pre>
 
 </details>

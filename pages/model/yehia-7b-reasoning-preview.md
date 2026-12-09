@@ -6,7 +6,7 @@
 
 JasperV13 · released 2025-04 · 7B params · apache-2.0
 
-**score 55.5** ±3.8 · #333 of 987 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 55.5** ±3.8 · #334 of 988 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

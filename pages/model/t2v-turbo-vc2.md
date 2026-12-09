@@ -24,7 +24,7 @@ Trails [LTX-2.3](ltx-2-3.md) here, though they rank lower overall.
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/spaces/TIGER-Lab/GenAI-Arena/blob/4197b3a6b50aca8fae6c01d5968f08c3537024d1/arena_elo/results/20250322/video_generation_leaderboard.csv">GenAI-Arena text-to-video (anonym…</a>  1054.7  ▃▃···▅▃·▃●·█ beats 7/10   avg 1233                67%  sharp
-<a href="https://arxiv.org/html/2410.05677v3#S4.T1">VBench (T2V total) (maker)</a>           80.5%  ●···▄▄▄····▄ beats 1/5    very easy · avg 90%     30%  small run · several runs
+<a href="https://arxiv.org/html/2410.05677v3#S4.T1">VBench (T2V total) (maker)</a>           80.5%  ●···▄▄▄···▄▄ beats 1/6    very easy · avg 90%     30%  small run · several runs
 </pre>
 
 </details>

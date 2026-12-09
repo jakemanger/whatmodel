@@ -21,7 +21,7 @@ math  ▁▁▃●█▆▅█▄▁▁▁   #356 of 453*    0.7%      1
 
 <details><summary>math · #356 of 453 · 0.7% of its score</summary>
 
-Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall.
+Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall.
 
 <pre>
 test    result  vs the others in its run  difficulty      counts  why
@@ -44,8 +44,8 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   45.8%  ▂·▄·▂█●▄█▄▂▆ beats 9/21    easy · avg 74%         3.5%  blunt · at its level
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/facebook-opt-2.7b.json">BoolQ</a>                                60.3%  ▂●▂▅▆▂▅▆█▂▂▂ beats 2/26    easy · avg 88%         3.5%  at its level
 <a href="https://arxiv.org/html/2210.17323v2">Story Cloze Test</a>                     71.7%  ▂▂▄▂·▂·●·▂█▂ beats 7/14    easy · avg 89%         2.8%  blunt · at its level
-<a href="https://aclanthology.org/2023.findings-emnlp.345.pdf">TriviaQA</a>                             21.4%  ▁▁▂▂▄●▃▆▅█▅▂ beats 24/80   easy · avg 77%         2.0%  small run
-<a href="https://aclanthology.org/2023.emnlp-main.265.pdf">COPA</a>                                 77.0%  ▁·▁▁▁▅●█▆▂▁▁ beats 26/67   very easy · avg 96%    1.8%  at its level
+<a href="https://aclanthology.org/2023.findings-emnlp.345.pdf">TriviaQA</a>                             21.4%  ▁▁▂▂▄●▃▆▅█▅▃ beats 24/81   easy · avg 78%         2.0%  small run
+<a href="https://aclanthology.org/2023.emnlp-main.265.pdf">COPA</a>                                 77.0%  ▁·▁▁▁▅●█▆▂▁▁ beats 26/68   very easy · avg 96%    1.8%  at its level
 <a href="https://aclanthology.org/2023.nlrse-1.7.pdf">WebQSP closed-book zero-shot (ans…</a>   19.9%  ●█···██····█ beats 0/4     easy · avg 66%         1.6%  typical
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/facebook-opt-2.7b.json">Social IQA</a>                           40.8%  ▁···▁●█▁▁▁·▁ beats 4/26    hard · avg 56%         0.9%  blunt
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/facebook-opt-2.7b.json">OpenBookQA</a>                           25.0%  ●·▁▁▃·▁▃▅▇▃▄ beats 1/26    hard · avg 49%         0.8%  too hard for it

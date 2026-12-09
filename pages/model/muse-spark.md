@@ -6,7 +6,7 @@
 
 Meta · released 2026-04 · closed weights
 
-**score 73.1** ±1.8 · comparison only: no current run option verified · from 5 benchmark results across 2 sources
+**score 73.0** ±1.8 · comparison only: no current run option verified · from 5 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -34,7 +34,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 <details><summary>math · #100 of 553 · 5.3% of its score</summary>
 
-Trails [Qwen3-Next 80B-A3B Instruct](qwen3-next-80b-a3b-instruct.md), [Granite 4.2 30B](granite-4-2-30b.md), [Qwen3 235B-A22B Instruct 2507](qwen3-235b-a22b-instruct-2507.md) here, though they rank lower overall.
+Trails [Granite 4.2 30B](granite-4-2-30b.md), [Qwen3-Next 80B-A3B Instruct](qwen3-next-80b-a3b-instruct.md), [Qwen3 235B-A22B Instruct 2507](qwen3-235b-a22b-instruct-2507.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
@@ -73,7 +73,7 @@ source                         results  share of the score
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          3   66% ▇▇▇▇▇▇▇▇
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">Epoch AI</a>                             2   33% ▇▇▇▇
 prior: pull toward the middle             2% ▇
-weighted average                        = 73.1
+weighted average                        = 73.0
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

@@ -28,7 +28,7 @@ Beats [LFM2.5 2.6B](lfm2-5-2-6b.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-V
 <pre>
 test        result  vs the others in its run  difficulty      counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    57.3%  ▁·▁▁▃▄●▅█▃▁▁ beats 45/99  easy · avg 77%     45%  sharp · at its level · several runs
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   50.6%  ▁·▁▁▁▃▄●▄█▃▁ beats 41/99  easy · avg 71%     33%  sharp · at its level
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   50.6%  ▁·▁▁▁▃▄●▄█▃▁ beats 41/99  easy · avg 72%     33%  sharp · at its level
 </pre>
 
 </details>
@@ -50,7 +50,7 @@ Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-
 
 <pre>
 test           result  vs the others in its run    difficulty           counts  why
-<a href="https://www.anthropic.com/news/releasing-claude-instant-1-2">GSM8K (maker)</a>   86.7%  ▂▂▂▂▃▄▅▇█●▇▄ beats 159/207  very easy · avg 90%    5.6%  sharp
+<a href="https://www.anthropic.com/news/releasing-claude-instant-1-2">GSM8K (maker)</a>   86.7%  ▂▂▂▂▃▄▅▇█●▇▄ beats 160/209  very easy · avg 90%    5.6%  sharp
 </pre>
 
 </details>

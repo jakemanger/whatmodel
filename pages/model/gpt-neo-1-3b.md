@@ -6,7 +6,7 @@
 
 EleutherAI · released 2021-03 · 1.3B params · mit
 
-**score 11.9** ±1.5 · #737 of 754 · from 20 benchmark results across 9 sources
+**score 12.0** ±1.5 · #737 of 754 · from 20 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -51,9 +51,9 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.emnlp-main.418.pdf">MC-TACO as yes/no plausibility cl…</a>   59.0%  ●··········▅ beats 1/4     easy · avg 76%         0.6%  blunt · at its level
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/EleutherAI/gpt-neo-1.3B/results_2023-12-13%2013%3A02%3A51.572572.json">HaluEval QA hallucination detecti…</a>   46.3%  ●▁▁·▁▁·▁▁▁▁▁ beats 15/27   hard · avg 66%         0.2%  too hard for it · noisy
 <a href="https://aclanthology.org/2022.acl-long.229.pdf">TruthfulQA generation, % true (hu…</a>   37.9%  ██····█·●█·█ beats 3/5     medium · avg 42%       0.1%  blunt · at its level
-<a href="https://aclanthology.org/2022.findings-emnlp.54.pdf">OpenBookQA</a>                           21.6%  ●▁▁▁▂▂▃█▃▁▃▁ beats 2/107   hard · avg 49%            —  not counted yet: no other model in the …
+<a href="https://aclanthology.org/2022.findings-emnlp.54.pdf">OpenBookQA</a>                           21.6%  ●▁▁▁▃▃▆█▁▃▁▁ beats 2/108   hard · avg 49%            —  not counted yet: no other model in the …
 <a href="https://aclanthology.org/2022.findings-emnlp.54.pdf">BoolQ</a>                                62.0%  ▁····▁▂●▆▅▆▄ beats 25/103  easy · avg 88%            —  not counted yet: no other model in the …
-<a href="https://aclanthology.org/2022.findings-emnlp.54.pdf">COPA</a>                                 69.0%  ▁·▁▁▁●▅█▆▂▁▁ beats 14/67   easy · avg 92%            —  not counted yet: no other model in the …
+<a href="https://aclanthology.org/2022.findings-emnlp.54.pdf">COPA</a>                                 69.0%  ▁·▁▁▁●▄█▆▂▁▁ beats 14/68   easy · avg 92%            —  not counted yet: no other model in the …
 <a href="https://aclanthology.org/2022.findings-emnlp.54.pdf">SciQ</a>                                 86.0%  ▂·▁▂▂▃●▃▇▆█▂ beats 16/51   very easy · avg 98%       —  not counted yet: no other model in the …
 </pre>
 
@@ -75,7 +75,7 @@ source                                    results  share of the score
 <a name="acl-2023-emnlp-main-418"></a><a href="https://aclanthology.org/2023.emnlp-main.418.pdf">Do Language Models Have a Common Sense …</a>        1    1% ▇
 <a name="acl-2022-acl-long-229"></a><a href="https://aclanthology.org/2022.acl-long.229.pdf">TruthfulQA: Measuring How Models Mimic …</a>        1    0% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 11.9
+weighted average                                   = 12.0
 </pre>
 
 <sub>Licences: Preserving Privacy Through Dememorization: An Unlearning Technique For Mitigating Memorization Risks In Language Models ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-265-CC-BY-4-0.txt)) · EleutherAI GPT-J-6B model card ([Apache-2.0](../../licenses/eleutherai-gpt-j-6b-card-Apache-2.0.txt)) · ImageNetVC: Zero- and Few-Shot Visual Commonsense Evaluation on 1000 ImageNet Categories ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-133-CC-BY-4-0.txt)) · Prompting Language Models for Linguistic Structure ([CC BY 4.0](../../licenses/acl-2023-acl-long-367-CC-BY-4-0.txt)) · Hallucinations Leaderboard results ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · EleutherAI GPT-Neo 2.7B model card ([MIT](../../licenses/eleutherai-gpt-neo-2-7b-card-MIT.txt)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · Do Language Models Have a Common Sense regarding Time? Revisiting Temporal Commonsense Reasoning in the Era of Large Language Models ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-418-CC-BY-4-0.txt)) · TruthfulQA: Measuring How Models Mimic Human Falsehoods ([CC BY 4.0](../../licenses/acl-2022-acl-long-229-CC-BY-4-0.txt))</sub>

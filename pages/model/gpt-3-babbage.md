@@ -49,7 +49,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2204.06745v1">OpenBookQA</a>                           22.4%  ●·······█··▃ beats 0/5    hard · avg 50%         2.7%  too hard for it
 <a href="https://arxiv.org/html/2204.06745v1">QA4MRE 2013 (harness)</a>                37.0%  ▄····▄●▄···▄ beats 2/5    medium · avg 57%       1.8%  blunt
 <a href="https://arxiv.org/html/2204.06745v1">ANLI Round 3 (prompted)</a>              34.0%  ●······▃█··▃ beats 0/5    hard · avg 44%         1.5%  too hard for it
-<a href="https://arxiv.org/html/2204.06745v1">HEAD-QA (English, harness)</a>           27.8%  █··●····█··█ beats 1/3    medium · avg 58%       1.4%  blunt · at its level
+<a href="https://arxiv.org/html/2204.06745v1">HEAD-QA (English, harness)</a>           27.8%  █··●····█··█ beats 1/3    medium · avg 59%       1.4%  blunt · at its level
 <a href="https://arxiv.org/html/2204.06745v1">PROST (harness, micro accuracy)</a>      27.0%  ▃······●···▅ beats 3/5    very hard · avg 35%    1.2%  blunt · too hard for it
 <a href="https://arxiv.org/html/2204.06745v1">ANLI Round 1 (prompted)</a>              32.6%  ●··▂·······▂ beats 1/5    hard · avg 46%         1.2%  sharp · too hard for it · noisy
 <a href="https://aclanthology.org/2023.acl-long.830.pdf">StrategyQA</a>                           46.1%  ●········▁▃▁ beats 4/9    hard · avg 62%         1.1%  too hard for it · noisy

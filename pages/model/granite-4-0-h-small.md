@@ -6,7 +6,7 @@
 
 IBM · released 2025-09 · 32.2B params (9B active) · apache-2.0
 
-**score 51.9** ±0.6 · #352 of 754 · from 39 benchmark results across 7 sources
+**score 51.9** ±0.6 · #351 of 754 · from 39 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -36,12 +36,12 @@ test             result  vs the others in its run    difficulty        counts  w
 <pre>
 test                  result  vs the others in its run    difficulty           counts  why
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">HumanEval (maker)</a>      88.0%  ▁▁▁▁▂▂▆▆█▅●▁ beats 196/206  very easy · avg 85%    3.9%  sharp
-<a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">HumanEval+ (maker)</a>     83.0%  ▁·▁▁▂▃▄▄█●▄▃ beats 115/146  easy · avg 80%         3.7%  sharp
-<a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">MBPP (maker)</a>           84.0%  ▁▁▁▄▅█▆▅▄▁●▁ beats 83/87    easy · avg 78%         1.8%  typical
+<a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">HumanEval+ (maker)</a>     83.0%  ▁·▁▁▂▃▄▄█●▄▃ beats 116/147  easy · avg 80%         3.7%  sharp
+<a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">MBPP (maker)</a>           84.0%  ▁▁▁▃▅█▆▅▄▁●▁ beats 84/88    easy · avg 78%         1.8%  typical
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">BigCodeBench (maker)</a>   46.2%  ▅····▃·█▃▅█● beats 12/12    medium · avg 42%       1.7%  at its level
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">MultiPL-E (maker)</a>      57.4%  ▃··▄·▅●▇▄█▃▄ beats 12/31    medium · avg 57%       1.6%  at its level
-<a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">MBPP+ (maker)</a>          71.0%  ▁··▁▁▃▄█●▄▁▁ beats 88/121   easy · avg 69%         1.4%  at its level
-<a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">CRUXEval-O (maker)</a>     50.2%  ▂▂██▅●▁·▁·▁▁ beats 45/51    medium · avg 47%       0.9%  blunt · at its level
+<a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">MBPP+ (maker)</a>          71.0%  ▁··▁▁▂▄█●▄▁▁ beats 89/123   easy · avg 69%         1.4%  at its level
+<a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">CRUXEval-O (maker)</a>     50.2%  ▂▂█▇▄●▁·▁·▁▁ beats 46/52    medium · avg 47%       0.9%  blunt · at its level
 </pre>
 
 </details>
@@ -89,7 +89,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   44.5%  ▂▃▅▂●▃█▅█▅▃▆ beats 10/34    medium · avg 42%       3.6%  blunt · at its level
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">BIG-Bench Hard (maker)</a>               81.6%  ▁▁▁▁▂▄▅▆█●▃▁ beats 137/155  easy · avg 75%         3.4%  sharp · at its level
 <a href="https://arxiv.org/html/2604.25578v1">MMLU-ProX-Lite (Marco)</a>               51.6%  █··▄··█··●·▄ beats 6/7      medium · avg 43%       2.7%  at its level
-<a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">INCLUDE (maker)</a>                      64.0%  ▂····▂▂▄●▄█▄ beats 14/36    medium · avg 57%       2.3%  at its level
+<a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">INCLUDE (maker)</a>                      64.0%  ▂····▂▂▅●▄█▄ beats 15/37    medium · avg 57%       2.3%  at its level
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">MMMLU (maker)</a>                        69.7%  ▂▁▁▂▃▂▄●▅██▃ beats 19/46    medium · avg 63%       2.0%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">GlobalMMLU (Marco evaluation)</a>        67.4%  ▃··▃▃··▅···● beats 5/7      medium · avg 57%       2.0%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">MMMLU (Marco evaluation)</a>             68.1%  ▄···▄·█·▄·●█ beats 5/7      medium · avg 60%       1.7%  at its level

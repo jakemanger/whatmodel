@@ -6,7 +6,7 @@
 
 DeepSeek · 685B params (37B active) · mit
 
-**score 73.1** ±2.7 · comparison only: no current run option verified · from 3 benchmark results across 1 source · † no independently run results verified
+**score 73.0** ±2.7 · comparison only: no current run option verified · from 3 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.2/blob/a7e62ac04ecb2c0a54d736dc46601c5606cf10a6/README.md">AIME 2025 (maker)</a>                    96.0%  ▁·▁▁▁▃▅▇█▆●▁ beats 132/135  medium · avg 55%     37%  sharp · maxed out · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.2/blob/a7e62ac04ecb2c0a54d736dc46601c5606cf10a6/README.md">AIME 2025 (maker)</a>                    96.0%  ▁·▁▁▁▃▅▇█▆●▁ beats 132/136  medium · avg 55%     37%  sharp · maxed out · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.2/blob/a7e62ac04ecb2c0a54d736dc46601c5606cf10a6/README.md">HMMT 2025 (edition unspecified) (…</a>   99.2%  ▃█▇▅▇▅▁·▁··● beats 32/32    medium · avg 50%     29%  sharp · maxed out · small run
 </pre>
 
@@ -48,7 +48,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="card2-deepseek-ai-deepseek-v3-2"></a><a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.2/blob/a7e62ac04ecb2c0a54d736dc46601c5606cf10a6/README.md">deepseek-ai/DeepSeek-V3.2 model card (s…</a>        3   97% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        3% ▇
-weighted average                                   = 73.1
+weighted average                                   = 73.0
 </pre>
 
 <sub>Licences: deepseek-ai/DeepSeek-V3.2 model card ([MIT](../../licenses/deepseek-ai--DeepSeek-V3.2.txt))</sub>

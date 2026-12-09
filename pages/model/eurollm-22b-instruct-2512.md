@@ -6,7 +6,7 @@
 
 UTTER (EuroLLM) · released 2025-12 · 22.64B params · apache-2.0
 
-**score 52.4** ±5.3 · #422 of 987 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 52.4** ±5.3 · #423 of 988 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆█▄●▆▃▃▃▁   #125 of 327*    2.3%      1
+agent tasks     ▁▁▄██▅●▄▅▂▁▁   #127 of 327*    2.3%      1
 coding          █··········●       #1 of 2*    7.7%      1
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄    #251 of 411     18%      3
 math            ▁▁▃▅●▆▅█▄▁▁▁   #299 of 453*     12%      1
 </pre>
 
-<details><summary>agent tasks · #125 of 327 · 2.3% of its score</summary>
+<details><summary>agent tasks · #127 of 327 · 2.3% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Ins
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1289.5  ▁▁▁▂▃▃▃●▆▇█▃ beats 122/394  avg 1264             11%  blunt
-<a href="https://arxiv.org/html/2408.12570v1#S6.T3">Arena-Hard (version/judge unspeci…</a>   65.4%  ▃▃▂▅▃▆●█▅▅▂▃ beats 15/30    medium · avg 56%    4.2%  at its level · small run
+<a href="https://arxiv.org/html/2408.12570v1#S6.T3">Arena-Hard (version/judge unspeci…</a>   65.4%  ▃▃▂▅▃▆●█▅▅▂▃ beats 15/30    medium · avg 56%    4.1%  at its level · small run
 <a href="https://arxiv.org/html/2408.12570v1#S6.T2">IFEval (aggregation unspecified) …</a>   81.5%  ▁▂▄▂▂▅●██▅▂▁ beats 57/147   easy · avg 80%      2.8%  small run
 </pre>
 
@@ -61,7 +61,7 @@ Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-
 
 <pre>
 test           result  vs the others in its run    difficulty      counts  why
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">GSM8K (maker)</a>   87.0%  ▂▂▂▂▃▄▅▇█●▇▄ beats 161/207  easy · avg 83%     12%  sharp · small run
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">GSM8K (maker)</a>   87.0%  ▂▂▂▂▃▄▅▇█●▇▄ beats 162/209  easy · avg 83%     12%  sharp · small run
 </pre>
 
 </details>
@@ -73,8 +73,8 @@ test                               result  vs the others in its run    difficult
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro/blob/f418b116db00b065c2aea046518d8fcf74d39872/eval_results/model_outputs_jamba-1.5-large_5shots.zip">MMLU-Pro</a>                            49.5%  ▃▂▅█●·█▃▅··▂ beats 12/23    medium · avg 55%        28%  at its level · several runs
 <a href="https://arxiv.org/html/2408.12570v1#S6.T2">GPQA (subset unspecified) (maker)</a>   36.9%  ▂▁▂▂▄●▆▃▅█▃▃ beats 32/106   very hard · avg 36%     11%  sharp · small run
 <a href="https://arxiv.org/html/2408.12570v1#S6.T2">BIG-Bench Hard (maker)</a>              65.5%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 98/155   medium · avg 62%        11%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">MMLU (maker)</a>                        80.0%  ▁▁▁▁▁▂▂▆█▇●▃ beats 166/216  easy · avg 76%         8.2%  at its level · small run
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">ARC Challenge (maker)</a>               93.0%  ▄▁▁▂▁▄█▇▃▂▃● beats 139/140  easy · avg 77%         1.9%  sharp · at its level · noisy · small run
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">MMLU (maker)</a>                        80.0%  ▁▁▁▁▁▂▂▆█▇●▃ beats 167/218  easy · avg 76%         8.2%  at its level · small run
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">ARC Challenge (maker)</a>               93.0%  ▄▁▁▁▃▆█▄▂▃▁● beats 140/142  easy · avg 77%         1.9%  sharp · at its level · noisy · small run
 </pre>
 
 </details>

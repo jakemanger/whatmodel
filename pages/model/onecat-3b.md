@@ -6,7 +6,7 @@
 
 Meituan (OneCAT team) · released 2025-09 · 9B params (3B active) · apache-2.0
 
-**score 23.9** ±5.2 · #146 of 149 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 23.9** ±5.2 · #147 of 150 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others        rank  counts  tests
-image to image / edit…  ●▁·▃▂▂█▄▂▅▂▁   #66 of 67*     88%      1
+image to image / edit…  ●▁·▄▂▂█▅▃▅▃▂   #67 of 68*     88%      1
 </pre>
 
-<details><summary>image to image / editing · #66 of 67 · 88% of its score</summary>
+<details><summary>image to image / editing · #67 of 68 · 88% of its score</summary>
 
 <pre>
 test                        result  vs the others in its run  difficulty      counts  why

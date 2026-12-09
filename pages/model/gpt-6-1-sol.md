@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-09 · proprietary
 
-**score 82.5** ±0.6 · #7 of 754 · from 29 benchmark results across 7 sources
+**score 82.4** ±0.6 · #7 of 754 · from 29 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,45 +16,45 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▆▃▃▃●    #7 of 327*     14%      2
-coding              ▁▁▁▃▅▆█▇▆▃▃●   #10 of 483*    7.7%      2
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #24 of 411*    3.2%      1
+agent tasks         ▁▁▄██▅▆▄▅●▁▁    #9 of 327*     14%      2
+coding              ▁▁▁▃▅▆█▇▆▃▃●    #9 of 483*    7.8%      2
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #24 of 411*    3.3%      1
 math                ▁▁▃▅█▆▅█▄▁▁●     #2 of 453     31%     10
 vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●   #16 of 158*    2.3%      1
 web search          ▁▁▁▅▄█▃●▁▁▁▁    #10 of 87*    1.2%      1
 </pre>
 
-<details><summary>agent tasks · #7 of 327 · 14% of its score</summary>
+<details><summary>agent tasks · #9 of 327 · 14% of its score</summary>
 
-Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md) here, though they rank higher overall. Trails [Claude Sonnet 5.5](claude-sonnet-5-5.md), [Gemini 4 Hydrogen](gemini-4-hydrogen.md) here, though they rank lower overall.
+Beats [GPT-6.2 Astra](gpt-6-2-astra.md) here, though they rank higher overall. Trails [Gemini 4 Hydrogen](gemini-4-hydrogen.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md), [Claude Fable 5.1](claude-fable-5-1.md) here, though they rank lower overall.
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.1372 IPS  ▁▁▁▃▃█▃▁●▁▁▁ beats 67/75  avg -0.497 IPS          9.5%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.1371 IPS  ▁▁▂▃▄█▃▂●▁▁▁ beats 67/75  avg -0.496 IPS          9.0%  sharp
 <a href="https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/leaderboard/submissions/2026-09-30-openai-gpt-6-1-sol-max-codex.json">Terminal-Bench 4.0</a>                       58.2%  ▁····▁▄▇▅▇█● beats 27/30  very hard · avg 0.6%    4.9%  sharp · at its level
 </pre>
 
 </details>
 
-<details><summary>coding · #10 of 483 · 7.7% of its score</summary>
+<details><summary>coding · #9 of 483 · 7.8% of its score</summary>
 
-Trails [Qwen4-Max](qwen4-max.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md), [GPT-6.2 Sol](gpt-6-2-sol.md) here, though they rank lower overall.
+Trails [Claude Sonnet 5.5](claude-sonnet-5-5.md), [GPT-6.2 Sol](gpt-6-2-sol.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1747.0  ▁▂▃▂▅█▄▇█▅●▂ beats 136/145  avg 1005          6.3%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1747.2  ▁▂▃▂▅█▄▇▇▆●▂ beats 138/146  avg 1006          6.4%  sharp
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/676755cd82ed2886048e282f1a6106ddf6e5fea5/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   87.0%  ▁▁▁▁·▁▂▃▅▃█● beats 47/49    hard · avg 18%    1.4%  sharp
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #24 of 411 · 3.2% of its score</summary>
+<details><summary>chat &amp; writing · #24 of 411 · 3.3% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md) here, though they rank higher overall. Trails [Gemini 3.6 Flash](gemini-3-6-flash.md), [Muse Spark 1.2](muse-spark-1-2.md), [Muse Spark 1.1](muse-spark-1-1.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1481.9  ▁▁▁▂▃▃▃▆▆▇█● beats 369/394  avg 1264      3.2%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1481.9  ▁▁▁▂▃▃▃▆▆▇█● beats 369/394  avg 1264      3.3%  blunt
 </pre>
 
 </details>
@@ -106,7 +106,7 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>                    54.3%  ▃▃▅██▇●▅▁▃·▁ beats 26/37    very hard · avg 0.2%    9.1%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>           80.0%  ▂▇▆█▆▄▃▁▃●·▄ beats 41/47    very hard · avg 0.7%    8.2%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>           80.0%  ▂▇▆█▆▄▃▁▃●·▄ beats 41/47    very hard · avg 0.7%    8.3%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         80.0%  █·▂▁█▆█▄▃●▁▁ beats 88/93    very hard · avg 9.3%    8.0%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                68.0%  █▁▁▁▂▂▄▂▆▂●▁ beats 163/170  very hard · avg 5.6%    5.9%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    73.9%  ▁▂▁▂▅█▄▄●··▁ beats 97/103   very hard · avg 6.4%    1.5%  at its level
@@ -116,7 +116,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://deploymentsafety.openai.com/gpt-6-1-sol#healthbench">HealthBench Hard (maker)</a>             33.4%  ▂··▂····▂▄·● beats 5/8      very hard · avg 10%     1.0%  blunt · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         95.4%  ▁▁▁▁▂▃▆▅▅██● beats 224/233  hard · avg 39%          0.8%  sharp · maxed out
 <a href="https://deploymentsafety.openai.com/gpt-6-1-sol#healthbench">HealthBench (maker)</a>                  56.7%  ▃·▃·····█●▃▅ beats 5/8      hard · avg 24%          0.8%  blunt · at its level
-<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/676755cd82ed2886048e282f1a6106ddf6e5fea5/data/leaderboard.json">RobloxQA v2.0 multiple choice (To…</a>   98.6%  ▁▁▃▁█▄▃▃▆▂▂● beats 48/49    easy · avg 77%          0.5%  maxed out
+<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/676755cd82ed2886048e282f1a6106ddf6e5fea5/data/leaderboard.json">RobloxQA v2.0 multiple choice (To…</a>   98.6%  ▁▁▃▁█▄▃▃▆▂▂● beats 48/49    easy · avg 78%          0.5%  maxed out
 </pre>
 
 </details>
@@ -128,14 +128,14 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">Epoch AI</a>                                       11   52% ▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     5   22% ▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     5   22% ▇▇▇
 <a name="matharena-arxiv-outputs-bysa"></a><a href="https://huggingface.co/datasets/MathArena/arxivmath-0626_outputs/blob/495c9bbb7e3c84b98925e3da6e1be081adfa636b/data/train-00000-of-00001.parquet">MathArena ArXivMath / BrokenArXiv / ArX…</a>        6   14% ▇▇
 <a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/leaderboard/submissions/2026-09-30-openai-gpt-6-1-sol-max-codex.json">Terminal-Bench 4.0 official leaderboard…</a>        1    5% ▇
 <a name="first-party-openai-scores"></a><a href="https://deploymentsafety.openai.com/gpt-6-1-sol">OpenAI vendor-reported benchmark scores…</a>        3    3% ▇
 <a name="roblox-llm-leaderboard"></a><a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/676755cd82ed2886048e282f1a6106ddf6e5fea5/data/leaderboard.json">Roblox LLM Leaderboard</a>                          2    2% ▇
 <a name="mideind-icelandic-llm-leaderboard"></a><a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/7b12ee6799a4735154be85170c53d7266b2de4e6/leaderboard.json">Miðeind Icelandic LLM Leaderboard</a>               1    1% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 82.5
+weighted average                                   = 82.4
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · MathArena ArXivMath / BrokenArXiv / ArXivLean model-output datasets ([CC BY-SA 4.0](../../licenses/matharena-sharealike-NOTICE.txt)) · Terminal-Bench 4.0 official leaderboard submissions ([Apache-2.0](../../licenses/terminal-bench-leaderboard-submissions-Apache-2.0.txt)) · Roblox LLM Leaderboard ([MIT](../../licenses/roblox-llm-leaderboard-MIT.txt)) · Miðeind Icelandic LLM Leaderboard ([CC BY 4.0](../../licenses/mideind-icelandic-llm-leaderboard-CC-BY-4.0.txt))</sub>

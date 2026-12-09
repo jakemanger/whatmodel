@@ -27,7 +27,7 @@ Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B
 <pre>
 test        result  vs the others in its run  difficulty      counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    43.3%  ▁·▁▁▃●▆▅█▃▁▁ beats 27/99  easy · avg 77%     40%  sharp · at its level
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   37.2%  ▁·▁▁▁▃●▄▄█▃▁ beats 26/99  easy · avg 71%     30%  sharp · at its level
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   37.2%  ▁·▁▁▁▃●▄▄█▃▁ beats 26/99  easy · avg 72%     30%  sharp · at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>        36.2%  ▁···▁●▂▅▇█▆▂ beats 4/75   easy · avg 67%    6.1%  at its level
 </pre>
 
@@ -49,7 +49,7 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   57.6%  ▁▂▂▂▃●▃▆▅▄▂▃ beats 24/95    easy · avg 65%      4.2%  at its level
+<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   57.6%  ▁▂▂▂▃●▃▆▅▄▂▃ beats 24/95    easy · avg 66%      4.2%  at its level
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/upstage/SOLAR-10.7B-Instruct-v1.0/results_2024-05-16%2015%3A38%3A23.436788.json">MedQA (USMLE, 4 options)</a>             54.7%  ▁▁··▄▁▁··▄▃● beats 13/17    medium · avg 72%    4.0%  sharp · at its level
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>      57.4%  ▁··▁▁▂▂▆▅●█▆ beats 35/70    medium · avg 63%    3.0%  at its level
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/upstage/SOLAR-10.7B-Instruct-v1.0/results_2024-05-16%2015%3A38%3A23.436788.json">MedMCQA</a>                              47.4%  ▂▂··▄▄▂▂·▄●█ beats 10/17    medium · avg 64%    1.8%  at its level

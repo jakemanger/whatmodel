@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▅▃▃▂▁   #298 of 368*    9.4%      2
+agent tasks     ▁▁▄●▇▅▅▃▄▂▁▁   #298 of 368*    9.4%      2
 coding          ▁▁▁▂▄▆█▇●▃▃▁   #169 of 553*     35%      2
 chat &amp; writing  ▁▁▁▃▅▄▇█●▇█▃   #186 of 483*    8.9%      1
 math            ▁▂▃▆█▆●▇▃▁▁▁    #204 of 553     21%      3
@@ -25,7 +25,7 @@ web search      ▂·▂▆▅█▅▅▁▂●▁      #4 of 99*    7.3%      
 
 <details><summary>agent tasks · #298 of 368 · 9.4% of its score</summary>
 
-Beats [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3 1.7B](qwen3-1-7b.md) here, though they rank lower overall.
+Beats [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3-VL 2B Instruct](qwen3-vl-2b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
@@ -42,7 +42,7 @@ Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, tw…</a>   49.3%  ▂·▂▃▅▂▃●▆▄▂▂ beats 26/49  very hard · avg 8.5%     28%  sharp · at its level
-<a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/f186ab5041d6b768733b8ae8145151c867942134/build/performances_generation.json">LiveCodeBench official (Aug 1, 20…</a>   66.7%  ▃▃▅▃··▃▅●▅▅▃ beats 10/15  hard · avg 25%          7.0%  sharp · at its level
+<a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/f186ab5041d6b768733b8ae8145151c867942134/build/performances_generation.json">LiveCodeBench official (Aug 1, 20…</a>   66.7%  ▃▃▅▃··▃▅●▅▅▃ beats 10/15  hard · avg 26%          7.0%  sharp · at its level
 </pre>
 
 </details>

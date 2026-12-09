@@ -26,7 +26,7 @@ Beats [Command R (03-2024)](command-r-03-2024.md), [Mistral 7B Instruct v0.3](mi
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2409.12191v2">MathVista (testmini) (maker)</a>   43.0%  ●··▃▅·▃█▅▅▅█ beats 0/16   medium · avg 69%     15%  at its level
+<a href="https://arxiv.org/html/2409.12191v2">MathVista (testmini) (maker)</a>   43.0%  ●··▃▅·▃█▅▅▅█ beats 0/16   medium · avg 70%     15%  at its level
 <a href="https://arxiv.org/html/2409.12191v2">MATH-Vision (maker)</a>            12.4%  ●▁·▁··▄▁▃▇▇█ beats 0/24   hard · avg 26%      3.7%  too hard for it · small run
 </pre>
 
@@ -39,13 +39,13 @@ Beats [Phi-3-vision-128k-instruct](phi-3-vision-128k-instruct.md) here, though t
 <pre>
 test                          result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2409.12191v2">MMMU (val) (maker)</a>             41.1%  ●···▆▂▂▂▄▄▄█ beats 0/16   medium · avg 62%        16%  at its level
-<a href="https://arxiv.org/html/2409.12191v2">MathVista (testmini) (maker)</a>   43.0%  ●··▃▅·▃█▅▅▅█ beats 0/16   medium · avg 69%        15%  at its level
+<a href="https://arxiv.org/html/2409.12191v2">MathVista (testmini) (maker)</a>   43.0%  ●··▃▅·▃█▅▅▅█ beats 0/16   medium · avg 70%        15%  at its level
 <a href="https://arxiv.org/html/2409.12191v2">MMStar (maker)</a>                 48.0%  ●··▄▂▂·▄█▂▄▆ beats 0/16   medium · avg 65%        12%  at its level
 <a href="https://arxiv.org/html/2409.12191v2">MMMU Pro (maker)</a>               37.6%  ▃·●·▅▃▃▃▅▅▃█ beats 2/16   medium · avg 47%       7.1%  typical
 <a href="https://arxiv.org/html/2409.12191v2">DocVQA (maker)</a>                 90.1%  ●··▅▃▅▃█▃█▅▅ beats 0/17   very easy · avg 94%    6.6%  blunt
 <a href="https://arxiv.org/html/2409.12191v2">ChartQA (maker)</a>                73.5%  ●··▂·▂▃·▅▂▆█ beats 0/17   easy · avg 85%         6.2%  blunt
 <a href="https://arxiv.org/html/2409.12191v2">HallusionBench (maker)</a>         41.7%  ●·▃·▅▃▅▅▃▅█▅ beats 0/16   medium · avg 55%       5.3%  blunt · at its level
-<a href="https://arxiv.org/html/2409.12191v2">InfographicVQA (maker)</a>         65.5%  ▃·▃●█▃▃▃▃▃▃▃ beats 3/13   easy · avg 80%         5.1%  at its level · small run
+<a href="https://arxiv.org/html/2409.12191v2">InfographicVQA (maker)</a>         65.5%  ▃·▃●█▃▃▃▃▃▃▃ beats 3/13   easy · avg 81%         5.1%  at its level · small run
 <a href="https://arxiv.org/html/2409.12191v2">RealWorldQA (maker)</a>            62.9%  ●▃·▃▅▅·█·▃▅█ beats 0/16   easy · avg 71%         4.6%  blunt · at its level
 <a href="https://arxiv.org/html/2409.12191v2">MATH-Vision (maker)</a>            12.4%  ●▁·▁··▄▁▃▇▇█ beats 0/24   hard · avg 26%         3.7%  too hard for it · small run
 <a href="https://arxiv.org/html/2409.12191v2">OCRBench (maker)</a>               80.9%  ▅●·▃▃█▃▅▅▃·▃ beats 3/16   easy · avg 84%         1.9%  blunt

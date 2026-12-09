@@ -27,7 +27,7 @@ test                                       result  vs the others in its run  dif
 <a href="https://arxiv.org/html/2504.13074v3#S5.T5">SkyReels-Bench T2V (human rating)</a>           56.4%  ▄····●···█·▄ beats 1/4    medium · avg 67%             18%  at its level
 <a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md#automatic-leaderboard-">VideoPhy (auto-evaluator average)</a>           35.0%  ▅·▃●··▃█···▃ beats 4/9    medium · avg 57%             16%  at its level
 <a href="https://arxiv.org/html/2510.08398v4#S3.T1">VideoVerse overall (Gemini 2.5 Pr…</a>  898.07 / 1608  ●·▄··▄·····█ beats 1/5    easy · avg 1115.62 / 16…     15%  at its level
-<a href="https://arxiv.org/pdf/2505.16864v2#page=8">VBench (T2V total)</a>                          82.7%  █···●▄▄····▄ beats 2/5    very easy · avg 90%          12%  small run
+<a href="https://arxiv.org/pdf/2505.16864v2#page=8">VBench (T2V total)</a>                          82.7%  █···●▄▄···▄▄ beats 2/6    very easy · avg 90%          12%  small run
 <a href="https://arxiv.org/html/2504.13074v3#S5.T6">VBench T2V total (long-prompt ver…</a>          82.7%  █···█···●··█ beats 2/3    very easy · avg 89%          11%  typical
 </pre>
 

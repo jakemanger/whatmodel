@@ -25,9 +25,9 @@ math            ······●·····    #1 of 1     34%      4
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">HumanEval+ (maker)</a>                   92.1%  ▁·▁▁▂▃▄▄█▄▄● beats 139/146  easy · avg 83%    6.5%  sharp · maxed out · small run
-<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">LiveCodeBench (version unspecifie…</a>   38.8%  ▁···▁▁▁●▇▃▄▁ beats 7/38     hard · avg 27%    5.3%  at its level · small run
-<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">MBPP+ (maker)</a>                        81.0%  ▁··▁▁▃▄█▆▄●▁ beats 116/121  easy · avg 70%    3.2%  small run
+<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">HumanEval+ (maker)</a>                   92.1%  ▁·▁▁▂▃▄▄█▅▄● beats 140/147  easy · avg 83%    6.5%  sharp · maxed out · small run
+<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">LiveCodeBench (version unspecifie…</a>   38.8%  ▁···▁▁▁●▇▃▄▁ beats 7/38     hard · avg 28%    5.3%  at its level · small run
+<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">MBPP+ (maker)</a>                        81.0%  ▁··▁▁▂▄█▆▄●▁ beats 118/123  easy · avg 70%    3.2%  small run
 </pre>
 
 </details>
@@ -45,10 +45,10 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test               result  vs the others in its run    difficulty           counts  why
-<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">AIME 2025 (maker)</a>   35.1%  ▁·▁▁▁▃●▇█▆▃▁ beats 22/135   hard · avg 19%          11%  sharp · at its level · small run
+<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">AIME 2025 (maker)</a>   35.1%  ▁·▁▁▁▃●▇█▆▃▁ beats 22/136   hard · avg 19%          11%  sharp · at its level · small run
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">AIME 2024 (maker)</a>   54.8%  ▁▂·▂▁▂▂●█▅▆▁ beats 25/86    hard · avg 30%          10%  sharp · at its level · small run
-<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">GSM8K (maker)</a>       96.6%  ▂▂▂▂▃▄▅▇██▇● beats 206/207  very easy · avg 89%    8.4%  sharp · maxed out · small run
-<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">MATH-500 (maker)</a>    96.4%  ▁▃▂▃▄▇▅▇●▄▂▁ beats 62/85    very easy · avg 87%    4.0%  maxed out · small run
+<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">GSM8K (maker)</a>       96.6%  ▂▂▂▂▃▄▅▇██▇● beats 208/209  very easy · avg 89%    8.4%  sharp · maxed out · small run
+<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">MATH-500 (maker)</a>    96.4%  ▁▃▂▃▄▇▅▇●▄▂▁ beats 63/86    very easy · avg 87%    4.0%  maxed out · small run
 </pre>
 
 </details>
@@ -58,14 +58,14 @@ test               result  vs the others in its run    difficulty           coun
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">BIG-Bench Hard (maker)</a>               94.3%  ▁▁▁▁▂▄▅▆█▃▃● beats 155/155  easy · avg 79%      8.1%  sharp · small run
-<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">MMLU (maker)</a>                         86.5%  ▁▁▁▁▁▂▂▆█▇●▃ beats 197/216  medium · avg 73%    7.3%  small run
-<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">MMLU-Pro (maker)</a>                     78.4%  ▁▁·▁▁▁▃▂▄●█▁ beats 117/190  medium · avg 60%    5.9%  small run
+<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">MMLU (maker)</a>                         86.5%  ▁▁▁▁▁▂▂▆█▇●▃ beats 198/218  medium · avg 73%    7.3%  small run
+<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">MMLU-Pro (maker)</a>                     78.4%  ▁▁·▁▁▁▃▂▄●█▁ beats 119/194  medium · avg 60%    5.9%  small run
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">SimpleQA (maker)</a>                     45.9%  ▄▄▄▆█▆███·●█ beats 28/32    hard · avg 18%      5.9%  at its level · small run
-<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">C-Eval (maker)</a>                       90.6%  ▁···▁▁▂▁▂▂▃● beats 26/33    easy · avg 79%      5.0%  small run
-<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">CMMLU (maker)</a>                        90.2%  ▅·▅····█▃▅█● beats 14/14    easy · avg 79%      4.1%  small run
+<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">C-Eval (maker)</a>                       90.6%  ▁···▁▁▂▁▂▂▃● beats 26/33    easy · avg 80%      5.0%  small run
+<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">CMMLU (maker)</a>                        90.2%  ▄·▄····▆▂▄█● beats 15/15    easy · avg 79%      4.1%  small run
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">ChineseSimpleQA (maker)</a>              77.1%  ▄··▄▄▄··●··█ beats 4/6      medium · avg 53%    3.4%  at its level · small run
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">SysBench (aggregation unspecified…</a>   69.8%  █··●····█··█ beats 1/3      medium · avg 53%    3.3%  at its level · small run
-<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">Multi-IF (aggregation unspecified…</a>   76.6%  ▁▁▁▁▁▁▃▄●▄▁▂ beats 23/41    medium · avg 62%    2.6%  at its level · small run
+<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">Multi-IF (aggregation unspecified…</a>   76.6%  ▁▁▁▁▁▁▃▄●▅▁▂ beats 23/42    medium · avg 62%    2.6%  at its level · small run
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">MuSR (maker)</a>                         69.9%  █·██······█● beats 4/4      medium · avg 58%    2.0%  blunt · at its level · small run
 </pre>
 

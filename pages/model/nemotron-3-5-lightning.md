@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅▆█▇●▃▃▁   #147 of 483*     42%      1
+coding          ▁▁▁▃▅▆█▇●▃▃▁   #147 of 483*     41%      1
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #172 of 411*     36%      1
 </pre>
 
-<details><summary>coding · #147 of 483 · 42% of its score</summary>
+<details><summary>coding · #147 of 483 · 41% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Seed-OSS 36B Instruct](seed-oss-36b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   52.9%  ▁▁▁▁·▁▂●▅▃█▇ beats 11/49  hard · avg 18%     42%  sharp · at its level
+<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   52.9%  ▁▁▁▁·▁▂●▅▃█▇ beats 11/49  hard · avg 18%     41%  sharp · at its level
 </pre>
 
 </details>
@@ -46,7 +46,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">RobloxQA v2.0 multiple choice (To…</a>   87.7%  ▁▁▃●█▄▃▃▆▂▂▂ beats 7/49   easy · avg 77%     21%  typical
+<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">RobloxQA v2.0 multiple choice (To…</a>   87.7%  ▁▁▃●█▄▃▃▆▂▂▂ beats 7/49   easy · avg 78%     21%  typical
 </pre>
 
 </details>

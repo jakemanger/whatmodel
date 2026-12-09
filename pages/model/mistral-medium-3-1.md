@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆█▄●▅▃▃▂▁   #136 of 368*     12%      1
+agent tasks         ▁▁▄█▇▅●▃▄▂▁▁   #131 of 368*     12%      1
 chat &amp; writing      ▁▁▁▃▅▄▇█▇●█▃   #131 of 483*     49%      1
 vision &amp; documents  ▁▁▂▃▂▃▅●▆▇█▄   #124 of 194*     35%      1
 </pre>
 
-<details><summary>agent tasks · #136 of 368 · 12% of its score</summary>
+<details><summary>agent tasks · #131 of 368 · 12% of its score</summary>
 
-Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [Devstral 2 (2512)](devstral-2.md) here, though they rank lower overall.
+Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why

@@ -4,7 +4,7 @@
 
 [llm](../README.md) · [image](image.md) · [video](video.md) · [tts](tts.md) · [stt](stt.md) · **decision**
 
-updated 2026-12-08 22:19 UTC · 358 models · scores combine 238 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/decision)
+updated 2026-12-09 22:33 UTC · 360 models · scores combine 238 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/decision)
 
 Run `curl "whatmodel.sh/decision?mac=$(sysctl -n hw.memsize)"` to see what your Mac can run, or `curl whatmodel.sh/decision` for this list in your terminal.
 
@@ -444,6 +444,8 @@ curl.exe "whatmodel.sh/decision?ram=$((gcim Win32_ComputerSystem).TotalPhysicalM
 356  <a href="model/decisionbench-alibaba-nlp-gte-reranker-modernbert-base-f7481e60.md">gte-reranker-modernbert-b…</a>                 7±2†  model files                 <a href="https://huggingface.co/Alibaba-NLP/gte-reranker-modernbert-base/tree/f7481e6055501a30fb19d090657df9ec1f79ab2c">huggingface.co ↗</a>
 357  <a href="model/decisionbench-altslate-certo-decision-model-7628c0da.md">certo-decision-model (Dec…</a>                 7±2†  model files                 <a href="https://huggingface.co/altslate/certo-decision-model/tree/7628c0da918c5fce96a6629c548630ac6bed8c58">huggingface.co ↗</a>
   —  <a href="model/subq-snap-1-3.md">SubQ Snap 1.3</a>               no reviewed results  api $0.040/M inpu…          <a href="https://subq.ai/subq-snap-1-3">subq.ai ↗</a>
+  —  <a href="model/vlx-decide-1-0-27b.md">VLX-Decide 1.0 (27B, prev…</a>  no reviewed results  local                ~52GB  <a href="model/vlx-decide-1-0-27b.md#run-it-on-your-own-machine">how to run ›</a>
+  —  <a href="model/vlx-decide-1-0-2b.md">VLX-Decide 1.0 (2B, previ…</a>  no reviewed results  local               ~4.4GB  <a href="model/vlx-decide-1-0-2b.md#run-it-on-your-own-machine">how to run ›</a>
 </pre>
 
-\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 358 of 358 catalogue models listed here · [sources and licences](method.md#sources)
+\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 360 of 360 catalogue models listed here · [sources and licences](method.md#sources)

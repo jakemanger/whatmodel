@@ -37,7 +37,7 @@ Beats [Yi 34B Chat](yi-34b-chat.md), [Command R (03-2024)](command-r-03-2024.md)
 
 <pre>
 test          result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2305.17306v1">GSM8K</a>          16.1%  ▂▂▂▂▃●▅▇██▇▄ beats 44/207  medium · avg 50%     16%  sharp · several runs
+<a href="https://arxiv.org/html/2305.17306v1">GSM8K</a>          16.1%  ▂▂▂▂▃●▅▇██▇▄ beats 44/209  medium · avg 50%     16%  sharp · several runs
 <a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    4.9%  ▆·▂·●▂▂▂▂█▄▆ beats 5/18    medium · avg 49%    7.2%  sharp
 </pre>
 

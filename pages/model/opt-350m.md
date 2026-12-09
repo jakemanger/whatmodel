@@ -30,7 +30,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   32.3%  ▂·●·▂█▄▄█▄▂▆ beats 1/21    easy · avg 74%         6.6%  blunt
 <a href="https://arxiv.org/html/2210.17323v2">Story Cloze Test</a>                     63.2%  ▂▂●▂·▂·▆·▂█▂ beats 2/14    easy · avg 89%         6.1%  blunt
 <a href="https://arxiv.org/html/2304.01373v2">ARC Challenge</a>                        20.7%  ●··▁·▁▁·▁▂▁▂ beats 1/19    easy · avg 82%         5.6%  sharp · too hard for it · several runs
-<a href="https://aclanthology.org/2023.emnlp-main.617.pdf">COPA</a>                                 72.0%  ▁·▁▁▁▅●█▆▂▁▁ beats 18/67   very easy · avg 96%    2.4%  at its level · small run
+<a href="https://aclanthology.org/2023.emnlp-main.617.pdf">COPA</a>                                 72.0%  ▁·▁▁▁▅●█▆▂▁▁ beats 18/68   very easy · avg 96%    2.4%  at its level · small run
 <a href="https://aclanthology.org/2023.emnlp-main.418.pdf">MC-TACO as yes/no plausibility cl…</a>   65.0%  █··········● beats 3/4     easy · avg 76%         0.4%  blunt · at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   23.3%  ●▁▁▁▁▁▁▁▂█▅▁ beats 13/276  medium · avg 72%       0.3%  too hard for it · noisy
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/opt/opt-350m/opt-350m.json">SuperGLUE WSC (prompted)</a>             36.5%  ●·······▂·▂▃ beats 2/8     medium · avg 68%       0.2%  blunt · too hard for it · noisy

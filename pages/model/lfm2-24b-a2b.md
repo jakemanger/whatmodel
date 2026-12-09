@@ -28,7 +28,7 @@ test                         result  vs the others in its run  difficulty       
 <a href="https://arxiv.org/html/2604.25578v1">GSM8K</a>                         87.2%  █····█··●·▄█ beats 4/7    very easy · avg 86%     14%  sharp
 <a href="https://arxiv.org/html/2604.25578v1">MATH (subset unspecified)</a>     83.9%  █▄··▄●▄····▄ beats 5/7    easy · avg 81%         7.4%  typical
 <a href="https://arxiv.org/html/2604.25578v1">PolyMath (Marco evaluation)</a>   29.3%  ▄··▄█●··▄··▄ beats 5/7    hard · avg 29%         5.0%  at its level
-<a href="https://arxiv.org/html/2604.25578v1">MGSM (Marco evaluation)</a>       67.8%  ▄·▄·▄●▄·▄··█ beats 3/7    easy · avg 70%         4.6%  at its level
+<a href="https://arxiv.org/html/2604.25578v1">MGSM (Marco evaluation)</a>       67.8%  ▄·▄·▄●▄·▄··█ beats 3/7    easy · avg 70%         4.5%  at its level
 </pre>
 
 </details>
@@ -40,7 +40,7 @@ test                               result  vs the others in its run  difficulty 
 <a href="https://arxiv.org/html/2604.25578v1">GPQA Diamond</a>                        39.7%  ▄···█·▄·●·▄▄ beats 5/7    hard · avg 37%       20%  sharp
 <a href="https://arxiv.org/html/2604.25578v1">MMLU</a>                                74.9%  ▄···▄▄·●█··█ beats 3/7    easy · avg 75%       15%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">MMLU-Pro</a>                            57.6%  ▄····█·▄●·▄▄ beats 5/7    medium · avg 55%     11%  at its level
-<a href="https://arxiv.org/html/2604.25578v1">MMLU-ProX-Lite (Marco)</a>              43.3%  █··▄··●··█·▄ beats 4/7    medium · avg 43%    7.8%  at its level
+<a href="https://arxiv.org/html/2604.25578v1">MMLU-ProX-Lite (Marco)</a>              43.3%  █··▄··●··█·▄ beats 4/7    medium · avg 43%    7.7%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">GlobalMMLU (Marco evaluation)</a>       57.0%  ▃··▃▃··●···█ beats 4/7    medium · avg 57%    5.6%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">MMMLU (Marco evaluation)</a>            62.3%  ▄···▄·█·●·▄█ beats 4/7    medium · avg 60%    4.9%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">AGIEval (Marco suite unspecified)</a>   49.0%  ▄··▄█▄··●··█ beats 5/7    medium · avg 47%    4.0%  blunt · at its level

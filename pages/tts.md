@@ -4,7 +4,7 @@
 
 [llm](../README.md) · [image](image.md) · [video](video.md) · **tts** · [stt](stt.md) · [decision](decision.md)
 
-updated 2026-12-08 22:19 UTC · 181 models · scores combine 102 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/tts)
+updated 2026-12-09 22:33 UTC · 184 models · scores combine 102 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/tts)
 
 <details><summary>Extra: filter models and choose a score scale</summary>
 
@@ -251,9 +251,11 @@ curl.exe "whatmodel.sh/tts?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory
   —  <a href="model/coqui-en-ljspeech-fast-pitch.md">FastPitch (Coqui LJ Speec…</a>  no reviewed results  local                 ~4GB         <a href="model/coqui-en-ljspeech-fast-pitch.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/fastpitch-1-1-waveglow.md">FastPitch 1.1 + WaveGlow</a>         not scored yet  local               ~1.2GB         <a href="model/fastpitch-1-1-waveglow.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/speechbrain-fastspeech2-ljspeech.md">FastSpeech 2 + HiFi-GAN (…</a>  no reviewed results  local                 ~4GB         <a href="model/speechbrain-fastspeech2-ljspeech.md#run-it-on-your-own-machine">how to run ›</a>
+  —  <a href="model/fish-audio-s3-pro.md">Fish Audio S3 Pro</a>           no reviewed results  api $15.00/M chars                 <a href="https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits">fish.audio ↗</a>
   —  <a href="model/coqui-en-ljspeech-glow-tts.md">Glow-TTS (Coqui LJ Speech)</a>  no reviewed results  local                 ~4GB         <a href="model/coqui-en-ljspeech-glow-tts.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/coqui-uk-mai-glow-tts.md">Glow-TTS Mai (Ukrainian)</a>    no reviewed results  local                 ~4GB         <a href="model/coqui-uk-mai-glow-tts.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/grad-tts-10-hifigan.md">Grad-TTS + HiFi-GAN (10 s…</a>   not yet calibrated  local               ~0.1GB         <a href="model/grad-tts-10-hifigan.md#run-it-on-your-own-machine">how to run ›</a>
+  —  <a href="model/higgs-tts-3-1.md">Higgs TTS 3.1</a>               no reviewed results  api $14.00/M chars                 <a href="https://www.boson.ai/blog/higgs-tts-3-1">boson.ai ↗</a>
   —  <a href="model/kitten-tts-mini-0-8.md">Kitten TTS Mini 0.8</a>         no reviewed results  local               ~0.1GB         <a href="model/kitten-tts-mini-0-8.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/kitten-tts-2.md">KittenTTS 2</a>                 no reviewed results  local               ~2.1GB         <a href="model/kitten-tts-2.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/smallest-lightning-v3-1-pro.md">Lightning v3.1 Pro</a>          no reviewed results  api $19.50/M chars                 <a href="https://smallest.ai/pricing">smallest.ai ↗</a>
@@ -265,6 +267,7 @@ curl.exe "whatmodel.sh/tts?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory
   —  <a href="model/pocket-tts.md">Pocket TTS (English)</a>        no reviewed results  local               ~0.2GB         <a href="model/pocket-tts.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/amazon-polly-generative.md">Polly Generative</a>            no reviewed results  api $30.00/M chars                 <a href="https://aws.amazon.com/polly/pricing/">aws.amazon.com ↗</a>
   —  <a href="model/priorgrad-acoustic.md">PriorGrad acoustic + HiFi…</a>  no reviewed results  local               ~0.3GB         <a href="model/priorgrad-acoustic.md#run-it-on-your-own-machine">how to run ›</a>
+  —  <a href="model/seed-tts-3-0.md">Seed TTS 3.0</a>                no reviewed results  api price unknown                  <a href="https://www.volcengine.com/docs/6561/2860505">volcengine.com ↗</a>
   —  <a href="model/cartesia-sonic-3-6.md">Sonic 3.6</a>                   no reviewed results  api $38.00/M chars                 <a href="https://cartesia.ai/pricing">cartesia.ai ↗</a>
   —  <a href="model/coqui-en-ljspeech-speedy-speech.md">SpeedySpeech (Coqui LJ Sp…</a>  no reviewed results  local                 ~4GB         <a href="model/coqui-en-ljspeech-speedy-speech.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/nvidia-tacotron2-waveglow.md">Tacotron 2 + WaveGlow (NV…</a>       not scored yet  local               ~1.2GB         <a href="model/nvidia-tacotron2-waveglow.md#run-it-on-your-own-machine">how to run ›</a>
@@ -277,7 +280,7 @@ curl.exe "whatmodel.sh/tts?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory
   —  <a href="model/voxtral-mini-tts-3.md">Voxtral Mini TTS 3</a>          no reviewed results  api $13.00/M chars                 <a href="https://mistral.ai/news/voxtral-3">mistral.ai ↗</a>
 </pre>
 
-\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 181 of 189 catalogue models listed here · [sources and licences](method.md#sources)
+\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 184 of 192 catalogue models listed here · [sources and licences](method.md#sources)
 
 <details><summary>Models without a score (1)</summary>
 

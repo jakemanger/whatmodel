@@ -6,7 +6,7 @@
 
 Stability AI · released 2023-07 · 3.5B params · openrail++
 
-**score 34.0** ±1.3 · #127 of 149 · from 15 benchmark results across 14 sources
+**score 34.0** ±1.3 · #128 of 150 · from 15 benchmark results across 14 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,27 +16,27 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others         rank  counts  tests
-text to image  ▂●▅▃▄▄█▃▂▁▁▁   #110 of 130     82%     12
+text to image  ▂●▅▃▄▄█▃▂▁▁▁   #111 of 131     82%     12
 </pre>
 
-<details><summary>text to image · #110 of 130 · 82% of its score</summary>
+<details><summary>text to image · #111 of 131 · 82% of its score</summary>
 
 Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md), [IF-XL](deepfloyd-if-xl.md) here, though they rank higher overall. Trails [SDXL-Turbo](sdxl-turbo.md) here, though they rank lower overall.
 
 <pre>
 test                                  result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2406.04485v3#S3.T5">GenAI-Arena text-to-image (Elo, 4…</a>    1001.0  ▃▃··▃·●·█·▃▃ beats 3/8    avg 1239                13%  sharp
-<a href="https://arxiv.org/html/2412.18150v2#S9.T10">EvalMuse-40K model ranking (FGA-B…</a>  2.99 / 5  █▄·▄██●▄█▄▄▄ beats 8/14   easy · avg 3.85 / 5     12%  at its level
+<a href="https://arxiv.org/html/2406.04485v3#S3.T5">GenAI-Arena text-to-image (Elo, 4…</a>    1001.0  ▃▃··▃·●·█·▃▃ beats 3/8    avg 1238                12%  sharp
+<a href="https://arxiv.org/html/2412.18150v2#S9.T10">EvalMuse-40K model ranking (FGA-B…</a>  2.99 / 5  █▄·▄██●▄█▄▄▄ beats 8/14   easy · avg 3.86 / 5     12%  at its level
 <a href="https://github.com/djghosh13/geneval/blob/af4902f24d3ca90ebbb446dd9891a59e0f82725f/README.md">GenEval</a>                                55.0%  ▅█···▅▃▃●··▃ beats 9/10   easy · avg 79%          12%  at its level
 <a href="https://arxiv.org/html/2603.27862v1#S5.T3">ImagenWorld text-guided generatio…</a>     64.0%  ●··█▄·▄··▄·▄ beats 0/6    easy · avg 85%          11%  at its level
 <a href="https://arxiv.org/html/2408.14339v1#S4.T4">ConceptMix (k=2 full-mark score)</a>       43.0%  ▄·▄·█▄●▄···▄ beats 5/7    easy · avg 67%          10%  at its level
-<a href="https://arxiv.org/html/2310.01596v4#S5.T4">ImagenHub text-guided generation …</a>     59.0%  ▄▄·●·······▄ beats 2/4    easy · avg 80%         5.3%  at its level
+<a href="https://arxiv.org/html/2310.01596v4#S5.T4">ImagenHub text-guided generation …</a>     59.0%  ▄▄·●·······▄ beats 2/4    easy · avg 80%         5.2%  at its level
 <a href="https://arxiv.org/html/2406.14774v3#S5.T2">GeckoNum Task 1: exact number gen…</a>     22.8%  █●·█·······█ beats 1/3    medium · avg 52%       5.1%  typical
 <a href="https://arxiv.org/html/2606.10620v1#S5.T5">ImageTime (prompt-only, overall)</a>       15.7%  ●·····▄█▄·▄█ beats 0/7    medium · avg 43%       4.0%  typical
 <a href="https://arxiv.org/html/2312.03511v2">Human text alignment · wins again…</a>     35.0%  █·●········█ beats 1/2    medium · avg 59%       3.5%  at its level · small run
 <a href="https://arxiv.org/html/2312.03511v2">Human visual quality · wins again…</a>     41.0%  ●····█·····█ beats 0/2    easy · avg 67%         3.5%  at its level · small run
 <a href="https://arxiv.org/html/2506.10963v2">MMMG knowledge-image generation (…</a>     15.9%  ▃··▃·█▃●▅··▃ beats 6/9    hard · avg 25%         3.2%  typical
-<a href="https://github.com/MizzenAI/HPSv3/blob/bd0c5fcb5f587617b0169c07222ab78d01e2f3c2/README.md">HPSv3 image generation benchmark …</a>    8.2000  ▃·····●··▃·█ beats 1/5    avg 10.100             0.6%  sharp · noisy
+<a href="https://github.com/MizzenAI/HPSv3/blob/bd0c5fcb5f587617b0169c07222ab78d01e2f3c2/README.md">HPSv3 image generation benchmark …</a>    8.2000  ▃·····●··▃·█ beats 1/5    avg 10.106             0.6%  sharp · noisy
 </pre>
 
 </details>
@@ -45,9 +45,9 @@ test                                  result  vs the others in its run  difficul
 
 <pre>
 test                                                           result  vs the others in its run  difficulty                counts  why
-<a href="https://arxiv.org/html/2406.16562v3#S5.T3">EvalAlign human text-image alignm…</a>  5.0300 mean human alignment score  █▄▄·█·●█▄▄·▄ beats 6/11   avg 6.289 mean human al…     11%  typical
-<a href="https://arxiv.org/html/2402.13929v3#S4.T2">MS-COCO 10K FID (whole image) ↓ (…</a>                        18.4900 FID  █··██······● beats 3/3    avg 11.734 FID              3.6%  typical
-<a href="https://arxiv.org/html/2609.35641v1#S3.T3">VVRBench accuracy (10,000 verifia…</a>                               0.0%  ●·█▅▃·▅▃···▃ beats 0/10   very hard · avg 8.6%        2.4%  sharp · too hard for it
+<a href="https://arxiv.org/html/2406.16562v3#S5.T3">EvalAlign human text-image alignm…</a>  5.0300 mean human alignment score  █▄▄·█·●█▄▄·▄ beats 6/11   avg 6.288 mean human al…     11%  typical
+<a href="https://arxiv.org/html/2402.13929v3#S4.T2">MS-COCO 10K FID (whole image) ↓ (…</a>                        18.4900 FID  █··██······● beats 3/3    avg 11.759 FID              3.6%  typical
+<a href="https://arxiv.org/html/2609.35641v1#S3.T3">VVRBench accuracy (10,000 verifia…</a>                               0.0%  ●·█▅▃·▅▃···▃ beats 0/10   very hard · avg 8.8%        2.4%  sharp · too hard for it
 </pre>
 
 </details>
@@ -58,7 +58,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="visual-genai-arena"></a><a href="https://arxiv.org/html/2406.04485v3#S3.T5">GenAI Arena: An Open Evaluation Platfor…</a>        1   13% ▇▇
+<a name="visual-genai-arena"></a><a href="https://arxiv.org/html/2406.04485v3#S3.T5">GenAI Arena: An Open Evaluation Platfor…</a>        1   12% ▇
 <a name="visual-evalmuse"></a><a href="https://arxiv.org/html/2412.18150v2#S9.T10">EvalMuse-40K: A Reliable and Fine-Grain…</a>        1   12% ▇
 <a name="visual-geneval"></a><a href="https://github.com/djghosh13/geneval/blob/af4902f24d3ca90ebbb446dd9891a59e0f82725f/README.md">GenEval authors' results: djghosh13/gen…</a>        1   12% ▇
 <a name="visual-evalalign"></a><a href="https://arxiv.org/html/2406.16562v3#S5.T3">EvalAlign: Supervised Fine-Tuning Multi…</a>        1   11% ▇

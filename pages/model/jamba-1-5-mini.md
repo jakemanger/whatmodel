@@ -6,7 +6,7 @@
 
 AI21 Labs · released 2024-08 · 52B params (12B active) · jamba-open-model-license
 
-**score 47.5** ±1.2 · #432 of 754 · from 14 benchmark results across 4 sources
+**score 47.5** ±1.2 · #431 of 754 · from 14 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆█▄●▆▃▃▃▁   #162 of 327*    3.0%      1
+agent tasks     ▁▁▄██●▆▄▅▂▁▁   #166 of 327*    3.0%      1
 coding          ●··········█       #2 of 2*     10%      1
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄    #297 of 411     22%      3
 math            ▁▁▃●█▆▅█▄▁▁▁   #354 of 453*     16%      1
 </pre>
 
-<details><summary>agent tasks · #162 of 327 · 3.0% of its score</summary>
+<details><summary>agent tasks · #166 of 327 · 3.0% of its score</summary>
 
-Beats [DeepSeek V3.2 Exp](deepseek-v3-2-exp.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md), [o4-mini](o4-mini.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
+Beats [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md), [o1 (2024-12-17)](o1-2024-12-17.md), [o4-mini](o4-mini.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty      counts  why
@@ -57,11 +57,11 @@ test                                result  vs the others in its run   difficult
 
 <details><summary>math · #354 of 453 · 16% of its score</summary>
 
-Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall. Trails [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md) here, though they rank lower overall.
+Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run    difficulty      counts  why
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">GSM8K (maker)</a>   75.8%  ▂▂▂▂▃▄▅▇●█▇▄ beats 130/207  easy · avg 83%     16%  sharp · small run
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">GSM8K (maker)</a>   75.8%  ▂▂▂▂▃▄▅▇●█▇▄ beats 131/209  easy · avg 83%     16%  sharp · small run
 </pre>
 
 </details>
@@ -72,10 +72,10 @@ test           result  vs the others in its run    difficulty      counts  why
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://arxiv.org/html/2408.12570v1#S6.T2">BIG-Bench Hard (maker)</a>               53.4%  ▁▁▁▁▂▄▅●█▃▃▁ beats 74/155   medium · avg 62%        12%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2408.12570v1#S6.T2">GPQA (subset unspecified) (maker)</a>    32.3%  ▂▁▂▂▄●▆▃▅█▃▃ beats 28/106   very hard · avg 36%     11%  sharp · small run
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">MMLU (maker)</a>                         69.7%  ▁▁▁▁▁▂▂▆█●▆▃ beats 135/216  easy · avg 76%          11%  at its level · small run
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">MMLU-Pro (maker)</a>                     39.8%  ▁▁·▁▁▁●▂▄▅█▁ beats 25/190   medium · avg 47%       7.4%  at its level · small run
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">MMLU (maker)</a>                         69.7%  ▁▁▁▁▁▂▂▆█●▆▃ beats 136/218  easy · avg 76%          11%  at its level · small run
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">MMLU-Pro (maker)</a>                     39.8%  ▁▁·▁▁▁●▂▄▅█▁ beats 26/194   medium · avg 48%       7.4%  at its level · small run
 <a href="https://github.com/NVIDIA/RULER/blob/c3f5e3b4f87f97e048793bb510a3a6b19a46bf3a/README.md">RULER 64k</a>                            92.8%  ▁▁·▁·▂▃▄█▂·● beats 22/22    easy · avg 82%         3.4%  typical
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">ARC Challenge (maker)</a>                85.7%  ▄▁▁▂▁▄█▇▃▂●▂ beats 134/140  easy · avg 77%         2.5%  sharp · at its level · noisy · small run
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">ARC Challenge (maker)</a>                85.7%  ▄▁▁▁▃▆█▄▂●▁▁ beats 135/142  easy · avg 77%         2.5%  sharp · at its level · noisy · small run
 <a href="https://github.com/NVIDIA/RULER/blob/c3f5e3b4f87f97e048793bb510a3a6b19a46bf3a/README.md">RULER 128k</a>                           90.0%  ▄··▂▄▂▆██▄▄● beats 21/21    easy · avg 68%         1.2%  at its level · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   97.1%  ▁▁▂▃▄▄█●▃▂▂▁ beats 106/140  very easy · avg 94%    1.1%  blunt · maxed out · noisy
 </pre>

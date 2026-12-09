@@ -6,7 +6,7 @@
 
 StepFun · released 2025-07 · 321B params (38B active) · apache-2.0
 
-**score 58.8** ±2.5 · #264 of 987 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 58.8** ±2.5 · #265 of 988 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

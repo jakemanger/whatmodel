@@ -6,7 +6,7 @@
 
 Z.ai · released 2025-12 · 106B params · mit
 
-**score 61.3** ±1.7 · #205 of 754 · from 10 benchmark results across 3 sources
+**score 61.3** ±1.7 · #203 of 754 · from 10 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -43,7 +43,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://github.com/zai-org/GLM-V/blob/9013a771cfe578d8a0c7dfc4548156f3a23e4890/resources/bench_46v.jpeg">MMMU (val) (maker)</a>                   76.0%  ▁····▁▁▃█▆●▅ beats 42/53   medium · avg 58%    8.5%  at its level · small run
 <a href="https://github.com/zai-org/GLM-V/blob/9013a771cfe578d8a0c7dfc4548156f3a23e4890/resources/bench_46v.jpeg">MMMU Pro (maker)</a>                     66.0%  ▁▂▁▂▅▃▃●▂█▄▃ beats 26/55   medium · avg 47%    8.1%  at its level · small run
 <a href="https://github.com/zai-org/GLM-V/blob/9013a771cfe578d8a0c7dfc4548156f3a23e4890/resources/bench_46v.jpeg">MMStar (maker)</a>                       75.9%  ▃▅▂▃▂▂▆█●▆█▅ beats 23/35   medium · avg 63%    6.3%  at its level · small run
-<a href="https://github.com/zai-org/GLM-V/blob/9013a771cfe578d8a0c7dfc4548156f3a23e4890/resources/bench_46v.jpeg">OCRBench (maker)</a>                     86.5%  ▁·▃▁▆▅▂●▅█▁▃ beats 21/37   easy · avg 82%      2.0%  blunt · small run
+<a href="https://github.com/zai-org/GLM-V/blob/9013a771cfe578d8a0c7dfc4548156f3a23e4890/resources/bench_46v.jpeg">OCRBench (maker)</a>                     86.5%  ▁·▃▁▆▅▂●▅█▁▃ beats 21/37   easy · avg 83%      2.0%  blunt · small run
 </pre>
 
 </details>
@@ -52,7 +52,7 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                  result  vs the others in its run  difficulty        counts  why
-<a href="https://github.com/zai-org/GLM-V/blob/9013a771cfe578d8a0c7dfc4548156f3a23e4890/resources/bench_46v.jpeg">LVBench (maker)</a>        59.5%  ▇·█●▅▄▄··▃▁▁ beats 12/28  hard · avg 48%      5.5%  at its level · small run
+<a href="https://github.com/zai-org/GLM-V/blob/9013a771cfe578d8a0c7dfc4548156f3a23e4890/resources/bench_46v.jpeg">LVBench (maker)</a>        59.5%  ▇·█●▅▄▄··▃▁▁ beats 12/28  hard · avg 49%      5.5%  at its level · small run
 <a href="https://github.com/zai-org/GLM-V/blob/9013a771cfe578d8a0c7dfc4548156f3a23e4890/resources/bench_46v.jpeg">AndroidWorld (maker)</a>   57.0%  ▁·▁▁▂▃●▅▂▂·▂ beats 11/24  medium · avg 41%    5.1%  at its level · small run
 </pre>
 

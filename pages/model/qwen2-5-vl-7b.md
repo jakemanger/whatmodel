@@ -26,7 +26,7 @@ Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2502.13923v1">MathVista (testmini) (maker)</a>   68.2%  ▃··▃▅·●█▅▅▅█ beats 4/16   medium · avg 69%     11%  at its level
+<a href="https://arxiv.org/html/2502.13923v1">MathVista (testmini) (maker)</a>   68.2%  ▃··▃▅·●█▅▅▅█ beats 4/16   medium · avg 70%     11%  at its level
 </pre>
 
 </details>
@@ -37,10 +37,10 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Gemma 
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2502.13923v1">CharXiv (reasoning questions) (ma…</a>   42.5%  ▄▂●▆▄▄▆··▄█▂ beats 4/21   medium · avg 39%        17%  at its level
+<a href="https://arxiv.org/html/2502.13923v1">CharXiv (reasoning questions) (ma…</a>   42.5%  ▄▂●▆▄▄▆··▄█▂ beats 4/21   medium · avg 40%        17%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">CharXiv descriptive questions (ma…</a>   73.9%  ▄··▂●▂·▂▄▄▂█ beats 3/14   easy · avg 75%          16%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">MMMU (val) (maker)</a>                   58.6%  ▂···▆●▂▂▄▄▄█ beats 4/16   medium · avg 62%        15%  at its level
-<a href="https://arxiv.org/html/2502.13923v1">MathVista (testmini) (maker)</a>         68.2%  ▃··▃▅·●█▅▅▅█ beats 4/16   medium · avg 69%        11%  at its level
+<a href="https://arxiv.org/html/2502.13923v1">MathVista (testmini) (maker)</a>         68.2%  ▃··▃▅·●█▅▅▅█ beats 4/16   medium · avg 70%        11%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">MMStar (maker)</a>                       63.9%  ▂··▄▂●·▄█▂▄▆ beats 4/16   medium · avg 65%        10%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">MMMU Pro (maker)</a>                     38.3%  ▃·●·▅▃▃▃▅▅▃█ beats 3/16   medium · avg 47%       7.9%  at its level
 <a href="https://arxiv.org/html/2606.01348v3">ChartArena chart parsing (English…</a>   23.3%  ▁·▁·●▃▁▇▃█·▄ beats 3/22   hard · avg 27%         4.3%  blunt · at its level

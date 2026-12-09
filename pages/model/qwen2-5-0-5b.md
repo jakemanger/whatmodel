@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●▆█▄▅▆▃▃▃▁   #317 of 327*    5.2%      1
+agent tasks     ▁●▄██▅▆▄▅▂▁▁   #317 of 327*    5.2%      1
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #370 of 411*    9.3%      2
 math            █··········●       #1 of 2*     18%      1
 </pre>
@@ -48,7 +48,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test   result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">GSM8K</a>   26.8%  ▂▂▂▂▃●▅▇██▇▄ beats 56/207  easy · avg 83%     18%  sharp · small run
+<a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">GSM8K</a>   26.8%  ▂▂▂▂▃●▅▇██▇▄ beats 56/209  easy · avg 83%     18%  sharp · small run
 </pre>
 
 </details>
@@ -57,14 +57,14 @@ test   result  vs the others in its run   difficulty      counts  why
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   28.0%  ●▂▂▂▃█▃▆▅▄▂▃ beats 0/95    easy · avg 65%          20%  at its level
+<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   28.0%  ●▂▂▂▃█▃▆▅▄▂▃ beats 0/95    easy · avg 66%          20%  at its level
 <a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">BIG-Bench Hard</a>                       30.7%  ▁▁▁▁●▄▅▆█▃▃▁ beats 12/155  medium · avg 63%        16%  sharp · too hard for it · small run
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   33.3%  ▂●▂▃█▄▃▆▃▅▂▂ beats 4/81    medium · avg 57%        12%  blunt · at its level
-<a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">HellaSwag</a>                            48.0%  ▁▁▁▂▂●▄▆█▇▄▂ beats 21/135  easy · avg 84%         4.9%  at its level · small run
+<a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">HellaSwag</a>                            48.0%  ▁▁▁▂▂●▄▆██▄▂ beats 21/136  easy · avg 84%         4.9%  at its level · small run
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   50.9%  ▃▁▁▁▁▁▁●▂█▅▁ beats 71/276  medium · avg 72%       4.4%  noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   74.8%  ●▁▂▃▄▄█▆▃▂▂▁ beats 2/140   very easy · avg 94%    4.2%  blunt · noisy
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>    5.2%  ▁▁·▁●▂▄█▄▅▄▄ beats 4/66    hard · avg 30%         3.1%  too hard for it
-<a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">PIQA</a>                                 67.2%  ▁▁▁●▂▃▅█▅▃▁▁ beats 13/123  easy · avg 85%         2.0%  blunt · at its level · small run
+<a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">PIQA</a>                                 67.2%  ▁▁●▂▄▆█▄▁▁·▁ beats 13/125  easy · avg 85%         2.0%  blunt · at its level · small run
 </pre>
 
 </details>

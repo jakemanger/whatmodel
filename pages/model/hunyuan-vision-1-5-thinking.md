@@ -6,7 +6,7 @@
 
 Tencent · released 2025-09 · closed weights
 
-**score 62.1** ±2.5 · #213 of 987 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 62.1** ±2.5 · #214 of 988 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

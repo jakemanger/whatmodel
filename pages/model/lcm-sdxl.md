@@ -6,7 +6,7 @@
 
 latent-consistency · released 2023-11 · 2.57B params · openrail++
 
-**score 34.0** ±2.4 · #128 of 149 · from 3 benchmark results across 3 sources
+**score 34.0** ±2.4 · #129 of 150 · from 3 benchmark results across 3 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others          rank  counts  tests
-text to image  ▂●▅▃▄▄█▃▂▁▁▁   #114 of 130*     45%      1
+text to image  ▂●▅▃▄▄█▃▂▁▁▁   #115 of 131*     45%      1
 </pre>
 
-<details><summary>text to image · #114 of 130 · 45% of its score</summary>
+<details><summary>text to image · #115 of 131 · 45% of its score</summary>
 
 Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md) here, though they rank higher overall. Trails [Dreamlike Photoreal 2.0](dreamlike-photoreal-2-0.md), [IF-L](deepfloyd-if-l.md), [SDXL-Turbo](sdxl-turbo.md) here, though they rank lower overall.
 
 <pre>
 test                                  result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2412.18150v2#S9.T10">EvalMuse-40K model ranking (FGA-B…</a>  2.77 / 5  █▄·▄●█▄▄█▄▄▄ beats 4/14   easy · avg 3.85 / 5     45%  at its level
+<a href="https://arxiv.org/html/2412.18150v2#S9.T10">EvalMuse-40K model ranking (FGA-B…</a>  2.77 / 5  █▄·▄●█▄▄█▄▄▄ beats 4/14   easy · avg 3.86 / 5     45%  at its level
 </pre>
 
 </details>
@@ -34,8 +34,8 @@ test                                  result  vs the others in its run  difficul
 
 <pre>
 test                                                           result  vs the others in its run  difficulty                counts  why
-<a href="https://arxiv.org/html/2406.16562v3#S5.T3">EvalAlign human text-image alignm…</a>  5.1800 mean human alignment score  █▄▄·█·▄█●▄·▄ beats 9/11   avg 6.289 mean human al…     40%  typical
-<a href="https://arxiv.org/html/2402.13929v3#S4.T2">MS-COCO 10K FID (whole image) ↓ (…</a>                        21.8500 FID  █··█●······█ beats 2/3    avg 11.734 FID               13%  typical
+<a href="https://arxiv.org/html/2406.16562v3#S5.T3">EvalAlign human text-image alignm…</a>  5.1800 mean human alignment score  █▄▄·█·▄█●▄·▄ beats 9/11   avg 6.288 mean human al…     40%  typical
+<a href="https://arxiv.org/html/2402.13929v3#S4.T2">MS-COCO 10K FID (whole image) ↓ (…</a>                        21.8500 FID  █··█●······█ beats 2/3    avg 11.759 FID               13%  typical
 </pre>
 
 </details>

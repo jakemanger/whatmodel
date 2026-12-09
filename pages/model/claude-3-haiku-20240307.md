@@ -29,11 +29,11 @@ Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>                            76.8%  ▁·▁▁▃▄▆▅●▃▁▁ beats 76/99  easy · avg 77%       18%  sharp · at its level · several runs
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           68.9%  ▁·▁▁▁▃▄▄▄●▃▁ beats 67/99  easy · avg 71%       10%  sharp · at its level
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           68.9%  ▁·▁▁▁▃▄▄▄●▃▁ beats 67/99  easy · avg 72%       10%  sharp · at its level
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/crux.summary.json">CRUXEval (ZeroEval, 800 problems)</a>    54.8%  ▁▂▆▃●█▆▃▂·▁▁ beats 16/47  medium · avg 59%    5.1%  sharp · at its level
 <a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml">Aider code editing (133 Exercism …</a>   47.4%  ▁·▁▂▄●▆▄█▆▂▂ beats 13/62  medium · avg 52%    3.6%  sharp · at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                68.8%  ▁···▁▁▂▅▇█●▂ beats 58/75  easy · avg 67%      2.0%  at its level
-<a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/f186ab5041d6b768733b8ae8145151c867942134/build/performances_generation.json">LiveCodeBench official (Aug 1, 20…</a>   20.2%  ●▃▅▃··▃▅█▅▅▃ beats 0/15   hard · avg 25%      0.9%  sharp
+<a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/f186ab5041d6b768733b8ae8145151c867942134/build/performances_generation.json">LiveCodeBench official (Aug 1, 20…</a>   20.2%  ●▃▅▃··▃▅█▅▅▃ beats 0/15   hard · avg 26%      0.9%  sharp
 </pre>
 
 </details>
@@ -82,7 +82,7 @@ test                                                         result  vs the othe
 <a href="https://arxiv.org/html/2410.07112v2">MathVista testmini (VHELM, zero-s…</a>                            35.2%  ●·▅···▃▃▃·▃█ beats 0/9     medium · avg 43%            0.9%  at its level
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">MathVista (testmini)</a>                                          44.8%  ▂····▂···●█▆ beats 2/9     medium · avg 49%            0.8%  at its level · small run · several runs
 <a href="https://arxiv.org/html/2406.18521v1#A3.T4">CharXiv reasoning questions (test…</a>                            30.5%  ▄··▄▄●█····▄ beats 3/6     hard · avg 31%              0.5%  at its level
-<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MM-MT-Bench (Mistral, GPT-4o judg…</a>  5.4600 MM-MT-Bench score (1-10)  ▅··▃·●·▃▃··▅ beats 4/9     avg 5.677 MM-MT-Bench s…    0.5%  sharp · noisy
+<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MM-MT-Bench (Mistral, GPT-4o judg…</a>  5.4600 MM-MT-Bench score (1-10)  ▅··▃·●·▃▃··▅ beats 4/9     avg 5.680 MM-MT-Bench s…    0.5%  sharp · noisy
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">VQAv2 (val)</a>                                                   68.4%  ▃···●▃··▅▃▃▃ beats 3/9     easy · avg 73%              0.3%  blunt · at its level
 <a href="https://arxiv.org/html/2501.16411v2">PhysBench physical-world understa…</a>                            39.4%  ▅▃●··▅▃····▃ beats 3/9     hard · avg 42%              0.2%  blunt
 <a href="https://huggingface.co/allenai/Molmo-72B-0924/blob/ab586dd9640de059566975b8e5bcd0c6fdc73956/README.md#evaluations">Ai2 Molmo human preference Elo (S…</a>                            999.0  ▄▄·●·▄▄▄·▄·█ beats 2/8     avg 1035                    0.2%  blunt
@@ -103,11 +103,11 @@ test                                          result  vs the others in its run  
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Instruct)</a>                        39.2%  ▃▂·▆▆██●▅▃▃▃ beats 23/33    medium · avg 40%        2.1%  at its level
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>                        48.6%  ▂▁▁▄▂▅▇█●▂▂▂ beats 48/58    medium · avg 49%        2.1%  at its level
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>             14.3%  ▁▁▃●██▁▁·▁▁▁ beats 20/57    hard · avg 16%          2.1%  sharp
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  38.8936 WB-Score  ▁·▁▁·▃█▄●▆▅▆ beats 26/52    avg 43.809 WB-Score     1.9%  sharp
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  38.8936 WB-Score  ▁·▁▁·▃█▄●▆▅▆ beats 26/52    avg 43.845 WB-Score     1.9%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                                   36.3%  ▁▁▁▁▂●▆▅▅██▃ beats 30/233   hard · avg 39%          1.8%  sharp
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/hindigen_v1_results.json">HindiGen-v1 3C3H score (Inception…</a>             55.3%  ▁▁▁▁·▂·●▆█▇▁ beats 11/31    medium · avg 47%        1.0%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>             74.2%  ▃▁▁▁▁▁▁▁▂█●▁ beats 214/276  medium · avg 72%        0.4%  at its level · noisy
-<a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/tree/3e9c9d1a8402aff82356815c106cecaea65cb7d9/claude-3-haiku">ARC-AGI-1 public evaluation set (…</a>              7.1%  ▁·●▃▁·█▇▁·▇▃ beats 1/27     very hard · avg 4.8%    0.2%  sharp · too hard for it · noisy
+<a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/tree/3e9c9d1a8402aff82356815c106cecaea65cb7d9/claude-3-haiku">ARC-AGI-1 public evaluation set (…</a>              7.1%  ▁·●▃▁·█▇▁·▇▃ beats 1/27     very hard · avg 4.9%    0.2%  sharp · too hard for it · noisy
 <a href="https://huggingface.co/datasets/arcprize/arc_agi_v2_public_eval/tree/026789c1c12a4c34580a32e84dcaf5630d7e8f31/claude-3-haiku">ARC-AGI-2 public evaluation set (…</a>              0.0%  ●··▂▅▁▃▁▃·▁▃ beats 4/24     very hard · avg 0.4%    0.0%  sharp · too hard for it · noisy
 </pre>
 

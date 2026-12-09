@@ -6,7 +6,7 @@
 
 Alibaba (Tongyi-MAI) · released 2026-01 · 6B params · apache-2.0
 
-**score 56.9** ±1.9 · #59 of 149 · from 11 benchmark results across 3 sources
+**score 56.7** ±1.9 · #60 of 150 · from 11 benchmark results across 3 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,25 +16,25 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others        rank  counts  tests
-text to image  ▂▅▅▃▄▄●▃▂▁▁▁   #52 of 130     98%     11
+text to image  ▂▅▅▃▄▄●▃▂▁▁▁   #53 of 131     98%     11
 </pre>
 
-<details><summary>text to image · #52 of 130 · 98% of its score</summary>
+<details><summary>text to image · #53 of 131 · 98% of its score</summary>
 
 Beats [Wan 2.7 Image](wan-2-7-image.md), [HiDream-O1-Image](hidream-o1-image.md), [GPT Image 1 Mini](gpt-image-1-mini.md) here, though they rank higher overall. Trails [HunyuanImage 3.0](hunyuanimage-3-0.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2608.24112v1#Sx3.T2">QC-T2I-Bench (English, HCQ total)</a>    88.1%  ▄····▄█▄▄█●█ beats 8/10   easy · avg 83%          18%  typical
-<a href="https://arxiv.org/html/2610.09823v1">UltraText Bench (Composite, bilin…</a>   61.9%  ▁▂▂█●▁▂▃·▁·▁ beats 14/22  hard · avg 30%          17%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2610.09823v1">UltraText Bench (Composite, bilin…</a>   61.9%  ▁▂▂█●▁▂▃·▁·▁ beats 14/22  hard · avg 31%          17%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2511.22699v5">LongText-Bench (EN) (maker)</a>          93.5%  ▃·····▅█●▅▃▃ beats 6/12   very easy · avg 89%     10%  maxed out · small run
-<a href="https://arxiv.org/html/2511.22699v5">LongText-Bench (CN) (maker)</a>          93.6%  ▃·······██●█ beats 7/12   very easy · avg 90%    8.1%  maxed out · small run
 <a href="https://arxiv.org/html/2511.22699v5">GenEval (maker)</a>                      84.0%  ▇▃▅▇▁▄▅▃█●▃▅ beats 32/39  easy · avg 78%         8.1%  small run
-<a href="https://arxiv.org/html/2511.22699v5">OneIG-Bench (CN) (maker)</a>             53.5%  ▃·▃█▃·▃··●·▃ beats 7/8    medium · avg 41%       6.8%  at its level · small run
+<a href="https://arxiv.org/html/2511.22699v5">LongText-Bench (CN) (maker)</a>          93.6%  ▃·······██●█ beats 7/12   very easy · avg 90%    8.1%  maxed out · small run
+<a href="https://arxiv.org/html/2511.22699v5">OneIG-Bench (CN) (maker)</a>             53.5%  ▃·▃█▃·▃··●·▃ beats 7/8    medium · avg 41%       6.7%  at its level · small run
 <a href="https://arxiv.org/html/2511.22699v5">OneIG-Bench (EN) (maker)</a>             54.6%  ▃······▃▅█●▃ beats 8/9    medium · avg 43%       6.7%  at its level · small run
 <a href="https://arxiv.org/html/2511.22699v5">CVTG-2K word accuracy (maker)</a>        86.7%  ▄▄▄●▄▄·▄···▄ beats 4/8    easy · avg 82%         6.6%  small run
 <a href="https://arxiv.org/html/2511.22699v5">DPG-Bench (maker)</a>                    88.1%  ▄·▂·▂▆█▄▂●▂▂ beats 14/17  very easy · avg 86%    5.8%  small run
-<a href="https://arxiv.org/html/2511.22699v5">TIIF-Bench testmini (long prompts…</a>   83.0%  ▄······●··▄▄ beats 1/4    easy · avg 75%         5.4%  small run
+<a href="https://arxiv.org/html/2511.22699v5">TIIF-Bench testmini (long prompts…</a>   83.0%  ▄······●··▄▄ beats 1/4    easy · avg 76%         5.4%  small run
 <a href="https://arxiv.org/html/2511.22699v5">TIIF-Bench testmini (short prompt…</a>   80.2%  █···●···██·█ beats 1/4    easy · avg 72%         5.3%  small run
 </pre>
 
@@ -50,7 +50,7 @@ source                                    results  share of the score
 <a name="visual-qcbench"></a><a href="https://arxiv.org/html/2608.24112v1#Sx3.T2">QC-T2I-Bench: Scalable Question-Centric…</a>        1   18% ▇▇
 <a name="paper-2610.09823v1-ultratext"></a><a href="https://arxiv.org/html/2610.09823v1">UltraText Bench: A Comprehensive Biling…</a>        1   17% ▇▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 56.9
+weighted average                                   = 56.7
 </pre>
 
 <sub>Licences: Tongyi-MAI ([CC BY 4.0](../../licenses/report-2511.22699v5.txt)) · QC-T2I-Bench: Scalable Question-Centric Text-to-Image Evaluation ([CC-BY-4.0](../../licenses/visual-qcbench.txt)) · UltraText Bench: A Comprehensive Bilingual Benchmark for Evaluating Visual Text Rendering in Image Generation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

@@ -26,7 +26,7 @@ math            ▁●▃▅█▆▅█▄▁▁▁    #433 of 453    7.7%     
 <pre>
 test               result  vs the others in its run   difficulty      counts  why
 <a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">HumanEval (maker)</a>   38.4%  ▁▁▁▁▂▂●▆█▅▂▁ beats 63/206  easy · avg 81%    4.1%  sharp · at its level · noisy · small run
-<a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">MBPP (maker)</a>        50.2%  ▁▁▁▄▅●▆▅▄▁▂▁ beats 37/87   easy · avg 75%    3.6%  at its level · small run
+<a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">MBPP (maker)</a>        50.2%  ▁▁▁▃▅●▆▅▄▁▂▁ beats 37/88   easy · avg 75%    3.6%  at its level · small run
 </pre>
 
 </details>
@@ -61,14 +61,14 @@ test                               result  vs the others in its run  difficulty 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                 21.3%  ▁▁▁▂▂●▂█▆▃▅▃ beats 16/61    medium · avg 39%         30%  typical
-<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   55.3%  ▁▂▂▂●█▃▆▅▄▂▃ beats 22/95    easy · avg 65%          8.6%  at its level
+<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   55.3%  ▁▂▂▂●█▃▆▅▄▂▃ beats 22/95    easy · avg 66%          8.6%  at its level
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>      45.2%  ▁··▁▁▂▂●▅▆█▆ beats 15/70    medium · avg 63%        6.2%  at its level
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   41.0%  ▂▄●▃█▄▃▆▃▅▂▂ beats 14/81    medium · avg 57%        4.9%  blunt · at its level
-<a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>    5.1%  ▁▁·▁●▂▄█▄▅▄▄ beats 3/66     hard · avg 30%          3.0%  typical
+<a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>    5.1%  ▁▁·▁●▂▄█▄▅▄▄ beats 3/66     hard · avg 30%          3.1%  typical
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   68.1%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 144/276  medium · avg 72%        2.4%  at its level · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   90.5%  ▁▁▂▃●▄█▆▃▂▂▁ beats 26/140   very easy · avg 94%     1.0%  blunt · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 12/170   very hard · avg 5.6%    0.1%  sharp · too hard for it · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         15.2%  ▁▁▁▁▂▃▅▆▇██▂ beats 0/349    hard · avg 39%             —  failed run: Below the 25% guess rate, w…
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         15.2%  ▁▁▁▁▂▃▅▆▇██▂ beats 0/353    hard · avg 39%             —  failed run: Below the 25% guess rate, w…
 </pre>
 
 </details>

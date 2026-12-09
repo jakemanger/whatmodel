@@ -6,7 +6,7 @@
 
 ByteDance Seed · released 2025-09 · proprietary
 
-**score 59.6** ±1.1 · #43 of 149 · from 14 benchmark results across 11 sources
+**score 59.3** ±1.1 · #44 of 150 · from 14 benchmark results across 11 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,38 +16,38 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others        rank  counts  tests
-text to image           ▂▅▅▃▄▄●▃▂▁▁▁   #40 of 130     69%      5
-image to image / edit…  ▁▁·▃▂▂●▄▂▅▂▁    #33 of 67     35%      7
+text to image           ▂▅▅▃▄▄●▃▂▁▁▁   #41 of 131     69%      5
+image to image / edit…  ▁▁·▄▂▂█●▃▅▃▂    #34 of 68     35%      7
 </pre>
 
-<details><summary>text to image · #40 of 130 · 69% of its score</summary>
+<details><summary>text to image · #41 of 131 · 69% of its score</summary>
 
 Beats [Wan 2.7 Image Pro](wan-2-7-image-pro.md), [Wan 2.7 Image](wan-2-7-image.md) here, though they rank higher overall. Trails [ERNIE-Image](ernie-image.md), [ERNIE-Image-Turbo](ernie-image-turbo.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2509.14232v5#S3.T2">GenExam (relaxed overall, GPT-5 j…</a>   53.2%  ▄█▂▂▂▂●▄·▂·▂ beats 11/16  hard · avg 28%       31%  sharp · at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>               1138.4  ▁▁▃▃▇●▄▂▃▂▁▁ beats 39/81  avg 1035             25%  typical
-<a href="https://arxiv.org/html/2604.24023v2">ServImage task acceptance (human …</a>   31.1%  ▂▃··▂··▃●··▂ beats 8/11   hard · avg 19%      9.3%  sharp · at its level
+<a href="https://arxiv.org/html/2509.14232v5#S3.T2">GenExam (relaxed overall, GPT-5 j…</a>   53.2%  ▄█▂▂▂▂●▄·▂·▂ beats 11/16  hard · avg 29%       31%  sharp · at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>               1138.4  ▁▁▃▃▇●▄▂▃▂▂▁ beats 39/82  avg 1037             26%  typical
+<a href="https://arxiv.org/html/2604.24023v2">ServImage task acceptance (human …</a>   31.1%  ▂▃··▂··▃●··▂ beats 8/11   hard · avg 19%      9.2%  sharp · at its level
 <a href="https://arxiv.org/html/2605.28091v1#S4.T2">Qwen-Image-Bench (Q-Judger, v1)</a>      56.2%  █▅▅·▅●█·█··▃ beats 10/17  medium · avg 46%    2.4%  blunt · at its level
 <a href="https://arxiv.org/html/2512.07584v1#S5.T7">ChineseWord (LongCat-Image 8,105-…</a>   58.5%  ▄●·········▄ beats 2/3    medium · avg 59%    0.3%  blunt · at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>image to image / editing · #33 of 67 · 35% of its score</summary>
+<details><summary>image to image / editing · #34 of 68 · 35% of its score</summary>
 
 Beats [FLUX.2 \[pro\]](flux-2-pro.md), [FLUX.2 \[flex\]](flux-2-flex.md), [GPT Image 1](gpt-image-1.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2604.24023v2">ServImage task acceptance (human …</a>   31.1%  ▂▃··▂··▃●··▂ beats 8/11   hard · avg 19%      9.3%  sharp · at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>                    1267.0  ▂▁▁▃▆█●█▇▆▄▃ beats 25/59  avg 1164            8.7%  typical
-<a href="https://arxiv.org/html/2512.07584v1">CEdit-Bench-CN overall (G_O, GPT-…</a>   75.7%  ▃·········●▂ beats 5/7    medium · avg 46%    4.6%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2602.09007v2#S3.T1">GEBench GUI state generation (Eng…</a>   46.5%  ▄▄····●▄█▄·█ beats 2/8    medium · avg 35%    4.1%  at its level
-<a href="https://arxiv.org/html/2512.07584v1">CEdit-Bench-EN overall (G_O, GPT-…</a>   75.8%  ▄·▄···▄█●··▄ beats 5/7    easy · avg 67%      3.5%  typical
-<a href="https://arxiv.org/html/2512.02790v1#S6.T4">UnicBench (EN, overall)</a>              80.4%  ▂····▂▄▂▄·●▂ beats 10/11  easy · avg 74%      2.9%  typical
-<a href="https://arxiv.org/html/2603.26174v1">CREval-Bench creative image editi…</a>   83.4%  ▄█▄··█··▄·▄● beats 8/8    easy · avg 75%      2.0%  blunt
+<a href="https://arxiv.org/html/2604.24023v2">ServImage task acceptance (human …</a>   31.1%  ▂▃··▂··▃●··▂ beats 8/11   hard · avg 19%      9.2%  sharp · at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>                    1267.1  ▂▁▁▂▆▇●█▆▆▃▃ beats 25/60  avg 1166            9.0%  typical
+<a href="https://arxiv.org/html/2512.07584v1">CEdit-Bench-CN overall (G_O, GPT-…</a>   75.7%  ▃·········●▂ beats 5/7    medium · avg 46%    4.5%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2602.09007v2#S3.T1">GEBench GUI state generation (Eng…</a>   46.5%  ▄▄····●▄█▄·█ beats 2/8    medium · avg 36%    4.1%  at its level
+<a href="https://arxiv.org/html/2512.07584v1">CEdit-Bench-EN overall (G_O, GPT-…</a>   75.8%  ▄·▄···▄█●··▄ beats 5/7    easy · avg 67%      3.4%  typical
+<a href="https://arxiv.org/html/2512.02790v1#S6.T4">UnicBench (EN, overall)</a>              80.4%  ▂····▂▄▂▄·●▂ beats 10/11  easy · avg 75%      2.9%  typical
+<a href="https://arxiv.org/html/2603.26174v1">CREval-Bench creative image editi…</a>   83.4%  ▄█▄··█··▄·▄● beats 8/8    easy · avg 75%      1.9%  blunt
 </pre>
 
 </details>
@@ -69,7 +69,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   34% ▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   35% ▇▇▇▇
 <a name="visual-genexam"></a><a href="https://arxiv.org/html/2509.14232v5#S3.T2">GenExam: A Multidisciplinary Text-to-Im…</a>        1   31% ▇▇▇▇
 <a name="paper-2604.24023v2-servimage"></a><a href="https://arxiv.org/html/2604.24023v2">ServImage: An Image Generation and Edit…</a>        1    9% ▇
 <a name="report-2512.07584v1"></a><a href="https://arxiv.org/html/2512.07584v1">Meituan LongCat</a>                                 3    8% ▇
@@ -81,7 +81,7 @@ source                                    results  share of the score
 <a name="visual-vigor-bench"></a><a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench: How Far Are Visual Generat…</a>        1    1% ▇
 <a name="visual-knowledge-visualization"></a><a href="https://arxiv.org/html/2604.22302v1#S4.T2">Knowledge Visualization: A Benchmark an…</a>        1    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 59.6
+weighted average                                   = 59.3
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · GenExam: A Multidisciplinary Text-to-Image Exam ([CC-BY-4.0](../../licenses/visual-genexam.txt)) · ServImage: An Image Generation and Editing Benchmark from Real-world Commercial Imaging Services ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Meituan LongCat ([CC BY 4.0](../../licenses/report-2512.07584v1.txt)) · GEBench: Benchmarking Image Generation Models as GUI Environments ([CC-BY-4.0](../../licenses/visual-gebench.txt)) · EdiVal-Agent: An Object-Centric Framework for Automated ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · UnicEdit-10M: A Dataset and Benchmark Breaking the Scale-Quality Barrier via Unified Verification for Reasoning-Enriched Edits ([CC-BY-4.0](../../licenses/visual-unicbench.txt)) · Qwen-Image-Bench: From Generation to Creation in Text-to-Image Evaluation ([CC-BY-4.0](../../licenses/visual-qwenbench.txt)) · CREval: An Automated Interpretable Evaluation for Creative Image Manipulation under Complex Instructions ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · ViGoR-Bench: How Far Are Visual Generative Models From Zero-Shot Visual Reasoners? ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Knowledge Visualization: A Benchmark and Method for Knowledge-Intensive Text-to-Image Generation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

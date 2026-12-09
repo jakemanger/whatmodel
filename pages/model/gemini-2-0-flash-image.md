@@ -6,7 +6,7 @@
 
 Google · released 2025-05 · closed weights
 
-**score 44.3** ±1.7 · comparison only: no current run option verified · from 5 benchmark results across 3 sources
+**score 44.1** ±1.6 · comparison only: no current run option verified · from 5 benchmark results across 3 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,31 +16,31 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others        rank  counts  tests
-text to image           ▁▂█▇●▅█▇▂▃▁▂   #98 of 163     77%      3
-image to image / edit…  ▁▁▁●▂▃█▄▂▅▂▂   #79 of 87*     21%      2
+text to image           ▁▂█▇●▅█▇▃▃▁▂   #99 of 164     77%      3
+image to image / edit…  ▁▁▁●▂▃█▄▃▄▂▂   #80 of 88*     22%      2
 </pre>
 
-<details><summary>text to image · #98 of 163 · 77% of its score</summary>
+<details><summary>text to image · #99 of 164 · 77% of its score</summary>
 
 Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>                976.0  ▁●▃▃▇█▄▂▃▂▁▁ beats 5/81   avg 1035             54%  typical
-<a href="https://arxiv.org/html/2505.17613v2">GenEval</a>                              66.9%  ██·●·▄·█···▄ beats 4/8    easy · avg 72%       15%  at its level
-<a href="https://arxiv.org/html/2505.17613v2">MMMG image generation (average ov…</a>   59.2%  █··█▄▄·▄●·▄▄ beats 7/9    medium · avg 52%    8.0%  at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>                976.0  ▁●▃▃▇█▄▂▃▂▂▁ beats 5/82   avg 1037             54%  typical
+<a href="https://arxiv.org/html/2505.17613v2">GenEval</a>                              66.9%  ██·●·▄·█···▄ beats 4/8    easy · avg 73%       15%  at its level
+<a href="https://arxiv.org/html/2505.17613v2">MMMG image generation (average ov…</a>   59.2%  █··█▄▄·▄●·▄▄ beats 7/9    medium · avg 53%    7.8%  at its level
 </pre>
 
 </details>
 
-<details><summary>image to image / editing · #79 of 87 · 21% of its score</summary>
+<details><summary>image to image / editing · #80 of 88 · 22% of its score</summary>
 
 Trails [OmniGen2](omnigen2.md), [Stable Diffusion 3.5 Large](sd-3-5-large.md), [BAGEL](bagel.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>                    1081.9  ▂●▁▃▆█▅█▇▆▄▃ beats 2/59   avg 1164           19%  typical
-<a href="https://arxiv.org/html/2506.18871v4">OmniContext average (GPT-4.1 judg…</a>   36.2%  ●▃▃··▃·····█ beats 0/6    easy · avg 66%    2.6%  at its level · noisy
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>                    1081.9  ▂●▁▂▆▇▄█▆▆▃▃ beats 2/60   avg 1166           19%  typical
+<a href="https://arxiv.org/html/2506.18871v4">OmniContext average (GPT-4.1 judg…</a>   36.2%  ●▃▃··▃·····█ beats 0/6    easy · avg 66%    2.5%  at its level · noisy
 </pre>
 
 </details>
@@ -51,11 +51,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   73% ▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   73% ▇▇▇▇▇▇▇▇▇
 <a name="paper-2505.17613v2-mmmg"></a><a href="https://arxiv.org/html/2505.17613v2">MMMG: a Comprehensive and Reliable Benc…</a>        2   23% ▇▇▇
 <a name="report-2506.18871v4"></a><a href="https://arxiv.org/html/2506.18871v4">BAAI</a>                                            1    3% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 44.3
+weighted average                                   = 44.1
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · MMMG: a Comprehensive and Reliable Benchmark for Multitask Multimodal Generation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · BAAI ([CC BY 4.0](../../licenses/report-2506.18871v4.txt))</sub>

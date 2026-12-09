@@ -33,7 +33,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.nlrse-1.7.pdf">WebQSP closed-book zero-shot (ans…</a>   28.4%  ██···●█····█ beats 2/4     easy · avg 66%         2.3%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.726.pdf">VEC embodied concepts, zero-shot …</a>   51.5%  ▁····▁●·▁·▃█ beats 2/11    hard · avg 63%         1.8%  too hard for it
 <a href="https://aclanthology.org/2023.emnlp-main.102.pdf">HellaSwag</a>                            52.5%  ●█······▃▃·▅ beats 0/8     easy · avg 86%         1.7%  at its level
-<a href="https://aclanthology.org/2023.emnlp-main.102.pdf">COPA</a>                                 86.0%  ▁·▁▁▁▅▅█●▂▁▁ beats 46/67   very easy · avg 95%    1.6%  at its level · small run
+<a href="https://aclanthology.org/2023.emnlp-main.102.pdf">COPA</a>                                 86.0%  ▁·▁▁▁▅▄█●▂▁▁ beats 47/68   very easy · avg 95%    1.6%  at its level · small run
 <a href="https://aclanthology.org/2023.findings-emnlp.152.pdf">12-dataset text classification, 4…</a>   57.7%  ▂▂··▂·●···▂▂ beats 5/8     easy · avg 79%         1.3%  blunt · at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   28.2%  ●▁▁▁▁▁▁▁▂█▅▁ beats 15/276  medium · avg 72%       0.9%  noisy
 <a href="https://aclanthology.org/2023.nlrse-1.7.pdf">Mintaka (English) closed-book zer…</a>   26.8%  ▄····▄···▄·● beats 3/4     medium · avg 48%       0.8%  blunt

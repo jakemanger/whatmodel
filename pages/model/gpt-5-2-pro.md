@@ -6,7 +6,7 @@
 
 OpenAI · released 2025-12 · proprietary
 
-**score 75.0** ±0.8 · #33 of 754 · from 5 benchmark results across 2 sources
+**score 74.9** ±0.8 · #33 of 754 · from 5 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,7 +26,7 @@ Beats [DeepSeek V4.1 Flash 1017](deepseek-v4-1-flash-1017.md) here, though they 
 <pre>
 test                       result  vs the others in its run   difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      46.0%  ▁▂▁▂█●▃▃▂▁▁▁ beats 48/81   very hard · avg 0.1%     46%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   74.0%  ▁··▁▁▂▄▄█●▄▃ beats 69/100  very hard · avg 1.4%     31%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   74.0%  ▁··▁▁▂▄▄█●▄▃ beats 69/100  very hard · avg 1.4%     32%  sharp · at its level
 </pre>
 
 </details>
@@ -36,8 +36,8 @@ test                       result  vs the others in its run   difficulty        
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                60.0%  █▁▁▁▂▂▄▂▆●▁▁ beats 157/170  very hard · avg 5.6%     13%  sharp · at its level · noisy
-<a href="https://huggingface.co/datasets/arcprize/arc_agi_v2_public_eval/blob/026789c1c12a4c34580a32e84dcaf5630d7e8f31/gpt-5-2-pro-2025-12-11-medium/results.json">ARC-AGI-2 public evaluation set (…</a>   37.9%  █··▂▅▁▃▁●·▁▃ beats 19/24    very hard · avg 0.4%    7.0%  sharp · at its level · noisy
-<a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/blob/3e9c9d1a8402aff82356815c106cecaea65cb7d9/gpt-5-2-pro-2025-12-11-high/results.json">ARC-AGI-1 public evaluation set (…</a>   94.6%  ▁·▇▃▁·█▇▁·●▃ beats 21/27    very hard · avg 4.8%    2.0%  sharp · noisy
+<a href="https://huggingface.co/datasets/arcprize/arc_agi_v2_public_eval/blob/026789c1c12a4c34580a32e84dcaf5630d7e8f31/gpt-5-2-pro-2025-12-11-medium/results.json">ARC-AGI-2 public evaluation set (…</a>   37.9%  █··▂▅▁▃▁●·▁▃ beats 19/24    very hard · avg 0.4%    6.9%  sharp · at its level · noisy
+<a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/blob/3e9c9d1a8402aff82356815c106cecaea65cb7d9/gpt-5-2-pro-2025-12-11-high/results.json">ARC-AGI-1 public evaluation set (…</a>   94.6%  ▁·▇▃▁·█▇▁·●▃ beats 21/27    very hard · avg 4.9%    2.0%  sharp · noisy
 </pre>
 
 </details>
@@ -51,7 +51,7 @@ source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        3   91% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="arcprize-model-baseline-outputs"></a><a href="https://huggingface.co/datasets/arcprize/arc_agi_v2_public_eval/blob/026789c1c12a4c34580a32e84dcaf5630d7e8f31/gpt-5-2-pro-2025-12-11-medium/results.json">ARC Prize Foundation model_baseline out…</a>        2    9% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 75.0
+weighted average                                   = 74.9
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · ARC Prize Foundation model\_baseline outputs on ARC-AGI-1/2 public evaluation sets ([MIT](../../licenses/arcprize-model-baseline-outputs-MIT.txt))</sub>

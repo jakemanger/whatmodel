@@ -28,7 +28,7 @@ Beats [Phi-2 (2.7B)](phi-2.md), [Falcon 40B Instruct](falcon-40b-instruct.md), [
 test                                                      result  vs the others in its run   difficulty                counts  why
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>                         955.0  ▂▁●▁▃▇█▆▇▄▂▂ beats 10/95   avg 1192                     25%  typical
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                                            1070.3  ▁▁●▂▃▃▃▆▆▇█▃ beats 11/394  avg 1264                     23%  blunt
-<a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  4.5300 MT-Bench score (1-10)  ▆▂▂●▆▄██▂▄▄▆ beats 7/28    avg 8.608 MT-Bench scor…     19%  sharp · noisy
+<a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  4.5300 MT-Bench score (1-10)  ▆▂▂●▆▄██▂▄▄▆ beats 7/28    avg 8.611 MT-Bench scor…     19%  sharp · noisy
 </pre>
 
 </details>
@@ -39,7 +39,7 @@ Beats [Command R Plus (04-2024)](command-r-plus-04-2024.md), [Phi-3-mini-4k-inst
 
 <pre>
 test   result  vs the others in its run  difficulty      counts  why
-<a href="https://aclanthology.org/2023.emnlp-main.216.pdf">GSM8K</a>   11.1%  █··●······▄▄ beats 3/5    easy · avg 67%     31%  sharp
+<a href="https://aclanthology.org/2023.emnlp-main.216.pdf">GSM8K</a>   11.1%  █··●······▄▄ beats 3/5    easy · avg 68%     31%  sharp
 </pre>
 
 </details>

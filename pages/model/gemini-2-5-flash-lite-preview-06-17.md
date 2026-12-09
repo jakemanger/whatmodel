@@ -6,7 +6,7 @@
 
 Google · released 2025-06 · closed weights
 
-**score 60.9** ±2.3 · comparison only: no current run option verified · from 3 benchmark results across 2 sources
+**score 60.8** ±2.3 · comparison only: no current run option verified · from 3 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂●█▄▅▅▃▃▂▁   #295 of 368*     13%      1
+agent tasks         ▁▁▄●▇▅▅▃▄▂▁▁   #296 of 368*     13%      1
 chat &amp; writing      ▁▁▁▃▅▄▇█●▇█▃   #169 of 483*     49%      1
 vision &amp; documents  ▁▁▂▃▂▃▅▃●▇█▄   #107 of 194*     35%      1
 </pre>
 
-<details><summary>agent tasks · #295 of 368 · 13% of its score</summary>
+<details><summary>agent tasks · #296 of 368 · 13% of its score</summary>
 
-Beats [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3 1.7B](qwen3-1-7b.md) here, though they rank lower overall.
+Beats [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3-VL 2B Instruct](qwen3-vl-2b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
@@ -63,7 +63,7 @@ source                                    results  share of the score
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   84% ▇▇▇▇▇▇▇▇▇▇
 <a name="bfcl-result-archive-v4"></a><a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-11-03/score/data_overall.csv">Berkeley Function Calling Leaderboard r…</a>        1   13% ▇▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 60.9
+weighted average                                   = 60.8
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Berkeley Function Calling Leaderboard result archive ([Apache-2.0](../../licenses/bfcl-result-archive-v4-Apache-2.0.txt))</sub>

@@ -6,7 +6,7 @@
 
 latent-consistency · released 2023-11 · 1.33B params · openrail++
 
-**score 32.1** ±3.6 · #132 of 149 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 32.1** ±3.6 · #133 of 150 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others          rank  counts  tests
-text to image  ▂●▅▃▄▄█▃▂▁▁▁   #118 of 130*     95%      1
+text to image  ▂●▅▃▄▄█▃▂▁▁▁   #119 of 131*     95%      1
 </pre>
 
-<details><summary>text to image · #118 of 130 · 95% of its score</summary>
+<details><summary>text to image · #119 of 131 · 95% of its score</summary>
 
 Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md) here, though they rank higher overall. Trails [CogView2](cogview2.md), [Versatile Diffusion v1.0](versatile-diffusion.md), [Dreamlike Photoreal 2.0](dreamlike-photoreal-2-0.md) here, though they rank lower overall.
 
 <pre>
 test                                  result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2412.18150v2#S9.T10">EvalMuse-40K model ranking (FGA-B…</a>  2.66 / 5  █▄·●██▄▄█▄▄▄ beats 3/14   easy · avg 3.85 / 5     95%  at its level
+<a href="https://arxiv.org/html/2412.18150v2#S9.T10">EvalMuse-40K model ranking (FGA-B…</a>  2.66 / 5  █▄·●██▄▄█▄▄▄ beats 3/14   easy · avg 3.86 / 5     95%  at its level
 </pre>
 
 </details>

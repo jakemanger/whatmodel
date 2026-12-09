@@ -26,7 +26,7 @@ math            ▁▂▃●█▆▅▇▃▁▁▁    #468 of 553     36%     
 <pre>
 test               result  vs the others in its run    difficulty      counts  why
 <a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">HumanEval (maker)</a>   77.4%  ▁▁▁▁▂▂▆▆█●▂▁ beats 169/206  easy · avg 81%    2.4%  sharp · at its level · noisy · small run
-<a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">MBPP (maker)</a>        67.7%  ▁▁▁▄▅█▆●▄▁▂▁ beats 66/87    easy · avg 75%    2.1%  at its level · small run
+<a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">MBPP (maker)</a>        67.7%  ▁▁▁▃▅█▆●▄▁▂▁ beats 67/88    easy · avg 75%    2.1%  at its level · small run
 </pre>
 
 </details>
@@ -70,7 +70,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         25.3%  ●▁▁▁▂▃▆▅▅██▃ beats 0/233   hard · avg 39%         3.0%  sharp · too hard for it
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">HellaSwag</a>                            74.6%  ▃▅●·▃▃▃···▃▃ beats 4/10    easy · avg 83%         2.4%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">WinoGrande</a>                           59.8%  ▃····●▃█▃·▅▅ beats 1/10    medium · avg 72%       1.9%  at its level
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Social IQA</a>                           73.9%  ▃·▃▅●█·▃···▃ beats 4/10    medium · avg 76%       1.8%  blunt · at its level
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Social IQA</a>                           73.9%  ▃·▃▅●█·▃···▃ beats 4/10    medium · avg 77%       1.8%  blunt · at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BoolQ</a>                                79.4%  ▃··▃··●█▃·▃▃ beats 4/10    easy · avg 84%         1.6%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GPQA (subset unspecified)</a>            24.4%  ●··▄▂··▂▂··▄ beats 0/10    very hard · avg 32%    1.0%  sharp · too hard for it · noisy
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">PIQA</a>                                 73.2%  ▃·●·▃█·▃▅··▃ beats 2/10    medium · avg 82%       0.6%  blunt · at its level

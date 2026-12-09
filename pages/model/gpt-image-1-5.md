@@ -6,7 +6,7 @@
 
 OpenAI · released 2025-12 · proprietary
 
-**score 69.3** ±1.3 · #19 of 149 · from 12 benchmark results across 11 sources
+**score 69.0** ±1.3 · #20 of 150 · from 12 benchmark results across 11 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,34 +16,34 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others        rank  counts  tests
-text to image           ▂▅▅▃▄▄█▃●▁▁▁   #17 of 130     68%      5
-image to image / edit…  ▁▁·▃▂▂█▄●▅▂▁    #20 of 67     23%      5
+text to image           ▂▅▅▃▄▄█▃●▁▁▁   #18 of 131     68%      5
+image to image / edit…  ▁▁·▄▂▂█▅●▅▃▂    #21 of 68     24%      5
 </pre>
 
-<details><summary>text to image · #17 of 130 · 68% of its score</summary>
+<details><summary>text to image · #18 of 131 · 68% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>               1236.0  ▁▁▃▃▇█▄●▃▂▁▁ beats 63/81  avg 1035             31%  typical
-<a href="https://arxiv.org/html/2509.14232v5#S3.T2">GenExam (relaxed overall, GPT-5 j…</a>   81.5%  ▄█▂▂▂▂▆▄·●·▂ beats 15/16  hard · avg 28%       27%  sharp
-<a href="https://arxiv.org/html/2610.09823v1">UltraText Bench (Composite, bilin…</a>   58.0%  ▁▂▂█●▁▂▃·▁·▁ beats 13/22  hard · avg 30%      4.2%  sharp · noisy
-<a href="https://arxiv.org/html/2606.05949v2#S4.T2">FEPBench instruction faithfulness</a>    59.8%  ▄·█···▄▄▄●▄▄ beats 6/8    medium · avg 37%    3.5%  blunt · at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>               1235.9  ▁▁▃▃▇█▄●▃▂▂▁ beats 63/82  avg 1037             32%  typical
+<a href="https://arxiv.org/html/2509.14232v5#S3.T2">GenExam (relaxed overall, GPT-5 j…</a>   81.5%  ▄█▂▂▂▂▆▄·●·▂ beats 15/16  hard · avg 29%       26%  sharp
+<a href="https://arxiv.org/html/2610.09823v1">UltraText Bench (Composite, bilin…</a>   58.0%  ▁▂▂█●▁▂▃·▁·▁ beats 13/22  hard · avg 31%      4.2%  sharp · noisy
+<a href="https://arxiv.org/html/2606.05949v2#S4.T2">FEPBench instruction faithfulness</a>    59.8%  ▄·█···▄▄▄●▄▄ beats 6/8    medium · avg 37%    3.4%  at its level
 <a href="https://arxiv.org/html/2605.28091v1#S4.T2">Qwen-Image-Bench (Q-Judger, v1)</a>      59.7%  █▅▅·▅▅█·●··▃ beats 15/17  medium · avg 46%    2.9%  blunt · at its level
 </pre>
 
 </details>
 
-<details><summary>image to image / editing · #20 of 67 · 23% of its score</summary>
+<details><summary>image to image / editing · #21 of 68 · 24% of its score</summary>
 
 Beats [Nano Banana 2 Lite (Gemini 3.1 Flash-Lite Image)](nano-banana-2-lite.md) here, though they rank higher overall. Trails [Grok Imagine Image Pro](grok-imagine-image-pro.md), [MiniMax H3-Image](minimax-h3-image.md), [Qwen-Image-2.1](qwen-image-2-1.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>                    1367.5  ▂▁▁▃▆█▅█●▆▄▃ beats 41/59  avg 1164                 11%  typical
-<a href="https://arxiv.org/html/2602.09007v2#S3.T1">GEBench GUI state generation (Eng…</a>   63.2%  ▄▄····▄▄█▄·● beats 8/8    medium · avg 35%        4.8%  at its level
-<a href="https://arxiv.org/html/2603.28547v1#S5.T3">GEditBench v2 (overall Elo)</a>         1071.0  ▃▂····▂█▂▃●▃ beats 12/14  avg 965                 4.0%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>                    1367.5  ▂▁▁▂▆▇▄█●▆▃▃ beats 41/60  avg 1166                 11%  typical
+<a href="https://arxiv.org/html/2602.09007v2#S3.T1">GEBench GUI state generation (Eng…</a>   63.2%  ▄▄····▄▄█▄·● beats 8/8    medium · avg 36%        4.8%  at its level
+<a href="https://arxiv.org/html/2603.28547v1#S5.T3">GEditBench v2 (overall Elo)</a>         1071.0  ▃▂····▂█▂▃●▃ beats 12/14  avg 966                 4.0%  blunt
 <a href="https://arxiv.org/html/2605.08163v2#S5.T3">MultiTextEdit cross-lingual text-…</a>   71.5%  ▄·▄▄▄▄··█●·▄ beats 7/8    medium · avg 52%        2.4%  at its level
-<a href="https://arxiv.org/html/2606.01213v1#S4.T2">TECCI human overall success rate …</a>    5.7%  ●········▄█▄ beats 0/4    very hard · avg 7.6%    1.3%  typical
+<a href="https://arxiv.org/html/2606.01213v1#S4.T2">TECCI human overall success rate …</a>    5.7%  ●········▄█▄ beats 0/4    very hard · avg 7.7%    1.3%  typical
 </pre>
 
 </details>
@@ -52,7 +52,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/datasets/Rapidata/text-to-image-human-preference-6M/blob/2f602f465ad418ac886f2fde92ba42b85e1369db/README.md#overall-ranking-elo-aggregated-across-all-four-leaderboards">Rapidata Benchmark.ai image bench…</a>  1131.9  ▁▁▁▄▂█▂▁▁●▁▁ beats 30/34  avg 883             4.1%  typical
+<a href="https://huggingface.co/datasets/Rapidata/text-to-image-human-preference-6M/blob/2f602f465ad418ac886f2fde92ba42b85e1369db/README.md#overall-ranking-elo-aggregated-across-all-four-leaderboards">Rapidata Benchmark.ai image bench…</a>  1131.9  ▁▁▁▄▂█▂▁▁●▁▁ beats 30/34  avg 884             4.1%  typical
 <a href="https://arxiv.org/html/2509.13399v3#S3.T3">EdiVal multi-turn editing overall…</a>   59.6%  ▂·▂▃·▂·▃▂·▃● beats 13/14  medium · avg 43%    3.4%  blunt · at its level
 </pre>
 
@@ -64,8 +64,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   42% ▇▇▇▇▇
-<a name="visual-genexam"></a><a href="https://arxiv.org/html/2509.14232v5#S3.T2">GenExam: A Multidisciplinary Text-to-Im…</a>        1   27% ▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   43% ▇▇▇▇▇
+<a name="visual-genexam"></a><a href="https://arxiv.org/html/2509.14232v5#S3.T2">GenExam: A Multidisciplinary Text-to-Im…</a>        1   26% ▇▇▇
 <a name="visual-gebench"></a><a href="https://arxiv.org/html/2602.09007v2#S3.T1">GEBench: Benchmarking Image Generation …</a>        1    5% ▇
 <a name="paper-2610.09823v1-ultratext"></a><a href="https://arxiv.org/html/2610.09823v1">UltraText Bench: A Comprehensive Biling…</a>        1    4% ▇
 <a name="visual-rapid-benchai-image"></a><a href="https://huggingface.co/datasets/Rapidata/text-to-image-human-preference-6M/blob/2f602f465ad418ac886f2fde92ba42b85e1369db/README.md#overall-ranking-elo-aggregated-across-all-four-leaderboards">Rapidata/text-to-image-human-preference…</a>        1    4% ▇
@@ -76,7 +76,7 @@ source                                    results  share of the score
 <a name="visual-multitextedit-ccby"></a><a href="https://arxiv.org/html/2605.08163v2#S5.T3">MultiTextEdit: Benchmarking Cross-Lingu…</a>        1    2% ▇
 <a name="visual-tecci"></a><a href="https://arxiv.org/html/2606.01213v1#S4.T2">TECCI: Tricky Edits of Collected and Cu…</a>        1    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 69.3
+weighted average                                   = 69.0
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · GenExam: A Multidisciplinary Text-to-Image Exam ([CC-BY-4.0](../../licenses/visual-genexam.txt)) · GEBench: Benchmarking Image Generation Models as GUI Environments ([CC-BY-4.0](../../licenses/visual-gebench.txt)) · UltraText Bench: A Comprehensive Bilingual Benchmark for Evaluating Visual Text Rendering in Image Generation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Rapidata/text-to-image-human-preference-6M ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · GEditBench v2: A Human-Aligned Benchmark for General Image Editing ([CC-BY-4.0](../../licenses/visual-geditbench-v2.txt)) · Faithful ([CC0-1.0](../../licenses/visual-fepbench.txt)) · EdiVal-Agent: An Object-Centric Framework for Automated ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Qwen-Image-Bench: From Generation to Creation in Text-to-Image Evaluation ([CC-BY-4.0](../../licenses/visual-qwenbench.txt)) · MultiTextEdit: Benchmarking Cross-Lingual Degradation in Text-in-Image Editing ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · TECCI: Tricky Edits of Collected and Curated Images ([CC-BY-4.0](../../licenses/visual-tecci.txt))</sub>

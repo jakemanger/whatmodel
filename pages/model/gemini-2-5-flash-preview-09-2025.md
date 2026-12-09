@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆█●▅▅▃▃▂▁    #206 of 368     27%      3
+agent tasks         ▁▁▄█●▅▅▃▄▂▁▁    #207 of 368     27%      3
 coding              ▁▁▁▂▄▆█●▆▃▃▁   #224 of 553*     52%      2
 chat &amp; writing      ▁▁▁▃▅▄▇█▇●█▃   #138 of 483*     14%      1
 vision &amp; documents  ▁▁▂▃▂▃▅▃▆●█▄    #79 of 194*     10%      1
 </pre>
 
-<details><summary>agent tasks · #206 of 368 · 27% of its score</summary>
+<details><summary>agent tasks · #207 of 368 · 27% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -60,7 +60,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 <details><summary>vision &amp; documents · #79 of 194 · 10% of its score</summary>
 
-Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5](gpt-5.md) here, though they rank higher overall.
+Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [GPT-5](gpt-5.md) here, though they rank higher overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty  counts  why

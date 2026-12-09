@@ -6,7 +6,7 @@
 
 Ai2 · released 2025-11 · 7.3B params · apache-2.0
 
-**score 52.4** ±0.8 · #340 of 754 · from 25 benchmark results across 5 sources
+**score 52.4** ±0.8 · #339 of 754 · from 25 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -29,7 +29,7 @@ Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2512.13961v2">MBPP+ (maker)</a>                        64.7%  ▄▄····●·▄··█ beats 2/5    medium · avg 61%    2.5%  at its level
 <a href="https://arxiv.org/html/2512.13961v2">HumanEval+ (maker)</a>                   89.9%  ▂·······▂·▂● beats 4/6    easy · avg 79%      2.4%  sharp · noisy
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">LiveCodeBench v6 (window unspecif…</a>   59.8%  ▂▃▄▄▅●█▆▅▇▄▆ beats 24/69  medium · avg 44%    2.3%  at its level
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">LiveCodeBench v6 (window unspecif…</a>   59.8%  ▂▃▄▄▅●█▆▇▇▄▆ beats 24/72  medium · avg 44%    2.3%  at its level
 <a href="https://arxiv.org/html/2512.13961v2">LiveCodeBench v3 (maker)</a>             75.2%  ▃▃·····▃·●·█ beats 3/6    easy · avg 65%      2.3%  at its level
 </pre>
 
@@ -53,7 +53,7 @@ Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [M
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2512.13961v2">AIME 2025 (maker)</a>                    64.6%  ▄··▄····█●▄▄ beats 4/6    medium · avg 51%        10%  sharp · at its level
+<a href="https://arxiv.org/html/2512.13961v2">AIME 2025 (maker)</a>                    64.6%  ▄··▄····█●▄▄ beats 4/6    medium · avg 52%        10%  sharp · at its level
 <a href="https://arxiv.org/html/2512.13961v2">AIME 2024 (maker)</a>                    71.6%  ▄·····▄··▄●█ beats 3/6    medium · avg 59%       7.7%  sharp · at its level
 <a href="https://huggingface.co/allenai/Olmo-3-7B-Think/blob/d97e442d7cc678210054dbcc9b440894d62c89a4/README.md">MATH (subset unspecified) (maker)</a>    95.1%  ▃·····▃···▅● beats 5/6    very easy · avg 91%    5.4%  maxed out
 <a href="https://huggingface.co/allenai/Olmo-3-7B-Think/blob/d97e442d7cc678210054dbcc9b440894d62c89a4/README.md">OMEGA (math generalisation) (make…</a>   37.8%  ▄······●▄▄·█ beats 1/6    hard · avg 32%         4.2%  at its level
@@ -72,8 +72,8 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   41.3%  ▂▃▅●▆▃█▅█▅▃▆ beats 6/34     medium · avg 42%    5.3%  blunt · at its level
 <a href="https://arxiv.org/html/2512.13961v2">AGIEval English (maker)</a>              81.5%  ▄····▄·●▄··█ beats 2/5      easy · avg 77%      3.3%  typical
 <a href="https://arxiv.org/html/2512.13961v2">ZebraLogic (maker)</a>                   66.5%  █▄····▄·●·▄▄ beats 4/6      medium · avg 53%    2.8%  at its level
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">GPQA Diamond</a>                         29.3%  ▁▁▁●▂▃▅▆▇██▂ beats 17/349   hard · avg 42%      2.7%  sharp · at its level · noisy
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">MMLU-Redux</a>                           71.3%  ▁▁●▁▂▄▄▅▇▅█▄ beats 2/64     easy · avg 77%      2.6%  at its level
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">GPQA Diamond</a>                         29.3%  ▁▁▁●▂▃▅▆▇██▂ beats 17/353   hard · avg 42%      2.7%  sharp · at its level · noisy
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">MMLU-Redux</a>                           71.3%  ▁▁●▁▂▄▄▄▆▆█▄ beats 2/66     easy · avg 77%      2.6%  at its level
 <a href="https://arxiv.org/html/2512.13961v2">PopQA (maker)</a>                        23.7%  ▄··█···●···█ beats 3/5      hard · avg 21%      2.1%  typical
 <a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified)…</a>   41.6%  █·██·●█····█ beats 3/5      medium · avg 37%    1.5%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   60.4%  ▃·▁▁▂▁▂●█▇▄▁ beats 35/100   medium · avg 68%    1.2%  sharp · at its level · noisy

@@ -27,7 +27,7 @@ Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-
 test                                                      result  vs the others in its run   difficulty                counts  why
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>                        1041.0  ▂▁▂▁▃●█▆▇▄▂▂ beats 23/95   avg 1192                     36%  typical
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                                            1150.9  ▁▁▁▂●▃▃▆▆▇█▃ beats 40/394  avg 1264                     34%  blunt
-<a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  6.3900 MT-Bench score (1-10)  ▆▂▂▆▆▄●█▂▄▄▆ beats 15/28   avg 8.608 MT-Bench scor…     28%  sharp · noisy
+<a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  6.3900 MT-Bench score (1-10)  ▆▂▂▆▆▄●█▂▄▄▆ beats 15/28   avg 8.611 MT-Bench scor…     28%  sharp · noisy
 </pre>
 
 </details>

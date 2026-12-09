@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-03 · proprietary
 
-**score 77.3** ±0.8 · #21 of 754 · from 12 benchmark results across 5 sources
+**score 77.2** ±0.8 · #21 of 754 · from 12 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆█▄▅▆▃▃●▁   #29 of 327*    8.6%      2
+agent tasks  ▁▁▄██▅▆▄▅●▁▁   #22 of 327*    8.5%      2
 math         ▁▁▃▅█▆▅█▄●▁▁    #25 of 453     63%      3
-web search   ▁▁▁▅▄█▃●▁▁▁▁    #17 of 87*    8.6%      2
+web search   ▁▁▁▅▄█▃●▁▁▁▁    #17 of 87*    8.5%      2
 </pre>
 
-<details><summary>agent tasks · #29 of 327 · 8.6% of its score</summary>
+<details><summary>agent tasks · #22 of 327 · 8.5% of its score</summary>
 
-Trails [GLM-5.3](glm-5-3.md), [GLM-5.4](glm-5-4.md), [Claude Haiku 5.5](claude-haiku-5-5.md) here, though they rank lower overall.
+Beats [GPT-5.6 Sol](gpt-5-6-sol.md) here, though they rank higher overall. Trails [Qwen4-Max](qwen4-max.md), [Hy4](hy4.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
@@ -35,7 +35,7 @@ test                                result  vs the others in its run  difficulty
 
 <details><summary>math · #25 of 453 · 63% of its score</summary>
 
-Trails [GPT-5.6 Luna](gpt-5-6-luna.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [GPT-5.5](gpt-5-5.md) here, though they rank lower overall.
+Trails [GPT-5.6 Luna](gpt-5-6-luna.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Kimi K3.1 Pro](kimi-k3-1-pro.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty             counts  why
@@ -46,7 +46,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>web search · #17 of 87 · 8.6% of its score</summary>
+<details><summary>web search · #17 of 87 · 8.5% of its score</summary>
 
 Beats [Claude Opus 5.5](claude-opus-5-5.md), [GPT-6.2 Sol](gpt-6-2-sol.md), [Claude Fable 5.1](claude-fable-5-1.md) here, though they rank higher overall. Trails [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md), [Mistral Small 3.1 24B (2503)](mistral-small-3-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank lower overall.
 
@@ -66,7 +66,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://openai.com/index/introducing-gpt-5-4">Humanity's Last Exam (maker)</a>         42.7%  ▃··▃·▃▃···▃● beats 6/7      very hard · avg 4.4%    8.0%  at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    46.3%  ▁▂▁▂▅●▄▄▂··▁ beats 58/103   very hard · avg 6.4%    2.8%  at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         94.6%  ▁▁▁▁▂▃▆▅▅██● beats 222/233  hard · avg 39%          2.7%  sharp · maxed out
-<a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/tree/3e9c9d1a8402aff82356815c106cecaea65cb7d9/gpt-5-4-pro-xhigh">ARC-AGI-1 public evaluation set (…</a>   98.3%  ▁·▇▃▁·█▇▁·▇● beats 27/27    very hard · avg 4.8%    1.2%  sharp · maxed out · noisy
+<a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/tree/3e9c9d1a8402aff82356815c106cecaea65cb7d9/gpt-5-4-pro-xhigh">ARC-AGI-1 public evaluation set (…</a>   98.3%  ▁·▇▃▁·█▇▁·▇● beats 27/27    very hard · avg 4.9%    1.2%  sharp · maxed out · noisy
 <a href="https://openai.com/index/introducing-gpt-5-4">FrontierScience-Research (maker)</a>     36.7%  ██·······█·● beats 3/3      very hard · avg 8.7%    1.0%  at its level · small run
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   91.7%  ▁▂▁▂▅█●▃▃▃▁▁ beats 62/100   very easy · avg 90%     0.0%  blunt
 </pre>
@@ -85,7 +85,7 @@ source                                    results  share of the score
 <a name="arcprize-model-baseline-outputs"></a><a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/tree/3e9c9d1a8402aff82356815c106cecaea65cb7d9/gpt-5-4-pro-xhigh">ARC Prize Foundation model_baseline out…</a>        1    1% ▇
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard</a>               1    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 77.3
+weighted average                                   = 77.2
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · MathArena ArXivMath / BrokenArXiv / ArXivLean model-output datasets ([CC BY-SA 4.0](../../licenses/matharena-sharealike-NOTICE.txt)) · ARC Prize Foundation model\_baseline outputs on ARC-AGI-1/2 public evaluation sets ([MIT](../../licenses/arcprize-model-baseline-outputs-MIT.txt)) · Vectara hallucination leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

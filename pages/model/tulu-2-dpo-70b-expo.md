@@ -6,7 +6,7 @@
 
 Chujie Zheng (ExPO) · released 2024-04 · 68.98B params · other (ai2-impact-license-low-risk)
 
-**score 45.8** ±1.6 · #622 of 987 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 45.8** ±1.6 · #622 of 988 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

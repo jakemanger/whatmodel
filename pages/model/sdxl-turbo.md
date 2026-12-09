@@ -6,7 +6,7 @@
 
 Stability AI · released 2023-11 · 2.57B params · sai-nc-community
 
-**score 33.5** ±2.1 · #129 of 149 · from 4 benchmark results across 4 sources
+**score 33.6** ±2.1 · #130 of 150 · from 4 benchmark results across 4 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others         rank  counts  tests
-text to image  ▂●▅▃▄▄█▃▂▁▁▁   #108 of 130     89%      3
+text to image  ▂●▅▃▄▄█▃▂▁▁▁   #109 of 131     89%      3
 </pre>
 
-<details><summary>text to image · #108 of 130 · 89% of its score</summary>
+<details><summary>text to image · #109 of 131 · 89% of its score</summary>
 
 Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md), [Emu3](emu3.md) here, though they rank higher overall.
 
 <pre>
 test                                  result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2406.04485v3#S3.T5">GenAI-Arena text-to-image (Elo, 4…</a>     935.0  ▃▃··●·▃·█·▃▃ beats 2/8    avg 1239                32%  sharp
-<a href="https://arxiv.org/html/2412.18150v2#S9.T10">EvalMuse-40K model ranking (FGA-B…</a>  3.15 / 5  █▄·▄██▄●█▄▄▄ beats 9/14   easy · avg 3.85 / 5     32%  at its level
+<a href="https://arxiv.org/html/2406.04485v3#S3.T5">GenAI-Arena text-to-image (Elo, 4…</a>     935.0  ▃▃··●·▃·█·▃▃ beats 2/8    avg 1238                32%  sharp
+<a href="https://arxiv.org/html/2412.18150v2#S9.T10">EvalMuse-40K model ranking (FGA-B…</a>  3.15 / 5  █▄·▄██▄●█▄▄▄ beats 9/14   easy · avg 3.86 / 5     32%  at its level
 <a href="https://arxiv.org/html/2408.14339v1#S4.T4">ConceptMix (k=2 full-mark score)</a>       35.0%  ▄·▄·●▄▄▄···▄ beats 2/7    easy · avg 67%          25%  at its level
 </pre>
 
@@ -36,7 +36,7 @@ test                                  result  vs the others in its run  difficul
 
 <pre>
 test                                     result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2402.13929v3#S4.T2">MS-COCO 10K FID (whole image) ↓ (…</a>  23.7100 FID  ●··██······█ beats 0/3    avg 11.734 FID    9.4%  typical
+<a href="https://arxiv.org/html/2402.13929v3#S4.T2">MS-COCO 10K FID (whole image) ↓ (…</a>  23.7100 FID  ●··██······█ beats 0/3    avg 11.759 FID    9.3%  typical
 </pre>
 
 </details>
@@ -52,7 +52,7 @@ source                                    results  share of the score
 <a name="visual-conceptmix"></a><a href="https://arxiv.org/html/2408.14339v1#S4.T4">ConceptMix: A Compositional Image Gener…</a>        1   25% ▇▇▇
 <a name="visual-sdxl-lightning"></a><a href="https://arxiv.org/html/2402.13929v3#S4.T2">SDXL-Lightning: Progressive Adversarial…</a>        1    9% ▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 33.5
+weighted average                                   = 33.6
 </pre>
 
 <sub>Licences: GenAI Arena: An Open Evaluation Platform for Generative Models ([CC-BY-4.0](../../licenses/visual-genai-arena.txt)) · EvalMuse-40K: A Reliable and Fine-Grained Benchmark with Comprehensive Human Annotations for Text-to-Image Generation Model Evaluation ([CC-BY-4.0](../../licenses/visual-evalmuse.txt)) · ConceptMix: A Compositional Image Generation Benchmark with Controllable Difficulty ([CC-BY-4.0](../../licenses/visual-conceptmix.txt)) · SDXL-Lightning: Progressive Adversarial Diffusion Distillation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

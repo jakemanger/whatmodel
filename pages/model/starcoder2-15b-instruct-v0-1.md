@@ -26,7 +26,7 @@ Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507
 <pre>
 test        result  vs the others in its run  difficulty      counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    67.7%  ▁·▁▁▃▄▆●█▃▁▁ beats 53/99  easy · avg 77%     42%  sharp · at its level
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   60.4%  ▁·▁▁▁▃▄▄●█▃▁ beats 52/99  easy · avg 71%     36%  sharp · at its level
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   60.4%  ▁·▁▁▁▃▄▄●█▃▁ beats 52/99  easy · avg 72%     36%  sharp · at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>        65.1%  ▁···▁▁▂▅▇●▆▂ beats 52/75  easy · avg 67%    7.1%  at its level
 </pre>
 

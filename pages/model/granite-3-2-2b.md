@@ -6,7 +6,7 @@
 
 IBM · released 2025-02 · 2.53B params · apache-2.0
 
-**score 38.1** ±1.2 · #612 of 754 · from 10 benchmark results across 2 sources
+**score 38.1** ±1.2 · #611 of 754 · from 10 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -53,7 +53,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://huggingface.co/ibm-granite/granite-3.3-8b-instruct/blob/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b/README.md">MMLU (maker)</a>                         57.2%  ▄●········▄█ beats 2/5    easy · avg 77%          15%  at its level
 <a href="https://huggingface.co/ibm-granite/granite-3.3-8b-instruct/blob/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b/README.md">PopQA (maker)</a>                        20.6%  ▄·●······▄·█ beats 2/5    hard · avg 34%         5.5%  typical
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   83.5%  ▁▁●▃▄▄█▆▃▂▂▁ beats 9/140  very easy · avg 94%    1.8%  blunt · noisy
-<a href="https://huggingface.co/ibm-granite/granite-3.3-8b-instruct/blob/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b/README.md">DROP (maker)</a>                         23.8%  ▃●·····▃···█ beats 1/5    medium · avg 54%       0.8%  blunt · at its level
+<a href="https://huggingface.co/ibm-granite/granite-3.3-8b-instruct/blob/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b/README.md">DROP (maker)</a>                         23.8%  ▃●·····▃···█ beats 1/5    medium · avg 55%       0.8%  blunt · at its level
 </pre>
 
 </details>

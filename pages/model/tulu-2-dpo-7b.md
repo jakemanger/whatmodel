@@ -16,18 +16,18 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁●▅▆█▇▆▃▃▁   #464 of 483*     13%      1
+coding          ▁▁▁●▅▆█▇▆▃▃▁   #464 of 483*     12%      1
 chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄   #378 of 411*     36%      2
 math            ▁▁▃▅●▆▅█▄▁▁▁   #320 of 453*     12%      1
 </pre>
 
-<details><summary>coding · #464 of 483 · 13% of its score</summary>
+<details><summary>coding · #464 of 483 · 12% of its score</summary>
 
 Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7B](tulu-2-7b.md) here, though they rank higher overall. Trails [Falcon3 1B Instruct](falcon3-1b.md), [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md), [Gemma 1.1 2B IT](gemma-1-1-2b.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2311.10702v2">Tulu 2: CodexEval pass@10 (maker)</a>   40.0%  ▃▃●·▆▃▃█▃▂▂▅ beats 5/25   easy · avg 84%     13%  sharp · at its level
+<a href="https://arxiv.org/html/2311.10702v2">Tulu 2: CodexEval pass@10 (maker)</a>   40.0%  ▃▃●·▆▃▃█▃▂▂▅ beats 5/25   easy · avg 84%     12%  sharp · at its level
 </pre>
 
 </details>

@@ -16,19 +16,19 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅▆●▇▆▃▃▁    #226 of 483     54%      6
+coding          ▁▁▁▃▅▆█●▆▃▃▁    #224 of 483     54%      6
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄    #275 of 411     18%      3
 math            ▁▁▃▅●▆▅█▄▁▁▁   #307 of 453*    3.5%      1
 </pre>
 
-<details><summary>coding · #226 of 483 · 54% of its score</summary>
+<details><summary>coding · #224 of 483 · 54% of its score</summary>
 
 Beats [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md), [Qwen3.5 4B](qwen3-5-4b.md), [Falcon-H1R 7B](falcon-h1r-7b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>                            85.4%  ▁·▁▁▃▄▆▅█●▁▁ beats 91/99  easy · avg 77%           18%  sharp
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           82.3%  ▁·▁▁▁▃▄▄▄█●▁ beats 94/99  easy · avg 71%           18%  sharp
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           82.3%  ▁·▁▁▁▃▄▄▄█●▁ beats 94/99  easy · avg 72%           18%  sharp
 <a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/aa37a9f8317713b146ff5ada8ab8b2513bb20b70/src/mocks/performances_generation.json">LiveCodeBench official (Jan 1–Nov…</a>   34.4%  ▁▁·▁▂▄▆●▅▂·▂ beats 19/31  hard · avg 24%           10%  sharp · at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                75.1%  ▁···▁▁▂▅▇█▆● beats 72/75  easy · avg 67%          4.3%  at its level
 <a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results.csv">WebApp1K-React pass@1 (onekq-ai)</a>     70.0%  ▃▁▁█▁▄▅●▄▇▁▄ beats 18/31  medium · avg 42%        2.0%  sharp · at its level · noisy

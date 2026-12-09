@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-04 · closed weights
 
-**score 59.9** ±1.6 · #41 of 149 · from 3 benchmark results across 2 sources
+**score 59.7** ±1.6 · #42 of 150 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,29 +16,29 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others         rank  counts  tests
-text to image           ▂▅▅▃▄●█▃▂▁▁▁   #56 of 130*     49%      1
-image to image / edit…  ▁▁·▃▂▂█●▂▅▂▁    #30 of 67*     49%      2
+text to image           ▂▅▅▃▄●█▃▂▁▁▁   #57 of 131*     50%      1
+image to image / edit…  ▁▁·▄▂▂█●▃▅▃▂    #31 of 68*     49%      2
 </pre>
 
-<details><summary>text to image · #56 of 130 · 49% of its score</summary>
+<details><summary>text to image · #57 of 131 · 50% of its score</summary>
 
 Trails [Qwen-Image-2512](qwen-image-2512.md), [HunyuanImage 3.0](hunyuanimage-3-0.md), [Z-Image (Base)](z-image-base.md) here, though they rank lower overall.
 
 <pre>
 test                   result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>  1099.9  ▁▁▃▃●█▄▂▃▂▁▁ beats 26/81  avg 1035       49%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>  1099.9  ▁▁▃▃●█▄▂▃▂▂▁ beats 26/82  avg 1037       50%  typical
 </pre>
 
 </details>
 
-<details><summary>image to image / editing · #30 of 67 · 49% of its score</summary>
+<details><summary>image to image / editing · #31 of 68 · 49% of its score</summary>
 
 Beats [FLUX.2 \[max\]](flux-2-max.md), [FLUX.2 \[pro\]](flux-2-pro.md), [FLUX.2 \[flex\]](flux-2-flex.md) here, though they rank higher overall.
 
 <pre>
 test                        result  vs the others in its run  difficulty      counts  why
 <a href="https://arxiv.org/html/2605.13062v1#S4.T3">Edit-Compass (EN, overall)</a>   64.6%  ▃▃▂·▃▆▂█·●·▃ beats 18/20  hard · avg 46%     32%  at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>            1300.8  ▂▁▁▃▆█●█▇▆▄▃ beats 28/59  avg 1164           17%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>            1300.9  ▂▁▁▂▆▇▄●▆▆▃▃ beats 28/60  avg 1166           17%  typical
 </pre>
 
 </details>
@@ -49,10 +49,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   67% ▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   67% ▇▇▇▇▇▇▇▇
 <a name="visual-edit-compass"></a><a href="https://arxiv.org/html/2605.13062v1#S4.T3">Edit-Compass &amp; EditReward-Compass: A Un…</a>        1   32% ▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 59.9
+weighted average                                   = 59.7
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Edit-Compass & EditReward-Compass: A Unified Benchmark for Image Editing and Reward Modeling ([CC-BY-4.0](../../licenses/visual-edit-compass.txt))</sub>

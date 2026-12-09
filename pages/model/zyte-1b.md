@@ -27,7 +27,7 @@ Trails [StableLM-Base-Alpha 7B](stablelm-base-alpha-7b.md) here, though they ran
 test        result  vs the others in its run  difficulty      counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>     2.4%  ●·▁▁▃▄▆▅█▃▁▁ beats 0/99   easy · avg 77%     39%  sharp · too hard for it
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>         7.5%  ●···▁▁▂▅▇█▆▂ beats 0/75   easy · avg 67%     30%  typical
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>    1.8%  ●·▁▁▁▃▄▄▄█▃▁ beats 0/99   easy · avg 71%     29%  sharp · too hard for it
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>    1.8%  ●·▁▁▁▃▄▄▄█▃▁ beats 0/99   easy · avg 72%     29%  sharp · too hard for it
 </pre>
 
 </details>

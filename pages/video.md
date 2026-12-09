@@ -4,7 +4,7 @@
 
 [llm](../README.md) · [image](image.md) · **video** · [tts](tts.md) · [stt](stt.md) · [decision](decision.md)
 
-updated 2026-12-08 22:19 UTC · 147 models · scores combine 55 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/video)
+updated 2026-12-09 22:33 UTC · 154 models · scores combine 55 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/video)
 
 Run `curl "whatmodel.sh/video?mac=$(sysctl -n hw.memsize)"` to see what your Mac can run, or `curl whatmodel.sh/video` for this list in your terminal.
 
@@ -229,10 +229,17 @@ curl.exe "whatmodel.sh/video?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemo
 141  <a href="model/zeroscope-v2-xl.md">ZeroScope v2 XL (576w → X…</a>                24±2   local                ~15GB                 <a href="model/zeroscope-v2-xl.md#run-it-on-your-own-machine">how to run ›</a>
 142  <a href="model/cogvideo-9b.md">CogVideo 9B (original)</a>                    24±7*  local                ~52GB                 <a href="model/cogvideo-9b.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/animatediff-v1-5-2.md">AnimateDiff SD 1.5 v2 mot…</a>  no reviewed results  local               ~7.8GB                 <a href="model/animatediff-v1-5-2.md#run-it-on-your-own-machine">how to run ›</a>
+  —  <a href="model/flux-3-max.md">FLUX 3 Max</a>                  no reviewed results  api price unknown                          <a href="https://docs.bfl.ml/api-reference/utility/generate-a-video-with-flux-3-max.md">bfl.ml ↗</a>
+  —  <a href="model/flux-3-1-video.md">FLUX 3.1 Video</a>              no reviewed results  api $0.12/sec                              <a href="https://docs.bfl.ai/flux_3_1/flux31_video_overview">bfl.ai ↗</a>
   —  <a href="model/happywan.md">HappyWan</a>                    no reviewed results  api $0.10/sec                              <a href="https://www.alibabacloud.com/help/en/model-studio/happywan">alibabacloud.co…</a>
   —  <a href="model/happywan-prime.md">HappyWan Prime</a>              no reviewed results  api $0.14/sec                              <a href="https://www.alibabacloud.com/help/en/model-studio/happywan-prime">alibabacloud.co…</a>
+  —  <a href="model/sana-video-2-5.md">SANA-Video 2.5</a>                   not scored yet  local                ~46GB                 <a href="model/sana-video-2-5.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/stable-video-diffusion.md">Stable Video Diffusion (S…</a>  no reviewed results  local                 ~8GB                 <a href="model/stable-video-diffusion.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/stable-video-diffusion-xt.md">Stable Video Diffusion XT…</a>  no reviewed results  local                 ~8GB                 <a href="model/stable-video-diffusion-xt.md#run-it-on-your-own-machine">how to run ›</a>
+  —  <a href="model/vidu-s3-avatar-mini.md">Vidu S3 Avatar Mini</a>         no reviewed results  model files                                <a href="https://huggingface.co/GensPI/Vidu-S3/tree/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6/avatar-mini">huggingface.co ↗</a>
+  —  <a href="model/vidu-s3-avatar-pro.md">Vidu S3 Avatar Pro</a>          no reviewed results  model files                                <a href="https://huggingface.co/GensPI/Vidu-S3/tree/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6/avatar-pro">huggingface.co ↗</a>
+  —  <a href="model/vidu-s3-editing-mini.md">Vidu S3 Editing Mini</a>        no reviewed results  model files                                <a href="https://huggingface.co/GensPI/Vidu-S3/tree/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6/editing-mini">huggingface.co ↗</a>
+  —  <a href="model/vidu-s3-editing-pro.md">Vidu S3 Editing Pro</a>         no reviewed results  model files                                <a href="https://huggingface.co/GensPI/Vidu-S3/tree/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6/editing-pro">huggingface.co ↗</a>
 </pre>
 
-\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 147 of 147 catalogue models listed here · [sources and licences](method.md#sources)
+\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 154 of 154 catalogue models listed here · [sources and licences](method.md#sources)

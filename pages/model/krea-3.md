@@ -6,7 +6,7 @@
 
 Krea · released 2026-10 · proprietary
 
-**score 75.0** ±3.7 · #10 of 149 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 74.5** ±3.7 · #11 of 150 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -15,17 +15,17 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 <sub>● marks Krea 3 among every model on that task or test, worst to best.</sub>
 
 <pre>
-task                    vs the others       rank  counts  tests
-image to image / edit…  ▁▁·▃▂▂█▄▂●▂▁   #9 of 67*     94%      1
+task                    vs the others        rank  counts  tests
+image to image / edit…  ▁▁·▄▂▂█▅▃●▃▂   #10 of 68*     94%      1
 </pre>
 
-<details><summary>image to image / editing · #9 of 67 · 94% of its score</summary>
+<details><summary>image to image / editing · #10 of 68 · 94% of its score</summary>
 
 Beats [Reve 2.1](reve-2-1.md) here, though they rank higher overall.
 
 <pre>
 test              result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>  1411.4  ▂▁▁▃▆█▅█▇●▄▃ beats 49/59  avg 1164       94%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>  1410.5  ▂▁▁▂▆▇▄█▆●▃▃ beats 49/60  avg 1166       94%  typical
 </pre>
 
 </details>
@@ -36,9 +36,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_edit/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   94% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/image_edit/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   94% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             6% ▇
-weighted average                        = 75.0
+weighted average                        = 74.5
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

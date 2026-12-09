@@ -6,7 +6,7 @@
 
 PLLuM consortium (CYFRAGOVPL) · released 2025-02 · 12.25B params · apache-2.0
 
-**score 44.1** ±2.6 · #674 of 987 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 44.1** ±2.6 · #674 of 988 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   62.7%  ▁▂▂▂▃●▃▆▅▄▂▃ beats 39/95  easy · avg 65%     59%  at its level
+<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   62.7%  ▁▂▂▂▃●▃▆▅▄▂▃ beats 39/95  easy · avg 66%     59%  at its level
 <a href="https://arxiv.org/html/2606.12250v1">Polish medical board exams, bias-…</a>   29.5%  ●·▂▂▂··█▂▄·▄ beats 0/13   hard · avg 47%     38%  typical
 </pre>
 

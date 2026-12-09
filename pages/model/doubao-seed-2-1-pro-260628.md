@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▁▃▅█▆▅█●▁▁▁   #69 of 453*    9.1%      1
+math  ▁▁▃▅█▆▅█●▁▁▁   #69 of 453*    9.0%      1
 </pre>
 
-<details><summary>math · #69 of 453 · 9.1% of its score</summary>
+<details><summary>math · #69 of 453 · 9.0% of its score</summary>
 
 Beats [GLM-5.3-Flash](glm-5-3-flash.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Gemini 3 Flash (Preview)](gemini-3-flash-preview.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md), [DeepSeek V4 Flash (Preview, Apr 2026)](deepseek-v4-flash-preview.md), [Doubao Seed 2.1 Turbo (260628)](doubao-seed-2-1-turbo-260628.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   95.6%  ▃▃▄▃▃▃▆▇█●▃█ beats 167/220  very hard · avg 7.7%    9.1%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   95.6%  ▃▃▄▃▃▃▆▇█●▃█ beats 167/220  very hard · avg 7.7%    9.0%  sharp · noisy
 </pre>
 
 </details>

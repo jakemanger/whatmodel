@@ -6,7 +6,7 @@
 
 Dreamlike.art · released 2023-01 · 0.86B params · dreamlike-modified-creativeml-openrail-m
 
-**score 30.1** ±3.3 · #137 of 149 · from 3 benchmark results across 3 sources
+**score 30.1** ±3.3 · #138 of 150 · from 3 benchmark results across 3 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others          rank  counts  tests
-text to image  ▂●▅▃▄▄█▃▂▁▁▁   #113 of 130*    0.3%      1
+text to image  ▂●▅▃▄▄█▃▂▁▁▁   #114 of 131*    0.3%      1
 </pre>
 
-<details><summary>text to image · #113 of 130 · 0.3% of its score</summary>
+<details><summary>text to image · #114 of 131 · 0.3% of its score</summary>
 
 Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md), [LCM-SDXL](lcm-sdxl.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://github.com/tgxs002/HPSv2/blob/866735ecaae999fa714bd9edfa05aa2672669ee3/README.md#the-hps-benchmark">HPS v2 benchmark (4-style average)</a>   27.9%  ▃··▃▅·▅·▅▅█● beats 14/14  hard · avg 27%    0.3%  blunt · at its level
+<a href="https://github.com/tgxs002/HPSv2/blob/866735ecaae999fa714bd9edfa05aa2672669ee3/README.md#the-hps-benchmark">HPS v2 benchmark (4-style average)</a>   27.9%  ▃··▃▅·▅·▅▅█● beats 14/14  hard · avg 28%    0.3%  blunt · at its level
 </pre>
 
 </details>
@@ -34,7 +34,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                                           result  vs the others in its run  difficulty                counts  why
-<a href="https://arxiv.org/html/2406.16562v3#S5.T3">EvalAlign human text-image alignm…</a>  4.5600 mean human alignment score  █●▄·█·▄█▄▄·▄ beats 2/11   avg 6.289 mean human al…     72%  typical
+<a href="https://arxiv.org/html/2406.16562v3#S5.T3">EvalAlign human text-image alignm…</a>  4.5600 mean human alignment score  █●▄·█·▄█▄▄·▄ beats 2/11   avg 6.288 mean human al…     72%  typical
 <a href="https://arxiv.org/html/2311.04287v1#S7.T5">HEIM text-image alignment (aspect…</a>                              85.1%  ▁····█▁·●··▁ beats 8/9    very easy · avg 92%          23%  sharp · at its level · noisy
 </pre>
 

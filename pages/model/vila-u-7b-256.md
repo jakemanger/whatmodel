@@ -6,7 +6,7 @@
 
 MIT Han Lab / NVIDIA · released 2024-10 · 8.12B params · mit
 
-**score 31.9** ±6.5 · #133 of 149 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 31.9** ±6.5 · #134 of 150 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others          rank  counts  tests
-text to image  ▂●▅▃▄▄█▃▂▁▁▁   #120 of 130*     82%      1
+text to image  ▂●▅▃▄▄█▃▂▁▁▁   #121 of 131*     82%      1
 </pre>
 
-<details><summary>text to image · #120 of 130 · 82% of its score</summary>
+<details><summary>text to image · #121 of 131 · 82% of its score</summary>
 
 Beats [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md) here, though they rank higher overall. Trails [CogView2](cogview2.md), [Versatile Diffusion v1.0](versatile-diffusion.md), [Dreamlike Photoreal 2.0](dreamlike-photoreal-2-0.md) here, though they rank lower overall.
 

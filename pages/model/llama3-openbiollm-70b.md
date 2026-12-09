@@ -6,7 +6,7 @@
 
 Saama AI Labs · released 2024-04 · llama3
 
-**score 53.5** ±2.6 · #396 of 987 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 53.5** ±2.6 · #396 of 988 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

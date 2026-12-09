@@ -6,7 +6,7 @@
 
 Show Lab, NUS · released 2025-06 · 1.5B params · apache-2.0
 
-**score 44.3** ±5.0 · comparison only: no current run option verified · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 44.2** ±5.0 · comparison only: no current run option verified · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -15,11 +15,11 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 <sub>● marks Show-o2 1.5B among every model on that task or test, worst to best.</sub>
 
 <pre>
-task           vs the others         rank  counts  tests
-text to image  ▁▂█▇●▅█▇▂▃▁▂   #99 of 163*     89%      2
+task           vs the others          rank  counts  tests
+text to image  ▁▂█▇●▅█▇▃▃▁▂   #101 of 164*     89%      2
 </pre>
 
-<details><summary>text to image · #99 of 163 · 89% of its score</summary>
+<details><summary>text to image · #101 of 164 · 89% of its score</summary>
 
 Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md) here, though they rank higher overall.
 
@@ -39,7 +39,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="first-party-showlab-show-o2-paper"></a><a href="https://arxiv.org/html/2506.15564v3#S4.T5">Show Lab Show-o2 paper (submitted / mak…</a>        2   89% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                       11% ▇
-weighted average                                   = 44.3
+weighted average                                   = 44.2
 </pre>
 
 ## How to run it

@@ -6,7 +6,7 @@
 
 Alpha-VLLM (Shanghai AI Lab) · released 2025-09 · 8B params · apache-2.0
 
-**score 31.9** ±4.0 · #134 of 149 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 31.9** ±4.0 · #135 of 150 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others        rank  counts  tests
-image to image / edit…  ▁●·▃▂▂█▄▂▅▂▁   #65 of 67*     84%      1
+image to image / edit…  ▁●·▄▂▂█▅▃▅▃▂   #66 of 68*     84%      1
 </pre>
 
-<details><summary>image to image / editing · #65 of 67 · 84% of its score</summary>
+<details><summary>image to image / editing · #66 of 68 · 84% of its score</summary>
 
 <pre>
 test                        result  vs the others in its run  difficulty      counts  why

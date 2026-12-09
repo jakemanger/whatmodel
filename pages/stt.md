@@ -4,7 +4,7 @@
 
 [llm](../README.md) · [image](image.md) · [video](video.md) · [tts](tts.md) · **stt** · [decision](decision.md)
 
-updated 2026-12-08 22:19 UTC · 186 models · scores combine 87 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/stt)
+updated 2026-12-09 22:33 UTC · 196 models · scores combine 87 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/stt)
 
 <details><summary>Extra: filter models and choose a score scale</summary>
 
@@ -275,14 +275,24 @@ curl.exe "whatmodel.sh/stt?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory
 179  <a href="model/wav2vec2-base-960h.md">wav2vec 2.0 Base 960h</a>                      1±4   local                 ~1GB         <a href="model/wav2vec2-base-960h.md#run-it-on-your-own-machine">how to run ›</a>
 180  <a href="model/mms-1b-fl102.md">MMS-1B-FL102</a>                             -10±5   local               ~5.1GB         <a href="model/mms-1b-fl102.md#run-it-on-your-own-machine">how to run ›</a>
 181  <a href="model/medasr.md">MedASR</a>                                   -15±4*  local               ~0.1GB         <a href="model/medasr.md#run-it-on-your-own-machine">how to run ›</a>
+  —  <a href="model/assemblyai-stt-3-7.md">AssemblyAI-STT-3.7</a>          no reviewed results  api $0.0035/audio…                 <a href="https://www.assemblyai.com/blog/introducing-assemblyai-stt-3-7">assemblyai.com ↗</a>
+  —  <a href="model/assemblyai-stt-3-7-realtime.md">AssemblyAI-STT-3.7-Realti…</a>  no reviewed results  api $0.0050/audio…                 <a href="https://www.assemblyai.com/blog/introducing-assemblyai-stt-3-7">assemblyai.com ↗</a>
+  —  <a href="model/assemblyai-stt-3-7-realtime-agent.md">AssemblyAI-STT-3.7-Realti…</a>  no reviewed results  api $0.0075/audio…                 <a href="https://www.assemblyai.com/blog/introducing-assemblyai-stt-3-7">assemblyai.com ↗</a>
   —  <a href="model/cactus-whistle.md">Cactus Whistle</a>                   not scored yet  local                 ~0GB         <a href="model/cactus-whistle.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/cohere-transcribe-2-0.md">Cohere Transcribe 2</a>         no reviewed results  local               ~4.3GB         <a href="model/cohere-transcribe-2-0.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/cohere-transcribe-2-0-nano.md">Cohere Transcribe 2 Nano</a>    no reviewed results  local               ~0.9GB         <a href="model/cohere-transcribe-2-0-nano.md#run-it-on-your-own-machine">how to run ›</a>
+  —  <a href="model/fish-audio-transcribe-2-pro.md">Fish Audio Transcribe 2 P…</a>  no reviewed results  api $0.0027/audio…                 <a href="https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text">fish.audio ↗</a>
+  —  <a href="model/fish-audio-transcribe-stream-2.md">Fish Audio Transcribe Str…</a>  no reviewed results  api $0.0043/audio…                 <a href="https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits">fish.audio ↗</a>
+  —  <a href="model/mai-transcribe-2-5.md">MAI-Transcribe-2.5</a>          no reviewed results  api $0.0017/audio…                 <a href="https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe">learn.microsoft…</a>
+  —  <a href="model/qwen-audio-3-1-understanding.md">Qwen-Audio-3.1-Understand…</a>  no reviewed results  api price unknown                  <a href="https://www.alibabacloud.com/help/en/model-studio/audio-understanding">alibabacloud.co…</a>
+  —  <a href="model/elevenlabs-scribe-v3.md">Scribe v3</a>                   no reviewed results  api $0.0033/audio…                 <a href="https://elevenlabs.io/docs/overview/models">elevenlabs.io ↗</a>
+  —  <a href="model/elevenlabs-scribe-v3-live.md">Scribe v3 Live</a>              no reviewed results  api $0.0037/audio…                 <a href="https://elevenlabs.io/docs/overview/models">elevenlabs.io ↗</a>
+  —  <a href="model/search-asr.md">Search-ASR</a>                  no reviewed results  model files                        <a href="https://huggingface.co/FunAudioLLM/Search-ASR/tree/dec595b122d4031ca83e5562eafc9a3e917ffecf">huggingface.co ↗</a>
   —  <a href="model/gladia-solaria-3.md">Solaria-3</a>                   no reviewed results  api $0.010/audio …                 <a href="https://www.gladia.io/pricing">gladia.io ↗</a>
   —  <a href="model/voxtral-mini-transcribe-realtime-3.md">Voxtral Mini Transcribe R…</a>  no reviewed results  api $0.0080/audio…                 <a href="https://mistral.ai/news/voxtral-3">mistral.ai ↗</a>
 </pre>
 
-\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 186 of 189 catalogue models listed here · [sources and licences](method.md#sources)
+\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 196 of 199 catalogue models listed here · [sources and licences](method.md#sources)
 
 <details><summary>Models without a score (1)</summary>
 

@@ -25,7 +25,7 @@ Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Comm
 
 <pre>
 test   result  vs the others in its run  difficulty      counts  why
-<a href="https://aclanthology.org/2023.emnlp-main.216.pdf">GSM8K</a>    8.6%  █··●······▄▄ beats 2/5    easy · avg 67%     27%  sharp
+<a href="https://aclanthology.org/2023.emnlp-main.216.pdf">GSM8K</a>    8.6%  █··●······▄▄ beats 2/5    easy · avg 68%     27%  sharp
 </pre>
 
 </details>

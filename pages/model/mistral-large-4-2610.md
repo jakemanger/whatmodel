@@ -6,7 +6,7 @@
 
 Mistral · released 2026-10 · 1000B params (52B active) · Mistral Ecosystem Open-Weight License
 
-**score 71.0** ±1.1 · #77 of 754 · from 7 benchmark results across 1 source
+**score 70.9** ±1.1 · #77 of 754 · from 7 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -34,9 +34,9 @@ test                      result  vs the others in its run    difficulty        
 
 <pre>
 test                          result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>     30.8%  ▂▇●█▆▄▃▁▃▄·▄ beats 13/47    very hard · avg 0.7%     26%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>              18.1%  ▃▃▅●█▇▇▅▁▃·▁ beats 11/37    very hard · avg 0.2%     18%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>     30.8%  ▂▇●█▆▄▃▁▃▄·▄ beats 13/47    very hard · avg 0.7%     27%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          29.0%  █▁▁▁▂▂▄●▆▂▁▁ beats 107/170  very hard · avg 5.6%     18%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>              18.1%  ▃▃▅●█▇▇▅▁▃·▁ beats 11/37    very hard · avg 0.2%     18%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   20.0%  █·▂▁●▆█▄▃▁▁▁ beats 36/93    very hard · avg 9.3%     17%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   90.2%  ▁▁▁▁▂▃▆▅▅█●▃ beats 184/233  hard · avg 39%           12%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              22.4%  ▁▂▁●▅█▄▄▂··▁ beats 19/103   very hard · avg 6.4%    5.6%  at its level
@@ -52,7 +52,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Epoch AI</a>                             7   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 71.0
+weighted average                        = 70.9
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

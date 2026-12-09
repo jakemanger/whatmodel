@@ -6,7 +6,7 @@
 
 Liquid AI · released 2026-01 · 1.17B params · lfm1.0
 
-**score 49.1** ±1.7 · #406 of 754 · from 10 benchmark results across 2 sources
+**score 49.1** ±1.7 · #405 of 754 · from 10 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #240 of 327*    3.1%      1
+agent tasks     ▁▁▄●█▅▆▄▅▂▁▁   #239 of 327*    3.1%      1
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #152 of 411*    8.2%      1
 math            ▁▁▃▅█●▅█▄▁▁▁    #239 of 453     38%      3
 </pre>
 
-<details><summary>agent tasks · #240 of 327 · 3.1% of its score</summary>
+<details><summary>agent tasks · #239 of 327 · 3.1% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md) here, though they rank lower overall.
 
@@ -50,7 +50,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), 
 <pre>
 test               result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">GSM8K (maker)</a>       85.6%  █····▄▄▄···● beats 6/6    very easy · avg 87%     20%  sharp
-<a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">AIME 2025 (maker)</a>   31.7%  ▄█··▄···▄··● beats 5/6    hard · avg 31%          13%  sharp · at its level · noisy
+<a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">AIME 2025 (maker)</a>   31.7%  ▄█··▄···▄··● beats 5/6    hard · avg 32%          13%  sharp · at its level · noisy
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">MATH-500 (maker)</a>    88.0%  ▄··█▄·▄···▄● beats 6/6    easy · avg 78%         5.5%  noisy
 </pre>
 

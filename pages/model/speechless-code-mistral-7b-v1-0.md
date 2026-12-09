@@ -26,7 +26,7 @@ Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [DeepSeek R1 Distill Qwen 7B](deepseek-
 <pre>
 test        result  vs the others in its run  difficulty      counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    48.2%  ▁·▁▁▃▄●▅█▃▁▁ beats 33/99  easy · avg 77%     51%  sharp · at its level
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   41.5%  ▁·▁▁▁▃▄●▄█▃▁ beats 31/99  easy · avg 71%     39%  sharp · at its level
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   41.5%  ▁·▁▁▁▃▄●▄█▃▁ beats 31/99  easy · avg 72%     39%  sharp · at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>        48.7%  ▁···▁▁▂●▇█▆▂ beats 18/75  easy · avg 67%    7.8%  at its level
 </pre>
 

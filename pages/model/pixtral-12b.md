@@ -6,7 +6,7 @@
 
 Mistral · released 2024-09 · 12.4B params · apache-2.0
 
-**score 49.2** ±1.7 · #399 of 754 · from 11 benchmark results across 4 sources
+**score 49.2** ±1.7 · #398 of 754 · from 11 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-coding              ▁▁▁▃▅▆●▇▆▃▃▁   #298 of 483*     22%      2
+coding              ▁▁▁▃▅▆●▇▆▃▃▁   #297 of 483*     22%      2
 math                ▁▁▃▅●▆▅█▄▁▁▁   #316 of 453*     15%      2
 vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #135 of 158     63%      8
 </pre>
 
-<details><summary>coding · #298 of 483 · 22% of its score</summary>
+<details><summary>coding · #297 of 483 · 22% of its score</summary>
 
-Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [Yi 1.5 9B Chat](yi-1-5-9b-chat.md), [Mistral NeMo Instruct (2407)](mistral-nemo-instruct-2407.md) here, though they rank lower overall.
+Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [Mistral NeMo Instruct (2407)](mistral-nemo-instruct-2407.md), [Phi-3 Medium 128K Instruct](phi-3-medium-128k-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
@@ -40,7 +40,7 @@ Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-
 <pre>
 test                               result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2410.07073v2#S3.T3">MATH (subset unspecified) (maker)</a>   48.1%  ▂▄▃▃●▆▅▅▃▃▄▁ beats 24/81  medium · avg 52%    9.3%  at its level
-<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MathVista (testmini) (maker)</a>        58.3%  ▂····▂···▂●▆ beats 6/9    medium · avg 52%    6.2%  at its level · noisy
+<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MathVista (testmini) (maker)</a>        58.3%  ▂····▂···▂●▆ beats 6/9    medium · avg 52%    6.1%  at its level · noisy
 </pre>
 
 </details>
@@ -53,9 +53,9 @@ Beats [Llama 3.2 90B Vision Instruct](llama-3-2-90b-vision.md), [Nova Pro](nova-
 test                                                         result  vs the others in its run   difficulty                counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>                              1025.6  ▁▁▂▂●▂▃▅▅▆██ beats 17/156  avg 1067                     18%  blunt
 <a href="https://arxiv.org/html/2608.10408v1">VisEditBench strict pass rate (1,…</a>                            35.3%  ▄··●·▄··▄█·▄ beats 2/7     hard · avg 34%               15%  at its level
-<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MM-MT-Bench (Mistral, GPT-4o judg…</a>  6.0500 MM-MT-Bench score (1-10)  ▅··▃·█·●▃··▅ beats 6/9     avg 5.677 MM-MT-Bench s…    8.9%  sharp · noisy
+<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MM-MT-Bench (Mistral, GPT-4o judg…</a>  6.0500 MM-MT-Bench score (1-10)  ▅··▃·█·●▃··▅ beats 6/9     avg 5.680 MM-MT-Bench s…    8.9%  sharp · noisy
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">MMMU (val) (maker)</a>                                            52.0%  ▂·▂······●▄▄ beats 4/9     medium · avg 51%            6.7%  at its level
-<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MathVista (testmini) (maker)</a>                                  58.3%  ▂····▂···▂●▆ beats 6/9     medium · avg 52%            6.2%  at its level · noisy
+<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MathVista (testmini) (maker)</a>                                  58.3%  ▂····▂···▂●▆ beats 6/9     medium · avg 52%            6.1%  at its level · noisy
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">VQAv2 (val) (maker)</a>                                           78.6%  ▃···█▃··▅▃●▃ beats 8/9     easy · avg 73%              5.1%  blunt · at its level
 <a href="https://huggingface.co/allenai/Molmo-72B-0924/blob/ab586dd9640de059566975b8e5bcd0c6fdc73956/README.md#evaluations">Ai2 Molmo human preference Elo (S…</a>                           1016.0  ▄▄·▄·●▄▄·▄·█ beats 3/8     avg 1035                    2.9%  blunt
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">ChartQA (maker)</a>                                               81.8%  ▄·▄▄▄··▄▄▄●█ beats 7/9     easy · avg 75%              0.5%  blunt · at its level · noisy
@@ -67,7 +67,7 @@ test                                                         result  vs the othe
 
 <pre>
 test          result  vs the others in its run    difficulty      counts  why
-<a href="https://arxiv.org/html/2410.07073v2#S3.T3">MMLU (maker)</a>   69.2%  ▁▁▁▁▁▂▂▆█●▆▃ beats 134/216  easy · avg 76%     19%  at its level
+<a href="https://arxiv.org/html/2410.07073v2#S3.T3">MMLU (maker)</a>   69.2%  ▁▁▁▁▁▂▂▆█●▆▃ beats 135/218  easy · avg 76%     19%  at its level
 </pre>
 
 </details>

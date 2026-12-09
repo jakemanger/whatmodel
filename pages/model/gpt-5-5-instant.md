@@ -16,25 +16,25 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-chat &amp; writing      ▁▁▁▃▅▄▇█▇▇●▃   #38 of 483*    7.0%      1
+chat &amp; writing      ▁▁▁▃▅▄▇█▇▇●▃   #38 of 483*    6.9%      1
 math                ▁▂▃▆█▆●▇▃▁▁▁   #179 of 553     61%      3
 vision &amp; documents  ▁▁▂▃▂▃▅▃▆▇●▄    #29 of 194     13%      3
 </pre>
 
-<details><summary>chat &amp; writing · #38 of 483 · 7.0% of its score</summary>
+<details><summary>chat &amp; writing · #38 of 483 · 6.9% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md) here, though they rank higher overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1473.4  ▁▁▁▂▃▃▃▆▆▇●▃ beats 355/394  avg 1264      7.0%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1473.4  ▁▁▁▂▃▃▃▆▆▇●▃ beats 355/394  avg 1264      6.9%  blunt
 </pre>
 
 </details>
 
 <details><summary>math · #179 of 553 · 61% of its score</summary>
 
-Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Olmo 3 32B Think](olmo-3-32b-think.md), [gpt-oss-20b](gpt-oss-20b.md) here, though they rank lower overall.
+Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3 32B Think](olmo-3-32b-think.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [gpt-oss-20b](gpt-oss-20b.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty            counts  why

@@ -25,7 +25,7 @@ math    ▁▂▃▆█●▅▇▃▁▁▁   #310 of 553*     23%      2
 <pre>
 test               result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2204.02311v5">HumanEval (maker)</a>   23.7%  ▁▁▁▁▂●▆▆█▅▂▁ beats 34/206  medium · avg 47%     10%  sharp · at its level
-<a href="https://arxiv.org/html/2204.02311v5">MBPP (maker)</a>        31.2%  ▁▁▁●▅█▆▅▄▁▂▁ beats 8/87    medium · avg 50%    4.5%  at its level · small run
+<a href="https://arxiv.org/html/2204.02311v5">MBPP (maker)</a>        31.2%  ▁▁▁●▅█▆▅▄▁▂▁ beats 8/88    medium · avg 51%    4.5%  at its level · small run
 </pre>
 
 </details>
@@ -37,7 +37,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.m
 <pre>
 test           result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    32.0%  ▆·▂·▄▂▂▂▂●▄▆ beats 11/18   medium · avg 49%     13%  sharp · at its level
-<a href="https://arxiv.org/html/2204.02311v5">GSM8K (maker)</a>   48.7%  ▂▂▂▂▃▄▅●██▇▄ beats 84/207  easy · avg 70%       10%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2204.02311v5">GSM8K (maker)</a>   48.7%  ▂▂▂▂▃▄▅●██▇▄ beats 84/209  easy · avg 70%       10%  sharp · at its level · small run
 </pre>
 
 </details>
@@ -49,13 +49,13 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         61.2%  ▁···▁··▃▁▅●█ beats 10/18    easy · avg 75%          22%  at its level · several runs
 <a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               41.7%  ▂▂▂▂·▅·●▂█▃▃ beats 8/18     medium · avg 61%        12%  sharp · at its level
 <a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   45.7%  ▂··▂·▂▄▄·●██ beats 10/18    medium · avg 62%       5.7%  at its level
-<a href="https://arxiv.org/html/2204.02311v5">TriviaQA (maker)</a>                     71.8%  ▁▁▂▂▄▄▃▆▅█●▂ beats 71/80    easy · avg 81%         4.4%  at its level
+<a href="https://arxiv.org/html/2204.02311v5">TriviaQA (maker)</a>                     71.8%  ▁▁▂▂▄▄▃▆▅█●▃ beats 71/81    easy · avg 81%         4.4%  at its level
 <a href="https://arxiv.org/html/2204.02311v5">Natural Questions (closed book) (…</a>   21.8%  ▂▁▁▁▂▄▄▃▅●▅▁ beats 45/68    hard · avg 33%         4.4%  typical
-<a href="https://arxiv.org/html/2204.02311v5">WinoGrande (maker)</a>                   77.0%  ▁▁▁▁▂▁▁▅▇█●▁ beats 118/131  easy · avg 86%         4.3%  at its level
+<a href="https://arxiv.org/html/2204.02311v5">WinoGrande (maker)</a>                   77.0%  ▁▁▁▁▂▁▁▄▇█●▁ beats 119/132  easy · avg 86%         4.3%  at its level
 <a href="https://arxiv.org/html/2204.02311v5">BoolQ (maker)</a>                        83.9%  ▁····▁▂█▆▅●▄ beats 87/103   easy · avg 89%         3.2%  at its level
-<a href="https://arxiv.org/html/2204.02311v5">HellaSwag (maker)</a>                    80.6%  ▁▁▁▂▂▂▄▆█●▄▂ beats 112/135  easy · avg 88%         2.9%  typical
+<a href="https://arxiv.org/html/2204.02311v5">HellaSwag (maker)</a>                    80.6%  ▁▁▁▂▂▂▄▆█●▄▂ beats 113/136  easy · avg 88%         2.9%  typical
 <a href="https://arxiv.org/html/2204.02311v5">LAMBADA (OpenAI version), last-wo…</a>   76.3%  ▁·····▁▁▃▃█● beats 81/86    very easy · avg 85%    1.3%  blunt
-<a href="https://arxiv.org/html/2204.02311v5">PIQA (maker)</a>                         81.4%  ▁▁▁▂▂▃▅█●▃▁▁ beats 105/123  easy · avg 86%         1.1%  blunt · at its level
+<a href="https://arxiv.org/html/2204.02311v5">PIQA (maker)</a>                         81.4%  ▁▁▂▂▄▆█●▁▁·▁ beats 106/125  easy · avg 86%         1.1%  blunt · at its level
 </pre>
 
 </details>

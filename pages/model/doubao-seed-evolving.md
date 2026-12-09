@@ -6,7 +6,7 @@
 
 ByteDance Seed · released 2026-06 · proprietary
 
-**score 73.4** ±1.7 · #49 of 754 · from 4 benchmark results across 1 source
+**score 73.4** ±1.7 · #48 of 754 · from 4 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

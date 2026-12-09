@@ -6,7 +6,7 @@
 
 BAAI · released 2024-10 · 3.88B params · mit
 
-**score 33.4** ±4.3 · #130 of 149 · from 3 benchmark results across 3 sources
+**score 33.4** ±4.2 · #131 of 150 · from 3 benchmark results across 3 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others        rank  counts  tests
-image to image / edit…  ▁▁·●▂▂█▄▂▅▂▁   #64 of 67*     17%      1
+image to image / edit…  ▁▁·●▂▂█▅▃▅▃▂   #65 of 68*     17%      1
 </pre>
 
-<details><summary>image to image / editing · #64 of 67 · 17% of its score</summary>
+<details><summary>image to image / editing · #65 of 68 · 17% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
@@ -33,7 +33,7 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2511.11434v1#S4.T2">WEAVEBench in-context multi-turn …</a>   40.4%  ●▄▄·▄▄▄▄█·▄█ beats 0/12   easy · avg 66%       42%  at its level
-<a href="https://arxiv.org/html/2509.13399v3#S3.T3">EdiVal multi-turn editing overall…</a>   29.9%  ▂·▂▃·●·▃▂·▃█ beats 4/14   medium · avg 43%     33%  blunt · at its level
+<a href="https://arxiv.org/html/2509.13399v3#S3.T3">EdiVal multi-turn editing overall…</a>   29.9%  ▂·▂▃·●·▃▂·▃█ beats 4/14   medium · avg 43%     34%  blunt · at its level
 </pre>
 
 </details>
@@ -45,7 +45,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="visual-weavebench"></a><a href="https://arxiv.org/html/2511.11434v1#S4.T2">WEAVE: Unleashing and Benchmarking the …</a>        1   42% ▇▇▇▇▇
-<a name="visual-edival"></a><a href="https://arxiv.org/html/2509.13399v3#S3.T3">EdiVal-Agent: An Object-Centric Framewo…</a>        1   33% ▇▇▇▇
+<a name="visual-edival"></a><a href="https://arxiv.org/html/2509.13399v3#S3.T3">EdiVal-Agent: An Object-Centric Framewo…</a>        1   34% ▇▇▇▇
 <a name="report-2506.18871v4"></a><a href="https://arxiv.org/html/2506.18871v4">BAAI (submitted / maker-reported)</a>               1   17% ▇▇
 prior: pull toward the middle                        8% ▇
 weighted average                                   = 33.4

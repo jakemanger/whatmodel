@@ -6,7 +6,7 @@
 
 MiniMax · released 2026-11 · 33.1B params · minimax-h3-image-community
 
-**score 67.3** ±1.9 · #21 of 149 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 67.0** ±1.9 · #22 of 150 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,28 +16,28 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others         rank  counts  tests
-text to image           ▂▅▅▃▄▄█●▂▁▁▁   #20 of 130*     73%      1
-image to image / edit…  ▁▁·▃▂▂█▄▂●▂▁    #19 of 67*     25%      1
+text to image           ▂▅▅▃▄▄█●▂▁▁▁   #21 of 131*     73%      1
+image to image / edit…  ▁▁·▄▂▂█▅●▅▃▂    #20 of 68*     26%      1
 </pre>
 
-<details><summary>text to image · #20 of 130 · 73% of its score</summary>
+<details><summary>text to image · #21 of 131 · 73% of its score</summary>
 
 Trails [Qwen-Image 2.0 Pro](qwen-image-2-0-pro.md) here, though they rank lower overall.
 
 <pre>
 test                   result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>  1199.3  ▁▁▃▃▇█●▂▃▂▁▁ beats 60/81  avg 1035       73%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>  1199.8  ▁▁▃▃▇█●▂▃▂▂▁ beats 60/82  avg 1037       73%  typical
 </pre>
 
 </details>
 
-<details><summary>image to image / editing · #19 of 67 · 25% of its score</summary>
+<details><summary>image to image / editing · #20 of 68 · 26% of its score</summary>
 
 Beats [Nano Banana 2 Lite (Gemini 3.1 Flash-Lite Image)](nano-banana-2-lite.md), [GPT Image 1.5](gpt-image-1-5.md) here, though they rank higher overall. Trails [Grok Imagine Image Pro](grok-imagine-image-pro.md) here, though they rank lower overall.
 
 <pre>
 test              result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>  1358.7  ▂▁▁▃▆█▅█●▆▄▃ beats 38/59  avg 1164       25%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>  1358.1  ▂▁▁▂▆▇▄█●▆▃▃ beats 38/60  avg 1166       26%  typical
 </pre>
 
 </details>
@@ -48,9 +48,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             2% ▇
-weighted average                        = 67.3
+weighted average                        = 67.0
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

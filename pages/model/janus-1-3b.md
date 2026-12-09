@@ -6,7 +6,7 @@
 
 DeepSeek · released 2024-10 · 1.3B params · deepseek
 
-**score 31.5** ±3.8 · #135 of 149 · from 3 benchmark results across 2 sources
+**score 31.5** ±3.7 · #136 of 150 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others         rank  counts  tests
-text to image  ▂●▅▃▄▄█▃▂▁▁▁   #122 of 130     94%      3
+text to image  ▂●▅▃▄▄█▃▂▁▁▁   #123 of 131     94%      3
 </pre>
 
-<details><summary>text to image · #122 of 130 · 94% of its score</summary>
+<details><summary>text to image · #123 of 131 · 94% of its score</summary>
 
 Trails [CogView2](cogview2.md), [Versatile Diffusion v1.0](versatile-diffusion.md), [Dreamlike Photoreal 2.0](dreamlike-photoreal-2-0.md) here, though they rank lower overall.
 

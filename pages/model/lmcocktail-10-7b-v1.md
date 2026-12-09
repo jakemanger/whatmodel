@@ -6,7 +6,7 @@
 
 Yhyu13 · released 2023-12 · 10.73B params · llama2
 
-**score 42.7** ±1.8 · #719 of 987 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 42.7** ±1.8 · #720 of 988 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

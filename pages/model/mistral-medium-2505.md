@@ -6,7 +6,7 @@
 
 Mistral · released 2025-05 · proprietary
 
-**score 59.3** ±1.1 · comparison only: no current run option verified · from 8 benchmark results across 5 sources
+**score 59.2** ±1.1 · comparison only: no current run option verified · from 8 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆●▄▅▅▃▃▂▁   #251 of 368*    6.6%      1
+agent tasks         ▁▁▄●▇▅▅▃▄▂▁▁   #251 of 368*    6.6%      1
 coding              ▁▁▁▂▄▆█●▆▃▃▁   #221 of 553*    8.5%      1
 chat &amp; writing      ▁▁▁▃▅▄▇█▇●█▃   #157 of 483*     12%      1
 math                ▁▂▃▆█●▅▇▃▁▁▁   #235 of 553*     35%      2
@@ -101,7 +101,7 @@ source                                    results  share of the score
 <a name="bfcl-result-archive-v4"></a><a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">Berkeley Function Calling Leaderboard r…</a>        1    7% ▇
 <a name="paper-2605.08614v1-diagnosticiq"></a><a href="https://arxiv.org/html/2605.08614v1">DiagnosticIQ: A Benchmark for LLM-Based…</a>        1    3% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 59.3
+weighted average                                   = 59.2
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · WebApp1K models leaderboard ([MIT](../../licenses/webapp1k-leaderboard-MIT.txt)) · Berkeley Function Calling Leaderboard result archive ([Apache-2.0](../../licenses/bfcl-result-archive-v4-Apache-2.0.txt)) · DiagnosticIQ: A Benchmark for LLM-Based Industrial Maintenance Action Recommendation from Symbolic Rules ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

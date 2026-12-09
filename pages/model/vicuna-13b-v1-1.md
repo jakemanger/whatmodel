@@ -22,9 +22,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://aclanthology.org/2023.findings-emnlp.242.pdf">CommonsenseQA</a>                        50.6%  █·····▂▂●▂▄▄ beats 23/38   easy · avg 80%       35%  sharp · at its level · small run
-<a href="https://aclanthology.org/2023.findings-emnlp.242.pdf">ARC Challenge</a>                        53.2%  ▄▁▁▂▁▄█●▃▂▃▂ beats 94/140  medium · avg 71%     25%  sharp · at its level · small run
-<a href="https://aclanthology.org/2023.findings-emnlp.242.pdf">OpenBookQA</a>                           49.0%  ▅▁▁▁▂▂▃●▃▁▃▁ beats 67/107  medium · avg 56%     15%  small run
+<a href="https://aclanthology.org/2023.findings-emnlp.242.pdf">CommonsenseQA</a>                        50.6%  █·····▂▂●▂▄▄ beats 23/38   easy · avg 81%       35%  sharp · at its level · small run
+<a href="https://aclanthology.org/2023.findings-emnlp.242.pdf">ARC Challenge</a>                        53.2%  ▄▁▁▁▃▆●▄▂▃▁▁ beats 94/142  medium · avg 71%     25%  sharp · at its level · small run
+<a href="https://aclanthology.org/2023.findings-emnlp.242.pdf">OpenBookQA</a>                           49.0%  ▅▁▁▁▃▃▆●▁▃▁▁ beats 67/108  medium · avg 56%     15%  small run
 <a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset (negation),…</a>   57.8%  █▁····▃▁·●·▁ beats 13/14   hard · avg 67%       14%  sharp · noisy
 <a href="https://aclanthology.org/2023.emnlp-main.600.pdf">SummEdits factual-consistency det…</a>   56.1%  ▄····●·█···▄ beats 1/4     hard · avg 65%      8.2%  noisy
 </pre>

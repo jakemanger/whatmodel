@@ -6,7 +6,7 @@
 
 ByteDance Seed · released 2026-11 · proprietary
 
-**score 75.9** ±1.9 · #8 of 149 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 75.5** ±1.9 · #9 of 150 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -15,27 +15,29 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 <sub>● marks Seedream 5.5 among every model on that task or test, worst to best.</sub>
 
 <pre>
-task                    vs the others        rank  counts  tests
-text to image           ▂▅▅▃▄▄█▃▂●▁▁   #9 of 130*     73%      1
-image to image / edit…  ▁▁·▃▂▂█▄▂▅●▁    #8 of 67*     25%      1
+task                    vs the others         rank  counts  tests
+text to image           ▂▅▅▃▄▄█▃▂●▁▁   #10 of 131*     73%      1
+image to image / edit…  ▁▁·▄▂▂█▅▃▅●▂     #8 of 68*     26%      1
 </pre>
 
-<details><summary>text to image · #9 of 130 · 73% of its score</summary>
+<details><summary>text to image · #10 of 131 · 73% of its score</summary>
 
 Trails [Reve 2.1](reve-2-1.md) here, though they rank lower overall.
 
 <pre>
 test                   result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>  1296.4  ▁▁▃▃▇█▄▂●▂▁▁ beats 71/81  avg 1035       73%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>  1296.0  ▁▁▃▃▇█▄▂●▂▂▁ beats 71/82  avg 1037       73%  typical
 </pre>
 
 </details>
 
-<details><summary>image to image / editing · #8 of 67 · 25% of its score</summary>
+<details><summary>image to image / editing · #8 of 68 · 26% of its score</summary>
+
+Beats [Nano Banana 2.1](nano-banana-2-1.md) here, though they rank higher overall.
 
 <pre>
 test              result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>  1415.2  ▂▁▁▃▆█▅█▇●▄▃ beats 50/59  avg 1164       25%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>  1416.9  ▂▁▁▂▆▇▄█▆●▃▃ beats 51/60  avg 1166       26%  typical
 </pre>
 
 </details>
@@ -46,9 +48,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             2% ▇
-weighted average                        = 75.9
+weighted average                        = 75.5
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

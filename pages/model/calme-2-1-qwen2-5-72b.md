@@ -6,7 +6,7 @@
 
 MaziyarPanahi · released 2024-09 · 72.7B params · other (tongyi-qianwen)
 
-**score 57.5** ±3.8 · #287 of 987 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 57.5** ±3.8 · #287 of 988 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

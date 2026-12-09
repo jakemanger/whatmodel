@@ -6,7 +6,7 @@
 
 SILMA AI · released 2024-08 · 9.24B params · gemma
 
-**score 43.0** ±3.0 · #708 of 987 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 43.0** ±3.0 · #709 of 988 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

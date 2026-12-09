@@ -6,7 +6,7 @@
 
 Mistral · released 2024-07 · 122.61B params · mistral-research
 
-**score 54.5** ±0.5 · #303 of 754 · from 34 benchmark results across 16 sources
+**score 54.4** ±0.5 · #303 of 754 · from 34 benchmark results across 16 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▆▃▃▃▁   #247 of 327*    1.1%      2
-coding          ▁▁▁▃▅▆●▇▆▃▃▁    #239 of 483     16%      5
+agent tasks     ▁▁▄●█▅▆▄▅▂▁▁   #246 of 327*    1.1%      2
+coding          ▁▁▁▃▅▆●▇▆▃▃▁    #238 of 483     16%      5
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄    #223 of 411    8.8%      3
 math            ▁▁▃▅●▆▅█▄▁▁▁    #305 of 453     19%      6
 </pre>
 
-<details><summary>agent tasks · #247 of 327 · 1.1% of its score</summary>
+<details><summary>agent tasks · #246 of 327 · 1.1% of its score</summary>
 
-Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
+Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty        counts  why
@@ -34,7 +34,7 @@ test                       result  vs the others in its run   difficulty        
 
 </details>
 
-<details><summary>coding · #239 of 483 · 16% of its score</summary>
+<details><summary>coding · #238 of 483 · 16% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
 
@@ -72,7 +72,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">MATH (Vector Institute, Inspect E…</a>   65.7%  ▄··█●▄··▄·▄█ beats 3/9      medium · avg 52%        4.0%  sharp · at its level
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/math-l5.summary.json">MATH Level 5 (ZeroEval, 721 probl…</a>   48.5%  ▁▁▁▆█▂●▇▄··▂ beats 25/38    hard · avg 32%          3.7%  sharp · at its level
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/gsm.summary.json">GSM8K (ZeroEval, zero-shot)</a>          95.5%  ▁▄·▁▄█▅▅▅█●█ beats 37/43    very easy · avg 88%     2.0%  sharp · maxed out
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">GSM8K</a>                                91.0%  ▂▂▂▂▃▄▅▇██●▄ beats 182/207  easy · avg 83%          2.0%  sharp · small run
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">GSM8K</a>                                91.0%  ▂▂▂▂▃▄▅▇██●▄ beats 184/209  easy · avg 83%          2.0%  sharp · small run
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>              8.5%  ▃▃▄●▃▃▆▇█▄▃█ beats 48/220   very hard · avg 7.7%    1.6%  sharp · noisy
 </pre>
 
@@ -87,18 +87,18 @@ test                                          result  vs the others in its run  
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>             29.0%  ▁▁▃▆█●▁▁·▁▁▁ beats 47/57    hard · avg 16%         5.3%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                                   49.0%  ▁▁▁▁▂▃●▅▅██▃ beats 66/233   hard · avg 39%         4.4%  sharp · at its level
 <a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">GPQA Diamond (Vector Institute, I…</a>             47.3%  ▃··▃▃●▃·▃·▃█ beats 3/9      hard · avg 41%         3.1%  sharp · at its level
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  55.5683 WB-Score  ▁·▁▁·▃█▄▇▆▅● beats 49/52    avg 43.809 WB-Score    2.9%  sharp
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  55.5683 WB-Score  ▁·▁▁·▃█▄▇▆▅● beats 49/52    avg 43.845 WB-Score    2.9%  sharp
 <a href="https://arxiv.org/html/2408.12570v1#S6.T2">GPQA (subset unspecified)</a>                      40.7%  ▂▁▂▂▄▃●▃▅█▃▃ beats 41/106   very hard · avg 36%    2.7%  sharp · small run
 <a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">MMLU-Pro (Vector Institute, Inspe…</a>             69.4%  ▃····▃●·▃▅·█ beats 3/9      medium · avg 59%       2.4%  at its level
 <a href="https://arxiv.org/html/2408.12570v1#S6.T2">BIG-Bench Hard</a>                                 70.8%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 117/155  medium · avg 62%       2.2%  sharp · at its level · small run
-<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>             78.7%  ▁▂▂▂▃█▃▆▅●▂▃ beats 78/95    easy · avg 65%         1.8%  at its level
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">MMLU</a>                                           82.5%  ▁▁▁▁▁▂▂▆█▇●▃ beats 177/216  easy · avg 76%         1.6%  small run
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">MMLU-Pro</a>                                       54.2%  ▁▁·▁▁▁▃●▄▅█▁ beats 54/190   medium · avg 47%       1.4%  at its level · small run
+<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>             78.7%  ▁▂▂▂▃█▃▆▅●▂▃ beats 78/95    easy · avg 66%         1.8%  at its level
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">MMLU</a>                                           82.5%  ▁▁▁▁▁▂▂▆█▇●▃ beats 178/218  easy · avg 76%         1.6%  small run
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">MMLU-Pro</a>                                       54.2%  ▁▁·▁▁▁▃●▄▅█▁ beats 55/194   medium · avg 48%       1.4%  at its level · small run
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>                78.1%  ▁··▁▁▂▂▆▅▆█● beats 70/70    medium · avg 63%       1.4%  at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results/evalperf/mistralai--Mistral-Large-Instruct-2407_vllm_temp_1.0_evalperf_results.brief.json">EvalPerf correctness (118 tasks, …</a>             82.4%  ▂·▂▂▂▆▅▆▆●▃█ beats 19/29    easy · avg 75%         1.3%  typical
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>             64.8%  ▂▄▂▃█▄▃▆●▅▂▂ beats 63/81    medium · avg 57%       1.2%  blunt · at its level
 <a href="https://github.com/NVIDIA/RULER/blob/c3f5e3b4f87f97e048793bb510a3a6b19a46bf3a/README.md">RULER 64k</a>                                      78.8%  ▁▁·▁·▂●▄█▂·▁ beats 6/22     easy · avg 82%         0.4%  typical
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">ARC Challenge</a>                                  65.0%  ▄▁▁▂▁▄█▇●▂▃▂ beats 112/140  easy · avg 77%         0.3%  sharp · noisy · small run
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">ARC Challenge</a>                                  65.0%  ▄▁▁▁▃▆█●▂▃▁▁ beats 113/142  easy · avg 77%         0.3%  sharp · noisy · small run
 <a href="https://github.com/NVIDIA/RULER/blob/c3f5e3b4f87f97e048793bb510a3a6b19a46bf3a/README.md">RULER 128k</a>                                     23.7%  ●··▂▄▂▆██▄▄▂ beats 1/21     easy · avg 68%         0.2%  at its level · noisy
 </pre>
 
@@ -127,7 +127,7 @@ source                                    results  share of the score
 <a name="bfcl-result-archive-v4"></a><a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-04-13/score/data_overall.csv">Berkeley Function Calling Leaderboard r…</a>        1    1% ▇
 <a name="nvidia-ruler-readme-results"></a><a href="https://github.com/NVIDIA/RULER/blob/c3f5e3b4f87f97e048793bb510a3a6b19a46bf3a/README.md">NVIDIA RULER repository README results …</a>        2    1% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 54.5
+weighted average                                   = 54.4
 </pre>
 
 <sub>Licences: WildEval ZeroEval published results ([Apache-2.0](../../licenses/zeroeval-published-results-Apache-2.0.txt)) · Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LiveBench model judgments ([Apache-2.0 (stated in the LiveBench datasheet)](https://www.apache.org/licenses/LICENSE-2.0)) · Vector Institute Evaluation Leaderboard ([Apache-2.0](../../licenses/vector-inspect-evals-leaderboard-Apache-2.0.txt)) · Jamba-1.5: Hybrid Transformer-Mamba Models at Scale ([CC BY-SA 4.0](http://creativecommons.org/licenses/by-sa/4.0/)) · Arena-Hard-Auto v0.1 leaderboard ([Apache-2.0](../../licenses/arena-hard-auto-v0-1-Apache-2.0.txt)) · Aider code editing benchmark runs ([Apache-2.0](../../licenses/aider-polyglot-runs-Apache-2.0.txt)) · WebApp1K models leaderboard ([MIT](../../licenses/webapp1k-leaderboard-MIT.txt)) · WildBench v2 leaderboard data ([Apache-2.0](https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/LICENSE)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · SpeakLeash CPTUB ([MIT](../../licenses/hf-leaderboard-spaces-MIT.txt)) · SpeakLeash Polish EQ-Bench leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · EvalPlus / EvalPerf published evaluation runs ([Apache-2.0](../../licenses/evalplus-published-runs-Apache-2.0.txt)) · Open Persian LLM Leaderboard v2 ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · Berkeley Function Calling Leaderboard result archive ([Apache-2.0](../../licenses/bfcl-result-archive-v4-Apache-2.0.txt)) · NVIDIA RULER repository README results table ([Apache-2.0](https://github.com/NVIDIA/RULER/blob/c3f5e3b4f87f97e048793bb510a3a6b19a46bf3a/LICENSE))</sub>

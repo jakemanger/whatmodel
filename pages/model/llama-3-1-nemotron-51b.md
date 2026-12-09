@@ -6,7 +6,7 @@
 
 NVIDIA · released 2024-09 · 51.5B params · nvidia-open-model-license
 
-**score 52.1** ±1.8 · #347 of 754 · from 6 benchmark results across 2 sources
+**score 52.1** ±1.7 · #347 of 754 · from 6 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -37,7 +37,7 @@ Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-
 
 <pre>
 test           result  vs the others in its run    difficulty           counts  why
-<a href="https://arxiv.org/html/2411.19146v5">GSM8K (maker)</a>   91.4%  ▂▂▂▂▃▄▅▇██●▄ beats 184/207  very easy · avg 87%     22%  sharp · small run
+<a href="https://arxiv.org/html/2411.19146v5">GSM8K (maker)</a>   91.4%  ▂▂▂▂▃▄▅▇██●▄ beats 186/209  very easy · avg 87%     22%  sharp · small run
 </pre>
 
 </details>
@@ -46,10 +46,10 @@ test           result  vs the others in its run    difficulty           counts  
 
 <pre>
 test                   result  vs the others in its run    difficulty        counts  why
-<a href="https://arxiv.org/html/2411.19146v5">ARC Challenge (maker)</a>   69.2%  ▄▁▁▂▁▄█▇●▂▃▂ beats 116/140  medium · avg 67%     17%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2411.19146v5">MMLU (maker)</a>            80.2%  ▁▁▁▁▁▂▂▆█▇●▃ beats 168/216  easy · avg 76%       16%  at its level · small run
-<a href="https://arxiv.org/html/2411.19146v5">WinoGrande (maker)</a>      84.5%  ▁▁▁▁▂▁▁▅▇█▃● beats 129/131  easy · avg 83%      9.1%  at its level · small run
-<a href="https://arxiv.org/html/2411.19146v5">HellaSwag (maker)</a>       85.6%  ▁▁▁▂▂▂▄▆█▇●▂ beats 128/135  easy · avg 85%      7.3%  small run
+<a href="https://arxiv.org/html/2411.19146v5">ARC Challenge (maker)</a>   69.2%  ▄▁▁▁▃▆█▄●▃▁▁ beats 117/142  medium · avg 67%     17%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2411.19146v5">MMLU (maker)</a>            80.2%  ▁▁▁▁▁▂▂▆█▇●▃ beats 169/218  easy · avg 76%       16%  at its level · small run
+<a href="https://arxiv.org/html/2411.19146v5">WinoGrande (maker)</a>      84.5%  ▁▁▁▁▂▁▁▄▇█▃● beats 130/132  easy · avg 83%      9.1%  at its level · small run
+<a href="https://arxiv.org/html/2411.19146v5">HellaSwag (maker)</a>       85.6%  ▁▁▁▂▂▂▄▆██●▂ beats 129/136  easy · avg 85%      7.3%  small run
 </pre>
 
 </details>

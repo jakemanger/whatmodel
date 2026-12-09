@@ -16,10 +16,10 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others        rank  counts  tests
-image to image / edit…  ▁●▁▃▂▃█▄▂▅▂▂   #85 of 87*     51%      1
+image to image / edit…  ▁●▁▄▂▃█▄▃▄▂▂   #86 of 88*     51%      1
 </pre>
 
-<details><summary>image to image / editing · #85 of 87 · 51% of its score</summary>
+<details><summary>image to image / editing · #86 of 88 · 51% of its score</summary>
 
 <pre>
 test                        result  vs the others in its run  difficulty      counts  why

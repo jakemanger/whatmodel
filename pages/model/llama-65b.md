@@ -27,7 +27,7 @@ Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B
 <pre>
 test          result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2306.04751v2">HumanEval</a>      23.5%  ▄······▄·▄▄● beats 5/5    medium · avg 60%     12%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2302.13971v1">MBPP (maker)</a>   37.7%  ▁▁▁▄●█▆▅▄▁▂▁ beats 16/87  medium · avg 59%    2.7%  at its level
+<a href="https://arxiv.org/html/2302.13971v1">MBPP (maker)</a>   37.7%  ▁▁▁▃●█▆▅▄▁▂▁ beats 16/88  medium · avg 59%    2.7%  at its level
 </pre>
 
 </details>
@@ -38,8 +38,8 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.m
 
 <pre>
 test          result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2306.04751v2">GSM8K</a>          50.0%  █···▄▄····▄● beats 5/5    easy · avg 72%     11%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2302.13971v1">MATH (maker)</a>   10.6%  ▃▅▂●▅▃▅▅█▃▃▂ beats 8/30   hard · avg 24%    4.0%  typical
+<a href="https://arxiv.org/html/2306.04751v2">GSM8K</a>          50.0%  █···▄▄····▄● beats 5/5    easy · avg 73%     11%  sharp · at its level · several runs
+<a href="https://arxiv.org/html/2302.13971v1">MATH (maker)</a>   10.6%  ▃▅▂●▅▃▅▅█▅▃▂ beats 8/31   hard · avg 24%    3.9%  typical
 </pre>
 
 </details>
@@ -57,14 +57,14 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   65.1%  ▂·▄·▂█▄▄█▄▂● beats 21/21   easy · avg 74%         3.3%  blunt · at its level
 <a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   35.3%  ▅····▃▅·██·● beats 12/13   medium · avg 53%       2.8%  at its level
 <a href="https://arxiv.org/html/2302.13971v1">Natural Questions (closed book) (…</a>   35.0%  ▂▁▁▁▂▄▄▃▅█●▁ beats 67/68   medium · avg 53%       2.1%  at its level
-<a href="https://arxiv.org/html/2302.13971v1">OpenBookQA (maker)</a>                   60.2%  ▅▁▁▁▂▂▃█●▁▃▁ beats 92/107  easy · avg 76%         2.0%  at its level
-<a href="https://arxiv.org/html/2302.13971v1">TriviaQA (maker)</a>                     72.6%  ▁▁▂▂▄▄▃▆▅█●▂ beats 72/80   easy · avg 85%         1.8%  at its level
+<a href="https://arxiv.org/html/2302.13971v1">OpenBookQA (maker)</a>                   60.2%  ▅▁▁▁▃▃▆█●▃▁▁ beats 92/108  easy · avg 76%         2.0%  at its level
+<a href="https://arxiv.org/html/2302.13971v1">TriviaQA (maker)</a>                     72.6%  ▁▁▂▂▄▄▃▆▅█●▃ beats 72/81   easy · avg 85%         1.8%  at its level
 <a href="https://arxiv.org/html/2302.13971v1">BoolQ (maker)</a>                        85.3%  ▁····▁▂█▆▅▆● beats 93/103  easy · avg 90%         1.5%  at its level
 <a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   52.4%  ▃▅▃··▅▃·█▃▃● beats 13/13   medium · avg 61%       1.5%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.102.pdf">PIQA</a>                                 80.8%  ▄··▄··▄█··▄● beats 6/6     easy · avg 87%         1.3%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2023.findings-emnlp.750.pdf">Spider dev execution accuracy, ze…</a>   12.2%  █·█●··▄····▄ beats 4/6     medium · avg 54%       1.3%  sharp · at its level · noisy
-<a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset (negation),…</a>   50.3%  ●▁····▃▁·▁·▁ beats 7/14    hard · avg 67%         1.2%  sharp · noisy
 <a href="https://aclanthology.org/2023.emnlp-main.102.pdf">ARC Easy</a>                             58.8%  ▃··●···▃·▃·▃ beats 1/6     easy · avg 87%         1.2%  blunt · at its level · several runs
+<a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset (negation),…</a>   50.3%  ●▁····▃▁·▁·▁ beats 7/14    hard · avg 67%         1.2%  sharp · noisy
 <a href="https://aclanthology.org/2023.wmt-1.44.pdf">DiBiMT lexical-ambiguity translat…</a>   57.9%  ██···██···█● beats 5/5     easy · avg 74%         1.1%  blunt · at its level
 <a href="https://arxiv.org/html/2302.13971v1">Social IQA (maker)</a>                   52.3%  ▁·▁██▄●▁▂▃▇▁ beats 39/59   medium · avg 63%       0.8%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.706.pdf">StoryAnalogy multiple-choice stor…</a>   28.6%  ●·······█··█ beats 0/2     hard · avg 42%         0.2%  blunt · noisy · small run

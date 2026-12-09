@@ -6,7 +6,7 @@
 
 Shanghai AI Laboratory (InternLM) · released 2024-08 · 19.9B params · other
 
-**score 46.7** ±1.5 · #453 of 754 · from 7 benchmark results across 4 sources
+**score 46.7** ±1.5 · #452 of 754 · from 7 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

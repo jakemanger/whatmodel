@@ -40,14 +40,14 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2309.05463v1">ARC Easy</a>                             58.3%  ●·▃▃··▃··▃·█ beats 1/8     easy · avg 88%         8.6%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2021.emnlp-main.564.pdf">Story Cloze Test</a>                     67.6%  ▃▃▃●▅█▅▂▁··▂ beats 15/50   easy · avg 91%         6.2%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2021.findings-acl.404.pdf">PROST physical reasoning (zero-sh…</a>   30.1%  █···██·█···● beats 4/4     easy · avg 86%         4.9%  too hard for it
-<a href="https://aclanthology.org/2021.emnlp-main.564.pdf">COPA</a>                                 69.0%  ▁·▁▁▁▅●█▆▂▁▁ beats 23/67   very easy · avg 97%    4.8%  at its level · several runs
+<a href="https://aclanthology.org/2021.emnlp-main.564.pdf">COPA</a>                                 69.0%  ▁·▁▁▁▅●█▆▂▁▁ beats 23/68   very easy · avg 97%    4.8%  at its level · several runs
 <a href="https://arxiv.org/html/2309.05463v1">PIQA</a>                                 70.5%  ▄●··▄·▄·▄·██ beats 1/8     easy · avg 88%         4.6%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2022.emnlp-main.335.pdf">COPEN concept identification in c…</a>   37.0%  ▃···▃▃·▃·●·█ beats 4/7     easy · avg 81%         3.2%  typical
 <a href="https://arxiv.org/html/2309.05463v1">BoolQ</a>                                61.8%  ▄●▄···▄··█▄▄ beats 1/8     easy · avg 89%         3.1%  several runs
 <a href="https://arxiv.org/html/2309.05463v1">WinoGrande</a>                           58.3%  ●··█···█▄▄·▄ beats 1/8     easy · avg 88%         3.0%  several runs
 <a href="https://arxiv.org/html/2309.05463v1">Social IQA</a>                           39.4%  ●▄····█▄▄··▄ beats 0/7     medium · avg 72%       2.5%  blunt · several runs
 <a href="https://huggingface.co/EleutherAI/gpt-j-6b/blob/47e169305d2e8376be1d31e765533382721b2cc1/README.md">LAMBADA (OpenAI version), last-wo…</a>   51.2%  ●·▄··█··█··▄ beats 0/7     very easy · avg 88%    2.5%  blunt · at its level
-<a href="https://aclanthology.org/2023.findings-emnlp.345.pdf">TriviaQA</a>                             11.8%  ▁▁▂▂●▄▃▆▅█▅▂ beats 14/80   easy · avg 77%         1.9%  small run
+<a href="https://aclanthology.org/2023.findings-emnlp.345.pdf">TriviaQA</a>                             11.8%  ▁▁▂▂●▄▃▆▅█▅▃ beats 14/81   easy · avg 78%         1.9%  small run
 <a href="https://aclanthology.org/2023.findings-emnlp.152.pdf">12-dataset text classification, 4…</a>   41.8%  ▂●··▂·█···▂▂ beats 1/8     easy · avg 79%         1.6%  blunt · at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.976.pdf">SciQ</a>                                 83.2%  ▂·▁▂▂●▆▃▇▆█▂ beats 9/51    very easy · avg 98%    1.2%  blunt · at its level · small run
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/openai-community/gpt2-xl/results_2024-04-29%2013%3A09%3A52.222616.json">PubMedQA</a>                             60.4%  ▂·▂●·▄▂▄▄▂█▂ beats 4/17    medium · avg 74%       0.8%  blunt · at its level · several runs

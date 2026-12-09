@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆█●▅▆▃▃▃▁    #174 of 327     17%     13
-coding          ▁▁▁▃▅▆█●▆▃▃▁    #175 of 483     24%      4
+agent tasks     ▁▁▄█●▅▆▄▅▂▁▁    #176 of 327     17%     13
+coding          ▁▁▁▃▅▆█●▆▃▃▁    #174 of 483     24%      4
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #171 of 411*    2.4%      1
 math            ▁▁▃▅█▆▅●▄▁▁▁    #130 of 453     13%      5
 web search      █··········●       #1 of 2*    0.8%      1
 </pre>
 
-<details><summary>agent tasks · #174 of 327 · 17% of its score</summary>
+<details><summary>agent tasks · #176 of 327 · 17% of its score</summary>
 
-Beats [o4-mini](o4-mini.md), [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
+Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
@@ -34,19 +34,19 @@ test                                result  vs the others in its run  difficulty
 <a href="https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/blob/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-oss-120b/workarena-l1.json">BrowserGym WorkArena-L1 (AgentLab…</a>   50.9%  █···█▄▄·●█·█ beats 6/10   hard · avg 29%          1.7%  at its level
 <a href="https://arxiv.org/html/2601.11868v1">Terminal-Bench 2.0 with Terminus …</a>   18.7%  ▃··▃·▃●██▅▃▅ beats 3/14   very hard · avg 6.7%    1.6%  sharp
 <a href="https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/blob/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-oss-120b/workarena-l2.json">BrowserGym WorkArena-L2 (AgentLab…</a>   11.5%  ▃▅▃·▅●▃··█·▃ beats 6/11   very hard · avg 4.0%    1.5%  sharp · noisy
-<a href="https://huggingface.co/MultiverseComputingCAI/Hypernova-60B-2602/blob/382391945c26d1ab65fc8bdc174865067cf80cd1/README.md">Terminal-Bench Hard</a>                  22.0%  ▂▅▆▂▂▆▂▂●▅▅▂ beats 16/27  very hard · avg 5.0%    1.4%  sharp · small run
+<a href="https://huggingface.co/MultiverseComputingCAI/Hypernova-60B-2602/blob/382391945c26d1ab65fc8bdc174865067cf80cd1/README.md">Terminal-Bench Hard</a>                  22.0%  ▂▅▆▂▂▆▂▂●▅▅▂ beats 16/27  very hard · avg 5.1%    1.4%  sharp · small run
 <a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">τ²-bench Airline</a>                     45.3%  ●▄······▄█▄▄ beats 0/6    hard · avg 29%          1.4%  at its level
 <a href="https://arxiv.org/html/2601.07022v1">τ²-bench Telecom</a>                     57.7%  ▁·▅█▆●▂▃▃▂▃▁ beats 49/89  hard · avg 16%          1.3%  sharp · at its level · noisy · small run
 <a href="https://arxiv.org/html/2508.10925v1">τ-bench Retail (maker)</a>               67.8%  ▁····▃·▂▇●▂▆ beats 16/28  medium · avg 38%        1.1%  at its level · small run
 <a href="https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/blob/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-oss-120b/miniwob.json">BrowserGym MiniWoB (AgentLab Gene…</a>   66.4%  ▅····▅▅●▃·▃█ beats 6/11   medium · avg 54%        1.0%  blunt · at its level
-<a href="https://arxiv.org/html/2508.10925v1">Humanity's Last Exam with tools (…</a>   19.0%  ▁·▁●▁▂▃▂█▅▄▁ beats 6/64   very hard · avg 11%     0.8%  small run
-<a href="https://arxiv.org/html/2508.10925v1">τ-bench Airline (maker)</a>              49.2%  ▁▁▁·▅▄▁█●▁▁▇ beats 21/28  hard · avg 25%          0.8%  at its level · small run
+<a href="https://arxiv.org/html/2508.10925v1">Humanity's Last Exam with tools (…</a>   19.0%  ▁·▁●▁▂▃▃█▅▄▁ beats 6/66   very hard · avg 11%     0.8%  small run
+<a href="https://arxiv.org/html/2508.10925v1">τ-bench Airline (maker)</a>              49.2%  ▁▁▁·▅▄▁█●▁▁▇ beats 21/28  hard · avg 26%          0.8%  at its level · small run
 <a href="https://arxiv.org/html/2606.11070v1">T1-Bench multi-domain conversatio…</a>   29.3%  ▂▂··▂·▂·▂●█▄ beats 5/11   hard · avg 25%          0.0%  blunt · at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>coding · #175 of 483 · 24% of its score</summary>
+<details><summary>coding · #174 of 483 · 24% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
@@ -55,7 +55,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, tw…</a>   41.8%  ▂·▂▃▅▂●█▆▄▂▂ beats 21/49  very hard · avg 8.5%     19%  sharp · at its level · several runs
 <a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">SWE-bench Verified</a>                   31.0%  █·●▄·······█ beats 3/6    hard · avg 31%          2.9%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results_duo.csv">WebApp1K-Duo-React pass@1 (onekq-…</a>   75.0%  ▁··▁·▁▁▁▆█▇● beats 39/45  hard · avg 31%          1.7%  at its level
-<a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">LiveCodeBench v6 (Aug 2024–May 20…</a>   69.9%  ▄▄·▄·····●·▄ beats 4/5    medium · avg 46%        1.0%  at its level
+<a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">LiveCodeBench v6 (Aug 2024–May 20…</a>   69.9%  ▄▄·▄·····●·▄ beats 4/5    medium · avg 47%        1.0%  at its level
 </pre>
 
 </details>
@@ -90,7 +90,7 @@ test                                result  vs the others in its run    difficul
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2508.10925v1">Humanity's Last Exam with tools (…</a>   19.0%  ▁·▁●▁▂▃▂█▅▄▁ beats 6/64   very hard · avg 11%    0.8%  small run
+<a href="https://arxiv.org/html/2508.10925v1">Humanity's Last Exam with tools (…</a>   19.0%  ▁·▁●▁▂▃▃█▅▄▁ beats 6/66   very hard · avg 11%    0.8%  small run
 </pre>
 
 </details>
@@ -103,13 +103,13 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.5771  ▁▄▃▃▇▄█▃●▁▁▁ beats 27/30    avg 0.424               5.3%  sharp
 <a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">Humanity's Last Exam</a>                 10.6%  ●····▄·█·▄·▄ beats 0/5      very hard · avg 4.1%    3.8%  several runs
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   58.7%  ▂▃▅▂▆▃█▅█●▃▆ beats 28/34    medium · avg 42%        2.3%  blunt · at its level
-<a href="https://aclanthology.org/2026.eacl-short.17.pdf">KCL-Essay vanilla</a>                    31.6%  ▁···▁▃▂●▂▃▃▂ beats 10/23    hard · avg 17%          2.1%  at its level
+<a href="https://aclanthology.org/2026.eacl-short.17.pdf">KCL-Essay vanilla</a>                    31.6%  ▁···▁▃▂●▂▃▃▂ beats 10/23    hard · avg 18%          2.1%  at its level
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   37.2%  ▁▁▁▁▁▂▂▃▄●█▃ beats 55/97    hard · avg 32%          1.9%  blunt · at its level
 <a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1167.5  ▁·▂▁▄▅●▃█▄▁▁ beats 24/62    avg 1041                1.7%  typical
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   43.2%  ▁▁·▁▂▂▄█●▅▄▄ beats 37/66    hard · avg 30%          1.7%  at its level
-<a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">MMLU-Pro</a>                             67.1%  ▁▁·▁▁▁▃▂●▅█▁ beats 80/190   medium · avg 51%        1.7%  at its level
-<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   76.4%  ▁▂▂▂▃█▃▆●▄▂▃ beats 73/95    easy · avg 65%          1.5%  typical
-<a href="https://arxiv.org/html/2508.10925v1">MMLU (maker)</a>                         90.0%  ▁▁▁▁▁▂▂▆█▇▆● beats 210/216  easy · avg 74%          1.3%  small run
+<a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">MMLU-Pro</a>                             67.1%  ▁▁·▁▁▁▃▂●▅█▁ beats 81/194   medium · avg 51%        1.7%  at its level
+<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   76.4%  ▁▂▂▂▃█▃▆●▄▂▃ beats 73/95    easy · avg 66%          1.5%  typical
+<a href="https://arxiv.org/html/2508.10925v1">MMLU (maker)</a>                         90.0%  ▁▁▁▁▁▂▂▆█▇▆● beats 212/218  easy · avg 74%          1.3%  small run
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                20.0%  █▁▁▁▂▂●▂▆▂▁▁ beats 86/170   very hard · avg 5.6%    1.1%  sharp · too hard for it · noisy
 <a href="https://aclanthology.org/2026.eacl-short.17.pdf">KCL-MCQA vanilla</a>                     29.2%  ▂···●▂▆▆██▆▂ beats 3/23     very hard · avg 30%     1.0%  at its level
 <a href="https://arxiv.org/html/2610.04118v1">LongSocialBench (full-context, 4-…</a>   39.5%  ▆▂·●█·▂▂·▄▄▂ beats 4/16     very hard · avg 36%     0.9%  blunt

@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ●▁▂▆█▄▅▆▃▃▃▁   #325 of 327*    6.9%      1
-coding          ▁▁▁▃▅▆█●▆▃▃▁   #160 of 483*    3.1%      1
+agent tasks     ●▁▄██▅▆▄▅▂▁▁   #325 of 327*    6.9%      1
+coding          ▁▁▁▃▅▆█●▆▃▃▁   #159 of 483*    3.1%      1
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #359 of 411*     26%      1
 </pre>
 
@@ -32,13 +32,13 @@ test     result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #160 of 483 · 3.1% of its score</summary>
+<details><summary>coding · #159 of 483 · 3.1% of its score</summary>
 
-Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall.
+Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/f186ab5041d6b768733b8ae8145151c867942134/build/v5.json">LiveCodeBench official release_v5…</a>   55.8%  █···●····█·█ beats 1/3    medium · avg 51%    3.1%  at its level · noisy
+<a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/f186ab5041d6b768733b8ae8145151c867942134/build/v5.json">LiveCodeBench official release_v5…</a>   55.8%  █···●····█·█ beats 1/3    medium · avg 52%    3.1%  at its level · noisy
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 UC Berkeley (Brooks, Holynski, Efros) · released 2023-01 · 0.86B params · mit
 
-**score 18.7** ±3.1 · #148 of 149 · from 6 benchmark results across 6 sources
+**score 18.7** ±3.1 · #149 of 150 · from 6 benchmark results across 6 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others       rank  counts  tests
-image to image / edit…  ●▁·▃▂▂█▄▂▅▂▁   #67 of 67     81%      4
+image to image / edit…  ●▁·▄▂▂█▅▃▅▃▂   #68 of 68     81%      4
 </pre>
 
-<details><summary>image to image / editing · #67 of 67 · 81% of its score</summary>
+<details><summary>image to image / editing · #68 of 68 · 81% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2512.02790v1#S6.T4">UnicBench (EN, overall)</a>              29.2%  ●····▂▄▂▄·█▂ beats 0/11   easy · avg 74%       33%  at its level
+<a href="https://arxiv.org/html/2512.02790v1#S6.T4">UnicBench (EN, overall)</a>              29.2%  ●····▂▄▂▄·█▂ beats 0/11   easy · avg 75%       33%  at its level
 <a href="https://arxiv.org/html/2605.13062v1#S4.T3">Edit-Compass (EN, overall)</a>           23.8%  ●▃▂·▃▆▂█·▃·▃ beats 0/20   hard · avg 46%       22%  too hard for it
-<a href="https://arxiv.org/html/2603.27862v1#S5.T3">ImagenWorld text-guided editing (…</a>   45.0%  ●··█··██···█ beats 0/4    easy · avg 74%       15%  at its level
+<a href="https://arxiv.org/html/2603.27862v1#S5.T3">ImagenWorld text-guided editing (…</a>   45.0%  ●··█··██···█ beats 0/4    easy · avg 75%       15%  at its level
 <a href="https://arxiv.org/html/2605.08163v2#S5.T3">MultiTextEdit cross-lingual text-…</a>   23.8%  ●·▄▄▄▄··█▄·▄ beats 0/8    medium · avg 52%     11%  typical
 </pre>
 

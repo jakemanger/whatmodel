@@ -6,7 +6,7 @@
 
 DeepFloyd · released 2023-04 · 4.3B params · deepfloyd-if-license
 
-**score 34.9** ±1.8 · #126 of 149 · from 7 benchmark results across 7 sources
+**score 34.9** ±1.7 · #127 of 150 · from 7 benchmark results across 7 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,20 +16,20 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others         rank  counts  tests
-text to image  ▂●▅▃▄▄█▃▂▁▁▁   #111 of 130     73%      5
+text to image  ▂●▅▃▄▄█▃▂▁▁▁   #112 of 131     73%      5
 </pre>
 
-<details><summary>text to image · #111 of 130 · 73% of its score</summary>
+<details><summary>text to image · #112 of 131 · 73% of its score</summary>
 
 Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md) here, though they rank higher overall. Trails [SDXL-Turbo](sdxl-turbo.md), [Stable Diffusion XL 1.0](sdxl.md) here, though they rank lower overall.
 
 <pre>
 test                                  result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2412.18150v2#S9.T10">EvalMuse-40K model ranking (FGA-B…</a>  2.77 / 5  █▄·▄●█▄▄█▄▄▄ beats 5/14   easy · avg 3.85 / 5     23%  at its level
+<a href="https://arxiv.org/html/2412.18150v2#S9.T10">EvalMuse-40K model ranking (FGA-B…</a>  2.77 / 5  █▄·▄●█▄▄█▄▄▄ beats 5/14   easy · avg 3.86 / 5     23%  at its level
 <a href="https://github.com/djghosh13/geneval/blob/af4902f24d3ca90ebbb446dd9891a59e0f82725f/README.md">GenEval</a>                                61.0%  ▅█···▅▃▃▃··● beats 10/10  easy · avg 79%          21%  at its level
 <a href="https://arxiv.org/html/2408.14339v1#S4.T4">ConceptMix (k=2 full-mark score)</a>       38.0%  ▄·▄·█●▄▄···▄ beats 4/7    easy · avg 67%          18%  at its level
 <a href="https://arxiv.org/html/2310.01596v4#S5.T4">ImagenHub text-guided generation …</a>     59.0%  ▄▄·●·······▄ beats 3/4    easy · avg 80%          10%  at its level
-<a href="https://github.com/tgxs002/HPSv2/blob/866735ecaae999fa714bd9edfa05aa2672669ee3/README.md#the-hps-benchmark">HPS v2 benchmark (4-style average)</a>     27.3%  ▃··▃▅·▅·▅▅●▅ beats 11/14  hard · avg 27%         0.1%  blunt · at its level
+<a href="https://github.com/tgxs002/HPSv2/blob/866735ecaae999fa714bd9edfa05aa2672669ee3/README.md#the-hps-benchmark">HPS v2 benchmark (4-style average)</a>     27.3%  ▃··▃▅·▅·▅▅●▅ beats 11/14  hard · avg 28%         0.1%  blunt · at its level
 </pre>
 
 </details>
@@ -38,7 +38,7 @@ test                                  result  vs the others in its run  difficul
 
 <pre>
 test                                                           result  vs the others in its run  difficulty                counts  why
-<a href="https://arxiv.org/html/2406.16562v3#S5.T3">EvalAlign human text-image alignm…</a>  5.4500 mean human alignment score  █▄▄·█·▄█▄▄·● beats 11/11  avg 6.289 mean human al…     20%  typical
+<a href="https://arxiv.org/html/2406.16562v3#S5.T3">EvalAlign human text-image alignm…</a>  5.4500 mean human alignment score  █▄▄·█·▄█▄▄·● beats 11/11  avg 6.288 mean human al…     20%  typical
 <a href="https://arxiv.org/html/2311.04287v1#S7.T5">HEIM text-image alignment (aspect…</a>                              58.9%  ▁····●▁·▁··▁ beats 4/9    very easy · avg 92%         5.6%  sharp · at its level · noisy
 </pre>
 

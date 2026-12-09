@@ -16,30 +16,28 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆█▄▅▆▃▃●▁    #17 of 327     59%      3
-coding       ▁▁▁▃▅▆█▇▆▃▃●   #12 of 483*     33%      1
+agent tasks  ▁▁▄██▅▆▄▅●▁▁    #14 of 327     59%      3
+coding       ▁▁▁▃▅▆█▇▆▃▃●   #12 of 483*     34%      1
 </pre>
 
-<details><summary>agent tasks · #17 of 327 · 59% of its score</summary>
-
-Trails [Kimi K3.1 Pro](kimi-k3-1-pro.md), [GPT-6 Sol](gpt-6-sol.md), [Claude Opus 5](claude-opus-5.md) here, though they rank lower overall.
+<details><summary>agent tasks · #14 of 327 · 59% of its score</summary>
 
 <pre>
 test                                    result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0990 IPS  ▁▁▁▃▃█▃●▂▁▁▁ beats 62/75  avg -0.497 IPS     50%  sharp
-<a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">JobBench (maker)</a>                         75.3%  █·█····█···● beats 3/3    hard · avg 27%    5.7%  at its level
-<a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">OSWorld 2.1 (partial score) (make…</a>       78.4%  ██·····●·███ beats 2/5    hard · avg 30%    3.7%  small run
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.1006 IPS  ▁▁▂▃▄█▃●▁▁▁▁ beats 61/75  avg -0.496 IPS     47%  sharp
+<a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">OSWorld 2.1 (partial score) (make…</a>       78.4%  █·██·█··●███ beats 4/7    hard · avg 31%    5.9%  typical
+<a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">JobBench (maker)</a>                         75.3%  ▃······▃·█▅● beats 7/7    hard · avg 27%    5.7%  at its level
 </pre>
 
 </details>
 
-<details><summary>coding · #12 of 483 · 33% of its score</summary>
+<details><summary>coding · #12 of 483 · 34% of its score</summary>
 
 Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Gemini 4 Hydrogen](gemini-4-hydrogen.md), [Gemini 4 Argon](gemini-4-argon.md) here, though they rank higher overall. Trails [Qwen4-Max](qwen4-max.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1723.5  ▁▂▃▂▅█▄▇█▅●▂ beats 134/145  avg 1005       33%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1723.2  ▁▂▃▂▅█▄▇▇▆●▂ beats 135/146  avg 1006       34%  sharp
 </pre>
 
 </details>
@@ -60,8 +58,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   83% ▇▇▇▇▇▇▇▇▇▇
-<a name="first-party-meta-scores"></a><a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">Meta vendor-reported benchmark scores f…</a>        4   16% ▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   81% ▇▇▇▇▇▇▇▇▇▇
+<a name="first-party-meta-scores"></a><a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">Meta vendor-reported benchmark scores f…</a>        4   18% ▇▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 79.8
 </pre>
