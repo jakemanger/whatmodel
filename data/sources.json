@@ -82,7 +82,11 @@
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/search_style_control/latest-00000-of-00001.parquet",
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_video/latest-00000-of-00001.parquet",
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_to_video/latest-00000-of-00001.parquet",
-      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/video_edit/latest-00000-of-00001.parquet"
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/video_edit/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/agent/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/image_edit/latest-00000-of-00001.parquet"
     ],
     "name": "LMArena leaderboard dataset",
     "kind": "dataset",
@@ -3098,7 +3102,8 @@
       "huggingface.co/codellama/CodeLlama-70b-Instruct-hf/blob/397cae981dffaf5d5c9c90e89a0a75a850528b70/README.md",
       "huggingface.co/codellama/CodeLlama-70b-Python-hf/blob/e037619532ec8449a01ecd5b253d065ac81637b6/README.md",
       "developer.meta.com/ai/models/muse-voice-transcribe",
-      "research.meta.ai/blog/muse-spark-open"
+      "research.meta.ai/blog/muse-spark-open",
+      "dev.meta.ai/docs/muse-ember"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
@@ -3112,20 +3117,22 @@
   },
   {
     "id": "first-party-meta-scores",
-    "name": "Meta vendor-reported benchmark scores for its own Muse models (Muse Wonder model card, Muse Spark 1.3 evaluation methodology, Muse Spark Open model card)",
+    "name": "Meta vendor-reported benchmark scores for its own Muse models (Muse Wonder model card, Muse Spark 1.3 evaluation methodology, Muse Spark Open model card, Muse Ember 1.1 announcement and evaluation methodology)",
     "match": [
       "research.meta.ai/static/muse-wonder-model-card",
       "research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology",
-      "huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md"
+      "huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md",
+      "research.meta.ai/blog/muse-ember-1-1",
+      "research.meta.ai/static/muse-ember-1-1-evaluation-methodology"
     ],
     "kind": "first-party",
     "license": "Factual vendor-reported score (not licensed content)",
     "terms_url": "https://research.meta.ai/blog/muse-wonder",
     "verdict": "allowed",
-    "checked": "2026-10-16",
+    "checked": "2026-12-09",
     "exact": true,
     "icon": "research.meta.ai",
-    "attribution": "Meta, vendor-reported results for Meta’s own Muse models from the Muse Wonder model card (2026-10-12) and the Muse Spark 1.3 evaluation methodology (2026-09-02); individual figures hand-recorded 2026-10-14; percentages converted to fractions. Muse Spark Open model card (meta-models/Muse-Spark-Open-816B-A42B@0fb0247, 2026-10-15) with its evaluation methodology PDF, figures hand-recorded 2026-10-16. Only rows Meta ran itself; scores the documents credit to Artificial Analysis, Vals AI, Surge, Datacurve or Abundant AI, and other labs’ columns, are not used. Lab-reported, not independent measurements. No endorsement.",
+    "attribution": "Meta, vendor-reported results for Meta’s own Muse models from the Muse Wonder model card (2026-10-12) and the Muse Spark 1.3 evaluation methodology (2026-09-02); individual figures hand-recorded 2026-10-14; percentages converted to fractions. Muse Spark Open model card (meta-models/Muse-Spark-Open-816B-A42B@0fb0247, 2026-10-15) with its evaluation methodology PDF, figures hand-recorded 2026-10-16. Only rows Meta ran itself; scores the documents credit to Artificial Analysis, Vals AI, Surge, Datacurve or Abundant AI, and other labs’ columns, are not used. Lab-reported, not independent measurements. No endorsement. Muse Ember 1.1 announcement (research.meta.ai/blog/muse-ember-1-1, 2026-12-08) evaluation table with its evaluation methodology PDF: only the OSWorld 2.1 row Meta ran itself (\"Internal results from Meta’s evaluation suite\") for Muse Ember 1.1 and 1.0, figures hand-recorded 2026-12-09; the -AA rows, Artificial Analysis Index, Vals Index, Agent Arena Index and Arena-3D are third-party and not used.",
     "quote": "Owner policy 2026-10-07: a vendor’s published scores for its own models may be hand-recorded one figure at a time with link, date and printed settings, labelled lab-reported; cells the source credits to a third party are not used."
   },
   {
@@ -12337,7 +12344,7 @@
   },
   {
     "id": "first-party-nvidia-scores",
-    "name": "NVIDIA vendor-reported benchmark scores for its own Nemotron models (Hugging Face model cards)",
+    "name": "NVIDIA vendor-reported benchmark scores for its own Nemotron and SANA models (Hugging Face model cards)",
     "match": [
       "huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16/blob/dfaf35de3e30f1867dd8dbc38a7fc9fb52d3914f/README.md#evaluation-results",
       "huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md#evaluation-results",
@@ -12348,16 +12355,18 @@
       "huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks",
       "huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks",
       "huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16/blob/567021037ff88364143e24ea05e6abd0f72086ff/README.md#benchmarks",
-      "huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/blob/1db54d5b12533ff1bcaa8e42cf4c667988a1f1be/README.md#benchmarks"
+      "huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/blob/1db54d5b12533ff1bcaa8e42cf4c667988a1f1be/README.md#benchmarks",
+      "huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/49542809a6056358ec4ebf3fe4973669103d1752/README.md#benchmark",
+      "github.com/NVlabs/Sana/blob/21146e6d9b154bb9e5821d8c8f4f22afec7746d6/docs/sana_video25.md"
     ],
     "kind": "first-party",
     "license": "Factual vendor-reported score (not licensed content)",
     "terms_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16/blob/dfaf35de3e30f1867dd8dbc38a7fc9fb52d3914f/README.md",
     "verdict": "allowed",
-    "checked": "2026-10-29",
+    "checked": "2026-12-09",
     "exact": true,
     "icon": "huggingface.co",
-    "attribution": "NVIDIA, vendor-reported results for NVIDIA's own Nemotron models from pinned Hugging Face cards; individual figures hand-recorded 2026-10-07; percentages converted to fractions. Lab-reported. No endorsement. Additional own-model facts reviewed 2026-10-29; see docs/research/refresh-2026-10-29.md.",
+    "attribution": "NVIDIA, vendor-reported results for NVIDIA's own Nemotron models from pinned Hugging Face cards; individual figures hand-recorded 2026-10-07; percentages converted to fractions. Lab-reported. No endorsement. Additional own-model facts reviewed 2026-10-29; see docs/research/refresh-2026-10-29.md. SANA-Video 2.5 card (Efficient-Large-Model/SANA-Video_2.5@4954280, NVIDIA Research), Benchmark table, base-model VBench total hand-recorded 2026-12-09. NVIDIA’s own SANA-Video 2.5 run guide (NVlabs/Sana@21146e6 docs/sana_video25.md): its stated GPU memory for a 5-second clip and its run command, observed 2026-12-09.",
     "quote": "Owner rule (b), approved 2026-10-07: a vendor's own published score for its own model may be recorded by hand one figure at a time; one vendor entry groups that vendor's pages into one evaluator. Match URLs carry the '#evaluation-results' fragment so these rows stay separate from the existing per-card entries (card-nvidia-nvidia-nemotron-3-nano-4b-bf16, card-nvidia-nvidia-nemotron-nano-9b-v2) that match the bare README URLs."
   },
   {
@@ -13018,7 +13027,8 @@
     "match": [
       "huggingface.co/upstage/SOLAR-10.7B-Instruct-v1.0/blob/090d405e6fe7b4c7b0b999a67f5c6dee0514a7ad/config.json",
       "huggingface.co/upstage/Solar-Open2-250B/blob/9190fbe63a2ad8e17fc766ccceb36de7c66f004b/README.md",
-      "huggingface.co/upstage/solar-pro-preview-instruct/blob/dd4bcf7006df9b1ce3f87711e702e4063832aae3/config.json"
+      "huggingface.co/upstage/solar-pro-preview-instruct/blob/dd4bcf7006df9b1ce3f87711e702e4063832aae3/config.json",
+      "console.upstage.ai/docs/models/solar-mini-4-5"
     ],
     "exact": true,
     "license": "Factual first-party specification (not licensed content)",
@@ -13026,7 +13036,7 @@
     "quote": "Owner policy 2026-09-25: the vendor's own published list price/context limit for its own service, recorded manually as a fact with link and observation date; no page text or compilation reproduced; not scraped. Extended 2026-10-06 (llm-context lane) to the maker's own pinned model card / official technical report / official docs stating the context window of its own model; never used for benchmark scores.",
     "attribution": "Upstage official model cards and configuration, observed 2026-10-07",
     "verdict": "allowed",
-    "checked": "2026-10-09"
+    "checked": "2026-12-09"
   },
   {
     "id": "first-party-internlm",
@@ -15087,7 +15097,8 @@
     "id": "first-party-openbmb",
     "name": "OpenBMB official model cards and configuration",
     "match": [
-      "huggingface.co/openbmb/MiniCPM3-4B/blob/d6b14ddaefdb11c624dd75c3c779549bc90b08cb/README.md"
+      "huggingface.co/openbmb/MiniCPM3-4B/blob/d6b14ddaefdb11c624dd75c3c779549bc90b08cb/README.md",
+      "huggingface.co/openbmb/MiniCPM5-15B-A2.5B/blob/7fb38b9e63b56bf2bf9558a961bccca65fc2d2b6/README.md"
     ],
     "kind": "first-party",
     "exact": true,
@@ -15096,7 +15107,7 @@
     "quote": "Owner policy 2026-09-25: the vendor's own published list price/context limit for its own service, recorded manually as a fact with link and observation date; no page text or compilation reproduced; not scraped. Extended 2026-10-06 (llm-context lane) to the maker's own pinned model card / official technical report / official docs stating the context window of its own model; never used for benchmark scores.",
     "attribution": "OpenBMB official model cards and configuration, observed 2026-10-10",
     "verdict": "allowed",
-    "checked": "2026-10-10"
+    "checked": "2026-12-09"
   },
   {
     "id": "first-party-simplescaling",
@@ -20497,5 +20508,174 @@
     "attribution": "Subquadratic, benchmark results, list prices and context window it published for its own SubQ models on subq.ai, observed 2026-12-08. Lab-reported, not independent. Not endorsed by Subquadratic.",
     "quote": "Owner rule (b), 2026-10-07 (docs/research/vendor-terms-2026-10-07.md). A vendor’s own published score for its own model may be recorded from its announcement page, model card or docs, one figure at a time, with the exact page, date and printed settings. Only the maker’s own models’ cells are used: other labs’ columns and cells the page credits to a third party (including Artificial Analysis) are excluded. Also covers the vendor’s own list price and context window (owner policy 2026-09-25). AA-LCR (Artificial Analysis) is not used. Remove these rows if the maker objects.",
     "icon": "subq.ai"
+  },
+  {
+    "id": "first-party-microsoft-ai-mai-transcribe-2-5",
+    "name": "Microsoft AI MAI-Transcribe-2.5 announcement (list price)",
+    "match": [
+      "microsoft.ai/news/mai-transcribe-2-5/"
+    ],
+    "kind": "first-party",
+    "license": "Factual vendor-published price (not licensed content)",
+    "terms_url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "verdict": "allowed",
+    "checked": "2026-12-09",
+    "exact": false,
+    "attribution": "Microsoft AI, its own published price for its own MAI-Transcribe-2.5 model (\"$0.10 per hour of audio\"), announcement dated 2026-12-03, observed 2026-12-09. Not endorsed by Microsoft. Matching is non-exact only because the page URL ends in a slash; it covers this one announcement path.",
+    "quote": "Owner policy 2026-09-25: a vendor’s own published list price, context window or max output for its own service may be recorded by hand from its official page, with the link and observation date. Benchmark figures on this page are not used."
+  },
+  {
+    "id": "first-party-translated-lara",
+    "name": "Translated vendor-reported scores and facts for its own Lara Mini base model (arXiv paper and Hugging Face card)",
+    "match": [
+      "arxiv.org/html/2611.16956v1#S5.T7",
+      "arxiv.org/html/2611.16956v1#A4.T21",
+      "huggingface.co/translated/Lara-4-Mini-Base/blob/48c46224189dca89b77e75a5a32c3beaa747d61d/README.md"
+    ],
+    "kind": "first-party",
+    "license": "Factual vendor-reported score (not licensed content)",
+    "terms_url": "https://arxiv.org/abs/2611.16956",
+    "verdict": "allowed",
+    "checked": "2026-12-09",
+    "exact": true,
+    "icon": "arxiv.org",
+    "attribution": "Translated (Lara Team), results it published for its own Lara Mini base model in arXiv 2611.16956v1 (Tables 7 and 21) and the context length in its pinned Hugging Face card (translated/Lara-4-Mini-Base@48c4622); individual figures hand-recorded 2026-12-09; percentages converted to fractions. The paper is CC BY-NC-SA 4.0, so no open-licence route is claimed; recorded under owner rule (b) only. Lab-reported, not independent. Not endorsed by Translated.",
+    "quote": "Owner rule (b), 2026-10-07 (docs/research/vendor-terms-2026-10-07.md). A vendor’s own published score for its own model may be recorded from its announcement page, model card or docs, one figure at a time, with the exact page, date and printed settings. Only the maker’s own models’ cells are used: other labs’ columns and cells the page credits to a third party are excluded. Also covers the vendor’s own list price and context window (owner policy 2026-09-25). Remove these rows if the maker objects."
+  },
+  {
+    "id": "card4-nanbeige-nanbeige4-3-3b",
+    "name": "Nanbeige/Nanbeige4.3-3B model card",
+    "kind": "first-party",
+    "exact": true,
+    "license": "Apache-2.0",
+    "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+    "terms_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B/blob/e46ac262e4e8baad8ac4c34ea96e49ab4d3a81de/README.md",
+    "quote": "Hugging Face metadata and the README front matter at the pinned revision declare 'license: apache-2.0' (observed 2026-12-09). Owner rule (b): the maker's own figures for its own model, reviewed one at a time against the saved card; other models' columns and cells credited to third parties are not used.",
+    "attribution": "Nanbeige. Nanbeige/Nanbeige4.3-3B model card. Source: https://huggingface.co/Nanbeige/Nanbeige4.3-3B/blob/e46ac262e4e8baad8ac4c34ea96e49ab4d3a81de/README.md. Licence: Apache-2.0. Changes: the model's own cells transcribed into JSON; percentages divided by 100. Lab-reported, not independent. No endorsement.",
+    "scope": "Own-model cells (thinking mode) for existing benchmark ids only, plus the stated context length.",
+    "verdict": "allowed",
+    "checked": "2026-12-09",
+    "icon": "huggingface.co",
+    "match": [
+      "huggingface.co/Nanbeige/Nanbeige4.3-3B/blob/e46ac262e4e8baad8ac4c34ea96e49ab4d3a81de/README.md"
+    ]
+  },
+  {
+    "id": "card4-internlm-sage-evolve-35b",
+    "name": "internlm/Sage-Evolve-35B model card",
+    "kind": "first-party",
+    "exact": true,
+    "license": "MIT",
+    "license_url": "https://opensource.org/license/mit",
+    "terms_url": "https://huggingface.co/internlm/Sage-Evolve-35B/blob/c411848dbe0badadb89ba2107dbf560996252d28/README.md",
+    "quote": "Hugging Face metadata and the README front matter at the pinned revision declare 'license: mit' (observed 2026-12-09). Owner rule (b): the maker's own figures for its own model, reviewed one at a time against the saved card; other models' columns and cells credited to third parties are not used.",
+    "attribution": "InternLM (Shanghai AI Laboratory). internlm/Sage-Evolve-35B model card. Source: https://huggingface.co/internlm/Sage-Evolve-35B/blob/c411848dbe0badadb89ba2107dbf560996252d28/README.md. Licence: MIT. Changes: the model's own cells transcribed into JSON; percentages divided by 100. Lab-reported, not independent. No endorsement.",
+    "scope": "Own-model cells for existing benchmark ids only (longbench-v2, ruler-128k, livecodebench-v6-window-unspecified, writingbench); context length from the same revision's deployment guide.",
+    "verdict": "allowed",
+    "checked": "2026-12-09",
+    "icon": "huggingface.co",
+    "match": [
+      "huggingface.co/internlm/Sage-Evolve-35B/blob/c411848dbe0badadb89ba2107dbf560996252d28/README.md#evaluation-results",
+      "huggingface.co/internlm/Sage-Evolve-35B/blob/c411848dbe0badadb89ba2107dbf560996252d28/deployment_guide.md"
+    ]
+  },
+  {
+    "id": "first-party-nex-agi",
+    "name": "Nex AGI vendor-reported results and facts for its own Nex N3-266B-Base (technical report and Hugging Face card)",
+    "match": [
+      "github.com/sii-nex/Nex-N3-266B-Base/blob/7523cb9be0e6ecd8f5832b366c1633dbcad5caf7/report.pdf",
+      "huggingface.co/nex-agi/Nex-N3-266B-Base/blob/483262ce54287000e00556569d61ef7f62586b74/README.md"
+    ],
+    "kind": "first-party",
+    "license": "Factual vendor-reported score (not licensed content)",
+    "terms_url": "https://github.com/sii-nex/Nex-N3-266B-Base/blob/7523cb9be0e6ecd8f5832b366c1633dbcad5caf7/report.pdf",
+    "verdict": "allowed",
+    "checked": "2026-12-09",
+    "exact": true,
+    "icon": "huggingface.co",
+    "attribution": "Nex AGI (Shanghai Innovation Institute), Nex N3-266B-Base technical report at sii-nex/Nex-N3-266B-Base@7523cb9 (2026-12-08), Table 7 'N3-Base 266B-A13B' column (prompted base-model evaluation, protocol in Appendix B); figures hand-recorded 2026-12-09, percentages divided by 100; other base models' columns not used. Context length from the pinned Hugging Face card. The GitHub repository states no licence, so only owner rule (b) applies. Lab-reported, not independent. No endorsement.",
+    "quote": "Owner rule (b), 2026-10-07 (docs/research/vendor-terms-2026-10-07.md): a vendor’s own published score for its own model may be recorded by hand one figure at a time with the exact page, date and printed settings; other models’ columns and cells credited to a third party (including Artificial Analysis) are not used. Remove these rows if the maker objects. Owner policy 2026-09-25: a vendor’s own published list price, context window or max output for its own model or service may be recorded by hand from its official page, with the link and observation date."
+  },
+  {
+    "id": "first-party-moss",
+    "name": "Moss inference models documentation (price and context for its own models)",
+    "match": [
+      "docs.moss.dev/docs/inference/models"
+    ],
+    "kind": "first-party",
+    "license": "Factual vendor-published price and specification (not licensed content)",
+    "terms_url": "https://docs.moss.dev/docs/inference/models",
+    "verdict": "allowed",
+    "checked": "2026-12-09",
+    "exact": true,
+    "icon": "docs.moss.dev",
+    "attribution": "Moss, its own list price and context window for moss/fastlane-1 on docs.moss.dev, observed 2026-12-09. Third-party CALLM scores on its blog are not used. Lab-reported, not independent. No endorsement.",
+    "quote": "Owner rule (b), 2026-10-07 (docs/research/vendor-terms-2026-10-07.md): a vendor’s own published score for its own model may be recorded by hand one figure at a time with the exact page, date and printed settings; other models’ columns and cells credited to a third party (including Artificial Analysis) are not used. Remove these rows if the maker objects. Owner policy 2026-09-25: a vendor’s own published list price, context window or max output for its own model or service may be recorded by hand from its official page, with the link and observation date."
+  },
+  {
+    "id": "first-party-google-medgemma-2",
+    "name": "Google MedGemma 2 model cards (context length)",
+    "match": [
+      "huggingface.co/google/medgemma-2-26B-A4B-it/blob/7b3cfd24a9016d61812993108993b225c840f38e/README.md",
+      "huggingface.co/google/medgemma-2-E4B-it/blob/394ee9f08c07a240872abc64a7b63e0bb8cbc13b/README.md"
+    ],
+    "kind": "first-party",
+    "license": "Factual first-party specification (not licensed content)",
+    "terms_url": "https://huggingface.co/google/medgemma-2-26B-A4B-it/blob/7b3cfd24a9016d61812993108993b225c840f38e/README.md",
+    "verdict": "allowed",
+    "checked": "2026-12-09",
+    "exact": true,
+    "icon": "huggingface.co",
+    "attribution": "Google, context lengths stated in its own pinned MedGemma 2 model cards, observed 2026-12-09. No scores are taken from these cards. Lab-reported, not independent. No endorsement.",
+    "quote": "Owner rule (b), 2026-10-07 (docs/research/vendor-terms-2026-10-07.md): a vendor’s own published score for its own model may be recorded by hand one figure at a time with the exact page, date and printed settings; other models’ columns and cells credited to a third party (including Artificial Analysis) are not used. Remove these rows if the maker objects. Owner policy 2026-09-25: a vendor’s own published list price, context window or max output for its own model or service may be recorded by hand from its official page, with the link and observation date."
+  },
+  {
+    "id": "first-party-openbmb-scores",
+    "name": "OpenBMB vendor-reported scores for its own MiniCPM5-15B-A2.5B (model card evaluation table)",
+    "match": [
+      "huggingface.co/openbmb/MiniCPM5-15B-A2.5B/blob/7fb38b9e63b56bf2bf9558a961bccca65fc2d2b6/README.md#evaluation-results"
+    ],
+    "kind": "first-party",
+    "license": "Factual vendor-reported score (not licensed content)",
+    "terms_url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B/blob/7fb38b9e63b56bf2bf9558a961bccca65fc2d2b6/README.md",
+    "verdict": "allowed",
+    "checked": "2026-12-09",
+    "exact": true,
+    "icon": "huggingface.co",
+    "attribution": "OpenBMB, MiniCPM5-15B-A2.5B model card at 7fb38b9, 'Evaluation Results' table (an inline SVG whose cells are text), column 'MiniCPM5-15B-A2.5B'; figures checked one at a time 2026-12-09, percentages divided by 100. Rows the card marks as Artificial Analysis values or AA-aligned are not used. Lab-reported, not independent. No endorsement.",
+    "quote": "Owner rule (b), 2026-10-07 (docs/research/vendor-terms-2026-10-07.md): a vendor’s own published score for its own model may be recorded by hand one figure at a time with the exact page, date and printed settings; other models’ columns and cells credited to a third party (including Artificial Analysis) are not used. Remove these rows if the maker objects. Owner policy 2026-09-25: a vendor’s own published list price, context window or max output for its own model or service may be recorded by hand from its official page, with the link and observation date."
+  },
+  {
+    "id": "first-party-upstage-scores",
+    "name": "Upstage vendor-reported scores for its own Solar Mini 4.5 (technical blog)",
+    "match": [
+      "www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+    ],
+    "kind": "first-party",
+    "license": "Factual vendor-reported score (not licensed content)",
+    "terms_url": "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog",
+    "verdict": "allowed",
+    "checked": "2026-12-09",
+    "exact": true,
+    "icon": "upstage.ai",
+    "attribution": "Upstage, Solar Mini 4.5 technical blog, results for its own model; figures hand-recorded 2026-12-09, percentages divided by 100. Artificial Analysis figures and other models' columns are not used. Lab-reported, not independent. No endorsement.",
+    "quote": "Owner rule (b), 2026-10-07 (docs/research/vendor-terms-2026-10-07.md): a vendor’s own published score for its own model may be recorded by hand one figure at a time with the exact page, date and printed settings; other models’ columns and cells credited to a third party (including Artificial Analysis) are not used. Remove these rows if the maker objects. Owner policy 2026-09-25: a vendor’s own published list price, context window or max output for its own model or service may be recorded by hand from its official page, with the link and observation date."
+  },
+  {
+    "id": "first-party-xingchen",
+    "name": "China Telecom XingChen-AGI vendor-reported scores and facts for its own Xing4.1-Preview (Hugging Face card)",
+    "match": [
+      "huggingface.co/XingChen-AGI/Xing4.1-Preview/blob/0b056837dd19d4348e8d71395b340e7af0236382/README.md",
+      "huggingface.co/XingChen-AGI/Xing4.1-Preview/blob/0b056837dd19d4348e8d71395b340e7af0236382/README.md#evaluation-results"
+    ],
+    "kind": "first-party",
+    "license": "Factual vendor-reported score (not licensed content)",
+    "terms_url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview/blob/0b056837dd19d4348e8d71395b340e7af0236382/README.md",
+    "verdict": "allowed",
+    "checked": "2026-12-09",
+    "exact": true,
+    "icon": "huggingface.co",
+    "attribution": "China Telecom (XingChen-AGI), Xing4.1-Preview model card at 0b05683: context length and its own evaluation-results cells, hand-recorded 2026-12-09, percentages divided by 100. Lab-reported, not independent. No endorsement.",
+    "quote": "Owner rule (b), 2026-10-07 (docs/research/vendor-terms-2026-10-07.md): a vendor’s own published score for its own model may be recorded by hand one figure at a time with the exact page, date and printed settings; other models’ columns and cells credited to a third party (including Artificial Analysis) are not used. Remove these rows if the maker objects. Owner policy 2026-09-25: a vendor’s own published list price, context window or max output for its own model or service may be recorded by hand from its official page, with the link and observation date."
   }
 ]

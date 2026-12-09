@@ -90011,5 +90011,1286 @@
     },
     "local": null,
     "identity_note": "SubQ Snap 1.3, Subquadratic's long-context decision model (probabilities over supplied options; per call up to 256 questions, 2,500 options, 16 images), released 7 Dec 2026; successor to Snap 1.2 (11 Nov 2026, not in catalogue). No published score maps to an existing decision benchmark id (Enterprise-16 is HF Decision Index edition 0.3, not 0.4.1; the Artificial Analysis Decision Index figures are excluded)."
+  },
+  {
+    "id": "muse-ember-1-1",
+    "name": "Muse Ember 1.1",
+    "provider": "Meta",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://research.meta.ai/blog/muse-ember-1-1",
+    "source": "https://research.meta.ai/blog/muse-ember-1-1",
+    "open_weights": false,
+    "license": "proprietary",
+    "context_k": 1048.576,
+    "context_source": "https://dev.meta.ai/docs/muse-ember",
+    "context_note": "Meta docs model page lists muse-ember-1.1 and muse-ember-1.0 with 'Context window' 1,048,576 tokens and max output 524,288 tokens. Observed 2026-12-09.",
+    "api": {
+      "url": "https://dev.meta.ai/docs/muse-ember",
+      "provider": "Meta",
+      "price_in": 0.07,
+      "price_out": 0.35,
+      "price_source": "https://dev.meta.ai/docs/pricing-rate-limits",
+      "price_note": "USD per 1M tokens, Meta Model API Standard mode for muse-ember-1.1 (Contributor mode not available for Muse Ember); cached input $0.002 excluded. 'Muse Ember 1.1 has no long-context rates: it charges the same rate at any context length.' Promotional: free on Model API from December 8 until 11:59pm Pacific Time on December 15, 2026 (rate limited to 150 RPM / 3,000,000 TPM); the list rate applies after that. Meta official pricing page, observed 2026-12-09."
+    },
+    "local": null,
+    "identity_note": "Announced 2026-12-08 by Meta ('Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier'); available the same day on Meta Model API and Muse Code as muse-ember-1.1. Successor to Muse Ember (muse-ember-1.0), which stays available; Meta's docs list both ids. Parameters not published. Arena entry 'Muse Ember 1.1 (Max)' (webdev, org 'meta', Proprietary, first listed 2026-12-08) is this model at max reasoning effort (Meta: 'max' is the default effort), mapped like 'Muse Ember (Max)' -> muse-ember.",
+    "identity_sources": [
+      "https://research.meta.ai/blog/muse-ember-1-1",
+      "https://dev.meta.ai/docs/muse-ember",
+      "https://dev.meta.ai/docs/pricing-rate-limits",
+      "https://research.meta.ai/static/muse-ember-1-1-evaluation-methodology"
+    ],
+    "identity_evidence": [
+      {
+        "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet",
+        "reported_label": "Muse Ember 1.1 (Max)"
+      }
+    ]
+  },
+  {
+    "id": "mai-transcribe-2-5",
+    "name": "MAI-Transcribe-2.5",
+    "provider": "Microsoft AI",
+    "category": "stt",
+    "released": "2026-12",
+    "released_source": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe",
+      "provider": "Microsoft Azure",
+      "price": 0.0016667,
+      "unit": "audio-minute",
+      "price_source": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "price_note": "USD per input audio minute: Microsoft AI's MAI Transcribe 2.5 announcement (Dec 3, 2026) states '$0.10 per hour of audio' (÷60); the MAI-Transcribe-2.5 model card PDF (last updated December 1, 2026) states the same under Pricing. The microsoft.ai model page labels this 'Pricing (limited time)'. The Azure Speech pricing page (azure.microsoft.com/en-us/pricing/details/speech) did not list MAI-Transcribe-2.5 when checked. Product: Azure Speech fast transcription (enhancedMode). API model: MAI-Transcribe-2.5. Price basis: vendor-announced per-hour rate, per-hour to per-minute scaling only. Currency: USD. Microsoft AI official announcement, observed 2026-12-09."
+    },
+    "local": null,
+    "source": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "identity_note": "Microsoft AI's in-house speech-to-text model MAI-Transcribe-2.5, announced Dec 3, 2026 (model card version 2026-12-03 in the Foundry catalog). Called through Azure Speech fast transcription with enhancedMode.model = \"MAI-Transcribe-2.5\" (Microsoft Learn: 'The following models are supported: MAI-Transcribe-2.5, MAI-Transcribe-2'). 65 languages (MAI-Transcribe-2: 60). Model card: 'Autoregressive speech-to-text model'. Separate from mai-transcribe-2. Closed weights; parameter count not published.",
+    "identity_sources": [
+      "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe",
+      "https://microsoft.ai/pdf/MAI-Transcribe-2.5-Model-Card-Memo.pdf"
+    ]
+  },
+  {
+    "id": "fish-audio-transcribe-2-pro",
+    "name": "Fish Audio Transcribe 2 Pro",
+    "provider": "Fish Audio",
+    "category": "stt",
+    "released": "2026-12",
+    "released_source": "https://fish.audio/blog/fish-audio-transcribe-2/",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text",
+      "provider": "Fish Audio",
+      "price": 0.0026667,
+      "unit": "audio-minute",
+      "price_source": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+      "price_note": "USD per input audio minute: Fish Audio's Pricing & Rate Limits page, ASR models table, lists `transcribe-2-pro` (recommended) at $0.16 / audio hour (÷60), the list price from January 1, 2027 08:00 UTC. Through December 31, 2026 it is billed at a launch promotion price of $0.06 / audio hour ($0.001/min). Product: Fish Audio Speech to Text API (POST /v1/asr). API model: transcribe-2-pro (model header must match exactly, otherwise billed as transcribe-1). Price basis: published pay-as-you-go list rate; diarization and key terms included. Currency: USD. Fish Audio official docs, observed 2026-12-09."
+    },
+    "local": null,
+    "source": "https://fish.audio/blog/fish-audio-transcribe-2/",
+    "identity_note": "Fish Audio's batch speech-to-text model transcribe-2-pro on POST /v1/asr, announced December 2, 2026 ('Transcribe 2 Pro is the new generation of Transcribe 1 Pro for files'; 'available today in the API'). Distinct from fish-audio-transcribe-1 (transcribe-1, deprecated, retires December 31, 2026), transcribe-1-pro, and the realtime transcribe-stream-2. Closed weights; no parameter count published.",
+    "identity_sources": [
+      "https://fish.audio/blog/fish-audio-transcribe-2/",
+      "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"
+    ]
+  },
+  {
+    "id": "fish-audio-transcribe-stream-2",
+    "name": "Fish Audio Transcribe Stream 2",
+    "provider": "Fish Audio",
+    "category": "stt",
+    "released": "2026-12",
+    "released_source": "https://fish.audio/blog/fish-audio-transcribe-2/",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+      "provider": "Fish Audio",
+      "price": 0.0043333,
+      "unit": "audio-minute",
+      "price_source": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+      "price_note": "USD per minute of realtime session time: Fish Audio's Pricing & Rate Limits page, ASR models table, lists `transcribe-stream-2` (Realtime ASR, recommended) at $0.26 / session hour (÷60), the list price from January 1, 2027 08:00 UTC; through December 31, 2026 it is billed at a launch promotion price of $0.12 / session hour. Billed per second of session time, not audio, so idle session time also counts. Product: Fish Audio realtime ASR (WebSocket). API model: transcribe-stream-2 (header must match exactly, otherwise billed as transcribe-stream-1). Currency: USD. Fish Audio official docs, observed 2026-12-09."
+    },
+    "local": null,
+    "source": "https://fish.audio/blog/fish-audio-transcribe-2/",
+    "identity_note": "Fish Audio's realtime (streaming, WebSocket) speech-to-text model transcribe-stream-2, announced December 2, 2026 alongside Transcribe 2 Pro; benchmarked by Fish with 'the November 28, 2026 build of Transcribe Stream 2'. Successor of transcribe-stream-1; separate product from the batch transcribe-2-pro. Closed weights; no parameter count published.",
+    "identity_sources": [
+      "https://fish.audio/blog/fish-audio-transcribe-2/",
+      "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"
+    ]
+  },
+  {
+    "id": "sana-video-2-5",
+    "name": "SANA-Video 2.5",
+    "provider": "NVIDIA",
+    "category": "video",
+    "released": "2026-11",
+    "released_source": "https://arxiv.org/abs/2611.37711",
+    "open_weights": true,
+    "license": "apache-2.0",
+    "license_source": "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/49542809a6056358ec4ebf3fe4973669103d1752/README.md",
+    "params_b": 16.9,
+    "params_b_source": "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/49542809a6056358ec4ebf3fe4973669103d1752/README.md",
+    "params_note": "Model card: '16B: 14B video stream + 2B audio stream (16,917,427,648 in total)'. The NVlabs/Sana doc (docs/sana_video25.md) splits it 14.32B vision tower + 2.60B audio transformer = 16.92B. Excludes the Qwen3-VL-4B text encoder and the VAEs.",
+    "model_repo": "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5",
+    "api": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "bf16",
+          "gb": 46,
+          "platform": "nvidia",
+          "cmd": "git clone https://github.com/NVlabs/Sana && cd Sana && bash environment_setup.sh sana && conda activate sana && python inference_video_scripts/inference_sana_video25.py --config configs/sana_video25/SanaVideo25_768p.yaml --prompt \"A street drummer plays a fast rhythm on plastic buckets at a busy crosswalk\" --duration 5 --seed 42",
+          "source": "https://github.com/NVlabs/Sana/blob/21146e6d9b154bb9e5821d8c8f4f22afec7746d6/docs/sana_video25.md",
+          "note": "NVIDIA's own doc, 'GPU memory' section, measured at 1344x768 on one GPU: 'A 5-second clip needs about 46 GB; 10- and 15-second clips need an 80 GB GPU' (components load one at a time; transformer BF16 45/57/68 GB for 5/10/15 s). Command: the doc's setup steps plus its first inference example (default rewrite mode with the small Qwen3-4B rewriter, ~8 GB, loaded separately). Weights, Qwen3-VL-4B text encoder, LTX-2.5 video VAE and MiniMax-H3 audio VAE download from Hugging Face on first use. The few-step checkpoint and the audio VAE are also subject to the MiniMax H3 Community License."
+        }
+      ]
+    },
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/tree/49542809a6056358ec4ebf3fe4973669103d1752",
+      "source": "https://huggingface.co/api/models/Efficient-Large-Model/SANA-Video_2.5/revision/49542809a6056358ec4ebf3fe4973669103d1752",
+      "checked": "2026-12-09",
+      "revision": "49542809a6056358ec4ebf3fe4973669103d1752",
+      "note": "Public, ungated repository with checkpoints/SANA_Video_2.5.safetensors (base, 33.8 GB BF16) and checkpoints/SANA_Video_2.5_fewstep.safetensors (few-step distilled, 33.9 GB) plus the Qwen3-VL-4B-Instruct text encoder."
+    },
+    "source": "https://nvlabs.github.io/Sana/Video25/",
+    "identity_note": "NVIDIA Research's SANA-Video 2.5 (arXiv 2611.37711, v1 27 Nov 2026; project page footer '© 2026 NVIDIA'; weights copyright NVIDIA per the repo NOTICE): text-to-video-with-audio, 1344x768, 24 fps, 5/10/15 s clips with 32 kHz stereo sound, English/Chinese dialogue. This entry is the base model (checkpoints/SANA_Video_2.5.safetensors, 30-step sampler with CFG per the doc); the same repo also holds a few-step model distilled from it with MiniMax-H3 as DMD teacher. Weights: Apache 2.0 per card and NOTICE; the few-step model and the MiniMax-H3 audio VAE it needs also follow the MiniMax H3 Community License. Not SANA-Video 2.0 (5B, no audio) or the 2025 SANA-Video 2B. HF repo created 2026-11-30, last modified 2026-12-07.",
+    "identity_sources": [
+      "https://nvlabs.github.io/Sana/Video25/",
+      "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/49542809a6056358ec4ebf3fe4973669103d1752/README.md",
+      "https://arxiv.org/abs/2611.37711"
+    ]
+  },
+  {
+    "id": "lara-mini-base",
+    "name": "Lara Mini Base",
+    "provider": "Translated",
+    "category": "llm",
+    "released": "2026-11",
+    "released_source": "https://arxiv.org/abs/2611.16956",
+    "open_weights": true,
+    "license": "cc-by-nc-sa-4.0",
+    "license_source": "https://huggingface.co/translated/Lara-4-Mini-Base/blob/48c46224189dca89b77e75a5a32c3beaa747d61d/README.md",
+    "params_b": 7.2,
+    "active_b": 0.6,
+    "params_b_source": "https://huggingface.co/translated/Lara-4-Mini-Base/blob/48c46224189dca89b77e75a5a32c3beaa747d61d/README.md",
+    "params_note": "Model card: 'Parameters 7.2B total, 0.6B active per token (embeddings included)'. Hugging Face safetensors metadata: 7,281,684,672 BF16 parameters. MoE with 128 routed experts (top-4) plus 1 shared expert.",
+    "context_k": 128,
+    "context_source": "https://huggingface.co/translated/Lara-4-Mini-Base/blob/48c46224189dca89b77e75a5a32c3beaa747d61d/README.md",
+    "context_note": "Model card: 'Context length 4,096 tokens in the first three stages; 131,072 after the long-context stage' and 'Behavior beyond 131,072 tokens is untested.' 131,072 tokens = 128k. Observed 2026-12-09.",
+    "model_repo": "https://huggingface.co/translated/Lara-4-Mini-Base",
+    "api": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "bf16",
+          "gb": 14.6,
+          "platform": "nvidia",
+          "cmd": "python -c \"import torch; from transformers import AutoModelForCausalLM, AutoTokenizer; p='translated/Lara-4-Mini-Base'; t=AutoTokenizer.from_pretrained(p); m=AutoModelForCausalLM.from_pretrained(p, dtype=torch.bfloat16, device_map='cuda'); i=t('La Divina Commedia è un poema scritto da', return_tensors='pt').to(m.device); print(t.decode(m.generate(**i, max_new_tokens=32, do_sample=False)[0], skip_special_tokens=True))\"",
+          "source": "https://huggingface.co/translated/Lara-4-Mini-Base/blob/48c46224189dca89b77e75a5a32c3beaa747d61d/README.md",
+          "size_source": "https://huggingface.co/api/models/translated/Lara-4-Mini-Base/revision/48c46224189dca89b77e75a5a32c3beaa747d61d?blobs=true",
+          "note": "The card's own Transformers usage example as a one-liner. Requires transformers>=5.24 (native support) and approved access to the gated repo plus a Hugging Face login (huggingface-cli login). gb = three safetensors shards 4.90 + 4.76 + 4.90 GB at the pinned revision (re-run npm run sizes to confirm). Base model: continues text; no chat template or instruction tuning."
+        }
+      ]
+    },
+    "access": {
+      "kind": "gated",
+      "url": "https://huggingface.co/translated/Lara-4-Mini-Base",
+      "source": "https://huggingface.co/api/models/translated/Lara-4-Mini-Base",
+      "checked": "2026-12-09",
+      "revision": "48c46224189dca89b77e75a5a32c3beaa747d61d",
+      "note": "Manually gated: 'Access is granted for non-commercial purposes, such as research and reproducibility studies. Please share your name and affiliation: each request is reviewed by our team.' CC BY-NC-SA 4.0, non-commercial only."
+    },
+    "source": "https://huggingface.co/translated/Lara-4-Mini-Base/blob/48c46224189dca89b77e75a5a32c3beaa747d61d/README.md",
+    "identity_note": "Translated SRL's Lara Mini base (Hugging Face repo translated/Lara-4-Mini-Base; card: 'a multilingual mixture-of-experts base model by Translated, with 7.2B total and 0.6B active parameters per token, pretrained from scratch on 6T tokens and extended to a context of 128k tokens'). Base (pretrained) model only, 45 languages; not an instruct/chat model and not the Lara Translate product. Paper arXiv 2611.16956 v1, 12 Nov 2026; HF repo created 2026-11-11.",
+    "identity_sources": [
+      "https://huggingface.co/translated/Lara-4-Mini-Base/blob/48c46224189dca89b77e75a5a32c3beaa747d61d/README.md",
+      "https://arxiv.org/abs/2611.16956",
+      "https://laratranslate.com/research"
+    ]
+  },
+  {
+    "id": "flux-3-1-video",
+    "name": "FLUX 3.1 Video",
+    "provider": "Black Forest Labs",
+    "category": "video",
+    "released": "2026-12",
+    "released_source": "https://bfl.ai/blog/flux-3-1-video",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://docs.bfl.ai/flux_3_1/flux31_video_overview",
+      "provider": "Black Forest Labs",
+      "price": 0.12,
+      "unit": "video-second",
+      "price_source": "https://bfl.ai/pricing",
+      "price_note": "USD per second of output video, FLUX 3.1 Video Quality (the default mode), Text / Image → Video at HD (the default resolution class; 16:9 hd is 1280×704 per BFL docs), with synchronized audio. BFL pricing page list price $0.12/s; a launch promotion shows $0.06/s ('50% off until 23 Dec'; the docs pricing page adds '25% off December 23, 2026–January 6, 2027'). Other list rates: Quality Reference → Video HD $0.13/s; Fast T/I→V HD $0.10/s, Fast Reference HD $0.11/s; Quality T/I→V FHD $0.22/s, QHD $0.28/s, UHD $0.41/s. Requests with references (including video edits) use the Reference to Video rate. Product: BFL API, endpoint /v1/flux-3.1-video. Price basis: published per-second list rate. Currency: USD. Black Forest Labs pricing page, observed 2026-12-09."
+    },
+    "local": null,
+    "source": "https://bfl.ai/blog/flux-3-1-video",
+    "identity_note": "Black Forest Labs' FLUX 3.1 Video (blog dated December 9, 2026): one API endpoint (https://api.bfl.ai/v1/flux-3.1-video) for text-to-video, image-to-video (start_frame), video editing and multi-reference generation from up to 8 image, video and audio references; MP4 at 24 fps, always with synchronized audio; whole-second durations 5 to 20 or auto; hd/fhd/qhd/uhd; 'quality' (default) and 'fast' modes are settings of this one model. Successor to flux-3-video (FLUX 3 Video, 2026-08). API only at launch; the blog says companies can license FLUX weights, but no open weights are published. The '#1 on Design Arena' Elo figures and the 28.1 s speed figure on the blog are credited to Design Arena and are not used.",
+    "identity_sources": [
+      "https://bfl.ai/blog/flux-3-1-video",
+      "https://docs.bfl.ai/flux_3_1/flux31_video_overview",
+      "https://bfl.ai/pricing"
+    ]
+  },
+  {
+    "id": "nanbeige4-3-3b",
+    "name": "Nanbeige4.3-3B",
+    "provider": "Nanbeige",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://huggingface.co/api/models/Nanbeige/Nanbeige4.3-3B/revision/e46ac262e4e8baad8ac4c34ea96e49ab4d3a81de",
+    "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B/blob/e46ac262e4e8baad8ac4c34ea96e49ab4d3a81de/README.md",
+    "open_weights": true,
+    "license": "apache-2.0",
+    "license_source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B/blob/e46ac262e4e8baad8ac4c34ea96e49ab4d3a81de/README.md",
+    "params_b": 4.17,
+    "active_b": 4.17,
+    "params_b_source": "https://huggingface.co/api/models/Nanbeige/Nanbeige4.3-3B/revision/e46ac262e4e8baad8ac4c34ea96e49ab4d3a81de",
+    "params_note": "Hugging Face safetensors metadata at the pinned sha: 4,169,800,704 BF16 parameters (embeddings included). Card: 'a Looped Transformer architecture with only 3B non-embedding parameters'. Looped (weight-shared) dense model, so every weight is used for each token; recorded total = active.",
+    "context_k": 524.288,
+    "context_source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B/blob/e46ac262e4e8baad8ac4c34ea96e49ab4d3a81de/README.md",
+    "context_note": "Pinned card, section 4 Quickstart: 'The model supports a context length of up to 524,288 tokens (512K).' Observed 2026-12-09.",
+    "api": null,
+    "model_repo": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+    "local": {
+      "variants": [
+        {
+          "quant": "q6_k",
+          "gb": 3.72,
+          "cmd": "ollama run hf.co/Nanbeige/Nanbeige4.3-3B-GGUF:Q6_K",
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF/blob/fe50591c889c2beeb957f0bc39a9bec23783846f/README.md",
+          "size_source": "https://huggingface.co/api/models/Nanbeige/Nanbeige4.3-3B-GGUF/revision/fe50591c889c2beeb957f0bc39a9bec23783846f?blobs=true",
+          "note": "Official Nanbeige GGUF repo (Nanbeige/Nanbeige4.3-3B-GGUF @fe50591); command printed verbatim in its card ('Or pull directly from Hugging Face'). Card: Q6_K is the 'Recommended' tier, 'QAD + RL-QAT', 3.47 GiB; Nanbeige4.3-3B-Q6_K.gguf = 3,722,832,480 bytes per HF API. Card: llama.cpp needs a release 'with nanbeige architecture support'. Not freshly executed."
+        },
+        {
+          "quant": "q4_k_m",
+          "gb": 2.79,
+          "cmd": "ollama run hf.co/Nanbeige/Nanbeige4.3-3B-GGUF:Q4_K_M",
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF/blob/fe50591c889c2beeb957f0bc39a9bec23783846f/README.md",
+          "size_source": "https://huggingface.co/api/models/Nanbeige/Nanbeige4.3-3B-GGUF/revision/fe50591c889c2beeb957f0bc39a9bec23783846f?blobs=true",
+          "note": "Same official GGUF repo and the same documented hf.co/<repo>:<quant> pull form with the Q4_K_M file from the card's 'Available Files' table (2.60 GiB, 'Sensitivity-aware mixed-precision + QAD'); 2,793,675,360 bytes per HF API. Not freshly executed."
+        },
+        {
+          "quant": "q8_0",
+          "gb": 4.43,
+          "cmd": "ollama run hf.co/Nanbeige/Nanbeige4.3-3B-GGUF:Q8_0",
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF/blob/fe50591c889c2beeb957f0bc39a9bec23783846f/README.md",
+          "size_source": "https://huggingface.co/api/models/Nanbeige/Nanbeige4.3-3B-GGUF/revision/fe50591c889c2beeb957f0bc39a9bec23783846f?blobs=true",
+          "note": "Same official GGUF repo, Q8_0 file (4.13 GiB in the card); 4,434,786,912 bytes per HF API. Not freshly executed."
+        },
+        {
+          "quant": "bf16",
+          "gb": 8.34,
+          "platform": "nvidia",
+          "cmd": "vllm serve Nanbeige/Nanbeige4.3-3B --host 0.0.0.0 --port 8000 --tensor-parallel-size 1 --gpu-memory-utilization 0.8 --enable-auto-tool-choice --reasoning-parser nanbeige --tool-call-parser nanbeige",
+          "source": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B/blob/e46ac262e4e8baad8ac4c34ea96e49ab4d3a81de/README.md",
+          "size_source": "https://huggingface.co/api/models/Nanbeige/Nanbeige4.3-3B/revision/e46ac262e4e8baad8ac4c34ea96e49ab4d3a81de?blobs=true",
+          "note": "The card's vLLM example with its MODEL_PATH=Nanbeige/Nanbeige4.3-3B substituted, on one line. Two BF16 safetensors files, 8,339,624,728 bytes at the pinned sha. Not freshly executed."
+        }
+      ]
+    },
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B/tree/e46ac262e4e8baad8ac4c34ea96e49ab4d3a81de",
+      "source": "https://huggingface.co/api/models/Nanbeige/Nanbeige4.3-3B/revision/e46ac262e4e8baad8ac4c34ea96e49ab4d3a81de",
+      "checked": "2026-12-09",
+      "revision": "e46ac262e4e8baad8ac4c34ea96e49ab4d3a81de",
+      "note": "Public, ungated repository. Official FP8, INT8, INT4, GGUF and DFlash2 variants are linked from the GGUF card."
+    },
+    "identity_note": "Nanbeige (Kanzhun; contact nanbeige@kanzhun.com on the card) Nanbeige4.3-3B, a compact agentic model built on Nanbeige/Nanbeige4.2-3B (card base_model) with on-policy distillation from Nanbeige4.3-33B (catalogue id nanbeige4-3-33b). HF repo created 2026-12-08; README pinned at e46ac26 (2026-12-09). Text only; thinking on by default (enable_thinking), reported evals use thinking mode with preserve_thinking=true. Not Nanbeige4.2-3B or nanbeige4-3b-thinking-2511. Card comparison columns are Nanbeige runs of other models and are not used. No official API.",
+    "identity_sources": [
+      "https://huggingface.co/Nanbeige/Nanbeige4.3-3B/blob/e46ac262e4e8baad8ac4c34ea96e49ab4d3a81de/README.md",
+      "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF/blob/fe50591c889c2beeb957f0bc39a9bec23783846f/README.md"
+    ]
+  },
+  {
+    "id": "search-asr",
+    "name": "Search-ASR",
+    "provider": "Alibaba (FunAudioLLM)",
+    "category": "stt",
+    "released": "2026-12",
+    "released_source": "https://huggingface.co/api/models/FunAudioLLM/Search-ASR/revision/dec595b122d4031ca83e5562eafc9a3e917ffecf",
+    "source": "https://huggingface.co/FunAudioLLM/Search-ASR/blob/dec595b122d4031ca83e5562eafc9a3e917ffecf/README.md",
+    "open_weights": true,
+    "license": "apache-2.0",
+    "license_source": "https://huggingface.co/FunAudioLLM/Search-ASR/blob/dec595b122d4031ca83e5562eafc9a3e917ffecf/README.md",
+    "params_b": 31.7,
+    "params_b_source": "https://huggingface.co/api/models/FunAudioLLM/Search-ASR/revision/dec595b122d4031ca83e5562eafc9a3e917ffecf",
+    "params_note": "Hugging Face safetensors metadata at the pinned sha: 31,719,205,488 BF16 parameters. Card base_model: Qwen/Qwen3-Omni-30B-A3B-Instruct (MoE); the Search-ASR card itself does not state active parameters, so none are recorded.",
+    "api": null,
+    "local": null,
+    "model_repo": "https://huggingface.co/FunAudioLLM/Search-ASR",
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/FunAudioLLM/Search-ASR/tree/dec595b122d4031ca83e5562eafc9a3e917ffecf",
+      "source": "https://huggingface.co/api/models/FunAudioLLM/Search-ASR/revision/dec595b122d4031ca83e5562eafc9a3e917ffecf",
+      "checked": "2026-12-09",
+      "revision": "dec595b122d4031ca83e5562eafc9a3e917ffecf",
+      "note": "Public, ungated repository: the final BF16 checkpoint (13 safetensors shards, 63.4 GB), tokenizer, chat template and configuration. Card: 'weights alone do not enable Web search'; running it as published needs the companion code's deployment guide (github.com/QwenAudio/Search-ASR) and a Serper API key. That GitHub repository could not be read from this environment, so no run command is listed."
+    },
+    "identity_note": "Search-ASR ('Training Speech Agents to Search for Entity-Aware Speech Recognition'), published by Alibaba's FunAudioLLM organisation on Hugging Face (repo created 2026-12-06, model release commit 6068ae8 the same day): a speech agent fine-tuned from Qwen3-Omni-30B-A3B-Instruct that searches the Web to verify uncertain entity spellings while transcribing English and Chinese. Output is text. Card results are relative only ('53.1% lower English WER · 25.5% lower Chinese CER relative to Qwen3-Omni' on 498 English and 395 Chinese entity-focused utterances); absolute numbers are only in an image of the paper table, on an entity benchmark with no catalogue id. Weights Apache-2.0; companion benchmarks CC BY 4.0 per card.",
+    "identity_sources": [
+      "https://huggingface.co/FunAudioLLM/Search-ASR/blob/dec595b122d4031ca83e5562eafc9a3e917ffecf/README.md"
+    ]
+  },
+  {
+    "id": "nex-n3-266b-base",
+    "name": "Nex N3-266B-Base",
+    "provider": "Nex-AGI",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://huggingface.co/api/models/nex-agi/Nex-N3-266B-Base/revision/483262ce54287000e00556569d61ef7f62586b74",
+    "source": "https://huggingface.co/nex-agi/Nex-N3-266B-Base/blob/483262ce54287000e00556569d61ef7f62586b74/README.md",
+    "open_weights": true,
+    "license": "apache-2.0",
+    "license_source": "https://huggingface.co/nex-agi/Nex-N3-266B-Base/blob/483262ce54287000e00556569d61ef7f62586b74/README.md",
+    "params_b": 265.4,
+    "active_b": 13.8,
+    "params_b_source": "https://huggingface.co/nex-agi/Nex-N3-266B-Base/blob/483262ce54287000e00556569d61ef7f62586b74/README.md",
+    "params_note": "Card: 'a Mixture-of-Experts (MoE) base model with 265.4B total parameters and 13.8B activated parameters per token'; spec table 'Total / Activated Parameters 265.4B / 13.8B per token' (43 layers, 256 routed experts with 6 active + 1 shared). HF safetensors metadata: 265,073,357,312 BF16 + 358,823,585 F32.",
+    "context_k": 1048.576,
+    "context_source": "https://huggingface.co/nex-agi/Nex-N3-266B-Base/blob/483262ce54287000e00556569d61ef7f62586b74/README.md",
+    "context_note": "Pinned card, Model Specifications table: 'Max Context Length 1,048,576 (1M)'. Observed 2026-12-09.",
+    "api": null,
+    "model_repo": "https://huggingface.co/nex-agi/Nex-N3-266B-Base",
+    "local": {
+      "variants": [
+        {
+          "quant": "bf16",
+          "gb": 531.6,
+          "platform": "nvidia",
+          "cmd": "python -c \"import torch; from transformers import AutoConfig, AutoModelForCausalLM, AutoTokenizer; p='nex-agi/Nex-N3-266B-Base'; c=AutoConfig.from_pretrained(p, trust_remote_code=True); t=AutoTokenizer.from_pretrained(p, trust_remote_code=True); m=AutoModelForCausalLM.from_pretrained(p, config=c, torch_dtype=torch.bfloat16, device_map='auto', trust_remote_code=True); i=t('The fundamental theorem of calculus states that', return_tensors='pt').to(m.device); print(t.decode(m.generate(**i, max_new_tokens=128)[0], skip_special_tokens=True))\"",
+          "source": "https://huggingface.co/nex-agi/Nex-N3-266B-Base/blob/483262ce54287000e00556569d61ef7f62586b74/README.md",
+          "size_source": "https://huggingface.co/api/models/nex-agi/Nex-N3-266B-Base/revision/483262ce54287000e00556569d61ef7f62586b74?blobs=true",
+          "note": "The card's Quickstart Transformers example as a one-liner (trust_remote_code registers NexN3ForCausalLM). 107 BF16 safetensors shards, 531,585,600,772 bytes at the pinned sha; needs a multi-GPU node (device_map='auto'). Card: running the full model needs 'an inference engine (e.g., adapted SGLang / vLLM) or transformers runtime that registers NexN3ForCausalLM'; no engine command is given. Unaligned base model: plain-text completion only. Not freshly executed."
+        }
+      ]
+    },
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/nex-agi/Nex-N3-266B-Base/tree/483262ce54287000e00556569d61ef7f62586b74",
+      "source": "https://huggingface.co/api/models/nex-agi/Nex-N3-266B-Base/revision/483262ce54287000e00556569d61ef7f62586b74",
+      "checked": "2026-12-09",
+      "revision": "483262ce54287000e00556569d61ef7f62586b74",
+      "note": "Public, ungated repository (initial release commit 1f7601e, 2026-12-08)."
+    },
+    "identity_note": "Nex N3-266B-Base from Nex AGI / Shanghai Innovation Institute (SII): the post-annealing base checkpoint (15.8T tokens) of a from-scratch MoE on the DeepSeek-V4-Flash sparse-attention architecture (NexN3ForCausalLM). Raw pretrained base model without instruction tuning ('not suitable for direct conversational use'). Not the pre-annealing nex-agi/Nex-N3-266B-Phase3 checkpoint (15.4T tokens) and not the GLM-based nex-n2-6. Technical report: report.pdf in github.com/sii-nex/Nex-N3-266B-Base (commit 7523cb9, 2026-12-08). Tiny-SFT and Lean-proving figures on the card and in the report are for fine-tuned derivatives and are not used.",
+    "identity_sources": [
+      "https://huggingface.co/nex-agi/Nex-N3-266B-Base/blob/483262ce54287000e00556569d61ef7f62586b74/README.md",
+      "https://github.com/sii-nex/Nex-N3-266B-Base/blob/7523cb9be0e6ecd8f5832b366c1633dbcad5caf7/report.pdf"
+    ]
+  },
+  {
+    "id": "sage-evolve-35b",
+    "name": "Sage-Evolve-35B",
+    "provider": "Shanghai AI Laboratory (InternLM)",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://huggingface.co/api/models/internlm/Sage-Evolve-35B/revision/c411848dbe0badadb89ba2107dbf560996252d28",
+    "source": "https://huggingface.co/internlm/Sage-Evolve-35B/blob/c411848dbe0badadb89ba2107dbf560996252d28/README.md",
+    "open_weights": true,
+    "license": "mit",
+    "license_source": "https://huggingface.co/internlm/Sage-Evolve-35B/blob/c411848dbe0badadb89ba2107dbf560996252d28/README.md",
+    "params_b": 35.95,
+    "active_b": 3,
+    "params_b_source": "https://huggingface.co/internlm/Sage-Evolve-35B/blob/c411848dbe0badadb89ba2107dbf560996252d28/README.md",
+    "params_note": "Card: 'Validated on a 35B total / 3B active MoE architecture'. HF safetensors metadata at the pinned sha: 35,951,817,904 BF16 + 4,800 F32 parameters. config.json: Qwen3_5MoeForConditionalGeneration, 256 experts, 8 per token.",
+    "context_k": 262.144,
+    "context_source": "https://huggingface.co/internlm/Sage-Evolve-35B/blob/c411848dbe0badadb89ba2107dbf560996252d28/deployment_guide.md",
+    "context_note": "Not stated in the card text. The maker's pinned deployment guide's 'Long-Context Serving' example sets '--session-len 262144' and says longer (256K–512K) inference needs YaRN RoPE scaling; config.json max_position_embeddings 262144. 262,144 tokens = 262.144k. Observed 2026-12-09.",
+    "api": null,
+    "model_repo": "https://huggingface.co/internlm/Sage-Evolve-35B",
+    "local": {
+      "variants": [
+        {
+          "quant": "bf16",
+          "gb": 71.9,
+          "platform": "nvidia",
+          "cmd": "vllm serve internlm/Sage-Evolve-35B --trust-remote-code --tensor-parallel-size 2 --reasoning-parser qwen3 --enable-auto-tool-choice --tool-call-parser qwen3_coder",
+          "source": "https://huggingface.co/internlm/Sage-Evolve-35B/blob/c411848dbe0badadb89ba2107dbf560996252d28/deployment_guide.md",
+          "size_source": "https://huggingface.co/api/models/internlm/Sage-Evolve-35B/revision/c411848dbe0badadb89ba2107dbf560996252d28?blobs=true",
+          "note": "The maker's deployment guide 'vLLM / Basic Serving without MTP' command on one line (tensor parallel 2; LMDeploy >=0.13.0 and SGLang commands are also given). 22 BF16 safetensors shards, 71,903,879,176 bytes at the pinned sha. Not freshly executed."
+        }
+      ]
+    },
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/internlm/Sage-Evolve-35B/tree/c411848dbe0badadb89ba2107dbf560996252d28",
+      "source": "https://huggingface.co/api/models/internlm/Sage-Evolve-35B/revision/c411848dbe0badadb89ba2107dbf560996252d28",
+      "checked": "2026-12-09",
+      "revision": "c411848dbe0badadb89ba2107dbf560996252d28",
+      "note": "Public, ungated repository; MIT LICENSE file in the repo."
+    },
+    "identity_note": "Sage-Evolve-35B from Shanghai Artificial Intelligence Laboratory (InternLM org), a 35B-A3B MoE post-trained with the Sage Evolve 1.0 automated self-evolution framework (project page sage-evolve.github.io; technical report 'Coming Soon'). Architecture Qwen3_5MoeForConditionalGeneration per config.json; the card compares against Qwen3.5-35B-Base/-A3B but declares no base_model. HF repo created 2026-12-03, weights finished 2026-12-08, README pinned at c411848 (2026-12-08). Recommended sampling: temperature 0.8, top_p 0.95, top_k 50. Thinking/non-thinking mode of the reported evaluations is not stated. Comparison columns are not used.",
+    "identity_sources": [
+      "https://huggingface.co/internlm/Sage-Evolve-35B/blob/c411848dbe0badadb89ba2107dbf560996252d28/README.md",
+      "https://huggingface.co/internlm/Sage-Evolve-35B/blob/c411848dbe0badadb89ba2107dbf560996252d28/deployment_guide.md"
+    ]
+  },
+  {
+    "id": "qwen-audio-3-1-understanding",
+    "name": "Qwen-Audio-3.1-Understanding",
+    "provider": "Alibaba",
+    "category": "stt",
+    "released": "2026-12",
+    "released_source": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://www.alibabacloud.com/help/en/model-studio/audio-understanding",
+      "provider": "Alibaba Cloud Model Studio"
+    },
+    "local": null,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/audio-understanding",
+    "identity_note": "Alibaba Cloud Model Studio model id qwen-audio-3.1-understanding, listed 2026-12-08 in both the Singapore and China (Beijing) sections of 'Model releases and updates' (Last Updated Dec 09, 2026): 'an audio-language model that combines speech recognition, speaker-attributed transcription, and general-purpose audio understanding'. The Audio understanding guide (Last Updated Dec 08, 2026) documents transcription ('Transcribe the speech in this recording accurately.'), speaker-attributed transcription, multilingual and dialect recognition, hotwords and audio QA; one audio file per request, up to 10 minutes. Single-turn only. Separate from the Qwen-Audio-3.1-ASR-Flash family and from qwen-audio-3-0-asr. Billed per token (Model Studio pricing, Singapore: input $0.9, output $0.41 per million tokens; China (Beijing) $0.848 / $0.382), so no per-audio-minute price is recorded: Alibaba publishes no audio-token rate for it.",
+    "identity_sources": [
+      "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "https://www.alibabacloud.com/help/en/model-studio/audio-understanding",
+      "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    ]
+  },
+  {
+    "provider": "ShengShu (Vidu)",
+    "category": "video",
+    "released": "2026-12",
+    "released_source": "https://arxiv.org/abs/2612.05429",
+    "open_weights": true,
+    "license": "vidu-s3-community",
+    "license_source": "https://huggingface.co/GensPI/Vidu-S3/blob/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6/README.md",
+    "api": null,
+    "local": null,
+    "model_repo": "https://huggingface.co/GensPI/Vidu-S3",
+    "source": "https://huggingface.co/GensPI/Vidu-S3/blob/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6/README.md",
+    "id": "vidu-s3-avatar-pro",
+    "name": "Vidu S3 Avatar Pro",
+    "params_b": 133,
+    "active_b": 24,
+    "params_b_source": "https://huggingface.co/GensPI/Vidu-S3/blob/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6/README.md",
+    "params_note": "Card Checkpoints table: 'Avatar Pro | MoE, 133B total / 24B active | Calibrated W4A8'. Excludes the shared 13B INT8 Avatar refiner, LightVAE decoder, Audio VAE and the upstream T5Gemma, Wan and wav2vec2 encoders.",
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/GensPI/Vidu-S3/tree/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6/avatar-pro",
+      "source": "https://huggingface.co/api/models/GensPI/Vidu-S3/revision/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6",
+      "checked": "2026-12-09",
+      "revision": "7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6",
+      "note": "HF API reports the repo public and not gated; the card nonetheless says to sign in with an account that can access Vidu S3, and inference also needs Google's gated T5Gemma encoder. Licence: Vidu S3 Community Model License Agreement (licensor Beijing Shengshu Technology Co., Ltd.; 'Excluded Territories' are the European Union, the United Kingdom, the United States and the Republic of Korea, where use needs separate written authorization; commercial use above USD 1,000,000 annual revenue needs authorization). Run commands are in the official GitHub quick start (github.com/shengshu-ai/Vidu-S3), which could not be read from this environment, and no memory requirement is stated on the card, so no local variant is listed."
+    },
+    "identity_note": "ShengShu (with Tsinghua University) Vidu S3-Avatar, Pro backbone: real-time 1080p interactive character video with lip sync and body movement from a portrait/first frame, driving speech or audio, text directions and optional reference images (offline: initial portrait + driving audio + prompt timeline). Open weights published 2026-12-07 (technical report arXiv 2612.05429, v1 3 Dec 2026, CC BY 4.0: 'Starting December 7, 2026, the model weights will be available on Hugging Face'). Shares the 13B INT8 refiner with Avatar Mini. Distinct from the hosted Vidu S2 Avatar API and the Vidu Q-series generators. Report benchmarks (internal avatar benchmark, HOIVG, GroundedInter, MoChaBench, THEval) have no catalogue ids and do not name the Pro/Mini backbone per row.",
+    "identity_sources": [
+      "https://huggingface.co/GensPI/Vidu-S3/blob/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6/README.md",
+      "https://arxiv.org/abs/2612.05429"
+    ]
+  },
+  {
+    "provider": "ShengShu (Vidu)",
+    "category": "video",
+    "released": "2026-12",
+    "released_source": "https://arxiv.org/abs/2612.05429",
+    "open_weights": true,
+    "license": "vidu-s3-community",
+    "license_source": "https://huggingface.co/GensPI/Vidu-S3/blob/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6/README.md",
+    "api": null,
+    "local": null,
+    "model_repo": "https://huggingface.co/GensPI/Vidu-S3",
+    "source": "https://huggingface.co/GensPI/Vidu-S3/blob/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6/README.md",
+    "id": "vidu-s3-avatar-mini",
+    "name": "Vidu S3 Avatar Mini",
+    "params_b": 19,
+    "params_b_source": "https://huggingface.co/GensPI/Vidu-S3/blob/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6/README.md",
+    "params_note": "Card Checkpoints table: 'Avatar Mini | Dense, 19B | INT8'. Excludes the shared 13B INT8 Avatar refiner, VAEs and upstream encoders.",
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/GensPI/Vidu-S3/tree/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6/avatar-mini",
+      "source": "https://huggingface.co/api/models/GensPI/Vidu-S3/revision/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6",
+      "checked": "2026-12-09",
+      "revision": "7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6",
+      "note": "HF API reports the repo public and not gated; the card nonetheless says to sign in with an account that can access Vidu S3, and inference also needs Google's gated T5Gemma encoder. Licence: Vidu S3 Community Model License Agreement (licensor Beijing Shengshu Technology Co., Ltd.; 'Excluded Territories' are the European Union, the United Kingdom, the United States and the Republic of Korea, where use needs separate written authorization; commercial use above USD 1,000,000 annual revenue needs authorization). Run commands are in the official GitHub quick start (github.com/shengshu-ai/Vidu-S3), which could not be read from this environment, and no memory requirement is stated on the card, so no local variant is listed."
+    },
+    "identity_note": "ShengShu Vidu S3-Avatar, Mini (dense 19B) backbone; same task, inputs and shared 13B refiner as vidu-s3-avatar-pro. Open weights published 2026-12-07 (arXiv 2612.05429). No per-checkpoint benchmark mapped.",
+    "identity_sources": [
+      "https://huggingface.co/GensPI/Vidu-S3/blob/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6/README.md",
+      "https://arxiv.org/abs/2612.05429"
+    ]
+  },
+  {
+    "provider": "ShengShu (Vidu)",
+    "category": "video",
+    "released": "2026-12",
+    "released_source": "https://arxiv.org/abs/2612.05429",
+    "open_weights": true,
+    "license": "vidu-s3-community",
+    "license_source": "https://huggingface.co/GensPI/Vidu-S3/blob/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6/README.md",
+    "api": null,
+    "local": null,
+    "model_repo": "https://huggingface.co/GensPI/Vidu-S3",
+    "source": "https://huggingface.co/GensPI/Vidu-S3/blob/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6/README.md",
+    "id": "vidu-s3-editing-pro",
+    "name": "Vidu S3 Editing Pro",
+    "params_b": 125,
+    "active_b": 16,
+    "params_b_source": "https://huggingface.co/GensPI/Vidu-S3/blob/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6/README.md",
+    "params_note": "Card Checkpoints table: 'Editing Pro | MoE, 125B total / 16B active | Calibrated W4A8'. Excludes the shared 6B INT8 Editing refiner, LightVAE decoder and upstream encoders.",
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/GensPI/Vidu-S3/tree/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6/editing-pro",
+      "source": "https://huggingface.co/api/models/GensPI/Vidu-S3/revision/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6",
+      "checked": "2026-12-09",
+      "revision": "7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6",
+      "note": "HF API reports the repo public and not gated; the card nonetheless says to sign in with an account that can access Vidu S3, and inference also needs Google's gated T5Gemma encoder. Licence: Vidu S3 Community Model License Agreement (licensor Beijing Shengshu Technology Co., Ltd.; 'Excluded Territories' are the European Union, the United Kingdom, the United States and the Republic of Korea, where use needs separate written authorization; commercial use above USD 1,000,000 annual revenue needs authorization). Run commands are in the official GitHub quick start (github.com/shengshu-ai/Vidu-S3), which could not be read from this environment, and no memory requirement is stated on the card, so no local variant is listed."
+    },
+    "identity_note": "ShengShu Vidu S3-Editing, Pro backbone: real-time or offline video-to-video editing of a camera feed or source video guided by text and one or two reference images (clothing change, style transfer, background or subject replacement, local edits, effects), following the source motion; 1080p. Video-editing task like runway-aleph-2. Open weights published 2026-12-07 (arXiv 2612.05429). Report results on RefVIE-Bench, TryAny-Bench and Sparkle have no catalogue ids.",
+    "identity_sources": [
+      "https://huggingface.co/GensPI/Vidu-S3/blob/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6/README.md",
+      "https://arxiv.org/abs/2612.05429"
+    ]
+  },
+  {
+    "provider": "ShengShu (Vidu)",
+    "category": "video",
+    "released": "2026-12",
+    "released_source": "https://arxiv.org/abs/2612.05429",
+    "open_weights": true,
+    "license": "vidu-s3-community",
+    "license_source": "https://huggingface.co/GensPI/Vidu-S3/blob/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6/README.md",
+    "api": null,
+    "local": null,
+    "model_repo": "https://huggingface.co/GensPI/Vidu-S3",
+    "source": "https://huggingface.co/GensPI/Vidu-S3/blob/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6/README.md",
+    "id": "vidu-s3-editing-mini",
+    "name": "Vidu S3 Editing Mini",
+    "params_b": 12.8,
+    "params_b_source": "https://huggingface.co/GensPI/Vidu-S3/blob/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6/README.md",
+    "params_note": "Card Checkpoints table: 'Editing Mini | Dense, 12.8B | INT8'. Excludes the shared 6B INT8 Editing refiner and other components.",
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/GensPI/Vidu-S3/tree/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6/editing-mini",
+      "source": "https://huggingface.co/api/models/GensPI/Vidu-S3/revision/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6",
+      "checked": "2026-12-09",
+      "revision": "7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6",
+      "note": "HF API reports the repo public and not gated; the card nonetheless says to sign in with an account that can access Vidu S3, and inference also needs Google's gated T5Gemma encoder. Licence: Vidu S3 Community Model License Agreement (licensor Beijing Shengshu Technology Co., Ltd.; 'Excluded Territories' are the European Union, the United Kingdom, the United States and the Republic of Korea, where use needs separate written authorization; commercial use above USD 1,000,000 annual revenue needs authorization). Run commands are in the official GitHub quick start (github.com/shengshu-ai/Vidu-S3), which could not be read from this environment, and no memory requirement is stated on the card, so no local variant is listed."
+    },
+    "identity_note": "ShengShu Vidu S3-Editing, Mini (dense 12.8B) backbone; same task and shared 6B refiner as vidu-s3-editing-pro. Open weights published 2026-12-07 (arXiv 2612.05429). No per-checkpoint benchmark mapped.",
+    "identity_sources": [
+      "https://huggingface.co/GensPI/Vidu-S3/blob/7c4b7ba85b3d9fad8e88eb46010ab4bd595ecaf6/README.md",
+      "https://arxiv.org/abs/2612.05429"
+    ]
+  },
+  {
+    "id": "moss-fastlane-1",
+    "name": "Moss fastlane-1",
+    "provider": "Moss",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://www.moss.dev/blog/moss-fastlane",
+    "open_weights": false,
+    "license": "proprietary",
+    "context_k": 262.144,
+    "context_source": "https://docs.moss.dev/docs/inference/models",
+    "context_note": "Moss Inference Models doc, 'The Moss model': 'Its window is 262,144 tokens, shared by the prompt, the retrieved facts and the reply'; model table 'Prompt limit 262,144 (whole context)'. Observed 2026-12-09.",
+    "api": {
+      "url": "https://docs.moss.dev/docs/inference/models",
+      "provider": "Moss",
+      "price_in": 0.25,
+      "price_out": 1.75,
+      "price_source": "https://docs.moss.dev/docs/inference/models",
+      "price_note": "USD per 1M tokens: Moss Inference Models doc, table 'Moss', row 'Fastlane 1 moss/fastlane-1': Input $0.25, Cached input $0.03, Output $1.75 ('Prices in USD per 1M tokens, as of 2026-11-05'). The moss.dev/pricing page lists the same 'Moss Inference' usage rates without naming the model. Runs on Moss GPUs, billed from credits; retrievals billed separately ($0.50 per 1,000). Currency: USD. Moss official docs, observed 2026-12-09."
+    },
+    "local": null,
+    "source": "https://www.moss.dev/blog/moss-fastlane",
+    "identity_note": "Moss (moss.dev) fastlane-1, API model id moss/fastlane-1 on the OpenAI-compatible Moss Inference API (base URL https://inference.moss.dev/v1), announced December 8, 2026 as 'a low-latency LLM for voice agents'; the docs name it the default Moss Inference model (the older alias 'moss' still maps to it). Text only, tool calling, prefix cache. The blog says Moss is 'opening early access'. Base model, parameter count and licence not published. All benchmark figures on the blog (CALLM pass^5 64.5%, pass@1 78.1%, handoff 93%, tool execution 80.9%, median TTFT 242 ms) are Bluejay Labs' CALLM leaderboard results, not Moss's own, and are not used. Unrelated to OpenMOSS (MOSS-TTS).",
+    "identity_sources": [
+      "https://www.moss.dev/blog/moss-fastlane",
+      "https://docs.moss.dev/docs/inference/models"
+    ]
+  },
+  {
+    "id": "vlx-decide-1-0-27b",
+    "name": "VLX-Decide 1.0 (27B, preview)",
+    "provider": "OmAI Lab",
+    "category": "decision",
+    "released": "2026-12",
+    "released_source": "https://huggingface.co/api/models/omlab/VLX-Decide-1.0-27B/revision/95b466fe29ee3a255b148949990e9a911b600a8b",
+    "open_weights": true,
+    "license": "omai-1.0",
+    "license_source": "https://huggingface.co/omlab/VLX-Decide-1.0-27B/blob/95b466fe29ee3a255b148949990e9a911b600a8b/README.md",
+    "params_b": 26.09,
+    "params_b_source": "https://huggingface.co/api/models/omlab/VLX-Decide-1.0-27B/revision/95b466fe29ee3a255b148949990e9a911b600a8b",
+    "params_note": "HF safetensors metadata at the pinned sha: 26,085,330,160 BF16 parameters; the repo's MODEL_MANIFEST.json lists text 25,624,600,064 + vision 460,730,096 + readout 1,305,600 + pointer 2,621,441 = 26,089,257,201 loaded. NOTICE: 'Based on Qwen3.5-27B'.",
+    "api": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "bf16",
+          "gb": 52.19,
+          "platform": "nvidia",
+          "cmd": "hf download omlab/VLX-Decide-1.0-27B --revision 95b466fe29ee3a255b148949990e9a911b600a8b --local-dir VLX-Decide-1.0-27B && cd VLX-Decide-1.0-27B && python -m pip install -r requirements.txt && python vlx_decide_server.py --model . --device cuda:0",
+          "source": "https://huggingface.co/omlab/VLX-Decide-1.0-27B/blob/95b466fe29ee3a255b148949990e9a911b600a8b/README.md",
+          "size_source": "https://huggingface.co/api/models/omlab/VLX-Decide-1.0-27B/revision/95b466fe29ee3a255b148949990e9a911b600a8b?blobs=true",
+          "note": "The card's 'Serve locally' steps on one line, pinned to the reviewed revision with --revision. gb = 11 BF16 model shards + pointer.safetensors + readout.safetensors, 52,186,511,108 bytes at the pinned sha (download size). Card hardware table: 'One NVIDIA GPU with at least 80 GB of memory; the loaded model takes about 51 GB in the tested environment'; BF16 backbone, FP32 readout; up to 255 choices per question. Serves GET /health and POST /v1/systemone (typed choice/noul/score questions). Not freshly executed."
+        }
+      ]
+    },
+    "model_repo": "https://huggingface.co/omlab/VLX-Decide-1.0-27B",
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/omlab/VLX-Decide-1.0-27B/tree/95b466fe29ee3a255b148949990e9a911b600a8b",
+      "source": "https://huggingface.co/api/models/omlab/VLX-Decide-1.0-27B/revision/95b466fe29ee3a255b148949990e9a911b600a8b",
+      "checked": "2026-12-09",
+      "revision": "95b466fe29ee3a255b148949990e9a911b600a8b",
+      "note": "Public, ungated repository. Weights were replaced on 2026-12-08 ('Update model weights', 39d453e) and the manifest rebuilt 2026-12-09 (95b466f): the card says 'This is a preview version of VLX-Decide. The official release will be updated soon.' OmAI Model License v1.0 (licensor Hangzhou OmAI Technology Co., Ltd.): commercial use only while annual revenue is below US$10,000,000; non-commercial use unrestricted."
+    },
+    "identity_note": "OmAI Lab's VLX-Decide-1.0-27B (preview), 'a System One model for multimodal decisions': scores supplied candidates for selection (choice), binary verification (noul) and ordinal assessment (score) from text, JSON state, images or video, with a Mixture of Readouts head and noncausal full attention; based on Qwen3.5-27B (NOTICE). Produces decisions over supplied options, not conversational text. HF repo created 2026-12-01. The card publishes no scores (it only shows how to run JevBench), and no OmAI website was found.",
+    "identity_sources": [
+      "https://huggingface.co/omlab/VLX-Decide-1.0-27B/blob/95b466fe29ee3a255b148949990e9a911b600a8b/README.md"
+    ]
+  },
+  {
+    "id": "vlx-decide-1-0-2b",
+    "name": "VLX-Decide 1.0 (2B, preview)",
+    "provider": "OmAI Lab",
+    "category": "decision",
+    "released": "2026-11",
+    "released_source": "https://huggingface.co/api/models/omlab/VLX-Decide-1.0-2B/revision/6651b5c64245bbe3eb4cf82885fc1d1c5969102e",
+    "open_weights": true,
+    "license": "omai-1.0",
+    "license_source": "https://huggingface.co/omlab/VLX-Decide-1.0-2B/blob/6651b5c64245bbe3eb4cf82885fc1d1c5969102e/README.md",
+    "params_b": 2.21,
+    "params_b_source": "https://huggingface.co/api/models/omlab/VLX-Decide-1.0-2B/revision/6651b5c64245bbe3eb4cf82885fc1d1c5969102e",
+    "params_note": "HF safetensors metadata at the pinned sha: 2,213,241,664 BF16 parameters; MODEL_MANIFEST.json: text 1,881,825,088 + vision 331,416,576 + readout 522,240 + pointer 1,048,577 = 2,214,812,481 loaded. NOTICE: 'Based on Qwen3.5-2B'.",
+    "api": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "bf16",
+          "gb": 4.43,
+          "platform": "nvidia",
+          "cmd": "hf download omlab/VLX-Decide-1.0-2B --revision 6651b5c64245bbe3eb4cf82885fc1d1c5969102e --local-dir VLX-Decide-1.0-2B && cd VLX-Decide-1.0-2B && python -m pip install -r requirements.txt && python vlx_decide_server.py --model . --device cuda:0",
+          "source": "https://huggingface.co/omlab/VLX-Decide-1.0-2B/blob/6651b5c64245bbe3eb4cf82885fc1d1c5969102e/README.md",
+          "size_source": "https://huggingface.co/api/models/omlab/VLX-Decide-1.0-2B/revision/6651b5c64245bbe3eb4cf82885fc1d1c5969102e?blobs=true",
+          "note": "The card's 'Serve locally' steps on one line, pinned with --revision. gb = model.safetensors 4,426,555,160 + pointer 4,194,532 + readout 2,089,040 bytes at the pinned sha (download size; the card states no memory requirement). CUDA environment required per card. Not freshly executed."
+        }
+      ]
+    },
+    "model_repo": "https://huggingface.co/omlab/VLX-Decide-1.0-2B",
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/omlab/VLX-Decide-1.0-2B/tree/6651b5c64245bbe3eb4cf82885fc1d1c5969102e",
+      "source": "https://huggingface.co/api/models/omlab/VLX-Decide-1.0-2B/revision/6651b5c64245bbe3eb4cf82885fc1d1c5969102e",
+      "checked": "2026-12-09",
+      "revision": "6651b5c64245bbe3eb4cf82885fc1d1c5969102e",
+      "note": "Public, ungated repository; preview release (weights last updated 2026-12-07, 604d127). OmAI Model License v1.0, as for the 27B."
+    },
+    "identity_note": "OmAI Lab's VLX-Decide-1.0-2B (preview), the small sibling of vlx-decide-1-0-27b: same typed multimodal decision interface (choice/noul/score over supplied candidates) and Mixture of Readouts head, based on Qwen3.5-2B (NOTICE). Also loadable with Transformers (AutoModel, trust_remote_code). HF repo created 2026-11-29. No published scores.",
+    "identity_sources": [
+      "https://huggingface.co/omlab/VLX-Decide-1.0-2B/blob/6651b5c64245bbe3eb4cf82885fc1d1c5969102e/README.md"
+    ]
+  },
+  {
+    "id": "flux-3-1-image",
+    "name": "FLUX 3.1 Image",
+    "provider": "Black Forest Labs",
+    "category": "image",
+    "released": "2026-12",
+    "released_source": "https://bfl.ai/blog/flux-3-1",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://docs.bfl.ml/flux_3_1/flux31_image_overview.md",
+      "provider": "Black Forest Labs",
+      "price": 0.03,
+      "unit": "image",
+      "price_source": "https://bfl.ai/pricing",
+      "price_note": "USD per generated image, quality mode (the API default), 1K (≈1 MP) tier: BFL pricing page 'FLUX 3.1 Image Quality ... 1K $0.03' list price (launch promotion shows $0.015 '50% off until 17 Dec'; release notes: 50% off December 3–17 and 25% off December 17–31, 2026; promotions excluded). Fast mode is $0.015/image at 1K; higher tiers up to $0.28 (quality, 4K). Reference images and prompts included. Product: BFL API POST /v1/flux-3.1-image. Settings: mode=quality, 1K output. Price basis: published list rate. Currency: USD. Black Forest Labs official pricing page, observed 2026-12-09."
+    },
+    "local": null,
+    "source": "https://bfl.ai/blog/flux-3-1",
+    "identity_note": "Black Forest Labs' FLUX 3.1 Image, announced December 3, 2026 ('We're introducing FLUX 3.1 Image'; 'available today in Image Studio and through the BFL API'). API endpoint /v1/flux-3.1-image, generally available per BFL release notes (December 3, 2026); one model with 'quality' (default) and 'fast' modes ('Fast and quality modes ... same features'). Text-to-image and editing up to 4K/16 MP. Successor to FLUX 3 Image (flux-3-image); distinct from the open-weight FLUX 3 Image Klein and from FLUX 3.1 Video. Closed weights (weights only by commercial licence). The Elo claims on BFL's pages are third-party (Artificial Analysis) and are not used.",
+    "identity_sources": [
+      "https://bfl.ai/blog/flux-3-1",
+      "https://docs.bfl.ml/release-notes.md",
+      "https://bfl.ai/pricing"
+    ]
+  },
+  {
+    "id": "flux-3-image",
+    "name": "FLUX 3 Image",
+    "provider": "Black Forest Labs",
+    "category": "image",
+    "released": "2026-10",
+    "released_source": "https://docs.bfl.ml/release-notes.md",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://bfl.ai/models/flux-3-image",
+      "provider": "Black Forest Labs",
+      "price": 0.048,
+      "unit": "image",
+      "price_source": "https://bfl.ai/pricing",
+      "price_note": "USD per generated image at the 1K resolution tier: BFL pricing page 'FLUX 3 Image ... 1K $0.048 /img' (768×768 $0.041, 1.5K $0.07, 2K $0.10, 4K $0.607). Text-to-image and image-to-image priced the same. Product: BFL API POST /v1/flux-3-image. Settings: resolution=1k. Price basis: published list rate. Currency: USD. Black Forest Labs official pricing page, observed 2026-12-09."
+    },
+    "local": null,
+    "source": "https://bfl.ai/models/flux-3-image",
+    "identity_note": "Black Forest Labs' FLUX 3 Image API model (POST /v1/flux-3-image), launched in the BFL API on October 1, 2026 per BFL release notes ('FLUX 3 Image gives you maximum control over every pixel'); image output of the FLUX 3 multimodal model announced in Early Access July 23, 2026. Bounding-box layouts, up to ten references, up to 4K. Distinct from the 5.6B open-weight FLUX 3 Image Klein (flux-3-image-klein) and from FLUX 3 Video. Weights available only under a commercial weights licence ('Talk to us about commercial weights').",
+    "identity_sources": [
+      "https://bfl.ai/models/flux-3-image",
+      "https://docs.bfl.ml/release-notes.md",
+      "https://bfl.ai/blog/flux-3"
+    ]
+  },
+  {
+    "id": "flux-3-max",
+    "name": "FLUX 3 Max",
+    "provider": "Black Forest Labs",
+    "category": "video",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://docs.bfl.ml/api-reference/utility/generate-a-video-with-flux-3-max.md",
+      "provider": "fal"
+    },
+    "local": null,
+    "source": "https://docs.bfl.ml/flux_3/flux3_video.md",
+    "identity_note": "FLUX 3 Max, a fast text/image/keyframe-to-video model named on BFL's own FLUX 3 Video page ('Introducing FLUX 3 Max. Fastest in the west. 10-second video in 12 seconds') and docs ('FLUX 3 Max generates a 10-second video in about 12 seconds'; 'Built on FLUX 3 and post-trained by fal Research in collaboration with Black Forest Labs'). Served on fal ('Try FLUX 3 Max on fal'); BFL's pricing page does not list it, so no price is recorded. Separate from flux-3-video. Release date not stated on BFL pages. This is a video model, not an image model.",
+    "identity_sources": [
+      "https://bfl.ai/models/flux-3-video",
+      "https://docs.bfl.ml/flux_3/flux3_video.md"
+    ]
+  },
+  {
+    "id": "elevenlabs-scribe-v3",
+    "name": "Scribe v3",
+    "provider": "ElevenLabs",
+    "category": "stt",
+    "released": "2026-11",
+    "released_source": "https://elevenlabs.io/blog/scribe-v3",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://elevenlabs.io/docs/overview/models",
+      "provider": "ElevenLabs",
+      "price": 0.0033333,
+      "unit": "audio-minute",
+      "price_source": "https://elevenlabs.io/pricing/api",
+      "price_note": "USD per input audio minute: ElevenLabs API pricing lists 'Scribe v3 Speech to Text New $0.20 Price per hour' (÷60), same on every tier ('Batch transcription with Scribe v3, Scribe v2 or Scribe v2 Medical costs $0.20 per hour'). Product: ElevenAPI speech to text (POST /v1/speech-to-text). API model: scribe_v3. Price basis: published list rate, per-hour to per-minute scaling only. Exclusions: keyterm prompting ($0.050/hr) and transcript editing ($0.066/hr) add-ons, subscription fees. Currency: USD. ElevenLabs official API pricing page, observed 2026-12-09."
+    },
+    "local": null,
+    "source": "https://elevenlabs.io/blog/scribe-v3",
+    "identity_note": "ElevenLabs' batch speech-to-text model, API model_id scribe_v3 ('Pass scribe_v3 as model_id'; 'successor to scribe_v2'), announced in 'Introducing Scribe v3 and v3 Live' (published Nov 10, 2026). Distinct from elevenlabs-scribe-v2 and from the realtime Scribe v3 Live.",
+    "identity_sources": [
+      "https://elevenlabs.io/blog/scribe-v3",
+      "https://elevenlabs.io/docs/overview/models"
+    ]
+  },
+  {
+    "id": "elevenlabs-scribe-v3-live",
+    "name": "Scribe v3 Live",
+    "provider": "ElevenLabs",
+    "category": "stt",
+    "released": "2026-11",
+    "released_source": "https://elevenlabs.io/blog/scribe-v3",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://elevenlabs.io/docs/overview/models",
+      "provider": "ElevenLabs",
+      "price": 0.0036667,
+      "unit": "audio-minute",
+      "price_source": "https://elevenlabs.io/pricing/api",
+      "price_note": "USD per input audio minute: ElevenLabs API pricing lists 'Scribe v3 Live Speech to Text New $0.22 Price per hour' (÷60) ('Realtime with Scribe v3 Live or Scribe v2 Realtime costs $0.22 per hour'). Product: ElevenAPI realtime speech to text (wss /v1/speech-to-text/realtime). API model: scribe_v3_live. Price basis: published list rate, per-hour to per-minute scaling only. Exclusions: keyterm prompting / keyterm library ($0.050/hr) and transcript editing ($0.066/hr) add-ons, subscription fees. Currency: USD. ElevenLabs official API pricing page, observed 2026-12-09."
+    },
+    "local": null,
+    "source": "https://elevenlabs.io/blog/scribe-v3",
+    "identity_note": "ElevenLabs' realtime speech-to-text model, API model_id scribe_v3_live ('Pass scribe_v3_live as the model_id query parameter'; 'Successor to scribe_v2_realtime'), announced Nov 10, 2026. Distinct from the batch scribe_v3, from elevenlabs-scribe-v2-realtime, and from Scribe v3 Live Medical (ElevenAgents only).",
+    "identity_sources": [
+      "https://elevenlabs.io/blog/scribe-v3",
+      "https://elevenlabs.io/docs/overview/models"
+    ]
+  },
+  {
+    "id": "assemblyai-stt-3-7",
+    "name": "AssemblyAI-STT-3.7",
+    "provider": "AssemblyAI",
+    "category": "stt",
+    "released": "2026-11",
+    "released_source": "https://www.assemblyai.com/blog/introducing-assemblyai-stt-3-7",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://www.assemblyai.com/blog/introducing-assemblyai-stt-3-7",
+      "provider": "AssemblyAI",
+      "price": 0.0035,
+      "unit": "audio-minute",
+      "price_source": "https://www.assemblyai.com/pricing",
+      "price_note": "USD per input audio minute: AssemblyAI pricing page, Pre-recorded Speech-to-Text API, 'AssemblyAI-STT-3.7 New ... $0.21 /hr' pay as you go (÷60); the launch post's key-details table gives the same price. Product: AssemblyAI Pre-recorded Speech-to-Text API. API model: speech_models=[\"assemblyai-stt-3-7\"]. Price basis: published list rate, per-hour to per-minute scaling only. Exclusions: add-ons (keyterms, prompting, diarization, medical/vet modes), custom/enterprise rates. Currency: USD. AssemblyAI official pricing page, observed 2026-12-09."
+    },
+    "local": null,
+    "source": "https://www.assemblyai.com/blog/introducing-assemblyai-stt-3-7",
+    "identity_note": "AssemblyAI's AssemblyAI-STT-3.7, released 18 November 2026 ('Today we're releasing AssemblyAI-STT-3.7 ...'), API parameter speech_models=[\"assemblyai-stt-3-7\"]; 32 languages. Replaces Universal-3.5 Pro (pre-recorded) per the launch post's key-details table. One of three separately priced STT-3.7 models (pre-recorded, Realtime, Realtime-Agent).",
+    "identity_sources": [
+      "https://www.assemblyai.com/blog/introducing-assemblyai-stt-3-7",
+      "https://www.assemblyai.com/pricing"
+    ]
+  },
+  {
+    "id": "assemblyai-stt-3-7-realtime",
+    "name": "AssemblyAI-STT-3.7-Realtime",
+    "provider": "AssemblyAI",
+    "category": "stt",
+    "released": "2026-11",
+    "released_source": "https://www.assemblyai.com/blog/introducing-assemblyai-stt-3-7",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://www.assemblyai.com/blog/introducing-assemblyai-stt-3-7",
+      "provider": "AssemblyAI",
+      "price": 0.005,
+      "unit": "audio-minute",
+      "price_source": "https://www.assemblyai.com/pricing",
+      "price_note": "USD per input audio minute: AssemblyAI pricing page, Realtime Speech-to-Text API, 'AssemblyAI-STT-3.7-Realtime New ... $0.30 /hr' pay as you go (÷60); the launch post's key-details table gives the same price. Product: AssemblyAI Realtime Speech-to-Text API. API model: speech_model=\"assemblyai-stt-3-7-realtime\". Price basis: published list rate, per-hour to per-minute scaling only. Exclusions: add-ons (keyterms, prompting, diarization, medical/vet modes), custom/enterprise rates. Currency: USD. AssemblyAI official pricing page, observed 2026-12-09."
+    },
+    "local": null,
+    "source": "https://www.assemblyai.com/blog/introducing-assemblyai-stt-3-7",
+    "identity_note": "AssemblyAI's AssemblyAI-STT-3.7-Realtime, released 18 November 2026 ('Today we're releasing AssemblyAI-STT-3.7 ...'), API parameter speech_model=\"assemblyai-stt-3-7-realtime\"; 32 languages. Replaces Universal-Streaming and Universal-Streaming Multilingual per the launch post's key-details table. One of three separately priced STT-3.7 models (pre-recorded, Realtime, Realtime-Agent).",
+    "identity_sources": [
+      "https://www.assemblyai.com/blog/introducing-assemblyai-stt-3-7",
+      "https://www.assemblyai.com/pricing"
+    ]
+  },
+  {
+    "id": "assemblyai-stt-3-7-realtime-agent",
+    "name": "AssemblyAI-STT-3.7-Realtime-Agent",
+    "provider": "AssemblyAI",
+    "category": "stt",
+    "released": "2026-11",
+    "released_source": "https://www.assemblyai.com/blog/introducing-assemblyai-stt-3-7",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://www.assemblyai.com/blog/introducing-assemblyai-stt-3-7",
+      "provider": "AssemblyAI",
+      "price": 0.0075,
+      "unit": "audio-minute",
+      "price_source": "https://www.assemblyai.com/pricing",
+      "price_note": "USD per input audio minute: AssemblyAI pricing page, Realtime Speech-to-Text API (voice agents), 'AssemblyAI-STT-3.7-Realtime-Agent New ... $0.45 /hr' pay as you go (÷60); the launch post's key-details table gives the same price. Product: AssemblyAI Realtime Speech-to-Text API (voice agents). API model: speech_model=\"assemblyai-stt-3-7-realtime-agent\". Price basis: published list rate, per-hour to per-minute scaling only. Exclusions: add-ons (keyterms, prompting, diarization, medical/vet modes), custom/enterprise rates. Currency: USD. AssemblyAI official pricing page, observed 2026-12-09."
+    },
+    "local": null,
+    "source": "https://www.assemblyai.com/blog/introducing-assemblyai-stt-3-7",
+    "identity_note": "AssemblyAI's AssemblyAI-STT-3.7-Realtime-Agent, released 18 November 2026 ('Today we're releasing AssemblyAI-STT-3.7 ...'), API parameter speech_model=\"assemblyai-stt-3-7-realtime-agent\"; 32 languages. Replaces Universal-3.6 Pro Realtime per the launch post's key-details table. One of three separately priced STT-3.7 models (pre-recorded, Realtime, Realtime-Agent).",
+    "identity_sources": [
+      "https://www.assemblyai.com/blog/introducing-assemblyai-stt-3-7",
+      "https://www.assemblyai.com/pricing"
+    ]
+  },
+  {
+    "id": "medgemma-2-26b-a4b-it",
+    "name": "MedGemma 2 26B-A4B IT",
+    "provider": "Google",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+    "open_weights": true,
+    "license": "health-ai-developer-foundations",
+    "license_source": "https://huggingface.co/google/medgemma-2-26B-A4B-it/blob/7b3cfd24a9016d61812993108993b225c840f38e/README.md",
+    "params_b": 25.2,
+    "active_b": 3.8,
+    "params_note": "Card specification table: 'Total Parameters 25.2B', 'Effective / Active Parameters 3.8B active' ('‡ Based on Gemma 4'); HF safetensors metadata 25,805,936,206.",
+    "context_k": 256,
+    "context_source": "https://huggingface.co/google/medgemma-2-26B-A4B-it/blob/7b3cfd24a9016d61812993108993b225c840f38e/README.md",
+    "api": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "q4_k_m",
+          "gb": 16.39,
+          "cmd": "llama-server -hf ggml-org/medgemma-2-26B-A4B-it-GGUF:Q4_K_M",
+          "platform": "any",
+          "source": "https://huggingface.co/ggml-org/medgemma-2-26B-A4B-it-GGUF/tree/81e8c820099d82ce84cdc907dcc9618f9749e976",
+          "size_source": "https://huggingface.co/api/models/ggml-org/medgemma-2-26B-A4B-it-GGUF/revision/81e8c820099d82ce84cdc907dcc9618f9749e976?blobs=true",
+          "note": "ggml-org GGUF of google/medgemma-2-26B-A4B-it (base_model in its card; licence health-ai-developer-foundations). gb is the Q4_K_M model file alone at 81e8c82; the vision projector (mmproj BF16 or Q8_0) is a separate file (1.19 GB / 0.81 GB). The ggml-org card prints 'llama serve -hf ggml-org/medgemma-2-26B-A4B-it-GGUF:Q4_K_M'; llama-server -hf is the equivalent llama.cpp server command."
+        },
+        {
+          "quant": "q8_0",
+          "gb": 26.86,
+          "cmd": "llama-server -hf ggml-org/medgemma-2-26B-A4B-it-GGUF:Q8_0",
+          "platform": "any",
+          "source": "https://huggingface.co/ggml-org/medgemma-2-26B-A4B-it-GGUF/tree/81e8c820099d82ce84cdc907dcc9618f9749e976",
+          "size_source": "https://huggingface.co/api/models/ggml-org/medgemma-2-26B-A4B-it-GGUF/revision/81e8c820099d82ce84cdc907dcc9618f9749e976?blobs=true",
+          "note": "ggml-org GGUF of google/medgemma-2-26B-A4B-it (base_model in its card; licence health-ai-developer-foundations). gb is the Q8_0 model file alone at 81e8c82; the vision projector (mmproj BF16 or Q8_0) is a separate file (1.19 GB / 0.81 GB). The ggml-org card prints 'llama serve -hf ggml-org/medgemma-2-26B-A4B-it-GGUF:Q4_K_M'; llama-server -hf is the equivalent llama.cpp server command."
+        }
+      ]
+    },
+    "model_repo": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+    "source": "https://huggingface.co/google/medgemma-2-26B-A4B-it/blob/7b3cfd24a9016d61812993108993b225c840f38e/README.md",
+    "identity_note": "google/medgemma-2-26B-A4B-it @7b3cfd2 (created 2026-12-01, gated: accept the Health AI Developer Foundations terms). MedGemma 2 (model version 2.0.0), post-trained from Gemma 4; announced on the Google blog Dec 03, 2026. Card: 'A 26B Mixture-of-Experts model (approximately 4B active parameters per token) ... supporting a context window of up to 256K tokens'; the specification table adds 'validated at 128K tokens for both sizes'. Text and vision input. Distinct from MedGemma 1/1.5 entries (medgemma-4b-it, medgemma-27b-it).",
+    "identity_sources": [
+      "https://huggingface.co/google/medgemma-2-26B-A4B-it/blob/7b3cfd24a9016d61812993108993b225c840f38e/README.md",
+      "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+    ]
+  },
+  {
+    "id": "medgemma-2-e4b-it",
+    "name": "MedGemma 2 E4B IT",
+    "provider": "Google",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+    "open_weights": true,
+    "license": "health-ai-developer-foundations",
+    "license_source": "https://huggingface.co/google/medgemma-2-E4B-it/blob/394ee9f08c07a240872abc64a7b63e0bb8cbc13b/README.md",
+    "params_b": 8,
+    "active_b": 4.5,
+    "params_note": "Card specification table: 'Total Parameters ~8B including per-layer embeddings', 'Effective / Active Parameters 4.5B effective'; HF safetensors metadata 7,996,156,490. active_b is the effective (per-layer-embedding) size, Gemma E4B style.",
+    "context_k": 128,
+    "context_source": "https://huggingface.co/google/medgemma-2-E4B-it/blob/394ee9f08c07a240872abc64a7b63e0bb8cbc13b/README.md",
+    "api": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "q4_k_m",
+          "gb": 5.65,
+          "cmd": "llama-server -hf ggml-org/medgemma-2-E4B-it-GGUF:Q4_K_M",
+          "platform": "any",
+          "source": "https://huggingface.co/ggml-org/medgemma-2-E4B-it-GGUF/tree/4f44cb925ca052cb7152d759c0edfcfea68a6116",
+          "size_source": "https://huggingface.co/api/models/ggml-org/medgemma-2-E4B-it-GGUF/revision/4f44cb925ca052cb7152d759c0edfcfea68a6116?blobs=true",
+          "note": "ggml-org GGUF of google/medgemma-2-E4B-it (base_model in its card; licence health-ai-developer-foundations). gb is the Q4_K_M model file alone at 4f44cb9; the vision projector (mmproj BF16 or Q8_0) is a separate file (0.99 GB / 0.56 GB). The ggml-org card prints 'llama serve -hf ggml-org/medgemma-2-E4B-it-GGUF:Q4_K_M'; llama-server -hf is the equivalent llama.cpp server command."
+        },
+        {
+          "quant": "q8_0",
+          "gb": 8,
+          "cmd": "llama-server -hf ggml-org/medgemma-2-E4B-it-GGUF:Q8_0",
+          "platform": "any",
+          "source": "https://huggingface.co/ggml-org/medgemma-2-E4B-it-GGUF/tree/4f44cb925ca052cb7152d759c0edfcfea68a6116",
+          "size_source": "https://huggingface.co/api/models/ggml-org/medgemma-2-E4B-it-GGUF/revision/4f44cb925ca052cb7152d759c0edfcfea68a6116?blobs=true",
+          "note": "ggml-org GGUF of google/medgemma-2-E4B-it (base_model in its card; licence health-ai-developer-foundations). gb is the Q8_0 model file alone at 4f44cb9; the vision projector (mmproj BF16 or Q8_0) is a separate file (0.99 GB / 0.56 GB). The ggml-org card prints 'llama serve -hf ggml-org/medgemma-2-E4B-it-GGUF:Q4_K_M'; llama-server -hf is the equivalent llama.cpp server command."
+        }
+      ]
+    },
+    "model_repo": "https://huggingface.co/google/medgemma-2-E4B-it",
+    "source": "https://huggingface.co/google/medgemma-2-E4B-it/blob/394ee9f08c07a240872abc64a7b63e0bb8cbc13b/README.md",
+    "identity_note": "google/medgemma-2-E4B-it @394ee9f (created 2026-12-01, gated: accept the Health AI Developer Foundations terms). MedGemma 2 (model version 2.0.0), post-trained from Gemma 4; announced on the Google blog Dec 03, 2026. Card: 'A compact multimodal model (effective 4B parameters) ... supporting a context window of up to 128K tokens'. Text, vision and audio input (medical dictation). Distinct from MedGemma 1/1.5 entries (medgemma-4b-it, medgemma-27b-it).",
+    "identity_sources": [
+      "https://huggingface.co/google/medgemma-2-E4B-it/blob/394ee9f08c07a240872abc64a7b63e0bb8cbc13b/README.md",
+      "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+    ]
+  },
+  {
+    "id": "qwen-image-3-0",
+    "name": "Qwen-Image-3.0",
+    "provider": "Alibaba",
+    "category": "image",
+    "released": "2026-08",
+    "released_source": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "provider": "Alibaba Cloud Model Studio",
+      "price": 0.03,
+      "unit": "image",
+      "price_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "price_note": "USD per generated image, 1K output, Singapore region, International deployment scope: Model Studio pricing 'qwen-image-3.0 | International | 1k | $0.003/image | $0.03/image' (input image $0.003 each, none for text-to-image; 2K output also $0.03). Global scope lists $0.024754/image; Beijing, Hong Kong and Frankfurt list $0.024754. Product: Alibaba Cloud Model Studio image generation. API model: qwen-image-3.0. Settings: resolution=1K, region=Singapore (international), n=1. Price basis: published list rate. Currency: USD. Alibaba Cloud official pricing page, observed 2026-12-09."
+    },
+    "local": null,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+    "identity_note": "Alibaba Qwen API image model qwen-image-3.0 ('Qwen-Image-3.0 Standard'), listed in Model Studio 'Model releases and updates' under 2026-08-04 (International) and again for the Global scope later. Same family as qwen-image-3-0-pro but a separate, cheaper model id. API-only; no open weights.",
+    "identity_sources": [
+      "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    ]
+  },
+  {
+    "id": "qwen3-8-flash",
+    "name": "Qwen3.8-Flash",
+    "provider": "Alibaba",
+    "category": "llm",
+    "released": "2026-08",
+    "released_source": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+    "open_weights": false,
+    "license": "proprietary",
+    "context_k": 1000,
+    "context_source": "https://www.alibabacloud.com/help/en/model-studio/text-generation-model",
+    "api": {
+      "url": "https://www.alibabacloud.com/help/en/model-studio/text-generation-model",
+      "provider": "Alibaba Cloud Model Studio",
+      "price_in": 0.15,
+      "price_out": 0.47,
+      "price_source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "price_note": "USD per 1M tokens, Singapore region, International deployment scope, 'Non-thinking and thinking modes', 0<Token≤1M: Model Studio pricing 'qwen3.8-flash ... International ... $0.15 | $0.47' (Global scope $0.113 / $0.382). Product: Alibaba Cloud Model Studio text generation. API model: qwen3.8-flash. Price basis: published list rate. Exclusions: context-cache discounts, free quota. Currency: USD. Alibaba Cloud official pricing page, observed 2026-12-09."
+    },
+    "local": null,
+    "source": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+    "identity_note": "Alibaba's hosted API model qwen3.8-flash (Model Studio 'Model releases and updates', International entry 2026-08-26: 'Qwen3.8-Flash is a multimodal model ... natively supports a million-token context window'; feature table 'qwen3.8-flash | 1M'). The Qwen3.8-Flash-Next model card says 'Qwen3.8-Flash is the official version based on Qwen3.8-Flash-Next with more production features, e.g., 1M context length by default, official built-in tools'. Kept distinct from the open-weight qwen3-8-flash-next (hosted-product precedent of qwen3-5-flash / qwen3-6-flash).",
+    "identity_sources": [
+      "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "https://www.alibabacloud.com/help/en/model-studio/text-generation-model",
+      "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/blob/812d96e10a0dd82b69d749e68693698cf6c36daa/README.md"
+    ]
+  },
+  {
+    "id": "molmo3-8b",
+    "name": "Molmo3 8B",
+    "provider": "Ai2",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://huggingface.co/allenai/Molmo3-8B/blob/b00d957bc9516a4483c7ee83d63718c25a53c108/README.md",
+    "open_weights": true,
+    "license": "apache-2.0",
+    "license_source": "https://huggingface.co/allenai/Molmo3-8B/blob/b00d957bc9516a4483c7ee83d63718c25a53c108/README.md",
+    "params_b": 8.7,
+    "active_b": 8.7,
+    "params_note": "HF safetensors metadata F32 8,695,178,240 parameters (vision-language model; initialised from Qwen3-8B and SigLIP 2 so400m).",
+    "api": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "fp32",
+          "gb": 34.78,
+          "cmd": "uv run --python 3.11 --with torch --with torchvision --with 'transformers>=5.2' --with numpy --with pillow python -c \"import io,urllib.request,torch;from PIL import Image;from transformers import AutoModelForImageTextToText,AutoProcessor;m='allenai/Molmo3-8B';processor=AutoProcessor.from_pretrained(m,trust_remote_code=True);model=AutoModelForImageTextToText.from_pretrained(m,trust_remote_code=True,dtype=torch.bfloat16).cuda().eval();images=[Image.open(io.BytesIO(urllib.request.urlopen('https://raw.githubusercontent.com/scikit-image/scikit-image/v0.19.3/skimage/data/astronaut.png').read())).convert('RGB')];inputs=processor.apply_chat_template([{'role':'user','content':[{'type':'image'},{'type':'text','text':'Describe this image.'}]}],images=images,tokenize=True).to('cuda');out=model.generate(**inputs,max_new_tokens=512,do_sample=False,return_dict_in_generate=True);ids=out.sequences[0,inputs['input_ids'].shape[1]:];print(processor.decode(ids,out.grounding[0],images=images,video=None)['text'])\"",
+          "platform": "nvidia",
+          "source": "https://huggingface.co/allenai/Molmo3-8B/blob/b00d957bc9516a4483c7ee83d63718c25a53c108/README.md",
+          "size_source": "https://huggingface.co/api/models/allenai/Molmo3-8B/revision/b00d957bc9516a4483c7ee83d63718c25a53c108?blobs=true",
+          "note": "Command assembled from the card's 'Setup Environment' (python 3.11, torch, torchvision, transformers>=5.2, numpy, pillow), 'Load the model' (AutoModelForImageTextToText with trust_remote_code=True, dtype=torch.bfloat16, .cuda()) and 'Image QA and captioning' example (astronaut.png, 'Describe this image.'). gb is the sum of the safetensors files at b00d957 (card: 'The checkpoints are ... using fp32 weights'). The card also links a vLLM plugin (allenai/molmo3-vllm) whose start command is in that repo, not the card. Checkpoint stored in fp32; the card's example loads it as bf16 with trust_remote_code."
+        }
+      ]
+    },
+    "model_repo": "https://huggingface.co/allenai/Molmo3-8B",
+    "source": "https://huggingface.co/allenai/Molmo3-8B/blob/b00d957bc9516a4483c7ee83d63718c25a53c108/README.md",
+    "identity_note": "allenai/Molmo3-8B @b00d957 (Apache-2.0, 'Model date December 2026', 'Shared by Ai2'). Molmo3: open vision-language model focused on spatial/3D understanding and grounding with pointing and segmentation heads; initialised from Qwen3-8B and SigLIP 2 so400m. Distinct from Molmo 2 (molmo-2-8b). The card's benchmark table is spatial/3D tasks with no matching catalogue benchmark ids.",
+    "identity_sources": [
+      "https://huggingface.co/allenai/Molmo3-8B/blob/b00d957bc9516a4483c7ee83d63718c25a53c108/README.md"
+    ]
+  },
+  {
+    "id": "molmo3-4b",
+    "name": "Molmo3 4B",
+    "provider": "Ai2",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://huggingface.co/allenai/Molmo3-4B/blob/652d8f8166420a34bab1cde0a841290eb1c43f4d/README.md",
+    "open_weights": true,
+    "license": "apache-2.0",
+    "license_source": "https://huggingface.co/allenai/Molmo3-4B/blob/652d8f8166420a34bab1cde0a841290eb1c43f4d/README.md",
+    "params_b": 4.88,
+    "active_b": 4.88,
+    "params_note": "HF safetensors metadata F32 4,876,182,016 parameters (vision-language model; initialised from Qwen3-4B-Instruct-2507 and SigLIP 2 so400m).",
+    "api": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "fp32",
+          "gb": 19.5,
+          "cmd": "uv run --python 3.11 --with torch --with torchvision --with 'transformers>=5.2' --with numpy --with pillow python -c \"import io,urllib.request,torch;from PIL import Image;from transformers import AutoModelForImageTextToText,AutoProcessor;m='allenai/Molmo3-4B';processor=AutoProcessor.from_pretrained(m,trust_remote_code=True);model=AutoModelForImageTextToText.from_pretrained(m,trust_remote_code=True,dtype=torch.bfloat16).cuda().eval();images=[Image.open(io.BytesIO(urllib.request.urlopen('https://raw.githubusercontent.com/scikit-image/scikit-image/v0.19.3/skimage/data/astronaut.png').read())).convert('RGB')];inputs=processor.apply_chat_template([{'role':'user','content':[{'type':'image'},{'type':'text','text':'Describe this image.'}]}],images=images,tokenize=True).to('cuda');out=model.generate(**inputs,max_new_tokens=512,do_sample=False,return_dict_in_generate=True);ids=out.sequences[0,inputs['input_ids'].shape[1]:];print(processor.decode(ids,out.grounding[0],images=images,video=None)['text'])\"",
+          "platform": "nvidia",
+          "source": "https://huggingface.co/allenai/Molmo3-4B/blob/652d8f8166420a34bab1cde0a841290eb1c43f4d/README.md",
+          "size_source": "https://huggingface.co/api/models/allenai/Molmo3-4B/revision/652d8f8166420a34bab1cde0a841290eb1c43f4d?blobs=true",
+          "note": "Command assembled from the card's 'Setup Environment' (python 3.11, torch, torchvision, transformers>=5.2, numpy, pillow), 'Load the model' (AutoModelForImageTextToText with trust_remote_code=True, dtype=torch.bfloat16, .cuda()) and 'Image QA and captioning' example (astronaut.png, 'Describe this image.'). gb is the sum of the safetensors files at 652d8f8 (card: 'The checkpoints are ... using fp32 weights'). The card also links a vLLM plugin (allenai/molmo3-vllm) whose start command is in that repo, not the card. Checkpoint stored in fp32; the card's example loads it as bf16 with trust_remote_code."
+        }
+      ]
+    },
+    "model_repo": "https://huggingface.co/allenai/Molmo3-4B",
+    "source": "https://huggingface.co/allenai/Molmo3-4B/blob/652d8f8166420a34bab1cde0a841290eb1c43f4d/README.md",
+    "identity_note": "allenai/Molmo3-4B @652d8f8 (Apache-2.0, 'Model date December 2026', 'Shared by Ai2'). Molmo3: open vision-language model focused on spatial/3D understanding and grounding with pointing and segmentation heads; initialised from Qwen3-4B-Instruct-2507 and SigLIP 2 so400m. Distinct from Molmo 2 (molmo-2-8b). The card's benchmark table is spatial/3D tasks with no matching catalogue benchmark ids.",
+    "identity_sources": [
+      "https://huggingface.co/allenai/Molmo3-4B/blob/652d8f8166420a34bab1cde0a841290eb1c43f4d/README.md"
+    ]
+  },
+  {
+    "id": "minicpm5-15b-a2-5b",
+    "name": "MiniCPM5 15B-A2.5B",
+    "provider": "OpenBMB",
+    "category": "llm",
+    "released": "2026-11",
+    "released_source": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B/blob/7fb38b9e63b56bf2bf9558a961bccca65fc2d2b6/README.md",
+    "open_weights": true,
+    "license": "apache-2.0",
+    "license_source": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B/blob/7fb38b9e63b56bf2bf9558a961bccca65fc2d2b6/README.md",
+    "params_b": 15,
+    "active_b": 2.5,
+    "params_note": "Card 'Model Information': 'Number of Parameters: 15B in total and 2.5B activated'; HF safetensors metadata 15,002,556,640.",
+    "context_k": 524.288,
+    "context_source": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B/blob/7fb38b9e63b56bf2bf9558a961bccca65fc2d2b6/README.md",
+    "api": {
+      "url": "https://platform.modelbest.cn/",
+      "provider": "ModelBest (MiniCPM Open Platform)"
+    },
+    "local": {
+      "variants": [
+        {
+          "quant": "q4_k_m",
+          "gb": 9.12,
+          "cmd": "llama-server -hf openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M --jinja",
+          "platform": "any",
+          "source": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-GGUF/blob/9f0e57b2c67d789c4d746ea10090653fa37886c9/README.md",
+          "size_source": "https://huggingface.co/api/models/openbmb/MiniCPM5-15B-A2.5B-GGUF/revision/9f0e57b2c67d789c4d746ea10090653fa37886c9?blobs=true",
+          "note": "Official OpenBMB GGUF repo (openbmb/MiniCPM5-15B-A2.5B-GGUF@9f0e57b), file MiniCPM5-15B-A2.5B-Q4_K_M.gguf. The card says 'Use official llama.cpp b12847 or later' and runs './llama-server -m MiniCPM5-15B-A2.5B-Q4_K_M.gguf ... --min-p 0 -c 8192 --jinja'; -hf downloads the same file. The card recommends --min-p 0."
+        },
+        {
+          "quant": "q8_0",
+          "gb": 15.97,
+          "cmd": "llama-server -hf openbmb/MiniCPM5-15B-A2.5B-GGUF:Q8_0 --jinja",
+          "platform": "any",
+          "source": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-GGUF/blob/9f0e57b2c67d789c4d746ea10090653fa37886c9/README.md",
+          "size_source": "https://huggingface.co/api/models/openbmb/MiniCPM5-15B-A2.5B-GGUF/revision/9f0e57b2c67d789c4d746ea10090653fa37886c9?blobs=true",
+          "note": "Official OpenBMB GGUF repo (openbmb/MiniCPM5-15B-A2.5B-GGUF@9f0e57b), file MiniCPM5-15B-A2.5B-Q8_0.gguf. The card says 'Use official llama.cpp b12847 or later' and runs './llama-server -m MiniCPM5-15B-A2.5B-Q8_0.gguf ... --min-p 0 -c 8192 --jinja'; -hf downloads the same file. The card recommends --min-p 0."
+        }
+      ]
+    },
+    "model_repo": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+    "source": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B/blob/7fb38b9e63b56bf2bf9558a961bccca65fc2d2b6/README.md",
+    "identity_note": "openbmb/MiniCPM5-15B-A2.5B @7fb38b9 (created 2026-11-18, Apache-2.0). Sparse MoE ('Activated Experts: 16 routed + 1 shared'), 'Context Length: 524,288', thinking on by default. Hosted API on the MiniCPM Open Platform as model 'MiniCPM5-15B-A2.5B' (no public price found). Distinct from minicpm5-2b and from the -Base/-SFT/-Midtrain checkpoints.",
+    "identity_sources": [
+      "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B/blob/7fb38b9e63b56bf2bf9558a961bccca65fc2d2b6/README.md"
+    ]
+  },
+  {
+    "id": "solar-mini-4-5",
+    "name": "Solar Mini 4.5",
+    "provider": "Upstage",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://console.upstage.ai/docs/models/solar-mini-4-5",
+    "open_weights": false,
+    "license": "proprietary",
+    "params_b": 34,
+    "active_b": 3,
+    "params_note": "Upstage console model page: '34B total / 3B active parameters'; launch post: 'Solar Mini 4.5 has 34B total parameters and activates 3B per token'.",
+    "context_k": 512,
+    "context_source": "https://console.upstage.ai/docs/models/solar-mini-4-5",
+    "api": {
+      "url": "https://console.upstage.ai/docs/models/solar-mini-4-5",
+      "provider": "Upstage",
+      "price_in": 0.1,
+      "price_out": 0.4,
+      "price_source": "https://console.upstage.ai/docs/models/solar-mini-4-5",
+      "price_note": "USD per 1M tokens: Upstage console model page 'List price $0.10 input / $0.40 output / $0.01 cached per 1M tokens. A 90% promotional discount is currently applied' (page header shows the discounted $0.01 / $0.04); the launch post gives the same list price ('90% off ... through December 15 (UTC)'). Product: Upstage API. API model: solar-mini-4-5 (version solar-mini-4-5-261203). Price basis: published list rate, promotion excluded. Currency: USD. Upstage official console docs, observed 2026-12-09."
+    },
+    "local": null,
+    "source": "https://www.upstage.ai/blog/en/solar-mini-4-5",
+    "identity_note": "Upstage's Solar Mini 4.5, API model solar-mini-4-5 (version solar-mini-4-5-261203, 'Released on 2026-12-03'), announced in 'Introducing Solar Mini 4.5' (December 3, 2026). 34B-A3B hybrid linear/softmax attention MoE, 512K context, up to 128K output, reasoning mode. Weights not public ('Teams that want to run Solar Mini 4.5 on their own infrastructure can contact Upstage'). Distinct from solar-pro-4 and the open Solar Open models.",
+    "identity_sources": [
+      "https://www.upstage.ai/blog/en/solar-mini-4-5",
+      "https://console.upstage.ai/docs/models/solar-mini-4-5",
+      "https://www.upstage.ai/blog/en/solar-mini-4-5-tech-blog"
+    ]
+  },
+  {
+    "id": "fish-audio-s3-pro",
+    "name": "Fish Audio S3 Pro",
+    "provider": "Fish Audio",
+    "category": "tts",
+    "released": "2026-12",
+    "released_source": "https://fish.audio/blog/fish-audio-s3-pro/",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+      "provider": "Fish Audio",
+      "price": 15,
+      "unit": "1M-chars",
+      "price_source": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+      "price_note": "Fish Audio lists 's3-pro (recommended) $15.00 / M UTF-8 bytes' of input text. Stored as per 1M characters, which equals bytes only for ASCII (e.g. English) text; non-ASCII characters take 2-4 bytes, so per-character cost is higher for those scripts. Product: Fish Audio TTS API. API model: s3-pro. Settings: pay-as-you-go (not s3-pro-free, the same model at $0 under fair-use limits). Price basis: published list rate (byte-billed). Currency: USD. Fish Audio official pricing docs, observed 2026-12-09."
+    },
+    "local": null,
+    "source": "https://fish.audio/blog/fish-audio-s3-pro/",
+    "identity_note": "Fish Audio's flagship TTS model S3 Pro, announced December 2, 2026 ('available today ... in the API as s3-pro, at $15.00 per million UTF-8 bytes'); shares Drama 3's architecture; 68 languages. Blog FAQ: 'Is S3 Pro open-weight? No.' Successor to S2.1 Pro (fish-audio-s2-1-pro). The page's scores are Artificial Analysis and Cekura results (third-party; not used).",
+    "identity_sources": [
+      "https://fish.audio/blog/fish-audio-s3-pro/",
+      "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"
+    ]
+  },
+  {
+    "id": "higgs-tts-3-1",
+    "name": "Higgs TTS 3.1",
+    "provider": "Boson AI",
+    "category": "tts",
+    "released": "2026-12",
+    "released_source": "https://www.boson.ai/blog/higgs-tts-3-1",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://www.boson.ai/blog/higgs-tts-3-1",
+      "provider": "Boson AI",
+      "price": 14,
+      "unit": "1M-chars",
+      "price_source": "https://docs.boson.ai/pricing.md",
+      "price_note": "USD per 1M input characters: Boson docs pricing 'Higgs TTS | Text input | $0.014 / 1K characters' (×1000), 'Generated audio Free'; 'The rate is the same for higgs-tts-3.1 and higgs-tts-3. Characters are counted on the text you send, before normalization, and control tags don't count.' Product: Boson API /v1/audio/speech. API model: higgs-tts-3.1. Price basis: published prepaid rate. Currency: USD. Boson AI official docs, observed 2026-12-09."
+    },
+    "local": null,
+    "source": "https://www.boson.ai/blog/higgs-tts-3-1",
+    "identity_note": "Boson AI's Higgs TTS 3.1, announced 2 December 2026 ('available today in Voice Studio and through the API. Set model to higgs-tts-3.1'); 197 languages; streaming text-in for voice agents. No weights found on Boson's Hugging Face org (latest TTS repo is higgs-tts-3-4b, 2026-06), so recorded as API-only. Distinct from higgs-audio-v3-tts. Benchmark figures on the post are Boson's own harness ('our benchmarks') and Cekura's leaderboard (third-party); none map to catalogue benchmark ids.",
+    "identity_sources": [
+      "https://www.boson.ai/blog/higgs-tts-3-1",
+      "https://docs.boson.ai/pricing.md"
+    ]
+  },
+  {
+    "id": "seed-tts-3-0",
+    "name": "Seed TTS 3.0",
+    "provider": "ByteDance Volcengine",
+    "category": "tts",
+    "released": "2026-11",
+    "released_source": "https://www.volcengine.com/docs/6561/2668039",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://www.volcengine.com/docs/6561/2860505",
+      "provider": "Volcengine"
+    },
+    "local": null,
+    "source": "https://www.volcengine.com/docs/6561/2668039",
+    "identity_note": "ByteDance's Doubao speech synthesis model 3.0 (豆包语音合成模型3.0, 'TTS 3.0'), listed under '2026年11月' in Volcengine Doubao Voice product updates ('高表现力语音合成模型，支持使用音频标签精细控制情绪、副语言，支持 100+ 语种混读和跨语种声音克隆'); API docs page '语音合成大模型3.0'; model list compares 'TTS 3.0 | TTS 2.0 | ICL 2.0'. Marketed as Seed TTS 3.0. Price not shown on server-rendered Volcengine pages (billing page is script-rendered); none recorded. Successor to seed-tts-2-0-standard.",
+    "identity_sources": [
+      "https://www.volcengine.com/docs/6561/2668039",
+      "https://www.volcengine.com/docs/6561/2499930",
+      "https://www.volcengine.com/docs/6561/2860505"
+    ]
+  },
+  {
+    "id": "xing4-1-preview",
+    "name": "Xing4.1-Preview",
+    "provider": "China Telecom",
+    "category": "llm",
+    "released": "2026-11",
+    "released_source": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview/blob/0b056837dd19d4348e8d71395b340e7af0236382/README.md",
+    "open_weights": true,
+    "license": "apache-2.0",
+    "license_source": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview/blob/0b056837dd19d4348e8d71395b340e7af0236382/README.md",
+    "params_b": 285,
+    "active_b": 17,
+    "params_note": "Card: '285B total parameters / 17B activated parameters per token'; HF safetensors metadata 286,548,019,456 (BF16 + F32).",
+    "context_k": 1000,
+    "context_source": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview/blob/0b056837dd19d4348e8d71395b340e7af0236382/README.md",
+    "api": {
+      "url": "https://www.teleai.com.cn/",
+      "provider": "TeleAI Open Platform"
+    },
+    "local": {
+      "variants": [
+        {
+          "quant": "bf16",
+          "gb": 573.19,
+          "cmd": "sglang serve --model-path XingChen-AGI/Xing4.1-Preview --trust-remote-code --tp-size 8 --mem-fraction-static 0.90 --reasoning-parser xing4_0 --tool-call-parser xing4_0",
+          "platform": "nvidia",
+          "source": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview/blob/0b056837dd19d4348e8d71395b340e7af0236382/README.md",
+          "size_source": "https://huggingface.co/api/models/XingChen-AGI/Xing4.1-Preview/revision/0b056837dd19d4348e8d71395b340e7af0236382?blobs=true",
+          "note": "Card 'Serving Examples': SGLang has 'Native — main branch' support (2026-11-05); command is the card's sglang serve example with ${MODEL_PATH} replaced by the repo id as the card allows, host/port/served-name/max-running-requests flags dropped. Card: 'The model is a 285B BF16 MoE; weights alone require approximately 8×80 GB GPU memory (--tensor-parallel-size 8)'. gb is the sum of the 46 safetensors shards at 0b05683. FP8 and NVFP4 repos (XingChen-AGI/Xing4.1-Preview-FP8, -NVFP4) also exist; not added. llama.cpp does not support Xing4.1."
+        }
+      ]
+    },
+    "model_repo": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+    "source": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview/blob/0b056837dd19d4348e8d71395b340e7af0236382/README.md",
+    "identity_note": "XingChen-AGI/Xing4.1-Preview @0b05683 (created 2026-11-25, Apache-2.0). 'Xing4.1-Preview is developed by China Telecom Artificial Intelligence Technology (Beijing) Co., Ltd. It is the latest model in the Xing series (formerly TeleChat)'; MoE with MLA + DeepSeek Sparse Attention, native 1M context, trained on 8,192 Ascend 910C chips. API via TeleAI Open Platform as model 'Xing4.1-Preview' (no public price found). Preview release.",
+    "identity_sources": [
+      "https://huggingface.co/XingChen-AGI/Xing4.1-Preview/blob/0b056837dd19d4348e8d71395b340e7af0236382/README.md"
+    ]
   }
 ]
