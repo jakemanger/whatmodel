@@ -67,6 +67,10 @@ for (const [id, g] of Object.entries(kv.models)) {
   if (!ids.has(id)) errors.push(`kv.json: unknown model ${id}`);
   if (!(g.full >= 0) || !(g.swa ?? []).every(([b, w]) => b > 0 && w > 0)) errors.push(`kv.json ${id}: needs non-negative bytes per token and positive windows`);
 }
+for (const m of models) for (const v of m.local?.variants ?? []) {
+  if (v.warning && (!v.warning.text?.trim() || !/^https?:\/\//.test(v.warning.source ?? ""))) errors.push(`${m.id}/${v.quant}: a warning needs text and a source url`);
+  if (v.quality && (!v.quality.text?.trim() || !/^https?:\/\//.test(v.quality.source ?? ""))) errors.push(`${m.id}/${v.quant}: a quality note needs text and a source url`);
+}
 for (const x of speeds) {
   if (!ids.has(x.model)) errors.push(`speed for unknown model ${x.model}`);
   if (!(x.value > 0) || !/^https?:\/\//.test(x.source ?? "")) errors.push(`speed ${x.model} on ${x.hardware}: needs a value and source url`);
