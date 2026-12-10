@@ -86,7 +86,8 @@
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/agent/latest-00000-of-00001.parquet",
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet",
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet",
-      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/image_edit/latest-00000-of-00001.parquet"
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/image_edit/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ffe031f9e47ece0bec0b26e9c9b2fb94b9c1c880/agent/latest-00000-of-00001.parquet"
     ],
     "name": "LMArena leaderboard dataset",
     "kind": "dataset",
@@ -3342,13 +3343,14 @@
     "match": [
       "elevenlabs.io/pricing/api",
       "elevenlabs.io/docs/overview/models",
-      "elevenlabs.io/docs/changelog"
+      "elevenlabs.io/docs/changelog",
+      "elevenlabs.io/docs/changelog/2026/9/11"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://elevenlabs.io/pricing/api",
     "verdict": "allowed",
-    "checked": "2026-10-09",
+    "checked": "2026-12-10",
     "exact": true,
     "icon": "elevenlabs.io",
     "attribution": "ElevenLabs official pricing/docs, observed 2026-09-25",
@@ -8182,13 +8184,17 @@
       "ai.google.dev/gemini-api/docs/models/gemini-4-hydrogen",
       "ai.google.dev/gemini-api/docs/models/gemini-4-neon",
       "ai.google.dev/gemini-api/docs/pricing",
-      "ai.google.dev/gemini-api/docs/changelog"
+      "ai.google.dev/gemini-api/docs/changelog",
+      "aistudio.google.com/docs/pricing",
+      "aistudio.google.com/docs/models/gemini-transcribe-1",
+      "aistudio.google.com/docs/models/gemini-transcribe-live-1",
+      "aistudio.google.com/docs/changelog"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://ai.google.dev/gemini-api/docs/models/gemini-3-flash-preview",
     "verdict": "allowed",
-    "checked": "2026-12-08",
+    "checked": "2026-12-10",
     "exact": true,
     "icon": "ai.google.dev",
     "attribution": "Google Gemini API official model documentation, observed 2026-09-26",
@@ -11293,7 +11299,11 @@
       "huggingface.co/nvidia/Mistral-NeMo-Minitron-8B-Instruct/blob/64261e01bfabab557842e5803a7ea96cc09489a5/config.json",
       "huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md",
       "huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16/blob/567021037ff88364143e24ea05e6abd0f72086ff/README.md",
-      "huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/blob/1db54d5b12533ff1bcaa8e42cf4c667988a1f1be/README.md"
+      "huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/blob/1db54d5b12533ff1bcaa8e42cf4c667988a1f1be/README.md",
+      "huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/blob/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/README.md",
+      "huggingface.co/nvidia/Nemotron-Labs-Sigma-8B-instruct/blob/cd032e1bb5e3890d285b0e30ea189ebd1f889f12/README.md",
+      "huggingface.co/nvidia/Nemotron-Labs-Sigma-3B-instruct/blob/82ec3a7ae90ae4b9d50311ae9cc055202b7d0f30/README.md",
+      "huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md"
     ],
     "exact": true,
     "license": "Factual first-party specification (not licensed content)",
@@ -11301,7 +11311,7 @@
     "quote": "Owner policy 2026-09-25: the vendor's own published list price/context limit for its own service, recorded manually as a fact with link and observation date; no page text or compilation reproduced; not scraped. Extended 2026-10-06 (llm-context lane) to the maker's own pinned model card / official technical report / official docs stating the context window of its own model; never used for benchmark scores.",
     "attribution": "NVIDIA official model cards, observed 2026-10-06 Additional own-model facts reviewed 2026-10-29; see docs/research/refresh-2026-10-29.md.",
     "verdict": "allowed",
-    "checked": "2026-10-29"
+    "checked": "2026-12-10"
   },
   {
     "id": "first-party-openchat",
@@ -12357,13 +12367,17 @@
       "huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16/blob/567021037ff88364143e24ea05e6abd0f72086ff/README.md#benchmarks",
       "huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/blob/1db54d5b12533ff1bcaa8e42cf4c667988a1f1be/README.md#benchmarks",
       "huggingface.co/Efficient-Large-Model/SANA-Video_2.5/blob/49542809a6056358ec4ebf3fe4973669103d1752/README.md#benchmark",
-      "github.com/NVlabs/Sana/blob/21146e6d9b154bb9e5821d8c8f4f22afec7746d6/docs/sana_video25.md"
+      "github.com/NVlabs/Sana/blob/21146e6d9b154bb9e5821d8c8f4f22afec7746d6/docs/sana_video25.md",
+      "huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/blob/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/README.md#benchmarks",
+      "huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results",
+      "arxiv.org/html/2610.02665v2#S7.T4",
+      "arxiv.org/html/2610.02665v2#S7.T5"
     ],
     "kind": "first-party",
     "license": "Factual vendor-reported score (not licensed content)",
     "terms_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16/blob/dfaf35de3e30f1867dd8dbc38a7fc9fb52d3914f/README.md",
     "verdict": "allowed",
-    "checked": "2026-12-09",
+    "checked": "2026-12-10",
     "exact": true,
     "icon": "huggingface.co",
     "attribution": "NVIDIA, vendor-reported results for NVIDIA's own Nemotron models from pinned Hugging Face cards; individual figures hand-recorded 2026-10-07; percentages converted to fractions. Lab-reported. No endorsement. Additional own-model facts reviewed 2026-10-29; see docs/research/refresh-2026-10-29.md. SANA-Video 2.5 card (Efficient-Large-Model/SANA-Video_2.5@4954280, NVIDIA Research), Benchmark table, base-model VBench total hand-recorded 2026-12-09. NVIDIA’s own SANA-Video 2.5 run guide (NVlabs/Sana@21146e6 docs/sana_video25.md): its stated GPU memory for a 5-second clip and its run command, observed 2026-12-09.",
@@ -19342,7 +19356,9 @@
     "kind": "dataset",
     "match": [
       "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet",
-      "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/leaderboard.parquet"
+      "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/leaderboard.parquet",
+      "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/1acaea5ab2baf7e098616aed6169d06e7f36ff3b/benchmarks.parquet",
+      "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/1acaea5ab2baf7e098616aed6169d06e7f36ff3b/leaderboard.parquet"
     ],
     "exact": true,
     "license": "CC BY 4.0",
@@ -19350,8 +19366,8 @@
     "terms_url": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md",
     "quote": "The dataset README declares 'license: cc-by-4.0' and says 'This repo mirrors the board' and '`benchmarks` the per-benchmark public scores'. CC BY 4.0 section 2(a)(1) permits reproduction, sharing and production of adapted material for any purpose, subject to attribution.",
     "scope": "Pinned publisher text-board numerical dataset: public per-benchmark results and model metadata, plus the separately executed private same_skills_eq and new_domains_eq aggregates from leaderboard.parquet. Private suites are run by the maintainers; public submissions retain their own provenance. No private questions, Full score, public aggregate, ranks or latency.",
-    "attribution": "Apolinário Passos / Decision Index contributors, Decision Index 0.4.1, generated 2026-10-29; CC BY 4.0. All public per-benchmark values and exact tested engine identities retained; whatmodel fits its own category score. No endorsement.",
-    "checked": "2026-10-31",
+    "attribution": "Apolinário Passos / Decision Index contributors, Decision Index 0.4.1, generated 2026-10-29 and 2026-12-06 (revisions ce1e2f1 and 1acaea5); CC BY 4.0. All public per-benchmark values and exact tested engine identities retained; whatmodel fits its own category score. No endorsement.",
+    "checked": "2026-12-10",
     "verdict": "allowed",
     "icon": "huggingface.co"
   },
@@ -19379,7 +19395,9 @@
     "kind": "dataset",
     "match": [
       "huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet",
-      "huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/leaderboard.parquet"
+      "huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/leaderboard.parquet",
+      "huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/8f2c2b9988a5da331499d48f195f7d77e9a06484/benchmarks.parquet",
+      "huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/8f2c2b9988a5da331499d48f195f7d77e9a06484/leaderboard.parquet"
     ],
     "exact": true,
     "license": "CC BY 4.0",
@@ -19387,8 +19405,8 @@
     "terms_url": "https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/README.md",
     "quote": "Dataset card declares license: cc-by-4.0 and identifies benchmarks as the per-benchmark public scores. CC BY 4.0 section 2(a)(1) permits sharing and adaptation for any purpose with attribution.",
     "scope": "Pinned publisher numerical export: all 11 public benchmark point scores, engine identities and image-budget caveats, plus the separately executed private_score aggregate from leaderboard.parquet. Private execution is established by the maintainer protocol. No private questions, Full score, public aggregate, speed or base-model comparisons.",
-    "attribution": "Apolinário Passos / Decision Index contributors, 2026-10-29; CC BY 4.0. Original chance-corrected points retained, including negatives. No endorsement.",
-    "checked": "2026-10-31",
+    "attribution": "Apolinário Passos / Decision Index contributors, 2026-10-29 and 2026-12-06 (revisions 7b4f33e and 8f2c2b9); CC BY 4.0. Original chance-corrected points retained, including negatives. No endorsement.",
+    "checked": "2026-12-10",
     "verdict": "allowed",
     "icon": "huggingface.co"
   },
@@ -20907,5 +20925,219 @@
     "checked": "2026-12-10",
     "exact": true,
     "attribution": "Unsloth, its own KL divergence and same-top-token measurements for its own Dynamic GGUF builds, from the text tables of its model guides; individual figures hand-recorded 2026-12-10, rounded, with the reference named only where the guide names it (DeepSeek's official reference on wiki1100). Owner rule 2026-12-10 (UPDATING.md, build publishers' quality figures). Figures shown only in images were not used. Removed if Unsloth objects."
+  },
+  {
+    "id": "first-party-grafana-labs",
+    "name": "Grafana Labs O11y-1 Flash model cards (own scores and context for its own model)",
+    "match": [
+      "huggingface.co/grafanalabs/o11y-1-flash/blob/fa9d1604b16a9f6bbbca0604132d75925a3a186c/README.md",
+      "huggingface.co/grafanalabs/o11y-1-flash-gguf/blob/5e0ec59a24218f46083992572789e6144f7d9476/README.md"
+    ],
+    "kind": "first-party",
+    "license": "Apache-2.0",
+    "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+    "terms_url": "https://huggingface.co/grafanalabs/o11y-1-flash/blob/fa9d1604b16a9f6bbbca0604132d75925a3a186c/README.md",
+    "verdict": "allowed",
+    "checked": "2026-12-10",
+    "exact": true,
+    "icon": "huggingface.co",
+    "attribution": "Grafana Labs, grafanalabs/o11y-1-flash model card @fa9d160 and grafanalabs/o11y-1-flash-gguf card @5e0ec59 (Apache-2.0 cards), observed 2026-12-10. O11y-1 Flash column of the General capability retention table only; the Qwen3.8-27B column is copied from Qwen and not used. Lab-reported, not independent. No endorsement.",
+    "quote": "Hugging Face metadata and README front matter declare license: apache-2.0 (observed 2026-12-10). Owner rule (b), 2026-10-07 (docs/research/vendor-terms-2026-10-07.md): a vendor’s own published score for its own model may be recorded by hand one figure at a time with the exact page, date and printed settings; other models’ columns and cells credited to a third party (including Artificial Analysis) are not used. Remove these rows if the maker objects. Owner policy 2026-09-25: a vendor’s own published list price, context window or max output for its own model or service may be recorded by hand from its official page, with the link and observation date."
+  },
+  {
+    "id": "first-party-ideogram",
+    "name": "Ideogram 4.6 model page (price for its own API model)",
+    "match": [
+      "ideogram.ai/models/4.6"
+    ],
+    "kind": "first-party",
+    "license": "Factual vendor-published price and specification (not licensed content)",
+    "terms_url": "https://ideogram.ai/models/4.6",
+    "verdict": "allowed",
+    "checked": "2026-12-10",
+    "exact": true,
+    "icon": "ideogram.ai",
+    "attribution": "Ideogram, its own per-image list price for Ideogram 4.6 on ideogram.ai/models/4.6, observed 2026-12-10. The Rapidata leaderboard figure on the page is third-party and not used. No endorsement.",
+    "quote": "Owner rule (b), 2026-10-07 (docs/research/vendor-terms-2026-10-07.md): a vendor’s own published score for its own model may be recorded by hand one figure at a time with the exact page, date and printed settings; other models’ columns and cells credited to a third party (including Artificial Analysis) are not used. Remove these rows if the maker objects. Owner policy 2026-09-25: a vendor’s own published list price, context window or max output for its own model or service may be recorded by hand from its official page, with the link and observation date."
+  },
+  {
+    "id": "card4-allenai-dr-tulu2-4b",
+    "name": "allenai/DR-Tulu2-4B model card",
+    "kind": "first-party",
+    "exact": true,
+    "license": "Apache-2.0",
+    "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+    "terms_url": "https://huggingface.co/allenai/DR-Tulu2-4B/blob/bde87918a2252548660c1ed7cdb46bc87fc341d9/README.md",
+    "quote": "Hugging Face metadata and the README front matter at the pinned revision declare 'license: apache-2.0'; the card's License row: 'This model is licensed under Apache 2.0' (observed 2026-12-10). Owner rule (b): the maker's own figures for its own model, reviewed one at a time against the saved card; other models' rows (Tongyi-DR, Qwen3.5, GPT-5 averages) and safety-comparison columns are not used.",
+    "attribution": "Ai2 (Allen Institute for AI). allenai/DR-Tulu2-4B model card. Source: https://huggingface.co/allenai/DR-Tulu2-4B/blob/bde87918a2252548660c1ed7cdb46bc87fc341d9/README.md. Licence: Apache-2.0. Changes: the model's own cells transcribed into JSON; percentages divided by 100. Lab-reported, not independent. No endorsement.",
+    "scope": "Own-model benchmark cells for existing benchmark ids only: browsecomp, seal-0, deepsearchqa, frontierscience-research, hle-with-tools.",
+    "verdict": "allowed",
+    "checked": "2026-12-10",
+    "icon": "huggingface.co",
+    "match": [
+      "huggingface.co/allenai/DR-Tulu2-4B/blob/bde87918a2252548660c1ed7cdb46bc87fc341d9/README.md"
+    ]
+  },
+  {
+    "id": "card4-microsoft-sico-gui",
+    "name": "microsoft/Sico-GUI model cards (0.8B, 2B, 4B, 9B)",
+    "kind": "first-party",
+    "exact": true,
+    "license": "MIT",
+    "license_url": "https://opensource.org/license/mit",
+    "terms_url": "https://huggingface.co/microsoft/Sico-GUI-4B/blob/957a5a826427f933853282d9ae7a0bfe83120ada/README.md",
+    "quote": "Hugging Face metadata and the README front matter at each pinned revision declare 'license: mit'; card License section: 'Released under the MIT License' (observed 2026-12-10). Owner rule (b): the maker's own figures for its own model, reviewed one at a time against the saved card; the 'Qwen3.5 (Base)' column is not used. Each card's own context length is recorded as a first-party fact.",
+    "attribution": "Microsoft (Sico). microsoft/Sico-GUI model cards. Sources: the four pinned README URLs in match. Licence: MIT. Changes: each model's own AndroidWorld cell transcribed into JSON; percentages divided by 100. Lab-reported, not independent. No endorsement.",
+    "scope": "Own-model cells for existing benchmark ids only (androidworld), plus each card's stated context length.",
+    "verdict": "allowed",
+    "checked": "2026-12-10",
+    "icon": "huggingface.co",
+    "match": [
+      "huggingface.co/microsoft/Sico-GUI-0.8B/blob/47fd0a531fb595765c3aac35f39eda6fa68201db/README.md",
+      "huggingface.co/microsoft/Sico-GUI-2B/blob/6eb7330c22c38265627c6021bb6ce4d84358edee/README.md",
+      "huggingface.co/microsoft/Sico-GUI-4B/blob/957a5a826427f933853282d9ae7a0bfe83120ada/README.md",
+      "huggingface.co/microsoft/Sico-GUI-9B/blob/8c59be47808e93a8b3eda960c1691d2eb5b00d84/README.md"
+    ]
+  },
+  {
+    "id": "tencent-wepm-report",
+    "name": "WeChat AI, Tencent — WePM technical report (arXiv 2611.27365v2)",
+    "kind": "first-party",
+    "exact": true,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "terms_url": "https://arxiv.org/abs/2611.27365v2",
+    "quote": "arXiv abstract page and HTML header for 2611.27365v2: 'License: CC BY 4.0' (observed 2026-12-10). Only the two WePM columns (Tencent's own models) of Table 1 are used; baseline-model columns, embedding (Table 2) and decision (Table 3) tables are not.",
+    "attribution": "WeChat AI, Tencent (2026), WePM: Hierarchical Conflict Reconciliation for Unified MLLMs, arXiv:2611.27365v2, CC BY 4.0. Own-model cells of Table 1 for existing benchmark ids; percentages converted to fractions. Lab-reported, not independent. No endorsement.",
+    "scope": "Table 1, columns 'WePM 2B' and 'WePM 4B', rows mapping to existing benchmark ids.",
+    "verdict": "allowed",
+    "checked": "2026-12-10",
+    "icon": "arxiv.org",
+    "match": [
+      "arxiv.org/html/2611.27365v2#S4.T1"
+    ]
+  },
+  {
+    "id": "first-party-maximo-ai",
+    "name": "Maximo AI vendor-reported scores, price and context for its own Maximo Atlas 1.6 (launch post)",
+    "match": [
+      "maximoai.co/news/introducing-maximo-atlas-1-6"
+    ],
+    "kind": "first-party",
+    "license": "Factual vendor-reported score (not licensed content)",
+    "terms_url": "https://maximoai.co/news/introducing-maximo-atlas-1-6",
+    "verdict": "allowed",
+    "checked": "2026-12-10",
+    "exact": true,
+    "icon": "maximoai.co",
+    "attribution": "Maximo AI, 'Introducing Maximo Atlas 1.6 Preview' (Dec 9, 2026): its own scores ('as reported by Maximo AI'), list price and context window for maximo-atlas-1.6; figures hand-recorded 2026-12-10, percentages divided by 100. Atlas 1.5 comparison column, GDPval-AA v2 and Arena-3D Elo not used. Lab-reported, not independent. No endorsement.",
+    "quote": "Owner rule (b), 2026-10-07 (docs/research/vendor-terms-2026-10-07.md): a vendor’s own published score for its own model may be recorded by hand one figure at a time with the exact page, date and printed settings; other models’ columns and cells credited to a third party (including Artificial Analysis) are not used. Remove these rows if the maker objects. Owner policy 2026-09-25: a vendor’s own published list price, context window or max output for its own model or service may be recorded by hand from its official page, with the link and observation date."
+  },
+  {
+    "id": "card-krummholz-ai-atlantic-27b-1-0",
+    "name": "krummholz-ai/Atlantic-27B-1.0 model card",
+    "kind": "first-party",
+    "exact": true,
+    "license": "Apache-2.0",
+    "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+    "terms_url": "https://huggingface.co/krummholz-ai/Atlantic-27B-1.0/blob/fd6e8a2256c65a495e4ebd3d65afbe81ca03cae6/README.md",
+    "quote": "Hugging Face metadata and the README front matter at the pinned revision declare 'license: apache-2.0'; the card states the Apache 2.0 licence and the repo ships LICENSE (Apache License 2.0) (observed 2026-12-10). Owner rule (b): the maker's own figures for its own model, reviewed one at a time against the saved card; other models' comparison rows (developer, Stanford HELM or vals.ai figures) are not used.",
+    "attribution": "Krummholz AI LLC. krummholz-ai/Atlantic-27B-1.0 model card. Source: https://huggingface.co/krummholz-ai/Atlantic-27B-1.0/blob/fd6e8a2256c65a495e4ebd3d65afbe81ca03cae6/README.md. Licence: Apache-2.0. Changes: the model's own cells transcribed into JSON; percentages divided by 100. Lab-reported (Q4_K_M GGUF runs), not independent. No endorsement.",
+    "scope": "Own-model rows of the 'Public benchmarks' table for existing benchmark ids only (full-set benchmarks; the 980-question MMLU-Pro sample, HMMT November 2026 without its 3 estimation problems and the SimpleQA sample are not used), plus the stated context length and parameter count.",
+    "verdict": "allowed",
+    "checked": "2026-12-10",
+    "icon": "huggingface.co",
+    "match": [
+      "huggingface.co/krummholz-ai/Atlantic-27B-1.0/blob/fd6e8a2256c65a495e4ebd3d65afbe81ca03cae6/README.md"
+    ]
+  },
+  {
+    "id": "card-krummholz-ai-atlantic-lite-4b-1-0",
+    "name": "krummholz-ai/Atlantic-Lite-4B-1.0 model card",
+    "kind": "first-party",
+    "exact": true,
+    "license": "Apache-2.0",
+    "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+    "terms_url": "https://huggingface.co/krummholz-ai/Atlantic-Lite-4B-1.0/blob/d40559f4fb93e3c3eb94a7b696b84535bc97d14f/README.md",
+    "quote": "Hugging Face metadata and the README front matter at the pinned revision declare 'license: apache-2.0'; the card states the Apache 2.0 licence and the repo ships LICENSE (Apache License 2.0) (observed 2026-12-10). Owner rule (b): the maker's own figures for its own model, reviewed one at a time against the saved card; other models' comparison rows (developer, Stanford HELM or vals.ai figures) are not used.",
+    "attribution": "Krummholz AI LLC. krummholz-ai/Atlantic-Lite-4B-1.0 model card. Source: https://huggingface.co/krummholz-ai/Atlantic-Lite-4B-1.0/blob/d40559f4fb93e3c3eb94a7b696b84535bc97d14f/README.md. Licence: Apache-2.0. Changes: the model's own cells transcribed into JSON; percentages divided by 100. Lab-reported (Q4_K_M GGUF runs), not independent. No endorsement.",
+    "scope": "Own-model rows of the 'Public benchmarks' table for existing benchmark ids only (full-set benchmarks; the 980-question MMLU-Pro sample, HMMT November 2026 without its 3 estimation problems and the SimpleQA sample are not used), plus the stated context length and parameter count.",
+    "verdict": "allowed",
+    "checked": "2026-12-10",
+    "icon": "huggingface.co",
+    "match": [
+      "huggingface.co/krummholz-ai/Atlantic-Lite-4B-1.0/blob/d40559f4fb93e3c3eb94a7b696b84535bc97d14f/README.md"
+    ]
+  },
+  {
+    "id": "card5-meituan-longcat-longcat-audiodit2",
+    "name": "meituan-longcat/LongCat-AudioDiT2-NAR-3.5B and -AR-2.5B model cards (Seed benchmark table)",
+    "kind": "first-party",
+    "match": [
+      "huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B/blob/0697b64cfd792c801a93e3045e18bc2bba9693e3/README.md",
+      "huggingface.co/meituan-longcat/LongCat-AudioDiT2-AR-2.5B/blob/7bf00c25a1e2904e8ab36a2f0d768a0dc0d702e1/README.md"
+    ],
+    "exact": true,
+    "license": "MIT",
+    "license_url": "https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B/blob/0697b64cfd792c801a93e3045e18bc2bba9693e3/LICENSE",
+    "terms_url": "https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B/blob/0697b64cfd792c801a93e3045e18bc2bba9693e3/README.md",
+    "quote": "README front matter at both pinned revisions: 'license: mit'; section 'License': 'LongCat-AudioDiT2 weights are released under the MIT License. The bundled UMT5 components are covered by the Apache License 2.0.' LICENSE file (1,064 bytes) at the same revisions. Only the two LongCat-AudioDiT2 NFT rows and the same lab's 'LongCat-AudioDiT-NAR-3.5B-16step' row (its released first-generation model) of the 'Results on the Seed Benchmark' table are used; the evaluation protocol is from the same authors' paper LongCat-AudioDiT2.pdf (github.com/meituan-longcat/LongCat-AudioDiT2 @ e806e73, repository MIT), used for setup/identity only. Comparator rows not used: paper Table 1 says 'Baseline results are taken from prior work or evaluated by us'.",
+    "attribution": "Meituan LongCat Team. meituan-longcat/LongCat-AudioDiT2-NAR-3.5B and LongCat-AudioDiT2-AR-2.5B model cards (pinned), MIT. Changes: own-model cells transcribed, percentages divided by 100. Lab-reported, not independent. No endorsement.",
+    "scope": "Seed-TTS test-zh CER / test-en WER / WavLM SIM for the LongCat-AudioDiT2-NAR-3.5B-NFT and -AR-2.5B-NFT rows and the LongCat-AudioDiT-NAR-3.5B-16step row (same-lab rows).",
+    "verdict": "allowed",
+    "checked": "2026-12-10",
+    "icon": "huggingface.co"
+  },
+  {
+    "id": "card5-zyphra-zaya1-5-8b-diffusion",
+    "name": "Zyphra/ZAYA1.5-8B-Diffusion model card",
+    "kind": "first-party",
+    "exact": true,
+    "license": "Apache-2.0",
+    "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+    "terms_url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion/blob/78515d407392a24f39c3791254ec3e149de85153/README.md",
+    "quote": "Hugging Face metadata and the README front matter at the pinned revision declare 'license: apache-2.0'; card 'License': 'Apache 2.0.' (observed 2026-12-10). Owner rule (b): the maker's own figures for its own model, reviewed one at a time against the saved card; other models' columns and Artificial-Analysis-defined rows (AA-LCR, AA-Omniscience) are not used.",
+    "attribution": "Zyphra. Zyphra/ZAYA1.5-8B-Diffusion model card. Source: https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion/blob/78515d407392a24f39c3791254ec3e149de85153/README.md. Licence: Apache-2.0. Changes: the model's own cells transcribed into JSON; percentages divided by 100. Lab-reported, not independent. No endorsement.",
+    "scope": "Own-model cells (thinking forced on) for existing benchmark ids only, plus the stated context length.",
+    "verdict": "allowed",
+    "checked": "2026-12-10",
+    "icon": "huggingface.co",
+    "match": [
+      "huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion/blob/78515d407392a24f39c3791254ec3e149de85153/README.md"
+    ]
+  },
+  {
+    "id": "first-party-kakao-kanana",
+    "name": "Kakao vendor-reported results for its own kanana-2-o-1.3b (Hugging Face card)",
+    "match": [
+      "huggingface.co/kakaocorp/kanana-2-o-1.3b/blob/12c2def1db88ec4dc3767db149999dc0539c7b31/README.md"
+    ],
+    "kind": "first-party",
+    "license": "Factual vendor-reported score (not licensed content)",
+    "terms_url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b/blob/12c2def1db88ec4dc3767db149999dc0539c7b31/README.md",
+    "verdict": "allowed",
+    "checked": "2026-12-10",
+    "exact": true,
+    "icon": "huggingface.co",
+    "attribution": "Kakao, kakaocorp/kanana-2-o-1.3b model card at 12c2def (2026-12-10), 'Benchmark Details' tables, column 'kanana-2-o-1.3b', cells without † ('measured by us in the same environment'); figures hand-recorded 2026-12-10, percentages divided by 100; other models' columns and † cells not used. The card is distributed with the weights under the custom KANANA OPEN LICENSE (not an open licence), so only owner rule (b) applies. Lab-reported, not independent. No endorsement.",
+    "quote": "Owner rule (b), 2026-10-07 (docs/research/vendor-terms-2026-10-07.md): a vendor’s own published score for its own model may be recorded by hand one figure at a time with the exact page, date and printed settings; other models’ columns and cells credited to a third party (including Artificial Analysis) are not used. Remove these rows if the maker objects. Owner policy 2026-09-25: a vendor’s own published list price, context window or max output for its own model or service may be recorded by hand from its official page, with the link and observation date."
+  },
+  {
+    "id": "card5-infix-ai-infix-v1-base",
+    "name": "InfiX-ai/InfiX-V1-base model card (base-model evaluation table)",
+    "kind": "first-party",
+    "exact": true,
+    "license": "MIT",
+    "license_url": "https://huggingface.co/InfiX-ai/InfiX-V1-base/blob/56ab5beef8262ce33f74102531ecabdea1ae3fb2/LICENSE",
+    "terms_url": "https://huggingface.co/InfiX-ai/InfiX-V1-base/blob/56ab5beef8262ce33f74102531ecabdea1ae3fb2/README.md",
+    "quote": "README front matter at the pinned revision: 'license: mit'; card 'License': 'This model is released under the MIT License. Commercial use, modification, and redistribution are permitted, provided the license notice is retained.' LICENSE file (1,061 bytes) at the same revision. Owner rule (b) also applies: own-model column only; the other base models' columns are InfiX runs and not used.",
+    "attribution": "InfiX AI. InfiX-ai/InfiX-V1-base model card. Source: https://huggingface.co/InfiX-ai/InfiX-V1-base/blob/56ab5beef8262ce33f74102531ecabdea1ae3fb2/README.md. Licence: MIT. Changes: the model's own cells transcribed into JSON; percentages divided by 100. Lab-reported, not independent. No endorsement.",
+    "scope": "Own base-model cells for existing benchmark ids only, plus the stated context window.",
+    "verdict": "allowed",
+    "checked": "2026-12-10",
+    "icon": "huggingface.co",
+    "match": [
+      "huggingface.co/InfiX-ai/InfiX-V1-base/blob/56ab5beef8262ce33f74102531ecabdea1ae3fb2/README.md"
+    ]
   }
 ]
