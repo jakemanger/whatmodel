@@ -14,6 +14,8 @@ export type Variant = {
   offload?: "experts"; // keeps the MoE experts in system RAM by design
   // For a 1- or 2-bit build: its publisher's own measurement against the full model, in one sentence, and where it is.
   quality?: { text: string; source: string };
+  // A known problem with this build (e.g. a runtime that reads it wrongly), shown beside its command, and where it is stated.
+  warning?: { text: string; source: string };
   source?: string;
   split?: boolean; // a GGUF published in several files (Ollama can't load these)
 };

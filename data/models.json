@@ -78672,6 +78672,10 @@
           "size_source": "https://huggingface.co/api/models/unsloth/DeepSeek-V4.1-Flash-1017-GGUF/revision/dfcee0ec8d6b874c6663eca0fc55d90ab32534c8?blobs=true",
           "split": true,
           "note": "Shard 8 holds the Engram n-gram table at MXFP8 (202.8 GB). Unsloth guide: 'llama.cpp b12233 and newer read MXFP8 tables, including the ones in UD-Q3_K_XL, UD-Q4_K_XL and UD-Q8_K_XL, as a different type (F8_E4M3) and give wrong output without an error, so for MXFP8 use the PR #30817 build' (ggml-org/llama.cpp#30817, closed without merging).",
+          "warning": {
+            "text": "Current llama.cpp (b12233 and newer) gives wrong output with this build, without an error. Unsloth says to run it on the build from llama.cpp PR #30817.",
+            "source": "https://unsloth.ai/docs/models/deepseek-v4.1-flash"
+          },
           "size_note": "DeepSeek counts 552B backbone parameters (params_b); the download also holds the 196B-parameter Engram lookup table (DeepSeek-V4.1-Flash card: 'Engram conditional memory (196B parameters, sparsely accessed via token-based lookup)'), here the last shard at MXFP8 (202.8 GB, Unsloth guide), so it is larger than 552B parameters at this precision. Includes the 0.97 GB BF16 vision projector."
         },
         {
