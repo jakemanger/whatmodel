@@ -18961,5 +18961,476 @@
       "display_as": "measured with Strata on this RTX 3060 machine; speed also depends on RAM and CPU, not only the GPU",
       "selected_download_eligible": false
     }
+  },
+  {
+    "model": "kimi-k3-1-pro",
+    "quant": "klx-iq1_s",
+    "hardware": "8× NVIDIA H100 80GB, 1.9 TB RAM",
+    "kind": "nvidia",
+    "offload": "none",
+    "value": 19.2,
+    "unit": "tok/s",
+    "engine": "llama.cpp bcb0152 (merge of #31779), CUDA",
+    "settings": "llama-server -ngl 999 --n-cpu-moe 0 (--fit off), 4 × 32K context slots; one request with a short prompt, then 256 generated tokens",
+    "source": "https://huggingface.co/KarLexAI/Kimi-K3.1-Pro-GGUF/blob/0f362b9a0f7072f21571972189142a9ad219811b/BENCHMARKS.md#L56",
+    "source_id": "quant-karlexai-kimi-k3-1-pro-gguf",
+    "note": "KarLex AI's own measurement: every layer and expert on the eight GPUs, about 612 GB of GPU memory in use. Prompt processing 53.6 tok/s.",
+    "generation_tokens": 256,
+    "raw_value": "19.2",
+    "evidence": {
+      "file": "KarLexAI/Kimi-K3.1-Pro-GGUF@0f362b9a0f7072f21571972189142a9ad219811b/BENCHMARKS.md",
+      "sha256": "86740e68ab67090de5776d7cc7aafa0a2c0f18344e497f46d15731c25ee84120",
+      "line": 56,
+      "raw_line": "| KLX-IQ1_S | all on GPU (`-ngl 999 --n-cpu-moe 0`, 4 × 32K context) | 53.6 | 19.2 | not measured |"
+    },
+    "applicability": {
+      "display_as": "measured by its publisher with the exact download listed on this site, on one eight-GPU server",
+      "selected_download_eligible": true,
+      "artifact_reference_as_reported": "https://huggingface.co/KarLexAI/Kimi-K3.1-Pro-GGUF (KLX-IQ1_S)"
+    }
+  },
+  {
+    "model": "kimi-k3-1-pro",
+    "quant": "klx-iq2_xxs",
+    "hardware": "8× NVIDIA H100 80GB, 1.9 TB RAM",
+    "kind": "nvidia",
+    "offload": "experts",
+    "value": 12.7,
+    "unit": "tok/s",
+    "engine": "llama.cpp bcb0152 (merge of #31779), CUDA",
+    "settings": "llama-server --fit on, 16 × 32K context slots (part of the experts in system RAM on the CPU); one request with a 2,953-token prompt, then 256 generated tokens",
+    "source": "https://huggingface.co/KarLexAI/Kimi-K3.1-Pro-GGUF/blob/0f362b9a0f7072f21571972189142a9ad219811b/BENCHMARKS.md#L57",
+    "source_id": "quant-karlexai-kimi-k3-1-pro-gguf",
+    "note": "KarLex AI's own measurement. The 709.9 GB file is larger than the GPUs' 640 GB, so --fit on keeps part of the experts in RAM. Prompt processing 39.8 tok/s; 16 requests at once 25.6 tok/s in total.",
+    "context_tokens": 2953,
+    "generation_tokens": 256,
+    "raw_value": "12.7",
+    "evidence": {
+      "file": "KarLexAI/Kimi-K3.1-Pro-GGUF@0f362b9a0f7072f21571972189142a9ad219811b/BENCHMARKS.md",
+      "sha256": "86740e68ab67090de5776d7cc7aafa0a2c0f18344e497f46d15731c25ee84120",
+      "line": 57,
+      "raw_line": "| KLX-IQ2_XXS | `--fit on`, 16 × 32K context (part of the experts on CPU) | 39.8 | 12.7 | 25.6 |"
+    },
+    "applicability": {
+      "display_as": "measured by its publisher with the exact download listed on this site, on one eight-GPU server with part of the experts in RAM",
+      "selected_download_eligible": true,
+      "artifact_reference_as_reported": "https://huggingface.co/KarLexAI/Kimi-K3.1-Pro-GGUF (KLX-IQ2_XXS)"
+    }
+  },
+  {
+    "model": "kimi-k3-1-pro",
+    "quant": "IQ1_S (bloomery GGUF, 580 GB)",
+    "hardware": "NVIDIA RTX A6000 48 GB + RTX 3090 24 GB, 256 GB RAM, two NVMe drives",
+    "kind": "nvidia",
+    "offload": "ssd",
+    "value": 4.94,
+    "unit": "tok/s",
+    "engine": "bloomery 0.3.13 release, CUDA",
+    "settings": "--place bp --ctx-size 2048, BLOOMERY_HOST_ROOM=232G; one cold request after a 512-token prompt, 512 generated tokens, temperature 0; a copy of the shards on each drive",
+    "source": "https://huggingface.co/midagedev/Kimi-K3.1-Pro-GGUF/blob/df48ce38c7ca460e20a1386aff3a2141ce5c2437/README.md#L97",
+    "source_id": "speed-bloomery-kimi-k3-1-pro-gguf",
+    "note": "The uploader's measurement. The experts RAM can't hold are paged from the drives on every request; on one drive the same build and request gave 3.80 tok/s. Prompt 3.85 tok/s, so a 2,048-token prompt takes minutes. Only bloomery loads this file.",
+    "context_tokens": 512,
+    "generation_tokens": 512,
+    "raw_value": "4.94",
+    "evidence": {
+      "file": "midagedev/Kimi-K3.1-Pro-GGUF@df48ce38c7ca460e20a1386aff3a2141ce5c2437/README.md",
+      "sha256": "f7528a7bb6070caa73409f5d1bfc7a4a8ef46924af6224a77fc19e92213db266",
+      "line": 97,
+      "raw_line": "| RTX A6000 + RTX 3090 | two (sidecar) | 512 | 4.94 | 3.85 | 0.3.13 release, `BLOOMERY_HOST_ROOM=232G` |"
+    },
+    "applicability": {
+      "display_as": "the uploader's run with experts read from NVMe drives on every request; says nothing about one machine's in-memory speed",
+      "selected_download_eligible": false
+    }
+  },
+  {
+    "model": "kimi-k3-1-pro",
+    "quant": "EXLR8 K1.5 (kindlingai/Kimi-K3.1-Pro-exlr8-k1p5, 605 GB)",
+    "hardware": "6× NVIDIA DGX Spark (128GB)",
+    "kind": "nvidia",
+    "offload": "none",
+    "machines": 6,
+    "value": 27.3,
+    "unit": "tok/s",
+    "engine": "Tessera v0.6.3 (tesserax 1422f5598), TP=6 over 200GbE RoCEv2, DSpark speculative drafter",
+    "settings": "RealMark, one request at a time (C=1), thinking off, temperature 0.6, top_p 0.95, top_k 20, min_p 0.05; up to 103K context; 4 × 112K INT4 KV pool",
+    "source": "https://huggingface.co/kindlingai/Kimi-K3.1-Pro-exlr8-k1p5/blob/d288406ea82891c593f8e69715c07fc46824b096/README.md#L68",
+    "source_id": "speed-kindlingai-kimi-k3-1-pro-exlr8",
+    "note": "KindlingAI's measurement on six DGX Sparks holding the whole model between them. Prefill 339.4 tok/s.",
+    "raw_value": "27.3",
+    "evidence": {
+      "file": "kindlingai/Kimi-K3.1-Pro-exlr8-k1p5@d288406ea82891c593f8e69715c07fc46824b096/README.md",
+      "sha256": "08b16c57ed1c776636612af2fcb14e81c07fbe2174063ed638f208ae524a5075",
+      "line": 68,
+      "raw_line": "  - `C=1`: `771.7` score, `27.3 tok/s` decode, `339.4 tok/s` prefill (`103K` context, `15/16` completed before cap, `100%` match `A+`)"
+    },
+    "applicability": {
+      "display_as": "the publisher's run over six DGX Spark machines; never matched to one machine",
+      "selected_download_eligible": false
+    }
+  },
+  {
+    "model": "kimi-k3-1-pro",
+    "quant": "EXL3 v3 ~1.96 bpw (ilovex86/Kimi-K3.1-Pro-EXL3)",
+    "hardware": "8× NVIDIA DGX Spark (128GB)",
+    "kind": "nvidia",
+    "offload": "none",
+    "machines": 8,
+    "value": 25.91,
+    "unit": "tok/s",
+    "engine": "EXL3 v3 with the paul-loerch/Kimi-K3.1-Pro-EXL3-8x-DGX-Spark serving recipe, TP=8 over 100 GbE RoCE, MXFP8 DSpark-Block7 speculative decoding",
+    "settings": "Chat decode, thinking off, temperature 0, one request at a time (C=1)",
+    "source": "https://huggingface.co/ilovex86/Kimi-K3.1-Pro-EXL3/blob/4f289e87342df093b2cb7419a768609b2f7ce237/README.md#L73",
+    "source_id": "speed-ilovex86-kimi-k3-1-pro-exl3",
+    "note": "The uploader's measurement. Chat 20.52 tok/s at temperature 0.6; code 33.44 tok/s at temperature 0.",
+    "raw_value": "25.91",
+    "evidence": {
+      "file": "ilovex86/Kimi-K3.1-Pro-EXL3@4f289e87342df093b2cb7419a768609b2f7ce237/README.md",
+      "sha256": "afc1563658746bf063104eebd418c56fa7e61051d2814fb8954ed69a8ed85f1e",
+      "line": 73,
+      "raw_line": "| Chat Decode (No-Think, T=0.0 / T=0.6)         | 25.91 / 20.52 tok/s | +23.7% vs v1 (T=0.0)                                        |"
+    },
+    "applicability": {
+      "display_as": "the uploader's run over eight DGX Spark machines; never matched to one machine",
+      "selected_download_eligible": false
+    }
+  },
+  {
+    "model": "kimi-k3",
+    "quant": "EXL3 ~1.96 bpw (ilovex86/Kimi-K3-EXL3)",
+    "hardware": "8× NVIDIA DGX Spark (128GB)",
+    "kind": "nvidia",
+    "offload": "none",
+    "machines": 8,
+    "value": 21.51,
+    "unit": "tok/s",
+    "engine": "EXL3 with the paul-loerch/Kimi-K3-EXL3-8x-DGX-Spark serving recipe, TP=8, MXFP8 DSpark-Block5 speculative decoding",
+    "settings": "Chat decode, thinking off, temperature 0, one request at a time",
+    "source": "https://huggingface.co/ilovex86/Kimi-K3-EXL3/blob/6701f7525853425f1a5ad9bcfc7d67e92687ee1e/README.md#L57",
+    "source_id": "speed-ilovex86-kimi-k3-exl3",
+    "note": "The uploader's measurement. Chat 19.45 tok/s at temperature 0.6; code 28.35 tok/s at temperature 0.",
+    "raw_value": "21.51",
+    "evidence": {
+      "file": "ilovex86/Kimi-K3-EXL3@6701f7525853425f1a5ad9bcfc7d67e92687ee1e/README.md",
+      "sha256": "80c2c15ffbac58d96a9815da17cace033abf6fa025c52f542b8d4de9e742bcf3",
+      "line": 57,
+      "raw_line": "| Chat Decode (No-Think, T=0.0 / T=0.6)         | 21.51 / 19.45 tok/s | Calibrated dynamic speculative depth                |"
+    },
+    "applicability": {
+      "display_as": "the uploader's run over eight DGX Spark machines; never matched to one machine",
+      "selected_download_eligible": false
+    }
+  },
+  {
+    "model": "kimi-k3-1-pro",
+    "quant": "MXFP4 experts as released, other weights Q8_0 (Argodrive per-expert files)",
+    "hardware": "2× NVIDIA RTX PRO 6000 Blackwell (96 GB each), four NVMe drives",
+    "kind": "nvidia",
+    "offload": "ssd",
+    "value": 5.55,
+    "unit": "tok/s",
+    "engine": "Argodrive DS4 (fork of antirez/ds4) main d5273d4, CUDA",
+    "settings": "6-token raw prompt, 512 generated tokens, greedy, Qwen drafter; experts on a RAID0 of three NVMe drives with second copies of the most read on a fourth (25 November 2026)",
+    "source": "https://github.com/argonautlabsai/argodrive-ds4-kimi-k3.1/blob/ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/README.md#L7",
+    "source_id": "speed-argodrive-ds4",
+    "note": "Argonaut Labs' measurement: the 1.45 TB of experts stream from the drives. tools/kimi-k3/README.md gives 5.54–5.56 tok/s for this run, and 3.04 tok/s for a chat question with 256 generated tokens.",
+    "generation_tokens": 512,
+    "raw_value": "5.55",
+    "evidence": {
+      "file": "argonautlabsai/argodrive-ds4-kimi-k3.1@ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/README.md",
+      "sha256": "bf126c652c59260f637ae22c4b9bd18adc2cc10fa19712baa908dc794113c185",
+      "line": 7,
+      "raw_line": "two cards Kimi decodes at 5.55 tok/s with a small drafter, and DeepSeek writes JSON at 111 tok/s with its own."
+    },
+    "applicability": {
+      "display_as": "the publisher's run with the experts streamed from NVMe drives; says nothing about one machine's in-memory speed",
+      "selected_download_eligible": false
+    }
+  },
+  {
+    "model": "kimi-k3-1-pro",
+    "quant": "MXFP4 experts as released, other weights Q8_0 (Argodrive per-expert files)",
+    "hardware": "NVIDIA RTX PRO 6000 Blackwell (96 GB), 80 GiB VM, four NVMe drives",
+    "kind": "nvidia",
+    "offload": "ssd",
+    "value": 3.87,
+    "unit": "tok/s",
+    "engine": "Argodrive DS4 (fork of antirez/ds4) d29ddcb, CUDA",
+    "settings": "6-token raw prompt, 512 generated tokens, greedy, Qwen drafter; 56 GiB pinned host expert pool; experts on a RAID0 of three NVMe drives and a fourth drive (19 November 2026)",
+    "source": "https://github.com/argonautlabsai/argodrive-ds4-kimi-k3.1/blob/ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/tools/kimi-k3/README.md#L512",
+    "source_id": "speed-argodrive-ds4",
+    "note": "Argonaut Labs' measurement, one fresh process per run. Without the drafter 2.04 tok/s.",
+    "generation_tokens": 512,
+    "raw_value": "3.87",
+    "evidence": {
+      "file": "argonautlabsai/argodrive-ds4-kimi-k3.1@ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/tools/kimi-k3/README.md",
+      "sha256": "ba150dcb20c1ffe818a6a23c72743145b12bc85aeafa835fb997a1e5f7173e36",
+      "line": 512,
+      "raw_line": "| one card | 16.0 | 3.95 | 39.6 | 3.01 | 3.87 |"
+    },
+    "applicability": {
+      "display_as": "the publisher's run with the experts streamed from NVMe drives; says nothing about one machine's in-memory speed",
+      "selected_download_eligible": false
+    }
+  },
+  {
+    "model": "kimi-k3-1-pro",
+    "quant": "MXFP4 experts as released, other weights Q8_0 (Argodrive per-expert files)",
+    "hardware": "Apple M5 Max (MacBook Pro, 128 GB), internal SSD + two Thunderbolt 5 NVMe drives",
+    "kind": "apple",
+    "offload": "ssd",
+    "value": 2.49,
+    "unit": "tok/s",
+    "engine": "Argodrive DS4 (fork of antirez/ds4) bb5c53b, Metal",
+    "settings": "6-token raw prompt, 512 generated tokens, greedy, Qwen drafter; 40 GB expert cache in unified memory; first session, other applications open (11 November 2026)",
+    "source": "https://github.com/argonautlabsai/argodrive-ds4-kimi-k3.1/blob/ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/tools/kimi-k3/README.md#L111",
+    "source_id": "speed-argodrive-ds4",
+    "note": "Argonaut Labs' measurement. A second session with the laptop in use gave 2.29 tok/s.",
+    "generation_tokens": 512,
+    "raw_value": "2.49",
+    "evidence": {
+      "file": "argonautlabsai/argodrive-ds4-kimi-k3.1@ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/tools/kimi-k3/README.md",
+      "sha256": "ba150dcb20c1ffe818a6a23c72743145b12bc85aeafa835fb997a1e5f7173e36",
+      "line": 111,
+      "raw_line": "| the same 6-token prompt, 512 generated | 2.49 against 1.99 tok/s | 2.29 against 1.81 tok/s |"
+    },
+    "applicability": {
+      "display_as": "the publisher's run with the experts streamed from SSDs; says nothing about one machine's in-memory speed",
+      "selected_download_eligible": false
+    }
+  },
+  {
+    "model": "deepseek-v4-1-flash-1017",
+    "quant": "MXFP4 experts (DeepSeek-V4.1-Flash-1017-MXFP4-experts.gguf, 501.6 GB)",
+    "hardware": "Apple M5 Max (MacBook Pro, 128 GB), internal SSD",
+    "kind": "apple",
+    "offload": "ssd",
+    "value": 18.4,
+    "unit": "tok/s",
+    "engine": "Argodrive DS4 (fork of antirez/ds4), Metal",
+    "settings": "512-token prompt, 200 generated tokens, steady decode; every switch on, DS4_ARGODRIVE_DECODE_PIPELINE=4, 4,368 cached experts; experts read from the internal SSD only; median of three fresh runs with the page cache dropped (13 November 2026)",
+    "source": "https://github.com/argonautlabsai/argodrive-ds4-kimi-k3.1/blob/ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/tools/deepseek-v41/README.md#L28",
+    "source_id": "speed-argodrive-ds4",
+    "note": "Argonaut Labs' measurement. 9.4 GiB of weights stay resident; the routed experts stream from disk into a cache.",
+    "context_tokens": 512,
+    "generation_tokens": 200,
+    "raw_value": "18.4",
+    "evidence": {
+      "file": "argonautlabsai/argodrive-ds4-kimi-k3.1@ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/tools/deepseek-v41/README.md",
+      "sha256": "978ad3f64dcc5673355aab2218f3348ee30fb5e69007988cfe6160c55e74988f",
+      "line": 28,
+      "raw_line": "| internal SSD | 44.4 tok/s (44.0 / 44.4 / 44.5) | 18.4 tok/s (17.9 / 18.4 / 18.4) |"
+    },
+    "applicability": {
+      "display_as": "the publisher's run with the experts streamed from SSDs; says nothing about one machine's in-memory speed",
+      "selected_download_eligible": false
+    }
+  },
+  {
+    "model": "deepseek-v4-1-flash-1017",
+    "quant": "MXFP4 experts (DeepSeek-V4.1-Flash-1017-MXFP4-experts.gguf, 501.6 GB)",
+    "hardware": "Apple M5 Max (MacBook Pro, 128 GB), internal SSD + two Thunderbolt 5 NVMe drives",
+    "kind": "apple",
+    "offload": "ssd",
+    "value": 22.5,
+    "unit": "tok/s",
+    "engine": "Argodrive DS4 (fork of antirez/ds4), Metal",
+    "settings": "512-token prompt, 200 generated tokens, steady decode; every switch on, DS4_ARGODRIVE_DECODE_PIPELINE=4, 4,368 cached experts; experts read from the internal SSD and two Thunderbolt 5 NVMe drives; median of three fresh runs with the page cache dropped (13 November 2026)",
+    "source": "https://github.com/argonautlabsai/argodrive-ds4-kimi-k3.1/blob/ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/tools/deepseek-v41/README.md#L30",
+    "source_id": "speed-argodrive-ds4",
+    "note": "Argonaut Labs' measurement. 9.4 GiB of weights stay resident; the routed experts stream from disk into a cache.",
+    "context_tokens": 512,
+    "generation_tokens": 200,
+    "raw_value": "22.5",
+    "evidence": {
+      "file": "argonautlabsai/argodrive-ds4-kimi-k3.1@ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/tools/deepseek-v41/README.md",
+      "sha256": "978ad3f64dcc5673355aab2218f3348ee30fb5e69007988cfe6160c55e74988f",
+      "line": 30,
+      "raw_line": "| internal SSD + two Thunderbolt 5 NVMe drives | 72.8 tok/s (72.8 / 73.2 / 72.7) | 22.5 tok/s (22.4 / 22.5 / 22.6) |"
+    },
+    "applicability": {
+      "display_as": "the publisher's run with the experts streamed from SSDs; says nothing about one machine's in-memory speed",
+      "selected_download_eligible": false
+    }
+  },
+  {
+    "model": "deepseek-v4-1-flash-1017",
+    "quant": "MXFP4 experts (DeepSeek-V4.1-Flash-1017-MXFP4-experts.gguf, 501.6 GB)",
+    "hardware": "NVIDIA RTX PRO 6000 Blackwell (96 GB), VM with 16 cores and 80 GiB RAM, RAID0 of three NVMe drives",
+    "kind": "nvidia",
+    "offload": "ssd",
+    "value": 21,
+    "unit": "tok/s",
+    "engine": "Argodrive DS4 (fork of antirez/ds4), CUDA",
+    "settings": "ds4-bench, greedy, 1,556-token prompt, steady decode after the first token; parallel expert reads, 4,600 cached experts (18 November 2026)",
+    "source": "https://github.com/argonautlabsai/argodrive-ds4-kimi-k3.1/blob/ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/tools/deepseek-v41/README.md#L377",
+    "source_id": "speed-argodrive-ds4",
+    "note": "Argonaut Labs' measurement, one fresh process per run. Prefill 114.5 tok/s.",
+    "context_tokens": 1556,
+    "raw_value": "21.0",
+    "evidence": {
+      "file": "argonautlabsai/argodrive-ds4-kimi-k3.1@ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/tools/deepseek-v41/README.md",
+      "sha256": "978ad3f64dcc5673355aab2218f3348ee30fb5e69007988cfe6160c55e74988f",
+      "line": 377,
+      "raw_line": "| one card, parallel expert reads | 54.0 to 54.2 | 21.6 to 21.9 | 114.5 | 21.0 |"
+    },
+    "applicability": {
+      "display_as": "the publisher's run with the experts streamed from NVMe drives; says nothing about one machine's in-memory speed",
+      "selected_download_eligible": false
+    }
+  },
+  {
+    "model": "deepseek-v4-1-flash-1017",
+    "quant": "MXFP4 experts (DeepSeek-V4.1-Flash-1017-MXFP4-experts.gguf, 501.6 GB)",
+    "hardware": "2× NVIDIA RTX PRO 6000 Blackwell (96 GB each), NVMe drives",
+    "kind": "nvidia",
+    "offload": "ssd",
+    "value": 111,
+    "unit": "tok/s",
+    "engine": "Argodrive DS4 (fork of antirez/ds4), CUDA, DSpark drafter",
+    "settings": "ds4-bench, 6,051-token table prompt, 600-token JSON answer, DSpark drafter; 55 GiB RAM tier (22 November 2026)",
+    "source": "https://github.com/argonautlabsai/argodrive-ds4-kimi-k3.1/blob/ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/tools/deepseek-v41/README.md#L657",
+    "source_id": "speed-argodrive-ds4",
+    "note": "Argonaut Labs' measurement; the table beside it gives 111.2–111.9 tok/s over three runs. Without the drafter 79.9–80.5 tok/s.",
+    "context_tokens": 6051,
+    "generation_tokens": 600,
+    "raw_value": "111",
+    "evidence": {
+      "file": "argonautlabsai/argodrive-ds4-kimi-k3.1@ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/tools/deepseek-v41/README.md",
+      "sha256": "978ad3f64dcc5673355aab2218f3348ee30fb5e69007988cfe6160c55e74988f",
+      "line": 657,
+      "raw_line": "comes out at 111 tokens per second. `ds4-bench`, every run a fresh process, both rows in one session, with the settings"
+    },
+    "applicability": {
+      "display_as": "the publisher's run with the experts streamed from NVMe drives; says nothing about one machine's in-memory speed",
+      "selected_download_eligible": false
+    }
+  },
+  {
+    "model": "glm-5-3",
+    "quant": "IQ2_XXS (DwarfStar GGUF, 196.58 GiB)",
+    "hardware": "Apple M5 Max (128 GB)",
+    "kind": "apple",
+    "offload": "ssd",
+    "value": 5.11,
+    "unit": "tok/s",
+    "engine": "DwarfStar (antirez/ds4) 68112aa, Metal",
+    "settings": "8K context, 61.35 GiB effective expert cache; 64 generated tokens after a cached 16-token append; three-run median",
+    "source": "https://github.com/antirez/ds4/blob/68112aaa8e8edefd8657d7f7a648c8f98666ed12/docs/SSD_STREAMING.md#L133",
+    "source_id": "speed-ds4-ssd-streaming",
+    "note": "antirez's measurement with SSD streaming on a 128 GB M5 Max. Before short prompts were cached, generation after the append was 4.09 tok/s.",
+    "raw_value": "5.11",
+    "evidence": {
+      "file": "antirez/ds4@68112aaa8e8edefd8657d7f7a648c8f98666ed12/docs/SSD_STREAMING.md",
+      "sha256": "acc09aa4dd56ac082ad58eb8e847ec592516b36dfe7babd60358196a23f4dc9f",
+      "line": 133,
+      "raw_line": "5.11 t/s (three-run medians, 64 generated tokens). All compared logits and"
+    },
+    "applicability": {
+      "display_as": "the author's run streamed from the SSD; a workload reference, not one machine's in-memory speed",
+      "selected_download_eligible": false
+    }
+  },
+  {
+    "model": "glm-5-3-flash",
+    "quant": "Q4_K (DwarfStar GGUF, 177.77 GiB)",
+    "hardware": "Apple M5 Max (128 GB)",
+    "kind": "apple",
+    "offload": "ssd",
+    "value": 11.9,
+    "unit": "tok/s",
+    "engine": "DwarfStar (antirez/ds4) 68112aa, Metal",
+    "settings": "automatic cache sizing, no speculative decoding; 2K prompt, then 128 generated tokens including the first-token wait; three-run median (6 September 2026)",
+    "source": "https://github.com/antirez/ds4/blob/68112aaa8e8edefd8657d7f7a648c8f98666ed12/docs/SSD_STREAMING.md#L119",
+    "source_id": "speed-ds4-ssd-streaming",
+    "note": "antirez's measurement with SSD streaming on a 128 GB M5 Max. After a further 1K append, generation ran at 14.9 tok/s.",
+    "raw_value": "11.9",
+    "evidence": {
+      "file": "antirez/ds4@68112aaa8e8edefd8657d7f7a648c8f98666ed12/docs/SSD_STREAMING.md",
+      "sha256": "acc09aa4dd56ac082ad58eb8e847ec592516b36dfe7babd60358196a23f4dc9f",
+      "line": 119,
+      "raw_line": "| GLM 5.3 Flash Q4_K, 177.77 GiB | 121 t/s | 104 t/s | 11.9 / 14.9 t/s | Three-run median |"
+    },
+    "applicability": {
+      "display_as": "the author's run streamed from the SSD; a workload reference, not one machine's in-memory speed",
+      "selected_download_eligible": false
+    }
+  },
+  {
+    "model": "deepseek-v4-flash-vision-exp",
+    "quant": "MXFP4 (DwarfStar GGUF, 145.26 GiB)",
+    "hardware": "Apple M5 Max (128 GB)",
+    "kind": "apple",
+    "offload": "ssd",
+    "value": 11.9,
+    "unit": "tok/s",
+    "engine": "DwarfStar (antirez/ds4) 68112aa, Metal",
+    "settings": "automatic cache sizing (86.2 GiB expert cache), no speculative decoding; 8K prompt, then 128 generated tokens including the first-token wait; single run (6 September 2026)",
+    "source": "https://github.com/antirez/ds4/blob/68112aaa8e8edefd8657d7f7a648c8f98666ed12/docs/SSD_STREAMING.md#L120",
+    "source_id": "speed-ds4-ssd-streaming",
+    "note": "antirez's measurement with SSD streaming on a 128 GB M5 Max. After a further 4K append, generation ran at 19.3 tok/s.",
+    "raw_value": "11.9",
+    "evidence": {
+      "file": "antirez/ds4@68112aaa8e8edefd8657d7f7a648c8f98666ed12/docs/SSD_STREAMING.md",
+      "sha256": "acc09aa4dd56ac082ad58eb8e847ec592516b36dfe7babd60358196a23f4dc9f",
+      "line": 120,
+      "raw_line": "| DeepSeek Flash Vision Exp MXFP4, 145.26 GiB | 300 t/s | 263 t/s | 11.9 / 19.3 t/s | Single run |"
+    },
+    "applicability": {
+      "display_as": "the author's run streamed from the SSD; a workload reference, not one machine's in-memory speed",
+      "selected_download_eligible": false
+    }
+  },
+  {
+    "model": "mistral-large-4-2610",
+    "quant": "EXL3, experts 2.5 bpw (bertholomus/Mistral-Large-4-1T-A52B-EXL3-2.5bpw)",
+    "hardware": "4× NVIDIA DGX Spark (128GB)",
+    "kind": "nvidia",
+    "offload": "none",
+    "machines": 4,
+    "value": 30.1,
+    "unit": "tok/s",
+    "engine": "TensorFold, mistral_large4 engine (branch mistral-large-4-tp4), TP=4, the model's own draft head",
+    "settings": "one stream, greedy, code at 8K context; three runs, 29.9–30.3 tok/s (midpoint recorded)",
+    "source": "https://huggingface.co/bertholomus/Mistral-Large-4-1T-A52B-EXL3-2.5bpw/blob/366f8cb847b73efa7d998419e9632a84b602eea9/README.md#L75",
+    "source_id": "speed-bertholomus-mistral-large-4-exl3",
+    "note": "The uploader's measurement on four GB10 nodes. 29.8–30.0 tok/s at 32K, 25.3–26.2 on an essay, 21.69 at 1M context.",
+    "raw_value": "29.9-30.3",
+    "evidence": {
+      "file": "bertholomus/Mistral-Large-4-1T-A52B-EXL3-2.5bpw@366f8cb847b73efa7d998419e9632a84b602eea9/README.md",
+      "sha256": "d0a3b69d6180324acf030478d52215e694b4230e4ce441f302d24a1686bde45b",
+      "line": 75,
+      "raw_line": "- **Decode, one stream, with the draft head:** 29.9-30.3 tok/s at 8K, 29.8-30.0 at 32K, 29.2-29.4 at 127K on code (three runs each), 25.3-26.2 on"
+    },
+    "applicability": {
+      "display_as": "the uploader's run over four DGX Spark machines; never matched to one machine",
+      "selected_download_eligible": false
+    }
+  },
+  {
+    "model": "deepseek-v4-1-flash-1017",
+    "quant": "TrellisMX 2.35 bpw (local-inference-lab Offload-FLARE)",
+    "hardware": "NVIDIA RTX PRO 6000 Blackwell 96 GB (host CPU/RAM not stated)",
+    "kind": "nvidia",
+    "offload": "experts",
+    "value": 119.84,
+    "unit": "tok/s",
+    "engine": "Hyperflare (Flare) runtime, NVIDIA/hyperflare-inference 6de4d16",
+    "settings": "--pool-vram-memory 70400M --pool-ram-memory 160G --embedding-table-storage ram; Adaptive mode, one user (C=1); 6,616 of 15,360 experts resident in VRAM, no SSD reads (5 December 2026)",
+    "source": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1017-TrellisMX-2.35bpw-Offload-FLARE/blob/b6d81dbd94647d34fa9563f5ebe8eb33aa4012bc/README.md#L110",
+    "source_id": "speed-lil-deepseek-v4-1-flash-1017-offload-flare",
+    "note": "The publisher's measurement: the experts the card can't hold are copied from system RAM as the router picks them. Fixed-W8 mode 112.04 tok/s.",
+    "raw_value": "119.84",
+    "evidence": {
+      "file": "local-inference-lab/DeepSeek-V4.1-Flash-1017-TrellisMX-2.35bpw-Offload-FLARE@b6d81dbd94647d34fa9563f5ebe8eb33aa4012bc/README.md",
+      "sha256": "8360523e5a39ad2c2d3d157df9a3a5b4dbde5924b5e3ddedc57ea3de28f07f83",
+      "line": 110,
+      "raw_line": "| **Adaptive `C=1`** | **`119.84 tok/s`** per-user (`104.52` agg) | **`+8.8%` / `+8.2%`** | `20.28 ms/step` · `188.2 GiB H2D / 1k` · `57.7 GB/s` peak PCIe RX |"
+    },
+    "applicability": {
+      "display_as": "the publisher's run with experts in system RAM; the host's total RAM is not stated",
+      "selected_download_eligible": false
+    }
   }
 ]
