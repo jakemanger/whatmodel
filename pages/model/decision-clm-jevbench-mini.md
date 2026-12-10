@@ -6,7 +6,7 @@
 
 Contrastive-LM
 
-**score 33.3** ±2.2 · #288 of 355 · from 6 benchmark results across 1 source
+**score 32.0** ±2.2 · #436 of 515 · from 6 benchmark results across 1 source
 
 ## What it's good at
 
@@ -14,19 +14,19 @@ Contrastive-LM
 
 <pre>
 task         vs the others       rank  counts  tests
-consistency  ▃·▂●·▅▃·▃▅▃█   #18 of 21     46%      5
+consistency  ▃·▂●·▅▃·▃▅▃█   #18 of 21     45%      5
 </pre>
 
-<details><summary>consistency · #18 of 21 · 46% of its score</summary>
+<details><summary>consistency · #18 of 21 · 45% of its score</summary>
 
 Trails [jevhome-E (JevBench mini)](decision-jevhome-e-jevbench-mini.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Probability…</a>   25.5%  ▄·▁·●▃▁·▃▄▁█ beats 5/20   medium · avg 43%        26%  sharp
-<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Representat…</a>   59.2%  ▃·●·▂▂▂▃▅▅▃█ beats 2/20   easy · avg 79%          16%  at its level
-<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Logical coh…</a>   49.6%  ●·▃·█▅▅██▃█▅ beats 0/20   easy · avg 78%         2.4%  blunt · at its level
-<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Choice-set …</a>  100.0%  ▁▃▄█▄▄·····● beats 18/20  easy · avg 79%         1.4%  at its level · noisy
+<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Probability…</a>   25.5%  ▄·▁·●▃▁·▃▄▁█ beats 5/20   medium · avg 46%        26%  sharp
+<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Representat…</a>   59.2%  ▃·●·▂▂▂▃▅▅▃█ beats 2/20   easy · avg 80%          16%  at its level
+<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Logical coh…</a>   49.6%  ●·▃·█▅▅██▃█▅ beats 0/20   easy · avg 79%         2.4%  blunt · at its level
+<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Choice-set …</a>  100.0%  ▁▃▄█▄▄·····● beats 18/20  easy · avg 80%         1.4%  at its level · noisy
 <a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Batch indep…</a>  100.0%  ▁··········● beats 6/20   very easy · avg 97%    0.0%  blunt · maxed out · noisy
 </pre>
 
@@ -36,7 +36,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · unchanged-a…</a>   63.5%  ▁·●·▂···▂▂▁█ beats 1/20   very easy · avg 87%     52%  sharp · at its level
+<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · unchanged-a…</a>   63.5%  ▁·●·▂···▂▂▁█ beats 1/20   very easy · avg 88%     53%  sharp · at its level
 </pre>
 
 </details>
@@ -49,7 +49,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                  results  share of the score
 <a name="jevbench-mini-010"></a><a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench 0.1.0 mini evaluation reports</a>        6   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                      2% ▇
-weighted average                                 = 33.3
+weighted average                                 = 32.0
 </pre>
 
 <sub>Licences: JevBench 0.1.0 mini evaluation reports ([Apache-2.0](../../licenses/jevbench-Apache-2.0.txt))</sub>

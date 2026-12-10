@@ -6,7 +6,7 @@
 
 Mistral · released 2023-09 · 7.24B params · apache-2.0
 
-**score 33.8** ±1.0 · #659 of 754 · from 13 benchmark results across 9 sources
+**score 33.8** ±1.0 · #664 of 760 · from 13 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁●▅▆█▇▆▃▃▁   #443 of 483*     36%      1
+coding          ▁▁▁●▅▆█▇▆▃▃▁   #444 of 484*     36%      1
 chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄   #394 of 411*     17%      2
 </pre>
 
-<details><summary>coding · #443 of 483 · 36% of its score</summary>
+<details><summary>coding · #444 of 484 · 36% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md) here, though they rank lower overall.
 
@@ -38,7 +38,7 @@ Beats [Phi-2 (2.7B)](phi-2.md), [Nous-Hermes-13b](nous-hermes-13b.md), [Qwen1.5 
 <pre>
 test                                result  vs the others in its run   difficulty  counts  why
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1008.0  ▂▁▂▁●▇█▆▇▄▂▂ beats 16/95   avg 1192      8.9%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1110.5  ▁▁▁●▃▃▃▆▆▇█▃ beats 17/394  avg 1264      8.3%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1110.5  ▁▁▁●▃▃▃▆▆▇█▃ beats 17/394  avg 1264      8.4%  blunt
 </pre>
 
 </details>
@@ -51,7 +51,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro/blob/f418b116db00b065c2aea046518d8fcf74d39872/eval_results/model_outputs_Mistral-7B-Instruct-v0.1_5shots.zip">MMLU-Pro</a>                             24.2%  ●▂▅█▃·█▃▅··▂ beats 0/23    medium · avg 55%        10%  typical
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/mistralai/Mistral-7B-Instruct-v0.1/results_2024-02-11%2018%3A31%3A12.754223.json">Natural Questions (closed book)</a>      17.8%  ▁·▁·▁▂▁▂·●▂█ beats 14/28   medium · avg 49%       8.3%  typical
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   36.5%  ▂●▂▃█▄▃▆▃▅▂▂ beats 8/81    medium · avg 57%       4.4%  blunt · at its level
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   59.7%  ▃▁▁▁▁▁▁▁●█▅▁ beats 88/276  medium · avg 72%       1.9%  at its level · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   59.7%  ▃▁▁▁▁▁▁▁●█▅▁ beats 88/276  medium · avg 72%       1.8%  at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   69.0%  ▁▁▁▁▁▁▁▂●█▄▃ beats 37/146  easy · avg 82%         1.6%  at its level · noisy
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/mistralai/Mistral-7B-Instruct-v0.1/results_2024-02-25%2022%3A42%3A33.912317.json">TriviaQA</a>                             52.2%  ▁··▁█▃▃▁▄▅●█ beats 20/28   easy · avg 74%         1.2%  at its level · noisy
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/mistralai/Mistral-7B-Instruct-v0.1/results_2023-12-26%2009%3A44%3A31.720031.json">HaluEval QA hallucination detecti…</a>   49.2%  ●▁▁·▁▁·▁▁▁▁▁ beats 4/27    hard · avg 66%         0.6%  noisy

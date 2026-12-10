@@ -22,13 +22,13 @@ Score within the [LAMBADA (OpenAI version), last-word accuracy](https://whatmode
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://arxiv.org/html/2112.11446v2">MMLU (maker)</a>                         60.0%  ▁▁▁▁▁▂▂▆●▇▆▃ beats 87/218   very hard · avg 30%      53%  sharp · at its level · several runs
+<a href="https://arxiv.org/html/2112.11446v2">MMLU (maker)</a>                         60.0%  ▁▁▁▁▁▂▂▅●▇▆▃ beats 88/221   very hard · avg 30%      53%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2112.11446v2">LAMBADA (OpenAI version), last-wo…</a>   74.5%  █··█·█··█·█● beats 5/5      medium · avg 55%         10%  small run · several runs
-<a href="https://arxiv.org/html/2203.15556v1">WinoGrande (maker)</a>                   70.1%  ▁▁▁▁▂▁▁▄▇●▃▁ beats 93/132   hard · avg 58%          5.2%  at its level · small run
+<a href="https://arxiv.org/html/2203.15556v1">WinoGrande (maker)</a>                   70.1%  ▁▁▁▁▂▁▁▄▇●▃▁ beats 93/133   hard · avg 58%          5.2%  at its level · small run
 <a href="https://arxiv.org/html/2203.15556v1">BoolQ (maker)</a>                        79.3%  ▁····▁▂█▆▅●▄ beats 73/103   hard · avg 64%          5.2%  at its level · small run
-<a href="https://arxiv.org/html/2203.15556v1">TriviaQA (maker)</a>                     52.8%  ▁▁▂▂▄▄▃▆●█▅▃ beats 47/81    hard · avg 25%          5.1%  at its level · small run
+<a href="https://arxiv.org/html/2203.15556v1">TriviaQA (maker)</a>                     52.8%  ▁▁▂▂▄▄▃▆●█▅▃ beats 47/82    hard · avg 25%          5.1%  at its level · small run
 <a href="https://arxiv.org/html/2203.15556v1">Natural Questions (closed book) (…</a>   10.1%  ▂▁▁▁▂▄▄●▅█▅▁ beats 26/68    very hard · avg 3.3%    5.1%  small run
-<a href="https://arxiv.org/html/2203.15556v1">HellaSwag (maker)</a>                    79.2%  ▁▁▁▂▂▂▄▆█●▄▂ beats 107/136  medium · avg 55%        4.9%  at its level · small run
+<a href="https://arxiv.org/html/2203.15556v1">HellaSwag (maker)</a>                    79.2%  ▁▁▁▂▂▂▄▆█●▄▂ beats 107/137  medium · avg 55%        4.9%  at its level · small run
 <a href="https://arxiv.org/html/2203.15556v1">Social IQA (maker)</a>                   50.6%  ▁·▁██▄●▁▂▃▇▁ beats 36/59    very hard · avg 39%     4.8%  small run
 <a href="https://arxiv.org/html/2203.15556v1">PIQA (maker)</a>                         81.8%  ▁▁▂▂▄▆█●▁▁·▁ beats 107/125  hard · avg 65%          4.7%  at its level · small run
 </pre>

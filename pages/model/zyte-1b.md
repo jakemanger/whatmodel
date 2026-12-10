@@ -6,7 +6,7 @@
 
 venkycs (aihub-app) · released 2024-01 · 1.1B params · apache-2.0
 
-**score 10.6** ±2.4 · #740 of 754 · from 3 benchmark results across 1 source
+**score 10.6** ±2.4 · #746 of 760 · from 3 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ●▁▁▃▅▆█▇▆▃▃▁   #483 of 483     97%      3
+coding  ●▁▁▃▅▆█▇▆▃▃▁   #484 of 484     97%      3
 </pre>
 
-<details><summary>coding · #483 of 483 · 97% of its score</summary>
+<details><summary>coding · #484 of 484 · 97% of its score</summary>
 
 Trails [StableLM-Base-Alpha 7B](stablelm-base-alpha-7b.md) here, though they rank lower overall.
 

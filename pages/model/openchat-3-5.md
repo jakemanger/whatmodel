@@ -6,7 +6,7 @@
 
 OpenChat · released 2023-10 · 7B params · apache-2.0
 
-**score 43.0** ±1.4 · #531 of 754 · from 7 benchmark results across 4 sources
+**score 43.0** ±1.4 · #535 of 760 · from 7 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,18 +16,18 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅●█▇▆▃▃▁   #363 of 483*     17%      1
+coding          ▁▁▁▃▅●█▇▆▃▃▁   #364 of 484*     17%      1
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #338 of 411*     36%      2
 math            █··········●       #1 of 2*     14%      1
 </pre>
 
-<details><summary>coding · #363 of 483 · 17% of its score</summary>
+<details><summary>coding · #364 of 484 · 17% of its score</summary>
 
 Beats [LFM2.5 2.6B](lfm2-5-2-6b.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md) here, though they rank higher overall. Trails [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md) here, though they rank lower overall.
 
 <pre>
 test               result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/openchat/openchat_3.5/blob/0fc98e324280bc4bf5d2c30ecf7b97b84fb8a19b/README.md#benchmarks">HumanEval (maker)</a>   55.5%  ▁▁▁▁▂▂▆●█▅▂▁ beats 106/206  easy · avg 73%     17%  sharp · at its level · small run
+<a href="https://huggingface.co/openchat/openchat_3.5/blob/0fc98e324280bc4bf5d2c30ecf7b97b84fb8a19b/README.md#benchmarks">HumanEval (maker)</a>   55.5%  ▁▁▁▁▂▂▆●█▅▂▁ beats 106/209  easy · avg 73%     17%  sharp · at its level · small run
 </pre>
 
 </details>
@@ -48,7 +48,7 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test           result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/openchat/openchat_3.5/blob/0fc98e324280bc4bf5d2c30ecf7b97b84fb8a19b/README.md#benchmarks">GSM8K (maker)</a>   77.3%  ▂▂▂▂▃▄▅▇█●▇▄ beats 135/209  very easy · avg 88%     14%  sharp · at its level · small run
+<a href="https://huggingface.co/openchat/openchat_3.5/blob/0fc98e324280bc4bf5d2c30ecf7b97b84fb8a19b/README.md#benchmarks">GSM8K (maker)</a>   77.3%  ▂▂▂▂▃▄▅▇█●█▅ beats 135/215  very easy · avg 89%     14%  sharp · at its level · small run
 </pre>
 
 </details>
@@ -57,9 +57,9 @@ test           result  vs the others in its run    difficulty           counts  
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/openchat/openchat_3.5/blob/0fc98e324280bc4bf5d2c30ecf7b97b84fb8a19b/README.md#benchmarks">BIG-Bench Hard (maker)</a>               63.5%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 93/155   easy · avg 77%       12%  sharp · at its level · small run
-<a href="https://huggingface.co/openchat/openchat_3.5/blob/0fc98e324280bc4bf5d2c30ecf7b97b84fb8a19b/README.md#benchmarks">MMLU (maker)</a>                         64.3%  ▁▁▁▁▁▂▂▆●▇▆▃ beats 102/218  easy · avg 76%       11%  at its level · small run
-<a href="https://arxiv.org/html/2312.06281v2">EQ-Bench v1 (60 questions, paper …</a>   37.1%  ▂··▄·▂●▄▂█·▂ beats 5/14     medium · avg 54%    8.9%  at its level
+<a href="https://huggingface.co/openchat/openchat_3.5/blob/0fc98e324280bc4bf5d2c30ecf7b97b84fb8a19b/README.md#benchmarks">BIG-Bench Hard (maker)</a>               63.5%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 93/156   easy · avg 77%       12%  sharp · at its level · small run
+<a href="https://huggingface.co/openchat/openchat_3.5/blob/0fc98e324280bc4bf5d2c30ecf7b97b84fb8a19b/README.md#benchmarks">MMLU (maker)</a>                         64.3%  ▁▁▁▁▁▂▂▅●▇▆▃ beats 103/221  easy · avg 76%       11%  at its level · small run
+<a href="https://arxiv.org/html/2312.06281v2">EQ-Bench v1 (60 questions, paper …</a>   37.1%  ▂··▄·▂●▄▂█·▂ beats 5/14     medium · avg 54%    9.0%  at its level
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 Meta · released 2023-08 · 33.74B params · llama2
 
-**score 42.3** ±0.9 · #545 of 754 · from 6 benchmark results across 3 sources
+**score 42.3** ±0.9 · #550 of 760 · from 6 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,18 +16,18 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃▅●█▇▆▃▃▁   #375 of 483     77%      4
+coding  ▁▁▁▃▅●█▇▆▃▃▁   #376 of 484     77%      4
 </pre>
 
-<details><summary>coding · #375 of 483 · 77% of its score</summary>
+<details><summary>coding · #376 of 484 · 77% of its score</summary>
 
 Beats [LFM2.5 2.6B](lfm2-5-2-6b.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md) here, though they rank higher overall. Trails [Code Tulu 2 13B](code-tulu-2-13b.md), [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2403.19114v1">HumanEval</a>            52.4%  ▁█▄▅▇●·▄▇▅▄▄ beats 24/42  easy · avg 76%       61%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2308.12950v3">MBPP (maker)</a>         56.2%  ▃▃▃█··▃●··▅▃ beats 7/11   easy · avg 71%       10%  at its level
-<a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-I (maker)</a>   43.9%  ▁··▁▅▂█●▁··▁ beats 16/22  medium · avg 52%    3.1%  at its level
+<a href="https://arxiv.org/html/2308.12950v3">MBPP (maker)</a>         56.2%  ▃▃▃█··▃●··▅▃ beats 7/11   easy · avg 72%       10%  at its level
+<a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-I (maker)</a>   43.9%  ▁··▁▅▂█●▁··▁ beats 16/22  medium · avg 53%    3.1%  at its level
 <a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-O (maker)</a>   41.4%  ▁·▂▃▁●▁▂···▁ beats 14/22  medium · avg 51%    3.0%  blunt · at its level
 </pre>
 

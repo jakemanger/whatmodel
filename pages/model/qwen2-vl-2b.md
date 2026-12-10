@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-08 · 2.21B params · apache-2.0
 
-**score 37.7** ±1.1 · #618 of 754 · from 16 benchmark results across 2 sources
+**score 37.8** ±1.1 · #622 of 760 · from 16 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,18 +16,18 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-math                ▁▁●▅█▆▅█▄▁▁▁   #430 of 453*     19%      2
+math                ▁▁●▅▇▅▄█▄▁▁▁   #431 of 456*     19%      2
 vision &amp; documents  ●▁▂▃▁▃▄▂▅▇█▄    #157 of 158     85%     12
 </pre>
 
-<details><summary>math · #430 of 453 · 19% of its score</summary>
+<details><summary>math · #431 of 456 · 19% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md), [Mistral 7B Instruct v0.3](mistral-7b-instruct-v0-3.md), [Gemma 2 2B IT](gemma-2-2b.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2409.12191v2">MathVista (testmini) (maker)</a>   43.0%  ●··▃▅·▃█▅▅▅█ beats 0/16   medium · avg 70%     15%  at its level
-<a href="https://arxiv.org/html/2409.12191v2">MATH-Vision (maker)</a>            12.4%  ●▁·▁··▄▁▃▇▇█ beats 0/24   hard · avg 26%      3.7%  too hard for it · small run
+<a href="https://arxiv.org/html/2409.12191v2">MathVista (testmini) (maker)</a>   43.0%  ●··▃▅·▃█▅▅▅█ beats 0/16   medium · avg 69%     15%  at its level
+<a href="https://arxiv.org/html/2409.12191v2">MATH-Vision (maker)</a>            12.4%  ●▁▁▁··▄▁▃▇▇█ beats 0/25   hard · avg 26%      3.7%  too hard for it · small run
 </pre>
 
 </details>
@@ -39,17 +39,17 @@ Beats [Phi-3-vision-128k-instruct](phi-3-vision-128k-instruct.md) here, though t
 <pre>
 test                          result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2409.12191v2">MMMU (val) (maker)</a>             41.1%  ●···▆▂▂▂▄▄▄█ beats 0/16   medium · avg 62%        16%  at its level
-<a href="https://arxiv.org/html/2409.12191v2">MathVista (testmini) (maker)</a>   43.0%  ●··▃▅·▃█▅▅▅█ beats 0/16   medium · avg 70%        15%  at its level
+<a href="https://arxiv.org/html/2409.12191v2">MathVista (testmini) (maker)</a>   43.0%  ●··▃▅·▃█▅▅▅█ beats 0/16   medium · avg 69%        15%  at its level
 <a href="https://arxiv.org/html/2409.12191v2">MMStar (maker)</a>                 48.0%  ●··▄▂▂·▄█▂▄▆ beats 0/16   medium · avg 65%        12%  at its level
 <a href="https://arxiv.org/html/2409.12191v2">MMMU Pro (maker)</a>               37.6%  ▃·●·▅▃▃▃▅▅▃█ beats 2/16   medium · avg 47%       7.1%  typical
-<a href="https://arxiv.org/html/2409.12191v2">DocVQA (maker)</a>                 90.1%  ●··▅▃▅▃█▃█▅▅ beats 0/17   very easy · avg 94%    6.6%  blunt
+<a href="https://arxiv.org/html/2409.12191v2">DocVQA (maker)</a>                 90.1%  ●··▅▃▅▃█▃█▅▅ beats 0/17   very easy · avg 94%    6.5%  blunt
 <a href="https://arxiv.org/html/2409.12191v2">ChartQA (maker)</a>                73.5%  ●··▂·▂▃·▅▂▆█ beats 0/17   easy · avg 85%         6.2%  blunt
 <a href="https://arxiv.org/html/2409.12191v2">HallusionBench (maker)</a>         41.7%  ●·▃·▅▃▅▅▃▅█▅ beats 0/16   medium · avg 55%       5.3%  blunt · at its level
-<a href="https://arxiv.org/html/2409.12191v2">InfographicVQA (maker)</a>         65.5%  ▃·▃●█▃▃▃▃▃▃▃ beats 3/13   easy · avg 81%         5.1%  at its level · small run
+<a href="https://arxiv.org/html/2409.12191v2">InfographicVQA (maker)</a>         65.5%  ▃·▃●█▃▃▃▃▃▃▃ beats 3/13   easy · avg 80%         5.1%  at its level · small run
 <a href="https://arxiv.org/html/2409.12191v2">RealWorldQA (maker)</a>            62.9%  ●▃·▃▅▅·█·▃▅█ beats 0/16   easy · avg 71%         4.6%  blunt · at its level
-<a href="https://arxiv.org/html/2409.12191v2">MATH-Vision (maker)</a>            12.4%  ●▁·▁··▄▁▃▇▇█ beats 0/24   hard · avg 26%         3.7%  too hard for it · small run
+<a href="https://arxiv.org/html/2409.12191v2">MATH-Vision (maker)</a>            12.4%  ●▁▁▁··▄▁▃▇▇█ beats 0/25   hard · avg 26%         3.7%  too hard for it · small run
 <a href="https://arxiv.org/html/2409.12191v2">OCRBench (maker)</a>               80.9%  ▅●·▃▃█▃▅▅▃·▃ beats 3/16   easy · avg 84%         1.9%  blunt
-<a href="https://arxiv.org/html/2409.12191v2">TextVQA (maker)</a>                79.7%  ●······▄·▄▄▄ beats 1/5    easy · avg 81%         1.0%  blunt · at its level
+<a href="https://arxiv.org/html/2409.12191v2">TextVQA (maker)</a>                79.7%  ●······▄·▄▄▄ beats 1/5    easy · avg 80%         1.0%  blunt · at its level
 </pre>
 
 </details>
@@ -59,7 +59,7 @@ test                          result  vs the others in its run  difficulty      
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://arxiv.org/html/2409.12191v2">Video-MME (without subtitles) (ma…</a>   55.6%  ●··█··▅█▃▃▅▃ beats 0/13    medium · avg 67%       7.1%  blunt · at its level
-<a href="https://arxiv.org/html/2409.12191v2">Video-MME (with subtitles) (maker)</a>   60.4%  ▁▁●▁▁·▁▃▁▁▁█ beats 2/16    easy · avg 74%         3.2%  at its level · small run
+<a href="https://arxiv.org/html/2409.12191v2">Video-MME (with subtitles) (maker)</a>   60.4%  ▁▁●▁▁·▁▃▁▁▁█ beats 2/16    medium · avg 74%       3.2%  at its level · small run
 <a href="https://arxiv.org/html/2409.12191v2">MVBench (maker)</a>                      63.2%  ▂●▂·▂█··▆▄·▂ beats 1/13    medium · avg 67%       3.0%  blunt · at its level
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   91.7%  ▁▁▂▃●▄█▆▃▂▂▁ beats 33/140  very easy · avg 94%    1.4%  blunt · noisy
 </pre>
@@ -75,7 +75,7 @@ source                             results  share of the score
 <a name="first-party-qwen-scores"></a><a href="https://arxiv.org/html/2409.12191v2">Qwen (submitted / maker-reported)</a>       15   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard</a>        1    1% ▇
 prior: pull toward the middle                 1% ▇
-weighted average                            = 37.7
+weighted average                            = 37.8
 </pre>
 
 <sub>Licences: Vectara hallucination leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

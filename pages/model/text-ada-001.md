@@ -6,7 +6,7 @@
 
 OpenAI · released 2022-01 · proprietary
 
-**score 1.2** ±2.7 · comparison only: no current run option verified · from 12 benchmark results across 4 sources
+**score 1.1** ±2.7 · comparison only: no current run option verified · from 12 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ●▂▃▆█▆▅▇▃▁▁▁   #549 of 553*    4.3%      1
+math  ●▁▃▆█▇▅█▄▁▁▁   #552 of 556*    4.3%      1
 </pre>
 
-<details><summary>math · #549 of 553 · 4.3% of its score</summary>
+<details><summary>math · #552 of 556 · 4.3% of its score</summary>
 
 Trails [GPT-2 Small (124M)](gpt-2-small.md), [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2201.11903v6">GSM8K</a>    0.5%  ●·▅▃▃▃·▃·▃▃▅ beats 2/12   easy · avg 67%    4.3%  sharp · too hard for it
+<a href="https://arxiv.org/html/2201.11903v6">GSM8K</a>    0.5%  ●·▅▃▃▃·▃·▃▃▅ beats 2/12   easy · avg 68%    4.3%  sharp · too hard for it
 </pre>
 
 </details>
@@ -60,7 +60,7 @@ source                                    results  share of the score
 <a name="acl-2023-findings-acl-666"></a><a href="https://aclanthology.org/2023.findings-acl.666.pdf">LMentry: A Language Model Benchmark of …</a>        1    4% ▇
 <a name="acl-2023-emnlp-main-429"></a><a href="https://aclanthology.org/2023.emnlp-main.429.pdf">An Investigation of LLMs' Inefficacy in…</a>        1    2% ▇
 prior: pull toward the middle                        3% ▇
-weighted average                                   = 1.2
+weighted average                                   = 1.1
 </pre>
 
 <sub>Licences: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models ([CC BY 4.0](../../licenses/paper-2201.11903v6-CC-BY-4-0.txt)) · Do Androids Laugh at Electric Sheep? Humor \`\`Understanding'' Benchmarks from The New Yorker Caption Contest ([CC BY 4.0](../../licenses/acl-2023-acl-long-41-CC-BY-4-0.txt)) · LMentry: A Language Model Benchmark of Elementary Language Tasks ([CC BY 4.0](../../licenses/acl-2023-findings-acl-666-CC-BY-4-0.txt)) · An Investigation of LLMs' Inefficacy in Understanding Converse Relations ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-429-CC-BY-4-0.txt))</sub>

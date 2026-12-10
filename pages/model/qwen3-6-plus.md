@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-04 · closed weights
 
-**score 67.8** ±0.7 · #108 of 754 · from 14 benchmark results across 7 sources
+**score 67.9** ±0.7 · #108 of 760 · from 14 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄██●▆▄▅▂▁▁   #134 of 327*     16%      2
-coding              ▁▁▁▃▅▆█▇▆●▃▁    #84 of 483*     22%      2
+agent tasks         ▁▁▄█▇●▆▄▄▂▁▁   #136 of 330*     15%      2
+coding              ▁▁▁▃▅▆█▇▆●▃▁    #85 of 484*     22%      2
 chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄    #70 of 411*    4.9%      1
-math                ▁▁▃▅█▆▅●▄▁▁▁     #83 of 453     36%      3
+math                ▁▁▃▅▇▅▄●▄▁▁▁     #83 of 456     36%      3
 vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #30 of 158*     10%      2
 </pre>
 
-<details><summary>agent tasks · #134 of 327 · 16% of its score</summary>
+<details><summary>agent tasks · #136 of 330 · 15% of its score</summary>
 
 Beats [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [Devstral 2 (2512)](devstral-2.md) here, though they rank lower overall.
 
@@ -35,14 +35,14 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #84 of 483 · 22% of its score</summary>
+<details><summary>coding · #85 of 484 · 22% of its score</summary>
 
-Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5.2](gpt-5-2.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md) here, though they rank lower overall.
+Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5.2](gpt-5-2.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [MiniMax-M3](minimax-m3.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty      counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#swe_bench_verified.csv">SWE-bench Verified</a>          57.9%  ▁··▁·●▂▁▄█▄▁ beats 3/29    hard · avg 20%     12%  sharp · at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1462.1  ▁▂▃▂▅█●▇▇▆▂▂ beats 64/146  avg 1006           10%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1462.1  ▁▂▃▂▅█●▇▇▆▂▂ beats 64/146  avg 1005           10%  sharp
 </pre>
 
 </details>
@@ -58,14 +58,14 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #83 of 453 · 36% of its score</summary>
+<details><summary>math · #83 of 456 · 36% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [Qwen3.6 Max Preview](qwen3-6-max-preview.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [GPT-5 mini](gpt-5-mini.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>            38.2%  ▁··▁▁▂●▄█▅▄▃ beats 28/100   very hard · avg 1.4%     32%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             93.3%  ▃▃▄▃▃▃▆▇●▄▃█ beats 160/220  very hard · avg 7.7%    2.5%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             93.3%  ▃▃▄▃▃▃▆▇●▄▃█ beats 160/220  very hard · avg 7.6%    2.7%  sharp · noisy
 <a href="https://arxiv.org/html/2605.08498v1">MathConstraint full release, no t…</a>   47.4%  ▄··▄▄·▄▄●▄·▄ beats 6/8      very hard · avg 12%     1.3%  at its level
 </pre>
 
@@ -77,7 +77,7 @@ Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.m
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://qwen.ai/blog?id=qwen3.6">CharXiv (reasoning questions) (ma…</a>   81.5%  ▄▂▄▆▄▄▆··●█▂ beats 16/21  medium · avg 40%    7.7%  typical
+<a href="https://qwen.ai/blog?id=qwen3.6">CharXiv (reasoning questions) (ma…</a>   81.5%  ▄▂▄▆▄▄▆··●█▂ beats 16/21  medium · avg 39%    7.7%  typical
 <a href="https://arxiv.org/html/2608.17895v1">BEAR-Bench (bilingual RU/EN enter…</a>   65.0%  ▃▃·▅·▃·█·█●▅ beats 11/14  hard · avg 25%      2.0%  at its level
 </pre>
 
@@ -87,10 +87,10 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         88.4%  ▁▁▁▁▂▃▆▅▅●█▃ beats 170/233  hard · avg 39%          7.5%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                16.0%  █▁▁▁▂●▄▂▆▂▁▁ beats 72/170   very hard · avg 5.6%    6.3%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         88.4%  ▁▁▁▁▂▃▆▅▅●█▃ beats 170/233  hard · avg 39%          7.6%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                16.0%  █▁▁▁▂●▄▂▆▂▁▁ beats 72/170   very hard · avg 5.6%    6.2%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         12.0%  █·●▁█▆█▄▃▁▁▁ beats 20/93    very hard · avg 9.3%    4.6%  sharp · noisy
-<a href="https://huggingface.co/Qwen/Qwen-AgentWorld-35B-A3B/blob/60d2b0434a53d2e62a7c00a489586815d94ebffb/README.md">AgentWorldBench (open-ended, over…</a>   50.8%  ▄▄··●▄·▄█▄██ beats 2/11     hard · avg 27%          3.1%  blunt · at its level
+<a href="https://huggingface.co/Qwen/Qwen-AgentWorld-35B-A3B/blob/60d2b0434a53d2e62a7c00a489586815d94ebffb/README.md">AgentWorldBench (open-ended, over…</a>   50.8%  ▄▄··●▄·▄█▄██ beats 2/11     hard · avg 26%          3.1%  blunt · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    44.1%  ▁▂▁▂▅●▄▄▂··▁ beats 53/103   very hard · avg 6.4%    2.5%  at its level
 </pre>
 
@@ -110,7 +110,7 @@ source                                    results  share of the score
 <a name="paper-2608.17895v1-bear-bench"></a><a href="https://arxiv.org/html/2608.17895v1">BEAR-Bench: A Bilingual Enterprise and …</a>        1    2% ▇
 <a name="paper-2605.08498v1"></a><a href="https://arxiv.org/html/2605.08498v1">MathConstraint: Automated Generation of…</a>        1    1% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 67.8
+weighted average                                   = 67.9
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Agents' Last Exam ([CC BY 4.0](../../licenses/paper-2606.05405v2-CC-BY-4.0.txt)) · Qwen/Qwen-AgentWorld-35B-A3B model card ([Apache-2.0](https://huggingface.co/Qwen/Qwen-AgentWorld-35B-A3B/blob/60d2b0434a53d2e62a7c00a489586815d94ebffb/README.md)) · BEAR-Bench: A Bilingual Enterprise and Academic Reasoning Benchmark for Multimodal Models ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · MathConstraint: Automated Generation of Verified Combinatorial Reasoning Instances for LLMs ([CC BY 4.0](../../licenses/paper-2605.08498v1-CC-BY-4.0.txt))</sub>

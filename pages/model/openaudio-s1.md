@@ -6,7 +6,7 @@
 
 Fish Audio · released 2025-06 · proprietary
 
-**score 71.4** ±7.5 · #1 of 121 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 71.1** ±7.5 · #1 of 123 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot]
 
 <pre>
 task           vs the others       rank  counts  tests
-voice cloning  ▁·▁▁▁▁▁▁▇█▃●   #3 of 37*     77%      2
+voice cloning  ▁·▁▁▁▁▁▁▅█▄●   #2 of 39*     77%      2
 </pre>
 
-<details><summary>voice cloning · #3 of 37 · 77% of its score</summary>
+<details><summary>voice cloning · #2 of 39 · 77% of its score</summary>
 
-Trails [dots.tts SOAR 2B](dots-tts-soar.md), [Qwen-Audio-3.0-TTS-Plus](qwen-audio-3-0-tts-plus.md) here, though they rank lower overall.
+Trails [Qwen-Audio-3.0-TTS-Plus](qwen-audio-3-0-tts-plus.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2603.08823v2">Seed-TTS test-en · Whisper large-…</a>    1.1%  ▁···▂▂▂▂█▇▄● beats 35/36  avg 3.6%       44%  blunt · small run
-<a href="https://arxiv.org/html/2603.08823v2">Seed-TTS test-zh · Paraformer CER…</a>    0.5%  ▁·▂▁▁▁▂▃▅█▁● beats 30/31  avg 2.1%       34%  blunt · small run
+<a href="https://arxiv.org/html/2603.08823v2">Seed-TTS test-en · Whisper large-…</a>    1.1%  ▁···▂▂▂▂██▅● beats 37/38  avg 3.6%       44%  blunt · small run
+<a href="https://arxiv.org/html/2603.08823v2">Seed-TTS test-zh · Paraformer CER…</a>    0.5%  ▁·▂▁▁▁▂▄▆█▁● beats 32/33  avg 2.1%       33%  blunt · small run
 </pre>
 
 </details>
@@ -49,7 +49,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="speech-fish-s2-report"></a><a href="https://arxiv.org/html/2603.08823v2">Fish Audio S2 Technical Report (submitt…</a>        2   77% ▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                       23% ▇▇▇
-weighted average                                   = 71.4
+weighted average                                   = 71.1
 </pre>
 
 <sub>Licences: Fish Audio S2 Technical Report ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

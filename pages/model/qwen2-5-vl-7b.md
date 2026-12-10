@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-01 · 8.29B params · apache-2.0
 
-**score 49.5** ±1.0 · #394 of 754 · from 14 benchmark results across 2 sources
+**score 49.5** ±1.0 · #397 of 760 · from 14 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-math                ▁▁▃▅●▆▅█▄▁▁▁   #273 of 453*     11%      1
+math                ▁▁▃▅▇●▄█▄▁▁▁   #271 of 456*     11%      1
 vision &amp; documents  ▁▁▂▃●▃▄▂▅▇█▄    #130 of 158    100%     14
 </pre>
 
-<details><summary>math · #273 of 453 · 11% of its score</summary>
+<details><summary>math · #271 of 456 · 11% of its score</summary>
 
 Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2502.13923v1">MathVista (testmini) (maker)</a>   68.2%  ▃··▃▅·●█▅▅▅█ beats 4/16   medium · avg 70%     11%  at its level
+<a href="https://arxiv.org/html/2502.13923v1">MathVista (testmini) (maker)</a>   68.2%  ▃··▃▅·●█▅▅▅█ beats 4/16   medium · avg 69%     11%  at its level
 </pre>
 
 </details>
@@ -37,10 +37,10 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Gemma 
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2502.13923v1">CharXiv (reasoning questions) (ma…</a>   42.5%  ▄▂●▆▄▄▆··▄█▂ beats 4/21   medium · avg 40%        17%  at its level
+<a href="https://arxiv.org/html/2502.13923v1">CharXiv (reasoning questions) (ma…</a>   42.5%  ▄▂●▆▄▄▆··▄█▂ beats 4/21   medium · avg 39%        17%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">CharXiv descriptive questions (ma…</a>   73.9%  ▄··▂●▂·▂▄▄▂█ beats 3/14   easy · avg 75%          16%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">MMMU (val) (maker)</a>                   58.6%  ▂···▆●▂▂▄▄▄█ beats 4/16   medium · avg 62%        15%  at its level
-<a href="https://arxiv.org/html/2502.13923v1">MathVista (testmini) (maker)</a>         68.2%  ▃··▃▅·●█▅▅▅█ beats 4/16   medium · avg 70%        11%  at its level
+<a href="https://arxiv.org/html/2502.13923v1">MathVista (testmini) (maker)</a>         68.2%  ▃··▃▅·●█▅▅▅█ beats 4/16   medium · avg 69%        11%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">MMStar (maker)</a>                       63.9%  ▂··▄▂●·▄█▂▄▆ beats 4/16   medium · avg 65%        10%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">MMMU Pro (maker)</a>                     38.3%  ▃·●·▅▃▃▃▅▅▃█ beats 3/16   medium · avg 47%       7.9%  at its level
 <a href="https://arxiv.org/html/2606.01348v3">ChartArena chart parsing (English…</a>   23.3%  ▁·▁·●▃▁▇▃█·▄ beats 3/22   hard · avg 27%         4.3%  blunt · at its level
@@ -50,7 +50,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2502.13923v1">RealWorldQA (maker)</a>                  68.5%  ▅▃·●▅▅·█·▃▅█ beats 3/16   easy · avg 71%         3.0%  blunt · at its level
 <a href="https://arxiv.org/html/2502.13923v1">CC-OCR (maker)</a>                       77.8%  ▃··▃▅·▅●·█▅▃ beats 7/13   easy · avg 74%         2.0%  blunt · at its level
 <a href="https://arxiv.org/html/2502.13923v1">OCRBench (maker)</a>                     86.4%  ▅█·▃▃●▃▅▅▃·▃ beats 8/16   easy · avg 84%         1.1%  blunt
-<a href="https://arxiv.org/html/2502.13923v1">TextVQA (maker)</a>                      84.9%  █······▄·▄●▄ beats 4/5    easy · avg 81%         0.6%  blunt
+<a href="https://arxiv.org/html/2502.13923v1">TextVQA (maker)</a>                      84.9%  █······▄·▄●▄ beats 4/5    easy · avg 80%         0.6%  blunt
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 EleutherAI · released 2021-03 · 2.7B params · mit
 
-**score 17.9** ±0.8 · #727 of 754 · from 47 benchmark results across 14 sources
+**score 17.9** ±0.8 · #733 of 760 · from 47 benchmark results across 14 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁●▁▃▅▆█▇▆▃▃▁   #478 of 483*     20%      2
-math    ▁▁●▅█▆▅█▄▁▁▁    #421 of 453    4.0%      2
+coding  ▁●▁▃▅▆█▇▆▃▃▁   #479 of 484*     20%      2
+math    ▁▁●▅▇▅▄█▄▁▁▁    #429 of 456    4.0%      2
 </pre>
 
-<details><summary>coding · #478 of 483 · 20% of its score</summary>
+<details><summary>coding · #479 of 484 · 20% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [ChatGLM-6B](chatglm-6b.md), [OPT-6.7B](opt-6-7b.md) here, though they rank higher overall.
 
@@ -32,13 +32,13 @@ test        result  vs the others in its run  difficulty      counts  why
 
 </details>
 
-<details><summary>math · #421 of 453 · 4.0% of its score</summary>
+<details><summary>math · #429 of 456 · 4.0% of its score</summary>
 
-Beats [Command R (03-2024)](command-r-03-2024.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Mistral 7B Instruct v0.3](mistral-7b-instruct-v0-3.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
+Beats [Command R (03-2024)](command-r-03-2024.md), [Mistral 7B Instruct v0.3](mistral-7b-instruct-v0-3.md), [Gemma 2 2B IT](gemma-2-2b.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
 <pre>
 test    result  vs the others in its run   difficulty      counts  why
-<a href="https://aclanthology.org/2023.findings-emnlp.930.pdf">GSM8K</a>     1.5%  ▂●▂▂▃▄▅▇██▇▄ beats 11/209  easy · avg 69%    2.2%  sharp · too hard for it
+<a href="https://aclanthology.org/2023.findings-emnlp.930.pdf">GSM8K</a>     1.5%  ▂●▂▂▃▄▅▇███▅ beats 11/215  easy · avg 69%    2.2%  sharp · too hard for it
 <a href="https://aclanthology.org/2023.emnlp-main.265.pdf">MathQA</a>   24.1%  ▃·▃▃█●··▃·▃▃ beats 7/10    hard · avg 33%    1.8%  blunt · too hard for it · several runs
 </pre>
 
@@ -49,7 +49,7 @@ test    result  vs the others in its run   difficulty      counts  why
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://arxiv.org/html/2309.05463v1">HellaSwag</a>                            42.7%  ▃▃●··▅····▃█ beats 2/8     easy · avg 83%          15%  at its level · several runs
-<a href="https://arxiv.org/html/2309.05463v1">ARC Challenge</a>                        27.4%  ▅····●▃···▅█ beats 2/8     medium · avg 60%        10%  sharp · too hard for it · noisy · sever…
+<a href="https://arxiv.org/html/2309.05463v1">ARC Challenge</a>                        27.4%  ▅····●▃···▅█ beats 2/8     medium · avg 61%        10%  sharp · too hard for it · noisy · sever…
 <a href="https://arxiv.org/html/2309.05463v1">WinoGrande</a>                           57.7%  ●··█···█▄▄·▄ beats 0/8     easy · avg 86%         9.0%  small run · several runs
 <a href="https://arxiv.org/html/2309.05463v1">ARC Easy</a>                             61.1%  ▅·●▃··▃··▃·█ beats 2/8     easy · avg 87%         5.7%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2023.emnlp-main.265.pdf">COPA</a>                                 79.0%  ▁·▁▁▁▅▄●▆▂▁▁ beats 28/68   very easy · avg 96%    4.7%  at its level · several runs

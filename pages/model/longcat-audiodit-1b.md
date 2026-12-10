@@ -6,7 +6,7 @@
 
 Meituan · released 2026-03 · 1B params · mit
 
-**score 66.0** ±4.1 · #10 of 121 · from 4 benchmark results across 1 source · † no independently run results verified
+**score 65.6** ±4.1 · #13 of 123 · from 4 benchmark results across 1 source · † no independently run results verified
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 
@@ -15,20 +15,20 @@ Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot]
 <sub>● marks LongCat-AudioDiT-1B among every model on that task or test, worst to best.</sub>
 
 <pre>
-task           vs the others      rank  counts  tests
-voice cloning  ▁·▁▁▁▁▁▁▇█●▃   #8 of 37     93%      4
+task           vs the others       rank  counts  tests
+voice cloning  ▁·▁▁▁▁▁▁▅█●▃   #10 of 39     93%      4
 </pre>
 
-<details><summary>voice cloning · #8 of 37 · 93% of its score</summary>
+<details><summary>voice cloning · #10 of 39 · 93% of its score</summary>
 
 Beats [Gemini 3.1 Flash TTS Preview](gemini-3-1-flash-tts-preview.md) here, though they rank higher overall. Trails [VoxCPM2](voxcpm2.md), [dots.tts SOAR 2B](dots-tts-soar.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">Seed-TTS test-en · speaker simila…</a>   76.2%  ▁·▂▂▂█▆●▅··▂ beats 22/30  medium · avg 53%     36%  at its level · small run
-<a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">Seed-TTS test-zh · speaker simila…</a>   81.2%  ▁·▂··▂·█▄·▃● beats 24/25  medium · avg 62%     32%  small run
-<a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">Seed-TTS test-en · Whisper large-…</a>    1.8%  ▁···▂▂▂▂●▇▄▂ beats 19/36  avg 3.6%             14%  blunt · small run
-<a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">Seed-TTS test-zh · Paraformer CER…</a>    1.2%  ▁·▂▁▁▁▂▃●█▁▂ beats 14/31  avg 2.1%             11%  blunt · small run
+<a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">Seed-TTS test-en · speaker simila…</a>   76.2%  ▁·▂▂▂█▆●▅▂·▂ beats 22/32  medium · avg 54%     36%  at its level · small run
+<a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">Seed-TTS test-zh · speaker simila…</a>   81.2%  ▁·▂··▂▂█▆▁▃● beats 25/27  medium · avg 63%     32%  small run
+<a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">Seed-TTS test-en · Whisper large-…</a>    1.8%  ▁···▂▂▂▂●█▅▂ beats 19/38  avg 3.6%             14%  blunt · small run
+<a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">Seed-TTS test-zh · Paraformer CER…</a>    1.2%  ▁·▂▁▁▁▂▄●█▁▂ beats 15/33  avg 2.1%             11%  blunt · small run
 </pre>
 
 </details>
@@ -41,7 +41,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="card3-meituan-longcat-longcat-audiodit-3-5b"></a><a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">meituan-longcat/LongCat-AudioDiT-3.5B m…</a>        4   93% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        7% ▇
-weighted average                                   = 66.0
+weighted average                                   = 65.6
 </pre>
 
 <sub>Licences: meituan-longcat/LongCat-AudioDiT-3.5B model card ([MIT](https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/LICENSE))</sub>

@@ -6,7 +6,7 @@
 
 Liquid AI · released 2026-02 · 23.8B params (2.3B active) · lfm1.0
 
-**score 50.7** ±1.1 · #366 of 754 · from 11 benchmark results across 1 source
+**score 50.8** ±1.1 · #368 of 760 · from 11 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,19 +16,19 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▁▃▅█●▅█▄▁▁▁   #245 of 453     31%      4
+math  ▁▁▃▅▇●▄█▄▁▁▁   #241 of 456     31%      4
 </pre>
 
-<details><summary>math · #245 of 453 · 31% of its score</summary>
+<details><summary>math · #241 of 456 · 31% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Tulu 2 DPO 70B](tulu-2-dpo-70b.md) here, though they rank lower overall.
 
 <pre>
 test                         result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2604.25578v1">GSM8K</a>                         87.2%  █····█··●·▄█ beats 4/7    very easy · avg 86%     14%  sharp
-<a href="https://arxiv.org/html/2604.25578v1">MATH (subset unspecified)</a>     83.9%  █▄··▄●▄····▄ beats 5/7    easy · avg 81%         7.4%  typical
+<a href="https://arxiv.org/html/2604.25578v1">MATH (subset unspecified)</a>     83.9%  █▄··▄●▄····▄ beats 5/7    easy · avg 81%         7.5%  typical
 <a href="https://arxiv.org/html/2604.25578v1">PolyMath (Marco evaluation)</a>   29.3%  ▄··▄█●··▄··▄ beats 5/7    hard · avg 29%         5.0%  at its level
-<a href="https://arxiv.org/html/2604.25578v1">MGSM (Marco evaluation)</a>       67.8%  ▄·▄·▄●▄·▄··█ beats 3/7    easy · avg 70%         4.5%  at its level
+<a href="https://arxiv.org/html/2604.25578v1">MGSM (Marco evaluation)</a>       67.8%  ▄·▄·▄●▄·▄··█ beats 3/7    easy · avg 69%         4.5%  at its level
 </pre>
 
 </details>
@@ -41,8 +41,8 @@ test                               result  vs the others in its run  difficulty 
 <a href="https://arxiv.org/html/2604.25578v1">MMLU</a>                                74.9%  ▄···▄▄·●█··█ beats 3/7    easy · avg 75%       15%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">MMLU-Pro</a>                            57.6%  ▄····█·▄●·▄▄ beats 5/7    medium · avg 55%     11%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">MMLU-ProX-Lite (Marco)</a>              43.3%  █··▄··●··█·▄ beats 4/7    medium · avg 43%    7.7%  at its level
-<a href="https://arxiv.org/html/2604.25578v1">GlobalMMLU (Marco evaluation)</a>       57.0%  ▃··▃▃··●···█ beats 4/7    medium · avg 57%    5.6%  at its level
-<a href="https://arxiv.org/html/2604.25578v1">MMMLU (Marco evaluation)</a>            62.3%  ▄···▄·█·●·▄█ beats 4/7    medium · avg 60%    4.9%  at its level
+<a href="https://arxiv.org/html/2604.25578v1">GlobalMMLU (Marco evaluation)</a>       57.0%  ▃··▃▃··●···█ beats 4/7    medium · avg 57%    5.5%  at its level
+<a href="https://arxiv.org/html/2604.25578v1">MMMLU (Marco evaluation)</a>            62.3%  ▄···▄·█·●·▄█ beats 4/7    medium · avg 59%    4.9%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">AGIEval (Marco suite unspecified)</a>   49.0%  ▄··▄█▄··●··█ beats 5/7    medium · avg 47%    4.0%  blunt · at its level
 </pre>
 
@@ -56,7 +56,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="report-marco-moe-260425578v1"></a><a href="https://arxiv.org/html/2604.25578v1">Marco-MoE: Open Multilingual Mixture-of…</a>       11   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 50.7
+weighted average                                   = 50.8
 </pre>
 
 <sub>Licences: Marco-MoE: Open Multilingual Mixture-of-Expert Language Models with Efficient Upcycling ([CC BY 4.0](../../licenses/cards-final-NOTICE.txt))</sub>

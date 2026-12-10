@@ -6,7 +6,7 @@
 
 UCLA AGI (SPPO) · released 2024-06 · 8.03B params · apache-2.0
 
-**score 50.7** ±1.4 · #466 of 988 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 50.7** ±1.4 · #468 of 992 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -34,7 +34,7 @@ test                            result  vs the others in its run   difficulty   
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   69.1%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 158/276  medium · avg 72%    5.2%  at its level · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   69.1%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 158/276  medium · avg 72%    5.1%  at its level · noisy
 </pre>
 
 </details>

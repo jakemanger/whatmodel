@@ -6,7 +6,7 @@
 
 IBM · released 2024-10 · 3.3B params (0.8B active) · apache-2.0
 
-**score 36.6** ±0.9 · #633 of 754 · from 16 benchmark results across 2 sources
+**score 36.5** ±0.9 · #641 of 760 · from 16 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,19 +16,19 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●▆█▇▆▃▃▁   #432 of 483*     17%      2
+coding          ▁▁▁▃●▆█▇▆▃▃▁   #433 of 484*     17%      2
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #364 of 411*    3.6%      1
-math            ▁▁●▅█▆▅█▄▁▁▁   #405 of 453*     18%      2
+math            ▁▁▃●▇▅▄█▄▁▁▁   #406 of 456*     18%      2
 </pre>
 
-<details><summary>coding · #432 of 483 · 17% of its score</summary>
+<details><summary>coding · #433 of 484 · 17% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md), [DeepSeek LLM 7B Chat](deepseek-llm-7b-chat.md) here, though they rank lower overall.
 
 <pre>
 test               result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">HumanEval (maker)</a>   39.6%  ▄·▄●·▄·▄···█ beats 2/7    easy · avg 79%       11%  sharp · at its level
-<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">MBPP (maker)</a>        27.4%  ▄···●·▄▄█··█ beats 1/7    medium · avg 62%    5.3%  at its level
+<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">MBPP (maker)</a>        27.4%  ▄···●·▄▄█··█ beats 1/7    medium · avg 62%    5.4%  at its level
 </pre>
 
 </details>
@@ -44,9 +44,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #405 of 453 · 18% of its score</summary>
+<details><summary>math · #406 of 456 · 18% of its score</summary>
 
-Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
+Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 1.3B](gpt-neo-1-3b.md), [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty        counts  why
@@ -62,9 +62,9 @@ test                               result  vs the others in its run  difficulty 
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">BIG-Bench Hard (maker)</a>               37.7%  ▃▃···●··█··▅ beats 2/7     medium · avg 64%     14%  sharp
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">MMLU (maker)</a>                         50.2%  ▄····▄·●▄█·█ beats 2/7     easy · avg 77%       10%  at its level
-<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">GPQA (subset unspecified) (maker)</a>    26.9%  ▄·▄··●··▄█·█ beats 2/7     hard · avg 37%      7.0%  sharp · too hard for it
+<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">GPQA (subset unspecified) (maker)</a>    26.9%  ▄·▄··●··▄█·█ beats 2/7     hard · avg 38%      7.1%  sharp · too hard for it
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">WinoGrande (maker)</a>                   67.0%  █···●▄▄▄···█ beats 2/7     medium · avg 81%    6.5%  at its level
-<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">MMLU-Pro (maker)</a>                     20.5%  ▄·····●··█▄█ beats 2/7     medium · avg 45%    6.3%  typical
+<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">MMLU-Pro (maker)</a>                     20.5%  ▄·····●··█▄█ beats 2/7     medium · avg 45%    6.4%  typical
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">HellaSwag (maker)</a>                    71.9%  ▄·▄··●▄·▄·▄▄ beats 3/7     easy · avg 85%      4.8%  at its level
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">ARC Challenge (maker)</a>                50.9%  ▄····█··●▄▄█ beats 3/7     medium · avg 73%    3.6%  sharp · at its level
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">OpenBookQA (maker)</a>                   40.8%  ▄▄··▄··●·█▄▄ beats 3/7     medium · avg 56%    3.5%  typical
@@ -84,7 +84,7 @@ source                                    results  share of the score
 <a name="granite-3-0-paper-github"></a><a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">IBM Granite 3.0 Language Models technic…</a>       15   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 <a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                           1    2% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 36.6
+weighted average                                   = 36.5
 </pre>
 
 <sub>Licences: IBM Granite 3.0 Language Models technical report ([Apache-2.0](https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/LICENSE)) · EuroEval leaderboards ([MIT](https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/LICENSE))</sub>

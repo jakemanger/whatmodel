@@ -6,7 +6,7 @@
 
 JetBrains · released 2026-05 · 12.15B params (2.5B active) · apache-2.0
 
-**score 49.9** ±1.6 · #386 of 754 · from 8 benchmark results across 1 source · † no independently run results verified
+**score 50.0** ±1.6 · #387 of 760 · from 8 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,30 +16,30 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█●▅▆▄▅▂▁▁   #204 of 327*     10%      2
-coding          ▁▁▁▃▅●█▇▆▃▃▁   #348 of 483*     25%      2
+agent tasks     ▁▁▄█●▅▆▄▄▂▁▁   #207 of 330*     10%      2
+coding          ▁▁▁▃▅●█▇▆▃▃▁   #349 of 484*     25%      2
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #257 of 411*    4.0%      1
 </pre>
 
-<details><summary>agent tasks · #204 of 327 · 10% of its score</summary>
+<details><summary>agent tasks · #207 of 330 · 10% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">BFCL V4 (December 2025 archive) (…</a>   44.2%  ▁▁▁▂▆▆▅●█▂▄▃ beats 60/114   medium · avg 37%    6.7%  at its level
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">BFCL v3 (maker)</a>                      66.3%  ▁▁▁▁▁▃▅█▆●▄▁ beats 129/171  medium · avg 56%    3.6%  blunt · at its level
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">BFCL v3 (maker)</a>                      66.3%  ▁▁▁▁▁▃▅█▇●▄▁ beats 132/174  medium · avg 56%    3.6%  blunt · at its level
 </pre>
 
 </details>
 
-<details><summary>coding · #348 of 483 · 25% of its score</summary>
+<details><summary>coding · #349 of 484 · 25% of its score</summary>
 
 Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507](qwen3-4b-instruct-2507.md), [Qwen3-VL 8B Instruct](qwen3-vl-8b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Llama 3.2 11B Vision Instruct](llama-3-2-11b-vision.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">LiveCodeBench v6 (window unspecif…</a>   37.2%  ▂▃●▄▅██▆▇▇▄▆ beats 6/72   hard · avg 35%       20%  at its level
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">LiveCodeBench v6 (window unspecif…</a>   37.2%  ▂▃●▄▅██▆▇▇▄▆ beats 6/72   hard · avg 34%       20%  at its level
 <a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">MultiPL-E (maker)</a>                    67.1%  ▃··▄·▅▅●▄█▃▄ beats 17/31  medium · avg 55%    4.8%  at its level
 </pre>
 
@@ -51,7 +51,7 @@ Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Ins
 
 <pre>
 test                                result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">IFEval (aggregation unspecified) …</a>   75.8%  ▁▂▄▂▂●▆██▅▂▁ beats 45/147  easy · avg 76%    4.0%  typical
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">IFEval (aggregation unspecified) …</a>   75.8%  ▁▂▄▂▂●▆██▅▂▁ beats 48/150  easy · avg 76%    4.0%  typical
 </pre>
 
 </details>
@@ -60,9 +60,9 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                  result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">GPQA Diamond (maker)</a>   40.9%  ▁▁▁▁▂●▅▆▇██▂ beats 53/353  hard · avg 47%     36%  sharp · at its level
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">MMLU-Redux (maker)</a>     78.1%  ▁▁▂▁●▄▄▄▆▆█▄ beats 8/66    easy · avg 79%     19%  at its level
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">GSM-Plus (maker)</a>       80.5%  ▁··▁▁▁·●▁▄█▁ beats 5/16    easy · avg 82%    3.9%  blunt
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">GPQA Diamond (maker)</a>   40.9%  ▁▁▁▁▂●▅▆▇██▂ beats 54/356  hard · avg 47%     36%  sharp · at its level
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">MMLU-Redux (maker)</a>     78.1%  ▁▁▂▁●▄▄▄▆▆█▄ beats 10/69   easy · avg 79%     19%  at its level
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">GSM-Plus (maker)</a>       80.5%  ▁··▃▁▁·●▁▄█▁ beats 6/17    easy · avg 82%    4.0%  blunt
 </pre>
 
 </details>
@@ -75,7 +75,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="card3-jetbrains-mellum2-12b-a2-5b-instruct"></a><a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">JetBrains/Mellum2-12B-A2.5B-Instruct mo…</a>        8   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 49.9
+weighted average                                   = 50.0
 </pre>
 
 <sub>Licences: JetBrains/Mellum2-12B-A2.5B-Instruct model card ([Apache-2.0](https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md))</sub>

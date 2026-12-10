@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others         rank  counts  tests
 chat &amp; writing      ▁▁▁▃▅▄▇█▇▇●▃   #38 of 483*    6.9%      1
-math                ▁▂▃▆█▆●▇▃▁▁▁   #179 of 553     61%      3
+math                ▁▁▃▆█▇●█▄▁▁▁   #179 of 556     61%      3
 vision &amp; documents  ▁▁▂▃▂▃▅▃▆▇●▄    #29 of 194     13%      3
 </pre>
 
@@ -32,15 +32,15 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #179 of 553 · 61% of its score</summary>
+<details><summary>math · #179 of 556 · 61% of its score</summary>
 
-Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3 32B Think](olmo-3-32b-think.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [gpt-oss-20b](gpt-oss-20b.md) here, though they rank lower overall.
+Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3 32B Think](olmo-3-32b-think.md), [gpt-oss-20b](gpt-oss-20b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   26.3%  ▁··▁▁▂●▄█▅▄▃ beats 18/100  very hard · avg 1.4%     42%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>       2.4%  ▁●▁▂█▆▃▃▂▁▁▁ beats 5/81    very hard · avg 0.1%     15%  sharp · too hard for it
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    68.1%  ▃▃▄▃▃▃●▇█▄▃█ beats 98/220  very hard · avg 7.7%    4.3%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    68.1%  ▃▃▄▃▃▃●▇█▄▃█ beats 98/220  very hard · avg 7.6%    4.7%  sharp · noisy
 </pre>
 
 </details>
@@ -51,9 +51,9 @@ Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.m
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1277.8  ▁▁▂▂▂▂▃▅▅▆█● beats 131/156  avg 1067          5.0%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1277.8  ▁▁▂▂▂▂▃▅▅▆█● beats 131/156  avg 1067          4.9%  blunt
 <a href="https://openai.com/index/gpt-5-5-instant">CharXiv (reasoning questions) (ma…</a>   81.6%  ▄··▂█··▂···● beats 8/9      hard · avg 33%    4.7%  at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>   1460.5  ▁▁▁▃▃▄▆●█▃▄▄ beats 22/42    avg 1329          3.1%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>   1460.5  ▁▁▁▃▃▄▆●█▃▄▄ beats 22/42    avg 1329          3.0%  blunt
 </pre>
 
 </details>
@@ -63,7 +63,7 @@ test                                result  vs the others in its run    difficul
 <pre>
 test                   result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>            82.5%  ▁▁▁▁▂▃▆▅▅●█▃ beats 137/233  hard · avg 39%           12%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>   12.0%  █▁▁▁●▂▄▂▆▂▁▁ beats 60/170   very hard · avg 5.6%    7.5%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>   12.0%  █▁▁▁●▂▄▂▆▂▁▁ beats 60/170   very hard · avg 5.6%    7.4%  sharp · noisy
 </pre>
 
 </details>

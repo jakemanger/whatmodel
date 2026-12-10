@@ -6,7 +6,7 @@
 
 Open Thoughts · released 2025-05 · 7.62B params · apache-2.0
 
-**score 50.0** ±0.9 · #381 of 754 · from 17 benchmark results across 3 sources
+**score 50.3** ±0.9 · #379 of 760 · from 17 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,46 +16,46 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅▆●▇▆▃▃▁    #281 of 483     10%      3
-chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #354 of 411*    5.4%      2
-math            ▁▁▃▅█▆●█▄▁▁▁    #191 of 453     36%      4
+coding          ▁▁▁▃▅▆●▇▆▃▃▁    #282 of 484     10%      3
+chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #354 of 411*    5.2%      2
+math            ▁▁▃▅▇▅●█▄▁▁▁    #189 of 456     38%      4
 </pre>
 
-<details><summary>coding · #281 of 483 · 10% of its score</summary>
+<details><summary>coding · #282 of 484 · 10% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [Phi-3 Medium 128K Instruct](phi-3-medium-128k-instruct.md), [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank lower overall.
 
 <pre>
 test              result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2512.13961v2">HumanEval+</a>         87.4%  ▂·······▂·●█ beats 2/6    easy · avg 79%      3.6%  sharp · noisy
+<a href="https://arxiv.org/html/2512.13961v2">HumanEval+</a>         87.4%  ▂·······▂·●█ beats 2/6    easy · avg 79%      3.5%  sharp · noisy
 <a href="https://arxiv.org/html/2512.13961v2">MBPP+</a>              61.4%  ▄●····▄·▄··█ beats 1/5    medium · avg 61%    3.3%  at its level
-<a href="https://arxiv.org/html/2512.13961v2">LiveCodeBench v3</a>   68.0%  ▃▃·····●·▃·█ beats 2/6    easy · avg 65%      3.1%  at its level
+<a href="https://arxiv.org/html/2512.13961v2">LiveCodeBench v3</a>   68.0%  ▃▃·····●·▃·█ beats 2/6    medium · avg 65%    3.1%  at its level
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #354 of 411 · 5.4% of its score</summary>
+<details><summary>chat &amp; writing · #354 of 411 · 5.2% of its score</summary>
 
 Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md) here, though they rank lower overall.
 
 <pre>
 test                              result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2512.13961v2">AlpacaEval 2 length-controlled</a>     24.0%  ●···█·█·█·██ beats 0/5    medium · avg 44%    4.7%  sharp · at its level
+<a href="https://arxiv.org/html/2512.13961v2">AlpacaEval 2 length-controlled</a>     24.0%  ●···█·█·█·██ beats 0/5    medium · avg 44%    4.6%  sharp · at its level
 <a href="https://arxiv.org/html/2512.13961v2">IFEval (aggregation unspecified)</a>   51.7%  ●▄·····█▄▄·▄ beats 0/6    easy · avg 79%      0.6%  noisy
 </pre>
 
 </details>
 
-<details><summary>math · #191 of 453 · 36% of its score</summary>
+<details><summary>math · #189 of 456 · 38% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall.
 
 <pre>
 test                         result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2512.13961v2">AIME 2025</a>                     57.2%  ▄··▄····●▄▄▄ beats 2/6    medium · avg 52%        13%  sharp · at its level
+<a href="https://arxiv.org/html/2512.13961v2">AIME 2025</a>                     57.2%  ▄··▄····●▄▄▄ beats 2/6    medium · avg 50%        13%  sharp · at its level
 <a href="https://arxiv.org/html/2512.13961v2">AIME 2024</a>                     67.7%  ▄·····▄··●██ beats 2/6    medium · avg 59%        11%  sharp · at its level
-<a href="https://huggingface.co/allenai/Olmo-3-7B-Think/blob/d97e442d7cc678210054dbcc9b440894d62c89a4/README.md">MATH (subset unspecified)</a>     94.5%  ▃·····▃···●█ beats 3/6    very easy · avg 91%    8.2%  typical
-<a href="https://huggingface.co/allenai/Olmo-3-7B-Think/blob/d97e442d7cc678210054dbcc9b440894d62c89a4/README.md">OMEGA (math generalisation)</a>   38.4%  ▄······█●▄·█ beats 3/6    hard · avg 32%         5.1%  at its level
+<a href="https://huggingface.co/allenai/Olmo-3-7B-Think/blob/d97e442d7cc678210054dbcc9b440894d62c89a4/README.md">MATH (subset unspecified)</a>     94.5%  ▃·····▃···●█ beats 3/6    very easy · avg 91%    8.0%  typical
+<a href="https://huggingface.co/allenai/Olmo-3-7B-Think/blob/d97e442d7cc678210054dbcc9b440894d62c89a4/README.md">OMEGA (math generalisation)</a>   38.4%  ▄······█●▄·█ beats 3/6    hard · avg 31%         5.2%  at its level
 </pre>
 
 </details>
@@ -64,14 +64,14 @@ test                         result  vs the others in its run  difficulty       
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2512.13961v2">BIG-Bench Hard</a>                       77.1%  ▄·····▄·●·██ beats 2/6    easy · avg 78%       12%  sharp · at its level
-<a href="https://arxiv.org/html/2512.13961v2">GPQA (subset unspecified)</a>            47.6%  ▃······▃·●·█ beats 3/6    hard · avg 44%       10%  sharp · at its level
-<a href="https://arxiv.org/html/2512.13961v2">MMLU</a>                                 77.4%  ▄···▄··●··▄█ beats 2/6    easy · avg 77%      8.4%  at its level
-<a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   19.8%  ▁▁▁▁●▂▂▃▄▆█▃ beats 8/97   hard · avg 32%      4.8%  blunt · at its level
-<a href="https://arxiv.org/html/2512.13961v2">AGIEval English</a>                      78.6%  ▄····●·▄▄··█ beats 1/5    easy · avg 77%      4.6%  typical
-<a href="https://arxiv.org/html/2512.13961v2">ZebraLogic</a>                           34.9%  █●····▄·▄·▄▄ beats 2/6    medium · avg 53%    3.6%  at its level
+<a href="https://arxiv.org/html/2512.13961v2">BIG-Bench Hard</a>                       77.1%  ▄·····▄·●·██ beats 2/6    easy · avg 77%       11%  sharp · at its level
+<a href="https://arxiv.org/html/2512.13961v2">GPQA (subset unspecified)</a>            47.6%  ▃······▃·●·█ beats 3/6    hard · avg 43%       11%  sharp · at its level
+<a href="https://arxiv.org/html/2512.13961v2">MMLU</a>                                 77.4%  ▄···▄··●··▄█ beats 2/6    easy · avg 77%      8.3%  at its level
+<a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   19.8%  ▁▁▁▁●▂▂▃▄▆█▃ beats 8/97   hard · avg 32%      4.6%  blunt · at its level
+<a href="https://arxiv.org/html/2512.13961v2">AGIEval English</a>                      78.6%  ▄····●·▄▄··█ beats 1/5    easy · avg 76%      4.5%  typical
+<a href="https://arxiv.org/html/2512.13961v2">ZebraLogic</a>                           34.9%  █●····▄·▄·▄▄ beats 2/6    medium · avg 53%    3.5%  at its level
 <a href="https://arxiv.org/html/2512.13961v2">PopQA</a>                                18.0%  ▄··●···▄···█ beats 2/5    hard · avg 21%      2.5%  typical
-<a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified)</a>    23.0%  ●·██·██····█ beats 0/5    medium · avg 37%    1.8%  at its level
+<a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified)</a>    23.0%  ●·██·██····█ beats 0/5    medium · avg 36%    1.8%  at its level
 </pre>
 
 </details>
@@ -86,7 +86,7 @@ source                              results  share of the score
 <a name="card2-allenai-olmo-3-7b-think"></a><a href="https://huggingface.co/allenai/Olmo-3-7B-Think/blob/d97e442d7cc678210054dbcc9b440894d62c89a4/README.md">allenai/Olmo-3-7B-Think model card</a>        2   13% ▇▇
 <a name="bridge-medical-leaderboard"></a><a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE Medical Leaderboard</a>                1    5% ▇
 prior: pull toward the middle                  0% ▇
-weighted average                             = 50.0
+weighted average                             = 50.3
 </pre>
 
 <sub>Licences: Olmo 3 ([CC BY 4.0](../../licenses/report-2512.13961v2.txt)) · allenai/Olmo-3-7B-Think model card ([Apache-2.0](../../licenses/allenai--Olmo-3-7B-Think.txt)) · BRIDGE Medical Leaderboard ([MIT](../../licenses/bridge-medical-leaderboard-MIT.txt))</sub>

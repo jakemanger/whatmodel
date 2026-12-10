@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-09 · 7.62B params · apache-2.0
 
-**score 49.1** ±0.5 · #404 of 754 · from 51 benchmark results across 18 sources
+**score 49.1** ±0.5 · #408 of 760 · from 51 benchmark results across 18 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▄●█▅▆▄▅▂▁▁   #256 of 327    4.7%      3
-coding          ▁▁▁▃▅▆●▇▆▃▃▁   #286 of 483     15%      6
-chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #276 of 411    4.4%      3
-math            ▁▁▃▅●▆▅█▄▁▁▁   #303 of 453     17%      7
+agent tasks     ▁▁▄●▇▅▆▄▄▂▁▁   #260 of 330    4.7%      3
+coding          ▁▁▁▃▅▆●▇▆▃▃▁   #287 of 484     15%      6
+chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #276 of 411    4.5%      3
+math            ▁▁▃▅●▅▄█▄▁▁▁   #299 of 456     17%      7
 </pre>
 
-<details><summary>agent tasks · #256 of 327 · 4.7% of its score</summary>
+<details><summary>agent tasks · #260 of 330 · 4.7% of its score</summary>
 
 Beats [o3-mini](o3-mini.md), [Llama 4 Maverick (402B-A17B)](llama-4-maverick.md), [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Phi-3.5-mini-instruct](phi-3-5-mini-instruct.md), [Jamba 1.5 Mini](jamba-1-5-mini.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test                       result  vs the others in its run   difficulty        
 
 </details>
 
-<details><summary>coding · #286 of 483 · 15% of its score</summary>
+<details><summary>coding · #287 of 484 · 15% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [Mistral NeMo Instruct (2407)](mistral-nemo-instruct-2407.md), [Phi-3 Medium 128K Instruct](phi-3-medium-128k-instruct.md) here, though they rank lower overall.
 
@@ -51,7 +51,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #276 of 411 · 4.4% of its score</summary>
+<details><summary>chat &amp; writing · #276 of 411 · 4.5% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 14B](ministral-3-14b.md), [OpenThinker2 32B](openthinker2-32b.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [North Micro Vision Instruct (2.4B)](north-micro-vision-instruct.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md) here, though they rank lower overall.
 
@@ -64,19 +64,19 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #303 of 453 · 17% of its score</summary>
+<details><summary>math · #299 of 456 · 17% of its score</summary>
 
-Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
+Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MGSM</a>                                 64.5%  ▅▃▃█·●···▃·▃ beats 8/10    easy · avg 73%          4.9%  sharp · at its level
 <a href="https://arxiv.org/html/2501.00656v3">GSM8K</a>                                83.8%  ▂▃··▃▂▅●▆▃▂▃ beats 11/22   very easy · avg 90%     4.7%  sharp · several runs
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/math-l5.summary.json">MATH Level 5 (ZeroEval, 721 probl…</a>   51.5%  ▁▁▁▆█▂▇●▄··▂ beats 26/38   hard · avg 32%          3.0%  sharp · at its level
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MATH</a>                                 60.4%  █▄██···●▄▄·▄ beats 7/10    medium · avg 63%        1.9%  at its level
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MATH</a>                                 60.4%  █▄██···●▄▄·▄ beats 7/10    medium · avg 63%        1.8%  at its level
 <a href="https://arxiv.org/html/2501.00656v3">MATH (subset unspecified)</a>            69.9%  ▃▃█▂●▆·····▁ beats 16/22   medium · avg 59%        1.5%  at its level · several runs
-<a href="https://huggingface.co/allenai/Olmo-3-7B-Instruct/blob/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/README.md">OMEGA (math generalisation)</a>          13.7%  █···▄·●·▄··█ beats 3/6     hard · avg 20%          0.6%  typical
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>              2.5%  ▃●▄▃▃▃▆▇█▄▃█ beats 21/220  very hard · avg 7.7%    0.6%  sharp · too hard for it · noisy
+<a href="https://huggingface.co/allenai/Olmo-3-7B-Instruct/blob/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/README.md">OMEGA (math generalisation)</a>          13.7%  █···▄·●·▄··█ beats 3/6     hard · avg 20%          0.7%  typical
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>              2.5%  ▃●▄▃▃▃▆▇█▄▃█ beats 21/220  very hard · avg 7.6%    0.6%  sharp · too hard for it · noisy
 </pre>
 
 </details>
@@ -89,22 +89,22 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2501.00656v3">MMLU</a>                                 76.6%  ▁▂·▁·▁▁█·●▃▅ beats 13/22    easy · avg 76%          7.8%  at its level · several runs
 <a href="https://arxiv.org/html/2501.00656v3">BIG-Bench Hard</a>                       70.2%  ▁▄·▁▁·▅●·▄▄▁ beats 11/22    medium · avg 73%        6.8%  sharp · at its level · several runs
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">ARC Challenge</a>                        90.1%  ▂▂▂█▂···●··▂ beats 9/10     very easy · avg 90%     3.5%  sharp
-<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>   12.0%  ▁▁▃●██▁▁·▁▁▁ beats 15/57    hard · avg 16%          3.2%  sharp
+<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>   12.0%  ▁▁▃●██▁▁·▁▁▁ beats 15/57    hard · avg 17%          3.2%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         35.5%  ▁▁▁▁●▃▆▅▅██▃ beats 28/233   hard · avg 39%          2.9%  sharp
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU-Pro</a>                             56.2%  █▄▄·█▄▄▄·●·▄ beats 9/10     medium · avg 56%        2.5%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">OpenBookQA</a>                           82.6%  ▂··▄█●·▂···▄ beats 7/10     easy · avg 86%          2.2%  typical
-<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   61.3%  ▁▂▂▂▃●▃▆▅▄▂▃ beats 36/95    easy · avg 66%          2.1%  at its level
+<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   61.3%  ▁▂▂▂▃●▃▆▅▄▂▃ beats 36/95    easy · avg 65%          2.0%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Multilingual MMLU (Microsoft)</a>        64.4%  █▄▄██··●···▄ beats 9/10     medium · avg 64%        1.9%  at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results/evalperf/Qwen--Qwen2.5-7B-Instruct_vllm_temp_1.0_evalperf_results.brief.json">EvalPerf correctness (118 tasks, …</a>   80.0%  ▂·▂▂▂▆▅▆●▆▃█ beats 17/29    easy · avg 75%          1.7%  at its level
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>      58.6%  ▁··▁▁▂▂▆▅●█▆ beats 38/70    medium · avg 63%        1.6%  at its level
-<a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   31.3%  ▁▁▁▁▁▂▂▃●▆█▃ beats 34/97    hard · avg 32%          1.6%  blunt · at its level
-<a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   26.3%  ▁▁·▁▂▂▄●▄▅▄▄ beats 22/66    hard · avg 30%          1.4%  at its level
+<a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   31.3%  ▁▁▁▁▁▂▂▃●▆█▃ beats 34/97    hard · avg 32%          1.5%  blunt · at its level
+<a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   26.3%  ▁▁·▁▂▂▄●▄▅▄▄ beats 22/66    hard · avg 30%          1.3%  at its level
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   52.5%  ▂▄▂▃█●▃▆▃▅▂▂ beats 37/81    medium · avg 57%        1.3%  blunt · at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">WinoGrande</a>                           71.1%  ▃····▃▃█▃·●▅ beats 7/10     medium · avg 72%        1.0%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GPQA (subset unspecified)</a>            30.6%  █··▄▂··▂●··▄ beats 8/10     very hard · avg 32%     0.9%  sharp · noisy
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">HellaSwag</a>                            80.0%  ▃▅█·▃●▃···▃▃ beats 7/10     easy · avg 83%          0.9%  typical
 <a href="https://arxiv.org/html/2501.00656v3">PopQA</a>                                18.1%  ▁▁▁▃●▃▁█▁▃·▄ beats 5/21     hard · avg 31%          0.8%  at its level
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Social IQA</a>                           75.3%  ▃·▃▅▅●·▃···▃ beats 7/10     medium · avg 77%        0.7%  blunt · at its level
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Social IQA</a>                           75.3%  ▃·▃▅▅●·▃···▃ beats 7/10     medium · avg 76%        0.7%  blunt · at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BoolQ</a>                                80.0%  ▃··▃··█●▃·▃▃ beats 5/10     easy · avg 84%          0.6%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   73.8%  ▃▁▁▁▁▁▁▁▂█●▁ beats 211/276  medium · avg 72%        0.6%  at its level · noisy
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">PIQA</a>                                 76.2%  ▃·▅·●█·▃▅··▃ beats 3/10     medium · avg 82%        0.2%  blunt · at its level

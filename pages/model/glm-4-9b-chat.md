@@ -6,7 +6,7 @@
 
 Zhipu AI (Z.ai) · released 2024-06 · 9.4B params · glm-4
 
-**score 48.0** ±1.6 · #424 of 754 · from 8 benchmark results across 7 sources
+**score 48.0** ±1.7 · #428 of 760 · from 8 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁●██▅▆▄▅▂▁▁   #308 of 327     19%      3
+agent tasks  ▁▁●█▇▅▆▄▄▂▁▁   #311 of 330     19%      3
 </pre>
 
-<details><summary>agent tasks · #308 of 327 · 19% of its score</summary>
+<details><summary>agent tasks · #311 of 330 · 19% of its score</summary>
 
 Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen3 0.6B](qwen3-0-6b.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
 
@@ -36,10 +36,10 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                                          result  vs the others in its run    difficulty           counts  why
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  39.0990 WB-Score  ▁·▁▁·▃█▄●▆▅▆ beats 28/52    avg 43.845 WB-Score     30%  sharp
-<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>             59.0%  ▁▂▂▂▃●▃▆▅▄▂▃ beats 28/95    easy · avg 66%          23%  at its level
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  39.0990 WB-Score  ▁·▁▁·▃█▄●▆▅▆ beats 28/52    avg 43.871 WB-Score     30%  sharp
+<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>             59.0%  ▁▂▂▂▃●▃▆▅▄▂▃ beats 28/95    easy · avg 65%          23%  at its level
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>                61.8%  ▁··▁▁▂▂▆▅●█▆ beats 43/70    medium · avg 63%        18%  at its level
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>             75.0%  ▃▁▁▁▁▁▁▁▂█●▁ beats 225/276  medium · avg 72%       7.0%  at its level · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>             75.0%  ▃▁▁▁▁▁▁▁▂█●▁ beats 225/276  medium · avg 72%       6.9%  at its level · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>             98.7%  ▁▁▂▃▄▄█▆▃▂●▁ beats 133/140  very easy · avg 94%    2.0%  blunt · maxed out · noisy
 </pre>
 

@@ -6,7 +6,7 @@
 
 NVIDIA · released 2024-10 · 70.6B params · llama3.1
 
-**score 52.2** ±0.9 · #343 of 754 · from 19 benchmark results across 10 sources
+**score 52.2** ±0.9 · #344 of 760 · from 19 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,19 +16,19 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅▆●▇▆▃▃▁   #291 of 483*     20%      2
+coding          ▁▁▁▃▅▆●▇▆▃▃▁   #292 of 484*     20%      2
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄    #229 of 411     40%      6
-math            ▁▁▃▅●▆▅█▄▁▁▁   #342 of 453*     11%      2
+math            ▁▁▃▅●▅▄█▄▁▁▁   #333 of 456*     11%      2
 </pre>
 
-<details><summary>coding · #291 of 483 · 20% of its score</summary>
+<details><summary>coding · #292 of 484 · 20% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [Mistral NeMo Instruct (2407)](mistral-nemo-instruct-2407.md), [Phi-3 Medium 128K Instruct](phi-3-medium-128k-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml">Aider code editing (133 Exercism …</a>   54.9%  ▁·▁▂▄▁●▄█▆▂▂ beats 21/62  medium · avg 52%     16%  sharp · at its level
-<a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results.csv">WebApp1K-React pass@1 (onekq-ai)</a>     22.4%  ▃▁●█▁▄▅▃▄▇▁▄ beats 3/31   medium · avg 42%    3.9%  sharp · at its level · noisy
+<a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results.csv">WebApp1K-React pass@1 (onekq-ai)</a>     22.4%  ▃▁●█▁▄▅▃▄▇▁▄ beats 3/31   medium · avg 42%    3.8%  sharp · at its level · noisy
 </pre>
 
 </details>
@@ -43,20 +43,20 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1298.7  ▁▁▁▂▃▃▃●▆▇█▃ beats 127/394  avg 1264               6.9%  blunt
 <a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard v2.0 hard prompts (sty…</a>   10.3%  ▂·●▅▅·▃█▆▂▂▂ beats 2/22     very hard · avg 13%    5.9%  sharp
 <a href="https://arxiv.org/html/2411.15124v5">AlpacaEval 2 length-controlled</a>       66.1%  ▁▁▃▄▆██▆▃●▁▁ beats 146/155  medium · avg 45%       3.7%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2411.15124v5">IFEval prompt-level loose</a>            79.9%  ▁▂▁▂▁▃▁●█▂▂▁ beats 11/25    easy · avg 78%         2.1%  small run
+<a href="https://arxiv.org/html/2411.15124v5">IFEval prompt-level loose</a>            79.9%  ▁▂▁▂▁▃▁●█▂▂▁ beats 12/26    easy · avg 78%         2.1%  small run
 <a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard v2.0 creative writing …</a>   26.9%  ▆▂▂●▂▂▃█▂▃·▂ beats 8/22     hard · avg 20%         1.6%  sharp · noisy
 </pre>
 
 </details>
 
-<details><summary>math · #342 of 453 · 11% of its score</summary>
+<details><summary>math · #333 of 456 · 11% of its score</summary>
 
-Beats [Molmo 2 8B](molmo-2-8b.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [Falcon 40B (base)](falcon-40b.md), [StarCoder2 7B](starcoder2-7b.md) here, though they rank lower overall.
+Beats [Molmo 2 8B](molmo-2-8b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty           counts  why
-<a href="https://arxiv.org/html/2411.15124v5">GSM8K</a>                       84.7%  ▂▂▂▂▃▄▅▇█●▇▄ beats 152/209  very easy · avg 85%    5.9%  sharp · small run
-<a href="https://arxiv.org/html/2411.15124v5">MATH (subset unspecified)</a>   55.0%  ▂▄▃▃●▆▅▅▃▃▄▁ beats 32/81    medium · avg 55%       4.7%  at its level · small run
+<a href="https://arxiv.org/html/2411.15124v5">GSM8K</a>                       84.7%  ▂▂▂▂▃▄▅▇█●█▅ beats 152/215  very easy · avg 85%    5.8%  sharp · small run
+<a href="https://arxiv.org/html/2411.15124v5">MATH (subset unspecified)</a>   55.0%  ▂▄▃▃●▇▅▅▃▃▄▁ beats 32/82    medium · avg 55%       4.8%  at its level · small run
 </pre>
 
 </details>
@@ -65,14 +65,14 @@ test                       result  vs the others in its run    difficulty       
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://arxiv.org/html/2411.15124v5">BIG-Bench Hard</a>                       78.5%  ▁▁▁▁▂▄▅▆█●▃▁ beats 133/155  easy · avg 76%      6.7%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2411.15124v5">MMLU</a>                                 83.8%  ▁▁▁▁▁▂▂▆█▇●▃ beats 183/218  easy · avg 78%      5.3%  small run
-<a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   32.8%  ▁▁▁▁▁▂▂▃●▆█▃ beats 38/97    hard · avg 32%      5.0%  blunt · at its level
+<a href="https://arxiv.org/html/2411.15124v5">BIG-Bench Hard</a>                       78.5%  ▁▁▁▁▂▄▅▆█●▃▁ beats 133/156  easy · avg 76%      6.7%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2411.15124v5">MMLU</a>                                 83.8%  ▁▁▁▁▁▂▂▅█▇●▃ beats 186/221  easy · avg 78%      5.4%  small run
+<a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   32.8%  ▁▁▁▁▁▂▂▃●▆█▃ beats 38/97    hard · avg 32%      4.9%  blunt · at its level
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-08-31</a>                 43.1%  ●█·▄·▄▄·▄··▄ beats 0/7      medium · avg 41%    4.5%  at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results/evalperf/nvidia--Llama-3.1-Nemotron-70B-Instruct-HF_vllm_temp_1.0_evalperf_results.brief.json">EvalPerf correctness (118 tasks, …</a>   61.8%  ▂·▂●▂▆▅▆▆▆▃█ beats 2/29     easy · avg 75%      4.4%  typical
 <a href="https://arxiv.org/html/2411.15124v5">PopQA</a>                                36.4%  ▁▂▁▃▃█▂█▆●▁▆ beats 33/40    medium · avg 35%    1.9%  at its level · small run
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   93.5%  ▁▁▁▁▁▁▁▂▄█▄● beats 131/146  easy · avg 82%      0.9%  noisy
-<a href="https://arxiv.org/html/2411.15124v5">DROP</a>                                 68.8%  ▃▅█▅·▃·▆●▂▁▃ beats 34/44    medium · avg 62%    0.8%  blunt · at its level · small run
+<a href="https://arxiv.org/html/2411.15124v5">DROP</a>                                 68.8%  ▃▅█▅·▃·▆●▂▁▃ beats 34/44    medium · avg 62%    0.7%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2411.15124v5">TruthfulQA MC2</a>                       62.6%  █▇▇▄▂▄▁●▅▄▁▁ beats 53/79    medium · avg 60%    0.2%  blunt · at its level · small run
 </pre>
 

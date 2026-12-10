@@ -6,7 +6,7 @@
 
 Ai2 · released 2025-03 · 32.2B params · apache-2.0
 
-**score 49.8** ±1.2 · #388 of 754 · from 14 benchmark results across 5 sources
+**score 49.7** ±1.2 · #394 of 760 · from 14 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others         rank  counts  tests
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #286 of 411     25%      3
-math            ▁▁▃●█▆▅█▄▁▁▁   #364 of 453     19%      3
+math            ▁▁▃●▇▅▄█▄▁▁▁   #364 of 456     19%      3
 </pre>
 
 <details><summary>chat &amp; writing · #286 of 411 · 25% of its score</summary>
@@ -33,15 +33,15 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #364 of 453 · 19% of its score</summary>
+<details><summary>math · #364 of 456 · 19% of its score</summary>
 
-Beats [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
+Beats [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall. Trails [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2501.00656v3">MATH (subset unspecified) (maker)</a>    49.7%  ▃▃█●▂▆·····▁ beats 13/22  medium · avg 59%       8.4%  at its level · several runs
+<a href="https://arxiv.org/html/2501.00656v3">MATH (subset unspecified) (maker)</a>    49.7%  ▃▃█●▂▆·····▁ beats 13/22  medium · avg 59%       8.6%  at its level · several runs
 <a href="https://arxiv.org/html/2501.00656v3">GSM8K (maker)</a>                        87.6%  ▂▃··▃▂▅█●▃▂▃ beats 16/22  very easy · avg 88%    7.7%  sharp
-<a href="https://huggingface.co/allenai/Olmo-3.1-32B-Think/blob/832c3f543499af8fe68b88359501de9cb7840544/README.md">OMEGA (math generalisation) (make…</a>    9.8%  ●···▃▃···▃▃█ beats 1/8    hard · avg 24%         3.0%  typical
+<a href="https://huggingface.co/allenai/Olmo-3.1-32B-Think/blob/832c3f543499af8fe68b88359501de9cb7840544/README.md">OMEGA (math generalisation) (make…</a>    9.8%  ●···▃▃···▃▃█ beats 1/8    hard · avg 24%         3.1%  typical
 </pre>
 
 </details>
@@ -53,8 +53,8 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2501.00656v3">MMLU (maker)</a>                         77.3%  ▁▂·▁·▁▁█·●▃▅ beats 14/22    easy · avg 76%       22%  at its level
 <a href="https://arxiv.org/html/2501.00656v3">BIG-Bench Hard (maker)</a>               70.6%  ▁▄·▁▁·▅●·▄▄▁ beats 12/22    medium · avg 73%     20%  sharp · at its level
 <a href="https://arxiv.org/html/2501.00656v3">PopQA (maker)</a>                        37.5%  ▁▁▁▃▃▃▁█▁●·▄ beats 17/21    hard · avg 31%      4.5%  at its level
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   74.8%  ▃▁▁▁▁▁▁▁▂█●▁ beats 224/276  medium · avg 72%    3.6%  at its level · noisy
-<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   80.6%  ▃·▁▁▂▁▂▅█●▄▁ beats 74/100   medium · avg 68%    3.0%  sharp · at its level · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   74.8%  ▃▁▁▁▁▁▁▁▂█●▁ beats 224/276  medium · avg 72%    3.5%  at its level · noisy
+<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   80.6%  ▃·▁▁▂▁▂▅█●▄▁ beats 74/100   medium · avg 68%    2.9%  sharp · at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   90.8%  ▁▁▁▁▁▁▁▂▄█●▃ beats 119/146  easy · avg 82%      1.8%  noisy
 <a href="https://arxiv.org/html/2501.00656v3">TruthfulQA MC2 (maker)</a>               73.2%  ▃▃▂·▃▃·▅█▂▅● beats 21/21    medium · avg 61%    0.6%  blunt · at its level
 </pre>
@@ -71,9 +71,9 @@ source                                    results  share of the score
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   13% ▇▇
 <a name="card2-allenai-olmo-3-1-32b-think"></a><a href="https://huggingface.co/allenai/Olmo-3.1-32B-Think/blob/832c3f543499af8fe68b88359501de9cb7840544/README.md">allenai/Olmo-3.1-32B-Think model card (…</a>        2    6% ▇
 <a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                           2    5% ▇
-<a name="open-pt-llm-leaderboard"></a><a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open Portuguese LLM Leaderboard</a>                 1    4% ▇
+<a name="open-pt-llm-leaderboard"></a><a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open Portuguese LLM Leaderboard</a>                 1    3% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 49.8
+weighted average                                   = 49.7
 </pre>
 
 <sub>Licences: 2 OLMo 2 Furious ([CC BY 4.0](../../licenses/paper-2501.00656v3-CC-BY-4.0.txt)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · allenai/Olmo-3.1-32B-Think model card ([Apache-2.0](../../licenses/allenai--Olmo-3.1-32B-Think.txt)) · EuroEval leaderboards ([MIT](https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/LICENSE)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt))</sub>

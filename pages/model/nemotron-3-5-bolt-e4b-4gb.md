@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-10 · 8B params (4B active) · open-mdw-1.1
 
-**score 55.9** ±7.2 · #326 of 988 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 59.6** ±3.8 · #223 of 760 · from 3 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█●▅▅▃▄▂▁▁   #218 of 365*     77%      1
+agent tasks  ▁▁▄█●▅▆▄▄▂▁▁   #200 of 330*     25%      1
 </pre>
 
-<details><summary>agent tasks · #218 of 365 · 77% of its score</summary>
+<details><summary>agent tasks · #200 of 330 · 25% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
 <pre>
 test             result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/blob/1db54d5b12533ff1bcaa8e42cf4c667988a1f1be/README.md#benchmarks">BFCL v3 (maker)</a>   67.3%  ▁▁▁▁▁▃▅█▆●▄▁ beats 134/171  medium · avg 59%     77%  blunt · at its level · small run
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/blob/1db54d5b12533ff1bcaa8e42cf4c667988a1f1be/README.md#benchmarks">BFCL v3 (maker)</a>   67.3%  ▁▁▁▁▁▃▅█▇●▄▁ beats 137/174  medium · avg 58%     25%  blunt · at its level
 </pre>
 
 </details>
@@ -34,8 +34,8 @@ test             result  vs the others in its run    difficulty        counts  w
 
 <pre>
 test                    result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/blob/1db54d5b12533ff1bcaa8e42cf4c667988a1f1be/README.md#benchmarks">MultiChallenge (maker)</a>   55.6%  ▁·▁·▁▅█▃●▃█▆ beats 21/36  hard · avg 29%       —  not counted yet: no other model in the …
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/blob/1db54d5b12533ff1bcaa8e42cf4c667988a1f1be/README.md#benchmarks">RULER 64k (maker)</a>        85.8%  ▁▁·▂·▂▃▄●▂▁▁ beats 19/26  easy · avg 82%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/blob/1db54d5b12533ff1bcaa8e42cf4c667988a1f1be/README.md#benchmarks">MultiChallenge (maker)</a>   55.6%  ▁·▁·▂▅█▃●▃█▆ beats 22/37  hard · avg 32%     36%  at its level · small run
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/blob/1db54d5b12533ff1bcaa8e42cf4c667988a1f1be/README.md#benchmarks">RULER 64k (maker)</a>        85.8%  ▁▁·▂·▂▄▄●▂▁▁ beats 20/27  easy · avg 76%     32%  small run
 </pre>
 
 </details>
@@ -46,20 +46,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="first-party-nvidia-scores"></a><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/blob/1db54d5b12533ff1bcaa8e42cf4c667988a1f1be/README.md#benchmarks">NVIDIA vendor-reported benchmark scores…</a>        1   77% ▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle                       23% ▇▇▇
-weighted average                                   = 55.9
+<a name="first-party-nvidia-scores"></a><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/blob/1db54d5b12533ff1bcaa8e42cf4c667988a1f1be/README.md#benchmarks">NVIDIA vendor-reported benchmark scores…</a>        3   93% ▇▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle                        7% ▇
+weighted average                                   = 59.6
 </pre>
-
-<details><summary>Not counted (2)</summary>
-
-<pre>
-source                  test            score  why
-NVIDIA vendor-reporte…  <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/blob/1db54d5b12533ff1bcaa8e42cf4c667988a1f1be/README.md#benchmarks">MultiChallenge</a>  55.6%  too few models have it yet
-NVIDIA vendor-reporte…  <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/blob/1db54d5b12533ff1bcaa8e42cf4c667988a1f1be/README.md#benchmarks">RULER 64k</a>       85.8%  too few models have it yet
-</pre>
-
-</details>
 
 ## How to run it
 

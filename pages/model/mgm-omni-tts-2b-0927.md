@@ -6,7 +6,7 @@
 
 MGM-Omni (CUHK) · released 2025-09 · 2.15B params · apache-2.0
 
-**score 58.8** ±4.4 · comparison only: no current run option verified · from 4 benchmark results across 2 sources
+**score 58.5** ±4.4 · comparison only: no current run option verified · from 4 benchmark results across 2 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot]
 
 <pre>
 task           vs the others        rank  counts  tests
-voice cloning  ▁·▁▁▁▁▁▁●█▃▃   #31 of 43*     66%      2
+voice cloning  ▁·▁▁▁▁▁▁●█▄▂   #33 of 45*     65%      2
 </pre>
 
-<details><summary>voice cloning · #31 of 43 · 66% of its score</summary>
+<details><summary>voice cloning · #33 of 45 · 65% of its score</summary>
 
 Beats [CosyVoice2-0.5B](cosyvoice2-0-5b.md), [MaskGCT](maskgct.md) here, though they rank higher overall. Trails [Higgs Audio V2](higgs-audio-v2.md), [F5-TTS Base (v0)](f5-tts-base.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/MGM-Omni.md">Seed-TTS test-en · Whisper large-…</a>    2.5%  ▃··▃●··▅·█▃▅ beats 2/11   avg 3.6%       35%  blunt
-<a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/MGM-Omni.md">Seed-TTS test-zh · Paraformer CER</a>     1.3%  ▂··●··▂▂█·▄▂ beats 2/11   avg 2.1%       31%  blunt
+<a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/MGM-Omni.md">Seed-TTS test-zh · Paraformer CER</a>     1.3%  ▂··●··▂▂█·▄▂ beats 2/11   avg 2.1%       30%  blunt
 </pre>
 
 </details>
@@ -35,7 +35,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2602.00443v2">RVCBench LibriTTS clean voice clo…</a>   54.0%  ▃·····▂▂▂●█▆ beats 6/15   medium · avg 46%     26%  blunt · at its level
+<a href="https://arxiv.org/html/2602.00443v2">RVCBench LibriTTS clean voice clo…</a>   54.0%  ▃·····▂▂▂●█▆ beats 6/15   medium · avg 47%     27%  blunt · at its level
 <a href="https://arxiv.org/html/2602.00443v2">RVCBench LibriTTS clean voice clo…</a>    9.0%  ▂▂▂··▂·●▃▃█▂ beats 5/15   avg 8.6%            0.3%  blunt · noisy
 </pre>
 
@@ -47,10 +47,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="speech-ultraeval-audio-apache"></a><a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/MGM-Omni.md">UltraEval-Audio</a>                                 2   66% ▇▇▇▇▇▇▇▇
+<a name="speech-ultraeval-audio-apache"></a><a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/MGM-Omni.md">UltraEval-Audio</a>                                 2   65% ▇▇▇▇▇▇▇▇
 <a name="speech-rvcbench-ccby"></a><a href="https://arxiv.org/html/2602.00443v2">RVCBench: Benchmarking Robustness of Vo…</a>        2   27% ▇▇▇
 prior: pull toward the middle                        8% ▇
-weighted average                                   = 58.8
+weighted average                                   = 58.5
 </pre>
 
 <sub>Licences: UltraEval-Audio ([Apache-2.0](../../licenses/speech-ultraeval-audio-apache.txt)) · RVCBench: Benchmarking Robustness of Voice Cloning Across Modern Audio Generation Models ([CC BY 4.0](../../licenses/speech-rvcbench-ccby.txt))</sub>

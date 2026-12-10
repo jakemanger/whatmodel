@@ -6,7 +6,7 @@
 
 IBM · released 2024-04 · 8.05B params · apache-2.0
 
-**score 45.0** ±1.3 · #487 of 754 · from 5 benchmark results across 3 sources
+**score 45.0** ±1.3 · #492 of 760 · from 5 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃▅●█▇▆▃▃▁   #343 of 483     76%      3
+coding  ▁▁▁▃▅●█▇▆▃▃▁   #344 of 484     76%      3
 </pre>
 
-<details><summary>coding · #343 of 483 · 76% of its score</summary>
+<details><summary>coding · #344 of 484 · 76% of its score</summary>
 
 Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507](qwen3-4b-instruct-2507.md), [Qwen3-VL 8B Instruct](qwen3-vl-8b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Llama 3.2 11B Vision Instruct](llama-3-2-11b-vision.md) here, though they rank lower overall.
 
@@ -27,7 +27,7 @@ Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   49.6%  ▁·▂▁▂▆▅█▄●▁▂ beats 29/35  medium · avg 62%     32%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   40.9%  ▄▇█▃▄▇▄▁●▃·▁ beats 31/35  medium · avg 47%     22%  at its level
-<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   40.4%  ▁·▁▁▄██▄█▁●▅ beats 29/35  medium · avg 52%     21%  sharp · at its level
+<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   40.4%  ▁·▁▁▄██▄█▁●▅ beats 29/35  medium · avg 52%     22%  sharp · at its level
 </pre>
 
 </details>

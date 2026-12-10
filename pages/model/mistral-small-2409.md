@@ -6,7 +6,7 @@
 
 Mistral AI · released 2024-09 · 22.25B params · mistral-research
 
-**score 50.0** ±1.7 · #380 of 754 · from 9 benchmark results across 6 sources
+**score 50.0** ±1.7 · #384 of 760 · from 9 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,30 +16,30 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄●█▅▆▄▅▂▁▁   #282 of 327*    5.8%      1
-coding       ▁▁▁▃▅▆●▇▆▃▃▁    #254 of 483     27%      4
+agent tasks  ▁▁▄●▇▅▆▄▄▂▁▁   #286 of 330*    5.9%      1
+coding       ▁▁▁▃▅▆●▇▆▃▃▁    #255 of 484     27%      4
 </pre>
 
-<details><summary>agent tasks · #282 of 327 · 5.8% of its score</summary>
+<details><summary>agent tasks · #286 of 330 · 5.9% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank higher overall. Trails [Granite 4.0 H 1B](granite-4-0-h-1b.md), [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v1.csv">Galileo Agent Leaderboard v1 (too…</a>   75.0%  ▃▃●▃▆▅▆▅█▂▅▂ beats 5/31   easy · avg 78%    5.8%  typical
+<a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v1.csv">Galileo Agent Leaderboard v1 (too…</a>   75.0%  ▃▃●▃▆▅▆▅█▂▅▂ beats 5/31   easy · avg 78%    5.9%  typical
 </pre>
 
 </details>
 
-<details><summary>coding · #254 of 483 · 27% of its score</summary>
+<details><summary>coding · #255 of 484 · 27% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [InternLM2.5 20B Chat](internlm2-5-20b-chat.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   31.6%  █▂▁▁▂▂▂▃●▅▅▇ beats 27/47  hard · avg 34%       10%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   60.1%  ▃··▁▂▂▃▂█●▄▂ beats 34/47  medium · avg 53%    9.2%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   45.6%  ▁▁▁▁▁▁▂▂▃█▅● beats 43/47  hard · avg 32%      7.6%  at its level
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   60.1%  ▃··▁▂▂▃▂█●▄▂ beats 34/47  medium · avg 53%    9.0%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   45.6%  ▁▁▁▁▁▁▂▂▃█▅● beats 43/47  hard · avg 32%      7.4%  at its level
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   76.7%  ▁▁▁······▁▃● beats 36/47  easy · avg 67%      0.2%  blunt · at its level · noisy
 </pre>
 

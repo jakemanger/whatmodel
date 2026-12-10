@@ -6,7 +6,7 @@
 
 EleutherAI · released 2021-06 · 6.05B params · apache-2.0
 
-**score 24.6** ±0.7 · #711 of 754 · from 44 benchmark results across 12 sources
+**score 24.5** ±0.7 · #717 of 760 · from 44 benchmark results across 12 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others            rank  counts  tests
-coding  ▁▁●▃▅▆█▇▆▃▃▁     #472 of 483*     25%      3
+coding  ▁▁●▃▅▆█▇▆▃▃▁     #473 of 484*     25%      3
 math                   not ranked yet       —      1
 </pre>
 
-<details><summary>coding · #472 of 483 · 25% of its score</summary>
+<details><summary>coding · #473 of 484 · 25% of its score</summary>
 
 Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank higher overall. Trails [Phi-1 (1.3B)](phi-1.md) here, though they rank lower overall.
 
@@ -28,7 +28,7 @@ Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepse
 test        result  vs the others in its run  difficulty      counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    12.2%  ▁·●▁▃▄▆▅█▃▁▁ beats 3/99   easy · avg 77%     15%  sharp
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   11.0%  ▁·▁●▁▃▄▄▄█▃▁ beats 3/99   easy · avg 72%     10%  sharp
-<a href="https://aclanthology.org/2023.acl-long.773.pdf">MBPP</a>         13.3%  ●▁▁▃▅█▆▅▄▁▂▁ beats 0/88   easy · avg 68%       —  not counted yet: no other model in the …
+<a href="https://aclanthology.org/2023.acl-long.773.pdf">MBPP</a>         13.3%  ●▁▁▃▅█▆▆▄▁▂▁ beats 0/92   easy · avg 68%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -37,7 +37,7 @@ test        result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test   result  vs the others in its run   difficulty      counts  why
-<a href="https://aclanthology.org/2023.emnlp-main.120.pdf">GSM8K</a>    2.7%  ▂▂●▂▃▄▅▇██▇▄ beats 21/209  easy · avg 73%       —  not counted yet: no other model in the …
+<a href="https://aclanthology.org/2023.emnlp-main.120.pdf">GSM8K</a>    2.7%  ▂▂●▂▃▄▅▇███▅ beats 21/215  easy · avg 73%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -47,7 +47,7 @@ test   result  vs the others in its run   difficulty      counts  why
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_gpt-j-6B.json">ARC Challenge</a>                        36.5%  ▁·▁··▁▁▇●█▆▃ beats 11/26   easy · avg 82%          19%  sharp · several runs
-<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_gpt-j-6B.json">WinoGrande</a>                           64.2%  ▁····▁··▁▂●▄ beats 9/26    easy · avg 87%         8.8%  at its level · several runs
+<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_gpt-j-6B.json">WinoGrande</a>                           64.2%  ▁····▁··▁▂●▄ beats 9/26    easy · avg 87%         8.7%  at its level · several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_gpt-j-6B.json">HellaSwag</a>                            66.2%  ▃···▁▇●█▇▃▁▁ beats 8/26    very easy · avg 91%    7.6%  at its level · several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_gpt-j-6B.json">ARC Easy</a>                             62.2%  ▁▁·▁▁▄●▄█▅▁▃ beats 8/26    easy · avg 85%         3.7%  blunt · at its level · several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_gpt-j-6B.json">SciQ</a>                                 91.5%  ▁·▁·▁·▃●▃█▄▁ beats 10/26   very easy · avg 98%    3.5%  blunt · several runs
@@ -60,14 +60,14 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/EleutherAI/gpt-j-6b/results_2024-01-03%2010%3A52%3A57.129715.json">Natural Questions (closed book)</a>       9.2%  ▁·▁·▁▂▁●·▅▂█ beats 8/28    medium · avg 49%       2.5%  typical
 <a href="https://arxiv.org/html/2204.06745v1">LogiQA (harness) (maker)</a>             20.9%  ······●····· beats 5/5     very hard · avg 25%    2.1%  too hard for it
 <a href="https://aclanthology.org/2023.acl-long.367.pdf">CoNLL-2003 English NER, few-shot …</a>   53.0%  ▃···▅·●▅··▃█ beats 3/9     very easy · avg 86%    1.7%  at its level
-<a href="https://arxiv.org/html/2204.06745v1">ANLI Round 1 (prompted) (maker)</a>      32.4%  ●··▂·······▂ beats 3/5     hard · avg 46%         1.0%  sharp · too hard for it · noisy
+<a href="https://arxiv.org/html/2204.06745v1">ANLI Round 1 (prompted) (maker)</a>      32.4%  ●··▂·······▂ beats 3/5     hard · avg 47%         1.0%  sharp · too hard for it · noisy
 <a href="https://aclanthology.org/2023.findings-emnlp.152.pdf">12-dataset text classification, 4…</a>   57.7%  ▂▂··▂·●···▂▂ beats 6/8     easy · avg 79%         0.9%  blunt · at its level
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_gpt-j-6B.json">Social IQA</a>                           41.1%  ▁···▁●█▁▁▁·▁ beats 6/26    hard · avg 56%         0.9%  blunt
 <a href="https://arxiv.org/html/2204.06745v1">ANLI Round 3 (prompted) (maker)</a>      35.5%  ▃······▃●··▃ beats 4/5     hard · avg 44%         0.7%  too hard for it
 <a href="https://arxiv.org/html/2204.06745v1">QA4MRE 2013 (harness) (maker)</a>        37.3%  ▄····▄●▄···▄ beats 3/5     medium · avg 57%       0.6%  blunt
 <a href="https://arxiv.org/html/2204.06745v1">ANLI Round 2 (prompted) (maker)</a>      34.0%  ██·●██·····█ beats 2/5     very hard · avg 43%    0.6%  too hard for it · noisy
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   35.7%  ▃▁▁●▁▁▁▁▂█▅▁ beats 43/276  medium · avg 72%       0.6%  noisy
 <a href="https://arxiv.org/html/2204.06745v1">PROST (harness, micro accuracy) (…</a>   26.7%  ▃······●···▅ beats 2/5     very hard · avg 35%    0.5%  blunt · too hard for it
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   35.7%  ▃▁▁●▁▁▁▁▂█▅▁ beats 43/276  medium · avg 72%       0.5%  noisy
 <a href="https://aclanthology.org/2023.acl-long.367.pdf">UD English-GUM UPOS tagging, few-…</a>   83.1%  ▄·▄▄·······● beats 3/4     very easy · avg 92%    0.4%  blunt
 <a href="https://arxiv.org/html/2204.06745v1">SuperGLUE WSC (prompted) (maker)</a>     36.5%  ●··········▄ beats 3/5     hard · avg 62%         0.4%  blunt
 <a href="https://aclanthology.org/2023.findings-emnlp.100.pdf">MenatQA (all factors), exact matc…</a>   25.9%  ▂····▂··▂·█● beats 7/8     medium · avg 36%       0.3%  blunt
@@ -101,7 +101,7 @@ source                                    results  share of the score
 <a name="acl-2023-emnlp-main-418"></a><a href="https://aclanthology.org/2023.emnlp-main.418.pdf">Do Language Models Have a Common Sense …</a>        1    0% ▇
 <a name="acl-2022-acl-long-229"></a><a href="https://aclanthology.org/2022.acl-long.229.pdf">TruthfulQA: Measuring How Models Mimic …</a>        1    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 24.6
+weighted average                                   = 24.5
 </pre>
 
 <sub>Licences: Stability AI ([Apache-2.0](../../licenses/stablelm-original-eval-json-Apache-2.0.txt)) · EvalPlus / EvalPerf published evaluation runs ([Apache-2.0](../../licenses/evalplus-published-runs-Apache-2.0.txt)) · GPT-NeoX-20B: An Open-Source Autoregressive Language Model ([CC BY 4.0](../../licenses/paper-2204.06745v1-CC-BY-4.0.txt)) · EleutherAI GPT-J-6B model card ([Apache-2.0](../../licenses/eleutherai-gpt-j-6b-card-Apache-2.0.txt)) · Hallucinations Leaderboard results ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · ImageNetVC: Zero- and Few-Shot Visual Commonsense Evaluation on 1000 ImageNet Categories ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-133-CC-BY-4-0.txt)) · Prompting Language Models for Linguistic Structure ([CC BY 4.0](../../licenses/acl-2023-acl-long-367-CC-BY-4-0.txt)) · Generative Calibration for In-context Learning ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-152-CC-BY-4-0.txt)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · MenatQA: A New Dataset for Testing the Temporal Comprehension and Reasoning Abilities of Large Language Models ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-100-CC-BY-4-0.txt)) · Do Language Models Have a Common Sense regarding Time? Revisiting Temporal Commonsense Reasoning in the Era of Large Language Models ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-418-CC-BY-4-0.txt)) · TruthfulQA: Measuring How Models Mimic Human Falsehoods ([CC BY 4.0](../../licenses/acl-2022-acl-long-229-CC-BY-4-0.txt))</sub>

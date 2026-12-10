@@ -6,7 +6,7 @@
 
 IBM · released 2024-04 · 8.05B params · apache-2.0
 
-**score 40.2** ±1.1 · #577 of 754 · from 10 benchmark results across 3 sources
+**score 40.2** ±1.1 · #583 of 760 · from 10 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃●▆█▇▆▃▃▁    #405 of 483     74%      6
-math    ▁▁▃▅█●▅█▄▁▁▁   #214 of 453*     10%      2
+coding  ▁▁▁▃●▆█▇▆▃▃▁    #406 of 484     75%      6
+math    ▁▁▃▅▇●▄█▄▁▁▁   #230 of 456*     10%      2
 </pre>
 
-<details><summary>coding · #405 of 483 · 74% of its score</summary>
+<details><summary>coding · #406 of 484 · 75% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Falcon3 3B Instruct](falcon3-3b.md) here, though they rank lower overall.
 
@@ -30,15 +30,15 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   26.4%  ▄▇█▃▄●▄▁▇▃·▁ beats 22/35  medium · avg 47%     13%  at its level
 <a href="https://arxiv.org/html/2405.04324v1">MBPP (maker)</a>                         42.2%  █·▅▃▃▃●▃▃▅·▅ beats 8/15   easy · avg 68%       12%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   29.6%  ▁·▁▁▄██▄●▁▅▅ beats 26/35  medium · avg 52%     12%  sharp
-<a href="https://arxiv.org/html/2405.04324v1">CRUXEval-I (maker)</a>                   36.0%  ▃▅█▃▃●·▃▃▅·▅ beats 8/15   medium · avg 57%    9.3%  at its level
+<a href="https://arxiv.org/html/2405.04324v1">CRUXEval-I (maker)</a>                   36.0%  ▃▅█▃▃●·▃▃▅·▅ beats 8/15   medium · avg 57%    9.2%  at its level
 <a href="https://arxiv.org/html/2405.04324v1">CRUXEval-O (maker)</a>                   36.1%  ▃·▃██●▃·▃▃▅▃ beats 9/15   medium · avg 54%    7.6%  blunt · at its level
 </pre>
 
 </details>
 
-<details><summary>math · #214 of 453 · 10% of its score</summary>
+<details><summary>math · #230 of 456 · 10% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall.
 
 <pre>
 test           result  vs the others in its run  difficulty        counts  why
@@ -53,7 +53,7 @@ test           result  vs the others in its run  difficulty        counts  why
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>              35.6%  ▂▁▁▄▂●▇█▆▂▂▂ beats 17/58  medium · avg 49%     13%  at its level
-<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   34.5%  ▁▁▁▁●▁▁▂▄█▄▃ beats 9/146  easy · avg 82%      2.2%  at its level · noisy
+<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   34.5%  ▁▁▁▁●▁▁▂▄█▄▃ beats 9/146  easy · avg 82%      2.1%  at its level · noisy
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 Upstage · released 2025-12 · 102.6B params (12B active) · upstage-solar-license
 
-**score 58.6** ±1.1 · #235 of 754 · from 14 benchmark results across 2 sources · † no independently run results verified
+**score 58.6** ±1.1 · #237 of 760 · from 14 benchmark results across 2 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,19 +16,19 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█●▅▆▄▅▂▁▁    #202 of 327     20%      6
-coding       ▁▁▁▃▅●█▇▆▃▃▁   #353 of 483*    9.3%      2
-math         ▁▁▃▅█●▅█▄▁▁▁   #206 of 453*     19%      2
+agent tasks  ▁▁▄█●▅▆▄▄▂▁▁    #204 of 330     19%      6
+coding       ▁▁▁▃▅●█▇▆▃▃▁   #354 of 484*    9.3%      2
+math         ▁▁▃▅▇▅●█▄▁▁▁   #206 of 456*     19%      2
 </pre>
 
-<details><summary>agent tasks · #202 of 327 · 20% of its score</summary>
+<details><summary>agent tasks · #204 of 330 · 19% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
 <pre>
 test                            result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2601.07022v1">τ²-bench Telecom (maker)</a>         55.6%  ▁·▅█▆●▂▃▃▂▃▁ beats 46/89  hard · avg 16%          5.2%  sharp · at its level · noisy · small run
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Terminal-Bench Hard (maker)</a>       2.3%  ●········██▄ beats 0/5    very hard · avg 5.0%    3.9%  sharp
+<a href="https://arxiv.org/html/2601.07022v1">τ²-bench Telecom (maker)</a>         55.6%  ▁·▅█▆●▂▃▃▂▃▁ beats 46/89  hard · avg 16%          5.1%  sharp · at its level · noisy · small run
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Terminal-Bench Hard (maker)</a>       2.3%  ●········██▄ beats 0/5    very hard · avg 5.0%    3.8%  sharp
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MCP-Atlas (public set) (maker)</a>   34.4%  ▄▄●·······█▄ beats 2/5    hard · avg 21%          3.5%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">SWE-bench Verified (maker)</a>       15.4%  ●··········█ beats 1/5    hard · avg 16%          3.0%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">APEX-Agents (pass@1) (maker)</a>      2.4%  ▄●····▄···█▄ beats 1/5    very hard · avg 2.1%    3.0%  too hard for it
@@ -37,7 +37,7 @@ test                            result  vs the others in its run  difficulty    
 
 </details>
 
-<details><summary>coding · #353 of 483 · 9.3% of its score</summary>
+<details><summary>coding · #354 of 484 · 9.3% of its score</summary>
 
 Trails [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md) here, though they rank lower overall.
 
@@ -49,9 +49,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #206 of 453 · 19% of its score</summary>
+<details><summary>math · #206 of 456 · 19% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md), [GPT-4.1](gpt-4-1.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4.1](gpt-4-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md) here, though they rank higher overall. Trails [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [OpenThinker3 7B](openthinker3-7b.md), [Olmo 3 7B Think](olmo-3-7b-think.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run  difficulty      counts  why
@@ -65,11 +65,11 @@ test                        result  vs the others in its run  difficulty      co
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">GPQA Diamond (maker)</a>                 66.2%  ●···██·█··██ beats 0/5    hard · avg 42%           30%  sharp · at its level
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">GPQA Diamond (maker)</a>                 66.2%  ●···██·█··██ beats 0/5    hard · avg 42%           29%  sharp · at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MMLU-Pro (maker)</a>                     80.4%  ▄·●▄····▄··█ beats 1/5    medium · avg 56%         10%  at its level
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Humanity's Last Exam (maker)</a>         11.5%  ●▄······▄·▄▄ beats 1/5    very hard · avg 4.7%    6.1%  typical
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">IFBench (aggregation unspecified)…</a>   57.7%  ●···▄▄··▄··█ beats 0/5    medium · avg 44%        5.5%  at its level
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">MultiChallenge (maker)</a>               40.5%  ●··▄·▄·····█ beats 1/5    hard · avg 26%          3.7%  at its level
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Humanity's Last Exam (maker)</a>         11.5%  ●▄······▄·▄▄ beats 1/5    very hard · avg 4.7%    6.0%  typical
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">IFBench (aggregation unspecified)…</a>   57.7%  ●···▄▄··▄··█ beats 0/5    medium · avg 44%        5.4%  at its level
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">MultiChallenge (maker)</a>               40.5%  ●··▄·▄·····█ beats 1/5    hard · avg 25%          4.0%  at its level
 </pre>
 
 </details>

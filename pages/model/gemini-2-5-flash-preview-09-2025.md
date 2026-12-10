@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█●▅▅▃▄▂▁▁    #207 of 368     27%      3
-coding              ▁▁▁▂▄▆█●▆▃▃▁   #224 of 553*     52%      2
+agent tasks         ▁▁▄█●▅▅▃▃▂▁▁    #208 of 371     27%      3
+coding              ▁▁▁▂▄▆█●▆▃▃▁   #225 of 554*     52%      2
 chat &amp; writing      ▁▁▁▃▅▄▇█▇●█▃   #138 of 483*     14%      1
 vision &amp; documents  ▁▁▂▃▂▃▅▃▆●█▄    #79 of 194*     10%      1
 </pre>
 
-<details><summary>agent tasks · #207 of 368 · 27% of its score</summary>
+<details><summary>agent tasks · #208 of 371 · 27% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test                result  vs the others in its run  difficulty           count
 
 </details>
 
-<details><summary>coding · #224 of 553 · 52% of its score</summary>
+<details><summary>coding · #225 of 554 · 52% of its score</summary>
 
 Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [OpenThinker 32B](openthinker-32b.md) here, though they rank lower overall.
 

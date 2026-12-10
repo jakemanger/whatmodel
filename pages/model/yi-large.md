@@ -6,7 +6,7 @@
 
 01.AI · released 2024-05 · proprietary
 
-**score 51.6** ±0.9 · comparison only: no current run option verified · from 6 benchmark results across 3 sources
+**score 51.5** ±0.9 · comparison only: no current run option verified · from 6 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,18 +16,18 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▂▄▆●▇▆▃▃▁   #323 of 553*     21%      1
+coding          ▁▁▁▂▄▆●▇▆▃▃▁   #324 of 554*     20%      1
 chat &amp; writing  ▁▁▁▃▅▄▇●▇▇█▃   #281 of 483*     19%      1
-math            ▁▂▃●█▆▅▇▃▁▁▁   #477 of 553*    7.9%      1
+math            ▁▁▃●█▇▅█▄▁▁▁   #474 of 556*    7.9%      1
 </pre>
 
-<details><summary>coding · #323 of 553 · 21% of its score</summary>
+<details><summary>coding · #324 of 554 · 20% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [QwQ-32B-Preview](qwq-32b-preview.md), [InternLM2.5 20B Chat](internlm2-5-20b-chat.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty        counts  why
-<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/crux.summary.json">CRUXEval (ZeroEval, 800 problems)</a>   60.3%  ▁▂▆▃●█▆▃▂·▁▁ beats 20/47  medium · avg 59%     21%  sharp · at its level
+<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/crux.summary.json">CRUXEval (ZeroEval, 800 problems)</a>   60.3%  ▁▂▆▃●█▆▃▂·▁▁ beats 20/47  medium · avg 59%     20%  sharp · at its level
 </pre>
 
 </details>
@@ -43,9 +43,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #477 of 553 · 7.9% of its score</summary>
+<details><summary>math · #474 of 556 · 7.9% of its score</summary>
 
-Trails [GPT-Neo 1.3B](gpt-neo-1-3b.md), [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md) here, though they rank lower overall.
+Trails [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
 
 <pre>
 test                         result  vs the others in its run  difficulty           counts  why
@@ -59,8 +59,8 @@ test                         result  vs the others in its run  difficulty       
 <pre>
 test                                          result  vs the others in its run  difficulty           counts  why
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">MMLU-Redux (ZeroEval, 2,778 quest…</a>             81.2%  ▁·▁▁▄▄▄▅●▄▂▁ beats 31/53  easy · avg 76%          32%  at its level
-<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>             18.8%  ▁▁▃▆●█▁▁·▁▁▁ beats 26/57  hard · avg 16%          12%  sharp
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  48.9273 WB-Score  ▁·▁▁·▃█▄▇▆●▆ beats 40/52  avg 43.845 WB-Score    8.2%  sharp
+<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>             18.8%  ▁▁▃▆●█▁▁·▁▁▁ beats 26/57  hard · avg 17%          12%  sharp
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  48.9273 WB-Score  ▁·▁▁·▃█▄▇▆●▆ beats 40/52  avg 43.871 WB-Score    8.1%  sharp
 </pre>
 
 </details>
@@ -75,7 +75,7 @@ source                               results  share of the score
 <a name="arena-hard-auto-readme-v0-1"></a><a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard-Auto v0.1 leaderboard</a>           1   19% ▇▇
 <a name="wildbench-leaderboard-data"></a><a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 leaderboard data</a>              1    8% ▇
 prior: pull toward the middle                   0% ▇
-weighted average                              = 51.6
+weighted average                              = 51.5
 </pre>
 
 <sub>Licences: WildEval ZeroEval published results ([Apache-2.0](../../licenses/zeroeval-published-results-Apache-2.0.txt)) · Arena-Hard-Auto v0.1 leaderboard ([Apache-2.0](../../licenses/arena-hard-auto-v0-1-Apache-2.0.txt)) · WildBench v2 leaderboard data ([Apache-2.0](https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/LICENSE))</sub>

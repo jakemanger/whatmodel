@@ -16,22 +16,22 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█▇●▅▃▄▂▁▁   #173 of 368*    3.3%      1
-coding       ▁▁▁▂▄▆█▇●▃▃▁   #145 of 553*     95%      2
+agent tasks  ▁▁▄█▇●▅▃▃▂▁▁   #174 of 371*    3.4%      1
+coding       ▁▁▁▂▄▆█▇●▃▃▁   #146 of 554*     95%      2
 </pre>
 
-<details><summary>agent tasks · #173 of 368 · 3.3% of its score</summary>
+<details><summary>agent tasks · #174 of 371 · 3.4% of its score</summary>
 
 Beats [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v1.csv">Galileo Agent Leaderboard v1 (too…</a>   94.1%  ▃▃▃▃▆▅▆▅█▂●▂ beats 30/31  easy · avg 78%    3.3%  typical
+<a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v1.csv">Galileo Agent Leaderboard v1 (too…</a>   94.1%  ▃▃▃▃▆▅▆▅█▂●▂ beats 30/31  easy · avg 78%    3.4%  typical
 </pre>
 
 </details>
 
-<details><summary>coding · #145 of 553 · 95% of its score</summary>
+<details><summary>coding · #146 of 554 · 95% of its score</summary>
 
 Beats [Grok 4.3](grok-4-3.md), [Muse Glimmer 30B](muse-glimmer-30b.md), [DeepSeek V3.2](deepseek-v3-2.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Solar Pro 4](solar-pro-4.md), [Laguna XS 2.1 (33B-A3B)](laguna-xs-2-1.md) here, though they rank lower overall.
 

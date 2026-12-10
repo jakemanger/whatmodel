@@ -6,7 +6,7 @@
 
 Puyuan Peng et al. (UT Austin) · released 2024-04 · 0.83B params · coqui-public-model-license
 
-**score 37.3** ±8.5 · #96 of 121 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 37.0** ±8.4 · #98 of 123 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot]
 
 <pre>
 task           vs the others        rank  counts  tests
-voice cloning  ▁·▁▁●▁▁▁▇█▃▃   #33 of 37*     41%      1
+voice cloning  ▁·▁▁●▁▁▁▅█▄▃   #35 of 39*     41%      1
 </pre>
 
-<details><summary>voice cloning · #33 of 37 · 41% of its score</summary>
+<details><summary>voice cloning · #35 of 39 · 41% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/open-mmlab/Amphion/blob/26f6883110181f1dbfe95c70a7c7dbaf4de5f42a/models/tts/maskgct/README.md">Seed-TTS test-en · Whisper large-…</a>    7.6%  ●···▂▂▂▂█▇▄▂ beats 0/36   avg 3.6%       41%  blunt
+<a href="https://github.com/open-mmlab/Amphion/blob/26f6883110181f1dbfe95c70a7c7dbaf4de5f42a/models/tts/maskgct/README.md">Seed-TTS test-en · Whisper large-…</a>    7.6%  ●···▂▂▂▂██▅▂ beats 0/38   avg 3.6%       41%  blunt
 </pre>
 
 </details>
@@ -32,7 +32,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/open-mmlab/Amphion/blob/26f6883110181f1dbfe95c70a7c7dbaf4de5f42a/models/tts/maskgct/README.md">LibriSpeech test-clean zero-shot …</a>    4.7%  ●·█········█ beats 0/2    avg 2.8%       31%  blunt · small run
+<a href="https://github.com/open-mmlab/Amphion/blob/26f6883110181f1dbfe95c70a7c7dbaf4de5f42a/models/tts/maskgct/README.md">LibriSpeech test-clean zero-shot …</a>    4.7%  ●·█········█ beats 0/2    avg 2.7%       31%  blunt · small run
 </pre>
 
 </details>
@@ -43,9 +43,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="speech-amphion-maskgct-mit"></a><a href="https://github.com/open-mmlab/Amphion/blob/26f6883110181f1dbfe95c70a7c7dbaf4de5f42a/models/tts/maskgct/README.md">Amphion MaskGCT README · zero-shot TTS …</a>        2   71% ▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle                       29% ▇▇▇
-weighted average                                   = 37.3
+<a name="speech-amphion-maskgct-mit"></a><a href="https://github.com/open-mmlab/Amphion/blob/26f6883110181f1dbfe95c70a7c7dbaf4de5f42a/models/tts/maskgct/README.md">Amphion MaskGCT README · zero-shot TTS …</a>        2   72% ▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle                       28% ▇▇▇
+weighted average                                   = 37.0
 </pre>
 
 <sub>Licences: Amphion MaskGCT README · zero-shot TTS results table ([MIT](../../licenses/speech-amphion-maskgct-mit.txt))</sub>

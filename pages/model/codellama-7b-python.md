@@ -6,7 +6,7 @@
 
 Meta · released 2023-08 · 6.74B params · llama2
 
-**score 38.3** ±0.9 · #606 of 754 · from 6 benchmark results across 3 sources
+**score 38.3** ±0.9 · #613 of 760 · from 6 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,18 +16,18 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃●▆█▇▆▃▃▁   #420 of 483     79%      4
+coding  ▁▁▁▃●▆█▇▆▃▃▁   #421 of 484     79%      4
 </pre>
 
-<details><summary>coding · #420 of 483 · 79% of its score</summary>
+<details><summary>coding · #421 of 484 · 79% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Code Llama 7B Instruct](codellama-7b-instruct.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md) here, though they rank lower overall.
 
 <pre>
 test                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2403.19114v1">HumanEval</a>            39.6%  ▁█▄●▇█·▄▇▅▄▄ beats 10/42  easy · avg 76%       62%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2308.12950v3">MBPP (maker)</a>         47.6%  ▃▃▃●··▃▅··▅▃ beats 3/11   easy · avg 71%       11%  at its level
-<a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-I (maker)</a>   37.3%  ▁··▁▅▂●▇▁··▁ beats 8/22   medium · avg 52%    3.1%  at its level
+<a href="https://arxiv.org/html/2308.12950v3">MBPP (maker)</a>         47.6%  ▃▃▃●··▃▅··▅▃ beats 3/11   easy · avg 72%       11%  at its level
+<a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-I (maker)</a>   37.3%  ▁··▁▅▂●▇▁··▁ beats 8/22   medium · avg 53%    3.1%  at its level
 <a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-O (maker)</a>   35.9%  ▁·▂▃●█▁▂···▁ beats 7/22   medium · avg 51%    3.0%  blunt · at its level
 </pre>
 

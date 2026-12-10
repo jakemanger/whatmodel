@@ -6,7 +6,7 @@
 
 Zhipu AI (THUDM) · released 2023-10 · 6.24B params · chatglm3-6b-license
 
-**score 29.7** ±2.1 · #683 of 754 · from 4 benchmark results across 4 sources
+**score 29.7** ±2.1 · #689 of 760 · from 4 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●██▅▆▄▅▂▁▁   #313 of 327*     11%      1
+agent tasks     ▁▁●█▇▅▆▄▄▂▁▁   #316 of 330*     11%      1
 chat &amp; writing  ▁▁●▄▆▄▆█▇▇█▄   #403 of 411*     80%      2
 </pre>
 
-<details><summary>agent tasks · #313 of 327 · 11% of its score</summary>
+<details><summary>agent tasks · #316 of 330 · 11% of its score</summary>
 
-Beats [QwQ-32B-Preview](qwq-32b-preview.md), [DeepSeek-Coder-V2 Lite Instruct (16B-A2.4B)](deepseek-coder-v2-lite-instruct.md), [Ministral 3 3B](ministral-3-3b.md) here, though they rank higher overall. Trails [Granite 4.0 350M](granite-4-0-350m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank lower overall.
+Beats [QwQ-32B-Preview](qwq-32b-preview.md), [Olmo 3 7B Instruct](olmo-3-7b-instruct.md), [DeepSeek-Coder-V2 Lite Instruct (16B-A2.4B)](deepseek-coder-v2-lite-instruct.md) here, though they rank higher overall. Trails [Granite 4.0 350M](granite-4-0-350m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty      counts  why
@@ -47,7 +47,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   56.0%  ▃▁▁▁▁▁▁▁●█▅▁ beats 79/276  medium · avg 72%    7.1%  noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   56.0%  ▃▁▁▁▁▁▁▁●█▅▁ beats 79/276  medium · avg 72%    7.0%  noisy
 </pre>
 
 </details>

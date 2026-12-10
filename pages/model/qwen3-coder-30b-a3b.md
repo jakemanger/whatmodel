@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-07 · 30.5B params (3.3B active) · apache-2.0
 
-**score 56.8** ±1.1 · #260 of 754 · from 13 benchmark results across 3 sources
+**score 56.8** ±1.1 · #262 of 760 · from 13 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█●▅▆▄▅▂▁▁   #211 of 327     59%      8
-coding       ▁▁▁▃▅▆●▇▆▃▃▁   #246 of 483     73%      7
+agent tasks  ▁▁▄█●▅▆▄▄▂▁▁   #213 of 330     59%      8
+coding       ▁▁▁▃▅▆●▇▆▃▃▁   #247 of 484     73%      7
 </pre>
 
-<details><summary>agent tasks · #211 of 327 · 59% of its score</summary>
+<details><summary>agent tasks · #213 of 330 · 59% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -30,15 +30,15 @@ test                               result  vs the others in its run    difficult
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SWE-bench Multilingual</a>              20.7%  ●·▄·····█▄█▄ beats 0/7      hard · avg 18%           12%  at its level · several runs
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">Terminal-Bench 2.1</a>                  10.1%  ●······█▄▄█▄ beats 0/7      very hard · avg 7.8%    8.7%  sharp
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SWE-bench Pro (split unspecified)</a>   19.8%  ▄···●···▄▄██ beats 1/7      very hard · avg 6.1%    7.7%  sharp
-<a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">τ-bench Retail (maker)</a>              68.7%  ▁····▃·▂▇●▂▆ beats 19/28    medium · avg 47%        5.2%  at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">τ-bench Airline (maker)</a>             48.0%  ▁▁▁·▅▄▁█●▁▁▇ beats 19/28    hard · avg 31%          3.7%  at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">BFCL v3 (maker)</a>                     62.2%  ▁▁▁▁▁▃▅█●▅▄▁ beats 105/171  medium · avg 57%        1.5%  blunt · at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">τ-bench Retail (maker)</a>              68.7%  ▁····▃·▂▇●▂▆ beats 19/28    medium · avg 47%        5.3%  at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">τ-bench Airline (maker)</a>             48.0%  ▁▁▁·▅▄▁█●▁▁▇ beats 19/28    hard · avg 30%          3.8%  at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">BFCL v3 (maker)</a>                     62.2%  ▁▁▁▁▁▃▅█●▅▄▁ beats 107/174  medium · avg 57%        1.5%  blunt · at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">SWE-bench Live (maker)</a>              20.7%  ●··········█ beats 0/1                                 —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>coding · #246 of 483 · 73% of its score</summary>
+<details><summary>coding · #247 of 484 · 73% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SWE-bench Multilingual</a>               20.7%  ●·▄·····█▄█▄ beats 0/7    hard · avg 18%           12%  at its level · several runs
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   38.5%  ▁▁▁▁·●▂▃▅▃█▇ beats 6/49   hard · avg 18%           11%  sharp · at its level
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SWE-bench Pro (split unspecified)</a>    19.8%  ▄···●···▄▄██ beats 1/7    very hard · avg 6.1%    7.7%  sharp
-<a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SciCode (level unspecified)</a>          18.3%  ●···▄▄█▄·▄·▄ beats 0/7    very hard · avg 13%     4.6%  typical
+<a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SciCode (level unspecified)</a>          18.3%  ●···▄▄█▄·▄·▄ beats 0/7    very hard · avg 13%     4.7%  typical
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">SWE-bench Live (maker)</a>               20.7%  ●··········█ beats 0/1                               —  not counted yet: no other model in the …
 </pre>
 
@@ -59,7 +59,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">RobloxQA v2.0 multiple choice (To…</a>   85.0%  ▁▁●▁█▄▃▃▆▂▂▂ beats 6/49   easy · avg 78%    7.7%  typical
+<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">RobloxQA v2.0 multiple choice (To…</a>   85.0%  ▁▁●▁█▄▃▃▆▂▂▂ beats 6/49   easy · avg 77%    7.7%  typical
 </pre>
 
 </details>

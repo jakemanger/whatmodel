@@ -6,7 +6,7 @@
 
 dots.tts · released 2026-06 · 2B params · apache-2.0
 
-**score 68.4** ±2.5 · #5 of 121 · from 7 benchmark results across 1 source · † no independently run results verified
+**score 68.1** ±2.5 · #6 of 123 · from 7 benchmark results across 1 source · † no independently run results verified
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 
@@ -16,19 +16,19 @@ Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot]
 
 <pre>
 task           vs the others      rank  counts  tests
-voice cloning  ▁·▁▁▁▁▁▁▇█●▃   #5 of 37     38%      4
+voice cloning  ▁·▁▁▁▁▁▁▅█●▃   #6 of 39     37%      4
 </pre>
 
-<details><summary>voice cloning · #5 of 37 · 38% of its score</summary>
+<details><summary>voice cloning · #6 of 39 · 37% of its score</summary>
 
 Beats [Gemini 3.1 Flash TTS Preview](gemini-3-1-flash-tts-preview.md) here, though they rank higher overall. Trails [dots.tts SOAR 2B](dots-tts-soar.md), [LongCat-AudioDiT-3.5B](longcat-audiodit-3-5b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2606.07080v2">Seed-TTS test-en · speaker simila…</a>   76.2%  ▁·▂▂▂█▆●▅··▂ beats 23/30  medium · avg 53%     14%  small run
-<a href="https://arxiv.org/html/2606.07080v2">Seed-TTS test-zh · speaker simila…</a>   80.0%  ▁·▂··▂·█▄·●▄ beats 20/25  medium · avg 62%     13%  small run
-<a href="https://arxiv.org/html/2606.07080v2">Seed-TTS test-en · Whisper large-…</a>    1.3%  ▁···▂▂▂▂█▇●▂ beats 34/36  avg 3.6%            6.1%  blunt · small run
-<a href="https://arxiv.org/html/2606.07080v2">Seed-TTS test-zh · Paraformer CER…</a>    0.9%  ▁·▂▁▁▁▂▃▅●▁▂ beats 22/31  avg 2.1%            4.5%  blunt · small run
+<a href="https://arxiv.org/html/2606.07080v2">Seed-TTS test-en · speaker simila…</a>   76.2%  ▁·▂▂▂█▆●▅▂·▂ beats 23/32  medium · avg 54%     14%  small run
+<a href="https://arxiv.org/html/2606.07080v2">Seed-TTS test-zh · speaker simila…</a>   80.0%  ▁·▂··▂▂█▆▁●▆ beats 20/27  medium · avg 63%     12%  small run
+<a href="https://arxiv.org/html/2606.07080v2">Seed-TTS test-en · Whisper large-…</a>    1.3%  ▁···▂▂▂▂██●▂ beats 36/38  avg 3.6%            6.2%  blunt · small run
+<a href="https://arxiv.org/html/2606.07080v2">Seed-TTS test-zh · Paraformer CER…</a>    0.9%  ▁·▂▁▁▁▂▄▆●▁▂ beats 24/33  avg 2.1%            4.5%  blunt · small run
 </pre>
 
 </details>
@@ -37,8 +37,8 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2606.07080v2">CV3-Eval hard-en · WER (maker)</a>        4.4%  ▂······▅▅██● beats 18/18  avg 27%        24%  sharp · small run
-<a href="https://arxiv.org/html/2606.07080v2">CV3-Eval EN (zero-shot English) ·…</a>    4.0%  ▁·······▁▃█● beats 12/14  avg 16%        20%  small run
+<a href="https://arxiv.org/html/2606.07080v2">CV3-Eval hard-en · WER (maker)</a>        4.4%  ▂······▅▅██● beats 18/18  avg 26%        24%  sharp · small run
+<a href="https://arxiv.org/html/2606.07080v2">CV3-Eval EN (zero-shot English) ·…</a>    4.0%  ▁·······▁▃█● beats 12/14  avg 15%        21%  small run
 <a href="https://arxiv.org/html/2606.07080v2">CV3-Eval hard-zh · CER (maker)</a>        9.1%  ▃▅·▃▃▅●▃▅▃·█ beats 8/15   avg 23%        16%  small run
 </pre>
 
@@ -52,7 +52,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="speech-dots-tts-report"></a><a href="https://arxiv.org/html/2606.07080v2">dots.tts Technical Report (submitted / …</a>        7   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 68.4
+weighted average                                   = 68.1
 </pre>
 
 <sub>Licences: dots.tts Technical Report ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

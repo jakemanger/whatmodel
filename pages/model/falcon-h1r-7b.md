@@ -6,7 +6,7 @@
 
 TII · released 2026-01 · 7.59B params · falcon-llm
 
-**score 59.1** ±1.0 · #228 of 754 · from 12 benchmark results across 1 source · † no independently run results verified
+**score 59.1** ±1.0 · #230 of 760 · from 12 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,45 +16,45 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█●▅▆▄▅▂▁▁   #208 of 327*     20%      2
-coding       ▁▁▁▃▅▆●▇▆▃▃▁   #234 of 483*    9.1%      2
-math         ▁▁▃▅█▆▅●▄▁▁▁    #147 of 453     37%      4
+agent tasks  ▁▁▄█●▅▆▄▄▂▁▁   #210 of 330*     19%      2
+coding       ▁▁▁▃▅▆●▇▆▃▃▁   #235 of 484*    8.9%      2
+math         ▁▁▃▅▇▅▄●▄▁▁▁    #148 of 456     39%      4
 </pre>
 
-<details><summary>agent tasks · #208 of 327 · 20% of its score</summary>
+<details><summary>agent tasks · #210 of 330 · 19% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                         result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/html/2601.02346v1">τ²-bench Telecom (maker)</a>      25.4%  ▁·▅●▆▅▂▃▃▂▃▁ beats 15/89  very hard · avg 12%      10%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2601.02346v1#S4.T5">Terminal-Bench Hard (maker)</a>    4.9%  ▂▅▆●▂▆▂▂█▅▅▂ beats 8/27   very hard · avg 1.4%     10%  sharp · too hard for it
+<a href="https://arxiv.org/html/2601.02346v1#S4.T5">Terminal-Bench Hard (maker)</a>    4.9%  ▂▅▆●▂▆▂▂█▅▅▂ beats 8/27   very hard · avg 1.4%    9.3%  sharp · too hard for it
 </pre>
 
 </details>
 
-<details><summary>coding · #234 of 483 · 9.1% of its score</summary>
+<details><summary>coding · #235 of 484 · 8.9% of its score</summary>
 
-Beats [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md), [Qwen3.5 4B](qwen3-5-4b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
+Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2601.02346v1">LiveCodeBench v6 (window unspecif…</a>   68.6%  █·▄·▄····●·▄ beats 4/5    medium · avg 43%        7.3%  at its level
-<a href="https://arxiv.org/html/2601.02346v1">SciCode main problems (maker)</a>         3.9%  ▄··●····█▄·▄ beats 1/5    very hard · avg 3.9%    1.8%  too hard for it
+<a href="https://arxiv.org/html/2601.02346v1">LiveCodeBench v6 (window unspecif…</a>   68.6%  █·▄·▄····●·▄ beats 4/5    medium · avg 42%        7.2%  at its level
+<a href="https://arxiv.org/html/2601.02346v1">SciCode main problems (maker)</a>         3.9%  ▄··●····█▄·▄ beats 1/5    very hard · avg 3.9%    1.7%  too hard for it
 </pre>
 
 </details>
 
-<details><summary>math · #147 of 453 · 37% of its score</summary>
+<details><summary>math · #148 of 456 · 39% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 30B-A3B Thinking](qwen3-vl-30b-a3b-thinking.md), [Granite 4.2 8B](granite-4-2-8b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2601.02346v1">HMMT 2025 (edition unspecified) (…</a>   64.9%  ▄··▄▄·▄····● beats 5/5    hard · avg 31%          12%  sharp · at its level
-<a href="https://arxiv.org/html/2601.02346v1">AIME 2024 (maker)</a>                    88.1%  █▄···█·····● beats 5/5    medium · avg 64%        11%  sharp
-<a href="https://arxiv.org/html/2601.02346v1">AIME 2025 (maker)</a>                    83.1%  ▄·█··▄····●▄ beats 4/5    medium · avg 54%        11%  sharp
-<a href="https://arxiv.org/html/2601.02346v1">MATH-500 (maker)</a>                     97.4%  ▄·▄·····█··● beats 5/5    very easy · avg 93%    4.3%  maxed out
+<a href="https://arxiv.org/html/2601.02346v1">AIME 2025 (maker)</a>                    83.1%  ▄·█··▄····●▄ beats 4/5    medium · avg 52%        12%  sharp
+<a href="https://arxiv.org/html/2601.02346v1">HMMT 2025 (edition unspecified) (…</a>   64.9%  ▄··▄▄·▄····● beats 5/5    hard · avg 31%          11%  sharp · at its level
+<a href="https://arxiv.org/html/2601.02346v1">AIME 2024 (maker)</a>                    88.1%  █▄···█·····● beats 5/5    medium · avg 63%        11%  sharp
+<a href="https://arxiv.org/html/2601.02346v1">MATH-500 (maker)</a>                     97.4%  ▄·▄·····█··● beats 5/5    very easy · avg 92%    5.1%  maxed out
 </pre>
 
 </details>
@@ -63,10 +63,10 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2601.02346v1">GPQA Diamond (maker)</a>                 61.3%  ●·········▂▂ beats 2/5    hard · avg 45%           16%  sharp · at its level
-<a href="https://arxiv.org/html/2601.02346v1">Humanity's Last Exam (maker)</a>         11.1%  █··██···█·█● beats 5/5    very hard · avg 3.8%    8.6%  typical
-<a href="https://arxiv.org/html/2601.02346v1">MMLU-Pro (maker)</a>                     72.1%  █··█··●██··█ beats 2/5    medium · avg 58%        6.9%  at its level
-<a href="https://arxiv.org/html/2601.02346v1">IFBench (aggregation unspecified)…</a>   53.4%  ███···█●···█ beats 4/5    medium · avg 35%        2.0%  at its level
+<a href="https://arxiv.org/html/2601.02346v1">GPQA Diamond (maker)</a>                 61.3%  ●·········▂▂ beats 2/5    hard · avg 44%           16%  sharp · at its level
+<a href="https://arxiv.org/html/2601.02346v1">Humanity's Last Exam (maker)</a>         11.1%  █··██···█·█● beats 5/5    very hard · avg 3.7%    8.3%  typical
+<a href="https://arxiv.org/html/2601.02346v1">MMLU-Pro (maker)</a>                     72.1%  █··█··●██··█ beats 2/5    medium · avg 58%        6.7%  at its level
+<a href="https://arxiv.org/html/2601.02346v1">IFBench (aggregation unspecified)…</a>   53.4%  ███···█●···█ beats 4/5    hard · avg 35%          1.9%  at its level
 </pre>
 
 </details>

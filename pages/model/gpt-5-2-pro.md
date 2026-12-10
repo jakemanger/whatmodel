@@ -6,7 +6,7 @@
 
 OpenAI · released 2025-12 · proprietary
 
-**score 74.9** ±0.8 · #33 of 754 · from 5 benchmark results across 2 sources
+**score 74.9** ±0.8 · #34 of 760 · from 5 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▁▃▅█▆▅█●▁▁▁   #33 of 453*     77%      2
+math  ▁▁▃▅▇▅▄█●▁▁▁   #33 of 456*     78%      2
 </pre>
 
-<details><summary>math · #33 of 453 · 77% of its score</summary>
+<details><summary>math · #33 of 456 · 78% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash 1017](deepseek-v4-1-flash-1017.md) here, though they rank higher overall. Trails [GPT-5.6 Luna](gpt-5-6-luna.md), [GPT-6 Luna](gpt-6-luna.md), [Amazon Ergo 1.0](amazon-ergo-1-0.md) here, though they rank lower overall.
 
@@ -37,7 +37,7 @@ test                       result  vs the others in its run   difficulty        
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                60.0%  █▁▁▁▂▂▄▂▆●▁▁ beats 157/170  very hard · avg 5.6%     13%  sharp · at its level · noisy
 <a href="https://huggingface.co/datasets/arcprize/arc_agi_v2_public_eval/blob/026789c1c12a4c34580a32e84dcaf5630d7e8f31/gpt-5-2-pro-2025-12-11-medium/results.json">ARC-AGI-2 public evaluation set (…</a>   37.9%  █··▂▅▁▃▁●·▁▃ beats 19/24    very hard · avg 0.4%    6.9%  sharp · at its level · noisy
-<a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/blob/3e9c9d1a8402aff82356815c106cecaea65cb7d9/gpt-5-2-pro-2025-12-11-high/results.json">ARC-AGI-1 public evaluation set (…</a>   94.6%  ▁·▇▃▁·█▇▁·●▃ beats 21/27    very hard · avg 4.9%    2.0%  sharp · noisy
+<a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/blob/3e9c9d1a8402aff82356815c106cecaea65cb7d9/gpt-5-2-pro-2025-12-11-high/results.json">ARC-AGI-1 public evaluation set (…</a>   94.6%  ▁·▇▃▁·█▇▁·●▃ beats 21/27    very hard · avg 4.8%    2.0%  sharp · noisy
 </pre>
 
 </details>

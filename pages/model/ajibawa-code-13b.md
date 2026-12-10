@@ -6,7 +6,7 @@
 
 ajibawa-2023 · released 2023-12 · 13B params · cc-by-nc-nd-4.0
 
-**score 42.9** ±0.8 · #712 of 988 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 42.9** ±0.8 · #715 of 992 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

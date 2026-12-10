@@ -6,7 +6,7 @@
 
 BigScience · released 2022-07 · 0.559B params · bigscience-bloom-rail-1.0
 
-**score 0.2** ±1.2 · #747 of 754 · from 38 benchmark results across 7 sources
+**score 0.1** ±1.2 · #753 of 760 · from 38 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ●··█·█·██··█       #6 of 6*    1.6%      1
-math    ●▁▃▅█▆▅█▄▁▁▁   #448 of 453*    0.7%      1
+math    ●▁▃▅▇▅▄█▄▁▁▁   #451 of 456*    0.7%      1
 </pre>
 
 <details><summary>coding · #6 of 6 · 1.6% of its score</summary>
@@ -29,7 +29,7 @@ test               result  vs the others in its run  difficulty      counts  why
 
 </details>
 
-<details><summary>math · #448 of 453 · 0.7% of its score</summary>
+<details><summary>math · #451 of 456 · 0.7% of its score</summary>
 
 Beats [Flan-T5 Base](flan-t5-base.md), [Flan-T5 Small](flan-t5-small.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md) here, though they rank lower overall.
 
@@ -53,7 +53,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.acl-long.891.pdf">COPA (maker)</a>                         55.0%  ▃··●▅▃▃▅·▃▃▃ beats 3/12    very easy · avg 95%     5.1%  several runs
 <a href="https://arxiv.org/html/2304.01373v2">ARC Challenge</a>                        22.1%  ●··▁·▁▁·▁▂▁▂ beats 5/19    easy · avg 82%          4.3%  sharp · too hard for it · several runs
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-560m/bloom-560m_reading_comprehension_0-shot.json">CoQA</a>                                 22.7%  ●····▄▄·▄▄·█ beats 0/6     very easy · avg 92%     4.2%  at its level
-<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-560m/bloom-560m_common_sense_reasoning_0-shot.json">HellaSwag</a>                            31.6%  ●·▄▄·▄·▄··▄█ beats 0/7     easy · avg 81%          3.8%  typical
+<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-560m/bloom-560m_common_sense_reasoning_0-shot.json">HellaSwag</a>                            31.6%  ●·▄▄·▄·▄··▄█ beats 0/7     easy · avg 82%          3.8%  typical
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/bigscience/bloom-560m/results_2024-02-12%2012%3A17%3A00.645926.json">TriviaQA</a>                              5.7%  ▁··●█▃▃▁▄▅▄█ beats 1/28    medium · avg 45%        3.6%  too hard for it · several runs
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-560m/bloom-560m_common_sense_reasoning_0-shot.json">Winograd Schema Challenge (WSC273)</a>   66.7%  ●▄·▄·▄··█··█ beats 0/7     very easy · avg 93%     3.5%  blunt · at its level
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/bigscience/bloom-560m/results_2024-02-12%2009%3A30%3A18.175863.json">Natural Questions (closed book)</a>       1.6%  ▁·●·▁▂▁▂·▅▂█ beats 1/28    medium · avg 49%        1.5%  too hard for it
@@ -84,7 +84,7 @@ source                                    results  share of the score
 <a name="acl-2023-acl-long-891"></a><a href="https://aclanthology.org/2023.acl-long.891.pdf">Crosslingual Generalization through Mul…</a>        3    1% ▇
 <a name="open-pt-llm-leaderboard"></a><a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open Portuguese LLM Leaderboard</a>                 1    0% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 0.2
+weighted average                                   = 0.1
 </pre>
 
 <sub>Licences: EleutherAI lm-evaluation-harness results folder ([MIT](../../licenses/lm-eval-harness-results-2023-05-MIT.txt)) · Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling ([CC BY-SA 4.0](../../licenses/paper-2304.01373v2-CC-BY-SA-4.0.txt)) · GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers ([CC BY 4.0](../../licenses/paper-2210.17323v2-gptq-CC-BY-4-0.txt)) · Hallucinations Leaderboard results ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · BLOOM: A 176B-Parameter Open-Access Multilingual Language Model ([CC BY 4.0](../../licenses/paper-2211.05100v4-CC-BY-4.0.txt)) · Crosslingual Generalization through Multitask Finetuning ([CC BY 4.0](../../licenses/acl-2023-acl-long-891-CC-BY-4-0.txt)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt))</sub>

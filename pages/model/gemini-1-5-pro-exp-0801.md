@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▂▄▆█●▆▃▃▁   #244 of 553*     17%      1
-math    ▁▂▃▆●▆▅▇▃▁▁▁   #335 of 553*    5.1%      1
+coding  ▁▁▁▂▄▆█●▆▃▃▁   #245 of 554*     17%      1
+math    ▁▁▃▆●▇▅█▄▁▁▁   #328 of 556*    5.1%      1
 </pre>
 
-<details><summary>coding · #244 of 553 · 17% of its score</summary>
+<details><summary>coding · #245 of 554 · 17% of its score</summary>
 
 Beats [Gemini 2.5 Flash](gemini-2-5-flash.md), [Devstral 2 (2512)](devstral-2.md), [Qwen3 30B-A3B Thinking 2507](qwen3-30b-a3b-thinking-2507.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md) here, though they rank lower overall.
 
@@ -31,9 +31,9 @@ test                               result  vs the others in its run  difficulty 
 
 </details>
 
-<details><summary>math · #335 of 553 · 5.1% of its score</summary>
+<details><summary>math · #328 of 556 · 5.1% of its score</summary>
 
-Beats [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md), [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
+Beats [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md), [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
 
 <pre>
 test                         result  vs the others in its run  difficulty           counts  why
@@ -48,7 +48,7 @@ test                         result  vs the others in its run  difficulty       
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                 52.2%  ▁▁▁▂▂▃▂█▆▃●▃ beats 55/61  medium · avg 39%     35%  at its level
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">MMLU-Redux (ZeroEval, 2,778 quest…</a>   85.5%  ▁·▁▁▄▄▄▅█●▂▁ beats 44/53  easy · avg 76%       26%  typical
-<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>   25.2%  ▁▁▃▆█●▁▁·▁▁▁ beats 39/57  hard · avg 16%       16%  sharp · at its level
+<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>   25.2%  ▁▁▃▆█●▁▁·▁▁▁ beats 39/57  hard · avg 17%       16%  sharp · at its level
 </pre>
 
 </details>

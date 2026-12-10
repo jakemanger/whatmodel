@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█▇●▅▃▄▂▁▁   #156 of 368*    7.1%      1
-coding              ▁▁▁▂▄▆●▇▆▃▃▁   #289 of 553*     37%      1
+agent tasks         ▁▁▄█▇●▅▃▃▂▁▁   #157 of 371*    7.1%      1
+coding              ▁▁▁▂▄▆●▇▆▃▃▁   #290 of 554*     37%      1
 chat &amp; writing      ▁▁▁▃▅▄▇█▇●█▃   #135 of 483*     19%      1
 vision &amp; documents  ▁▁▂●▂▃▅▃▆▇█▄   #166 of 194*     15%      2
 web search          ▂·▂▆●█▅▅▁▂▁▁     #65 of 99*    6.7%      1
 </pre>
 
-<details><summary>agent tasks · #156 of 368 · 7.1% of its score</summary>
+<details><summary>agent tasks · #157 of 371 · 7.1% of its score</summary>
 
 Beats [o3-pro](o3-pro.md), [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
@@ -34,13 +34,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #289 of 553 · 37% of its score</summary>
+<details><summary>coding · #290 of 554 · 37% of its score</summary>
 
-Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank lower overall.
+Beats [Qwen3.5 4B](qwen3-5-4b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1159.0  ▁●▃▂▅█▄▇▇▆▂▂ beats 1/146  avg 1006       37%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1159.0  ▁●▃▂▅█▄▇▇▆▂▂ beats 1/146  avg 1005       37%  sharp
 </pre>
 
 </details>
@@ -62,8 +62,8 @@ Trails [Qwen3.5 2B](qwen3-5-2b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.
 
 <pre>
 test                           result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">CharXiv (reasoning questions)</a>   33.5%  ●·····▄▄·▄·█ beats 0/5    hard · avg 32%    8.9%  at its level
-<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">CharXiv descriptive questions</a>   68.2%  ●····▄···█▄▄ beats 0/5    easy · avg 68%    5.6%  noisy
+<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">CharXiv (reasoning questions)</a>   33.5%  ●·····▄▄·▄·█ beats 0/5    hard · avg 32%    9.0%  at its level
+<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">CharXiv descriptive questions</a>   68.2%  ●····▄···█▄▄ beats 0/5    easy · avg 68%    5.7%  noisy
 </pre>
 
 </details>
@@ -83,7 +83,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/tree/3e9c9d1a8402aff82356815c106cecaea65cb7d9/grok-4-fast-reasoning">ARC-AGI-1 public evaluation set (…</a>   58.1%  ▁·▇▃▁·●▇▁·▇▃ beats 10/27  very hard · avg 4.9%     12%  sharp · at its level · noisy
+<a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/tree/3e9c9d1a8402aff82356815c106cecaea65cb7d9/grok-4-fast-reasoning">ARC-AGI-1 public evaluation set (…</a>   58.1%  ▁·▇▃▁·●▇▁·▇▃ beats 10/27  very hard · avg 4.8%     12%  sharp · at its level · noisy
 <a href="https://huggingface.co/datasets/arcprize/arc_agi_v2_public_eval/tree/026789c1c12a4c34580a32e84dcaf5630d7e8f31/grok-4-fast-reasoning">ARC-AGI-2 public evaluation set (…</a>    4.6%  █··▂●▁▃▁▃·▁▃ beats 9/24   very hard · avg 0.4%    3.1%  sharp · too hard for it · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   79.8%  ▁●▁▂▅█▂▃▃▃▁▁ beats 4/100  very easy · avg 90%     0.0%  blunt
 </pre>

@@ -6,7 +6,7 @@
 
 Z.ai · released 2026-04 · closed weights
 
-**score 66.8** ±1.6 · #124 of 754 · from 4 benchmark results across 1 source
+**score 66.8** ±1.6 · #125 of 760 · from 4 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,18 +16,18 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-coding              ▁▁▁▃▅▆█▇●▃▃▁   #112 of 483*     47%      1
+coding              ▁▁▁▃▅▆█▇●▃▃▁   #113 of 484*     47%      1
 chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄    #85 of 411*     24%      1
 vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄    #71 of 158*     28%      2
 </pre>
 
-<details><summary>coding · #112 of 483 · 47% of its score</summary>
+<details><summary>coding · #113 of 484 · 47% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [Grok 4.3](grok-4-3.md), [o3](o3.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [o4-mini](o4-mini.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4217986c2fa1163d072e7a3dda637bb56cce8d79/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1398.9  ▁▂▃▂▅●▄▇▇▆▂▂ beats 45/146  avg 1006       47%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4217986c2fa1163d072e7a3dda637bb56cce8d79/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1398.9  ▁▂▃▂▅●▄▇▇▆▂▂ beats 45/146  avg 1005       47%  sharp
 </pre>
 
 </details>

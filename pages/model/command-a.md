@@ -6,7 +6,7 @@
 
 Cohere · released 2025-03 · 111B params · cc-by-nc-4.0
 
-**score 57.2** ±1.0 · #252 of 754 · from 22 benchmark results across 6 sources
+**score 57.2** ±1.0 · #254 of 760 · from 22 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█●▅▆▄▅▂▁▁    #210 of 327     28%      6
-coding          ▁▁▁▃▅▆●▇▆▃▃▁    #243 of 483     39%      5
+agent tasks     ▁▁▄█●▅▆▄▄▂▁▁    #212 of 330     28%      6
+coding          ▁▁▁▃▅▆●▇▆▃▃▁    #244 of 484     38%      5
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #170 of 411*    8.3%      2
-math            ▁▁▃▅●▆▅█▄▁▁▁   #282 of 453*    8.6%      2
-web search      ▁▁▁▅▄●▃▃▁▁▁▁     #48 of 87*    4.5%      1
+math            ▁▁▃▅●▅▄█▄▁▁▁   #278 of 456*    8.9%      2
+web search      ▁▁▁▅▄●▃▃▁▁▁▁     #48 of 87*    4.4%      1
 </pre>
 
-<details><summary>agent tasks · #210 of 327 · 28% of its score</summary>
+<details><summary>agent tasks · #212 of 330 · 28% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://arxiv.org/pdf/2504.00698v2">SWE-bench Verified (maker)</a>           26.8%  ▃···▃·▃·●█·▃ beats 3/7     hard · avg 18%           12%  sharp · at its level
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>      46.5%  ▁▁▁▂██▅●▆▂▂▂ beats 52/77   hard · avg 32%          4.6%  at its level
-<a href="https://arxiv.org/abs/2508.00828v1">Finance Agent Benchmark v1 (537 q…</a>    4.6%  █·●▃·█▅▅▅▅▃▅ beats 3/18    very hard · avg 5.9%    4.5%  sharp
+<a href="https://arxiv.org/abs/2508.00828v1">Finance Agent Benchmark v1 (537 q…</a>    4.6%  █·●▃·█▅▅▅▅▃▅ beats 3/18    very hard · avg 5.9%    4.4%  sharp
 <a href="https://arxiv.org/pdf/2504.00698v2">τ-bench Airline (maker)</a>              45.3%  ▁▁▁·▅▄▁●▇▁▁▇ beats 14/28   hard · avg 23%          2.8%  at its level
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                              64.4%  ▁▁▁▁▁▃▅█▅●▁▁ beats 95/114  medium · avg 52%        2.1%  blunt · at its level
 <a href="https://arxiv.org/pdf/2504.00698v2">τ-bench Retail (maker)</a>               60.0%  ▁····▃·▂●█▂▆ beats 9/28    hard · avg 28%          1.9%  at its level · noisy
@@ -39,7 +39,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #243 of 483 · 39% of its score</summary>
+<details><summary>coding · #244 of 484 · 38% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank lower overall.
 
@@ -66,25 +66,25 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #282 of 453 · 8.6% of its score</summary>
+<details><summary>math · #278 of 456 · 8.9% of its score</summary>
 
-Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
+Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
 
 <pre>
 test               result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/pdf/2504.00698v2">AIME 2024 (maker)</a>   23.3%  ▁▂·▂▁●▂▄█▅▆▁ beats 13/86  very hard · avg 15%    8.6%  sharp · at its level · small run
+<a href="https://arxiv.org/pdf/2504.00698v2">AIME 2024 (maker)</a>   23.3%  ▁▂·▂▁●▂▄█▅▆▁ beats 14/88  very hard · avg 14%    8.9%  sharp · at its level · small run
 <a href="https://arxiv.org/pdf/2504.00698v2">MATH (maker)</a>        80.0%  ▃▅▂▆▅▃▅▅█▅▃● beats 31/31  medium · avg 63%          —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>web search · #48 of 87 · 4.5% of its score</summary>
+<details><summary>web search · #48 of 87 · 4.4% of its score</summary>
 
 Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [GPT-5.2](gpt-5-2.md), [Gemini 3.5 Flash](gemini-3-5-flash.md) here, though they rank higher overall. Trails [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md), [Mistral Small 3.1 24B (2503)](mistral-small-3-1.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/abs/2508.00828v1">Finance Agent Benchmark v1 (537 q…</a>    4.6%  █·●▃·█▅▅▅▅▃▅ beats 3/18   very hard · avg 5.9%    4.5%  sharp
+<a href="https://arxiv.org/abs/2508.00828v1">Finance Agent Benchmark v1 (537 q…</a>    4.6%  █·●▃·█▅▅▅▅▃▅ beats 3/18   very hard · avg 5.9%    4.4%  sharp
 </pre>
 
 </details>
@@ -93,11 +93,11 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://arxiv.org/pdf/2504.00698v2">RepoQA (32K, threshold 0.8) (make…</a>   92.6%  ▄▄▄··▄▄··▄·● beats 7/7     easy · avg 80%         4.8%  typical
-<a href="https://arxiv.org/pdf/2504.00698v2">BigCodeBench (Instruct) (maker)</a>      45.4%  ▄··▄▄···▄▄●▄ beats 5/7     medium · avg 35%       4.6%  at its level
+<a href="https://arxiv.org/pdf/2504.00698v2">RepoQA (32K, threshold 0.8) (make…</a>   92.6%  ▄▄▄··▄▄··▄·● beats 7/7     easy · avg 81%         4.7%  typical
+<a href="https://arxiv.org/pdf/2504.00698v2">BigCodeBench (Instruct) (maker)</a>      45.4%  ▄··▄▄···▄▄●▄ beats 5/7     medium · avg 36%       4.5%  at its level
 <a href="https://arxiv.org/pdf/2504.00698v2">GPQA Diamond (simple-evals) (make…</a>   50.8%  ▁·····▄●▂▂▃▃ beats 11/22   very hard · avg 36%    4.4%  sharp · at its level · small run
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   70.0%  ▂▄▂▃█▄▃▆▃●▂▂ beats 72/81   medium · avg 57%       4.2%  blunt · at its level
-<a href="https://arxiv.org/pdf/2504.00698v2">MMLU-Pro (maker)</a>                     69.6%  ▁▁·▁▁▁▃▂●▅█▁ beats 87/194  medium · avg 55%       3.6%  at its level · small run
+<a href="https://arxiv.org/pdf/2504.00698v2">MMLU-Pro (maker)</a>                     69.6%  ▁▁·▁▁▁▃▂●▅█▁ beats 90/197  medium · avg 55%       3.6%  at its level · small run
 <a href="https://arxiv.org/pdf/2504.00698v2">LongBench v2 (maker)</a>                 43.4%  ▂·▁·▂▂▂●▃▄█▅ beats 13/38   very hard · avg 34%    3.2%  small run
 <a href="https://arxiv.org/pdf/2504.00698v2">RULER 128k (maker)</a>                   90.0%  ▂·▃▄▆▇█·●▂·▂ beats 31/35   easy · avg 71%         1.7%  small run
 <a href="https://arxiv.org/pdf/2504.00698v2">MMLU (simple-evals, zero-shot CoT…</a>   85.5%  ▁···▂▁▅●▂▂▃▁ beats 9/22    easy · avg 77%         1.5%  small run
@@ -114,7 +114,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="report-2504.00698v2"></a><a href="https://arxiv.org/pdf/2504.00698v2">Cohere (submitted / maker-reported)</a>            15   75% ▇▇▇▇▇▇▇▇▇
+<a name="report-2504.00698v2"></a><a href="https://arxiv.org/pdf/2504.00698v2">Cohere (submitted / maker-reported)</a>            15   76% ▇▇▇▇▇▇▇▇▇
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    8% ▇
 <a name="bfcl-result-archive-v4"></a><a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">Berkeley Function Calling Leaderboard r…</a>        2    7% ▇
 <a name="paper-2508.00828v1-finance-agent-benchmark"></a><a href="https://arxiv.org/abs/2508.00828v1">Finance Agent Benchmark</a>                         1    4% ▇

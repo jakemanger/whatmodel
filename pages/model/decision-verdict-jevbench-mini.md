@@ -6,7 +6,7 @@
 
 Heman10x
 
-**score 32.1** ±2.0 · #298 of 355 · from 8 benchmark results across 2 sources
+**score 30.6** ±2.0 · #443 of 515 · from 8 benchmark results across 2 sources
 
 ## What it's good at
 
@@ -14,18 +14,18 @@ Heman10x
 
 <pre>
 task                vs the others          rank  counts  tests
-tools &amp; automation  ▁▃▁●▁▂▃▄▆██▆   #224 of 250*     15%      2
+tools &amp; automation  ▁▁▁●▁▂▂▅▅█▅▁   #366 of 395*     14%      2
 consistency         ▃·●▂·▅▃·▃▅▃█      #19 of 21     38%      5
 </pre>
 
-<details><summary>tools &amp; automation · #224 of 250 · 15% of its score</summary>
+<details><summary>tools &amp; automation · #366 of 395 · 14% of its score</summary>
 
-Beats [DM-JEPA 1.1](decision-dm-jepa-1-1.md), [Kodiak v0.2 1B (accuracy)](decision-kodiak-v0-2-1b-accuracy.md), [JEV FLAN-T5 Large public v2 (342M)](decision-jev-t5-342m-public-v2.md) here, though they rank higher overall. Trails [Prumo (rule-based engine)](decision-prumo.md), [Crivo-17M](decision-crivo-17m.md), [JevK5 Lite](decision-jevk5-lite.md) here, though they rank lower overall.
+Trails [Prumo (rule-based engine)](decision-prumo.md), [JevK5 Lite](decision-jevk5-lite.md), [ClassOne Gemma 4 E2B](decision-classone-gemma4-e2b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/datasets/JevAgentHarness/AgentDecisionBench/blob/f188132349fe95d96990cfb7d5b34f473374efde/leaderboard/headline_numbers.jsonl.gz">AgentDecisionBench: L1 BFCL v4 + …</a>   47.2%  ●·····▄·▄▄·▄ beats 1/5    easy · avg 75%       10%  at its level
-<a href="https://huggingface.co/datasets/JevAgentHarness/AgentDecisionBench/blob/f188132349fe95d96990cfb7d5b34f473374efde/leaderboard/headline_numbers.jsonl.gz">AgentDecisionBench: L2 DecisionGy…</a>   19.0%  █●···█·██··█ beats 1/5    medium · avg 57%    4.9%  sharp · noisy
+<a href="https://huggingface.co/datasets/JevAgentHarness/AgentDecisionBench/blob/f188132349fe95d96990cfb7d5b34f473374efde/leaderboard/headline_numbers.jsonl.gz">AgentDecisionBench: L1 BFCL v4 + …</a>   47.2%  ●·····▄·▄▄·▄ beats 1/5    easy · avg 78%      8.5%  at its level
+<a href="https://huggingface.co/datasets/JevAgentHarness/AgentDecisionBench/blob/f188132349fe95d96990cfb7d5b34f473374efde/leaderboard/headline_numbers.jsonl.gz">AgentDecisionBench: L2 DecisionGy…</a>   19.0%  █●···█·██··█ beats 1/5    medium · avg 63%    5.2%  sharp · at its level · noisy
 </pre>
 
 </details>
@@ -36,10 +36,10 @@ Beats [Laya (typed-decisions) (JevBench mini)](decision-laya-typed-jevbench-mini
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Probability…</a>   19.9%  ▄·●·▃▃▁·▃▄▁█ beats 3/20   medium · avg 43%        21%  sharp
-<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Representat…</a>   66.1%  ▃·▂·●▂▂▃▅▅▃█ beats 3/20   easy · avg 79%          14%  at its level
-<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Logical coh…</a>   77.9%  ▃·▃·█▅▅●█▃█▅ beats 11/20  easy · avg 78%         2.1%  blunt · at its level
-<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Choice-set …</a>   33.3%  ●▃▄█▄▄·····▄ beats 0/20   easy · avg 79%         1.2%  at its level · noisy
+<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Probability…</a>   19.9%  ▄·●·▃▃▁·▃▄▁█ beats 3/20   medium · avg 46%        21%  sharp
+<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Representat…</a>   66.1%  ▃·▂·●▂▂▃▅▅▃█ beats 3/20   easy · avg 80%          14%  at its level
+<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Logical coh…</a>   77.9%  ▃·▃·█▅▅●█▃█▅ beats 11/20  easy · avg 79%         2.1%  blunt · at its level
+<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Choice-set …</a>   33.3%  ●▃▄█▄▄·····▄ beats 0/20   easy · avg 80%         1.2%  at its level · noisy
 <a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Batch indep…</a>  100.0%  ▁··········● beats 3/20   very easy · avg 97%    0.0%  blunt · maxed out · noisy
 </pre>
 
@@ -49,7 +49,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · unchanged-a…</a>   64.2%  ▁·●·▂···▂▂▁█ beats 2/20   very easy · avg 87%     46%  sharp · at its level
+<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · unchanged-a…</a>   64.2%  ▁·●·▂···▂▂▁█ beats 2/20   very easy · avg 88%     47%  sharp · at its level
 </pre>
 
 </details>
@@ -60,10 +60,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                  results  share of the score
-<a name="jevbench-mini-010"></a><a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench 0.1.0 mini evaluation reports</a>        6   84% ▇▇▇▇▇▇▇▇▇▇
-<a name="agent-decision-bench-20261031"></a><a href="https://huggingface.co/datasets/JevAgentHarness/AgentDecisionBench/blob/f188132349fe95d96990cfb7d5b34f473374efde/leaderboard/headline_numbers.jsonl.gz">AgentDecisionBench</a>                            2   15% ▇▇
+<a name="jevbench-mini-010"></a><a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench 0.1.0 mini evaluation reports</a>        6   85% ▇▇▇▇▇▇▇▇▇▇
+<a name="agent-decision-bench-20261031"></a><a href="https://huggingface.co/datasets/JevAgentHarness/AgentDecisionBench/blob/f188132349fe95d96990cfb7d5b34f473374efde/leaderboard/headline_numbers.jsonl.gz">AgentDecisionBench</a>                            2   14% ▇▇
 prior: pull toward the middle                      2% ▇
-weighted average                                 = 32.1
+weighted average                                 = 30.6
 </pre>
 
 <sub>Licences: JevBench 0.1.0 mini evaluation reports ([Apache-2.0](../../licenses/jevbench-Apache-2.0.txt)) · AgentDecisionBench ([CC-BY-4.0](../../licenses/system-one-bench-CC-BY-4.0.txt))</sub>

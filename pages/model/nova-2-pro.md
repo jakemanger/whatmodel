@@ -6,7 +6,7 @@
 
 Amazon · released 2025-11 · closed weights
 
-**score 62.4** ±1.9 · #191 of 754 · from 3 benchmark results across 2 sources
+**score 62.4** ±1.9 · #193 of 760 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄██▅●▄▅▂▁▁   #107 of 327*    7.5%      1
+agent tasks  ▁▁▄█▇▅●▄▄▂▁▁   #109 of 330*    7.5%      1
 </pre>
 
-<details><summary>agent tasks · #107 of 327 · 7.5% of its score</summary>
+<details><summary>agent tasks · #109 of 330 · 7.5% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [o3-pro](o3-pro.md) here, though they rank higher overall.
 
@@ -34,8 +34,8 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/PREVIOUS_RESULTS.md">KMMLU-HARD (Daekeun Kim, zero-sho…</a>   54.1%  █···▁▁▁▂●·▆▂ beats 14/23  very hard · avg 29%     49%  sharp · at its level
-<a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/PREVIOUS_RESULTS.md">CLIcK Korean (Daekeun Kim)</a>           73.1%  ▆▄▄▄●▄▂·▄█·▄ beats 12/23  medium · avg 57%        42%  typical
+<a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/PREVIOUS_RESULTS.md">KMMLU-HARD (Daekeun Kim, zero-sho…</a>   54.1%  █···▁▁▁▂●·▆▂ beats 14/23  very hard · avg 29%     50%  sharp · at its level
+<a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/PREVIOUS_RESULTS.md">CLIcK Korean (Daekeun Kim)</a>           73.1%  ▆▄▄▄●▄▂·▄█·▄ beats 12/23  medium · avg 57%        41%  typical
 </pre>
 
 </details>

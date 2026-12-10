@@ -6,7 +6,7 @@
 
 Meta · released 2022-05 · 66B params · opt-175b-license-noncommercial
 
-**score 29.3** ±0.7 · #690 of 754 · from 37 benchmark results across 8 sources
+**score 29.3** ±0.7 · #695 of 760 · from 37 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁●▃▅█▆▅█▄▁▁▁   #446 of 453*    1.3%      1
+math  ▁●▃▅▇▅▄█▄▁▁▁   #449 of 456*    1.4%      1
 </pre>
 
-<details><summary>math · #446 of 453 · 1.3% of its score</summary>
+<details><summary>math · #449 of 456 · 1.4% of its score</summary>
 
 Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
 <pre>
-test   result  vs the others in its run  difficulty        counts  why
-<a href="https://aclanthology.org/2023.resourceful-1.13.pdf">GSM8K</a>    0.0%  ●▂▂▂▃▄▅▇██▇▄ beats 0/209  medium · avg 65%    1.3%  sharp · noisy
+test   result  vs the others in its run  difficulty      counts  why
+<a href="https://aclanthology.org/2023.resourceful-1.13.pdf">GSM8K</a>    0.0%  ●▂▂▂▃▄▅▇███▅ beats 0/215  easy · avg 65%    1.4%  sharp · noisy
 </pre>
 
 </details>

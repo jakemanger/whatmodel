@@ -6,7 +6,7 @@
 
 Cohere · released 2024-12 · 8.03B params · cc-by-nc-4.0
 
-**score 44.9** ±1.2 · #492 of 754 · from 14 benchmark results across 4 sources
+**score 44.9** ±1.2 · #497 of 760 · from 14 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●█▅▆▄▅▂▁▁    #275 of 327     19%      3
-coding          ▁▁▁▃●▆█▇▆▃▃▁    #393 of 483     35%      5
+agent tasks     ▁▁▄●▇▅▆▄▄▂▁▁    #278 of 330     19%      3
+coding          ▁▁▁▃●▆█▇▆▃▃▁    #394 of 484     35%      5
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #240 of 411*     12%      2
 </pre>
 
-<details><summary>agent tasks · #275 of 327 · 19% of its score</summary>
+<details><summary>agent tasks · #278 of 330 · 19% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank higher overall. Trails [Granite 4.0 H 1B](granite-4-0-h-1b.md), [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                             result  vs the others in its run   difficulty  
 
 </details>
 
-<details><summary>coding · #393 of 483 · 35% of its score</summary>
+<details><summary>coding · #394 of 484 · 35% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Granite 3.0 2B Instruct](granite-3-0-2b.md) here, though they rank lower overall.
 
@@ -65,10 +65,10 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://arxiv.org/pdf/2504.00698v2">RepoQA (32K, threshold 0.8) (make…</a>   69.6%  ●▄▄··▄▄··▄·█ beats 0/7     easy · avg 80%          14%  at its level
-<a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   50.4%  ▂▄▂▃●▄▃▆▃▅▂▂ beats 30/81   medium · avg 57%       8.0%  blunt · at its level
-<a href="https://arxiv.org/pdf/2504.00698v2">BigCodeBench (Instruct) (maker)</a>      30.9%  ▄··●▄···▄▄█▄ beats 1/7     medium · avg 35%       6.4%  at its level
-<a href="https://arxiv.org/pdf/2504.00698v2">MMLU-Pro (maker)</a>                     42.4%  ▁▁·▁▁▁●▂▄▅█▁ beats 34/194  medium · avg 55%       6.2%  at its level · small run
+<a href="https://arxiv.org/pdf/2504.00698v2">RepoQA (32K, threshold 0.8) (make…</a>   69.6%  ●▄▄··▄▄··▄·█ beats 0/7     easy · avg 81%          14%  at its level
+<a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   50.4%  ▂▄▂▃●▄▃▆▃▅▂▂ beats 30/81   medium · avg 57%       7.9%  blunt · at its level
+<a href="https://arxiv.org/pdf/2504.00698v2">BigCodeBench (Instruct) (maker)</a>      30.9%  ▄··●▄···▄▄█▄ beats 1/7     medium · avg 36%       6.4%  at its level
+<a href="https://arxiv.org/pdf/2504.00698v2">MMLU-Pro (maker)</a>                     42.4%  ▁▁·▁▁▁●▂▄▅█▁ beats 34/197  medium · avg 55%       6.2%  at its level · small run
 <a href="https://arxiv.org/pdf/2504.00698v2">GPQA Diamond (simple-evals) (make…</a>   26.3%  ●·····▄█▂▂▃▃ beats 0/22    very hard · avg 36%    5.2%  sharp · too hard for it · small run
 <a href="https://arxiv.org/pdf/2504.00698v2">MMLU (simple-evals, zero-shot CoT…</a>   65.2%  ●···▂▁▅█▂▂▃▁ beats 0/22    easy · avg 77%         3.1%  at its level · small run
 <a href="https://arxiv.org/pdf/2504.00698v2">InFoBench (maker)</a>                    85.6%  ●··········█ beats 0/1                               —  not counted yet: no other model in the …

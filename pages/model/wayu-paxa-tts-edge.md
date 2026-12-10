@@ -6,7 +6,7 @@
 
 Wayu Research / Paxa Labs · released 2026-08 · 0.082B params · cc-by-nc-4.0
 
-**score 63.9** ±3.9 · #22 of 121 · from 3 benchmark results across 1 source · † no independently run results verified
+**score 63.5** ±3.9 · #24 of 123 · from 3 benchmark results across 1 source · † no independently run results verified
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 
@@ -23,7 +23,7 @@ Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot]
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2609.03502v1">Wayu Thai TTS eval · 1,531-item C…</a>   68.2%  ●···█······█ beats 0/2    medium · avg 48%     34%  at its level · small run
-<a href="https://arxiv.org/html/2609.03502v1">Wayu Thai TTS eval · English CER …</a>    1.1%  ●······█···█ beats 0/2    avg 3.6%             31%  small run
+<a href="https://arxiv.org/html/2609.03502v1">Wayu Thai TTS eval · English CER …</a>    1.1%  ●······█···█ beats 0/2    avg 3.5%             31%  small run
 <a href="https://arxiv.org/html/2609.03502v1">Wayu Thai TTS eval · 500-utteranc…</a>    3.7%  █······●···█ beats 1/2    avg 12%              29%  small run
 </pre>
 
@@ -37,7 +37,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="speech-wayu-thai-tts-ccby"></a><a href="https://arxiv.org/html/2609.03502v1">Building and Evaluating Fixed-Voice Tha…</a>        3   94% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        6% ▇
-weighted average                                   = 63.9
+weighted average                                   = 63.5
 </pre>
 
 <sub>Licences: Building and Evaluating Fixed-Voice Thai TTS from Synthetic Speech ([CC BY 4.0](../../licenses/speech-wayu-thai-tts-ccby.txt))</sub>

@@ -6,7 +6,7 @@
 
 Recursive · released 2026-10 · 39.8B params (2.5B active) · apache-2.0
 
-**score 62.6** ±1.7 · #185 of 754 · from 4 benchmark results across 1 source
+**score 62.7** ±1.7 · #184 of 760 · from 4 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -19,15 +19,15 @@ task            vs the others            rank  counts  tests
 agent tasks                    not ranked yet       —      2
 coding                         not ranked yet       —      2
 chat &amp; writing                 not ranked yet       —      1
-math            ▁▁▃▅█▆▅●▄▁▁▁     #127 of 453*     26%      1
+math            ▁▁▃▅▇▅▄●▄▁▁▁     #128 of 456*     27%      1
 </pre>
 
 <details><summary>agent tasks · 0.0% of its score</summary>
 
 <pre>
 test                        result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">SWE-bench Verified (maker)</a>   74.2%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 102/142  hard · avg 20%             —  not counted yet: no other model in the …
-<a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">Terminal-Bench 2.1 (maker)</a>   54.9%  ▁·▁·▁▁▄▃●█▇█ beats 23/73    very hard · avg 7.8%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">SWE-bench Verified (maker)</a>   74.2%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 103/143  hard · avg 20%             —  not counted yet: no other model in the …
+<a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">Terminal-Bench 2.1 (maker)</a>   54.9%  ▁·▁·▁▁▄▃●█▇█ beats 24/74    very hard · avg 7.8%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -36,7 +36,7 @@ test                        result  vs the others in its run    difficulty      
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">SWE-bench Verified (maker)</a>           74.2%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 102/142  hard · avg 20%         —  not counted yet: no other model in the …
+<a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">SWE-bench Verified (maker)</a>           74.2%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 103/143  hard · avg 20%         —  not counted yet: no other model in the …
 <a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">LiveCodeBench v6 (window unspecif…</a>   80.3%  ▂▃▄▄▅██▆●▇▄▆ beats 48/72    medium · avg 40%       —  not counted yet: no other model in the …
 </pre>
 
@@ -46,18 +46,18 @@ test                                result  vs the others in its run    difficul
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">IFEval (aggregation unspecified) …</a>   95.1%  ▁▂▄▂▂▅▆██▅●▁ beats 144/147  easy · avg 76%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">IFEval (aggregation unspecified) …</a>   95.1%  ▁▂▄▂▂▅▆██▅●▁ beats 147/150  easy · avg 76%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>math · #127 of 453 · 26% of its score</summary>
+<details><summary>math · #128 of 456 · 27% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md), [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   82.5%  ▃▃▄▃▃▃▆●█▄▃█ beats 119/220  very hard · avg 7.7%     26%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   82.5%  ▃▃▄▃▃▃▆●█▄▃█ beats 119/220  very hard · avg 7.6%     27%  sharp · at its level · noisy
 </pre>
 
 </details>
@@ -66,10 +66,10 @@ test                      result  vs the others in its run    difficulty        
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         74.0%  ▁▁▁▁▂▃▆▅●██▃ beats 112/233  hard · avg 39%           54%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         74.0%  ▁▁▁▁▂▃▆▅●██▃ beats 112/233  hard · avg 39%           53%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                     6.9%  ●▂▁▂▅█▄▄▂··▁ beats 1/103    very hard · avg 6.4%     10%  typical
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>          9.0%  ●·▂▁█▆█▄▃▁▁▁ beats 0/93     very hard · avg 9.3%    8.2%  sharp · too hard for it · noisy
-<a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">IFBench (aggregation unspecified)…</a>   89.2%  ▅▃▁▄▅▁▃▅█▇▁● beats 90/90    medium · avg 45%           —  not counted yet: no other model in the …
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>          9.0%  ●·▂▁█▆█▄▃▁▁▁ beats 0/93     very hard · avg 9.3%    8.1%  sharp · too hard for it · noisy
+<a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">IFBench (aggregation unspecified)…</a>   89.2%  ▅▃▁▄▅▁▃▅█▇▁● beats 92/92    medium · avg 45%           —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -82,7 +82,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">Epoch AI</a>                             4   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 62.6
+weighted average                        = 62.7
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

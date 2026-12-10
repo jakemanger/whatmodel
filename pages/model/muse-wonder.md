@@ -6,7 +6,7 @@
 
 Meta · released 2026-10 · closed weights
 
-**score 77.0** ±0.6 · #23 of 754 · from 16 benchmark results across 4 sources
+**score 77.0** ±0.6 · #22 of 760 · from 16 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,19 +16,19 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▄██▅▆▄●▂▁▁    #33 of 327     19%      5
-coding          ▁▁▁▃▅▆█▇▆▃●▁   #27 of 483*    6.4%      1
+agent tasks     ▁▁▄█▇▅▆▄●▂▁▁    #30 of 330     19%      5
+coding          ▁▁▁▃▅▆█▇▆▃●▁   #27 of 484*    6.3%      1
 chat &amp; writing  ▁▁▁▄▆▄▆█▇▇█●    #3 of 411*    3.2%      1
-math            ▁▁▃▅█▆▅█▄●▁▁    #22 of 453     37%      3
+math            ▁▁▃▅▇▅▄█▄●▁▁    #22 of 456     37%      3
 </pre>
 
-<details><summary>agent tasks · #33 of 327 · 19% of its score</summary>
+<details><summary>agent tasks · #30 of 330 · 19% of its score</summary>
 
-Trails [Grok 4.5](grok-4-5.md), [Grok 4.7](grok-4-7.md), [GLM-5.4](glm-5-4.md) here, though they rank lower overall.
+Trails [Grok 4.7](grok-4-7.md), [Gemini 3.8 Flash](gemini-3-8-flash.md), [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md) here, though they rank lower overall.
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0018 IPS  ▁▁▂▃▄●▃▂▁▁▁▁ beats 42/75  avg -0.496 IPS          9.0%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ffe031f9e47ece0bec0b26e9c9b2fb94b9c1c880/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0057 IPS  ▁▁▁▃▃●▂▂▂▁▁▁ beats 47/76  avg -0.494 IPS          9.1%  sharp
 <a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-05-meta-muse-wonder-xhigh-muse-code.json">Terminal-Bench 4.0</a>                       47.0%  ▁····▁▄▇▅▇●█ beats 21/30  very hard · avg 0.6%    4.9%  sharp · at its level
 <a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-13-4-1-0-muse-wonder-xhigh-muse-code-regrade.json">Terminal-Bench 4.1</a>                       47.0%  ▁▁▁··▄·▁▄█●▅ beats 17/22  very hard · avg 1.1%    3.2%  sharp · at its level · noisy
 <a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">OSWorld 2.1 (partial score) (make…</a>       72.6%  █·●█·█··████ beats 1/7    hard · avg 31%          1.2%  at its level
@@ -37,13 +37,13 @@ test                                    result  vs the others in its run  diffic
 
 </details>
 
-<details><summary>coding · #27 of 483 · 6.4% of its score</summary>
+<details><summary>coding · #27 of 484 · 6.3% of its score</summary>
 
-Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Fable 5](claude-fable-5.md) here, though they rank higher overall. Trails [Qwen3.8 Max (0902)](qwen3-8-max-0902.md), [Kimi K3](kimi-k3.md), [GLM-5.4](glm-5-4.md) here, though they rank lower overall.
+Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Fable 5](claude-fable-5.md) here, though they rank higher overall. Trails [Qwen3.8 Max (0902)](qwen3-8-max-0902.md), [GLM-5.4](glm-5-4.md), [Kimi K3](kimi-k3.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1644.4  ▁▂▃▂▅█▄▇▇●▂▂ beats 121/146  avg 1006      6.4%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1644.4  ▁▂▃▂▅█▄▇▇●▂▂ beats 121/146  avg 1005      6.3%  sharp
 </pre>
 
 </details>
@@ -59,7 +59,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #22 of 453 · 37% of its score</summary>
+<details><summary>math · #22 of 456 · 37% of its score</summary>
 
 Beats [GPT-5.4 Pro](gpt-5-4-pro.md) here, though they rank higher overall. Trails [GPT-5.6 Terra](gpt-5-6-terra.md), [GPT-5.5](gpt-5-5.md) here, though they rank lower overall.
 
@@ -67,7 +67,7 @@ Beats [GPT-5.4 Pro](gpt-5-4-pro.md) here, though they rank higher overall. Trail
 test                       result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      70.7%  ▁▂▁▂█▆▃●▂▁▁▁ beats 61/81    very hard · avg 0.1%     23%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   82.1%  ▁··▁▁▂▄▄█●▄▃ beats 78/100   very hard · avg 1.4%     14%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    99.4%  ▃▃▄▃▃▃▆▇█▄▃● beats 199/220  very hard · avg 7.7%    0.2%  sharp · maxed out · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    99.4%  ▃▃▄▃▃▃▆▇█▄▃● beats 199/220  very hard · avg 7.6%    0.2%  sharp · maxed out · noisy
 </pre>
 
 </details>
@@ -77,7 +77,7 @@ test                       result  vs the others in its run    difficulty       
 <pre>
 test                              result  vs the others in its run  difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>         54.2%  ▂▇▆█▆●▃▁▃▄·▄ beats 29/47  very hard · avg 0.7%     11%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>                  31.4%  ▃▃▅█●▇▇▅▁▃·▁ beats 17/37  very hard · avg 0.2%     10%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>                  31.4%  ▃▃▅█●▇▇▅▁▃·▁ beats 17/37  very hard · avg 0.2%     11%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>       51.0%  █·▂▁█▆█●▃▁▁▁ beats 75/93  very hard · avg 9.3%     10%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv">MirrorCode (Epoch)</a>                 45.6%  ▁▁▃▃●▇▃·▁▁▁▁ beats 22/46  very hard · avg 2.4%    1.4%  sharp · at its level · noisy
 <a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">ProgramBench (Almost@1) (maker)</a>    50.0%  ▄▄·█▄▄·▄·●·▄ beats 7/8    very hard · avg 11%     0.7%  at its level · small run
@@ -93,7 +93,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        7   70% ▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   19% ▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ffe031f9e47ece0bec0b26e9c9b2fb94b9c1c880/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   19% ▇▇
 <a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-05-meta-muse-wonder-xhigh-muse-code.json">Terminal-Bench 4.0 official leaderboard…</a>        2    8% ▇
 <a name="first-party-meta-scores"></a><a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">Meta vendor-reported benchmark scores f…</a>        4    4% ▇
 prior: pull toward the middle                        0% ▇

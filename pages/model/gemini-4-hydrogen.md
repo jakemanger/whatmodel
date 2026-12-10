@@ -6,7 +6,7 @@
 
 Google · released 2026-11 · proprietary
 
-**score 80.2** ±0.6 · #12 of 754 · from 14 benchmark results across 3 sources
+**score 80.2** ±0.6 · #12 of 760 · from 14 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,31 +16,31 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▄██▅▆▄▅▂●▁    #8 of 327*     14%      2
-coding          ▁▁▁▃▅▆█▇▆▃▃●   #13 of 483*    7.4%      1
+agent tasks     ▁▁▄█▇▅▆▄▄▂●▁    #6 of 330*     14%      2
+coding          ▁▁▁▃▅▆█▇▆▃▃●   #13 of 484*    7.4%      1
 chat &amp; writing  ▁▁▁▄▆▄▆█▇▇█●   #16 of 411*    3.8%      1
-math            ▁▁▃▅█▆▅█▄▁●▁    #12 of 453     29%      4
+math            ▁▁▃▅▇▅▄█▄▁●▁    #12 of 456     29%      4
 </pre>
 
-<details><summary>agent tasks · #8 of 327 · 14% of its score</summary>
+<details><summary>agent tasks · #6 of 330 · 14% of its score</summary>
 
-Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6.1 Sol](gpt-6-1-sol.md), [GPT-6.2 Sol](gpt-6-2-sol.md) here, though they rank higher overall.
+Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.1 Sol](gpt-6-1-sol.md) here, though they rank higher overall.
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.1636 IPS  ▁▁▂▃▄█▃▂●▁▁▁ beats 68/75  avg -0.496 IPS           10%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-13-4-1-0-gemini-gemini-4-hydrogen-high-antigravity-cli.json">Terminal-Bench 4.1</a>                       56.4%  ▁▁▁··▄·▁▄█▄● beats 20/22  very hard · avg 1.1%    3.9%  sharp · at its level · noisy
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ffe031f9e47ece0bec0b26e9c9b2fb94b9c1c880/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.1676 IPS  ▁▁▁▃▃█▂▂●▁▁▁ beats 69/76  avg -0.494 IPS           11%  sharp
+<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-13-4-1-0-gemini-gemini-4-hydrogen-high-antigravity-cli.json">Terminal-Bench 4.1</a>                       56.4%  ▁▁▁··▄·▁▄█▄● beats 20/22  very hard · avg 1.1%    3.8%  sharp · at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>coding · #13 of 483 · 7.4% of its score</summary>
+<details><summary>coding · #13 of 484 · 7.4% of its score</summary>
 
 Beats [GPT-6.1 Terra](gpt-6-1-terra.md) here, though they rank higher overall. Trails [Qwen4-Max](qwen4-max.md), [Muse Wonder Full](muse-wonder-full.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1700.3  ▁▂▃▂▅█▄▇▇▆●▂ beats 134/146  avg 1006      7.4%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1700.3  ▁▂▃▂▅█▄▇▇▆●▂ beats 134/146  avg 1005      7.4%  sharp
 </pre>
 
 </details>
@@ -56,7 +56,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #12 of 453 · 29% of its score</summary>
+<details><summary>math · #12 of 456 · 29% of its score</summary>
 
 Beats [Claude Sonnet 5.5](claude-sonnet-5-5.md) here, though they rank higher overall. Trails [GPT-6 Sol](gpt-6-sol.md) here, though they rank lower overall.
 
@@ -65,7 +65,7 @@ test                          result  vs the others in its run    difficulty    
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>         87.8%  ▁▂▁▂█▆▃▃●▁▁▁ beats 69/81    very hard · avg 0.1%     17%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>      88.1%  ▁··▁▁▂▄▄█▅●▃ beats 87/100   very hard · avg 1.4%     10%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_erdos.csv">FrontierMath: Erdős problems</a>    2.9%  █···▃·●·▁·▁▁ beats 15/19    very hard · avg 0.0%    2.1%  sharp · too hard for it · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>      100.0%  ▃▃▄▃▃▃▆▇█▄▃● beats 202/220  very hard · avg 7.7%    0.1%  sharp · maxed out · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>      100.0%  ▃▃▄▃▃▃▆▇█▄▃● beats 202/220  very hard · avg 7.6%    0.1%  sharp · maxed out · noisy
 </pre>
 
 </details>
@@ -91,7 +91,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                       10   74% ▇▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   22% ▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ffe031f9e47ece0bec0b26e9c9b2fb94b9c1c880/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   22% ▇▇▇
 <a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-13-4-1-0-gemini-gemini-4-hydrogen-high-antigravity-cli.json">Terminal-Bench 4.0 official leaderboard…</a>        1    4% ▇
 prior: pull toward the middle                        0% ▇
 weighted average                                   = 80.2

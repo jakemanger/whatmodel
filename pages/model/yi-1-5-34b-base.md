@@ -6,7 +6,7 @@
 
 01.AI · released 2024-05 · 34.39B params · apache-2.0
 
-**score 48.2** ±2.3 · #418 of 754 · from 4 benchmark results across 3 sources
+**score 48.2** ±2.3 · #421 of 760 · from 4 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>              40.0%  ▂▁▁▄▂▅●█▆▂▂▂ beats 28/58    medium · avg 49%     65%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   72.0%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 191/276  medium · avg 72%     14%  at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   95.9%  ▃·▁▁▂▁▂▅█▇▄● beats 100/100  medium · avg 68%     11%  sharp · at its level · noisy
-<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   88.3%  ▁▁▁▁▁▁▁▂▄█●▃ beats 112/146  easy · avg 82%      7.5%  at its level · noisy
+<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   88.3%  ▁▁▁▁▁▁▁▂▄█●▃ beats 112/146  easy · avg 82%      7.4%  at its level · noisy
 </pre>
 
 </details>

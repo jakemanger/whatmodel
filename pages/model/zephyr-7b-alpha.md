@@ -6,7 +6,7 @@
 
 Hugging Face · released 2023-10 · 7.24B params · mit
 
-**score 38.0** ±1.1 · #614 of 754 · from 10 benchmark results across 6 sources
+**score 38.0** ±1.1 · #619 of 760 · from 10 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -38,10 +38,10 @@ test                                result  vs the others in its run   difficult
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                 18.6%  ▁▁▁▂▂●▂█▆▃▅▃ beats 13/61    medium · avg 39%     32%  typical
-<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/HuggingFaceH4/zephyr-7b-alpha/results_2024-02-12%2016%3A24%3A44.695702.json">Natural Questions (closed book)</a>      26.2%  ▁·▁·▁▂▁▂·▅▂● beats 21/28    medium · avg 49%     13%  at its level
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   66.2%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 122/276  medium · avg 72%    2.8%  at its level · noisy
+<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/HuggingFaceH4/zephyr-7b-alpha/results_2024-02-12%2016%3A24%3A44.695702.json">Natural Questions (closed book)</a>      26.2%  ▁·▁·▁▂▁▂·▅▂● beats 21/28    medium · avg 49%     12%  at its level
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   66.2%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 122/276  medium · avg 72%    2.7%  at its level · noisy
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/HuggingFaceH4/zephyr-7b-alpha/results_2023-12-19%2016%3A57%3A22.897308.json">TriviaQA</a>                             65.9%  ▁··▁█▃▃▁▄▅▄● beats 25/28    easy · avg 74%      1.5%  at its level · noisy
-<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/HuggingFaceH4/zephyr-7b-alpha/results_2023-12-13%2018%3A25%3A28.889934.json">HaluEval QA hallucination detecti…</a>   62.4%  █▁▁·▁▁·▁▁▁●▁ beats 25/27    hard · avg 66%      1.1%  noisy
+<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/HuggingFaceH4/zephyr-7b-alpha/results_2023-12-13%2018%3A25%3A28.889934.json">HaluEval QA hallucination detecti…</a>   62.4%  █▁▁·▁▁·▁▁▁●▁ beats 25/27    hard · avg 66%      1.0%  noisy
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/HuggingFaceH4/zephyr-7b-alpha/results_2023-12-08%2013%3A03%3A17.650169.json">TruthfulQA MC2</a>                       56.0%  ▅▃█▆▁▂●···▁▁ beats 29/31    medium · avg 57%    0.4%  blunt · at its level
 </pre>
 

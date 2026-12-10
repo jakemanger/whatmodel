@@ -6,7 +6,7 @@
 
 AI4Bharat · released 2024-01 · 6.87B params · llama2
 
-**score 30.0** ±5.6 · #907 of 988 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 30.0** ±5.6 · #911 of 992 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

@@ -6,7 +6,7 @@
 
 DeepSeek · released 2024-09 · 235.74B params (21B active) · other (deepseek-license)
 
-**score 53.5** ±0.9 · #325 of 754 · from 6 benchmark results across 3 sources
+**score 53.5** ±0.9 · #328 of 760 · from 6 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄●█▅▆▄▅▂▁▁   #259 of 327*    2.1%      1
-coding       ▁▁▁▃▅▆█●▆▃▃▁   #207 of 483*     40%      2
-math         ▁▁▃▅●▆▅█▄▁▁▁   #332 of 453*    7.4%      1
+agent tasks  ▁▁▄●▇▅▆▄▄▂▁▁   #262 of 330*    2.1%      1
+coding       ▁▁▁▃▅▆█●▆▃▃▁   #208 of 484*     39%      2
+math         ▁▁▃▅●▅▄█▄▁▁▁   #324 of 456*    7.5%      1
 </pre>
 
-<details><summary>agent tasks · #259 of 327 · 2.1% of its score</summary>
+<details><summary>agent tasks · #262 of 330 · 2.1% of its score</summary>
 
 Beats [o3-mini](o3-mini.md), [Llama 4 Maverick (402B-A17B)](llama-4-maverick.md), [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Phi-3.5-mini-instruct](phi-3-5-mini-instruct.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test     result  vs the others in its run   difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #207 of 483 · 40% of its score</summary>
+<details><summary>coding · #208 of 484 · 39% of its score</summary>
 
 Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md), [Devstral 2 (2512)](devstral-2.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank lower overall.
 
@@ -44,13 +44,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #332 of 453 · 7.4% of its score</summary>
+<details><summary>math · #324 of 456 · 7.5% of its score</summary>
 
-Beats [Molmo 2 8B](molmo-2-8b.md) here, though they rank higher overall. Trails [StarCoder2 7B](starcoder2-7b.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md) here, though they rank lower overall.
+Beats [Molmo 2 8B](molmo-2-8b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 
 <pre>
 test                         result  vs the others in its run  difficulty           counts  why
-<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/gsm.summary.json">GSM8K (ZeroEval, zero-shot)</a>   91.5%  ▁▄·▁▄█▅▅●███ beats 24/43  very easy · avg 88%    7.4%  sharp · maxed out
+<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/gsm.summary.json">GSM8K (ZeroEval, zero-shot)</a>   91.5%  ▁▄·▁▄█▅▅●███ beats 24/43  very easy · avg 88%    7.5%  sharp · maxed out
 </pre>
 
 </details>
@@ -60,7 +60,7 @@ test                         result  vs the others in its run  difficulty       
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">MMLU-Redux (ZeroEval, 2,778 quest…</a>   80.2%  ▁·▁▁▄▄▄●█▄▂▁ beats 28/53  easy · avg 76%     34%  typical
-<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>   20.5%  ▁▁▃▆●█▁▁·▁▁▁ beats 31/57  hard · avg 16%     17%  sharp · at its level
+<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>   20.5%  ▁▁▃▆●█▁▁·▁▁▁ beats 31/57  hard · avg 17%     17%  sharp · at its level
 </pre>
 
 </details>

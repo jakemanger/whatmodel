@@ -6,7 +6,7 @@
 
 Boson AI · released 2025-07 · 5.8B params · boson-higgs-audio-2-community
 
-**score 54.7** ±3.2 · #53 of 121 · from 7 benchmark results across 3 sources
+**score 54.4** ±3.2 · #56 of 123 · from 7 benchmark results across 3 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot]
 
 <pre>
 task           vs the others        rank  counts  tests
-voice cloning  ▁·▁▁▁▁▁▁●█▃▃   #26 of 37*     32%      1
+voice cloning  ▁·▁▁▁▁▁▁●█▄▃   #28 of 39*     32%      1
 </pre>
 
-<details><summary>voice cloning · #26 of 37 · 32% of its score</summary>
+<details><summary>voice cloning · #28 of 39 · 32% of its score</summary>
 
 Beats [CosyVoice2-0.5B](cosyvoice2-0-5b.md), [MaskGCT](maskgct.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/sgl-project/sglang-omni/blob/0aafd76b4ef488f1c01987cc856cea77af129d61/docs/cookbook/higgs_tts.md">Seed-TTS-Eval · test-en/test-zh m…</a>    2.1%  ●··▄▄····█▄▄ beats 0/6    avg 3.7%       32%  typical
+<a href="https://github.com/sgl-project/sglang-omni/blob/0aafd76b4ef488f1c01987cc856cea77af129d61/docs/cookbook/higgs_tts.md">Seed-TTS-Eval · test-en/test-zh m…</a>    2.1%  ●··▄▄····█▄▄ beats 0/6    avg 3.6%       32%  typical
 </pre>
 
 </details>
@@ -34,11 +34,11 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://github.com/boson-ai/EmergentTTS-Eval-public/blob/fe02c5d27f2d87751a66e32631aaa73a92d9cbbb/README.md">EmergentTTS · 6-category preferen…</a>   38.9%  ▅▅▃▃█▅●▃·▃·▅ beats 12/16  hard · avg 31%       31%  at its level
-<a href="https://arxiv.org/html/2602.00443v2">RVCBench LibriTTS clean voice clo…</a>   56.0%  ▃·····▂▂▂▃●▆ beats 9/15   medium · avg 46%     14%  blunt · at its level
-<a href="https://github.com/boson-ai/EmergentTTS-Eval-public/blob/fe02c5d27f2d87751a66e32631aaa73a92d9cbbb/README.md">EmergentTTS · 6-category WER (mak…</a>   19.4%  ▂▄··▂●▄··█▄▆ beats 4/16   avg 16%             7.2%  blunt
-<a href="https://github.com/sgl-project/sglang-omni/blob/0aafd76b4ef488f1c01987cc856cea77af129d61/docs/cookbook/higgs_tts.md">MiniMax multilingual test set · 2…</a>   49.9%  ▃·●·▃·····▃█ beats 1/6    avg 44%             6.9%  sharp · noisy
-<a href="https://github.com/sgl-project/sglang-omni/blob/0aafd76b4ef488f1c01987cc856cea77af129d61/docs/cookbook/higgs_tts.md">CV3-Eval multilingual voice clone…</a>   21.2%  ▃·····●···▅█ beats 1/6    avg 20%             5.0%  noisy
+<a href="https://github.com/boson-ai/EmergentTTS-Eval-public/blob/fe02c5d27f2d87751a66e32631aaa73a92d9cbbb/README.md">EmergentTTS · 6-category preferen…</a>   38.9%  ▅▅▃▃█▅●▃·▃·▅ beats 12/16  hard · avg 31%       30%  at its level
+<a href="https://arxiv.org/html/2602.00443v2">RVCBench LibriTTS clean voice clo…</a>   56.0%  ▃·····▂▂▂▃●▆ beats 9/15   medium · avg 47%     14%  blunt · at its level
+<a href="https://github.com/boson-ai/EmergentTTS-Eval-public/blob/fe02c5d27f2d87751a66e32631aaa73a92d9cbbb/README.md">EmergentTTS · 6-category WER (mak…</a>   19.4%  ▂▄··▂●▄··█▄▆ beats 4/16   avg 15%             7.1%  blunt
+<a href="https://github.com/sgl-project/sglang-omni/blob/0aafd76b4ef488f1c01987cc856cea77af129d61/docs/cookbook/higgs_tts.md">MiniMax multilingual test set · 2…</a>   49.9%  ▃·●·▃·····▃█ beats 1/6    avg 42%             7.0%  sharp · noisy
+<a href="https://github.com/sgl-project/sglang-omni/blob/0aafd76b4ef488f1c01987cc856cea77af129d61/docs/cookbook/higgs_tts.md">CV3-Eval multilingual voice clone…</a>   21.2%  ▃·····●···▅█ beats 1/6    avg 19%             5.0%  noisy
 <a href="https://arxiv.org/html/2602.00443v2">RVCBench LibriTTS clean voice clo…</a>   25.0%  ▂●▂··▂·▃▃▃█▂ beats 1/15   avg 8.6%            0.2%  blunt · noisy
 </pre>
 
@@ -54,7 +54,7 @@ source                                    results  share of the score
 <a name="speech-emergent-apache"></a><a href="https://github.com/boson-ai/EmergentTTS-Eval-public/blob/fe02c5d27f2d87751a66e32631aaa73a92d9cbbb/README.md">EmergentTTS-Eval six-category leaderboa…</a>        2   38% ▇▇▇▇▇
 <a name="speech-rvcbench-ccby"></a><a href="https://arxiv.org/html/2602.00443v2">RVCBench: Benchmarking Robustness of Vo…</a>        2   14% ▇▇
 prior: pull toward the middle                        4% ▇
-weighted average                                   = 54.7
+weighted average                                   = 54.4
 </pre>
 
 <sub>Licences: Higgs Audio v3 comparison tables in SGLang-Omni cookbook ([Apache-2.0](../../licenses/speech-higgs3-sglang-apache.txt)) · EmergentTTS-Eval six-category leaderboard ([Apache-2.0](../../licenses/speech-emergent-apache.txt)) · RVCBench: Benchmarking Robustness of Voice Cloning Across Modern Audio Generation Models ([CC BY 4.0](../../licenses/speech-rvcbench-ccby.txt))</sub>

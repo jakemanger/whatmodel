@@ -6,7 +6,7 @@
 
 Google · released 2026-09 · proprietary
 
-**score 37.5** ±3.0 · #95 of 121 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 37.5** ±3.0 · #96 of 123 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

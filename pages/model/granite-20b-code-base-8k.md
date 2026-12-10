@@ -6,7 +6,7 @@
 
 IBM · released 2024-04 · 20.07B params · apache-2.0
 
-**score 38.5** ±1.2 · #603 of 754 · from 7 benchmark results across 2 sources
+**score 38.4** ±1.2 · #611 of 760 · from 7 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃●▆█▇▆▃▃▁   #418 of 483     84%      6
+coding  ▁▁▁▃●▆█▇▆▃▃▁   #419 of 484     84%      6
 </pre>
 
-<details><summary>coding · #418 of 483 · 84% of its score</summary>
+<details><summary>coding · #419 of 484 · 84% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Falcon3 3B Instruct](falcon3-3b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   44.3%  ▁·▂▁▂▆▅█●▄▁▂ beats 25/35  medium · avg 62%     25%  at its level
+<a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   44.3%  ▁·▂▁▂▆▅█●▄▁▂ beats 25/35  medium · avg 62%     24%  at its level
 <a href="https://arxiv.org/html/2405.04324v1">MBPP (maker)</a>                         43.8%  █·▅▃▃▃▅●▃▅·▅ beats 10/15  easy · avg 68%       14%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   18.8%  ▄▇█●▄▇▄▁▇▃·▁ beats 15/35  medium · avg 47%     14%  typical
 <a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   17.7%  ▁·▁▁▄█●▄█▁▅▅ beats 17/35  medium · avg 52%     12%  sharp
@@ -53,7 +53,7 @@ source                                    results  share of the score
 <a name="paper-2405.04324v1"></a><a href="https://arxiv.org/html/2405.04324v1">Granite Code Models: A Family of Open F…</a>        6   84% ▇▇▇▇▇▇▇▇▇▇
 <a name="paper-2406.15877v4-bigcodebench"></a><a href="https://arxiv.org/html/2406.15877v4">BigCodeBench paper</a>                              1   15% ▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 38.5
+weighted average                                   = 38.4
 </pre>
 
 <sub>Licences: Granite Code Models: A Family of Open Foundation Models for Code Intelligence ([CC BY 4.0](../../licenses/paper-2405.04324v1-CC-BY-4.0.txt)) · BigCodeBench paper ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/))</sub>

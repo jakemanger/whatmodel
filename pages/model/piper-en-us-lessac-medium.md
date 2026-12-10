@@ -6,7 +6,7 @@
 
 Open Home Foundation (Piper) · released 2023-06 · mit
 
-**score 46.5** ±5.0 · #77 of 121 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 46.4** ±5.0 · #79 of 123 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 
@@ -36,7 +36,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="speech-paradee-report-ccby"></a><a href="https://arxiv.org/html/2610.06817v1">Paradee: Distilling Kokoro-82M into an …</a>        2   90% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                       10% ▇
-weighted average                                   = 46.5
+weighted average                                   = 46.4
 </pre>
 
 <sub>Licences: Paradee: Distilling Kokoro-82M into an 8M-Parameter Single-Voice TTS Model ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

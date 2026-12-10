@@ -6,7 +6,7 @@
 
 Meta · released 2026-10 · closed weights
 
-**score 79.8** ±1.4 · #14 of 754 · from 6 benchmark results across 2 sources
+**score 79.8** ±1.4 · #14 of 760 · from 6 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,28 +16,30 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄██▅▆▄▅●▁▁    #14 of 327     59%      3
-coding       ▁▁▁▃▅▆█▇▆▃▃●   #12 of 483*     34%      1
+agent tasks  ▁▁▄█▇▅▆▄▄●▁▁    #13 of 330     59%      3
+coding       ▁▁▁▃▅▆█▇▆▃▃●   #12 of 484*     33%      1
 </pre>
 
-<details><summary>agent tasks · #14 of 327 · 59% of its score</summary>
+<details><summary>agent tasks · #13 of 330 · 59% of its score</summary>
+
+Beats [GPT-6.2 Sol](gpt-6-2-sol.md) here, though they rank higher overall.
 
 <pre>
 test                                    result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.1006 IPS  ▁▁▂▃▄█▃●▁▁▁▁ beats 61/75  avg -0.496 IPS     47%  sharp
-<a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">OSWorld 2.1 (partial score) (make…</a>       78.4%  █·██·█··●███ beats 4/7    hard · avg 31%    5.9%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ffe031f9e47ece0bec0b26e9c9b2fb94b9c1c880/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0977 IPS  ▁▁▁▃▃█▂●▂▁▁▁ beats 63/76  avg -0.494 IPS     48%  sharp
+<a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">OSWorld 2.1 (partial score) (make…</a>       78.4%  █·██·█··●███ beats 4/7    hard · avg 31%    5.8%  typical
 <a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">JobBench (maker)</a>                         75.3%  ▃······▃·█▅● beats 7/7    hard · avg 27%    5.7%  at its level
 </pre>
 
 </details>
 
-<details><summary>coding · #12 of 483 · 34% of its score</summary>
+<details><summary>coding · #12 of 484 · 33% of its score</summary>
 
 Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Gemini 4 Hydrogen](gemini-4-hydrogen.md), [Gemini 4 Argon](gemini-4-argon.md) here, though they rank higher overall. Trails [Qwen4-Max](qwen4-max.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1723.2  ▁▂▃▂▅█▄▇▇▆●▂ beats 135/146  avg 1006       34%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1723.2  ▁▂▃▂▅█▄▇▇▆●▂ beats 135/146  avg 1005       33%  sharp
 </pre>
 
 </details>
@@ -58,7 +60,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   81% ▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ffe031f9e47ece0bec0b26e9c9b2fb94b9c1c880/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   81% ▇▇▇▇▇▇▇▇▇▇
 <a name="first-party-meta-scores"></a><a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">Meta vendor-reported benchmark scores f…</a>        4   18% ▇▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 79.8

@@ -6,7 +6,7 @@
 
 Google · released 2025-12 · closed weights
 
-**score 70.1** ±0.6 · #82 of 754 · from 30 benchmark results across 14 sources
+**score 70.1** ±0.6 · #83 of 760 · from 30 benchmark results across 14 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,21 +16,21 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄██▅●▄▅▂▁▁    #93 of 327     14%      6
-coding              ▁▁▁▃▅▆█▇▆●▃▁    #88 of 483     14%      3
+agent tasks         ▁▁▄█▇▅●▄▄▂▁▁    #94 of 330     14%      6
+coding              ▁▁▁▃▅▆█▇▆●▃▁    #89 of 484     14%      3
 chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #36 of 411*    3.0%      1
-math                ▁▁▃▅█▆▅●▄▁▁▁    #71 of 453     41%      6
+math                ▁▁▃▅▇▅▄●▄▁▁▁    #71 of 456     41%      6
 vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #31 of 158    8.6%      5
 web search          ▁▁▁▅▄●▃▃▁▁▁▁    #45 of 87*    1.1%      1
 </pre>
 
-<details><summary>agent tasks · #93 of 327 · 14% of its score</summary>
+<details><summary>agent tasks · #94 of 330 · 14% of its score</summary>
 
-Beats [GPT-5 Pro](gpt-5-pro.md), [GPT-5](gpt-5.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Muse Glimmer 30B](muse-glimmer-30b.md), [Beam 1.0 501B A23B](beam-1-0-501b-a23b.md) here, though they rank lower overall.
+Beats [GPT-5 Pro](gpt-5-pro.md), [GPT-5](gpt-5.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Muse Glimmer 30B](muse-glimmer-30b.md), [GLM-5](glm-5.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#swe_bench_verified.csv">SWE-bench Verified</a>                   75.4%  ▁··▁·▁▂▁▄●▄▁ beats 19/29  hard · avg 20%          6.6%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#swe_bench_verified.csv">SWE-bench Verified</a>                   75.4%  ▁··▁·▁▂▁▄●▄▁ beats 19/29  hard · avg 20%          6.5%  sharp · at its level
 <a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/gemini-3-flash_sierra_2026-03-02/submission.json">τ³-bench banking_knowledge (v1.0.…</a>   27.3%  ▃▃▂▃·▆●▂█▅▅▂ beats 12/25  very hard · avg 4.6%    2.2%  at its level
 <a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   20.2%  ▃··▃·▃█●▃▃▃█ beats 7/14   very hard · avg 3.1%    1.5%  sharp · at its level · noisy
 <a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/gemini-3-flash_sierra_2026-03-02/submission.json">τ³-bench airline (tau2-bench ≥ v1…</a>   82.5%  ▃······▃·▃●▃ beats 4/6    medium · avg 53%        1.3%  typical
@@ -40,14 +40,14 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #88 of 483 · 14% of its score</summary>
+<details><summary>coding · #89 of 484 · 14% of its score</summary>
 
-Beats [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [Qwen3.6 Plus](qwen3-6-plus.md) here, though they rank lower overall.
+Beats [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [MiniMax-M3](minimax-m3.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#swe_bench_verified.csv">SWE-bench Verified</a>                   75.4%  ▁··▁·▁▂▁▄●▄▁ beats 19/29   hard · avg 20%          6.6%  sharp · at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1440.4  ▁▂▃▂▅●▄▇▇▆▂▂ beats 60/146  avg 1006                5.9%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#swe_bench_verified.csv">SWE-bench Verified</a>                   75.4%  ▁··▁·▁▂▁▄●▄▁ beats 19/29   hard · avg 20%          6.5%  sharp · at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1440.4  ▁▂▃▂▅●▄▇▇▆▂▂ beats 60/146  avg 1005                5.8%  sharp
 <a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   20.2%  ▃··▃·▃█●▃▃▃█ beats 7/14    very hard · avg 3.1%    1.5%  sharp · at its level · noisy
 </pre>
 
@@ -64,7 +64,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #71 of 453 · 41% of its score</summary>
+<details><summary>math · #71 of 456 · 41% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md), [DeepSeek V4 Flash (Preview, Apr 2026)](deepseek-v4-flash-preview.md), [Doubao Seed 2.1 Turbo (260628)](doubao-seed-2-1-turbo-260628.md) here, though they rank lower overall.
 
@@ -74,7 +74,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>               17.1%  ▁▂▁▂●▆▃▃▂▁▁▁ beats 18/81    very hard · avg 0.1%     14%  sharp
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0126_outputs/blob/306b8e8d1e91c40beb6b2b003adb89e7951bd204/data/train-00000-of-00001.parquet">MathArena ArXivMath January 2026 …</a>   58.2%  ▂··▄▂▄█●▆▄▄█ beats 12/23    hard · avg 24%          2.8%  at its level
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-1225_outputs/blob/6e427c4860254adc93ee95ebd37dc2b6c6028b4a/data/train-00000-of-00001.parquet">MathArena ArXivMath December 2025…</a>   43.4%  ▃·▃▃█●·▄·▁▁▁ beats 12/18    hard · avg 20%          2.1%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             95.6%  ▃▃▄▃▃▃▆▇█●▃█ beats 168/220  very hard · avg 7.7%    1.0%  sharp · maxed out · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             95.6%  ▃▃▄▃▃▃▆▇█●▃█ beats 168/220  very hard · avg 7.6%    1.1%  sharp · maxed out · noisy
 <a href="https://arxiv.org/abs/2603.26996v1">FormalProofBench (200 graduate-le…</a>   15.0%  ▃▅·▃··▅●█··▃ beats 6/10     very hard · avg 3.4%    0.6%  noisy
 </pre>
 
@@ -89,7 +89,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://deepmind.google/models/model-cards/gemini-3-5-flash/#evaluation">CharXiv (reasoning questions) (ma…</a>   80.3%  ▃·▃·▃▃▃·●▃█▅ beats 5/11     medium · avg 39%       4.3%  typical
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1272.0  ▁▁▂▂▂▂▃▅▅▆●█ beats 127/156  avg 1067               2.1%  blunt
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>   1439.7  ▁▁▁▃▃●▆▃█▃▄▄ beats 11/42    avg 1329               1.3%  blunt
-<a href="https://arxiv.org/html/2608.12262v1">Diagram-MMU diagram question answ…</a>   84.1%  ▄·····▄▄·●·█ beats 4/6      medium · avg 58%       0.5%  blunt
+<a href="https://arxiv.org/html/2608.12262v1">Diagram-MMU diagram question answ…</a>   84.1%  ▄·····▄▄·●·█ beats 4/6      medium · avg 57%       0.5%  blunt
 <a href="https://arxiv.org/html/2610.12402v1">SpaceCast-Bench predictive spatia…</a>   56.7%  ▃·▅▃▅▃··▅··● beats 10/11    very hard · avg 33%    0.4%  blunt · at its level · noisy
 </pre>
 
@@ -116,9 +116,9 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2604.18224v1">WebCompass (overall)</a>                 65.4%  ▅·▃▃▃···▃·▃● beats 7/9      hard · avg 19%          3.3%  at its level
 <a href="https://huggingface.co/datasets/arcprize/arc_agi_v2_public_eval/blob/026789c1c12a4c34580a32e84dcaf5630d7e8f31/gemini-3-flash-preview-thinking-high/results.json">ARC-AGI-2 public evaluation set (…</a>   34.0%  █··▂▅▁▃▁●·▁▃ beats 18/24    very hard · avg 0.4%    2.9%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2606.05104v2">KINA (Knowledge Index of Noah's A…</a>   43.9%  ▁▁▂▁▃▄█▆▄▅●▃ beats 36/39    very hard · avg 22%     2.9%  at its level
-<a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/blob/3e9c9d1a8402aff82356815c106cecaea65cb7d9/gemini-3-flash-preview-thinking-minimal/results.json">ARC-AGI-1 public evaluation set (…</a>   31.9%  ▁·▇▃●·█▇▁·▇▃ beats 8/27     very hard · avg 4.9%    1.9%  sharp · noisy
+<a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/blob/3e9c9d1a8402aff82356815c106cecaea65cb7d9/gemini-3-flash-preview-thinking-minimal/results.json">ARC-AGI-1 public evaluation set (…</a>   31.9%  ▁·▇▃●·█▇▁·▇▃ beats 8/27     very hard · avg 4.8%    1.9%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    66.8%  ▁▂▁▂▅█▄●▂··▁ beats 87/103   very hard · avg 6.4%    1.6%  at its level
-<a href="https://arxiv.org/html/2608.18409v2">SCHEDBench subset, solver-mediate…</a>   12.0%  ▄·●·····▄··█ beats 1/4      very hard · avg 6.0%    0.8%  at its level · noisy
+<a href="https://arxiv.org/html/2608.18409v2">SCHEDBench subset, solver-mediate…</a>   12.0%  ▄·●·····▄··█ beats 1/4      very hard · avg 5.9%    0.8%  at its level · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   86.5%  ▁▂▁●▅█▂▃▃▃▁▁ beats 16/100   very easy · avg 90%     0.0%  blunt
 </pre>
 

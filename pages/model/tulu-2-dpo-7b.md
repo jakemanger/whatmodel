@@ -6,7 +6,7 @@
 
 Allen Institute for AI · released 2023-11 · 7B params · AI2 ImpACT Low-risk; Llama 2 base terms
 
-**score 36.8** ±1.3 · #630 of 754 · from 8 benchmark results across 3 sources
+**score 36.8** ±1.3 · #638 of 760 · from 8 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,18 +16,18 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁●▅▆█▇▆▃▃▁   #464 of 483*     12%      1
+coding          ▁▁▁●▅▆█▇▆▃▃▁   #465 of 484*     13%      1
 chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄   #378 of 411*     36%      2
-math            ▁▁▃▅●▆▅█▄▁▁▁   #320 of 453*     12%      1
+math            ▁▁▃▅●▅▄█▄▁▁▁   #338 of 456*     12%      1
 </pre>
 
-<details><summary>coding · #464 of 483 · 12% of its score</summary>
+<details><summary>coding · #465 of 484 · 13% of its score</summary>
 
-Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7B](tulu-2-7b.md) here, though they rank higher overall. Trails [Falcon3 1B Instruct](falcon3-1b.md), [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md), [Gemma 1.1 2B IT](gemma-1-1-2b.md) here, though they rank lower overall.
+Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7B](tulu-2-7b.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank higher overall. Trails [Falcon3 1B Instruct](falcon3-1b.md), [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md), [Gemma 1.1 2B IT](gemma-1-1-2b.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2311.10702v2">Tulu 2: CodexEval pass@10 (maker)</a>   40.0%  ▃▃●·▆▃▃█▃▂▂▅ beats 5/25   easy · avg 84%     12%  sharp · at its level
+<a href="https://arxiv.org/html/2311.10702v2">Tulu 2: CodexEval pass@10 (maker)</a>   40.0%  ▃▃●·▆▃▃█▃▂▂▅ beats 5/25   easy · avg 84%     13%  sharp · at its level
 </pre>
 
 </details>
@@ -44,9 +44,9 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #320 of 453 · 12% of its score</summary>
+<details><summary>math · #338 of 456 · 12% of its score</summary>
 
-Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank higher overall. Trails [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
+Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall.
 
 <pre>
 test           result  vs the others in its run  difficulty      counts  why
@@ -61,7 +61,7 @@ test           result  vs the others in its run  difficulty      counts  why
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2311.10702v2">BIG-Bench Hard (maker)</a>               45.5%  ▁·····▂●▂▅·▁ beats 6/25     easy · avg 75%       22%  sharp · at its level
 <a href="https://arxiv.org/html/2311.10702v2">MMLU (maker)</a>                         50.7%  ▁▁▃▃▄●▄▁█··▁ beats 10/25    medium · avg 73%     10%  at its level
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   63.9%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 106/276  medium · avg 72%    3.9%  at its level · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   63.9%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 106/276  medium · avg 72%    3.8%  at its level · noisy
 <a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>   44.5%  ▂··▁▃▂●▂█▅▁▂ beats 9/25     medium · avg 59%    2.7%  blunt · at its level
 </pre>
 

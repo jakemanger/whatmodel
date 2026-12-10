@@ -6,7 +6,7 @@
 
 wzhouad (WPO) · released 2024-07 · 8.03B params
 
-**score 55.9** ±1.4 · #324 of 988 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 55.9** ±1.4 · #325 of 992 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

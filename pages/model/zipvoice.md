@@ -6,7 +6,7 @@
 
 k2-fsa (Xiaomi) · released 2025-06 · 0.123B params · apache-2.0
 
-**score 62.1** ±3.4 · #33 of 121 · from 6 benchmark results across 2 sources
+**score 61.6** ±3.4 · #35 of 123 · from 6 benchmark results across 2 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 
@@ -16,19 +16,19 @@ Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot]
 
 <pre>
 task           vs the others       rank  counts  tests
-voice cloning  ▁·▁▁▁▁▁▁▇●▃▃   #18 of 37     80%      4
+voice cloning  ▁·▁▁▁▁▁▁▅●▄▃   #20 of 39     79%      4
 </pre>
 
-<details><summary>voice cloning · #18 of 37 · 80% of its score</summary>
+<details><summary>voice cloning · #20 of 39 · 79% of its score</summary>
 
 Beats [Gemini 3.1 Flash TTS Preview](gemini-3-1-flash-tts-preview.md), [Fun-CosyVoice3-0.5B-2512](fun-cosyvoice3-0-5b-2512.md), [MOSS-TTS v1.5 (8B)](moss-tts-v1-5.md) here, though they rank higher overall. Trails [Qwen3-TTS 12Hz 0.6B Base](qwen3-tts-12hz-0-6b-base.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2604.00688v3">Seed-TTS test-en · speaker simila…</a>   69.7%  ▁·▂▂▂●▆▃▅··▂ beats 12/30  medium · avg 53%     32%  at its level
-<a href="https://arxiv.org/html/2604.00688v3">Seed-TTS test-zh · speaker simila…</a>   75.1%  ▁·▂··▂·●▄·▃▄ beats 6/25   medium · avg 62%     27%  typical
-<a href="https://arxiv.org/html/2604.00688v3">Seed-TTS test-en · Whisper large-…</a>    1.7%  ▁···▂▂▂▂█●▄▂ beats 22/36  avg 3.6%             12%  blunt
-<a href="https://arxiv.org/html/2604.00688v3">Seed-TTS test-zh · Paraformer CER</a>     1.4%  ▁·▂▁▁▁▂●▅█▁▂ beats 9/31   avg 2.1%            8.0%  blunt
+<a href="https://arxiv.org/html/2604.00688v3">Seed-TTS test-en · speaker simila…</a>   69.7%  ▁·▂▂▂●▆▃▅▂·▂ beats 12/32  medium · avg 54%     32%  at its level
+<a href="https://arxiv.org/html/2604.00688v3">Seed-TTS test-zh · speaker simila…</a>   75.1%  ▁·▂··▂●█▆▁▃▆ beats 6/27   medium · avg 63%     27%  typical
+<a href="https://arxiv.org/html/2604.00688v3">Seed-TTS test-en · Whisper large-…</a>    1.7%  ▁···▂▂▂▂█●▅▂ beats 23/38  avg 3.6%             12%  blunt
+<a href="https://arxiv.org/html/2604.00688v3">Seed-TTS test-zh · Paraformer CER</a>     1.4%  ▁·▂▁▁▁▂●▆█▁▂ beats 9/33   avg 2.1%            8.0%  blunt
 </pre>
 
 </details>
@@ -37,7 +37,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2602.00443v2">RVCBench LibriTTS clean voice clo…</a>   58.0%  ▃·····▂▂▂▃█● beats 12/15  medium · avg 46%     16%  blunt · at its level
+<a href="https://arxiv.org/html/2602.00443v2">RVCBench LibriTTS clean voice clo…</a>   58.0%  ▃·····▂▂▂▃█● beats 12/15  medium · avg 47%     16%  blunt · at its level
 <a href="https://arxiv.org/html/2602.00443v2">RVCBench LibriTTS clean voice clo…</a>    5.0%  ▂▂▂··▂·▃▃▃●▂ beats 12/15  avg 8.6%            0.2%  blunt · noisy
 </pre>
 
@@ -49,10 +49,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="speech-omnivoice-report-ccby"></a><a href="https://arxiv.org/html/2604.00688v3">OmniVoice: Towards Omnilingual Zero-Sho…</a>        4   80% ▇▇▇▇▇▇▇▇▇▇
+<a name="speech-omnivoice-report-ccby"></a><a href="https://arxiv.org/html/2604.00688v3">OmniVoice: Towards Omnilingual Zero-Sho…</a>        4   79% ▇▇▇▇▇▇▇▇▇
 <a name="speech-rvcbench-ccby"></a><a href="https://arxiv.org/html/2602.00443v2">RVCBench: Benchmarking Robustness of Vo…</a>        2   16% ▇▇
 prior: pull toward the middle                        5% ▇
-weighted average                                   = 62.1
+weighted average                                   = 61.6
 </pre>
 
 <sub>Licences: OmniVoice: Towards Omnilingual Zero-Shot Text-to-Speech with Diffusion Language Models ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/)) · RVCBench: Benchmarking Robustness of Voice Cloning Across Modern Audio Generation Models ([CC BY 4.0](../../licenses/speech-rvcbench-ccby.txt))</sub>

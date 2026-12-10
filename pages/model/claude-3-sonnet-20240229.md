@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-coding              ▁▁▁▂▄●█▇▆▃▃▁   #368 of 553     38%      7
+coding              ▁▁▁▂▄●█▇▆▃▃▁   #369 of 554     38%      7
 chat &amp; writing      ▁▁▁▃▅▄●█▇▇█▃   #317 of 483     17%      4
-math                ▁▂▃●█▆▅▇▃▁▁▁   #449 of 553    6.7%      3
+math                ▁▁▃●█▇▅█▄▁▁▁   #447 of 556    6.8%      3
 vision &amp; documents  ▁▁▂●▂▃▅▃▆▇█▄   #171 of 194    9.2%      8
 </pre>
 
-<details><summary>coding · #368 of 553 · 38% of its score</summary>
+<details><summary>coding · #369 of 554 · 38% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3-VL 30B-A3B Instruct](qwen3-vl-30b-a3b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Yi 1.5 9B Chat](yi-1-5-9b-chat.md) here, though they rank lower overall.
 
@@ -46,22 +46,22 @@ Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Ins
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       34.9%  ▁▂▂▃▆▆█●▄▄▁▁ beats 89/122   medium · avg 36%    8.2%  sharp · at its level
-<a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   46.8%  ▂▁▁▅█▅●▃▃▅▃▁ beats 36/60    medium · avg 49%    5.0%  sharp · at its level
+<a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   46.8%  ▂▁▁▅█▅●▃▃▅▃▁ beats 36/60    medium · avg 49%    5.1%  sharp · at its level
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1220.0  ▂▁▂▁▃▇█▆▇●▂▂ beats 87/95    avg 1192            1.8%  typical
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1281.5  ▁▁▁▂▃▃●▆▆▇█▃ beats 112/394  avg 1264            1.7%  blunt
 </pre>
 
 </details>
 
-<details><summary>math · #449 of 553 · 6.7% of its score</summary>
+<details><summary>math · #447 of 556 · 6.8% of its score</summary>
 
 Beats [Athene-70B](athene-70b.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 
 <pre>
 test                         result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                  18.2%  ▂▂▅●▄█▆▃▅▂▃▄ beats 16/92   hard · avg 30%          3.7%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                  18.2%  ▂▂▅●▄█▆▃▅▂▃▄ beats 16/92   hard · avg 30%          3.8%  sharp · at its level
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/gsm.summary.json">GSM8K (ZeroEval, zero-shot)</a>   91.5%  ▁▄·▁▄█▅▅●███ beats 25/43   very easy · avg 88%     2.5%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>       2.5%  ▃●▄▃▃▃▆▇█▄▃█ beats 19/220  very hard · avg 7.7%    0.5%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>       2.5%  ▃●▄▃▃▃▆▇█▄▃█ beats 19/220  very hard · avg 7.6%    0.5%  sharp · too hard for it · noisy
 </pre>
 
 </details>
@@ -76,7 +76,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://github.com/princeton-nlp/CharXiv/blob/7ebe88f78dee387691551f071abcb2b9e1a8025b/README.md">CharXiv (reasoning questions)</a>        32.2%  ▂▂▂●▃▂·▂▂··▂ beats 6/13    medium · avg 35%    1.3%  at its level
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1017.4  ▁▁▂●▂▂▃▅▅▆██ beats 13/156  avg 1067            1.2%  blunt
 <a href="https://arxiv.org/html/2406.18521v1#A3.T4">CharXiv descriptive questions (te…</a>   72.8%  █··▄··●··▄·▄ beats 4/6     easy · avg 70%      1.2%  at its level
-<a href="https://arxiv.org/html/2410.07112v2">MMMU val (VHELM, zero-shot exact …</a>   44.7%  ●▄··▄▄█··▄▄█ beats 0/9     medium · avg 51%    1.2%  at its level
+<a href="https://arxiv.org/html/2410.07112v2">MMMU val (VHELM, zero-shot exact …</a>   44.7%  ●▄··▄▄█··▄▄█ beats 0/9     medium · avg 51%    1.1%  at its level
 <a href="https://arxiv.org/html/2410.07112v2">MathVista testmini (VHELM, zero-s…</a>   39.3%  ▃·●···▃▃▃·▃█ beats 1/9     medium · avg 43%    1.0%  at its level
 <a href="https://arxiv.org/html/2406.18521v1#A3.T4">CharXiv reasoning questions (test…</a>   32.4%  ▄··▄▄▄●····▄ beats 4/6     hard · avg 31%      0.6%  at its level
 <a href="https://arxiv.org/html/2501.16411v2">PhysBench physical-world understa…</a>   36.2%  ●▃█··▅▃····▃ beats 0/9     hard · avg 42%      0.3%  blunt
@@ -90,11 +90,11 @@ test                                result  vs the others in its run   difficult
 test                                          result  vs the others in its run   difficulty           counts  why
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">MMLU-Redux (ZeroEval, 2,778 quest…</a>             74.9%  ▁·▁▁▄▄●▅█▄▂▁ beats 19/53   easy · avg 76%         8.9%  at its level
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                           38.7%  ▁▁▁▂▂▃▂█●▃▅▃ beats 42/61   medium · avg 39%       8.3%  at its level
-<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>             18.7%  ▁▁▃▆●█▁▁·▁▁▁ beats 24/57   hard · avg 16%         2.5%  sharp
+<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>             18.7%  ▁▁▃▆●█▁▁·▁▁▁ beats 24/57   hard · avg 17%         2.5%  sharp
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Instruct)</a>                        42.5%  ▃▂·▆▆██▆▅●▃▃ beats 28/33   medium · avg 40%       2.4%  at its level
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>                        53.4%  ▂▁▁▄▂▅▇█▆▂●▂ beats 53/58   medium · avg 49%       2.3%  at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                                   40.6%  ▁▁▁▁▂●▆▅▅██▃ beats 40/233  hard · avg 39%         2.3%  sharp
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  45.4815 WB-Score  ▁·▁▁·▃█▄▇●▅▆ beats 34/52   avg 43.845 WB-Score    2.1%  sharp
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  45.4815 WB-Score  ▁·▁▁·▃█▄▇●▅▆ beats 34/52   avg 43.871 WB-Score    2.1%  sharp
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>             83.7%  ▁▁●▃▄▄█▆▃▂▂▁ beats 10/140  very easy · avg 94%    0.1%  blunt · maxed out · noisy
 </pre>
 
@@ -110,7 +110,7 @@ source                                    results  share of the score
 <a name="zeroeval-published-results"></a><a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">WildEval ZeroEval published results</a>             4   20% ▇▇
 <a name="livebench-model-judgment-apache"></a><a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench model judgments</a>                       1    8% ▇
 <a name="alpaca-eval-leaderboard-apache"></a><a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 1.0 and 2.0 leaderboards</a>             1    8% ▇
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">Epoch AI</a>                                        3    6% ▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">Epoch AI</a>                                        3    7% ▇
 <a name="arena-hard-auto-readme-v0-1"></a><a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard-Auto v0.1 leaderboard</a>                1    5% ▇
 <a name="paper-2406.15877v4-bigcodebench"></a><a href="https://arxiv.org/html/2406.15877v4">BigCodeBench paper</a>                              2    5% ▇
 <a name="aider-code-editing-runs"></a><a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml">Aider code editing benchmark runs</a>               1    4% ▇

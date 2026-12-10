@@ -6,7 +6,7 @@
 
 OpenAI · released 2019-08 · 0.774B params · mit
 
-**score -2.8** ±1.2 · #749 of 754 · from 35 benchmark results across 9 sources
+**score -2.9** ±1.2 · #755 of 760 · from 35 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ●▁▃▅█▆▅█▄▁▁▁   #453 of 453*    0.4%      1
+math  ●▁▃▅▇▅▄█▄▁▁▁   #456 of 456*    0.4%      1
 </pre>
 
-<details><summary>math · #453 of 453 · 0.4% of its score</summary>
+<details><summary>math · #456 of 456 · 0.4% of its score</summary>
 
 Trails [GPT-2 Small (124M)](gpt-2-small.md), [GPT-2 Medium (355M)](gpt-2-medium.md), [GPT-Neo 125M](gpt-neo-125m.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run  difficulty        counts  why
-<a href="https://aclanthology.org/2023.acl-long.830.pdf">GSM8K</a>    0.0%  ●·▂█·······▂ beats 0/9    medium · avg 63%    0.4%  sharp · too hard for it
+<a href="https://aclanthology.org/2023.acl-long.830.pdf">GSM8K</a>    0.0%  ●·▂█·······▂ beats 0/9    medium · avg 63%    0.4%  sharp · too hard for it · noisy
 </pre>
 
 </details>
@@ -34,27 +34,27 @@ test   result  vs the others in its run  difficulty        counts  why
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://aclanthology.org/2021.emnlp-main.564.pdf">OpenBookQA</a>                           19.4%  ●▁▁▁▃▃▆█▁▃▁▁ beats 11/108  very hard · avg 26%     20%  too hard for it · small run · several r…
-<a href="https://aclanthology.org/2021.emnlp-main.564.pdf">ARC Challenge</a>                        23.1%  ●▁▁▁▃▆█▄▂▃▁▁ beats 3/142   very hard · avg 27%     19%  sharp · too hard for it · several runs
+<a href="https://aclanthology.org/2021.emnlp-main.564.pdf">OpenBookQA</a>                           19.4%  ●▁▁▁▃▃▆█▁▃▁▁ beats 11/108  very hard · avg 27%     20%  too hard for it · small run · several r…
+<a href="https://aclanthology.org/2021.emnlp-main.564.pdf">ARC Challenge</a>                        23.1%  ●▁▂▂▄▇█▅▂▃▁▁ beats 3/145   very hard · avg 27%     19%  sharp · too hard for it · several runs
 <a href="https://aclanthology.org/2021.emnlp-main.564.pdf">COPA</a>                                 69.8%  ▁·▁▁▁●▄█▆▂▁▁ beats 16/68   very easy · avg 97%     13%  at its level · several runs
-<a href="https://aclanthology.org/2021.emnlp-main.564.pdf">HellaSwag</a>                            35.0%  ▁▁▁●▂▂▄▆██▄▂ beats 8/136   easy · avg 88%          10%  several runs
+<a href="https://aclanthology.org/2021.emnlp-main.564.pdf">HellaSwag</a>                            35.0%  ▁▁▁●▂▂▄▆██▄▂ beats 8/137   easy · avg 88%          10%  several runs
 <a href="https://aclanthology.org/2021.emnlp-main.564.pdf">ARC Easy</a>                             52.7%  ▁▃●█▆▄▁·▁▁·▁ beats 18/101  very easy · avg 90%    9.1%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2021.emnlp-main.564.pdf">Story Cloze Test</a>                     66.1%  ▃▃●▂▅█▅▂▁··▂ beats 10/50   easy · avg 91%         8.4%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2021.findings-acl.404.pdf">PROST physical reasoning (zero-sh…</a>   26.4%  █···█●·█···█ beats 2/4     easy · avg 86%         5.4%  too hard for it
-<a href="https://aclanthology.org/2022.emnlp-main.335.pdf">COPEN concept identification in c…</a>   33.8%  ▃···▃▃·●·▃·█ beats 3/7     easy · avg 81%         3.8%  too hard for it
+<a href="https://aclanthology.org/2022.emnlp-main.335.pdf">COPEN concept identification in c…</a>   33.8%  ▃···▃▃·●·▃·█ beats 3/7     easy · avg 81%         3.7%  too hard for it
 <a href="https://aclanthology.org/2023.findings-emnlp.152.pdf">12-dataset text classification, 4…</a>   36.4%  ●▂··▂·█···▂▂ beats 0/8     easy · avg 79%         2.8%  blunt · at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.180.pdf">Social IQA</a>                           42.0%  ▁·▁█●▄▅▁▂▃▇▁ beats 17/59   medium · avg 72%       2.3%  blunt
 <a href="https://aclanthology.org/2022.acl-long.565.pdf">PIQA</a>                                 70.3%  ▁▁▂●▄▆█▄▁▁·▁ beats 20/125  easy · avg 89%         1.8%  blunt · at its level
 <a href="https://aclanthology.org/2022.acl-long.565.pdf">BoolQ</a>                                61.2%  ▁····▁▂●▆▅▆▄ beats 19/103  easy · avg 91%         1.7%  noisy
 <a href="https://aclanthology.org/2022.emnlp-main.335.pdf">COPEN conceptual similarity judgm…</a>   11.3%  ▄···█···█●·▄ beats 5/7     hard · avg 22%         0.5%  blunt · too hard for it
-<a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 0.0%  ●·▆▂▄▂▂····▂ beats 0/12    easy · avg 71%         0.5%  sharp · too hard for it
+<a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 0.0%  ●·▆▂▄▂▂····▂ beats 0/12    easy · avg 71%         0.4%  sharp · too hard for it
 <a href="https://aclanthology.org/2023.acl-long.830.pdf">CommonsenseQA</a>                         0.2%  ●····▁·····▁ beats 0/9     easy · avg 76%         0.4%  sharp · too hard for it · several runs
 <a href="https://aclanthology.org/2023.acl-long.830.pdf">StrategyQA</a>                           35.1%  ●········▁▃▁ beats 0/9     hard · avg 62%         0.4%  too hard for it · noisy
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   27.4%  ●▁▁▁▁▁▁▁▂█▅▁ beats 25/276  medium · avg 72%       0.2%  too hard for it · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   26.5%  ▁▁●▁▁▁▁▂▄█▄▃ beats 3/146   easy · avg 82%         0.2%  too hard for it · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   25.0%  ●·▁▁▂▁▂▅█▇▄▁ beats 2/100   medium · avg 68%       0.0%  sharp · too hard for it · noisy
 <a href="https://aclanthology.org/2022.emnlp-main.335.pdf">COPEN conceptual property judgmen…</a>   47.2%  ●·······▁··▁ beats 4/7     very hard · avg 52%    0.0%  blunt · too hard for it · noisy
-<a href="https://aclanthology.org/2023.acl-long.830.pdf">AQuA-RAT</a>                              0.4%  ●·····▁·▁··▁ beats 0/9     medium · avg 54%       0.0%  sharp · too hard for it · noisy
+<a href="https://aclanthology.org/2023.acl-long.830.pdf">AQuA-RAT</a>                              0.4%  ●·····▁·▁··▁ beats 0/9     medium · avg 55%       0.0%  sharp · too hard for it · noisy
 </pre>
 
 </details>
@@ -75,7 +75,7 @@ source                                    results  share of the score
 <a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                           2    0% ▇
 <a name="open-pt-llm-leaderboard"></a><a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open Portuguese LLM Leaderboard</a>                 1    0% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = -2.8
+weighted average                                   = -2.9
 </pre>
 
 <sub>Licences: Coherence boosting: When your pretrained language model is not paying enough attention ([CC BY 4.0](../../licenses/acl-2022-acl-long-565-CC-BY-4-0.txt)) · Surface Form Competition ([CC BY 4.0](../../licenses/acl-2021-emnlp-main-564-CC-BY-4.0.txt)) · CASE: Commonsense-Augmented Score with an Expanded Answer Space ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-180-CC-BY-4-0.txt)) · PROST ([CC BY 4.0](../../licenses/_cc-by-4.0-legalcode.txt)) · COPEN ([CC BY 4.0](../../licenses/copen-emnlp2022-zero-shot-CC-BY-4.0.txt)) · Generative Calibration for In-context Learning ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-152-CC-BY-4-0.txt)) · Large Language Models Are Reasoning Teachers ([CC BY 4.0](../../licenses/acl-2023-acl-long-830-CC-BY-4-0.txt)) · EuroEval leaderboards ([MIT](https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/LICENSE)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt))</sub>

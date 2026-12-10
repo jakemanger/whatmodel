@@ -6,7 +6,7 @@
 
 HKUST Audio · released 2025-01 · 8.57B params · cc-by-nc-4.0
 
-**score 51.7** ±2.6 · #62 of 121 · from 6 benchmark results across 2 sources
+**score 51.0** ±2.6 · #64 of 123 · from 6 benchmark results across 2 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot]
 
 <pre>
 task           vs the others       rank  counts  tests
-voice cloning  ▁·▁▁▁▁●▁▇█▃▃   #31 of 37     97%      4
+voice cloning  ▁·▁▁▁▁●▁▅█▄▃   #33 of 39     97%      4
 </pre>
 
-<details><summary>voice cloning · #31 of 37 · 97% of its score</summary>
+<details><summary>voice cloning · #33 of 39 · 97% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2605.20830v2">Seed-TTS test-en · speaker simila…</a>   58.1%  ●····▄·█▄█▄▄ beats 0/8    medium · avg 53%     53%  at its level · several runs
-<a href="https://arxiv.org/html/2507.14988v1">Seed-TTS test-zh · speaker simila…</a>   67.1%  ▁·●··▂·█▄·▃▄ beats 1/25   medium · avg 62%     21%  at its level
-<a href="https://arxiv.org/html/2605.20830v2">Seed-TTS test-en · Whisper large-…</a>    3.6%  ●···█▄▄·█▄·▄ beats 0/8    avg 3.6%             18%  blunt · several runs
-<a href="https://arxiv.org/html/2507.14988v1">Seed-TTS test-zh · Paraformer CER</a>     4.2%  ●·▂▁▁▁▂▃▅█▁▂ beats 0/31   avg 2.1%            4.6%  blunt
+<a href="https://arxiv.org/html/2605.20830v2">Seed-TTS test-en · speaker simila…</a>   58.1%  ●····▄·█▄█▄▄ beats 0/8    medium · avg 54%     53%  at its level · several runs
+<a href="https://arxiv.org/html/2507.14988v1">Seed-TTS test-zh · speaker simila…</a>   67.1%  ▁·●··▂▂█▆▁▃▆ beats 1/27   medium · avg 63%     21%  at its level
+<a href="https://arxiv.org/html/2605.20830v2">Seed-TTS test-en · Whisper large-…</a>    3.6%  ●···█▄▄·█▄·▄ beats 0/8    avg 3.6%             19%  blunt · several runs
+<a href="https://arxiv.org/html/2507.14988v1">Seed-TTS test-zh · Paraformer CER</a>     4.2%  ●·▂▁▁▁▂▄▆█▁▂ beats 0/33   avg 2.1%            4.6%  blunt
 </pre>
 
 </details>
@@ -40,7 +40,7 @@ source                                    results  share of the score
 <a name="speech-dmospeech2-report-bysa"></a><a href="https://arxiv.org/html/2507.14988v1">DMOSpeech 2: Reinforcement Learning for…</a>        4   53% ▇▇▇▇▇▇
 <a name="speech-raon-opentts-report-ccby"></a><a href="https://arxiv.org/html/2605.20830v2">Raon-OpenTTS: Open Models and Data for …</a>        2   44% ▇▇▇▇▇
 prior: pull toward the middle                        3% ▇
-weighted average                                   = 51.7
+weighted average                                   = 51.0
 </pre>
 
 <sub>Licences: DMOSpeech 2: Reinforcement Learning for Duration Prediction in Metric-Optimized Speech Synthesis ([CC BY-SA 4.0](../../licenses/speech-dmospeech2-report-bysa.txt)) · Raon-OpenTTS: Open Models and Data for Robust Text-to-Speech ([CC BY 4.0](../../licenses/speech-raon-opentts-report-ccby.txt))</sub>

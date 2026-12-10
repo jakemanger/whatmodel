@@ -6,7 +6,7 @@
 
 Google · released 2022-01 · 0.422B params · proprietary
 
-**score 0.8** ±3.0 · comparison only: no current run option verified · from 9 benchmark results across 1 source · † no independently run results verified
+**score 0.7** ±3.0 · comparison only: no current run option verified · from 9 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ●▂▃▆█▆▅▇▃▁▁▁   #551 of 553*    4.7%      1
+math  ●▁▃▆█▇▅█▄▁▁▁   #554 of 556*    4.7%      1
 </pre>
 
-<details><summary>math · #551 of 553 · 4.7% of its score</summary>
+<details><summary>math · #554 of 556 · 4.7% of its score</summary>
 
 Trails [GPT-2 Small (124M)](gpt-2-small.md), [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2201.11903v6">GSM8K (maker)</a>    0.4%  ●·▅▃▃▃·▃·▃▃▅ beats 0/12   easy · avg 67%    4.7%  sharp · too hard for it
+<a href="https://arxiv.org/html/2201.11903v6">GSM8K (maker)</a>    0.4%  ●·▅▃▃▃·▃·▃▃▅ beats 0/12   easy · avg 68%    4.7%  sharp · too hard for it
 </pre>
 
 </details>
@@ -54,7 +54,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="paper-2201.11903v6"></a><a href="https://arxiv.org/html/2201.11903v6">Chain-of-Thought Prompting Elicits Reas…</a>        9   96% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        4% ▇
-weighted average                                   = 0.8
+weighted average                                   = 0.7
 </pre>
 
 <sub>Licences: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models ([CC BY 4.0](../../licenses/paper-2201.11903v6-CC-BY-4-0.txt))</sub>

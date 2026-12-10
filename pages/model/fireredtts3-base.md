@@ -6,7 +6,7 @@
 
 FireRedTeam (Xiaohongshu) · released 2026-08 · 2.12B params · apache-2.0
 
-**score 67.3** ±2.6 · #7 of 121 · from 5 benchmark results across 1 source
+**score 66.9** ±2.6 · #8 of 123 · from 5 benchmark results across 1 source
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 
@@ -16,18 +16,18 @@ Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot]
 
 <pre>
 task           vs the others      rank  counts  tests
-voice cloning  ▁·▁▁▁▁▁▁▇█●▃   #6 of 37     97%      5
+voice cloning  ▁·▁▁▁▁▁▁▅█●▃   #7 of 39     97%      5
 </pre>
 
-<details><summary>voice cloning · #6 of 37 · 97% of its score</summary>
+<details><summary>voice cloning · #7 of 39 · 97% of its score</summary>
 
 Beats [Gemini 3.1 Flash TTS Preview](gemini-3-1-flash-tts-preview.md) here, though they rank higher overall. Trails [dots.tts SOAR 2B](dots-tts-soar.md), [LongCat-AudioDiT-3.5B](longcat-audiodit-3-5b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/FireRedTTS3.md">Seed-TTS test-en · speaker simila…</a>   77.2%  █·█·██·▄·▄·● beats 10/10  medium · avg 53%     29%  typical
-<a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/FireRedTTS3.md">Seed-TTS test-zh · speaker simila…</a>   80.8%  ▃··▃█▅▅··▃·● beats 10/10  medium · avg 62%     28%  typical
-<a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/FireRedTTS3.md">MiniMax multilingual test set · 2…</a>    5.4%  █··█·····█·● beats 3/3    avg 18%              18%  typical
+<a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/FireRedTTS3.md">Seed-TTS test-en · speaker simila…</a>   77.2%  █·█·██·▄·▄·● beats 10/10  medium · avg 54%     29%  typical
+<a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/FireRedTTS3.md">Seed-TTS test-zh · speaker simila…</a>   80.8%  ▃··▃█▅▅··▃·● beats 10/10  medium · avg 63%     28%  typical
+<a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/FireRedTTS3.md">MiniMax multilingual test set · 2…</a>    5.4%  █··█·····█·● beats 3/3    avg 17%              18%  typical
 <a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/FireRedTTS3.md">Seed-TTS test-en · Whisper large-…</a>    1.8%  ▃··▃▅··▅·●▃▅ beats 7/11   avg 3.6%             12%  blunt
 <a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/FireRedTTS3.md">Seed-TTS test-zh · Paraformer CER</a>     0.9%  ▂··▄··▂▂█·●▂ beats 9/11   avg 2.1%             11%  blunt
 </pre>
@@ -42,7 +42,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="speech-ultraeval-audio-apache"></a><a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/FireRedTTS3.md">UltraEval-Audio</a>                      5   97% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             3% ▇
-weighted average                        = 67.3
+weighted average                        = 66.9
 </pre>
 
 <sub>Licences: UltraEval-Audio ([Apache-2.0](../../licenses/speech-ultraeval-audio-apache.txt))</sub>

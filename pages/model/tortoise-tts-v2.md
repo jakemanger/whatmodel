@@ -6,7 +6,7 @@
 
 Tortoise · released 2022-04 · apache-2.0
 
-**score 29.0** ±2.3 · #108 of 121 · from 14 benchmark results across 8 sources
+**score 28.6** ±2.3 · #110 of 123 · from 14 benchmark results across 8 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot]
 
 <pre>
 task           vs the others        rank  counts  tests
-voice cloning  ▁·●▁▁▁▁▁▇█▃▃   #36 of 37*     16%      1
+voice cloning  ▁·●▁▁▁▁▁▅█▄▃   #38 of 39*     17%      1
 </pre>
 
-<details><summary>voice cloning · #36 of 37 · 16% of its score</summary>
+<details><summary>voice cloning · #38 of 39 · 17% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/Edresson/ZS-TTS-Evaluation/blob/a9086e4192b6ccba9f06c492a5ef68b52ae8ccbe/Evaluation/Tortoise_num_autoregressive_samples_256_diffusion_iterations_200/metrics.csv">ZS-TTS-Evaluation · English zero-…</a>    1.1%  █······●··██ beats 1/3    avg 0.0%       16%  typical
+<a href="https://github.com/Edresson/ZS-TTS-Evaluation/blob/a9086e4192b6ccba9f06c492a5ef68b52ae8ccbe/Evaluation/Tortoise_num_autoregressive_samples_256_diffusion_iterations_200/metrics.csv">ZS-TTS-Evaluation · English zero-…</a>    1.1%  █······●··██ beats 1/3    avg 0.0%       17%  typical
 </pre>
 
 </details>
@@ -32,16 +32,16 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                  result  vs the others in its run  difficulty             counts  why
-<a href="https://huggingface.co/datasets/ttsds/listening_test/blob/4d4d98f452b17155d8bf9b44a62754407e21dd96/subjective_results.csv">TTSDS2 listening test · speaker-s…</a>  2.73 / 5  ▅·█●▅·█▃▃▅·▅ beats 6/17   easy · avg 4.03 / 5       41%  at its level
-<a href="https://github.com/Edresson/ZS-TTS-Evaluation/blob/a9086e4192b6ccba9f06c492a5ef68b52ae8ccbe/Evaluation/Tortoise_num_autoregressive_samples_256_diffusion_iterations_200/metrics.csv">ZS-TTS-Evaluation · English zero-…</a>     54.9%  █····●·····▄ beats 2/3    easy · avg 81%           7.5%  at its level
-<a href="https://github.com/boson-ai/EmergentTTS-Eval-public/blob/fe02c5d27f2d87751a66e32631aaa73a92d9cbbb/README.md">EmergentTTS · 6-category preferen…</a>     16.4%  ▅▅●▃█▅▅▃·▃·▅ beats 4/16   hard · avg 31%           6.0%  typical
-<a href="https://arxiv.org/html/2606.21343v1">SAP voice reconstruction · human …</a>     856.2  █▄●····▄··▄▄ beats 3/7    avg 995                  6.0%  typical
-<a href="https://arxiv.org/html/2505.23009v1">EmergentTTS · v1 paper automatic …</a>  3.03 / 5  ●·█·█▄····█▄ beats 0/8    easy · avg 3.93 / 5      5.7%  blunt · at its level
-<a href="https://github.com/boson-ai/EmergentTTS-Eval-public/blob/fe02c5d27f2d87751a66e32631aaa73a92d9cbbb/README.md">EmergentTTS · 6-category WER</a>           28.6%  ▂●··▂▄▄··█▄▆ beats 1/16   avg 16%                  3.9%  blunt
-<a href="https://huggingface.co/datasets/ttsds/listening_test/blob/4d4d98f452b17155d8bf9b44a62754407e21dd96/subjective_results.csv">TTSDS2 listening test · naturalne…</a>  3.22 / 5  ▅··▃▅··▅█▅●█ beats 12/17  medium · avg 3.29 / 5    3.4%  blunt · at its level
+<a href="https://huggingface.co/datasets/ttsds/listening_test/blob/4d4d98f452b17155d8bf9b44a62754407e21dd96/subjective_results.csv">TTSDS2 listening test · speaker-s…</a>  2.73 / 5  ▅·█●▅·█▃▃▅·▅ beats 6/17   easy · avg 4.05 / 5       41%  at its level
+<a href="https://github.com/Edresson/ZS-TTS-Evaluation/blob/a9086e4192b6ccba9f06c492a5ef68b52ae8ccbe/Evaluation/Tortoise_num_autoregressive_samples_256_diffusion_iterations_200/metrics.csv">ZS-TTS-Evaluation · English zero-…</a>     54.9%  █····●·····▄ beats 2/3    easy · avg 81%           7.6%  at its level
+<a href="https://arxiv.org/html/2606.21343v1">SAP voice reconstruction · human …</a>     856.2  █▄●····▄··▄▄ beats 3/7    avg 999                  6.0%  typical
+<a href="https://github.com/boson-ai/EmergentTTS-Eval-public/blob/fe02c5d27f2d87751a66e32631aaa73a92d9cbbb/README.md">EmergentTTS · 6-category preferen…</a>     16.4%  ▅▅●▃█▅▅▃·▃·▅ beats 4/16   hard · avg 31%           5.8%  typical
+<a href="https://arxiv.org/html/2505.23009v1">EmergentTTS · v1 paper automatic …</a>  3.03 / 5  ●·█·█▄····█▄ beats 0/8    easy · avg 3.94 / 5      5.6%  blunt · at its level
+<a href="https://github.com/boson-ai/EmergentTTS-Eval-public/blob/fe02c5d27f2d87751a66e32631aaa73a92d9cbbb/README.md">EmergentTTS · 6-category WER</a>           28.6%  ▂●··▂▄▄··█▄▆ beats 1/16   avg 15%                  3.9%  blunt
+<a href="https://huggingface.co/datasets/ttsds/listening_test/blob/4d4d98f452b17155d8bf9b44a62754407e21dd96/subjective_results.csv">TTSDS2 listening test · naturalne…</a>  3.22 / 5  ▅··▃▅··▅█▅●█ beats 12/17  medium · avg 3.31 / 5    3.4%  blunt · at its level
 <a href="https://huggingface.co/datasets/ttsds/leaderboard_data/blob/09ee7f1fb4cb32bb1ae187dfb4f6b7606e0ede69/ttsds/en_aggregated_multilingual.csv">TTSDS2 multilingual benchmark · E…</a>     87.8%  ▂▂█·▂·█▆●·▄▂ beats 14/17  very easy · avg 89%      2.8%  blunt
 <a href="https://arxiv.org/html/2603.14328v1">CodecMOS-Accent VCTK voice clone …</a>  3.70 / 5  ▄▄●·▄▄▄▄▄·▄█ beats 3/11   easy · avg 4.20 / 5      1.8%  blunt · at its level
-<a href="https://arxiv.org/html/2603.14328v1">CodecMOS-Accent VCTK voice clone …</a>  3.94 / 5  █··▄▄█●▄·▄▄▄ beats 6/11   easy · avg 3.99 / 5      1.6%  blunt · at its level
+<a href="https://arxiv.org/html/2603.14328v1">CodecMOS-Accent VCTK voice clone …</a>  3.94 / 5  █··▄▄█●▄·▄▄▄ beats 6/11   easy · avg 4.00 / 5      1.6%  blunt · at its level
 <a href="https://arxiv.org/html/2606.21343v1">SAP voice reconstruction · TTSDS …</a>     84.1%  ▄····▄▄●▄▄·█ beats 3/7    very easy · avg 86%      1.2%  blunt
 <a href="https://huggingface.co/datasets/ttsds/results/blob/111ccecaa50aec4ca1247c5f5d95c2058f6f2946/results.csv">TTSDS v1 · default four-factor sc…</a>     87.9%  ▂▂····▃·▃▅▂● beats 12/14  very easy · avg 86%      0.5%  blunt
 <a href="https://arxiv.org/html/2606.21343v1">SAP voice reconstruction · WER of…</a>     15.1%  ▄▄▄··█●··▄·▄ beats 5/7    avg 17%                  0.1%  blunt · noisy
@@ -64,7 +64,7 @@ source                                    results  share of the score
 <a name="speech-ttsds2-multilingual-mit"></a><a href="https://huggingface.co/datasets/ttsds/leaderboard_data/blob/09ee7f1fb4cb32bb1ae187dfb4f6b7606e0ede69/ttsds/en_aggregated_multilingual.csv">TTSDS2 multilingual benchmark results</a>           1    3% ▇
 <a name="speech-ttsds-v1-mit"></a><a href="https://huggingface.co/datasets/ttsds/results/blob/111ccecaa50aec4ca1247c5f5d95c2058f6f2946/results.csv">TTSDS v1 published results</a>                      1    0% ▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 29.0
+weighted average                                   = 28.6
 </pre>
 
 <sub>Licences: TTSDS2 listening test results ([MIT](../../licenses/speech-ttsds2-listening-mit.txt)) · ZS-TTS-Evaluation ([MIT](../../licenses/speech-zstts-eval-casanova-mit.txt)) · EmergentTTS-Eval six-category leaderboard ([Apache-2.0](../../licenses/speech-emergent-apache.txt)) · An Evaluation Framework for TTS Voice Reconstruction ([CC BY 4.0](../../licenses/speech-sap-voicerecon-ccby.txt)) · EmergentTTS-Eval v1 paper ([CC BY 4.0](../../licenses/speech-emergent-v1-paper-ccby.txt)) · CodecMOS-Accent: listening-test MOS of zero-shot TTS across English accents ([CC BY 4.0](../../licenses/speech-codecmos-accent-ccby.txt)) · TTSDS2 multilingual benchmark results ([MIT](../../licenses/speech-ttsds2-multilingual-mit.txt)) · TTSDS v1 published results ([MIT](../../licenses/speech-ttsds-v1-mit.txt))</sub>

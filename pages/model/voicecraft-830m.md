@@ -6,7 +6,7 @@
 
 Puyuan Peng et al. (UT Austin) · released 2024-03 · 0.83B params · coqui-public-model-license
 
-**score 32.1** ±4.2 · #103 of 121 · from 3 benchmark results across 1 source · † no independently run results verified
+**score 31.9** ±4.2 · #105 of 123 · from 3 benchmark results across 1 source · † no independently run results verified
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 
@@ -23,7 +23,7 @@ Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot]
 <pre>
 test                                  result  vs the others in its run  difficulty                counts  why
 <a href="https://arxiv.org/html/2403.16973v3">VoiceCraft zero-shot TTS listenin…</a>  4.17 / 5  █········█·● beats 2/2    very easy · avg 4.72 / 5     47%  sharp · small run
-<a href="https://arxiv.org/html/2403.16973v3">VoiceCraft zero-shot TTS set (250…</a>     55.0%  █····█·····● beats 2/2    easy · avg 77%               24%  at its level · small run
+<a href="https://arxiv.org/html/2403.16973v3">VoiceCraft zero-shot TTS set (250…</a>     55.0%  █····█·····● beats 2/2    easy · avg 77%               23%  at its level · small run
 <a href="https://arxiv.org/html/2403.16973v3">VoiceCraft zero-shot TTS set (Lib…</a>      4.5%  █······●···█ beats 1/2    avg 1.0%                     23%  small run
 </pre>
 
@@ -37,7 +37,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="speech-voicecraft-report-bysa"></a><a href="https://arxiv.org/html/2403.16973v3">VoiceCraft: Zero-Shot Speech Editing an…</a>        3   93% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        7% ▇
-weighted average                                   = 32.1
+weighted average                                   = 31.9
 </pre>
 
 <sub>Licences: VoiceCraft: Zero-Shot Speech Editing and Text-to-Speech in the Wild ([CC BY-SA 4.0](../../licenses/speech-voicecraft-report-bysa.txt))</sub>

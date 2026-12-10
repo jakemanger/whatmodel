@@ -22,7 +22,7 @@ Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot]
 
 <pre>
 test                                  result  vs the others in its run  difficulty                counts  why
-<a href="https://arxiv.org/html/2610.06817v1">Paradee small-TTS comparison · 20…</a>  4.01 / 5  ●······█···█ beats 0/2    very easy · avg 4.40 / 5     57%  small run
+<a href="https://arxiv.org/html/2610.06817v1">Paradee small-TTS comparison · 20…</a>  4.01 / 5  ●······█···█ beats 0/2    very easy · avg 4.40 / 5     56%  small run
 <a href="https://arxiv.org/html/2610.06817v1">Paradee small-TTS comparison · 20…</a>      5.5%  ▄··········● beats 2/2    avg 5.6%                     34%  small run
 </pre>
 

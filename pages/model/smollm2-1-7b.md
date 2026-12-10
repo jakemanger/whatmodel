@@ -6,7 +6,7 @@
 
 Hugging Face · released 2024-10 · 1.71B params · apache-2.0
 
-**score 32.6** ±1.0 · #666 of 754 · from 18 benchmark results across 5 sources
+**score 32.6** ±1.0 · #672 of 760 · from 18 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,18 +16,18 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●▆█▇▆▃▃▁   #429 of 483*    6.5%      1
+coding          ▁▁▁▃●▆█▇▆▃▃▁   #430 of 484*    6.6%      1
 chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄    #390 of 411     17%      4
-math            ▁▁●▅█▆▅█▄▁▁▁    #414 of 453     30%      2
+math            ▁▁●▅▇▅▄█▄▁▁▁    #415 of 456     30%      2
 </pre>
 
-<details><summary>coding · #429 of 483 · 6.5% of its score</summary>
+<details><summary>coding · #430 of 484 · 6.6% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall.
 
 <pre>
 test               result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/html/2502.02737v1">HumanEval (maker)</a>   28.1%  ▁▁▁▁▂●▆▆█▅▂▁ beats 40/206  easy · avg 77%    6.5%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2502.02737v1">HumanEval (maker)</a>   28.1%  ▁▁▁▁▂●▆▆█▅▂▁ beats 40/209  easy · avg 77%    6.6%  sharp · at its level · small run
 </pre>
 
 </details>
@@ -40,20 +40,20 @@ Beats [Phi-2 (2.7B)](phi-2.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [Nous-
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1114.8  ▁▁▁●▃▃▃▆▆▇█▃ beats 19/394  avg 1264             10%  blunt
 <a href="https://arxiv.org/html/2501.00656v3">IFEval prompt-level loose</a>            51.6%  ▁●▁▃▁▄▁▁█▃▃▁ beats 1/22    easy · avg 79%      3.2%  at its level
-<a href="https://arxiv.org/html/2501.00656v3">AlpacaEval 2 length-controlled</a>        5.8%  ●▃·▁▁█▇▅·▁·▁ beats 0/22    medium · avg 41%    2.4%  sharp
-<a href="https://arxiv.org/html/2502.02737v1">IFEval (aggregation unspecified) …</a>   56.7%  ▁▂▄●▂▅▆██▅▂▁ beats 20/147  easy · avg 77%      2.1%  at its level · small run
+<a href="https://arxiv.org/html/2501.00656v3">AlpacaEval 2 length-controlled</a>        5.8%  ●▃·▁▁█▇▅·▁·▁ beats 0/22    medium · avg 41%    2.5%  sharp
+<a href="https://arxiv.org/html/2502.02737v1">IFEval (aggregation unspecified) …</a>   56.7%  ▁▂▄●▂▅▆██▅▂▁ beats 22/150  easy · avg 77%      2.1%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>math · #414 of 453 · 30% of its score</summary>
+<details><summary>math · #415 of 456 · 30% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2501.00656v3">GSM8K</a>                       45.3%  ▂●··▃▂▅█▆▃▂▃ beats 1/22   very easy · avg 88%     23%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2501.00656v3">MATH (subset unspecified)</a>   20.3%  ●▃█▂▂▆·····▁ beats 0/22   medium · avg 59%       7.7%  small run · several runs
+<a href="https://arxiv.org/html/2501.00656v3">MATH (subset unspecified)</a>   20.3%  ●▃█▂▂▆·····▁ beats 0/22   medium · avg 59%       7.8%  small run · several runs
 </pre>
 
 </details>
@@ -64,10 +64,10 @@ test                       result  vs the others in its run  difficulty         
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2501.00656v3">BIG-Bench Hard</a>                       39.8%  ▁●·▁▁·▅█·▄▄▁ beats 2/22    medium · avg 73%     15%  sharp · several runs
 <a href="https://arxiv.org/html/2501.00656v3">MMLU</a>                                 34.3%  ●▂·▁·▁▁█·▃▃▅ beats 0/22    easy · avg 76%       14%  typical
-<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   29.9%  ●▂▂▂▃█▃▆▅▄▂▃ beats 1/95    easy · avg 66%      8.7%  at its level
-<a href="https://arxiv.org/html/2502.02737v1">HellaSwag (maker)</a>                    66.1%  ▁▁▁▂▂▂▄●██▄▂ beats 58/136  easy · avg 83%      2.6%  at its level · small run
-<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   50.2%  ▁▁▁▁▁▁●▂▄█▄▃ beats 19/146  easy · avg 82%      1.8%  at its level · noisy
+<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   29.9%  ●▂▂▂▃█▃▆▅▄▂▃ beats 1/95    easy · avg 65%      8.6%  at its level
+<a href="https://arxiv.org/html/2502.02737v1">HellaSwag (maker)</a>                    66.1%  ▁▁▁▂▂▂▄●██▄▂ beats 58/137  easy · avg 83%      2.6%  at its level · small run
 <a href="https://arxiv.org/html/2501.00656v3">PopQA</a>                                16.4%  ▁▁▁●▃▃▁█▁▃·▄ beats 4/21    hard · avg 31%      1.8%  typical
+<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   50.2%  ▁▁▁▁▁▁●▂▄█▄▃ beats 19/146  easy · avg 82%      1.8%  at its level · noisy
 <a href="https://arxiv.org/html/2502.02737v1">PIQA (maker)</a>                         74.4%  ▁▁▂▂▄●█▄▁▁·▁ beats 42/125  easy · avg 84%      1.1%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2501.00656v3">TruthfulQA MC2</a>                       45.3%  ▃●▂·▃▃·▅█▂▅▂ beats 2/21    medium · avg 61%    0.5%  blunt · at its level
 </pre>

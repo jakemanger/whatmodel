@@ -6,7 +6,7 @@
 
 Amazon · released 2025-10 · closed weights
 
-**score 57.2** ±1.4 · #251 of 754 · from 7 benchmark results across 5 sources
+**score 57.2** ±1.4 · #253 of 760 · from 7 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●█▅▆▄▅▂▁▁   #254 of 327*     14%      2
+agent tasks     ▁▁▄●▇▅▆▄▄▂▁▁   #257 of 330*     14%      2
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #193 of 411*     17%      1
 </pre>
 
-<details><summary>agent tasks · #254 of 327 · 14% of its score</summary>
+<details><summary>agent tasks · #257 of 330 · 14% of its score</summary>
 
 Beats [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md) here, though they rank lower overall.
 

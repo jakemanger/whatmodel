@@ -6,7 +6,7 @@
 
 Meta · released 2026-12 · proprietary
 
-**score 76.4** ±2.2 · #27 of 988 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 76.1** ±1.5 · #26 of 760 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,28 +16,29 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▇▅▅▃●▂▁▁   #30 of 365*     16%      1
-coding       ▁▁▁▃▅▇█▇▆▄●▁   #28 of 498*     82%      1
+agent tasks  ▁▁▄█▇▅▆▄●▂▁▁   #26 of 330*     61%      2
+coding       ▁▁▁▃▅▆█▇▆▃●▁   #28 of 484*     38%      1
 </pre>
 
-<details><summary>agent tasks · #30 of 365 · 16% of its score</summary>
+<details><summary>agent tasks · #26 of 330 · 61% of its score</summary>
 
-Beats [Muse Wonder](muse-wonder.md), [GPT-5.5](gpt-5-5.md) here, though they rank higher overall. Trails [GLM-5.4](glm-5-4.md), [Gemini 3.8 Flash](gemini-3-8-flash.md), [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md) here, though they rank lower overall.
+Beats [Muse Wonder](muse-wonder.md), [GPT-5.5](gpt-5-5.md) here, though they rank higher overall. Trails [Claude Opus 4.8](claude-opus-4-8.md), [Qwen4-Max](qwen4-max.md) here, though they rank lower overall.
 
 <pre>
-test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://research.meta.ai/blog/muse-ember-1-1">OSWorld 2.1 (partial score) (make…</a>   75.7%  █·██·●··████ beats 3/7    hard · avg 31%     16%  at its level
+test                                    result  vs the others in its run  difficulty      counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ffe031f9e47ece0bec0b26e9c9b2fb94b9c1c880/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0267 IPS  ▁▁▁▃▃█●▂▂▁▁▁ beats 53/76  avg -0.494 IPS     54%  sharp
+<a href="https://research.meta.ai/blog/muse-ember-1-1">OSWorld 2.1 (partial score) (make…</a>       75.7%  █·██·●··████ beats 3/7    hard · avg 31%    7.2%  at its level
 </pre>
 
 </details>
 
-<details><summary>coding · #28 of 498 · 82% of its score</summary>
+<details><summary>coding · #28 of 484 · 38% of its score</summary>
 
-Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Fable 5](claude-fable-5.md), [GPT-5.5](gpt-5-5.md) here, though they rank higher overall. Trails [Qwen3.8 Max (0902)](qwen3-8-max-0902.md), [Kimi K3](kimi-k3.md), [GLM-5.4](glm-5-4.md) here, though they rank lower overall.
+Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Fable 5](claude-fable-5.md), [GPT-5.5](gpt-5-5.md) here, though they rank higher overall. Trails [Qwen3.8 Max (0902)](qwen3-8-max-0902.md), [GLM-5.4](glm-5-4.md), [Kimi K3](kimi-k3.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1641.9  ▁▂▃▂▅█▄▇▇●▂▂ beats 120/146  avg 1006       82%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1641.9  ▁▂▃▂▅█▄▇▇●▂▂ beats 120/146  avg 1005       38%  sharp
 </pre>
 
 </details>
@@ -48,10 +49,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   82% ▇▇▇▇▇▇▇▇▇▇
-<a name="first-party-meta-scores"></a><a href="https://research.meta.ai/blog/muse-ember-1-1">Meta vendor-reported benchmark scores f…</a>        1   16% ▇▇
-prior: pull toward the middle                        2% ▇
-weighted average                                   = 76.4
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ffe031f9e47ece0bec0b26e9c9b2fb94b9c1c880/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   92% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="first-party-meta-scores"></a><a href="https://research.meta.ai/blog/muse-ember-1-1">Meta vendor-reported benchmark scores f…</a>        1    7% ▇
+prior: pull toward the middle                        1% ▇
+weighted average                                   = 76.1
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

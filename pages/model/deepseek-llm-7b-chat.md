@@ -6,7 +6,7 @@
 
 DeepSeek · released 2023-11 · 7B params · deepseek
 
-**score 36.2** ±1.6 · #637 of 754 · from 8 benchmark results across 1 source · † no independently run results verified
+**score 36.2** ±1.6 · #643 of 760 · from 8 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,18 +16,18 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃●▆█▇▆▃▃▁   #427 of 483*     26%      2
+coding  ▁▁▁▃●▆█▇▆▃▃▁   #428 of 484*     26%      2
 math    ●··········█       #2 of 2*     29%      2
 </pre>
 
-<details><summary>coding · #427 of 483 · 26% of its score</summary>
+<details><summary>coding · #428 of 484 · 26% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall.
 
 <pre>
 test               result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">HumanEval (maker)</a>   45.1%  ▁▁▁▁▂▂▆●█▅▂▁ beats 80/206  easy · avg 82%     17%  sharp · at its level · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">MBPP (maker)</a>        39.0%  ▁▁▁▃●█▆▅▄▁▂▁ beats 17/88   easy · avg 69%    8.7%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">HumanEval (maker)</a>   45.1%  ▁▁▁▁▂▂▆●█▅▂▁ beats 80/209  easy · avg 82%     17%  sharp · at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">MBPP (maker)</a>        39.0%  ▁▁▁▃●█▆▆▄▁▂▁ beats 17/92   easy · avg 69%    8.8%  at its level · small run
 </pre>
 
 </details>
@@ -36,7 +36,7 @@ test               result  vs the others in its run   difficulty      counts  wh
 
 <pre>
 test           result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">GSM8K (maker)</a>   62.6%  ▂▂▂▂▃▄▅▇●█▇▄ beats 104/209  very easy · avg 90%     19%  sharp · at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">GSM8K (maker)</a>   62.6%  ▂▂▂▂▃▄▅▇●██▅ beats 104/215  very easy · avg 90%     19%  sharp · at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">MATH (maker)</a>    14.7%  ▃▅▂▆●▃▅▅█▅▃▂ beats 12/31    medium · avg 46%        10%  small run
 </pre>
 
@@ -46,10 +46,10 @@ test           result  vs the others in its run    difficulty           counts  
 
 <pre>
 test                    result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">BIG-Bench Hard (maker)</a>   43.1%  ▁▁▁▁▂▄●▆█▃▃▁ beats 43/155  medium · avg 72%     16%  sharp · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">MMLU (maker)</a>             49.7%  ▁▁▁▁▁▂▂●█▇▆▃ beats 50/218  easy · avg 77%       13%  at its level · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">C-Eval (maker)</a>           44.7%  ▁···▁▁●▁▂▂▃█ beats 4/33    medium · avg 73%    7.8%  at its level · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">CMMLU (maker)</a>            51.2%  ●·▄····▆▂▄█▄ beats 0/15    easy · avg 75%      7.0%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">BIG-Bench Hard (maker)</a>   43.1%  ▁▁▁▁▂▄●▆█▃▃▁ beats 43/156  medium · avg 72%     16%  sharp · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">MMLU (maker)</a>             49.7%  ▁▁▁▁▁▂▂●█▇▆▃ beats 50/221  easy · avg 77%       13%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">C-Eval (maker)</a>           44.7%  ▁···▁▁●▁▂▂▃█ beats 4/36    medium · avg 73%    7.8%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">CMMLU (maker)</a>            51.2%  ●·▅···█▃▃▅██ beats 0/16    easy · avg 75%      7.0%  at its level · small run
 </pre>
 
 </details>

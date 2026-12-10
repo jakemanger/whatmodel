@@ -6,7 +6,7 @@
 
 Alibaba · released 2023-09 · 14.2B params · tongyi-qianwen
 
-**score 39.9** ±0.9 · #584 of 754 · from 6 benchmark results across 5 sources
+**score 39.9** ±0.9 · #589 of 760 · from 6 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●▆█▇▆▃▃▁   #398 of 483*     40%      1
+coding          ▁▁▁▃●▆█▇▆▃▃▁   #399 of 484*     40%      1
 chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄    #372 of 411     35%      3
 </pre>
 
-<details><summary>coding · #398 of 483 · 40% of its score</summary>
+<details><summary>coding · #399 of 484 · 40% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Granite 3B Code Instruct (2K)](granite-3b-code-instruct-2k.md) here, though they rank lower overall.
 

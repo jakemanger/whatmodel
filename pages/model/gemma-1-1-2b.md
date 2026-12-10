@@ -6,7 +6,7 @@
 
 Google · released 2024-04 · 2.51B params · gemma
 
-**score 30.5** ±0.9 · #680 of 754 · from 9 benchmark results across 7 sources
+**score 30.5** ±0.9 · #686 of 760 · from 9 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-coding          ▁▁▁●▅▆█▇▆▃▃▁   #462 of 483     79%      3
+coding          ▁▁▁●▅▆█▇▆▃▃▁   #463 of 484     79%      3
 chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄   #389 of 411     16%      3
 </pre>
 
-<details><summary>coding · #462 of 483 · 79% of its score</summary>
+<details><summary>coding · #463 of 484 · 79% of its score</summary>
 
 Beats [Qwen3.5 2B](qwen3-5-2b.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7B](tulu-2-7b.md) here, though they rank higher overall. Trails [Falcon3 1B Instruct](falcon3-1b.md), [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md) here, though they rank lower overall.
 

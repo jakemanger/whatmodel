@@ -6,7 +6,7 @@
 
 Fish Audio · released 2026-10 · 35B params (3B active) · fish-audio-research-license
 
-**score 48.5** ±12.7 · #71 of 121 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 48.4** ±12.7 · #73 of 123 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 
@@ -23,8 +23,8 @@ voice cloning  not ranked yet       —      2
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2610.18010v1">Seed-TTS test-en · Whisper large-…</a>    1.5%  ▁···▂▂▂▂█●▄▂ beats 27/36  avg 3.6%         —  not counted yet: no other model in the …
-<a href="https://arxiv.org/html/2610.18010v1">Seed-TTS test-zh · Paraformer CER…</a>    0.8%  ▁·▂▁▁▁▂▃▅█●▂ beats 29/31  avg 2.1%         —  not counted yet: no other model in the …
+<a href="https://arxiv.org/html/2610.18010v1">Seed-TTS test-en · Whisper large-…</a>    1.5%  ▁···▂▂▂▂█●▅▂ beats 28/38  avg 3.6%         —  not counted yet: no other model in the …
+<a href="https://arxiv.org/html/2610.18010v1">Seed-TTS test-zh · Paraformer CER…</a>    0.8%  ▁·▂▁▁▁▂▄▆█●▂ beats 31/33  avg 2.1%         —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -33,9 +33,9 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                  result  vs the others in its run  difficulty             counts  why
-<a href="https://arxiv.org/html/2610.18010v1">MiniMax multilingual 24-language …</a>      3.1%  █·●········█ beats 1/2    avg 2.9%                  35%  blunt · small run
-<a href="https://arxiv.org/html/2610.18010v1">LibriSpeech-PC test-clean (F5-TTS…</a>     60.5%  ▄·····●▄·█▄▄ beats 1/6    medium · avg 52%            —  not counted yet: no other model in the …
-<a href="https://arxiv.org/html/2610.18010v1">LibriSpeech-PC test-clean (F5-TTS…</a>  4.31 / 5  ▄···▄······● beats 2/3    medium · avg 3.13 / 5       —  not counted yet: no other model in the …
+<a href="https://arxiv.org/html/2610.18010v1">MiniMax multilingual 24-language …</a>      3.1%  █·●········█ beats 1/2    avg 2.9%                  36%  blunt · small run
+<a href="https://arxiv.org/html/2610.18010v1">LibriSpeech-PC test-clean (F5-TTS…</a>     60.5%  ▄·····●▄·█▄▄ beats 1/6    medium · avg 53%            —  not counted yet: no other model in the …
+<a href="https://arxiv.org/html/2610.18010v1">LibriSpeech-PC test-clean (F5-TTS…</a>  4.31 / 5  ▄···▄······● beats 2/3    medium · avg 3.17 / 5       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -46,9 +46,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="fish-drama3-report"></a><a href="https://arxiv.org/html/2610.18010v1">Fish Audio Drama 3 technical report (su…</a>        1   35% ▇▇▇▇
-prior: pull toward the middle                       65% ▇▇▇▇▇▇▇▇
-weighted average                                   = 48.5
+<a name="fish-drama3-report"></a><a href="https://arxiv.org/html/2610.18010v1">Fish Audio Drama 3 technical report (su…</a>        1   36% ▇▇▇▇
+prior: pull toward the middle                       64% ▇▇▇▇▇▇▇▇
+weighted average                                   = 48.4
 </pre>
 
 <sub>Licences: Fish Audio Drama 3 technical report ([CC BY 4.0](../../licenses/CC-BY-4.0.txt))</sub>

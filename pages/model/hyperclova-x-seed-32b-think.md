@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▇●▅▃▄▂▁▁   #162 of 368     85%      5
+agent tasks  ▁▁▄█▇●▅▃▃▂▁▁   #163 of 371     85%      5
 web search   ●·▂▆▅█▅▅▁▂▁▁    #99 of 99*     11%      1
 </pre>
 
-<details><summary>agent tasks · #162 of 368 · 85% of its score</summary>
+<details><summary>agent tasks · #163 of 371 · 85% of its score</summary>
 
 Beats [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
@@ -29,7 +29,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">Terminal-Bench Hard (maker)</a>           9.9%  ▂▅▆▂▂●▂▂█▅▅▂ beats 13/27  very hard · avg 2.2%     24%  sharp · small run
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">τ²-bench Telecom (maker)</a>             65.1%  ▁·▅█▆●▂▃▃▂▃▁ beats 52/89  very hard · avg 13%      21%  sharp · at its level
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">τ²-bench Retail (maker)</a>              71.6%  ▁····▂▁▃▆●▃▁ beats 30/44  medium · avg 38%         16%  at its level
-<a href="https://arxiv.org/html/2601.03286v1#S5.T5">τ²-bench Airline (maker)</a>             58.0%  ▁▁·▂▁▃▂▁●▅▂▃ beats 21/42  hard · avg 30%           13%  at its level
+<a href="https://arxiv.org/html/2601.03286v1#S5.T5">τ²-bench Airline (maker)</a>             58.0%  ▁▁·▂▁▃▂▁●▅▂▃ beats 21/42  hard · avg 29%           13%  at its level
 <a href="https://arxiv.org/html/2606.02404v1">K-BrowseComp-Verified (Korean web…</a>    2.3%  ●····█··▃█·▃ beats 0/8    very hard · avg 4.0%     11%  typical
 </pre>
 
@@ -50,8 +50,8 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test               result  vs the others in its run    difficulty        counts  why
-<a href="https://arxiv.org/html/2601.03286v1#S5.T5">HellaSwag (maker)</a>   57.2%  ▁▁▁▂▂▂●▆██▄▂ beats 36/136   medium · avg 64%    6.2%  at its level · small run
-<a href="https://arxiv.org/html/2601.03286v1#S5.T5">MMLU (maker)</a>        87.7%  ▁▁▁▁▁▂▂▆█▇▆● beats 204/218  medium · avg 69%    5.8%  noisy · small run
+<a href="https://arxiv.org/html/2601.03286v1#S5.T5">HellaSwag (maker)</a>   57.2%  ▁▁▁▂▂▂●▆██▄▂ beats 36/137   medium · avg 64%    6.3%  at its level · small run
+<a href="https://arxiv.org/html/2601.03286v1#S5.T5">MMLU (maker)</a>        87.7%  ▁▁▁▁▁▂▂▅█▇▆● beats 207/221  medium · avg 69%    5.9%  noisy · small run
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">PIQA (maker)</a>        76.7%  ▁▁▂▂▄●█▄▁▁·▁ beats 59/125   easy · avg 83%      1.5%  blunt · small run
 </pre>
 

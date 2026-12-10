@@ -6,7 +6,7 @@
 
 BAAI · released 2024-07 · 70.55B params · llama3.1
 
-**score 53.4** ±1.5 · #398 of 988 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 53.4** ±1.4 · #399 of 992 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

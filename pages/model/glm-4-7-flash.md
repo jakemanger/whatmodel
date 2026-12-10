@@ -6,7 +6,7 @@
 
 Z.ai · released 2026-01 · 31.2B params (3B active) · mit
 
-**score 57.6** ±1.1 · #243 of 754 · from 11 benchmark results across 7 sources
+**score 57.6** ±1.1 · #248 of 760 · from 11 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,34 +16,34 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others            rank  counts  tests
-agent tasks     ▁▁▄█●▅▆▄▅▂▁▁     #221 of 327*     10%      3
-coding          ▁▁▁▃▅▆●▇▆▃▃▁     #302 of 483*     22%      3
+agent tasks     ▁▁▄█●▅▆▄▄▂▁▁     #222 of 330*     10%      3
+coding          ▁▁▁▃▅▆●▇▆▃▃▁     #303 of 484*     21%      3
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄     #158 of 411*     11%      1
-math            ▁▁▃▅█▆●█▄▁▁▁     #189 of 453*     11%      2
+math            ▁▁▃▅▇▅●█▄▁▁▁     #190 of 456*     12%      2
 web search                     not ranked yet       —      1
 </pre>
 
-<details><summary>agent tasks · #221 of 327 · 10% of its score</summary>
+<details><summary>agent tasks · #222 of 330 · 10% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run   difficulty           counts  why
-<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>           39.7%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 54/142  hard · avg 24%          10%  sharp · at its level · small run
-<a href="https://huggingface.co/zai-org/GLM-4.7-Flash/blob/7dd20894a642a0aa287e9827cb1a1f7f91386b67/README.md">BrowseComp (maker)</a>           42.8%  ▁·▃▁▁▃●█▄▄▃▄ beats 16/52   very hard · avg 12%       —  not counted yet: no other model in the …
+<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>           39.7%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 54/143  hard · avg 24%          10%  sharp · at its level · small run
+<a href="https://huggingface.co/zai-org/GLM-4.7-Flash/blob/7dd20894a642a0aa287e9827cb1a1f7f91386b67/README.md">BrowseComp (maker)</a>           42.8%  ▁·▃▁▁▃●█▄▄▄▄ beats 16/54   very hard · avg 12%       —  not counted yet: no other model in the …
 <a href="https://huggingface.co/zai-org/GLM-4.7-Flash/blob/7dd20894a642a0aa287e9827cb1a1f7f91386b67/README.md">τ²-bench aggregate (maker)</a>   79.5%  ▁▁▁·▁▁▃▃▃●█▁ beats 22/39   medium · avg 48%          —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>coding · #302 of 483 · 22% of its score</summary>
+<details><summary>coding · #303 of 484 · 21% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [Yi 1.5 9B Chat](yi-1-5-9b-chat.md), [Mistral NeMo Instruct (2407)](mistral-nemo-instruct-2407.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   14.9%  ▁●▁▁·▁▂▃▅▃█▇ beats 1/49    hard · avg 18%       12%  sharp · at its level
-<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>                   39.7%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 54/142  hard · avg 24%       10%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>                   39.7%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 54/143  hard · avg 24%       10%  sharp · at its level · small run
 <a href="https://huggingface.co/zai-org/GLM-4.7-Flash/blob/7dd20894a642a0aa287e9827cb1a1f7f91386b67/README.md">LiveCodeBench v6 (window unspecif…</a>   64.0%  ▂▃▄▄▅●█▆▇▇▄▆ beats 28/72   medium · avg 40%       —  not counted yet: no other model in the …
 </pre>
 
@@ -60,14 +60,14 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #189 of 453 · 11% of its score</summary>
+<details><summary>math · #190 of 456 · 12% of its score</summary>
 
-Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md), [Nemotron Nano 9B v2](nemotron-nano-9b-v2.md), [Qwen3-VL 4B Thinking](qwen3-vl-4b-thinking.md) here, though they rank lower overall.
+Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [OpenThinker3 7B](openthinker3-7b.md), [Olmo 3 7B Think](olmo-3-7b-think.md), [Nemotron Nano 9B v2](nemotron-nano-9b-v2.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   58.3%  ▃▃▄▃▃▃●▇█▄▃█ beats 88/220   very hard · avg 7.7%     11%  sharp · at its level · noisy
-<a href="https://huggingface.co/zai-org/GLM-4.7-Flash/blob/7dd20894a642a0aa287e9827cb1a1f7f91386b67/README.md">AIME 2025 (maker)</a>          91.6%  ▁·▁▁▁▃▅▇█●▃▁ beats 118/136  medium · avg 44%           —  not counted yet: no other model in the …
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   58.3%  ▃▃▄▃▃▃●▇█▄▃█ beats 88/220   very hard · avg 7.6%     12%  sharp · at its level · noisy
+<a href="https://huggingface.co/zai-org/GLM-4.7-Flash/blob/7dd20894a642a0aa287e9827cb1a1f7f91386b67/README.md">AIME 2025 (maker)</a>          91.6%  ▁·▁▁▂▃▅▇█●▃▁ beats 120/138  medium · avg 43%           —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -76,7 +76,7 @@ test                      result  vs the others in its run    difficulty        
 
 <pre>
 test                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/zai-org/GLM-4.7-Flash/blob/7dd20894a642a0aa287e9827cb1a1f7f91386b67/README.md">BrowseComp (maker)</a>   42.8%  ▁·▃▁▁▃●█▄▄▃▄ beats 16/52  very hard · avg 12%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/zai-org/GLM-4.7-Flash/blob/7dd20894a642a0aa287e9827cb1a1f7f91386b67/README.md">BrowseComp (maker)</a>   42.8%  ▁·▃▁▁▃●█▄▄▄▄ beats 16/54  very hard · avg 12%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -85,15 +85,15 @@ test                result  vs the others in its run  difficulty           count
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         60.5%  ▁▁▁▁▂▃▆●▅██▃ beats 88/233  hard · avg 39%           24%  sharp · at its level
-<a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1151.3  ▁·▂▁▄●▅▃█▄▁▁ beats 20/62   avg 1041                8.3%  typical
-<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">RobloxQA v2.0 multiple choice (To…</a>   83.1%  ▁▁●▁█▄▃▃▆▂▂▂ beats 3/49    easy · avg 78%          8.0%  typical
-<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   94.1%  ▂·▂▂·▂·▃▃·█● beats 13/14   easy · avg 81%          6.6%  typical
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         60.5%  ▁▁▁▁▂▃▆●▅██▃ beats 88/233  hard · avg 39%           25%  sharp · at its level
+<a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1151.3  ▁·▂▁▄●▅▃█▄▁▁ beats 20/62   avg 1040                8.2%  typical
+<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">RobloxQA v2.0 multiple choice (To…</a>   83.1%  ▁▁●▁█▄▃▃▆▂▂▂ beats 3/49    easy · avg 77%          7.8%  typical
+<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   94.1%  ▂·▂▂·▂·▃▃·█● beats 13/14   easy · avg 81%          6.5%  typical
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), val…</a>   74.8%  ▂··▂▂·▂▆●█·▄ beats 7/15    medium · avg 64%        4.8%  at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 34/170  very hard · avg 5.6%    2.9%  sharp · too hard for it · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   90.7%  ▁▂▁▂▅●▂▃▃▃▁▁ beats 53/100  very easy · avg 90%     0.0%  blunt
-<a href="https://huggingface.co/zai-org/GLM-4.7-Flash/blob/7dd20894a642a0aa287e9827cb1a1f7f91386b67/README.md">Humanity's Last Exam (maker)</a>         14.4%  ▁▁▁▄▆●▅█▆▂▂▁ beats 36/118  very hard · avg 3.9%       —  not counted yet: no other model in the …
-<a href="https://huggingface.co/zai-org/GLM-4.7-Flash/blob/7dd20894a642a0aa287e9827cb1a1f7f91386b67/README.md">GPQA (subset unspecified) (maker)</a>    75.2%  ▂▁▂▂▄▃▆▃▅●▃▃ beats 89/106  very hard · avg 32%        —  not counted yet: no other model in the …
+<a href="https://huggingface.co/zai-org/GLM-4.7-Flash/blob/7dd20894a642a0aa287e9827cb1a1f7f91386b67/README.md">Humanity's Last Exam (maker)</a>         14.4%  ▁▁▁▄▆●▅█▆▂▂▁ beats 36/120  very hard · avg 3.9%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/zai-org/GLM-4.7-Flash/blob/7dd20894a642a0aa287e9827cb1a1f7f91386b67/README.md">GPQA (subset unspecified) (maker)</a>    75.2%  ▂▁▂▂▄▃▆▃▅●▃▃ beats 91/108  very hard · avg 32%        —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -104,7 +104,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">Epoch AI</a>                                        3   39% ▇▇▇▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">Epoch AI</a>                                        3   40% ▇▇▇▇▇
 <a name="roblox-llm-leaderboard"></a><a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Roblox LLM Leaderboard</a>                          2   20% ▇▇
 <a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                           2   11% ▇
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   11% ▇

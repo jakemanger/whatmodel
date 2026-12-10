@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-09 · proprietary
 
-**score 72.4** ±1.4 · #58 of 754 · from 8 benchmark results across 1 source · † no independently run results verified
+**score 72.4** ±1.4 · #60 of 760 · from 8 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄██▅▆●▅▂▁▁    #62 of 327     24%      3
-coding              ▁▁▁▃▅▆█▇▆▃●▁    #41 of 483     31%      4
+agent tasks         ▁▁▄█▇▅▆●▄▂▁▁    #63 of 330     24%      3
+coding              ▁▁▁▃▅▆█▇▆▃●▁    #42 of 484     32%      4
 vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄   #20 of 158*     21%      1
 </pre>
 
-<details><summary>agent tasks · #62 of 327 · 24% of its score</summary>
+<details><summary>agent tasks · #63 of 330 · 24% of its score</summary>
 
 Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md) here, though they rank higher overall. Trails [Claude Sonnet 4.6](claude-sonnet-4-6.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
@@ -34,15 +34,15 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #41 of 483 · 31% of its score</summary>
+<details><summary>coding · #42 of 484 · 32% of its score</summary>
 
-Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Grok 4.7](grok-4-7.md) here, though they rank lower overall.
+Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen3.8-Flash-Next](qwen3-8-flash-next.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">SWE-bench Multilingual (maker)</a>       80.5%  ▁··▂▂▃▆█●▂▁▁ beats 57/69  hard · avg 29%       13%  typical
 <a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">SWE-bench Pro public set, Qwen-re…</a>   63.3%  ▂·····▂·▂█▃● beats 12/12  hard · avg 22%      8.3%  at its level
-<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">LiveCodeBench v6 (window unspecif…</a>   92.6%  ▃▅█▅▅▃▅···▃● beats 16/16  medium · avg 36%    7.8%  typical
+<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">LiveCodeBench v6 (window unspecif…</a>   92.6%  ▃▅█▅▅▃▅···▃● beats 16/16  medium · avg 36%    7.9%  typical
 <a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">DeepSWE v1.1 (resolved) (maker)</a>      57.8%  ▄····▄··●▄·▄ beats 2/5    hard · avg 19%      2.6%  at its level · noisy
 </pre>
 
@@ -54,7 +54,7 @@ Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.m
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">CharXiv (reasoning questions) (ma…</a>   83.5%  ▄▂▄▆▄▄▆··▄●▂ beats 17/21  medium · avg 40%     21%  typical
+<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">CharXiv (reasoning questions) (ma…</a>   83.5%  ▄▂▄▆▄▄▆··▄●▂ beats 17/21  medium · avg 39%     21%  typical
 </pre>
 
 </details>
@@ -63,9 +63,9 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">GPQA Diamond (maker)</a>                 91.0%  ▁▁▁▁▂▃▅▆▇█●▂ beats 305/353  hard · avg 41%           23%  sharp
-<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">Humanity's Last Exam (maker)</a>         36.5%  ▁▁▁▄▆▇▅█●▂▂▁ beats 93/118   very hard · avg 5.6%     17%  at its level
-<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">IFBench (aggregation unspecified)…</a>   81.5%  ▅▃▁▄▅▁▃▅█●▁▁ beats 88/90    medium · avg 45%        7.5%  typical
+<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">GPQA Diamond (maker)</a>                 91.0%  ▁▁▁▁▂▃▅▆▇█●▂ beats 308/356  hard · avg 41%           23%  sharp
+<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">Humanity's Last Exam (maker)</a>         36.5%  ▁▁▁▄▆▆▅█●▂▂▁ beats 94/120   very hard · avg 5.6%     17%  at its level
+<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">IFBench (aggregation unspecified)…</a>   81.5%  ▅▃▁▄▅▁▃▅█●▁▁ beats 90/92    medium · avg 45%        7.5%  typical
 </pre>
 
 </details>

@@ -6,43 +6,43 @@
 
 frontier-infra · released 2026-10 · apache-2.0
 
-**score 58.5** ±3.5 · #123 of 355 · from 9 benchmark results across 1 source
+**score 55.3** ±3.5 · #220 of 515 · from 9 benchmark results across 1 source
 
 ## What it's good at
 
 <sub>● marks Jebadiah 27B v2.1 (Ollaya Q4\_K\_M) among every model on that task or test, worst to best.</sub>
 
 <pre>
-task                   vs the others        rank  counts  tests
-knowledge &amp; reasoning  ▁▂▂▂▂▃▃▅▅●█▂   #94 of 263     45%      5
-workflows              ▁▁▁▂▁▂▂▆●▄▁▁   #44 of 114     50%      4
+task                   vs the others         rank  counts  tests
+knowledge &amp; reasoning  ▁▂▃▃▃▅●█▃▁·▁   #154 of 408     45%      5
+workflows              ▁▁▁▂▁▂▂▆●▄▁▁    #44 of 114     50%      4
 </pre>
 
-<details><summary>knowledge &amp; reasoning · #94 of 263 · 45% of its score</summary>
+<details><summary>knowledge &amp; reasoning · #154 of 408 · 45% of its score</summary>
 
-Beats [StartLux-Decision v1.1 4B](decision-startlux-decision-v1-1-4b-instant.md), [KnowLine 4B Gen5.5](decision-knowline-4b-gen5-5.md), [Jeffan-4B-2010](decision-jeffan-4b-2010.md) here, though they rank higher overall. Trails [Solar Decide](solar-decide.md), [Clef-flash](clef-flash.md), [JPT-35B-A3B](decision-jpt-35b-a3b.md) here, though they rank lower overall.
+Beats [Valen-Decision 1.5 9B](decision-valen-1-5-9b.md), [mentat-Spice-4B](decision-mentat-spice-4b.md), [GS1 9B](decision-gs1-9b.md) here, though they rank higher overall. Trails [decisio 0.4.0 (Qwen3.6-35B-A3B) (decision readout)](decision-decisio-0-4-0-qwen3-6-35b-a3b.md), [Solar Decide](solar-decide.md), [Clef-flash](clef-flash.md) here, though they rank lower overall.
 
 <pre>
 test                            result  vs the others in its run  difficulty           counts  why
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · PubMedQA</a>                80.8%  ▃▂▃▃·▂▃▃▆█▆● beats 25/25  easy · avg 69%          16%  typical
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · BoolQ</a>                   89.7%  ▁··▃▃▁▄▁▃█▇● beats 25/25  easy · avg 84%          12%  typical
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · SQuAD 2 answerability</a>   86.6%  ▁▁▃▁▇█▃▃●▃·▁ beats 22/25  easy · avg 80%         6.5%  blunt
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · VitaminC verification</a>   80.3%  ▁···▃·▄█●··▁ beats 21/25  easy · avg 78%         6.3%  blunt
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · MultiNLI</a>                87.0%  ▂··▄██▂●▆█▆▂ beats 12/25  very easy · avg 87%    3.9%  blunt
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · PubMedQA</a>                80.8%  ▃▂▃▃·▂▃▃▆█▆● beats 25/25  easy · avg 72%          16%  typical
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · BoolQ</a>                   89.7%  ▁··▃▃▁▄▁▃█▇● beats 25/25  very easy · avg 86%     12%  typical
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · VitaminC verification</a>   80.3%  ▁···▃·▄█●··▁ beats 21/25  easy · avg 79%         6.7%  blunt
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · SQuAD 2 answerability</a>   86.6%  ▁▁▃▁▇█▃▃●▃·▁ beats 22/25  easy · avg 81%         6.4%  blunt
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · MultiNLI</a>                87.0%  ▂··▄██▂●▆█▆▂ beats 12/25  very easy · avg 88%    4.1%  blunt
 </pre>
 
 </details>
 
 <details><summary>workflows · #44 of 114 · 50% of its score</summary>
 
-Beats [Clef-omni](clef-omni.md) here, though they rank higher overall. Trails [StartLux-Decision v1.1 2B](decision-startlux-decision-v1-1-2b-instant.md), [Solar Decide](solar-decide.md), [openjev (DecisionBench ec4ff3df)](decisionbench-razorback16-openjev-ec4ff3df.md) here, though they rank lower overall.
+Trails [Solar Decide](solar-decide.md), [openjev (DecisionBench ec4ff3df)](decisionbench-razorback16-openjev-ec4ff3df.md), [StartLux-Decision v1.1 2B](decision-startlux-decision-v1-1-2b-instant.md) here, though they rank lower overall.
 
 <pre>
 test                           result  vs the others in its run  difficulty        counts  why
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · SummEval relevance</a>     52.1%  ▁··▁▂▁▅··▃█● beats 24/25  medium · avg 41%     17%  at its level
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · PAWS paraphrase</a>        82.8%  ▂▂▂▂·▃●▆·▂·▁ beats 17/25  easy · avg 81%       14%  typical
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · Aegis 2 safety</a>         81.2%  ▂·▁▁▂·▃▃▂●▃▁ beats 20/25  easy · avg 77%       12%  typical
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · SummEval consistency</a>   83.3%  ▁·▁▁··▁▁▁▁▄● beats 19/25  easy · avg 75%      6.3%  sharp · noisy
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · SummEval relevance</a>     52.1%  ▁··▁▂▁▅··▃█● beats 24/25  medium · avg 44%     16%  at its level
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · PAWS paraphrase</a>        82.8%  ▂▂▂▂·▃●▆·▂·▁ beats 17/25  easy · avg 83%       15%  typical
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · Aegis 2 safety</a>         81.2%  ▂·▁▁▂·▃▃▂●▃▁ beats 20/25  easy · avg 80%       12%  typical
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · SummEval consistency</a>   83.3%  ▁·▁▁··▁▁▁▁▄● beats 19/25  easy · avg 79%      6.1%  sharp · noisy
 </pre>
 
 </details>
@@ -55,7 +55,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="ollaya-oct2026-original-runs"></a><a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · original runs</a>               9   95% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             5% ▇
-weighted average                        = 58.5
+weighted average                        = 55.3
 </pre>
 
 <sub>Licences: Ollaya · original runs ([Apache-2.0](../../licenses/ollaya-Apache-2.0.txt))</sub>

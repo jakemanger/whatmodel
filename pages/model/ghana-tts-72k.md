@@ -6,7 +6,7 @@
 
 GhanaNLP · released 2026-06 · 0.652B params · mit
 
-**score 61.9** ±7.3 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 61.6** ±7.3 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot]
 
 <pre>
 task           vs the others        rank  counts  tests
-voice cloning  ▁·▁▁▁▁▁▁●█▃▃   #25 of 43*     79%      1
+voice cloning  ▁·▁▁▁▁▁▁●█▄▂   #27 of 45*     79%      1
 </pre>
 
-<details><summary>voice cloning · #25 of 43 · 79% of its score</summary>
+<details><summary>voice cloning · #27 of 45 · 79% of its score</summary>
 
 Beats [Gemini 3.1 Flash TTS Preview](gemini-3-1-flash-tts-preview.md), [MOSS-TTS v1.5 (8B)](moss-tts-v1-5.md), [GLM-TTS](glm-tts.md) here, though they rank higher overall. Trails [E2 TTS Base (F5-TTS reproduction)](e2-tts-base.md), [DMOSpeech 2](dmospeech-2.md), [Qwen3-TTS 12Hz 0.6B Base](qwen3-tts-12hz-0-6b-base.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/spaces/ghananlpcommunity/nsanku-tts-benchmark/blob/41b828ed6803bd052b1bef94bb6802fecd2edf8c/bundled_data.json">nsanku TTS Benchmark · 7 Ghanaian…</a>   19.6%  ●··········▄ beats 1/2    avg 46%        79%  small run
+<a href="https://huggingface.co/spaces/ghananlpcommunity/nsanku-tts-benchmark/blob/41b828ed6803bd052b1bef94bb6802fecd2edf8c/bundled_data.json">nsanku TTS Benchmark · 7 Ghanaian…</a>   19.6%  ●··········▄ beats 1/2    avg 45%        79%  small run
 </pre>
 
 </details>
@@ -38,7 +38,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="nsanku-tts-benchmark-mit"></a><a href="https://huggingface.co/spaces/ghananlpcommunity/nsanku-tts-benchmark/blob/41b828ed6803bd052b1bef94bb6802fecd2edf8c/bundled_data.json">nsanku TTS Benchmark (submitted / maker…</a>        1   79% ▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                       21% ▇▇▇
-weighted average                                   = 61.9
+weighted average                                   = 61.6
 </pre>
 
 <sub>Licences: nsanku TTS Benchmark ([MIT](https://huggingface.co/spaces/ghananlpcommunity/nsanku-tts-benchmark/blob/41b828ed6803bd052b1bef94bb6802fecd2edf8c/README.md))</sub>

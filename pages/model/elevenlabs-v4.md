@@ -6,7 +6,7 @@
 
 ElevenLabs · released 2026-09 · proprietary
 
-**score 38.1** ±4.3 · #92 of 121 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 38.1** ±4.3 · #94 of 123 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 
@@ -23,7 +23,7 @@ Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot]
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://huggingface.co/canberkkkkkk/ema-lightning/blob/7a6ba1ad216bb2f1da9863f80ac8770a6a807632/README.md#benchmarks">Freya-TR-Eval Turkish TTS intelli…</a>    1.4%  ▄········●██ beats 2/6    avg 0.3%       89%  typical
-<a href="https://arxiv.org/html/2610.18010v1">MiniMax multilingual 24-language …</a>    2.5%  █·█········● beats 2/2    avg 2.9%      3.9%  blunt · small run
+<a href="https://arxiv.org/html/2610.18010v1">MiniMax multilingual 24-language …</a>    2.5%  █·█········● beats 2/2    avg 2.9%      4.1%  blunt · small run
 </pre>
 
 </details>

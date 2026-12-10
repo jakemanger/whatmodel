@@ -6,7 +6,7 @@
 
 Mistral AI · released 2024-07 · 7.25B params · apache-2.0
 
-**score 43.5** ±1.3 · #525 of 754 · from 4 benchmark results across 4 sources
+**score 43.5** ±1.3 · #531 of 760 · from 4 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▁▃●█▆▅█▄▁▁▁   #361 of 453*    4.6%      1
+math  ▁▁▃●▇▅▄█▄▁▁▁   #361 of 456*    4.6%      1
 </pre>
 
-<details><summary>math · #361 of 453 · 4.6% of its score</summary>
+<details><summary>math · #361 of 456 · 4.6% of its score</summary>
 
-Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
+Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall. Trails [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/mistralai/Mathstral-7B-v0.1/blob/ec3a48484ef241dfe03282edcb0f25e564923823/README.md#evaluation">MATH (subset unspecified) (maker)</a>   56.6%  ▂▄▃▃●▆▅▅▃▃▄▁ beats 34/81  medium · avg 64%    4.6%  at its level · noisy
+<a href="https://huggingface.co/mistralai/Mathstral-7B-v0.1/blob/ec3a48484ef241dfe03282edcb0f25e564923823/README.md#evaluation">MATH (subset unspecified) (maker)</a>   56.6%  ▂▄▃▃●▇▅▅▃▃▄▁ beats 34/82  medium · avg 64%    4.6%  at its level · noisy
 </pre>
 
 </details>
@@ -36,7 +36,7 @@ test                               result  vs the others in its run  difficulty 
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                 24.5%  ▁▁▁▂▂▃●█▆▃▅▃ beats 18/61  medium · avg 39%     57%  at its level
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro/blob/f418b116db00b065c2aea046518d8fcf74d39872/eval_results/model_outputs_mathstral-7B_5shots.zip">MMLU-Pro</a>                             42.0%  ▃▂▅●▃·█▃▅··▂ beats 9/23   medium · avg 55%     27%  at its level
-<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>    9.0%  ▁▁●▆██▁▁·▁▁▁ beats 7/57   hard · avg 16%       10%  sharp · too hard for it
+<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>    9.0%  ▁▁●▆██▁▁·▁▁▁ beats 7/57   hard · avg 17%       10%  sharp · too hard for it
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 Microsoft · released 2023-11 · 13B params · other (microsoft-research-license)
 
-**score 34.2** ±2.8 · #655 of 754 · from 5 benchmark results across 2 sources
+**score 34.2** ±2.8 · #661 of 760 · from 5 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

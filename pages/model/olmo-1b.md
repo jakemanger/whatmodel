@@ -6,7 +6,7 @@
 
 Allen Institute for AI · released 2024-02 · 1.18B params · apache-2.0
 
-**score 20.8** ±1.7 · #720 of 754 · from 8 benchmark results across 1 source · † no independently run results verified
+**score 20.7** ±1.7 · #727 of 760 · from 8 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,7 +26,7 @@ test                   result  vs the others in its run  difficulty           co
 <a href="https://arxiv.org/html/2402.00838v4">HellaSwag (maker)</a>       62.5%  ▂·····●▂·▂·█ beats 1/8    very easy · avg 91%     16%  at its level
 <a href="https://arxiv.org/html/2402.00838v4">WinoGrande (maker)</a>      58.9%  ▂····●·▂·▂▂█ beats 1/8    easy · avg 87%          16%  typical
 <a href="https://arxiv.org/html/2402.00838v4">SciQ (maker)</a>            88.1%  ▂·●···▂·▂·█▂ beats 1/8    very easy · avg 98%     13%  blunt
-<a href="https://arxiv.org/html/2402.00838v4">OpenBookQA (maker)</a>      46.4%  ▄·····▄●▄██▄ beats 2/8    easy · avg 81%          12%  typical
+<a href="https://arxiv.org/html/2402.00838v4">OpenBookQA (maker)</a>      46.4%  ▄·····▄●▄██▄ beats 2/8    easy · avg 82%          12%  typical
 <a href="https://arxiv.org/html/2402.00838v4">ARC Easy (maker)</a>        58.1%  ▃···●·▃··▃▅█ beats 1/8    easy · avg 85%          10%  blunt · at its level
 <a href="https://arxiv.org/html/2402.00838v4">BoolQ (maker)</a>           60.7%  ●····▃··█▃·▃ beats 0/8    easy · avg 89%         8.6%  at its level
 <a href="https://arxiv.org/html/2402.00838v4">PIQA (maker)</a>            73.7%  ▄····●·▄▄▄██ beats 1/8    easy · avg 87%         6.1%  blunt · at its level
@@ -42,7 +42,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="paper-2402.00838v4"></a><a href="https://arxiv.org/html/2402.00838v4">OLMo: Accelerating the Science of Langu…</a>        8   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 20.8
+weighted average                                   = 20.7
 </pre>
 
 <sub>Licences: OLMo: Accelerating the Science of Language Models ([CC BY 4.0](../../licenses/paper-2402.00838v4-CC-BY-4.0.txt))</sub>

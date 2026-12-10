@@ -6,7 +6,7 @@
 
 OpenAI · released 2020-06 · proprietary
 
-**score 31.4** ±0.7 · comparison only: no current run option verified · from 54 benchmark results across 19 sources
+**score 31.3** ±0.7 · comparison only: no current run option verified · from 54 benchmark results across 19 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▂●▆█▆▅▇▃▁▁▁   #509 of 553    6.6%      2
+math  ▁▁●▆█▇▅█▄▁▁▁   #515 of 556    6.6%      2
 </pre>
 
-<details><summary>math · #509 of 553 · 6.6% of its score</summary>
+<details><summary>math · #515 of 556 · 6.6% of its score</summary>
 
-Beats [Yi 34B Chat](yi-34b-chat.md), [Command R (03-2024)](command-r-03-2024.md), [Molmo 7B-D (0924)](molmo-7b-d.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
+Beats [Command R (03-2024)](command-r-03-2024.md), [Mistral 7B Instruct v0.3](mistral-7b-instruct-v0-3.md), [Llama-3-Instruct-8B-SimPO-v0.2](llama-3-instruct-8b-simpo-v0-2.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run   difficulty        counts  why
-<a href="https://aclanthology.org/2023.resourceful-1.13.pdf">GSM8K</a>    0.0%  ▂▂▂▂●▄▅▇██▇▄ beats 34/209  medium · avg 63%    4.4%  sharp · small run · several runs
+<a href="https://aclanthology.org/2023.resourceful-1.13.pdf">GSM8K</a>    0.0%  ▂▂▂▂●▄▅▇███▅ beats 34/215  medium · avg 63%    4.5%  sharp · small run · several runs
 <a href="https://arxiv.org/html/2210.11416v5">MGSM</a>     5.7%  ▆·▂·▄●▂▂▂█▄▆ beats 6/18    medium · avg 49%    2.2%  sharp · too hard for it
 </pre>
 
@@ -37,7 +37,7 @@ test   result  vs the others in its run   difficulty        counts  why
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://arxiv.org/html/2204.06745v1">ARC Challenge</a>                        43.5%  ▄····▄···█▄● beats 5/5     easy · avg 79%          14%  sharp · several runs
 <a href="https://huggingface.co/EleutherAI/gpt-j-6b/blob/47e169305d2e8376be1d31e765533382721b2cc1/README.md">WinoGrande</a>                           72.0%  ▄·▄·▄▄▄··█·● beats 7/7     easy · avg 87%          10%  at its level · several runs
-<a href="https://huggingface.co/EleutherAI/gpt-j-6b/blob/47e169305d2e8376be1d31e765533382721b2cc1/README.md">HellaSwag</a>                            78.0%  ▄·█·█··▄▄··● beats 7/7     easy · avg 83%         8.3%  at its level · several runs
+<a href="https://huggingface.co/EleutherAI/gpt-j-6b/blob/47e169305d2e8376be1d31e765533382721b2cc1/README.md">HellaSwag</a>                            78.0%  ▄·█·█··▄▄··● beats 7/7     easy · avg 83%         8.2%  at its level · several runs
 <a href="https://aclanthology.org/2023.emnlp-main.522.pdf">CommonsenseQA</a>                        58.2%  █·····▂▂▃●▄▄ beats 26/38   very easy · avg 93%    8.1%  sharp · at its level · small run · seve…
 <a href="https://arxiv.org/html/2210.11416v5">MMLU</a>                                 39.7%  ▁···▁··●▁▅▅█ beats 3/18    easy · avg 75%         7.2%  several runs
 <a href="https://arxiv.org/html/2204.06745v1">OpenBookQA</a>                           33.6%  ▅·······█··● beats 5/5     hard · avg 50%         4.8%  several runs
@@ -49,11 +49,11 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.blackboxnlp-1.7.pdf">Integer-sequence completion, unam…</a>   20.2%  ●········▄·█ beats 0/3     easy · avg 74%         2.2%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">BoolQ</a>                                62.0%  ▁····▁▂●▆▅▆▄ beats 24/103  medium · avg 78%       2.1%  at its level
 <a href="https://huggingface.co/EleutherAI/gpt-j-6b/blob/47e169305d2e8376be1d31e765533382721b2cc1/README.md">LAMBADA (OpenAI version), last-wo…</a>   75.0%  █·▄··█··█··● beats 7/7     very easy · avg 88%    2.1%  blunt · several runs
-<a href="https://arxiv.org/html/2204.06745v1">ANLI Round 1 (prompted)</a>              36.3%  █··▂·······● beats 5/5     hard · avg 46%         2.0%  sharp · too hard for it · noisy
+<a href="https://arxiv.org/html/2204.06745v1">ANLI Round 1 (prompted)</a>              36.3%  █··▂·······● beats 5/5     hard · avg 47%         2.0%  sharp · too hard for it · noisy
 <a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   21.6%  ▂··▂·▂▄●·███ beats 5/18    medium · avg 62%       1.9%  typical
 <a href="https://huggingface.co/EleutherAI/gpt-j-6b/blob/47e169305d2e8376be1d31e765533382721b2cc1/README.md">PIQA</a>                                 80.0%  █··▃··▃▃·▃·● beats 7/7     easy · avg 88%         1.7%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">COPA</a>                                 80.0%  ▁·▁▁▁▅▄●▆▂▁▁ beats 30/68   easy · avg 92%         1.6%  at its level
-<a href="https://aclanthology.org/2023.blackboxnlp-1.7.pdf">Integer-sequence explanation as P…</a>    6.0%  ●······█··██ beats 0/3     medium · avg 47%       1.2%  typical
+<a href="https://aclanthology.org/2023.blackboxnlp-1.7.pdf">Integer-sequence explanation as P…</a>    6.0%  ●······█··██ beats 0/3     medium · avg 48%       1.2%  typical
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">Natural Questions (closed book)</a>       0.0%  ●▁▁▁▂▄▄▃▅█▅▁ beats 0/68    very hard · avg 13%    1.2%  too hard for it
 <a href="https://arxiv.org/html/2204.06745v1">ANLI Round 3 (prompted)</a>              36.9%  ▃······▃█··● beats 5/5     hard · avg 44%         1.1%  too hard for it
 <a href="https://aclanthology.org/2023.acl-long.550.pdf">CSK-PN boolean commonsense QA (10…</a>   70.8%  ▃·●·····▃▃▃█ beats 1/7     easy · avg 87%         1.1%  blunt · at its level
@@ -61,13 +61,13 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.emnlp-main.187.pdf">API-Bank evaluation system, zero-…</a>    0.6%  ●······█··▄▄ beats 0/4     medium · avg 51%       1.0%  typical
 <a href="https://aclanthology.org/2022.emnlp-main.340.pdf">Super-NaturalInstructions English…</a>   45.0%  █····●··█··█ beats 1/3     easy · avg 71%         1.0%  at its level
 <a href="https://arxiv.org/html/2204.06745v1">SciQ</a>                                 94.9%  ██····███··● beats 5/5     very easy · avg 98%    1.0%  blunt · maxed out
-<a href="https://aclanthology.org/2023.emnlp-main.397.pdf">HaluEval knowledge-grounded dialo…</a>   50.0%  ●·········▄▄ beats 1/3     medium · avg 68%       0.9%  sharp · too hard for it · noisy
+<a href="https://aclanthology.org/2023.emnlp-main.397.pdf">HaluEval knowledge-grounded dialo…</a>   50.0%  ●·········▄▄ beats 1/3     medium · avg 69%       0.9%  sharp · too hard for it · noisy
 <a href="https://arxiv.org/html/2204.06745v1">QA4MRE 2013 (harness)</a>                42.6%  ▄····▄█▄···● beats 5/5     medium · avg 57%       0.8%  blunt · at its level
 <a href="https://arxiv.org/html/2204.06745v1">PROST (harness, micro accuracy)</a>      26.7%  ▃······●···▅ beats 1/5     very hard · avg 35%    0.8%  blunt · too hard for it
 <a href="https://aclanthology.org/2023.findings-acl.551.pdf">SelfAware unanswerable-question d…</a>   45.7%  ●▄▄▄·······▄ beats 0/5     medium · avg 63%       0.8%  blunt · at its level
 <a href="https://aclanthology.org/2023.acl-long.754.pdf">Super-NaturalInstructions English…</a>    6.8%  ●·▄······▄▄█ beats 0/5     medium · avg 64%       0.6%  at its level · noisy · small run
 <a href="https://arxiv.org/html/2204.06745v1">HEAD-QA (English, harness)</a>           35.6%  █··█····█··● beats 3/3     medium · avg 59%       0.6%  blunt · at its level
-<a href="https://arxiv.org/html/2204.06745v1">SuperGLUE WSC (prompted)</a>             54.8%  █··········● beats 4/5     hard · avg 62%         0.5%  blunt
+<a href="https://arxiv.org/html/2204.06745v1">SuperGLUE WSC (prompted)</a>             54.8%  █··········● beats 4/5     hard · avg 62%         0.6%  blunt
 <a href="https://aclanthology.org/2023.findings-acl.666.pdf">LMentry accuracy (zero-shot)</a>         38.0%  ▂▆·●▄█▂·▂··▂ beats 5/14    medium · avg 65%       0.3%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.397.pdf">HaluEval QA hallucination recogni…</a>   49.2%  ●··········▃ beats 2/3     very hard · avg 56%    0.2%  too hard for it · noisy
 <a href="https://aclanthology.org/2023.emnlp-main.397.pdf">HaluEval summarization hallucinat…</a>   51.2%  █··········● beats 3/3     very hard · avg 50%    0.0%  blunt · too hard for it · noisy
@@ -101,7 +101,7 @@ source                                    results  share of the score
 <a name="acl-2023-acl-long-754"></a><a href="https://aclanthology.org/2023.acl-long.754.pdf">Self-Instruct: Aligning Language Models…</a>        1    1% ▇
 <a name="acl-2023-findings-acl-666"></a><a href="https://aclanthology.org/2023.findings-acl.666.pdf">LMentry: A Language Model Benchmark of …</a>        1    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 31.4
+weighted average                                   = 31.3
 </pre>
 
 <sub>Licences: GPT-NeoX-20B: An Open-Source Autoregressive Language Model ([CC BY 4.0](../../licenses/paper-2204.06745v1-CC-BY-4.0.txt)) · UPRISE: Universal Prompt Retrieval for Improving Zero-Shot Evaluation ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-758-CC-BY-4-0.txt)) · Scaling Instruction-Finetuned Language Models ([CC BY 4.0](../../licenses/paper-2210.11416v5-CC-BY-4.0.txt)) · EleutherAI GPT-J-6B model card ([Apache-2.0](../../licenses/eleutherai-gpt-j-6b-card-Apache-2.0.txt)) · Making Language Models Better Reasoners with Step-Aware Verifier ([CC BY 4.0](../../licenses/acl-2023-acl-long-291-CC-BY-4-0.txt)) · GLM-130B: An Open Bilingual Pre-trained Model ([CC BY 4.0](../../licenses/paper-2210.02414v2-glm130b-CC-BY-4-0.txt)) · Self-Consistency of Large Language Models under Ambiguity ([CC BY 4.0](../../licenses/acl-2023-blackboxnlp-1-7-CC-BY-4-0.txt)) · Increasing Probability Mass on Answer Choices Does Not Always Improve Accuracy ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-522-CC-BY-4-0.txt)) · It Ain't Over: A Multi-aspect Diverse Math Word Problem Dataset ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-927-CC-BY-4-0.txt)) · WinoDict: Probing language models for in-context word acquisition ([CC BY 4.0](../../licenses/acl-2023-eacl-main-7-CC-BY-4-0.txt)) · Exploring the Curious Case of Code Prompts ([CC BY 4.0](../../licenses/acl-2023-nlrse-1-2-CC-BY-4-0.txt)) · Bridging the Resource Gap: Exploring the Efficacy of English and Multilingual LLMs for Swedish ([CC BY 4.0](../../licenses/acl-2023-resourceful-1-13-CC-BY-4-0.txt)) · HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-397-CC-BY-4-0.txt)) · Say What You Mean! Large Language Models Speak Too Positively about Negative Commonsense Knowledge ([CC BY 4.0](../../licenses/acl-2023-acl-long-550-CC-BY-4-0.txt)) · API-Bank: A Comprehensive Benchmark for Tool-Augmented LLMs ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-187-CC-BY-4-0.txt)) · Super-NaturalInstructions: Generalization via Declarative Instructions on 1600+ NLP Tasks ([CC BY 4.0](../../licenses/acl-2022-emnlp-main-340-CC-BY-4-0.txt)) · Do Large Language Models Know What They Don't Know? ([CC BY 4.0](../../licenses/acl-2023-findings-acl-551-CC-BY-4-0.txt)) · Self-Instruct: Aligning Language Models with Self-Generated Instructions ([CC BY 4.0](../../licenses/acl-2023-acl-long-754-CC-BY-4-0.txt)) · LMentry: A Language Model Benchmark of Elementary Language Tasks ([CC BY 4.0](../../licenses/acl-2023-findings-acl-666-CC-BY-4-0.txt))</sub>

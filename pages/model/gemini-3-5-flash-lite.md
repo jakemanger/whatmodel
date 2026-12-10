@@ -6,7 +6,7 @@
 
 Google · released 2026-07 · closed weights
 
-**score 66.5** ±0.8 · #128 of 754 · from 11 benchmark results across 4 sources
+**score 66.5** ±0.8 · #129 of 760 · from 11 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,19 +16,19 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-coding              ▁▁▁▃▅▆█▇●▃▃▁   #94 of 483*     11%      1
+coding              ▁▁▁▃▅▆█▇●▃▃▁   #95 of 484*     11%      1
 chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #55 of 411*    5.5%      1
-math                ▁▁▃▅█▆●█▄▁▁▁   #173 of 453     48%      3
+math                ▁▁▃▅▇▅●█▄▁▁▁   #174 of 456     48%      3
 vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄   #43 of 158*     13%      2
 </pre>
 
-<details><summary>coding · #94 of 483 · 11% of its score</summary>
+<details><summary>coding · #95 of 484 · 11% of its score</summary>
 
 Beats [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1434.4  ▁▂▃▂▅●▄▇▇▆▂▂ beats 53/146  avg 1006       11%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1434.4  ▁▂▃▂▅●▄▇▇▆▂▂ beats 53/146  avg 1005       11%  sharp
 </pre>
 
 </details>
@@ -44,15 +44,15 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #173 of 453 · 48% of its score</summary>
+<details><summary>math · #174 of 456 · 48% of its score</summary>
 
-Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Qwen3-VL 8B Thinking](qwen3-vl-8b-thinking.md), [Olmo 3 32B Think](olmo-3-32b-think.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md) here, though they rank lower overall.
+Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Nemotron 3 Nano 30B-A3B](nemotron-3-nano-30b-a3b.md), [Qwen3-VL 8B Thinking](qwen3-vl-8b-thinking.md), [Olmo 3 32B Think](olmo-3-32b-think.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   26.0%  ▁··▁▁▂●▄█▅▄▃ beats 17/100   very hard · avg 1.4%     33%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>       0.0%  ●▂▁▂█▆▃▃▂▁▁▁ beats 2/81     very hard · avg 0.1%     11%  sharp · too hard for it
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    71.1%  ▃▃▄▃▃▃▆●█▄▃█ beats 104/220  very hard · avg 7.7%    3.5%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    71.1%  ▃▃▄▃▃▃▆●█▄▃█ beats 104/220  very hard · avg 7.6%    3.8%  sharp · noisy
 </pre>
 
 </details>
@@ -73,8 +73,8 @@ test                                result  vs the others in its run    difficul
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         83.3%  ▁▁▁▁▂▃▆▅▅●█▃ beats 140/233  hard · avg 39%          9.3%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                16.0%  █▁▁▁▂●▄▂▆▂▁▁ beats 71/170   very hard · avg 5.6%    5.9%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         83.3%  ▁▁▁▁▂▃▆▅▅●█▃ beats 140/233  hard · avg 39%          9.5%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                16.0%  █▁▁▁▂●▄▂▆▂▁▁ beats 71/170   very hard · avg 5.6%    5.8%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         19.0%  █·▂▁●▆█▄▃▁▁▁ beats 35/93    very hard · avg 9.3%    3.9%  sharp · too hard for it · noisy
 <a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/f8e42e15da1b985242bbb29eff139ec62405b53b/leaderboard.json">Icelandic LLM Leaderboard average…</a>   49.6%  ▂▂▄▂▃▃▂●▇█▇▁ beats 22/47    very hard · avg 14%     2.8%  at its level
 </pre>

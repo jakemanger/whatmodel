@@ -6,7 +6,7 @@
 
 Boson AI · released 2026-06 · 4B params · boson-higgs-audio-v3-research-nc
 
-**score 65.1** ±3.4 · #17 of 121 · from 7 benchmark results across 4 sources
+**score 64.8** ±3.4 · #19 of 123 · from 7 benchmark results across 4 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 
@@ -15,17 +15,17 @@ Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot]
 <sub>● marks Higgs Audio V3 TTS among every model on that task or test, worst to best.</sub>
 
 <pre>
-task           vs the others       rank  counts  tests
-voice cloning  ▁·▁▁▁▁▁▁▇●▃▃   #9 of 37*     37%      1
+task           vs the others        rank  counts  tests
+voice cloning  ▁·▁▁▁▁▁▁▅●▄▃   #11 of 39*     37%      1
 </pre>
 
-<details><summary>voice cloning · #9 of 37 · 37% of its score</summary>
+<details><summary>voice cloning · #11 of 39 · 37% of its score</summary>
 
 Beats [Gemini 3.1 Flash TTS Preview](gemini-3-1-flash-tts-preview.md), [OmniVoice](omnivoice.md) here, though they rank higher overall. Trails [VoxCPM2](voxcpm2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/sgl-project/sglang-omni/blob/0aafd76b4ef488f1c01987cc856cea77af129d61/docs/cookbook/higgs_tts.md">Seed-TTS-Eval · test-en/test-zh m…</a>    1.1%  ▄··▄▄····█▄● beats 6/6    avg 3.7%       37%  typical
+<a href="https://github.com/sgl-project/sglang-omni/blob/0aafd76b4ef488f1c01987cc856cea77af129d61/docs/cookbook/higgs_tts.md">Seed-TTS-Eval · test-en/test-zh m…</a>    1.1%  ▄··▄▄····█▄● beats 6/6    avg 3.6%       37%  typical
 </pre>
 
 </details>
@@ -34,11 +34,11 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                  result  vs the others in its run  difficulty             counts  why
-<a href="https://arxiv.org/html/2607.14846v1/TTS_Top5_Membership_Matrix.svg">RW-Voice-EQ TTS · Language Code-S…</a>  3.38 / 5  █··●·······▄ beats 2/3    medium · avg 2.67 / 5     20%  at its level
-<a href="https://arxiv.org/html/2602.00443v3">RVCBench LibriTTS clean voice clo…</a>     56.0%  ▃·····▂▂▂▃●▆ beats 7/15   medium · avg 46%          16%  blunt · at its level
-<a href="https://github.com/sgl-project/sglang-omni/blob/0aafd76b4ef488f1c01987cc856cea77af129d61/docs/cookbook/higgs_tts.md">MiniMax multilingual test set · 2…</a>      2.7%  ▃·▃·▃·····▃● beats 6/6    avg 44%                  8.1%  sharp · noisy
+<a href="https://arxiv.org/html/2607.14846v1/TTS_Top5_Membership_Matrix.svg">RW-Voice-EQ TTS · Language Code-S…</a>  3.38 / 5  █··●·······▄ beats 2/3    medium · avg 2.69 / 5     20%  at its level
+<a href="https://arxiv.org/html/2602.00443v3">RVCBench LibriTTS clean voice clo…</a>     56.0%  ▃·····▂▂▂▃●▆ beats 7/15   medium · avg 47%          16%  blunt · at its level
+<a href="https://github.com/sgl-project/sglang-omni/blob/0aafd76b4ef488f1c01987cc856cea77af129d61/docs/cookbook/higgs_tts.md">MiniMax multilingual test set · 2…</a>      2.7%  ▃·▃·▃·····▃● beats 6/6    avg 42%                  8.1%  sharp · noisy
 <a href="https://huggingface.co/spaces/Navid-AI/Arabic-TTS-Arena/blob/6e003a592d4b5e64ce315fb635da22ec57f2fa82/leaderboard.json">Arabic TTS Arena · community blin…</a>    1072.8  ▂▂··▃·█●···▂ beats 11/12  avg 1018                 7.7%  blunt
-<a href="https://github.com/sgl-project/sglang-omni/blob/0aafd76b4ef488f1c01987cc856cea77af129d61/docs/cookbook/higgs_tts.md">CV3-Eval multilingual voice clone…</a>      4.4%  ▃·····▃···▅● beats 6/6    avg 20%                  5.9%  noisy
+<a href="https://github.com/sgl-project/sglang-omni/blob/0aafd76b4ef488f1c01987cc856cea77af129d61/docs/cookbook/higgs_tts.md">CV3-Eval multilingual voice clone…</a>      4.4%  ▃·····▃···▅● beats 6/6    avg 19%                  5.8%  noisy
 <a href="https://arxiv.org/html/2602.00443v3">RVCBench LibriTTS clean voice clo…</a>      5.0%  ▂▂▂··▂·▃▃▃●▂ beats 11/15  avg 8.6%                 0.2%  blunt · noisy
 </pre>
 
@@ -55,7 +55,7 @@ source                                    results  share of the score
 <a name="speech-rvcbench-ccby"></a><a href="https://arxiv.org/html/2602.00443v3">RVCBench: Benchmarking Robustness of Vo…</a>        2   16% ▇▇
 <a name="speech-arabic-tts-arena-apache"></a><a href="https://huggingface.co/spaces/Navid-AI/Arabic-TTS-Arena/blob/6e003a592d4b5e64ce315fb635da22ec57f2fa82/leaderboard.json">Arabic TTS Arena</a>                                1    8% ▇
 prior: pull toward the middle                        5% ▇
-weighted average                                   = 65.1
+weighted average                                   = 64.8
 </pre>
 
 <sub>Licences: Higgs Audio v3 comparison tables in SGLang-Omni cookbook ([Apache-2.0](../../licenses/speech-higgs3-sglang-apache.txt)) · RW-Voice-EQ Bench ([CC BY 4.0](../../licenses/speech-rw-voice-eq-report.txt)) · RVCBench: Benchmarking Robustness of Voice Cloning Across Modern Audio Generation Models ([CC BY 4.0](../../licenses/speech-rvcbench-ccby.txt)) · Arabic TTS Arena ([Apache-2.0](../../licenses/speech-arabic-tts-arena-apache.txt))</sub>

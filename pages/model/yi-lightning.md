@@ -6,7 +6,7 @@
 
 01.AI · released 2024-10 · closed weights
 
-**score 55.5** ±1.2 · #280 of 754 · from 4 benchmark results across 4 sources
+**score 55.5** ±1.2 · #282 of 760 · from 4 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅▆●▇▆▃▃▁   #245 of 483*     55%      2
+coding          ▁▁▁▃▅▆●▇▆▃▃▁   #246 of 484*     55%      2
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #198 of 411*     44%      2
 </pre>
 
-<details><summary>coding · #245 of 483 · 55% of its score</summary>
+<details><summary>coding · #246 of 484 · 55% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank lower overall.
 

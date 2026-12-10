@@ -6,7 +6,7 @@
 
 ElevenLabs · released 2026-02 · proprietary
 
-**score 65.1** ±1.3 · #16 of 121 · from 20 benchmark results across 8 sources
+**score 64.8** ±1.3 · #18 of 123 · from 20 benchmark results across 8 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 
@@ -28,7 +28,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2603.25551v2">Seed-TTS · report split unspecifi…</a>   39.2%  ●█·········█ beats 0/2    hard · avg 22%    3.7%  at its level · small run
 <a href="https://arxiv.org/html/2603.25551v2">MiniMax TTS · 9-language speaker …</a>   49.7%  ●█·········█ beats 0/2    hard · avg 31%    3.5%  at its level · small run
 <a href="https://arxiv.org/html/2603.25551v2">MiniMax TTS · 9-language WER (Vox…</a>    2.2%  ●····█·····█ beats 0/2    avg 5.3%          1.9%  small run
-<a href="https://arxiv.org/html/2603.25551v2">Seed-TTS · report split unspecifi…</a>    1.3%  ●··········▄ beats 0/2    avg 3.3%          1.7%  small run
+<a href="https://arxiv.org/html/2603.25551v2">Seed-TTS · report split unspecifi…</a>    1.3%  ●··········▄ beats 0/2    avg 3.2%          1.7%  small run
 </pre>
 
 </details>
@@ -37,21 +37,21 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                  result  vs the others in its run  difficulty             counts  why
-<a href="https://humannessindex.vapi.ai/api/models">Vapi Humanness · Bradley–Terry ra…</a>    1281.1  ▁···▁▃··█▄▁● beats 18/18  avg 1080                  16%  typical
-<a href="https://github.com/VapiAI/humanness-index/blob/e2b8f8653ed491a9f6038de98d6ef999c2729743/src/server/seed-standings.json">Vapi Humanness · historical Elo, …</a>    1231.8  ▃·▃▃▃·▃█●▃·▃ beats 9/12   avg 1082                 8.2%  typical
-<a href="https://arxiv.org/html/2607.23938v1">CV3-Eval hard-en · WER</a>                  5.8%  █····█·████● beats 6/6    avg 27%                  8.1%  sharp
-<a href="https://arxiv.org/html/2606.24320v2">ZTTS1-Eval in-the-wild · 10-langu…</a>      2.4%  ▄·····█··▄█● beats 6/7    avg 8.3%                 7.1%  typical
-<a href="https://arxiv.org/html/2607.23938v1">CV3-Eval hard-en · DNSMOS (predic…</a>  3.92 / 5  █·▄·▄▄·●···▄ beats 5/6    medium · avg 2.98 / 5    6.6%  at its level
-<a href="https://arxiv.org/html/2606.24320v2">ZTTS1-Eval Clean (FLEURS-R) · 9-l…</a>      3.8%  ▄·····▄█▄●·▄ beats 5/7    avg 11%                  6.1%  typical
-<a href="https://arxiv.org/html/2606.24320v2">ZTTS1-Eval in-the-wild · 10-langu…</a>  3.39 / 5  █··▄█▄····●▄ beats 6/7    hard · avg 2.00 / 5      5.9%  at its level
-<a href="https://arxiv.org/html/2607.23938v1">CV3-Eval hard-zh · CER</a>                 10.7%  ▄▄●···▄··▄·█ beats 2/6    avg 23%                  5.8%  typical
-<a href="https://arxiv.org/html/2607.23938v1">CV3-Eval multilingual voice clone…</a>      5.1%  ▄···▄··▄··●█ beats 3/6    avg 20%                  5.5%  typical
-<a href="https://arxiv.org/html/2606.24320v2">ZTTS1-Eval Clean (FLEURS-R) · 9-l…</a>  3.35 / 5  ▃▃█···●···▃▃ beats 5/7    medium · avg 2.53 / 5    5.2%  at its level
-<a href="https://arxiv.org/html/2607.23938v1">CV3-Eval protocol, 7 added langua…</a>      5.1%  ●··█······██ beats 0/3    avg 12%                  4.0%  typical
-<a href="https://arxiv.org/html/2607.23938v1">CV3-Eval hard-en · speaker simila…</a>     48.9%  ●·····▄▄·▄▄█ beats 0/6    medium · avg 49%         3.1%  at its level
-<a href="https://arxiv.org/html/2607.14846v1/TTS_Top5_Membership_Matrix.svg">RW-Voice-EQ TTS · Language Code-S…</a>  3.33 / 5  ●··▄·······▄ beats 0/3    medium · avg 2.67 / 5    2.8%  at its level
-<a href="https://arxiv.org/html/2604.21481v2">Voice-First Nation · 10 Indian la…</a>    1056.3  ▄····▄·····● beats 3/3    avg 899                  2.3%  typical
-<a href="https://arxiv.org/html/2607.14846v1/TTS_Top5_Membership_Matrix.svg">RW-Voice-EQ TTS · Reliability (hu…</a>  3.59 / 5  ●·▄······▄·▄ beats 0/4    medium · avg 3.01 / 5    2.1%  at its level
+<a href="https://humannessindex.vapi.ai/api/models">Vapi Humanness · Bradley–Terry ra…</a>    1281.1  ▁···▁▃··█▄▁● beats 18/18  avg 1083                  16%  typical
+<a href="https://github.com/VapiAI/humanness-index/blob/e2b8f8653ed491a9f6038de98d6ef999c2729743/src/server/seed-standings.json">Vapi Humanness · historical Elo, …</a>    1231.8  ▃·▃▃▃·▃█●▃·▃ beats 9/12   avg 1084                 8.2%  typical
+<a href="https://arxiv.org/html/2607.23938v1">CV3-Eval hard-en · WER</a>                  5.8%  █····█·████● beats 6/6    avg 26%                  7.9%  sharp
+<a href="https://arxiv.org/html/2606.24320v2">ZTTS1-Eval in-the-wild · 10-langu…</a>      2.4%  ▄·····█··▄█● beats 6/7    avg 8.1%                 7.1%  typical
+<a href="https://arxiv.org/html/2607.23938v1">CV3-Eval hard-en · DNSMOS (predic…</a>  3.92 / 5  █·▄·▄▄·●···▄ beats 5/6    medium · avg 3.00 / 5    6.5%  at its level
+<a href="https://arxiv.org/html/2606.24320v2">ZTTS1-Eval Clean (FLEURS-R) · 9-l…</a>      3.8%  ▄·····▄█▄●·▄ beats 5/7    avg 11%                  6.2%  typical
+<a href="https://arxiv.org/html/2606.24320v2">ZTTS1-Eval in-the-wild · 10-langu…</a>  3.39 / 5  █··▄█▄····●▄ beats 6/7    hard · avg 2.02 / 5      6.0%  at its level
+<a href="https://arxiv.org/html/2607.23938v1">CV3-Eval hard-zh · CER</a>                 10.7%  ▄▄●···▄··▄·█ beats 2/6    avg 23%                  5.7%  typical
+<a href="https://arxiv.org/html/2607.23938v1">CV3-Eval multilingual voice clone…</a>      5.1%  ▄···▄··▄··●█ beats 3/6    avg 19%                  5.5%  typical
+<a href="https://arxiv.org/html/2606.24320v2">ZTTS1-Eval Clean (FLEURS-R) · 9-l…</a>  3.35 / 5  ▃▃█···●···▃▃ beats 5/7    medium · avg 2.54 / 5    5.2%  at its level
+<a href="https://arxiv.org/html/2607.23938v1">CV3-Eval protocol, 7 added langua…</a>      5.1%  ●··█······██ beats 0/3    avg 11%                  4.0%  typical
+<a href="https://arxiv.org/html/2607.23938v1">CV3-Eval hard-en · speaker simila…</a>     48.9%  ●·····▄▄·▄▄█ beats 0/6    medium · avg 49%         3.2%  at its level
+<a href="https://arxiv.org/html/2607.14846v1/TTS_Top5_Membership_Matrix.svg">RW-Voice-EQ TTS · Language Code-S…</a>  3.33 / 5  ●··▄·······▄ beats 0/3    medium · avg 2.69 / 5    2.9%  at its level
+<a href="https://arxiv.org/html/2604.21481v2">Voice-First Nation · 10 Indian la…</a>    1056.3  ▄····▄·····● beats 3/3    avg 901                  2.3%  typical
+<a href="https://arxiv.org/html/2607.14846v1/TTS_Top5_Membership_Matrix.svg">RW-Voice-EQ TTS · Reliability (hu…</a>  3.59 / 5  ●·▄······▄·▄ beats 0/4    medium · avg 3.02 / 5    2.2%  at its level
 <a href="https://huggingface.co/datasets/addisai/amharic-tts-benchmark/blob/a60556cd62dd2fbfce83a09c11b088e1e027ce64/data/summary.json">Amharic TTS · 87-prompt CER (Chir…</a>    111.7%  ●·····▄·▄·██ beats 0/6    avg 8.7%                 0.0%  blunt · noisy
 </pre>
 
@@ -72,7 +72,7 @@ source                                    results  share of the score
 <a name="speech-voicefirst-indic-ccby"></a><a href="https://arxiv.org/html/2604.21481v2">Preferences of a Voice-First Nation: pa…</a>        1    2% ▇
 <a name="speech-amharic-addis-bysa"></a><a href="https://huggingface.co/datasets/addisai/amharic-tts-benchmark/blob/a60556cd62dd2fbfce83a09c11b088e1e027ce64/data/summary.json">Addis AI Amharic TTS benchmark</a>                  1    0% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 65.1
+weighted average                                   = 64.8
 </pre>
 
 <sub>Licences: Qwen-Audio-3.0-TTS technical report ([CC BY 4.0](../../licenses/speech-qwen-audio3-tts-report.txt)) · ZONOS2 Technical Report ([CC BY-SA 4.0](../../licenses/speech-zonos2-report-bysa.txt)) · The Humanness Index by Vapi · September 2026 public standings ([CC BY 4.0](../../licenses/speech-followup-NOTICES.txt)) · Voxtral TTS ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · The Humanness Index by Vapi · June 2026 production export ([CC BY 4.0](../../licenses/speech-followup-NOTICES.txt)) · RW-Voice-EQ Bench ([CC BY 4.0](../../licenses/speech-rw-voice-eq-report.txt)) · Preferences of a Voice-First Nation: pairwise human evaluation of TTS in 10 Indian languages ([CC BY 4.0](../../licenses/speech-voicefirst-indic-ccby.txt)) · Addis AI Amharic TTS benchmark ([CC BY-SA 4.0](../../licenses/speech-followup-NOTICES.txt))</sub>

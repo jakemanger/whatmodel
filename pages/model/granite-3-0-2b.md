@@ -6,7 +6,7 @@
 
 IBM · released 2024-10 · 2.63B params · apache-2.0
 
-**score 40.3** ±0.8 · #576 of 754 · from 22 benchmark results across 5 sources
+**score 40.3** ±0.8 · #582 of 760 · from 22 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,28 +16,28 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●▆█▇▆▃▃▁    #388 of 483     18%      6
-chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #357 of 411*    9.1%      2
-math            ▁▁▃●█▆▅█▄▁▁▁   #390 of 453*     16%      2
+coding          ▁▁▁▃●▆█▇▆▃▃▁    #389 of 484     18%      6
+chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #357 of 411*    9.2%      2
+math            ▁▁▃●▇▅▄█▄▁▁▁   #389 of 456*     16%      2
 </pre>
 
-<details><summary>coding · #388 of 483 · 18% of its score</summary>
+<details><summary>coding · #389 of 484 · 18% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">HumanEval (maker)</a>                    50.6%  ▄·▄█·▄·●···█ beats 5/7    easy · avg 79%      9.2%  sharp · at its level
+<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">HumanEval (maker)</a>                    50.6%  ▄·▄█·▄·●···█ beats 5/7    easy · avg 79%      9.3%  sharp · at its level
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">MBPP (maker)</a>                         41.0%  ▄···▄·▄▄●··█ beats 5/7    medium · avg 62%    4.5%  at its level
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   14.2%  ▃··▁▂●▃▂█▃▄▂ beats 11/47  medium · avg 53%    1.6%  sharp · noisy
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   20.4%  ▁▁▁▁▁▁▂●▃█▅▄ beats 12/47  hard · avg 32%      1.4%  typical
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    1.0%  █●▁▁▂▂▂▃▅▅▅▇ beats 9/47   hard · avg 34%      1.2%  sharp · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   20.4%  ▁▁▁▁▁▁▂●▃█▅▄ beats 12/47  hard · avg 32%      1.3%  typical
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    1.0%  █●▁▁▂▂▂▃▅▅▅▇ beats 9/47   hard · avg 34%      1.1%  sharp · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   69.0%  ▁▁▁······▁●█ beats 18/47  easy · avg 67%      0.1%  blunt · at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #357 of 411 · 9.1% of its score</summary>
+<details><summary>chat &amp; writing · #357 of 411 · 9.2% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md), [LFM2 350M](lfm2-350m.md) here, though they rank lower overall.
 
@@ -49,9 +49,9 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #390 of 453 · 16% of its score</summary>
+<details><summary>math · #389 of 456 · 16% of its score</summary>
 
-Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
+Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty        counts  why
@@ -67,7 +67,7 @@ test                               result  vs the others in its run  difficulty 
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">BIG-Bench Hard (maker)</a>               43.7%  ▃▃···▃··●··▅ beats 4/7     medium · avg 64%        14%  sharp
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">MMLU (maker)</a>                         56.0%  ▄····▄·▄●█·█ beats 3/7     easy · avg 77%         8.5%  at its level
-<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">GPQA (subset unspecified) (maker)</a>    28.6%  ▄·▄··▄··●█·█ beats 3/7     hard · avg 37%         8.1%  sharp · too hard for it
+<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">GPQA (subset unspecified) (maker)</a>    28.6%  ▄·▄··▄··●█·█ beats 3/7     hard · avg 38%         8.3%  sharp · too hard for it
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">MMLU-Pro (maker)</a>                     27.9%  ▄·····█··●▄█ beats 4/7     medium · avg 45%       6.1%  typical
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">WinoGrande (maker)</a>                   71.9%  █···▄▄▄●···█ beats 5/7     medium · avg 81%       5.4%  at its level
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">HellaSwag (maker)</a>                    76.8%  ▄·▄··█▄·●·▄▄ beats 5/7     easy · avg 85%         3.5%  at its level

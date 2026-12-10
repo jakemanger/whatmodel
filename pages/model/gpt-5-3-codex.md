@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-02 · closed weights
 
-**score 71.6** ±1.3 · #66 of 754 · from 8 benchmark results across 4 sources
+**score 71.6** ±1.3 · #67 of 760 · from 8 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others        rank  counts  tests
-agent tasks  ▁▁▄██▅▆●▅▂▁▁   #61 of 327     99%      8
-coding       ▁▁▁▃▅▆█▇▆●▃▁   #69 of 483     46%      3
+agent tasks  ▁▁▄█▇▅▆●▄▂▁▁   #62 of 330     99%      8
+coding       ▁▁▁▃▅▆█▇▆●▃▁   #70 of 484     46%      3
 web search   ▁▁▁▅▄●▃▃▁▁▁▁   #41 of 87*     17%      1
 </pre>
 
-<details><summary>agent tasks · #61 of 327 · 99% of its score</summary>
+<details><summary>agent tasks · #62 of 330 · 99% of its score</summary>
 
 Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Qwen3.8-Omni-Flash](qwen3-8-omni-flash.md), [Claude Opus 4.6](claude-opus-4-6.md) here, though they rank higher overall. Trails [Claude Sonnet 4.6](claude-sonnet-4-6.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
@@ -39,7 +39,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #69 of 483 · 46% of its score</summary>
+<details><summary>coding · #70 of 484 · 46% of its score</summary>
 
 Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Qwen3.7 Plus](qwen3-7-plus.md), [Qwen3.8 27B](qwen3-8-27b.md) here, though they rank lower overall.
 

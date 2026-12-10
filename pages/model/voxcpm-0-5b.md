@@ -6,7 +6,7 @@
 
 OpenBMB · released 2025-09 · 0.5B params · apache-2.0
 
-**score 64.3** ±1.2 · #19 of 121 · from 22 benchmark results across 3 sources
+**score 63.8** ±1.2 · #21 of 123 · from 22 benchmark results across 3 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 
@@ -16,18 +16,18 @@ Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot]
 
 <pre>
 task           vs the others       rank  counts  tests
-voice cloning  ▁·▁▁▁▁▁▁▇●▃▃   #13 of 37     26%      4
+voice cloning  ▁·▁▁▁▁▁▁▅●▄▃   #15 of 39     26%      4
 </pre>
 
-<details><summary>voice cloning · #13 of 37 · 26% of its score</summary>
+<details><summary>voice cloning · #15 of 39 · 26% of its score</summary>
 
 Beats [Gemini 3.1 Flash TTS Preview](gemini-3-1-flash-tts-preview.md) here, though they rank higher overall. Trails [IndexTTS (v1)](indextts.md), [VoxCPM2](voxcpm2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/VoxCPM.md">Seed-TTS test-en · speaker simila…</a>   73.2%  █·█·██·●·▄·▄ beats 8/10   medium · avg 53%     12%  at its level · several runs
-<a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/VoxCPM.md">Seed-TTS test-zh · speaker simila…</a>   77.1%  ▃··▃█▅●··▃·▃ beats 7/10   medium · avg 62%    6.4%  typical
-<a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/VoxCPM.md">Seed-TTS test-en · Whisper large-…</a>    1.8%  ▃··▃▅··▅·●▃▅ beats 8/11   avg 3.6%            5.0%  blunt · several runs
+<a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/VoxCPM.md">Seed-TTS test-en · speaker simila…</a>   73.2%  █·█·██·●·▄·▄ beats 8/10   medium · avg 54%     12%  at its level · several runs
+<a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/VoxCPM.md">Seed-TTS test-zh · speaker simila…</a>   77.1%  ▃··▃█▅●··▃·▃ beats 7/10   medium · avg 63%    6.3%  typical
+<a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/VoxCPM.md">Seed-TTS test-en · Whisper large-…</a>    1.8%  ▃··▃▅··▅·●▃▅ beats 8/11   avg 3.6%            5.1%  blunt · several runs
 <a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/VoxCPM.md">Seed-TTS test-zh · Paraformer CER…</a>    1.0%  ▂··▄··▂▂●·▄▂ beats 5/11   avg 2.1%            2.2%  blunt
 </pre>
 
@@ -37,19 +37,19 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                  result  vs the others in its run  difficulty             counts  why
-<a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/VoxCPM.md">CV3-Eval hard-en · WER (maker)</a>          7.4%  █··██·███●██ beats 6/8    avg 27%                   12%  sharp · several runs
+<a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/VoxCPM.md">CV3-Eval hard-en · WER (maker)</a>          7.4%  █··██·███●██ beats 6/8    avg 26%                   12%  sharp · several runs
 <a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/VoxCPM.md">CV3-Eval hard-en · speaker simila…</a>     65.0%  ●█▄·▄··▄··▄█ beats 0/8    medium · avg 49%          10%  at its level · several runs
-<a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/VoxCPM.md">CV3-Eval EN (zero-shot English) ·…</a>      6.6%  ▃·······▃●█▅ beats 2/8    avg 16%                   10%  several runs
-<a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/VoxCPM.md">CV3-Eval ZH (zero-shot Chinese) ·…</a>      3.4%  █▄···█▄·●··▄ beats 7/8    avg 9.3%                 6.9%  typical
+<a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/VoxCPM.md">CV3-Eval EN (zero-shot English) ·…</a>      6.6%  ▃·······▃●█▅ beats 2/8    avg 15%                   10%  several runs
+<a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/VoxCPM.md">CV3-Eval ZH (zero-shot Chinese) ·…</a>      3.4%  █▄···█▄·●··▄ beats 7/8    avg 9.0%                 7.0%  typical
 <a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/VoxCPM.md">CV3-Eval hard-zh · CER (maker)</a>         10.0%  ▃▃·●··▃▃█··▃ beats 2/8    avg 23%                  5.6%  typical
-<a href="https://arxiv.org/html/2605.20830v2">CV3-Eval hard-en · DNSMOS (predic…</a>  3.78 / 5  ▄·····●·▄▄·█ beats 2/6    medium · avg 2.98 / 5    4.6%  at its level
-<a href="https://arxiv.org/html/2605.20830v2">Raon-OpenTTS-Eval · overall speak…</a>     64.2%  ▄·█·●▄·····▄ beats 4/6    medium · avg 44%         4.4%  at its level
-<a href="https://arxiv.org/html/2605.20830v2">Raon-OpenTTS-Eval · human speaker…</a>  3.54 / 5  ●··██······▄ beats 1/6    medium · avg 2.83 / 5    4.0%  at its level
-<a href="https://arxiv.org/html/2509.24650v1">VoxCPM listening test · Chinese s…</a>  4.11 / 5  █·······██·● beats 3/3    medium · avg 3.28 / 5    3.7%  typical
-<a href="https://arxiv.org/html/2509.24650v1">VoxCPM listening test · English s…</a>  4.18 / 5  ██········█● beats 3/3    medium · avg 3.42 / 5    3.5%  typical
-<a href="https://arxiv.org/html/2509.24650v1">VoxCPM listening test · English n…</a>  4.11 / 5  █······█··●█ beats 2/3    medium · avg 3.35 / 5    3.3%  typical
-<a href="https://arxiv.org/html/2509.24650v1">VoxCPM listening test · Chinese n…</a>  4.10 / 5  ██·······●·█ beats 2/3    medium · avg 2.84 / 5    2.9%  sharp · at its level
-<a href="https://arxiv.org/html/2605.20830v2">Raon-OpenTTS-Eval · overall WER (…</a>      9.5%  ▄··▄●····▄·█ beats 2/6    avg 20%                  2.2%  noisy
+<a href="https://arxiv.org/html/2605.20830v2">CV3-Eval hard-en · DNSMOS (predic…</a>  3.78 / 5  ▄·····●·▄▄·█ beats 2/6    medium · avg 3.00 / 5    4.5%  at its level
+<a href="https://arxiv.org/html/2605.20830v2">Raon-OpenTTS-Eval · overall speak…</a>     64.2%  ▄·█·●▄·····▄ beats 4/6    medium · avg 45%         4.4%  at its level
+<a href="https://arxiv.org/html/2605.20830v2">Raon-OpenTTS-Eval · human speaker…</a>  3.54 / 5  ●··██······▄ beats 1/6    medium · avg 2.85 / 5    4.0%  at its level
+<a href="https://arxiv.org/html/2509.24650v1">VoxCPM listening test · Chinese s…</a>  4.11 / 5  █·······██·● beats 3/3    medium · avg 3.31 / 5    3.7%  typical
+<a href="https://arxiv.org/html/2509.24650v1">VoxCPM listening test · English s…</a>  4.18 / 5  ██········█● beats 3/3    medium · avg 3.45 / 5    3.5%  typical
+<a href="https://arxiv.org/html/2509.24650v1">VoxCPM listening test · English n…</a>  4.11 / 5  █······█··●█ beats 2/3    medium · avg 3.38 / 5    3.4%  typical
+<a href="https://arxiv.org/html/2509.24650v1">VoxCPM listening test · Chinese n…</a>  4.10 / 5  ██·······●·█ beats 2/3    medium · avg 2.87 / 5    3.0%  sharp · at its level
+<a href="https://arxiv.org/html/2605.20830v2">Raon-OpenTTS-Eval · overall WER (…</a>      9.5%  ▄··▄●····▄·█ beats 2/6    avg 19%                  2.2%  noisy
 </pre>
 
 </details>
@@ -62,9 +62,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="speech-ultraeval-audio-apache"></a><a href="https://github.com/OpenBMB/UltraEval-Audio/blob/bead726925d43f526bed48a4a6a827595169429d/replication/VoxCPM.md">UltraEval-Audio (submitted / maker-repo…</a>        9   46% ▇▇▇▇▇▇
 <a name="speech-raon-opentts-report-ccby"></a><a href="https://arxiv.org/html/2605.20830v2">Raon-OpenTTS: Open Models and Data for …</a>        9   40% ▇▇▇▇▇
-<a name="speech-voxcpm-report-ccby"></a><a href="https://arxiv.org/html/2509.24650v1">VoxCPM: Tokenizer-Free TTS for Context-…</a>        4   13% ▇▇
+<a name="speech-voxcpm-report-ccby"></a><a href="https://arxiv.org/html/2509.24650v1">VoxCPM: Tokenizer-Free TTS for Context-…</a>        4   14% ▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 64.3
+weighted average                                   = 63.8
 </pre>
 
 <sub>Licences: UltraEval-Audio ([Apache-2.0](../../licenses/speech-ultraeval-audio-apache.txt)) · Raon-OpenTTS: Open Models and Data for Robust Text-to-Speech ([CC BY 4.0](../../licenses/speech-raon-opentts-report-ccby.txt)) · VoxCPM: Tokenizer-Free TTS for Context-Aware Speech Generation and True-to-Life Voice Cloning ([CC BY 4.0](../../licenses/speech-voxcpm-report-ccby.txt))</sub>

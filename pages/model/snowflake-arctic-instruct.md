@@ -6,7 +6,7 @@
 
 Snowflake · released 2024-04 · 480B params (17B active) · apache-2.0
 
-**score 42.7** ±1.6 · #538 of 754 · from 5 benchmark results across 4 sources
+**score 42.7** ±1.6 · #543 of 760 · from 5 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

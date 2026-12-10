@@ -6,7 +6,7 @@
 
 Amphion (CUHK-Shenzhen) · released 2024-01 · mit
 
-**score 46.6** ±14.4 · #76 of 121 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 46.6** ±14.5 · #78 of 123 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

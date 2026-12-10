@@ -6,7 +6,7 @@
 
 BigCode · released 2023-07 · 1.14B params · bigcode-openrail-m
 
-**score 27.0** ±1.2 · #930 of 988 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 27.0** ±1.2 · #934 of 992 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

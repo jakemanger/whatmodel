@@ -6,7 +6,7 @@
 
 ElevenLabs · released 2023-08 · proprietary
 
-**score 50.4** ±4.6 · #65 of 121 · from 3 benchmark results across 2 sources
+**score 50.2** ±4.6 · #67 of 123 · from 3 benchmark results across 2 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 
@@ -23,8 +23,8 @@ Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot]
 <pre>
 test                                  result  vs the others in its run  difficulty           counts  why
 <a href="https://github.com/boson-ai/EmergentTTS-Eval-public/blob/fe02c5d27f2d87751a66e32631aaa73a92d9cbbb/README.md">EmergentTTS · 6-category preferen…</a>     33.6%  ▅▅▃▃█●▅▃·▃·▅ beats 10/16  hard · avg 31%          59%  at its level
-<a href="https://arxiv.org/html/2505.23009v1">EmergentTTS · v1 paper automatic …</a>  3.55 / 5  ▄·█·●▄····█▄ beats 3/8    easy · avg 3.93 / 5     18%  blunt · at its level
-<a href="https://github.com/boson-ai/EmergentTTS-Eval-public/blob/fe02c5d27f2d87751a66e32631aaa73a92d9cbbb/README.md">EmergentTTS · 6-category WER</a>           11.2%  ▂▄··▂▄▄··█●▆ beats 13/16  avg 16%                 15%  blunt
+<a href="https://arxiv.org/html/2505.23009v1">EmergentTTS · v1 paper automatic …</a>  3.55 / 5  ▄·█·●▄····█▄ beats 3/8    easy · avg 3.94 / 5     18%  blunt · at its level
+<a href="https://github.com/boson-ai/EmergentTTS-Eval-public/blob/fe02c5d27f2d87751a66e32631aaa73a92d9cbbb/README.md">EmergentTTS · 6-category WER</a>           11.2%  ▂▄··▂▄▄··█●▆ beats 13/16  avg 15%                 15%  blunt
 </pre>
 
 </details>
@@ -38,7 +38,7 @@ source                                    results  share of the score
 <a name="speech-emergent-apache"></a><a href="https://github.com/boson-ai/EmergentTTS-Eval-public/blob/fe02c5d27f2d87751a66e32631aaa73a92d9cbbb/README.md">EmergentTTS-Eval six-category leaderboa…</a>        2   74% ▇▇▇▇▇▇▇▇▇
 <a name="speech-emergent-v1-paper-ccby"></a><a href="https://arxiv.org/html/2505.23009v1">EmergentTTS-Eval v1 paper</a>                       1   18% ▇▇
 prior: pull toward the middle                        8% ▇
-weighted average                                   = 50.4
+weighted average                                   = 50.2
 </pre>
 
 <sub>Licences: EmergentTTS-Eval six-category leaderboard ([Apache-2.0](../../licenses/speech-emergent-apache.txt)) · EmergentTTS-Eval v1 paper ([CC BY 4.0](../../licenses/speech-emergent-v1-paper-ccby.txt))</sub>

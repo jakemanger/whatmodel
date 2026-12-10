@@ -6,7 +6,7 @@
 
 Patientdesk.ai · released 2026-10 · 0.0076B params · apache-2.0
 
-**score 40.3** ±3.9 · #88 of 121 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 40.3** ±3.9 · #89 of 123 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 

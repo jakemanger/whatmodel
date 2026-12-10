@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-04 · closed weights
 
-**score 78.7** ±0.9 · #17 of 754 · from 6 benchmark results across 2 sources
+**score 78.7** ±0.9 · #17 of 760 · from 6 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄██▅▆▄▅●▁▁   #21 of 327*     11%      2
-math         ▁▁▃▅█▆▅█▄●▁▁   #18 of 453*     62%      2
+agent tasks  ▁▁▄█▇▅▆▄▄●▁▁   #19 of 330*     11%      2
+math         ▁▁▃▅▇▅▄█▄●▁▁   #18 of 456*     62%      2
 web search   ▁▁▁▅▄█▃●▁▁▁▁    #16 of 87*     11%      2
 </pre>
 
-<details><summary>agent tasks · #21 of 327 · 11% of its score</summary>
+<details><summary>agent tasks · #19 of 330 · 11% of its score</summary>
 
-Trails [Qwen4-Max](qwen4-max.md), [Hy4](hy4.md), [Claude Fable 5](claude-fable-5.md) here, though they rank lower overall.
+Trails [Claude Fable 5](claude-fable-5.md), [Claude Mythos Preview (limited preview)](claude-mythos-preview.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
@@ -33,7 +33,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #18 of 453 · 62% of its score</summary>
+<details><summary>math · #18 of 456 · 62% of its score</summary>
 
 Beats [Claude Opus 5](claude-opus-5.md) here, though they rank higher overall. Trails [Claude Fable 5](claude-fable-5.md), [Claude Mythos Preview (limited preview)](claude-mythos-preview.md), [GPT-5.6 Sol](gpt-5-6-sol.md) here, though they rank lower overall.
 
@@ -62,7 +62,7 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                          result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          62.0%  █▁▁▁▂▂▄▂▆▂●▁ beats 158/170  very hard · avg 5.6%     16%  sharp · at its level · noisy
-<a href="https://openai.com/index/introducing-gpt-5-5">Humanity's Last Exam (maker)</a>   43.1%  ▃··▃·▃▃···▃● beats 7/7      very hard · avg 4.4%     11%  at its level
+<a href="https://openai.com/index/introducing-gpt-5-5">Humanity's Last Exam (maker)</a>   43.1%  ▃··▃·▃▃···▃● beats 7/7      very hard · avg 4.3%     11%  at its level
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 540B params · proprietary
 
-**score 47.6** ±0.9 · comparison only: no current run option verified · from 21 benchmark results across 2 sources · † no independently run results verified
+**score 47.5** ±0.9 · comparison only: no current run option verified · from 21 benchmark results across 2 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▂▃▆█●▅▇▃▁▁▁   #238 of 553     26%      2
+math  ▁▁▃▆█●▅█▄▁▁▁   #250 of 556     26%      2
 </pre>
 
-<details><summary>math · #238 of 553 · 26% of its score</summary>
+<details><summary>math · #250 of 556 · 26% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Olmo 3 7B Instruct](olmo-3-7b-instruct.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    49.9%  ▆·▂·▄▂▂▂▂█▄● beats 16/18   medium · avg 49%     18%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2210.11399v2">GSM8K (maker)</a>   58.5%  ▂▂▂▂▃▄▅●██▇▄ beats 98/209  easy · avg 68%      8.1%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2210.11399v2">GSM8K (maker)</a>   58.5%  ▂▂▂▂▃▄▅●███▅ beats 98/215  easy · avg 68%      8.1%  sharp · at its level · small run
 </pre>
 
 </details>
@@ -37,15 +37,15 @@ test           result  vs the others in its run   difficulty        counts  why
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               49.2%  ▂▂▂▂·▅·▃▂●▃▃ beats 13/18    medium · avg 61%        17%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         71.5%  ▁···▁··▃▁▅▅● beats 16/18    easy · avg 75%          16%  at its level · several runs
-<a href="https://arxiv.org/html/2210.11399v2">CommonsenseQA (maker)</a>                80.1%  █·····▂▂▃▂▄● beats 36/38    easy · avg 83%         8.3%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2210.11399v2">CommonsenseQA (maker)</a>                80.1%  █·····▂▂▃▂▄● beats 36/38    easy · avg 84%         8.3%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   54.6%  ▂··▂·▂▄▄·█●█ beats 14/18    medium · avg 62%       4.4%  at its level
-<a href="https://arxiv.org/html/2210.11399v2">ARC Challenge (maker)</a>                60.3%  ▄▁▁▁▃▆█●▂▃▁▁ beats 108/142  medium · avg 66%       4.2%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2210.11399v2">ARC Challenge (maker)</a>                60.3%  ▄▁▂▂▄▇█●▂▃▁▁ beats 108/145  medium · avg 66%       4.2%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2210.11399v2">Natural Questions (closed book) (…</a>   21.7%  ▂▁▁▁▂▄▄▃▅●▅▁ beats 44/68    hard · avg 30%         3.5%  at its level
-<a href="https://arxiv.org/html/2210.11399v2">WinoGrande (maker)</a>                   82.6%  ▁▁▁▁▂▁▁▄▇█▃● beats 128/132  easy · avg 85%         3.4%  at its level
-<a href="https://arxiv.org/html/2210.11399v2">TriviaQA (maker)</a>                     76.4%  ▁▁▂▂▄▄▃▆▅█●▃ beats 74/81    easy · avg 80%         3.1%  typical
+<a href="https://arxiv.org/html/2210.11399v2">WinoGrande (maker)</a>                   82.6%  ▁▁▁▁▂▁▁▄▇█▃● beats 129/133  easy · avg 85%         3.4%  at its level
+<a href="https://arxiv.org/html/2210.11399v2">TriviaQA (maker)</a>                     76.4%  ▁▁▂▂▄▄▃▆▅█●▃ beats 74/82    easy · avg 80%         3.1%  typical
 <a href="https://arxiv.org/html/2210.11399v2">OpenBookQA (maker)</a>                   53.6%  ▅▁▁▁▃▃▆●▁▃▁▁ beats 84/108   medium · avg 56%       2.8%  at its level · small run
 <a href="https://arxiv.org/html/2210.11399v2">BoolQ (maker)</a>                        88.8%  ▁····▁▂█▆▅▆● beats 101/103  easy · avg 90%         2.5%  typical
-<a href="https://arxiv.org/html/2210.11399v2">HellaSwag (maker)</a>                    84.1%  ▁▁▁▂▂▂▄▆██●▂ beats 124/136  easy · avg 87%         2.5%  typical
+<a href="https://arxiv.org/html/2210.11399v2">HellaSwag (maker)</a>                    84.1%  ▁▁▁▂▂▂▄▆██●▂ beats 124/137  easy · avg 87%         2.5%  typical
 <a href="https://arxiv.org/html/2210.11399v2">COPA (maker)</a>                         96.0%  ▁·▁▁▁▅▄█▆▂●▁ beats 65/68    very easy · avg 95%    1.4%  small run
 <a href="https://arxiv.org/html/2210.11399v2">LAMBADA (OpenAI version), last-wo…</a>   80.5%  ▁·····▁▁▃▃█● beats 86/86    easy · avg 84%         1.1%  blunt
 <a href="https://arxiv.org/html/2210.11399v2">Story Cloze Test (maker)</a>             87.0%  ▃▃▃▂▅█▅▂●··▂ beats 46/50    easy · avg 89%         1.0%  blunt · small run
@@ -64,7 +64,7 @@ source                                    results  share of the score
 <a name="paper-2210.11399v2"></a><a href="https://arxiv.org/html/2210.11399v2">Transcending Scaling Laws with 0.1% Ext…</a>       17   59% ▇▇▇▇▇▇▇
 <a name="paper-2210.11416v5"></a><a href="https://arxiv.org/html/2210.11416v5">Scaling Instruction-Finetuned Language …</a>        4   41% ▇▇▇▇▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 47.6
+weighted average                                   = 47.5
 </pre>
 
 <sub>Licences: Scaling Instruction-Finetuned Language Models ([CC BY 4.0](../../licenses/paper-2210.11416v5-CC-BY-4.0.txt))</sub>

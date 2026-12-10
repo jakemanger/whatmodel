@@ -6,7 +6,7 @@
 
 Reka AI · released 2025-05 · 20.91B params · apache-2.0
 
-**score 51.7** ±5.2 · #443 of 988 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 51.8** ±5.3 · #443 of 992 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -34,9 +34,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                2   88% ▇▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle            12% ▇
-weighted average                        = 51.7
+<a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                2   87% ▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle            13% ▇▇
+weighted average                        = 51.8
 </pre>
 
 <sub>Licences: EuroEval leaderboards ([MIT](https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/LICENSE))</sub>

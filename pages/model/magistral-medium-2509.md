@@ -6,7 +6,7 @@
 
 Mistral · released 2025-09 · proprietary
 
-**score 61.2** ±1.7 · comparison only: no current run option verified · from 4 benchmark results across 1 source · † no independently run results verified
+**score 61.2** ±1.6 · comparison only: no current run option verified · from 4 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,29 +16,29 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▃█······●·▃▃       #3 of 7*     12%      1
-math    ▁▂▃▆█▆●▇▃▁▁▁   #183 of 553*     53%      2
+coding  ▃█······●·▃▃       #3 of 7*     11%      1
+math    ▁▁▃▆█▇●█▄▁▁▁   #185 of 556*     54%      2
 </pre>
 
-<details><summary>coding · #3 of 7 · 12% of its score</summary>
+<details><summary>coding · #3 of 7 · 11% of its score</summary>
 
 Trails [Magistral Small 1.2](magistral-small-2509.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">LiveCodeBench v5 (window unspecif…</a>   75.0%  ▄█▄······▄·● beats 5/5    medium · avg 51%     12%  at its level
+<a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">LiveCodeBench v5 (window unspecif…</a>   75.0%  ▄█▄······▄·● beats 5/5    medium · avg 51%     11%  at its level
 </pre>
 
 </details>
 
-<details><summary>math · #183 of 553 · 53% of its score</summary>
+<details><summary>math · #185 of 556 · 54% of its score</summary>
 
-Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md) here, though they rank higher overall. Trails [Qwen3-VL 8B Thinking](qwen3-vl-8b-thinking.md), [Olmo 3 32B Think](olmo-3-32b-think.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md) here, though they rank lower overall.
+Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md), [MiniMax-M2.7](minimax-m2-7.md) here, though they rank higher overall. Trails [Nemotron 3 Nano 30B-A3B](nemotron-3-nano-30b-a3b.md), [Qwen3-VL 8B Thinking](qwen3-vl-8b-thinking.md), [Olmo 3 32B Think](olmo-3-32b-think.md) here, though they rank lower overall.
 
 <pre>
 test               result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">AIME 2025 (maker)</a>   83.5%  █▃·····▃···● beats 5/5    medium · avg 50%     32%  sharp
-<a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">AIME 2024 (maker)</a>   91.8%  █▃·····▃···● beats 5/5    medium · avg 62%     21%  sharp
+<a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">AIME 2025 (maker)</a>   83.5%  █▃·····▃···● beats 5/5    medium · avg 48%     33%  sharp
+<a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">AIME 2024 (maker)</a>   91.8%  █▃·····▃···● beats 5/5    medium · avg 61%     21%  sharp
 </pre>
 
 </details>
@@ -47,7 +47,7 @@ test               result  vs the others in its run  difficulty        counts  w
 
 <pre>
 test                  result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">GPQA Diamond (maker)</a>   76.3%  █·█·███····● beats 5/5    medium · avg 53%     35%  sharp
+<a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">GPQA Diamond (maker)</a>   76.3%  █·█·███····● beats 5/5    medium · avg 53%     34%  sharp
 </pre>
 
 </details>

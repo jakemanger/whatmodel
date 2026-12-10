@@ -4,7 +4,7 @@
 
 [llm](../README.md) · [image](image.md) · [video](video.md) · [tts](tts.md) · **stt** · [decision](decision.md)
 
-updated 2026-12-10 01:30 UTC · 196 models · scores combine 87 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/stt)
+updated 2026-12-10 22:33 UTC · 201 models · scores combine 87 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/stt)
 
 <details><summary>Extra: filter models and choose a score scale</summary>
 
@@ -283,16 +283,21 @@ curl.exe "whatmodel.sh/stt?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory
   —  <a href="model/cohere-transcribe-2-0-nano.md">Cohere Transcribe 2 Nano</a>    no reviewed results  local               ~0.9GB         <a href="model/cohere-transcribe-2-0-nano.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/fish-audio-transcribe-2-pro.md">Fish Audio Transcribe 2 P…</a>  no reviewed results  api $0.0027/audio…                 <a href="https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text">fish.audio ↗</a>
   —  <a href="model/fish-audio-transcribe-stream-2.md">Fish Audio Transcribe Str…</a>  no reviewed results  api $0.0043/audio…                 <a href="https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits">fish.audio ↗</a>
+  —  <a href="model/gemini-transcribe-1.md">Gemini Transcribe 1</a>         no reviewed results  api $0.0032/audio…                 <a href="https://aistudio.google.com/docs/models/gemini-transcribe-1">aistudio.google…</a>
+  —  <a href="model/gemini-transcribe-live-1.md">Gemini Transcribe Live 1</a>    no reviewed results  api $0.0064/audio…                 <a href="https://aistudio.google.com/docs/models/gemini-transcribe-live-1">aistudio.google…</a>
   —  <a href="model/mai-transcribe-2-5.md">MAI-Transcribe-2.5</a>          no reviewed results  api $0.0017/audio…                 <a href="https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe">learn.microsoft…</a>
   —  <a href="model/qwen-audio-3-1-understanding.md">Qwen-Audio-3.1-Understand…</a>  no reviewed results  api price unknown                  <a href="https://www.alibabacloud.com/help/en/model-studio/audio-understanding">alibabacloud.co…</a>
+  —  <a href="model/elevenlabs-scribe-v2-medical.md">Scribe v2 Medical</a>           no reviewed results  api $0.0033/audio…                 <a href="https://elevenlabs.io/docs/overview/models">elevenlabs.io ↗</a>
   —  <a href="model/elevenlabs-scribe-v3.md">Scribe v3</a>                   no reviewed results  api $0.0033/audio…                 <a href="https://elevenlabs.io/docs/overview/models">elevenlabs.io ↗</a>
   —  <a href="model/elevenlabs-scribe-v3-live.md">Scribe v3 Live</a>              no reviewed results  api $0.0037/audio…                 <a href="https://elevenlabs.io/docs/overview/models">elevenlabs.io ↗</a>
   —  <a href="model/search-asr.md">Search-ASR</a>                  no reviewed results  model files                        <a href="https://huggingface.co/FunAudioLLM/Search-ASR/tree/dec595b122d4031ca83e5562eafc9a3e917ffecf">huggingface.co ↗</a>
   —  <a href="model/gladia-solaria-3.md">Solaria-3</a>                   no reviewed results  api $0.010/audio …                 <a href="https://www.gladia.io/pricing">gladia.io ↗</a>
+  —  <a href="model/transcribepsy2-0-6b.md">TranscribePsy2-0.6B</a>         no reviewed results  local               ~0.8GB         <a href="model/transcribepsy2-0-6b.md#run-it-on-your-own-machine">how to run ›</a>
+  —  <a href="model/transcribepsy2-250m-eu-sub.md">TranscribePsy2-250M-EU-sub</a>  no reviewed results  local               ~0.3GB         <a href="model/transcribepsy2-250m-eu-sub.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/voxtral-mini-transcribe-realtime-3.md">Voxtral Mini Transcribe R…</a>  no reviewed results  api $0.0080/audio…                 <a href="https://mistral.ai/news/voxtral-3">mistral.ai ↗</a>
 </pre>
 
-\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 196 of 199 catalogue models listed here · [sources and licences](method.md#sources)
+\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 201 of 204 catalogue models listed here · [sources and licences](method.md#sources)
 
 <details><summary>Models without a score (1)</summary>
 

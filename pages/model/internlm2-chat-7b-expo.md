@@ -6,7 +6,7 @@
 
 Chujie Zheng (ExPO) · released 2024-05 · 7.74B params · other
 
-**score 44.4** ±1.7 · #666 of 988 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 44.4** ±1.7 · #668 of 992 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

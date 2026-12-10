@@ -6,7 +6,7 @@
 
 Google · released 2022-06 · 62.5B params · proprietary
 
-**score 46.0** ±1.7 · comparison only: no current run option verified · from 4 benchmark results across 1 source · † no independently run results verified
+**score 45.9** ±1.7 · comparison only: no current run option verified · from 4 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▂▃▆█●▅▇▃▁▁▁   #293 of 553*     65%      2
+math  ▁▁▃▆█●▅█▄▁▁▁   #308 of 556*     66%      2
 </pre>
 
-<details><summary>math · #293 of 553 · 65% of its score</summary>
+<details><summary>math · #308 of 556 · 66% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
+Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
 <pre>
 test                  result  vs the others in its run  difficulty      counts  why
 <a href="https://arxiv.org/html/2206.14858v2">GSM8K (maker)</a>          52.4%  ▃····▃··▃··● beats 3/5    easy · avg 67%     55%  sharp · at its level
-<a href="https://arxiv.org/html/2206.14858v2">Minerva MATH (maker)</a>   27.6%  ▄··▄··▄·▄··● beats 4/5    hard · avg 33%     11%  at its level
+<a href="https://arxiv.org/html/2206.14858v2">Minerva MATH (maker)</a>   27.6%  ▄··▄··▄·▄··● beats 4/5    hard · avg 34%     11%  at its level
 </pre>
 
 </details>
@@ -36,7 +36,7 @@ test                  result  vs the others in its run  difficulty      counts  
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2206.14858v2">MMLU-STEM (Minerva subset) (maker)</a>   53.9%  ▄······▄▄·●█ beats 3/5    medium · avg 63%     23%  sharp · at its level
-<a href="https://arxiv.org/html/2206.14858v2">OCWCourses (Minerva) (maker)</a>         12.9%  ▄·····▄█··●▄ beats 4/5    hard · avg 15%       10%  typical
+<a href="https://arxiv.org/html/2206.14858v2">OCWCourses (Minerva) (maker)</a>         12.9%  ▄·····▄█··●▄ beats 4/5    hard · avg 16%       10%  typical
 </pre>
 
 </details>
@@ -49,7 +49,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="paper-2206.14858v2"></a><a href="https://arxiv.org/html/2206.14858v2">Solving Quantitative Reasoning Problems…</a>        4   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 46.0
+weighted average                                   = 45.9
 </pre>
 
 <sub>Licences: Solving Quantitative Reasoning Problems with Language Models ([CC BY 4.0](../../licenses/paper-2206.14858v2-CC-BY-4-0.txt))</sub>

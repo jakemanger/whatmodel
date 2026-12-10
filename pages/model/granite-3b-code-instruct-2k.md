@@ -6,7 +6,7 @@
 
 IBM · released 2024-04 · 3.48B params · apache-2.0
 
-**score 39.3** ±1.4 · #594 of 754 · from 6 benchmark results across 3 sources
+**score 39.3** ±1.4 · #600 of 760 · from 6 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃●▆█▇▆▃▃▁   #395 of 483     71%      3
+coding  ▁▁▁▃●▆█▇▆▃▃▁   #396 of 484     71%      3
 </pre>
 
-<details><summary>coding · #395 of 483 · 71% of its score</summary>
+<details><summary>coding · #396 of 484 · 71% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md) here, though they rank lower overall.
 
@@ -37,8 +37,8 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>              31.5%  ▂▁▁▄●▅▇█▆▂▂▂ beats 12/58   medium · avg 49%     21%  at its level
-<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   35.5%  ▁▁▁▁▁●▁▂▄█▄▃ beats 11/146  easy · avg 82%      3.5%  at its level · noisy
-<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   28.5%  ▃·▁●▂▁▂▅█▇▄▁ beats 11/100  medium · avg 68%    3.4%  sharp · at its level · noisy
+<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   35.5%  ▁▁▁▁▁●▁▂▄█▄▃ beats 11/146  easy · avg 82%      3.4%  at its level · noisy
+<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   28.5%  ▃·▁●▂▁▂▅█▇▄▁ beats 11/100  medium · avg 68%    3.3%  sharp · at its level · noisy
 </pre>
 
 </details>

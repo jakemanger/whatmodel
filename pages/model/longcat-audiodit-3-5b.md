@@ -6,7 +6,7 @@
 
 Meituan · released 2026-03 · 3.5B params · mit
 
-**score 66.0** ±2.0 · #9 of 121 · from 10 benchmark results across 2 sources
+**score 66.5** ±1.8 · #9 of 123 · from 14 benchmark results across 3 sources
 
 Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot](https://whatmodel.sh/tts?set=vapi-humanness-bt-20260925&score=set) comparison set only.
 
@@ -16,21 +16,21 @@ Score within the [Vapi Humanness · Bradley–Terry rating, 2026-09-25 snapshot]
 
 <pre>
 task           vs the others      rank  counts  tests
-voice cloning  ▁·▁▁▁▁▁▁▇█▃●   #4 of 37     43%      6
+voice cloning  ▁·▁▁▁▁▁▁▅█▄●   #4 of 39     55%      6
 </pre>
 
-<details><summary>voice cloning · #4 of 37 · 43% of its score</summary>
+<details><summary>voice cloning · #4 of 39 · 55% of its score</summary>
 
-Beats [Gemini 3.1 Flash TTS Preview](gemini-3-1-flash-tts-preview.md), [dots.tts MF 2B (MeanFlow, NFE 4)](dots-tts-mf.md), [FireRedTTS3 (base)](fireredtts3-base.md) here, though they rank higher overall. Trails [dots.tts SOAR 2B](dots-tts-soar.md) here, though they rank lower overall.
+Beats [LongCat-AudioDiT2-NAR-3.5B](longcat-audiodit2-nar-3-5b.md), [Gemini 3.1 Flash TTS Preview](gemini-3-1-flash-tts-preview.md), [dots.tts MF 2B (MeanFlow, NFE 4)](dots-tts-mf.md) here, though they rank higher overall. Trails [dots.tts SOAR 2B](dots-tts-soar.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2607.23938v1">Seed-TTS test-zh · speaker simila…</a>   80.6%  █·····●█···█ beats 1/3    medium · avg 58%     11%  typical
-<a href="https://arxiv.org/html/2607.23938v1">Seed-TTS test-en · speaker simila…</a>   77.1%  █····●··█··█ beats 1/3    medium · avg 54%     11%  typical
-<a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">Seed-TTS test-en · speaker simila…</a>   78.6%  ▁·▂▂▂█▆▃●··▂ beats 27/30  medium · avg 53%    8.3%  at its level · small run
-<a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">Seed-TTS test-zh · speaker simila…</a>   81.8%  ▁·▂··▂·█▄·▃● beats 25/25  medium · avg 62%    7.4%  small run
-<a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">Seed-TTS test-en · Whisper large-…</a>    1.5%  ▁···▂▂▂▂█●▄▂ beats 29/36  avg 3.6%            3.3%  blunt · small run
-<a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">Seed-TTS test-zh · Paraformer CER…</a>    1.1%  ▁·▂▁▁▁▂▃●█▁▂ beats 16/31  avg 2.1%            2.4%  blunt · small run
+<a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B/blob/0697b64cfd792c801a93e3045e18bc2bba9693e3/README.md">Seed-TTS test-en · speaker simila…</a>   80.7%  ▁·▂▂▂█▆▃▅●·▂ beats 29/32  medium · avg 54%     15%  small run · several runs
+<a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B/blob/0697b64cfd792c801a93e3045e18bc2bba9693e3/README.md">Seed-TTS test-zh · speaker simila…</a>   82.2%  ▁·▂··▂▂█▆▁▃● beats 27/27  medium · avg 63%     13%  small run · several runs
+<a href="https://arxiv.org/html/2607.23938v1">Seed-TTS test-zh · speaker simila…</a>   80.6%  █·····●█···█ beats 1/3    medium · avg 58%    8.7%  typical
+<a href="https://arxiv.org/html/2607.23938v1">Seed-TTS test-en · speaker simila…</a>   77.1%  █····●··█··█ beats 1/3    medium · avg 54%    8.6%  typical
+<a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B/blob/0697b64cfd792c801a93e3045e18bc2bba9693e3/README.md">Seed-TTS test-en · Whisper large-…</a>    1.5%  ▁···▂▂▂▂█●▅▂ beats 30/38  avg 3.6%            5.8%  blunt · small run · several runs
+<a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B/blob/0697b64cfd792c801a93e3045e18bc2bba9693e3/README.md">Seed-TTS test-zh · Paraformer CER…</a>    1.1%  ▁·▂▁▁▁▂▄●█▁▂ beats 17/33  avg 2.1%            4.3%  blunt · small run · several runs
 </pre>
 
 </details>
@@ -39,10 +39,10 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                  result  vs the others in its run  difficulty             counts  why
-<a href="https://arxiv.org/html/2607.23938v1">CV3-Eval hard-en · WER</a>                  8.5%  █····●·█████ beats 1/6    avg 27%                   19%  sharp
-<a href="https://arxiv.org/html/2607.23938v1">CV3-Eval hard-en · DNSMOS (predic…</a>  3.84 / 5  █·▄·●▄·▄···▄ beats 3/6    medium · avg 2.98 / 5     15%  at its level
-<a href="https://arxiv.org/html/2607.23938v1">CV3-Eval hard-zh · CER</a>                  9.2%  ▄▄▄···●··▄·█ beats 3/6    avg 23%                   14%  typical
-<a href="https://arxiv.org/html/2607.23938v1">CV3-Eval hard-en · speaker simila…</a>     73.9%  ▄·····▄▄·▄●█ beats 4/6    medium · avg 49%         7.2%  at its level
+<a href="https://arxiv.org/html/2607.23938v1">CV3-Eval hard-en · WER</a>                  8.5%  █····●·█████ beats 1/6    avg 26%                   15%  sharp
+<a href="https://arxiv.org/html/2607.23938v1">CV3-Eval hard-en · DNSMOS (predic…</a>  3.84 / 5  █·▄·●▄·▄···▄ beats 3/6    medium · avg 3.00 / 5     12%  at its level
+<a href="https://arxiv.org/html/2607.23938v1">CV3-Eval hard-zh · CER</a>                  9.2%  ▄▄▄···●··▄·█ beats 3/6    avg 23%                   11%  typical
+<a href="https://arxiv.org/html/2607.23938v1">CV3-Eval hard-en · speaker simila…</a>     73.9%  ▄·····▄▄·▄●█ beats 4/6    medium · avg 49%         5.8%  at its level
 </pre>
 
 </details>
@@ -53,13 +53,14 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="speech-qwen-audio3-tts-report"></a><a href="https://arxiv.org/html/2607.23938v1">Qwen-Audio-3.0-TTS technical report</a>             6   77% ▇▇▇▇▇▇▇▇▇
-<a name="card3-meituan-longcat-longcat-audiodit-3-5b"></a><a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">meituan-longcat/LongCat-AudioDiT-3.5B m…</a>        4   21% ▇▇▇
-prior: pull toward the middle                        2% ▇
-weighted average                                   = 66.0
+<a name="speech-qwen-audio3-tts-report"></a><a href="https://arxiv.org/html/2607.23938v1">Qwen-Audio-3.0-TTS technical report</a>             6   61% ▇▇▇▇▇▇▇
+<a name="card5-meituan-longcat-longcat-audiodit2"></a><a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B/blob/0697b64cfd792c801a93e3045e18bc2bba9693e3/README.md">meituan-longcat/LongCat-AudioDiT2-NAR-3…</a>        4   21% ▇▇
+<a name="card3-meituan-longcat-longcat-audiodit-3-5b"></a><a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/README.md">meituan-longcat/LongCat-AudioDiT-3.5B m…</a>        4   17% ▇▇
+prior: pull toward the middle                        1% ▇
+weighted average                                   = 66.5
 </pre>
 
-<sub>Licences: Qwen-Audio-3.0-TTS technical report ([CC BY 4.0](../../licenses/speech-qwen-audio3-tts-report.txt)) · meituan-longcat/LongCat-AudioDiT-3.5B model card ([MIT](https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/LICENSE))</sub>
+<sub>Licences: Qwen-Audio-3.0-TTS technical report ([CC BY 4.0](../../licenses/speech-qwen-audio3-tts-report.txt)) · meituan-longcat/LongCat-AudioDiT2-NAR-3.5B and -AR-2.5B model cards ([MIT](https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B/blob/0697b64cfd792c801a93e3045e18bc2bba9693e3/LICENSE)) · meituan-longcat/LongCat-AudioDiT-3.5B model card ([MIT](https://huggingface.co/meituan-longcat/LongCat-AudioDiT-3.5B/blob/5d3e6dc007872d756c3a69b44951598d7d9bdf6d/LICENSE))</sub>
 
 ## How to run it
 
