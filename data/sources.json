@@ -20890,5 +20890,22 @@
     "match": [
       "huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1017-TrellisMX-2.35bpw-Offload-FLARE/blob/b6d81dbd94647d34fa9563f5ebe8eb33aa4012bc/README.md"
     ]
+  },
+  {
+    "id": "first-party-unsloth-quant-quality",
+    "name": "Unsloth's own quality measurements for its own GGUF builds (Kimi K3, DeepSeek V4.1 Flash, GLM-5.3 and Mistral Large 4 guides)",
+    "match": [
+      "unsloth.ai/docs/models/kimi-k3",
+      "unsloth.ai/docs/models/deepseek-v4.1-flash",
+      "unsloth.ai/docs/models/glm-5.3",
+      "unsloth.ai/docs/models/mistral-large-4"
+    ],
+    "kind": "first-party",
+    "license": "Factual vendor-reported figure (not licensed content)",
+    "terms_url": "https://unsloth.ai/docs",
+    "verdict": "allowed",
+    "checked": "2026-12-10",
+    "exact": true,
+    "attribution": "Unsloth, its own KL divergence and same-top-token measurements for its own Dynamic GGUF builds, from the text tables of its model guides; individual figures hand-recorded 2026-12-10, rounded, with the reference named only where the guide names it (DeepSeek's official reference on wiki1100). Owner rule 2026-12-10 (UPDATING.md, build publishers' quality figures). Figures shown only in images were not used. Removed if Unsloth objects."
   }
 ]
