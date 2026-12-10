@@ -150,7 +150,11 @@ export function runGuide(variants: Variant[]): GuideSection[] {
       if (tags.length) versions = tags;
     }
     if (!versions.length) return [];
-    return [{ runtime, versions, preferred: Math.max(0, versions.findIndex((x) => /q4|4.?bit/i.test(x.v.quant))) }];
+    // Start on a 4-bit build, never on one with a known problem while another version exists.
+    const fine = (x: { v: Variant }) => !x.v.warning;
+    let preferred = versions.findIndex((x) => fine(x) && /q4|4.?bit/i.test(x.v.quant));
+    if (preferred < 0) preferred = versions.findIndex(fine);
+    return [{ runtime, versions, preferred: Math.max(0, preferred) }];
   });
 }
 

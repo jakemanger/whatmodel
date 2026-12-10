@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { artifactOf, primary, stepsFor } from "../lib/runtimes.ts";
+import { artifactOf, primary, runGuide, stepsFor } from "../lib/runtimes.ts";
 import { measuredFor } from "../lib/measured.ts";
 import type { Model, Speed, Variant } from "../lib/types.ts";
 
@@ -21,4 +21,13 @@ test("runs from an SSD or over several machines never stand for one machine's sp
   assert.equal(only([run({ offload: "ssd", value: 3 })]), null);
   assert.equal(only([run({ machines: 6, value: 27 })]), null);
   assert.equal(only([run({ offload: "ssd", value: 3 }), run({ machines: 6, value: 27 }), run({ offload: "experts", value: 5 })])?.speed.value, 5);
+});
+
+test("the run guide never opens on a build with a known problem while another version exists", () => {
+  const g = (q: string, warning?: boolean): Variant => ({ quant: q, gb: 1, cmd: `llama-server -hf a/B-GGUF:${q.toUpperCase()}`, ...(warning ? { warning: { text: "wrong output", source: "https://example.org" } } : {}) });
+  const pick = (vs: Variant[]) => { const s = runGuide(vs).find((x) => x.runtime.id === "llamacpp")!; return s.versions[s.preferred].v.quant; };
+  assert.equal(pick([g("q2_k"), g("q4_k_m"), g("q8_0")]), "q4_k_m");
+  assert.equal(pick([g("q2_k"), g("q4_k_m", true), g("q8_0")]), "q2_k");
+  assert.equal(pick([g("q4_k_m", true), g("q4_k_s"), g("q8_0")]), "q4_k_s");
+  assert.equal(pick([g("q4_k_m", true)]), "q4_k_m");
 });

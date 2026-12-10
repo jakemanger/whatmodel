@@ -229,14 +229,15 @@ function runMarkdown(m: Model, cat: Category): string[] {
         (links.length ? ` ${links.map((l) => `[${l.label === "other ways" ? "Other ways to install" : `Download it (${l.label})`}](${l.href})`).join(" · ")}` : "") +
         (cmds.length ? `\n\n${fence(cmds.flatMap((i) => [`# ${i.label}`, i.cmd!]))}` : ""));
     }
+    const warn = (v: Variant) => (v.warning ? ` **Known problem:** ${text(v.warning.text)} [Source](${v.warning.source})` : "");
     const shown = main.steps.filter((x) => !x.href); // app links don't work on GitHub; the command does the same
     const [first, ...more] = shown;
-    steps.push(`${rt.id === "other" ? "Run it as published" : `Run ${text(m.name)}`} (${versionLabel(main.v)}, needs ${needsLabel(main.v, m)}${main.v.source ? `, from ${repoLabel(main.v.source)}` : ""})` +
+    steps.push(`${rt.id === "other" ? "Run it as published" : `Run ${text(m.name)}`} (${versionLabel(main.v)}, needs ${needsLabel(main.v, m)}${main.v.source ? `, from ${repoLabel(main.v.source)}` : ""})${warn(main.v)}` +
       (first?.cmd ? `\n\n${fence([first.cmd])}` : ""));
     for (const st of more) steps.push(st.cmd ? `${capital(st.label)}\n\n${fence([st.cmd])}` : capital(st.label));
     out.push(steps.map((x, i) => `${i + 1}. ${indent(x)}`).join("\n\n"));
     const others = sec.versions.filter((_, i) => i !== sec.preferred);
-    if (others.length) out.push(`Other versions: ${others.map((x) => `${versionLabel(x.v)} (${needsLabel(x.v, m)}) \`${x.steps.find((st) => st.cmd)?.cmd}\``).join(" · ")}`);
+    if (others.length) out.push(`Other versions: ${others.map((x) => `${versionLabel(x.v)} (${needsLabel(x.v, m)}) \`${x.steps.find((st) => st.cmd)?.cmd}\`${warn(x.v)}`).join(" · ")}`);
   });
   if (!m.api && !guide.length && !m.access) out.push("No verified API or local download yet.");
   if (m.access) out.push(`[${m.access.kind === "gated" ? "Request access" : m.access.kind === "code" ? "Implementation and setup" : "Download model files"}](${m.access.url}) · ${text(m.access.note)} [Evidence](${m.access.source}); checked ${m.access.checked}.`);
