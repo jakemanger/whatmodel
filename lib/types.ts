@@ -12,6 +12,8 @@ export type Variant = {
   // as GPU memory and RAM, not one size: any one of these runs it, those marked slow only slowly.
   needs?: { vram_gb: number; ram_gb: number; slow?: boolean }[];
   offload?: "experts"; // keeps the MoE experts in system RAM by design
+  // For a 1- or 2-bit build: its publisher's own measurement against the full model, in one sentence, and where it is.
+  quality?: { text: string; source: string };
   source?: string;
   split?: boolean; // a GGUF published in several files (Ollama can't load these)
 };
@@ -98,7 +100,9 @@ export type Speed = {
   quant?: string;
   hardware: string;
   kind: "nvidia" | "amd" | "intel" | "apple" | "cpu";
-  offload?: "none" | "layers" | "experts";
+  // Where the weights ran: all in GPU or unified memory, layers or MoE experts in system RAM, or streamed from an SSD.
+  offload?: "none" | "layers" | "experts" | "ssd";
+  machines?: number; // a run spread over several machines (llama.cpp RPC, exo, a cluster); never matched to one visitor's machine
   value: number;
   unit: SpeedUnit;
   engine?: string;
