@@ -11,12 +11,14 @@ export type BenchSpeed = Speed & { hardware_id?: string; context_tokens?: number
 export type Measured = { speed: RowSpeed; basis: "exact" | "comparable" | "other" };
 
 // Where the weights ran: all in GPU or unified memory, layers in system RAM, or experts in RAM by design.
+// (SSD and several-machine runs are left out before this is asked.)
 const placement = (x: { offload?: string }) => x.offload ?? "none";
 const classOf = (h: Hardware) => (h.kind === "apple" ? "apple" : h.unified ? "unified" : h.kind === "cpu" ? "cpu" : "card");
 const round = (v: number) => (v >= 10 ? Math.round(v) : Math.round(v * 10) / 10);
 
 export function measuredFor(speeds: Speed[], hardware: Hardware[], m: Model, v: Variant | null, s: Specs | null, offloaded: boolean | null): Measured | null {
-  let runs = (speeds as BenchSpeed[]).filter((x) => x.model === m.id && x.value > 0);
+  // Runs streamed from an SSD or spread over several machines say nothing about one machine's speed.
+  let runs = (speeds as BenchSpeed[]).filter((x) => x.model === m.id && x.value > 0 && x.offload !== "ssd" && !((x.machines ?? 1) > 1));
   if (!runs.length) return null;
   // One unit per model: the one most of its runs use.
   const units = new Map<SpeedUnit, number>();
