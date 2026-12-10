@@ -114,8 +114,6 @@ Other versions: Q8_0 (19.4 GB memory, 17 GB download) `lms get https://huggingfa
    ollama run starcoder:15b
    ```
 
-Other versions: Q4_0 (10.9 GB memory, 8.99 GB download) `ollama run starcoder:15b`
-
 ### Other ways to run it
 
 1. Run it as published (fp32, needs 68 GB memory, 63.3 GB download, from [huggingface.co/bigcode](https://huggingface.co/bigcode/starcoder/tree/827cd7721231872c152e3faef5cae1b22964ed58))

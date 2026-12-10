@@ -4,7 +4,7 @@
 
 # CausalLM 14B
 
-CausalLM · released 2023-10 · wtfpl
+CausalLM · released 2023-10 · 14B params · wtfpl
 
 **score 40.9** ±1.9 · #753 of 988 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 

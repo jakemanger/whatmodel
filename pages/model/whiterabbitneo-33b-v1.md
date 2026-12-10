@@ -4,7 +4,7 @@
 
 # WhiteRabbitNeo-33B-v1
 
-WhiteRabbitNeo · released 2023-12 · other (deepseek)
+WhiteRabbitNeo · released 2023-12 · 33B params · other (deepseek)
 
 **score 48.1** ±0.9 · #422 of 754 · from 3 benchmark results across 1 source
 

@@ -108,7 +108,7 @@ api (Alibaba Cloud Model Studio) · $0.14/M blended · $0.06 in / $0.36 out per 
    llama serve -hf ggml-org/Qwen4-35B-A3B-GGUF:Q4_K_M
    ```
 
-Other versions: ud-q2_k_xl (31.5 GB memory, 28.6 GB download) `llama cli -hf unsloth/Qwen4-35B-A3B-GGUF:UD-Q2_K_XL`
+Other versions: ud-q2_k_xl (31.5 GB memory, 28.6 GB download) `llama cli -hf unsloth/Qwen4-35B-A3B-GGUF:UD-Q2_K_XL` · ud-q5_k_xl (47.8 GB memory, 44.1 GB download) `llama cli -hf unsloth/Qwen4-35B-A3B-GGUF:UD-Q5_K_XL` · ud-q6_k (56 GB memory, 51.9 GB download) `llama cli -hf unsloth/Qwen4-35B-A3B-GGUF:UD-Q6_K`
 
 ### LM Studio
 
@@ -122,7 +122,7 @@ Other versions: ud-q2_k_xl (31.5 GB memory, 28.6 GB download) `llama cli -hf uns
 
 3. Then run lms ls to see its name, and lms chat followed by that name
 
-Other versions: ud-q2_k_xl (31.5 GB memory, 28.6 GB download) `lms get https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF@UD-Q2_K_XL -y` · 4bit (35.3 GB memory, 32.2 GB download, Mac only) `lms get https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit -y`
+Other versions: ud-q2_k_xl (31.5 GB memory, 28.6 GB download) `lms get https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF@UD-Q2_K_XL -y` · ud-q5_k_xl (47.8 GB memory, 44.1 GB download) `lms get https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF@UD-Q5_K_XL -y` · ud-q6_k (56 GB memory, 51.9 GB download) `lms get https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF@UD-Q6_K -y` · 4bit (35.3 GB memory, 32.2 GB download, Mac only) `lms get https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit -y`
 
 ### Ollama
 

@@ -95,9 +95,18 @@ weighted average                                   = 58.0
 
 ## How to run it
 
-### Other ways to run it
+### Ollaya (recommended)
 
-1. Run it as published (ollaya-q8-0, needs 15.5 GB, NVIDIA only, from [github.com/ollaya-dev](https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-latency-rtx5090-cuda.json))
+1. Install Ollaya. Runs open decision models on your own machine. [Other ways to install](https://ollaya.dev/download)
+   
+   ```sh
+   # macOS / Linux
+   curl -fsSL https://ollaya.dev/install.sh | sh
+   # Windows (PowerShell)
+   irm https://ollaya.dev/install.ps1 | iex
+   ```
+
+2. Run Winnow-12B (DecisionBench b6ac22b0) (ollaya-q8-0, needs 15.5 GB, NVIDIA only, from [github.com/ollaya-dev](https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-latency-rtx5090-cuda.json))
    
    ```sh
    ollaya run winnow:12b --preset triage "The customer requests a refund."

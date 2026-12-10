@@ -124,6 +124,8 @@ api (DeepInfra) · $0.090/M blended · $0.06 in / $0.18 out per 1M tokens · [de
    llama serve -hf inclusionAI/Ling-3.0-flash-GGUF:Q4_K_M
    ```
 
+Other versions: Q5_K_M (91.5 GB memory, 90.5 GB download) `llama cli -hf inclusionAI/Ling-3.0-flash-GGUF:Q5_K_M` · Q6_K (106 GB memory, 104.8 GB download) `llama cli -hf inclusionAI/Ling-3.0-flash-GGUF:Q6_K`
+
 ### LM Studio
 
 1. Install LM Studio. Open the app once before using the lms command. [Download it (macOS / Windows / Linux)](https://lmstudio.ai/download)
@@ -136,7 +138,7 @@ api (DeepInfra) · $0.090/M blended · $0.06 in / $0.18 out per 1M tokens · [de
 
 3. Then run lms ls to see its name, and lms chat followed by that name
 
-Other versions: 4bit (71 GB memory, 70 GB download, Mac only) `lms get https://huggingface.co/TensorFold/Ling-3.0-flash-MLX-4bit -y` · 8bit (133 GB memory, 132.2 GB download, Mac only) `lms get https://huggingface.co/TensorFold/Ling-3.0-flash-MLX-8bit -y`
+Other versions: Q5_K_M (91.5 GB memory, 90.5 GB download) `lms get https://huggingface.co/inclusionAI/Ling-3.0-flash-GGUF@Q5_K_M -y` · Q6_K (106 GB memory, 104.8 GB download) `lms get https://huggingface.co/inclusionAI/Ling-3.0-flash-GGUF@Q6_K -y` · 4bit (71 GB memory, 70 GB download, Mac only) `lms get https://huggingface.co/TensorFold/Ling-3.0-flash-MLX-4bit -y` · 8bit (133 GB memory, 132.2 GB download, Mac only) `lms get https://huggingface.co/TensorFold/Ling-3.0-flash-MLX-8bit -y`
 
 ### MLX (Mac)
 

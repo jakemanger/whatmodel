@@ -167,7 +167,7 @@ api (Deep Infra) · $0.11/M blended · $0.09 in / $0.18 out per 1M tokens · [de
    llama serve -hf unsloth/DeepSeek-V4-Flash-0731-GGUF:UD-Q4_K_XL
    ```
 
-Other versions: ud-q2_k_xl (103 GB memory, 96.8 GB download) `llama cli -hf unsloth/DeepSeek-V4-Flash-0731-GGUF:UD-Q2_K_XL`
+Other versions: ud-q2_k_xl (103 GB memory, 96.8 GB download) `llama cli -hf unsloth/DeepSeek-V4-Flash-0731-GGUF:UD-Q2_K_XL` · ud-q3_k_xl (136 GB memory, 128.2 GB download) `llama cli -hf unsloth/DeepSeek-V4-Flash-0731-GGUF:UD-Q3_K_XL`
 
 ### LM Studio
 
@@ -181,7 +181,7 @@ Other versions: ud-q2_k_xl (103 GB memory, 96.8 GB download) `llama cli -hf unsl
 
 3. Then run lms ls to see its name, and lms chat followed by that name
 
-Other versions: ud-q2_k_xl (103 GB memory, 96.8 GB download) `lms get https://huggingface.co/unsloth/DeepSeek-V4-Flash-0731-GGUF@UD-Q2_K_XL -y`
+Other versions: ud-q2_k_xl (103 GB memory, 96.8 GB download) `lms get https://huggingface.co/unsloth/DeepSeek-V4-Flash-0731-GGUF@UD-Q2_K_XL -y` · ud-q3_k_xl (136 GB memory, 128.2 GB download) `lms get https://huggingface.co/unsloth/DeepSeek-V4-Flash-0731-GGUF@UD-Q3_K_XL -y`
 
 Model repository and documentation: [huggingface.co/deepseek-ai](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731)
 

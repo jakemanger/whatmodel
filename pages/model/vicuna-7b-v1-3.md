@@ -4,7 +4,7 @@
 
 # Vicuna 7B v1.3
 
-LMSYS · released 2023-06
+LMSYS · released 2023-06 · 7B params
 
 **score 34.5** ±2.1 · #653 of 754 · from 4 benchmark results across 2 sources
 

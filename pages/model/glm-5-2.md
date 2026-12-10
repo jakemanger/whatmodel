@@ -193,7 +193,7 @@ api (Z.AI) · $2.15/M blended · $1.4 in / $4.4 out per 1M tokens · [docs.z.ai]
    llama serve -hf unsloth/GLM-5.2-GGUF:UD-Q4_K_XL
    ```
 
-Other versions: ud-q2_k_xl (268 GB memory, 253.9 GB download) `llama cli -hf unsloth/GLM-5.2-GGUF:UD-Q2_K_XL` · ud-iq1_s (229 GB memory, 216.7 GB download) `llama cli -hf unsloth/GLM-5.2-GGUF:UD-IQ1_S`
+Other versions: ud-q2_k_xl (268 GB memory, 253.9 GB download) `llama cli -hf unsloth/GLM-5.2-GGUF:UD-Q2_K_XL` · ud-iq1_s (229 GB memory, 216.7 GB download) `llama cli -hf unsloth/GLM-5.2-GGUF:UD-IQ1_S` · ud-q3_k_xl (362 GB memory, 343 GB download) `llama cli -hf unsloth/GLM-5.2-GGUF:UD-Q3_K_XL`
 
 ### LM Studio
 
@@ -207,7 +207,7 @@ Other versions: ud-q2_k_xl (268 GB memory, 253.9 GB download) `llama cli -hf uns
 
 3. Then run lms ls to see its name, and lms chat followed by that name
 
-Other versions: ud-q2_k_xl (268 GB memory, 253.9 GB download) `lms get https://huggingface.co/unsloth/GLM-5.2-GGUF@UD-Q2_K_XL -y` · ud-iq1_s (229 GB memory, 216.7 GB download) `lms get https://huggingface.co/unsloth/GLM-5.2-GGUF@UD-IQ1_S -y` · 4bit (441 GB memory, 418.3 GB download, Mac only) `lms get https://huggingface.co/mlx-community/GLM-5.2-4bit -y` · 8bit (831 GB memory, 790 GB download, Mac only) `lms get https://huggingface.co/pipenetwork/GLM-5.2-MLX-8bit -y`
+Other versions: ud-q2_k_xl (268 GB memory, 253.9 GB download) `lms get https://huggingface.co/unsloth/GLM-5.2-GGUF@UD-Q2_K_XL -y` · ud-iq1_s (229 GB memory, 216.7 GB download) `lms get https://huggingface.co/unsloth/GLM-5.2-GGUF@UD-IQ1_S -y` · ud-q3_k_xl (362 GB memory, 343 GB download) `lms get https://huggingface.co/unsloth/GLM-5.2-GGUF@UD-Q3_K_XL -y` · 4bit (441 GB memory, 418.3 GB download, Mac only) `lms get https://huggingface.co/mlx-community/GLM-5.2-4bit -y` · 8bit (831 GB memory, 790 GB download, Mac only) `lms get https://huggingface.co/pipenetwork/GLM-5.2-MLX-8bit -y`
 
 ### MLX (Mac)
 

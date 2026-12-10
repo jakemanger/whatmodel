@@ -4,7 +4,7 @@
 
 # Trurl 2 13B Academic
 
-Voicelab · released 2023-09
+Voicelab · released 2023-09 · 13B params
 
 **score 37.4** ±2.6 · #827 of 988 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 

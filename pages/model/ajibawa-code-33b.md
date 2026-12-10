@@ -4,7 +4,7 @@
 
 # Code-33B (ajibawa-2023)
 
-ajibawa-2023 · released 2023-12 · cc-by-nc-nd-4.0
+ajibawa-2023 · released 2023-12 · 33B params · cc-by-nc-nd-4.0
 
 **score 42.3** ±0.8 · #729 of 988 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 

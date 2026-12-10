@@ -62,9 +62,18 @@ weighted average                        = 58.5
 
 ## How to run it
 
-### Other ways to run it
+### Ollaya (recommended)
 
-1. Run it as published (Q4_K_M-OLLAYA, needs 16.3 GB, NVIDIA only, from [github.com/ollaya-dev](https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-latency-rtx5090-cuda-cob560.json))
+1. Install Ollaya. Runs open decision models on your own machine. [Other ways to install](https://ollaya.dev/download)
+   
+   ```sh
+   # macOS / Linux
+   curl -fsSL https://ollaya.dev/install.sh | sh
+   # Windows (PowerShell)
+   irm https://ollaya.dev/install.ps1 | iex
+   ```
+
+2. Run Jebadiah 27B v2.1 (Ollaya Q4\_K\_M) (Q4_K_M-OLLAYA, needs 16.3 GB, NVIDIA only, from [github.com/ollaya-dev](https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-latency-rtx5090-cuda-cob560.json))
    
    ```sh
    ollaya run jeb:27b --preset triage "The customer requests a refund."

@@ -107,7 +107,7 @@ weighted average                                   = 72.5
    llama serve -hf unsloth/DeepSeek-V4-Flash-Vision-Exp-GGUF:UD-Q4_K_XL
    ```
 
-Other versions: ud-q2_k_xl (104 GB memory, 97.8 GB download) `llama cli -hf unsloth/DeepSeek-V4-Flash-Vision-Exp-GGUF:UD-Q2_K_XL`
+Other versions: ud-q2_k_xl (104 GB memory, 97.8 GB download) `llama cli -hf unsloth/DeepSeek-V4-Flash-Vision-Exp-GGUF:UD-Q2_K_XL` · ud-q3_k_xl (137 GB memory, 129.1 GB download) `llama cli -hf unsloth/DeepSeek-V4-Flash-Vision-Exp-GGUF:UD-Q3_K_XL`
 
 ### LM Studio
 
@@ -121,7 +121,7 @@ Other versions: ud-q2_k_xl (104 GB memory, 97.8 GB download) `llama cli -hf unsl
 
 3. Then run lms ls to see its name, and lms chat followed by that name
 
-Other versions: ud-q2_k_xl (104 GB memory, 97.8 GB download) `lms get https://huggingface.co/unsloth/DeepSeek-V4-Flash-Vision-Exp-GGUF@UD-Q2_K_XL -y`
+Other versions: ud-q2_k_xl (104 GB memory, 97.8 GB download) `lms get https://huggingface.co/unsloth/DeepSeek-V4-Flash-Vision-Exp-GGUF@UD-Q2_K_XL -y` · ud-q3_k_xl (137 GB memory, 129.1 GB download) `lms get https://huggingface.co/unsloth/DeepSeek-V4-Flash-Vision-Exp-GGUF@UD-Q3_K_XL -y`
 
 ### Other ways to run it
 
@@ -132,5 +132,16 @@ Other versions: ud-q2_k_xl (104 GB memory, 97.8 GB download) `lms get https://hu
    ```
 
 Model repository and documentation: [huggingface.co/deepseek-ai](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp)
+
+## Published speed measurements
+
+Reference results for the hardware, engine and settings below. These are not verified speeds of the downloads above or predictions for your machine.
+
+<pre>
+hardware               precision              speed  engine and settings
+Apple M5 Max (128 GB)  MXFP4 (DwarfSta…  <a href="https://github.com/antirez/ds4/blob/68112aaa8e8edefd8657d7f7a648c8f98666ed12/docs/SSD_STREAMING.md#L120">11.9 tok/s</a>  DwarfStar (antirez/ds4) 68112aa, …
+</pre>
+
+<sub>Each speed links to its source, which has the full settings.</sub>
 
 [interactive version](https://whatmodel.sh/model/deepseek-v4-flash-vision-exp) · [JSON](https://whatmodel.sh/api?format=json&all=1)

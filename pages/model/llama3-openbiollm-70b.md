@@ -4,7 +4,7 @@
 
 # Llama3-OpenBioLLM-70B
 
-Saama AI Labs · released 2024-04 · llama3
+Saama AI Labs · released 2024-04 · 70B params · llama3
 
 **score 53.5** ±2.6 · #396 of 988 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 

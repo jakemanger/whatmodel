@@ -84,8 +84,6 @@ weighted average                                   = 32.5
    ollama run starcoder:7b
    ```
 
-Other versions: Q4_0 (6 GB memory, 4.3 GB download) `ollama run starcoder:7b`
-
 ### Other ways to run it
 
 1. Run it as published (fp32, needs 33.1 GB memory, 30.1 GB download, from [huggingface.co/bigcode](https://huggingface.co/bigcode/starcoderbase-7b/tree/94e20e98e189b1d6dccd56e932667bd85cc7c393))

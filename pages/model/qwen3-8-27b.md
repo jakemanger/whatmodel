@@ -169,7 +169,7 @@ api (Groq) · $1.60/M blended · $0.8 in / $4 out per 1M tokens · [console.groq
    llama serve -hf ggml-org/Qwen3.8-27B-GGUF:Q4_K_M
    ```
 
-Other versions: Q8_0 (30.6 GB memory, 29.2 GB download) `llama cli -hf ggml-org/Qwen3.8-27B-GGUF:Q8_0`
+Other versions: Q8_0 (30.6 GB memory, 29.2 GB download) `llama cli -hf ggml-org/Qwen3.8-27B-GGUF:Q8_0` · ud-q6_k (24.3 GB memory, 22.9 GB download) `llama cli -hf unsloth/Qwen3.8-27B-GGUF:UD-Q6_K` · ud-q5_k_xl (23.3 GB memory, 21.9 GB download) `llama cli -hf unsloth/Qwen3.8-27B-GGUF:UD-Q5_K_XL` · ud-q3_k_xl (15.5 GB memory, 14.1 GB download) `llama cli -hf unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL`
 
 ### LM Studio
 
@@ -183,7 +183,7 @@ Other versions: Q8_0 (30.6 GB memory, 29.2 GB download) `llama cli -hf ggml-org/
 
 3. Then run lms ls to see its name, and lms chat followed by that name
 
-Other versions: Q8_0 (30.6 GB memory, 29.2 GB download) `lms get https://huggingface.co/ggml-org/Qwen3.8-27B-GGUF@Q8_0 -y` · 4bit (17.5 GB memory, 16.1 GB download, Mac only) `lms get https://huggingface.co/lmstudio-community/Qwen3.8-27B-MLX-4bit -y` · 8bit (30.9 GB memory, 29.5 GB download, Mac only) `lms get https://huggingface.co/lmstudio-community/Qwen3.8-27B-MLX-8bit -y`
+Other versions: Q8_0 (30.6 GB memory, 29.2 GB download) `lms get https://huggingface.co/ggml-org/Qwen3.8-27B-GGUF@Q8_0 -y` · 4bit (17.5 GB memory, 16.1 GB download, Mac only) `lms get https://huggingface.co/lmstudio-community/Qwen3.8-27B-MLX-4bit -y` · 8bit (30.9 GB memory, 29.5 GB download, Mac only) `lms get https://huggingface.co/lmstudio-community/Qwen3.8-27B-MLX-8bit -y` · ud-q6_k (24.3 GB memory, 22.9 GB download) `lms get https://huggingface.co/unsloth/Qwen3.8-27B-GGUF@UD-Q6_K -y` · ud-q5_k_xl (23.3 GB memory, 21.9 GB download) `lms get https://huggingface.co/unsloth/Qwen3.8-27B-GGUF@UD-Q5_K_XL -y` · ud-q3_k_xl (15.5 GB memory, 14.1 GB download) `lms get https://huggingface.co/unsloth/Qwen3.8-27B-GGUF@UD-Q3_K_XL -y`
 
 ### Ollama
 

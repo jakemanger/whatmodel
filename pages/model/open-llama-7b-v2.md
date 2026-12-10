@@ -4,7 +4,7 @@
 
 # OpenLLaMA 7B v2
 
-OpenLM Research · released 2023-07 · apache-2.0
+OpenLM Research · released 2023-07 · 7B params · apache-2.0
 
 **score 29.6** ±1.0 · #686 of 754 · from 12 benchmark results across 2 sources
 

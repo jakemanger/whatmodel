@@ -4,7 +4,7 @@
 
 # Dolphin 2.6 Mixtral 8x7B
 
-Cognitive Computations · released 2023-12 · apache-2.0
+Cognitive Computations · released 2023-12 · 46.7B params (12.9B active) · apache-2.0
 
 **score 45.0** ±0.8 · #489 of 754 · from 3 benchmark results across 1 source
 

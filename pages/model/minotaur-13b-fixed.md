@@ -4,7 +4,7 @@
 
 # Minotaur 13B (fixed)
 
-OpenAccess AI Collective · released 2023-06 · apache-2.0
+OpenAccess AI Collective · released 2023-06 · 13B params · apache-2.0
 
 **score 37.2** ±2.1 · #830 of 988 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 

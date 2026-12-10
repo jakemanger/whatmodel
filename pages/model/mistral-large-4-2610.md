@@ -63,6 +63,45 @@ weighted average                        = 70.9
 
 api (Mistral AI) · price unknown · [docs.mistral.ai](https://docs.mistral.ai/models/mistral-large-4-0)
 
+### llama.cpp (recommended)
+
+1. Install llama.cpp. Homebrew and winget installs name the commands llama-cli and llama-server instead. [Other ways to install](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md)
+   
+   ```sh
+   # macOS / Linux
+   curl -LsSf https://llama.app/install.sh | sh
+   # Windows
+   irm https://llama.app/install.ps1 | iex
+   ```
+
+2. Run Mistral Large 4 (October 29 weights) (IQ2_XXS, needs 318 GB memory, 301.1 GB download, from [huggingface.co/ggml-org](https://huggingface.co/ggml-org/Mistral-Large-4-1T-A52B-GGUF/tree/7d4f13b81e55e1223b3c125a58af4c19bb1ddf6a))
+   
+   ```sh
+   llama cli -hf ggml-org/Mistral-Large-4-1T-A52B-GGUF:IQ2_XXS
+   ```
+
+3. Or start a local server and open the address it prints (http://localhost:9931)
+   
+   ```sh
+   llama serve -hf ggml-org/Mistral-Large-4-1T-A52B-GGUF:IQ2_XXS
+   ```
+
+Other versions: Q2_K (405 GB memory, 384.1 GB download) `llama cli -hf ggml-org/Mistral-Large-4-1T-A52B-GGUF:Q2_K` · ud-iq1_s (250 GB memory, 236.5 GB download) `llama cli -hf unsloth/Mistral-Large-4-1T-A52B-GGUF:UD-IQ1_S` · ud-q3_k_xl (523 GB memory, 496.2 GB download) `llama cli -hf unsloth/Mistral-Large-4-1T-A52B-GGUF:UD-Q3_K_XL`
+
+### LM Studio
+
+1. Install LM Studio. Open the app once before using the lms command. [Download it (macOS / Windows / Linux)](https://lmstudio.ai/download)
+
+2. Run Mistral Large 4 (October 29 weights) (IQ2_XXS, needs 318 GB memory, 301.1 GB download, from [huggingface.co/ggml-org](https://huggingface.co/ggml-org/Mistral-Large-4-1T-A52B-GGUF/tree/7d4f13b81e55e1223b3c125a58af4c19bb1ddf6a))
+   
+   ```sh
+   lms get https://huggingface.co/ggml-org/Mistral-Large-4-1T-A52B-GGUF@IQ2_XXS -y
+   ```
+
+3. Then run lms ls to see its name, and lms chat followed by that name
+
+Other versions: Q2_K (405 GB memory, 384.1 GB download) `lms get https://huggingface.co/ggml-org/Mistral-Large-4-1T-A52B-GGUF@Q2_K -y` · ud-iq1_s (250 GB memory, 236.5 GB download) `lms get https://huggingface.co/unsloth/Mistral-Large-4-1T-A52B-GGUF@UD-IQ1_S -y` · ud-q3_k_xl (523 GB memory, 496.2 GB download) `lms get https://huggingface.co/unsloth/Mistral-Large-4-1T-A52B-GGUF@UD-Q3_K_XL -y`
+
 ### Other ways to run it
 
 1. Run it as published (fp8, needs 1115 GB memory, 1060.6 GB download, NVIDIA only, from [huggingface.co/mistralai](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/f12dabdc0c1e99e7f7924461a6f308859b05af4d/README.md))
@@ -72,5 +111,16 @@ api (Mistral AI) · price unknown · [docs.mistral.ai](https://docs.mistral.ai/m
    ```
 
 Model repository and documentation: [huggingface.co/mistralai](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B)
+
+## Published speed measurements
+
+Reference results for the hardware, engine and settings below. These are not verified speeds of the downloads above or predictions for your machine.
+
+<pre>
+hardware                     precision              speed  engine and settings
+4× NVIDIA DGX Spark (128GB)  EXL3, experts 2…  <a href="https://huggingface.co/bertholomus/Mistral-Large-4-1T-A52B-EXL3-2.5bpw/blob/366f8cb847b73efa7d998419e9632a84b602eea9/README.md#L75">30.1 tok/s</a>  TensorFold, mistral_large4 engine…
+</pre>
+
+<sub>Each speed links to its source, which has the full settings.</sub>
 
 [interactive version](https://whatmodel.sh/model/mistral-large-4-2610) · [JSON](https://whatmodel.sh/api?format=json&all=1)

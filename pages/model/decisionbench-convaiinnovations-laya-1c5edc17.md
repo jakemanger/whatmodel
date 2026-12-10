@@ -155,9 +155,18 @@ CYMCharming · system1…  <a href="https://github.com/CYMCharming/system1bench/
 
 ## How to run it
 
-### Other ways to run it
+### Ollaya (recommended)
 
-1. Run it as published (ollaya-f16, needs 1.7 GB, NVIDIA only, from [github.com/ollaya-dev](https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-latency-rtx5090-cuda.json))
+1. Install Ollaya. Runs open decision models on your own machine. [Other ways to install](https://ollaya.dev/download)
+   
+   ```sh
+   # macOS / Linux
+   curl -fsSL https://ollaya.dev/install.sh | sh
+   # Windows (PowerShell)
+   irm https://ollaya.dev/install.ps1 | iex
+   ```
+
+2. Run laya (DecisionBench 1c5edc17) (ollaya-f16, needs 1.7 GB, NVIDIA only, from [github.com/ollaya-dev](https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-latency-rtx5090-cuda.json))
    
    ```sh
    ollaya run laya:en --preset triage "The customer requests a refund."

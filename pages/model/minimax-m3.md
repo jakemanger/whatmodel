@@ -163,7 +163,7 @@ api (Deep Infra) · $0.49/M blended · $0.28 in / $1.1 out per 1M tokens · [dee
    llama serve -hf unsloth/MiniMax-M3-GGUF:UD-Q4_K_M
    ```
 
-Other versions: ud-q2_k_xl (146 GB memory, 143.9 GB download) `llama cli -hf unsloth/MiniMax-M3-GGUF:UD-Q2_K_XL`
+Other versions: ud-q2_k_xl (146 GB memory, 143.9 GB download) `llama cli -hf unsloth/MiniMax-M3-GGUF:UD-Q2_K_XL` · ud-q3_k_xl (198 GB memory, 195.8 GB download) `llama cli -hf unsloth/MiniMax-M3-GGUF:UD-Q3_K_XL`
 
 ### LM Studio
 
@@ -177,7 +177,7 @@ Other versions: ud-q2_k_xl (146 GB memory, 143.9 GB download) `llama cli -hf uns
 
 3. Then run lms ls to see its name, and lms chat followed by that name
 
-Other versions: ud-q2_k_xl (146 GB memory, 143.9 GB download) `lms get https://huggingface.co/unsloth/MiniMax-M3-GGUF@UD-Q2_K_XL -y` · 4bit (243 GB memory, 241.5 GB download, Mac only) `lms get https://huggingface.co/mlx-community/MiniMax-M3-4bit -y` · 8bit (~457 GB memory, ~454.8 GB download, Mac only) `lms get https://huggingface.co/inferencerlabs/MiniMax-M3-MLX-Q8 -y`
+Other versions: ud-q2_k_xl (146 GB memory, 143.9 GB download) `lms get https://huggingface.co/unsloth/MiniMax-M3-GGUF@UD-Q2_K_XL -y` · ud-q3_k_xl (198 GB memory, 195.8 GB download) `lms get https://huggingface.co/unsloth/MiniMax-M3-GGUF@UD-Q3_K_XL -y` · 4bit (243 GB memory, 241.5 GB download, Mac only) `lms get https://huggingface.co/mlx-community/MiniMax-M3-4bit -y` · 8bit (~457 GB memory, ~454.8 GB download, Mac only) `lms get https://huggingface.co/inferencerlabs/MiniMax-M3-MLX-Q8 -y`
 
 ### MLX (Mac)
 

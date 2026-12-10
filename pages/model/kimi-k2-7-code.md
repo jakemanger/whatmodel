@@ -100,7 +100,7 @@ api (Moonshot AI) · $1.71/M blended · $0.95 in / $4 out per 1M tokens · [plat
    llama serve -hf unsloth/Kimi-K2.7-Code-GGUF:UD-Q4_K_XL
    ```
 
-Other versions: ud-q2_k_xl (359 GB memory, 340.4 GB download) `llama cli -hf unsloth/Kimi-K2.7-Code-GGUF:UD-Q2_K_XL`
+Other versions: ud-q2_k_xl (359 GB memory, 340.4 GB download) `llama cli -hf unsloth/Kimi-K2.7-Code-GGUF:UD-Q2_K_XL` · ud-q3_k_xl (490 GB memory, 464.9 GB download) `llama cli -hf unsloth/Kimi-K2.7-Code-GGUF:UD-Q3_K_XL`
 
 ### LM Studio
 
@@ -114,7 +114,7 @@ Other versions: ud-q2_k_xl (359 GB memory, 340.4 GB download) `llama cli -hf uns
 
 3. Then run lms ls to see its name, and lms chat followed by that name
 
-Other versions: ud-q2_k_xl (359 GB memory, 340.4 GB download) `lms get https://huggingface.co/unsloth/Kimi-K2.7-Code-GGUF@UD-Q2_K_XL -y`
+Other versions: ud-q2_k_xl (359 GB memory, 340.4 GB download) `lms get https://huggingface.co/unsloth/Kimi-K2.7-Code-GGUF@UD-Q2_K_XL -y` · ud-q3_k_xl (490 GB memory, 464.9 GB download) `lms get https://huggingface.co/unsloth/Kimi-K2.7-Code-GGUF@UD-Q3_K_XL -y`
 
 Model repository and documentation: [huggingface.co/moonshotai](https://huggingface.co/moonshotai/Kimi-K2.7-Code)
 

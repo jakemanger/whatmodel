@@ -134,6 +134,60 @@ NVIDIA vendor-reporte…  <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron
 
 ## How to run it
 
+### llama.cpp (recommended)
+
+1. Install llama.cpp. Homebrew and winget installs name the commands llama-cli and llama-server instead. [Other ways to install](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md)
+   
+   ```sh
+   # macOS / Linux
+   curl -LsSf https://llama.app/install.sh | sh
+   # Windows
+   irm https://llama.app/install.ps1 | iex
+   ```
+
+2. Run Nemotron 3.5 Super VL 120B A12B (Q4_0, needs 78.3 GB memory, 73.1 GB download, from [huggingface.co/ggml-org](https://huggingface.co/ggml-org/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF/tree/03fd362d2386de0887ed9755f9ea61c8e2b41e81))
+   
+   ```sh
+   llama cli -hf ggml-org/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF:Q4_0
+   ```
+
+3. Or start a local server and open the address it prints (http://localhost:9931)
+   
+   ```sh
+   llama serve -hf ggml-org/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF:Q4_0
+   ```
+
+Other versions: ud-iq1_m (51.8 GB memory, 47.9 GB download) `llama cli -hf unsloth/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF:UD-IQ1_M` · ud-q2_k_xl (64 GB memory, 59.5 GB download) `llama cli -hf unsloth/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF:UD-Q2_K_XL`
+
+### LM Studio
+
+1. Install LM Studio. Open the app once before using the lms command. [Download it (macOS / Windows / Linux)](https://lmstudio.ai/download)
+
+2. Run Nemotron 3.5 Super VL 120B A12B (Q4_0, needs 78.3 GB memory, 73.1 GB download, from [huggingface.co/ggml-org](https://huggingface.co/ggml-org/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF/tree/03fd362d2386de0887ed9755f9ea61c8e2b41e81))
+   
+   ```sh
+   lms get https://huggingface.co/ggml-org/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF@Q4_0 -y
+   ```
+
+3. Then run lms ls to see its name, and lms chat followed by that name
+
+Other versions: ud-iq1_m (51.8 GB memory, 47.9 GB download) `lms get https://huggingface.co/unsloth/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF@UD-IQ1_M -y` · ud-q2_k_xl (64 GB memory, 59.5 GB download) `lms get https://huggingface.co/unsloth/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF@UD-Q2_K_XL -y`
+
+### Ollama
+
+1. Install Ollama. [Download it (macOS / Windows)](https://ollama.com/download)
+   
+   ```sh
+   # Linux
+   curl -fsSL https://ollama.com/install.sh | sh
+   ```
+
+2. Run Nemotron 3.5 Super VL 120B A12B (Q4_K_M, needs 96.2 GB memory, 90.2 GB download, from [ollama.com](https://ollama.com/library/nemotron-3.5-super/tags))
+   
+   ```sh
+   ollama run nemotron-3.5-super:120b
+   ```
+
 ### Other ways to run it
 
 1. Run it as published (BF16, needs 263 GB memory, 248.9 GB download, NVIDIA only, from [huggingface.co/nvidia](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md))
@@ -155,6 +209,30 @@ NVIDIA vendor-reporte…  <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron
      --speculative_config.method mtp \
      --speculative_config.num_speculative_tokens 3
    ```
+
+Other versions: nvfp4 (80.3 GB memory, 75 GB download, NVIDIA only) `vllm serve nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4 \
+  --served-model-name nemotron-3.5-super-vl \
+  --tensor-parallel-size 1 \
+  --max-num-seqs 128 \
+  --trust-remote-code \
+  --gpu-memory-utilization 0.89 \
+  --max-num-batched-tokens 16384 \
+  --block-size 64 \
+  --prefix-match-unit 64 \
+  --compilation_config.max_cudagraph_capture_size 256 \
+  --mamba-backend flashinfer \
+  --mamba-ssm-cache-dtype float16 \
+  --enable-mamba-cache-stochastic-rounding \
+  --mamba-cache-philox-rounds 5 \
+  --enable-mamba-shared-prefix-checkpoint \
+  --mamba-cache-mode align \
+  --speculative-config.method mtp \
+  --speculative-config.num_speculative_tokens 3 \
+  --video-pruning-rate 0.5 \
+  --media-io-kwargs '{"video": {"fps": 2, "num_frames": 256}}' \
+  --enable-auto-tool-choice \
+  --tool-call-parser qwen3_coder \
+  --reasoning-parser nemotron_v3`
 
 Model repository and documentation: [huggingface.co/nvidia](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16)
 

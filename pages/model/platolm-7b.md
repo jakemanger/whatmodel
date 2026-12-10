@@ -4,7 +4,7 @@
 
 # PlatoLM-7B
 
-FreedomIntelligence (CUHK-SZ) · released 2023-08 · apache-2.0
+FreedomIntelligence (CUHK-SZ) · released 2023-08 · 7B params · apache-2.0
 
 **score 37.2** ±2.1 · #831 of 988 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 

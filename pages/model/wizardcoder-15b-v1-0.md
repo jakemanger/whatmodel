@@ -4,7 +4,7 @@
 
 # WizardCoder-15B-V1.0
 
-WizardLM · released 2023-06 · bigscience-openrail-m
+WizardLM · released 2023-06 · 15B params · bigscience-openrail-m
 
 **score 42.7** ±0.8 · #540 of 754 · from 3 benchmark results across 1 source
 

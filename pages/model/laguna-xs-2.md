@@ -124,8 +124,6 @@ Other versions: 4bit (21.2 GB memory, 18.8 GB download, Mac only) `lms get https
    ollama run laguna-xs.2:latest
    ```
 
-Other versions: Q4_K_M (25.8 GB memory, 23.1 GB download) `ollama run laguna-xs.2:latest`
-
 ### MLX (Mac)
 
 1. Install MLX (Mac). Apple silicon Macs only, text only.

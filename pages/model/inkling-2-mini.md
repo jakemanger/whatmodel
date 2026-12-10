@@ -132,7 +132,7 @@ weighted average                        = 68.5
    llama serve -hf ggml-org/Inkling-2-Mini-GGUF:NVFP4
    ```
 
-Other versions: Q8_0 (31.1 GB memory, 28.2 GB download) `llama cli -hf ggml-org/Inkling-2-Mini-GGUF:Q8_0`
+Other versions: Q8_0 (31.1 GB memory, 28.2 GB download) `llama cli -hf ggml-org/Inkling-2-Mini-GGUF:Q8_0` · ud-q3_k_xl (16.5 GB memory, 14.3 GB download) `llama cli -hf unsloth/Inkling-2-Mini-GGUF:UD-Q3_K_XL`
 
 ### LM Studio
 
@@ -146,7 +146,7 @@ Other versions: Q8_0 (31.1 GB memory, 28.2 GB download) `llama cli -hf ggml-org/
 
 3. Then run lms ls to see its name, and lms chat followed by that name
 
-Other versions: Q8_0 (31.1 GB memory, 28.2 GB download) `lms get https://huggingface.co/ggml-org/Inkling-2-Mini-GGUF@Q8_0 -y` · nvfp4 (19.7 GB memory, 17.3 GB download, Mac only) `lms get https://huggingface.co/mlx-community/Inkling-2-Mini-4bit -y`
+Other versions: Q8_0 (31.1 GB memory, 28.2 GB download) `lms get https://huggingface.co/ggml-org/Inkling-2-Mini-GGUF@Q8_0 -y` · nvfp4 (19.7 GB memory, 17.3 GB download, Mac only) `lms get https://huggingface.co/mlx-community/Inkling-2-Mini-4bit -y` · ud-q3_k_xl (16.5 GB memory, 14.3 GB download) `lms get https://huggingface.co/unsloth/Inkling-2-Mini-GGUF@UD-Q3_K_XL -y`
 
 ### Ollama
 
@@ -188,11 +188,13 @@ Other versions: Q8_0 (31.1 GB memory, 28.2 GB download) `lms get https://hugging
 
 ### Other ways to run it
 
-1. Run it as published (nvfp4 + mxfp8, needs 22.7 GB memory, 20.2 GB download, NVIDIA only, from [recipes.vllm.ai/thinkingmachines](https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini))
+1. Run it as published (nvfp4, needs 19.7 GB memory, 17.3 GB download, Mac only, from [huggingface.co/lmstudio-community](https://huggingface.co/lmstudio-community/Inkling-2-Mini-MLX-4bit/tree/af9152e595415dd13dce300f88fcadbc845fb659))
    
    ```sh
-   vllm serve thinkingmachines/Inkling-2-Mini --tensor-parallel-size 1 --reasoning-parser inkling --speculative-config '{"method":"dspark","num_speculative_tokens":7,"draft_sample_method":"probabilistic"}'
+   pip install -U "mlx-vlm>=0.8.1" && mlx_vlm.chat --model lmstudio-community/Inkling-2-Mini-MLX-4bit
    ```
+
+Other versions: nvfp4 + mxfp8 (22.7 GB memory, 20.2 GB download, NVIDIA only) `vllm serve thinkingmachines/Inkling-2-Mini --tensor-parallel-size 1 --reasoning-parser inkling --speculative-config '{"method":"dspark","num_speculative_tokens":7,"draft_sample_method":"probabilistic"}'`
 
 Model repository and documentation: [huggingface.co/thinkingmachines](https://huggingface.co/thinkingmachines/Inkling-2-Mini)
 

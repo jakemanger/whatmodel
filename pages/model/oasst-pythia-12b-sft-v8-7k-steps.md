@@ -4,7 +4,7 @@
 
 # OpenAssistant Pythia 12B SFT v8 (7k steps)
 
-LAION (OpenAssistant) · released 2023-05 · apache-2.0
+LAION (OpenAssistant) · released 2023-05 · 12B params · apache-2.0
 
 **score 28.5** ±2.9 · #921 of 988 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 

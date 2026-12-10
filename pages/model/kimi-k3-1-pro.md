@@ -160,6 +160,45 @@ api (Moonshot AI) · price unknown · [platform.kimi.ai](https://platform.kimi.a
 
 <sub>[context source](https://platform.kimi.ai/docs/pricing/chat): Official pricing documentation: all K3 series models support 1,048,576 tokens. Observed 2026-10-29.</sub>
 
+### llama.cpp (recommended)
+
+1. Install llama.cpp. Homebrew and winget installs name the commands llama-cli and llama-server instead. [Other ways to install](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md)
+   
+   ```sh
+   # macOS / Linux
+   curl -LsSf https://llama.app/install.sh | sh
+   # Windows
+   irm https://llama.app/install.ps1 | iex
+   ```
+
+2. Run Kimi K3.1 Pro (klx-iq1_s, needs 625 GB memory, 593.6 GB download, from [huggingface.co/KarLexAI](https://huggingface.co/KarLexAI/Kimi-K3.1-Pro-GGUF/tree/0f362b9a0f7072f21571972189142a9ad219811b))
+   
+   ```sh
+   llama cli -hf KarLexAI/Kimi-K3.1-Pro-GGUF:KLX-IQ1_S
+   ```
+
+3. Or start a local server and open the address it prints (http://localhost:9931)
+   
+   ```sh
+   llama serve -hf KarLexAI/Kimi-K3.1-Pro-GGUF:KLX-IQ1_S
+   ```
+
+Other versions: klx-iq1_m (683 GB memory, 648.8 GB download) `llama cli -hf KarLexAI/Kimi-K3.1-Pro-GGUF:KLX-IQ1_M` · klx-iq2_xxs (748 GB memory, 710.8 GB download) `llama cli -hf KarLexAI/Kimi-K3.1-Pro-GGUF:KLX-IQ2_XXS`
+
+### LM Studio
+
+1. Install LM Studio. Open the app once before using the lms command. [Download it (macOS / Windows / Linux)](https://lmstudio.ai/download)
+
+2. Run Kimi K3.1 Pro (klx-iq1_s, needs 625 GB memory, 593.6 GB download, from [huggingface.co/KarLexAI](https://huggingface.co/KarLexAI/Kimi-K3.1-Pro-GGUF/tree/0f362b9a0f7072f21571972189142a9ad219811b))
+   
+   ```sh
+   lms get https://huggingface.co/KarLexAI/Kimi-K3.1-Pro-GGUF@KLX-IQ1_S -y
+   ```
+
+3. Then run lms ls to see its name, and lms chat followed by that name
+
+Other versions: klx-iq1_m (683 GB memory, 648.8 GB download) `lms get https://huggingface.co/KarLexAI/Kimi-K3.1-Pro-GGUF@KLX-IQ1_M -y` · klx-iq2_xxs (748 GB memory, 710.8 GB download) `lms get https://huggingface.co/KarLexAI/Kimi-K3.1-Pro-GGUF@KLX-IQ2_XXS -y`
+
 ### Other ways to run it
 
 1. Run it as published (mxfp4, needs 1641 GB memory, 1561.3 GB download, NVIDIA only, from [huggingface.co/moonshotai](https://huggingface.co/moonshotai/Kimi-K3.1-Pro/tree/80aff651e9b2d2f5b9f70f92a0a7a77054418e16))
@@ -171,5 +210,23 @@ api (Moonshot AI) · price unknown · [platform.kimi.ai](https://platform.kimi.a
 Other versions: nvfp4 (1687 GB memory, 1605.1 GB download, NVIDIA only) `vllm serve nvidia/Kimi-K3.1-Pro-NVFP4 --port 8000 --tensor-parallel-size 8 --max-model-len 1048576 --max-num-seqs 256 --load-format fastsafetensors --trust-remote-code --reasoning-parser kimi_k3 --enable-auto-tool-choice --tool-call-parser kimi_k3`
 
 Model repository and documentation: [huggingface.co/moonshotai](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)
+
+## Published speed measurements
+
+Reference results for the hardware, engine and settings below. These are not verified speeds of the downloads above or predictions for your machine.
+
+<pre>
+hardware                      precision               speed  engine and settings
+8× NVIDIA H100 80GB, 1.9 TB…  klx-iq1_s          <a href="https://huggingface.co/KarLexAI/Kimi-K3.1-Pro-GGUF/blob/0f362b9a0f7072f21571972189142a9ad219811b/BENCHMARKS.md#L56">19.2 tok/s</a>  llama.cpp bcb0152 (merge of #3177…
+8× NVIDIA H100 80GB, 1.9 TB…  klx-iq2_xxs · e…   <a href="https://huggingface.co/KarLexAI/Kimi-K3.1-Pro-GGUF/blob/0f362b9a0f7072f21571972189142a9ad219811b/BENCHMARKS.md#L57">12.7 tok/s</a>  llama.cpp bcb0152 (merge of #3177…
+NVIDIA RTX A6000 48 GB + RT…  IQ1_S (bloomery…   <a href="https://huggingface.co/midagedev/Kimi-K3.1-Pro-GGUF/blob/df48ce38c7ca460e20a1386aff3a2141ce5c2437/README.md#L97">4.94 tok/s</a>  bloomery 0.3.13 release, CUDA · -…
+6× NVIDIA DGX Spark (128GB)   EXLR8 K1.5 (kin…   <a href="https://huggingface.co/kindlingai/Kimi-K3.1-Pro-exlr8-k1p5/blob/d288406ea82891c593f8e69715c07fc46824b096/README.md#L68">27.3 tok/s</a>  Tessera v0.6.3 (tesserax 1422f559…
+8× NVIDIA DGX Spark (128GB)   EXL3 v3 ~1.96 b…  <a href="https://huggingface.co/ilovex86/Kimi-K3.1-Pro-EXL3/blob/4f289e87342df093b2cb7419a768609b2f7ce237/README.md#L73">25.91 tok/s</a>  EXL3 v3 with the paul-loerch/Kimi…
+2× NVIDIA RTX PRO 6000 Blac…  MXFP4 experts a…   <a href="https://github.com/argonautlabsai/argodrive-ds4-kimi-k3.1/blob/ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/README.md#L7">5.55 tok/s</a>  Argodrive DS4 (fork of antirez/ds…
+NVIDIA RTX PRO 6000 Blackwe…  MXFP4 experts a…   <a href="https://github.com/argonautlabsai/argodrive-ds4-kimi-k3.1/blob/ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/tools/kimi-k3/README.md#L512">3.87 tok/s</a>  Argodrive DS4 (fork of antirez/ds…
+Apple M5 Max (MacBook Pro, …  MXFP4 experts a…   <a href="https://github.com/argonautlabsai/argodrive-ds4-kimi-k3.1/blob/ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/tools/kimi-k3/README.md#L111">2.49 tok/s</a>  Argodrive DS4 (fork of antirez/ds…
+</pre>
+
+<sub>Each speed links to its source, which has the full settings.</sub>
 
 [interactive version](https://whatmodel.sh/model/kimi-k3-1-pro) · [JSON](https://whatmodel.sh/api?format=json&all=1)

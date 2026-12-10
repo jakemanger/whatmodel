@@ -112,8 +112,6 @@ Other versions: Q8_0 (19.4 GB memory, 17 GB download) `lms get https://huggingfa
    ollama run starcoder2:15b-instruct
    ```
 
-Other versions: Q4_0 (11 GB memory, 9.07 GB download) `ollama run starcoder2:15b-instruct`
-
 ### Other ways to run it
 
 1. Run it as published (BF16, needs 35 GB memory, 31.9 GB download, from [huggingface.co/bigcode](https://huggingface.co/bigcode/starcoder2-15b-instruct-v0.1/tree/ffb8dd9776ba9a66d655ecd962e882f3013e9f7c))

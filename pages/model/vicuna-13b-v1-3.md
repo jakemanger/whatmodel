@@ -4,7 +4,7 @@
 
 # Vicuna 13B v1.3
 
-LMSYS · released 2023-06
+LMSYS · released 2023-06 · 13B params
 
 **score 36.8** ±2.0 · #631 of 754 · from 4 benchmark results across 2 sources
 

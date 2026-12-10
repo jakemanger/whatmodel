@@ -86,7 +86,7 @@ weighted average                                   = 68.4
    llama serve -hf bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF:Q4_K_M
    ```
 
-Other versions: Q8_0 (37.9 GB memory, 36.9 GB download) `llama cli -hf bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF:Q8_0`
+Other versions: Q8_0 (37.9 GB memory, 36.9 GB download) `llama cli -hf bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF:Q8_0` · Q3_K_M (17.2 GB memory, 16.2 GB download) `llama cli -hf bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF:Q3_K_M` · Q5_K_M (26 GB memory, 25 GB download) `llama cli -hf bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF:Q5_K_M` · Q6_K (31.1 GB memory, 30.1 GB download) `llama cli -hf bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF:Q6_K`
 
 ### LM Studio
 
@@ -100,7 +100,7 @@ Other versions: Q8_0 (37.9 GB memory, 36.9 GB download) `llama cli -hf bartowski
 
 3. Then run lms ls to see its name, and lms chat followed by that name
 
-Other versions: Q8_0 (37.9 GB memory, 36.9 GB download) `lms get https://huggingface.co/bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF@Q8_0 -y` · 4bit (20.5 GB memory, 19.5 GB download, Mac only) `lms get https://huggingface.co/majentik/KAT-Coder-V2.5-Dev-MLX-4bit -y` · 8bit (37.8 GB memory, 36.8 GB download, Mac only) `lms get https://huggingface.co/majentik/KAT-Coder-V2.5-Dev-MLX-8bit -y`
+Other versions: Q8_0 (37.9 GB memory, 36.9 GB download) `lms get https://huggingface.co/bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF@Q8_0 -y` · Q3_K_M (17.2 GB memory, 16.2 GB download) `lms get https://huggingface.co/bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF@Q3_K_M -y` · Q5_K_M (26 GB memory, 25 GB download) `lms get https://huggingface.co/bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF@Q5_K_M -y` · Q6_K (31.1 GB memory, 30.1 GB download) `lms get https://huggingface.co/bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF@Q6_K -y` · 4bit (20.5 GB memory, 19.5 GB download, Mac only) `lms get https://huggingface.co/majentik/KAT-Coder-V2.5-Dev-MLX-4bit -y` · 8bit (37.8 GB memory, 36.8 GB download, Mac only) `lms get https://huggingface.co/majentik/KAT-Coder-V2.5-Dev-MLX-8bit -y`
 
 ### Ollama
 
@@ -117,7 +117,7 @@ Other versions: Q8_0 (37.9 GB memory, 36.9 GB download) `lms get https://hugging
    ollama run hf.co/bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF:Q4_K_M
    ```
 
-Other versions: Q8_0 (37.9 GB memory, 36.9 GB download) `ollama run hf.co/bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF:Q8_0`
+Other versions: Q8_0 (37.9 GB memory, 36.9 GB download) `ollama run hf.co/bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF:Q8_0` · Q3_K_M (17.2 GB memory, 16.2 GB download) `ollama run hf.co/bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF:Q3_K_M` · Q5_K_M (26 GB memory, 25 GB download) `ollama run hf.co/bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF:Q5_K_M` · Q6_K (31.1 GB memory, 30.1 GB download) `ollama run hf.co/bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF:Q6_K`
 
 ### MLX (Mac)
 

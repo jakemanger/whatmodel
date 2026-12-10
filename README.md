@@ -6,7 +6,7 @@
 
 **llm** · [image](pages/image.md) · [video](pages/video.md) · [tts](pages/tts.md) · [stt](pages/stt.md) · [decision](pages/decision.md)
 
-updated 2026-12-09 22:33 UTC · 938 models · scores combine 576 benchmarks · [how it works](pages/method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/)
+updated 2026-12-10 01:30 UTC · 938 models · scores combine 576 benchmarks · [how it works](pages/method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/)
 
 <details><summary>Extra: filter models and choose a score scale</summary>
 
@@ -70,10 +70,10 @@ curl.exe "whatmodel.sh/?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory)&v
 ```text
   score vs memory to run it (GB, log)
   ─┘ best for the memory
-       │                                                     MiMo-V2.6-Pro Kimi K3.1 Pro
-       │  ·                       ·         Hy4 preview (770B-A49B) ●───∘─●─────────────●
-       │      Spark-X2.6 4B Qwen3.8 27B ●──────●───∘───────●∘─●──∘─∘┘∘  ∘   ∘∘∘  ∘∘ ∘      ∘
-       │  ·           ●────●────∘───────∘∘∘∘∘∘     ∘   ∘∘ ∘∘∘ ∘∘ ∘∘∘ ∘∘∘   ∘  ∘∘∘  ·
+       │                                    DeepSeek V4.1 Flash 1017       MiMo-V2.6-Pro
+       │  ·                       ·         Hy4 preview (770B-A49B) ●─────●───● Kimi K3.1 Pro
+       │ Spark-X2.5 4B     Qwen3.8 27B ●───────●───∘───────●∘─●──∘─∘∘   ∘   ∘∘∘            ∘
+       │  ·           ●────●────∘──────┘∘∘∘∘∘∘     ∘∘  ∘∘ ∘∘∘ ∘∘ ∘∘∘ ∘∘∘   ∘  ∘∘∘  ·
        │          ●───∘  ∘ ∘   ∘∘∘∘     ∘∘∘∘∘ ∘∘ ∘ ∘ ∘∘∘∘∘∘∘ ∘∘∘ ∘∘   ∘∘          ∘∘
        │  ·       ∘   ∘  ∘ ∘ ∘ ∘∘∘∘∘ ∘ ∘∘∘∘∘ ∘∘∘  ∘∘  ∘ ∘ ∘·∘∘∘∘          ∘        ·
     50 ┤ ·●───────∘· ·∘· ∘ ∘ ∘ ∘∘∘∘∘∘·∘∘ ∘∘∘∘∘∘∘∘·∘·∘∘∘·∘∘ · · · · · ·∘· ∘ · · · · · · · · · ·
@@ -120,12 +120,12 @@ curl.exe "whatmodel.sh/?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory)&v
  22  <a href="pages/model/hy4.md">Hy4</a>                                       77±1   api price unknown                             1M  <a href="https://cloud.tencent.com/document/product/1823/130051">tencent.com ↗</a>
  23  <a href="pages/model/muse-wonder.md">Muse Wonder</a>                               77±1   api $8.00/M                                   1M  <a href="https://dev.meta.ai/docs/pricing-rate-limits">dev.meta.ai ↗</a>
  24  <a href="pages/model/gpt-5-5.md">GPT-5.5</a>                                   77±0   api $11.25/M                                1.1M  <a href="https://platform.openai.com/docs/models">openai.com ↗</a>
- 25  <a href="pages/model/kimi-k3-1-pro.md">Kimi K3.1 Pro</a>                             77±1   api price unknown…  ~1641GB                   1M  <a href="https://platform.kimi.ai/">kimi.ai ↗</a>
+ 25  <a href="pages/model/kimi-k3-1-pro.md">Kimi K3.1 Pro</a>                             77±1   api price unknown…   ~625GB   ~19 tok/s       1M  <a href="https://platform.kimi.ai/">kimi.ai ↗</a>
  26  <a href="pages/model/qwen4-max.md">Qwen4-Max</a>                                 76±1   api $2.25/M                                   1M  <a href="https://www.alibabacloud.com/help/en/model-studio/qwen4-max">alibabacloud.co…</a>
  27  <a href="pages/model/mimo-v2-6-pro.md">MiMo-V2.6-Pro</a>                             76±1   api $0.54/M +local   ~443GB                   1M  <a href="https://mimo.mi.com/docs/en-US/quick-start/summary/model">mimo.mi.com ↗</a>
  28  <a href="pages/model/gpt-5-6-terra.md">GPT-5.6 Terra</a>                             76±1   api $4.50/M                                 1.1M  <a href="https://platform.openai.com/docs/models">openai.com ↗</a>
  29  <a href="pages/model/hy4-preview.md">Hy4 preview (770B-A49B)</a>                   76±1   api $1.25/M +local   ~248GB                   1M  <a href="https://cloud.tencent.com/document/product/1823/130051">tencent.com ↗</a>
- 30  <a href="pages/model/deepseek-v4-1-flash-1017.md">DeepSeek V4.1 Flash 1017</a>                  75±1   api $0.26/M +local   ~354GB                   1M  <a href="https://api-docs.deepseek.com/quick_start/pricing">deepseek.com ↗</a>
+ 30  <a href="pages/model/deepseek-v4-1-flash-1017.md">DeepSeek V4.1 Flash 1017</a>                  75±1   api $0.26/M +local   ~244GB  ~120 tok/s       1M  <a href="https://api-docs.deepseek.com/quick_start/pricing">deepseek.com ↗</a>
  31  <a href="pages/model/qwen3-8-2-4t-a95b.md">Qwen3.8 Max (2.4T-A95B)</a>                   75±1   api $3.00/M +local   ~594GB                 262k  <a href="https://deepinfra.com/models">deepinfra.com ↗</a>
  32  <a href="pages/model/claude-opus-4-8.md">Claude Opus 4.8</a>                           75±0   api $10.00/M                                  1M  <a href="https://docs.anthropic.com/en/docs/about-claude/models">anthropic.com ↗</a>
  33  <a href="pages/model/gpt-5-2-pro.md">GPT-5.2 Pro</a>                               75±1   api $57.75/M                                400k  <a href="https://developers.openai.com/api/docs/models/gpt-5.2-pro">openai.com ↗</a>
@@ -139,13 +139,13 @@ curl.exe "whatmodel.sh/?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory)&v
  41  <a href="pages/model/gpt-6-luna.md">GPT-6 Luna</a>                                74±1   api $0.20/M                                 1.1M  <a href="https://platform.openai.com/docs/models">openai.com ↗</a>
  42  <a href="pages/model/gpt-5-6-luna.md">GPT-5.6 Luna</a>                              74±1   api $0.45/M                                 1.1M  <a href="https://platform.openai.com/docs/models">openai.com ↗</a>
  43  <a href="pages/model/glm-5-4.md">GLM-5.4</a>                                   74±1   api $2.15/M                                   1M  <a href="https://docs.z.ai/guides/llm/glm-5.4">z.ai ↗</a>
- 44  <a href="pages/model/kimi-k3.md">Kimi K3</a>                                   74±1   api $6.00/M +local   ~907GB                   1M  <a href="https://platform.moonshot.ai/docs/api/chat">moonshot.ai ↗</a>
+ 44  <a href="pages/model/kimi-k3.md">Kimi K3</a>                                   74±1   api $6.00/M +local   ~626GB                   1M  <a href="https://platform.moonshot.ai/docs/api/chat">moonshot.ai ↗</a>
  45  <a href="pages/model/mimo-v2-6-flash.md">MiMo-V2.6-Flash (309B-A15…</a>                74±1   api $0.17/M +local   ~136GB                   1M  <a href="https://mimo.mi.com/docs/en-US/quick-start/summary/model">mimo.mi.com ↗</a>
  46  <a href="pages/model/gemini-3-7-flash.md">Gemini 3.7 Flash</a>                          74±1   api $1.50/M                                   1M  <a href="https://ai.google.dev/gemini-api/docs/models">google.dev ↗</a>
  47  <a href="pages/model/grok-4-6.md">Grok 4.6</a>                                  74±1   api $3.00/M                                 500k  <a href="https://docs.x.ai/docs/models">x.ai ↗</a>
  48  <a href="pages/model/doubao-seed-evolving.md">Doubao Seed Evolving</a>                      73±2   api price unknown                             1M  <a href="https://www.volcengine.com/docs/82379/2549861">volcengine.com ↗</a>
- 49  <a href="pages/model/glm-5-3.md">GLM-5.3</a>                                   73±1   api $2.15/M +local   ~268GB                   1M  <a href="https://docs.z.ai/guides/overview/pricing">z.ai ↗</a>
- 50  <a href="pages/model/deepseek-v4-pro.md">DeepSeek V4 Pro (0813)</a>                    73±1   api $1.63/M +local   ~894GB                   1M  <a href="https://deepinfra.com/models">deepinfra.com ↗</a>
+ 49  <a href="pages/model/glm-5-3.md">GLM-5.3</a>                                   73±1   api $2.15/M +local   ~229GB                   1M  <a href="https://docs.z.ai/guides/overview/pricing">z.ai ↗</a>
+ 50  <a href="pages/model/deepseek-v4-pro.md">DeepSeek V4 Pro (0813)</a>                    73±1   api $1.63/M +local   ~618GB                   1M  <a href="https://deepinfra.com/models">deepinfra.com ↗</a>
  51  <a href="pages/model/muse-spark-open.md">Muse Spark Open</a>                           73±1   api $2.00/M +local   ~190GB                   1M  <a href="https://fireworks.ai/models/fireworks/muse-spark-open">fireworks.ai ↗</a>
  52  <a href="pages/model/muse-spark.md">Muse Spark</a>                                73±2   comparison only
  53  <a href="pages/model/qwen3-8-max-0902.md">Qwen3.8 Max (0902)</a>                        73±1   api $3.00/M                                   1M  <a href="https://www.alibabacloud.com/help/en/model-studio/text-generation-model">alibabacloud.co…</a>
@@ -176,7 +176,7 @@ curl.exe "whatmodel.sh/?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory)&v
  78  <a href="pages/model/hy3.md">Hunyuan Hy3 (295B-A21B)</a>                   71±1   api $0.23/M +local   ~105GB                 256k  <a href="https://deepinfra.com/models">deepinfra.com ↗</a>
  79  <a href="pages/model/gpt-5-pro.md">GPT-5 Pro</a>                                 71±1   api $41.25/M                                400k  <a href="https://developers.openai.com/api/docs/models/gpt-5-pro">openai.com ↗</a>
  80  <a href="pages/model/glm-5-2.md">GLM-5.2</a>                                   71±1   api $2.15/M +local   ~229GB                   1M  <a href="https://docs.z.ai/guides/overview/pricing">z.ai ↗</a>
- 81  <a href="pages/model/mistral-large-4-2610.md">Mistral Large 4 (October …</a>                71±1   api price unknown…  ~1115GB                       <a href="https://docs.mistral.ai/models/mistral-large-4-0">mistral.ai ↗</a>
+ 81  <a href="pages/model/mistral-large-4-2610.md">Mistral Large 4 (October …</a>                71±1   api price unknown…   ~250GB                       <a href="https://docs.mistral.ai/models/mistral-large-4-0">mistral.ai ↗</a>
  82  <a href="pages/model/longcat-2-0.md">LongCat 2.0 (1.6T-A48B)</a>                   71±2   api $1.30/M +local  ~2155GB                   1M  <a href="https://longcat.chat/platform/docs/pricing/longcat-2.0">longcat.chat ↗</a>
  83  <a href="pages/model/mistral-large-4.md">Mistral Large 4 (public p…</a>                71±1   comparison only                               1M
  84  <a href="pages/model/gpt-5.md">GPT-5</a>                                     70±1   api $3.44/M                                 400k  <a href="https://platform.openai.com/docs/models">openai.com ↗</a>
@@ -184,7 +184,7 @@ curl.exe "whatmodel.sh/?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory)&v
  86  <a href="pages/model/gemini-3-pro-preview.md">Gemini 3 Pro (Preview)</a>                    70±1   comparison only                               1M
  87  <a href="pages/model/claude-sonnet-4-6.md">Claude Sonnet 4.6</a>                         70±1   api $6.00/M                                   1M  <a href="https://docs.anthropic.com/en/docs/about-claude/models">anthropic.com ↗</a>
  88  <a href="pages/model/gemini-3-flash-preview.md">Gemini 3 Flash (Preview)</a>                  70±1   api $1.13/M                                   1M  <a href="https://ai.google.dev/gemini-api/docs/models/gemini-3-flash-preview">google.dev ↗</a>
- 89  <a href="pages/model/qwen3-8-27b.md">Qwen3.8 27B</a>                               70±1   api $1.60/M +local    ~18GB  ~6.7 tok/s     262k  <a href="https://console.groq.com/docs/models">groq.com ↗</a>
+ 89  <a href="pages/model/qwen3-8-27b.md">Qwen3.8 27B</a>                               70±1   api $1.60/M +local    ~16GB  ~6.7 tok/s     262k  <a href="https://console.groq.com/docs/models">groq.com ↗</a>
  90  <a href="pages/model/qwen3-6-max-preview.md">Qwen3.6 Max Preview</a>                       70±1   api $2.92/M                                 256k  <a href="https://www.alibabacloud.com/help/en/model-studio/text-generation-model">alibabacloud.co…</a>
  91  <a href="pages/model/doubao-seed-2-1-pro-260628.md">Doubao Seed 2.1 Pro (2606…</a>                70±2   api $1.78/M                                 256k  <a href="https://docs.volcengine.com/docs/ark/model-pricing?lang=zh">volcengine.com ↗</a>
  92  <a href="pages/model/doubao-seed-2-1-turbo-260628.md">Doubao Seed 2.1 Turbo (26…</a>                70±2   api $0.89/M                                 256k  <a href="https://docs.volcengine.com/docs/ark/model-pricing?lang=zh">volcengine.com ↗</a>
@@ -203,9 +203,9 @@ curl.exe "whatmodel.sh/?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory)&v
 105  <a href="pages/model/o3-pro.md">o3-pro</a>                                    69±2   api $35.00/M                                200k  <a href="https://developers.openai.com/api/docs/models/o3-pro">openai.com ↗</a>
 106  <a href="pages/model/gemini-2-5-pro-preview-06-05.md">Gemini 2.5 Pro Preview (0…</a>                69±1   comparison only
 107  <a href="pages/model/doubao-seed-2-0-lite-260428.md">Doubao Seed 2.0 Lite (260…</a>                69±1   api $0.20/M                                 256k  <a href="https://docs.volcengine.com/docs/ark/model-pricing?lang=zh">volcengine.com ↗</a>
-108  <a href="pages/model/inkling-2-mini.md">Inkling 2 Mini (26.4B-A3.…</a>                69±1   local                 ~20GB                   1M  <a href="pages/model/inkling-2-mini.md#run-it-on-your-own-machine">LM Studio ›</a>
+108  <a href="pages/model/inkling-2-mini.md">Inkling 2 Mini (26.4B-A3.…</a>                69±1   local                 ~17GB                   1M  <a href="pages/model/inkling-2-mini.md#run-it-on-your-own-machine">llama.cpp ›</a>
 109  <a href="pages/model/glm-5-1.md">GLM-5.1</a>                                   68±0   api $2.15/M +local   ~217GB                 200k  <a href="https://docs.z.ai/guides/overview/pricing">z.ai ↗</a>
-110  <a href="pages/model/kat-coder-v2-5-dev.md">KAT-Coder-V2.5-Dev (35B-A…</a>                68±1†  local                 ~21GB                 262k  <a href="pages/model/kat-coder-v2-5-dev.md#run-it-on-your-own-machine">LM Studio ›</a>
+110  <a href="pages/model/kat-coder-v2-5-dev.md">KAT-Coder-V2.5-Dev (35B-A…</a>                68±1†  local                 ~17GB                 262k  <a href="pages/model/kat-coder-v2-5-dev.md#run-it-on-your-own-machine">llama.cpp ›</a>
 111  <a href="pages/model/qwen3-5-397b-a17b.md">Qwen3.5 397B-A17B</a>                         68±0   api $1.09/M +local   ~115GB                 262k  <a href="https://deepinfra.com/models">deepinfra.com ↗</a>
 112  <a href="pages/model/ornith-1-5-35b-a3b.md">Ornith 1.5 35B-A3B</a>                        68±1†  local                 ~21GB   ~80 tok/s     262k  <a href="pages/model/ornith-1-5-35b-a3b.md#run-it-on-your-own-machine">LM Studio ›</a>
 113  <a href="pages/model/grok-4-3.md">Grok 4.3</a>                                  68±1   api $1.56/M                                   1M  <a href="https://docs.x.ai/docs/models">x.ai ↗</a>
@@ -236,7 +236,7 @@ curl.exe "whatmodel.sh/?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory)&v
 138  <a href="pages/model/claude-sonnet-4-5.md">Claude Sonnet 4.5</a>                         67±1   api $6.00/M                                 200k  <a href="https://docs.anthropic.com/en/docs/about-claude/models">anthropic.com ↗</a>
 139  <a href="pages/model/gpt-5-5-instant.md">GPT-5.5 Instant</a>                           67±1   comparison only
 140  <a href="pages/model/gemini-2-5-pro-exp-03-25.md">Gemini 2.5 Pro Experiment…</a>                67±2   comparison only
-141  <a href="pages/model/nemotron-3-5-bolt-74b-a9b.md">Nemotron 3.5 Bolt 74B A9B</a>                 67±2†  local                ~159GB                 262k  <a href="pages/model/nemotron-3-5-bolt-74b-a9b.md#run-it-on-your-own-machine">how to run ›</a>
+141  <a href="pages/model/nemotron-3-5-bolt-74b-a9b.md">Nemotron 3.5 Bolt 74B A9B</a>                 67±2†  local                 ~27GB                 262k  <a href="pages/model/nemotron-3-5-bolt-74b-a9b.md#run-it-on-your-own-machine">llama.cpp ›</a>
 142  <a href="pages/model/gemini-3-5-flash-lite.md">Gemini 3.5 Flash-Lite</a>                     67±1   api $0.85/M                                   1M  <a href="https://ai.google.dev/gemini-api/docs/models">google.dev ↗</a>
 143  <a href="pages/model/mimo-v2-omni.md">MiMo-V2-Omni</a>                              66±2   comparison only                             262k
 144  <a href="pages/model/seed-1-8.md">Seed 1.8</a>                                  66±2   api price unknown                           256k  <a href="https://docs.volcengine.com/docs/ark/bytedance-seed-1-8?lang=zh">volcengine.com ↗</a>
@@ -248,7 +248,7 @@ curl.exe "whatmodel.sh/?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory)&v
 150  <a href="pages/model/qwen3-coder-next.md">Qwen3-Coder-Next (80B-A3B)</a>                66±2   api $0.60/M +local    ~28GB   ~62 tok/s     262k  <a href="https://www.alibabacloud.com/help/en/model-studio/model-pricing">alibabacloud.co…</a>
 151  <a href="pages/model/qwen3-6-35b-a3b.md">Qwen3.6 35B-A3B</a>                           66±1   api $0.31/M +local    ~21GB   ~63 tok/s     262k  <a href="https://deepinfra.com/models">deepinfra.com ↗</a>
 152  <a href="pages/model/qwen3-5-plus.md">Qwen3.5 Plus</a>                              66±2   api $0.90/M                                   1M  <a href="https://www.alibabacloud.com/help/en/model-studio/text-generation-model">alibabacloud.co…</a>
-153  <a href="pages/model/nemotron-3-5-super-vl-120b-a12b.md">Nemotron 3.5 Super VL 120…</a>                66±1   local                ~263GB                   1M  <a href="pages/model/nemotron-3-5-super-vl-120b-a12b.md#run-it-on-your-own-machine">how to run ›</a>
+153  <a href="pages/model/nemotron-3-5-super-vl-120b-a12b.md">Nemotron 3.5 Super VL 120…</a>                66±1   local                 ~52GB                   1M  <a href="pages/model/nemotron-3-5-super-vl-120b-a12b.md#run-it-on-your-own-machine">llama.cpp ›</a>
 154  <a href="pages/model/claude-opus-4-20250514.md">Claude Opus 4</a>                             66±1   comparison only
 155  <a href="pages/model/ornith-1-0-35b.md">Ornith 1.0 35B (35B-A3B)</a>                  66±1   local                 ~23GB  ~103 tok/s     262k  <a href="pages/model/ornith-1-0-35b.md#run-it-on-your-own-machine">LM Studio ›</a>
 156  <a href="pages/model/minimax-m2-7.md">MiniMax-M2.7</a>                              66±1   api $0.53/M +local    ~81GB                 205k  <a href="https://platform.minimax.io/docs/guides/text-generation">minimax.io ↗</a>
@@ -257,7 +257,7 @@ curl.exe "whatmodel.sh/?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory)&v
 159  <a href="pages/model/gemini-2-5-pro-preview-03-25.md">Gemini 2.5 Pro Preview (0…</a>                66±2   comparison only
 160  <a href="pages/model/kimi-k2-thinking.md">Kimi K2 Thinking</a>                          65±1   api $1.07/M +local   ~301GB                 262k  <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html">aws.amazon.com ↗</a>
 161  <a href="pages/model/gemini-2-5-pro-preview-05-06.md">Gemini 2.5 Pro Preview (0…</a>                65±1   comparison only
-162  <a href="pages/model/gemma-4-31b.md">Gemma 4 31B</a>                               65±1   api $0.19/M +local    ~24GB   ~11 tok/s     262k  <a href="https://deepinfra.com/google/gemma-4-31B-it">deepinfra.com ↗</a>
+162  <a href="pages/model/gemma-4-31b.md">Gemma 4 31B</a>                               65±1   api $0.19/M +local    ~22GB   ~11 tok/s     262k  <a href="https://deepinfra.com/google/gemma-4-31B-it">deepinfra.com ↗</a>
 163  <a href="pages/model/gemini-3-1-flash-lite.md">Gemini 3.1 Flash-Lite</a>                     65±1   api $0.56/M                                   1M  <a href="https://ai.google.dev/gemini-api/docs/models">google.dev ↗</a>
 164  <a href="pages/model/k-exaone-2-0.md">K-EXAONE 2.0 (750B-A37B)</a>                  65±1†  local                ~791GB                 262k  <a href="pages/model/k-exaone-2-0.md#run-it-on-your-own-machine">how to run ›</a>
 165  <a href="pages/model/qwen3-7-flash.md">Qwen3.7 Flash</a>                             65±1   api $0.055/M                                  1M  <a href="https://www.alibabacloud.com/help/en/model-studio/text-generation-model">alibabacloud.co…</a>

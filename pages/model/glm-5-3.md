@@ -130,7 +130,7 @@ api (Z.AI) · $2.15/M blended · $1.4 in / $4.4 out per 1M tokens · [docs.z.ai]
    llama serve -hf unsloth/GLM-5.3-GGUF:UD-Q4_K_XL
    ```
 
-Other versions: ud-q2_k_xl (268 GB memory, 253.9 GB download) `llama cli -hf unsloth/GLM-5.3-GGUF:UD-Q2_K_XL`
+Other versions: ud-q2_k_xl (268 GB memory, 253.9 GB download) `llama cli -hf unsloth/GLM-5.3-GGUF:UD-Q2_K_XL` · ud-iq1_s (229 GB memory, 216.7 GB download) `llama cli -hf unsloth/GLM-5.3-GGUF:UD-IQ1_S` · ud-q3_k_xl (362 GB memory, 343 GB download) `llama cli -hf unsloth/GLM-5.3-GGUF:UD-Q3_K_XL`
 
 ### LM Studio
 
@@ -144,7 +144,7 @@ Other versions: ud-q2_k_xl (268 GB memory, 253.9 GB download) `llama cli -hf uns
 
 3. Then run lms ls to see its name, and lms chat followed by that name
 
-Other versions: ud-q2_k_xl (268 GB memory, 253.9 GB download) `lms get https://huggingface.co/unsloth/GLM-5.3-GGUF@UD-Q2_K_XL -y` · 4bit (483 GB memory, 458.9 GB download, Mac only) `lms get https://huggingface.co/orcarouter/GLM-5.3-MLX -y` · 8bit (831 GB memory, 790.1 GB download, Mac only) `lms get https://huggingface.co/pipenetwork/GLM-5.3-MLX-8bit -y`
+Other versions: ud-q2_k_xl (268 GB memory, 253.9 GB download) `lms get https://huggingface.co/unsloth/GLM-5.3-GGUF@UD-Q2_K_XL -y` · ud-iq1_s (229 GB memory, 216.7 GB download) `lms get https://huggingface.co/unsloth/GLM-5.3-GGUF@UD-IQ1_S -y` · ud-q3_k_xl (362 GB memory, 343 GB download) `lms get https://huggingface.co/unsloth/GLM-5.3-GGUF@UD-Q3_K_XL -y` · 4bit (483 GB memory, 458.9 GB download, Mac only) `lms get https://huggingface.co/orcarouter/GLM-5.3-MLX -y` · 8bit (831 GB memory, 790.1 GB download, Mac only) `lms get https://huggingface.co/pipenetwork/GLM-5.3-MLX-8bit -y`
 
 ### MLX (Mac)
 
@@ -172,5 +172,16 @@ Other versions: ud-q2_k_xl (268 GB memory, 253.9 GB download) `lms get https://h
 Other versions: 8bit (831 GB memory, 790.1 GB download, Mac only) `mlx_lm.chat --model pipenetwork/GLM-5.3-MLX-8bit`
 
 Model repository and documentation: [huggingface.co/zai-org](https://huggingface.co/zai-org/GLM-5.3)
+
+## Published speed measurements
+
+Reference results for the hardware, engine and settings below. These are not verified speeds of the downloads above or predictions for your machine.
+
+<pre>
+hardware               precision              speed  engine and settings
+Apple M5 Max (128 GB)  IQ2_XXS (DwarfS…  <a href="https://github.com/antirez/ds4/blob/68112aaa8e8edefd8657d7f7a648c8f98666ed12/docs/SSD_STREAMING.md#L133">5.11 tok/s</a>  DwarfStar (antirez/ds4) 68112aa, …
+</pre>
+
+<sub>Each speed links to its source, which has the full settings.</sub>
 
 [interactive version](https://whatmodel.sh/model/glm-5-3) · [JSON](https://whatmodel.sh/api?format=json&all=1)

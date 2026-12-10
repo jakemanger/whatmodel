@@ -4,7 +4,7 @@
 
 # OpenCodeInterpreter-DS-33B
 
-M-A-P · released 2024-02 · apache-2.0
+M-A-P · released 2024-02 · 33B params · apache-2.0
 
 **score 51.0** ±0.9 · #364 of 754 · from 3 benchmark results across 1 source
 

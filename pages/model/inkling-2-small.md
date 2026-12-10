@@ -168,7 +168,7 @@ api (Thinking Machines (Tinker)) · price unknown · [tinker-docs.thinkingmachin
    llama serve -hf unsloth/Inkling-2-Small-GGUF:UD-Q4_K_XL
    ```
 
-Other versions: ud-q2_k_xl (217 GB memory, 205.6 GB download) `llama cli -hf unsloth/Inkling-2-Small-GGUF:UD-Q2_K_XL`
+Other versions: ud-q2_k_xl (217 GB memory, 205.6 GB download) `llama cli -hf unsloth/Inkling-2-Small-GGUF:UD-Q2_K_XL` · ud-q3_k_xl (302 GB memory, 285.8 GB download) `llama cli -hf unsloth/Inkling-2-Small-GGUF:UD-Q3_K_XL`
 
 ### LM Studio
 
@@ -182,7 +182,7 @@ Other versions: ud-q2_k_xl (217 GB memory, 205.6 GB download) `llama cli -hf uns
 
 3. Then run lms ls to see its name, and lms chat followed by that name
 
-Other versions: ud-q2_k_xl (217 GB memory, 205.6 GB download) `lms get https://huggingface.co/unsloth/Inkling-2-Small-GGUF@UD-Q2_K_XL -y`
+Other versions: ud-q2_k_xl (217 GB memory, 205.6 GB download) `lms get https://huggingface.co/unsloth/Inkling-2-Small-GGUF@UD-Q2_K_XL -y` · ud-q3_k_xl (302 GB memory, 285.8 GB download) `lms get https://huggingface.co/unsloth/Inkling-2-Small-GGUF@UD-Q3_K_XL -y`
 
 ### Other ways to run it
 

@@ -4,7 +4,7 @@
 
 # Llama3-OpenBioLLM-8B
 
-Saama AI Labs · released 2024-04 · llama3
+Saama AI Labs · released 2024-04 · 8B params · llama3
 
 **score 40.7** ±2.3 · #570 of 754 · from 4 benchmark results across 2 sources
 

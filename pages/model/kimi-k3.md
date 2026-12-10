@@ -174,7 +174,7 @@ api (Moonshot AI) · $6.00/M blended · $3 in / $15 out per 1M tokens · [platfo
    llama serve -hf unsloth/Kimi-K3-GGUF:UD-Q4_K_XL
    ```
 
-Other versions: ud-q2_k_xl (907 GB memory, 862.2 GB download) `llama cli -hf unsloth/Kimi-K3-GGUF:UD-Q2_K_XL`
+Other versions: ud-q2_k_xl (907 GB memory, 862.2 GB download) `llama cli -hf unsloth/Kimi-K3-GGUF:UD-Q2_K_XL` · ud-iq1_s (626 GB memory, 594.9 GB download) `llama cli -hf unsloth/Kimi-K3-GGUF:UD-IQ1_S` · ud-iq2_xxs (749 GB memory, 712 GB download) `llama cli -hf unsloth/Kimi-K3-GGUF:UD-IQ2_XXS`
 
 ### LM Studio
 
@@ -188,8 +188,19 @@ Other versions: ud-q2_k_xl (907 GB memory, 862.2 GB download) `llama cli -hf uns
 
 3. Then run lms ls to see its name, and lms chat followed by that name
 
-Other versions: ud-q2_k_xl (907 GB memory, 862.2 GB download) `lms get https://huggingface.co/unsloth/Kimi-K3-GGUF@UD-Q2_K_XL -y`
+Other versions: ud-q2_k_xl (907 GB memory, 862.2 GB download) `lms get https://huggingface.co/unsloth/Kimi-K3-GGUF@UD-Q2_K_XL -y` · ud-iq1_s (626 GB memory, 594.9 GB download) `lms get https://huggingface.co/unsloth/Kimi-K3-GGUF@UD-IQ1_S -y` · ud-iq2_xxs (749 GB memory, 712 GB download) `lms get https://huggingface.co/unsloth/Kimi-K3-GGUF@UD-IQ2_XXS -y`
 
 Model repository and documentation: [huggingface.co/moonshotai](https://huggingface.co/moonshotai/Kimi-K3)
+
+## Published speed measurements
+
+Reference results for the hardware, engine and settings below. These are not verified speeds of the downloads above or predictions for your machine.
+
+<pre>
+hardware                     precision               speed  engine and settings
+8× NVIDIA DGX Spark (128GB)  EXL3 ~1.96 bpw …  <a href="https://huggingface.co/ilovex86/Kimi-K3-EXL3/blob/6701f7525853425f1a5ad9bcfc7d67e92687ee1e/README.md#L57">21.51 tok/s</a>  EXL3 with the paul-loerch/Kimi-K3…
+</pre>
+
+<sub>Each speed links to its source, which has the full settings.</sub>
 
 [interactive version](https://whatmodel.sh/model/kimi-k3) · [JSON](https://whatmodel.sh/api?format=json&all=1)

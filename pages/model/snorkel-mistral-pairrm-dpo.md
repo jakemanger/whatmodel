@@ -4,7 +4,7 @@
 
 # Snorkel-Mistral-PairRM-DPO
 
-Snorkel AI · released 2024-01 · apache-2.0
+Snorkel AI · released 2024-01 · 7B params · apache-2.0
 
 **score 45.0** ±1.3 · #648 of 988 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 

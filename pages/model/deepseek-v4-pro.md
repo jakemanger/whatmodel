@@ -167,6 +167,8 @@ api (Deep Infra) · $1.63/M blended · $1.3 in / $2.6 out per 1M tokens · [deep
    llama serve -hf unsloth/DeepSeek-V4-Pro-0813-GGUF:UD-Q4_K_XL
    ```
 
+Other versions: IQ3_XXS (652 GB memory, 619.5 GB download) `llama cli -hf 6block/DeepSeek-V4-Pro-0813-GGUF:IQ3_XXS` · Q2_K (618 GB memory, 587.3 GB download) `llama cli -hf 6block/DeepSeek-V4-Pro-0813-GGUF:Q2_K`
+
 ### LM Studio
 
 1. Install LM Studio. Open the app once before using the lms command. [Download it (macOS / Windows / Linux)](https://lmstudio.ai/download)
@@ -178,6 +180,8 @@ api (Deep Infra) · $1.63/M blended · $1.3 in / $2.6 out per 1M tokens · [deep
    ```
 
 3. Then run lms ls to see its name, and lms chat followed by that name
+
+Other versions: IQ3_XXS (652 GB memory, 619.5 GB download) `lms get https://huggingface.co/6block/DeepSeek-V4-Pro-0813-GGUF@IQ3_XXS -y` · Q2_K (618 GB memory, 587.3 GB download) `lms get https://huggingface.co/6block/DeepSeek-V4-Pro-0813-GGUF@Q2_K -y`
 
 Model repository and documentation: [huggingface.co/deepseek-ai](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813)
 

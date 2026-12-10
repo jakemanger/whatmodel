@@ -4,7 +4,7 @@
 
 # Vicuna 7B v1.5 16K
 
-LMSYS · released 2023-07 · llama2
+LMSYS · released 2023-07 · 7B params · llama2
 
 **score 35.9** ±2.0 · #851 of 988 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 

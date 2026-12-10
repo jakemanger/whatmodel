@@ -4,7 +4,7 @@
 
 # Orca 2 13B
 
-Microsoft · released 2023-11 · other (microsoft-research-license)
+Microsoft · released 2023-11 · 13B params · other (microsoft-research-license)
 
 **score 34.2** ±2.8 · #655 of 754 · from 5 benchmark results across 2 sources
 

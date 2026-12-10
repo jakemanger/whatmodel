@@ -169,7 +169,7 @@ api (Deep Infra) · $3.00/M blended · $2 in / $6 out per 1M tokens · [deepinfr
    llama serve -hf unsloth/Qwen3.8-2.4T-A95B-GGUF:UD-IQ4_XS
    ```
 
-Other versions: ud-iq1_m (594 GB memory, 564 GB download) `llama cli -hf unsloth/Qwen3.8-2.4T-A95B-GGUF:UD-IQ1_M`
+Other versions: ud-iq1_m (594 GB memory, 564 GB download) `llama cli -hf unsloth/Qwen3.8-2.4T-A95B-GGUF:UD-IQ1_M` · ud-iq3_xxs (1005 GB memory, 955.5 GB download) `llama cli -hf unsloth/Qwen3.8-2.4T-A95B-GGUF:UD-IQ3_XXS`
 
 ### LM Studio
 
@@ -183,7 +183,7 @@ Other versions: ud-iq1_m (594 GB memory, 564 GB download) `llama cli -hf unsloth
 
 3. Then run lms ls to see its name, and lms chat followed by that name
 
-Other versions: ud-iq1_m (594 GB memory, 564 GB download) `lms get https://huggingface.co/unsloth/Qwen3.8-2.4T-A95B-GGUF@UD-IQ1_M -y`
+Other versions: ud-iq1_m (594 GB memory, 564 GB download) `lms get https://huggingface.co/unsloth/Qwen3.8-2.4T-A95B-GGUF@UD-IQ1_M -y` · ud-iq3_xxs (1005 GB memory, 955.5 GB download) `lms get https://huggingface.co/unsloth/Qwen3.8-2.4T-A95B-GGUF@UD-IQ3_XXS -y`
 
 Model repository and documentation: [huggingface.co/Qwen](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B)
 

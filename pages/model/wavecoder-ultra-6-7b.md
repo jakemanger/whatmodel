@@ -4,7 +4,7 @@
 
 # WaveCoder-Ultra-6.7B
 
-Microsoft · released 2024-04 · mit
+Microsoft · released 2024-04 · 6.7B params · mit
 
 **score 49.0** ±0.9 · #407 of 754 · from 3 benchmark results across 1 source
 

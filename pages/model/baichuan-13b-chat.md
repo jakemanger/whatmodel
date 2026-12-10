@@ -4,7 +4,7 @@
 
 # Baichuan-13B-Chat
 
-Baichuan · released 2023-07
+Baichuan · released 2023-07 · 13B params
 
 **score 22.6** ±3.7 · #947 of 988 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 

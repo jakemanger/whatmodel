@@ -4,7 +4,7 @@
 
 # REBEL-Llama-3
 
-Cornell AGI (REBEL) · released 2024-05 · apache-2.0
+Cornell AGI (REBEL) · released 2024-05 · 8B params · apache-2.0
 
 **score 48.2** ±1.6 · #543 of 988 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 

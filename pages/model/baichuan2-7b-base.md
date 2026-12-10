@@ -4,7 +4,7 @@
 
 # Baichuan2-7B-Base
 
-Baichuan · released 2023-08 · other
+Baichuan · released 2023-08 · 7B params · other
 
 **score 30.3** ±1.0 · #681 of 754 · from 11 benchmark results across 2 sources
 

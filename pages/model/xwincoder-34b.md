@@ -4,7 +4,7 @@
 
 # XwinCoder-34B
 
-Xwin-LM · released 2023-11 · llama2
+Xwin-LM · released 2023-11 · 34B params · llama2
 
 **score 49.2** ±0.9 · #401 of 754 · from 3 benchmark results across 1 source
 

@@ -4,7 +4,7 @@
 
 # speechless-coding-7b-16k-tora
 
-uukuguy · released 2023-10 · llama2
+uukuguy · released 2023-10 · 7B params · llama2
 
 **score 42.3** ±0.8 · #546 of 754 · from 3 benchmark results across 1 source
 

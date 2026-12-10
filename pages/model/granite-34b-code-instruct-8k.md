@@ -116,8 +116,6 @@ weighted average                                   = 46.7
    ollama run granite-code:34b
    ```
 
-Other versions: Q4_0 (21.7 GB memory, 19.2 GB download) `ollama run granite-code:34b`
-
 Model repository and documentation: [huggingface.co/ibm-granite](https://huggingface.co/ibm-granite/granite-34b-code-instruct-8k)
 
 [interactive version](https://whatmodel.sh/model/granite-34b-code-instruct-8k) · [JSON](https://whatmodel.sh/api?format=json&all=1)

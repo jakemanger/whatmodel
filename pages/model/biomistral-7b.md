@@ -4,7 +4,7 @@
 
 # BioMistral-7B
 
-BioMistral · released 2024-02 · apache-2.0
+BioMistral · released 2024-02 · 7B params · apache-2.0
 
 **score 39.0** ±3.0 · #596 of 754 · from 3 benchmark results across 3 sources
 

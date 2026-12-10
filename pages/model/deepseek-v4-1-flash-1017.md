@@ -4,7 +4,7 @@
 
 # DeepSeek V4.1 Flash 1017
 
-DeepSeek · released 2026-10 · mit
+DeepSeek · released 2026-10 · 552B params (16B active) · mit
 
 **score 75.4** ±0.6 · #30 of 754 · from 20 benchmark results across 5 sources
 
@@ -115,33 +115,33 @@ api (DeepSeek) · $0.26/M blended · $0.15 in / $0.6 out per 1M tokens · [api-d
    irm https://llama.app/install.ps1 | iex
    ```
 
-2. Run DeepSeek V4.1 Flash 1017 (ud-q4_k_xl, needs 528 GB memory, 501.7 GB download, from [huggingface.co/unsloth](https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF/tree/dfcee0ec8d6b874c6663eca0fc55d90ab32534c8))
+2. Run DeepSeek V4.1 Flash 1017 (ud-q2_k_xl, needs 354 GB memory, 335.8 GB download, from [huggingface.co/unsloth](https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF/tree/dfcee0ec8d6b874c6663eca0fc55d90ab32534c8))
    
    ```sh
-   llama cli -hf unsloth/DeepSeek-V4.1-Flash-1017-GGUF:UD-Q4_K_XL
+   llama cli -hf unsloth/DeepSeek-V4.1-Flash-1017-GGUF:UD-Q2_K_XL
    ```
 
 3. Or start a local server and open the address it prints (http://localhost:9931)
    
    ```sh
-   llama serve -hf unsloth/DeepSeek-V4.1-Flash-1017-GGUF:UD-Q4_K_XL
+   llama serve -hf unsloth/DeepSeek-V4.1-Flash-1017-GGUF:UD-Q2_K_XL
    ```
 
-Other versions: ud-q2_k_xl (354 GB memory, 335.8 GB download) `llama cli -hf unsloth/DeepSeek-V4.1-Flash-1017-GGUF:UD-Q2_K_XL`
+Other versions: ud-q4_k_xl (528 GB memory, 501.7 GB download) `llama cli -hf unsloth/DeepSeek-V4.1-Flash-1017-GGUF:UD-Q4_K_XL` **Known problem:** Current llama.cpp (b12233 and newer) gives wrong output with this build, without an error. Unsloth says to run it on the build from llama.cpp PR #30817. [Source](https://unsloth.ai/docs/models/deepseek-v4.1-flash) · ud-iq1_s (247 GB memory, 234 GB download) `llama cli -hf unsloth/DeepSeek-V4.1-Flash-1017-GGUF:UD-IQ1_S` · ud-iq3_xxs (417 GB memory, 395.7 GB download) `llama cli -hf unsloth/DeepSeek-V4.1-Flash-1017-GGUF:UD-IQ3_XXS`
 
 ### LM Studio
 
 1. Install LM Studio. Open the app once before using the lms command. [Download it (macOS / Windows / Linux)](https://lmstudio.ai/download)
 
-2. Run DeepSeek V4.1 Flash 1017 (ud-q4_k_xl, needs 528 GB memory, 501.7 GB download, from [huggingface.co/unsloth](https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF/tree/dfcee0ec8d6b874c6663eca0fc55d90ab32534c8))
+2. Run DeepSeek V4.1 Flash 1017 (ud-q2_k_xl, needs 354 GB memory, 335.8 GB download, from [huggingface.co/unsloth](https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF/tree/dfcee0ec8d6b874c6663eca0fc55d90ab32534c8))
    
    ```sh
-   lms get https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF@UD-Q4_K_XL -y
+   lms get https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF@UD-Q2_K_XL -y
    ```
 
 3. Then run lms ls to see its name, and lms chat followed by that name
 
-Other versions: ud-q2_k_xl (354 GB memory, 335.8 GB download) `lms get https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF@UD-Q2_K_XL -y`
+Other versions: ud-q4_k_xl (528 GB memory, 501.7 GB download) `lms get https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF@UD-Q4_K_XL -y` **Known problem:** Current llama.cpp (b12233 and newer) gives wrong output with this build, without an error. Unsloth says to run it on the build from llama.cpp PR #30817. [Source](https://unsloth.ai/docs/models/deepseek-v4.1-flash) · ud-iq1_s (247 GB memory, 234 GB download) `lms get https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF@UD-IQ1_S -y` · ud-iq3_xxs (417 GB memory, 395.7 GB download) `lms get https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF@UD-IQ3_XXS -y`
 
 ### Other ways to run it
 
@@ -151,6 +151,23 @@ Other versions: ud-q2_k_xl (354 GB memory, 335.8 GB download) `lms get https://h
    VLLM_ENGINE_READY_TIMEOUT_S=3600 VLLM_USE_RUST_FRONTEND=1 vllm serve deepseek-ai/DeepSeek-V4.1-Flash-1017 --tokenizer-mode deepseek_v41 --tensor-parallel-size 2 --attention-config '{"backend":"FLASHINFER_MLA_SPARSE_DSV41","indexer_kv_dtype":"mxfp4","indexer_sparse_logits":true}' --kv-cache-dtype fp8 --max-num-seqs 128 --engram-config '{"cpu_offload":true}' --tool-call-parser deepseek_v41 --enable-auto-tool-choice --reasoning-parser deepseek_v41 --mm-encoder-tp-mode data
    ```
 
+Other versions: IQ1_M (244 GB memory, 231.3 GB download) `hf download ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF --include "*IQ1_M*" "*Engram*" --local-dir . && ln -s DeepSeek-V4.1-Flash-Engram-IQ4_NL.gguf DeepSeek-V4.1-Flash-1017-GSQ-RCO-IQ1_M-00006-of-00006.gguf && llama-server -m DeepSeek-V4.1-Flash-1017-GSQ-RCO-IQ1_M-00001-of-00006.gguf` · IQ2_XXS (263 GB memory, 248.8 GB download) `hf download ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF --include "*IQ2_XXS*" "*Engram*" --local-dir . && ln -s DeepSeek-V4.1-Flash-Engram-IQ4_NL.gguf DeepSeek-V4.1-Flash-1017-GSQ-RCO-IQ2_XXS-00006-of-00006.gguf && llama-server -m DeepSeek-V4.1-Flash-1017-GSQ-RCO-IQ2_XXS-00001-of-00006.gguf`
+
 Model repository and documentation: [huggingface.co/deepseek-ai](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017)
+
+## Published speed measurements
+
+Reference results for the hardware, engine and settings below. These are not verified speeds of the downloads above or predictions for your machine.
+
+<pre>
+hardware                      precision                speed  engine and settings
+Apple M5 Max (MacBook Pro, …  MXFP4 experts (…    <a href="https://github.com/argonautlabsai/argodrive-ds4-kimi-k3.1/blob/ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/tools/deepseek-v41/README.md#L28">18.4 tok/s</a>  Argodrive DS4 (fork of antirez/ds…
+Apple M5 Max (MacBook Pro, …  MXFP4 experts (…    <a href="https://github.com/argonautlabsai/argodrive-ds4-kimi-k3.1/blob/ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/tools/deepseek-v41/README.md#L30">22.5 tok/s</a>  Argodrive DS4 (fork of antirez/ds…
+NVIDIA RTX PRO 6000 Blackwe…  MXFP4 experts (…      <a href="https://github.com/argonautlabsai/argodrive-ds4-kimi-k3.1/blob/ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/tools/deepseek-v41/README.md#L377">21 tok/s</a>  Argodrive DS4 (fork of antirez/ds…
+2× NVIDIA RTX PRO 6000 Blac…  MXFP4 experts (…     <a href="https://github.com/argonautlabsai/argodrive-ds4-kimi-k3.1/blob/ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/tools/deepseek-v41/README.md#L657">111 tok/s</a>  Argodrive DS4 (fork of antirez/ds…
+NVIDIA RTX PRO 6000 Blackwe…  TrellisMX 2.35 …  <a href="https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1017-TrellisMX-2.35bpw-Offload-FLARE/blob/b6d81dbd94647d34fa9563f5ebe8eb33aa4012bc/README.md#L110">119.84 tok/s</a>  Hyperflare (Flare) runtime, NVIDI…
+</pre>
+
+<sub>Each speed links to its source, which has the full settings.</sub>
 
 [interactive version](https://whatmodel.sh/model/deepseek-v4-1-flash-1017) · [JSON](https://whatmodel.sh/api?format=json&all=1)

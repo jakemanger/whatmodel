@@ -4,7 +4,7 @@
 
 # Krutrim-2 Instruct
 
-Krutrim (Ola) · released 2025-02 · other (krutrim-community-license-agreement-version-1.0)
+Krutrim (Ola) · released 2025-02 · 12B params · other (krutrim-community-license-agreement-version-1.0)
 
 **score 55.1** ±4.0 · #345 of 988 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 

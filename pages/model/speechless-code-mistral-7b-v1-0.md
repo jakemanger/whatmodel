@@ -4,7 +4,7 @@
 
 # speechless-code-mistral-7b-v1.0
 
-uukuguy · released 2023-10 · apache-2.0
+uukuguy · released 2023-10 · 7B params · apache-2.0
 
 **score 40.0** ±0.8 · #582 of 754 · from 4 benchmark results across 2 sources
 

@@ -4,7 +4,7 @@
 
 # MiniCPM3-4B
 
-OpenBMB · released 2024-09 · minicpm-model-license
+OpenBMB · released 2024-09 · 4B params · minicpm-model-license
 
 **score 48.2** ±2.0 · #417 of 754 · from 3 benchmark results across 2 sources
 

@@ -239,7 +239,7 @@ api (DeepInfra) · $0.19/M blended · $0.13 in / $0.38 out per 1M tokens · [dee
    llama serve -hf lmstudio-community/gemma-4-31B-it-GGUF:Q4_K_M
    ```
 
-Other versions: Q8_0 (39.1 GB memory, 33.8 GB download) `llama cli -hf lmstudio-community/gemma-4-31B-it-GGUF:Q8_0`
+Other versions: Q8_0 (39.1 GB memory, 33.8 GB download) `llama cli -hf lmstudio-community/gemma-4-31B-it-GGUF:Q8_0` · Q6_K (31.7 GB memory, 26.4 GB download) `llama cli -hf lmstudio-community/gemma-4-31B-it-GGUF:Q6_K` · Q5_K_M (28.2 GB memory, 22.9 GB download) `llama cli -hf unsloth/gemma-4-31B-it-GGUF:Q5_K_M` · ud-q3_k_xl (21.9 GB memory, 16.6 GB download) `llama cli -hf unsloth/gemma-4-31B-it-GGUF:UD-Q3_K_XL`
 
 ### LM Studio
 
@@ -253,7 +253,7 @@ Other versions: Q8_0 (39.1 GB memory, 33.8 GB download) `llama cli -hf lmstudio-
 
 3. Then run lms ls to see its name, and lms chat followed by that name
 
-Other versions: Q8_0 (39.1 GB memory, 33.8 GB download) `lms get https://huggingface.co/lmstudio-community/gemma-4-31B-it-GGUF@Q8_0 -y` · 4bit (23.7 GB memory, 18.4 GB download, Mac only) `lms get https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-4bit -y` · 8bit (39.1 GB memory, 33.8 GB download, Mac only) `lms get https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit -y`
+Other versions: Q8_0 (39.1 GB memory, 33.8 GB download) `lms get https://huggingface.co/lmstudio-community/gemma-4-31B-it-GGUF@Q8_0 -y` · Q6_K (31.7 GB memory, 26.4 GB download) `lms get https://huggingface.co/lmstudio-community/gemma-4-31B-it-GGUF@Q6_K -y` · 4bit (23.7 GB memory, 18.4 GB download, Mac only) `lms get https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-4bit -y` · 8bit (39.1 GB memory, 33.8 GB download, Mac only) `lms get https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit -y` · Q5_K_M (28.2 GB memory, 22.9 GB download) `lms get https://huggingface.co/unsloth/gemma-4-31B-it-GGUF@Q5_K_M -y` · ud-q3_k_xl (21.9 GB memory, 16.6 GB download) `lms get https://huggingface.co/unsloth/gemma-4-31B-it-GGUF@UD-Q3_K_XL -y`
 
 ### Ollama
 

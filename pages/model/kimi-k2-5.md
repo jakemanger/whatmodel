@@ -195,7 +195,7 @@ api (Amazon Bedrock) · $1.20/M blended · $0.6 in / $3 out per 1M tokens · [do
    llama serve -hf unsloth/Kimi-K2.5-GGUF:UD-Q4_K_XL
    ```
 
-Other versions: ud-q2_k_xl (395 GB memory, 374.8 GB download) `llama cli -hf unsloth/Kimi-K2.5-GGUF:UD-Q2_K_XL` · ud-iq1_s (291 GB memory, 275.9 GB download) `llama cli -hf unsloth/Kimi-K2.5-GGUF:UD-IQ1_S`
+Other versions: ud-q2_k_xl (395 GB memory, 374.8 GB download) `llama cli -hf unsloth/Kimi-K2.5-GGUF:UD-Q2_K_XL` · ud-iq1_s (291 GB memory, 275.9 GB download) `llama cli -hf unsloth/Kimi-K2.5-GGUF:UD-IQ1_S` · ud-q3_k_xl (516 GB memory, 490.4 GB download) `llama cli -hf unsloth/Kimi-K2.5-GGUF:UD-Q3_K_XL`
 
 ### LM Studio
 
@@ -209,7 +209,7 @@ Other versions: ud-q2_k_xl (395 GB memory, 374.8 GB download) `llama cli -hf uns
 
 3. Then run lms ls to see its name, and lms chat followed by that name
 
-Other versions: ud-q2_k_xl (395 GB memory, 374.8 GB download) `lms get https://huggingface.co/unsloth/Kimi-K2.5-GGUF@UD-Q2_K_XL -y` · ud-iq1_s (291 GB memory, 275.9 GB download) `lms get https://huggingface.co/unsloth/Kimi-K2.5-GGUF@UD-IQ1_S -y` · 4bit (692 GB memory, 657.6 GB download, Mac only) `lms get https://huggingface.co/mlx-community/Kimi-K2.5 -y`
+Other versions: ud-q2_k_xl (395 GB memory, 374.8 GB download) `lms get https://huggingface.co/unsloth/Kimi-K2.5-GGUF@UD-Q2_K_XL -y` · ud-iq1_s (291 GB memory, 275.9 GB download) `lms get https://huggingface.co/unsloth/Kimi-K2.5-GGUF@UD-IQ1_S -y` · ud-q3_k_xl (516 GB memory, 490.4 GB download) `lms get https://huggingface.co/unsloth/Kimi-K2.5-GGUF@UD-Q3_K_XL -y` · 4bit (692 GB memory, 657.6 GB download, Mac only) `lms get https://huggingface.co/mlx-community/Kimi-K2.5 -y`
 
 ### MLX (Mac)
 

@@ -4,7 +4,7 @@
 
 # Nous-Hermes-13b
 
-Nous Research · released 2023-06 · gpl
+Nous Research · released 2023-06 · 13B params · gpl
 
 **score 36.1** ±2.1 · #639 of 754 · from 3 benchmark results across 2 sources
 

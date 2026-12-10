@@ -175,7 +175,7 @@ api (Deep Infra) · $0.23/M blended · $0.13 in / $0.53 out per 1M tokens · [de
    llama serve -hf bartowski/Hy3-GGUF:Q4_K_M
    ```
 
-Other versions: IQ2_M (105 GB memory, 102.1 GB download) `llama cli -hf bartowski/Hy3-GGUF:IQ2_M`
+Other versions: IQ2_M (105 GB memory, 102.1 GB download) `llama cli -hf bartowski/Hy3-GGUF:IQ2_M` · Q3_K_M (141 GB memory, 137.5 GB download) `llama cli -hf bartowski/Hy3-GGUF:Q3_K_M` · Q5_K_M (216 GB memory, 212.8 GB download) `llama cli -hf bartowski/Hy3-GGUF:Q5_K_M` · Q6_K (260 GB memory, 257.2 GB download) `llama cli -hf bartowski/Hy3-GGUF:Q6_K`
 
 ### LM Studio
 
@@ -189,7 +189,7 @@ Other versions: IQ2_M (105 GB memory, 102.1 GB download) `llama cli -hf bartowsk
 
 3. Then run lms ls to see its name, and lms chat followed by that name
 
-Other versions: IQ2_M (105 GB memory, 102.1 GB download) `lms get https://huggingface.co/bartowski/Hy3-GGUF@IQ2_M -y`
+Other versions: IQ2_M (105 GB memory, 102.1 GB download) `lms get https://huggingface.co/bartowski/Hy3-GGUF@IQ2_M -y` · Q3_K_M (141 GB memory, 137.5 GB download) `lms get https://huggingface.co/bartowski/Hy3-GGUF@Q3_K_M -y` · Q5_K_M (216 GB memory, 212.8 GB download) `lms get https://huggingface.co/bartowski/Hy3-GGUF@Q5_K_M -y` · Q6_K (260 GB memory, 257.2 GB download) `lms get https://huggingface.co/bartowski/Hy3-GGUF@Q6_K -y`
 
 Model repository and documentation: [huggingface.co/tencent](https://huggingface.co/tencent/Hy3)
 

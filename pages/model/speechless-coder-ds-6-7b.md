@@ -4,7 +4,7 @@
 
 # speechless-coder-ds-6.7b
 
-uukuguy · released 2023-12 · apache-2.0
+uukuguy · released 2023-12 · 6.7B params · apache-2.0
 
 **score 47.8** ±0.8 · #428 of 754 · from 3 benchmark results across 1 source
 

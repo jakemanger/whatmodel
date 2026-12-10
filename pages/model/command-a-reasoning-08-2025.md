@@ -4,7 +4,7 @@
 
 # Command A Reasoning (08-2025)
 
-Cohere
+Cohere · 111.06B params
 
 **score 53.7** ±2.0 · #319 of 754 · from 6 benchmark results across 2 sources
 

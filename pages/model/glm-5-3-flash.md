@@ -167,7 +167,7 @@ api (Z.AI) · $0.24/M blended · $0.15 in / $0.5 out per 1M tokens · [docs.z.ai
    llama serve -hf unsloth/GLM-5.3-Flash-GGUF:UD-Q4_K_XL
    ```
 
-Other versions: ud-q2_k_xl (117 GB memory, 109.9 GB download) `llama cli -hf unsloth/GLM-5.3-Flash-GGUF:UD-Q2_K_XL`
+Other versions: ud-q2_k_xl (117 GB memory, 109.9 GB download) `llama cli -hf unsloth/GLM-5.3-Flash-GGUF:UD-Q2_K_XL` · ud-q3_k_xl (158 GB memory, 148.7 GB download) `llama cli -hf unsloth/GLM-5.3-Flash-GGUF:UD-Q3_K_XL` · ud-q5_k_xl (255 GB memory, 241.5 GB download) `llama cli -hf unsloth/GLM-5.3-Flash-GGUF:UD-Q5_K_XL` · ud-q6_k_xl (309 GB memory, 293 GB download) `llama cli -hf unsloth/GLM-5.3-Flash-GGUF:UD-Q6_K_XL`
 
 ### LM Studio
 
@@ -181,8 +181,19 @@ Other versions: ud-q2_k_xl (117 GB memory, 109.9 GB download) `llama cli -hf uns
 
 3. Then run lms ls to see its name, and lms chat followed by that name
 
-Other versions: ud-q2_k_xl (117 GB memory, 109.9 GB download) `lms get https://huggingface.co/unsloth/GLM-5.3-Flash-GGUF@UD-Q2_K_XL -y`
+Other versions: ud-q2_k_xl (117 GB memory, 109.9 GB download) `lms get https://huggingface.co/unsloth/GLM-5.3-Flash-GGUF@UD-Q2_K_XL -y` · ud-q3_k_xl (158 GB memory, 148.7 GB download) `lms get https://huggingface.co/unsloth/GLM-5.3-Flash-GGUF@UD-Q3_K_XL -y` · ud-q5_k_xl (255 GB memory, 241.5 GB download) `lms get https://huggingface.co/unsloth/GLM-5.3-Flash-GGUF@UD-Q5_K_XL -y` · ud-q6_k_xl (309 GB memory, 293 GB download) `lms get https://huggingface.co/unsloth/GLM-5.3-Flash-GGUF@UD-Q6_K_XL -y`
 
 Model repository and documentation: [huggingface.co/zai-org](https://huggingface.co/zai-org/GLM-5.3-Flash)
+
+## Published speed measurements
+
+Reference results for the hardware, engine and settings below. These are not verified speeds of the downloads above or predictions for your machine.
+
+<pre>
+hardware               precision              speed  engine and settings
+Apple M5 Max (128 GB)  Q4_K (DwarfStar…  <a href="https://github.com/antirez/ds4/blob/68112aaa8e8edefd8657d7f7a648c8f98666ed12/docs/SSD_STREAMING.md#L119">11.9 tok/s</a>  DwarfStar (antirez/ds4) 68112aa, …
+</pre>
+
+<sub>Each speed links to its source, which has the full settings.</sub>
 
 [interactive version](https://whatmodel.sh/model/glm-5-3-flash) · [JSON](https://whatmodel.sh/api?format=json&all=1)

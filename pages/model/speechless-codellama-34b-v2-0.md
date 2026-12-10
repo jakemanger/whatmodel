@@ -4,7 +4,7 @@
 
 # speechless-codellama-34b-v2.0
 
-uukuguy · released 2023-10 · llama2
+uukuguy · released 2023-10 · 34B params · llama2
 
 **score 49.8** ±0.9 · #389 of 754 · from 3 benchmark results across 1 source
 

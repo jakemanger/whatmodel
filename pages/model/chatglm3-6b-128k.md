@@ -4,7 +4,7 @@
 
 # ChatGLM3 6B 128K
 
-Zhipu AI (THUDM) · released 2024-01
+Zhipu AI (THUDM) · released 2024-01 · 6B params
 
 **score 34.5** ±3.8 · #652 of 754 · from 3 benchmark results across 2 sources
 

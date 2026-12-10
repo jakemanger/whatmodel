@@ -4,7 +4,7 @@
 
 # Baize v2 13B
 
-Project Baize · released 2023-05 · cc-by-nc-4.0
+Project Baize · released 2023-05 · 13B params · cc-by-nc-4.0
 
 **score 33.5** ±2.5 · #876 of 988 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 

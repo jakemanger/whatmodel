@@ -191,9 +191,18 @@ Decision Index 0.4.1  <a href="https://huggingface.co/datasets/multimodalart/dec
 
 ## How to run it
 
-### Other ways to run it
+### Ollaya (recommended)
 
-1. Run it as published (ollaya-f32, needs 4.6 GB, NVIDIA only, from [github.com/ollaya-dev](https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-latency-rtx5090-cuda.json))
+1. Install Ollaya. Runs open decision models on your own machine. [Other ways to install](https://ollaya.dev/download)
+   
+   ```sh
+   # macOS / Linux
+   curl -fsSL https://ollaya.dev/install.sh | sh
+   # Windows (PowerShell)
+   irm https://ollaya.dev/install.ps1 | iex
+   ```
+
+2. Run Kev 0.8B r15 (ollaya-f32, needs 4.6 GB, NVIDIA only, from [github.com/ollaya-dev](https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-latency-rtx5090-cuda.json))
    
    ```sh
    ollaya run kev:0.8b --preset triage "The customer requests a refund."

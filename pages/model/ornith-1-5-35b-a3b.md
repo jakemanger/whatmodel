@@ -113,7 +113,7 @@ weighted average                                   = 68.2
    llama serve -hf ornith-ai/Ornith-1.5-35B-A3B-GGUF:Q4_K_M
    ```
 
-Other versions: Q8_0 (39.7 GB memory, 38.7 GB download) `llama cli -hf ornith-ai/Ornith-1.5-35B-A3B-GGUF:Q8_0`
+Other versions: Q8_0 (39.7 GB memory, 38.7 GB download) `llama cli -hf ornith-ai/Ornith-1.5-35B-A3B-GGUF:Q8_0` · Q5_K_M (27.3 GB memory, 26.3 GB download) `llama cli -hf ornith-ai/Ornith-1.5-35B-A3B-GGUF:Q5_K_M` · Q6_K (31.1 GB memory, 30.1 GB download) `llama cli -hf ornith-ai/Ornith-1.5-35B-A3B-GGUF:Q6_K`
 
 ### LM Studio
 
@@ -127,7 +127,7 @@ Other versions: Q8_0 (39.7 GB memory, 38.7 GB download) `llama cli -hf ornith-ai
 
 3. Then run lms ls to see its name, and lms chat followed by that name
 
-Other versions: Q8_0 (39.7 GB memory, 38.7 GB download) `lms get https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-GGUF@Q8_0 -y` · 4bit (20.5 GB memory, 19.5 GB download, Mac only) `lms get https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-MLX-4bit -y` · 8bit (37.8 GB memory, 36.8 GB download, Mac only) `lms get https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-MLX-8bit -y`
+Other versions: Q8_0 (39.7 GB memory, 38.7 GB download) `lms get https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-GGUF@Q8_0 -y` · Q5_K_M (27.3 GB memory, 26.3 GB download) `lms get https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-GGUF@Q5_K_M -y` · Q6_K (31.1 GB memory, 30.1 GB download) `lms get https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-GGUF@Q6_K -y` · 4bit (20.5 GB memory, 19.5 GB download, Mac only) `lms get https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-MLX-4bit -y` · 8bit (37.8 GB memory, 36.8 GB download, Mac only) `lms get https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-MLX-8bit -y`
 
 ### Ollama
 
