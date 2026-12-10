@@ -20677,5 +20677,218 @@
     "icon": "huggingface.co",
     "attribution": "China Telecom (XingChen-AGI), Xing4.1-Preview model card at 0b05683: context length and its own evaluation-results cells, hand-recorded 2026-12-09, percentages divided by 100. Lab-reported, not independent. No endorsement.",
     "quote": "Owner rule (b), 2026-10-07 (docs/research/vendor-terms-2026-10-07.md): a vendor’s own published score for its own model may be recorded by hand one figure at a time with the exact page, date and printed settings; other models’ columns and cells credited to a third party (including Artificial Analysis) are not used. Remove these rows if the maker objects. Owner policy 2026-09-25: a vendor’s own published list price, context window or max output for its own model or service may be recorded by hand from its official page, with the link and observation date."
+  },
+  {
+    "checked": "2026-12-10",
+    "verdict": "allowed",
+    "icon": "huggingface.co",
+    "exact": true,
+    "id": "quant-karlexai-kimi-k3-1-pro-gguf",
+    "name": "KarLexAI/Kimi-K3.1-Pro-GGUF model card and BENCHMARKS.md (KL divergence and speed)",
+    "kind": "first-party",
+    "license": "Kimi K3.1-Pro License (modified MIT)",
+    "terms_url": "https://huggingface.co/KarLexAI/Kimi-K3.1-Pro-GGUF/blob/0f362b9a0f7072f21571972189142a9ad219811b/LICENSE",
+    "license_url": "/licenses/quant-karlexai-kimi-k3-1-pro-gguf-Kimi-K3.1-Pro.txt",
+    "attribution": "KarLex AI, KarLexAI/Kimi-K3.1-Pro-GGUF (README.md and BENCHMARKS.md at revision 0f362b9a0f7072f21571972189142a9ad219811b), under the Kimi K3.1-Pro License, Copyright (c) 2026 Moonshot AI. Mean KL per file and two llama.cpp speed cells transcribed. Not affiliated with Moonshot AI; no endorsement.",
+    "quote": "LICENSE at the pinned revision: \"Permission is hereby granted, free of charge, to any person (the \"Licensee\") obtaining a copy of this software — including the model weights, parameters, configuration files, inference and training code, and associated documentation (collectively, the \"Software\") — to deal in the Software without restriction. This includes, without limitation, the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software\". The README and BENCHMARKS.md are documentation in the same repository. Only KarLex AI's own measurements of its own files are used.",
+    "conditions": "Kimi K3.1-Pro License sections 2 and 3: a Model-as-a-Service business whose group revenue exceeds US$20 million over 12 months needs a separate agreement with Moonshot AI before commercial use, and a product with over 100 million monthly active users or US$20 million monthly revenue must display the model's name. Section 1: keep the copyright and permission notice (reproduced in the linked notice). This compilation does not remove these conditions for downstream users.",
+    "match": [
+      "huggingface.co/KarLexAI/Kimi-K3.1-Pro-GGUF/blob/0f362b9a0f7072f21571972189142a9ad219811b/README.md",
+      "huggingface.co/KarLexAI/Kimi-K3.1-Pro-GGUF/blob/0f362b9a0f7072f21571972189142a9ad219811b/BENCHMARKS.md"
+    ]
+  },
+  {
+    "checked": "2026-12-10",
+    "verdict": "allowed",
+    "icon": "huggingface.co",
+    "exact": true,
+    "id": "quant-ista-daslab-deepseek-v4-1-flash-1017-gsq-rco",
+    "name": "ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF model card (quantized vs base results)",
+    "kind": "first-party",
+    "license": "MIT",
+    "terms_url": "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF/blob/65d53bc8be65123e255ff02f3ded958b6dbf54fd/README.md",
+    "license_url": "/licenses/quant-ista-daslab-deepseek-v4-1-flash-1017-gsq-rco-MIT.txt",
+    "attribution": "Deep Algorithms and Systems Lab, IST Austria, ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF model card, revision 65d53bc8be65123e255ff02f3ded958b6dbf54fd, MIT. Recovery of the IQ1_M and IQ2_XXS builds transcribed. No endorsement.",
+    "quote": "Pinned README YAML metadata line 6 declares `license: mit`, and its License section reads \"These quantized weights inherit the license of the base model (DeepSeek-V4.1-Flash-1017, MIT).\" No separate LICENSE file in the repository at this revision. MIT: \"Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software\", subject to keeping the copyright and permission notice. Only the lab's own quantized-vs-base results are used.",
+    "match": [
+      "huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF/blob/65d53bc8be65123e255ff02f3ded958b6dbf54fd/README.md"
+    ]
+  },
+  {
+    "checked": "2026-12-10",
+    "verdict": "allowed",
+    "icon": "huggingface.co",
+    "exact": true,
+    "id": "quant-unsloth-inkling-2-mini-gguf",
+    "name": "unsloth/Inkling-2-Mini-GGUF model card (quantization analysis)",
+    "kind": "first-party",
+    "license": "Apache-2.0",
+    "terms_url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/blob/8078d149286eec7193795413b9e0643da6d11fa1/README.md",
+    "license_url": "/licenses/quant-unsloth-inkling-2-mini-gguf-Apache-2.0.txt",
+    "attribution": "Unsloth, unsloth/Inkling-2-Mini-GGUF model card, revision 8078d149286eec7193795413b9e0643da6d11fa1, Apache-2.0. Mean KLD and same-top-token cells for the listed builds transcribed. No endorsement.",
+    "quote": "Pinned README YAML metadata line 8 declares `license: apache-2.0`; no separate LICENSE file at this revision. Apache-2.0 section 2: \"each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work and such Derivative Works in Source or Object form\"; section 1 counts documentation as Source form. Only Unsloth's own measurements of its own files are used. The unsloth.ai documentation pages carry no licence and are not used.",
+    "match": [
+      "huggingface.co/unsloth/Inkling-2-Mini-GGUF/blob/8078d149286eec7193795413b9e0643da6d11fa1/README.md"
+    ]
+  },
+  {
+    "checked": "2026-12-10",
+    "verdict": "allowed",
+    "icon": "huggingface.co",
+    "exact": true,
+    "id": "quant-unsloth-inkling-2-small-gguf",
+    "name": "unsloth/Inkling-2-Small-GGUF model card (quantization analysis)",
+    "kind": "first-party",
+    "license": "Apache-2.0",
+    "terms_url": "https://huggingface.co/unsloth/Inkling-2-Small-GGUF/blob/42593c63926d23380ea03d643ab2cde742427608/README.md",
+    "license_url": "/licenses/quant-unsloth-inkling-2-small-gguf-Apache-2.0.txt",
+    "attribution": "Unsloth, unsloth/Inkling-2-Small-GGUF model card, revision 42593c63926d23380ea03d643ab2cde742427608, Apache-2.0. Mean KLD and same-top-token cells for the listed builds transcribed. No endorsement.",
+    "quote": "Pinned README YAML metadata line 10, license_link https://www.apache.org/licenses/LICENSE-2.0 on line 11 declares `license: apache-2.0`; no separate LICENSE file at this revision. Apache-2.0 section 2: \"each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work and such Derivative Works in Source or Object form\"; section 1 counts documentation as Source form. Only Unsloth's own measurements of its own files are used. The unsloth.ai documentation pages carry no licence and are not used.",
+    "match": [
+      "huggingface.co/unsloth/Inkling-2-Small-GGUF/blob/42593c63926d23380ea03d643ab2cde742427608/README.md"
+    ]
+  },
+  {
+    "checked": "2026-12-10",
+    "verdict": "allowed",
+    "icon": "github.com",
+    "exact": true,
+    "id": "speed-argodrive-ds4",
+    "name": "argonautlabsai/argodrive-ds4-kimi-k3.1 (Argodrive DS4): measured runs with experts streamed from NVMe",
+    "kind": "dataset",
+    "license": "MIT",
+    "terms_url": "https://github.com/argonautlabsai/argodrive-ds4-kimi-k3.1/blob/ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/LICENSE",
+    "license_url": "/licenses/speed-argodrive-ds4-MIT.txt",
+    "attribution": "Argonaut Labs, Argodrive DS4 (github.com/argonautlabsai/argodrive-ds4-kimi-k3.1 at ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab), MIT, Copyright (c) 2026 The ds4.c authors, (c) 2023-2026 The ggml authors, (c) 2023 DeepSeek. Selected Kimi K3.1 Pro and DeepSeek V4.1 Flash 1017 speeds transcribed with their settings. No endorsement.",
+    "quote": "LICENSE: MIT. MIT: \"Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software\", subject to keeping the copyright and permission notice. The READMEs are documentation files in the same repository.",
+    "match": [
+      "github.com/argonautlabsai/argodrive-ds4-kimi-k3.1/blob/ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/README.md",
+      "github.com/argonautlabsai/argodrive-ds4-kimi-k3.1/blob/ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/tools/kimi-k3/README.md",
+      "github.com/argonautlabsai/argodrive-ds4-kimi-k3.1/blob/ce9884d0ff4de16c8f7e16e99adc69e12b9a33ab/tools/deepseek-v41/README.md"
+    ]
+  },
+  {
+    "checked": "2026-12-10",
+    "verdict": "allowed",
+    "icon": "github.com",
+    "exact": true,
+    "id": "speed-ds4-ssd-streaming",
+    "name": "antirez/ds4 (DwarfStar) docs/SSD_STREAMING.md: M5 Max measurements",
+    "kind": "dataset",
+    "license": "MIT",
+    "terms_url": "https://github.com/antirez/ds4/blob/68112aaa8e8edefd8657d7f7a648c8f98666ed12/LICENSE",
+    "license_url": "/licenses/speed-ds4-ssd-streaming-MIT.txt",
+    "attribution": "DwarfStar (github.com/antirez/ds4 at 68112aaa8e8edefd8657d7f7a648c8f98666ed12), MIT, Copyright (c) 2026 The ds4.c authors, (c) 2023-2026 The ggml authors, (c) 2023 DeepSeek. Selected SSD-streaming speeds on a 128 GB M5 Max transcribed. No endorsement.",
+    "quote": "LICENSE: MIT. MIT: \"Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software\", subject to keeping the copyright and permission notice. docs/SSD_STREAMING.md is a documentation file in the same repository.",
+    "match": [
+      "github.com/antirez/ds4/blob/68112aaa8e8edefd8657d7f7a648c8f98666ed12/docs/SSD_STREAMING.md"
+    ]
+  },
+  {
+    "checked": "2026-12-10",
+    "verdict": "allowed",
+    "icon": "huggingface.co",
+    "exact": true,
+    "id": "speed-bloomery-kimi-k3-1-pro-gguf",
+    "name": "midagedev/Kimi-K3.1-Pro-GGUF model card (bloomery runs)",
+    "kind": "community",
+    "license": "Kimi K3.1-Pro License (modified MIT)",
+    "terms_url": "https://huggingface.co/midagedev/Kimi-K3.1-Pro-GGUF/blob/df48ce38c7ca460e20a1386aff3a2141ce5c2437/LICENSE",
+    "license_url": "/licenses/speed-bloomery-kimi-k3-1-pro-gguf-Kimi-K3.1-Pro.txt",
+    "attribution": "midagedev/Kimi-K3.1-Pro-GGUF model card, revision df48ce38c7ca460e20a1386aff3a2141ce5c2437, under the Kimi K3.1-Pro License, Copyright (c) 2026 Moonshot AI. Selected speed cells transcribed with their settings. Self-reported by the uploader; no endorsement.",
+    "quote": "LICENSE at the pinned revision grants rights in the model \"including the model weights, parameters, configuration files, inference and training code, and associated documentation\" to \"use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\". The card says its LICENSE is the source repository's own. The README is documentation in the same repository.",
+    "conditions": "Kimi K3.1-Pro License sections 2 and 3: a Model-as-a-Service business whose group revenue exceeds US$20 million over 12 months needs a separate agreement with Moonshot AI before commercial use, and a product with over 100 million monthly active users or US$20 million monthly revenue must display the model's name. Section 1: keep the copyright and permission notice (reproduced in the linked notice). This compilation does not remove these conditions for downstream users.",
+    "match": [
+      "huggingface.co/midagedev/Kimi-K3.1-Pro-GGUF/blob/df48ce38c7ca460e20a1386aff3a2141ce5c2437/README.md"
+    ]
+  },
+  {
+    "checked": "2026-12-10",
+    "verdict": "allowed",
+    "icon": "huggingface.co",
+    "exact": true,
+    "id": "speed-kindlingai-kimi-k3-1-pro-exlr8",
+    "name": "kindlingai/Kimi-K3.1-Pro-exlr8-k1p5 model card (6× DGX Spark benchmarks)",
+    "kind": "community",
+    "license": "Kimi K3.1-Pro License (modified MIT)",
+    "terms_url": "https://huggingface.co/kindlingai/Kimi-K3.1-Pro-exlr8-k1p5/blob/d288406ea82891c593f8e69715c07fc46824b096/LICENSE",
+    "license_url": "/licenses/speed-kindlingai-kimi-k3-1-pro-exlr8-Kimi-K3.1-Pro.txt",
+    "attribution": "kindlingai/Kimi-K3.1-Pro-exlr8-k1p5 model card, revision d288406ea82891c593f8e69715c07fc46824b096, under the Kimi K3.1-Pro License, Copyright (c) 2026 Moonshot AI. Selected speed cells transcribed with their settings. Self-reported by the uploader; no endorsement.",
+    "quote": "LICENSE at the pinned revision grants rights in the model \"including the model weights, parameters, configuration files, inference and training code, and associated documentation\" to \"use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\". The card states the derivative is distributed under the Kimi K3.1-Pro License. The README is documentation in the same repository.",
+    "conditions": "Kimi K3.1-Pro License sections 2 and 3: a Model-as-a-Service business whose group revenue exceeds US$20 million over 12 months needs a separate agreement with Moonshot AI before commercial use, and a product with over 100 million monthly active users or US$20 million monthly revenue must display the model's name. Section 1: keep the copyright and permission notice (reproduced in the linked notice). This compilation does not remove these conditions for downstream users.",
+    "match": [
+      "huggingface.co/kindlingai/Kimi-K3.1-Pro-exlr8-k1p5/blob/d288406ea82891c593f8e69715c07fc46824b096/README.md"
+    ]
+  },
+  {
+    "checked": "2026-12-10",
+    "verdict": "allowed",
+    "icon": "huggingface.co",
+    "exact": true,
+    "id": "speed-ilovex86-kimi-k3-1-pro-exl3",
+    "name": "ilovex86/Kimi-K3.1-Pro-EXL3 model card (8× DGX Spark throughput)",
+    "kind": "community",
+    "license": "Kimi K3.1-Pro License (modified MIT)",
+    "terms_url": "https://huggingface.co/ilovex86/Kimi-K3.1-Pro-EXL3/blob/4f289e87342df093b2cb7419a768609b2f7ce237/LICENSE",
+    "license_url": "/licenses/speed-ilovex86-kimi-k3-1-pro-exl3-Kimi-K3.1-Pro.txt",
+    "attribution": "ilovex86/Kimi-K3.1-Pro-EXL3 model card, revision 4f289e87342df093b2cb7419a768609b2f7ce237, under the Kimi K3.1-Pro License, Copyright (c) 2026 Moonshot AI. Selected speed cells transcribed with their settings. Self-reported by the uploader; no endorsement.",
+    "quote": "LICENSE at the pinned revision grants rights in the model \"including the model weights, parameters, configuration files, inference and training code, and associated documentation\" to \"use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\". The card names its LICENSE as the official Moonshot AI Kimi K3.1-Pro License. The README is documentation in the same repository.",
+    "conditions": "Kimi K3.1-Pro License sections 2 and 3: a Model-as-a-Service business whose group revenue exceeds US$20 million over 12 months needs a separate agreement with Moonshot AI before commercial use, and a product with over 100 million monthly active users or US$20 million monthly revenue must display the model's name. Section 1: keep the copyright and permission notice (reproduced in the linked notice). This compilation does not remove these conditions for downstream users.",
+    "match": [
+      "huggingface.co/ilovex86/Kimi-K3.1-Pro-EXL3/blob/4f289e87342df093b2cb7419a768609b2f7ce237/README.md"
+    ]
+  },
+  {
+    "checked": "2026-12-10",
+    "verdict": "allowed",
+    "icon": "huggingface.co",
+    "exact": true,
+    "id": "speed-ilovex86-kimi-k3-exl3",
+    "name": "ilovex86/Kimi-K3-EXL3 model card (8× DGX Spark throughput)",
+    "kind": "community",
+    "license": "Kimi K3 License (modified MIT)",
+    "terms_url": "https://huggingface.co/ilovex86/Kimi-K3-EXL3/blob/6701f7525853425f1a5ad9bcfc7d67e92687ee1e/LICENSE",
+    "license_url": "/licenses/speed-ilovex86-kimi-k3-exl3-Kimi-K3.txt",
+    "attribution": "ilovex86/Kimi-K3-EXL3 model card, revision 6701f7525853425f1a5ad9bcfc7d67e92687ee1e, under the Kimi K3 License, Copyright (c) 2026 Moonshot AI. Selected speed cells transcribed with their settings. Self-reported by the uploader; no endorsement.",
+    "quote": "LICENSE at the pinned revision grants rights in the model \"including the model weights, parameters, configuration files, inference and training code, and associated documentation\" to \"use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\". The README is documentation in the same repository.",
+    "conditions": "Kimi K3 License sections 2 and 3: a Model-as-a-Service business whose group revenue exceeds US$20 million over 12 months needs a separate agreement with Moonshot AI before commercial use, and a product with over 100 million monthly active users or US$20 million monthly revenue must display the model's name. Section 1: keep the copyright and permission notice (reproduced in the linked notice). This compilation does not remove these conditions for downstream users.",
+    "match": [
+      "huggingface.co/ilovex86/Kimi-K3-EXL3/blob/6701f7525853425f1a5ad9bcfc7d67e92687ee1e/README.md"
+    ]
+  },
+  {
+    "checked": "2026-12-10",
+    "verdict": "allowed",
+    "icon": "huggingface.co",
+    "exact": true,
+    "id": "speed-bertholomus-mistral-large-4-exl3",
+    "name": "bertholomus/Mistral-Large-4-1T-A52B-EXL3-2.5bpw model card (4× GB10 serving)",
+    "kind": "community",
+    "license": "Mistral Ecosystem Open-Weight License (modified MIT)",
+    "terms_url": "https://huggingface.co/bertholomus/Mistral-Large-4-1T-A52B-EXL3-2.5bpw/blob/366f8cb847b73efa7d998419e9632a84b602eea9/LICENSE",
+    "license_url": "/licenses/speed-bertholomus-mistral-large-4-exl3-Mistral-Ecosystem.txt",
+    "attribution": "BertholomusAI, bertholomus/Mistral-Large-4-1T-A52B-EXL3-2.5bpw model card, revision 366f8cb847b73efa7d998419e9632a84b602eea9. Model and weights by Mistral AI (attribution notice: 2026 - Mistral), under the Mistral Ecosystem Open-Weight License. One decode range transcribed, midpoint computed. Self-reported; no endorsement.",
+    "quote": "LICENSE: \"Permission is hereby granted, free of charge, to any person (the “Licensee”) obtaining a copy of this model and associated documentation files - including the model weights, parameters, configuration files, and associated documentation (the “Model”), to deal in the Model without restriction, including without limitation the rights to (a) use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Model\". The README is documentation in the same repository.",
+    "conditions": "Mistral Ecosystem Open-Weight License section 2: a Model-as-a-Service business must take a separate commercial licence from Mistral before commercial use of the model or derivatives; section 1: keep the notice (reproduced in the linked file). This compilation does not remove these conditions for downstream users.",
+    "match": [
+      "huggingface.co/bertholomus/Mistral-Large-4-1T-A52B-EXL3-2.5bpw/blob/366f8cb847b73efa7d998419e9632a84b602eea9/README.md"
+    ]
+  },
+  {
+    "checked": "2026-12-10",
+    "verdict": "allowed",
+    "icon": "huggingface.co",
+    "exact": true,
+    "id": "speed-lil-deepseek-v4-1-flash-1017-offload-flare",
+    "name": "local-inference-lab/DeepSeek-V4.1-Flash-1017-TrellisMX-2.35bpw-Offload-FLARE model card (single-GPU RAM-offload throughput)",
+    "kind": "community",
+    "license": "MIT",
+    "terms_url": "https://huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1017-TrellisMX-2.35bpw-Offload-FLARE/blob/b6d81dbd94647d34fa9563f5ebe8eb33aa4012bc/LICENSE",
+    "license_url": "/licenses/speed-lil-deepseek-v4-1-flash-1017-offload-flare-MIT.txt",
+    "attribution": "local-inference-lab, local-inference-lab/DeepSeek-V4.1-Flash-1017-TrellisMX-2.35bpw-Offload-FLARE model card, revision b6d81dbd94647d34fa9563f5ebe8eb33aa4012bc, MIT (Copyright (c) 2023 DeepSeek). One single-GPU RAM-offload speed transcribed. Self-reported; no endorsement.",
+    "quote": "Pinned repository LICENSE is MIT and the README YAML declares `license: mit`. MIT: \"Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software\", subject to keeping the copyright and permission notice.",
+    "match": [
+      "huggingface.co/local-inference-lab/DeepSeek-V4.1-Flash-1017-TrellisMX-2.35bpw-Offload-FLARE/blob/b6d81dbd94647d34fa9563f5ebe8eb33aa4012bc/README.md"
+    ]
   }
 ]

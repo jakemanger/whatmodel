@@ -78712,7 +78712,11 @@
           "size_source": "https://huggingface.co/api/models/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF/revision/65d53bc8be65123e255ff02f3ded958b6dbf54fd?blobs=true",
           "split": true,
           "note": "GSQ-RCO mixed-precision GGUF (per-tensor types from a gradient-based search, ISTA-DASLab card). Commands from the card's llama.cpp section, which needs llama.cpp b11870 or newer; the shared Engram file is shard 6 of every build, hence the link. The card adds -ngl 99; left out so llama.cpp fits the layers to the machine. Text only: images need --mmproj mmproj-DeepSeek-V4.1-Flash-1017-BF16.gguf (0.97 GB, not counted).",
-          "size_note": "gb is this build's 5 backbone shards (120.72 GB) plus the shared DeepSeek-V4.1-Flash-Engram-IQ4_NL.gguf (110.60 GB; card: 'the model's two Engram lookup tables (196.6B parameters) at IQ4_NL'), summed from the pinned file listing; the card's table gives the same total. DeepSeek counts only the 552B backbone in params_b, so the download is larger than 552B parameters at this precision. The card says the Engram tables stay memory-mapped on disk."
+          "size_note": "gb is this build's 5 backbone shards (120.72 GB) plus the shared DeepSeek-V4.1-Flash-Engram-IQ4_NL.gguf (110.60 GB; card: 'the model's two Engram lookup tables (196.6B parameters) at IQ4_NL'), summed from the pinned file listing; the card's table gives the same total. DeepSeek counts only the 552B backbone in params_b, so the download is larger than 552B parameters at this precision. The card says the Engram tables stay memory-mapped on disk.",
+          "quality": {
+            "text": "Publisher's test: keeps 98.7% of the base model's average on AIME25, GPQA-Diamond and LiveCodeBench v6.",
+            "source": "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF/blob/65d53bc8be65123e255ff02f3ded958b6dbf54fd/README.md#L103"
+          }
         },
         {
           "quant": "iq2_xxs",
@@ -78722,7 +78726,11 @@
           "size_source": "https://huggingface.co/api/models/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF/revision/65d53bc8be65123e255ff02f3ded958b6dbf54fd?blobs=true",
           "split": true,
           "note": "GSQ-RCO mixed-precision GGUF (per-tensor types from a gradient-based search, ISTA-DASLab card). Commands from the card's llama.cpp section, which needs llama.cpp b11870 or newer; the shared Engram file is shard 6 of every build, hence the link. The card adds -ngl 99; left out so llama.cpp fits the layers to the machine. Text only: images need --mmproj mmproj-DeepSeek-V4.1-Flash-1017-BF16.gguf (0.97 GB, not counted).",
-          "size_note": "gb is this build's 5 backbone shards (138.24 GB) plus the shared DeepSeek-V4.1-Flash-Engram-IQ4_NL.gguf (110.60 GB; card: 'the model's two Engram lookup tables (196.6B parameters) at IQ4_NL'), summed from the pinned file listing; the card's table gives the same total. DeepSeek counts only the 552B backbone in params_b, so the download is larger than 552B parameters at this precision. The card says the Engram tables stay memory-mapped on disk."
+          "size_note": "gb is this build's 5 backbone shards (138.24 GB) plus the shared DeepSeek-V4.1-Flash-Engram-IQ4_NL.gguf (110.60 GB; card: 'the model's two Engram lookup tables (196.6B parameters) at IQ4_NL'), summed from the pinned file listing; the card's table gives the same total. DeepSeek counts only the 552B backbone in params_b, so the download is larger than 552B parameters at this precision. The card says the Engram tables stay memory-mapped on disk.",
+          "quality": {
+            "text": "Publisher's test: keeps 100.0% of the base model's average on AIME25, GPQA-Diamond and LiveCodeBench v6.",
+            "source": "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF/blob/65d53bc8be65123e255ff02f3ded958b6dbf54fd/README.md#L104"
+          }
         }
       ]
     },
@@ -79357,7 +79365,11 @@
           "source": "https://huggingface.co/KarLexAI/Kimi-K3.1-Pro-GGUF/tree/0f362b9a0f7072f21571972189142a9ad219811b",
           "size_source": "https://huggingface.co/api/models/KarLexAI/Kimi-K3.1-Pro-GGUF/revision/0f362b9a0f7072f21571972189142a9ad219811b?blobs=true",
           "split": true,
-          "note": "KarLexAI KLX quant of Kimi K3.1 Pro; card: 'Standard GGUF, stock llama.cpp, no fork' and 'You need llama.cpp with Kimi K3.1 support (#31779, merged 6 Nov 2026)'; image input needs #31980. -hf form of the card's llama-server -m command (the card adds -ngl 999 --fit off for one 8x H100 node). gb includes mmproj-F16.gguf (0.90 GB), the projector the Hugging Face manifest gives llama.cpp."
+          "note": "KarLexAI KLX quant of Kimi K3.1 Pro; card: 'Standard GGUF, stock llama.cpp, no fork' and 'You need llama.cpp with Kimi K3.1 support (#31779, merged 6 Nov 2026)'; image input needs #31980. -hf form of the card's llama-server -m command (the card adds -ngl 999 --fit off for one 8x H100 node). gb includes mmproj-F16.gguf (0.90 GB), the projector the Hugging Face manifest gives llama.cpp.",
+          "quality": {
+            "text": "Publisher's test: mean KL 0.106 against the full model.",
+            "source": "https://huggingface.co/KarLexAI/Kimi-K3.1-Pro-GGUF/blob/0f362b9a0f7072f21571972189142a9ad219811b/README.md#L47"
+          }
         },
         {
           "quant": "klx-iq1_m",
@@ -79366,7 +79378,11 @@
           "source": "https://huggingface.co/KarLexAI/Kimi-K3.1-Pro-GGUF/tree/0f362b9a0f7072f21571972189142a9ad219811b",
           "size_source": "https://huggingface.co/api/models/KarLexAI/Kimi-K3.1-Pro-GGUF/revision/0f362b9a0f7072f21571972189142a9ad219811b?blobs=true",
           "split": true,
-          "note": "KarLexAI KLX quant of Kimi K3.1 Pro; card: 'Standard GGUF, stock llama.cpp, no fork' and 'You need llama.cpp with Kimi K3.1 support (#31779, merged 6 Nov 2026)'; image input needs #31980. -hf form of the card's llama-server -m command (the card adds -ngl 999 --fit off for one 8x H100 node). gb includes mmproj-F16.gguf (0.90 GB), the projector the Hugging Face manifest gives llama.cpp."
+          "note": "KarLexAI KLX quant of Kimi K3.1 Pro; card: 'Standard GGUF, stock llama.cpp, no fork' and 'You need llama.cpp with Kimi K3.1 support (#31779, merged 6 Nov 2026)'; image input needs #31980. -hf form of the card's llama-server -m command (the card adds -ngl 999 --fit off for one 8x H100 node). gb includes mmproj-F16.gguf (0.90 GB), the projector the Hugging Face manifest gives llama.cpp.",
+          "quality": {
+            "text": "Publisher's test: mean KL 0.084 against the full model.",
+            "source": "https://huggingface.co/KarLexAI/Kimi-K3.1-Pro-GGUF/blob/0f362b9a0f7072f21571972189142a9ad219811b/README.md#L48"
+          }
         },
         {
           "quant": "klx-iq2_xxs",
@@ -79375,7 +79391,11 @@
           "source": "https://huggingface.co/KarLexAI/Kimi-K3.1-Pro-GGUF/tree/0f362b9a0f7072f21571972189142a9ad219811b",
           "size_source": "https://huggingface.co/api/models/KarLexAI/Kimi-K3.1-Pro-GGUF/revision/0f362b9a0f7072f21571972189142a9ad219811b?blobs=true",
           "split": true,
-          "note": "KarLexAI KLX quant of Kimi K3.1 Pro; card: 'Standard GGUF, stock llama.cpp, no fork' and 'You need llama.cpp with Kimi K3.1 support (#31779, merged 6 Nov 2026)'; image input needs #31980. -hf form of the card's llama-server -m command (the card adds -ngl 999 --fit off for one 8x H100 node). gb includes mmproj-F16.gguf (0.90 GB), the projector the Hugging Face manifest gives llama.cpp."
+          "note": "KarLexAI KLX quant of Kimi K3.1 Pro; card: 'Standard GGUF, stock llama.cpp, no fork' and 'You need llama.cpp with Kimi K3.1 support (#31779, merged 6 Nov 2026)'; image input needs #31980. -hf form of the card's llama-server -m command (the card adds -ngl 999 --fit off for one 8x H100 node). gb includes mmproj-F16.gguf (0.90 GB), the projector the Hugging Face manifest gives llama.cpp.",
+          "quality": {
+            "text": "Publisher's test: mean KL 0.072 against the full model.",
+            "source": "https://huggingface.co/KarLexAI/Kimi-K3.1-Pro-GGUF/blob/0f362b9a0f7072f21571972189142a9ad219811b/README.md#L49"
+          }
         }
       ]
     },
@@ -89243,7 +89263,11 @@
           "source": "https://huggingface.co/unsloth/Inkling-2-Small-GGUF/tree/42593c63926d23380ea03d643ab2cde742427608",
           "size_source": "https://huggingface.co/api/models/unsloth/Inkling-2-Small-GGUF/revision/42593c63926d23380ea03d643ab2cde742427608?blobs=true",
           "split": true,
-          "note": "Unsloth card: runs on llama.cpp master with Inkling 2 support (ggml-org/llama.cpp#32217)."
+          "note": "Unsloth card: runs on llama.cpp master with Inkling 2 support (ggml-org/llama.cpp#32217).",
+          "quality": {
+            "text": "Publisher's test: mean KLD 0.0450, same top token 92.7% against its lossless UD-Q8_K_XL conversion.",
+            "source": "https://huggingface.co/unsloth/Inkling-2-Small-GGUF/blob/42593c63926d23380ea03d643ab2cde742427608/README.md#L49"
+          }
         },
         {
           "quant": "ud-q4_k_xl",
@@ -89261,7 +89285,11 @@
           "source": "https://huggingface.co/unsloth/Inkling-2-Small-GGUF/tree/42593c63926d23380ea03d643ab2cde742427608",
           "size_source": "https://huggingface.co/api/models/unsloth/Inkling-2-Small-GGUF/revision/42593c63926d23380ea03d643ab2cde742427608?blobs=true",
           "split": true,
-          "note": "Unsloth card: UD-Q3_K_XL keeps the original NVFP4 experts with per-expert scales, so needs a llama.cpp build with ggml-org/llama.cpp#32657 (merged 2026-11-20)."
+          "note": "Unsloth card: UD-Q3_K_XL keeps the original NVFP4 experts with per-expert scales, so needs a llama.cpp build with ggml-org/llama.cpp#32657 (merged 2026-11-20).",
+          "quality": {
+            "text": "Publisher's test: mean KLD 0.0176, same top token 95.3% against its lossless UD-Q8_K_XL conversion.",
+            "source": "https://huggingface.co/unsloth/Inkling-2-Small-GGUF/blob/42593c63926d23380ea03d643ab2cde742427608/README.md#L51"
+          }
         },
         {
           "quant": "nvfp4",
@@ -90185,7 +90213,11 @@
           "gb": 14.3,
           "cmd": "llama-server -hf unsloth/Inkling-2-Mini-GGUF:UD-Q3_K_XL",
           "source": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/tree/8078d149286eec7193795413b9e0643da6d11fa1",
-          "size_source": "https://huggingface.co/api/models/unsloth/Inkling-2-Mini-GGUF/revision/8078d149286eec7193795413b9e0643da6d11fa1?blobs=true"
+          "size_source": "https://huggingface.co/api/models/unsloth/Inkling-2-Mini-GGUF/revision/8078d149286eec7193795413b9e0643da6d11fa1?blobs=true",
+          "quality": {
+            "text": "Publisher's test: mean KLD 0.0174, same top token 96.3% against its 8-bit UD-Q8_K_XL build.",
+            "source": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/blob/8078d149286eec7193795413b9e0643da6d11fa1/README.md#L51"
+          }
         }
       ]
     },
