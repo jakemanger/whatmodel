@@ -127,7 +127,9 @@ export function rank(models: Model[], scores: Map<string, Scored>, { specs, max 
     if ((!s && !includeUnscored) || (catalogueOnly(m) && !retired)) return [];
     const cat = catOf(m);
     const all = [...(m.local?.variants ?? [])].sort((x, y) => y.gb - x.gb);
-    const variants = all.filter((v) => runsOn(v, specs));
+    // A build with a known problem is only offered when no other build runs on this machine.
+    const runnable = all.filter((v) => runsOn(v, specs));
+    const variants = runnable.some((v) => !v.warning) ? runnable.filter((v) => !v.warning) : runnable;
     const smallest = variants.at(-1);
     // A split download's memory is the RAM of the pair this machine runs it with.
     const need = (v: Variant) => (v.needs ? (pairFor(v, specs) ?? v.needs[0]).ram_gb : needGb(v, cat, m.kv));

@@ -12,9 +12,10 @@ export type Artifact =
   | { kind: "mlx"; repo: string }
   | { kind: "ollama"; tag: string }
   | { kind: "strata"; family: string; model: string }
+  | { kind: "ollaya" }
   | { kind: "other" };
 
-export type RuntimeId = "llamacpp" | "lmstudio" | "ollama" | "mlx" | "strata" | "other";
+export type RuntimeId = "llamacpp" | "lmstudio" | "ollama" | "mlx" | "strata" | "ollaya" | "other";
 export type Step = { label: string; cmd?: string; href?: string }; // a command to copy, a link to open, or just a sentence
 export type Runtime = {
   id: RuntimeId; name: string; url: string;
@@ -54,6 +55,16 @@ export const RUNTIMES: Runtime[] = [
     install: [{ label: "Windows / Linux", cmd: "git clone https://github.com/Niko1221/Strata.git && cd Strata" }],
     note: "Runs Qwen3.8-Flash-Next split across your graphics card, RAM and SSD: an NVIDIA or AMD card with 12 GB or more, Windows or Linux.",
   },
+  {
+    // Install lines from its README (github.com/ollaya-dev/ollaya, read 2026-12-10).
+    id: "ollaya", name: "Ollaya", url: "https://github.com/ollaya-dev/ollaya",
+    install: [
+      { label: "macOS / Linux", cmd: "curl -fsSL https://ollaya.dev/install.sh | sh" },
+      { label: "Windows (PowerShell)", cmd: "irm https://ollaya.dev/install.ps1 | iex" },
+      { label: "other ways", href: "https://ollaya.dev/download" },
+    ],
+    note: "Runs open decision models on your own machine.",
+  },
   { id: "other", name: "other", url: "", install: [] },
 ];
 
@@ -73,6 +84,7 @@ export function artifactOf(v: Variant): Artifact {
   if (mlx) return { kind: "mlx", repo: mlx[1] };
   const strata = /Niko1221\/Strata\b.*--family\s+(\w+)\s+--model\s+([\w.-]+)/.exec(cmd);
   if (strata) return { kind: "strata", family: strata[1], model: strata[2] };
+  if (/^ollaya\s/.test(cmd)) return { kind: "ollaya" };
   return { kind: "other" };
 }
 
@@ -114,11 +126,12 @@ export function stepsFor(v: Variant): { runtime: RuntimeId; steps: Step[] }[] {
       { label: "and open http://127.0.0.1:8080 (an OpenAI-compatible API at /v1)" },
     ] }];
   }
+  if (a.kind === "ollaya") return [{ runtime: "ollaya", steps: [{ label: "run it in the terminal", cmd: v.cmd }] }];
   return [{ runtime: "other", steps: [{ label: "as published", cmd: v.cmd }] }];
 }
 
 // The runtime a page shows first for a download: llama.cpp whenever it can load the file.
-export const ORDER: RuntimeId[] = ["llamacpp", "lmstudio", "ollama", "mlx", "strata", "other"];
+export const ORDER: RuntimeId[] = ["llamacpp", "lmstudio", "ollama", "mlx", "strata", "ollaya", "other"];
 export function primary(v: Variant) {
   const all = stepsFor(v);
   const first = ORDER.map((id) => all.find((x) => x.runtime === id)).find(Boolean)!;
@@ -137,7 +150,11 @@ export function runGuide(variants: Variant[]): GuideSection[] {
       if (tags.length) versions = tags;
     }
     if (!versions.length) return [];
-    return [{ runtime, versions, preferred: Math.max(0, versions.findIndex((x) => /q4|4.?bit/i.test(x.v.quant))) }];
+    // Start on a 4-bit build, never on one with a known problem while another version exists.
+    const fine = (x: { v: Variant }) => !x.v.warning;
+    let preferred = versions.findIndex((x) => fine(x) && /q4|4.?bit/i.test(x.v.quant));
+    if (preferred < 0) preferred = versions.findIndex(fine);
+    return [{ runtime, versions, preferred: Math.max(0, preferred) }];
   });
 }
 

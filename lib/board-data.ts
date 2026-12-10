@@ -33,7 +33,7 @@ export function boardData(cat: Category): BoardData {
     // Every measured speed, with what lib/measured.ts needs to pick the one a row shows.
     speeds: (speeds as BenchSpeed[])
       .filter((s) => ids.has(s.model))
-      .map(({ model, quant, hardware, hardware_id, kind, offload, value, unit, source, context_tokens }) => ({ model, quant, hardware, hardware_id, kind, offload, value, unit, source, context_tokens })),
+      .map(({ model, quant, hardware, hardware_id, kind, offload, machines, value, unit, source, context_tokens }) => ({ model, quant, hardware, hardware_id, kind, offload, machines, value, unit, source, context_tokens })),
     sets, tasks,
     resultModels: [...new Set(results.filter((r) => ids.has(r.model)).map((r) => r.model))],
     sources: Object.fromEntries(models.map((m) => [m.id, sourcesFor(m.id)])),

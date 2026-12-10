@@ -67,9 +67,15 @@ for (const [id, g] of Object.entries(kv.models)) {
   if (!ids.has(id)) errors.push(`kv.json: unknown model ${id}`);
   if (!(g.full >= 0) || !(g.swa ?? []).every(([b, w]) => b > 0 && w > 0)) errors.push(`kv.json ${id}: needs non-negative bytes per token and positive windows`);
 }
+for (const m of models) for (const v of m.local?.variants ?? []) {
+  if (v.warning && (!v.warning.text?.trim() || !/^https?:\/\//.test(v.warning.source ?? ""))) errors.push(`${m.id}/${v.quant}: a warning needs text and a source url`);
+  if (v.quality && (!v.quality.text?.trim() || !/^https?:\/\//.test(v.quality.source ?? ""))) errors.push(`${m.id}/${v.quant}: a quality note needs text and a source url`);
+}
 for (const x of speeds) {
   if (!ids.has(x.model)) errors.push(`speed for unknown model ${x.model}`);
   if (!(x.value > 0) || !/^https?:\/\//.test(x.source ?? "")) errors.push(`speed ${x.model} on ${x.hardware}: needs a value and source url`);
+  if (x.offload !== undefined && !["none", "layers", "experts", "ssd"].includes(x.offload)) errors.push(`speed ${x.model} on ${x.hardware}: offload must be none|layers|experts|ssd`);
+  if (x.machines !== undefined && !(Number.isInteger(x.machines) && x.machines >= 2)) errors.push(`speed ${x.model} on ${x.hardware}: machines must be a whole number of 2 or more`);
 }
 const bench = new Map(benches.map((b) => [b.id, b]));
 for (const b of benches) if (b.kind === 'linear' && !(Number.isFinite(b.latent_scale) && b.latent_scale! > 0)) errors.push(`${b.id}: linear metric needs a positive latent_scale`);
@@ -154,6 +160,7 @@ const cited: [string, string][] = [
   ...models.flatMap((m) => [
     ...[m.api?.price_source, m.api?.tps_source, m.api?.speed_source, m.context_source].filter(Boolean).map((u): [string, string] => [u!, `metadata ${m.id}`]),
     ...(m.local?.variants ?? []).filter((v) => !v.gb_estimated).map((v): [string, string] => [v.size_source ?? v.source ?? "", `measured memory ${m.id}/${v.quant}`]),
+    ...(m.local?.variants ?? []).filter((v) => v.quality).map((v): [string, string] => [v.quality!.source, `quality loss ${m.id}/${v.quant}`]),
   ]),
 ];
 const bad = new Map<string, string[]>();
