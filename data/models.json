@@ -608,7 +608,7 @@
           "cmd": "llama-server -hf ggml-org/Qwen3.8-27B-GGUF:Q4_K_M",
           "platform": "any",
           "source": "https://huggingface.co/ggml-org/Qwen3.8-27B-GGUF/tree/71bc7b627595dc8a91039addd9c791ae548d6747",
-          "size_source": "https://huggingface.co/api/models/ggml-org/Qwen3.8-27B-GGUF/revision/c1869413dece09109e55b7dcc2c77ef382b0d0bd?blobs=true"
+          "size_source": "https://huggingface.co/api/models/ggml-org/Qwen3.8-27B-GGUF/revision/04022f64f79dd60cc01a1916a0021683f6bf5a06?blobs=true"
         },
         {
           "quant": "Q8_0",
@@ -616,7 +616,7 @@
           "cmd": "llama-server -hf ggml-org/Qwen3.8-27B-GGUF:Q8_0",
           "platform": "any",
           "source": "https://huggingface.co/ggml-org/Qwen3.8-27B-GGUF/tree/71bc7b627595dc8a91039addd9c791ae548d6747",
-          "size_source": "https://huggingface.co/api/models/ggml-org/Qwen3.8-27B-GGUF/revision/c1869413dece09109e55b7dcc2c77ef382b0d0bd?blobs=true"
+          "size_source": "https://huggingface.co/api/models/ggml-org/Qwen3.8-27B-GGUF/revision/04022f64f79dd60cc01a1916a0021683f6bf5a06?blobs=true"
         },
         {
           "quant": "mlx-4bit",
@@ -633,6 +633,27 @@
           "platform": "mac",
           "source": "https://huggingface.co/lmstudio-community/Qwen3.8-27B-MLX-8bit/tree/241ebb5f1d60b122fd653da658836a55feb9e2b0",
           "size_source": "https://huggingface.co/api/models/lmstudio-community/Qwen3.8-27B-MLX-8bit/revision/241ebb5f1d60b122fd653da658836a55feb9e2b0?blobs=true"
+        },
+        {
+          "quant": "ud-q6_k",
+          "gb": 22.9,
+          "cmd": "llama-server -hf unsloth/Qwen3.8-27B-GGUF:UD-Q6_K",
+          "source": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/tree/4af51b3542f775b0a8e4b310bfb3f17e01c306c9",
+          "size_source": "https://huggingface.co/api/models/unsloth/Qwen3.8-27B-GGUF/revision/4af51b3542f775b0a8e4b310bfb3f17e01c306c9?blobs=true"
+        },
+        {
+          "quant": "ud-q5_k_xl",
+          "gb": 21.9,
+          "cmd": "llama-server -hf unsloth/Qwen3.8-27B-GGUF:UD-Q5_K_XL",
+          "source": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/tree/4af51b3542f775b0a8e4b310bfb3f17e01c306c9",
+          "size_source": "https://huggingface.co/api/models/unsloth/Qwen3.8-27B-GGUF/revision/4af51b3542f775b0a8e4b310bfb3f17e01c306c9?blobs=true"
+        },
+        {
+          "quant": "ud-q3_k_xl",
+          "gb": 14.1,
+          "cmd": "llama-server -hf unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL",
+          "source": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/tree/4af51b3542f775b0a8e4b310bfb3f17e01c306c9",
+          "size_source": "https://huggingface.co/api/models/unsloth/Qwen3.8-27B-GGUF/revision/4af51b3542f775b0a8e4b310bfb3f17e01c306c9?blobs=true"
         }
       ]
     },
@@ -754,6 +775,14 @@
           "size_source": "https://huggingface.co/api/models/lmstudio-community/gemma-4-31B-it-GGUF/revision/67a72ce462184ca84e9531dfe657ee73b4ecc89d?blobs=true"
         },
         {
+          "quant": "Q6_K",
+          "gb": 26.4,
+          "cmd": "llama-server -hf lmstudio-community/gemma-4-31B-it-GGUF:Q6_K",
+          "platform": "any",
+          "source": "https://huggingface.co/lmstudio-community/gemma-4-31B-it-GGUF/tree/67a72ce462184ca84e9531dfe657ee73b4ecc89d",
+          "size_source": "https://huggingface.co/api/models/lmstudio-community/gemma-4-31B-it-GGUF/revision/67a72ce462184ca84e9531dfe657ee73b4ecc89d?blobs=true"
+        },
+        {
           "quant": "mlx-4bit",
           "gb": 18.4,
           "cmd": "mlx_lm.chat --model lmstudio-community/gemma-4-31B-it-MLX-4bit",
@@ -768,6 +797,20 @@
           "platform": "mac",
           "source": "https://huggingface.co/lmstudio-community/gemma-4-31B-it-MLX-8bit/tree/9b06d48739ea5f39e5b66880a6e90405a2cb1751",
           "size_source": "https://huggingface.co/api/models/lmstudio-community/gemma-4-31B-it-MLX-8bit/revision/9b06d48739ea5f39e5b66880a6e90405a2cb1751?blobs=true"
+        },
+        {
+          "quant": "q5_k_m",
+          "gb": 22.9,
+          "cmd": "llama-server -hf unsloth/gemma-4-31B-it-GGUF:Q5_K_M",
+          "source": "https://huggingface.co/unsloth/gemma-4-31B-it-GGUF/tree/c1ac76e99d5513b141e8adde7288b85c3f9c32ec",
+          "size_source": "https://huggingface.co/api/models/unsloth/gemma-4-31B-it-GGUF/revision/c1ac76e99d5513b141e8adde7288b85c3f9c32ec?blobs=true"
+        },
+        {
+          "quant": "ud-q3_k_xl",
+          "gb": 16.6,
+          "cmd": "llama-server -hf unsloth/gemma-4-31B-it-GGUF:UD-Q3_K_XL",
+          "source": "https://huggingface.co/unsloth/gemma-4-31B-it-GGUF/tree/c1ac76e99d5513b141e8adde7288b85c3f9c32ec",
+          "size_source": "https://huggingface.co/api/models/unsloth/gemma-4-31B-it-GGUF/revision/c1ac76e99d5513b141e8adde7288b85c3f9c32ec?blobs=true"
         }
       ]
     },
@@ -1267,6 +1310,14 @@
           "cmd": "llama-server -hf unsloth/DeepSeek-V4-Flash-0731-GGUF:UD-Q2_K_XL",
           "source": "https://huggingface.co/unsloth/DeepSeek-V4-Flash-0731-GGUF/tree/main",
           "size_source": "https://huggingface.co/api/models/unsloth/DeepSeek-V4-Flash-0731-GGUF/revision/fbbb5b93fb787c21338159b0af3318bb3f4d9768?blobs=true"
+        },
+        {
+          "quant": "ud-q3_k_xl",
+          "gb": 128.2,
+          "cmd": "llama-server -hf unsloth/DeepSeek-V4-Flash-0731-GGUF:UD-Q3_K_XL",
+          "source": "https://huggingface.co/unsloth/DeepSeek-V4-Flash-0731-GGUF/tree/fbbb5b93fb787c21338159b0af3318bb3f4d9768",
+          "size_source": "https://huggingface.co/api/models/unsloth/DeepSeek-V4-Flash-0731-GGUF/revision/fbbb5b93fb787c21338159b0af3318bb3f4d9768?blobs=true",
+          "split": true
         }
       ]
     },
@@ -1306,6 +1357,30 @@
           "cmd": "llama-server -hf unsloth/GLM-5.3-Flash-GGUF:UD-Q2_K_XL",
           "source": "https://huggingface.co/unsloth/GLM-5.3-Flash-GGUF/tree/main",
           "size_source": "https://huggingface.co/api/models/unsloth/GLM-5.3-Flash-GGUF/revision/a38483c8cd5df544f53d70fb281afe97369d5ab6?blobs=true"
+        },
+        {
+          "quant": "ud-q3_k_xl",
+          "gb": 148.7,
+          "cmd": "llama-server -hf unsloth/GLM-5.3-Flash-GGUF:UD-Q3_K_XL",
+          "source": "https://huggingface.co/unsloth/GLM-5.3-Flash-GGUF/tree/a38483c8cd5df544f53d70fb281afe97369d5ab6",
+          "size_source": "https://huggingface.co/api/models/unsloth/GLM-5.3-Flash-GGUF/revision/a38483c8cd5df544f53d70fb281afe97369d5ab6?blobs=true",
+          "split": true
+        },
+        {
+          "quant": "ud-q5_k_xl",
+          "gb": 241.5,
+          "cmd": "llama-server -hf unsloth/GLM-5.3-Flash-GGUF:UD-Q5_K_XL",
+          "source": "https://huggingface.co/unsloth/GLM-5.3-Flash-GGUF/tree/a38483c8cd5df544f53d70fb281afe97369d5ab6",
+          "size_source": "https://huggingface.co/api/models/unsloth/GLM-5.3-Flash-GGUF/revision/a38483c8cd5df544f53d70fb281afe97369d5ab6?blobs=true",
+          "split": true
+        },
+        {
+          "quant": "ud-q6_k_xl",
+          "gb": 293,
+          "cmd": "llama-server -hf unsloth/GLM-5.3-Flash-GGUF:UD-Q6_K_XL",
+          "source": "https://huggingface.co/unsloth/GLM-5.3-Flash-GGUF/tree/a38483c8cd5df544f53d70fb281afe97369d5ab6",
+          "size_source": "https://huggingface.co/api/models/unsloth/GLM-5.3-Flash-GGUF/revision/a38483c8cd5df544f53d70fb281afe97369d5ab6?blobs=true",
+          "split": true
         }
       ]
     },
@@ -1345,6 +1420,14 @@
           "cmd": "llama-server -hf unsloth/MiniMax-M3-GGUF:UD-Q2_K_XL",
           "source": "https://huggingface.co/unsloth/MiniMax-M3-GGUF/tree/main",
           "size_source": "https://huggingface.co/api/models/unsloth/MiniMax-M3-GGUF/revision/abdce34b5ab2e7dd9260130415c01a1f25561210?blobs=true"
+        },
+        {
+          "quant": "ud-q3_k_xl",
+          "gb": 195.8,
+          "cmd": "llama-server -hf unsloth/MiniMax-M3-GGUF:UD-Q3_K_XL",
+          "source": "https://huggingface.co/unsloth/MiniMax-M3-GGUF/tree/abdce34b5ab2e7dd9260130415c01a1f25561210",
+          "size_source": "https://huggingface.co/api/models/unsloth/MiniMax-M3-GGUF/revision/abdce34b5ab2e7dd9260130415c01a1f25561210?blobs=true",
+          "split": true
         },
         {
           "quant": "mlx-4bit",
@@ -1402,12 +1485,28 @@
           "size_source": "https://huggingface.co/api/models/unsloth/GLM-5.3-GGUF/revision/346b3591c7f28d1a23716f97a065ecf12ec14771?blobs=true"
         },
         {
+          "quant": "ud-iq1_s",
+          "gb": 216.7,
+          "cmd": "llama-server -hf unsloth/GLM-5.3-GGUF:UD-IQ1_S",
+          "source": "https://huggingface.co/unsloth/GLM-5.3-GGUF/tree/346b3591c7f28d1a23716f97a065ecf12ec14771",
+          "size_source": "https://huggingface.co/api/models/unsloth/GLM-5.3-GGUF/revision/346b3591c7f28d1a23716f97a065ecf12ec14771?blobs=true",
+          "split": true
+        },
+        {
+          "quant": "ud-q3_k_xl",
+          "gb": 343,
+          "cmd": "llama-server -hf unsloth/GLM-5.3-GGUF:UD-Q3_K_XL",
+          "source": "https://huggingface.co/unsloth/GLM-5.3-GGUF/tree/346b3591c7f28d1a23716f97a065ecf12ec14771",
+          "size_source": "https://huggingface.co/api/models/unsloth/GLM-5.3-GGUF/revision/346b3591c7f28d1a23716f97a065ecf12ec14771?blobs=true",
+          "split": true
+        },
+        {
           "quant": "mlx-4bit",
           "gb": 458.9,
           "cmd": "mlx_lm.chat --model orcarouter/GLM-5.3-MLX",
           "platform": "mac",
           "source": "https://huggingface.co/orcarouter/GLM-5.3-MLX/tree/4dd4802ad4d8f370a8af22d4eae0173f1cee2fdd",
-          "size_source": "https://huggingface.co/api/models/orcarouter/GLM-5.3-MLX/revision/c66bbe0e7b7444f28e885876222c2043cf62db06?blobs=true"
+          "size_source": "https://huggingface.co/api/models/orcarouter/GLM-5.3-MLX/revision/6747c404d7ce9fc614721a5cebe2537119b4e152?blobs=true"
         },
         {
           "quant": "mlx-8bit",
@@ -1448,6 +1547,24 @@
           "cmd": "llama-server -hf unsloth/DeepSeek-V4-Pro-0813-GGUF:UD-Q4_K_XL",
           "source": "https://huggingface.co/unsloth/DeepSeek-V4-Pro-0813-GGUF/tree/main",
           "size_source": "https://huggingface.co/api/models/unsloth/DeepSeek-V4-Pro-0813-GGUF/revision/6d053616d152293da72569f56b861466f10ace7d?blobs=true"
+        },
+        {
+          "quant": "iq3_xxs",
+          "gb": 619.5,
+          "cmd": "llama-server -hf 6block/DeepSeek-V4-Pro-0813-GGUF:IQ3_XXS",
+          "source": "https://huggingface.co/6block/DeepSeek-V4-Pro-0813-GGUF/tree/75b24abfe0798aa00db059c2b639cb6417364e9e",
+          "size_source": "https://huggingface.co/api/models/6block/DeepSeek-V4-Pro-0813-GGUF/revision/75b24abfe0798aa00db059c2b639cb6417364e9e?blobs=true",
+          "split": true,
+          "note": "Third-party GGUF of DeepSeek-V4-Pro-0813 (6block card: built with llama.cpp 4ed2b13, 'needs LLM_ARCH_DEEPSEEK4'). -hf form of the card's llama-server -m command; card: 'Do not pass -ngl or --n-cpu-moe manually.'"
+        },
+        {
+          "quant": "q2_k",
+          "gb": 587.3,
+          "cmd": "llama-server -hf 6block/DeepSeek-V4-Pro-0813-GGUF:Q2_K",
+          "source": "https://huggingface.co/6block/DeepSeek-V4-Pro-0813-GGUF/tree/75b24abfe0798aa00db059c2b639cb6417364e9e",
+          "size_source": "https://huggingface.co/api/models/6block/DeepSeek-V4-Pro-0813-GGUF/revision/75b24abfe0798aa00db059c2b639cb6417364e9e?blobs=true",
+          "split": true,
+          "note": "Third-party GGUF of DeepSeek-V4-Pro-0813 (6block card: built with llama.cpp 4ed2b13, 'needs LLM_ARCH_DEEPSEEK4'). -hf form of the card's llama-server -m command; card: 'Do not pass -ngl or --n-cpu-moe manually.'"
         }
       ]
     },
@@ -1487,6 +1604,14 @@
           "cmd": "llama-server -hf unsloth/Qwen3.8-2.4T-A95B-GGUF:UD-IQ1_M",
           "source": "https://huggingface.co/unsloth/Qwen3.8-2.4T-A95B-GGUF/tree/main",
           "size_source": "https://huggingface.co/api/models/unsloth/Qwen3.8-2.4T-A95B-GGUF/revision/567d3e6ac26c5474b18311e619c04350fb9a5556?blobs=true"
+        },
+        {
+          "quant": "ud-iq3_xxs",
+          "gb": 955.5,
+          "cmd": "llama-server -hf unsloth/Qwen3.8-2.4T-A95B-GGUF:UD-IQ3_XXS",
+          "source": "https://huggingface.co/unsloth/Qwen3.8-2.4T-A95B-GGUF/tree/567d3e6ac26c5474b18311e619c04350fb9a5556",
+          "size_source": "https://huggingface.co/api/models/unsloth/Qwen3.8-2.4T-A95B-GGUF/revision/567d3e6ac26c5474b18311e619c04350fb9a5556?blobs=true",
+          "split": true
         }
       ]
     },
@@ -1526,6 +1651,24 @@
           "cmd": "llama-server -hf unsloth/Kimi-K3-GGUF:UD-Q2_K_XL",
           "source": "https://huggingface.co/unsloth/Kimi-K3-GGUF/tree/main",
           "size_source": "https://huggingface.co/api/models/unsloth/Kimi-K3-GGUF/revision/a0836360ce58dfec088d966a97f2ddc8a606279b?blobs=true"
+        },
+        {
+          "quant": "ud-iq1_s",
+          "gb": 594.9,
+          "cmd": "llama-server -hf unsloth/Kimi-K3-GGUF:UD-IQ1_S",
+          "source": "https://huggingface.co/unsloth/Kimi-K3-GGUF/tree/a0836360ce58dfec088d966a97f2ddc8a606279b",
+          "size_source": "https://huggingface.co/api/models/unsloth/Kimi-K3-GGUF/revision/a0836360ce58dfec088d966a97f2ddc8a606279b?blobs=true",
+          "split": true,
+          "note": "Unsloth card points to its llama.cpp PR fork; mainline llama.cpp has Kimi K3 support since ggml-org/llama.cpp#26185 (merged 2026-08-15). gb includes mmproj-BF16.gguf (0.90 GB)."
+        },
+        {
+          "quant": "ud-iq2_xxs",
+          "gb": 712,
+          "cmd": "llama-server -hf unsloth/Kimi-K3-GGUF:UD-IQ2_XXS",
+          "source": "https://huggingface.co/unsloth/Kimi-K3-GGUF/tree/a0836360ce58dfec088d966a97f2ddc8a606279b",
+          "size_source": "https://huggingface.co/api/models/unsloth/Kimi-K3-GGUF/revision/a0836360ce58dfec088d966a97f2ddc8a606279b?blobs=true",
+          "split": true,
+          "note": "Unsloth card points to its llama.cpp PR fork; mainline llama.cpp has Kimi K3 support since ggml-org/llama.cpp#26185 (merged 2026-08-15). gb includes mmproj-BF16.gguf (0.90 GB)."
         }
       ]
     },
@@ -4156,6 +4299,14 @@
           "size_source": "https://huggingface.co/api/models/unsloth/Qwen3.5-397B-A17B-GGUF/revision/da33c16fa4440f831149fcf53b98a22bc07785e5?blobs=true"
         },
         {
+          "quant": "ud-q3_k_xl",
+          "gb": 179.7,
+          "cmd": "llama-server -hf unsloth/Qwen3.5-397B-A17B-GGUF:UD-Q3_K_XL",
+          "source": "https://huggingface.co/unsloth/Qwen3.5-397B-A17B-GGUF/tree/da33c16fa4440f831149fcf53b98a22bc07785e5",
+          "size_source": "https://huggingface.co/api/models/unsloth/Qwen3.5-397B-A17B-GGUF/revision/da33c16fa4440f831149fcf53b98a22bc07785e5?blobs=true",
+          "split": true
+        },
+        {
           "quant": "mlx-4bit",
           "gb": 223.9,
           "cmd": "mlx_lm.chat --model lmstudio-community/Qwen3.5-397B-A17B-MLX-4bit",
@@ -4551,7 +4702,8 @@
           "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/2cba9e42aa026125f3ed06c6d98c1db82f7ca027/inference/README.md",
           "gb_source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/tree/2cba9e42aa026125f3ed06c6d98c1db82f7ca027",
           "note": "DeepSeek's own reference runtime from the repo's inference/ folder, which the model card's 'Minimal Inference' section points to ('instructions on weight conversion and running inference locally'): pip install -r requirements.txt (torch>=2.10.0, tilelang==0.1.8, ...), convert.py to one checkpoint per tensor-parallel rank (MP=8, --expert-dtype fp4, as in the README), then the README's interactive torchrun generate.py command. The README calls it 'A readable reference implementation rather than a production serving engine'; it needs 8 GPUs for MP=8 and the self-test exercises 'the real dense-fp8 / MoE-fp4 kernels'. No GGUF from the accepted publishers and no vLLM architecture entry (DeepseekV41ForCausalLM) exist yet. gb is the size of the 48 model-*.safetensors files in deepseek-ai/DeepSeek-V4.1-Flash@2cba9e4 (Hugging Face API file listing, fetched 2026-10-07); config quantization_config: quant_method fp8, expert_dtype fp4 (safetensors metadata: F8_E4M3 204,015,223,296 and I8 557,171,343,360 parameters). convert.py writes a second, converted copy of similar size.",
-          "size_source": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash/revision/314113f8a7dadb388215396ba5fbee2c610a04d6?blobs=true"
+          "size_source": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash/revision/314113f8a7dadb388215396ba5fbee2c610a04d6?blobs=true",
+          "size_note": "Size basis: the 48 model-*.safetensors files hold the 552B backbone (card: 'a multimodal Mixture-of-Experts (MoE) model with 552B backbone parameters') and the Engram tables ('Engram conditional memory (196B parameters, sparsely accessed via token-based lookup)'); Hugging Face's safetensors total for the repo is 763.2B. params_b counts only the backbone, so the download is larger than 552B parameters with FP4 experts."
         }
       ]
     },
@@ -4711,6 +4863,14 @@
           "cmd": "llama-server -hf unsloth/Kimi-K2.5-GGUF:UD-IQ1_S",
           "source": "https://huggingface.co/unsloth/Kimi-K2.5-GGUF/tree/main",
           "size_source": "https://huggingface.co/api/models/unsloth/Kimi-K2.5-GGUF/revision/386fed8b054275941d6a495a9a7010fbf31b560d?blobs=true"
+        },
+        {
+          "quant": "ud-q3_k_xl",
+          "gb": 490.4,
+          "cmd": "llama-server -hf unsloth/Kimi-K2.5-GGUF:UD-Q3_K_XL",
+          "source": "https://huggingface.co/unsloth/Kimi-K2.5-GGUF/tree/386fed8b054275941d6a495a9a7010fbf31b560d",
+          "size_source": "https://huggingface.co/api/models/unsloth/Kimi-K2.5-GGUF/revision/386fed8b054275941d6a495a9a7010fbf31b560d?blobs=true",
+          "split": true
         },
         {
           "quant": "mlx-4bit",
@@ -5045,6 +5205,14 @@
           "size_source": "https://huggingface.co/api/models/unsloth/GLM-5-GGUF/revision/ff5c55c3470d73e038cc33301d66f197b679660e?blobs=true"
         },
         {
+          "quant": "ud-q3_k_xl",
+          "gb": 332.5,
+          "cmd": "llama-server -hf unsloth/GLM-5-GGUF:UD-Q3_K_XL",
+          "source": "https://huggingface.co/unsloth/GLM-5-GGUF/tree/ff5c55c3470d73e038cc33301d66f197b679660e",
+          "size_source": "https://huggingface.co/api/models/unsloth/GLM-5-GGUF/revision/ff5c55c3470d73e038cc33301d66f197b679660e?blobs=true",
+          "split": true
+        },
+        {
           "quant": "mlx-4bit",
           "gb": 418.6,
           "cmd": "mlx_lm.chat --model mlx-community/GLM-5-4bit",
@@ -5100,6 +5268,14 @@
           "size_source": "https://huggingface.co/api/models/unsloth/GLM-5.1-GGUF/revision/3238253553497e969f3144fda297dac98b99dbbe?blobs=true"
         },
         {
+          "quant": "ud-q3_k_xl",
+          "gb": 340.1,
+          "cmd": "llama-server -hf unsloth/GLM-5.1-GGUF:UD-Q3_K_XL",
+          "source": "https://huggingface.co/unsloth/GLM-5.1-GGUF/tree/3238253553497e969f3144fda297dac98b99dbbe",
+          "size_source": "https://huggingface.co/api/models/unsloth/GLM-5.1-GGUF/revision/3238253553497e969f3144fda297dac98b99dbbe?blobs=true",
+          "split": true
+        },
+        {
           "quant": "mlx-4bit",
           "gb": 418.5,
           "gb_estimated": true,
@@ -5153,6 +5329,14 @@
           "cmd": "llama-server -hf unsloth/GLM-5.2-GGUF:UD-IQ1_S",
           "source": "https://huggingface.co/unsloth/GLM-5.2-GGUF/tree/main",
           "size_source": "https://huggingface.co/api/models/unsloth/GLM-5.2-GGUF/revision/abc55e72527792c6e77069c99b4cb7de16fa9f23?blobs=true"
+        },
+        {
+          "quant": "ud-q3_k_xl",
+          "gb": 343,
+          "cmd": "llama-server -hf unsloth/GLM-5.2-GGUF:UD-Q3_K_XL",
+          "source": "https://huggingface.co/unsloth/GLM-5.2-GGUF/tree/abc55e72527792c6e77069c99b4cb7de16fa9f23",
+          "size_source": "https://huggingface.co/api/models/unsloth/GLM-5.2-GGUF/revision/abc55e72527792c6e77069c99b4cb7de16fa9f23?blobs=true",
+          "split": true
         },
         {
           "quant": "mlx-4bit",
@@ -5755,6 +5939,30 @@
           "cmd": "llama-server -hf bartowski/Hy3-GGUF:IQ2_M",
           "source": "https://huggingface.co/bartowski/Hy3-GGUF/tree/main",
           "size_source": "https://huggingface.co/api/models/bartowski/Hy3-GGUF/revision/3ee5a3c4d76226edd9cdaec017969d24b589b64e?blobs=true"
+        },
+        {
+          "quant": "q3_k_m",
+          "gb": 137.5,
+          "cmd": "llama-server -hf bartowski/Hy3-GGUF:Q3_K_M",
+          "source": "https://huggingface.co/bartowski/Hy3-GGUF/tree/3ee5a3c4d76226edd9cdaec017969d24b589b64e",
+          "size_source": "https://huggingface.co/api/models/bartowski/Hy3-GGUF/revision/3ee5a3c4d76226edd9cdaec017969d24b589b64e?blobs=true",
+          "split": true
+        },
+        {
+          "quant": "q5_k_m",
+          "gb": 212.8,
+          "cmd": "llama-server -hf bartowski/Hy3-GGUF:Q5_K_M",
+          "source": "https://huggingface.co/bartowski/Hy3-GGUF/tree/3ee5a3c4d76226edd9cdaec017969d24b589b64e",
+          "size_source": "https://huggingface.co/api/models/bartowski/Hy3-GGUF/revision/3ee5a3c4d76226edd9cdaec017969d24b589b64e?blobs=true",
+          "split": true
+        },
+        {
+          "quant": "q6_k",
+          "gb": 257.2,
+          "cmd": "llama-server -hf bartowski/Hy3-GGUF:Q6_K",
+          "source": "https://huggingface.co/bartowski/Hy3-GGUF/tree/3ee5a3c4d76226edd9cdaec017969d24b589b64e",
+          "size_source": "https://huggingface.co/api/models/bartowski/Hy3-GGUF/revision/3ee5a3c4d76226edd9cdaec017969d24b589b64e?blobs=true",
+          "split": true
         }
       ]
     },
@@ -11757,6 +11965,22 @@
           "size_source": "https://huggingface.co/api/models/inclusionAI/Ling-3.0-flash-GGUF/revision/29edce5130491e638f3e5ebec91fa0a5ed4f780e?blobs=true"
         },
         {
+          "quant": "q5_k_m",
+          "gb": 90.5,
+          "cmd": "llama-server -hf inclusionAI/Ling-3.0-flash-GGUF:Q5_K_M",
+          "source": "https://huggingface.co/inclusionAI/Ling-3.0-flash-GGUF/tree/29edce5130491e638f3e5ebec91fa0a5ed4f780e",
+          "size_source": "https://huggingface.co/api/models/inclusionAI/Ling-3.0-flash-GGUF/revision/29edce5130491e638f3e5ebec91fa0a5ed4f780e?blobs=true",
+          "split": true
+        },
+        {
+          "quant": "q6_k",
+          "gb": 104.8,
+          "cmd": "llama-server -hf inclusionAI/Ling-3.0-flash-GGUF:Q6_K",
+          "source": "https://huggingface.co/inclusionAI/Ling-3.0-flash-GGUF/tree/29edce5130491e638f3e5ebec91fa0a5ed4f780e",
+          "size_source": "https://huggingface.co/api/models/inclusionAI/Ling-3.0-flash-GGUF/revision/29edce5130491e638f3e5ebec91fa0a5ed4f780e?blobs=true",
+          "split": true
+        },
+        {
           "quant": "mlx-4bit",
           "gb": 70,
           "cmd": "mlx_lm.chat --model TensorFold/Ling-3.0-flash-MLX-4bit",
@@ -16288,6 +16512,14 @@
           "source": "https://huggingface.co/unsloth/Kimi-K2.7-Code-GGUF/tree/46352ca8dc32aa60f9754f5bd3fb778deeb9e430",
           "note": "gb is the download size from the Hugging Face API file listing of unsloth/Kimi-K2.7-Code-GGUF@46352ca (fetched 2026-10-07): 8 files (UD-Q2_K_XL/Kimi-K2.7-Code-UD-Q2_K_XL-00001-of-00008.gguf …) 339.46 GB plus the vision projector mmproj-BF16.gguf 0.95 GB, which llama-server -hf also downloads. `-hf unsloth/Kimi-K2.7-Code-GGUF:UD-Q2_K_XL` resolves to UD-Q2_K_XL/Kimi-K2.7-Code-UD-Q2_K_XL-00001-of-00008.gguf (HF manifest).",
           "size_source": "https://huggingface.co/api/models/unsloth/Kimi-K2.7-Code-GGUF/revision/46352ca8dc32aa60f9754f5bd3fb778deeb9e430?blobs=true"
+        },
+        {
+          "quant": "ud-q3_k_xl",
+          "gb": 464.9,
+          "cmd": "llama-server -hf unsloth/Kimi-K2.7-Code-GGUF:UD-Q3_K_XL",
+          "source": "https://huggingface.co/unsloth/Kimi-K2.7-Code-GGUF/tree/46352ca8dc32aa60f9754f5bd3fb778deeb9e430",
+          "size_source": "https://huggingface.co/api/models/unsloth/Kimi-K2.7-Code-GGUF/revision/46352ca8dc32aa60f9754f5bd3fb778deeb9e430?blobs=true",
+          "split": true
         }
       ]
     },
@@ -16419,13 +16651,6 @@
           "platform": "nvidia",
           "source": "https://huggingface.co/poolside/Laguna-XS.2/tree/a397bde04501591d0ac3d74a5d9d0a4ec298ffb8",
           "size_source": "https://huggingface.co/api/models/poolside/Laguna-XS.2/revision/a397bde04501591d0ac3d74a5d9d0a4ec298ffb8?blobs=true"
-        },
-        {
-          "quant": "q4_k_m",
-          "gb": 23.1,
-          "cmd": "ollama run laguna-xs.2:latest",
-          "source": "https://ollama.com/library/laguna-xs.2/tags",
-          "size_source": "https://registry.ollama.ai/v2/library/laguna-xs.2/manifests/latest"
         },
         {
           "quant": "q4_k_m",
@@ -40582,6 +40807,14 @@
           "source": "https://huggingface.co/unsloth/DeepSeek-V4-Flash-GGUF/tree/e3aa0d6a5fa4f820d9e132ac1fd1d01e1b2b49e0",
           "note": "gb is the download size from the Hugging Face API file listing of unsloth/DeepSeek-V4-Flash-GGUF@e3aa0d6 (fetched 2026-10-07): 3 files (UD-Q2_K_XL/DeepSeek-V4-Flash-UD-Q2_K_XL-00001-of-00003.gguf …) 96.83 GB. `-hf unsloth/DeepSeek-V4-Flash-GGUF:UD-Q2_K_XL` resolves to UD-Q2_K_XL/DeepSeek-V4-Flash-UD-Q2_K_XL-00001-of-00003.gguf (HF manifest). This repo is the April 2026 DeepSeek-V4-Flash release (base_model deepseek-ai/DeepSeek-V4-Flash), not the 0731 update.",
           "size_source": "https://huggingface.co/api/models/unsloth/DeepSeek-V4-Flash-GGUF/revision/e3aa0d6a5fa4f820d9e132ac1fd1d01e1b2b49e0?blobs=true"
+        },
+        {
+          "quant": "ud-q3_k_xl",
+          "gb": 129.4,
+          "cmd": "llama-server -hf unsloth/DeepSeek-V4-Flash-GGUF:UD-Q3_K_XL",
+          "source": "https://huggingface.co/unsloth/DeepSeek-V4-Flash-GGUF/tree/e3aa0d6a5fa4f820d9e132ac1fd1d01e1b2b49e0",
+          "size_source": "https://huggingface.co/api/models/unsloth/DeepSeek-V4-Flash-GGUF/revision/e3aa0d6a5fa4f820d9e132ac1fd1d01e1b2b49e0?blobs=true",
+          "split": true
         }
       ]
     },
@@ -43172,13 +43405,6 @@
           "gb": 11.6,
           "cmd": "ollama run granite-code:20b",
           "source": "https://ollama.com/library/granite-code/tags",
-          "size_source": "https://registry.ollama.ai/v2/library/granite-code/manifests/20b"
-        },
-        {
-          "quant": "q4_0",
-          "gb": 11.6,
-          "cmd": "ollama run granite-code:20b",
-          "source": "https://ollama.com/library/granite-code/tags",
           "note": "ollama tag granite-code:20b = granite-code:20b-instruct (digest 59db7b531bb4), 12GB as printed, 8K context (the 8k checkpoint; the 3b/8b tags show 125K, i.e. the 128k checkpoints); observed 2026-10-11.",
           "size_source": "https://registry.ollama.ai/v2/library/granite-code/manifests/20b"
         }
@@ -43251,13 +43477,6 @@
           "source": "https://huggingface.co/ibm-granite/granite-34b-code-instruct-8k-GGUF/tree/4e7bb6bc0b242b2cb32f296765fa5b78cf8c827c",
           "note": "Official IBM GGUF repo for this model (IBM publishes only Q4_K_M here). gb is the download size from the Hugging Face API file listing of ibm-granite/granite-34b-code-instruct-8k-GGUF@4e7bb6b (fetched 2026-10-07): 1 file (granite-34b-code-instruct.Q4_K_M.gguf) 21.38 GB. `-hf ibm-granite/granite-34b-code-instruct-8k-GGUF:Q4_K_M` resolves to granite-34b-code-instruct.Q4_K_M.gguf (HF manifest).",
           "size_source": "https://huggingface.co/api/models/ibm-granite/granite-34b-code-instruct-8k-GGUF/revision/4e7bb6bc0b242b2cb32f296765fa5b78cf8c827c?blobs=true"
-        },
-        {
-          "quant": "q4_0",
-          "gb": 19.2,
-          "cmd": "ollama run granite-code:34b",
-          "source": "https://ollama.com/library/granite-code/tags",
-          "size_source": "https://registry.ollama.ai/v2/library/granite-code/manifests/34b"
         },
         {
           "quant": "q4_0",
@@ -43714,13 +43933,6 @@
           "gb": 8.99,
           "cmd": "ollama run starcoder:15b",
           "source": "https://ollama.com/library/starcoder/tags",
-          "size_source": "https://registry.ollama.ai/v2/library/starcoder/manifests/15b"
-        },
-        {
-          "quant": "q4_0",
-          "gb": 8.99,
-          "cmd": "ollama run starcoder:15b",
-          "source": "https://ollama.com/library/starcoder/tags",
           "note": "ollama tag starcoder:15b (digest fc59c84e00c5; distinct from starcoder:15b-base d7484a05d753, which is StarCoderBase), Q4_0, 9.0GB as printed, 8K context; observed 2026-10-11.",
           "size_source": "https://registry.ollama.ai/v2/library/starcoder/manifests/15b"
         },
@@ -44083,13 +44295,6 @@
           "gb": 1.83,
           "cmd": "ollama run starcoder:3b",
           "source": "https://ollama.com/library/starcoder/tags",
-          "size_source": "https://registry.ollama.ai/v2/library/starcoder/manifests/3b"
-        },
-        {
-          "quant": "q4_0",
-          "gb": 1.83,
-          "cmd": "ollama run starcoder:3b",
-          "source": "https://ollama.com/library/starcoder/tags",
           "note": "ollama tag starcoder:3b = starcoder:3b-base (digest 847e5a7aa26f), Q4_0, 1.8GB as printed, 8K context; observed 2026-10-11.",
           "size_source": "https://registry.ollama.ai/v2/library/starcoder/manifests/3b"
         }
@@ -44131,13 +44336,6 @@
           "source": "https://huggingface.co/bigcode/starcoderbase-7b/tree/94e20e98e189b1d6dccd56e932667bd85cc7c393",
           "note": "gb is the size of the 4 safetensors weight files transformers downloads from bigcode/starcoderbase-7b@94e20e9 (Hugging Face API file listing, fetched 2026-10-07); quant from safetensors metadata F32 7,528,589,824, which torch_dtype='auto' keeps. The repo is gated: accept its terms on Hugging Face and log in (hf auth login) before the first run. No GGUF from the accepted publishers and no ollama tag that names this checkpoint (ollama's starcoder page does not say which StarCoder release its tags package).",
           "size_source": "https://huggingface.co/api/models/bigcode/starcoderbase-7b/revision/94e20e98e189b1d6dccd56e932667bd85cc7c393?blobs=true"
-        },
-        {
-          "quant": "q4_0",
-          "gb": 4.3,
-          "cmd": "ollama run starcoder:7b",
-          "source": "https://ollama.com/library/starcoder/tags",
-          "size_source": "https://registry.ollama.ai/v2/library/starcoder/manifests/7b"
         },
         {
           "quant": "q4_0",
@@ -49849,6 +50047,9 @@
     "provider": "Cohere",
     "model_repo": "https://huggingface.co/CohereLabs/command-a-reasoning-08-2025",
     "identity_note": "HF repo sha bd39aafe2c5e71a044d2f1674accfd9b384d3dbb, cc-by-nc-4.0, created 2025-08-12; 111B per the Cohere post's comparison table.",
+    "params_b": 111.06,
+    "params_b_source": "https://huggingface.co/api/models/CohereLabs/command-a-reasoning-08-2025/revision/bd39aafe2c5e71a044d2f1674accfd9b384d3dbb?blobs=true",
+    "params_note": "HF Hub safetensors total for the official repo (pinned revision), 111,057,580,032 (all BF16). The model card is gated. Observed 2026-12-10.",
     "local": {
       "variants": [
         {
@@ -51383,6 +51584,9 @@
     "license": "minicpm-model-license",
     "license_source": "https://huggingface.co/openbmb/MiniCPM3-4B/blob/d6b14ddaefdb11c624dd75c3c779549bc90b08cb/README.md",
     "api": null,
+    "params_b": 4,
+    "params_b_source": "https://huggingface.co/openbmb/MiniCPM3-4B/blob/d6b14ddaefdb11c624dd75c3c779549bc90b08cb/README.md",
+    "params_note": "Maker states 'MiniCPM3-4B is the 3rd generation of MiniCPM series' (nominal size from the model name). The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -51859,6 +52063,27 @@
           "size_source": "https://huggingface.co/api/models/bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF/revision/d8f684f08d2950ea9d2db6a35ef7dada0707858b?blobs=true"
         },
         {
+          "quant": "q3_k_m",
+          "gb": 16.2,
+          "cmd": "llama-server -hf bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF:Q3_K_M",
+          "source": "https://huggingface.co/bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF/tree/d8f684f08d2950ea9d2db6a35ef7dada0707858b",
+          "size_source": "https://huggingface.co/api/models/bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF/revision/d8f684f08d2950ea9d2db6a35ef7dada0707858b?blobs=true"
+        },
+        {
+          "quant": "q5_k_m",
+          "gb": 25,
+          "cmd": "llama-server -hf bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF:Q5_K_M",
+          "source": "https://huggingface.co/bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF/tree/d8f684f08d2950ea9d2db6a35ef7dada0707858b",
+          "size_source": "https://huggingface.co/api/models/bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF/revision/d8f684f08d2950ea9d2db6a35ef7dada0707858b?blobs=true"
+        },
+        {
+          "quant": "q6_k",
+          "gb": 30.1,
+          "cmd": "llama-server -hf bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF:Q6_K",
+          "source": "https://huggingface.co/bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF/tree/d8f684f08d2950ea9d2db6a35ef7dada0707858b",
+          "size_source": "https://huggingface.co/api/models/bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF/revision/d8f684f08d2950ea9d2db6a35ef7dada0707858b?blobs=true"
+        },
+        {
           "quant": "mlx-4bit",
           "gb": 19.5,
           "cmd": "mlx_lm.chat --model majentik/KAT-Coder-V2.5-Dev-MLX-4bit",
@@ -51918,6 +52143,14 @@
           "source": "https://huggingface.co/unsloth/DeepSeek-V4-Flash-Vision-Exp-GGUF/tree/87ce15810931a270f165e5e50439cd446f6b4ba5",
           "note": "Hugging Face API file listing at 87ce158 (fetched 2026-10-09): UD-Q2_K_XL/ shards 96.83 GB plus mmproj-BF16.gguf 0.93 GB.",
           "size_source": "https://huggingface.co/api/models/unsloth/DeepSeek-V4-Flash-Vision-Exp-GGUF/revision/87ce15810931a270f165e5e50439cd446f6b4ba5?blobs=true"
+        },
+        {
+          "quant": "ud-q3_k_xl",
+          "gb": 129.1,
+          "cmd": "llama-server -hf unsloth/DeepSeek-V4-Flash-Vision-Exp-GGUF:UD-Q3_K_XL",
+          "source": "https://huggingface.co/unsloth/DeepSeek-V4-Flash-Vision-Exp-GGUF/tree/87ce15810931a270f165e5e50439cd446f6b4ba5",
+          "size_source": "https://huggingface.co/api/models/unsloth/DeepSeek-V4-Flash-Vision-Exp-GGUF/revision/87ce15810931a270f165e5e50439cd446f6b4ba5?blobs=true",
+          "split": true
         },
         {
           "quant": "fp8 + fp4 experts",
@@ -52283,6 +52516,22 @@
           "quant": "Q8_0",
           "gb": 38.7,
           "cmd": "llama-server -hf ornith-ai/Ornith-1.5-35B-A3B-GGUF:Q8_0",
+          "platform": "any",
+          "source": "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-GGUF/tree/12393612fd4f730ff5aadc23e9b8f9648aa49ceb",
+          "size_source": "https://huggingface.co/api/models/ornith-ai/Ornith-1.5-35B-A3B-GGUF/revision/12393612fd4f730ff5aadc23e9b8f9648aa49ceb?blobs=true"
+        },
+        {
+          "quant": "Q5_K_M",
+          "gb": 26.3,
+          "cmd": "llama-server -hf ornith-ai/Ornith-1.5-35B-A3B-GGUF:Q5_K_M",
+          "platform": "any",
+          "source": "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-GGUF/tree/12393612fd4f730ff5aadc23e9b8f9648aa49ceb",
+          "size_source": "https://huggingface.co/api/models/ornith-ai/Ornith-1.5-35B-A3B-GGUF/revision/12393612fd4f730ff5aadc23e9b8f9648aa49ceb?blobs=true"
+        },
+        {
+          "quant": "Q6_K",
+          "gb": 30.1,
+          "cmd": "llama-server -hf ornith-ai/Ornith-1.5-35B-A3B-GGUF:Q6_K",
           "platform": "any",
           "source": "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-GGUF/tree/12393612fd4f730ff5aadc23e9b8f9648aa49ceb",
           "size_source": "https://huggingface.co/api/models/ornith-ai/Ornith-1.5-35B-A3B-GGUF/revision/12393612fd4f730ff5aadc23e9b8f9648aa49ceb?blobs=true"
@@ -59788,6 +60037,9 @@
     "open_weights": true,
     "license": "cc-by-nc-nd-4.0",
     "api": null,
+    "params_b": 13,
+    "params_b_source": "https://huggingface.co/ajibawa-2023/Code-13B/blob/0cab02d280c6ab9bb294fe0c641935ac1e7b3fbb/README.md",
+    "params_note": "Maker states the model name 'Code-13B' (nominal size). The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -59888,6 +60140,9 @@
     "open_weights": true,
     "license": "cc-by-nc-nd-4.0",
     "api": null,
+    "params_b": 33,
+    "params_b_source": "https://huggingface.co/ajibawa-2023/Code-33B/blob/cec263dab5b7bee3fa3280acab0898070c975ef6/README.md",
+    "params_note": "Maker states the model name '**Code-33B**' (nominal size). The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -60286,6 +60541,9 @@
     "open_weights": true,
     "license": "mit",
     "api": null,
+    "params_b": 6.7,
+    "params_b_source": "https://huggingface.co/microsoft/wavecoder-ultra-6.7b/blob/57049dba4025d92e99e786081076df44dacc44a1/README.md",
+    "params_note": "Maker states the model name (card table: 'WaveCoder-DS-6.7B', 'WaveCoder-Pro-6.7B'; nominal size). The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -60488,6 +60746,9 @@
     "open_weights": true,
     "license": "apache-2.0",
     "api": null,
+    "params_b": 33,
+    "params_b_source": "https://huggingface.co/m-a-p/OpenCodeInterpreter-DS-33B/blob/c7d9400bd7d099d22c971046ba7f455dab91ee8a/README.md",
+    "params_note": "Maker states 'This model is based on deepseek-coder-33b-base' (nominal size). The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -60666,13 +60927,6 @@
           "gb": 9.07,
           "cmd": "ollama run starcoder2:15b-instruct",
           "source": "https://ollama.com/library/starcoder2/tags",
-          "size_source": "https://registry.ollama.ai/v2/library/starcoder2/manifests/15b-instruct"
-        },
-        {
-          "quant": "q4_0",
-          "gb": 9.07,
-          "cmd": "ollama run starcoder2:15b-instruct",
-          "source": "https://ollama.com/library/starcoder2/tags",
           "note": "ollama tag starcoder2:15b-instruct (digest 432973cfbc4c), Q4_0, 9.1GB as printed, 16K context; observed 2026-10-11.",
           "size_source": "https://registry.ollama.ai/v2/library/starcoder2/manifests/15b-instruct"
         },
@@ -60739,13 +60993,6 @@
           "gb": 0.73,
           "cmd": "ollama run starcoder:1b",
           "source": "https://ollama.com/library/starcoder/tags",
-          "size_source": "https://registry.ollama.ai/v2/library/starcoder/manifests/1b"
-        },
-        {
-          "quant": "q4_0",
-          "gb": 0.73,
-          "cmd": "ollama run starcoder:1b",
-          "source": "https://ollama.com/library/starcoder/tags",
           "note": "ollama tag starcoder:1b = starcoder:1b-base (digest 77e6c46054d9), Q4_0, 726MB as printed on the tags page, 8K context; observed 2026-10-11.",
           "size_source": "https://registry.ollama.ai/v2/library/starcoder/manifests/1b"
         }
@@ -60772,6 +61019,9 @@
     "open_weights": true,
     "license": "other (deepseek)",
     "api": null,
+    "params_b": 33,
+    "params_b_source": "https://huggingface.co/WhiteRabbitNeo/WhiteRabbitNeo-33B-v1/blob/4ff3206a8f9e0c11d6583770f46ba624205e4450/README.md",
+    "params_note": "Maker states 'Our 33B model is now getting released as a public preview'. The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -60821,6 +61071,9 @@
     "open_weights": true,
     "license": "bigscience-openrail-m",
     "api": null,
+    "params_b": 15,
+    "params_b_source": "https://huggingface.co/WizardLMTeam/WizardCoder-15B-V1.0/blob/9c177589dec389eac2c8de51cbc371d45e47984e/README.md",
+    "params_note": "Maker states 'We fine-tune StarCoder-15B' (nominal size). The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -60870,6 +61123,9 @@
     "open_weights": true,
     "license": "llama2",
     "api": null,
+    "params_b": 34,
+    "params_b_source": "https://huggingface.co/Xwin-LM/XwinCoder-34B/blob/c331e0f9203efcdfcc8916a24fcec52cd8897dcc/README.md",
+    "params_note": "Maker states 'our 34B model achieves comparable performance as GPT-3.5-turbo'. The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -60971,6 +61227,9 @@
     "license": "apache-2.0",
     "active_b": 12.9,
     "api": null,
+    "params_b": 46.7,
+    "params_b_source": "https://huggingface.co/api/models/mistralai/Mixtral-8x7B-v0.1/revision/fc7ac94680e38d7348cfa806e51218e6273104b0?blobs=true",
+    "params_note": "Card: 'This model is based on Mixtral-8x7b'. Value is the HF Hub safetensors total of the base mistralai/Mixtral-8x7B-v0.1 (pinned revision), 46,702,792,704. This repo has only .bin weights; its pytorch_model.bin.index.json total_size, 93,405,618,176 bytes at bfloat16, is 46,702,809,088 parameters (two added tokens in a 32002 vocabulary). Observed 2026-12-10.",
     "local": {
       "variants": [
         {
@@ -61012,6 +61271,9 @@
     "open_weights": true,
     "license": "apache-2.0",
     "api": null,
+    "params_b": 7,
+    "params_b_source": "https://huggingface.co/uukuguy/speechless-code-mistral-7b-v1.0/blob/1862e0a712efc6002112e9c1235a197d58419b37/README.md",
+    "params_note": "Maker states the model name 'speechless-code-mistral-7b-v1.0' (nominal size). The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -61049,6 +61311,9 @@
     "open_weights": true,
     "license": "llama2",
     "api": null,
+    "params_b": 34,
+    "params_b_source": "https://huggingface.co/uukuguy/speechless-codellama-34b-v2.0/blob/419bc42a254102d6a5486a1a854068e912c4047c/README.md",
+    "params_note": "Maker states the model name 'speechless-codellama-34b-v2.0' (nominal size; the card's copied Code Llama text says 'base 13B version', but the name and the 67.5 GB fp16 download match 34B). The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -61098,6 +61363,9 @@
     "open_weights": true,
     "license": "apache-2.0",
     "api": null,
+    "params_b": 6.7,
+    "params_b_source": "https://huggingface.co/uukuguy/speechless-coder-ds-6.7b/blob/c813a5268c6dfe267a720ad3b51773f1ab0feb59/README.md",
+    "params_note": "Maker states 'fine-tune deepseek-ai/deepseek-coder-6.7b' (nominal size). The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -61147,6 +61415,9 @@
     "open_weights": true,
     "license": "llama2",
     "api": null,
+    "params_b": 7,
+    "params_b_source": "https://huggingface.co/uukuguy/speechless-coding-7b-16k-tora/blob/c382c82ebaac18314361fd13c2f54d113510ed40/README.md",
+    "params_note": "Maker states 'fine-tune llm_agents/tora-code-7b-v1.0' (nominal size). The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -61611,6 +61882,9 @@
     "open_weights": true,
     "license": "llama2",
     "api": null,
+    "params_b": 7,
+    "params_b_source": "https://huggingface.co/lmsys/vicuna-7b-v1.5-16k/blob/c8df3ca4436a3bce5c4b5877e0117032081852b4/README.md",
+    "params_note": "Maker states the model name 'vicuna-7b-v1.5-16k', 'fine-tuning Llama 2' (nominal size). The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -61940,6 +62214,9 @@
     "open_weights": true,
     "license": "apache-2.0",
     "api": null,
+    "params_b": 7,
+    "params_b_source": "https://huggingface.co/snorkelai/Snorkel-Mistral-PairRM-DPO/blob/07af5d0a875b4c692dfaff6c675b10af07b45511/README.md",
+    "params_note": "Maker states 'We use the Mistral-7B-Instruct-v0.2 model as our base LLM' (nominal size). The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -62979,6 +63256,9 @@
     "released": "2024-01",
     "open_weights": true,
     "api": null,
+    "params_b": 6,
+    "params_b_source": "https://huggingface.co/zai-org/chatglm3-6b-128k/blob/6381a643d74e3e6a1763580bb643e488dd278b98/README.md",
+    "params_note": "Maker states the model name 'ChatGLM3-6B-128K' (nominal size). The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -64794,6 +65074,9 @@
     "released": "2023-09",
     "open_weights": true,
     "api": null,
+    "params_b": 13,
+    "params_b_source": "https://huggingface.co/Voicelab/trurl-2-13b-academic/blob/cdbd008db827f27831b736289d543e12fe17eb2e/README.md",
+    "params_note": "Maker states 'This is the repository for the Academic 13B fine-tuned model'. The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -65176,6 +65459,9 @@
     "open_weights": true,
     "license": "llama3",
     "api": null,
+    "params_b": 8,
+    "params_b_source": "https://huggingface.co/aaditya/Llama3-OpenBioLLM-8B/blob/70d6bb521cab6ca755b675ade38831eedf89d31c/README.md",
+    "params_note": "Maker states 'Model Size: 8 billion parameters'. The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -65233,6 +65519,9 @@
     "open_weights": true,
     "license": "llama3",
     "api": null,
+    "params_b": 70,
+    "params_b_source": "https://huggingface.co/aaditya/Llama3-OpenBioLLM-70B/blob/7ad17ef0d2185811f731f89d20885b2f99b1e994/README.md",
+    "params_note": "Maker states 'Model Size: 70 billion parameters'. The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -65419,6 +65708,9 @@
     "open_weights": true,
     "license": "apache-2.0",
     "api": null,
+    "params_b": 7,
+    "params_b_source": "https://huggingface.co/BioMistral/BioMistral-7B/blob/9a11e1ffa817c211cbb52ee1fb312dc6b61b40a5/README.md",
+    "params_note": "Maker states 'BioMistral-7B', further pre-trained from Mistral-7B-Instruct-v0.1 (nominal size). The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -67313,6 +67605,9 @@
     "open_weights": true,
     "license": "other (krutrim-community-license-agreement-version-1.0)",
     "api": null,
+    "params_b": 12,
+    "params_b_source": "https://huggingface.co/krutrim-ai-labs/Krutrim-2-instruct/blob/b2f4411404153b4afe4b8c721bd5ca5dc3481b89/README.md",
+    "params_note": "Maker states 'Krutrim-2 is a 12B parameter language model'. The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -67321,7 +67616,8 @@
           "cmd": "uv run --with torch --with 'transformers<5' --with accelerate python -c \"from transformers import pipeline; print(pipeline('text-generation', model='krutrim-ai-labs/Krutrim-2-instruct', torch_dtype='auto', device_map='auto')('Once upon a time', max_new_tokens=40)[0]['generated_text'])\"",
           "source": "https://huggingface.co/krutrim-ai-labs/Krutrim-2-instruct/tree/b2f4411404153b4afe4b8c721bd5ca5dc3481b89",
           "note": "gb is the size of the 10 bin weight file(s) transformers downloads from krutrim-ai-labs/Krutrim-2-instruct@b2f4411 (Hugging Face API file listing, fetched 2026-10-10); config torch_dtype bfloat16, which torch_dtype='auto' keeps.",
-          "size_source": "https://huggingface.co/api/models/krutrim-ai-labs/Krutrim-2-instruct/revision/b2f4411404153b4afe4b8c721bd5ca5dc3481b89?blobs=true"
+          "size_source": "https://huggingface.co/api/models/krutrim-ai-labs/Krutrim-2-instruct/revision/b2f4411404153b4afe4b8c721bd5ca5dc3481b89?blobs=true",
+          "size_note": "The .bin files store float32 tensors: pytorch_model.bin.index.json total_size is 48,991,129,600 bytes, 4 bytes for each of the 12,247,782,400 parameters of this config (hidden 5120, 40 layers, intermediate 14336, vocabulary 131072, untied head). torch_dtype='auto' loads them as bfloat16 (config torch_dtype), so the download is twice the bf16 size."
         },
         {
           "quant": "Q4_K_M",
@@ -67362,6 +67658,9 @@
     "open_weights": true,
     "license": "other (microsoft-research-license)",
     "api": null,
+    "params_b": 13,
+    "params_b_source": "https://huggingface.co/microsoft/Orca-2-13b/blob/2539ff53e6baa4cc603774ad5a2d646f4041ea4e/README.md",
+    "params_note": "Maker states the model name 'Orca-2-13b', 'a finetuned version of LLAMA-2' (nominal size). The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -68407,6 +68706,9 @@
     "open_weights": true,
     "license": "apache-2.0",
     "api": null,
+    "params_b": 8,
+    "params_b_source": "https://huggingface.co/Cornell-AGI/REBEL-Llama-3/blob/ce3a0395a3ca89d086ab185d5f3cb15a8cde3f03/README.md",
+    "params_note": "Maker states 'based on Meta-Llama-3-8B-Instruct' (nominal size). The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -69730,6 +70032,9 @@
     "open_weights": true,
     "license": "wtfpl",
     "api": null,
+    "params_b": 14,
+    "params_b_source": "https://huggingface.co/CausalLM/14B/blob/cc054cf5953252d0709cb3267d1a85246e489e95/README.md",
+    "params_note": "Maker states 'CausalLM 14B - Fully Compatible with Meta LLaMA 2'. The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -69834,6 +70139,9 @@
     "open_weights": true,
     "license": "apache-2.0",
     "api": null,
+    "params_b": 13,
+    "params_b_source": "https://huggingface.co/openaccess-ai-collective/minotaur-13b-fixed/blob/5dac6f7559dba1c6fb59fee18c3e713cc3c83db7/README.md",
+    "params_note": "Maker states 'Minotaur 13B is an instruct fine-tuned model on top of LlaMA-13B'. The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -69886,6 +70194,9 @@
     "released": "2023-06",
     "open_weights": true,
     "api": null,
+    "params_b": 13,
+    "params_b_source": "https://huggingface.co/lmsys/vicuna-13b-v1.3/blob/6566e9cb1787585d1147dcf4f9bc48f29e1328d2/README.md",
+    "params_note": "Maker states the model name 'vicuna-13b-v1.3', 'fine-tuning LLaMA' (nominal size). The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -69925,6 +70236,9 @@
     "released": "2023-06",
     "open_weights": true,
     "api": null,
+    "params_b": 7,
+    "params_b_source": "https://huggingface.co/lmsys/vicuna-7b-v1.3/blob/236eeeab96f0dc2e463f2bebb7bb49809279c6d6/README.md",
+    "params_note": "Maker states the model name 'vicuna-7b-v1.3', 'fine-tuning LLaMA' (nominal size). The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -69981,6 +70295,9 @@
     "open_weights": true,
     "license": "apache-2.0",
     "api": null,
+    "params_b": 7,
+    "params_b_source": "https://huggingface.co/FreedomIntelligence/PlatoLM-7B/blob/e0fdb73ef2f47d64ce98d657454c1a1a030049ea/README.md",
+    "params_note": "Maker states 'This version is based on Llama-2-7b' (nominal size). The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -70018,6 +70335,9 @@
     "open_weights": true,
     "license": "gpl",
     "api": null,
+    "params_b": 13,
+    "params_b_source": "https://huggingface.co/NousResearch/Nous-Hermes-13b/blob/24e8c03148ffd1f3e469744dfc24ad2ad82848f8/README.md",
+    "params_note": "Maker states the model name 'Nous-Hermes-13b' (nominal size). The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -70196,6 +70516,9 @@
     "open_weights": true,
     "license": "cc-by-nc-4.0",
     "api": null,
+    "params_b": 13,
+    "params_b_source": "https://huggingface.co/project-baize/baize-v2-13b/blob/a3c4bbccca8b650700a49a225582c17bb49b446b/README.md",
+    "params_note": "Maker states 'This model is a 13B Baize-v2'. The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -70204,7 +70527,8 @@
           "cmd": "uv run --with torch --with 'transformers<5' --with accelerate python -c \"from transformers import pipeline; print(pipeline('text-generation', model='project-baize/baize-v2-13b', torch_dtype='auto', device_map='auto')('Once upon a time', max_new_tokens=40)[0]['generated_text'])\"",
           "source": "https://huggingface.co/project-baize/baize-v2-13b/tree/a3c4bbccca8b650700a49a225582c17bb49b446b",
           "note": "gb is the size of the 3 bin weight file(s) transformers downloads from project-baize/baize-v2-13b@a3c4bbc (Hugging Face API file listing, fetched 2026-10-10); config torch_dtype float16, which torch_dtype='auto' keeps.",
-          "size_source": "https://huggingface.co/api/models/project-baize/baize-v2-13b/revision/a3c4bbccca8b650700a49a225582c17bb49b446b?blobs=true"
+          "size_source": "https://huggingface.co/api/models/project-baize/baize-v2-13b/revision/a3c4bbccca8b650700a49a225582c17bb49b446b?blobs=true",
+          "size_note": "The three .bin files total 39.05 GB while pytorch_model.bin.index.json gives total_size 26,031,738,880 bytes (13.0B parameters at float16, the config dtype), so the files hold about 13 GB more than the tensors they list."
         }
       ]
     },
@@ -70233,6 +70557,9 @@
     "open_weights": true,
     "license": "cc-by-nc-4.0",
     "api": null,
+    "params_b": 7,
+    "params_b_source": "https://huggingface.co/project-baize/baize-v2-7b/blob/e4731c2c2671e2d0b47b5eba08c753ca21671fab/README.md",
+    "params_note": "Maker states 'This model is a 7B Baize-v2'. The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -70325,6 +70652,9 @@
     "open_weights": true,
     "license": "apache-2.0",
     "api": null,
+    "params_b": 12,
+    "params_b_source": "https://huggingface.co/OpenAssistant/pythia-12b-sft-v8-7k-steps/blob/275c9b71bfab4e271d1ed85515c61e317b6ef65e/README.md",
+    "params_note": "Maker states the base model 'OpenAssistant/pythia-12b-pre-v8-12.5k-steps' (nominal size). The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -70361,6 +70691,9 @@
     "released": "2023-07",
     "open_weights": true,
     "api": null,
+    "params_b": 13,
+    "params_b_source": "https://huggingface.co/baichuan-inc/Baichuan-13B-Chat/blob/e3e1498bb6b7fb0bcb5a65679c09b862d7c29301/README.md",
+    "params_note": "Maker states 'With 13 billion parameters'. The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -70514,6 +70847,9 @@
     "open_weights": true,
     "license": "other",
     "api": null,
+    "params_b": 7,
+    "params_b_source": "https://huggingface.co/baichuan-inc/Baichuan2-7B-Base/blob/f9d4d8dd2f7a3dbede3bda3b0cf0224e9272bbe5/README.md",
+    "params_note": "Maker states 'This release includes 7B and 13B versions', listing Baichuan2-7B-Base as 7B (nominal size). The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -70609,6 +70945,9 @@
     "open_weights": true,
     "license": "apache-2.0",
     "api": null,
+    "params_b": 3,
+    "params_b_source": "https://huggingface.co/openlm-research/open_llama_3b_v2/blob/bce5d60d3b0c68318862270ec4e794d83308d80a/README.md",
+    "params_note": "Maker states 'We are releasing a series of 3B, 7B and 13B models' (OpenLLaMA 3Bv2; nominal size). The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -70654,6 +70993,9 @@
     "open_weights": true,
     "license": "apache-2.0",
     "api": null,
+    "params_b": 7,
+    "params_b_source": "https://huggingface.co/openlm-research/open_llama_7b_v2/blob/e5961def23172a2384543940e773ab676033c963/README.md",
+    "params_note": "Maker states 'We are releasing a series of 3B, 7B and 13B models' (OpenLLaMA 7Bv2; nominal size). The repo has only PyTorch .bin weights, so Hugging Face reports no safetensors total.",
     "local": {
       "variants": [
         {
@@ -78244,6 +78586,14 @@
           "note": "Same repo; UD-Q4_K_XL/...-00001-of-00008.gguf, 8 files, 306.53 GB. (bartowski/Beam-1.0-501B-A23B-GGUF@5e3b714 also exists, card command `llama-server -hf bartowski/Beam-1.0-501B-A23B-GGUF:Q4_K_M`, 314.53 GB, if a bartowski option is preferred.)"
         },
         {
+          "quant": "ud-q3_k_xl",
+          "gb": 242.3,
+          "cmd": "llama-server -hf unsloth/Beam-1.0-501B-A23B-GGUF:UD-Q3_K_XL",
+          "source": "https://huggingface.co/unsloth/Beam-1.0-501B-A23B-GGUF/tree/4cc80272381734e2b16b34c1af3362c7268a0ebc",
+          "size_source": "https://huggingface.co/api/models/unsloth/Beam-1.0-501B-A23B-GGUF/revision/4cc80272381734e2b16b34c1af3362c7268a0ebc?blobs=true",
+          "split": true
+        },
+        {
           "quant": "nvfp4",
           "gb": 293.6,
           "cmd": "VLLM_ENGINE_READY_TIMEOUT_S=3600 vllm serve reflection/Beam-1.0-501B-A23B-NVFP4 --kv-cache-dtype fp8 --tensor-parallel-size 4 --reasoning-parser beam --enable-auto-tool-choice --tool-call-parser beam",
@@ -78267,7 +78617,7 @@
           "cmd": "VLLM_ENGINE_READY_TIMEOUT_S=3600 vllm serve reflection/Beam-1.0-501B-A23B --kv-cache-dtype auto --tensor-parallel-size 8 --reasoning-parser beam --enable-auto-tool-choice --tool-call-parser beam",
           "platform": "nvidia",
           "source": "https://huggingface.co/reflection/Beam-1.0-501B-A23B/tree/c44fcf32af1019a6d7761d9bf3488dfec85d0b82",
-          "size_source": "https://huggingface.co/api/models/reflection/Beam-1.0-501B-A23B/revision/c44fcf32af1019a6d7761d9bf3488dfec85d0b82?blobs=true",
+          "size_source": "https://huggingface.co/api/models/reflection/Beam-1.0-501B-A23B/revision/26ffcbfd40e0167180348f80658bc36f33fe9b10?blobs=true",
           "note": "Official BF16 checkpoint (the precision the catalogue's lab results use). Command from the vLLM recipe, variant bf16 on 8x B300 (https://recipes.vllm.ai/reflection/Beam-1.0-501B-A23B.md?variant=bf16&hardware=b300), export inlined. 188 safetensors, 1,002.67 GB. Repo head c44fcf3 vs catalogue card pin 78f8f65: only eval/README/technical-report commits."
         }
       ]
@@ -78298,6 +78648,10 @@
       "price_source": "https://api-docs.deepseek.com/quick_start/pricing",
       "price_note": "USD per 1M tokens, off-peak uncached input/output. Peak rates are $0.30/$1.20, 01:00–04:00 and 06:00–10:00 UTC weekdays excluding Chinese public holidays. Cached input excluded. API deepseek-flash serves the 1017 checkpoint; old Flash aliases also route here. Observed 2026-10-21."
     },
+    "params_b": 552,
+    "active_b": 16,
+    "params_b_source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/314113f8a7dadb388215396ba5fbee2c610a04d6/README.md",
+    "params_note": "DeepSeek-V4.1-Flash card: 'a multimodal Mixture-of-Experts (MoE) model with 552B backbone parameters'; it activates '8B parameters per token during prefill and 16B during decode' (active_b = decode). The Engram tables (196B parameters) are not counted. The 1017 card calls this checkpoint 'a minor update to DeepSeek-V4.1-Flash', and both repos report the same safetensors total (763,205,315,794). Same values as the sibling entry deepseek-v4-1-flash.",
     "local": {
       "variants": [
         {
@@ -78307,7 +78661,8 @@
           "source": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF/tree/dfcee0ec8d6b874c6663eca0fc55d90ab32534c8",
           "size_source": "https://huggingface.co/api/models/unsloth/DeepSeek-V4.1-Flash-1017-GGUF/revision/dfcee0ec8d6b874c6663eca0fc55d90ab32534c8?blobs=true",
           "split": true,
-          "note": "Last shard holds the engram n-gram table (IQ4_NL by default). Unsloth guide builds ggml-org/llama.cpp master; card also mentions their llama.cpp PR."
+          "note": "Last shard holds the Engram n-gram table at Q5_K (135.2 GB; the Unsloth guide lists Q5_K for UD-Q2_K_XL). Unsloth guide builds ggml-org/llama.cpp master; card also mentions their llama.cpp PR.",
+          "size_note": "DeepSeek counts 552B backbone parameters (params_b); the download also holds the 196B-parameter Engram lookup table (DeepSeek-V4.1-Flash card: 'Engram conditional memory (196B parameters, sparsely accessed via token-based lookup)'), here the last shard at Q5_K (135.2 GB, Unsloth guide), so it is larger than 552B parameters at this precision. Includes the 0.97 GB BF16 vision projector."
         },
         {
           "quant": "ud-q4_k_xl",
@@ -78315,7 +78670,29 @@
           "cmd": "llama-server -hf unsloth/DeepSeek-V4.1-Flash-1017-GGUF:UD-Q4_K_XL",
           "source": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF/tree/dfcee0ec8d6b874c6663eca0fc55d90ab32534c8",
           "size_source": "https://huggingface.co/api/models/unsloth/DeepSeek-V4.1-Flash-1017-GGUF/revision/dfcee0ec8d6b874c6663eca0fc55d90ab32534c8?blobs=true",
-          "split": true
+          "split": true,
+          "note": "Shard 8 holds the Engram n-gram table at MXFP8 (202.8 GB). Unsloth guide: 'llama.cpp b12233 and newer read MXFP8 tables, including the ones in UD-Q3_K_XL, UD-Q4_K_XL and UD-Q8_K_XL, as a different type (F8_E4M3) and give wrong output without an error, so for MXFP8 use the PR #30817 build' (ggml-org/llama.cpp#30817, closed without merging).",
+          "size_note": "DeepSeek counts 552B backbone parameters (params_b); the download also holds the 196B-parameter Engram lookup table (DeepSeek-V4.1-Flash card: 'Engram conditional memory (196B parameters, sparsely accessed via token-based lookup)'), here the last shard at MXFP8 (202.8 GB, Unsloth guide), so it is larger than 552B parameters at this precision. Includes the 0.97 GB BF16 vision projector."
+        },
+        {
+          "quant": "ud-iq1_s",
+          "gb": 234,
+          "cmd": "llama-server -hf unsloth/DeepSeek-V4.1-Flash-1017-GGUF:UD-IQ1_S",
+          "source": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF/tree/dfcee0ec8d6b874c6663eca0fc55d90ab32534c8",
+          "size_source": "https://huggingface.co/api/models/unsloth/DeepSeek-V4.1-Flash-1017-GGUF/revision/dfcee0ec8d6b874c6663eca0fc55d90ab32534c8?blobs=true",
+          "split": true,
+          "note": "Last shard holds the Engram n-gram table at IQ4_NL (110.6 GB, Unsloth guide). llama.cpp supports DeepSeek-V4.1 since b11870 (ISTA-DASLab card); the Unsloth guide's MXFP8 warning does not apply to this table.",
+          "size_note": "DeepSeek counts 552B backbone parameters (params_b); the download also holds the 196B-parameter Engram lookup table (DeepSeek-V4.1-Flash card: 'Engram conditional memory (196B parameters, sparsely accessed via token-based lookup)'), here the last shard at IQ4_NL (110.6 GB, Unsloth guide), so it is larger than 552B parameters at this precision. Includes the 0.97 GB BF16 vision projector."
+        },
+        {
+          "quant": "ud-iq3_xxs",
+          "gb": 395.7,
+          "cmd": "llama-server -hf unsloth/DeepSeek-V4.1-Flash-1017-GGUF:UD-IQ3_XXS",
+          "source": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF/tree/dfcee0ec8d6b874c6663eca0fc55d90ab32534c8",
+          "size_source": "https://huggingface.co/api/models/unsloth/DeepSeek-V4.1-Flash-1017-GGUF/revision/dfcee0ec8d6b874c6663eca0fc55d90ab32534c8?blobs=true",
+          "split": true,
+          "note": "Last shard holds the Engram n-gram table at Q6_K (161.3 GB, Unsloth guide). llama.cpp supports DeepSeek-V4.1 since b11870 (ISTA-DASLab card); the Unsloth guide's MXFP8 warning does not apply to this table.",
+          "size_note": "DeepSeek counts 552B backbone parameters (params_b); the download also holds the 196B-parameter Engram lookup table (DeepSeek-V4.1-Flash card: 'Engram conditional memory (196B parameters, sparsely accessed via token-based lookup)'), here the last shard at Q6_K (161.3 GB, Unsloth guide), so it is larger than 552B parameters at this precision. Includes the 0.97 GB BF16 vision projector."
         },
         {
           "quant": "fp8 + fp4 experts",
@@ -78324,7 +78701,28 @@
           "platform": "nvidia",
           "source": "https://recipes.vllm.ai/deepseek-ai/DeepSeek-V4.1-Flash-1017",
           "size_source": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1017/revision/08c8657f02291e11b6f6b63e0e16014f8e748518?blobs=true",
-          "note": "vLLM recipe for this exact repo (recipe page not versioned; the official card only points to its inference/ reference implementation). config.json quantization_config: fp8 (block 32, ue8m0) with expert_dtype fp4. Repo weights unchanged since release commit 1bae0e1; head 08c8657 only adds a chat template."
+          "note": "vLLM recipe for this exact repo (recipe page not versioned; the official card only points to its inference/ reference implementation). config.json quantization_config: fp8 (block 32, ue8m0) with expert_dtype fp4. Repo weights unchanged since release commit 1bae0e1; head 08c8657 only adds a chat template.",
+          "size_note": "Size basis: the 48 model-*.safetensors files hold the 552B backbone (card: 'a multimodal Mixture-of-Experts (MoE) model with 552B backbone parameters') and the Engram tables ('Engram conditional memory (196B parameters, sparsely accessed via token-based lookup)'); Hugging Face's safetensors total for the repo is 763.2B. params_b counts only the backbone, so the download is larger than 552B parameters with FP4 experts."
+        },
+        {
+          "quant": "iq1_m",
+          "gb": 231.3,
+          "cmd": "hf download ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF --include \"*IQ1_M*\" \"*Engram*\" --local-dir . && ln -s DeepSeek-V4.1-Flash-Engram-IQ4_NL.gguf DeepSeek-V4.1-Flash-1017-GSQ-RCO-IQ1_M-00006-of-00006.gguf && llama-server -m DeepSeek-V4.1-Flash-1017-GSQ-RCO-IQ1_M-00001-of-00006.gguf",
+          "source": "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF/tree/65d53bc8be65123e255ff02f3ded958b6dbf54fd",
+          "size_source": "https://huggingface.co/api/models/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF/revision/65d53bc8be65123e255ff02f3ded958b6dbf54fd?blobs=true",
+          "split": true,
+          "note": "GSQ-RCO mixed-precision GGUF (per-tensor types from a gradient-based search, ISTA-DASLab card). Commands from the card's llama.cpp section, which needs llama.cpp b11870 or newer; the shared Engram file is shard 6 of every build, hence the link. The card adds -ngl 99; left out so llama.cpp fits the layers to the machine. Text only: images need --mmproj mmproj-DeepSeek-V4.1-Flash-1017-BF16.gguf (0.97 GB, not counted).",
+          "size_note": "gb is this build's 5 backbone shards (120.72 GB) plus the shared DeepSeek-V4.1-Flash-Engram-IQ4_NL.gguf (110.60 GB; card: 'the model's two Engram lookup tables (196.6B parameters) at IQ4_NL'), summed from the pinned file listing; the card's table gives the same total. DeepSeek counts only the 552B backbone in params_b, so the download is larger than 552B parameters at this precision. The card says the Engram tables stay memory-mapped on disk."
+        },
+        {
+          "quant": "iq2_xxs",
+          "gb": 248.8,
+          "cmd": "hf download ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF --include \"*IQ2_XXS*\" \"*Engram*\" --local-dir . && ln -s DeepSeek-V4.1-Flash-Engram-IQ4_NL.gguf DeepSeek-V4.1-Flash-1017-GSQ-RCO-IQ2_XXS-00006-of-00006.gguf && llama-server -m DeepSeek-V4.1-Flash-1017-GSQ-RCO-IQ2_XXS-00001-of-00006.gguf",
+          "source": "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF/tree/65d53bc8be65123e255ff02f3ded958b6dbf54fd",
+          "size_source": "https://huggingface.co/api/models/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF/revision/65d53bc8be65123e255ff02f3ded958b6dbf54fd?blobs=true",
+          "split": true,
+          "note": "GSQ-RCO mixed-precision GGUF (per-tensor types from a gradient-based search, ISTA-DASLab card). Commands from the card's llama.cpp section, which needs llama.cpp b11870 or newer; the shared Engram file is shard 6 of every build, hence the link. The card adds -ngl 99; left out so llama.cpp fits the layers to the machine. Text only: images need --mmproj mmproj-DeepSeek-V4.1-Flash-1017-BF16.gguf (0.97 GB, not counted).",
+          "size_note": "gb is this build's 5 backbone shards (138.24 GB) plus the shared DeepSeek-V4.1-Flash-Engram-IQ4_NL.gguf (110.60 GB; card: 'the model's two Engram lookup tables (196.6B parameters) at IQ4_NL'), summed from the pinned file listing; the card's table gives the same total. DeepSeek counts only the 552B backbone in params_b, so the download is larger than 552B parameters at this precision. The card says the Engram tables stay memory-mapped on disk."
         }
       ]
     },
@@ -78354,6 +78752,49 @@
           "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md",
           "note": "Estimated weight storage from parameter count at BF16, excludes runtime and context memory. Follow pinned card dependency requirements.",
           "size_source": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/revision/fb0ee0bc6b3f70342afd8d84cb80dbadbaa8a1fe?blobs=true"
+        },
+        {
+          "quant": "nvfp4",
+          "gb": 75,
+          "cmd": "vllm serve nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4 \\\n  --served-model-name nemotron-3.5-super-vl \\\n  --tensor-parallel-size 1 \\\n  --max-num-seqs 128 \\\n  --trust-remote-code \\\n  --gpu-memory-utilization 0.89 \\\n  --max-num-batched-tokens 16384 \\\n  --block-size 64 \\\n  --prefix-match-unit 64 \\\n  --compilation_config.max_cudagraph_capture_size 256 \\\n  --mamba-backend flashinfer \\\n  --mamba-ssm-cache-dtype float16 \\\n  --enable-mamba-cache-stochastic-rounding \\\n  --mamba-cache-philox-rounds 5 \\\n  --enable-mamba-shared-prefix-checkpoint \\\n  --mamba-cache-mode align \\\n  --speculative-config.method mtp \\\n  --speculative-config.num_speculative_tokens 3 \\\n  --video-pruning-rate 0.5 \\\n  --media-io-kwargs '{\"video\": {\"fps\": 2, \"num_frames\": 256}}' \\\n  --enable-auto-tool-choice \\\n  --tool-call-parser qwen3_coder \\\n  --reasoning-parser nemotron_v3",
+          "platform": "nvidia",
+          "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4/blob/ae1368329b1fc76b71534c5d04b87b35d9cc6e15/README.md",
+          "size_source": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4/revision/ae1368329b1fc76b71534c5d04b87b35d9cc6e15?blobs=true",
+          "note": "NVIDIA's NVFP4 checkpoint. Command is the card's 2x H100 vLLM command with --tensor-parallel-size 1, which the card gives for one H200; card image vllm/vllm-openai:v0.32.0 (or the nightly it names). gb is the 88 safetensors files at ae13683."
+        },
+        {
+          "quant": "q4_0",
+          "gb": 73.1,
+          "cmd": "llama-server -hf ggml-org/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF:Q4_0",
+          "source": "https://huggingface.co/ggml-org/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF/tree/03fd362d2386de0887ed9755f9ea61c8e2b41e81",
+          "size_source": "https://huggingface.co/api/models/ggml-org/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF/revision/03fd362d2386de0887ed9755f9ea61c8e2b41e81?blobs=true",
+          "note": "gb includes the 0.97 GB Q8_0 vision projector."
+        },
+        {
+          "quant": "q4_k_m",
+          "gb": 90.2,
+          "cmd": "ollama run nemotron-3.5-super:120b",
+          "source": "https://ollama.com/library/nemotron-3.5-super/tags",
+          "size_source": "https://registry.ollama.ai/v2/library/nemotron-3.5-super/manifests/120b",
+          "note": "Ollama tag 120b: Q4_K_M model 88.42 GB + 1.73 GB vision projector. The library page links NVIDIA's Super VL 120B-A12B card."
+        },
+        {
+          "quant": "ud-iq1_m",
+          "gb": 47.9,
+          "cmd": "llama-server -hf unsloth/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF:UD-IQ1_M",
+          "source": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF/tree/75a5829055f69a0359085ae6bbd0a81b60bc05c6",
+          "size_source": "https://huggingface.co/api/models/unsloth/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF/revision/75a5829055f69a0359085ae6bbd0a81b60bc05c6?blobs=true",
+          "split": true,
+          "note": "gb includes the 1.73 GB BF16 vision projector."
+        },
+        {
+          "quant": "ud-q2_k_xl",
+          "gb": 59.5,
+          "cmd": "llama-server -hf unsloth/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF:UD-Q2_K_XL",
+          "source": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF/tree/75a5829055f69a0359085ae6bbd0a81b60bc05c6",
+          "size_source": "https://huggingface.co/api/models/unsloth/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF/revision/75a5829055f69a0359085ae6bbd0a81b60bc05c6?blobs=true",
+          "split": true,
+          "note": "gb includes the 1.73 GB BF16 vision projector."
         }
       ]
     },
@@ -78386,6 +78827,48 @@
           "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16/blob/567021037ff88364143e24ea05e6abd0f72086ff/README.md",
           "note": "Estimated weight storage from parameter count at BF16, excludes runtime and context memory. Follow pinned card dependency requirements.",
           "size_source": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16/revision/e09a4cedb1787db1760375ee5539f222cae0c672?blobs=true"
+        },
+        {
+          "quant": "iq2_xxs",
+          "gb": 23.8,
+          "cmd": "llama-server -hf nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF",
+          "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF/tree/e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246",
+          "size_source": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF/revision/e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246?blobs=true",
+          "note": "NVIDIA's own 24GB build (card: 'we quantize all experts to IQ2-XXS', with quantization-aware distillation). -hf form of the card's Quick Start, which also loads a DFlash draft model from nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-LiLiCorr-GGUF; gb includes the 1.73 GB vision projector."
+        },
+        {
+          "quant": "iq2_xxs",
+          "gb": 24.8,
+          "cmd": "ollama run nemotron-3.5-bolt:74b-a9b",
+          "source": "https://ollama.com/library/nemotron-3.5-bolt/tags",
+          "size_source": "https://registry.ollama.ai/v2/library/nemotron-3.5-bolt/manifests/74b-a9b",
+          "note": "Ollama tag 74b-a9b (= 74b-a9b-iq2): IQ2 model 22.02 GB + 1.73 GB vision projector + 1.00 GB draft model."
+        },
+        {
+          "quant": "ud-iq3_xxs",
+          "gb": 33.3,
+          "cmd": "llama-server -hf unsloth/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-GGUF:UD-IQ3_XXS",
+          "source": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-GGUF/tree/34841e360524d421c564cc3ed247aa04a865473b",
+          "size_source": "https://huggingface.co/api/models/unsloth/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-GGUF/revision/34841e360524d421c564cc3ed247aa04a865473b?blobs=true",
+          "note": "gb includes the 1.73 GB BF16 vision projector."
+        },
+        {
+          "quant": "ud-q4_k_xl",
+          "gb": 52,
+          "cmd": "llama-server -hf unsloth/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-GGUF:UD-Q4_K_XL",
+          "source": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-GGUF/tree/34841e360524d421c564cc3ed247aa04a865473b",
+          "size_source": "https://huggingface.co/api/models/unsloth/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-GGUF/revision/34841e360524d421c564cc3ed247aa04a865473b?blobs=true",
+          "split": true,
+          "note": "gb includes the 1.73 GB BF16 vision projector."
+        },
+        {
+          "quant": "q8_0",
+          "gb": 80.6,
+          "cmd": "llama-server -hf unsloth/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-GGUF:Q8_0",
+          "source": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-GGUF/tree/34841e360524d421c564cc3ed247aa04a865473b",
+          "size_source": "https://huggingface.co/api/models/unsloth/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-GGUF/revision/34841e360524d421c564cc3ed247aa04a865473b?blobs=true",
+          "split": true,
+          "note": "gb includes the 1.73 GB BF16 vision projector."
         }
       ]
     },
@@ -78866,6 +79349,33 @@
           "source": "https://huggingface.co/nvidia/Kimi-K3.1-Pro-NVFP4/tree/3af0462972c9cc07e5ba6e0867b44f961ce95e9b",
           "size_source": "https://huggingface.co/api/models/nvidia/Kimi-K3.1-Pro-NVFP4/revision/3af0462972c9cc07e5ba6e0867b44f961ce95e9b?blobs=true",
           "note": "NVIDIA Model Optimizer export (base_model moonshotai/Kimi-K3.1-Pro): routed experts converted MXFP4 to NVFP4, shared experts and KDA attention MXFP8, MLA BF16. Command verbatim from the card's Usage (vLLM, docker vllm/vllm-openai:kimi-k31-cu134); card states Blackwell only. 96 safetensors, 1,605.13 GB (larger than the official MXFP4 release). Card also gives: sglang serve --model-path nvidia/Kimi-K3.1-Pro-NVFP4 --tp 8 --trust-remote-code --max-running-requests 256 --reasoning-parser kimi_k3 --tool-call-parser kimi_k3."
+        },
+        {
+          "quant": "klx-iq1_s",
+          "gb": 593.6,
+          "cmd": "llama-server -hf KarLexAI/Kimi-K3.1-Pro-GGUF:KLX-IQ1_S",
+          "source": "https://huggingface.co/KarLexAI/Kimi-K3.1-Pro-GGUF/tree/0f362b9a0f7072f21571972189142a9ad219811b",
+          "size_source": "https://huggingface.co/api/models/KarLexAI/Kimi-K3.1-Pro-GGUF/revision/0f362b9a0f7072f21571972189142a9ad219811b?blobs=true",
+          "split": true,
+          "note": "KarLexAI KLX quant of Kimi K3.1 Pro; card: 'Standard GGUF, stock llama.cpp, no fork' and 'You need llama.cpp with Kimi K3.1 support (#31779, merged 6 Nov 2026)'; image input needs #31980. -hf form of the card's llama-server -m command (the card adds -ngl 999 --fit off for one 8x H100 node). gb includes mmproj-F16.gguf (0.90 GB), the projector the Hugging Face manifest gives llama.cpp."
+        },
+        {
+          "quant": "klx-iq1_m",
+          "gb": 648.8,
+          "cmd": "llama-server -hf KarLexAI/Kimi-K3.1-Pro-GGUF:KLX-IQ1_M",
+          "source": "https://huggingface.co/KarLexAI/Kimi-K3.1-Pro-GGUF/tree/0f362b9a0f7072f21571972189142a9ad219811b",
+          "size_source": "https://huggingface.co/api/models/KarLexAI/Kimi-K3.1-Pro-GGUF/revision/0f362b9a0f7072f21571972189142a9ad219811b?blobs=true",
+          "split": true,
+          "note": "KarLexAI KLX quant of Kimi K3.1 Pro; card: 'Standard GGUF, stock llama.cpp, no fork' and 'You need llama.cpp with Kimi K3.1 support (#31779, merged 6 Nov 2026)'; image input needs #31980. -hf form of the card's llama-server -m command (the card adds -ngl 999 --fit off for one 8x H100 node). gb includes mmproj-F16.gguf (0.90 GB), the projector the Hugging Face manifest gives llama.cpp."
+        },
+        {
+          "quant": "klx-iq2_xxs",
+          "gb": 710.8,
+          "cmd": "llama-server -hf KarLexAI/Kimi-K3.1-Pro-GGUF:KLX-IQ2_XXS",
+          "source": "https://huggingface.co/KarLexAI/Kimi-K3.1-Pro-GGUF/tree/0f362b9a0f7072f21571972189142a9ad219811b",
+          "size_source": "https://huggingface.co/api/models/KarLexAI/Kimi-K3.1-Pro-GGUF/revision/0f362b9a0f7072f21571972189142a9ad219811b?blobs=true",
+          "split": true,
+          "note": "KarLexAI KLX quant of Kimi K3.1 Pro; card: 'Standard GGUF, stock llama.cpp, no fork' and 'You need llama.cpp with Kimi K3.1 support (#31779, merged 6 Nov 2026)'; image input needs #31980. -hf form of the card's llama-server -m command (the card adds -ngl 999 --fit off for one 8x H100 node). gb includes mmproj-F16.gguf (0.90 GB), the projector the Hugging Face manifest gives llama.cpp."
         }
       ]
     },
@@ -79512,7 +80022,43 @@
           "cmd": "docker run --runtime nvidia --gpus all -v ~/.cache/huggingface:/root/.cache/huggingface -p 8000:8000 --ipc=host vllm/vllm-openai:mistral-large-4 --model mistralai/Mistral-Large-4-1T-A52B --tensor-parallel-size 8 --tool-call-parser mistral --reasoning-parser mistral --enable-auto-tool-choice --gpu-memory-utilization 0.85",
           "source": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/f12dabdc0c1e99e7f7924461a6f308859b05af4d/README.md",
           "note": "Official 8-GPU deployment example. BF16 weight estimate from nominal 1T parameters; runtime adds headroom. Not a single consumer GPU run, and not freshly executed.",
-          "size_source": "https://huggingface.co/api/models/mistralai/Mistral-Large-4-1T-A52B/revision/af26e7869af601441d5cdf75a1272469ddc3d059?blobs=true"
+          "size_source": "https://huggingface.co/api/models/mistralai/Mistral-Large-4-1T-A52B/revision/6c0166e17ab8a3d504ff1553804abec9fb0993dc?blobs=true"
+        },
+        {
+          "quant": "iq2_xxs",
+          "gb": 301.1,
+          "cmd": "llama-server -hf ggml-org/Mistral-Large-4-1T-A52B-GGUF:IQ2_XXS",
+          "source": "https://huggingface.co/ggml-org/Mistral-Large-4-1T-A52B-GGUF/tree/7d4f13b81e55e1223b3c125a58af4c19bb1ddf6a",
+          "size_source": "https://huggingface.co/api/models/ggml-org/Mistral-Large-4-1T-A52B-GGUF/revision/7d4f13b81e55e1223b3c125a58af4c19bb1ddf6a?blobs=true",
+          "split": true,
+          "note": "ggml-org card: routed expert gate/up projections IQ2_XXS, down projections IQ2_XS. gb includes the 3.41 GB F16 vision projector."
+        },
+        {
+          "quant": "q2_k",
+          "gb": 384.1,
+          "cmd": "llama-server -hf ggml-org/Mistral-Large-4-1T-A52B-GGUF:Q2_K",
+          "source": "https://huggingface.co/ggml-org/Mistral-Large-4-1T-A52B-GGUF/tree/7d4f13b81e55e1223b3c125a58af4c19bb1ddf6a",
+          "size_source": "https://huggingface.co/api/models/ggml-org/Mistral-Large-4-1T-A52B-GGUF/revision/7d4f13b81e55e1223b3c125a58af4c19bb1ddf6a?blobs=true",
+          "split": true,
+          "note": "gb includes the 3.41 GB F16 vision projector."
+        },
+        {
+          "quant": "ud-iq1_s",
+          "gb": 236.5,
+          "cmd": "llama-server -hf unsloth/Mistral-Large-4-1T-A52B-GGUF:UD-IQ1_S",
+          "source": "https://huggingface.co/unsloth/Mistral-Large-4-1T-A52B-GGUF/tree/1eb4373d37e76f6e7b4b8efa20e1b1ca40b3b964",
+          "size_source": "https://huggingface.co/api/models/unsloth/Mistral-Large-4-1T-A52B-GGUF/revision/1eb4373d37e76f6e7b4b8efa20e1b1ca40b3b964?blobs=true",
+          "split": true,
+          "note": "gb includes the 3.44 GB BF16 vision projector."
+        },
+        {
+          "quant": "ud-q3_k_xl",
+          "gb": 496.2,
+          "cmd": "llama-server -hf unsloth/Mistral-Large-4-1T-A52B-GGUF:UD-Q3_K_XL",
+          "source": "https://huggingface.co/unsloth/Mistral-Large-4-1T-A52B-GGUF/tree/1eb4373d37e76f6e7b4b8efa20e1b1ca40b3b964",
+          "size_source": "https://huggingface.co/api/models/unsloth/Mistral-Large-4-1T-A52B-GGUF/revision/1eb4373d37e76f6e7b4b8efa20e1b1ca40b3b964?blobs=true",
+          "split": true,
+          "note": "gb includes the 3.44 GB BF16 vision projector."
         }
       ]
     },
@@ -88709,6 +89255,15 @@
           "note": "Unsloth card: keeps the original NVFP4 experts with per-expert scales, so needs a llama.cpp build with ggml-org/llama.cpp#32657 (or Unsloth's prebuilt b12540-mix-c4017f9+); older builds stop with 'wrong number of tensors'."
         },
         {
+          "quant": "ud-q3_k_xl",
+          "gb": 285.8,
+          "cmd": "llama-server -hf unsloth/Inkling-2-Small-GGUF:UD-Q3_K_XL",
+          "source": "https://huggingface.co/unsloth/Inkling-2-Small-GGUF/tree/42593c63926d23380ea03d643ab2cde742427608",
+          "size_source": "https://huggingface.co/api/models/unsloth/Inkling-2-Small-GGUF/revision/42593c63926d23380ea03d643ab2cde742427608?blobs=true",
+          "split": true,
+          "note": "Unsloth card: UD-Q3_K_XL keeps the original NVFP4 experts with per-expert scales, so needs a llama.cpp build with ggml-org/llama.cpp#32657 (merged 2026-11-20)."
+        },
+        {
           "quant": "nvfp4",
           "gb": 393.5,
           "cmd": "vllm serve thinkingmachines/Inkling-2-Small --tensor-parallel-size 4 --max-model-len 131072 --max-num-seqs 256 --enable-batch-sharded-sampling --reasoning-parser inkling --speculative-config '{\"method\":\"dspark\",\"num_speculative_tokens\":7,\"draft_sample_method\":\"probabilistic\"}'",
@@ -89384,9 +89939,27 @@
           "gb": 28.6,
           "cmd": "llama-server -hf unsloth/Qwen4-35B-A3B-GGUF:UD-Q2_K_XL",
           "source": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/252c8a4e6592fd0e6e9a603f0230eb55eddcbe5c",
-          "size_source": "https://huggingface.co/api/models/unsloth/Qwen4-35B-A3B-GGUF/revision/252c8a4e6592fd0e6e9a603f0230eb55eddcbe5c?blobs=true",
+          "size_source": "https://huggingface.co/api/models/unsloth/Qwen4-35B-A3B-GGUF/revision/3260a77d6f04ad2a5b227b1915b6a1d148140fad?blobs=true",
           "split": true,
           "size_note": "Qwen4 counts 35B parameters (params_b) but its weights also hold a 20B-parameter n-gram (engram) embedding table and a 2B MTP layer (model card: '35B with 3B activated, plus 20B n-gram embedding and 2B MTP'), so the download is larger than 35B parameters at this precision. The second shard (11.5 GB) is the n-gram table at IQ4_NL; includes the 0.9 GB BF16 vision projector."
+        },
+        {
+          "quant": "ud-q5_k_xl",
+          "gb": 44.1,
+          "cmd": "llama-server -hf unsloth/Qwen4-35B-A3B-GGUF:UD-Q5_K_XL",
+          "source": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/3260a77d6f04ad2a5b227b1915b6a1d148140fad",
+          "size_source": "https://huggingface.co/api/models/unsloth/Qwen4-35B-A3B-GGUF/revision/3260a77d6f04ad2a5b227b1915b6a1d148140fad?blobs=true",
+          "split": true,
+          "size_note": "Qwen4 counts 35B parameters (params_b) but its weights also hold a 20B-parameter n-gram (engram) embedding table and a 2B MTP layer (model card: '35B with 3B activated, plus 20B n-gram embedding and 2B MTP'), so the download is larger than 35B parameters at this precision. Includes the 0.9 GB BF16 vision projector."
+        },
+        {
+          "quant": "ud-q6_k",
+          "gb": 51.9,
+          "cmd": "llama-server -hf unsloth/Qwen4-35B-A3B-GGUF:UD-Q6_K",
+          "source": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/3260a77d6f04ad2a5b227b1915b6a1d148140fad",
+          "size_source": "https://huggingface.co/api/models/unsloth/Qwen4-35B-A3B-GGUF/revision/3260a77d6f04ad2a5b227b1915b6a1d148140fad?blobs=true",
+          "split": true,
+          "size_note": "Qwen4 counts 35B parameters (params_b) but its weights also hold a 20B-parameter n-gram (engram) embedding table and a 2B MTP layer (model card: '35B with 3B activated, plus 20B n-gram embedding and 2B MTP'), so the download is larger than 35B parameters at this precision. Includes the 0.9 GB BF16 vision projector."
         },
         {
           "quant": "mlx-4bit",
@@ -89589,6 +90162,15 @@
           "note": "Card: routed experts keep the original NVFP4 (layers 0-19) / MXFP8 (layers 20-23) quantization; attention, embeddings and head 4-bit affine; vision tower bf16. Needs the mlx-lm PR branch the card installs (no mlx-lm release on PyPI after 0.32.2 of 2026-10-16). Card shows Python load/generate; mlx_lm.chat is the same package's CLI."
         },
         {
+          "quant": "mlx-nvfp4",
+          "gb": 17.3,
+          "cmd": "pip install -U \"mlx-vlm>=0.8.1\" && mlx_vlm.chat --model lmstudio-community/Inkling-2-Mini-MLX-4bit",
+          "platform": "mac",
+          "source": "https://huggingface.co/lmstudio-community/Inkling-2-Mini-MLX-4bit/tree/af9152e595415dd13dce300f88fcadbc845fb659",
+          "size_source": "https://huggingface.co/api/models/lmstudio-community/Inkling-2-Mini-MLX-4bit/revision/af9152e595415dd13dce300f88fcadbc845fb659?blobs=true",
+          "note": "LM Studio's MLX conversion (config quantization: nvfp4, group size 16; model_type inkling2_loop). Released mlx-vlm maps inkling2_loop to its inkling2 model from 0.8.1 (0.8.0 has the model but not the mapping); mlx_vlm.chat is that package's CLI."
+        },
+        {
           "quant": "nvfp4 + mxfp8",
           "gb": 20.2,
           "cmd": "vllm serve thinkingmachines/Inkling-2-Mini --tensor-parallel-size 1 --reasoning-parser inkling --speculative-config '{\"method\":\"dspark\",\"num_speculative_tokens\":7,\"draft_sample_method\":\"probabilistic\"}'",
@@ -89597,6 +90179,13 @@
           "size_source": "https://huggingface.co/api/models/thinkingmachines/Inkling-2-Mini/revision/fcd43a4241eb71e9f56f5f4d4bb125438cc613d9?blobs=true",
           "size_note": "Mixed-precision checkpoint: routed experts NVFP4 in layers 0-19 but MXFP8 in layers 20-23, non-expert weights and vision tower at higher precision, plus the 0.64 GB MTP (DSpark) head file, so it sits just above the usual 4-bit size.",
           "note": "Official checkpoint ('single checkpoint of about 20GB, in mixed NVFP4 and MXFP8 precisions'); command from the vLLM recipe linked in the official card (https://huggingface.co/thinkingmachines/Inkling-2-Mini/blob/fcd43a4241eb71e9f56f5f4d4bb125438cc613d9/README.md, 'Required software'); the recipe page is not versioned. gb includes mtp.safetensors (0.64 GB)."
+        },
+        {
+          "quant": "ud-q3_k_xl",
+          "gb": 14.3,
+          "cmd": "llama-server -hf unsloth/Inkling-2-Mini-GGUF:UD-Q3_K_XL",
+          "source": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF/tree/8078d149286eec7193795413b9e0643da6d11fa1",
+          "size_source": "https://huggingface.co/api/models/unsloth/Inkling-2-Mini-GGUF/revision/8078d149286eec7193795413b9e0643da6d11fa1?blobs=true"
         }
       ]
     },
