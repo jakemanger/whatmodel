@@ -1490,7 +1490,11 @@
           "cmd": "llama-server -hf unsloth/GLM-5.3-GGUF:UD-IQ1_S",
           "source": "https://huggingface.co/unsloth/GLM-5.3-GGUF/tree/346b3591c7f28d1a23716f97a065ecf12ec14771",
           "size_source": "https://huggingface.co/api/models/unsloth/GLM-5.3-GGUF/revision/346b3591c7f28d1a23716f97a065ecf12ec14771?blobs=true",
-          "split": true
+          "split": true,
+          "quality": {
+            "text": "Publisher's test: mean KLD 0.688, same top token 72.6%.",
+            "source": "https://unsloth.ai/docs/models/glm-5.3"
+          }
         },
         {
           "quant": "ud-q3_k_xl",
@@ -1650,7 +1654,11 @@
           "gb": 862.2,
           "cmd": "llama-server -hf unsloth/Kimi-K3-GGUF:UD-Q2_K_XL",
           "source": "https://huggingface.co/unsloth/Kimi-K3-GGUF/tree/main",
-          "size_source": "https://huggingface.co/api/models/unsloth/Kimi-K3-GGUF/revision/a0836360ce58dfec088d966a97f2ddc8a606279b?blobs=true"
+          "size_source": "https://huggingface.co/api/models/unsloth/Kimi-K3-GGUF/revision/a0836360ce58dfec088d966a97f2ddc8a606279b?blobs=true",
+          "quality": {
+            "text": "Publisher's test: mean KLD 0.178, same top token 90.4%.",
+            "source": "https://unsloth.ai/docs/models/kimi-k3"
+          }
         },
         {
           "quant": "ud-iq1_s",
@@ -1659,7 +1667,11 @@
           "source": "https://huggingface.co/unsloth/Kimi-K3-GGUF/tree/a0836360ce58dfec088d966a97f2ddc8a606279b",
           "size_source": "https://huggingface.co/api/models/unsloth/Kimi-K3-GGUF/revision/a0836360ce58dfec088d966a97f2ddc8a606279b?blobs=true",
           "split": true,
-          "note": "Unsloth card points to its llama.cpp PR fork; mainline llama.cpp has Kimi K3 support since ggml-org/llama.cpp#26185 (merged 2026-08-15). gb includes mmproj-BF16.gguf (0.90 GB)."
+          "note": "Unsloth card points to its llama.cpp PR fork; mainline llama.cpp has Kimi K3 support since ggml-org/llama.cpp#26185 (merged 2026-08-15). gb includes mmproj-BF16.gguf (0.90 GB).",
+          "quality": {
+            "text": "Publisher's test: mean KLD 0.565, same top token 78.9%.",
+            "source": "https://unsloth.ai/docs/models/kimi-k3"
+          }
         },
         {
           "quant": "ud-iq2_xxs",
@@ -1668,7 +1680,11 @@
           "source": "https://huggingface.co/unsloth/Kimi-K3-GGUF/tree/a0836360ce58dfec088d966a97f2ddc8a606279b",
           "size_source": "https://huggingface.co/api/models/unsloth/Kimi-K3-GGUF/revision/a0836360ce58dfec088d966a97f2ddc8a606279b?blobs=true",
           "split": true,
-          "note": "Unsloth card points to its llama.cpp PR fork; mainline llama.cpp has Kimi K3 support since ggml-org/llama.cpp#26185 (merged 2026-08-15). gb includes mmproj-BF16.gguf (0.90 GB)."
+          "note": "Unsloth card points to its llama.cpp PR fork; mainline llama.cpp has Kimi K3 support since ggml-org/llama.cpp#26185 (merged 2026-08-15). gb includes mmproj-BF16.gguf (0.90 GB).",
+          "quality": {
+            "text": "Publisher's test: mean KLD 0.378, same top token 84.1%.",
+            "source": "https://unsloth.ai/docs/models/kimi-k3"
+          }
         }
       ]
     },
@@ -78686,6 +78702,10 @@
           "size_source": "https://huggingface.co/api/models/unsloth/DeepSeek-V4.1-Flash-1017-GGUF/revision/dfcee0ec8d6b874c6663eca0fc55d90ab32534c8?blobs=true",
           "split": true,
           "note": "Last shard holds the Engram n-gram table at IQ4_NL (110.6 GB, Unsloth guide). llama.cpp supports DeepSeek-V4.1 since b11870 (ISTA-DASLab card); the Unsloth guide's MXFP8 warning does not apply to this table.",
+          "quality": {
+            "text": "Publisher's test: KL 0.457, same top token 82.8% against DeepSeek's official reference on wiki1100.",
+            "source": "https://unsloth.ai/docs/models/deepseek-v4.1-flash"
+          },
           "size_note": "DeepSeek counts 552B backbone parameters (params_b); the download also holds the 196B-parameter Engram lookup table (DeepSeek-V4.1-Flash card: 'Engram conditional memory (196B parameters, sparsely accessed via token-based lookup)'), here the last shard at IQ4_NL (110.6 GB, Unsloth guide), so it is larger than 552B parameters at this precision. Includes the 0.97 GB BF16 vision projector."
         },
         {
@@ -80073,7 +80093,11 @@
           "source": "https://huggingface.co/unsloth/Mistral-Large-4-1T-A52B-GGUF/tree/1eb4373d37e76f6e7b4b8efa20e1b1ca40b3b964",
           "size_source": "https://huggingface.co/api/models/unsloth/Mistral-Large-4-1T-A52B-GGUF/revision/1eb4373d37e76f6e7b4b8efa20e1b1ca40b3b964?blobs=true",
           "split": true,
-          "note": "gb includes the 3.44 GB BF16 vision projector."
+          "note": "gb includes the 3.44 GB BF16 vision projector.",
+          "quality": {
+            "text": "Publisher's test: mean KLD 0.126 across 7 categories, same top token 90.6%.",
+            "source": "https://unsloth.ai/docs/models/mistral-large-4"
+          }
         },
         {
           "quant": "ud-q3_k_xl",

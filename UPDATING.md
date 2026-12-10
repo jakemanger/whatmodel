@@ -75,6 +75,11 @@ fabricated accuracy or Elo conversion. Lower-is-better distances keep their raw 
   labs' rows or cells the vendor credits to a third party, and never script it or copy tables, charts or text.
   Mark rows `by: "lab"`, use a `first-party` ledger entry with licence "Factual vendor-reported score (not licensed
   content)", prefer an openly licensed copy when one exists, and remove the rows if the vendor objects.
+- **Build publishers' quality figures** (owner rule, 2026-12-10): the same applies to a quantised build's
+  publisher measuring its own build (mean KL divergence, same-top-token agreement): record the figures
+  by hand from the page's text, never from images, as the variant's `quality`, with the page URL, under a
+  `first-party` ledger entry. Name the reference only where the page names it, and remove them if the
+  publisher objects.
 - **Never** use artificialanalysis.ai (personal, non-commercial use only), and never scrape a site whose
   terms forbid it. Prefer official datasets and APIs, and credit sources as their licence asks.
 
