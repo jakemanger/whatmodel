@@ -87,14 +87,16 @@
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet",
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet",
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/image_edit/latest-00000-of-00001.parquet",
-      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ffe031f9e47ece0bec0b26e9c9b2fb94b9c1c880/agent/latest-00000-of-00001.parquet"
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ffe031f9e47ece0bec0b26e9c9b2fb94b9c1c880/agent/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet"
     ],
     "name": "LMArena leaderboard dataset",
     "kind": "dataset",
     "license": "CC BY 4.0",
     "terms_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
     "verdict": "allowed",
-    "checked": "2026-12-08",
+    "checked": "2026-12-11",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "Arena Leaderboard Dataset by LMArena (lmarena-ai), CC BY 4.0. Selected snapshots; ratings rounded to one decimal and transformed into relative scores. No endorsement. Refreshed exact model/task rows from revision 46919c467f7f93d9609b668a283bcd20d87c28bc, observed 2026-10-06. Earlier rows are retained only when their exact entry is absent from the new snapshot. Agent aggregate IPS values from the October 2 snapshot retained in their original signed units; one highest available effort per model, with no component-signal duplication. Latent fit uses a fixed 0.1 IPS unit conversion.",
     "icon": "arena.ai",
@@ -7390,13 +7392,15 @@
       "openai.com/index/introducing-gpt-6-1-terra/",
       "developers.openai.com/api/docs/models/gpt-6.2-astra",
       "developers.openai.com/api/docs/models/gpt-6.2-sol",
-      "openai.com/index/introducing-gpt-6-2-astra-sol"
+      "openai.com/index/introducing-gpt-6-2-astra-sol",
+      "developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "openai.com/index/introducing-gpt-6-3-astra/"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://developers.openai.com/api/docs/models/gpt-5.5-pro",
     "verdict": "allowed",
-    "checked": "2026-12-08",
+    "checked": "2026-12-11",
     "exact": true,
     "icon": "openai.com",
     "attribution": "OpenAI official pricing/docs, observed 2026-09-25 GPT-6.1 Sol facts observed 2026-10-06. Additional own-model facts reviewed 2026-10-29; see docs/research/refresh-2026-10-29.md.",
@@ -11875,13 +11879,14 @@
       "openai.com/index/introducing-gpt-5-for-developers",
       "openai.com/index/gpt-5-5-instant",
       "openai.com/index/gpt-5-1-for-developers",
-      "openai.com/index/introducing-gpt-6-1-terra/#a-significant-step-up-on-factuality-and-coding"
+      "openai.com/index/introducing-gpt-6-1-terra/#a-significant-step-up-on-factuality-and-coding",
+      "openai.com/index/introducing-gpt-6-3-astra/#benchmarks"
     ],
     "kind": "first-party",
     "license": "Factual vendor-reported score (not licensed content)",
     "terms_url": "https://openai.com/policies/terms-of-use/",
     "verdict": "allowed",
-    "checked": "2026-10-29",
+    "checked": "2026-12-11",
     "exact": true,
     "icon": "openai.com",
     "attribution": "OpenAI, vendor-reported results for OpenAI's own models from openai.com announcement posts and Deployment Safety Hub system cards; individual figures hand-recorded 2026-10-07 (openai.com posts read from Internet Archive captures because openai.com returns HTTP 403 to direct fetches); percentages converted to fractions. Lab-reported, not independent measurements. No endorsement. Additional own-model facts reviewed 2026-10-29; see docs/research/refresh-2026-10-29.md.",
@@ -19358,7 +19363,9 @@
       "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet",
       "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/leaderboard.parquet",
       "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/1acaea5ab2baf7e098616aed6169d06e7f36ff3b/benchmarks.parquet",
-      "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/1acaea5ab2baf7e098616aed6169d06e7f36ff3b/leaderboard.parquet"
+      "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/1acaea5ab2baf7e098616aed6169d06e7f36ff3b/leaderboard.parquet",
+      "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/059823c239a81a8f23f565818256c1a694c7b815/benchmarks.parquet",
+      "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/059823c239a81a8f23f565818256c1a694c7b815/leaderboard.parquet"
     ],
     "exact": true,
     "license": "CC BY 4.0",
@@ -19366,8 +19373,8 @@
     "terms_url": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md",
     "quote": "The dataset README declares 'license: cc-by-4.0' and says 'This repo mirrors the board' and '`benchmarks` the per-benchmark public scores'. CC BY 4.0 section 2(a)(1) permits reproduction, sharing and production of adapted material for any purpose, subject to attribution.",
     "scope": "Pinned publisher text-board numerical dataset: public per-benchmark results and model metadata, plus the separately executed private same_skills_eq and new_domains_eq aggregates from leaderboard.parquet. Private suites are run by the maintainers; public submissions retain their own provenance. No private questions, Full score, public aggregate, ranks or latency.",
-    "attribution": "Apolinário Passos / Decision Index contributors, Decision Index 0.4.1, generated 2026-10-29 and 2026-12-06 (revisions ce1e2f1 and 1acaea5); CC BY 4.0. All public per-benchmark values and exact tested engine identities retained; whatmodel fits its own category score. No endorsement.",
-    "checked": "2026-12-10",
+    "attribution": "Apolinário Passos / Decision Index contributors, Decision Index 0.4.1, generated 2026-10-29, 2026-12-06 and 2026-12-11 (revisions ce1e2f1, 1acaea5 and 059823c); CC BY 4.0. All public per-benchmark values and exact tested engine identities retained; whatmodel fits its own category score. No endorsement.",
+    "checked": "2026-12-11",
     "verdict": "allowed",
     "icon": "huggingface.co"
   },
@@ -19397,7 +19404,9 @@
       "huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet",
       "huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/leaderboard.parquet",
       "huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/8f2c2b9988a5da331499d48f195f7d77e9a06484/benchmarks.parquet",
-      "huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/8f2c2b9988a5da331499d48f195f7d77e9a06484/leaderboard.parquet"
+      "huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/8f2c2b9988a5da331499d48f195f7d77e9a06484/leaderboard.parquet",
+      "huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/c02042be07c24447a01d2c22c0643d0caf5a52f5/benchmarks.parquet",
+      "huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/c02042be07c24447a01d2c22c0643d0caf5a52f5/leaderboard.parquet"
     ],
     "exact": true,
     "license": "CC BY 4.0",
@@ -19405,8 +19414,8 @@
     "terms_url": "https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/README.md",
     "quote": "Dataset card declares license: cc-by-4.0 and identifies benchmarks as the per-benchmark public scores. CC BY 4.0 section 2(a)(1) permits sharing and adaptation for any purpose with attribution.",
     "scope": "Pinned publisher numerical export: all 11 public benchmark point scores, engine identities and image-budget caveats, plus the separately executed private_score aggregate from leaderboard.parquet. Private execution is established by the maintainer protocol. No private questions, Full score, public aggregate, speed or base-model comparisons.",
-    "attribution": "Apolinário Passos / Decision Index contributors, 2026-10-29 and 2026-12-06 (revisions 7b4f33e and 8f2c2b9); CC BY 4.0. Original chance-corrected points retained, including negatives. No endorsement.",
-    "checked": "2026-12-10",
+    "attribution": "Apolinário Passos / Decision Index contributors, 2026-10-29, 2026-12-06 and 2026-12-11 (revisions 7b4f33e, 8f2c2b9 and c02042b); CC BY 4.0. Original chance-corrected points retained, including negatives. No endorsement.",
+    "checked": "2026-12-11",
     "verdict": "allowed",
     "icon": "huggingface.co"
   },
@@ -21139,5 +21148,75 @@
     "match": [
       "huggingface.co/InfiX-ai/InfiX-V1-base/blob/56ab5beef8262ce33f74102531ecabdea1ae3fb2/README.md"
     ]
+  },
+  {
+    "id": "first-party-tencent-hy4-cards",
+    "name": "Tencent vendor-reported facts and scores for its own Hy4 models (Hugging Face cards)",
+    "match": [
+      "huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md",
+      "huggingface.co/tencent/Hy4-flash/blob/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/README.md",
+      "huggingface.co/tencent/Hy4-base/blob/0ba747eda9d6fda230a9145482eb9b331e4ce55d/README.md",
+      "huggingface.co/tencent/Hy4-flash-base/blob/03e6bd9b999947851848f0b6ee9657919c7f88d3/README.md"
+    ],
+    "kind": "first-party",
+    "license": "Factual vendor-reported score (not licensed content)",
+    "terms_url": "https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md",
+    "verdict": "allowed",
+    "checked": "2026-12-11",
+    "exact": true,
+    "icon": "huggingface.co",
+    "attribution": "Tencent Hy team, pinned Hugging Face cards for tencent/Hy4 (d5189e5), tencent/Hy4-flash (1e3e400), tencent/Hy4-base (0ba747e) and tencent/Hy4-flash-base (03e6bd9), observed 2026-12-11: parameter counts, context window and licence name as printed; base-model few-shot scores hand-recorded from the text table 'Few-shot pretrain benchmark evaluation' (columns 'Hy4 Base' and 'Hy4 flash Base'), percentages divided by 100; other models' columns and the image-only instruct results not used. The cards are distributed under the custom Tencent Hy License (not an open licence), so only owner rule (b) applies. Lab-reported, not independent. No endorsement.",
+    "quote": "Owner rule (b), 2026-10-07 (docs/research/vendor-terms-2026-10-07.md): a vendor’s own published score for its own model may be recorded by hand one figure at a time with the exact page, date and printed settings; other models’ columns and cells credited to a third party are not used. Remove these rows if the maker objects. Owner policy 2026-09-25: a vendor’s own published context window for its own model may be recorded by hand from its official page, with the link and observation date."
+  },
+  {
+    "id": "card-recursivesi-flint-v1-1",
+    "name": "Recursive Flint 1.1 Apache-2.0 model card",
+    "match": [
+      "huggingface.co/RecursiveSI/flint-v1.1/blob/db1fdc0fbffecf3b1df4fa2b0d44b75e5237e469/README.md"
+    ],
+    "exact": true,
+    "kind": "first-party",
+    "license": "Apache-2.0",
+    "terms_url": "https://huggingface.co/RecursiveSI/flint-v1.1/blob/db1fdc0fbffecf3b1df4fa2b0d44b75e5237e469/LICENSE",
+    "license_url": "/licenses/flint-card.txt",
+    "quote": "Card YAML 'license: apache-2.0'; card: 'Flint 1.1 is released under the Apache 2.0 license.' Apache-2.0 section 2 grants a perpetual, worldwide, royalty-free copyright license to reproduce and distribute the Work and Derivative Works.",
+    "verdict": "allowed",
+    "checked": "2026-12-11",
+    "icon": "huggingface.co",
+    "attribution": "Recursive, pinned RecursiveSI/flint-v1.1 Apache-2.0 model card (db1fdc0). Own figures from the card text only; percentages converted to fractions; no endorsement."
+  },
+  {
+    "id": "first-party-spero-odesa",
+    "name": "Spero AI (PatientDesk AI) Odesa-1 model cards (facts only)",
+    "match": [
+      "huggingface.co/SperoAI/odesa-1-pro/blob/60e09ead0dfc3aece23e8dfef9c9a7cdb41de1cf/README.md",
+      "huggingface.co/SperoAI/odesa-1-mini/blob/ccc89bf1a71db2c3f97f521a0a2b59862a6b71a7/README.md",
+      "huggingface.co/SperoAI/odesa-1-fast/blob/8fb38e0b0135a1f42e670a4498c3804eb406cd54/README.md"
+    ],
+    "exact": true,
+    "kind": "first-party",
+    "license": "Factual vendor-reported facts (not licensed content)",
+    "terms_url": "https://huggingface.co/SperoAI/odesa-1-pro/blob/60e09ead0dfc3aece23e8dfef9c9a7cdb41de1cf/README.md",
+    "verdict": "allowed",
+    "checked": "2026-12-11",
+    "icon": "huggingface.co",
+    "attribution": "Spero AI / PatientDesk AI, pinned Hugging Face cards for SperoAI/odesa-1-pro, -mini and -fast, observed 2026-12-11: licence and parameter counts as printed. No scores recorded: the cards' WERs are the maker's own runs on custom subsets or are credited to third-party leaderboards. No endorsement.",
+    "quote": "Owner policy 2026-09-25: a vendor's own published facts about its own model may be recorded by hand from its official page, with the link and observation date."
+  },
+  {
+    "id": "first-party-cloudflare-clef-2",
+    "name": "Cloudflare Clef-2 model card (facts only)",
+    "match": [
+      "huggingface.co/Cloudflare/clef-2/blob/0fe0dd34811ce7402715d7f37ea48ae3147394df/README.md"
+    ],
+    "exact": true,
+    "kind": "first-party",
+    "license": "Apache-2.0",
+    "terms_url": "https://huggingface.co/Cloudflare/clef-2/blob/0fe0dd34811ce7402715d7f37ea48ae3147394df/README.md",
+    "verdict": "allowed",
+    "checked": "2026-12-11",
+    "icon": "huggingface.co",
+    "attribution": "Cloudflare, pinned Cloudflare/clef-2 card (0fe0dd3, Apache-2.0), observed 2026-12-11: backbone and licence. The card's 'Decision Index' table is Cloudflare's internal option-scoring run and is not recorded. No endorsement.",
+    "quote": "Card YAML 'license: apache-2.0'; repository LICENSE file Apache-2.0."
   }
 ]
