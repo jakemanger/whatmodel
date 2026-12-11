@@ -6,7 +6,7 @@
 
 frontier-infra · released 2026-10 · apache-2.0
 
-**score 55.3** ±3.5 · #220 of 515 · from 9 benchmark results across 1 source
+**score 55.0** ±3.5 · #235 of 534 · from 9 benchmark results across 1 source
 
 ## What it's good at
 
@@ -14,11 +14,11 @@ frontier-infra · released 2026-10 · apache-2.0
 
 <pre>
 task                   vs the others         rank  counts  tests
-knowledge &amp; reasoning  ▁▂▃▃▃▅●█▃▁·▁   #154 of 408     45%      5
-workflows              ▁▁▁▂▁▂▂▆●▄▁▁    #44 of 114     50%      4
+knowledge &amp; reasoning  ▁▂▃▃▃▅●█▄▁·▁   #162 of 424     45%      5
+workflows              ▁▁▁▂▁▂▂▆●▄▁▁    #44 of 114     49%      4
 </pre>
 
-<details><summary>knowledge &amp; reasoning · #154 of 408 · 45% of its score</summary>
+<details><summary>knowledge &amp; reasoning · #162 of 424 · 45% of its score</summary>
 
 Beats [Valen-Decision 1.5 9B](decision-valen-1-5-9b.md), [mentat-Spice-4B](decision-mentat-spice-4b.md), [GS1 9B](decision-gs1-9b.md) here, though they rank higher overall. Trails [decisio 0.4.0 (Qwen3.6-35B-A3B) (decision readout)](decision-decisio-0-4-0-qwen3-6-35b-a3b.md), [Solar Decide](solar-decide.md), [Clef-flash](clef-flash.md) here, though they rank lower overall.
 
@@ -33,16 +33,16 @@ test                            result  vs the others in its run  difficulty    
 
 </details>
 
-<details><summary>workflows · #44 of 114 · 50% of its score</summary>
+<details><summary>workflows · #44 of 114 · 49% of its score</summary>
 
 Trails [Solar Decide](solar-decide.md), [openjev (DecisionBench ec4ff3df)](decisionbench-razorback16-openjev-ec4ff3df.md), [StartLux-Decision v1.1 2B](decision-startlux-decision-v1-1-2b-instant.md) here, though they rank lower overall.
 
 <pre>
 test                           result  vs the others in its run  difficulty        counts  why
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · SummEval relevance</a>     52.1%  ▁··▁▂▁▅··▃█● beats 24/25  medium · avg 44%     16%  at its level
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · SummEval relevance</a>     52.1%  ▁··▁▂▁▅··▃█● beats 24/25  medium · avg 45%     16%  at its level
 <a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · PAWS paraphrase</a>        82.8%  ▂▂▂▂·▃●▆·▂·▁ beats 17/25  easy · avg 83%       15%  typical
 <a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · Aegis 2 safety</a>         81.2%  ▂·▁▁▂·▃▃▂●▃▁ beats 20/25  easy · avg 80%       12%  typical
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · SummEval consistency</a>   83.3%  ▁·▁▁··▁▁▁▁▄● beats 19/25  easy · avg 79%      6.1%  sharp · noisy
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · SummEval consistency</a>   83.3%  ▁·▁▁··▁▁▁▁▄● beats 19/25  easy · avg 80%      6.1%  sharp · noisy
 </pre>
 
 </details>
@@ -55,7 +55,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="ollaya-oct2026-original-runs"></a><a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · original runs</a>               9   95% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             5% ▇
-weighted average                        = 55.3
+weighted average                        = 55.0
 </pre>
 
 <sub>Licences: Ollaya · original runs ([Apache-2.0](../../licenses/ollaya-Apache-2.0.txt))</sub>

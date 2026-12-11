@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁●▃▅▇▅▄█▄▁▁▁   #442 of 456*     17%      1
+math  ▁●▃▅█▆▅█▄▂▁▁   #445 of 459*     17%      1
 </pre>
 
-<details><summary>math · #442 of 456 · 17% of its score</summary>
+<details><summary>math · #445 of 459 · 17% of its score</summary>
 
 Beats [Flan-T5 Large](flan-t5-large.md), [OPT-66B](opt-66b.md), [Flan-T5 Base](flan-t5-base.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 

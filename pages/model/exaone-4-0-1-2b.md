@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●█▇▅▆▄▄▂▁▁    #300 of 330     14%      3
+agent tasks     ▁▁●█▇▆▆▄▄▂▁▁    #300 of 330     14%      3
 chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #299 of 411*    5.8%      1
-math            ▁▁▃▅●▅▄█▄▁▁▁   #303 of 456*     37%      2
+math            ▁▁▃▅●▆▅█▄▂▁▁   #308 of 459*     37%      2
 </pre>
 
 <details><summary>agent tasks · #300 of 330 · 14% of its score</summary>
@@ -45,14 +45,14 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #303 of 456 · 37% of its score</summary>
+<details><summary>math · #308 of 459 · 37% of its score</summary>
 
-Beats [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md), [DeepSeek-V2.5](deepseek-v2-5.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
+Beats [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md), [DeepSeek-V2.5](deepseek-v2-5.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">AIME 2025 (maker)</a>            45.2%  ●·▄▄····▄··█ beats 0/6    medium · avg 54%     30%  sharp · at its level
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">HMMT February 2025 (maker)</a>   34.0%  ▁▁●▂▁▅▅▂█▇▁▃ beats 2/32   medium · avg 52%    6.9%  at its level · small run
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">HMMT February 2025 (maker)</a>   34.0%  ▁▁●▂▁▅▅▂█▇▁▃ beats 2/32   medium · avg 52%    7.0%  at its level · small run
 </pre>
 
 </details>
@@ -62,8 +62,8 @@ test                        result  vs the others in its run  difficulty        
 <pre>
 test                             result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">GPQA Diamond (maker)</a>              52.0%  ●···▄▄···▄·█ beats 0/6     medium · avg 52%     23%  sharp · at its level
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">MMLU-Pro (maker)</a>                  59.3%  ▁▁·▁▁▁▃●▄▅█▁ beats 62/197  medium · avg 63%     13%  at its level
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">MMLU-Redux (maker)</a>                71.5%  ▁▁●▁▂▄▄▄▆▆█▄ beats 4/69    easy · avg 80%      5.7%  at its level · small run
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">MMLU-Pro (maker)</a>                  59.3%  ▁▁·▁▁▁▃●▄▅█▁ beats 62/199  medium · avg 63%     13%  at its level
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">MMLU-Redux (maker)</a>                71.5%  ▁▁●▁▂▄▄▅▆▇█▄ beats 4/71    easy · avg 80%      5.7%  at its level · small run
 <a href="https://aclanthology.org/2026.findings-acl.324.pdf">Thunder-KoNUBench symbol 0-shot</a>   26.5%  ●··········█ beats 0/1                            —  not counted yet: no other model in the …
 </pre>
 

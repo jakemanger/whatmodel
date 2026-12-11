@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃●▆█▇▆▃▃▁   #391 of 484     93%      3
+coding  ▁▁▁▃●▇█▇▆▄▄▁   #391 of 484     93%      3
 </pre>
 
 <details><summary>coding · #391 of 484 · 93% of its score</summary>
@@ -48,7 +48,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="evalplus-published-runs"></a><a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">EvalPlus / EvalPerf published evaluatio…</a>        3   93% ▇▇▇▇▇▇▇▇▇▇▇
-<a name="paper-2406.15877v4-bigcodebench"></a><a href="https://arxiv.org/html/2406.15877v4">BigCodeBench paper</a>                              1    6% ▇
+<a name="paper-2406.15877v4-bigcodebench"></a><a href="https://arxiv.org/html/2406.15877v4">BigCodeBench paper</a>                              1    7% ▇
 prior: pull toward the middle                        0% ▇
 weighted average                                   = 42.0
 </pre>

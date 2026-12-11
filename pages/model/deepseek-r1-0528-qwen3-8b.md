@@ -6,7 +6,7 @@
 
 DeepSeek · released 2025-05 · 8.19B params · mit
 
-**score 56.6** ±0.8 · #268 of 760 · from 20 benchmark results across 5 sources
+**score 56.7** ±0.8 · #265 of 760 · from 20 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,23 +16,23 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁●█▇▅▆▄▄▂▁▁   #290 of 330*    5.5%      1
-coding       ▁▁▁▃▅▆●▇▆▃▃▁    #280 of 484    8.3%      3
-math         ▁▁▃▅▇▅●█▄▁▁▁    #181 of 456     46%      6
+agent tasks  ▁▁●█▇▆▆▄▄▂▁▁   #290 of 330*    5.4%      1
+coding       ▁▁▁▃▅▇●▇▆▄▄▁    #277 of 484    8.3%      3
+math         ▁▁▃▅█▆●█▄▂▁▁    #186 of 459     46%      6
 </pre>
 
-<details><summary>agent tasks · #290 of 330 · 5.5% of its score</summary>
+<details><summary>agent tasks · #290 of 330 · 5.4% of its score</summary>
 
 Trails [Granite 4.0 H 1B](granite-4-0-h-1b.md), [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
 <pre>
 test                 result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2601.02346v1#S4.T5">Terminal-Bench Hard</a>    1.4%  ●▅▆▂▂▆▂▂█▅▅▂ beats 0/27   very hard · avg 1.4%    5.5%  sharp · too hard for it
+<a href="https://arxiv.org/html/2601.02346v1#S4.T5">Terminal-Bench Hard</a>    1.4%  ●▅▆▂▂▆▂▂█▅▅▂ beats 0/27   very hard · avg 1.4%    5.4%  sharp · too hard for it
 </pre>
 
 </details>
 
-<details><summary>coding · #280 of 484 · 8.3% of its score</summary>
+<details><summary>coding · #277 of 484 · 8.3% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [QwQ-32B-Preview](qwq-32b-preview.md), [InternLM2.5 20B Chat](internlm2-5-20b-chat.md) here, though they rank lower overall.
 
@@ -45,7 +45,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #181 of 456 · 46% of its score</summary>
+<details><summary>math · #186 of 459 · 46% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md), [Qwen3-VL 4B Thinking](qwen3-vl-4b-thinking.md), [Nemotron 3 Nano 30B-A3B](nemotron-3-nano-30b-a3b.md) here, though they rank lower overall.
 
@@ -54,7 +54,7 @@ test                             result  vs the others in its run   difficulty  
 <a href="https://arxiv.org/html/2601.02346v1">AIME 2025</a>                         75.8%  ▄·█··●····▄▄ beats 3/5     medium · avg 52%         14%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2601.02346v1">AIME 2024</a>                         83.3%  █▄···●·····▄ beats 4/5     medium · avg 63%         13%  sharp · several runs
 <a href="https://arxiv.org/html/2601.02346v1">HMMT 2025 (edition unspecified)</a>   54.3%  ▄··▄▄·●····█ beats 3/5     hard · avg 31%          8.3%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>          43.9%  ▃▃▄▃▃●▆▇█▄▃█ beats 73/220  very hard · avg 7.6%    6.3%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>          43.9%  ▃▃▄▃▃●▆▆█▄▃█ beats 73/223  very hard · avg 7.5%    6.4%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2601.02346v1">MATH-500</a>                          96.8%  ▄·▄·····●··█ beats 3/5     very easy · avg 92%     4.4%  maxed out
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B/blob/6e8885a6ff5c1dc5201574c8fd700323f23c25fa/README.md">HMMT February 2025 (maker)</a>        61.5%  ▁▁▁▂▁●▅▂█▇▁▃ beats 6/32    medium · avg 63%           —  not counted yet: no other model in the …
 </pre>
@@ -69,8 +69,8 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2601.02346v1">MMLU-Pro</a>                             69.1%  █··●··███··█ beats 1/5     medium · avg 58%        5.2%  at its level
 <a href="https://arxiv.org/html/2601.02346v1">Humanity's Last Exam</a>                  5.6%  █··●█···█·██ beats 1/5     very hard · avg 3.7%    5.0%  too hard for it
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   36.9%  ▁▁▁▁▁▂▂▃▄●█▃ beats 54/97   hard · avg 32%          4.7%  blunt · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 3.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 27/173  very hard · avg 5.6%    1.4%  sharp · too hard for it · noisy
 <a href="https://arxiv.org/html/2601.02346v1">IFBench (aggregation unspecified)</a>    29.2%  ●██···██···█ beats 0/5     hard · avg 35%          1.4%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 3.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 27/170  very hard · avg 5.6%    1.4%  sharp · too hard for it · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   69.0%  ▃·▁▁▂▁▂▅●▇▄▁ beats 48/100  medium · avg 68%        1.1%  sharp · at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   83.0%  ▁▁▁▁▁▁▁▂▄●▄▃ beats 85/146  easy · avg 82%          0.6%  noisy
 </pre>
@@ -89,7 +89,7 @@ source                                    results  share of the score
 <a name="bridge-medical-leaderboard"></a><a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE Medical Leaderboard</a>                      1    5% ▇
 <a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                           2    2% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 56.6
+weighted average                                   = 56.7
 </pre>
 
 <sub>Licences: Falcon-H1R: Pushing the Reasoning Frontiers with a Hybrid Model for Efficient Test-Time Scaling ([CC BY 4.0](../../licenses/report-2601.02346v1.txt)) · deepseek-ai/DeepSeek-R1-0528-Qwen3-8B model card ([MIT](../../licenses/card-deepseek-ai-deepseek-r1-0528-qwen3-8b.txt)) · Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · BRIDGE Medical Leaderboard ([MIT](../../licenses/bridge-medical-leaderboard-MIT.txt)) · EuroEval leaderboards ([MIT](https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/LICENSE))</sub>

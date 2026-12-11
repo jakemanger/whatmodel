@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▄●▇▅▆▄▄▂▁▁   #270 of 330    5.9%      7
-coding          ▁▁▁▃▅▆●▇▆▃▃▁   #265 of 484     19%     10
+agent tasks     ▁▁▄●▇▆▆▄▄▂▁▁   #270 of 330    5.9%      7
+coding          ▁▁▁▃▅▇●▇▆▄▄▁   #265 of 484     19%     10
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #254 of 411     10%      5
-math            ▁▁▃▅●▅▄█▄▁▁▁   #316 of 456     16%      7
+math            ▁▁▃▅●▆▅█▄▂▁▁   #321 of 459     16%      7
 </pre>
 
 <details><summary>agent tasks · #270 of 330 · 5.9% of its score</summary>
@@ -74,7 +74,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #316 of 456 · 16% of its score</summary>
+<details><summary>math · #321 of 459 · 16% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 
@@ -85,7 +85,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/math-l5.summary.json">MATH Level 5 (ZeroEval, 721 probl…</a>   43.1%  ▁▁▁▆█▂●▇▄··▂ beats 21/38   hard · avg 32%          2.7%  sharp · at its level
 <a href="https://arxiv.org/html/2501.00656v3">GSM8K</a>                                94.5%  ▂▃··▃▂▅█▆▃▂● beats 21/22   very easy · avg 87%     2.1%  sharp · small run · several runs
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/gsm.summary.json">GSM8K (ZeroEval, zero-shot)</a>          94.2%  ▁▄·▁▄█▅▅▅█●█ beats 32/43   very easy · avg 88%     1.8%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>              3.6%  ▃▃●▃▃▃▆▇█▄▃█ beats 24/220  very hard · avg 7.6%    1.0%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>              3.6%  ▃▃●▃▃▃▆▆█▄▃█ beats 24/223  very hard · avg 7.5%    1.0%  sharp · noisy
 <a href="https://arxiv.org/html/2501.00656v3">MATH (subset unspecified)</a>            56.2%  ▃▃█●▂▆·····▁ beats 14/22   medium · avg 59%        0.7%  at its level
 </pre>
 
@@ -100,7 +100,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2501.00656v3">MMLU</a>                                 85.2%  ▁▂·▁·▁▁█·▃▃● beats 19/22    easy · avg 76%         3.5%  at its level · several runs
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>   24.9%  ▁▁▃▆█●▁▁·▁▁▁ beats 36/57    hard · avg 17%         3.5%  sharp
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro/blob/f418b116db00b065c2aea046518d8fcf74d39872/eval_results/model_outputs_Meta-Llama-3_1-70B-Instruct_5shots.zip">MMLU-Pro</a>                             62.8%  ▃▂▅█▃·●▃▅··▂ beats 14/23    medium · avg 55%       3.5%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         44.2%  ▁▁▁▁▂▃●▅▅██▃ beats 48/233   hard · avg 39%         3.1%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         44.2%  ▁▁▁▁▂▃●▄▅██▃ beats 48/236   hard · avg 39%         3.1%  sharp · at its level
 <a href="https://arxiv.org/html/2501.00656v3">BIG-Bench Hard</a>                       83.0%  ▁▄·▁▁·▅█·▄●▁ beats 19/22    medium · avg 73%       2.3%  sharp · at its level
 <a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">GPQA Diamond (Vector Institute, I…</a>   43.2%  ▃··▃●▃▃·▃·▃█ beats 2/9      hard · avg 41%         2.1%  sharp · at its level
 <a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">MMLU-Pro (Vector Institute, Inspe…</a>   66.9%  ▃····▃●·▃▅·█ beats 2/9      medium · avg 59%       1.8%  at its level

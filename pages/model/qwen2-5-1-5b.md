@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●█▇▅▆▄▄▂▁▁   #293 of 330*    1.8%      1
-coding          ▁▁▁▃▅●█▇▆▃▃▁    #379 of 484    9.1%      5
+agent tasks     ▁▁●█▇▆▆▄▄▂▁▁   #293 of 330*    1.8%      1
+coding          ▁▁▁▃▅●█▇▆▄▄▁    #379 of 484    9.1%      5
 chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄    #392 of 411    6.5%      3
-math            ▁▁▃●▇▅▄█▄▁▁▁    #386 of 456     24%      2
+math            ▁▁▃●█▆▅█▄▂▁▁    #390 of 459     24%      2
 </pre>
 
 <details><summary>agent tasks · #293 of 330 · 1.8% of its score</summary>
@@ -56,12 +56,12 @@ Beats [Phi-2 (2.7B)](phi-2.md) here, though they rank higher overall. Trails [Ge
 test                              result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2501.00656v3">AlpacaEval 2 length-controlled</a>      7.4%  ●▃·▁▁█▇▅·▁·▁ beats 1/22   medium · avg 41%    2.8%  sharp
 <a href="https://arxiv.org/html/2501.00656v3">IFEval prompt-level loose</a>          44.2%  ●▃▁▃▁▄▁▁█▃▃▁ beats 0/22   easy · avg 79%      2.2%  at its level
-<a href="https://arxiv.org/html/2502.02737v1">IFEval (aggregation unspecified)</a>   47.4%  ▁●▄▂▂▅▆██▅▂▁ beats 8/150  easy · avg 77%      1.5%  at its level · small run
+<a href="https://arxiv.org/html/2502.02737v1">IFEval (aggregation unspecified)</a>   47.4%  ▁●▄▂▂▅▆██▅▂▁ beats 8/151  easy · avg 77%      1.5%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>math · #386 of 456 · 24% of its score</summary>
+<details><summary>math · #390 of 459 · 24% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 
@@ -90,7 +90,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   76.0%  ▁▁▁▁▁▁▁▂●█▄▃ beats 52/146   easy · avg 82%         1.4%  at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   64.6%  ▃·▁▁▂▁▂●█▇▄▁ beats 40/100   medium · avg 68%       1.2%  sharp · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   84.2%  ▁▁●▃▄▄█▆▃▂▂▁ beats 12/140   very easy · avg 94%    0.9%  blunt · noisy
-<a href="https://arxiv.org/html/2502.02737v1">PIQA</a>                                 73.2%  ▁▁▂▂●▆█▄▁▁·▁ beats 34/125   easy · avg 84%         0.8%  blunt · at its level · small run
+<a href="https://arxiv.org/html/2502.02737v1">PIQA</a>                                 73.2%  ▁▁▂▂●▆█▄▂▁·▁ beats 34/127   easy · avg 84%         0.8%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2501.00656v3">TruthfulQA MC2</a>                       46.5%  ▃●▂·▃▃·▅█▂▅▂ beats 3/21     medium · avg 61%       0.3%  blunt · at its level
 </pre>
 

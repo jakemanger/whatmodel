@@ -17,16 +17,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others            rank  counts  tests
 agent tasks                    not ranked yet       —      4
-coding          ▁▁▁▃▅▆█▇●▃▃▁      #121 of 484     27%      5
+coding          ▁▁▁▃▅▇█▇●▄▄▁      #120 of 484     27%      5
 chat &amp; writing  ▁▁▁▄▆▄▆█▇▇●▄      #71 of 411*    6.8%      1
-math            ▁▁▃▅▇▅▄●▄▁▁▁      #130 of 456     41%      4
+math            ▁▁▃▅█▆▅●▄▂▁▁      #133 of 459     41%      4
 </pre>
 
 <details><summary>agent tasks · 0.0% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">SWE-bench Verified (maker)</a>           50.2%  ▁▁▁▁▁▁▂●█▆▁▁ beats 42/143  hard · avg 20%            —  not counted yet: no other model in the …
+<a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">SWE-bench Verified (maker)</a>           50.2%  ▁▁▁▁▁▁▂●█▆▁▁ beats 42/144  hard · avg 20%            —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">BFCL V4 (December 2025 archive) (…</a>   52.9%  ▁▁▁▂▆▆▅▆●▂▄▃ beats 78/114  hard · avg 32%            —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">τ²-bench aggregate (maker)</a>           58.9%  ▁▁▁·▁▁●▃▃▄█▁ beats 10/39   medium · avg 48%          —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">Terminal-Bench 2.0 (maker)</a>           21.1%  ▁●▃▃▆█▆▇▅▁▂▂ beats 1/39    very hard · avg 11%       —  not counted yet: no other model in the …
@@ -34,16 +34,16 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #121 of 484 · 27% of its score</summary>
+<details><summary>coding · #120 of 484 · 27% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [Grok 4.3](grok-4-3.md), [Muse Glimmer 30B](muse-glimmer-30b.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://arxiv.org/html/2603.19220v2">LiveCodeBench Pro 2025Q2 (Medium)…</a>   27.6%  ▆··▅▂▆█▂▃▂●▂ beats 22/23   very hard · avg 3.8%     14%  sharp
-<a href="https://arxiv.org/html/2603.19220v2">LiveCodeBench Pro 2025Q2 (Easy) (…</a>   87.0%  ▁··▄·▄▇█·▃●▁ beats 20/21   medium · avg 49%        7.3%  typical
+<a href="https://arxiv.org/html/2603.19220v2">LiveCodeBench Pro 2025Q2 (Easy) (…</a>   87.0%  ▁··▄·▄▇█·▃●▁ beats 20/21   medium · avg 48%        7.3%  typical
 <a href="https://arxiv.org/html/2603.19220v2">SciCode (level unspecified) (make…</a>   36.4%  ▁····▃▃▄▅●▇▄ beats 21/45   hard · avg 19%          5.8%  at its level · small run
-<a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">SWE-bench Verified (maker)</a>           50.2%  ▁▁▁▁▁▁▂●█▆▁▁ beats 42/143  hard · avg 20%             —  not counted yet: no other model in the …
+<a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">SWE-bench Verified (maker)</a>           50.2%  ▁▁▁▁▁▁▂●█▆▁▁ beats 42/144  hard · avg 20%             —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">LiveCodeBench v6 (Aug 2024–May 20…</a>   87.2%  ▂▅▅▃█▃▂····● beats 17/17   medium · avg 46%           —  not counted yet: no other model in the …
 </pre>
 
@@ -60,7 +60,7 @@ test                             result  vs the others in its run  difficulty   
 
 </details>
 
-<details><summary>math · #130 of 456 · 41% of its score</summary>
+<details><summary>math · #133 of 459 · 41% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md), [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank lower overall.
 
@@ -69,7 +69,7 @@ test                        result  vs the others in its run    difficulty      
 <a href="https://arxiv.org/html/2603.19220v2">AIME 2025 (maker)</a>            92.4%  ▁·▁▁▂▃▅▇█●▃▁ beats 124/138  medium · avg 64%     13%  sharp · maxed out
 <a href="https://arxiv.org/html/2603.19220v2">IMO-AnswerBench (maker)</a>      79.3%  ▁▁·▁▁▁▄▆●▄▄▃ beats 22/46    medium · avg 44%     11%  typical
 <a href="https://arxiv.org/html/2603.19220v2">AIME 2026 (maker)</a>            90.9%  ▁▁▁▂▂▂▅●▇▂·▁ beats 25/57    easy · avg 67%       10%  sharp · maxed out
-<a href="https://arxiv.org/html/2603.19220v2">HMMT February 2025 (maker)</a>   94.6%  ▁▁▁▂▁▅▅▂█●▁▃ beats 26/32    easy · avg 73%      6.1%  small run
+<a href="https://arxiv.org/html/2603.19220v2">HMMT February 2025 (maker)</a>   94.6%  ▁▁▁▂▁▅▅▂█●▁▃ beats 26/32    easy · avg 73%      6.2%  small run
 </pre>
 
 </details>
@@ -83,10 +83,10 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2603.19220v2">MultiChallenge (maker)</a>               45.3%  ▁·▁·▂▅●▃▆▃█▆ beats 12/37    hard · avg 28%          5.3%  at its level · small run
 <a href="https://arxiv.org/html/2603.19220v2">MMLU-ProX (maker)</a>                    72.5%  ▁·▁▁▁▂▁●▃█▅▄ beats 10/36    medium · avg 55%        4.2%  small run
 <a href="https://arxiv.org/html/2603.19220v2">CL-bench (maker)</a>                     12.2%  ●··········▄ beats 1/2      very hard · avg 7.5%    3.3%  blunt · small run
-<a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">GPQA Diamond (maker)</a>                 76.1%  ▁▁▁▁▂▃▅▆●██▂ beats 186/356  hard · avg 39%             —  not counted yet: no other model in the …
-<a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">MMLU-Pro (maker)</a>                     79.8%  ▁▁·▁▁▁▃▂▄▅●▁ beats 130/197  medium · avg 55%           —  not counted yet: no other model in the …
+<a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">GPQA Diamond (maker)</a>                 76.1%  ▁▁▁▁▂▃▅▆●██▂ beats 186/358  hard · avg 39%             —  not counted yet: no other model in the …
+<a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">MMLU-Pro (maker)</a>                     79.8%  ▁▁·▁▁▁▃▂▄▅●▁ beats 132/199  medium · avg 55%           —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">Humanity's Last Exam (maker)</a>         17.7%  ▁▁▁▄▆●▅█▆▂▂▁ beats 43/120   very hard · avg 3.9%       —  not counted yet: no other model in the …
-<a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">MMLU-Redux (maker)</a>                   86.3%  ▁▁▂▁▂▄▄●▆▆█▄ beats 28/69    easy · avg 77%             —  not counted yet: no other model in the …
+<a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">MMLU-Redux (maker)</a>                   86.3%  ▁▁▂▁▂▄▄●▆▇█▄ beats 28/71    easy · avg 77%             —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">LongBench v2 (maker)</a>                 40.3%  ▂·▁·▂▂▂●▃▄█▅ beats 10/38    very hard · avg 32%        —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">IFBench prompt-level (maker)</a>         82.9%  ▄·····▄██▄▄● beats 8/8                                 —  not counted yet: no other model in the …
 </pre>

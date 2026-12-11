@@ -6,7 +6,7 @@
 
 Moonshot AI · released 2026-06 · 1000B params (32B active) · modified-mit
 
-**score 69.5** ±0.8 · #92 of 760 · from 7 benchmark results across 2 sources
+**score 69.5** ±0.8 · #93 of 760 · from 7 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,30 +16,30 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃▅▆█▇▆●▃▁   #77 of 484*     12%      1
-math    ▁▁▃▅▇▅▄●▄▁▁▁    #77 of 456     68%      3
+coding  ▁▁▁▃▅▇█▇▆●▄▁   #77 of 484*     11%      1
+math    ▁▁▃▅█▆▅●▄▂▁▁    #80 of 459     69%      3
 </pre>
 
-<details><summary>coding · #77 of 484 · 12% of its score</summary>
+<details><summary>coding · #77 of 484 · 11% of its score</summary>
 
 Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [MiniMax-M3](minimax-m3.md), [GLM-5.1](glm-5-1.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1475.0  ▁▂▃▂▅█●▇▇▆▂▂ beats 67/146  avg 1005       12%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1474.8  ▁▂▃▂▅█●▆█▆▂▂ beats 67/147  avg 1005       11%  sharp
 </pre>
 
 </details>
 
-<details><summary>math · #77 of 456 · 68% of its score</summary>
+<details><summary>math · #80 of 459 · 69% of its score</summary>
 
-Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [Qwen3.6 Max Preview](qwen3-6-max-preview.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [A.X K2 (688B-A33B)](ax-k2.md) here, though they rank lower overall.
+Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.6 Max Preview](qwen3-6-max-preview.md), [Qwen3.8 27B](qwen3-8-27b.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [A.X K2 (688B-A33B)](ax-k2.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   54.0%  ▁··▁▁▂▄●█▅▄▃ beats 39/100   very hard · avg 1.4%     41%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      12.2%  ▁▂▁●█▆▃▃▂▁▁▁ beats 13/81    very hard · avg 0.1%     25%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    95.6%  ▃▃▄▃▃▃▆▇█●▃█ beats 169/220  very hard · avg 7.6%    2.4%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   54.0%  ▁··▁▁▂▄●█▅▄▃ beats 40/102   very hard · avg 1.4%     41%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      12.2%  ▁▂▁●█▆▃▃▂▁▁▁ beats 13/84    very hard · avg 0.0%     26%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    95.6%  ▃▃▄▃▃▃▆▆█●▃█ beats 169/223  very hard · avg 7.5%    2.3%  sharp · noisy
 </pre>
 
 </details>
@@ -48,9 +48,9 @@ test                       result  vs the others in its run    difficulty       
 
 <pre>
 test                   result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>   14.0%  █▁▁▁▂●▄▂▆▂▁▁ beats 68/170   very hard · avg 5.6%    9.1%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>            87.9%  ▁▁▁▁▂▃▆▅▅●█▃ beats 163/233  hard · avg 39%          7.8%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>       36.5%  ▁▂▁▂●█▄▄▂··▁ beats 38/103   very hard · avg 6.4%    3.1%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>   14.0%  █▁▁▁▂●▄▂▆▂▁▁ beats 68/173   very hard · avg 5.6%    8.9%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>            87.9%  ▁▁▁▁▂▃▅▄▅●█▃ beats 163/236  hard · avg 39%          7.6%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>       36.5%  ▁▂▁▂●█▄▄▂··▁ beats 40/106   very hard · avg 6.3%    2.8%  at its level
 </pre>
 
 </details>
@@ -61,8 +61,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">Epoch AI</a>                             6   88% ▇▇▇▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   12% ▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">Epoch AI</a>                             6   89% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   11% ▇
 prior: pull toward the middle             0% ▇
 weighted average                        = 69.5
 </pre>

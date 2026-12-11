@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others          rank  counts  tests
 agent tasks  ▁▁▄█▇●▆▄▄▂▁▁    #148 of 330     90%      4
-coding       ▁▁▁▃▅▆█▇●▃▃▁   #145 of 484*     59%      2
+coding       ▁▁▁▃▅▇█▇●▄▄▁   #145 of 484*     59%      2
 </pre>
 
 <details><summary>agent tasks · #148 of 330 · 90% of its score</summary>
@@ -27,9 +27,9 @@ Beats [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">SWE-bench Pro (split unspecified)…</a>   44.6%  ▁·▁▁▁▁▁●█▁▁▁ beats 24/66   very hard · avg 9.5%     32%  sharp · at its level · small run
-<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">SWE-bench Verified (maker)</a>           61.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 62/143  hard · avg 24%           27%  sharp · at its level · small run
-<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">Terminal-Bench 2.1 (maker)</a>           37.1%  ▁·▁·▁▁▄●▆█▇█ beats 15/74   very hard · avg 12%      23%  sharp · at its level · small run
-<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">Toolathlon-Verified (maker)</a>          35.2%  ▁·●▁▄▃··▁▃█▇ beats 1/21    hard · avg 24%          7.9%  at its level · small run
+<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">SWE-bench Verified (maker)</a>           61.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 62/144  hard · avg 24%           26%  sharp · at its level · small run
+<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">Terminal-Bench 2.1 (maker)</a>           37.1%  ▁·▁·▁▁▄●▅█▆█ beats 15/75   very hard · avg 12%      23%  sharp · at its level · small run
+<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">Toolathlon-Verified (maker)</a>          35.2%  ▁·●▁▄▃··▁▃█▇ beats 1/21    hard · avg 24%          8.0%  at its level · small run
 </pre>
 
 </details>
@@ -41,7 +41,7 @@ Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">SWE-bench Pro (split unspecified)…</a>   44.6%  ▁·▁▁▁▁▁●█▁▁▁ beats 24/66   very hard · avg 9.5%     32%  sharp · at its level · small run
-<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">SWE-bench Verified (maker)</a>           61.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 62/143  hard · avg 24%           27%  sharp · at its level · small run
+<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">SWE-bench Verified (maker)</a>           61.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 62/144  hard · avg 24%           26%  sharp · at its level · small run
 </pre>
 
 </details>

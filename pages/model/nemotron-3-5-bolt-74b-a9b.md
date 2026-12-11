@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-10 · 74B params (9B active) · open-mdw-1.1
 
-**score 66.7** ±2.0 · #128 of 760 · from 5 benchmark results across 1 source · † no independently run results verified
+**score 66.7** ±2.0 · #127 of 760 · from 5 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others            rank  counts  tests
-agent tasks  ▁▁▄█▇▅●▄▄▂▁▁      #105 of 330     37%      3
+agent tasks  ▁▁▄█▇▆●▄▄▂▁▁      #105 of 330     37%      3
 coding                      not ranked yet       —      1
 web search   ●··········█         #2 of 2*     11%      1
 </pre>
@@ -27,9 +27,9 @@ Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [o3-pro
 
 <pre>
 test                        result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16/blob/567021037ff88364143e24ea05e6abd0f72086ff/README.md#benchmarks">Terminal-Bench 2.1 (maker)</a>   53.9%  ▁·▁·▁▁▄▃●█▇█ beats 22/74  hard · avg 18%           20%  sharp · at its level · small run
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16/blob/567021037ff88364143e24ea05e6abd0f72086ff/README.md#benchmarks">Terminal-Bench 2.1 (maker)</a>   53.9%  ▁·▁·▁▁▄▃●█▆█ beats 22/75  hard · avg 18%           20%  sharp · at its level · small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16/blob/567021037ff88364143e24ea05e6abd0f72086ff/README.md#benchmarks">BrowseComp (maker)</a>           70.0%  ▁·▃▁▁▃██●▄▄▄ beats 39/54  hard · avg 33%           11%  at its level · small run
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16/blob/567021037ff88364143e24ea05e6abd0f72086ff/README.md#benchmarks">τ³-bench Banking (maker)</a>     17.0%  ▂▂▂▆█▆▄●▆▄▆▂ beats 16/27  very hard · avg 6.8%    5.9%  blunt · small run
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16/blob/567021037ff88364143e24ea05e6abd0f72086ff/README.md#benchmarks">τ³-bench Banking (maker)</a>     17.0%  ▂▂▂▆█▆▄●▆▄▆▂ beats 16/27  very hard · avg 6.8%    6.0%  blunt · small run
 </pre>
 
 </details>
@@ -58,7 +58,7 @@ test                result  vs the others in its run  difficulty      counts  wh
 
 <pre>
 test                            result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16/blob/567021037ff88364143e24ea05e6abd0f72086ff/README.md#benchmarks">GPQA Diamond (maker)</a>             88.8%  ▁▁▁▁▂▃▅▆▇█●▂ beats 275/356  hard · avg 49%           35%  sharp · small run
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16/blob/567021037ff88364143e24ea05e6abd0f72086ff/README.md#benchmarks">GPQA Diamond (maker)</a>             88.8%  ▁▁▁▁▂▃▅▆▇█●▂ beats 275/358  hard · avg 49%           34%  sharp · small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16/blob/567021037ff88364143e24ea05e6abd0f72086ff/README.md#benchmarks">Humanity's Last Exam (maker)</a>     28.7%  ▁▁▁▄▆▆▅●▆▂▂▁ beats 74/120   very hard · avg 5.5%     27%  at its level · small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16/blob/567021037ff88364143e24ea05e6abd0f72086ff/README.md#benchmarks">MCP-Atlas v1 public500 (maker)</a>   55.6%  ●·····█····█ beats 0/2                                 —  not counted yet: no other model in the …
 </pre>

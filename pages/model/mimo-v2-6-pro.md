@@ -16,26 +16,26 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█▇▅▆▄●▂▁▁    #36 of 330     58%      8
-coding              ▁▁▁▃▅▆█▇▆▃●▁   #34 of 484*     19%      2
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #27 of 411*    9.1%      1
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄   #54 of 158*    6.5%      1
+agent tasks         ▁▁▄█▇▆▆▄●▂▁▁    #34 of 330     57%      8
+coding              ▁▁▁▃▅▇█▇▆▄●▁   #34 of 484*     19%      2
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #27 of 411*    9.3%      1
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄   #54 of 158*    6.6%      1
 </pre>
 
-<details><summary>agent tasks · #36 of 330 · 58% of its score</summary>
+<details><summary>agent tasks · #34 of 330 · 57% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md) here, though they rank higher overall. Trails [Grok 4.5](grok-4-5.md), [Grok 4.7](grok-4-7.md), [Gemini 3.8 Flash](gemini-3-8-flash.md) here, though they rank lower overall.
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ffe031f9e47ece0bec0b26e9c9b2fb94b9c1c880/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0018 IPS  ▁▁▁▃▃●▂▂▂▁▁▁ beats 42/76  avg -0.494 IPS           25%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0026 IPS  ▁▁▁▃▄●▂▂▂▁▁▁ beats 44/76  avg -0.489 IPS           23%  sharp
 <a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/5711b268169967567844e1e560e8a3966da959b1/README.md">Terminal-Bench 4.0 (maker)</a>               34.9%  ▁·▁··▁▄▄▅●▇▃ beats 22/46  very hard · avg 0.6%     11%  sharp · at its level · small run
-<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-mimo-v2-6-pro-none-mini-swe-agent-regrade.json">Terminal-Bench 4.1</a>                       27.0%  ▁▁▁··▄·▁●█▄▅ beats 8/22   very hard · avg 1.1%    8.4%  sharp · at its level · noisy
-<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/5711b268169967567844e1e560e8a3966da959b1/README.md">Terminal-Bench 2.1 (maker)</a>               89.9%  ▁·▁·▁▁▄▃▆█▇● beats 72/74  hard · avg 25%          4.7%  sharp · small run
-<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/5711b268169967567844e1e560e8a3966da959b1/README.md">OSWorld-Verified (maker)</a>                 82.0%  █▃·▂▅▂▅▂▅▃●▆ beats 24/28  hard · avg 27%          3.8%  small run
-<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/5711b268169967567844e1e560e8a3966da959b1/README.md">Agents' Last Exam (metric/harness…</a>       31.6%  ▃·▃▃█●▅▃█·▅▃ beats 6/16   very hard · avg 7.0%    2.7%  at its level · small run
-<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/5711b268169967567844e1e560e8a3966da959b1/README.md">Toolathlon-Verified (maker)</a>              76.9%  ▁·▁▁▄▃··▁▃●▇ beats 16/21  hard · avg 33%          1.6%  at its level · small run
-<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/5711b268169967567844e1e560e8a3966da959b1/README.md">DeepSWE v1.1 (resolved) (maker)</a>          71.9%  ▁····▂▁▁▅▆●█ beats 30/45  hard · avg 20%          1.1%  at its level · noisy · small run
+<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-mimo-v2-6-pro-none-mini-swe-agent-regrade.json">Terminal-Bench 4.1</a>                       27.0%  ▁▁▁··▄·▁●█▄▅ beats 8/22   very hard · avg 1.1%    8.7%  sharp · at its level · noisy
+<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/5711b268169967567844e1e560e8a3966da959b1/README.md">Terminal-Bench 2.1 (maker)</a>               89.9%  ▁·▁·▁▁▄▃▅█▆● beats 73/75  hard · avg 25%          4.9%  sharp · small run
+<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/5711b268169967567844e1e560e8a3966da959b1/README.md">OSWorld-Verified (maker)</a>                 82.0%  █▃·▂▅▂▅▂▅▃●▆ beats 24/28  hard · avg 27%          3.9%  small run
+<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/5711b268169967567844e1e560e8a3966da959b1/README.md">Agents' Last Exam (metric/harness…</a>       31.6%  ▃·▃▃█●▅▃█·▅▃ beats 6/16   very hard · avg 7.0%    2.8%  at its level · small run
+<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/5711b268169967567844e1e560e8a3966da959b1/README.md">Toolathlon-Verified (maker)</a>              76.9%  ▁·▁▁▄▃··▁▃●▇ beats 16/21  hard · avg 33%          1.7%  at its level · small run
+<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/5711b268169967567844e1e560e8a3966da959b1/README.md">DeepSWE v1.1 (resolved) (maker)</a>          71.9%  ▁····▂▁▁▅▆●█ beats 30/45  hard · avg 21%          1.1%  at its level · noisy · small run
 </pre>
 
 </details>
@@ -46,30 +46,30 @@ Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [GPT-5.5](gpt-5-5.md) here, though they ran
 
 <pre>
 test                             result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1625.4  ▁▂▃▂▅█▄▇●▆▂▂ beats 115/146  avg 1005           18%  sharp
-<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/5711b268169967567844e1e560e8a3966da959b1/README.md">DeepSWE v1.1 (resolved) (maker)</a>   71.9%  ▁····▂▁▁▅▆●█ beats 30/45    hard · avg 20%    1.1%  at its level · noisy · small run
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1626.5  ▁▂▃▂▅█▄▆●▆▂▂ beats 115/147  avg 1005           18%  sharp
+<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/5711b268169967567844e1e560e8a3966da959b1/README.md">DeepSWE v1.1 (resolved) (maker)</a>   71.9%  ▁····▂▁▁▅▆●█ beats 30/45    hard · avg 21%    1.1%  at its level · noisy · small run
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #27 of 411 · 9.1% of its score</summary>
+<details><summary>chat &amp; writing · #27 of 411 · 9.3% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md) here, though they rank higher overall. Trails [Gemini 3.6 Flash](gemini-3-6-flash.md), [Muse Spark 1.2](muse-spark-1-2.md), [Muse Spark 1.1](muse-spark-1-1.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1481.3  ▁▁▁▂▃▃▃▆▆▇█● beats 367/394  avg 1264      9.1%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1481.3  ▁▁▁▂▃▃▃▆▆▇█● beats 367/394  avg 1264      9.3%  blunt
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #54 of 158 · 6.5% of its score</summary>
+<details><summary>vision &amp; documents · #54 of 158 · 6.6% of its score</summary>
 
 Trails [Qwen3.6 Flash](qwen3-6-flash.md), [Gemma 4 31B](gemma-4-31b.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1246.9  ▁▁▂▂▂▂▃▅▅▆●█ beats 105/156  avg 1067      6.5%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1246.9  ▁▁▂▂▂▂▃▅▅▆●█ beats 105/156  avg 1067      6.6%  blunt
 </pre>
 
 </details>
@@ -78,9 +78,9 @@ test                             result  vs the others in its run    difficulty 
 
 <pre>
 test                            result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/5711b268169967567844e1e560e8a3966da959b1/README.md">AutomationBench v1.0.6 (maker)</a>   53.1%  ▁···▁·▁▁··●▂ beats 8/12   very hard · avg 8.3%    2.9%  at its level · small run
-<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/5711b268169967567844e1e560e8a3966da959b1/README.md">SEC-Bench Pro (pass@1) (maker)</a>   66.3%  ▄·▄▄▄·█●···▄ beats 6/7    very hard · avg 8.7%    2.7%  at its level · small run
-<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/5711b268169967567844e1e560e8a3966da959b1/README.md">ExploitGym (pass@1) (maker)</a>      17.8%  ▄·▄··█·▄●··▄ beats 5/6    very hard · avg 0.8%    2.3%  noisy · small run
+<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/5711b268169967567844e1e560e8a3966da959b1/README.md">AutomationBench v1.0.6 (maker)</a>   53.1%  ▁···▁·▁▁··●▂ beats 8/12   very hard · avg 8.3%    3.0%  at its level · small run
+<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/5711b268169967567844e1e560e8a3966da959b1/README.md">SEC-Bench Pro (pass@1) (maker)</a>   66.3%  ▄·▄▄▄·█●···▄ beats 6/7    very hard · avg 8.7%    2.8%  at its level · small run
+<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/5711b268169967567844e1e560e8a3966da959b1/README.md">ExploitGym (pass@1) (maker)</a>      17.8%  ▄·▄··█·▄●··▄ beats 5/6    very hard · avg 0.8%    2.4%  noisy · small run
 </pre>
 
 </details>
@@ -91,9 +91,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ffe031f9e47ece0bec0b26e9c9b2fb94b9c1c880/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     4   59% ▇▇▇▇▇▇▇
-<a name="first-party-xiaomi"></a><a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/5711b268169967567844e1e560e8a3966da959b1/README.md">Xiaomi MiMo official model cards and do…</a>        9   32% ▇▇▇▇
-<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-mimo-v2-6-pro-none-mini-swe-agent-regrade.json">Terminal-Bench 4.0 official leaderboard…</a>        1    8% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     4   57% ▇▇▇▇▇▇▇
+<a name="first-party-xiaomi"></a><a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/5711b268169967567844e1e560e8a3966da959b1/README.md">Xiaomi MiMo official model cards and do…</a>        9   33% ▇▇▇▇
+<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-mimo-v2-6-pro-none-mini-swe-agent-regrade.json">Terminal-Bench 4.0 official leaderboard…</a>        1    9% ▇
 prior: pull toward the middle                        0% ▇
 weighted average                                   = 75.8
 </pre>

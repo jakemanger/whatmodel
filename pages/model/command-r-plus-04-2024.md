@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●█▇▅▆▄▄▂▁▁   #292 of 330*    0.6%      1
-coding          ▁▁▁▃▅●█▇▆▃▃▁    #361 of 484     46%      5
+agent tasks     ▁▁●█▇▆▆▄▄▂▁▁   #292 of 330*    0.6%      1
+coding          ▁▁▁▃▅●█▇▆▄▄▁    #361 of 484     46%      5
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄    #283 of 411     10%      3
-math            ▁▁▃●▇▅▄█▄▁▁▁   #404 of 456*    8.9%      2
+math            ▁▁▃●█▆▅█▄▂▁▁   #408 of 459*    8.9%      2
 </pre>
 
 <details><summary>agent tasks · #292 of 330 · 0.6% of its score</summary>
@@ -56,12 +56,12 @@ Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   33.1%  ▂▁▁▅█●▄▃▃▅▃▁ beats 28/60   medium · avg 49%    5.6%  sharp · at its level
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1214.0  ▂▁▂▁▃▇█▆▇●▂▂ beats 86/95   avg 1192            2.4%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1261.9  ▁▁▁▂▃▃●▆▆▇█▃ beats 98/394  avg 1264            2.3%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1261.9  ▁▁▁▂▃▃●▆▆▇█▃ beats 98/394  avg 1264            2.2%  blunt
 </pre>
 
 </details>
 
-<details><summary>math · #404 of 456 · 8.9% of its score</summary>
+<details><summary>math · #408 of 459 · 8.9% of its score</summary>
 
 Trails [GPT-Neo 1.3B](gpt-neo-1-3b.md), [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md) here, though they rank lower overall.
 
@@ -79,7 +79,7 @@ test                                result  vs the others in its run  difficulty
 test                                          result  vs the others in its run  difficulty           counts  why
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">MMLU-Redux (ZeroEval, 2,778 quest…</a>             68.6%  ▁·▁▁▄●▄▅█▄▂▁ beats 14/53  easy · avg 76%          13%  at its level
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                           32.2%  ▁▁▁▂▂▃▂●▆▃▅▃ beats 32/61  medium · avg 39%        10%  at its level
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  36.7624 WB-Score  ▁·▁▁·▃█▄●▆▅▆ beats 22/52  avg 43.871 WB-Score    2.8%  sharp
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  36.7624 WB-Score  ▁·▁▁·▃█▄●▆▅▆ beats 22/52  avg 43.868 WB-Score    2.8%  sharp
 <a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">MMLU-Pro (Vector Institute, Inspe…</a>             44.1%  ●····▃▅·▃▅·█ beats 0/9    medium · avg 59%       2.5%  at its level
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>             13.9%  ▁▁▃●██▁▁·▁▁▁ beats 19/57  hard · avg 17%         2.1%  sharp
 <a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">GPQA Diamond (Vector Institute, I…</a>             31.9%  ●··▃▃▃▃·▃·▃█ beats 0/9    hard · avg 41%         1.7%  sharp

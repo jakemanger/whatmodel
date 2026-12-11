@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #352 of 411*     11%      2
-math            ▁▁●▅▇▅▄█▄▁▁▁   #410 of 456*     30%      2
+math            ▁▁●▅█▆▅█▄▂▁▁   #413 of 459*     30%      2
 </pre>
 
 <details><summary>chat &amp; writing · #352 of 411 · 11% of its score</summary>
@@ -32,7 +32,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #410 of 456 · 30% of its score</summary>
+<details><summary>math · #413 of 459 · 30% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 

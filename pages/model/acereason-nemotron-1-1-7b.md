@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃▅●█▇▆▃▃▁   #347 of 484     98%      3
+coding  ▁▁▁▃▅●█▇▆▄▄▁   #347 of 484     98%      3
 </pre>
 
 <details><summary>coding · #347 of 484 · 98% of its score</summary>
@@ -25,7 +25,7 @@ Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Easy) (…</a>   42.3%  ●·▄····▄▄▄█▄ beats 0/7    medium · avg 47%         47%  at its level
+<a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Easy) (…</a>   42.3%  ●·▄····▄▄▄█▄ beats 0/7    medium · avg 47%         46%  at its level
 <a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Medium)…</a>    1.8%  ●▃····▃·█·▃▃ beats 0/7    very hard · avg 2.7%     30%  sharp · too hard for it
 <a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench v6 (Aug 2024–May 20…</a>   55.2%  ●▄···▄·▄▄█·▄ beats 0/7    medium · avg 58%         22%  at its level
 </pre>

@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█●▅▆▄▄▂▁▁   #216 of 330*    3.0%      2
-coding              ▁▁▁▃▅●█▇▆▃▃▁   #356 of 484*    3.8%      1
+agent tasks         ▁▁▄█●▆▆▄▄▂▁▁   #216 of 330*    3.0%      2
+coding              ▁▁▁▃▅●█▇▆▄▄▁   #356 of 484*    3.8%      1
 chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄   #204 of 411*    2.8%      1
-math                ▁▁▃▅▇▅●█▄▁▁▁    #209 of 456     12%      4
-vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄    #115 of 158     49%     16
+math                ▁▁▃▅█●▅█▄▂▁▁    #212 of 459     12%      4
+vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄    #115 of 158     50%     16
 </pre>
 
 <details><summary>agent tasks · #216 of 330 · 3.0% of its score</summary>
@@ -57,7 +57,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #209 of 456 · 12% of its score</summary>
+<details><summary>math · #212 of 459 · 12% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md) here, though they rank higher overall. Trails [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [OpenThinker3 7B](openthinker3-7b.md), [Olmo 3 7B Think](olmo-3-7b-think.md) here, though they rank lower overall.
 
@@ -71,7 +71,7 @@ test                          result  vs the others in its run  difficulty      
 
 </details>
 
-<details><summary>vision &amp; documents · #115 of 158 · 49% of its score</summary>
+<details><summary>vision &amp; documents · #115 of 158 · 50% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md) here, though they rank higher overall. Trails [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank lower overall.
 

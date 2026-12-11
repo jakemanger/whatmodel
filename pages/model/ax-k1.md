@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃▅▆█●▆▃▃▁   #177 of 484*     15%      2
-math    ▁▁▃▅▇▅▄●▄▁▁▁   #150 of 456*     11%      1
+coding  ▁▁▁▃▅▇█●▆▄▄▁   #177 of 484*     15%      2
+math    ▁▁▃▅█▆▅●▄▂▁▁   #153 of 459*     11%      1
 </pre>
 
 <details><summary>coding · #177 of 484 · 15% of its score</summary>
@@ -32,7 +32,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #150 of 456 · 11% of its score</summary>
+<details><summary>math · #153 of 459 · 11% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 30B-A3B Thinking](qwen3-vl-30b-a3b-thinking.md) here, though they rank lower overall.
 
@@ -50,7 +50,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2608.30181v1">GPQA Diamond (maker)</a>                 76.4%  ●·····▄█▄▄·▄ beats 0/6    hard · avg 45%           41%  sharp · at its level
 <a href="https://arxiv.org/html/2608.30181v1">Global-MMLU-Lite (maker)</a>             77.8%  ●······▅··█▃ beats 0/6    medium · avg 63%         16%  at its level
 <a href="https://arxiv.org/html/2608.30181v1">Humanity's Last Exam (maker)</a>          8.3%  ●········█·▂ beats 0/6    very hard · avg 5.5%    8.9%  typical
-<a href="https://arxiv.org/html/2608.30181v1">IFBench (aggregation unspecified)…</a>   63.2%  ●······█▃▃·▃ beats 0/6    medium · avg 46%        8.3%  at its level
+<a href="https://arxiv.org/html/2608.30181v1">IFBench (aggregation unspecified)…</a>   63.2%  ●······█▃▃·▃ beats 0/6    medium · avg 46%        8.4%  at its level
 </pre>
 
 </details>

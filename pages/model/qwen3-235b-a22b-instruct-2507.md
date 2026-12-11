@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▄█●▅▆▄▄▂▁▁   #183 of 330     25%     10
-coding          ▁▁▁▃▅▆█●▆▃▃▁   #182 of 484     18%      7
+agent tasks     ▁▁▄█●▆▆▄▄▂▁▁   #183 of 330     25%     10
+coding          ▁▁▁▃▅▇█●▆▄▄▁   #181 of 484     18%      7
 chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄    #99 of 411    7.7%      3
-math            ▁▁▃▅▇▅▄●▄▁▁▁    #95 of 456     12%      5
+math            ▁▁▃▅█▆▅●▄▂▁▁    #97 of 459     12%      5
 </pre>
 
 <details><summary>agent tasks · #183 of 330 · 25% of its score</summary>
@@ -28,11 +28,11 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">τ²-bench Telecom</a>                     22.5%  █●··███···██ beats 1/6      very hard · avg 9.0%    6.9%  sharp · at its level · small run · seve…
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">τ²-bench Telecom</a>                     22.5%  █●··███···██ beats 1/6      very hard · avg 9.0%    7.0%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">τ²-bench Retail</a>                      70.5%  ▅···●·▃····▃ beats 2/6      medium · avg 42%        4.0%  at its level · several runs
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">τ²-bench Airline</a>                     36.0%  ●·▄··▄···█▄▄ beats 0/6      hard · avg 23%          3.1%  at its level · several runs
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">τ-bench Retail (maker)</a>               71.3%  ▁····▃·▂▇█●▆ beats 22/28    hard · avg 33%          3.0%  at its level · several runs
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">SWE-bench Verified</a>                   42.0%  ▁▁▁▁▁▁▂●█▆▁▁ beats 30/143   hard · avg 17%          2.5%  sharp · at its level
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">SWE-bench Verified</a>                   42.0%  ▁▁▁▁▁▁▂●█▆▁▁ beats 30/144   hard · avg 18%          2.5%  sharp · at its level
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">τ-bench Airline (maker)</a>              44.0%  ▁▁▁·▅▄▁●▇▁▁▇ beats 13/28    hard · avg 20%          2.0%  at its level · several runs
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>      48.0%  ▁▁▁▂██▅●▆▂▂▂ beats 54/77    hard · avg 32%          1.4%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">BFCL v3 (maker)</a>                      70.9%  ▁▁▁▁▁▃▅█▇▅●▁ beats 158/174  medium · avg 56%        0.8%  blunt · at its level · several runs
@@ -42,7 +42,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>coding · #182 of 484 · 18% of its score</summary>
+<details><summary>coding · #181 of 484 · 18% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
@@ -50,7 +50,7 @@ Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">Aider polyglot (225 exercises, tw…</a>   57.3%  ▂▁▁▃▆▃▄▆●▃▄▂ beats 49/71   very hard · avg 9.1%    5.5%  sharp · at its level
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">LiveCodeBench v6 (Feb–May 2025) (…</a>   51.8%  ▁▁▃▁●▅▄▇▅▅▃█ beats 5/38    hard · avg 28%          2.9%  at its level · several runs
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">SWE-bench Verified</a>                   42.0%  ▁▁▁▁▁▁▂●█▆▁▁ beats 30/143  hard · avg 17%          2.5%  sharp · at its level
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">SWE-bench Verified</a>                   42.0%  ▁▁▁▁▁▁▂●█▆▁▁ beats 30/144  hard · avg 18%          2.5%  sharp · at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">LiveCodeBench (version unspecifie…</a>   46.5%  █·······▄●▄▄ beats 3/5     hard · avg 21%          2.1%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">MultiPL-E (maker)</a>                    87.9%  ▃··▄·▅▅▇▄█▃● beats 31/31   easy · avg 69%          1.6%  several runs
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">MBPP+</a>                                79.9%  ▃·····▃●▃··▃ beats 3/6     medium · avg 61%        1.5%  typical
@@ -72,7 +72,7 @@ test                              result  vs the others in its run    difficulty
 
 </details>
 
-<details><summary>math · #95 of 456 · 12% of its score</summary>
+<details><summary>math · #97 of 459 · 12% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [Qwen3.7 Plus](qwen3-7-plus.md) here, though they rank higher overall. Trails [Granite 4.2 30B](granite-4-2-30b.md) here, though they rank lower overall.
 
@@ -96,16 +96,16 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">GPQA Diamond</a>                         77.4%  █·█·█··█●··█ beats 4/5     hard · avg 40%          3.2%  sharp · at its level
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">GPQA (subset unspecified) (maker)</a>    77.5%  ▂▁▂▂▄▃▆▃▅█●▃ beats 95/108  hard · avg 45%          2.6%  sharp · at its level
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">INCLUDE (maker)</a>                      79.5%  ▂····▂▂▅▄▄●▄ beats 27/37   medium · avg 58%        2.4%  at its level · several runs
-<a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">MMLU-Redux (maker)</a>                   93.1%  ▁▁▂▁▂▄▄▄▆▆●▄ beats 58/69   easy · avg 79%          2.2%  several runs
+<a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">MMLU-Redux (maker)</a>                   93.1%  ▁▁▂▁▂▄▄▅▆▇●▄ beats 60/71   easy · avg 79%          2.2%  several runs
 <a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/tree/3e9c9d1a8402aff82356815c106cecaea65cb7d9/qwen3-235b-a22b-instruct-2507">ARC-AGI-1 public evaluation set (…</a>   17.0%  ▁·▇●▁·█▇▁·▇▃ beats 7/27    very hard · avg 4.8%    2.1%  sharp · at its level · noisy
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">Creative Writing v3 (maker)</a>          87.5%  ▂····▂▆··▆█● beats 13/14   easy · avg 70%          1.7%  several runs
-<a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">SuperGPQA (maker)</a>                    62.6%  ▃▁▂▂▅▆▃▇▆▆●▅ beats 41/53   medium · avg 37%        1.6%  at its level · several runs
+<a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">SuperGPQA (maker)</a>                    62.6%  ▃▁▂▂▄▅▃▆▆▅●▄ beats 42/55   medium · avg 37%        1.6%  at its level · several runs
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">MMLU-ProX (maker)</a>                    79.4%  ▁·▁▁▁▂▁▃▃●▅▄ beats 23/36   medium · avg 59%        1.5%  several runs
-<a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Instruct-2507/blob/ac9c66cc9b46af7306746a9250f23d47083d689e/README.md">SimpleQA (maker)</a>                     54.3%  ▄▄▄▆█▆███·▂● beats 31/32   hard · avg 19%          1.5%  at its level · small run · several runs
-<a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">WritingBench (maker)</a>                 85.2%  ▁▁▁▂▁··▅●▂▂▁ beats 13/21   easy · avg 71%          1.3%  several runs
+<a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Instruct-2507/blob/ac9c66cc9b46af7306746a9250f23d47083d689e/README.md">SimpleQA (maker)</a>                     54.3%  ▃▃▃▅▆▆▅█▅▂▂● beats 32/34   hard · avg 19%          1.5%  at its level · small run · several runs
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">CMMLU</a>                                88.1%  █····▄··▄▄●▄ beats 5/6     medium · avg 68%        1.3%  typical
+<a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">WritingBench (maker)</a>                 85.2%  ▁▁▁▂▁··▅●▂▂▁ beats 13/21   easy · avg 71%          1.3%  several runs
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">LiveBench 2024-11-25 (maker)</a>         75.4%  ▄··▂·▂·▂●▆▂▂ beats 7/13    medium · avg 56%        1.3%  at its level · several runs
-<a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Instruct-2507/blob/ac9c66cc9b46af7306746a9250f23d47083d689e/README.md">ChineseSimpleQA (maker)</a>              84.3%  ▄··▄▄▄··▄··● beats 6/6     medium · avg 61%        1.2%  small run · several runs
+<a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Instruct-2507/blob/ac9c66cc9b46af7306746a9250f23d47083d689e/README.md">ChineseSimpleQA (maker)</a>              84.3%  ▃··▃▃▃·▃▃··● beats 8/8     medium · avg 61%        1.2%  small run · several runs
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">C-Eval</a>                               92.7%  █····▄·▄·▄▄● beats 6/6     medium · avg 69%        1.2%  typical
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">Multi-IF (aggregation unspecified…</a>   77.5%  ▁▁▁▁▁▁▃▄●▅▁▂ beats 26/42   medium · avg 60%        1.2%  several runs
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">COLLIE (constrained text generati…</a>   49.7%  ▄···▄●▄····█ beats 2/6     hard · avg 31%          1.1%  at its level

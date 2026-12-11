@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▁▃▆█▇●█▄▁▁▁   #224 of 556*     23%      1
+math  ▁▁▃▆█▇●█▄▁▁▁   #226 of 559*     23%      1
 </pre>
 
-<details><summary>math · #224 of 556 · 23% of its score</summary>
+<details><summary>math · #226 of 559 · 23% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md), [GPT-4.1](gpt-4-1.md) here, though they rank higher overall. Trails [OpenThinker3 7B](openthinker3-7b.md) here, though they rank lower overall.
 

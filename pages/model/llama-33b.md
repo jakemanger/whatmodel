@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁●▄▆█▇▆▃▃▁   #522 of 554     13%      2
-math    ▁▁▃▆●▇▅█▄▁▁▁   #372 of 556     19%      3
+coding  ▁▁▁●▅▆█▇▆▃▃▁   #521 of 554     13%      2
+math    ▁▁▃▆●▇▆█▄▁▁▁   #373 of 559     19%      3
 </pre>
 
-<details><summary>coding · #522 of 554 · 13% of its score</summary>
+<details><summary>coding · #521 of 554 · 13% of its score</summary>
 
-Beats [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md), [Molmo 7B-D (0924)](molmo-7b-d.md) here, though they rank higher overall. Trails [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md), [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md) here, though they rank lower overall.
+Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md), [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md) here, though they rank lower overall.
 
 <pre>
 test       result  vs the others in its run  difficulty        counts  why
@@ -32,7 +32,7 @@ test       result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>math · #372 of 556 · 19% of its score</summary>
+<details><summary>math · #373 of 559 · 19% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Llama 3.1 70B Instruct](llama-3-1-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
 
@@ -70,7 +70,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-30B/llama-30B_common_sense_reasoning_0-shot.json">Winograd Schema Challenge (WSC273)</a>   86.8%  ▄▄·▄·▄··█··● beats 7/7    very easy · avg 93%    0.6%  blunt
 <a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset (negation),…</a>   52.4%  █▁····●▁·▁·▁ beats 10/14  hard · avg 67%         0.5%  sharp · too hard for it · noisy
 <a href="https://aclanthology.org/2023.findings-emnlp.152.pdf">12-dataset text classification, 4…</a>   72.2%  ▂▂··▂·█···▂● beats 8/8    easy · avg 79%         0.5%  blunt · at its level
-<a href="https://arxiv.org/html/2302.13971v1">Social IQA (maker)</a>                   50.4%  ▁·▁██▄●▁▂▃▇▁ beats 35/59  medium · avg 63%       0.5%  blunt · at its level
+<a href="https://arxiv.org/html/2302.13971v1">Social IQA (maker)</a>                   50.4%  ▁·▁██▄●▁▂▃▇▂ beats 35/61  medium · avg 63%       0.5%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.760.pdf">IndoMMLU (zero-shot)</a>                 26.5%  ▅▃▅··●···▃▃█ beats 5/10   hard · avg 37%         0.1%  blunt · noisy
 </pre>
 

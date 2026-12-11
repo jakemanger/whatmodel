@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●▆█▇▆▃▃▁   #398 of 484*    4.9%      1
+coding          ▁▁▁▃●▇█▇▆▄▄▁   #398 of 484*    4.9%      1
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄    #334 of 411     58%      5
-math            ▁▁▃▅▇●▄█▄▁▁▁   #236 of 456*    6.5%      1
+math            ▁▁▃▅█●▅█▄▂▁▁   #238 of 459*    6.5%      1
 </pre>
 
 <details><summary>coding · #398 of 484 · 4.9% of its score</summary>
@@ -47,7 +47,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #236 of 456 · 6.5% of its score</summary>
+<details><summary>math · #238 of 459 · 6.5% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md) here, though they rank lower overall.
 
@@ -63,7 +63,7 @@ test           result  vs the others in its run  difficulty      counts  why
 <pre>
 test                                          result  vs the others in its run    difficulty           counts  why
 <a href="https://arxiv.org/html/2311.10702v2">BIG-Bench Hard (maker)</a>                         66.0%  ▁·····▂█▂●·▁ beats 21/25    easy · avg 75%          13%  sharp · at its level
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro…</a>  27.9838 WB-Score  ▁·▁▁·▃●▄▇▆▅▆ beats 10/52    avg 43.871 WB-Score    9.0%  sharp
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro…</a>  27.9838 WB-Score  ▁·▁▁·▃●▄▇▆▅▆ beats 10/52    avg 43.868 WB-Score    9.0%  sharp
 <a href="https://arxiv.org/html/2311.10702v2">MMLU (maker)</a>                                   67.8%  ▁▁▃▃▄█▄▁●··▁ beats 23/25    medium · avg 73%       5.5%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>             74.1%  ▃▁▁▁▁▁▁▁▂█●▁ beats 213/276  medium · avg 72%       2.1%  at its level · noisy
 <a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>             35.8%  ▂··▁●▂▂▂█▅▁▂ beats 3/25     medium · avg 59%       1.3%  blunt · at its level

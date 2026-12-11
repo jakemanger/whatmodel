@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃●▆█▇▆▃▃▁   #405 of 484     29%      7
+coding  ▁▁▁▃●▇█▇▆▄▄▁   #405 of 484     29%      7
 math    █··········●      #1 of 2*     13%      2
 </pre>
 
@@ -53,9 +53,9 @@ test           result  vs the others in its run    difficulty           counts  
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                 17.7%  ▁▁▁▂●▃▂█▆▃▅▃ beats 11/61    medium · avg 39%     35%  typical
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">BIG-Bench Hard (maker)</a>               48.1%  ▁▁▁▁▂▄●▆█▃▃▁ beats 55/156   medium · avg 72%    7.5%  sharp · at its level · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">MMLU (maker)</a>                         55.7%  ▁▁▁▁▁▂▂●█▇▆▃ beats 71/221   easy · avg 77%      6.1%  at its level · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">C-Eval (maker)</a>                       60.1%  ▁···▁▁▂▁●▂▃█ beats 8/36     medium · avg 73%    3.6%  at its level · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">CMMLU (maker)</a>                        62.5%  ▅·●···█▃▃▅██ beats 3/16     easy · avg 75%      3.2%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">MMLU (maker)</a>                         55.7%  ▁▁▁▁▁▂▂●█▇▆▄ beats 71/223   easy · avg 77%      6.1%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">C-Eval (maker)</a>                       60.1%  ▁···▁▁▂●▂▂█▆ beats 8/38     medium · avg 73%    3.6%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">CMMLU (maker)</a>                        62.5%  ▄·●···█·▆▆▆▄ beats 3/18     easy · avg 75%      3.2%  at its level · small run
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   63.3%  ▃▁▁▁▁▁▁▁●█▅▁ beats 102/276  medium · avg 72%    2.8%  at its level · noisy
 </pre>
 

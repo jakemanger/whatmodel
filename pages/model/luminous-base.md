@@ -31,7 +31,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://aleph-alpha.com/luminous-performance-benchmarks/">ARC Easy (maker)</a>                     70.3%  ▁▃▄█●▄▁·▁▁·▁ beats 67/101  easy · avg 74%         6.8%  at its level · small run
 <a href="https://aleph-alpha.com/luminous-performance-benchmarks/">HellaSwag (maker)</a>                    53.3%  ▁▁▁▂▂▂●▆██▄▂ beats 27/137  medium · avg 56%       5.8%  at its level · small run
 <a href="https://aleph-alpha.com/luminous-performance-benchmarks/">LAMBADA (OpenAI version), last-wo…</a>   70.2%  ▁·····▁▁▃▃●█ beats 55/86   easy · avg 73%         5.5%  at its level · small run
-<a href="https://aleph-alpha.com/luminous-performance-benchmarks/">PIQA (maker)</a>                         77.3%  ▁▁▂▂▄▆●▄▁▁·▁ beats 65/125  medium · avg 79%       5.4%  at its level · small run
+<a href="https://aleph-alpha.com/luminous-performance-benchmarks/">PIQA (maker)</a>                         77.3%  ▁▁▂▂▄▆●▄▂▁·▁ beats 65/127  medium · avg 79%       5.4%  at its level · small run
 </pre>
 
 </details>

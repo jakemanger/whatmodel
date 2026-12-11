@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-coding          ▁▁●▃▅▆█▇▆▃▃▁   #468 of 484     70%      5
+coding          ▁▁●▃▅▇█▇▆▄▄▁   #468 of 484     70%      5
 chat &amp; writing  ▁▁●▄▆▄▆█▇▇█▄   #399 of 411     20%      4
 </pre>
 
@@ -53,7 +53,7 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                                          result  vs the others in its run   difficulty           counts  why
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  -9.6919 WB-Score  ●·▁▁·▃█▄▇▆▅▆ beats 0/52    avg 43.871 WB-Score    7.7%  sharp
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  -9.6919 WB-Score  ●·▁▁·▃█▄▇▆▅▆ beats 0/52    avg 43.868 WB-Score    7.7%  sharp
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>             34.3%  ▃▁●▁▁▁▁▁▂█▅▁ beats 40/276  medium · avg 72%       1.1%  noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>             27.6%  ▃·●▁▂▁▂▅█▇▄▁ beats 10/100  medium · avg 68%       0.5%  sharp · noisy
 </pre>

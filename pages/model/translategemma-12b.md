@@ -22,7 +22,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 test             result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/pdf/2601.09012v2">WMT24++ (maker)</a>   83.5%  █···█·█··█●█ beats 4/5    easy · avg 73%     59%  blunt
+<a href="https://arxiv.org/pdf/2601.09012v2">WMT24++ (maker)</a>   83.5%  █···█·█··█●█ beats 4/5    easy · avg 73%     58%  blunt
 </pre>
 
 </details>
@@ -33,8 +33,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="paper-2601.09012v2-translategemma"></a><a href="https://arxiv.org/pdf/2601.09012v2">TranslateGemma Technical Report (submit…</a>        1   59% ▇▇▇▇▇▇▇
-prior: pull toward the middle                       41% ▇▇▇▇▇
+<a name="paper-2601.09012v2-translategemma"></a><a href="https://arxiv.org/pdf/2601.09012v2">TranslateGemma Technical Report (submit…</a>        1   58% ▇▇▇▇▇▇▇
+prior: pull toward the middle                       42% ▇▇▇▇▇
 weighted average                                   = 62.8
 </pre>
 

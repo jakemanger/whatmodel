@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  █·█······█·●      #1 of 4*    2.6%      2
-math    ▁▁▃▆█●▅█▄▁▁▁   #300 of 556     21%      3
+math    ▁▁▃▆█●▆█▄▁▁▁   #299 of 559     21%      3
 </pre>
 
 <details><summary>coding · #1 of 4 · 2.6% of its score</summary>
@@ -30,7 +30,7 @@ test               result  vs the others in its run   difficulty        counts  
 
 </details>
 
-<details><summary>math · #300 of 556 · 21% of its score</summary>
+<details><summary>math · #299 of 559 · 21% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
@@ -55,8 +55,8 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         71.3%  ▁···▁··▃▁▅▅● beats 15/18    easy · avg 75%          4.5%  at its level · several runs
 <a href="https://arxiv.org/html/2201.11903v6">MAWPS (CoT-paper union) (maker)</a>      93.3%  ▅▃█···▅·▃▃▃● beats 12/12    very easy · avg 94%     4.3%  sharp
 <a href="https://arxiv.org/html/2203.11171v4">ARC Challenge (maker)</a>                85.2%  ▄▁▂▂▄▇█▅▂●▁▁ beats 133/145  easy · avg 86%          3.8%  sharp · at its level · several runs
-<a href="https://aclanthology.org/2023.eacl-main.7.pdf">WinoGrande (maker)</a>                   80.1%  ▄····▄··▄·█● beats 6/6      easy · avg 85%          2.4%  at its level · several runs
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Sports Understanding (m…</a>   80.5%  █·····▃·▁·▄● beats 12/12    medium · avg 81%        2.4%  sharp · at its level
+<a href="https://aclanthology.org/2023.eacl-main.7.pdf">WinoGrande (maker)</a>                   80.1%  ▄····▄··▄·█● beats 6/6      easy · avg 85%          2.4%  at its level · several runs
 <a href="https://arxiv.org/html/2204.02311v5">Natural Questions (closed book) (…</a>   21.2%  ▂▁▁▁▂▄▄▃▅●▅▁ beats 43/68    hard · avg 33%          2.0%  at its level · several runs
 <a href="https://arxiv.org/html/2204.02311v5">TriviaQA (maker)</a>                     76.9%  ▁▁▂▂▄▄▃▆▅█●▃ beats 75/82    easy · avg 80%          1.8%  several runs
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Date Understanding (mak…</a>   49.0%  ▃·▅·▅▃▅·▃▃·● beats 11/12    medium · avg 53%        1.7%  at its level
@@ -75,7 +75,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2204.02311v5">ANLI Round 2 (prompted) (maker)</a>      44.2%  █▅▃▅▃▃▅▃█··● beats 16/16    hard · avg 45%          0.6%  small run
 <a href="https://arxiv.org/html/2204.02311v5">Story Cloze Test (maker)</a>             84.6%  ▃▃▃▂▅█▅●▁··▂ beats 44/50    easy · avg 89%          0.6%  blunt · at its level · small run · seve…
 <a href="https://arxiv.org/html/2206.14858v2">OCWCourses (Minerva) (maker)</a>          7.1%  ▄·····▄●··▄▄ beats 2/5      hard · avg 16%          0.6%  typical
-<a href="https://arxiv.org/html/2204.02311v5">PIQA (maker)</a>                         82.3%  ▁▁▂▂▄▆█●▁▁·▁ beats 109/125  easy · avg 86%          0.5%  blunt · at its level · several runs
+<a href="https://arxiv.org/html/2204.02311v5">PIQA (maker)</a>                         82.3%  ▁▁▂▂▄▆█●▂▁·▁ beats 109/127  easy · avg 86%          0.5%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2204.02311v5">RTE (prompted) (maker)</a>               72.9%  ▅▃·▃··▅·▅▅▃● beats 13/13    medium · avg 75%        0.5%  at its level · small run
 <a href="https://arxiv.org/html/2203.11171v4">AddSub (maker)</a>                       91.9%  █·········█● beats 2/2      very easy · avg 90%     0.5%  small run
 <a href="https://arxiv.org/html/2204.02311v5">LAMBADA (OpenAI version), last-wo…</a>   77.9%  ▁·····▁▁▃▃█● beats 84/86    easy · avg 84%          0.4%  blunt · several runs

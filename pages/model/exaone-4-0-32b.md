@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█●▅▆▄▄▂▁▁    #201 of 330     32%      7
-coding          ▁▁▁▃▅▆●▇▆▃▃▁   #263 of 484*    6.6%      2
+agent tasks     ▁▁▄█●▆▆▄▄▂▁▁    #201 of 330     32%      7
+coding          ▁▁▁▃▅▇●▇▆▄▄▁   #263 of 484*    6.6%      2
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #208 of 411*    1.7%      1
-math            ▁▁▃▅▇▅●█▄▁▁▁    #182 of 456     18%      4
+math            ▁▁▃▅█▆●█▄▂▁▁    #184 of 459     18%      4
 </pre>
 
 <details><summary>agent tasks · #201 of 330 · 32% of its score</summary>
@@ -45,7 +45,7 @@ Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-236B-A23B/blob/61e6d578eb102b578e5704e2916ac841df9eca0a/README.md#evaluation-results">LiveCodeBench v6 (window unspecif…</a>   66.7%  ▂▃▄▄▅█●▆▇▇▄▆ beats 31/72  medium · avg 47%        3.6%  at its level · small run
+<a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-236B-A23B/blob/61e6d578eb102b578e5704e2916ac841df9eca0a/README.md#evaluation-results">LiveCodeBench v6 (window unspecif…</a>   66.7%  ▂▃▄▄▅█●▆▇▇▄▆ beats 31/72  medium · avg 47%        3.7%  at its level · small run
 <a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-236B-A23B/blob/61e6d578eb102b578e5704e2916ac841df9eca0a/README.md#evaluation-results">LiveCodeBench Pro 2025Q2 (Medium)…</a>    4.8%  ▆··▅▂●█▂▃▂▃▂ beats 8/23   very hard · avg 3.6%    3.0%  sharp · small run
 </pre>
 
@@ -62,7 +62,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #182 of 456 · 18% of its score</summary>
+<details><summary>math · #184 of 459 · 18% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md), [Qwen3-VL 4B Thinking](qwen3-vl-4b-thinking.md), [Nemotron 3 Nano 30B-A3B](nemotron-3-nano-30b-a3b.md) here, though they rank lower overall.
 
@@ -82,16 +82,16 @@ test                        result  vs the others in its run  difficulty        
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">GPQA Diamond (maker)</a>                 75.4%  █···▄▄···●·█ beats 4/6      medium · avg 52%         11%  sharp · at its level
 <a href="https://aclanthology.org/2026.eacl-short.17.pdf">KCL-Essay vanilla</a>                    32.6%  ▁···▁▃▂●▂▃▃▂ beats 11/23    hard · avg 18%          5.4%  at its level
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">MMLU-Pro (maker)</a>                     81.8%  ▁▁·▁▁▁▃▂▄▅●▁ beats 141/197  medium · avg 63%        4.7%  typical
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">MMLU-Pro (maker)</a>                     81.8%  ▁▁·▁▁▁▃▂▄▅●▁ beats 143/199  medium · avg 63%        4.7%  typical
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   86.6%  ▂·▂▂·▂·●▃·█▃ beats 5/14     easy · avg 81%          3.9%  typical
 <a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-236B-A23B/blob/61e6d578eb102b578e5704e2916ac841df9eca0a/README.md#evaluation-results">Humanity's Last Exam (maker)</a>         10.6%  ▁▁▁▄●▆▅█▆▂▂▁ beats 21/120   very hard · avg 4.3%    2.9%  small run
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), val…</a>   79.7%  ▂··▂▂·▂▆▆●·▄ beats 11/15    medium · avg 64%        2.9%  at its level
 <a href="https://aclanthology.org/2026.eacl-short.17.pdf">KCL-MCQA vanilla</a>                     36.4%  ▂···█▂●▆██▆▂ beats 8/23     very hard · avg 30%     2.5%  typical
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">MMLU-Redux (maker)</a>                   92.3%  ▁▁▂▁▂▄▄▄▆▆●▄ beats 51/69    easy · avg 80%          1.8%  small run
-<a href="https://arxiv.org/html/2601.03286v1#S5.T5">MMLU</a>                                 89.9%  ▁▁▁▁▁▂▂▅█▇▆● beats 214/221  medium · avg 69%        1.7%  noisy · small run
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">MMLU-Redux (maker)</a>                   92.3%  ▁▁▂▁▂▄▄▅▆▇●▄ beats 53/71    easy · avg 80%          1.8%  small run
+<a href="https://arxiv.org/html/2601.03286v1#S5.T5">MMLU</a>                                 89.9%  ▁▁▁▁▁▂▂▅█▇▆● beats 215/223  medium · avg 69%        1.7%  noisy · small run
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">HellaSwag</a>                            65.7%  ▁▁▁▂▂▂▄●██▄▂ beats 55/137   medium · avg 64%        1.7%  at its level · small run
 <a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-236B-A23B/blob/61e6d578eb102b578e5704e2916ac841df9eca0a/README.md#evaluation-results">IFBench (aggregation unspecified)…</a>   36.0%  ▅▃▁●▅▁▃▅█▇▁▁ beats 23/92    medium · avg 36%        1.5%  at its level · small run
-<a href="https://arxiv.org/html/2601.03286v1#S5.T5">PIQA</a>                                 75.7%  ▁▁▂▂▄●█▄▁▁·▁ beats 50/125   easy · avg 83%          0.4%  blunt · at its level · small run
+<a href="https://arxiv.org/html/2601.03286v1#S5.T5">PIQA</a>                                 75.7%  ▁▁▂▂▄●█▄▂▁·▁ beats 50/127   easy · avg 83%          0.4%  blunt · at its level · small run
 <a href="https://aclanthology.org/2026.findings-acl.324.pdf">Thunder-KoNUBench symbol 0-shot</a>      81.5%  █··········● beats 1/1                                 —  not counted yet: no other model in the …
 </pre>
 

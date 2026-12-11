@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-coding              ▁▁▁▃▅●█▇▆▃▃▁   #341 of 484*    2.3%      1
-math                ▁▁▃●▇▅▄█▄▁▁▁    #378 of 456     19%      3
+coding              ▁▁▁▃▅●█▇▆▄▄▁   #341 of 484*    2.3%      1
+math                ▁▁▃●█▆▅█▄▂▁▁    #381 of 459     19%      3
 vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #138 of 158     79%     17
 </pre>
 
@@ -32,7 +32,7 @@ test       result  vs the others in its run    difficulty      counts  why
 
 </details>
 
-<details><summary>math · #378 of 456 · 19% of its score</summary>
+<details><summary>math · #381 of 459 · 19% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Phi-3 Medium 128K Instruct](phi-3-medium-128k-instruct.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 
@@ -56,7 +56,7 @@ test                                                         result  vs the othe
 <a href="https://arxiv.org/html/2409.12191v2">MMStar (maker)</a>                                                60.7%  ▂··▄●▂·▄█▂▄▆ beats 3/16    medium · avg 65%            9.0%  at its level
 <a href="https://arxiv.org/html/2409.12191v2">MMMU Pro (maker)</a>                                              43.5%  ▃·█·●▃▃▃▅▅▃█ beats 5/16    medium · avg 47%            6.5%  at its level
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>                              1031.5  ▁▁▂▂●▂▃▅▅▆██ beats 18/156  avg 1067                    5.3%  blunt
-<a href="https://arxiv.org/html/2503.12329v1">CapArena-Auto detailed image capt…</a>                         -49.0000  ▃●▃·▃█·▅▃▃▃▃ beats 1/12    avg -2.403                  3.8%  typical
+<a href="https://arxiv.org/html/2503.12329v1">CapArena-Auto detailed image capt…</a>                         -49.0000  ▃●▃·▃█·▅▃▃▃▃ beats 1/12    avg -2.423                  3.8%  typical
 <a href="https://arxiv.org/html/2409.12191v2">MATH-Vision (maker)</a>                                           16.3%  ▁●▁▁··▄▁▃▇▇█ beats 1/25    hard · avg 26%              3.8%  small run
 <a href="https://arxiv.org/html/2409.12191v2">HallusionBench (maker)</a>                                        50.6%  ▃·▃·●▃▅▅▃▅█▅ beats 2/16    medium · avg 55%            3.6%  blunt · at its level
 <a href="https://arxiv.org/html/2409.12191v2">ChartQA (maker)</a>                                               83.0%  ▂··▂·●▃·▅▂▆█ beats 2/17    easy · avg 85%              3.6%  blunt · several runs
@@ -76,7 +76,7 @@ test                                                         result  vs the othe
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://arxiv.org/html/2410.07073v2#S3.T3">MMLU</a>                                 68.5%  ▁▁▁▁▁▂▂▅█●▆▃ beats 129/221  easy · avg 76%         6.0%  at its level
+<a href="https://arxiv.org/html/2410.07073v2#S3.T3">MMLU</a>                                 68.5%  ▁▁▁▁▁▂▂▅█●▆▄ beats 129/223  easy · avg 76%         6.0%  at its level
 <a href="https://arxiv.org/html/2409.12191v2">Video-MME (without subtitles) (ma…</a>   63.3%  ▃··●··▅█▃▃▅▃ beats 3/13     medium · avg 67%       5.0%  blunt · at its level
 <a href="https://arxiv.org/html/2409.12191v2">Video-MME (with subtitles) (maker)</a>   69.0%  ▁▁▁▁●·▁▃▁▁▁█ beats 4/16     medium · avg 74%       2.1%  at its level · small run
 <a href="https://arxiv.org/html/2409.12191v2">MVBench (maker)</a>                      67.0%  ▂▂▂·●█··▆▄·▂ beats 3/13     medium · avg 67%       2.0%  blunt · at its level

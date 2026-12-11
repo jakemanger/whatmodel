@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▁▃●▇▅▄█▄▁▁▁   #361 of 456*    4.6%      1
+math  ▁▁▃●█▆▅█▄▂▁▁   #364 of 459*    4.6%      1
 </pre>
 
-<details><summary>math · #361 of 456 · 4.6% of its score</summary>
+<details><summary>math · #364 of 459 · 4.6% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall. Trails [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md) here, though they rank lower overall.
 

@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁●█▇▅▆▄▄▂▁▁   #318 of 330    3.5%      3
-coding          ▁▁▁▃▅●█▇▆▃▃▁   #372 of 484     13%      5
+agent tasks     ▁▁●█▇▆▆▄▄▂▁▁   #318 of 330    3.5%      3
+coding          ▁▁▁▃▅●█▇▆▄▄▁   #373 of 484     13%      5
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #233 of 411    4.5%      2
-math            ▁▁▃▅▇●▄█▄▁▁▁   #219 of 456     20%      4
+math            ▁▁▃▅█●▅█▄▂▁▁   #222 of 459     20%      4
 </pre>
 
 <details><summary>agent tasks · #318 of 330 · 3.5% of its score</summary>
@@ -35,7 +35,7 @@ test                               result  vs the others in its run   difficulty
 
 </details>
 
-<details><summary>coding · #372 of 484 · 13% of its score</summary>
+<details><summary>coding · #373 of 484 · 13% of its score</summary>
 
 Beats [LFM2.5 2.6B](lfm2-5-2-6b.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md) here, though they rank higher overall. Trails [Code Tulu 2 13B](code-tulu-2-13b.md), [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md) here, though they rank lower overall.
 
@@ -62,7 +62,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #219 of 456 · 20% of its score</summary>
+<details><summary>math · #222 of 459 · 20% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md) here, though they rank lower overall.
 
@@ -83,9 +83,9 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.3503  ▁●▃▃▇▄█▃▅▁▁▁ beats 1/30    avg 0.423            11%  sharp
 <a href="https://arxiv.org/html/2512.13961v2">BIG-Bench Hard (maker)</a>               71.2%  ▄·····●·▄·██ beats 1/6     easy · avg 77%      9.4%  sharp · at its level
 <a href="https://arxiv.org/html/2512.13961v2">MMLU (maker)</a>                         69.1%  ▄···●··█··▄█ beats 1/6     easy · avg 77%      6.7%  at its level
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">GPQA Diamond</a>                         40.9%  ▁▁▁▁▂●▅▆▇██▂ beats 53/356  hard · avg 47%      6.1%  sharp
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">GPQA Diamond</a>                         40.9%  ▁▁▁▁▂●▅▆▇██▂ beats 53/358  hard · avg 47%      6.0%  sharp
 <a href="https://arxiv.org/html/2512.13961v2">GPQA (subset unspecified) (maker)</a>    40.4%  ▃······●·▅·█ beats 1/6     hard · avg 43%      5.7%  sharp
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">MMLU-Redux</a>                           71.8%  ▁▁●▁▂▄▄▄▆▆█▄ beats 5/69    easy · avg 79%      4.6%  at its level
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">MMLU-Redux</a>                           71.8%  ▁▁●▁▂▄▄▅▆▇█▄ beats 5/71    easy · avg 79%      4.6%  at its level
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   35.0%  ▂●▅▂▆▃█▅█▅▃▆ beats 1/34    medium · avg 42%    4.5%  blunt · at its level
 <a href="https://arxiv.org/html/2512.13961v2">AGIEval English (maker)</a>              64.4%  ●····▄·▄▄··█ beats 0/5     easy · avg 76%      3.7%  at its level
 <a href="https://arxiv.org/html/2512.13961v2">ZebraLogic (maker)</a>                   32.9%  ●▄····▄·▄·▄▄ beats 1/6     medium · avg 53%    2.5%  at its level

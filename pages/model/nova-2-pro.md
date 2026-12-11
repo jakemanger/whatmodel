@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█▇▅●▄▄▂▁▁   #109 of 330*    7.5%      1
+agent tasks  ▁▁▄█▇▆●▄▄▂▁▁   #109 of 330*    7.6%      1
 </pre>
 
-<details><summary>agent tasks · #109 of 330 · 7.5% of its score</summary>
+<details><summary>agent tasks · #109 of 330 · 7.6% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [o3-pro](o3-pro.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://github.com/amazon-agi/tau2-bench-verified/blob/864350a8971a8f8ee9e7b8472e2edc380a806b0c/README.md">τ²-Bench-Verified (GPT-5.1 user) …</a>   78.5%  ▂··▄···▂▄▄●▄ beats 8/13   medium · avg 45%    7.5%  at its level
+<a href="https://github.com/amazon-agi/tau2-bench-verified/blob/864350a8971a8f8ee9e7b8472e2edc380a806b0c/README.md">τ²-Bench-Verified (GPT-5.1 user) …</a>   78.5%  ▂··▄···▂▄▄●▄ beats 8/13   medium · avg 45%    7.6%  at its level
 </pre>
 
 </details>

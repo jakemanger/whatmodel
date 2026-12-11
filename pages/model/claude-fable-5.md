@@ -16,32 +16,32 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others        rank  counts  tests
-agent tasks         ▁▁▄█▇▅▆▄▄●▁▁   #16 of 330     30%     15
-coding              ▁▁▁▃▅▆█▇▆▃●▁   #32 of 484     15%      7
+agent tasks         ▁▁▄█▇▆▆▄▄●▁▁   #15 of 330     29%     15
+coding              ▁▁▁▃▅▇█▇▆▄●▁   #31 of 484     15%      7
 chat &amp; writing      ▁▁▁▄▆▄▆█▇▇█●   #6 of 411*    1.7%      1
-math                ▁▁▃▅▇▅▄█▄▁●▁   #13 of 456     32%     11
+math                ▁▁▃▅█▆▅█▄▂●▁   #13 of 459     33%     11
 vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●    #2 of 158    3.1%      4
 web search          ▁▁▁▅▄█●▃▁▁▁▁    #25 of 87    2.9%      3
 </pre>
 
-<details><summary>agent tasks · #16 of 330 · 30% of its score</summary>
+<details><summary>agent tasks · #15 of 330 · 29% of its score</summary>
 
-Beats [GPT-6 Sol](gpt-6-sol.md), [GPT-5.5 Pro](gpt-5-5-pro.md), [GPT-5.6 Sol](gpt-5-6-sol.md) here, though they rank higher overall.
+Beats [GPT-6.2 Sol](gpt-6-2-sol.md), [GPT-6 Sol](gpt-6-sol.md), [GPT-5.5 Pro](gpt-5-5-pro.md) here, though they rank higher overall.
 
 <pre>
 test                                    result  vs the others in its run    difficulty            counts  why
-<a href="https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/leaderboard/submissions/2026-08-26-anthropic-claude-fable-5-max-claude-code.json">Terminal-Bench 4.0</a>                       44.5%  ▁····▁▄▇▅▇●█ beats 20/30    very hard · avg 0.7%    5.5%  sharp · at its level · several runs
-<a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=251">SWE-bench Pro (split unspecified)…</a>       80.0%  ▄█▄·▄●█··▄·▄ beats 6/10     very hard · avg 7.1%    4.7%  sharp
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ffe031f9e47ece0bec0b26e9c9b2fb94b9c1c880/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0766 IPS  ▁▁▁▃▃█▂●▂▁▁▁ beats 59/76    avg -0.494 IPS          4.7%  sharp
+<a href="https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/leaderboard/submissions/2026-08-26-anthropic-claude-fable-5-max-claude-code.json">Terminal-Bench 4.0</a>                       44.5%  ▁····▁▄▇▅▇●█ beats 20/30    very hard · avg 0.7%    5.4%  sharp · at its level · several runs
+<a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=251">SWE-bench Pro (split unspecified)…</a>       80.0%  ▄█▄·▄●█··▄·▄ beats 6/10     very hard · avg 7.0%    4.7%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0776 IPS  ▁▁▁▃▄█▂●▂▁▁▁ beats 60/76    avg -0.489 IPS          4.2%  sharp
 <a href="https://www-cdn.anthropic.com/ceaf5c7ff2783855203fde8208ec311252dced5b/Claude%20Opus%205%20System%20Card.pdf#page=152">SWE-bench Multilingual (maker)</a>           86.6%  ▃·▃·▅●█··▃·▃ beats 4/10     hard · avg 32%          2.0%  typical
-<a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf#page=167">Humanity's Last Exam with tools (…</a>       63.8%  ▂·····▂·▅●▂▂ beats 5/11     very hard · avg 14%     1.6%  at its level
-<a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=251">SWE-bench Verified (maker)</a>               95.0%  ▁▁▁▁▁▁▂▄█▆▁● beats 142/143  hard · avg 30%          1.6%  sharp · maxed out
+<a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf#page=167">Humanity's Last Exam with tools (…</a>       63.8%  ▂·····▂·▅●▂▂ beats 5/11     very hard · avg 13%     1.6%  at its level
+<a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=251">SWE-bench Verified (maker)</a>               95.0%  ▁▁▁▁▁▁▂▄█▆▁● beats 143/144  hard · avg 30%          1.5%  sharp · maxed out
 <a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/claude-fable-5_sierra_2026-08-04/submission.json">τ³-bench banking_knowledge (v1.0.…</a>       39.7%  ▃▃▂▃·▆▃▂●▅▅▂ beats 18/25    very hard · avg 4.6%    1.5%  at its level
-<a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf#page=184">Chartography with tools (maker)</a>          84.2%  ▃·······▃▃●█ beats 3/8      very hard · avg 6.7%    1.5%  sharp
-<a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=254">Terminal-Bench 2.1 (maker)</a>               84.3%  ▁·▁·▁▁▄▃▆█▇● beats 60/74    hard · avg 20%          1.2%  sharp
+<a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf#page=184">Chartography with tools (maker)</a>          84.2%  ▃·······▃▃●█ beats 3/8      very hard · avg 6.6%    1.5%  sharp
+<a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=254">Terminal-Bench 2.1 (maker)</a>               84.3%  ▁·▁·▁▁▄▃▅█▆● beats 61/75    hard · avg 20%          1.2%  sharp
 <a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=251">OSWorld-Verified (maker)</a>                 85.0%  █▃·▂▅▂▅▂▅▃▆● beats 27/28    hard · avg 30%          1.2%  typical
 <a href="https://arxiv.org/html/2609.38335v1">E2E-SWE (build a working codebase…</a>       65.3%  ▃··▅··▃█▃▅▃● beats 11/12    very hard · avg 4.3%    1.2%  sharp · at its level
-<a href="https://www-cdn.anthropic.com/ceaf5c7ff2783855203fde8208ec311252dced5b/Claude%20Opus%205%20System%20Card.pdf#page=152">DeepSWE v1.1 (resolved) (maker)</a>          69.7%  ▄·····▄▄●▄·█ beats 3/6      hard · avg 20%          1.1%  at its level
+<a href="https://www-cdn.anthropic.com/ceaf5c7ff2783855203fde8208ec311252dced5b/Claude%20Opus%205%20System%20Card.pdf#page=152">DeepSWE v1.1 (resolved) (maker)</a>          69.7%  ▄·····▄▄●▄·█ beats 3/6      hard · avg 21%          1.1%  at its level
 <a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=295">Toolathlon (Tool Decathlon) (make…</a>       61.7%  █···█··█·██● beats 5/5      hard · avg 17%          1.1%  at its level
 <a href="https://www-cdn.anthropic.com/ceaf5c7ff2783855203fde8208ec311252dced5b/Claude%20Opus%205%20System%20Card.pdf#page=152">BrowseComp with context managemen…</a>       87.4%  ▄·▄▂·█▂·▆●·▂ beats 14/15    medium · avg 49%        0.7%  typical
 <a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf#page=189">OSWorld 2.0, 2026.08.08 release (…</a>       72.9%  ●····█·····█ beats 0/2      hard · avg 30%          0.5%  at its level · small run
@@ -49,18 +49,18 @@ test                                    result  vs the others in its run    diff
 
 </details>
 
-<details><summary>coding · #32 of 484 · 15% of its score</summary>
+<details><summary>coding · #31 of 484 · 15% of its score</summary>
 
 Beats [GPT-5.6 Sol](gpt-5-6-sol.md) here, though they rank higher overall. Trails [Grok 4.7](grok-4-7.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [Qwen3.8 Max (0902)](qwen3-8-max-0902.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=251">SWE-bench Pro (split unspecified)…</a>   80.0%  ▄█▄·▄●█··▄·▄ beats 6/10     very hard · avg 7.1%    4.7%  sharp
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1625.1  ▁▂▃▂▅█▄▇●▆▂▂ beats 114/146  avg 1005                3.3%  sharp
+<a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=251">SWE-bench Pro (split unspecified)…</a>   80.0%  ▄█▄·▄●█··▄·▄ beats 6/10     very hard · avg 7.0%    4.7%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1625.8  ▁▂▃▂▅█▄▆●▆▂▂ beats 114/147  avg 1005                3.2%  sharp
 <a href="https://www-cdn.anthropic.com/ceaf5c7ff2783855203fde8208ec311252dced5b/Claude%20Opus%205%20System%20Card.pdf#page=152">SWE-bench Multilingual (maker)</a>       86.6%  ▃·▃·▅●█··▃·▃ beats 4/10     hard · avg 32%          2.0%  typical
-<a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=251">SWE-bench Verified (maker)</a>           95.0%  ▁▁▁▁▁▁▂▄█▆▁● beats 142/143  hard · avg 30%          1.6%  sharp · maxed out
+<a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=251">SWE-bench Verified (maker)</a>           95.0%  ▁▁▁▁▁▁▂▄█▆▁● beats 143/144  hard · avg 30%          1.5%  sharp · maxed out
 <a href="https://arxiv.org/html/2609.38335v1">E2E-SWE (build a working codebase…</a>   65.3%  ▃··▅··▃█▃▅▃● beats 11/12    very hard · avg 4.3%    1.2%  sharp · at its level
-<a href="https://www-cdn.anthropic.com/ceaf5c7ff2783855203fde8208ec311252dced5b/Claude%20Opus%205%20System%20Card.pdf#page=152">DeepSWE v1.1 (resolved) (maker)</a>      69.7%  ▄·····▄▄●▄·█ beats 3/6      hard · avg 20%          1.1%  at its level
+<a href="https://www-cdn.anthropic.com/ceaf5c7ff2783855203fde8208ec311252dced5b/Claude%20Opus%205%20System%20Card.pdf#page=152">DeepSWE v1.1 (resolved) (maker)</a>      69.7%  ▄·····▄▄●▄·█ beats 3/6      hard · avg 21%          1.1%  at its level
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   85.1%  ▁▁▁▁·▁▂▃▅▃█● beats 46/49    hard · avg 18%          1.1%  sharp
 </pre>
 
@@ -77,15 +77,15 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #13 of 456 · 32% of its score</summary>
+<details><summary>math · #13 of 459 · 33% of its score</summary>
 
 Beats [Claude Sonnet 5.5](claude-sonnet-5-5.md), [Gemini 4 Argon](gemini-4-argon.md), [Claude Opus 5](claude-opus-5.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>               90.2%  ▁▂▁▂█▆▃▃●▁▁▁ beats 72/81    very hard · avg 0.1%     11%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>            87.0%  ▁··▁▁▂▄▄█▅●▃ beats 85/100   very hard · avg 1.4%    6.3%  sharp
-<a href="https://huggingface.co/datasets/MathArena/arxivmath-0426_outputs/blob/31b49f173ea747a53fb613b8c8f24b6b4bdf6fcf/data/train-00000-of-00001.parquet">MathArena ArXivMath April 2026 (4…</a>   72.5%  ▁·····▅██●·▁ beats 18/20    very hard · avg 8.1%    3.5%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>               90.2%  ▁▂▁▂█▆▃▃●▁▁▁ beats 75/84    very hard · avg 0.0%     12%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>            87.0%  ▁··▁▁▂▄▄█▅●▃ beats 87/102   very hard · avg 1.4%    6.6%  sharp
+<a href="https://huggingface.co/datasets/MathArena/arxivmath-0426_outputs/blob/31b49f173ea747a53fb613b8c8f24b6b4bdf6fcf/data/train-00000-of-00001.parquet">MathArena ArXivMath April 2026 (4…</a>   72.5%  ▁·····▅██●·▁ beats 18/20    very hard · avg 8.2%    3.5%  sharp · at its level
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0626_outputs/blob/f782eef32107837304e2ecd4e78b4cb60ee1e122/data/train-00000-of-00001.parquet">MathArena ArXivMath June 2026 (48…</a>   85.4%  ▂···▃·▆█▆●▃▃ beats 18/22    very hard · avg 5.7%    3.0%  sharp
 <a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0526_outputs/blob/7ca7ebc694e921b56eb9b5968374918bf2a2b4e4/data/train-00000-of-00001.parquet">MathArena BrokenArXiv May 2026 (5…</a>   44.5%  █·▆··●▂····▄ beats 8/11     very hard · avg 0.8%    1.8%  sharp · at its level · noisy
 <a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0426_outputs/blob/34779f2c3c287fda88ea06b4c7885a1d10ae8b36/data/train-00000-of-00001.parquet">MathArena BrokenArXiv April 2026 …</a>   54.1%  ▂▂▆█▃●▂▂▂··▂ beats 14/18    very hard · avg 1.0%    1.5%  sharp · at its level · noisy
@@ -93,7 +93,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/datasets/MathArena/arxivlean-0626_outputs/blob/4221f7241f21cf4d39a80b934b7ea76d53ba29ed/data/train-00000-of-00001.parquet">MathArena ArXivLean June 2026 (46…</a>   15.2%  ▄····▄▄●██·▄ beats 3/9      very hard · avg 1.0%    1.4%  sharp · at its level
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0526_outputs/blob/85f1009458c2d2e1527d3e592d04cf40ee8b3a90/data/train-00000-of-00001.parquet">MathArena ArXivMath May 2026 (40 …</a>   87.5%  ▁··▁▄█▅▁·●·▃ beats 17/19    very hard · avg 11%     1.2%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_erdos.csv">FrontierMath: Erdős problems</a>          0.0%  ●···▃·▆·▁·▁▁ beats 6/19     very hard · avg 0.0%    0.6%  sharp · too hard for it · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             99.7%  ▃▃▄▃▃▃▆▇█▄▃● beats 216/220  very hard · avg 7.6%    0.1%  sharp · maxed out · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             99.7%  ▃▃▄▃▃▃▆▆█▄▃● beats 219/223  very hard · avg 7.5%    0.1%  sharp · maxed out · noisy
 </pre>
 
 </details>
@@ -103,11 +103,11 @@ test                                result  vs the others in its run    difficul
 Beats [Claude Fable 5.2](claude-fable-5-2.md), [GPT-6 Astra](gpt-6-astra.md), [Claude Opus 5.5](claude-opus-5-5.md) here, though they rank higher overall.
 
 <pre>
-test                               result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>    1309.3  ▁▁▂▂▂▂▃▅▅▆█● beats 156/156  avg 1067          1.2%  blunt
-<a href="https://github.com/meridianlabs-ai/inspect_charxiv/blob/317e4ff4335d7d4242d8e3c803898b7345973bd2/README.md">CharXiv (reasoning questions)</a>       86.6%  ▂▄▃▅▅▅▅▅▅█▆● beats 103/106  hard · avg 32%    0.8%  small run
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>  1500.0  ▁▁▁▃▃▄▆▃█▃▄● beats 42/42    avg 1329          0.7%  blunt
-<a href="https://github.com/meridianlabs-ai/inspect_charxiv/blob/317e4ff4335d7d4242d8e3c803898b7345973bd2/README.md">CharXiv descriptive questions</a>       94.3%  ▂▄▄▅█▄██▇▃●▂ beats 59/62    easy · avg 65%    0.4%  maxed out · small run
+test                               result  vs the others in its run    difficulty        counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>    1309.3  ▁▁▂▂▂▂▃▅▅▆█● beats 156/156  avg 1067            1.2%  blunt
+<a href="https://github.com/meridianlabs-ai/inspect_charxiv/blob/317e4ff4335d7d4242d8e3c803898b7345973bd2/README.md">CharXiv (reasoning questions)</a>       86.6%  ▂▄▃▅▅▅▅▅▅█▆● beats 103/106  hard · avg 32%      0.8%  small run
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>  1500.0  ▁▁▁▃▃▄▆▃█▃▄● beats 42/42    avg 1329            0.7%  blunt
+<a href="https://github.com/meridianlabs-ai/inspect_charxiv/blob/317e4ff4335d7d4242d8e3c803898b7345973bd2/README.md">CharXiv descriptive questions</a>       94.3%  ▂▄▄▅█▄██▇▃●▂ beats 59/62    medium · avg 65%    0.4%  maxed out · small run
 </pre>
 
 </details>
@@ -118,7 +118,7 @@ Beats [Claude Mythos Preview (limited preview)](claude-mythos-preview.md) here, 
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf#page=167">Humanity's Last Exam with tools (…</a>   63.8%  ▂·····▂·▅●▂▂ beats 5/11   very hard · avg 14%    1.6%  at its level
+<a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf#page=167">Humanity's Last Exam with tools (…</a>   63.8%  ▂·····▂·▅●▂▂ beats 5/11   very hard · avg 13%    1.6%  at its level
 <a href="https://www-cdn.anthropic.com/ceaf5c7ff2783855203fde8208ec311252dced5b/Claude%20Opus%205%20System%20Card.pdf#page=152">BrowseComp with context managemen…</a>   87.4%  ▄·▄▂·█▂·▆●·▂ beats 14/15  medium · avg 49%       0.7%  typical
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/search_style_control/latest-00000-of-00001.parquet">Arena search systems (style contr…</a>  1228.3  ▁▁·▁▁▂▂▄█▅●▃ beats 36/41  avg 1085               0.6%  blunt
 </pre>
@@ -129,14 +129,14 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>           35.8%  ▂▇▆●▆▄▃▁▃▄·▄ beats 19/47    very hard · avg 0.7%    5.5%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>                    39.5%  ▃▃▅██●▇▅▁▃·▁ beats 20/37    very hard · avg 0.2%    5.5%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         52.0%  █·▂▁█▆█●▃▁▁▁ beats 76/93    very hard · avg 9.3%    5.1%  sharp · at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                47.0%  █▁▁▁▂▂▄▂●▂▁▁ beats 141/170  very hard · avg 5.6%    3.9%  sharp · at its level · noisy
-<a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf#page=167">Humanity's Last Exam (maker)</a>         57.8%  ▂····▂·▃▂●▂▂ beats 8/11     very hard · avg 5.9%    2.9%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>                    39.5%  ▃▃▅██●▇▅▁▃·▁ beats 20/38    very hard · avg 0.2%    5.5%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>           35.8%  ▂▆▆●▅▄▃▁▃▄·▄ beats 20/50    very hard · avg 0.7%    5.5%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         52.0%  ▇·▂▁▇▆█●▃▁▁▁ beats 79/96    very hard · avg 9.4%    5.0%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                47.0%  █▁▁▁▂▂▄▂●▂▁▁ beats 143/173  very hard · avg 5.6%    3.9%  sharp · at its level · noisy
+<a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf#page=167">Humanity's Last Exam (maker)</a>         57.8%  ▂····▂·▃▂●▂▂ beats 8/11     very hard · avg 5.8%    2.9%  at its level
 <a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf#page=200">Global-MMLU (maker)</a>                  93.6%  ▄▄··▄▄·●▄··▄ beats 4/7      medium · avg 64%        1.1%  typical
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    70.7%  ▁▂▁▂▅█▄●▂··▁ beats 91/103   very hard · avg 6.4%    0.9%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         85.9%  ▁▁▁▁▂▃▆▅▅●█▃ beats 150/233  hard · avg 39%          0.8%  sharp · maxed out
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    70.7%  ▁▂▁▂▆█▄●▂··▁ beats 94/106   very hard · avg 6.3%    0.8%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         85.9%  ▁▁▁▁▂▃▅▄▅●█▃ beats 150/236  hard · avg 39%          0.8%  sharp · maxed out
 <a href="https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv">MirrorCode (Epoch)</a>                   70.0%  ▁▁▃▃█▇●·▁▁▁▁ beats 39/46    very hard · avg 2.4%    0.7%  sharp · at its level · noisy
 <a href="https://github.com/zapier/AutomationBench/blob/4a8e1061254004d9dac807054eed33fad7d1ff14/README.md">AutomationBench public set (Zapie…</a>   46.2%  ▄······▄●··▄ beats 2/4      very hard · avg 12%     0.6%  at its level
 <a href="https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&amp;%20Claude%20Mythos%205.1%20System%20Card.pdf#page=198">HealthBench (maker)</a>                  61.2%  █·●·····▄▄▄▄ beats 2/6      hard · avg 30%          0.5%  blunt · at its level
@@ -155,7 +155,7 @@ source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                       11   41% ▇▇▇▇▇
 <a name="first-party-anthropic-scores"></a><a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=251">Anthropic system cards and model announ…</a>       17   24% ▇▇▇
 <a name="matharena-arxiv-outputs-bysa"></a><a href="https://huggingface.co/datasets/MathArena/arxivmath-0426_outputs/blob/31b49f173ea747a53fb613b8c8f24b6b4bdf6fcf/data/train-00000-of-00001.parquet">MathArena ArXivMath / BrokenArXiv / ArX…</a>        7   14% ▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ffe031f9e47ece0bec0b26e9c9b2fb94b9c1c880/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     6   12% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     6   12% ▇
 <a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/leaderboard/submissions/2026-08-26-anthropic-claude-fable-5-max-claude-code.json">Terminal-Bench 4.0 official leaderboard…</a>        1    3% ▇
 <a name="tau2-bench-leaderboard-sierra"></a><a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/claude-fable-5_sierra_2026-08-04/submission.json">τ²/τ³-bench leaderboard: Sierra's own e…</a>        1    2% ▇
 <a name="roblox-llm-leaderboard"></a><a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Roblox LLM Leaderboard</a>                          2    1% ▇

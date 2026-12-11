@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●▇▅▅▃▃▂▁▁   #301 of 371*    9.3%      2
-coding          ▁▁▁▂▄▆█▇●▃▃▁   #170 of 554*     34%      2
-chat &amp; writing  ▁▁▁▃▅▄▇█●▇█▃   #186 of 483*    8.8%      1
-math            ▁▁▃▆█▇●█▄▁▁▁    #203 of 556     22%      3
+agent tasks     ▁▁▄●▇▅▅▃▃▁▁▁   #301 of 371*    9.3%      2
+coding          ▁▁▁▂▅▆█▇●▃▃▁   #170 of 554*     34%      2
+chat &amp; writing  ▁▁▁▃▅▄▇█●▇█▃   #186 of 483*    8.7%      1
+math            ▁▁▃▆█▇●█▄▁▁▁    #208 of 559     22%      3
 web search      ▂·▂▆▅█▅▅▁▂●▁      #4 of 99*    7.1%      1
 </pre>
 
@@ -42,30 +42,30 @@ Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, tw…</a>   49.3%  ▂·▂▃▅▂▃●▆▄▂▂ beats 26/49  very hard · avg 8.5%     27%  sharp · at its level
-<a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/f186ab5041d6b768733b8ae8145151c867942134/build/performances_generation.json">LiveCodeBench official (Aug 1, 20…</a>   66.7%  ▃▃▅▃··▃▅●▅▅▃ beats 10/15  hard · avg 26%          6.9%  sharp · at its level
+<a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/f186ab5041d6b768733b8ae8145151c867942134/build/performances_generation.json">LiveCodeBench official (Aug 1, 20…</a>   66.7%  ▃▃▅▃··▃▅●▅▅▃ beats 10/15  hard · avg 25%          6.9%  sharp · at its level
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #186 of 483 · 8.8% of its score</summary>
+<details><summary>chat &amp; writing · #186 of 483 · 8.7% of its score</summary>
 
 Beats [INTELLECT-3](intellect-3.md), [MiniMax-M2](minimax-m2.md), [Nemotron 3 Super 120B-A12B](nemotron-3-super-120b-a12b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1363.8  ▁▁▁▂▃▃▃▆●▇█▃ beats 208/394  avg 1264      8.8%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1363.8  ▁▁▁▂▃▃▃▆●▇█▃ beats 208/394  avg 1264      8.7%  blunt
 </pre>
 
 </details>
 
-<details><summary>math · #203 of 556 · 22% of its score</summary>
+<details><summary>math · #208 of 559 · 22% of its score</summary>
 
-Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md), [Nemotron Nano 9B v2](nemotron-nano-9b-v2.md), [Qwen3-VL 4B Thinking](qwen3-vl-4b-thinking.md) here, though they rank lower overall.
+Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [OpenThinker3 7B](openthinker3-7b.md), [Olmo 3 7B Think](olmo-3-7b-think.md), [Nemotron Nano 9B v2](nemotron-nano-9b-v2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                         88.1%  ▂▂▅▆▄█▆▃●▂▃▄ beats 75/92    hard · avg 30%           11%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             77.8%  ▃▃▄▃▃▃▆●█▄▃█ beats 111/220  very hard · avg 7.6%     10%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             77.8%  ▃▃▄▃▃▃▆●█▄▃█ beats 111/223  very hard · avg 7.5%     10%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2505.22113v1">THINK-Bench final-answer accuracy…</a>   91.8%  ▄█·▄····▄●·█ beats 5/7      easy · avg 76%          1.4%  typical
 </pre>
 
@@ -86,8 +86,8 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         75.5%  ▁▁▁▁▂▃▆▅●██▃ beats 114/233  hard · avg 39%     19%  sharp · at its level
-<a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1146.8  ▁·▂▁▄●▅▃█▄▁▁ beats 19/62    avg 1040          6.5%  typical
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         75.5%  ▁▁▁▁▂▃▅▄●██▃ beats 114/236  hard · avg 39%     19%  sharp · at its level
+<a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1146.8  ▁·▂▁▄●▅▃█▄▁▁ beats 19/62    avg 1040          6.4%  typical
 </pre>
 
 </details>

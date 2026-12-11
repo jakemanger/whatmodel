@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▁▃▆█▇▅█●▁▁▁   #39 of 556*     67%      2
+math  ▁▁▃▆█▇▆█●▁▁▁   #41 of 559*     67%      2
 </pre>
 
-<details><summary>math · #39 of 556 · 67% of its score</summary>
+<details><summary>math · #41 of 559 · 67% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md), [Gemini 3.7 Flash](gemini-3-7-flash.md) here, though they rank higher overall.
 

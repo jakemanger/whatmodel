@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃●▆█▇▆▃▃▁    #400 of 484     63%      6
-math    ▁▁▃●▇▅▄█▄▁▁▁   #376 of 456*    3.7%      1
+coding  ▁▁▁▃●▇█▇▆▄▄▁    #400 of 484     63%      6
+math    ▁▁▃●█▆▅█▄▂▁▁   #377 of 459*    3.7%      1
 </pre>
 
 <details><summary>coding · #400 of 484 · 63% of its score</summary>
@@ -36,9 +36,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #376 of 456 · 3.7% of its score</summary>
+<details><summary>math · #377 of 459 · 3.7% of its score</summary>
 
-Beats [Athene-70B](athene-70b.md), [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
+Beats [Athene-70B](athene-70b.md), [Gemma 2 9B IT](gemma-2-9b.md), [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run  difficulty      counts  why

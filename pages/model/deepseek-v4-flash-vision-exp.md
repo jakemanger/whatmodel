@@ -16,32 +16,32 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█▇▅▆▄●▂▁▁     #54 of 330     59%      4
-coding              ▁▁▁▃▅▆█▇▆●▃▁    #86 of 484*     13%      1
+agent tasks         ▁▁▄█▇▆▆▄●▂▁▁     #54 of 330     59%      4
+coding              ▁▁▁▃▅▇█▇▆●▄▁    #85 of 484*     12%      1
 vision &amp; documents  ▁▁▂▃●▃▄▂▅▇█▄   #132 of 158*    1.1%      1
 </pre>
 
 <details><summary>agent tasks · #54 of 330 · 59% of its score</summary>
 
-Beats [Amazon Ergo 1.0](amazon-ergo-1-0.md), [GPT-5.6 Luna](gpt-5-6-luna.md), [Gemini 3.7 Flash](gemini-3-7-flash.md) here, though they rank higher overall. Trails [GLM-5.2](glm-5-2.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Grok 4.5](grok-4-5.md) here, though they rank lower overall.
+Beats [Amazon Ergo 1.0](amazon-ergo-1-0.md), [GPT-5.6 Luna](gpt-5-6-luna.md), [Gemini 3.7 Flash](gemini-3-7-flash.md) here, though they rank higher overall. Trails [Qwen4-35B-A3B](qwen4-35b-a3b.md), [GLM-5.2](glm-5-2.md), [Grok 4.5](grok-4-5.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">Terminal-Bench 2.1 (maker)</a>           83.9%  ▁·▁·▁▁▄▃▆█●█ beats 57/74  hard · avg 26%           26%  sharp · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">DeepSWE v1.1 (resolved) (maker)</a>      59.3%  ▁····▂▁▁●▆▆█ beats 10/45  hard · avg 22%           13%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">Terminal-Bench 2.1 (maker)</a>           83.9%  ▁·▁·▁▁▄▃▅█●█ beats 58/75  hard · avg 26%           26%  sharp · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">DeepSWE v1.1 (resolved) (maker)</a>      59.3%  ▁····▂▁▁●▆▆█ beats 10/45  hard · avg 22%           12%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">Agents' Last Exam (metric/harness…</a>   27.3%  ▃·▃▃●▅▅▃█·▅▃ beats 4/16   very hard · avg 7.8%     11%  at its level · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">Toolathlon-Verified (maker)</a>          75.9%  ▁·▁▁▄▃··▁▃●▇ beats 15/21  medium · avg 36%        9.0%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">Toolathlon-Verified (maker)</a>          75.9%  ▁·▁▁▄▃··▁▃●▇ beats 15/21  medium · avg 36%        9.1%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>coding · #86 of 484 · 13% of its score</summary>
+<details><summary>coding · #85 of 484 · 12% of its score</summary>
 
 Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [MiniMax-M3](minimax-m3.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">DeepSWE v1.1 (resolved) (maker)</a>   59.3%  ▁····▂▁▁●▆▆█ beats 10/45  hard · avg 22%     13%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">DeepSWE v1.1 (resolved) (maker)</a>   59.3%  ▁····▂▁▁●▆▆█ beats 10/45  hard · avg 22%     12%  at its level · small run
 </pre>
 
 </details>

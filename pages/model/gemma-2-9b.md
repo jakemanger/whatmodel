@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-coding          ▁▁▁▃▅▆●▇▆▃▃▁   #285 of 484    8.0%      5
+coding          ▁▁▁▃▅▇●▇▆▄▄▁   #285 of 484    8.0%      5
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #274 of 411    8.1%      6
-math            ▁▁▃●▇▅▄█▄▁▁▁   #375 of 456     23%      8
+math            ▁▁▃●█▆▅█▄▂▁▁   #379 of 459     23%      8
 </pre>
 
 <details><summary>coding · #285 of 484 · 8.0% of its score</summary>
@@ -52,7 +52,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #375 of 456 · 23% of its score</summary>
+<details><summary>math · #379 of 459 · 23% of its score</summary>
 
 Beats [Athene-70B](athene-70b.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 
@@ -65,7 +65,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/math-l5.summary.json">MATH Level 5 (ZeroEval, 721 probl…</a>   19.4%  ▁▁▁●█▂▇▇▄··▂ beats 7/38   hard · avg 32%          2.3%  sharp · at its level
 <a href="https://arxiv.org/html/2501.00656v3">MATH (subset unspecified)</a>            29.8%  ▃●█▂▂▆·····▁ beats 3/22   medium · avg 58%        2.0%  at its level · several runs
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MATH</a>                                 51.3%  █▄█●···▄▄▄·▄ beats 6/10   medium · avg 63%        1.5%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>              0.6%  ●▃▄▃▃▃▆▇█▄▃█ beats 4/220  very hard · avg 7.6%    0.4%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>              0.6%  ●▃▄▃▃▃▆▆█▄▃█ beats 4/223  very hard · avg 7.5%    0.4%  sharp · too hard for it · noisy
 </pre>
 
 </details>
@@ -80,8 +80,8 @@ test                                          result  vs the others in its run  
 <a href="https://arxiv.org/html/2501.00656v3">BIG-Bench Hard</a>                                 64.9%  ▁▄·▁▁·●█·▄▄▁ beats 7/22     medium · avg 73%       5.7%  sharp · at its level · several runs
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">ARC Challenge</a>                                  89.8%  ▂▂▂█▂···●··▂ beats 8/10     very easy · avg 90%    3.1%  sharp
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>             12.8%  ▁▁▃●██▁▁·▁▁▁ beats 16/57    hard · avg 17%         2.3%  sharp
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  42.6962 WB-Score  ▁·▁▁·▃█▄▇●▅▆ beats 31/52    avg 43.871 WB-Score    2.3%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                                   27.5%  ▁▁●▁▂▃▆▅▅██▃ beats 11/233   hard · avg 39%         2.1%  sharp
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  42.6962 WB-Score  ▁·▁▁·▃█▄▇●▅▆ beats 31/52    avg 43.868 WB-Score    2.3%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                                   27.5%  ▁▁●▁▂▃▅▄▅██▃ beats 11/236   hard · avg 39%         2.1%  sharp
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU-Pro</a>                                       50.1%  █▄▄·█▄●▄·▄·▄ beats 7/10     medium · avg 56%       2.1%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">OpenBookQA</a>                                     90.0%  ▂··▄█▂·▂···● beats 10/10    easy · avg 86%         1.9%  typical
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GPQA (subset unspecified)</a>                      39.1%  █··▄▂··▂▂··● beats 9/10     hard · avg 39%         1.8%  sharp · several runs
@@ -98,7 +98,7 @@ test                                          result  vs the others in its run  
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>             74.3%  ▃▁▁▁▁▁▁▁▂█●▁ beats 216/276  medium · avg 72%       0.5%  at its level · noisy
 <a href="https://arxiv.org/html/2606.08071v1">SurgiQ surgical MCQ (zero-shot, l…</a>             43.9%  ▂···▂▂·●▂▃██ beats 3/17     medium · avg 53%       0.5%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>             78.3%  ▃·▁▁▂▁▂▅█●▄▁ beats 67/100   medium · avg 68%       0.4%  sharp · at its level · noisy
-<a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">CMMLU</a>                                          60.3%  ▅·●···█▃▃▅██ beats 2/16     medium · avg 74%       0.4%  at its level · noisy
+<a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">CMMLU</a>                                          60.3%  ▄·●···█·▆▆▆▄ beats 2/18     medium · avg 74%       0.4%  at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>             84.3%  ▁▁▁▁▁▁▁▂▄●▄▃ beats 94/146   easy · avg 82%         0.3%  at its level · noisy
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">PIQA</a>                                           83.7%  ▃·▅·▃█·▃●··▃ beats 9/10     medium · avg 82%       0.2%  blunt · at its level
 <a href="https://arxiv.org/html/2501.00656v3">TruthfulQA MC2</a>                                 61.4%  ▃▃▂·▃▃·●█▂▅▂ beats 9/21     medium · avg 64%       0.2%  blunt · at its level · several runs

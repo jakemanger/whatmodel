@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●▇▅▆▄▄▂▁▁   #258 of 330*    0.4%      1
-coding          ▁▁▁▃▅●█▇▆▃▃▁    #351 of 484     12%      5
+agent tasks     ▁▁▄●▇▆▆▄▄▂▁▁   #258 of 330*    0.4%      1
+coding          ▁▁▁▃▅●█▇▆▄▄▁    #350 of 484     12%      5
 chat &amp; writing  ●··········█       #2 of 2*    0.4%      1
-math            ▁▁▃●▇▅▄█▄▁▁▁    #387 of 456     21%      5
+math            ▁▁▃●█▆▅█▄▂▁▁    #389 of 459     21%      5
 </pre>
 
 <details><summary>agent tasks · #258 of 330 · 0.4% of its score</summary>
 
-Beats [o3-mini](o3-mini.md), [Llama 4 Maverick (402B-A17B)](llama-4-maverick.md), [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
+Beats [o3-mini](o3-mini.md), [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Llama 4 Maverick (402B-A17B)](llama-4-maverick.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty      counts  why
@@ -33,7 +33,7 @@ test                               result  vs the others in its run  difficulty 
 
 </details>
 
-<details><summary>coding · #351 of 484 · 12% of its score</summary>
+<details><summary>coding · #350 of 484 · 12% of its score</summary>
 
 Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507](qwen3-4b-instruct-2507.md), [Qwen3-VL 8B Instruct](qwen3-vl-8b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Llama 3.2 11B Vision Instruct](llama-3-2-11b-vision.md) here, though they rank lower overall.
 
@@ -43,7 +43,7 @@ test                               result  vs the others in its run    difficult
 <a href="https://arxiv.org/html/2503.01743v2">HumanEval (maker)</a>                   70.1%  ▁▁▁▁▂▂▆▆●▅▂▁ beats 134/209  easy · avg 83%      1.7%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2503.01743v2">HumanEval+ (maker)</a>                  62.8%  ▁·▁▁▂▃▄●█▅▄▃ beats 63/149   easy · avg 79%      1.6%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2503.01743v2">MBPP (maker)</a>                        70.0%  ▁▁▁▃▅█▆●▄▁▂▁ beats 73/92    easy · avg 75%      0.9%  at its level · small run
-<a href="https://arxiv.org/html/2503.01743v2">MBPP+ (maker)</a>                       63.8%  ▁··▁▁▂▄●▆▅▁▁ beats 60/126   easy · avg 70%      0.6%  at its level · small run
+<a href="https://arxiv.org/html/2503.01743v2">MBPP+ (maker)</a>                       63.8%  ▁··▁▁▂▄●▆▅▁▁ beats 60/128   easy · avg 70%      0.6%  at its level · small run
 </pre>
 
 </details>
@@ -52,12 +52,12 @@ test                               result  vs the others in its run    difficult
 
 <pre>
 test                                result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/html/2503.01743v2">IFEval (aggregation unspecified) …</a>   50.6%  ▁▂●▂▂▅▆██▅▂▁ beats 10/150  easy · avg 74%    0.4%  at its level · small run
+<a href="https://arxiv.org/html/2503.01743v2">IFEval (aggregation unspecified) …</a>   50.6%  ▁▂●▂▂▅▆██▅▂▁ beats 10/151  easy · avg 74%    0.4%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>math · #387 of 456 · 21% of its score</summary>
+<details><summary>math · #389 of 459 · 21% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 IBM · released 2026-08 · 3.66B params · apache-2.0
 
-**score 56.6** ±0.8 · #265 of 760 · from 35 benchmark results across 3 sources
+**score 56.6** ±0.8 · #266 of 760 · from 35 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▄█●▅▆▄▄▂▁▁   #220 of 330     13%      6
-coding          ▁▁▁▃▅▆●▇▆▃▃▁   #256 of 484     21%      6
+agent tasks     ▁▁▄█●▆▆▄▄▂▁▁   #220 of 330     13%      6
+coding          ▁▁▁▃▅▇●▇▆▄▄▁   #255 of 484     21%      6
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #244 of 411    8.4%      3
-math            ▁▁▃▅▇▅●█▄▁▁▁   #180 of 456     33%      5
+math            ▁▁▃▅█▆●█▄▂▁▁   #183 of 459     33%      5
 web search      ▅·▅▅●·▃▃▃·▅▃     #7 of 15*    2.0%      1
 </pre>
 
@@ -39,7 +39,7 @@ test                               result  vs the others in its run  difficulty 
 
 </details>
 
-<details><summary>coding · #256 of 484 · 21% of its score</summary>
+<details><summary>coding · #255 of 484 · 21% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [InternLM2.5 20B Chat](internlm2-5-20b-chat.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md) here, though they rank lower overall.
 
@@ -68,7 +68,7 @@ test                              result  vs the others in its run    difficulty
 
 </details>
 
-<details><summary>math · #180 of 456 · 33% of its score</summary>
+<details><summary>math · #183 of 459 · 33% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md), [Qwen3-VL 4B Thinking](qwen3-vl-4b-thinking.md), [Nemotron 3 Nano 30B-A3B](nemotron-3-nano-30b-a3b.md) here, though they rank lower overall.
 

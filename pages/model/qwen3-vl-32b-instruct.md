@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-10 · 33.4B params · apache-2.0
 
-**score 59.1** ±0.7 · #231 of 760 · from 26 benchmark results across 2 sources
+**score 59.1** ±0.7 · #232 of 760 · from 26 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█●▅▆▄▄▂▁▁   #184 of 330*    2.1%      1
-coding              ▁▁▁▃▅●█▇▆▃▃▁   #332 of 484*    4.2%      1
+agent tasks         ▁▁▄█●▆▆▄▄▂▁▁   #184 of 330*    2.1%      1
+coding              ▁▁▁▃▅●█▇▆▄▄▁   #332 of 484*    4.2%      1
 chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄   #194 of 411*    2.6%      1
-math                ▁▁▃▅▇▅●█▄▁▁▁   #184 of 456*    9.4%      2
+math                ▁▁▃▅█▆●█▄▂▁▁   #185 of 459*    9.4%      2
 vision &amp; documents  ▁▁▂▃▁▃▄●▅▇█▄     #96 of 158     46%     13
 </pre>
 
@@ -56,9 +56,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #184 of 456 · 9.4% of its score</summary>
+<details><summary>math · #185 of 459 · 9.4% of its score</summary>
 
-Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md), [Nemotron Nano 9B v2](nemotron-nano-9b-v2.md), [Qwen3-VL 4B Thinking](qwen3-vl-4b-thinking.md) here, though they rank lower overall.
+Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md), [Qwen3-VL 4B Thinking](qwen3-vl-4b-thinking.md), [Nemotron 3 Nano 30B-A3B](nemotron-3-nano-30b-a3b.md) here, though they rank lower overall.
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
@@ -97,7 +97,7 @@ test                                result  vs the others in its run  difficulty
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/pdf/2511.21631v2#page=22">GPQA (subset unspecified) (maker)</a>    68.9%  ▂····▂·▂▂█●█ beats 8/14   hard · avg 50%      8.9%  sharp · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=22">MMLU-Pro (maker)</a>                     78.6%  ▄·▄·▄▄▄▄█▄●█ beats 10/12  medium · avg 64%    6.5%  typical
-<a href="https://arxiv.org/html/2604.18224v1">WebCompass (overall)</a>                 35.2%  ▅·●▃▃···▃·▃█ beats 2/9    hard · avg 19%      5.1%  at its level
+<a href="https://arxiv.org/html/2604.18224v1">WebCompass (overall)</a>                 35.2%  ▅·●▃▃···▃·▃█ beats 2/9    hard · avg 19%      5.0%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=22">MMLU-Redux (maker)</a>                   89.8%  ▃··▃·▃·█▃▅●▅ beats 9/11   easy · avg 80%      4.7%  typical
 <a href="https://arxiv.org/pdf/2511.21631v2#page=22">SuperGPQA (maker)</a>                    54.6%  ▄··▄·▄▄▄█▄●█ beats 9/11   medium · avg 38%    4.3%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">AndroidWorld (maker)</a>                 57.3%  ▃··▃▅▃▃▃▃●·█ beats 8/11   medium · avg 43%    3.2%  at its level

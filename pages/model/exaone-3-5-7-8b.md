@@ -6,7 +6,7 @@
 
 LG AI Research · released 2024-12 · 7.82B params · exaone
 
-**score 49.8** ±3.6 · #502 of 992 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 49.8** ±3.6 · #501 of 992 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistra
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct/blob/553ea250b9a5317231459279d5847d6cf955b9aa/README.md#evaluation">Arena-Hard (version/judge unspeci…</a>   68.7%  ▃▃▂▅▃▆▅●▅▅▂▃ beats 18/30  easy · avg 69%     55%  at its level · small run
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct/blob/553ea250b9a5317231459279d5847d6cf955b9aa/README.md#evaluation">Arena-Hard (version/judge unspeci…</a>   68.7%  ▃▃▂▅▃▆▅●▅▅▂▃ beats 18/30  easy · avg 69%     56%  at its level · small run
 <a href="https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct/blob/553ea250b9a5317231459279d5847d6cf955b9aa/README.md#evaluation">IFEval (aggregation unspecified) …</a>   78.9%  ▄·▄·●·▄▄···█ beats 2/6    easy · avg 79%     39%  typical
 </pre>
 

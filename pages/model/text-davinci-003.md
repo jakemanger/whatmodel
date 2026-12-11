@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁●▃▅▄▇█▇▇█▃   #469 of 483*    0.3%      1
-math            ▁▁▃▆█●▅█▄▁▁▁    #307 of 556     29%      2
+math            ▁▁▃▆█●▆█▄▁▁▁    #309 of 559     29%      2
 </pre>
 
 <details><summary>chat &amp; writing · #469 of 483 · 0.3% of its score</summary>
@@ -31,9 +31,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #307 of 556 · 29% of its score</summary>
+<details><summary>math · #309 of 559 · 29% of its score</summary>
 
-Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run  difficulty        counts  why
@@ -75,11 +75,11 @@ test                                result  vs the others in its run    difficul
 <a href="https://aclanthology.org/2023.emnlp-main.891.pdf">RadNLI (3-class radiology NLI), z…</a>   55.9%  █·●········█ beats 1/2      easy · avg 66%         0.5%  at its level · small run
 <a href="https://aclanthology.org/2023.nlrse-1.2.pdf">HellaSwag</a>                            71.4%  ▁▁▁▂▂▂▄▆●█▄▂ beats 71/137   easy · avg 77%         0.5%  at its level
 <a href="https://aclanthology.org/2023.findings-acl.551.pdf">SelfAware unanswerable-question d…</a>   51.4%  █▄●▄·······▄ beats 3/5      medium · avg 63%       0.4%  blunt · at its level
-<a href="https://aclanthology.org/2023.findings-emnlp.508.pdf">Social IQA</a>                           73.3%  ▁·▁██▄▅▁▂▃●▁ beats 50/59    medium · avg 71%       0.4%  blunt · at its level · small run
+<a href="https://aclanthology.org/2023.findings-emnlp.508.pdf">Social IQA</a>                           73.3%  ▁·▁██▄▅▁▂▃●▂ beats 50/61    medium · avg 71%       0.4%  blunt · at its level · small run
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS NarrativeQA (zero-sho…</a>   24.6%  ▃··▃·█▃·●▃·▃ beats 6/10     hard · avg 29%         0.4%  blunt · at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.700.pdf">HateCheck functional tests, zero-…</a>   76.1%  █·····●·█··█ beats 1/3      easy · avg 84%         0.4%  blunt · at its level
 <a href="https://aclanthology.org/2023.findings-acl.50.pdf">Zero-shot relation extraction, va…</a>   47.6%  █····▄····█● beats 5/5      medium · avg 51%       0.3%  blunt · at its level
-<a href="https://aclanthology.org/2023.findings-emnlp.508.pdf">PIQA</a>                                 76.9%  ▁▁▂▂▄●█▄▁▁·▁ beats 60/125   easy · avg 84%         0.3%  blunt · at its level · small run
+<a href="https://aclanthology.org/2023.findings-emnlp.508.pdf">PIQA</a>                                 76.9%  ▁▁▂▂▄●█▄▂▁·▁ beats 60/127   easy · avg 84%         0.3%  blunt · at its level · small run
 <a href="https://aclanthology.org/2023.emnlp-main.429.pdf">ConvRe Re2Text, normal relation, …</a>   85.4%  ▂▂▄··▂▂●▄··▂ beats 9/12     easy · avg 90%         0.3%  at its level · noisy
 <a href="https://aclanthology.org/2023.findings-eacl.31.pdf">CREPE event likelihood change (3-…</a>   42.3%  ██····●····█ beats 2/3      medium · avg 52%       0.3%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.397.pdf">HaluEval QA hallucination recogni…</a>   49.6%  ●··········▃ beats 1/3      very hard · avg 56%    0.2%  noisy

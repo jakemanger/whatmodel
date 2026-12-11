@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▁▃▅●▅▄█▄▁▁▁   #349 of 456*     36%      2
+math  ▁▁▃▅●▆▅█▄▂▁▁   #353 of 459*     36%      2
 </pre>
 
-<details><summary>math · #349 of 456 · 36% of its score</summary>
+<details><summary>math · #353 of 459 · 36% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [Qwen3 0.6B](qwen3-0-6b.md), [StarCoder2 7B](starcoder2-7b.md) here, though they rank lower overall.
 
@@ -36,10 +36,10 @@ test                               result  vs the others in its run    difficult
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">BIG-Bench Hard (maker)</a>               71.6%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 121/156  medium · avg 73%     20%  sharp · at its level · small run
-<a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">MMLU (maker)</a>                         72.8%  ▁▁▁▁▁▂▂▅█●▆▃ beats 152/221  easy · avg 77%       18%  at its level
+<a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">MMLU (maker)</a>                         72.8%  ▁▁▁▁▁▂▂▅█●▆▄ beats 152/223  easy · avg 77%       18%  at its level
 <a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">GPQA (subset unspecified) (maker)</a>    38.4%  ▂▁▂▂▄▃●▃▅█▃▃ beats 36/108   hard · avg 39%       14%  sharp
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   69.2%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 159/276  medium · avg 72%    6.2%  at its level · noisy
-<a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">CMMLU (maker)</a>                        78.0%  ▅·▅···●▃▃▅██ beats 5/16     medium · avg 74%    4.3%  at its level · noisy
+<a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">CMMLU (maker)</a>                        78.0%  ▄·▄···●·▆▆▆▄ beats 5/18     medium · avg 74%    4.3%  at its level · noisy
 </pre>
 
 </details>

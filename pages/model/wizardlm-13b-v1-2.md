@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●▆█▇▆▃▃▁    #386 of 484    5.6%      4
+coding          ▁▁▁▃●▇█▇▆▄▄▁    #386 of 484    5.6%      4
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄    #360 of 411     50%      4
-math            ▁▁●▅▇▅▄█▄▁▁▁   #412 of 456*     11%      1
+math            ▁▁●▅█▆▅█▄▂▁▁   #415 of 459*     11%      1
 </pre>
 
 <details><summary>coding · #386 of 484 · 5.6% of its score</summary>
@@ -49,7 +49,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #412 of 456 · 11% of its score</summary>
+<details><summary>math · #415 of 459 · 11% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 
@@ -66,7 +66,7 @@ test   result  vs the others in its run   difficulty      counts  why
 test             result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2311.11045v2">BIG-Bench Hard</a>    38.5%  ▁▁▁▁▂●▅▆█▃▃▁ beats 33/156  medium · avg 64%     11%  sharp
 <a href="https://arxiv.org/html/2311.11045v2">ARC Challenge</a>     50.4%  ▄▁▂▂▄▇●▅▂▃▁▁ beats 88/145  easy · avg 83%      7.8%  sharp · at its level
-<a href="https://arxiv.org/html/2311.11045v2">MMLU</a>              42.8%  ▁▁▁▁▁▂●▅█▇▆▃ beats 34/221  medium · avg 73%    7.1%  at its level
+<a href="https://arxiv.org/html/2311.11045v2">MMLU</a>              42.8%  ▁▁▁▁▁▂●▅█▇▆▄ beats 34/223  medium · avg 73%    7.1%  at its level
 <a href="https://arxiv.org/html/2311.11045v2">AGIEval English</a>   38.3%  ●▄▄··▄··▄█·█ beats 0/9     easy · avg 66%      5.4%  at its level
 <a href="https://arxiv.org/html/2311.11045v2">ARC Easy</a>          69.0%  ▁▃▄█●▄▁·▁▁·▁ beats 60/101  easy · avg 86%      1.9%  blunt · at its level
 </pre>

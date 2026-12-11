@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●▇▅▆▄▄▂▁▁   #274 of 330*    3.0%      2
-coding          ▁▁▁▃▅▆●▇▆▃▃▁    #259 of 484     10%      2
+agent tasks     ▁▁▄●▇▆▆▄▄▂▁▁   #274 of 330*    3.0%      2
+coding          ▁▁▁▃▅▇●▇▆▄▄▁    #262 of 484     10%      2
 chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #318 of 411*    0.8%      1
 math            █·····█····●        #1 of 3     27%      2
 </pre>
@@ -34,7 +34,7 @@ test                             result  vs the others in its run   difficulty  
 
 </details>
 
-<details><summary>coding · #259 of 484 · 10% of its score</summary>
+<details><summary>coding · #262 of 484 · 10% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [InternLM2.5 20B Chat](internlm2-5-20b-chat.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md) here, though they rank lower overall.
 
@@ -52,7 +52,7 @@ Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen
 
 <pre>
 test                              result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">IFEval (aggregation unspecified)</a>   59.7%  ▁▂▄●▂▅▆██▅▂▁ beats 23/150  easy · avg 75%    0.8%  noisy
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">IFEval (aggregation unspecified)</a>   59.7%  ▁▂▄●▂▅▆██▅▂▁ beats 23/151  easy · avg 75%    0.8%  noisy
 </pre>
 
 </details>
@@ -71,12 +71,12 @@ test               result  vs the others in its run    difficulty      counts  w
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">GPQA Diamond</a>                         46.0%  ▁▁▁▁▂▃▅▆●██▂ beats 164/356  medium · avg 54%     23%  sharp · at its level · small run · seve…
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">GPQA Diamond</a>                         46.0%  ▁▁▁▁▂▃▅▆●██▂ beats 164/358  medium · avg 54%     23%  sharp · at its level · small run · seve…
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.4807  ▁▄▃▃▇●█▃▅▁▁▁ beats 14/30    avg 0.423            15%  sharp
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   48.1%  ▂▃▅▂▆▃●▅█▅▃▆ beats 13/34    medium · avg 42%    6.9%  blunt · at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   93.2%  ▂·▂▂·▂·▃▃·●▃ beats 10/14    easy · avg 81%      4.6%  typical
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), val…</a>   86.9%  ▂··▂▂·▂▆▆█·● beats 14/15    medium · avg 64%    3.1%  at its level
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">MMLU-Redux</a>                           84.4%  ▁▁▂▁▂▄●▄▆▆█▄ beats 20/69    easy · avg 77%      3.0%  typical
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">MMLU-Redux</a>                           84.4%  ▁▁▂▁▂▄●▅▆▇█▄ beats 20/71    easy · avg 77%      3.0%  typical
 <a href="https://arxiv.org/html/2606.08071v1">SurgiQ surgical MCQ (zero-shot, l…</a>   63.5%  ▂···▂▂·▃▂▃█● beats 13/17    medium · avg 53%    2.0%  at its level
 <a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">GSM-Plus</a>                             86.5%  ▁··▃▁▁·▃▁●█▁ beats 9/17     easy · avg 84%      1.4%  blunt
 </pre>

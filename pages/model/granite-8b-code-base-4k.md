@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃●▆█▇▆▃▃▁    #406 of 484     75%      6
-math    ▁▁▃▅▇●▄█▄▁▁▁   #230 of 456*     10%      2
+coding  ▁▁▁▃●▇█▇▆▄▄▁    #406 of 484     75%      6
+math    ▁▁▃▅█●▅█▄▂▁▁   #230 of 459*     10%      2
 </pre>
 
 <details><summary>coding · #406 of 484 · 75% of its score</summary>
@@ -36,7 +36,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #230 of 456 · 10% of its score</summary>
+<details><summary>math · #230 of 459 · 10% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall.
 

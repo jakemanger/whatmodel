@@ -41,7 +41,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://github.com/zai-org/GLM-V/blob/9013a771cfe578d8a0c7dfc4548156f3a23e4890/resources/bench_46v.jpeg">CharXiv (reasoning questions) (ma…</a>   63.2%  ▂▄▃▅▅▅●▅▅█▆▂ beats 49/106  medium · avg 37%     10%  at its level · small run
 <a href="https://arxiv.org/html/2609.05141v2">SciDocBench scientific-document w…</a>   42.4%  ▃●···█▃▅▃·▃▅ beats 1/11    hard · avg 26%       10%  blunt · at its level
 <a href="https://github.com/zai-org/GLM-V/blob/9013a771cfe578d8a0c7dfc4548156f3a23e4890/resources/bench_46v.jpeg">MMMU (val) (maker)</a>                   76.0%  ▁····▁▁▄█▆●▅ beats 43/54   medium · avg 58%    8.5%  at its level · small run
-<a href="https://github.com/zai-org/GLM-V/blob/9013a771cfe578d8a0c7dfc4548156f3a23e4890/resources/bench_46v.jpeg">MMMU Pro (maker)</a>                     66.0%  ▃▁▂▄▅▆▃●▅██▅ beats 27/56   medium · avg 47%    8.2%  at its level · small run
+<a href="https://github.com/zai-org/GLM-V/blob/9013a771cfe578d8a0c7dfc4548156f3a23e4890/resources/bench_46v.jpeg">MMMU Pro (maker)</a>                     66.0%  ▃▁▂▄▅▇▄●▅██▅ beats 29/58   medium · avg 47%    8.2%  at its level · small run
 <a href="https://github.com/zai-org/GLM-V/blob/9013a771cfe578d8a0c7dfc4548156f3a23e4890/resources/bench_46v.jpeg">MMStar (maker)</a>                       75.9%  ▃▅▂▃▅▂██●▆█▅ beats 26/38   medium · avg 63%    6.3%  at its level · small run
 <a href="https://github.com/zai-org/GLM-V/blob/9013a771cfe578d8a0c7dfc4548156f3a23e4890/resources/bench_46v.jpeg">OCRBench (maker)</a>                     86.5%  ▁·▃▁▅▅▃●▄▇▁▃ beats 24/40   easy · avg 82%      2.0%  blunt · small run
 </pre>
@@ -52,7 +52,7 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                  result  vs the others in its run  difficulty        counts  why
-<a href="https://github.com/zai-org/GLM-V/blob/9013a771cfe578d8a0c7dfc4548156f3a23e4890/resources/bench_46v.jpeg">LVBench (maker)</a>        59.5%  ▇·█●▅▄▄··▃▁▁ beats 12/28  hard · avg 49%      5.6%  at its level · small run
+<a href="https://github.com/zai-org/GLM-V/blob/9013a771cfe578d8a0c7dfc4548156f3a23e4890/resources/bench_46v.jpeg">LVBench (maker)</a>        59.5%  ▇·█●▅▄▄··▃▁▃ beats 12/29  hard · avg 49%      5.6%  at its level · small run
 <a href="https://github.com/zai-org/GLM-V/blob/9013a771cfe578d8a0c7dfc4548156f3a23e4890/resources/bench_46v.jpeg">AndroidWorld (maker)</a>   57.0%  ▁▁▁▂▂▃●▅▂▂·▂ beats 14/28  medium · avg 41%    5.1%  at its level · small run
 </pre>
 
@@ -64,7 +64,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="glm-v-github-bench-image"></a><a href="https://github.com/zai-org/GLM-V/blob/9013a771cfe578d8a0c7dfc4548156f3a23e4890/resources/bench_46v.jpeg">Z.ai GLM-V GitHub repository benchmark …</a>        7   46% ▇▇▇▇▇
+<a name="glm-v-github-bench-image"></a><a href="https://github.com/zai-org/GLM-V/blob/9013a771cfe578d8a0c7dfc4548156f3a23e4890/resources/bench_46v.jpeg">Z.ai GLM-V GitHub repository benchmark …</a>        7   46% ▇▇▇▇▇▇
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   43% ▇▇▇▇▇
 <a name="paper-2609.05141v2-scidocbench"></a><a href="https://arxiv.org/html/2609.05141v2">SciDocBench: A Workflow-Centered Benchm…</a>        1   10% ▇
 prior: pull toward the middle                        1% ▇

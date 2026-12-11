@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  █·█······●·█       #2 of 4*     14%      2
-math    ▁▁▃▆●▇▅█▄▁▁▁   #326 of 556*     23%      2
+math    ▁▁▃▆●▇▆█▄▁▁▁   #326 of 559*     23%      2
 </pre>
 
 <details><summary>coding · #2 of 4 · 14% of its score</summary>
@@ -30,9 +30,9 @@ test               result  vs the others in its run   difficulty        counts  
 
 </details>
 
-<details><summary>math · #326 of 556 · 23% of its score</summary>
+<details><summary>math · #326 of 559 · 23% of its score</summary>
 
-Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
+Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run   difficulty        counts  why
@@ -55,7 +55,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2204.02311v5">BoolQ (maker)</a>                        83.9%  ▁····▁▂█▆▅●▄ beats 87/103   easy · avg 89%         3.2%  at its level
 <a href="https://arxiv.org/html/2204.02311v5">HellaSwag (maker)</a>                    80.6%  ▁▁▁▂▂▂▄▆█●▄▂ beats 113/137  easy · avg 88%         2.9%  typical
 <a href="https://arxiv.org/html/2204.02311v5">LAMBADA (OpenAI version), last-wo…</a>   76.3%  ▁·····▁▁▃▃█● beats 81/86    very easy · avg 85%    1.3%  blunt
-<a href="https://arxiv.org/html/2204.02311v5">PIQA (maker)</a>                         81.4%  ▁▁▂▂▄▆█●▁▁·▁ beats 106/125  easy · avg 86%         1.1%  blunt · at its level
+<a href="https://arxiv.org/html/2204.02311v5">PIQA (maker)</a>                         81.4%  ▁▁▂▂▄▆█●▂▁·▁ beats 106/127  easy · avg 86%         1.1%  blunt · at its level
 </pre>
 
 </details>

@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█●▅▆▄▄▂▁▁   #199 of 330*    2.1%      1
-coding              ▁▁▁▃▅▆●▇▆▃▃▁   #283 of 484*    4.0%      1
+agent tasks         ▁▁▄█●▆▆▄▄▂▁▁   #199 of 330*    2.1%      1
+coding              ▁▁▁▃▅▇●▇▆▄▄▁   #283 of 484*    4.0%      1
 chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄   #216 of 411*    2.8%      1
-math                ▁▁▃▅▇▅●█▄▁▁▁   #178 of 456*     10%      2
+math                ▁▁▃▅█▆●█▄▂▁▁   #179 of 459*     10%      2
 vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄    #113 of 158     51%     15
 </pre>
 
@@ -56,13 +56,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #178 of 456 · 10% of its score</summary>
+<details><summary>math · #179 of 459 · 10% of its score</summary>
 
-Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md) here, though they rank lower overall.
+Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md), [MiniMax-M2.7](minimax-m2-7.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md) here, though they rank lower overall.
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=24">AIME 2025 (maker)</a>              74.5%  ▃·▃▃█··▃▅●·█ beats 9/12   medium · avg 45%    5.2%  sharp · at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=24">AIME 2025 (maker)</a>              74.5%  ▃·▃▃█··▃▅●·█ beats 9/12   medium · avg 45%    5.1%  sharp · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MathVista (testmini) (maker)</a>   79.5%  ▃··▃▅·▃█▅●▅█ beats 10/16  medium · avg 69%    5.1%  at its level
 </pre>
 

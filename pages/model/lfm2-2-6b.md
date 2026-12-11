@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #258 of 411*     11%      1
-math            ▁▁▃▅●▅▄█▄▁▁▁   #322 of 456*     11%      2
+math            ▁▁▃▅●▆▅█▄▂▁▁   #326 of 459*     11%      2
 </pre>
 
 <details><summary>chat &amp; writing · #258 of 411 · 11% of its score</summary>
@@ -31,7 +31,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #322 of 456 · 11% of its score</summary>
+<details><summary>math · #326 of 459 · 11% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Llama 3.1 Nemotron 70B Instruct](llama-3-1-nemotron-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 

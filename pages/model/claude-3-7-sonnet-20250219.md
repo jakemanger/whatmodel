@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█●▅▅▃▃▂▁▁   #220 of 371     27%      9
-coding              ▁▁▁▂▄▆█▇●▃▃▁   #155 of 554     26%      4
+agent tasks         ▁▁▄█●▅▅▃▃▁▁▁   #220 of 371     27%      9
+coding              ▁▁▁▂▅▆█▇●▃▃▁   #154 of 554     26%      4
 chat &amp; writing      ▁▁▁▃▅▄▇█●▇█▃   #167 of 483     12%      4
-math                ▁▁▃▆█▇●█▄▁▁▁   #200 of 556     11%      5
+math                ▁▁▃▆█▇●█▄▁▁▁   #203 of 559     11%      5
 vision &amp; documents  ▁▁▂▃▂▃▅●▆▇█▄   #111 of 194    6.2%      4
 web search          ▂·▂▆▅█▅▅▁▂▁●     #1 of 99*    3.4%      1
 </pre>
@@ -43,9 +43,9 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #155 of 554 · 26% of its score</summary>
+<details><summary>coding · #154 of 554 · 26% of its score</summary>
 
-Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Solar Pro 4](solar-pro-4.md), [Nemotron 3 Super 120B-A12B](nemotron-3-super-120b-a12b.md) here, though they rank lower overall.
+Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Solar Pro 4](solar-pro-4.md), [Laguna XS 2.1 (33B-A3B)](laguna-xs-2-1.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
@@ -71,14 +71,14 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #200 of 556 · 11% of its score</summary>
+<details><summary>math · #203 of 559 · 11% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md), [Nemotron Nano 9B v2](nemotron-nano-9b-v2.md), [Qwen3-VL 4B Thinking](qwen3-vl-4b-thinking.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                         91.2%  ▂▂▅▆▄█▆▃▅●▃▄ beats 79/92   hard · avg 30%          3.8%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             57.8%  ▃▃▄▃▃▃●▇█▄▃█ beats 87/220  very hard · avg 7.6%    3.8%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             57.8%  ▃▃▄▃▃▃●▆█▄▃█ beats 87/223  very hard · avg 7.5%    3.8%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2504.21318v1">AIME 2025</a>                            53.0%  ●··▄··█··▄·▄ beats 1/6     hard · avg 32%          1.9%  sharp · noisy
 <a href="https://arxiv.org/html/2504.21318v1">AIME 2024</a>                            55.3%  ●···▄█·▄▄··▄ beats 0/6     medium · avg 44%        1.1%  sharp · noisy
 <a href="https://arxiv.org/html/2505.22113v1">THINK-Bench final-answer accuracy…</a>   94.3%  ▄█·▄····▄▄·● beats 6/7     easy · avg 76%          0.6%  typical
@@ -115,7 +115,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         79.7%  ▁▁▁▁▂▃▆▅●██▃ beats 128/233  hard · avg 39%          14%  sharp · at its level · several runs
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         79.7%  ▁▁▁▁▂▃▅▄●██▃ beats 128/236  hard · avg 39%          14%  sharp · at its level · several runs
 <a href="https://aclanthology.org/2026.eacl-short.17.pdf">KCL-Essay vanilla</a>                    43.6%  ▁···▁▃▂█▂●▃▂ beats 17/23    hard · avg 18%         3.6%  at its level
 <a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1169.2  ▁·▂▁▄▅●▃█▄▁▁ beats 25/62    avg 1040               2.9%  typical
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   78.2%  ▁▁·▁▂▂▄█▄▅▄● beats 60/66    hard · avg 30%         2.5%  at its level

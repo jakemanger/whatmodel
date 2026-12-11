@@ -6,7 +6,7 @@
 
 ByteDance Seed · released 2026-04 · proprietary
 
-**score 68.6** ±1.1 · #101 of 760 · from 15 benchmark results across 2 sources
+**score 68.7** ±1.1 · #101 of 760 · from 15 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task                vs the others         rank  counts  tests
 agent tasks         ●··········█       #2 of 2     23%      4
 coding              ●··········█      #2 of 2*     14%      2
-math                ▁▁▃▅▇▅▄●▄▁▁▁   #86 of 456*    5.3%      1
+math                ▁▁▃▅█▆▅●▄▂▁▁   #91 of 459*    5.3%      1
 vision &amp; documents  █··········●       #1 of 2     12%      3
 web search          ●··········█      #2 of 2*    3.3%      1
 </pre>
@@ -45,13 +45,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #86 of 456 · 5.3% of its score</summary>
+<details><summary>math · #91 of 459 · 5.3% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [Qwen3.7 Plus](qwen3-7-plus.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [GPT-5 mini](gpt-5-mini.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   91.1%  ▃▃▄▃▃▃▆▇●▄▃█ beats 148/220  very hard · avg 7.6%    5.3%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   91.1%  ▃▃▄▃▃▃▆▆●▄▃█ beats 148/223  very hard · avg 7.5%    5.3%  sharp · noisy
 </pre>
 
 </details>
@@ -64,7 +64,7 @@ Beats [Doubao Seed 2.0 Pro (260215)](doubao-seed-2-0-pro-260215.md) here, though
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://seed.bytedance.com/en/seed2">CharXiv (reasoning questions) (ma…</a>   82.4%  ▂▄▃▅▅▅▅▅▅●▆▂ beats 90/106  medium · avg 42%    4.5%  small run
 <a href="https://seed.bytedance.com/en/seed2">CharXiv descriptive questions (ma…</a>   94.5%  ▂▄▄▅█▄██▇▃●▂ beats 60/62   easy · avg 72%      4.4%  maxed out · small run
-<a href="https://seed.bytedance.com/en/seed2">MMMU Pro (maker)</a>                     78.4%  ▃▁▂▄▅▆▃▇▅█●▅ beats 49/56   medium · avg 47%    3.6%  at its level · small run
+<a href="https://seed.bytedance.com/en/seed2">MMMU Pro (maker)</a>                     78.4%  ▃▁▂▄▅▇▄▇▅█●▅ beats 51/58   medium · avg 47%    3.6%  at its level · small run
 </pre>
 
 </details>
@@ -82,12 +82,12 @@ test                result  vs the others in its run  difficulty      counts  wh
 
 <pre>
 test                          result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   88.1%  ▁▁▁▁▂▃▆▅▅●█▃ beats 166/233  hard · avg 39%           27%  sharp · several runs
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          20.0%  █▁▁▁▂▂●▂▆▂▁▁ beats 80/170   very hard · avg 5.6%     15%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              31.5%  ▁▂▁▂●█▄▄▂··▁ beats 28/103   very hard · avg 6.4%    5.7%  at its level
-<a href="https://seed.bytedance.com/en/seed2">Humanity's Last Exam (maker)</a>   25.7%  ▁▁▁▄▆▆●█▆▂▂▁ beats 67/120   very hard · avg 5.1%    5.4%  at its level · small run
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   88.1%  ▁▁▁▁▂▃▅▄▅●█▃ beats 167/236  hard · avg 39%           27%  sharp · several runs
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          20.0%  █▁▁▁▂▂●▂▆▂▁▁ beats 81/173   very hard · avg 5.6%     16%  sharp · noisy
+<a href="https://seed.bytedance.com/en/seed2">Humanity's Last Exam (maker)</a>   25.7%  ▁▁▁▄▆▆●█▆▂▂▁ beats 67/120   very hard · avg 5.1%    5.5%  at its level · small run
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              31.5%  ▁▂▁▂●█▄▄▂··▁ beats 30/106   very hard · avg 6.3%    5.3%  at its level
 <a href="https://seed.bytedance.com/en/seed2">MultiChallenge (maker)</a>         69.9%  ▁·▁·▂▅█▃▆▃█● beats 37/37    hard · avg 33%          3.1%  at its level · small run
-<a href="https://seed.bytedance.com/en/seed2">SuperGPQA (maker)</a>              69.6%  ▃▁▂▂▅▆▃▇▆▆█● beats 52/53    medium · avg 37%        2.9%  at its level · small run
+<a href="https://seed.bytedance.com/en/seed2">SuperGPQA (maker)</a>              69.6%  ▃▁▂▂▄▅▃▆▆▅█● beats 54/55    medium · avg 37%        2.9%  at its level · small run
 </pre>
 
 </details>
@@ -101,7 +101,7 @@ source                                    results  share of the score
 <a name="first-party-bytedance-seed-scores"></a><a href="https://seed.bytedance.com/en/seed2">ByteDance Seed model page (submitted / …</a>       11   57% ▇▇▇▇▇▇▇
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">Epoch AI</a>                                        4   42% ▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 68.6
+weighted average                                   = 68.7
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

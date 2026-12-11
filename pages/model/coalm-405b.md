@@ -6,7 +6,7 @@
 
 UIUC ConvAI & Oumi (CoALM) · released 2025-02 · 405.85B params · cc-by-nc-4.0
 
-**score 59.0** ±6.0 · #262 of 992 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 59.0** ±6.1 · #263 of 992 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█●▅▅▃▃▂▁▁   #233 of 366*     84%      1
+agent tasks  ▁▁▄█●▅▅▃▄▂▁▁   #233 of 366*     84%      1
 </pre>
 
 <details><summary>agent tasks · #233 of 366 · 84% of its score</summary>

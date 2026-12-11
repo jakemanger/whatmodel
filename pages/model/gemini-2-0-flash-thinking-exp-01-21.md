@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄●▇▅▅▃▃▂▁▁   #273 of 371*    4.3%      1
-coding       ▁▁▁▂▄▆●▇▆▃▃▁   #295 of 554*     42%      1
-math         ▁▁▃▆█▇●█▄▁▁▁   #207 of 556*     17%      1
+agent tasks  ▁▁▄●▇▅▅▃▃▁▁▁   #273 of 371*    4.3%      1
+coding       ▁▁▁▂▅▆●▇▆▃▃▁   #295 of 554*     42%      1
+math         ▁▁▃▆█▇●█▄▁▁▁   #210 of 559*     17%      1
 </pre>
 
 <details><summary>agent tasks · #273 of 371 · 4.3% of its score</summary>
@@ -43,13 +43,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #207 of 556 · 17% of its score</summary>
+<details><summary>math · #210 of 559 · 17% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [OpenThinker3 7B](openthinker3-7b.md), [Olmo 3 7B Think](olmo-3-7b-think.md), [Nemotron Nano 9B v2](nemotron-nano-9b-v2.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   57.8%  ▃▃▄▃▃▃●▇█▄▃█ beats 86/220  very hard · avg 7.6%     17%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   57.8%  ▃▃▄▃▃▃●▆█▄▃█ beats 86/223  very hard · avg 7.5%     17%  sharp · at its level · noisy
 </pre>
 
 </details>
@@ -58,7 +58,7 @@ test                      result  vs the others in its run   difficulty         
 
 <pre>
 test          result  vs the others in its run   difficulty      counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>   57.1%  ▁▁▁▁▂▃▆●▅██▃ beats 85/233  hard · avg 39%     36%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>   57.1%  ▁▁▁▁▂▃▅●▅██▃ beats 85/236  hard · avg 39%     36%  sharp · at its level
 </pre>
 
 </details>

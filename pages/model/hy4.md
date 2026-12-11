@@ -4,9 +4,9 @@
 
 # Hy4
 
-Tencent · released 2026-11 · proprietary
+Tencent · released 2026-11 · 770B params (49B active) · tencent-hy-license
 
-**score 77.0** ±1.2 · #24 of 760 · from 4 benchmark results across 2 sources
+**score 76.2** ±0.6 · #25 of 760 · from 12 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,30 +16,57 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▇▅▆▄▄●▁▁    #21 of 330     72%      3
-coding       ▁▁▁▃▅▆█▇▆▃●▁   #25 of 484*     27%      1
+agent tasks  ▁▁▄█▇▆▆▄▄●▁▁    #21 of 330     18%      3
+coding       ▁▁▁▃▅▇█▇▆▄●▁   #25 of 484*    6.9%      1
+math         ▁▁▃▅█▆▅█▄●▁▁   #25 of 459*     29%      2
 </pre>
 
-<details><summary>agent tasks · #21 of 330 · 72% of its score</summary>
+<details><summary>agent tasks · #21 of 330 · 18% of its score</summary>
 
 Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [GPT-5.4 Pro](gpt-5-4-pro.md), [Muse Wonder](muse-wonder.md) here, though they rank higher overall.
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ffe031f9e47ece0bec0b26e9c9b2fb94b9c1c880/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0594 IPS  ▁▁▁▃▃█●▂▂▁▁▁ beats 57/76  avg -0.494 IPS           38%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-10-openrouter-tencent-hy4-max-claude-code.json">Terminal-Bench 4.0</a>                       39.1%  ▁····▁▄▇▅●██ beats 16/30  very hard · avg 0.6%     21%  sharp · at its level
-<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-hy4-max-claude-code-regrade.json">Terminal-Bench 4.1</a>                       37.9%  ▁▁▁··▄·▁▄●▄▅ beats 13/22  very hard · avg 1.1%     13%  sharp · at its level · noisy
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0597 IPS  ▁▁▁▃▄█●▂▂▁▁▁ beats 57/76  avg -0.489 IPS          9.0%  sharp
+<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-10-openrouter-tencent-hy4-max-claude-code.json">Terminal-Bench 4.0</a>                       39.1%  ▁····▁▄▇▅●██ beats 16/30  very hard · avg 0.6%    5.2%  sharp · at its level
+<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-hy4-max-claude-code-regrade.json">Terminal-Bench 4.1</a>                       37.9%  ▁▁▁··▄·▁▄●▄▅ beats 13/22  very hard · avg 1.1%    3.4%  sharp · at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>coding · #25 of 484 · 27% of its score</summary>
+<details><summary>coding · #25 of 484 · 6.9% of its score</summary>
 
 Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Fable 5](claude-fable-5.md), [Muse Wonder](muse-wonder.md) here, though they rank higher overall. Trails [Qwen3.8 Max (0902)](qwen3-8-max-0902.md), [GLM-5.4](glm-5-4.md), [Kimi K3](kimi-k3.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1654.8  ▁▂▃▂▅█▄▇▇●▂▂ beats 123/146  avg 1005       27%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1654.8  ▁▂▃▂▅█▄▆█●▂▂ beats 123/147  avg 1005      6.9%  sharp
+</pre>
+
+</details>
+
+<details><summary>math · #25 of 459 · 29% of its score</summary>
+
+Beats [GPT-5.4 Pro](gpt-5-4-pro.md) here, though they rank higher overall. Trails [GPT-5.6 Terra](gpt-5-6-terra.md), [Muse Ember 1.1](muse-ember-1-1.md) here, though they rank lower overall.
+
+<pre>
+test                      result  vs the others in its run    difficulty            counts  why
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>     63.4%  ▁▂▁▂█▆●▃▂▁▁▁ beats 61/84    very hard · avg 0.0%     29%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>  100.0%  ▃▃▄▃▃▃▆▆█▄▃● beats 202/223  very hard · avg 7.5%    0.3%  sharp · maxed out · noisy
+</pre>
+
+</details>
+
+<details><summary>other tests (6)</summary>
+
+<pre>
+test                          result  vs the others in its run    difficulty            counts  why
+<a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>     39.2%  ▂▆▆●▅▄▃▁▃▄·▄ beats 23/50    very hard · avg 0.7%     12%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>              42.9%  ▃▃▅██●▇▅▁▃·▁ beats 22/38    very hard · avg 0.2%     11%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   38.0%  ▇·▂▁▇▆●▄▃▁▁▁ beats 69/96    very hard · avg 9.4%     10%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          48.0%  █▁▁▁▂▂▄▂●▂▁▁ beats 145/173  very hard · avg 5.6%    8.4%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   91.3%  ▁▁▁▁▂▃▅▄▅█●▃ beats 197/236  hard · avg 39%          2.2%  sharp · maxed out
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              61.3%  ▁▂▁▂▆█▄●▂··▁ beats 85/106   very hard · avg 6.3%    1.9%  at its level
 </pre>
 
 </details>
@@ -50,13 +77,14 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ffe031f9e47ece0bec0b26e9c9b2fb94b9c1c880/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   65% ▇▇▇▇▇▇▇▇
-<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-10-openrouter-tencent-hy4-max-claude-code.json">Terminal-Bench 4.0 official leaderboard…</a>        2   34% ▇▇▇▇
-prior: pull toward the middle                        1% ▇
-weighted average                                   = 77.0
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        8   75% ▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   16% ▇▇
+<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-10-openrouter-tencent-hy4-max-claude-code.json">Terminal-Bench 4.0 official leaderboard…</a>        2    9% ▇
+prior: pull toward the middle                        0% ▇
+weighted average                                   = 76.2
 </pre>
 
-<sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Terminal-Bench 4.0 official leaderboard submissions ([Apache-2.0](../../licenses/terminal-bench-leaderboard-submissions-Apache-2.0.txt))</sub>
+<sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Terminal-Bench 4.0 official leaderboard submissions ([Apache-2.0](../../licenses/terminal-bench-leaderboard-submissions-Apache-2.0.txt))</sub>
 
 ## How to run it
 
@@ -65,5 +93,9 @@ weighted average                                   = 77.0
 api (Tencent Cloud TokenHub) · price unknown · [cloud.tencent.com](https://cloud.tencent.com/document/product/1823/130051)
 
 <sub>[context source](https://github.com/anomalyco/models.dev/blob/5056efa2c6c71c876eff9d3f299a4001601417bc/models/tencent/hy4.toml): models.dev limit.context = 1\_048\_576 (input 983\_010, output 65\_536). Tencent TokenHub model list row: 'Hy4 \| hy4 \| … \| 1M \| 960k \| 64k' (context / max input / max output). Observed 2026-11-12.</sub>
+
+[Download model files](https://huggingface.co/tencent/Hy4/tree/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d) · Public, ungated repository (Tencent Hy License); official FP8 copy tencent/Hy4-FP8. No local run command verified in this update. [Evidence](https://huggingface.co/api/models/tencent/Hy4/revision/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d); checked 2026-12-11.
+
+Model repository and documentation: [huggingface.co/tencent](https://huggingface.co/tencent/Hy4)
 
 [interactive version](https://whatmodel.sh/model/hy4) · [JSON](https://whatmodel.sh/api?format=json&all=1)

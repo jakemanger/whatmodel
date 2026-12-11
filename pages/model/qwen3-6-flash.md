@@ -16,29 +16,29 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-math                ▁▁▃▅▇▅●█▄▁▁▁   #164 of 456*     60%      2
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #35 of 158*    1.1%      1
+math                ▁▁▃▅█▆●█▄▂▁▁   #167 of 459*     61%      2
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #35 of 158*    1.0%      1
 </pre>
 
-<details><summary>math · #164 of 456 · 60% of its score</summary>
+<details><summary>math · #167 of 459 · 61% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3 32B Think](olmo-3-32b-think.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   17.2%  ▁··▁▁●▄▄█▅▄▃ beats 9/100    very hard · avg 1.4%     50%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    84.4%  ▃▃▄▃▃▃▆●█▄▃█ beats 125/220  very hard · avg 7.6%     10%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   17.2%  ▁··▁▁●▄▄█▅▄▃ beats 9/102    very hard · avg 1.4%     51%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    84.4%  ▃▃▄▃▃▃▆●█▄▃█ beats 125/223  very hard · avg 7.5%     10%  sharp · at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #35 of 158 · 1.1% of its score</summary>
+<details><summary>vision &amp; documents · #35 of 158 · 1.0% of its score</summary>
 
 Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md), [GPT-6 Sol](gpt-6-sol.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2610.12402v1">SpaceCast-Bench predictive spatia…</a>   47.7%  ▃·▅▃▅▃··●··█ beats 8/11   very hard · avg 33%    1.1%  blunt · noisy
+<a href="https://arxiv.org/html/2610.12402v1">SpaceCast-Bench predictive spatia…</a>   47.7%  ▃·▅▃▅▃··●··█ beats 8/11   very hard · avg 33%    1.0%  blunt · noisy
 </pre>
 
 </details>
@@ -47,10 +47,10 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                          result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   83.3%  ▁▁▁▁▂▃▆▅▅●█▃ beats 138/233  hard · avg 39%           21%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          12.0%  █▁▁▁●▂▄▂▆▂▁▁ beats 59/170   very hard · avg 5.6%    8.0%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   12.0%  █·●▁█▆█▄▃▁▁▁ beats 19/93    very hard · avg 9.3%    4.6%  sharp · too hard for it · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              15.9%  ▁▂●▂▅█▄▄▂··▁ beats 12/103   very hard · avg 6.4%    4.5%  typical
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   83.3%  ▁▁▁▁▂▃▅▄▅●█▃ beats 138/236  hard · avg 39%           21%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          12.0%  █▁▁▁●▂▄▂▆▂▁▁ beats 59/173   very hard · avg 5.6%    7.9%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   12.0%  ▇·●▁▇▆█▄▃▁▁▁ beats 19/96    very hard · avg 9.4%    4.5%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              15.9%  ▁▂●▂▆█▄▄▂··▁ beats 13/106   very hard · avg 6.3%    4.0%  typical
 </pre>
 
 </details>

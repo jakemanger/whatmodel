@@ -6,7 +6,7 @@
 
 Inception · proprietary
 
-**score 59.2** ±1.9 · #161 of 515 · from 23 benchmark results across 2 sources
+**score 58.9** ±1.9 · #174 of 534 · from 23 benchmark results across 2 sources
 
 ## What it's good at
 
@@ -14,31 +14,31 @@ Inception · proprietary
 
 <pre>
 task                    vs the others         rank  counts  tests
-retrieval &amp; classific…  ▁▁▁▁▁▁▁▁▂▅●▁    #93 of 403     24%      6
-language understanding  ▁▁▂▂▃▅▄●█▄·▁   #150 of 401     21%      9
-vision                  ▁···▁▁▂▃▅▆█●    #14 of 121     39%      5
+retrieval &amp; classific…  ▁▁▁▁▁▁▁▁▂▅●▁    #99 of 419     24%      6
+language understanding  ▁▁▂▂▃▅▄●█▅·▁   #158 of 417     21%      9
+vision                  ▁···▁▁▂▃▅▅█●    #14 of 124     39%      5
 workflows               ▁▁▁▂▁▂▂▆●▄▁▁   #34 of 114*    7.0%      1
 </pre>
 
-<details><summary>retrieval &amp; classification · #93 of 403 · 24% of its score</summary>
+<details><summary>retrieval &amp; classification · #99 of 419 · 24% of its score</summary>
 
 Beats [Copernicus-31B](decision-copernicus-31b.md), [KnowLine 31B Gen1](decision-knowline-31b-gen1.md), [StartLux-Decision v1.1 27B](decision-startlux-decision-v1-1-27b-instant.md) here, though they rank higher overall. Trails [vLLM-SR vela3.1-fast (Vela 3.1, 0.4B)](decision-vela3-1-fast.md), [MoDe-L](decision-mode-l.md), [vLLM-SR d3-nano (2B)](decision-vllm-sr-d3-nano.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: MIRACL pairwise…</a>   90.0%  ▂···▁··▃▄▂●▇ beats 18/29  easy · avg 85%         8.4%  typical
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: MASSIVE intent …</a>   85.0%  ▄·▁·▁▃▃▃●▄▇▇ beats 15/29  easy · avg 79%         7.4%  typical
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: MIRACL pairwise…</a>   90.0%  ▂···▁··▃▄▂●▇ beats 18/29  easy · avg 86%         8.4%  typical
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: MASSIVE intent …</a>   85.0%  ▄·▁·▁▃▃▃●▄▇▇ beats 15/29  easy · avg 80%         7.4%  typical
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: MIRACL rerank (…</a>   88.0%  ▁▂·▁▁·▂·▄▄●▇ beats 17/29  easy · avg 82%         4.4%  typical
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: MASSIVE scenari…</a>   72.0%  ▃▁·▄▃▂●▂▁▁·▃ beats 19/29  medium · avg 63%       3.1%  at its level
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: MASSIVE scenari…</a>   72.0%  ▃▁·▄▃▂●▂▁▁·▃ beats 19/29  medium · avg 64%       3.1%  at its level
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: AG News (Englis…</a>   92.0%  ▁···▅▁▅▂▆█▂● beats 28/29  easy · avg 88%         0.8%  blunt
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: Banking77 (Engl…</a>   86.0%  █▅●█▅▃▃▃···▂ beats 8/26   very easy · avg 88%    0.0%  blunt · noisy
 </pre>
 
 </details>
 
-<details><summary>language understanding · #150 of 401 · 21% of its score</summary>
+<details><summary>language understanding · #158 of 417 · 21% of its score</summary>
 
-Beats [Starlord 2B v2.1 Preview](decision-starlord-2b-v2-1-preview.md), [Jev 1.14](jev-1-14.md), [eshbartur (Qwen3.5 4B)](decision-eshbartur.md) here, though they rank higher overall. Trails [Piccolo 4B](decision-piccolo-4b.md), [Decision 4B Preview (EpochEcho)](decision-epochecho-decision-4b-preview.md), [LatentMesh Blitz 4B v1](decision-latentmesh-blitz-4b-v1.md) here, though they rank lower overall.
+Beats [Starlord 2B v2.1 Preview](decision-starlord-2b-v2-1-preview.md), [Jev 1.14](jev-1-14.md), [LP-Decision-2B](decision-lp-decision-2b.md) here, though they rank higher overall. Trails [Decision 4B Preview (EpochEcho)](decision-epochecho-decision-4b-preview.md), [LatentMesh Blitz 4B v1](decision-latentmesh-blitz-4b-v1.md), [Cerno 9B v1.1](decision-cerno-9b-v11.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
@@ -55,17 +55,17 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>vision · #14 of 121 · 39% of its score</summary>
+<details><summary>vision · #14 of 124 · 39% of its score</summary>
 
 Beats [Fastino GLiDE 1.2](decision-glide-v1-2.md), [StartLux-Decision v1.1 27B](decision-startlux-decision-v1-1-27b-instant.md), [vLLM-SR d3-ultra (Decision 3.0, 27B)](decision-vllm-sr-d3-ultra.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results_vision.json">System One Bench: Image object co…</a>   93.5%  ▃····▃█▃▅·●▃ beats 8/11   easy · avg 77%          11%  sharp
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results_vision.json">System One Bench: Image object co…</a>   93.5%  ▃····▃█▃▅·●▃ beats 8/11   easy · avg 78%          11%  sharp
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results_vision.json">System One Bench: SST-2 screenshot</a>   93.0%  █···●██·█·▄▄ beats 3/11   easy · avg 89%         8.4%  sharp
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results_vision.json">System One Bench: Visual yes/no q…</a>   87.0%  ▂······▃●▃·▃ beats 4/11   medium · avg 82%       7.4%  at its level
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results_vision.json">System One Bench: Oxford pets cla…</a>   84.5%  █●█·█▄▄·▄··▄ beats 3/11   easy · avg 80%         6.4%  typical
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results_vision.json">System One Bench: Arabic sentimen…</a>   39.0%  ▄··▄··●···▆█ beats 4/11   very hard · avg 39%    5.9%  sharp · noisy
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results_vision.json">System One Bench: Oxford pets cla…</a>   84.5%  █●█·█▄▄·▄··▄ beats 3/11   easy · avg 81%         6.4%  typical
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results_vision.json">System One Bench: Arabic sentimen…</a>   39.0%  ▄··▄··●···▆█ beats 4/11   very hard · avg 40%    5.9%  sharp · noisy
 </pre>
 
 </details>
@@ -76,7 +76,7 @@ Trails [StartLux-Decision v1.1 2B](decision-startlux-decision-v1-1-2b-instant.md
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: Typed decisions…</a>   71.1%  ▁▁·▁▁▁▅▄●██▁ beats 16/29  easy · avg 65%    7.0%  blunt · at its level
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: Typed decisions…</a>   71.1%  ▁▁·▁▁▁▅▄●██▁ beats 16/29  easy · avg 66%    7.0%  blunt · at its level
 </pre>
 
 </details>
@@ -85,8 +85,8 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                        result  vs the others in its run  difficulty         counts  why
-<a href="https://benchmarkheaven.com/api/decision-results/jevbench/v1.6.1/json">Benchmark Heaven jevbench v1.6.1:…</a>  65.9070 points  ▃···▃·▃▃█▅●█ beats 10/13  avg 42.637 points    5.6%  blunt
-<a href="https://benchmarkheaven.com/api/decision-results/jevbench/v1.6.1/json">Benchmark Heaven jevbench v1.6.1:…</a>  81.3434 points  ▂······▂●▂██ beats 3/13   avg 76.094 points    1.6%  blunt
+<a href="https://benchmarkheaven.com/api/decision-results/jevbench/v1.6.1/json">Benchmark Heaven jevbench v1.6.1:…</a>  65.9070 points  ▃···▃·▃▃█▅●█ beats 10/13  avg 43.677 points    5.6%  blunt
+<a href="https://benchmarkheaven.com/api/decision-results/jevbench/v1.6.1/json">Benchmark Heaven jevbench v1.6.1:…</a>  81.3434 points  ▂······▂●▂██ beats 3/13   avg 76.701 points    1.6%  blunt
 </pre>
 
 </details>
@@ -100,7 +100,7 @@ source                         results  share of the score
 <a name="system-one-bench-20261031"></a><a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results_vision.json">System One Bench</a>                    21   91% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="benchmarkheaven-own-decision-results"></a><a href="https://benchmarkheaven.com/api/decision-results/jevbench/v1.6.1/json">Benchmark Heaven</a>                     2    7% ▇
 prior: pull toward the middle             2% ▇
-weighted average                        = 59.2
+weighted average                        = 58.9
 </pre>
 
 <sub>Licences: System One Bench ([CC-BY-4.0](../../licenses/system-one-bench-CC-BY-4.0.txt)) · Benchmark Heaven ([CC BY 4.0](../../licenses/system-one-bench-CC-BY-4.0.txt))</sub>

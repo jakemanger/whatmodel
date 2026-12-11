@@ -37,7 +37,7 @@ test                                result  vs the others in its run   difficult
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete) (maker)</a>      41.0%  ▂▁▁▄▂▅●█▆▂▂▂ beats 30/58    medium · avg 49%     20%  at its level
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Instruct) (maker)</a>      31.8%  ▃▂·▆●██▆▅▃▃▃ beats 9/33     medium · avg 40%     20%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         30.7%  ▁▁▁●▂▃▆▅▅██▃ beats 19/233   hard · avg 39%       13%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         30.7%  ▁▁▁●▂▃▅▄▅██▃ beats 19/236   hard · avg 39%       13%  sharp
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>      60.7%  ▁··▁▁▂▂▆▅●█▆ beats 41/70    medium · avg 63%     11%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   74.8%  ▃▁▁▁▁▁▁▁▂█●▁ beats 223/276  medium · avg 72%    4.3%  at its level · noisy
 </pre>

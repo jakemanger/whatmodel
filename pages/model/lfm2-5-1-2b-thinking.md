@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●▇▅▆▄▄▂▁▁   #242 of 330*    3.0%      1
+agent tasks     ▁▁▄●▇▆▆▄▄▂▁▁   #242 of 330*    3.0%      1
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #152 of 411*    7.8%      1
-math            ▁▁▃▅▇●▄█▄▁▁▁    #237 of 456     40%      3
+math            ▁▁▃▅█●▅█▄▂▁▁    #240 of 459     40%      3
 </pre>
 
 <details><summary>agent tasks · #242 of 330 · 3.0% of its score</summary>
@@ -43,7 +43,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #237 of 456 · 40% of its score</summary>
+<details><summary>math · #240 of 459 · 40% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Tulu 2 DPO 70B](tulu-2-dpo-70b.md) here, though they rank lower overall.
 
@@ -51,7 +51,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), 
 test               result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">GSM8K (maker)</a>       85.6%  █····▄▄▄···● beats 6/6    very easy · avg 87%     19%  sharp
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">AIME 2025 (maker)</a>   31.7%  ▄█··▄···▄··● beats 5/6    hard · avg 32%          14%  sharp · at its level · noisy
-<a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">MATH-500 (maker)</a>    88.0%  ▄··█▄·▄···▄● beats 6/6    easy · avg 79%         7.3%  typical
+<a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">MATH-500 (maker)</a>    88.0%  ▄··█▄·▄···▄● beats 6/6    easy · avg 79%         7.4%  typical
 </pre>
 
 </details>

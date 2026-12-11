@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others            rank  counts  tests
-agent tasks     ▁▁▄█●▅▆▄▄▂▁▁     #209 of 330*     16%      5
-coding          ▁▁▁▃▅▆●▇▆▃▃▁      #290 of 484    9.0%      5
+agent tasks     ▁▁▄█●▆▆▄▄▂▁▁     #209 of 330*     16%      5
+coding          ▁▁▁▃▅▇●▇▆▄▄▁      #290 of 484    9.0%      5
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄     #224 of 411*    6.6%      2
-math            ▁▁▃▅▇▅●█▄▁▁▁      #172 of 456     24%      4
+math            ▁▁▃▅█▆●█▄▂▁▁      #175 of 459     25%      4
 web search                     not ranked yet       —      1
 </pre>
 
@@ -29,7 +29,7 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16/blob/bf77c3174f68ad409e1c2aa60daeb46e32d1c606/README.md#reasoning-benchmark-evaluations">τ²-bench Telecom (maker)</a>             42.2%  ▁·▅█●▅▂▃▃▂▃▁ beats 35/89   hard · avg 21%           12%  sharp · at its level
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16/blob/bf77c3174f68ad409e1c2aa60daeb46e32d1c606/README.md#reasoning-benchmark-evaluations">τ²-bench Telecom (maker)</a>             42.2%  ▁·▅█●▅▂▃▃▂▃▁ beats 35/89   hard · avg 20%           12%  sharp · at its level
 <a href="https://arxiv.org/html/2512.20848v1#S3.T3">Terminal-Bench Hard (maker)</a>           8.5%  ▂▅▆▂▂●▂▂█▅▅▂ beats 11/27   very hard · avg 5.4%    4.4%  sharp · small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16/blob/bf77c3174f68ad409e1c2aa60daeb46e32d1c606/README.md">BFCL V4 (December 2025 archive) (…</a>   53.8%  ▁▁▁▂▆▆▅▆●▂▄▃ beats 81/114  hard · avg 32%             —  not counted yet: no other model in the …
 <a href="https://arxiv.org/html/2512.20848v1">Humanity's Last Exam with tools (…</a>   15.5%  ▁·●▂▁▂▃▃█▅▄▁ beats 2/68    hard · avg 15%             —  not counted yet: no other model in the …
@@ -44,7 +44,7 @@ Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2603.19220v2">LiveCodeBench Pro 2025Q2 (Easy) (…</a>   54.5%  ▁··▄·▄●█·▃▁▁ beats 8/21   medium · avg 49%        3.7%  at its level
+<a href="https://arxiv.org/html/2603.19220v2">LiveCodeBench Pro 2025Q2 (Easy) (…</a>   54.5%  ▁··▄·▄●█·▃▁▁ beats 8/21   medium · avg 48%        3.7%  at its level
 <a href="https://arxiv.org/html/2603.19220v2">LiveCodeBench Pro 2025Q2 (Medium)…</a>    3.5%  ▆··▅●▆█▂▃▂▃▂ beats 7/23   very hard · avg 3.8%    3.3%  sharp
 <a href="https://arxiv.org/html/2603.19220v2">SciCode (level unspecified) (make…</a>   33.3%  ▁····▃▃▄●█▇▄ beats 18/45  hard · avg 19%          2.1%  at its level · small run
 <a href="https://arxiv.org/html/2512.20848v1">LiveCodeBench v6 (Aug 2024–May 20…</a>   68.3%  ▂▅▅●█▃▂····▂ beats 8/17   medium · avg 46%           —  not counted yet: no other model in the …
@@ -65,7 +65,7 @@ test                             result  vs the others in its run    difficulty 
 
 </details>
 
-<details><summary>math · #172 of 456 · 24% of its score</summary>
+<details><summary>math · #175 of 459 · 25% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md) here, though they rank higher overall.
 
@@ -103,7 +103,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2603.19220v2">CL-bench (maker)</a>                     12.0%  ●··········▄ beats 0/2      very hard · avg 7.5%    1.1%  blunt · small run
 <a href="https://arxiv.org/html/2512.20848v1">miniF2F (pass@1) (maker)</a>             50.0%  ▃·█▅·····●·▃ beats 7/8      very hard · avg 15%     0.2%  blunt · noisy · small run
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   90.4%  ▁▂▁▂▅●▂▃▃▃▁▁ beats 50/100   very easy · avg 90%     0.0%  blunt
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16/blob/bf77c3174f68ad409e1c2aa60daeb46e32d1c606/README.md">MMLU-Pro (maker)</a>                     78.3%  ▁▁·▁▁▁▃▂▄●█▁ beats 121/197  medium · avg 55%           —  not counted yet: no other model in the …
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16/blob/bf77c3174f68ad409e1c2aa60daeb46e32d1c606/README.md">MMLU-Pro (maker)</a>                     78.3%  ▁▁·▁▁▁▃▂▄●█▁ beats 123/199  medium · avg 55%           —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16/blob/bf77c3174f68ad409e1c2aa60daeb46e32d1c606/README.md">Humanity's Last Exam (maker)</a>         10.6%  ▁▁▁▄●▆▅█▆▂▂▁ beats 22/120   very hard · avg 3.9%       —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16/blob/bf77c3174f68ad409e1c2aa60daeb46e32d1c606/README.md">GPQA (subset unspecified) (maker)</a>    73.0%  ▂▁▂▂▄▃▆▃▅●▃▃ beats 85/108   very hard · avg 32%        —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16/blob/bf77c3174f68ad409e1c2aa60daeb46e32d1c606/README.md">IFBench prompt-level (maker)</a>         71.5%  ▄·····▄●█▄▄▄ beats 2/8                                 —  not counted yet: no other model in the …

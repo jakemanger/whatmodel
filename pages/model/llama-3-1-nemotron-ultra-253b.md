@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●▇▅▆▄▄▂▁▁   #254 of 330*    4.5%      3
-coding          ▁▁▁▃▅▆█▇▆●▃▁    #80 of 484*    2.0%      2
+agent tasks     ▁▁▄●▇▆▆▄▄▂▁▁   #254 of 330*    4.5%      3
+coding          ▁▁▁▃▅▇█▇▆●▄▁    #79 of 484*    2.0%      2
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄    #174 of 411     28%      3
 math            ●··········█        #2 of 2     35%      3
 </pre>
@@ -35,7 +35,7 @@ test                             result  vs the others in its run   difficulty  
 
 </details>
 
-<details><summary>coding · #80 of 484 · 2.0% of its score</summary>
+<details><summary>coding · #79 of 484 · 2.0% of its score</summary>
 
 Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall.
 
@@ -55,7 +55,7 @@ Beats [MiniMax-M2](minimax-m2.md), [MiniCPM5 2B](minicpm5-2b.md), [Granite 4.2 3
 test                                result  vs the others in its run    difficulty      counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1347.5  ▁▁▁▂▃▃▃▆●▇█▃ beats 190/394  avg 1264           18%  blunt
 <a href="https://arxiv.org/html/2505.00949v5">Arena-Hard (version/judge unspeci…</a>   87.0%  ▃▃▂▅▃▆▅█▅▅▂● beats 29/30    easy · avg 71%    6.0%  small run
-<a href="https://arxiv.org/html/2505.00949v5">IFEval (aggregation unspecified) …</a>   88.9%  ▁▂▄▂▂▅▆█●▅▂▁ beats 106/150  easy · avg 80%    3.8%  small run
+<a href="https://arxiv.org/html/2505.00949v5">IFEval (aggregation unspecified) …</a>   88.9%  ▁▂▄▂▂▅▆█●▅▂▁ beats 106/151  easy · avg 80%    3.8%  small run
 </pre>
 
 </details>
@@ -77,7 +77,7 @@ test               result  vs the others in its run   difficulty           count
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://arxiv.org/html/2505.00949v5">GPQA Diamond (maker)</a>                 76.0%  ▁▁▁▁▂▃▅▆●██▂ beats 185/356  hard · avg 47%     17%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2505.00949v5">GPQA Diamond (maker)</a>                 76.0%  ▁▁▁▁▂▃▅▆●██▂ beats 185/358  hard · avg 47%     17%  sharp · at its level · small run
 <a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1139.8  ▁·▂▁▄●▅▃█▄▁▁ beats 17/62    avg 1040           13%  typical
 </pre>
 

@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁●▅▆█▇▆▃▃▁   #457 of 484     21%      5
-math    ▁▁▃▅▇●▄█▄▁▁▁   #235 of 456     35%      3
+coding  ▁▁▁●▅▇█▇▆▄▄▁   #457 of 484     21%      5
+math    ▁▁▃▅█●▅█▄▂▁▁   #239 of 459     35%      3
 </pre>
 
 <details><summary>coding · #457 of 484 · 21% of its score</summary>
@@ -35,9 +35,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #235 of 456 · 35% of its score</summary>
+<details><summary>math · #239 of 459 · 35% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Olmo 3 7B Instruct](olmo-3-7b-instruct.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Tulu 2 DPO 70B](tulu-2-dpo-70b.md) here, though they rank lower overall.
 
 <pre>
 test               result  vs the others in its run  difficulty           counts  why

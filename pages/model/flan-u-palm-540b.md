@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▁▃▆█▇●█▄▁▁▁   #212 of 556*     31%      1
+math  ▁▁▃▆█▇●█▄▁▁▁   #215 of 559*     31%      1
 </pre>
 
-<details><summary>math · #212 of 556 · 31% of its score</summary>
+<details><summary>math · #215 of 559 · 31% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [OpenThinker3 7B](openthinker3-7b.md) here, though they rank lower overall.
 

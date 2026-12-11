@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-math                ▁▁▃▅▇●▄█▄▁▁▁   #266 of 456     16%      2
+math                ▁▁▃▅█●▅█▄▂▁▁   #268 of 459     16%      2
 vision &amp; documents  ▁▁▂▃▁●▄▂▅▇█▄   #128 of 158     87%     18
 </pre>
 
-<details><summary>math · #266 of 456 · 16% of its score</summary>
+<details><summary>math · #268 of 459 · 16% of its score</summary>
 
 Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
@@ -42,9 +42,9 @@ test                                                         result  vs the othe
 <a href="https://arxiv.org/html/2502.13923v1">MathVista (testmini) (maker)</a>                                  70.5%  ▃··▃▅·▃●▅▅▅█ beats 5/16    medium · avg 69%             12%  at its level · several runs
 <a href="https://arxiv.org/html/2502.13923v1">MMStar (maker)</a>                                                68.3%  ▂··▄▂▂·●█▂▄▆ beats 6/16    medium · avg 65%             12%  at its level · several runs
 <a href="https://arxiv.org/html/2502.13923v1">MMMU Pro (maker)</a>                                              46.2%  ▃·█·▅●▃▃▅▅▃█ beats 6/16    medium · avg 47%             11%  at its level · several runs
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>                              1085.3  ▁▁▂▂▂●▃▅▅▆██ beats 27/156  avg 1067                    5.5%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>                              1085.3  ▁▁▂▂▂●▃▅▅▆██ beats 27/156  avg 1067                    5.4%  blunt
 <a href="https://arxiv.org/html/2409.12191v2">MATH-Vision (maker)</a>                                           25.9%  ▁▁▁●··▄▁▃▇▇█ beats 3/25    hard · avg 26%              4.7%  small run
-<a href="https://arxiv.org/html/2503.12329v1">CapArena-Auto detailed image capt…</a>                          -9.0000  ▃▃▃·▃●·▅▃▃▃▃ beats 5/12    avg -2.403                  3.9%  typical
+<a href="https://arxiv.org/html/2503.12329v1">CapArena-Auto detailed image capt…</a>                          -9.0000  ▃▃▃·▃●·▅▃▃▃▃ beats 5/12    avg -2.423                  3.9%  typical
 <a href="https://arxiv.org/html/2409.12191v2">DocVQA (maker)</a>                                                96.5%  ▃··▅▃▅▃█▃█●▅ beats 14/17   very easy · avg 94%         3.7%  blunt · maxed out · several runs
 <a href="https://arxiv.org/html/2502.13923v1">HallusionBench (maker)</a>                                        58.1%  ▃·▃·▅▃▅●▃▅█▅ beats 8/16    medium · avg 55%            3.7%  blunt · at its level
 <a href="https://arxiv.org/html/2409.12191v2">ChartQA (maker)</a>                                               88.3%  ▂··▂·▂▃·▅●▆█ beats 8/17    easy · avg 85%              3.1%  blunt · several runs

@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▂▄●█▇▆▃▃▁   #436 of 554*     11%      1
-math    ▁▁▃▆█●▅█▄▁▁▁    #286 of 556     30%      1
+coding  ▁▁▁▂▅●█▇▆▃▃▁   #436 of 554*     11%      1
+math    ▁▁▃▆█●▆█▄▁▁▁    #285 of 559     30%      1
 </pre>
 
 <details><summary>coding · #436 of 554 · 11% of its score</summary>
@@ -31,7 +31,7 @@ test               result  vs the others in its run    difficulty      counts  w
 
 </details>
 
-<details><summary>math · #286 of 556 · 30% of its score</summary>
+<details><summary>math · #285 of 559 · 30% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md) here, though they rank lower overall.
 
@@ -46,8 +46,8 @@ test   result  vs the others in its run    difficulty           counts  why
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">ARC Challenge (maker)</a>                90.0%  ▄▁▂▂▄▇█▅▂▃●▁ beats 137/145  very easy · avg 91%     10%  sharp · small run
-<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">MMLU (maker)</a>                         77.0%  ▁▁▁▁▁▂▂▅█●▆▃ beats 162/221  easy · avg 81%          10%  at its level · small run
+<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">ARC Challenge (maker)</a>                90.0%  ▄▁▂▂▄▇█▅▂▃●▁ beats 137/145  very easy · avg 90%     10%  sharp · small run
+<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">MMLU (maker)</a>                         77.0%  ▁▁▁▁▁▂▂▅█●▆▄ beats 162/223  easy · avg 81%          10%  at its level · small run
 <a href="https://arxiv.org/html/2305.17306v1">BIG-Bench Hard</a>                       67.3%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 106/156  medium · avg 70%       9.5%  sharp · at its level · small run
 <a href="https://aclanthology.org/2023.emnlp-main.689.pdf">clembench v1.0 clemscore (self-pl…</a>   37.1%  ▄······▄·●·▄ beats 3/4      medium · avg 39%       7.5%  at its level
 <a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">TriviaQA (maker)</a>                     86.7%  ▁▁▂▂▄▄▃▆▅█▅● beats 81/82    very easy · avg 85%    4.8%  small run

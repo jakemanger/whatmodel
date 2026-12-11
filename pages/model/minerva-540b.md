@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▁▃▆█●▅█▄▁▁▁   #280 of 556     53%      2
+math  ▁▁▃▆█●▆█▄▁▁▁   #279 of 559     53%      2
 </pre>
 
-<details><summary>math · #280 of 556 · 53% of its score</summary>
+<details><summary>math · #279 of 559 · 53% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md) here, though they rank lower overall.
 
 <pre>
 test                  result  vs the others in its run  difficulty      counts  why
 <a href="https://arxiv.org/html/2206.14858v2">GSM8K (maker)</a>          58.8%  ▃····▃··▃··● beats 5/5    easy · avg 67%     47%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2206.14858v2">Minerva MATH (maker)</a>   33.6%  ▄··▄··▄·▄··● beats 5/5    hard · avg 34%    6.3%  at its level
+<a href="https://arxiv.org/html/2206.14858v2">Minerva MATH (maker)</a>   33.6%  ▄··▄··▄·▄··● beats 5/5    hard · avg 34%    6.4%  at its level
 </pre>
 
 </details>

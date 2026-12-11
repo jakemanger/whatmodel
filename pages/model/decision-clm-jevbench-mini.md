@@ -6,7 +6,7 @@
 
 Contrastive-LM
 
-**score 32.0** ±2.2 · #436 of 515 · from 6 benchmark results across 1 source
+**score 31.9** ±2.2 · #452 of 534 · from 6 benchmark results across 1 source
 
 ## What it's good at
 
@@ -49,7 +49,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                  results  share of the score
 <a name="jevbench-mini-010"></a><a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench 0.1.0 mini evaluation reports</a>        6   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                      2% ▇
-weighted average                                 = 32.0
+weighted average                                 = 31.9
 </pre>
 
 <sub>Licences: JevBench 0.1.0 mini evaluation reports ([Apache-2.0](../../licenses/jevbench-Apache-2.0.txt))</sub>

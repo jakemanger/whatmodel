@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●▇▅▆▄▄▂▁▁   #277 of 330*    3.0%      1
+agent tasks     ▁▁▄●▇▆▆▄▄▂▁▁   #277 of 330*    3.0%      1
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #177 of 411*     10%      1
-math            ▁▁▃▅●▅▄█▄▁▁▁    #339 of 456     46%      3
+math            ▁▁▃▅●▆▅█▄▂▁▁    #344 of 459     46%      3
 </pre>
 
 <details><summary>agent tasks · #277 of 330 · 3.0% of its score</summary>
@@ -43,9 +43,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #339 of 456 · 46% of its score</summary>
+<details><summary>math · #344 of 459 · 46% of its score</summary>
 
-Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [Tulu 2 DPO 7B](tulu-2-dpo-7b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
+Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [StarCoder2 7B](starcoder2-7b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md), [Gemma 7B (base)](gemma-7b-base.md) here, though they rank lower overall.
 
 <pre>
 test               result  vs the others in its run  difficulty           counts  why

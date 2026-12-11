@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁●▄█▇▅▆▄▄▂▁▁   #322 of 330*     41%      2
-coding       ▁▁▁▃●▆█▇▆▃▃▁    #401 of 484     38%      4
+agent tasks  ▁●▄█▇▆▆▄▄▂▁▁   #322 of 330*     41%      2
+coding       ▁▁▁▃●▇█▇▆▄▄▁    #401 of 484     38%      4
 </pre>
 
 <details><summary>agent tasks · #322 of 330 · 41% of its score</summary>
@@ -41,7 +41,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   19.5%  ▃··▁▂▂●▂█▃▄▂ beats 14/47  medium · avg 53%     14%  sharp · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   14.2%  ▁▁▁▁▁▁●▂▃█▅▄ beats 8/47   hard · avg 32%       13%  typical
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    1.7%  █▂●▁▂▂▂▃▅▅▅▇ beats 11/47  hard · avg 34%       10%  sharp · noisy
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   52.0%  ▁▁▁······●▃█ beats 5/47   easy · avg 67%      0.7%  blunt · at its level · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   52.0%  ▁▁▁······●▃█ beats 5/47   easy · avg 67%      0.6%  blunt · at its level · noisy
 </pre>
 
 </details>

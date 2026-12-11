@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█●▅▆▄▄▂▁▁   #217 of 330*     19%      2
-math                ▁▁▃▅▇●▄█▄▁▁▁   #269 of 456*    9.3%      1
+agent tasks         ▁▁▄█●▆▆▄▄▂▁▁   #217 of 330*     19%      2
+math                ▁▁▃▅█●▅█▄▂▁▁   #272 of 459*    9.3%      1
 vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄   #110 of 158*     63%      2
 </pre>
 
@@ -33,7 +33,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #269 of 456 · 9.3% of its score</summary>
+<details><summary>math · #272 of 459 · 9.3% of its score</summary>
 
 Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
@@ -60,7 +60,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/f8e42e15da1b985242bbb29eff139ec62405b53b/leaderboard.json">Icelandic LLM Leaderboard average…</a>   26.2%  ▂▂▄▂●▃▂▇▇█▇▁ beats 11/47    very hard · avg 14%    9.0%  typical
+<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/f8e42e15da1b985242bbb29eff139ec62405b53b/leaderboard.json">Icelandic LLM Leaderboard average…</a>   26.2%  ▂▂▄▂●▃▂▇▇█▇▁ beats 11/47    very hard · avg 14%    8.9%  typical
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   82.3%  ▃▁▁▁▁▁▁▁▂█▅● beats 269/276  medium · avg 72%       5.7%  at its level · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   97.1%  ▁▁▂▃▄▄█●▃▂▂▁ beats 107/140  very easy · avg 94%    1.3%  blunt · maxed out · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   96.7%  ▁▂▁▂▅█▂▃▃▃▁● beats 99/100   very easy · avg 90%    0.0%  blunt
@@ -74,7 +74,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="first-party-google-scores"></a><a href="https://deepmind.google/models/model-cards/gemini-3-1-flash-lite/#evaluation">Google DeepMind Gemini model page and m…</a>        1   54% ▇▇▇▇▇▇
+<a name="first-party-google-scores"></a><a href="https://deepmind.google/models/model-cards/gemini-3-1-flash-lite/#evaluation">Google DeepMind Gemini model page and m…</a>        1   54% ▇▇▇▇▇▇▇
 <a name="bfcl-result-archive-v4"></a><a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">Berkeley Function Calling Leaderboard r…</a>        1   14% ▇▇
 <a name="card-qwen--qwen3.5-4b"></a><a href="https://huggingface.co/Qwen/Qwen3.5-4B/blob/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/README.md">Qwen/Qwen3.5-4B model card</a>                      1    9% ▇
 <a name="mideind-icelandic-llm-leaderboard"></a><a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/f8e42e15da1b985242bbb29eff139ec62405b53b/leaderboard.json">Miðeind Icelandic LLM Leaderboard</a>               1    9% ▇

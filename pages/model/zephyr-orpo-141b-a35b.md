@@ -27,7 +27,7 @@ Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Gemma 4 E
 test                                result  vs the others in its run   difficulty      counts  why
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1143.0  ▂▁▂▁▃▇█●▇▄▂▂ beats 63/95   avg 1192           34%  typical
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1213.1  ▁▁▁▂▃●▃▆▆▇█▃ beats 75/394  avg 1264           32%  blunt
-<a href="https://huggingface.co/HuggingFaceH4/zephyr-orpo-141b-A35b-v0.1/blob/a3be084543d278e61b64cd600f28157afc79ffd3/README.md">IFEval (aggregation unspecified) …</a>   65.1%  ▁▂▄▂●▅▆██▅▂▁ beats 29/150  easy · avg 71%    7.2%  at its level · small run
+<a href="https://huggingface.co/HuggingFaceH4/zephyr-orpo-141b-A35b-v0.1/blob/a3be084543d278e61b64cd600f28157afc79ffd3/README.md">IFEval (aggregation unspecified) …</a>   65.1%  ▁▂▄▂●▅▆██▅▂▁ beats 29/151  easy · avg 71%    7.3%  at its level · small run
 </pre>
 
 </details>

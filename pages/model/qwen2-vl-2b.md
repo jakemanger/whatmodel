@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-math                ▁▁●▅▇▅▄█▄▁▁▁   #431 of 456*     19%      2
+math                ▁▁●▅█▆▅█▄▂▁▁   #433 of 459*     19%      2
 vision &amp; documents  ●▁▂▃▁▃▄▂▅▇█▄    #157 of 158     85%     12
 </pre>
 
-<details><summary>math · #431 of 456 · 19% of its score</summary>
+<details><summary>math · #433 of 459 · 19% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md), [Mistral 7B Instruct v0.3](mistral-7b-instruct-v0-3.md), [Gemma 2 2B IT](gemma-2-2b.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 

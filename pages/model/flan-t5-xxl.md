@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #238 of 411*    0.0%      1
-math            ▁▁●▅▇▅▄█▄▁▁▁    #424 of 456     24%      2
+math            ▁▁●▅█▆▅█▄▂▁▁    #427 of 459     24%      2
 </pre>
 
 <details><summary>chat &amp; writing · #238 of 411 · 0.0% of its score</summary>
@@ -31,7 +31,7 @@ test                                                 result  vs the others in it
 
 </details>
 
-<details><summary>math · #424 of 456 · 24% of its score</summary>
+<details><summary>math · #427 of 459 · 24% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Mistral 7B Instruct v0.3](mistral-7b-instruct-v0-3.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 

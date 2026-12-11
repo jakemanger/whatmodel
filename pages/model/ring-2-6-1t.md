@@ -27,7 +27,7 @@ math         ●··········█   #2 of 2     32%      3
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">SWE-bench Pro (split unspecified)…</a>   53.9%  ▁·▁▁▁▁▁▄●▁▁▁ beats 33/66   very hard · avg 8.8%     16%  sharp · at its level · small run
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">SWE-bench Multilingual (maker)</a>       56.7%  ▁··▂▂▃●█▃▂▁▁ beats 18/69   hard · avg 24%          7.9%  at its level · small run
-<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">BFCL V4 (December 2025 archive) (…</a>   64.8%  ▁▁▁▂▆▆▅▆█▂●▃ beats 97/114  medium · avg 39%        4.7%  at its level · small run
+<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">BFCL V4 (December 2025 archive) (…</a>   64.8%  ▁▁▁▂▆▆▅▆█▂●▃ beats 97/114  medium · avg 39%        4.6%  at its level · small run
 </pre>
 
 </details>
@@ -58,7 +58,7 @@ test                        result  vs the others in its run  difficulty        
 
 <pre>
 test                                result  vs the others in its run   difficulty             counts  why
-<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">Humanity's Last Exam (maker)</a>         18.3%  ▁▁▁▄▆●▅█▆▂▂▁ beats 50/120  very hard · avg 4.0%      10%  small run
+<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">Humanity's Last Exam (maker)</a>         18.3%  ▁▁▁▄▆●▅█▆▂▂▁ beats 50/120  very hard · avg 3.9%      10%  small run
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">SkillsBench 87-task subset (maker)</a>   11.9%  ●··▄▄▄···█·█ beats 0/7     very hard · avg 10.0%    6.4%  at its level
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">WideSearch corrected dataset (mak…</a>   62.2%  ▃······▃●▃█▃ beats 2/7     hard · avg 24%           6.0%  at its level · noisy
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">SysBench (aggregation unspecified…</a>   86.5%  ▄··█····●··▄ beats 3/4     medium · avg 65%         4.2%  small run

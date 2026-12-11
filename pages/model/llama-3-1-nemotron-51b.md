@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #256 of 411*     27%      1
-math            ▁▁▃▅●▅▄█▄▁▁▁   #293 of 456*     22%      1
+math            ▁▁▃▅●▆▅█▄▂▁▁   #296 of 459*     22%      1
 </pre>
 
 <details><summary>chat &amp; writing · #256 of 411 · 27% of its score</summary>
@@ -31,7 +31,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #293 of 456 · 22% of its score</summary>
+<details><summary>math · #296 of 459 · 22% of its score</summary>
 
 Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
 
@@ -47,7 +47,7 @@ test           result  vs the others in its run    difficulty           counts  
 <pre>
 test                   result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2411.19146v5">ARC Challenge (maker)</a>   69.2%  ▄▁▂▂▄▇█▅●▃▁▁ beats 117/145  medium · avg 67%     17%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2411.19146v5">MMLU (maker)</a>            80.2%  ▁▁▁▁▁▂▂▅█▇●▃ beats 172/221  easy · avg 76%       16%  at its level · small run
+<a href="https://arxiv.org/html/2411.19146v5">MMLU (maker)</a>            80.2%  ▁▁▁▁▁▂▂▅█▇●▄ beats 172/223  easy · avg 76%       16%  at its level · small run
 <a href="https://arxiv.org/html/2411.19146v5">WinoGrande (maker)</a>      84.5%  ▁▁▁▁▂▁▁▄▇█▃● beats 131/133  easy · avg 83%      9.1%  at its level · small run
 <a href="https://arxiv.org/html/2411.19146v5">HellaSwag (maker)</a>       85.6%  ▁▁▁▂▂▂▄▆██●▂ beats 129/137  easy · avg 85%      7.3%  small run
 </pre>

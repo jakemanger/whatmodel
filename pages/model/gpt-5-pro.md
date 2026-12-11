@@ -6,7 +6,7 @@
 
 OpenAI · released 2025-10 · proprietary
 
-**score 71.1** ±0.7 · #76 of 760 · from 8 benchmark results across 3 sources
+**score 71.1** ±0.7 · #75 of 760 · from 8 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,41 +16,41 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▇▅●▄▄▂▁▁   #97 of 330*    4.3%      1
-math         ▁▁▃▅▇▅▄█●▁▁▁   #66 of 456*     63%      2
-web search   ▁▁▁●▄█▃▃▁▁▁▁    #64 of 87*    4.3%      1
+agent tasks  ▁▁▄█▇▆●▄▄▂▁▁   #97 of 330*    4.2%      1
+math         ▁▁▃▅█▆▅█●▂▁▁   #68 of 459*     64%      2
+web search   ▁▁▁●▄█▃▃▁▁▁▁    #64 of 87*    4.2%      1
 </pre>
 
-<details><summary>agent tasks · #97 of 330 · 4.3% of its score</summary>
+<details><summary>agent tasks · #97 of 330 · 4.2% of its score</summary>
 
 Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Qwen3.6 27B](qwen3-6-27b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://openai.com/index/introducing-gpt-5">Humanity's Last Exam with tools (…</a>   42.0%  ▃·▃·●····▅·█ beats 3/8    very hard · avg 11%    4.3%  at its level
+<a href="https://openai.com/index/introducing-gpt-5">Humanity's Last Exam with tools (…</a>   42.0%  ▃·▃·●····▅·█ beats 3/8    very hard · avg 11%    4.2%  at its level
 </pre>
 
 </details>
 
-<details><summary>math · #66 of 456 · 63% of its score</summary>
+<details><summary>math · #68 of 459 · 64% of its score</summary>
 
 Beats [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md), [Doubao Seed 2.1 Turbo (260628)](doubao-seed-2-1-turbo-260628.md), [GPT-5](gpt-5.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   55.8%  ▁··▁▁▂▄▄●▅▄▃ beats 41/100  very hard · avg 1.4%     35%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      19.5%  ▁▂▁▂●▆▃▃▂▁▁▁ beats 22/81   very hard · avg 0.1%     29%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   55.8%  ▁··▁▁▂▄▄●▅▄▃ beats 42/102  very hard · avg 1.4%     35%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      19.5%  ▁▂▁▂●▆▃▃▂▁▁▁ beats 23/84   very hard · avg 0.0%     30%  sharp
 </pre>
 
 </details>
 
-<details><summary>web search · #64 of 87 · 4.3% of its score</summary>
+<details><summary>web search · #64 of 87 · 4.2% of its score</summary>
 
 Trails [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md), [Mistral Small 3.1 24B (2503)](mistral-small-3-1.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://openai.com/index/introducing-gpt-5">Humanity's Last Exam with tools (…</a>   42.0%  ▃·▃·●····▅·█ beats 3/8    very hard · avg 11%    4.3%  at its level
+<a href="https://openai.com/index/introducing-gpt-5">Humanity's Last Exam with tools (…</a>   42.0%  ▃·▃·●····▅·█ beats 3/8    very hard · avg 11%    4.2%  at its level
 </pre>
 
 </details>
@@ -59,11 +59,11 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                48.0%  █▁▁▁▂▂▄▂●▂▁▁ beats 146/170  very hard · avg 5.6%    9.1%  sharp · at its level · noisy
-<a href="https://openai.com/index/introducing-gpt-5">GPQA Diamond (maker)</a>                 88.4%  ▁▁▁▁▂▃▅▆▇●█▂ beats 271/356  hard · avg 38%          8.1%  sharp
-<a href="https://openai.com/index/introducing-gpt-5">Humanity's Last Exam (maker)</a>         30.7%  ▃··▃·▃●···▃█ beats 3/7      very hard · avg 4.3%    6.8%  at its level
-<a href="https://huggingface.co/datasets/arcprize/arc_agi_v2_public_eval/tree/026789c1c12a4c34580a32e84dcaf5630d7e8f31/gpt-5-pro-2025-10-06">ARC-AGI-2 public evaluation set (…</a>   13.3%  █··▂▅▁●▁▃·▁▃ beats 14/24    very hard · avg 0.4%    5.4%  sharp · at its level · noisy
-<a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/tree/3e9c9d1a8402aff82356815c106cecaea65cb7d9/gpt-5-pro-2025-10-06">ARC-AGI-1 public evaluation set (…</a>   77.0%  ▁·▇▃▁·█●▁·▇▃ beats 18/27    very hard · avg 4.8%    2.9%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                48.0%  █▁▁▁▂▂▄▂●▂▁▁ beats 149/173  very hard · avg 5.6%    8.9%  sharp · at its level · noisy
+<a href="https://openai.com/index/introducing-gpt-5">GPQA Diamond (maker)</a>                 88.4%  ▁▁▁▁▂▃▅▆▇●█▂ beats 271/358  hard · avg 38%          7.8%  sharp
+<a href="https://openai.com/index/introducing-gpt-5">Humanity's Last Exam (maker)</a>         30.7%  ▃··▃·▃●···▃█ beats 3/7      very hard · avg 4.3%    6.6%  at its level
+<a href="https://huggingface.co/datasets/arcprize/arc_agi_v2_public_eval/tree/026789c1c12a4c34580a32e84dcaf5630d7e8f31/gpt-5-pro-2025-10-06">ARC-AGI-2 public evaluation set (…</a>   13.3%  █··▂▅▁●▁▃·▁▃ beats 14/24    very hard · avg 0.4%    5.2%  sharp · at its level · noisy
+<a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/tree/3e9c9d1a8402aff82356815c106cecaea65cb7d9/gpt-5-pro-2025-10-06">ARC-AGI-1 public evaluation set (…</a>   77.0%  ▁·▇▃▁·█●▁·▇▃ beats 18/27    very hard · avg 4.8%    2.7%  sharp · noisy
 </pre>
 
 </details>
@@ -74,7 +74,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">Epoch AI</a>                                        3   72% ▇▇▇▇▇▇▇▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">Epoch AI</a>                                        3   73% ▇▇▇▇▇▇▇▇▇
 <a name="first-party-openai-scores"></a><a href="https://openai.com/index/introducing-gpt-5">OpenAI vendor-reported benchmark scores…</a>        3   19% ▇▇
 <a name="arcprize-model-baseline-outputs"></a><a href="https://huggingface.co/datasets/arcprize/arc_agi_v2_public_eval/tree/026789c1c12a4c34580a32e84dcaf5630d7e8f31/gpt-5-pro-2025-10-06">ARC Prize Foundation model_baseline out…</a>        2    8% ▇
 prior: pull toward the middle                        0% ▇

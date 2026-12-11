@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ●▁▃▅▇▅▄█▄▁▁▁   #454 of 456*    0.1%      1
+math  ●▁▃▅█▆▅█▄▂▁▁   #457 of 459*    0.1%      1
 </pre>
 
-<details><summary>math · #454 of 456 · 0.1% of its score</summary>
+<details><summary>math · #457 of 459 · 0.1% of its score</summary>
 
 Beats [GPT-2 Large (774M)](gpt-2-large.md), [GPT-2 Medium (355M)](gpt-2-medium.md) here, though they rank higher overall.
 
@@ -42,8 +42,8 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2021.emnlp-main.564.pdf">HellaSwag</a>                            28.6%  ●▁▁▂▂▂▄▆██▄▂ beats 1/137   easy · avg 88%         8.8%  too hard for it · several runs
 <a href="https://aclanthology.org/2021.findings-acl.404.pdf">PROST physical reasoning (zero-sh…</a>   23.6%  ●···██·█···█ beats 0/4     easy · avg 86%         3.3%  too hard for it
 <a href="https://aclanthology.org/2022.emnlp-main.335.pdf">COPEN concept identification in c…</a>   31.1%  ▃···●▃·▃·▃·█ beats 1/7     easy · avg 81%         3.0%  too hard for it
-<a href="https://aclanthology.org/2023.findings-emnlp.180.pdf">Social IQA</a>                           39.7%  ▁·▁●█▄▅▁▂▃▇▁ beats 3/59    medium · avg 72%       2.3%  blunt · too hard for it
-<a href="https://aclanthology.org/2022.acl-long.565.pdf">PIQA</a>                                 62.9%  ▁●▂▂▄▆█▄▁▁·▁ beats 2/125   easy · avg 89%         2.2%  blunt
+<a href="https://aclanthology.org/2023.findings-emnlp.180.pdf">Social IQA</a>                           39.7%  ▁·▁●█▄▅▁▂▃▇▂ beats 3/61    medium · avg 72%       2.3%  blunt · too hard for it
+<a href="https://aclanthology.org/2022.acl-long.565.pdf">PIQA</a>                                 62.9%  ▁●▂▂▄▆█▄▂▁·▁ beats 2/127   easy · avg 89%         2.2%  blunt
 <a href="https://aclanthology.org/2022.acl-long.565.pdf">BoolQ</a>                                49.4%  ●····▁▂█▆▅▆▄ beats 0/103   easy · avg 91%         1.4%  too hard for it · noisy
 <a href="https://aclanthology.org/2022.emnlp-main.335.pdf">COPEN conceptual similarity judgm…</a>    7.9%  ▄···●···██·▄ beats 2/7     hard · avg 22%         0.5%  blunt · too hard for it
 <a href="https://aclanthology.org/2023.acl-long.830.pdf">StrategyQA</a>                            0.0%  ●········▁▃▁ beats 2/9     hard · avg 62%         0.3%  too hard for it · noisy

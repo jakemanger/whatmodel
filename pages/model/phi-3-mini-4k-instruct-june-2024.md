@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅●█▇▆▃▃▁   #345 of 484*     23%      1
-chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄   #371 of 411*    7.0%      1
-math            ▁▁▃●▇▅▄█▄▁▁▁   #403 of 456*     22%      2
+coding          ▁▁▁▃▅●█▇▆▄▄▁   #345 of 484*     23%      1
+chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄   #371 of 411*    6.9%      1
+math            ▁▁▃●█▆▅█▄▂▁▁   #406 of 459*     22%      2
 </pre>
 
 <details><summary>coding · #345 of 484 · 23% of its score</summary>
@@ -32,18 +32,18 @@ test                               result  vs the others in its run  difficulty 
 
 </details>
 
-<details><summary>chat &amp; writing · #371 of 411 · 7.0% of its score</summary>
+<details><summary>chat &amp; writing · #371 of 411 · 6.9% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1143.2  ▁▁▁●▃▃▃▆▆▇█▃ beats 35/394  avg 1264      7.0%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1143.2  ▁▁▁●▃▃▃▆▆▇█▃ beats 35/394  avg 1264      6.9%  blunt
 </pre>
 
 </details>
 
-<details><summary>math · #403 of 456 · 22% of its score</summary>
+<details><summary>math · #406 of 459 · 22% of its score</summary>
 
 Beats [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [GPT-Neo 1.3B](gpt-neo-1-3b.md), [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md) here, though they rank lower overall.
 

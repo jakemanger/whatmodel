@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█●▅▆▄▄▂▁▁    #223 of 330     32%      3
-coding              ▁▁▁▃▅▆█●▆▃▃▁   #206 of 484*     60%      2
-vision &amp; documents  ▁▁▂▃▁▃▄●▅▇█▄   #100 of 158*     12%      2
+agent tasks         ▁▁▄█●▆▆▄▄▂▁▁    #223 of 330     32%      3
+coding              ▁▁▁▃▅▇█●▆▄▄▁   #207 of 484*     60%      2
+vision &amp; documents  ▁▁▂▃▁▃▄●▅▇█▄   #100 of 158*     13%      2
 </pre>
 
 <details><summary>agent tasks · #223 of 330 · 32% of its score</summary>
@@ -34,9 +34,9 @@ test                        result  vs the others in its run  difficulty        
 
 </details>
 
-<details><summary>coding · #206 of 484 · 60% of its score</summary>
+<details><summary>coding · #207 of 484 · 60% of its score</summary>
 
-Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [OpenThinker 32B](openthinker-32b.md) here, though they rank lower overall.
+Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [DeepSeek-V2.5](deepseek-v2-5.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
@@ -46,13 +46,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>vision &amp; documents · #100 of 158 · 12% of its score</summary>
+<details><summary>vision &amp; documents · #100 of 158 · 13% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5 nano](gpt-5-nano.md) here, though they rank higher overall. Trails [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Qwen3.5 4B](qwen3-5-4b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">CharXiv (reasoning questions) (ma…</a>   56.0%  ▄·····●▄·▄·█ beats 1/5    hard · avg 32%    7.8%  at its level
+<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">CharXiv (reasoning questions) (ma…</a>   56.0%  ▄·····●▄·▄·█ beats 1/5    hard · avg 32%    7.9%  at its level
 <a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">CharXiv descriptive questions (ma…</a>   89.8%  ▄····▄···●▄▄ beats 2/5    easy · avg 68%    4.7%  noisy
 </pre>
 

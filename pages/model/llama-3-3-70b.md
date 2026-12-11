@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▄●▇▅▆▄▄▂▁▁   #276 of 330     11%     10
-coding          ▁▁▁▃▅▆●▇▆▃▃▁   #252 of 484     29%     14
+agent tasks     ▁▁▄●▇▆▆▄▄▂▁▁   #276 of 330     11%     10
+coding          ▁▁▁▃▅▇●▇▆▄▄▁   #252 of 484     29%     14
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #222 of 411    8.6%      6
-math            ▁▁▃▅●▅▄█▄▁▁▁   #311 of 456     14%      7
+math            ▁▁▃▅●▆▅█▄▂▁▁   #314 of 459     14%      7
 web search      ▁▁▁●▄█▃▃▁▁▁▁    #62 of 87*    1.0%      1
 </pre>
 
@@ -78,12 +78,12 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2501.00656v3">AlpacaEval 2 length-controlled</a>       36.5%  ▃▃·▁▁█●▅·▁·▁ beats 12/22    medium · avg 41%    1.9%  sharp · at its level
 <a href="https://arxiv.org/html/2412.08905v1">Arena-Hard (version/judge unspeci…</a>   65.5%  ▃▃▂▅▃▆●█▅▅▂▃ beats 16/30    easy · avg 66%      1.2%  at its level
 <a href="https://arxiv.org/html/2501.00656v3">IFEval prompt-level loose</a>            90.8%  ▁▃▁▃▁▄▁▁█▃▃● beats 22/22    easy · avg 79%      0.5%  typical
-<a href="https://arxiv.org/html/2412.08905v1">IFEval (aggregation unspecified)</a>     89.3%  ▁▂▄▂▂▅▆█●▅▂▁ beats 113/150  easy · avg 76%      0.4%  typical
+<a href="https://arxiv.org/html/2412.08905v1">IFEval (aggregation unspecified)</a>     89.3%  ▁▂▄▂▂▅▆█●▅▂▁ beats 113/151  easy · avg 76%      0.4%  typical
 </pre>
 
 </details>
 
-<details><summary>math · #311 of 456 · 14% of its score</summary>
+<details><summary>math · #314 of 459 · 14% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 
@@ -91,7 +91,7 @@ Beats [Molmo 2 8B](molmo-2-8b.md) here, though they rank higher overall. Trails 
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                         41.6%  ▂▂▅▆●█▆▃▅▂▃▄ beats 34/92   hard · avg 30%          6.5%  sharp · at its level
 <a href="https://arxiv.org/pdf/2504.00698v2">AIME 2024</a>                            20.0%  ▁▂·▂●▂▂▄█▅▆▁ beats 13/88   very hard · avg 14%     2.4%  sharp · small run
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>              5.1%  ▃▃●▃▃▃▆▇█▄▃█ beats 32/220  very hard · avg 7.6%    1.8%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>              5.1%  ▃▃●▃▃▃▆▆█▄▃█ beats 32/223  very hard · avg 7.5%    1.9%  sharp · noisy
 <a href="https://arxiv.org/html/2501.00656v3">MATH (subset unspecified)</a>            71.8%  ▃▃█▂▂●·····▁ beats 18/22   medium · avg 59%        0.9%  at its level
 <a href="https://arxiv.org/html/2501.00656v3">GSM8K</a>                                93.6%  ▂▃··▃▂▅█▆▃●▃ beats 20/22   very easy · avg 88%     0.9%  sharp · maxed out
 <a href="https://arxiv.org/html/2412.08905v1">MGSM (simple-evals)</a>                  89.1%  ▁·▁▁·▁▇●█▁▃▁ beats 10/20   easy · avg 81%          0.7%  typical
@@ -116,14 +116,14 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.5364  ▁▄▃▃▇▄█●▅▁▁▁ beats 22/30    avg 0.423              5.2%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         47.4%  ▁▁▁▁▂▃●▅▅██▃ beats 59/233   hard · avg 39%         4.7%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         47.4%  ▁▁▁▁▂▃●▄▅██▃ beats 59/236   hard · avg 39%         4.8%  sharp · at its level
 <a href="https://arxiv.org/html/2501.00656v3">MMLU</a>                                 85.9%  ▁▂·▁·▁▁█·▃▃● beats 21/22    easy · avg 76%         3.3%  typical
 <a href="https://arxiv.org/html/2501.00656v3">BIG-Bench Hard</a>                       85.8%  ▁▄·▁▁·▅█·▄●▁ beats 21/22    medium · avg 73%       3.0%  sharp
 <a href="https://arxiv.org/html/2412.08905v1">GPQA Diamond (simple-evals)</a>          49.1%  ▁·····▄●▂▂▃▃ beats 7/22     hard · avg 40%         2.5%  sharp · at its level
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   53.6%  ▂▃▅▂▆▃█▅●▅▃▆ beats 22/34    medium · avg 42%       2.4%  blunt · at its level
 <a href="https://arxiv.org/html/2606.12250v1">Polish medical board exams, bias-…</a>   65.8%  ▄·▂▂▂··█▂●·▄ beats 11/13    hard · avg 47%         2.0%  at its level
 <a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   72.9%  ▁▂▂▂▃█▃●▅▄▂▃ beats 62/95    easy · avg 65%         1.9%  at its level
-<a href="https://arxiv.org/html/2412.08905v1">MMLU-Pro</a>                             64.4%  ▁▁·▁▁▁▃▂●▅█▁ beats 74/197   medium · avg 59%       1.8%  at its level
+<a href="https://arxiv.org/html/2412.08905v1">MMLU-Pro</a>                             64.4%  ▁▁·▁▁▁▃▂●▅█▁ beats 74/199   medium · avg 59%       1.8%  at its level
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   39.9%  ▁▁▁▁▁▂▂▃▄▆●▃ beats 72/97    hard · avg 32%         1.8%  blunt · at its level
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   52.1%  ▁▁·▁▂▂▄█▄●▄▄ beats 48/66    hard · avg 30%         1.7%  at its level
 <a href="https://arxiv.org/pdf/2504.00698v2">RepoQA (32K, threshold 0.8)</a>          85.6%  ▄▄▄··▄●··▄·█ beats 4/7      easy · avg 81%         1.6%  typical

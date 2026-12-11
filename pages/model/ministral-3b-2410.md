@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▄··········●       #2 of 3*    4.5%      2
 chat &amp; writing  ▁▁▁▃▅▄●█▇▇█▃   #303 of 483*    1.8%      1
-math            ▁▁▃●█▇▅█▄▁▁▁    #466 of 556     36%      5
+math            ▁▁▃●█▇▆█▄▁▁▁    #470 of 559     36%      5
 </pre>
 
 <details><summary>coding · #2 of 3 · 4.5% of its score</summary>
@@ -42,9 +42,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #466 of 556 · 36% of its score</summary>
+<details><summary>math · #470 of 559 · 36% of its score</summary>
 
-Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
+Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty           counts  why
@@ -67,7 +67,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">OpenBookQA</a>                           79.8%  ▂··▄●▂·▂···▄ beats 3/10    easy · avg 86%         6.4%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU-Pro</a>                             35.3%  ●▄▄·█▄▄▄·▄·▄ beats 0/10    medium · avg 56%       5.2%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Multilingual MMLU (Microsoft)</a>        46.4%  ●▄▄██··█···▄ beats 0/10    medium · avg 64%       4.6%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         25.3%  ●▁▁▁▂▃▆▅▅██▃ beats 0/233   hard · avg 39%         3.1%  sharp · too hard for it
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         25.3%  ●▁▁▁▂▃▅▄▅██▃ beats 0/236   hard · avg 39%         3.1%  sharp · too hard for it
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">HellaSwag</a>                            74.6%  ▃▅●·▃▃▃···▃▃ beats 4/10    easy · avg 83%         2.4%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">WinoGrande</a>                           59.8%  ▃····●▃█▃·▅▅ beats 1/10    medium · avg 72%       1.9%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Social IQA</a>                           73.9%  ▃·▃▅●█·▃···▃ beats 4/10    medium · avg 76%       1.8%  blunt · at its level

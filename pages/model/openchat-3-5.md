@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅●█▇▆▃▃▁   #364 of 484*     17%      1
+coding          ▁▁▁▃▅●█▇▆▄▄▁   #364 of 484*     17%      1
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #338 of 411*     36%      2
 math            █··········●       #1 of 2*     14%      1
 </pre>
@@ -58,7 +58,7 @@ test           result  vs the others in its run    difficulty           counts  
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://huggingface.co/openchat/openchat_3.5/blob/0fc98e324280bc4bf5d2c30ecf7b97b84fb8a19b/README.md#benchmarks">BIG-Bench Hard (maker)</a>               63.5%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 93/156   easy · avg 77%       12%  sharp · at its level · small run
-<a href="https://huggingface.co/openchat/openchat_3.5/blob/0fc98e324280bc4bf5d2c30ecf7b97b84fb8a19b/README.md#benchmarks">MMLU (maker)</a>                         64.3%  ▁▁▁▁▁▂▂▅●▇▆▃ beats 103/221  easy · avg 76%       11%  at its level · small run
+<a href="https://huggingface.co/openchat/openchat_3.5/blob/0fc98e324280bc4bf5d2c30ecf7b97b84fb8a19b/README.md#benchmarks">MMLU (maker)</a>                         64.3%  ▁▁▁▁▁▂▂▅●▇▆▄ beats 103/223  easy · avg 76%       11%  at its level · small run
 <a href="https://arxiv.org/html/2312.06281v2">EQ-Bench v1 (60 questions, paper …</a>   37.1%  ▂··▄·▂●▄▂█·▂ beats 5/14     medium · avg 54%    9.0%  at its level
 </pre>
 

@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others         rank  counts  tests
 agent tasks         ▁▁▄█▇●▆▄▄▂▁▁   #154 of 330     23%      6
-coding              ▁▁▁▃▅▆█●▆▃▃▁   #176 of 484    9.1%      3
-math                ▁▁▃▅▇▅▄●▄▁▁▁   #147 of 456     17%      3
+coding              ▁▁▁▃▅▇█●▆▄▄▁   #176 of 484    9.1%      3
+math                ▁▁▃▅█▆▅●▄▂▁▁   #149 of 459     17%      3
 vision &amp; documents  ······●·····      #1 of 1*    5.9%      2
 </pre>
 
@@ -51,13 +51,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #147 of 456 · 17% of its score</summary>
+<details><summary>math · #149 of 459 · 17% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 30B-A3B Thinking](qwen3-vl-30b-a3b-thinking.md), [Granite 4.2 8B](granite-4-2-8b.md) here, though they rank lower overall.
 
 <pre>
 test                result  vs the others in its run    difficulty        counts  why
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">AIME 2026</a>            96.0%  ▄▄··▄····●·▄ beats 4/5      easy · avg 67%      8.2%  sharp
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">AIME 2026</a>            96.0%  ▄▄··▄····●·▄ beats 4/5      easy · avg 67%      8.3%  sharp
 <a href="https://cohere.com/blog/command-a-plus">AIME 2025 (maker)</a>    90.0%  ▁·▁▁▂▃▅▇█●▃▁ beats 118/138  medium · avg 47%    5.0%  sharp · small run
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">HMMT February 2026</a>   73.5%  █▄●········█ beats 3/5      hard · avg 33%      3.7%  sharp · at its level · noisy
 </pre>
@@ -78,10 +78,10 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">GPQA Diamond</a>                         75.6%  █···●█·█··██ beats 1/5    hard · avg 42%           22%  sharp · at its level
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">GPQA Diamond</a>                         75.6%  █···●█·█··██ beats 1/5    hard · avg 42%           21%  sharp · at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MMLU-Pro</a>                             79.0%  ●·▄▄····▄··█ beats 0/5    medium · avg 56%        6.7%  typical
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">Humanity's Last Exam</a>                 11.4%  ●▄······▄·▄▄ beats 0/5    very hard · avg 4.7%    6.5%  typical
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">IFBench (aggregation unspecified)</a>    73.9%  ▄···▄▄··●··█ beats 3/5    medium · avg 44%        4.0%  at its level
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">IFBench (aggregation unspecified)</a>    73.9%  ▄···▄▄··●··█ beats 3/5    medium · avg 44%        4.1%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MultiChallenge</a>                       45.8%  █··●·▄·····█ beats 2/5    hard · avg 25%          3.3%  at its level
 <a href="https://arxiv.org/html/2609.13916v1">WMT25 Terminology Translation (te…</a>   68.7%  ▂·●··▂·▄▂·█▆ beats 1/12   medium · avg 64%        1.8%  typical
 <a href="https://cohere.com/blog/command-a-plus">IFBench prompt-level (loose) (mak…</a>   74.0%  ▃········●█▅ beats 2/8    medium · avg 44%        1.2%  at its level · small run

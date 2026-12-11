@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●▆█▇▆▃▃▁    #397 of 484     70%      6
+coding          ▁▁▁▃●▇█▇▆▄▄▁    #397 of 484     70%      6
 chat &amp; writing  ▁●▁▄▆▄▆█▇▇█▄   #407 of 411*    8.0%      2
-math            ▁▁▃▅▇●▄█▄▁▁▁   #242 of 456*    2.7%      1
+math            ▁▁▃▅█●▅█▄▂▁▁   #243 of 459*    2.7%      1
 </pre>
 
 <details><summary>coding · #397 of 484 · 70% of its score</summary>
@@ -49,7 +49,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #242 of 456 · 2.7% of its score</summary>
+<details><summary>math · #243 of 459 · 2.7% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall.
 
@@ -67,9 +67,9 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>                    31.8%  ▂▂▃▄▄●▁▄▅▃▁▃ beats 16/42    medium · avg 53%       7.8%  at its level
 <a href="https://arxiv.org/html/2404.06395v3">BIG-Bench Hard</a>                       43.4%  ▁▁▁▁▂▄●▆█▃▃▁ beats 44/156   medium · avg 66%       4.7%  sharp
 <a href="https://arxiv.org/html/2404.06395v3">ARC Challenge</a>                        71.3%  ▄▁▂▂▄▇█▅●▃▁▁ beats 121/145  easy · avg 85%         2.3%  sharp · at its level
-<a href="https://arxiv.org/html/2404.06395v3">MMLU</a>                                 52.7%  ▁▁▁▁▁▂▂●█▇▆▃ beats 60/221   easy · avg 80%         2.2%  at its level
+<a href="https://arxiv.org/html/2404.06395v3">MMLU</a>                                 52.7%  ▁▁▁▁▁▂▂●█▇▆▄ beats 60/223   easy · avg 80%         2.2%  at its level
+<a href="https://arxiv.org/html/2404.06395v3">C-Eval</a>                               23.4%  ●···▁▁▂▁▂▂█▆ beats 0/38     medium · avg 60%       0.7%  at its level · noisy
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   36.5%  ▃▁▁▁●▁▁▁▂█▅▁ beats 45/276   medium · avg 72%       0.7%  at its level · noisy
-<a href="https://arxiv.org/html/2404.06395v3">C-Eval</a>                               23.4%  ●···▁▁▂▁▂▂▃█ beats 0/36     medium · avg 60%       0.7%  at its level · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   93.3%  ▁▁▂▃▄●█▆▃▂▂▁ beats 45/140   very easy · avg 94%    0.3%  blunt · noisy
 <a href="https://arxiv.org/html/2410.14897v1">COPA</a>                                 90.2%  ▅·▃·▃··█●··▃ beats 7/8      easy · avg 92%         0.1%  at its level · noisy
 </pre>

@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁●▃▅▆█▇▆▃▃▁   #470 of 484*    4.8%      1
+coding          ▁▁●▃▅▇█▇▆▄▄▁   #470 of 484*    4.8%      1
 chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄    #374 of 411     32%      6
-math            ▁●▃▅▇▅▄█▄▁▁▁   #441 of 456*     10%      1
+math            ▁●▃▅█▆▅█▄▂▁▁   #444 of 459*     10%      1
 </pre>
 
 <details><summary>coding · #470 of 484 · 4.8% of its score</summary>
@@ -48,7 +48,7 @@ test                                                      result  vs the others 
 
 </details>
 
-<details><summary>math · #441 of 456 · 10% of its score</summary>
+<details><summary>math · #444 of 459 · 10% of its score</summary>
 
 Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -81,7 +81,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/meta-llama/Llama-2-13b-chat-hf/results_2023-12-16%2006%3A20%3A50.987097.json">HaluEval QA hallucination detecti…</a>   57.3%  █▁▁·▁▁·▁●▁▁▁ beats 22/27    hard · avg 66%          0.5%  noisy
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/meta-llama/Llama-2-13b-chat-hf/results_2023-12-09%2001%3A44%3A28.882454.json">TruthfulQA MC2</a>                       44.0%  ▅▃█●▁▂▅···▁▁ beats 16/31    medium · avg 57%        0.2%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.726.pdf">VEC visual concepts, zero-shot pe…</a>   64.9%  ▅▅▃█·●··▃·▃▃ beats 8/11     hard · avg 66%          0.0%  blunt · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 15/170   very hard · avg 5.6%    0.0%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 15/173   very hard · avg 5.6%    0.0%  sharp · too hard for it · noisy
 </pre>
 
 </details>

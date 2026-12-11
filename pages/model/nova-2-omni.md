@@ -6,7 +6,7 @@
 
 Amazon · released 2025-11 · closed weights
 
-**score 65.2** ±6.4 · #159 of 992 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 65.2** ±6.4 · #158 of 992 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█▇▅●▃▃▂▁▁   #123 of 366*     82%      1
+agent tasks  ▁▁▄█▇▅●▃▄▂▁▁   #123 of 366*     82%      1
 </pre>
 
 <details><summary>agent tasks · #123 of 366 · 82% of its score</summary>

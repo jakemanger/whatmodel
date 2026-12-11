@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▂▄▆●▇▆▃▃▁    #347 of 554     48%      3
+coding          ▁▁▁▂▅▆●▇▆▃▃▁    #347 of 554     48%      3
 chat &amp; writing  ▁▁▁▃▅●▇█▇▇█▃    #384 of 483     30%      6
-math            ▁▁▃●█▇▅█▄▁▁▁   #460 of 556*    5.0%      1
+math            ▁▁▃●█▇▆█▄▁▁▁   #463 of 559*    5.0%      1
 </pre>
 
 <details><summary>coding · #347 of 554 · 48% of its score</summary>
@@ -50,7 +50,7 @@ test                                                      result  vs the others 
 
 </details>
 
-<details><summary>math · #460 of 556 · 5.0% of its score</summary>
+<details><summary>math · #463 of 559 · 5.0% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 
@@ -66,7 +66,7 @@ test          result  vs the others in its run  difficulty      counts  why
 <pre>
 test                  result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>   34.1%  ▁▁▁▂▂▃▂█●▃▅▃ beats 34/61   medium · avg 39%     14%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>           28.0%  ▁▁▁●▂▃▆▅▅██▃ beats 13/233  hard · avg 39%      3.1%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>           28.0%  ▁▁▁●▂▃▅▄▅██▃ beats 13/236  hard · avg 39%      3.2%  sharp
 </pre>
 
 </details>

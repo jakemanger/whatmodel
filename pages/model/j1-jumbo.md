@@ -22,7 +22,7 @@ Score within the [ARC Challenge](https://whatmodel.sh/?set=arc-challenge%40first
 
 <pre>
 test                      result  vs the others in its run    difficulty        counts  why
-<a href="https://ai21.com/wp-content/uploads/2024/10/jurassic-1-technical-details-and-evaluation.pdf">PIQA (maker)</a>               81.4%  ▁▁▂▂▄▆█●▁▁·▁ beats 104/125  medium · avg 80%    9.4%  sharp · at its level · small run
+<a href="https://ai21.com/wp-content/uploads/2024/10/jurassic-1-technical-details-and-evaluation.pdf">PIQA (maker)</a>               81.4%  ▁▁▂▂▄▆█●▂▁·▁ beats 104/127  medium · avg 80%    9.4%  sharp · at its level · small run
 <a href="https://ai21.com/wp-content/uploads/2024/10/jurassic-1-technical-details-and-evaluation.pdf">Story Cloze Test (maker)</a>   83.1%  ▃▃▃▂▅█●▂▁··▂ beats 40/50    medium · avg 82%    8.4%  sharp · at its level · small run
 <a href="https://ai21.com/wp-content/uploads/2024/10/jurassic-1-technical-details-and-evaluation.pdf">ARC Easy (maker)</a>           67.1%  ▁▃▄●▆▄▁·▁▁·▁ beats 52/101   medium · avg 65%    8.1%  at its level · small run
 <a href="https://ai21.com/wp-content/uploads/2024/10/jurassic-1-technical-details-and-evaluation.pdf">WinoGrande (maker)</a>         68.9%  ▁▁▁▁▂▁▁▄▇●▃▁ beats 82/133   hard · avg 67%      4.5%  at its level · small run

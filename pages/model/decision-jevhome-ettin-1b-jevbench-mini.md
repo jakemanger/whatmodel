@@ -6,7 +6,7 @@
 
 Jibril Frej
 
-**score 41.0** ±2.2 · #391 of 515 · from 6 benchmark results across 1 source
+**score 41.0** ±2.2 · #402 of 534 · from 6 benchmark results across 1 source
 
 ## What it's good at
 
@@ -14,10 +14,10 @@ Jibril Frej
 
 <pre>
 task         vs the others       rank  counts  tests
-consistency  ▃·▂▂·●▃·▃▅▃█   #15 of 21     56%      5
+consistency  ▃·▂▂·●▃·▃▅▃█   #15 of 21     55%      5
 </pre>
 
-<details><summary>consistency · #15 of 21 · 56% of its score</summary>
+<details><summary>consistency · #15 of 21 · 55% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why

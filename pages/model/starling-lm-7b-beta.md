@@ -27,7 +27,7 @@ Beats [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   23.0%  ▂▁▁▅●▅▄▃▃▅▃▁ beats 18/60   medium · avg 49%     14%  sharp
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1111.0  ▂▁▂▁▃▇█●▇▄▂▂ beats 52/95   avg 1192             10%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1171.1  ▁▁▁▂●▃▃▆▆▇█▃ beats 50/394  avg 1264            9.0%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1171.1  ▁▁▁▂●▃▃▆▆▇█▃ beats 50/394  avg 1264            8.9%  blunt
 </pre>
 
 </details>
@@ -37,11 +37,11 @@ test                                result  vs the others in its run   difficult
 <pre>
 test                                          result  vs the others in its run    difficulty           counts  why
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                           16.6%  ▁▁▁▂●▃▂█▆▃▅▃ beats 9/61     medium · avg 39%        32%  typical
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  30.1694 WB-Score  ▁·▁▁·▃●▄▇▆▅▆ beats 15/52    avg 43.871 WB-Score     11%  sharp
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  30.1694 WB-Score  ▁·▁▁·▃●▄▇▆▅▆ beats 15/52    avg 43.868 WB-Score     11%  sharp
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/Nexusflow/Starling-LM-7B-beta/results_2024-03-31%2023%3A41%3A55.096049.json">MedQA (USMLE, 4 options)</a>                       52.5%  ▁▁··▄▁▁··▄●█ beats 11/17    medium · avg 72%       8.8%  sharp · at its level
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>                45.1%  ▁··▁▁▂▂●▅▆█▆ beats 14/70    medium · avg 63%       6.5%  at its level
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/Nexusflow/Starling-LM-7B-beta/results_2024-03-31%2023%3A41%3A55.096049.json">MedMCQA</a>                                        50.2%  ▂▂··▄▄▂▂·▄●█ beats 13/17    medium · avg 64%       4.0%  at its level
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>             70.9%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 175/276  medium · avg 72%       2.5%  at its level · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>             70.9%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 175/276  medium · avg 72%       2.4%  at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>             82.8%  ▁▁▁▁▁▁▁▂▄●▄▃ beats 81/146   easy · avg 82%         1.7%  at its level · noisy
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/Nexusflow/Starling-LM-7B-beta/results_2024-03-31%2023%3A41%3A55.096049.json">PubMedQA</a>                                       78.2%  ▂·▂▆·▄▂▄▄▂█● beats 17/17    medium · avg 75%       0.5%  blunt · at its level
 </pre>

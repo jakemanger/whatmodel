@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #363 of 411*    9.2%      1
-math            ▁▁●▅▇▅▄█▄▁▁▁   #414 of 456*     36%      1
+math            ▁▁●▅█▆▅█▄▂▁▁   #417 of 459*     36%      1
 </pre>
 
 <details><summary>chat &amp; writing · #363 of 411 · 9.2% of its score</summary>
@@ -26,12 +26,12 @@ Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">IFEval (aggregation unspecified) …</a>   46.9%  ▁●▄▂▂▅▆██▅▂▁ beats 7/150  easy · avg 77%    9.2%  at its level
+<a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">IFEval (aggregation unspecified) …</a>   46.9%  ▁●▄▂▂▅▆██▅▂▁ beats 7/151  easy · avg 77%    9.2%  at its level
 </pre>
 
 </details>
 
-<details><summary>math · #414 of 456 · 36% of its score</summary>
+<details><summary>math · #417 of 459 · 36% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ test                   result  vs the others in its run   difficulty        coun
 <a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">ARC Challenge (maker)</a>   42.7%  ▄▁▂▂▄●█▅▂▃▁▁ beats 62/145  easy · avg 78%       22%  sharp
 <a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">WinoGrande (maker)</a>      62.4%  ▁▁▁▁▂▁▁▄●█▃▁ beats 46/133  medium · avg 81%     12%  at its level
 <a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">HellaSwag (maker)</a>       66.0%  ▁▁▁▂▂▂▄●██▄▂ beats 57/137  easy · avg 87%       12%  at its level
-<a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">MMLU (maker)</a>            26.1%  ▁●▁▁▁▂▂▅█▇▆▃ beats 5/221   easy · avg 74%      8.6%  typical
+<a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">MMLU (maker)</a>            26.1%  ▁●▁▁▁▂▂▅█▇▆▄ beats 5/223   easy · avg 74%      8.6%  typical
 </pre>
 
 </details>

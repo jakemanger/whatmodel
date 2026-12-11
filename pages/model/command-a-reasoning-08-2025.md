@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█●▅▆▄▄▂▁▁    #178 of 330     57%      3
-coding       ▁▁▁▃▅▆█●▆▃▃▁   #210 of 484*    8.9%      1
-math         ▁▁▃▅▇●▄█▄▁▁▁   #250 of 456*     27%      1
+agent tasks  ▁▁▄█●▆▆▄▄▂▁▁    #178 of 330     57%      3
+coding       ▁▁▁▃▅▇█●▆▄▄▁   #211 of 484*    8.9%      1
+math         ▁▁▃▅█●▅█▄▂▁▁   #254 of 459*     27%      1
 </pre>
 
 <details><summary>agent tasks · #178 of 330 · 57% of its score</summary>
@@ -34,7 +34,7 @@ test                             result  vs the others in its run  difficulty   
 
 </details>
 
-<details><summary>coding · #210 of 484 · 8.9% of its score</summary>
+<details><summary>coding · #211 of 484 · 8.9% of its score</summary>
 
 Beats [Gemini 2.5 Flash](gemini-2-5-flash.md), [Devstral 2 (2512)](devstral-2.md), [Qwen3 30B-A3B Thinking 2507](qwen3-30b-a3b-thinking-2507.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md) here, though they rank lower overall.
 
@@ -45,9 +45,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #250 of 456 · 27% of its score</summary>
+<details><summary>math · #254 of 459 · 27% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md) here, though they rank lower overall.
 
 <pre>
 test               result  vs the others in its run   difficulty        counts  why

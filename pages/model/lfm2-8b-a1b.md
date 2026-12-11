@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁●▄█▇▅▅▃▃▂▁▁    #361 of 371    3.7%      4
+agent tasks     ▁●▄█▇▅▅▃▃▁▁▁    #361 of 371    3.7%      4
 chat &amp; writing  ▁▁▁▃▅▄●█▇▇█▃   #300 of 483*    4.7%      2
-math            ▁▁▃▆█●▅█▄▁▁▁    #317 of 556     31%      7
+math            ▁▁▃▆█●▆█▄▁▁▁    #320 of 559     31%      7
 </pre>
 
 <details><summary>agent tasks · #361 of 371 · 3.7% of its score</summary>
@@ -42,12 +42,12 @@ Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Ins
 <pre>
 test                                result  vs the others in its run   difficulty      counts  why
 <a href="https://arxiv.org/html/2511.23404v1">IFEval mean of four measures (mak…</a>   77.6%  █··▄●·▄····▄ beats 3/5     easy · avg 84%    3.5%  typical
-<a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">IFEval (aggregation unspecified) …</a>   79.4%  ▁▂▄▂▂▅●██▅▂▁ beats 54/150  easy · avg 82%    1.2%  small run
+<a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">IFEval (aggregation unspecified) …</a>   79.4%  ▁▂▄▂▂▅●██▅▂▁ beats 54/151  easy · avg 82%    1.2%  small run
 </pre>
 
 </details>
 
-<details><summary>math · #317 of 556 · 31% of its score</summary>
+<details><summary>math · #320 of 559 · 31% of its score</summary>
 
 Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
@@ -58,7 +58,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2604.25578v1">MATH (subset unspecified)</a>            82.6%  █▄··●█▄····▄ beats 3/7     easy · avg 81%         5.1%  at its level
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">AIME 2025 (maker)</a>                    20.0%  ▁·▁▁▂●▅▇█▆▃▁ beats 13/138  medium · avg 35%       4.4%  sharp · small run
 <a href="https://arxiv.org/html/2604.25578v1">MGSM (Marco evaluation)</a>              56.5%  ▄·●·▄▄▄·▄··█ beats 1/7     easy · avg 69%         2.7%  at its level
-<a href="https://arxiv.org/html/2604.25578v1">PolyMath (Marco evaluation)</a>          26.5%  ▄··▄●█··▄··▄ beats 3/7     hard · avg 29%         2.3%  typical
+<a href="https://arxiv.org/html/2604.25578v1">PolyMath (Marco evaluation)</a>          26.5%  ▄··▄●█··▄··▄ beats 3/7     hard · avg 29%         2.4%  typical
 <a href="https://arxiv.org/html/2511.23404v1">GSM8K loose substring accuracy (m…</a>   84.4%  █·█··██●···█ beats 4/5     easy · avg 84%         0.4%  blunt
 </pre>
 
@@ -69,7 +69,7 @@ test                                result  vs the others in its run   difficult
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2604.25578v1">MMLU</a>                                 72.1%  ▄···▄●·▄█··█ beats 2/7    easy · avg 75%       15%  at its level · several runs
-<a href="https://arxiv.org/html/2604.25578v1">GPQA Diamond</a>                         31.9%  ▄···●·▄·█·▄▄ beats 2/7    hard · avg 37%       12%  sharp · several runs
+<a href="https://arxiv.org/html/2604.25578v1">GPQA Diamond</a>                         31.9%  ▄···●·▄·█·▄▄ beats 2/7    hard · avg 37%       11%  sharp · several runs
 <a href="https://arxiv.org/html/2604.25578v1">MMLU-Pro</a>                             49.5%  ▄····●·▄█·▄▄ beats 1/7    medium · avg 55%    9.4%  at its level · several runs
 <a href="https://arxiv.org/html/2511.23404v1">IFBench (aggregation unspecified)…</a>   25.9%  █··███··●··█ beats 4/5    hard · avg 32%      4.5%  at its level · several runs
 <a href="https://arxiv.org/html/2604.25578v1">MMLU-ProX-Lite (Marco)</a>               33.8%  █··●··█··█·▄ beats 2/7    medium · avg 43%    3.8%  at its level

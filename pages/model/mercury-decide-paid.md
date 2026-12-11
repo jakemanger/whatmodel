@@ -6,7 +6,7 @@
 
 Inception · proprietary
 
-**score 61.3** ±1.4 · #130 of 515 · from 27 benchmark results across 4 sources
+**score 61.0** ±1.4 · #138 of 534 · from 27 benchmark results across 4 sources
 
 ## What it's good at
 
@@ -14,15 +14,15 @@ Inception · proprietary
 
 <pre>
 task                    vs the others          rank  counts  tests
-retrieval &amp; classific…  ▁▁▁▁▁▁▁▁▂▅●▁   #171 of 403*    6.1%      2
-knowledge &amp; reasoning   ▁▂▃▃▃▅▆●▃▁·▁     #64 of 408     49%      7
-vision                  ▁···▁▁▂▃▅▆█●    #16 of 121*     13%      1
+retrieval &amp; classific…  ▁▁▁▁▁▁▁▁▂▅●▁   #178 of 419*    6.1%      2
+knowledge &amp; reasoning   ▁▂▃▃▃▅▆●▄▁·▁     #67 of 424     49%      7
+vision                  ▁···▁▁▂▃▅▅█●    #17 of 124*     13%      1
 workflows               ▁▁▁▂▁▂▂▆█▄●▁      #3 of 114     31%     22
 </pre>
 
-<details><summary>retrieval &amp; classification · #171 of 403 · 6.1% of its score</summary>
+<details><summary>retrieval &amp; classification · #178 of 419 · 6.1% of its score</summary>
 
-Beats [FlexDM-LoRA 2.1 · Gemma-4-31B](decision-flexdm-lora-2-1-gemma-4-31b.md), [Bespoke Nimble v4 Max (27B)](decision-nimble-v4-max.md), [Turion Jev 31B](decision-turion-jev-31b.md) here, though they rank higher overall. Trails [DM-JEPA 1.1](decision-dm-jepa-1-1.md), [MoDe-S](decision-mode-s.md), [jdi-ptr14-0.8b](decision-jdi-ptr14-0-8b.md) here, though they rank lower overall.
+Beats [FlexDM-LoRA 2.1 · Gemma-4-31B](decision-flexdm-lora-2-1-gemma-4-31b.md), [Bespoke Nimble v4 Max (27B)](decision-nimble-v4-max.md), [Turion Jev 31B](decision-turion-jev-31b.md) here, though they rank higher overall. Trails [MoDe-S](decision-mode-s.md), [vLLM-SR d3-lite (0.8B)](decision-vllm-sr-d3-lite.md), [MoDe-M](decision-mode-m.md) here, though they rank lower overall.
 
 <pre>
 test                          result  vs the others in its run  difficulty      counts  why
@@ -32,26 +32,26 @@ test                          result  vs the others in its run  difficulty      
 
 </details>
 
-<details><summary>knowledge &amp; reasoning · #64 of 408 · 49% of its score</summary>
+<details><summary>knowledge &amp; reasoning · #67 of 424 · 49% of its score</summary>
 
-Beats [lg-decision-4B](decision-lg-decision-4b.md), [Valen-Decision 1.5 27B](decision-valen-1-5-27b.md), [StartLux-Decision v1.1 27B](decision-startlux-decision-v1-1-27b-instant.md) here, though they rank higher overall. Trails [Solar Decide](solar-decide.md), [Clef-flash](clef-flash.md), [Clef-omni](clef-omni.md) here, though they rank lower overall.
+Beats [lg-decision-4B](decision-lg-decision-4b.md), [Valen-Decision 1.5 27B](decision-valen-1-5-27b.md), [SearchJev-27B](decision-searchjev-27b.md) here, though they rank higher overall. Trails [Solar Decide](solar-decide.md), [Clef-flash](clef-flash.md), [Clef-omni](clef-omni.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://github.com/etsabary/system-1-decision-benchmark/blob/5d7770b94824d273694be55a7d11da2666a15c50/README.md">Etsabary · 1342 text decisions</a>       75.8%  ▁··▂·▃▅▁●▂▂█ beats 12/24  medium · avg 54%        19%  sharp · at its level
+<a href="https://github.com/etsabary/system-1-decision-benchmark/blob/5d7770b94824d273694be55a7d11da2666a15c50/README.md">Etsabary · 1342 text decisions</a>       75.8%  ▁··▂·▃▅▁●▂▂█ beats 12/24  medium · avg 55%        19%  sharp · at its level
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-inception-mercury-decide-full.md">LeanMCP · scienceqa text</a>             94.2%  ▄··▄█▄█●·█▄▄ beats 7/11   very easy · avg 90%    6.1%  sharp · maxed out
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-inception-mercury-decide-full.md">LeanMCP · medqa usmle</a>                84.9%  ▄▄▄·▄▄▄▄●·██ beats 7/11   easy · avg 76%         6.0%  typical
 <a href="https://github.com/oscarfreyer/decision-model-benchmark/blob/f7ef9e81cfdc89fb98e07cef8212d0778b015595/results/verified_exports/primary.csv">MedQA · Freyer et al. (first-vali…</a>   85.2%  █··▃▃·▃▃●·▃█ beats 7/11   easy · avg 76%         4.6%  typical
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-inception-mercury-decide-full.md">LeanMCP · pubmedqa</a>                   65.6%  ▂···▂·▂·●▄▂█ beats 4/11   medium · avg 58%       4.6%  at its level
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-inception-mercury-decide-full.md">LeanMCP · medmcqa</a>                    72.6%  ▃·▃··▃█●·▅▅▃ beats 6/11   easy · avg 66%         4.5%  typical
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-inception-mercury-decide-full.md">LeanMCP · mmlu pro</a>                   64.5%  ▄··▄▄●███··▄ beats 3/11   medium · avg 58%       3.4%  at its level
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-inception-mercury-decide-full.md">LeanMCP · pubmedqa</a>                   65.6%  ▂···▂·▂·●▄▂█ beats 4/11   medium · avg 59%       4.6%  at its level
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-inception-mercury-decide-full.md">LeanMCP · medmcqa</a>                    72.6%  ▃·▃··▃█●·▅▅▃ beats 6/11   easy · avg 67%         4.5%  typical
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-inception-mercury-decide-full.md">LeanMCP · mmlu pro</a>                   64.5%  ▄··▄▄●███··▄ beats 3/11   medium · avg 59%       3.4%  at its level
 </pre>
 
 </details>
 
-<details><summary>vision · #16 of 121 · 13% of its score</summary>
+<details><summary>vision · #17 of 124 · 13% of its score</summary>
 
-Beats [Fastino GLiDE 1.2](decision-glide-v1-2.md), [StartLux-Decision v1.1 27B](decision-startlux-decision-v1-1-27b-instant.md), [vLLM-SR d3-ultra (Decision 3.0, 27B)](decision-vllm-sr-d3-ultra.md) here, though they rank higher overall. Trails [Mercury Decide (free endpoint)](mercury-decide.md), [Jev 1.14](jev-1-14.md) here, though they rank lower overall.
+Beats [Fastino GLiDE 1.2](decision-glide-v1-2.md), [StartLux-Decision v1.1 27B](decision-startlux-decision-v1-1-27b-instant.md), [vLLM-SR d3-turbo v1.1 (27B)](decision-vllm-sr-d3-turbo-v11.md) here, though they rank higher overall. Trails [Mercury Decide (free endpoint)](mercury-decide.md), [Jev 1.14](jev-1-14.md) here, though they rank lower overall.
 
 <pre>
 test                            result  vs the others in its run  difficulty        counts  why
@@ -67,21 +67,21 @@ Beats [baselabs mammoth-1 (27B)](decision-mammoth-1.md), [Nace.AI Drex Max v1 (2
 <pre>
 test                                               result  vs the others in its run  difficulty                counts  why
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-inception-mercury-decide-full.md">LeanMCP · mcpbench server routing</a>                  100.0%  █·███··▄···● beats 9/9    very easy · avg 87%         5.7%  sharp · maxed out
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-inception-mercury-decide-full.md">LeanMCP · mcpmark server routing</a>                    57.1%  ▂··▂··▄█▂·▂● beats 10/11  medium · avg 40%            4.4%  at its level
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-inception-mercury-decide-full.md">LeanMCP · mcpmark server routing</a>                    57.1%  ▂··▂··▄█▂·▂● beats 10/11  medium · avg 41%            4.4%  at its level
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-inception-mercury-decide-full.md">LeanMCP · rewardbench2</a>                              79.3%  ▄▄▄·▄▄▄▄█·●▄ beats 10/11  medium · avg 63%            3.9%  typical
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-inception-mercury-decide-full.md">LeanMCP · aegis2 response</a>                           77.2%  █··▃·●·█··▅▅ beats 4/11   easy · avg 73%              3.3%  typical
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-inception-mercury-decide-full.md">LeanMCP · helpsteer2 helpfulness</a>    0.9469 ordinal levels  ▄▄▄▄▄·▄·●▄▄▄ beats 7/10   avg 1.240 ordinal levels    2.7%  blunt
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-inception-mercury-decide-full.md">LeanMCP · sst5</a>                      0.4768 ordinal levels  ▂·····▂▂▄█▄● beats 11/11  avg 0.768 ordinal levels    2.5%  blunt
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-inception-mercury-decide-full.md">LeanMCP · atbench500</a>                                68.8%  ▃··●▅█··▅··▅ beats 2/11   easy · avg 68%              2.2%  sharp · noisy
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-inception-mercury-decide-full.md">LeanMCP · helpsteer2 helpfulness</a>    0.9469 ordinal levels  ▄▄▄▄▄·▄·●▄▄▄ beats 7/10   avg 1.229 ordinal levels    2.7%  blunt
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-inception-mercury-decide-full.md">LeanMCP · sst5</a>                      0.4768 ordinal levels  ▂·····▂▂▄█▄● beats 11/11  avg 0.758 ordinal levels    2.6%  blunt
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-inception-mercury-decide-full.md">LeanMCP · atbench500</a>                                68.8%  ▃··●▅█··▅··▅ beats 2/11   easy · avg 69%              2.2%  sharp · noisy
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-inception-mercury-decide-full.md">LeanMCP · mcpbench tool selection</a>                  100.0%  ▂··········● beats 2/9    very easy · avg 94%         2.1%  sharp · maxed out · noisy
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-inception-mercury-decide-full.md">LeanMCP · prompt injections</a>                         81.0%  ▂▂▂▂█·▄●···▂ beats 10/11  easy · avg 66%              1.7%  typical
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-inception-mercury-decide-full.md">LeanMCP · mcpmark tool selection</a>                   100.0%  ▂··········● beats 2/11   very easy · avg 98%         1.0%  sharp · maxed out · noisy
-<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch semantic lint · private (Yo…</a>               0.7887 J  █····▄█▄···● beats 7/7    avg 0.447 J                 0.6%  blunt
-<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch semantic lint · public (You…</a>               0.7523 J  █····▄█▄···● beats 7/7    avg 0.427 J                 0.6%  blunt
-<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch security detection · public…</a>               0.0929 J  █···▄▄···●▄█ beats 4/7    avg 0.080 J                 0.1%  blunt
-<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch bug detection · private (Yo…</a>               0.0436 J  ▅··▃▃●·····▃ beats 4/7    avg 0.052 J                 0.1%  blunt
-<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch bug detection · public (You…</a>               0.0318 J  █▄·●·▄▄····▄ beats 4/7    avg 0.049 J                 0.1%  blunt
-<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch security detection · privat…</a>               0.0210 J  █▃●··▃·▃···▃ beats 4/7    avg 0.041 J                 0.1%  blunt
+<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch semantic lint · private (Yo…</a>               0.7887 J  █····▄█▄···● beats 7/7    avg 0.453 J                 0.6%  blunt
+<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch semantic lint · public (You…</a>               0.7523 J  █····▄█▄···● beats 7/7    avg 0.433 J                 0.6%  blunt
+<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch security detection · public…</a>               0.0929 J  █···▄▄···●▄█ beats 4/7    avg 0.082 J                 0.1%  blunt
+<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch bug detection · private (Yo…</a>               0.0436 J  ▅··▃▃●·····▃ beats 4/7    avg 0.054 J                 0.1%  blunt
+<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch bug detection · public (You…</a>               0.0318 J  █▄·●·▄▄····▄ beats 4/7    avg 0.051 J                 0.1%  blunt
+<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch security detection · privat…</a>               0.0210 J  █▃●··▃·▃···▃ beats 4/7    avg 0.043 J                 0.1%  blunt
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-inception-mercury-decide-full.md">LeanMCP · jailbreak classification</a>                  96.8%  ▂·▄··▂···●▆▂ beats 6/11   very easy · avg 95%         0.1%  blunt · maxed out · noisy
 <a href="https://arxiv.org/html/2610.22066v2">Prism-1 study · Banking20</a>                           91.3%  █··········● beats 1/1                                   —  not counted yet: no other model in the …
 <a href="https://arxiv.org/html/2610.22066v2">Prism-1 study · Newsgroups</a>                          73.3%  ●··········█ beats 0/1                                   —  not counted yet: no other model in the …
@@ -103,7 +103,7 @@ source                          results  share of the score
 <a name="freyer-medqa-20261027"></a><a href="https://github.com/oscarfreyer/decision-model-benchmark/blob/f7ef9e81cfdc89fb98e07cef8212d0778b015595/results/verified_exports/primary.csv">Freyer et al. · MedQA</a>                 1    5% ▇
 <a name="perchscan-results-20261031"></a><a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch benchmark results</a>               6    2% ▇
 prior: pull toward the middle              1% ▇
-weighted average                         = 61.3
+weighted average                         = 61.0
 </pre>
 
 <sub>Licences: LeanMCP · JevBench ([MIT](../../licenses/leanmcp-jevbench-MIT.txt)) · Etsabary · decision benchmarks ([MIT](../../licenses/etsabary-decision-MIT.txt)) · Freyer et al. · MedQA ([CC BY 4.0](../../licenses/freyer-medqa-CC-BY-4.0.txt)) · Perch benchmark results ([CC BY 4.0](../../licenses/perchscan-CC-BY-4.0.txt))</sub>

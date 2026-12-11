@@ -6,7 +6,7 @@
 
 Upstage · released 2026-07 · 250.29B params (15B active) · upstage-solar-license
 
-**score 69.5** ±1.2 · #93 of 760 · from 13 benchmark results across 1 source · † no independently run results verified
+**score 69.5** ±1.2 · #94 of 760 · from 13 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▇▅●▄▄▂▁▁    #88 of 330     28%      5
-coding       ▁▁▁▃▅▆█▇▆●▃▁   #84 of 484*    8.3%      2
-math         ▁▁▃▅▇▅▄●▄▁▁▁   #80 of 456*     11%      2
+agent tasks  ▁▁▄█▇▆●▄▄▂▁▁    #88 of 330     28%      5
+coding       ▁▁▁▃▅▇█▇▆●▄▁   #84 of 484*    8.3%      2
+math         ▁▁▃▅█▆▅●▄▂▁▁   #83 of 459*     11%      2
 </pre>
 
 <details><summary>agent tasks · #88 of 330 · 28% of its score</summary>
@@ -27,7 +27,7 @@ Beats [GPT-5 Pro](gpt-5-pro.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [GPT
 
 <pre>
 test                            result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Terminal-Bench Hard (maker)</a>      28.3%  ▄········●█▄ beats 2/5    very hard · avg 5.0%    9.2%  sharp · at its level
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Terminal-Bench Hard (maker)</a>      28.3%  ▄········●█▄ beats 2/5    very hard · avg 5.0%    9.1%  sharp · at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">APEX-Agents (pass@1) (maker)</a>     16.6%  ▄▄····▄···█● beats 5/5    very hard · avg 2.1%    8.3%  typical
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MCP-Atlas (public set) (maker)</a>   58.2%  ▄▄▄·······●▄ beats 3/5    hard · avg 21%          4.9%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">SWE-bench Verified (maker)</a>       70.4%  ▄··········● beats 3/5    hard · avg 16%          3.7%  sharp · at its level · noisy
@@ -48,9 +48,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #80 of 456 · 11% of its score</summary>
+<details><summary>math · #83 of 459 · 11% of its score</summary>
 
-Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [Qwen3.6 Max Preview](qwen3-6-max-preview.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [GPT-5 mini](gpt-5-mini.md) here, though they rank lower overall.
+Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.6 Max Preview](qwen3-6-max-preview.md), [Qwen3.8 27B](qwen3-8-27b.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [GPT-5 mini](gpt-5-mini.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run  difficulty      counts  why

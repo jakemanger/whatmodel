@@ -26,7 +26,7 @@ Beats [Gemma 3 4B](gemma-3-4b.md), [Phi-3-vision-128k-instruct](phi-3-vision-128
 <pre>
 test                result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/haotian-liu/LLaVA/blob/c121f0432da27facab705978f83c4ada465e46fd/docs/MODEL_ZOO.md">MMMU (val) (maker)</a>   36.2%  ▁····●▁▄█▆▆▅ beats 1/54   medium · avg 60%     74%  small run
-<a href="https://github.com/haotian-liu/LLaVA/blob/c121f0432da27facab705978f83c4ada465e46fd/docs/MODEL_ZOO.md">TextVQA (maker)</a>      67.1%  ▁▁▁●▅▁▃·▃▃▃█ beats 3/24   easy · avg 77%       12%  blunt · at its level · small run
+<a href="https://github.com/haotian-liu/LLaVA/blob/c121f0432da27facab705978f83c4ada465e46fd/docs/MODEL_ZOO.md">TextVQA (maker)</a>      67.1%  ▁▁▁●▅▃▃▁▃▃▃█ beats 3/26   easy · avg 77%       12%  blunt · at its level · small run
 </pre>
 
 </details>

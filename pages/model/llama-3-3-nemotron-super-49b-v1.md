@@ -6,7 +6,7 @@
 
 NVIDIA · released 2025-03 · 49.9B params · nvidia-open-model-license
 
-**score 57.7** ±1.5 · #245 of 760 · from 7 benchmark results across 2 sources
+**score 57.7** ±1.5 · #246 of 760 · from 7 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -48,7 +48,7 @@ Beats [Seed-OSS 36B Instruct](seed-oss-36b.md), [Gemma 2 9B IT SimPO](gemma-2-9b
 test                                result  vs the others in its run    difficulty      counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1327.7  ▁▁▁▂▃▃▃●▆▇█▃ beats 166/394  avg 1264           21%  blunt
 <a href="https://arxiv.org/html/2505.00949v5">Arena-Hard (version/judge unspeci…</a>   88.3%  ▃▃▂▅▃▆▅█▅▅▂● beats 30/30    easy · avg 71%    7.7%  small run
-<a href="https://arxiv.org/html/2505.00949v5">IFEval (aggregation unspecified) …</a>   89.2%  ▁▂▄▂▂▅▆█●▅▂▁ beats 112/150  easy · avg 80%    4.9%  small run
+<a href="https://arxiv.org/html/2505.00949v5">IFEval (aggregation unspecified) …</a>   89.2%  ▁▂▄▂▂▅▆█●▅▂▁ beats 112/151  easy · avg 80%    4.9%  small run
 </pre>
 
 </details>
@@ -70,7 +70,7 @@ test               result  vs the others in its run   difficulty           count
 
 <pre>
 test                  result  vs the others in its run    difficulty      counts  why
-<a href="https://arxiv.org/html/2505.00949v5">GPQA Diamond (maker)</a>   66.7%  ▁▁▁▁▂▃▅●▇██▂ beats 146/356  hard · avg 47%     21%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2505.00949v5">GPQA Diamond (maker)</a>   66.7%  ▁▁▁▁▂▃▅●▇██▂ beats 146/358  hard · avg 47%     21%  sharp · at its level · small run
 </pre>
 
 </details>

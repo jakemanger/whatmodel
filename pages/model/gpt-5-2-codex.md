@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▇▅▅●▃▂▁▁    #86 of 371     49%      4
-coding       ▁▁▁▂▄▆█▇●▃▃▁   #156 of 554     68%      3
+agent tasks  ▁▁▄█▇▅▅●▃▁▁▁    #86 of 371     49%      4
+coding       ▁▁▁▂▅▆█▇●▃▃▁   #156 of 554     68%      3
 </pre>
 
 <details><summary>agent tasks · #86 of 371 · 49% of its score</summary>
@@ -29,7 +29,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://openai.com/index/introducing-gpt-5-3-codex">Terminal-Bench 2.0 (maker)</a>           64.0%  ██···█●··███ beats 3/6    hard · avg 16%           18%  at its level
 <a href="https://openai.com/index/introducing-gpt-5-3-codex">OSWorld-Verified (maker)</a>             38.2%  ●▄·····▄·▄▄▄ beats 0/6    hard · avg 18%           13%  at its level
 <a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   37.9%  ▃··▃·▃██▃●▃█ beats 10/14  very hard · avg 3.1%     10%  sharp · noisy
-<a href="https://openai.com/index/introducing-gpt-5-3-codex">SWE-bench Pro (maker)</a>                56.4%  ▄·····▄·▄●▄█ beats 3/6    hard · avg 29%          8.1%  blunt · at its level
+<a href="https://openai.com/index/introducing-gpt-5-3-codex">SWE-bench Pro (maker)</a>                56.4%  ▄·····▄·▄●▄█ beats 3/6    hard · avg 29%          8.2%  blunt · at its level
 </pre>
 
 </details>
@@ -40,9 +40,9 @@ Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [So
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1339.1  ▁▂▃▂●█▄▇▇▆▂▂ beats 25/146  avg 1005                 50%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1339.1  ▁▂▃▂●█▄▆█▆▂▂ beats 25/147  avg 1005                 50%  sharp
 <a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   37.9%  ▃··▃·▃██▃●▃█ beats 10/14   very hard · avg 3.1%     10%  sharp · noisy
-<a href="https://openai.com/index/introducing-gpt-5-3-codex">SWE-bench Pro (maker)</a>                56.4%  ▄·····▄·▄●▄█ beats 3/6     hard · avg 29%          8.1%  blunt · at its level
+<a href="https://openai.com/index/introducing-gpt-5-3-codex">SWE-bench Pro (maker)</a>                56.4%  ▄·····▄·▄●▄█ beats 3/6     hard · avg 29%          8.2%  blunt · at its level
 </pre>
 
 </details>
@@ -53,7 +53,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   50% ▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   50% ▇▇▇▇▇▇
 <a name="first-party-openai-scores"></a><a href="https://openai.com/index/introducing-gpt-5-3-codex">OpenAI vendor-reported benchmark scores…</a>        3   39% ▇▇▇▇▇
 <a name="paper-2603.04601v3-vibe-code-bench"></a><a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench</a>                                 1   10% ▇
 prior: pull toward the middle                        1% ▇

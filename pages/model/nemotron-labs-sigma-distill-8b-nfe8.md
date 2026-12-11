@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ●······█···█       #3 of 3*     52%      4
-math    ▁▁▃▅●▅▄█▄▁▁▁   #353 of 456*     46%      2
+math    ▁▁▃●█▆▅█▄▂▁▁   #356 of 459*     46%      2
 </pre>
 
 <details><summary>coding · #3 of 3 · 52% of its score</summary>
@@ -27,12 +27,12 @@ test                result  vs the others in its run    difficulty           cou
 <a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">HumanEval (maker)</a>    65.2%  ▁▁▁▁▂▂▆▆●▅▂▁ beats 125/209  very easy · avg 85%     36%  sharp · at its level · small run
 <a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">MBPP (maker)</a>         62.6%  ▁▁▁▃▅█▆●▄▁▂▁ beats 60/92    easy · avg 80%          16%  at its level · small run
 <a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">HumanEval+ (maker)</a>   62.1%  ▁·▁▁▂▃▄●█▅▄▃ beats 59/149   easy · avg 72%            —  not counted yet: no other model in the …
-<a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">MBPP+ (maker)</a>        79.4%  ▁··▁▁▂▄█▆●▁▁ beats 112/126  easy · avg 67%            —  not counted yet: no other model in the …
+<a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">MBPP+ (maker)</a>        79.4%  ▁··▁▁▂▄█▆●▁▁ beats 114/128  easy · avg 67%            —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>math · #353 of 456 · 46% of its score</summary>
+<details><summary>math · #356 of 459 · 46% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [Qwen3 0.6B](qwen3-0-6b.md), [Falcon 40B (base)](falcon-40b.md) here, though they rank lower overall.
 

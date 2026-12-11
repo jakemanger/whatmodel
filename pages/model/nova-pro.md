@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄●▇▅▆▄▄▂▁▁    #239 of 330     14%      4
-coding              ▁▁▁▃▅▆●▇▆▃▃▁   #284 of 484*     28%      2
+agent tasks         ▁▁▄●▇▆▆▄▄▂▁▁    #239 of 330     14%      4
+coding              ▁▁▁▃▅▇●▇▆▄▄▁   #284 of 484*     28%      2
 chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄   #250 of 411*     11%      1
 math                ●··········█       #2 of 2*     13%      2
 vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #139 of 158     16%      3
@@ -64,8 +64,8 @@ test            result  vs the others in its run    difficulty  counts  why
 
 <pre>
 test               result  vs the others in its run  difficulty           counts  why
-<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">AIME 2025 (maker)</a>    5.3%  ▁·▁●▂▃▅▇█▆▃▁ beats 4/138  very hard · avg 12%    7.8%  sharp · small run
-<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">MATH-500 (maker)</a>    76.6%  ▁▃▂▃●▇▅▇█▄▂▁ beats 23/91  easy · avg 79%         5.5%  small run
+<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">AIME 2025 (maker)</a>    5.3%  ▁·▁●▂▃▅▇█▆▃▁ beats 4/138  very hard · avg 12%    7.9%  sharp · small run
+<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">MATH-500 (maker)</a>    76.6%  ▁▃▂▃●▇▅▇█▄▂▁ beats 23/91  easy · avg 79%         5.6%  small run
 </pre>
 
 </details>
@@ -87,8 +87,8 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">GPQA Diamond (maker)</a>                 50.0%  ▁▁▁▁▂▃●▆▇██▂ beats 88/356   hard · avg 47%          10%  sharp · at its level · small run
-<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">MMLU (maker)</a>                         85.9%  ▁▁▁▁▁▂▂▅█▇●▃ beats 196/221  easy · avg 82%         6.0%  small run
+<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">GPQA Diamond (maker)</a>                 50.0%  ▁▁▁▁▂▃●▆▇██▂ beats 88/358   hard · avg 47%          10%  sharp · at its level · small run
+<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">MMLU (maker)</a>                         85.9%  ▁▁▁▁▁▂▂▅█▇●▄ beats 196/223  easy · avg 82%         6.0%  small run
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   98.2%  ▁▁▂▃▄▄█▆▃●▂▁ beats 124/140  very easy · avg 94%    0.8%  blunt · maxed out · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   94.9%  ▁▂▁▂▅█▂▃▃●▁▁ beats 93/100   very easy · avg 90%    0.0%  blunt
 </pre>

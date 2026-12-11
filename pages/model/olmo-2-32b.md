@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others         rank  counts  tests
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #286 of 411     25%      3
-math            ▁▁▃●▇▅▄█▄▁▁▁   #364 of 456     19%      3
+math            ▁▁▃●█▆▅█▄▂▁▁   #368 of 459     19%      3
 </pre>
 
 <details><summary>chat &amp; writing · #286 of 411 · 25% of its score</summary>
@@ -33,9 +33,9 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #364 of 456 · 19% of its score</summary>
+<details><summary>math · #368 of 459 · 19% of its score</summary>
 
-Beats [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall. Trails [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md) here, though they rank lower overall.
+Beats [Athene-70B](athene-70b.md) here, though they rank higher overall. Trails [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why

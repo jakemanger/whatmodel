@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●▆█▇▆▃▃▁   #433 of 484*     17%      2
+coding          ▁▁▁▃●▇█▇▆▄▄▁   #433 of 484*     17%      2
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #364 of 411*    3.6%      1
-math            ▁▁▃●▇▅▄█▄▁▁▁   #406 of 456*     18%      2
+math            ▁▁▃●█▆▅█▄▂▁▁   #410 of 459*     18%      2
 </pre>
 
 <details><summary>coding · #433 of 484 · 17% of its score</summary>
@@ -44,9 +44,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #406 of 456 · 18% of its score</summary>
+<details><summary>math · #410 of 459 · 18% of its score</summary>
 
-Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 1.3B](gpt-neo-1-3b.md), [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md) here, though they rank lower overall.
+Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md), [OPT-1.3B](opt-1-3b.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty        counts  why

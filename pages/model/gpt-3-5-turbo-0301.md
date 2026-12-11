@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-coding          ▁▁▁▂▄▆●▇▆▃▃▁   #366 of 554     33%      5
+coding          ▁▁▁▂▅▆●▇▆▃▃▁   #366 of 554     33%      5
 chat &amp; writing  ▁▁▁▃●▄▇█▇▇█▃   #400 of 483     14%      3
-math            ▁▁▃▆█●▅█▄▁▁▁   #263 of 556    7.9%      3
+math            ▁▁▃▆█●▆█▄▁▁▁   #263 of 559    7.9%      3
 </pre>
 
 <details><summary>coding · #366 of 554 · 33% of its score</summary>
@@ -49,7 +49,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #263 of 556 · 7.9% of its score</summary>
+<details><summary>math · #263 of 559 · 7.9% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall. Trails [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Olmo 3 7B Instruct](olmo-3-7b-instruct.md) here, though they rank lower overall.
 
@@ -87,13 +87,13 @@ test                                result  vs the others in its run    difficul
 <a href="https://aclanthology.org/2023.emnlp-main.468.pdf">JEEBench total score (zero-shot, …</a>   17.7%  █··█····●··█ beats 2/3      very hard · avg 21%    0.7%  typical
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS Qasper (zero-shot F1)</a>    49.3%  ▂▂··▂·▂··▂●▄ beats 6/10     medium · avg 56%       0.6%  blunt · at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS QuALITY (zero-shot ac…</a>   66.6%  ▃····▃·▃▃●▅▅ beats 4/10     easy · avg 82%         0.5%  at its level
-<a href="https://aclanthology.org/2023.findings-emnlp.508.pdf">Social IQA</a>                           73.5%  ▁·▁██▄▅▁▂▃●▁ beats 57/59    medium · avg 71%       0.5%  blunt · at its level · small run · seve…
+<a href="https://aclanthology.org/2023.findings-emnlp.508.pdf">Social IQA</a>                           73.5%  ▁·▁██▄▅▁▂▃●▂ beats 57/61    medium · avg 71%       0.5%  blunt · at its level · small run · seve…
 <a href="https://aclanthology.org/2023.emnlp-main.891.pdf">RadNLI (3-class radiology NLI), z…</a>   45.4%  ●·█········█ beats 0/2      easy · avg 66%         0.4%  at its level · small run
 <a href="https://aclanthology.org/2023.emnlp-main.81.pdf">WinoGrande</a>                           61.3%  ▁▁▁▁▂▁▁▄●█▃▁ beats 71/133   medium · avg 78%       0.4%  at its level · small run
 <a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>   51.9%  ▂··▁▃▂▂▂●▅▁▂ beats 14/25    medium · avg 59%       0.3%  blunt · at its level
 <a href="https://aclanthology.org/2023.findings-acl.551.pdf">SelfAware unanswerable-question d…</a>   54.1%  █▄▄●·······▄ beats 4/5      medium · avg 63%       0.3%  blunt · at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS NarrativeQA (zero-sho…</a>   25.1%  ▃··▃·█▃·●▃·▃ beats 7/10     hard · avg 29%         0.3%  blunt · at its level
-<a href="https://aclanthology.org/2023.findings-emnlp.508.pdf">PIQA</a>                                 80.8%  ▁▁▂▂▄▆█●▁▁·▁ beats 115/125  easy · avg 84%         0.3%  blunt · at its level · small run · seve…
+<a href="https://aclanthology.org/2023.findings-emnlp.508.pdf">PIQA</a>                                 80.8%  ▁▁▂▂▄▆█●▂▁·▁ beats 115/127  easy · avg 84%         0.3%  blunt · at its level · small run · seve…
 <a href="https://aclanthology.org/2023.findings-acl.50.pdf">Zero-shot relation extraction, va…</a>   40.1%  ●····▄····█▄ beats 1/5      medium · avg 51%       0.2%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.429.pdf">ConvRe Re2Text, normal relation, …</a>   83.5%  ▂▂▄··▂▂●▄··▂ beats 7/12     easy · avg 90%         0.2%  noisy
 <a href="https://aclanthology.org/2023.findings-emnlp.100.pdf">MenatQA (all factors), exact matc…</a>   24.4%  ▂····▂··▂·●▄ beats 5/8      medium · avg 36%       0.2%  blunt · at its level

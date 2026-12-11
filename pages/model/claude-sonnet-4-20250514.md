@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█▇●▅▃▃▂▁▁    #169 of 371     21%     11
-coding              ▁▁▁▂▄▆█▇●▃▃▁    #158 of 554     22%      6
+agent tasks         ▁▁▄█▇●▅▃▃▁▁▁    #169 of 371     21%     11
+coding              ▁▁▁▂▅▆█▇●▃▃▁    #158 of 554     22%      6
 chat &amp; writing      ▁▁▁▃▅▄▇█▇●█▃   #151 of 483*    4.7%      2
-math                ▁▁▃▆█▇●█▄▁▁▁    #222 of 556     10%      5
-vision &amp; documents  ▁▁▂▃▂▃▅▃●▇█▄   #108 of 194*    2.3%      1
+math                ▁▁▃▆█▇●█▄▁▁▁    #225 of 559     10%      5
+vision &amp; documents  ▁▁▂▃▂▃▅▃●▇█▄   #108 of 194*    2.2%      1
 </pre>
 
 <details><summary>agent tasks · #169 of 371 · 21% of its score</summary>
@@ -53,7 +53,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, tw…</a>   61.3%  ▂·▂▃▅▂▃█●▄▂▂ beats 36/49  very hard · avg 8.5%    9.4%  sharp · at its level
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   68.3%  ▁▁▁▁·▁▂▃●▃█▇ beats 20/49  hard · avg 18%          3.7%  sharp · at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">LiveCodeBench (version unspecifie…</a>   45.6%  █·······●▄▄▄ beats 2/5    hard · avg 21%          2.7%  at its level
-<a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/f186ab5041d6b768733b8ae8145151c867942134/build/performances_generation.json">LiveCodeBench official (Aug 1, 20…</a>   55.9%  ▃▃▅▃··●▅█▅▅▃ beats 5/15   hard · avg 26%          2.4%  sharp · at its level
+<a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/f186ab5041d6b768733b8ae8145151c867942134/build/performances_generation.json">LiveCodeBench official (Aug 1, 20…</a>   55.9%  ▃▃▅▃··●▅█▅▅▃ beats 5/15   hard · avg 25%          2.4%  sharp · at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">MBPP+</a>                                80.2%  ▃·····▃█●··▃ beats 5/6    medium · avg 61%        1.9%  typical
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">HumanEval+</a>                           94.5%  ▄▄▄·····▄▄·● beats 5/6    easy · avg 67%          1.8%  sharp · maxed out
 </pre>
@@ -72,13 +72,13 @@ test                              result  vs the others in its run    difficulty
 
 </details>
 
-<details><summary>math · #222 of 556 · 10% of its score</summary>
+<details><summary>math · #225 of 559 · 10% of its score</summary>
 
 Trails [OpenThinker3 7B](openthinker3-7b.md), [Olmo 3 7B Think](olmo-3-7b-think.md), [OpenThinker2 32B](openthinker2-32b.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   68.9%  ▃▃▄▃▃▃●▇█▄▃█ beats 99/220  very hard · avg 7.6%    3.0%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   68.9%  ▃▃▄▃▃▃●▆█▄▃█ beats 99/223  very hard · avg 7.5%    3.0%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>               84.4%  ▂▂▅▆▄█▆▃●▂▃▄ beats 71/92   hard · avg 30%          3.0%  sharp
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">AIME 2025</a>                  37.0%  ▄●···▄▄··▄·█ beats 1/6     hard · avg 16%          2.0%  sharp · at its level · noisy
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">AIME 2024</a>                  47.0%  ▁▂·▂▁▂●▄█▅▆▁ beats 22/88   hard · avg 31%          1.0%  sharp · at its level · noisy
@@ -87,13 +87,13 @@ test                      result  vs the others in its run   difficulty         
 
 </details>
 
-<details><summary>vision &amp; documents · #108 of 194 · 2.3% of its score</summary>
+<details><summary>vision &amp; documents · #108 of 194 · 2.2% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GPT-5 mini](gpt-5-mini.md) here, though they rank higher overall. Trails [Qwen3.5 4B](qwen3-5-4b.md), [GPT-4.1 mini](gpt-4-1-mini.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1189.1  ▁▁▂▂▂▂▃▅●▆██ beats 67/156  avg 1067      2.3%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1189.1  ▁▁▂▂▂▂▃▅●▆██ beats 67/156  avg 1067      2.2%  blunt
 </pre>
 
 </details>
@@ -102,12 +102,12 @@ test                             result  vs the others in its run   difficulty  
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         79.2%  ▁▁▁▁▂▃▆▅●██▃ beats 126/233  hard · avg 39%           10%  sharp · at its level · several runs
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         79.2%  ▁▁▁▁▂▃▅▄●██▃ beats 126/236  hard · avg 39%           10%  sharp · at its level · several runs
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">MMLU</a>                                 91.8%  ▄·····█▄▄▄·● beats 6/6      medium · avg 69%        4.1%  typical
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">MMLU-Pro</a>                             83.7%  █▄·▄···●··▄▄ beats 4/6      medium · avg 59%        3.1%  typical
 <a href="https://aclanthology.org/2026.eacl-short.17.pdf">KCL-Essay vanilla</a>                    35.5%  ▁···▁▃▂█●▃▃▂ beats 14/23    hard · avg 18%          2.9%  at its level
 <a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1224.3  ▁·▂▁▄▅▅●█▄▁▁ beats 34/62    avg 1040                2.3%  typical
-<a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   75.6%  ▁▁·▁▂▂▄█▄▅▄● beats 59/66    hard · avg 30%          2.1%  at its level
+<a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   75.6%  ▁▁·▁▂▂▄█▄▅▄● beats 59/66    hard · avg 30%          2.0%  at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">CMMLU</a>                                86.5%  █····▄··●▄▄▄ beats 3/6      medium · avg 68%        1.6%  typical
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">RobloxQA v2.0 multiple choice (To…</a>   92.3%  ▁▁▃▁█●▃▃▆▂▂▂ beats 21/49    easy · avg 77%          1.6%  typical
 <a href="https://aclanthology.org/2026.eacl-short.17.pdf">KCL-MCQA vanilla</a>                     45.7%  ▂···█▂▆▆●█▆▂ beats 15/23    very hard · avg 30%     1.5%  at its level

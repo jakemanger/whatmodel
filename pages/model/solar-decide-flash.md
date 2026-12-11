@@ -6,7 +6,7 @@
 
 Upstage · proprietary
 
-**score 44.4** ±1.1 · #361 of 515 · from 33 benchmark results across 4 sources
+**score 44.0** ±1.1 · #377 of 534 · from 33 benchmark results across 4 sources
 
 ## What it's good at
 
@@ -14,37 +14,37 @@ Upstage · proprietary
 
 <pre>
 task                    vs the others         rank  counts  tests
-retrieval &amp; classific…  ▁▁▁▁▁▁▁▁●▅█▁   #354 of 403     16%      8
-language understanding  ▁▁▂▂●▅▄██▄·▁   #316 of 401     10%      9
-knowledge &amp; reasoning   ▁▂▃▃▃●▆█▃▁·▁   #238 of 408     47%      7
+retrieval &amp; classific…  ▁▁▁▁▁▁▁▁●▅█▁   #369 of 419     16%      8
+language understanding  ▁▁▂▂●▅▄██▅·▁   #329 of 417     10%      9
+knowledge &amp; reasoning   ▁▂▃▃▃●▆█▄▁·▁   #249 of 424     47%      7
 workflows               ▁▁▁▂▁▂▂●█▄▁▁    #68 of 114     26%     10
 </pre>
 
-<details><summary>retrieval &amp; classification · #354 of 403 · 16% of its score</summary>
+<details><summary>retrieval &amp; classification · #369 of 419 · 16% of its score</summary>
 
 Beats [JPT-9B Qwen3.5-9B LoRA](decision-jpt-9b.md), [Aplomb 1](decision-aplomb-1.md), [Jev-Omni](decision-jev-omni.md) here, though they rank higher overall. Trails [Bekko System One v0 68M](decision-bekko-v0-68m.md), [JevK5 Lite](decision-jevk5-lite.md), [Crivo-17M](decision-crivo-17m.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: MASSIVE intent …</a>   63.0%  ▄·●·▁▃▃▃█▄▇▇ beats 3/29   easy · avg 79%         4.1%  at its level
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: MIRACL pairwise…</a>   83.0%  ▂···▁··●▄▂█▇ beats 3/29   easy · avg 85%         4.0%  at its level
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: MASSIVE intent …</a>   63.0%  ▄·●·▁▃▃▃█▄▇▇ beats 3/29   easy · avg 80%         4.1%  at its level
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: MIRACL pairwise…</a>   83.0%  ▂···▁··●▄▂█▇ beats 3/29   easy · avg 86%         4.0%  at its level
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · scifact rank noul</a>          66.0%  ▂····●···▃▅█ beats 1/11   easy · avg 65%         2.7%  at its level
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: MIRACL rerank (…</a>   71.5%  ▁▂·▁●·▂·▄▄█▇ beats 4/29   easy · avg 82%         2.3%  at its level
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · nfcorpus rank noul</a>         33.0%  ▃●·····▃▃▅██ beats 1/11   hard · avg 31%         1.6%  blunt · at its level
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: MASSIVE scenari…</a>   46.0%  ▃●·▄▃▂█▂▁▁·▃ beats 3/29   medium · avg 63%       1.3%  at its level
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: MASSIVE scenari…</a>   46.0%  ▃●·▄▃▂█▂▁▁·▃ beats 3/29   medium · avg 64%       1.3%  at its level
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: AG News (Englis…</a>   86.0%  ▁···●▁▅▂▆█▂▅ beats 3/29   easy · avg 88%         0.3%  blunt
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: Banking77 (Engl…</a>    1.0%  █▅▆█▅▃▃▃···▂ beats 0/26   very easy · avg 88%       —  failed run: All requests failed; not a …
 </pre>
 
 </details>
 
-<details><summary>language understanding · #316 of 401 · 10% of its score</summary>
+<details><summary>language understanding · #329 of 417 · 10% of its score</summary>
 
 Trails [DM-JEPA 1.1](decision-dm-jepa-1-1.md), [Decider 2B](decision-decider-2b-fp8-http.md), [Amber 0.4B](decision-amber-0-4b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: OSACT4 offensiv…</a>   84.5%  ▁······▁▃●▇▄ beats 6/29   easy · avg 86%         2.8%  sharp · at its level
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: OSACT4 offensiv…</a>   84.5%  ▁······▁▃●▇▄ beats 6/29   easy · avg 86%         2.7%  sharp · at its level
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: BoolQ (English)</a>    86.0%  ▁▁▁▃·▁●▃▇▇█▅ beats 7/29   easy · avg 87%         2.5%  at its level
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: SST-2 (English)</a>    90.5%  ▁·▃▁●▂▃▅█·▂▁ beats 6/29   very easy · avg 93%    1.7%  typical
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: SST-5 (English)</a>    44.5%  ▃·▁●▃·▇▄▄▄█▅ beats 3/29   medium · avg 52%       1.0%  blunt · at its level
@@ -57,37 +57,37 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>knowledge &amp; reasoning · #238 of 408 · 47% of its score</summary>
+<details><summary>knowledge &amp; reasoning · #249 of 424 · 47% of its score</summary>
 
-Beats [vLLM-SR d3.1-nano (2B)](decision-vllm-sr-d3-1-nano.md), [Votum-E4B-bidir](decision-votum-e4b-bidir.md), [Winnow-12B (DecisionBench b6ac22b0)](decisionbench-eldanring-winnow-12b-b6ac22b0.md) here, though they rank higher overall. Trails [Ryotide Qwen v0.3.1 (decision readout)](decision-ryotide-qwen-v0-3-1.md), [razorback16 diffgemma (decision readout)](decision-razorback-one-read-3e296f08.md) here, though they rank lower overall.
+Beats [VLX-Decide 1.0 (2B, preview)](vlx-decide-1-0-2b.md), [Cerno 2B v1.0](decision-cerno-2b-v1-0.md), [vLLM-SR d3.1-nano (2B)](decision-vllm-sr-d3-1-nano.md) here, though they rank higher overall. Trails [Ryotide Qwen v0.3.1 (decision readout)](decision-ryotide-qwen-v0-3-1.md), [razorback16 diffgemma (decision readout)](decision-razorback-one-read-3e296f08.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://github.com/etsabary/system-1-decision-benchmark/blob/5d7770b94824d273694be55a7d11da2666a15c50/README.md">Etsabary · 1342 text decisions</a>       40.1%  ●··▂·▃▅▁▃▂▂█ beats 0/24   medium · avg 54%        16%  sharp · at its level
+<a href="https://github.com/etsabary/system-1-decision-benchmark/blob/5d7770b94824d273694be55a7d11da2666a15c50/README.md">Etsabary · 1342 text decisions</a>       40.1%  ●··▂·▃▅▁▃▂▂█ beats 0/24   medium · avg 55%        16%  sharp · at its level
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · scienceqa text</a>             85.6%  ●··▄█▄█▄·█▄▄ beats 0/11   very easy · avg 90%    9.1%  sharp
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · medqa usmle</a>                72.2%  ●▄▄·▄▄▄▄▄·██ beats 0/11   easy · avg 76%         6.5%  at its level
 <a href="https://github.com/oscarfreyer/decision-model-benchmark/blob/f7ef9e81cfdc89fb98e07cef8212d0778b015595/results/verified_exports/primary.csv">MedQA · Freyer et al. (first-vali…</a>   72.9%  ●··▃▃·▃▃▃·▃█ beats 0/11   easy · avg 76%         5.0%  at its level
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · medmcqa</a>                    63.4%  ●·▃··▃█▃·▅▅▃ beats 0/11   easy · avg 66%         3.8%  at its level
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · pubmedqa</a>                   52.4%  ●···▂·▂·▄▄▂█ beats 0/11   medium · avg 58%       3.6%  at its level
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · mmlu pro</a>                   47.2%  ●··▄▄████··▄ beats 0/11   medium · avg 58%       2.6%  at its level
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · medmcqa</a>                    63.4%  ●·▃··▃█▃·▅▅▃ beats 0/11   easy · avg 67%         3.8%  at its level
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · pubmedqa</a>                   52.4%  ●···▂·▂·▄▄▂█ beats 0/11   medium · avg 59%       3.6%  at its level
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · mmlu pro</a>                   47.2%  ●··▄▄████··▄ beats 0/11   medium · avg 59%       2.6%  at its level
 </pre>
 
 </details>
 
 <details><summary>workflows · #68 of 114 · 26% of its score</summary>
 
-Beats [Clef-omni](clef-omni.md), [baselabs joey-1 (2B)](decision-joey-1.md), [ZTC-Judge-9B (DecisionBench 05d154a5)](decisionbench-final-bench-ztc-judge-9b-05d154a5.md) here, though they rank higher overall.
+Beats [Clef-omni](clef-omni.md), [baselabs joey-1 (2B)](decision-joey-1.md), [Span-01 Pro](respan-span-01-pro.md) here, though they rank higher overall.
 
 <pre>
 test                                               result  vs the others in its run  difficulty                counts  why
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · mcpmark tool selection</a>                    94.4%  ●··········█ beats 0/11   very easy · avg 98%         7.4%  sharp · maxed out · noisy
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · rewardbench2</a>                              63.2%  ▄▄●·▄▄▄▄█·█▄ beats 2/11   medium · avg 63%            3.3%  at its level
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · aegis2 response</a>                           72.0%  ●··▃·▃·█··▅▅ beats 0/11   easy · avg 73%              2.9%  at its level
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: Typed decisions…</a>                  62.5%  ▁▁·▁▁▁●▄▇██▁ beats 5/29   easy · avg 65%              2.9%  blunt · at its level
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · mcpmark server routing</a>                    40.5%  ▂··●··▄█▂·▂▄ beats 1/11   medium · avg 40%            2.7%  at its level
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · atbench500</a>                                50.0%  ●··▅▅█··▅··▅ beats 0/11   easy · avg 68%              2.2%  sharp · at its level · noisy
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · helpsteer2 helpfulness</a>    1.0920 ordinal levels  ▄▄●▄▄·▄·█▄▄▄ beats 2/10   avg 1.240 ordinal levels    1.8%  blunt
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · sst5</a>                      0.7212 ordinal levels  ●·····▂▂▄█▄▂ beats 0/11   avg 0.768 ordinal levels    1.7%  blunt
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: Typed decisions…</a>                  62.5%  ▁▁·▁▁▁●▄▇██▁ beats 5/29   easy · avg 66%              2.9%  blunt · at its level
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · mcpmark server routing</a>                    40.5%  ▂··●··▄█▂·▂▄ beats 1/11   medium · avg 41%            2.7%  at its level
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · atbench500</a>                                50.0%  ●··▅▅█··▅··▅ beats 0/11   easy · avg 69%              2.2%  sharp · at its level · noisy
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · helpsteer2 helpfulness</a>    1.0920 ordinal levels  ▄▄●▄▄·▄·█▄▄▄ beats 2/10   avg 1.229 ordinal levels    1.8%  blunt
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · sst5</a>                      0.7212 ordinal levels  ●·····▂▂▄█▄▂ beats 0/11   avg 0.758 ordinal levels    1.7%  blunt
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · prompt injections</a>                         79.3%  ▂▂▂▂█·●▂···▂ beats 8/11   easy · avg 66%              1.5%  at its level
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · jailbreak classification</a>                  97.0%  ▂·▄··▂···█●▂ beats 8/11   very easy · avg 95%         0.1%  blunt · maxed out · noisy
 </pre>
@@ -100,12 +100,12 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                          results  share of the score
-<a name="leanmcp-jevbench-original-20261015"></a><a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · JevBench</a>                   16   53% ▇▇▇▇▇▇
+<a name="leanmcp-jevbench-original-20261015"></a><a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-upstage-solar-decide-flash-full.md">LeanMCP · JevBench</a>                   16   54% ▇▇▇▇▇▇
 <a name="system-one-bench-20261031"></a><a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench</a>                     15   25% ▇▇▇
 <a name="etsabary-decision-benchmarks-20261030"></a><a href="https://github.com/etsabary/system-1-decision-benchmark/blob/5d7770b94824d273694be55a7d11da2666a15c50/README.md">Etsabary · decision benchmarks</a>        1   16% ▇▇
 <a name="freyer-medqa-20261027"></a><a href="https://github.com/oscarfreyer/decision-model-benchmark/blob/f7ef9e81cfdc89fb98e07cef8212d0778b015595/results/verified_exports/primary.csv">Freyer et al. · MedQA</a>                 1    5% ▇
 prior: pull toward the middle              1% ▇
-weighted average                         = 44.4
+weighted average                         = 44.0
 </pre>
 
 <sub>Licences: LeanMCP · JevBench ([MIT](../../licenses/leanmcp-jevbench-MIT.txt)) · System One Bench ([CC-BY-4.0](../../licenses/system-one-bench-CC-BY-4.0.txt)) · Etsabary · decision benchmarks ([MIT](../../licenses/etsabary-decision-MIT.txt)) · Freyer et al. · MedQA ([CC BY 4.0](../../licenses/freyer-medqa-CC-BY-4.0.txt))</sub>

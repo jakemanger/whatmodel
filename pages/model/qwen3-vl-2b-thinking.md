@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄●▇▅▆▄▄▂▁▁   #256 of 330*    2.1%      1
-coding              ▁▁▁▃●▆█▇▆▃▃▁   #403 of 484*    3.4%      1
+agent tasks         ▁▁▄●▇▆▆▄▄▂▁▁   #256 of 330*    2.1%      1
+coding              ▁▁▁▃●▇█▇▆▄▄▁   #404 of 484*    3.4%      1
 chat &amp; writing      ▁▁▁▄▆▄●█▇▇█▄   #268 of 411*    3.4%      1
-math                ▁▁▃▅▇●▄█▄▁▁▁   #245 of 456*     11%      2
+math                ▁▁▃▅█●▅█▄▂▁▁   #248 of 459*     11%      2
 vision &amp; documents  ▁▁▂▃●▃▄▂▅▇█▄    #131 of 158     51%     14
 </pre>
 
 <details><summary>agent tasks · #256 of 330 · 2.1% of its score</summary>
 
-Beats [o3-mini](o3-mini.md), [Nova 2 Lite](nova-2-lite.md), [Llama 4 Maverick (402B-A17B)](llama-4-maverick.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md) here, though they rank lower overall.
+Beats [o3-mini](o3-mini.md), [Nova 2 Lite](nova-2-lite.md), [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md) here, though they rank lower overall.
 
 <pre>
 test             result  vs the others in its run  difficulty        counts  why
@@ -34,7 +34,7 @@ test             result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #403 of 484 · 3.4% of its score</summary>
+<details><summary>coding · #404 of 484 · 3.4% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Falcon3 3B Instruct](falcon3-3b.md) here, though they rank lower overall.
 
@@ -56,7 +56,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #245 of 456 · 11% of its score</summary>
+<details><summary>math · #248 of 459 · 11% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md) here, though they rank lower overall.
 

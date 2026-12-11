@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁●▅▆█▇▆▃▃▁   #439 of 484     70%      7
-math    ▁▁▃▅▇●▄█▄▁▁▁   #249 of 456    5.5%      2
+coding  ▁▁▁●▅▇█▇▆▄▄▁   #439 of 484     70%      7
+math    ▁▁▃▅█●▅█▄▂▁▁   #251 of 459    5.5%      2
 </pre>
 
 <details><summary>coding · #439 of 484 · 70% of its score</summary>
@@ -37,7 +37,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #249 of 456 · 5.5% of its score</summary>
+<details><summary>math · #251 of 459 · 5.5% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall.
 
@@ -58,7 +58,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/google/gemma-7b/results_2024-05-16%2018%3A02%3A08.310603.json">MedQA (USMLE, 4 options)</a>             48.7%  ▁▁··▄▁▁··▄●█ beats 10/17    medium · avg 72%       2.1%  sharp · at its level
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">BIG-Bench Hard (maker)</a>               55.1%  ▁▁▁▁▂▄▅●█▃▃▁ beats 76/156   easy · avg 80%         1.9%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">ARC Challenge (maker)</a>                53.2%  ▄▁▂▂▄▇●▅▂▃▁▁ beats 95/145   easy · avg 79%         1.6%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2403.08295v4#S3.T6">MMLU (maker)</a>                         64.3%  ▁▁▁▁▁▂▂▅●▇▆▃ beats 104/221  easy · avg 82%         1.2%  at its level · small run
+<a href="https://arxiv.org/html/2403.08295v4#S3.T6">MMLU (maker)</a>                         64.3%  ▁▁▁▁▁▂▂▅●▇▆▄ beats 104/223  easy · avg 82%         1.2%  at its level · small run
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">OpenBookQA (maker)</a>                   52.8%  ▅▁▁▁▃▃▆●▁▃▁▁ beats 78/108   medium · avg 69%       1.0%  at its level · small run
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/google/gemma-7b/results_2024-05-16%2018%3A02%3A08.310603.json">MedMCQA</a>                              49.3%  ▂▂··▄▄▂▂·▄●█ beats 12/17    medium · avg 64%       1.0%  at its level
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">WinoGrande (maker)</a>                   72.3%  ▁▁▁▁▂▁▁▄▇●▃▁ beats 103/133  easy · avg 84%         0.8%  at its level · small run
@@ -70,9 +70,9 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">BoolQ (maker)</a>                        83.2%  ▁····▁▂█▆▅●▄ beats 84/103   easy · avg 89%         0.6%  at its level · small run
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   84.9%  ▁▁▁▁▁▁▁▂▄●▄▃ beats 98/146   easy · avg 82%         0.5%  at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   33.5%  ▃·▁▁●▁▂▅█▇▄▁ beats 17/100   medium · avg 68%       0.4%  sharp · noisy
-<a href="https://arxiv.org/html/2403.08295v4#S3.T6">Social IQA (maker)</a>                   51.8%  ▁·▁██▄●▁▂▃▇▁ beats 38/59    medium · avg 63%       0.4%  blunt · at its level · small run
+<a href="https://arxiv.org/html/2403.08295v4#S3.T6">Social IQA (maker)</a>                   51.8%  ▁·▁██▄●▁▂▃▇▂ beats 38/61    medium · avg 63%       0.4%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">ARC Easy (maker)</a>                     81.5%  ▁▃▄█▆●▁·▁▁·▁ beats 93/101   easy · avg 87%         0.4%  blunt · at its level · small run
-<a href="https://arxiv.org/html/2403.08295v4#S3.T6">PIQA (maker)</a>                         81.2%  ▁▁▂▂▄▆█●▁▁·▁ beats 102/125  easy · avg 86%         0.2%  blunt · at its level · small run
+<a href="https://arxiv.org/html/2403.08295v4#S3.T6">PIQA (maker)</a>                         81.2%  ▁▁▂▂▄▆█●▂▁·▁ beats 102/127  easy · avg 86%         0.2%  blunt · at its level · small run
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/google/gemma-7b/results_2024-05-16%2018%3A02%3A08.310603.json">PubMedQA</a>                             75.6%  ▂·▂▆·▄▂▄▄▂●▂ beats 16/17    medium · avg 75%       0.1%  blunt · at its level
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/google/gemma-7b/results_2024-03-15%2022%3A12%3A39.316927.json">TruthfulQA MC2</a>                       44.9%  ▅▃█●▁▂▅···▁▁ beats 19/31    medium · avg 57%       0.1%  blunt · at its level
 </pre>

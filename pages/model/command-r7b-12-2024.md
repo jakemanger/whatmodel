@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●▇▅▆▄▄▂▁▁    #278 of 330     19%      3
-coding          ▁▁▁▃●▆█▇▆▃▃▁    #394 of 484     35%      5
+agent tasks     ▁▁▄●▇▆▆▄▄▂▁▁    #278 of 330     19%      3
+coding          ▁▁▁▃●▇█▇▆▄▄▁    #394 of 484     35%      5
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #240 of 411*     12%      2
 </pre>
 
@@ -68,7 +68,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/pdf/2504.00698v2">RepoQA (32K, threshold 0.8) (make…</a>   69.6%  ●▄▄··▄▄··▄·█ beats 0/7     easy · avg 81%          14%  at its level
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   50.4%  ▂▄▂▃●▄▃▆▃▅▂▂ beats 30/81   medium · avg 57%       7.9%  blunt · at its level
 <a href="https://arxiv.org/pdf/2504.00698v2">BigCodeBench (Instruct) (maker)</a>      30.9%  ▄··●▄···▄▄█▄ beats 1/7     medium · avg 36%       6.4%  at its level
-<a href="https://arxiv.org/pdf/2504.00698v2">MMLU-Pro (maker)</a>                     42.4%  ▁▁·▁▁▁●▂▄▅█▁ beats 34/197  medium · avg 55%       6.2%  at its level · small run
+<a href="https://arxiv.org/pdf/2504.00698v2">MMLU-Pro (maker)</a>                     42.4%  ▁▁·▁▁▁●▂▄▅█▁ beats 34/199  medium · avg 55%       6.2%  at its level · small run
 <a href="https://arxiv.org/pdf/2504.00698v2">GPQA Diamond (simple-evals) (make…</a>   26.3%  ●·····▄█▂▂▃▃ beats 0/22    very hard · avg 36%    5.2%  sharp · too hard for it · small run
 <a href="https://arxiv.org/pdf/2504.00698v2">MMLU (simple-evals, zero-shot CoT…</a>   65.2%  ●···▂▁▅█▂▂▃▁ beats 0/22    easy · avg 77%         3.1%  at its level · small run
 <a href="https://arxiv.org/pdf/2504.00698v2">InFoBench (maker)</a>                    85.6%  ●··········█ beats 0/1                               —  not counted yet: no other model in the …

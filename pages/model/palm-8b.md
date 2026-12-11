@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁●▃▆█▇▅█▄▁▁▁   #531 of 556    9.4%      3
+math  ▁●▃▆█▇▆█▄▁▁▁   #533 of 559    9.4%      3
 </pre>
 
-<details><summary>math · #531 of 556 · 9.4% of its score</summary>
+<details><summary>math · #533 of 559 · 9.4% of its score</summary>
 
 Beats [Llama 2 13B Chat](llama-2-13b-chat.md), [Flan-T5 Large](flan-t5-large.md), [OPT-66B](opt-66b.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -69,7 +69,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2204.02311v5">ANLI Round 2 (prompted) (maker)</a>      35.8%  █▅▃▅▃▃●▃█··▃ beats 11/16   hard · avg 45%          0.6%  too hard for it · small run
 <a href="https://arxiv.org/html/2204.02311v5">SuperGLUE WSC (prompted) (maker)</a>     78.9%  █··▁·▃·▄▂▁●▃ beats 19/26   medium · avg 82%        0.6%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2204.02311v5">ReCoRD (SuperGLUE, prompted) (mak…</a>   87.8%  ▄·▄···▄●██▄▄ beats 4/10    very easy · avg 95%     0.5%  blunt · small run
-<a href="https://arxiv.org/html/2204.02311v5">PIQA (maker)</a>                         77.1%  ▁▁▂▂▄●█▄▁▁·▁ beats 63/125  easy · avg 86%          0.5%  blunt · at its level
+<a href="https://arxiv.org/html/2204.02311v5">PIQA (maker)</a>                         77.1%  ▁▁▂▂▄●█▄▂▁·▁ beats 63/127  easy · avg 86%          0.5%  blunt · at its level
 <a href="https://arxiv.org/html/2212.13138v1">PubMedQA (few-shot prompted) (mak…</a>   34.0%  ●·······▄▄▄█ beats 0/5     medium · avg 75%        0.5%  noisy
 <a href="https://arxiv.org/html/2206.14858v2">OCWCourses (Minerva) (maker)</a>          1.5%  ●·····▄█··▄▄ beats 0/5     hard · avg 16%          0.5%  too hard for it
 <a href="https://arxiv.org/html/2204.02311v5">RACE-middle (maker)</a>                  57.9%  ▄▄····▄●·███ beats 4/10    easy · avg 74%          0.4%  blunt · at its level · small run

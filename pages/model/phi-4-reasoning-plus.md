@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-coding          ▁▁▁▃▅▆█●▆▃▃▁   #190 of 484     13%      5
+coding          ▁▁▁▃▅▇█●▆▄▄▁   #190 of 484     13%      5
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #166 of 411    7.1%      3
-math            ▁▁▃▅▇▅●█▄▁▁▁   #186 of 456     36%      5
+math            ▁▁▃▅█▆●█▄▂▁▁   #189 of 459     36%      5
 </pre>
 
 <details><summary>coding · #190 of 484 · 13% of its score</summary>
@@ -44,12 +44,12 @@ Beats [INTELLECT-3](intellect-3.md), [MiniMax-M2](minimax-m2.md), [MiniCPM5 2B](
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2504.21318v1">Arena-Hard (version/judge unspeci…</a>   79.0%  ▃▃▂▅▃▆▅█▅●▂▃ beats 27/30   medium · avg 60%    5.1%  at its level · several runs
 <a href="https://huggingface.co/microsoft/Phi-4-reasoning/blob/1de18ec97600877ce63dbf60c73b998da99f0195/README.md">IFEval strict (prompt/instruction…</a>   84.9%  █·········█● beats 2/2     easy · avg 68%      1.1%  small run
-<a href="https://arxiv.org/html/2504.21318v1">IFEval (aggregation unspecified) …</a>   84.9%  ▁▂▄▂▂▅▆●█▅▂▁ beats 77/150  easy · avg 74%      0.9%  typical
+<a href="https://arxiv.org/html/2504.21318v1">IFEval (aggregation unspecified) …</a>   84.9%  ▁▂▄▂▂▅▆●█▅▂▁ beats 77/151  easy · avg 74%      0.9%  typical
 </pre>
 
 </details>
 
-<details><summary>math · #186 of 456 · 36% of its score</summary>
+<details><summary>math · #189 of 459 · 36% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md), [Nemotron Nano 9B v2](nemotron-nano-9b-v2.md), [Qwen3-VL 4B Thinking](qwen3-vl-4b-thinking.md) here, though they rank lower overall.
 

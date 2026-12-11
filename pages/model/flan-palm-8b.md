@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▁▃●█▇▅█▄▁▁▁   #489 of 556*     17%      1
+math  ▁▁▃●█▇▆█▄▁▁▁   #492 of 559*     17%      1
 </pre>
 
-<details><summary>math · #489 of 556 · 17% of its score</summary>
+<details><summary>math · #492 of 559 · 17% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 1.3B](gpt-neo-1-3b.md), [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md) here, though they rank lower overall.
 

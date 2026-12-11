@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅▆█●▆▃▃▁    #207 of 484     32%      4
+coding          ▁▁▁▃▅▇█●▆▄▄▁    #206 of 484     32%      4
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #230 of 411*    8.2%      2
-math            ▁▁▃▅●▅▄█▄▁▁▁    #310 of 456     15%      3
+math            ▁▁▃▅●▆▅█▄▂▁▁    #312 of 459     15%      3
 </pre>
 
-<details><summary>coding · #207 of 484 · 32% of its score</summary>
+<details><summary>coding · #206 of 484 · 32% of its score</summary>
 
-Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md), [Devstral 2 (2512)](devstral-2.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md) here, though they rank lower overall.
+Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md), [Apriel 1.6 15B Thinker](apriel-1-6-15b-thinker.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
@@ -47,7 +47,7 @@ test                        result  vs the others in its run    difficulty      
 
 </details>
 
-<details><summary>math · #310 of 456 · 15% of its score</summary>
+<details><summary>math · #312 of 459 · 15% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 

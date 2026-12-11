@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█●▅▆▄▄▂▁▁   #208 of 330*    2.1%      1
-coding              ▁▁▁▃▅●█▇▆▃▃▁   #335 of 484*    4.1%      1
+agent tasks         ▁▁▄█●▆▆▄▄▂▁▁   #208 of 330*    2.1%      1
+coding              ▁▁▁▃▅●█▇▆▄▄▁   #335 of 484*    4.1%      1
 chat &amp; writing      ▁▁▁▄▆▄▆█●▇█▄   #187 of 411*    2.7%      1
-math                ▁▁▃▅▇▅●█▄▁▁▁   #187 of 456*     10%      2
+math                ▁▁▃▅█▆●█▄▂▁▁   #190 of 459*     10%      2
 vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄    #109 of 158     47%     13
 </pre>
 
@@ -56,7 +56,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #187 of 456 · 10% of its score</summary>
+<details><summary>math · #190 of 459 · 10% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md), [Nemotron Nano 9B v2](nemotron-nano-9b-v2.md), [Qwen3-VL 4B Thinking](qwen3-vl-4b-thinking.md) here, though they rank lower overall.
 
@@ -115,7 +115,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="first-party-qwen-scores"></a><a href="https://arxiv.org/pdf/2511.21631v2#page=16">Qwen (submitted / maker-reported)</a>              25   95% ▇▇▇▇▇▇▇▇▇▇▇
-<a name="paper-2604.18224v1-webcompass"></a><a href="https://arxiv.org/html/2604.18224v1">WebCompass: Towards Multimodal Web Codi…</a>        1    5% ▇
+<a name="paper-2604.18224v1-webcompass"></a><a href="https://arxiv.org/html/2604.18224v1">WebCompass: Towards Multimodal Web Codi…</a>        1    4% ▇
 prior: pull toward the middle                        0% ▇
 weighted average                                   = 56.9
 </pre>

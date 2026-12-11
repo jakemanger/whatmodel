@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█●▅▆▄▄▂▁▁    #204 of 330     19%      6
-coding       ▁▁▁▃▅●█▇▆▃▃▁   #354 of 484*    9.3%      2
-math         ▁▁▃▅▇▅●█▄▁▁▁   #206 of 456*     19%      2
+agent tasks  ▁▁▄█●▆▆▄▄▂▁▁    #204 of 330     19%      6
+coding       ▁▁▁▃▅●█▇▆▄▄▁   #354 of 484*    9.3%      2
+math         ▁▁▃▅█▆●█▄▂▁▁   #208 of 459*     19%      2
 </pre>
 
 <details><summary>agent tasks · #204 of 330 · 19% of its score</summary>
@@ -49,9 +49,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #206 of 456 · 19% of its score</summary>
+<details><summary>math · #208 of 459 · 19% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4.1](gpt-4-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md) here, though they rank higher overall. Trails [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [OpenThinker3 7B](openthinker3-7b.md), [Olmo 3 7B Think](olmo-3-7b-think.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md), [GPT-4.1](gpt-4-1.md) here, though they rank higher overall. Trails [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [OpenThinker3 7B](openthinker3-7b.md), [Olmo 3 7B Think](olmo-3-7b-think.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run  difficulty      counts  why
@@ -67,7 +67,7 @@ test                        result  vs the others in its run  difficulty      co
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">GPQA Diamond (maker)</a>                 66.2%  ●···██·█··██ beats 0/5    hard · avg 42%           29%  sharp · at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MMLU-Pro (maker)</a>                     80.4%  ▄·●▄····▄··█ beats 1/5    medium · avg 56%         10%  at its level
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Humanity's Last Exam (maker)</a>         11.5%  ●▄······▄·▄▄ beats 1/5    very hard · avg 4.7%    6.0%  typical
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Humanity's Last Exam (maker)</a>         11.5%  ●▄······▄·▄▄ beats 1/5    very hard · avg 4.7%    6.1%  typical
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">IFBench (aggregation unspecified)…</a>   57.7%  ●···▄▄··▄··█ beats 0/5    medium · avg 44%        5.4%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MultiChallenge (maker)</a>               40.5%  ●··▄·▄·····█ beats 1/5    hard · avg 25%          4.0%  at its level
 </pre>

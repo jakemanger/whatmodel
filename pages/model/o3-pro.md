@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others          rank  counts  tests
 agent tasks  ▁▁▄█▇●▆▄▄▂▁▁   #147 of 330*    9.3%      1
-coding       ▁▁▁▃▅▆█▇▆●▃▁    #83 of 484*     39%      1
-math         ▁▁▃▅▇▅▄●▄▁▁▁    #88 of 456*     13%      1
+coding       ▁▁▁▃▅▇█▇▆●▄▁    #83 of 484*     39%      1
+math         ▁▁▃▅█▆▅●▄▂▁▁    #90 of 459*     13%      1
 </pre>
 
 <details><summary>agent tasks · #147 of 330 · 9.3% of its score</summary>
@@ -27,7 +27,7 @@ Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2608.19741v4">Thinkingbox-bench pass@1 (507 sta…</a>   19.3%  ▅··▃·●·█▃▅██ beats 3/15   very hard · avg 5.5%    9.3%  sharp · at its level
+<a href="https://arxiv.org/html/2608.19741v4">Thinkingbox-bench pass@1 (507 sta…</a>   19.3%  ▅··▃·●·█▃▅██ beats 3/15   very hard · avg 5.6%    9.3%  sharp · at its level
 </pre>
 
 </details>
@@ -43,7 +43,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #88 of 456 · 13% of its score</summary>
+<details><summary>math · #90 of 459 · 13% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [Qwen3.7 Plus](qwen3-7-plus.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [GPT-5 mini](gpt-5-mini.md) here, though they rank lower overall.
 
@@ -58,7 +58,7 @@ test               result  vs the others in its run  difficulty        counts  w
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://help.openai.com/en/articles/9624314-model-release-notes">GPQA Diamond (maker)</a>                 84.0%  ▁▁▁▁▂▃▅▆▇●█▂ beats 233/356  hard · avg 38%          37%  sharp
+<a href="https://help.openai.com/en/articles/9624314-model-release-notes">GPQA Diamond (maker)</a>                 84.0%  ▁▁▁▁▂▃▅▆▇●█▂ beats 233/358  hard · avg 38%          37%  sharp
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   76.7%  ●▂▁▂▅█▂▃▃▃▁▁ beats 2/100    very easy · avg 90%    0.0%  blunt
 </pre>
 

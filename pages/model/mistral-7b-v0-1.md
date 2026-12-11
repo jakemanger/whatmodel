@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁●▅▆█▇▆▃▃▁   #448 of 484     41%      4
-math    ▁▁▃▅●▅▄█▄▁▁▁   #307 of 456    8.6%      2
+coding  ▁▁▁●▅▇█▇▆▄▄▁   #448 of 484     41%      4
+math    ▁▁▃▅●▆▅█▄▂▁▁   #307 of 459    8.6%      2
 </pre>
 
 <details><summary>coding · #448 of 484 · 41% of its score</summary>
@@ -34,7 +34,7 @@ test          result  vs the others in its run  difficulty      counts  why
 
 </details>
 
-<details><summary>math · #307 of 456 · 8.6% of its score</summary>
+<details><summary>math · #307 of 459 · 8.6% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md), [DeepSeek-V2.5](deepseek-v2-5.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md) here, though they rank lower overall.
 
@@ -68,7 +68,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/kittn_mistral-7B-v0.1-hf.json">SciQ</a>                                 95.9%  ▁·▁·▁·▃▅▃█▄● beats 26/26   very easy · avg 98%    0.6%  blunt · maxed out
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">AGIEval English (Gemma report)</a>       41.2%  ▄··········● beats 1/2     medium · avg 62%       0.5%  at its level · small run
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   61.1%  ▃▁▁▁▁▁▁▁●█▅▁ beats 92/276  medium · avg 72%       0.4%  at its level · noisy
-<a href="https://arxiv.org/html/2404.06395v3">C-Eval</a>                               46.1%  ▁···▁▁●▁▂▂▃█ beats 6/36    medium · avg 60%       0.4%  noisy
+<a href="https://arxiv.org/html/2404.06395v3">C-Eval</a>                               46.1%  ▁···▁▁●▁▂▂█▆ beats 6/38    medium · avg 60%       0.4%  noisy
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/kittn_mistral-7B-v0.1-hf.json">LAMBADA (OpenAI version), last-wo…</a>   75.7%  ▁··▂▁▁▁▂▆█▅● beats 25/26   very easy · avg 86%    0.4%  blunt
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   76.3%  ▁▁▁▁▁▁▁▂●█▄▃ beats 53/146  easy · avg 82%         0.4%  at its level · noisy
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/mistralai/Mistral-7B-v0.1/results_2024-02-23%2022%3A54%3A12.386937.json">HaluEval QA hallucination detecti…</a>   54.5%  █▁▁·▁▁·●▁▁▁▁ beats 21/27   hard · avg 66%         0.2%  noisy

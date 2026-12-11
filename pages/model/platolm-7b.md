@@ -6,7 +6,7 @@
 
 FreedomIntelligence (CUHK-SZ) · released 2023-08 · 7B params · apache-2.0
 
-**score 37.2** ±2.1 · #837 of 992 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 37.2** ±2.1 · #838 of 992 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▁▃▆●▇▅█▄▁▁▁   #345 of 556     25%      2
+math  ▁▁▃▆●▇▆█▄▁▁▁   #342 of 559     25%      2
 </pre>
 
-<details><summary>math · #345 of 556 · 25% of its score</summary>
+<details><summary>math · #342 of 559 · 25% of its score</summary>
 
-Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
+Beats [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Mistral Large 2 (2411)](mistral-large-2.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run  difficulty        counts  why
@@ -65,12 +65,12 @@ test                                result  vs the others in its run    difficul
 <a href="https://aclanthology.org/2023.findings-acl.551.pdf">SelfAware unanswerable-question d…</a>   47.5%  ●▄▄▄·······▄ beats 1/5      medium · avg 63%       0.3%  blunt · at its level
 <a href="https://aclanthology.org/2023.findings-acl.50.pdf">Zero-shot relation extraction, va…</a>   43.2%  █····●····█▄ beats 2/5      medium · avg 51%       0.2%  blunt · at its level
 <a href="https://aclanthology.org/2023.findings-eacl.31.pdf">CREPE event likelihood change (3-…</a>   53.3%  ██····█····● beats 3/3      medium · avg 52%       0.2%  blunt · at its level
-<a href="https://aclanthology.org/2023.emnlp-main.81.pdf">Social IQA</a>                           65.3%  ▁·▁██▄▅▁●▃▇▁ beats 44/59    medium · avg 65%       0.1%  blunt · at its level · small run
+<a href="https://aclanthology.org/2023.emnlp-main.81.pdf">Social IQA</a>                           65.3%  ▁·▁██▄▅▁●▃▇▂ beats 44/61    medium · avg 65%       0.1%  blunt · at its level · small run
 <a href="https://aclanthology.org/2023.emnlp-main.397.pdf">HaluEval QA hallucination recogni…</a>   60.1%  █··········● beats 3/3      very hard · avg 56%    0.1%  too hard for it · noisy
 <a href="https://aclanthology.org/2023.findings-acl.666.pdf">LMentry accuracy (zero-shot)</a>         80.6%  ▂▆·▄▄█▂·▂··● beats 14/14    medium · avg 65%       0.1%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.81.pdf">ARC Easy</a>                             85.8%  ▁▃▄█▆▄●·▁▁·▁ beats 96/101   easy · avg 85%         0.1%  blunt · at its level · noisy · small run
 <a href="https://aclanthology.org/2023.emnlp-main.81.pdf">Story Cloze Test</a>                     95.6%  ▃▃▃▂▅█▅▂▁··● beats 49/50    easy · avg 90%         0.1%  blunt · at its level · noisy · small run
-<a href="https://aclanthology.org/2023.emnlp-main.81.pdf">PIQA</a>                                 84.2%  ▁▁▂▂▄▆█▄●▁·▁ beats 119/125  easy · avg 85%         0.1%  blunt · at its level · noisy · small run
+<a href="https://aclanthology.org/2023.emnlp-main.81.pdf">PIQA</a>                                 84.2%  ▁▁▂▂▄▆█▄●▁·▁ beats 119/127  easy · avg 85%         0.1%  blunt · at its level · noisy · small run
 <a href="https://aclanthology.org/2023.emnlp-main.81.pdf">SciQ</a>                                 86.0%  ▂·▁▂▂▃●▃▇▆█▂ beats 15/51    very easy · avg 97%    0.0%  blunt · maxed out · noisy · small run
 <a href="https://aclanthology.org/2023.emnlp-main.397.pdf">HaluEval summarization hallucinat…</a>   47.8%  ●··········▃ beats 2/3      very hard · avg 50%    0.0%  blunt · too hard for it · noisy
 </pre>

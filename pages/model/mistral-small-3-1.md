@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others            rank  counts  tests
-agent tasks         ▁▁▄●▇▅▆▄▄▂▁▁      #243 of 330    5.5%      3
+agent tasks         ▁▁▄●▇▆▆▄▄▂▁▁      #243 of 330    5.5%      3
 coding                             not ranked yet       —      2
 chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄     #237 of 411*    9.3%      2
-math                ▁▁▃▅●▅▄█▄▁▁▁      #298 of 456     27%      4
+math                ▁▁▃▅●▆▅█▄▂▁▁      #302 of 459     27%      4
 vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄      #116 of 158     13%      5
-web search          ▁▁▁▅▄█▃●▁▁▁▁       #14 of 87*    2.6%      1
+web search          ▁▁▁▅▄█▃●▁▁▁▁       #14 of 87*    2.5%      1
 </pre>
 
 <details><summary>agent tasks · #243 of 330 · 5.5% of its score</summary>
@@ -30,7 +30,7 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://arxiv.org/abs/2508.00828v1">Finance Agent Benchmark v1 (537 q…</a>   10.8%  █·▃▃·●▅▅▅▅▃▅ beats 5/18    very hard · avg 5.9%    2.6%  sharp
+<a href="https://arxiv.org/abs/2508.00828v1">Finance Agent Benchmark v1 (537 q…</a>   10.8%  █·▃▃·●▅▅▅▅▃▅ beats 5/18    very hard · avg 5.9%    2.5%  sharp
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                              57.7%  ▁▁▁▁▁▃▅●▅▄▁▁ beats 72/114  medium · avg 52%        1.7%  blunt · at its level
 <a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v1.csv">Galileo Agent Leaderboard v1 (too…</a>   91.2%  ▃▃▃▃▆▅▆▅●▂▅▂ beats 26/31   easy · avg 78%          1.3%  typical
 </pre>
@@ -54,19 +54,19 @@ Beats [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistra
 <pre>
 test                             result  vs the others in its run    difficulty      counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                   1302.6  ▁▁▁▂▃▃▃●▆▇█▃ beats 128/394  avg 1264          6.4%  blunt
-<a href="https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506/blob/95a6d26c4bfb886c58daf9d3f7332c857cb27b43/README.md">Arena-Hard v2 aggregate (maker)</a>   19.6%  ▁●··▄▃▁▃█▁▁▇ beats 1/22     hard · avg 22%    3.0%  sharp · at its level · small run
+<a href="https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506/blob/95a6d26c4bfb886c58daf9d3f7332c857cb27b43/README.md">Arena-Hard v2 aggregate (maker)</a>   19.6%  ▁●··▄▃▁▃█▁▁▇ beats 1/22     hard · avg 22%    2.9%  sharp · at its level · small run
 </pre>
 
 </details>
 
-<details><summary>math · #298 of 456 · 27% of its score</summary>
+<details><summary>math · #302 of 459 · 27% of its score</summary>
 
 Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run   difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                        46.8%  ▂▂▅▆▄●▆▃▅▂▃▄ beats 40/92   hard · avg 30%           17%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             3.9%  ▃▃●▃▃▃▆▇█▄▃█ beats 25/220  very hard · avg 7.6%    4.5%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             3.9%  ▃▃●▃▃▃▆▆█▄▃█ beats 25/223  very hard · avg 7.5%    4.6%  sharp · noisy
 <a href="https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506/blob/95a6d26c4bfb886c58daf9d3f7332c857cb27b43/README.md">MATH (subset unspecified) (maker)</a>   69.3%  ▂▄▃▃█●▅▅▃▃▄▁ beats 43/82   medium · avg 61%        3.2%  at its level · small run
 <a href="https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/blob/68faf511d618ef198fef186659617cfd2eb8e33a/README.md#vision">MathVista (testmini) (maker)</a>        68.9%  ▁··▁▄▄▆●▄▅█▄ beats 25/49   medium · avg 62%        2.2%  at its level · small run
 </pre>
@@ -79,22 +79,22 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4o
 
 <pre>
 test                             result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1127.0  ▁▁▂▂▂▂●▅▅▆██ beats 38/156  avg 1067               4.6%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1127.0  ▁▁▂▂▂▂●▅▅▆██ beats 38/156  avg 1067               4.5%  blunt
 <a href="https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/blob/68faf511d618ef198fef186659617cfd2eb8e33a/README.md#vision">MMMU (val) (maker)</a>                64.0%  ▁····▁▁▄█●▆▅ beats 28/54   medium · avg 57%       4.3%  at its level · small run · several runs
 <a href="https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/blob/68faf511d618ef198fef186659617cfd2eb8e33a/README.md#vision">MathVista (testmini) (maker)</a>      68.9%  ▁··▁▄▄▆●▄▅█▄ beats 25/49   medium · avg 62%       2.2%  at its level · small run
-<a href="https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/blob/68faf511d618ef198fef186659617cfd2eb8e33a/README.md#vision">ChartQA (maker)</a>                   86.2%  ▁··▁▁▁▁▁▂▅●█ beats 27/44   easy · avg 82%         1.5%  blunt · small run · several runs
+<a href="https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/blob/68faf511d618ef198fef186659617cfd2eb8e33a/README.md#vision">ChartQA (maker)</a>                   86.2%  ▁··▁▁▁▁▁▂▅●█ beats 27/44   easy · avg 82%         1.4%  blunt · small run · several runs
 <a href="https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506/blob/95a6d26c4bfb886c58daf9d3f7332c857cb27b43/README.md">DocVQA (maker)</a>                    94.1%  ▁··▃▁▁▁▇●▇▄▅ beats 12/28   very easy · avg 93%    0.8%  blunt · maxed out · small run
 </pre>
 
 </details>
 
-<details><summary>web search · #14 of 87 · 2.6% of its score</summary>
+<details><summary>web search · #14 of 87 · 2.5% of its score</summary>
 
 Beats [Claude Opus 5.5](claude-opus-5-5.md), [GPT-6.2 Sol](gpt-6-2-sol.md), [Claude Fable 5.1](claude-fable-5-1.md) here, though they rank higher overall. Trails [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/abs/2508.00828v1">Finance Agent Benchmark v1 (537 q…</a>   10.8%  █·▃▃·●▅▅▅▅▃▅ beats 5/18   very hard · avg 5.9%    2.6%  sharp
+<a href="https://arxiv.org/abs/2508.00828v1">Finance Agent Benchmark v1 (537 q…</a>   10.8%  █·▃▃·●▅▅▅▅▃▅ beats 5/18   very hard · avg 5.9%    2.5%  sharp
 </pre>
 
 </details>
@@ -103,16 +103,16 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         41.9%  ▁▁▁▁▂●▆▅▅██▃ beats 44/233   hard · avg 39%           18%  sharp · at its level · several runs
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         41.9%  ▁▁▁▁▂●▅▄▅██▃ beats 44/236   hard · avg 39%           18%  sharp · at its level · several runs
 <a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   78.0%  ▁▂▂▂▃█▃▆●▄▂▃ beats 75/95    easy · avg 65%          5.1%  at its level
 <a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1055.9  ▁·▂●▄▅▅▃█▄▁▁ beats 5/62     avg 1040                4.7%  typical
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   39.7%  ▁▁▁▁▁▂▂▃▄▆●▃ beats 68/97    hard · avg 32%          4.6%  blunt · at its level
-<a href="https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506/blob/95a6d26c4bfb886c58daf9d3f7332c857cb27b43/README.md">MMLU (maker)</a>                         80.6%  ▁▁▁▁▁▂▂▅█▇●▃ beats 174/221  medium · avg 73%        3.6%  at its level · small run
-<a href="https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506/blob/95a6d26c4bfb886c58daf9d3f7332c857cb27b43/README.md">MMLU-Pro (maker)</a>                     66.8%  ▁▁·▁▁▁▃▂●▅█▁ beats 81/197   medium · avg 58%        2.8%  at its level · small run
-<a href="https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506/blob/95a6d26c4bfb886c58daf9d3f7332c857cb27b43/README.md">SimpleQA (maker)</a>                     10.4%  ▄▄▄▆●▆███·▂█ beats 12/32    very hard · avg 7.9%    2.5%  small run
+<a href="https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506/blob/95a6d26c4bfb886c58daf9d3f7332c857cb27b43/README.md">MMLU (maker)</a>                         80.6%  ▁▁▁▁▁▂▂▅█▇●▄ beats 174/223  medium · avg 73%        3.6%  at its level · small run
+<a href="https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506/blob/95a6d26c4bfb886c58daf9d3f7332c857cb27b43/README.md">MMLU-Pro (maker)</a>                     66.8%  ▁▁·▁▁▁▃▂●▅█▁ beats 81/199   medium · avg 58%        2.8%  at its level · small run
+<a href="https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506/blob/95a6d26c4bfb886c58daf9d3f7332c857cb27b43/README.md">SimpleQA (maker)</a>                     10.4%  ▃▃▃▅●▆▅█▅▂▂█ beats 12/34    very hard · avg 7.9%    2.5%  small run
 <a href="https://arxiv.org/html/2605.08614v1">DiagnosticIQ industrial maintenan…</a>   61.2%  ▁··▃▁▁▁▅●▅▁▅ beats 10/24    medium · avg 51%        1.6%  blunt · at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   93.1%  ▃·▁▁▂▁▂▅█▇▄● beats 99/100   medium · avg 68%        1.3%  sharp · at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 1.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 10/170   very hard · avg 5.6%    0.9%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 1.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 10/173   very hard · avg 5.6%    0.9%  sharp · too hard for it · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   94.4%  ▁▁▁▁▁▁▁▂▄█▄● beats 139/146  easy · avg 82%          0.7%  noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   94.4%  ▁▁▂▃▄●█▆▃▂▂▁ beats 52/140   very easy · avg 94%     0.4%  blunt · maxed out · noisy
 <a href="https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506/blob/95a6d26c4bfb886c58daf9d3f7332c857cb27b43/README.md">WildBench v2 (maker)</a>                 55.6%  ●··········█ beats 0/1                                 —  not counted yet: no other model in the …

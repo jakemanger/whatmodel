@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  █······█···●      #1 of 3*     20%      2
-math    ▁▁▃▅●▅▄█▄▁▁▁   #344 of 456     46%      4
+math    ▁▁▃▅●▆▅█▄▂▁▁   #347 of 459     46%      4
 </pre>
 
 <details><summary>coding · #1 of 3 · 20% of its score</summary>
@@ -30,9 +30,9 @@ test               result  vs the others in its run    difficulty           coun
 
 </details>
 
-<details><summary>math · #344 of 456 · 46% of its score</summary>
+<details><summary>math · #347 of 459 · 46% of its score</summary>
 
-Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [Qwen3 0.6B](qwen3-0-6b.md), [StarCoder2 7B](starcoder2-7b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md) here, though they rank lower overall.
+Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [StarCoder2 7B](starcoder2-7b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md), [Gemma 7B (base)](gemma-7b-base.md) here, though they rank lower overall.
 
 <pre>
 test               result  vs the others in its run    difficulty           counts  why
@@ -49,7 +49,7 @@ test               result  vs the others in its run    difficulty           coun
 <pre>
 test                               result  vs the others in its run    difficulty      counts  why
 <a href="https://arxiv.org/html/2610.02665v2#S7.T5">GPQA (subset unspecified) (maker)</a>   42.4%  ▄·●··▄·▄···█ beats 1/5      hard · avg 49%     24%  sharp
-<a href="https://arxiv.org/html/2610.02665v2#S7.T5">MMLU (maker)</a>                        76.6%  ▁▁▁▁▁▂▂▅█●▆▃ beats 160/221  easy · avg 81%    9.1%  at its level · small run
+<a href="https://arxiv.org/html/2610.02665v2#S7.T5">MMLU (maker)</a>                        76.6%  ▁▁▁▁▁▂▂▅█●▆▄ beats 160/223  easy · avg 81%    9.1%  at its level · small run
 </pre>
 
 </details>

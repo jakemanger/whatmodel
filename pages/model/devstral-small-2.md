@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others         rank  counts  tests
 agent tasks  ▁▁▄█▇●▆▄▄▂▁▁   #151 of 330     82%      3
-coding       ▁▁▁▃▅▆█●▆▃▃▁   #159 of 484     66%      2
+coding       ▁▁▁▃▅▇█●▆▄▄▁   #159 of 484     66%      2
 </pre>
 
 <details><summary>agent tasks · #151 of 330 · 82% of its score</summary>
@@ -26,9 +26,9 @@ Beats [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](
 
 <pre>
 test                            result  vs the others in its run   difficulty           counts  why
-<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>               59.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 74/143  hard · avg 24%          51%  sharp · at its level · small run · seve…
+<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>               59.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 74/144  hard · avg 24%          51%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512/blob/55c5b41e98c2dbd21b0c8afffc540dcfc9eb5128/README.md">Terminal-Bench 2.0 (maker)</a>       22.5%  ▁▁●▃▆█▆▇▅▁▂▂ beats 3/39    very hard · avg 12%     16%  at its level · small run
-<a href="https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512/blob/55c5b41e98c2dbd21b0c8afffc540dcfc9eb5128/README.md">SWE-bench Multilingual (maker)</a>   55.7%  ▁··▂▂▃●█▃▂▁▁ beats 17/69   hard · avg 31%          15%  at its level · small run
+<a href="https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512/blob/55c5b41e98c2dbd21b0c8afffc540dcfc9eb5128/README.md">SWE-bench Multilingual (maker)</a>   55.7%  ▁··▂▂▃●█▃▂▁▁ beats 17/69   hard · avg 30%          15%  at its level · small run
 </pre>
 
 </details>
@@ -39,8 +39,8 @@ Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-
 
 <pre>
 test                            result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>               59.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 74/143  hard · avg 24%     51%  sharp · at its level · small run · seve…
-<a href="https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512/blob/55c5b41e98c2dbd21b0c8afffc540dcfc9eb5128/README.md">SWE-bench Multilingual (maker)</a>   55.7%  ▁··▂▂▃●█▃▂▁▁ beats 17/69   hard · avg 31%     15%  at its level · small run
+<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>               59.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 74/144  hard · avg 24%     51%  sharp · at its level · small run · seve…
+<a href="https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512/blob/55c5b41e98c2dbd21b0c8afffc540dcfc9eb5128/README.md">SWE-bench Multilingual (maker)</a>   55.7%  ▁··▂▂▃●█▃▂▁▁ beats 17/69   hard · avg 30%     15%  at its level · small run
 </pre>
 
 </details>

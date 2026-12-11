@@ -26,7 +26,7 @@ Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">IFEval (aggregation unspecified) …</a>   41.0%  ▁●▄▂▂▅▆██▅▂▁ beats 3/150  easy · avg 76%    9.4%  at its level · small run
+<a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">IFEval (aggregation unspecified) …</a>   41.0%  ▁●▄▂▂▅▆██▅▂▁ beats 3/151  easy · avg 76%    9.4%  at its level · small run
 </pre>
 
 </details>
@@ -46,7 +46,7 @@ test           result  vs the others in its run   difficulty      counts  why
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">BIG-Bench Hard (maker)</a>               27.3%  ▁▁●▁▂▄▅▆█▃▃▁ beats 4/156   medium · avg 63%     32%  sharp · too hard for it · small run
 <a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">HellaSwag (maker)</a>                    52.1%  ▁▁▁▂▂●▄▆██▄▂ beats 25/137  easy · avg 84%       12%  at its level · small run
-<a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">PIQA (maker)</a>                         70.8%  ▁▁▂▂●▆█▄▁▁·▁ beats 23/125  easy · avg 85%      5.1%  blunt · at its level · small run
+<a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">PIQA (maker)</a>                         70.8%  ▁▁▂▂●▆█▄▂▁·▁ beats 23/127  easy · avg 85%      5.1%  blunt · at its level · small run
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   24.9%  ●·▁▁▂▁▂▅█▇▄▁ beats 6/100   medium · avg 68%    2.6%  sharp · too hard for it · noisy
 </pre>
 

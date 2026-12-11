@@ -34,7 +34,7 @@ test                  result  vs the others in its run  difficulty           cou
 
 <pre>
 test          result  vs the others in its run   difficulty      counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>   33.9%  ▁▁▁▁●▃▆▅▅██▃ beats 25/233  hard · avg 39%     37%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>   33.9%  ▁▁▁▁●▃▅▄▅██▃ beats 25/236  hard · avg 39%     37%  sharp
 </pre>
 
 </details>

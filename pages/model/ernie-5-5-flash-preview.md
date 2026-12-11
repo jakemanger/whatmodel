@@ -6,7 +6,7 @@
 
 Baidu · released 2026-11 · 280B params (14B active) · proprietary
 
-**score 74.9** ±2.4 · #36 of 992 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 75.0** ±2.4 · #35 of 992 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others            rank  counts  tests
 agent tasks                 not ranked yet       —      6
-coding       ▁▁▁▃▅▇█▇▆▄●▁      #41 of 498*     98%      2
+coding       ▁▁▁▃▅▇██▆▄●▁      #41 of 499*     97%      2
 web search                  not ranked yet       —      1
 </pre>
 
@@ -28,20 +28,20 @@ test                             result  vs the others in its run  difficulty   
 <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">BrowseComp (maker)</a>                87.4%  ▁·▃▁▁▃██▄▄●▄ beats 48/54  very hard · avg 12%        —  not counted yet: no other model in the …
 <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">Terminal-Bench 4.0 (maker)</a>        46.5%  ▁·▁··▁▄▄▅█●▃ beats 33/46  very hard · avg 0.6%       —  not counted yet: no other model in the …
 <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">DeepSWE v1.1 (resolved) (maker)</a>   71.2%  ▁····▂▁▁▅▆●█ beats 29/45                             —  not counted yet: no other model in the …
-<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">MCP-Atlas (public set) (maker)</a>    84.6%  ▁·▁▂▁·▂▁█▅▅● beats 43/43  hard · avg 32%             —  not counted yet: no other model in the …
+<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">MCP-Atlas (public set) (maker)</a>    84.6%  ▁·▁▂▁·▂▁█▄▅● beats 44/44  hard · avg 32%             —  not counted yet: no other model in the …
 <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">Toolathlon-Verified (maker)</a>       75.0%  ▁·▁▁▄▃··▁▃●▇ beats 14/21  hard · avg 24%             —  not counted yet: no other model in the …
 <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">APEX-Agents (pass@1) (maker)</a>      64.2%  ▃▃·▃·█▃▃·▃·● beats 9/9    very hard · avg 2.1%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>coding · #41 of 498 · 98% of its score</summary>
+<details><summary>coding · #41 of 499 · 97% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Grok 4.7](grok-4-7.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1612.8  ▁▂▃▂▅█▄▇●▆▂▂ beats 107/146  avg 1005       98%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1616.0  ▁▂▃▂▅█▄▆●▆▂▂ beats 109/147  avg 1005       97%  sharp
 <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">DeepSWE v1.1 (resolved) (maker)</a>   71.2%  ▁····▂▁▁▅▆●█ beats 29/45                     —  not counted yet: no other model in the …
 </pre>
 
@@ -73,9 +73,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle             2% ▇
-weighted average                        = 74.9
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   97% ▇▇▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle             3% ▇
+weighted average                        = 75.0
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

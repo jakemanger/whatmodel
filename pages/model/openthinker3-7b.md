@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▅▆●▇▆▃▃▁    #282 of 484     10%      3
+coding          ▁▁▁▃▅▇●▇▆▄▄▁    #282 of 484     10%      3
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #354 of 411*    5.2%      2
-math            ▁▁▃▅▇▅●█▄▁▁▁    #189 of 456     38%      4
+math            ▁▁▃▅█▆●█▄▂▁▁    #192 of 459     38%      4
 </pre>
 
 <details><summary>coding · #282 of 484 · 10% of its score</summary>
@@ -46,7 +46,7 @@ test                              result  vs the others in its run  difficulty  
 
 </details>
 
-<details><summary>math · #189 of 456 · 38% of its score</summary>
+<details><summary>math · #192 of 459 · 38% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall.
 
@@ -70,7 +70,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   19.8%  ▁▁▁▁●▂▂▃▄▆█▃ beats 8/97   hard · avg 32%      4.6%  blunt · at its level
 <a href="https://arxiv.org/html/2512.13961v2">AGIEval English</a>                      78.6%  ▄····●·▄▄··█ beats 1/5    easy · avg 76%      4.5%  typical
 <a href="https://arxiv.org/html/2512.13961v2">ZebraLogic</a>                           34.9%  █●····▄·▄·▄▄ beats 2/6    medium · avg 53%    3.5%  at its level
-<a href="https://arxiv.org/html/2512.13961v2">PopQA</a>                                18.0%  ▄··●···▄···█ beats 2/5    hard · avg 21%      2.5%  typical
+<a href="https://arxiv.org/html/2512.13961v2">PopQA</a>                                18.0%  ▄··●···▄···█ beats 2/5    hard · avg 21%      2.4%  typical
 <a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified)</a>    23.0%  ●·██·██····█ beats 0/5    medium · avg 36%    1.8%  at its level
 </pre>
 

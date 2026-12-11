@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█●▅▆▄▄▂▁▁    #205 of 330     21%      3
-coding       ▁▁▁▃▅▆●▇▆▃▃▁   #269 of 484*     23%      2
-math         ▁▁▃▅▇●▄█▄▁▁▁    #244 of 456     46%      4
+agent tasks  ▁▁▄█●▆▆▄▄▂▁▁    #205 of 330     21%      3
+coding       ▁▁▁▃▅▇●▇▆▄▄▁   #269 of 484*     23%      2
+math         ▁▁▃▅█●▅█▄▂▁▁    #247 of 459     46%      4
 </pre>
 
 <details><summary>agent tasks · #205 of 330 · 21% of its score</summary>
@@ -27,7 +27,7 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0
 
 <pre>
 test                        result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">SWE-bench Verified (maker)</a>   42.6%  ▁▁▁▁▁▁▂●█▆▁▁ beats 31/143  hard · avg 26%          12%  sharp · at its level · small run
+<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">SWE-bench Verified (maker)</a>   42.6%  ▁▁▁▁▁▁▂●█▆▁▁ beats 31/144  hard · avg 26%          12%  sharp · at its level · small run
 <a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">Terminal-Bench 2.0 (maker)</a>   13.5%  ●▁▃▃▆█▆▇▅▁▂▂ beats 0/39    very hard · avg 11%    5.7%  small run
 <a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">τ³-bench (maker)</a>             50.0%  ▁▁▂▁·▁▁·▂●▂█ beats 11/26   medium · avg 35%       2.5%  at its level · small run
 </pre>
@@ -40,13 +40,13 @@ Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">SWE-bench Verified (maker)</a>           42.6%  ▁▁▁▁▁▁▂●█▆▁▁ beats 31/143  hard · avg 26%       12%  sharp · at its level · small run
+<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">SWE-bench Verified (maker)</a>           42.6%  ▁▁▁▁▁▁▂●█▆▁▁ beats 31/144  hard · avg 26%       12%  sharp · at its level · small run
 <a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">LiveCodeBench v6 (window unspecif…</a>   56.2%  ▂▃▄▄●██▆▇▇▄▆ beats 19/72   medium · avg 48%     11%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>math · #244 of 456 · 46% of its score</summary>
+<details><summary>math · #247 of 459 · 46% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md) here, though they rank lower overall.
 
@@ -64,7 +64,7 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">GPQA Diamond (maker)</a>                 61.1%  ▁▁▁▁▂▃▅●▇██▂ beats 118/356  hard · avg 45%       17%  sharp · at its level · small run
+<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">GPQA Diamond (maker)</a>                 61.1%  ▁▁▁▁▂▃▅●▇██▂ beats 118/358  hard · avg 45%       17%  sharp · at its level · small run
 <a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">IFBench (aggregation unspecified)…</a>   43.7%  ▅▃▁▄●▁▃▅█▇▁▁ beats 31/92    medium · avg 41%    4.4%  at its level · small run
 </pre>
 

@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●▇▅▆▄▄▂▁▁   #283 of 330*    0.8%      1
-coding          ▁▁▁▃▅●█▇▆▃▃▁    #350 of 484     12%      5
+agent tasks     ▁▁▄●▇▆▆▄▄▂▁▁   #283 of 330*    0.8%      1
+coding          ▁▁▁▃▅●█▇▆▄▄▁    #349 of 484     12%      5
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #288 of 411*    2.5%      1
-math            ▁▁▃●▇▅▄█▄▁▁▁    #369 of 456     20%      4
+math            ▁▁▃●█▆▅█▄▂▁▁    #373 of 459     20%      4
 </pre>
 
 <details><summary>agent tasks · #283 of 330 · 0.8% of its score</summary>
@@ -33,7 +33,7 @@ test     result  vs the others in its run   difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #350 of 484 · 12% of its score</summary>
+<details><summary>coding · #349 of 484 · 12% of its score</summary>
 
 Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507](qwen3-4b-instruct-2507.md), [Qwen3-VL 8B Instruct](qwen3-vl-8b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Llama 3.2 11B Vision Instruct](llama-3-2-11b-vision.md) here, though they rank lower overall.
 
@@ -59,9 +59,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #369 of 456 · 20% of its score</summary>
+<details><summary>math · #373 of 459 · 20% of its score</summary>
 
-Beats [Athene-70B](athene-70b.md), [Gemma 2 9B IT](gemma-2-9b.md), [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md) here, though they rank higher overall. Trails [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md) here, though they rank lower overall.
+Beats [Athene-70B](athene-70b.md), [Gemma 2 9B IT](gemma-2-9b.md), [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why

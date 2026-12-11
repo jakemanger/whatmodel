@@ -6,7 +6,7 @@
 
 Meta · released 2023-08 · 6.74B params · llama2
 
-**score 37.5** ±0.7 · #627 of 760 · from 14 benchmark results across 5 sources
+**score 37.5** ±0.7 · #628 of 760 · from 14 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃●▆█▇▆▃▃▁    #420 of 484     64%      6
-math    ▁▁▃●▇▅▄█▄▁▁▁   #385 of 456*    3.7%      1
+coding  ▁▁▁▃●▇█▇▆▄▄▁    #420 of 484     64%      6
+math    ▁▁▃●█▆▅█▄▂▁▁   #386 of 459*    3.7%      1
 </pre>
 
 <details><summary>coding · #420 of 484 · 64% of its score</summary>
@@ -36,7 +36,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #385 of 456 · 3.7% of its score</summary>
+<details><summary>math · #386 of 459 · 3.7% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 

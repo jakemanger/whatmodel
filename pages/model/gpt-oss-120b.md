@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█●▅▆▄▄▂▁▁    #176 of 330     17%     13
-coding          ▁▁▁▃▅▆█●▆▃▃▁    #175 of 484     24%      4
+agent tasks     ▁▁▄█●▆▆▄▄▂▁▁    #176 of 330     17%     13
+coding          ▁▁▁▃▅▇█●▆▄▄▁    #175 of 484     24%      4
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #171 of 411*    2.4%      1
-math            ▁▁▃▅▇▅▄●▄▁▁▁    #132 of 456     14%      5
+math            ▁▁▃▅█▆▅●▄▂▁▁    #135 of 459     14%      5
 web search      █··········●       #1 of 2*    0.8%      1
 </pre>
 
@@ -71,7 +71,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #132 of 456 · 14% of its score</summary>
+<details><summary>math · #135 of 459 · 14% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md) here, though they rank lower overall.
 
@@ -79,7 +79,7 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [M
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">AIME 2025</a>                            77.7%  █·●···███··█ beats 1/5      medium · avg 41%        5.0%  sharp · several runs
 <a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">AIME 2024</a>                            75.8%  ●···███·█··█ beats 0/5      medium · avg 51%        4.9%  sharp · several runs
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             88.9%  ▃▃▄▃▃▃▆▇●▄▃█ beats 142/220  very hard · avg 7.6%    2.8%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             88.9%  ▃▃▄▃▃▃▆▆●▄▃█ beats 142/223  very hard · avg 7.5%    2.8%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2605.08498v1">MathConstraint full release, no t…</a>   39.5%  ▄··▄▄·▄●█▄·▄ beats 4/8      very hard · avg 12%     0.5%  typical
 <a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">MATH-500</a>                             96.0%  ▄······●▄▄·█ beats 1/5      very easy · avg 85%     0.4%  maxed out · noisy
 </pre>
@@ -99,7 +99,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         75.8%  ▁▁▁▁▂▃▆▅●██▃ beats 116/233  hard · avg 42%           14%  sharp · at its level · several runs
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         75.8%  ▁▁▁▁▂▃▅▄●██▃ beats 116/236  hard · avg 42%           14%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.5771  ▁▄▃▃▇▄█▃●▁▁▁ beats 27/30    avg 0.423               5.1%  sharp
 <a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">Humanity's Last Exam</a>                 10.6%  ●····▄·█·▄·▄ beats 0/5      very hard · avg 4.1%    3.8%  several runs
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   58.7%  ▂▃▅▂▆▃█▅█●▃▆ beats 28/34    medium · avg 42%        2.3%  blunt · at its level
@@ -107,18 +107,18 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   37.2%  ▁▁▁▁▁▂▂▃▄●█▃ beats 55/97    hard · avg 32%          1.8%  blunt · at its level
 <a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1167.5  ▁·▂▁▄▅●▃█▄▁▁ beats 24/62    avg 1040                1.7%  typical
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   43.2%  ▁▁·▁▂▂▄█●▅▄▄ beats 37/66    hard · avg 30%          1.7%  at its level
-<a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">MMLU-Pro</a>                             67.1%  ▁▁·▁▁▁▃▂●▅█▁ beats 83/197   medium · avg 51%        1.7%  at its level
+<a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">MMLU-Pro</a>                             67.1%  ▁▁·▁▁▁▃▂●▅█▁ beats 83/199   medium · avg 51%        1.7%  at its level
 <a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   76.4%  ▁▂▂▂▃█▃▆●▄▂▃ beats 73/95    easy · avg 65%          1.4%  typical
-<a href="https://arxiv.org/html/2508.10925v1">MMLU (maker)</a>                         90.0%  ▁▁▁▁▁▂▂▅█▇▆● beats 215/221  easy · avg 74%          1.2%  small run
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                20.0%  █▁▁▁▂▂●▂▆▂▁▁ beats 86/170   very hard · avg 5.6%    1.1%  sharp · too hard for it · noisy
+<a href="https://arxiv.org/html/2508.10925v1">MMLU (maker)</a>                         90.0%  ▁▁▁▁▁▂▂▅█▇▆● beats 216/223  easy · avg 74%          1.2%  small run
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                20.0%  █▁▁▁▂▂●▂▆▂▁▁ beats 87/173   very hard · avg 5.6%    1.1%  sharp · too hard for it · noisy
 <a href="https://aclanthology.org/2026.eacl-short.17.pdf">KCL-MCQA vanilla</a>                     29.2%  ▂···●▂▆▆██▆▂ beats 3/23     very hard · avg 30%     1.0%  at its level
 <a href="https://arxiv.org/html/2610.04118v1">LongSocialBench (full-context, 4-…</a>   39.5%  ▆▂·●█·▂▂·▄▄▂ beats 4/16     very hard · avg 36%     0.9%  blunt
-<a href="https://arxiv.org/html/2508.10925v1">SimpleQA (maker)</a>                     16.8%  ▄▄▄▆█▆●██·▂█ beats 17/32    very hard · avg 6.4%    0.8%  small run
+<a href="https://arxiv.org/html/2508.10925v1">SimpleQA (maker)</a>                     16.8%  ▃▃▃▅▆▆●█▅▂▂█ beats 17/34    very hard · avg 6.4%    0.8%  small run
 <a href="https://arxiv.org/html/2508.10925v1">MMMLU (maker)</a>                        81.3%  ▂▁▁▂▂▂▃▅▅●▇▂ beats 33/48    medium · avg 64%        0.8%  at its level · small run
 <a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">Multi-IF (aggregation unspecified)</a>   83.0%  ▄·····▄●▄▄·▄ beats 2/6      easy · avg 67%          0.7%  typical
 <a href="https://arxiv.org/html/2606.08071v1">SurgiQ surgical MCQ (zero-shot, l…</a>   64.6%  ▂···▂▂·▃▂▃█● beats 14/17    medium · avg 53%        0.7%  at its level
 <a href="https://arxiv.org/html/2609.13916v1">WMT25 Terminology Translation (te…</a>   83.8%  ▂·▂··▂·●▂·█▆ beats 3/12     medium · avg 64%        0.6%  typical
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>          0.0%  ●·▂▁█▆█▄▃▁▁▁ beats 8/93     very hard · avg 9.3%    0.5%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>          0.0%  ●·▂▁▇▆█▄▃▁▁▁ beats 8/96     very hard · avg 9.4%    0.5%  sharp · too hard for it · noisy
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   43.0%  ▃▁▁▁▁▁●▁▂█▅▁ beats 52/276   medium · avg 72%        0.4%  noisy
 <a href="https://arxiv.org/html/2605.09063v3">SOOHAK-Mini (702 problems, Avg@3)</a>    61.0%  ▄··▄·▄·●▄█·▄ beats 3/7      medium · avg 37%        0.4%  blunt · at its level
 <a href="https://arxiv.org/html/2605.09063v3">SOOHAK Challenge (340 problems, A…</a>   11.3%  █·███●█··█·█ beats 4/7      very hard · avg 4.3%    0.4%  typical

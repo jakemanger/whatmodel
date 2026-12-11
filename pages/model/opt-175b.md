@@ -26,7 +26,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.emnlp-main.102.pdf">WinoGrande</a>                           72.5%  ▃·▃▃▃▅·●···▃ beats 7/9     easy · avg 87%          12%  at its level · several runs
 <a href="https://arxiv.org/html/2210.17323v2">ARC Easy</a>                             71.0%  ▅▃▃▃▃▃▃▃▅·█● beats 14/14   easy · avg 84%         8.0%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2210.17323v2">Story Cloze Test</a>                     79.8%  ▂▂▄▂·▂·▆·▂█● beats 14/14   easy · avg 89%         7.7%  blunt · at its level · several runs
-<a href="https://arxiv.org/html/2212.12017v3">MMLU (maker)</a>                         34.2%  ▁▁▁▁▁●▂▅█▇▆▃ beats 18/221  medium · avg 60%       4.9%  small run
+<a href="https://arxiv.org/html/2212.12017v3">MMLU (maker)</a>                         34.2%  ▁▁▁▁▁●▂▅█▇▆▄ beats 18/223  medium · avg 60%       4.9%  small run
 <a href="https://arxiv.org/html/2212.12017v3">BIG-Bench Hard (maker)</a>               30.2%  ▁▁▁●▂▄▅▆█▃▃▁ beats 11/156  medium · avg 60%       4.6%  sharp · noisy · small run
 <a href="https://arxiv.org/html/2210.17323v2">PIQA</a>                                 81.1%  ▄·█▄·█▄▄▄██● beats 14/14   easy · avg 88%         4.0%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2023.emnlp-main.726.pdf">VEC embodied concepts, zero-shot …</a>   55.8%  ▁····▁▁·▁·▃● beats 8/11    hard · avg 63%         3.7%  typical

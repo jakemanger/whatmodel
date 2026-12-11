@@ -6,7 +6,7 @@
 
 llm-semantic-router · apache-2.0
 
-**score 37.7** ±1.3 · #404 of 515 · from 41 benchmark results across 2 sources
+**score 37.5** ±1.3 · #419 of 534 · from 41 benchmark results across 2 sources
 
 ## What it's good at
 
@@ -14,61 +14,61 @@ llm-semantic-router · apache-2.0
 
 <pre>
 task                   vs the others         rank  counts  tests
-knowledge &amp; reasoning  ▁●▃▃▃▅▆█▃▁·▁   #375 of 408    8.3%      5
+knowledge &amp; reasoning  ▁●▃▃▃▅▆█▄▁·▁   #391 of 424    8.2%      5
 workflows              ▁▁▁▂▁▂●▆█▄▁▁    #84 of 114     91%     36
 </pre>
 
-<details><summary>knowledge &amp; reasoning · #375 of 408 · 8.3% of its score</summary>
+<details><summary>knowledge &amp; reasoning · #391 of 424 · 8.2% of its score</summary>
 
 Trails [LFM2.5-2.6B-RLCD](decision-lfm2600.md), [laya (DecisionBench 1c5edc17)](decisionbench-convaiinnovations-laya-1c5edc17.md), [JevK5 Lite](decision-jevk5-lite.md) here, though they rank lower overall.
 
 <pre>
 test                            result  vs the others in its run  difficulty           counts  why
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · PubMedQA</a>                37.2%  ●▂▃▃·▂▃▃▆█▆▂ beats 0/25   easy · avg 72%         2.8%  at its level
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · BoolQ</a>                   68.3%  ▁··●▃▁▄▁▃█▇▄ beats 1/25   very easy · avg 86%    2.5%  typical
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · PubMedQA</a>                37.2%  ●▂▃▃·▂▃▃▆█▆▂ beats 0/25   easy · avg 72%         2.7%  at its level
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · BoolQ</a>                   68.3%  ▁··●▃▁▄▁▃█▇▄ beats 1/25   very easy · avg 86%    2.4%  typical
 <a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · VitaminC verification</a>   62.4%  ▁···●·▄█▃··▁ beats 1/25   easy · avg 79%         1.2%  blunt · at its level
 <a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · SQuAD 2 answerability</a>   87.3%  ▁▁▃▁▇█▃▃▄●·▁ beats 23/25  easy · avg 81%         1.2%  blunt · at its level
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · MultiNLI</a>                76.9%  ▂··●██▂▆▆█▆▂ beats 1/25   very easy · avg 88%    0.8%  blunt
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · MultiNLI</a>                76.9%  ▂··●██▂▆▆█▆▂ beats 1/25   very easy · avg 88%    0.7%  blunt
 </pre>
 
 </details>
 
 <details><summary>workflows · #84 of 114 · 91% of its score</summary>
 
-Beats [Qwen3-Reranker-4B (DecisionBench 22e68366)](decisionbench-qwen-qwen3-reranker-4b-22e68366.md) here, though they rank higher overall. Trails [LiquidAI d1-omni-600M](decision-d1-omni-600m.md), [InternLM Intern-Decision Qwen3.5-0.8B](decision-intern-decision-0-8b.md), [InternLM Intern-Decision Qwen3.5-2B](decision-intern-decision-2b.md) here, though they rank lower overall.
+Beats [Qwen3-Reranker-4B (DecisionBench 22e68366)](decisionbench-qwen-qwen3-reranker-4b-22e68366.md) here, though they rank higher overall. Trails [InternLM Intern-Decision Qwen3.5-0.8B](decision-intern-decision-0-8b.md), [LiquidAI d1-omni-600M](decision-d1-omni-600m.md), [InternLM Intern-Decision Qwen3.5-2B](decision-intern-decision-2b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · action selecti…</a>   37.7%  ▂▁▂▃▄▃●▁▂█▇▄ beats 22/56  medium · avg 55%        13%  at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · routing (all-r…</a>   59.3%  ▁▁▁▁▂▂▁▁▁●▃█ beats 24/56  easy · avg 69%          10%  sharp · at its level
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · navigation (al…</a>   58.0%  ▁▁·▃▁▁▁▁▁●▃█ beats 25/56  medium · avg 64%       7.7%  sharp · at its level
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · navigation (al…</a>   58.0%  ▁▁·▃▁▁▁▁▁●▃█ beats 25/56  medium · avg 65%       7.7%  sharp · at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · bounded extrac…</a>   89.9%  ▃▃▂·▁▁▁▁▁●█▅ beats 25/56  very easy · avg 90%    5.5%  sharp · at its level · noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · completion ass…</a>   75.0%  ▁▁▂▃▄·●▁▁▆█▂ beats 20/56  very easy · avg 89%    5.4%  sharp
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · completion ass…</a>   75.0%  ▁▁▂▃▄·●▁▁▆█▂ beats 20/56  very easy · avg 90%    5.5%  sharp
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · record classif…</a>   27.0%  ▃▂▁▂▂▂●▁▃▆██ beats 17/56  medium · avg 42%       5.1%  at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · triage (all-re…</a>   66.0%  ▁·▁·▂▃▄●▂█▄▂ beats 23/56  easy · avg 82%         4.3%  sharp · at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · verification (…</a>   56.5%  ▁▁▅▁▃▂▂▁▁●▇█ beats 25/56  medium · avg 58%       4.2%  blunt · at its level
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-typed-decisions-rtx5090-cuda.json">Ollaya · Typed decisions test</a>        51.2%  ▄·▂▆●▄▂·▄█▆▆ beats 7/22   easy · avg 67%         4.0%  at its level
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · PAWS paraphrase</a>             67.2%  ▂▂▂●·▃█▆·▂·▁ beats 6/25   easy · avg 83%         3.2%  at its level
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · MASSIVE German intent</a>       75.4%  ▁····▁·▂▃●█▃ beats 8/23   very easy · avg 87%    3.1%  sharp · at its level
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-typed-decisions-rtx5090-cuda.json">Ollaya · Typed decisions test</a>        51.2%  ▄·▂▆●▄▂·▄█▆▆ beats 7/22   easy · avg 67%         3.9%  at its level
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · PAWS paraphrase</a>             67.2%  ▂▂▂●·▃█▆·▂·▁ beats 6/25   easy · avg 83%         3.1%  at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · document recor…</a>   40.4%  ▂▂·▁▂▄●▆▄█▁▁ beats 22/56  medium · avg 49%       3.1%  at its level
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · MASSIVE German intent</a>       75.4%  ▁····▁·▂▃●█▃ beats 8/23   very easy · avg 87%    3.1%  sharp · at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · content classi…</a>   73.0%  ▁····▁▁▁▁▁▁● beats 23/56  easy · avg 77%         2.9%  at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · rubric scoring…</a>   35.6%  ▁▁▅▅▃●▅█▃▃·▁ beats 21/56  medium · avg 48%       2.6%  at its level
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · Aegis 2 safety</a>              68.8%  ▂·▁▁▂·●▃▂█▃▁ beats 6/25   easy · avg 80%         2.4%  at its level
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · SummEval relevance</a>          22.1%  ▁··▁▂▁●··▃██ beats 5/25   medium · avg 44%       1.9%  at its level
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · Aegis 2 safety</a>              68.8%  ▂·▁▁▂·●▃▂█▃▁ beats 6/25   easy · avg 80%         2.3%  at its level
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · SummEval relevance</a>          22.1%  ▁··▁▂▁●··▃██ beats 5/25   medium · avg 45%       1.9%  at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · review scoring…</a>   57.0%  ▁······▂▃▅●█ beats 36/56  medium · avg 55%       1.8%  at its level
 <a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · MASSIVE English intent</a>      81.7%  ▁·······▂●█▃ beats 7/23   very easy · avg 88%    1.6%  noisy
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · SummEval consistency</a>        29.2%  ▁·▁▁··●▁▁▁▄█ beats 3/25   easy · avg 79%         1.5%  sharp · at its level · noisy
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · SummEval consistency</a>        29.2%  ▁·▁▁··●▁▁▁▄█ beats 3/25   easy · avg 80%         1.5%  sharp · at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · risk scoring (…</a>   61.0%  ▁▁·▁▂▂▁▃▃●▇▃ beats 25/56  medium · avg 64%       1.3%  blunt · at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · retrieval rank…</a>   46.0%  ▁▁·▁▁▂▃▂▃▁●█ beats 34/56  medium · avg 40%       1.1%  noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · target selecti…</a>   40.0%  ▁▁·▁▁▁▃▁▂▁▁● beats 35/56  hard · avg 33%         1.0%  noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · reasoning (all…</a>   37.1%  ▂·▁▁●█▅▃▃▂▁▁ beats 16/56  medium · avg 55%       0.8%  at its level
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · HelpSteer 2 scoring</a>         25.7%  ▁▁··●·▁▃▇█▅▄ beats 2/23   medium · avg 40%       0.8%  blunt · at its level
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · reasoning (all…</a>   37.1%  ▂·▁▁●█▅▃▃▂▁▁ beats 16/56  medium · avg 56%       0.8%  at its level
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · HelpSteer 2 scoring</a>         25.7%  ▁▁··●·▁▃▇█▅▄ beats 2/23   medium · avg 40%       0.7%  blunt · at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · retrieval veri…</a>   63.1%  █▁●▁▁▁▁▁▂▅▁▁ beats 28/56  easy · avg 76%         0.6%  at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · document workf…</a>   59.0%  █▄●▁▁▃▂▂▁·▁▁ beats 32/56  easy · avg 68%         0.5%  blunt · at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · safety gating …</a>   73.0%  ▂·····▆█●▂▄▇ beats 31/56  easy · avg 80%         0.4%  at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · guardrails mod…</a>   46.1%  ▁▁▁▂▆●▃█···▁ beats 27/56  medium · avg 54%       0.3%  blunt · at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · semantic filte…</a>   52.0%  ▁·▁▁·▁▁●▂▃█▂ beats 13/56  easy · avg 73%         0.2%  blunt · at its level · noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · document class…</a>   26.0%  ▂▁·▂▁▁▁▄▁▂●█ beats 34/56  hard · avg 22%         0.2%  blunt · noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · document class…</a>   26.0%  ▂▁·▂▁▁▁▄▁▂●█ beats 34/56  hard · avg 23%         0.2%  blunt · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · content modera…</a>   81.0%  ▁····▃▅●▂▂·█ beats 24/56  easy · avg 84%         0.2%  noisy
 <a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · Civil Comments</a>              65.3%  ▂●▂·▂▅▅▆▃▅·█ beats 1/23   very easy · avg 87%    0.1%  blunt · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">DecisionBench v1 · context manage…</a>   59.0%  ▁·····▁▇●▁█▃ beats 19/56  easy · avg 75%         0.1%  blunt · at its level · noisy
@@ -85,10 +85,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="decisionbench-results-20261031"></a><a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">Hanno Labs DecisionBench v1 reviewed re…</a>       27   72% ▇▇▇▇▇▇▇▇▇
+<a name="decisionbench-results-20261031"></a><a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/llm-semantic-router__Decision-1.0-Eos-0.8B/3c2d632609ceb66f3a13bbc5f77f3ab8cdeebcdd/DecisionBench.json">Hanno Labs DecisionBench v1 reviewed re…</a>       27   73% ▇▇▇▇▇▇▇▇▇
 <a name="ollaya-oct2026-original-runs"></a><a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-typed-decisions-rtx5090-cuda.json">Ollaya · original runs</a>                         14   27% ▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 37.7
+weighted average                                   = 37.5
 </pre>
 
 <sub>Licences: Hanno Labs DecisionBench v1 reviewed results ([CC0 1.0](../../licenses/decisionbench-results-CC0.txt)) · Ollaya · original runs ([Apache-2.0](../../licenses/ollaya-Apache-2.0.txt))</sub>

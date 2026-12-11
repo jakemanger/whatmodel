@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●▆█▇▆▃▃▁    #389 of 484     18%      6
-chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #357 of 411*    9.2%      2
-math            ▁▁▃●▇▅▄█▄▁▁▁   #389 of 456*     16%      2
+coding          ▁▁▁▃●▇█▇▆▄▄▁    #389 of 484     18%      6
+chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #357 of 411*    9.1%      2
+math            ▁▁▃●█▆▅█▄▂▁▁   #393 of 459*     16%      2
 </pre>
 
 <details><summary>coding · #389 of 484 · 18% of its score</summary>
@@ -37,7 +37,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #357 of 411 · 9.2% of its score</summary>
+<details><summary>chat &amp; writing · #357 of 411 · 9.1% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md), [LFM2 350M](lfm2-350m.md) here, though they rank lower overall.
 
@@ -49,9 +49,9 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #389 of 456 · 16% of its score</summary>
+<details><summary>math · #393 of 459 · 16% of its score</summary>
 
-Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
+Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty        counts  why

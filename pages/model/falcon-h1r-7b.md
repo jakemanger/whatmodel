@@ -6,7 +6,7 @@
 
 TII · released 2026-01 · 7.59B params · falcon-llm
 
-**score 59.1** ±1.0 · #230 of 760 · from 12 benchmark results across 1 source · † no independently run results verified
+**score 59.2** ±1.0 · #230 of 760 · from 12 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█●▅▆▄▄▂▁▁   #210 of 330*     19%      2
-coding       ▁▁▁▃▅▆●▇▆▃▃▁   #235 of 484*    8.9%      2
-math         ▁▁▃▅▇▅▄●▄▁▁▁    #148 of 456     39%      4
+agent tasks  ▁▁▄█●▆▆▄▄▂▁▁   #210 of 330*     19%      2
+coding       ▁▁▁▃▅▇●▇▆▄▄▁   #234 of 484*    8.9%      2
+math         ▁▁▃▅█▆▅●▄▂▁▁    #150 of 459     39%      4
 </pre>
 
 <details><summary>agent tasks · #210 of 330 · 19% of its score</summary>
@@ -33,9 +33,9 @@ test                         result  vs the others in its run  difficulty       
 
 </details>
 
-<details><summary>coding · #235 of 484 · 8.9% of its score</summary>
+<details><summary>coding · #234 of 484 · 8.9% of its score</summary>
 
-Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
+Beats [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md), [Qwen3.5 4B](qwen3-5-4b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
@@ -45,7 +45,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #148 of 456 · 39% of its score</summary>
+<details><summary>math · #150 of 459 · 39% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 30B-A3B Thinking](qwen3-vl-30b-a3b-thinking.md), [Granite 4.2 8B](granite-4-2-8b.md) here, though they rank lower overall.
 
@@ -64,7 +64,7 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/html/2601.02346v1">GPQA Diamond (maker)</a>                 61.3%  ●·········▂▂ beats 2/5    hard · avg 44%           16%  sharp · at its level
-<a href="https://arxiv.org/html/2601.02346v1">Humanity's Last Exam (maker)</a>         11.1%  █··██···█·█● beats 5/5    very hard · avg 3.7%    8.3%  typical
+<a href="https://arxiv.org/html/2601.02346v1">Humanity's Last Exam (maker)</a>         11.1%  █··██···█·█● beats 5/5    very hard · avg 3.7%    8.4%  typical
 <a href="https://arxiv.org/html/2601.02346v1">MMLU-Pro (maker)</a>                     72.1%  █··█··●██··█ beats 2/5    medium · avg 58%        6.7%  at its level
 <a href="https://arxiv.org/html/2601.02346v1">IFBench (aggregation unspecified)…</a>   53.4%  ███···█●···█ beats 4/5    hard · avg 35%          1.9%  at its level
 </pre>
@@ -79,7 +79,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="report-2601.02346v1"></a><a href="https://arxiv.org/html/2601.02346v1">Falcon-H1R: Pushing the Reasoning Front…</a>       12  100% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 59.1
+weighted average                                   = 59.2
 </pre>
 
 <sub>Licences: Falcon-H1R: Pushing the Reasoning Frontiers with a Hybrid Model for Efficient Test-Time Scaling ([CC BY 4.0](../../licenses/report-2601.02346v1.txt))</sub>

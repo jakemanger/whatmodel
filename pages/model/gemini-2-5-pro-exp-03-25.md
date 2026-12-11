@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄●▇▅▅▃▃▂▁▁   #250 of 371*     10%      1
-coding       ▁▁▁▂▄▆█▇▆●▃▁    #64 of 554*    4.4%      1
+agent tasks  ▁▁▄●▇▅▅▃▃▁▁▁   #250 of 371*     10%      1
+coding       ▁▁▁▂▅▆█▇▆●▃▁    #63 of 554*    4.4%      1
 </pre>
 
 <details><summary>agent tasks · #250 of 371 · 10% of its score</summary>
@@ -31,7 +31,7 @@ test     result  vs the others in its run   difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #64 of 554 · 4.4% of its score</summary>
+<details><summary>coding · #63 of 554 · 4.4% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [GPT-5.4](gpt-5-4.md) here, though they rank higher overall.
 
@@ -46,7 +46,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         83.8%  ▁▁▁▁▂▃▆▅▅●█▃ beats 143/233  hard · avg 39%          76%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         83.8%  ▁▁▁▁▂▃▅▄▅●█▃ beats 143/236  hard · avg 39%          76%  sharp · at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   88.4%  ▃▁▁▁▁▁▁▁▂█▅● beats 276/276  medium · avg 72%       6.2%  noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   98.9%  ▁▁▂▃▄▄█▆▃▂●▁ beats 136/140  very easy · avg 94%    1.5%  blunt · maxed out · noisy
 </pre>

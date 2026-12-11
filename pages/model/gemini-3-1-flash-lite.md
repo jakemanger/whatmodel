@@ -6,7 +6,7 @@
 
 Google · released 2026-03 · closed weights
 
-**score 65.3** ±0.9 · #145 of 760 · from 11 benchmark results across 6 sources
+**score 65.3** ±0.8 · #145 of 760 · from 11 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,9 +17,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 agent tasks         ▁▁▄█▇●▆▄▄▂▁▁   #158 of 330*    3.4%      1
-coding              ▁▁▁▃▅▆█●▆▃▃▁   #187 of 484*     13%      1
-chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄    #87 of 411*    6.5%      1
-math                ▁▁▃▅▇▅▄●▄▁▁▁    #151 of 456     42%      3
+coding              ▁▁▁▃▅▇█●▆▄▄▁   #187 of 484*     12%      1
+chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄    #87 of 411*    6.4%      1
+math                ▁▁▃▅█▆▅●▄▂▁▁    #154 of 459     43%      3
 vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄    #67 of 158*     16%      2
 web search          ▁●▁▅▄█▃▃▁▁▁▁     #82 of 87*    3.4%      1
 </pre>
@@ -35,36 +35,36 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #187 of 484 · 13% of its score</summary>
+<details><summary>coding · #187 of 484 · 12% of its score</summary>
 
 Beats [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1255.9  ▁▂●▂▅█▄▇▇▆▂▂ beats 14/146  avg 1005       13%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1255.9  ▁▂●▂▅█▄▆█▆▂▂ beats 14/147  avg 1005       12%  sharp
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #87 of 411 · 6.5% of its score</summary>
+<details><summary>chat &amp; writing · #87 of 411 · 6.4% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Nemotron Cascade 2 30B-A3B](nemotron-cascade-2-30b-a3b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1433.1  ▁▁▁▂▃▃▃▆▆▇●▃ beats 292/394  avg 1264      6.5%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1433.1  ▁▁▁▂▃▃▃▆▆▇●▃ beats 292/394  avg 1264      6.4%  blunt
 </pre>
 
 </details>
 
-<details><summary>math · #151 of 456 · 42% of its score</summary>
+<details><summary>math · #154 of 459 · 43% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 30B-A3B Thinking](qwen3-vl-30b-a3b-thinking.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>            27.7%  ▁··▁▁▂●▄█▅▄▃ beats 19/100   very hard · avg 1.4%     35%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             80.0%  ▃▃▄▃▃▃▆●█▄▃█ beats 115/220  very hard · avg 7.6%    5.4%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>            27.7%  ▁··▁▁▂●▄█▅▄▃ beats 19/102   very hard · avg 1.4%     36%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             80.0%  ▃▃▄▃▃▃▆●█▄▃█ beats 115/223  very hard · avg 7.5%    5.4%  sharp · noisy
 <a href="https://arxiv.org/html/2605.08498v1">MathConstraint full release, no t…</a>   24.9%  ▄··▄●·▄▄█▄·▄ beats 2/8      very hard · avg 12%     1.6%  at its level
 </pre>
 
@@ -77,7 +77,7 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inklin
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://deepmind.google/models/model-cards/gemini-3-1-flash-lite/#evaluation">CharXiv (reasoning questions) (ma…</a>   73.2%  ▃·▃·▃●▃·▃▃█▅ beats 3/11    medium · avg 39%     12%  at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1234.2  ▁▁▂▂▂▂▃▅▅●██ beats 96/156  avg 1067            4.7%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1234.2  ▁▁▂▂▂▂▃▅▅●██ beats 96/156  avg 1067            4.6%  blunt
 </pre>
 
 </details>
@@ -97,8 +97,8 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         81.8%  ▁▁▁▁▂▃▆▅▅●█▃ beats 132/233  hard · avg 39%           12%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                20.0%  █▁▁▁▂▂●▂▆▂▁▁ beats 87/170   very hard · avg 5.6%    5.9%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         81.8%  ▁▁▁▁▂▃▅▄▅●█▃ beats 132/236  hard · avg 39%           12%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                20.0%  █▁▁▁▂▂●▂▆▂▁▁ beats 88/173   very hard · avg 5.6%    5.8%  sharp · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   91.8%  ▁▂▁▂▅█●▃▃▃▁▁ beats 63/100   very easy · avg 90%     0.0%  blunt
 </pre>
 
@@ -110,8 +110,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">Epoch AI</a>                                        4   59% ▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   24% ▇▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">Epoch AI</a>                                        4   60% ▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   23% ▇▇▇
 <a name="first-party-google-scores"></a><a href="https://deepmind.google/models/model-cards/gemini-3-1-flash-lite/#evaluation">Google DeepMind Gemini model page and m…</a>        1   12% ▇
 <a name="paper-2606.02404v1-k-browsecomp"></a><a href="https://arxiv.org/html/2606.02404v1">K-BrowseComp: A Web Browsing Agent Benc…</a>        1    3% ▇
 <a name="paper-2605.08498v1"></a><a href="https://arxiv.org/html/2605.08498v1">MathConstraint: Automated Generation of…</a>        1    2% ▇

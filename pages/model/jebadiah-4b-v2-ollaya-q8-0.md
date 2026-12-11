@@ -6,7 +6,7 @@
 
 frontier-infra · released 2026-10 · apache-2.0
 
-**score 48.5** ±2.9 · #311 of 515 · from 13 benchmark results across 1 source
+**score 48.2** ±3.0 · #328 of 534 · from 13 benchmark results across 1 source
 
 ## What it's good at
 
@@ -14,11 +14,11 @@ frontier-infra · released 2026-10 · apache-2.0
 
 <pre>
 task                   vs the others         rank  counts  tests
-knowledge &amp; reasoning  ▁▂▃▃▃●▆█▃▁·▁   #262 of 408     36%      5
+knowledge &amp; reasoning  ▁▂▃▃▃●▆█▄▁·▁   #275 of 424     36%      5
 workflows              ▁▁▁▂▁▂▂●█▄▁▁    #63 of 114     60%      8
 </pre>
 
-<details><summary>knowledge &amp; reasoning · #262 of 408 · 36% of its score</summary>
+<details><summary>knowledge &amp; reasoning · #275 of 424 · 36% of its score</summary>
 
 Beats [vLLM-SR d3.1-nano (2B)](decision-vllm-sr-d3-1-nano.md), [Valen-Decision 1.5 2B](decision-valen-1-5-2b.md), [GLiDE 2B](decision-glide-2b.md) here, though they rank higher overall. Trails [Jobe Qwen3.5-4B (decision readout)](decision-jobe.md), [SemIf Qwen3.5-4B Base (decision readout)](decision-semif.md), [Saracura PT-BR 4B](decision-saracura-ptbr-4b.md) here, though they rank lower overall.
 
@@ -40,10 +40,10 @@ Beats [Clef-omni](clef-omni.md), [Bespoke Nimble 9B v3](decision-nimble-v3.md), 
 <pre>
 test                             result  vs the others in its run  difficulty           counts  why
 <a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · PAWS paraphrase</a>          83.2%  ▂▂▂▂·▃█●·▂·▁ beats 18/25  easy · avg 83%          13%  typical
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · SummEval relevance</a>       51.2%  ▁··▁▂▁▅··▃█● beats 22/25  medium · avg 44%        11%  at its level
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · SummEval relevance</a>       51.2%  ▁··▁▂▁▅··▃█● beats 22/25  medium · avg 45%        11%  at its level
 <a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · MASSIVE German intent</a>    83.1%  ▁····▁·▂▃▆●▃ beats 13/23  very easy · avg 87%     11%  sharp
 <a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · Aegis 2 safety</a>           79.2%  ▂·▁▁▂·▃▃▂●▃▁ beats 14/25  easy · avg 80%          10%  typical
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · SummEval consistency</a>     84.0%  ▁·▁▁··▁▁▁▁▄● beats 21/25  easy · avg 79%         5.8%  sharp · noisy
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · SummEval consistency</a>     84.0%  ▁·▁▁··▁▁▁▁▄● beats 21/25  easy · avg 80%         5.7%  sharp · noisy
 <a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · MASSIVE English intent</a>   85.7%  ▁·······▂▃●▃ beats 14/23  very easy · avg 88%    5.6%  noisy
 <a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · HelpSteer 2 scoring</a>      39.4%  ▁▁··▁·▁▃▇●▅▄ beats 16/23  medium · avg 40%       4.1%  blunt · at its level
 <a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · Civil Comments</a>           87.0%  ▂▂▂·▂▅▅●▃▅·█ beats 12/23  very easy · avg 87%    0.7%  blunt · noisy
@@ -59,7 +59,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="ollaya-oct2026-original-runs"></a><a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-14-public-benchmark-rtx5090-cuda.json">Ollaya · original runs</a>              13   96% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             4% ▇
-weighted average                        = 48.5
+weighted average                        = 48.2
 </pre>
 
 <sub>Licences: Ollaya · original runs ([Apache-2.0](../../licenses/ollaya-Apache-2.0.txt))</sub>

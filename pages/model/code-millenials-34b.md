@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃▅▆●▇▆▃▃▁   #301 of 484    100%      3
+coding  ▁▁▁▃▅▇●▇▆▄▄▁   #301 of 484    100%      3
 </pre>
 
 <details><summary>coding · #301 of 484 · 100% of its score</summary>
@@ -27,7 +27,7 @@ Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-
 test        result  vs the others in its run  difficulty      counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    74.4%  ▁·▁▁▃▄▆▅●▃▁▁ beats 68/99  easy · avg 77%     48%  sharp
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   70.7%  ▁·▁▁▁▃▄▄▄●▃▁ beats 71/99  easy · avg 72%     43%  sharp · at its level
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>        64.6%  ▁···▁▁▂▅▇●▆▂ beats 49/75  easy · avg 67%    8.8%  at its level
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>        64.6%  ▁···▁▁▂▅▇●▆▂ beats 49/75  easy · avg 67%    8.9%  at its level
 </pre>
 
 </details>

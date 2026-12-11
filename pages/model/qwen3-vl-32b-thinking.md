@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█●▅▆▄▄▂▁▁    #179 of 330     21%      5
-coding              ▁▁▁▃▅▆█●▆▃▃▁   #203 of 484*    3.5%      1
+agent tasks         ▁▁▄█●▆▆▄▄▂▁▁    #179 of 330     21%      5
+coding              ▁▁▁▃▅▇█●▆▄▄▁   #203 of 484*    3.5%      1
 chat &amp; writing      ▁▁▁▄▆▄▆█●▇█▄   #167 of 411*    2.1%      1
-math                ▁▁▃▅▇▅▄●▄▁▁▁    #121 of 456    9.1%      4
+math                ▁▁▃▅█▆▅●▄▂▁▁    #122 of 459    9.1%      4
 vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄     #93 of 158     38%     13
 </pre>
 
@@ -60,7 +60,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #121 of 456 · 9.1% of its score</summary>
+<details><summary>math · #122 of 459 · 9.1% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4-5.md), [MiniMax-M3](minimax-m3.md) here, though they rank higher overall.
 
@@ -110,8 +110,8 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">Video-MME (without subtitles) (ma…</a>   77.3%  ▃··█··▅█▃▃●▃ beats 12/13    medium · avg 67%    2.3%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">MVBench (maker)</a>                      73.2%  ▂▂▂·▂█··▆●·▂ beats 11/13    medium · avg 67%    1.0%  blunt · at its level
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">HellaSwag</a>                            62.1%  ▁▁▁▂▂▂▄●██▄▂ beats 44/137   medium · avg 64%    0.9%  at its level · small run
-<a href="https://arxiv.org/html/2601.03286v1#S5.T5">MMLU</a>                                 71.5%  ▁▁▁▁▁▂▂▅█●▆▃ beats 148/221  medium · avg 69%    0.9%  noisy · small run
-<a href="https://arxiv.org/html/2601.03286v1#S5.T5">PIQA</a>                                 88.0%  ▁▁▂▂▄▆█▄▁●·▁ beats 123/125  easy · avg 83%      0.2%  blunt · small run
+<a href="https://arxiv.org/html/2601.03286v1#S5.T5">MMLU</a>                                 71.5%  ▁▁▁▁▁▂▂▅█●▆▄ beats 148/223  medium · avg 69%    0.9%  noisy · small run
+<a href="https://arxiv.org/html/2601.03286v1#S5.T5">PIQA</a>                                 88.0%  ▁▁▂▂▄▆█▄▂●·▁ beats 125/127  easy · avg 83%      0.2%  blunt · small run
 </pre>
 
 </details>
@@ -122,7 +122,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                 results  share of the score
-<a name="first-party-qwen-scores"></a><a href="https://arxiv.org/pdf/2511.21631v2#page=23">Qwen (submitted / maker-reported)</a>           26   85% ▇▇▇▇▇▇▇▇▇▇
+<a name="first-party-qwen-scores"></a><a href="https://arxiv.org/pdf/2511.21631v2#page=16">Qwen (submitted / maker-reported)</a>           26   85% ▇▇▇▇▇▇▇▇▇▇
 <a name="paper-2601.03286v1-hyperclova-x-32b-think"></a><a href="https://arxiv.org/html/2601.03286v1#S5.T5">HyperCLOVA X 32B Think</a>                       7   13% ▇▇
 <a name="card2-allenai-olmo-3-1-32b-think"></a><a href="https://huggingface.co/allenai/Olmo-3.1-32B-Think/blob/832c3f543499af8fe68b88359501de9cb7840544/README.md">allenai/Olmo-3.1-32B-Think model card</a>        2    2% ▇
 prior: pull toward the middle                     0% ▇

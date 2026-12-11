@@ -6,7 +6,7 @@
 
 Alibi Serikbay
 
-**score 48.4** ±2.3 · #312 of 515 · from 6 benchmark results across 1 source
+**score 48.4** ±2.3 · #326 of 534 · from 6 benchmark results across 1 source
 
 ## What it's good at
 

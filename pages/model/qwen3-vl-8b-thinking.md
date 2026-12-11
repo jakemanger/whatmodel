@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄●▇▅▆▄▄▂▁▁   #228 of 330*    2.0%      1
-coding              ▁▁▁▃▅▆●▇▆▃▃▁   #243 of 484*    3.9%      1
+agent tasks         ▁▁▄●▇▆▆▄▄▂▁▁   #228 of 330*    2.0%      1
+coding              ▁▁▁▃▅▇●▇▆▄▄▁   #244 of 484*    3.9%      1
 chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄   #211 of 411*    2.6%      1
-math                ▁▁▃▅▇▅●█▄▁▁▁    #169 of 456     16%      4
+math                ▁▁▃▅█▆●█▄▂▁▁    #172 of 459     16%      4
 vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄    #105 of 158     47%     14
 </pre>
 
@@ -34,7 +34,7 @@ test             result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #243 of 484 · 3.9% of its score</summary>
+<details><summary>coding · #244 of 484 · 3.9% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank lower overall.
 
@@ -56,7 +56,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #169 of 456 · 16% of its score</summary>
+<details><summary>math · #172 of 459 · 16% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md) here, though they rank higher overall.
 

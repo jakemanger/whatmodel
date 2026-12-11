@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 chat &amp; writing      ▁▁▁▄▆●▆█▇▇█▄   #321 of 411*    5.0%      1
-math                ▁▁▃▅●▅▄█▄▁▁▁   #347 of 456*    2.8%      1
+math                ▁▁▃▅●▆▅█▄▂▁▁   #351 of 459*    2.8%      1
 vision &amp; documents  ●▁▂▃▁▃▄▂▅▇█▄    #155 of 158     70%     15
 </pre>
 
@@ -32,9 +32,9 @@ test                              result  vs the others in its run  difficulty  
 
 </details>
 
-<details><summary>math · #347 of 456 · 2.8% of its score</summary>
+<details><summary>math · #351 of 459 · 2.8% of its score</summary>
 
-Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [Qwen3 0.6B](qwen3-0-6b.md), [StarCoder2 7B](starcoder2-7b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md) here, though they rank lower overall.
+Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [Qwen3 0.6B](qwen3-0-6b.md), [StarCoder2 7B](starcoder2-7b.md) here, though they rank lower overall.
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
@@ -63,7 +63,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct/blob/fa548d9aa62c1220bfd21fc6cfc465f1bd2a1a40/README.md">AI2D test</a>                            79.0%  █···▄▄···▄·● beats 5/5    easy · avg 82%      2.0%  blunt · at its level · several runs
 <a href="https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct/blob/fa548d9aa62c1220bfd21fc6cfc465f1bd2a1a40/README.md">OCRBench</a>                             64.2%  ●··███·█···█ beats 0/5    easy · avg 81%      1.7%  blunt · at its level
 <a href="https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct/blob/fa548d9aa62c1220bfd21fc6cfc465f1bd2a1a40/README.md">ChartQA</a>                              82.1%  ▄······▄··█● beats 5/5    easy · avg 79%      1.6%  blunt · at its level · noisy · several …
-<a href="https://huggingface.co/microsoft/Phi-3.5-vision-instruct/blob/12b77fb40b63a2c73c68243d3f767aab688a1b2a/README.md#benchmarks">TextVQA (maker)</a>                      72.0%  ▁▁▁▄▅●▃·▃▃▃█ beats 10/24  easy · avg 75%      1.3%  blunt · at its level
+<a href="https://huggingface.co/microsoft/Phi-3.5-vision-instruct/blob/12b77fb40b63a2c73c68243d3f767aab688a1b2a/README.md#benchmarks">TextVQA (maker)</a>                      72.0%  ▁▁▁▄▅●▃▁▃▃▃█ beats 10/26  easy · avg 75%      1.3%  blunt · at its level
 </pre>
 
 </details>

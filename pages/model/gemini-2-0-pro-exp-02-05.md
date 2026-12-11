@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▂▄▆█●▆▃▃▁   #224 of 554*     42%      1
-math    ▁▁▃▆█▇●█▄▁▁▁   #227 of 556*     25%      1
+coding  ▁▁▁▂▅▆█●▆▃▃▁   #223 of 554*     42%      1
+math    ▁▁▃▆█▇●█▄▁▁▁   #230 of 559*     25%      1
 </pre>
 
-<details><summary>coding · #224 of 554 · 42% of its score</summary>
+<details><summary>coding · #223 of 554 · 42% of its score</summary>
 
-Beats [Trinity-Large-Thinking](trinity-large-thinking.md), [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [OpenThinker 32B](openthinker-32b.md) here, though they rank lower overall.
+Beats [Gemini 2.5 Pro](gemini-2-5-pro.md), [Trinity-Large-Thinking](trinity-large-thinking.md), [Qwen3.5 9B](qwen3-5-9b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [OpenThinker 32B](openthinker-32b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
@@ -31,7 +31,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #227 of 556 · 25% of its score</summary>
+<details><summary>math · #230 of 559 · 25% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md), [GPT-4.1](gpt-4-1.md) here, though they rank higher overall. Trails [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [OpenThinker3 7B](openthinker3-7b.md), [Olmo 3 7B Think](olmo-3-7b-think.md) here, though they rank lower overall.
 
@@ -46,7 +46,7 @@ test          result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         65.7%  ▁▁▁▁▂▃▆●▅██▃ beats 96/233   hard · avg 39%          31%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         65.7%  ▁▁▁▁▂▃▅●▅██▃ beats 96/236   hard · avg 39%          31%  sharp · at its level
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   99.2%  ▁▁▂▃▄▄█▆▃▂▂● beats 139/140  very easy · avg 94%    0.6%  blunt · maxed out · noisy
 </pre>
 

@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄●▇▅▆▄▄▂▁▁   #269 of 330     18%     15
-coding              ▁▁▁▃▅▆●▇▆▃▃▁   #297 of 484     16%     10
+agent tasks         ▁▁▄●▇▆▆▄▄▂▁▁   #269 of 330     18%     15
+coding              ▁▁▁▃▅▇●▇▆▄▄▁   #297 of 484     16%     10
 chat &amp; writing      ▁▁▁▄●▄▆█▇▇█▄   #339 of 411    1.3%      2
-math                ▁▁▃▅●▅▄█▄▁▁▁   #288 of 456     24%      6
+math                ▁▁▃▅●▆▅█▄▂▁▁   #290 of 459     24%      6
 vision &amp; documents  ▁▁▂▃▁●▄▂▅▇█▄   #122 of 158    5.3%      4
 web search          ▅·●▅█·▃▃▃·▅▃    #13 of 15*    1.1%      2
 </pre>
@@ -39,7 +39,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">Terminal-Bench Hard (maker)</a>           8.0%  ██··●·█·█··█ beats 2/5    very hard · avg 5.0%    1.2%  sharp · too hard for it
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">τ³-bench Banking</a>                      4.1%  ▂▂▂●█▆▄█▆▄▆▂ beats 4/27   very hard · avg 4.2%    1.0%  blunt · too hard for it · several runs
 <a href="https://huggingface.co/google/gemma-4-31B-it/blob/842da3794eaa0b77d5f08bae87a17459d91ff475/README.md">τ²-bench aggregate (maker)</a>           42.2%  ▄·▄··●····█▄ beats 2/5    medium · avg 36%        1.0%  at its level
-<a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">Terminal-Bench 2.1</a>                    3.4%  ▁·●·▁▁▄▃▆█▇█ beats 1/74   very hard · avg 6.7%    0.9%  sharp
+<a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">Terminal-Bench 2.1</a>                    3.4%  ▁·●·▁▁▄▃▅█▆█ beats 1/75   very hard · avg 6.7%    0.9%  sharp
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">BrowseComp-ZH</a>                         7.0%  ▄▄·●▄▄·█···█ beats 2/8    very hard · avg 13%     0.8%  noisy
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">Tau2 – retail (maker)</a>                67.1%  ▄····▄··●·▄█ beats 2/5    medium · avg 42%        0.5%  at its level · noisy
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">τ³-bench</a>                             10.1%  ▃·▃·●·▃··▃·▃ beats 4/7    very hard · avg 13%     0.4%  typical
@@ -64,7 +64,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">LiveCodeBench v6 (Feb–May 2025) (…</a>   52.0%  ▄··▄·●···▄·█ beats 2/5      medium · avg 44%        0.9%  at its level
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LiveCodeBench Pro 2025Q2 (Medium)</a>     1.8%  █···●··▄▂··▂ beats 4/8      very hard · avg 2.2%    0.9%  sharp · too hard for it · noisy
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">SciCode (level unspecified)</a>          27.5%  █·····███●██ beats 4/6      hard · avg 17%          0.7%  typical
-<a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">MBPP+</a>                                70.9%  ▁··▁▁▂▄█●▅▁▁ beats 89/126   easy · avg 66%          0.7%  at its level
+<a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">MBPP+</a>                                70.9%  ▁··▁▁▂▄█●▅▁▁ beats 89/128   easy · avg 66%          0.7%  at its level
 </pre>
 
 </details>
@@ -81,9 +81,9 @@ test                              result  vs the others in its run  difficulty  
 
 </details>
 
-<details><summary>math · #288 of 456 · 24% of its score</summary>
+<details><summary>math · #290 of 459 · 24% of its score</summary>
 
-Beats [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-2-8b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
+Beats [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Llama 3.1 405B Instruct](llama-3-1-405b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
 
 <pre>
 test                 result  vs the others in its run  difficulty           counts  why

@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▁▃●▇▅▄█▄▁▁▁   #399 of 456*    2.4%      1
+math  ▁▁▃●█▆▅█▄▂▁▁   #402 of 459*    2.4%      1
 </pre>
 
-<details><summary>math · #399 of 456 · 2.4% of its score</summary>
+<details><summary>math · #402 of 459 · 2.4% of its score</summary>
 
 Beats [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md), [Mistral NeMo Instruct (2407)](mistral-nemo-instruct-2407.md) here, though they rank higher overall.
 

@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ●▁▁▃▅▆█▇▆▃▃▁   #482 of 484*    1.8%      1
-math    ▁▁●▅▇▅▄█▄▁▁▁   #439 of 456*    5.2%      1
+coding  ●▁▁▃▅▇█▇▆▄▄▁   #482 of 484*    1.8%      1
+math    ▁▁●▅█▆▅█▄▂▁▁   #441 of 459*    5.2%      1
 </pre>
 
 <details><summary>coding · #482 of 484 · 1.8% of its score</summary>
@@ -31,9 +31,9 @@ test       result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>math · #439 of 456 · 5.2% of its score</summary>
+<details><summary>math · #441 of 459 · 5.2% of its score</summary>
 
-Beats [Llama 2 13B Chat](llama-2-13b-chat.md), [Flan-T5 Large](flan-t5-large.md), [OPT-66B](opt-66b.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
+Beats [Command R (03-2024)](command-r-03-2024.md), [Llama 2 13B Chat](llama-2-13b-chat.md), [Flan-T5 Large](flan-t5-large.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run  difficulty      counts  why

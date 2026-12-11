@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-12 · 35B params (3B active) · apache-2.0
 
-**score 72.2** ±1.3 · #63 of 760 · from 4 benchmark results across 2 sources
+**score 70.3** ±0.6 · #81 of 760 · from 12 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,40 +16,58 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▇▅▆▄●▂▁▁   #49 of 330*     47%      2
-coding       ▁▁▁▃▅▆█▇▆●▃▁   #52 of 484*     33%      2
+agent tasks  ▁▁▄█▇▆▆▄●▂▁▁   #48 of 330*     10%      2
+coding       ▁▁▁▃▅▇█▇▆●▄▁   #52 of 484*    7.8%      2
+math         ▁▁▃▅█▆▅●▄▂▁▁    #79 of 459     48%      3
 </pre>
 
-<details><summary>agent tasks · #49 of 330 · 47% of its score</summary>
+<details><summary>agent tasks · #48 of 330 · 10% of its score</summary>
 
-Beats [GPT-5.6 Terra](gpt-5-6-terra.md), [Amazon Ergo 1.0](amazon-ergo-1-0.md), [GPT-5.6 Luna](gpt-5-6-luna.md) here, though they rank higher overall.
+Beats [GPT-5.6 Terra](gpt-5-6-terra.md), [GPT-5.4](gpt-5-4.md), [Amazon Ergo 1.0](amazon-ergo-1-0.md) here, though they rank higher overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ffe031f9e47ece0bec0b26e9c9b2fb94b9c1c880/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0149 IPS  ▁▁▁▃▃●▂▂▂▁▁▁ beats 31/76  avg -0.494 IPS     44%  sharp
-<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/c93e56b88723044caa5fb44d752795e41f7a0cc8/README.md">DeepSWE v1.1 (resolved) (maker)</a>           61.8%  ▄····▄··█●·▄ beats 4/5    hard · avg 19%    2.4%  at its level · noisy
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0142 IPS  ▁▁▁▃▄●▂▂▂▁▁▁ beats 32/76  avg -0.489 IPS    9.4%  sharp
+<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/c93e56b88723044caa5fb44d752795e41f7a0cc8/README.md">DeepSWE v1.1 (resolved) (maker)</a>           61.8%  ▄····▄··█●·▄ beats 4/5    hard · avg 20%    0.5%  at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>coding · #52 of 484 · 33% of its score</summary>
+<details><summary>coding · #52 of 484 · 7.8% of its score</summary>
 
-Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
+Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8 27B](qwen3-8-27b.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1563.5  ▁▂▃▂▅█▄●▇▆▂▂ beats 92/146  avg 1005           31%  sharp
-<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/c93e56b88723044caa5fb44d752795e41f7a0cc8/README.md">DeepSWE v1.1 (resolved) (maker)</a>   61.8%  ▄····▄··█●·▄ beats 4/5     hard · avg 19%    2.4%  at its level · noisy
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1565.2  ▁▂▃▂▅█▄●█▆▂▂ beats 92/147  avg 1005          7.2%  sharp
+<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/c93e56b88723044caa5fb44d752795e41f7a0cc8/README.md">DeepSWE v1.1 (resolved) (maker)</a>   61.8%  ▄····▄··█●·▄ beats 4/5     hard · avg 20%    0.5%  at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>other tests (2)</summary>
+<details><summary>math · #79 of 459 · 48% of its score</summary>
+
+Trails [INTELLECT-3](intellect-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [A.X K2 (688B-A33B)](ax-k2.md) here, though they rank lower overall.
 
 <pre>
-test                  result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/c93e56b88723044caa5fb44d752795e41f7a0cc8/README.md">GPQA Diamond (maker)</a>   86.9%  ▁▁▁▁▂▃▅▆▇●█▂ beats 256/356  hard · avg 41%           21%  sharp
-<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/c93e56b88723044caa5fb44d752795e41f7a0cc8/README.md">NL2Repo (maker)</a>        51.7%  ▂▂▂·▅▃▆█▃●▆▅ beats 19/29    very hard · avg 9.6%       —  not counted yet: no other model in the …
+test                       result  vs the others in its run    difficulty            counts  why
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   49.5%  ▁··▁▁▂▄●█▅▄▃ beats 36/102   very hard · avg 1.4%     27%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      14.6%  ▁▂▁▂●▆▃▃▂▁▁▁ beats 16/84    very hard · avg 0.0%     20%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    96.7%  ▃▃▄▃▃▃▆▆█●▃█ beats 177/223  very hard · avg 7.5%    1.3%  sharp · maxed out · noisy
+</pre>
+
+</details>
+
+<details><summary>other tests (6)</summary>
+
+<pre>
+test                          result  vs the others in its run    difficulty            counts  why
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   88.0%  ▁▁▁▁▂▃▅▄▅●█▃ beats 165/236  hard · avg 41%           12%  sharp · several runs
+<a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>     29.2%  ▂▆●█▅▄▃▁▃▄·▄ beats 13/50    very hard · avg 0.7%    9.1%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          20.0%  █▁▁▁▂▂●▂▆▂▁▁ beats 79/173   very hard · avg 5.6%    6.3%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   26.0%  ▇·▂▁▇●█▄▃▁▁▁ beats 48/96    very hard · avg 9.4%    5.4%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              12.9%  ▁●▁▂▆█▄▄▂··▁ beats 11/106   very hard · avg 6.3%    1.9%  at its level
+<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/c93e56b88723044caa5fb44d752795e41f7a0cc8/README.md">NL2Repo (maker)</a>                51.7%  ▂▂▂·▅▃▆█▃●▆▅ beats 19/29    very hard · avg 9.6%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -60,13 +78,14 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                             results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ffe031f9e47ece0bec0b26e9c9b2fb94b9c1c880/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>              2   75% ▇▇▇▇▇▇▇▇▇
-<a name="first-party-qwen-scores"></a><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/c93e56b88723044caa5fb44d752795e41f7a0cc8/README.md">Qwen (submitted / maker-reported)</a>        2   24% ▇▇▇
-prior: pull toward the middle                 1% ▇
-weighted average                            = 72.2
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">Epoch AI</a>                                 8   75% ▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>              2   17% ▇▇
+<a name="first-party-qwen-scores"></a><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/c93e56b88723044caa5fb44d752795e41f7a0cc8/README.md">Qwen (submitted / maker-reported)</a>        2    8% ▇
+prior: pull toward the middle                 0% ▇
+weighted average                            = 70.3
 </pre>
 
-<sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>
+<sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>
 
 <details><summary>Not counted (1)</summary>
 

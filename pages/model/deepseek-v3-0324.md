@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█●▅▆▄▄▂▁▁    #195 of 330     22%      7
-coding          ▁▁▁▃▅▆█●▆▃▃▁    #173 of 484     32%      6
+agent tasks     ▁▁▄█●▆▆▄▄▂▁▁    #195 of 330     22%      7
+coding          ▁▁▁▃▅▇█●▆▄▄▁    #173 of 484     32%      6
 chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #130 of 411*    5.8%      2
-math            ▁▁▃▅▇●▄█▄▁▁▁    #217 of 456     17%      6
+math            ▁▁▃▅█●▅█▄▂▁▁    #220 of 459     17%      6
 </pre>
 
 <details><summary>agent tasks · #195 of 330 · 22% of its score</summary>
@@ -29,7 +29,7 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/moonshotai/Kimi-K2-Instruct/blob/fd1984e2b7a3350dbf7305fe73a4ede25c14de50/README.md">τ²-bench Telecom</a>                     32.5%  ██··●·██··██ beats 2/6     very hard · avg 11%      15%  sharp · at its level · several runs
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">SWE-bench Verified (maker)</a>           45.4%  ▁▁▁▁▁▁▂●█▆▁▁ beats 34/143  hard · avg 22%          2.6%  sharp · at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">SWE-bench Verified (maker)</a>           45.4%  ▁▁▁▁▁▁▂●█▆▁▁ beats 34/144  hard · avg 22%          2.6%  sharp · at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">SWE-bench Multilingual (maker)</a>       29.3%  ▁··●▂▃▆█▃▂▁▁ beats 5/69    hard · avg 17%          1.6%  at its level · small run
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-08-26/score/data_overall.csv">BFCL V4 (2025-08-26 archive, mode…</a>   45.2%  ▄▄····●▄···▄ beats 3/5     hard · avg 27%          1.5%  at its level
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                              64.7%  ▁▁▁▁▁▃▅█▅●▁▁ beats 96/114  medium · avg 52%        1.0%  blunt · at its level
@@ -47,7 +47,7 @@ Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, tw…</a>   55.1%  ▂·▂▃▅▂▃●▆▄▂▂ beats 31/49   very hard · avg 8.5%     22%  sharp · at its level · several runs
 <a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results_duo.csv">WebApp1K-Duo-React pass@1 (onekq-…</a>   61.6%  ▁··▁·▁▁▁▆●▇█ beats 17/45   hard · avg 31%          2.8%  at its level
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">SWE-bench Verified (maker)</a>           45.4%  ▁▁▁▁▁▁▂●█▆▁▁ beats 34/143  hard · avg 22%          2.6%  sharp · at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">SWE-bench Verified (maker)</a>           45.4%  ▁▁▁▁▁▁▂●█▆▁▁ beats 34/144  hard · avg 22%          2.6%  sharp · at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">SWE-bench Multilingual (maker)</a>       29.3%  ▁··●▂▃▆█▃▂▁▁ beats 5/69    hard · avg 17%          1.6%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3-0324/blob/e9b33add76883f293d6bf61f6bd89b497e80e335/README.md">LiveCodeBench (version unspecifie…</a>   49.2%  ▁···▁▁▁●▇▃▄▁ beats 18/39   hard · avg 30%          1.4%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">LiveCodeBench 2024-08–2025-05 (ve…</a>   43.0%  ●···█··▅··▃▃ beats 0/7     medium · avg 42%        0.9%  at its level · small run
@@ -67,14 +67,14 @@ test                        result  vs the others in its run    difficulty      
 
 </details>
 
-<details><summary>math · #217 of 456 · 17% of its score</summary>
+<details><summary>math · #220 of 459 · 17% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                         75.5%  ▂▂▅▆▄█▆●▅▂▃▄ beats 64/92   hard · avg 30%          7.5%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             37.8%  ▃▃▄▃▃●▆▇█▄▃█ beats 70/220  very hard · avg 7.6%    4.7%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             37.8%  ▃▃▄▃▃●▆▆█▄▃█ beats 70/223  very hard · avg 7.5%    4.8%  sharp · at its level · noisy
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">AIME 2025 (maker)</a>                    51.3%  ▁·▁▁▂▃●▇█▆▃▁ beats 40/138  hard · avg 33%          2.0%  sharp · at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">AIME 2024 (maker)</a>                    59.4%  ▁▂·▂▁▂▂●█▅▆▁ beats 30/88   medium · avg 48%        1.6%  sharp · noisy · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">HMMT 2025 (edition unspecified) (…</a>   29.2%  ●█▇▅▇▅▁·▁··▁ beats 0/32    hard · avg 26%          1.4%  sharp · at its level · noisy · small run
@@ -87,13 +87,13 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         67.6%  ▁▁▁▁▂▃▆●▅██▃ beats 102/233  hard · avg 39%          13%  sharp · at its level · several runs
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         67.6%  ▁▁▁▁▂▃▅●▅██▃ beats 102/236  hard · avg 39%          13%  sharp · at its level · several runs
 <a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1172.2  ▁·▂▁▄▅●▃█▄▁▁ beats 27/62    avg 1040               2.9%  typical
 <a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   80.6%  ▁▂▂▂▃█▃▆▅●▂▃ beats 84/95    easy · avg 65%         2.6%  typical
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">MMLU-Redux (maker)</a>                   90.5%  ▁▁▂▁▂▄▄▄▆●█▄ beats 42/69    easy · avg 81%         2.3%  small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">MMLU-Redux (maker)</a>                   90.5%  ▁▁▂▁▂▄▄▅▆●█▄ beats 43/71    easy · avg 81%         2.3%  small run
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   72.4%  ▂▄▂▃█▄▃▆▃▅●▂ beats 76/81    medium · avg 57%       1.9%  blunt · at its level
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>      73.5%  ▁··▁▁▂▂▆▅▆█● beats 64/70    medium · avg 63%       1.8%  typical
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">MMLU-Pro (maker)</a>                     81.2%  ▁▁·▁▁▁▃▂▄▅●▁ beats 138/197  medium · avg 61%       1.8%  small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">MMLU-Pro (maker)</a>                     81.2%  ▁▁·▁▁▁▃▂▄▅●▁ beats 140/199  medium · avg 61%       1.8%  small run
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   81.5%  ▃▁▁▁▁▁▁▁▂█●▁ beats 265/276  medium · avg 72%       0.8%  noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   92.0%  ▁▁▂▃●▄█▆▃▂▂▁ beats 36/140   very easy · avg 94%    0.2%  blunt · maxed out · noisy
 </pre>

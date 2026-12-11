@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-coding              ▁▁▁▃▅▆█▇●▃▃▁   #113 of 484*     47%      1
+coding              ▁▁▁▃▅▇█▇●▄▄▁   #113 of 484*     47%      1
 chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄    #85 of 411*     24%      1
 vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄    #71 of 158*     28%      2
 </pre>
@@ -27,7 +27,7 @@ Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [Grok 4.3](grok-4-3.md), [o3](
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4217986c2fa1163d072e7a3dda637bb56cce8d79/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1398.9  ▁▂▃▂▅●▄▇▇▆▂▂ beats 45/146  avg 1005       47%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4217986c2fa1163d072e7a3dda637bb56cce8d79/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1398.9  ▁▂▃▂▅●▄▆█▆▂▂ beats 45/147  avg 1005       47%  sharp
 </pre>
 
 </details>

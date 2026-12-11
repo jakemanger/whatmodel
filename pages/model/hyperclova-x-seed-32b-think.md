@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▇●▅▃▃▂▁▁   #163 of 371     85%      5
+agent tasks  ▁▁▄█▇●▅▃▃▁▁▁   #163 of 371     85%      5
 web search   ●·▂▆▅█▅▅▁▂▁▁    #99 of 99*     11%      1
 </pre>
 
@@ -51,8 +51,8 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test               result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">HellaSwag (maker)</a>   57.2%  ▁▁▁▂▂▂●▆██▄▂ beats 36/137   medium · avg 64%    6.3%  at its level · small run
-<a href="https://arxiv.org/html/2601.03286v1#S5.T5">MMLU (maker)</a>        87.7%  ▁▁▁▁▁▂▂▅█▇▆● beats 207/221  medium · avg 69%    5.9%  noisy · small run
-<a href="https://arxiv.org/html/2601.03286v1#S5.T5">PIQA (maker)</a>        76.7%  ▁▁▂▂▄●█▄▁▁·▁ beats 59/125   easy · avg 83%      1.5%  blunt · small run
+<a href="https://arxiv.org/html/2601.03286v1#S5.T5">MMLU (maker)</a>        87.7%  ▁▁▁▁▁▂▂▅█▇▆● beats 207/223  medium · avg 69%    5.9%  noisy · small run
+<a href="https://arxiv.org/html/2601.03286v1#S5.T5">PIQA (maker)</a>        76.7%  ▁▁▂▂▄●█▄▂▁·▁ beats 59/127   easy · avg 83%      1.5%  blunt · small run
 </pre>
 
 </details>

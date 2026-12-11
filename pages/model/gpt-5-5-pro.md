@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▇▅▆▄▄●▁▁   #19 of 330*     11%      2
-math         ▁▁▃▅▇▅▄█▄●▁▁   #18 of 456*     62%      2
+agent tasks  ▁▁▄█▇▆▆▄▄●▁▁   #19 of 330*     11%      2
+math         ▁▁▃▅█▆▅█▄●▁▁   #18 of 459*     63%      2
 web search   ▁▁▁▅▄█▃●▁▁▁▁    #16 of 87*     11%      2
 </pre>
 
@@ -27,20 +27,20 @@ Trails [Claude Fable 5](claude-fable-5.md), [Claude Mythos Preview (limited prev
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://openai.com/index/introducing-gpt-5-5">Humanity's Last Exam with tools (…</a>   57.2%  ▃·▃·▅····▅·● beats 6/8    very hard · avg 11%    5.8%  at its level
-<a href="https://openai.com/index/introducing-gpt-5-5">BrowseComp (maker)</a>                   90.1%  ▄··█▄··▄·▄●▄ beats 6/8    medium · avg 40%       5.1%  typical
+<a href="https://openai.com/index/introducing-gpt-5-5">Humanity's Last Exam with tools (…</a>   57.2%  ▃·▃·▅····▅·● beats 6/8    very hard · avg 11%    5.6%  at its level
+<a href="https://openai.com/index/introducing-gpt-5-5">BrowseComp (maker)</a>                   90.1%  ▄··█▄··▄·▄●▄ beats 6/8    medium · avg 40%       4.9%  typical
 </pre>
 
 </details>
 
-<details><summary>math · #18 of 456 · 62% of its score</summary>
+<details><summary>math · #18 of 459 · 63% of its score</summary>
 
 Beats [Claude Opus 5](claude-opus-5.md) here, though they rank higher overall. Trails [Claude Fable 5](claude-fable-5.md), [Claude Mythos Preview (limited preview)](claude-mythos-preview.md), [GPT-5.6 Sol](gpt-5-6-sol.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      78.0%  ▁▂▁▂█▆▃●▂▁▁▁ beats 66/81   very hard · avg 0.1%     40%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   87.7%  ▁··▁▁▂▄▄█▅●▃ beats 86/100  very hard · avg 1.4%     23%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      78.0%  ▁▂▁▂█▆▃●▂▁▁▁ beats 69/84   very hard · avg 0.0%     41%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   87.7%  ▁··▁▁▂▄▄█▅●▃ beats 88/102  very hard · avg 1.4%     23%  sharp
 </pre>
 
 </details>
@@ -51,8 +51,8 @@ Beats [Claude Opus 5.5](claude-opus-5-5.md), [GPT-6.2 Sol](gpt-6-2-sol.md), [Cla
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://openai.com/index/introducing-gpt-5-5">Humanity's Last Exam with tools (…</a>   57.2%  ▃·▃·▅····▅·● beats 6/8    very hard · avg 11%    5.8%  at its level
-<a href="https://openai.com/index/introducing-gpt-5-5">BrowseComp (maker)</a>                   90.1%  ▄··█▄··▄·▄●▄ beats 6/8    medium · avg 40%       5.1%  typical
+<a href="https://openai.com/index/introducing-gpt-5-5">Humanity's Last Exam with tools (…</a>   57.2%  ▃·▃·▅····▅·● beats 6/8    very hard · avg 11%    5.6%  at its level
+<a href="https://openai.com/index/introducing-gpt-5-5">BrowseComp (maker)</a>                   90.1%  ▄··█▄··▄·▄●▄ beats 6/8    medium · avg 40%       4.9%  typical
 </pre>
 
 </details>
@@ -61,8 +61,8 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                          result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          62.0%  █▁▁▁▂▂▄▂▆▂●▁ beats 158/170  very hard · avg 5.6%     16%  sharp · at its level · noisy
-<a href="https://openai.com/index/introducing-gpt-5-5">Humanity's Last Exam (maker)</a>   43.1%  ▃··▃·▃▃···▃● beats 7/7      very hard · avg 4.3%     11%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          62.0%  █▁▁▁▂▂▄▂▆▂●▁ beats 161/173  very hard · avg 5.6%     15%  sharp · at its level · noisy
+<a href="https://openai.com/index/introducing-gpt-5-5">Humanity's Last Exam (maker)</a>   43.1%  ▃··▃·▃▃···▃● beats 7/7      very hard · avg 4.3%     10%  at its level
 </pre>
 
 </details>
@@ -73,8 +73,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        3   78% ▇▇▇▇▇▇▇▇▇
-<a name="first-party-openai-scores"></a><a href="https://openai.com/index/introducing-gpt-5-5">OpenAI vendor-reported benchmark scores…</a>        3   22% ▇▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        3   79% ▇▇▇▇▇▇▇▇▇
+<a name="first-party-openai-scores"></a><a href="https://openai.com/index/introducing-gpt-5-5">OpenAI vendor-reported benchmark scores…</a>        3   21% ▇▇▇
 prior: pull toward the middle                        0% ▇
 weighted average                                   = 78.7
 </pre>

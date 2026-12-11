@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁●▅▆█▇▆▃▃▁   #459 of 484     94%      9
-math    ▁▁●▅▇▅▄█▄▁▁▁   #420 of 456    5.8%      2
+coding  ▁▁▁●▅▇█▇▆▄▄▁   #459 of 484     94%      9
+math    ▁▁●▅█▆▅█▄▂▁▁   #423 of 459    5.8%      2
 </pre>
 
 <details><summary>coding · #459 of 484 · 94% of its score</summary>
@@ -39,7 +39,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #420 of 456 · 5.8% of its score</summary>
+<details><summary>math · #423 of 459 · 5.8% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Command R (03-2024)](command-r-03-2024.md), [Molmo 7B-D (0924)](molmo-7b-d.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 

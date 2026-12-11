@@ -6,7 +6,7 @@
 
 Writer · released 2024-10 · proprietary
 
-**score 52.1** ±3.2 · comparison only: no current run option verified · from 3 benchmark results across 2 sources
+**score 52.1** ±3.3 · comparison only: no current run option verified · from 3 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄●▇▅▅▃▃▂▁▁   #288 of 371     95%      3
+agent tasks  ▁▁▄●▇▅▅▃▃▁▁▁   #288 of 371     95%      3
 </pre>
 
 <details><summary>agent tasks · #288 of 371 · 95% of its score</summary>

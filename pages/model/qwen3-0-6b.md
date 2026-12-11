@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●█▇▅▆▄▄▂▁▁   #295 of 330*    3.3%      2
-coding          ▁●▁▃▅▆█▇▆▃▃▁   #477 of 484*    6.9%      2
+agent tasks     ▁▁●█▇▆▆▄▄▂▁▁   #295 of 330*    3.3%      2
+coding          ▁●▁▃▅▇█▇▆▄▄▁   #477 of 484*    6.9%      2
 chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #317 of 411*    3.4%      1
-math            ▁▁▃▅●▅▄█▄▁▁▁    #343 of 456     35%      4
+math            ▁▁▃▅●▆▅█▄▂▁▁    #348 of 459     35%      4
 </pre>
 
 <details><summary>agent tasks · #295 of 330 · 3.3% of its score</summary>
@@ -57,7 +57,7 @@ test                              result  vs the others in its run  difficulty  
 
 </details>
 
-<details><summary>math · #343 of 456 · 35% of its score</summary>
+<details><summary>math · #348 of 459 · 35% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall.
 

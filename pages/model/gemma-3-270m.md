@@ -25,7 +25,7 @@ Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://ai.google.dev/gemma/docs/core/model_card_3">IFEval (aggregation unspecified) …</a>   51.2%  ▁▂●▂▂▅▆██▅▂▁ beats 12/150  very easy · avg 88%     44%  at its level
+<a href="https://ai.google.dev/gemma/docs/core/model_card_3">IFEval (aggregation unspecified) …</a>   51.2%  ▁▂●▂▂▅▆██▅▂▁ beats 12/151  very easy · avg 88%     44%  at its level
 </pre>
 
 </details>
@@ -41,7 +41,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">ARC Challenge (maker)</a>                28.2%  ▄▁▂●▄▇█▅▂▃▁▁ beats 23/145  easy · avg 82%            —  not counted yet: no other model in the …
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">HellaSwag (maker)</a>                    37.7%  ▁▁▁●▂▂▄▆██▄▂ beats 11/137  very easy · avg 91%       —  not counted yet: no other model in the …
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">WinoGrande (maker)</a>                   52.3%  ▁▁▁▁●▁▁▄▇█▃▁ beats 11/133  easy · avg 87%            —  not counted yet: no other model in the …
-<a href="https://ai.google.dev/gemma/docs/core/model_card_3">PIQA (maker)</a>                         66.2%  ▁▁●▂▄▆█▄▁▁·▁ beats 10/125  easy · avg 87%            —  not counted yet: no other model in the …
+<a href="https://ai.google.dev/gemma/docs/core/model_card_3">PIQA (maker)</a>                         66.2%  ▁▁●▂▄▆█▄▂▁·▁ beats 10/127  easy · avg 87%            —  not counted yet: no other model in the …
 </pre>
 
 </details>

@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-coding          ▁▁▁▂▄▆●▇▆▃▃▁   #273 of 554     41%      6
+coding          ▁▁▁▂▅▆●▇▆▃▃▁   #272 of 554     41%      6
 chat &amp; writing  ▁▁▁▃▅▄▇●▇▇█▃   #264 of 483     22%      5
-math            ▁▁▃▆●▇▅█▄▁▁▁   #373 of 556     10%      3
+math            ▁▁▃▆●▇▆█▄▁▁▁   #376 of 559     10%      3
 </pre>
 
-<details><summary>coding · #273 of 554 · 41% of its score</summary>
+<details><summary>coding · #272 of 554 · 41% of its score</summary>
 
-Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
+Beats [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md), [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
@@ -45,14 +45,14 @@ Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8
 test                                                      result  vs the others in its run    difficulty                counts  why
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>                             50.0%  ▁▂▂▃▆▆█▆▄●▁▁ beats 105/122  medium · avg 36%             14%  sharp · at its level
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>                        1265.0  ▂▁▂▁▃▇█▆▇▄▂● beats 92/95    avg 1192                    2.8%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                                            1313.0  ▁▁▁▂▃▃▃●▆▇█▃ beats 141/394  avg 1264                    2.7%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                                            1313.0  ▁▁▁▂▃▃▃●▆▇█▃ beats 141/394  avg 1264                    2.6%  blunt
 <a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  9.3200 MT-Bench score (1-10)  ▆▂▂▆▆▄██▂▄▄● beats 28/28    avg 8.616 MT-Bench scor…    2.2%  sharp · noisy
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval/alpaca_eval_gpt4_leaderboard.csv">AlpacaEval 1.0 win rate (vs text-…</a>                         97.7%  ▂▂·▆·▇▃▆█▆▄● beats 45/45    very easy · avg 94%         0.1%  sharp · maxed out · noisy
 </pre>
 
 </details>
 
-<details><summary>math · #373 of 556 · 10% of its score</summary>
+<details><summary>math · #376 of 559 · 10% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 
@@ -70,8 +70,8 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                 52.0%  ▁▁▁▂▂▃▂█▆▃●▃ beats 54/61   medium · avg 39%     14%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         42.4%  ▁▁▁▁▂●▆▅▅██▃ beats 46/233  hard · avg 39%      5.1%  sharp · at its level
-<a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">GPQA Diamond (simple-evals) (make…</a>   42.5%  ●▃▃█·▃▃▅▃▃▃▅ beats 2/16    hard · avg 40%      4.8%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         42.4%  ▁▁▁▁▂●▅▄▅██▃ beats 46/236  hard · avg 39%      5.2%  sharp · at its level
+<a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">GPQA Diamond (simple-evals) (make…</a>   42.5%  ●▃▃█·▃▃▅▃▃▃▅ beats 2/16    hard · avg 40%      4.9%  sharp · at its level
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">MMLU (simple-evals, zero-shot CoT…</a>   84.7%  ▂▂·●▄▄▂·█▂·▂ beats 2/16    easy · avg 80%      2.4%  typical
 <a href="https://github.com/NVIDIA/RULER/blob/c3f5e3b4f87f97e048793bb510a3a6b19a46bf3a/README.md">RULER 64k</a>                            87.0%  ▁▁·▁·▂▃▄█●·▁ beats 20/22   easy · avg 82%      0.5%  typical
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">DROP F1, 3-shot (simple-evals) (m…</a>   83.2%  ▂▂▄▆▆●·▂···▄ beats 10/16   easy · avg 78%      0.3%  blunt

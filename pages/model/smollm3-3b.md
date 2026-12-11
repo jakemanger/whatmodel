@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█▇▅●▄▄▂▁▁   #115 of 330*    1.6%      1
-coding          ▁▁▁▃●▆█▇▆▃▃▁   #413 of 484*    2.1%      1
+agent tasks     ▁▁▄█▇▆●▄▄▂▁▁   #115 of 330*    1.6%      1
+coding          ▁▁▁▃●▇█▇▆▄▄▁   #413 of 484*    2.1%      1
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #298 of 411*    7.2%      2
-math            ▁▁▃▅●▅▄█▄▁▁▁    #283 of 456     13%      3
+math            ▁▁▃▅●▆▅█▄▂▁▁    #287 of 459     13%      3
 </pre>
 
 <details><summary>agent tasks · #115 of 330 · 1.6% of its score</summary>
@@ -51,12 +51,12 @@ Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral
 <pre>
 test                                result  vs the others in its run   difficulty      counts  why
 <a href="https://arxiv.org/html/2511.23404v1">IFEval mean of four measures</a>         72.4%  ●··▄▄·▄····▄ beats 1/5     easy · avg 84%    5.1%  typical
-<a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md#evaluation">IFEval (aggregation unspecified) …</a>   71.2%  ▁▂▄▂●▅▆██▅▂▁ beats 35/150  easy · avg 80%    2.1%  at its level · small run
+<a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md#evaluation">IFEval (aggregation unspecified) …</a>   71.2%  ▁▂▄▂●▅▆██▅▂▁ beats 35/151  easy · avg 80%    2.1%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>math · #283 of 456 · 13% of its score</summary>
+<details><summary>math · #287 of 459 · 13% of its score</summary>
 
 Beats [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Mistral Large 2 (2411)](mistral-large-2.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
 

@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ●▁▄█▇▅▆▄▄▂▁▁   #326 of 330    2.3%      3
-coding          ▁▁▁▃●▆█▇▆▃▃▁   #431 of 484    8.6%      6
+agent tasks     ●▁▄█▇▆▆▄▄▂▁▁   #326 of 330    2.3%      3
+coding          ▁▁▁▃●▇█▇▆▄▄▁   #431 of 484    8.6%      6
 chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄   #386 of 411     11%      6
-math            ▁▁●▅▇▅▄█▄▁▁▁   #417 of 456     29%      6
+math            ▁▁●▅█▆▅█▄▂▁▁   #421 of 459     29%      6
 </pre>
 
 <details><summary>agent tasks · #326 of 330 · 2.3% of its score</summary>
@@ -67,7 +67,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #417 of 456 · 29% of its score</summary>
+<details><summary>math · #421 of 459 · 29% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Command R (03-2024)](command-r-03-2024.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 
@@ -78,7 +78,7 @@ test                       result  vs the others in its run  difficulty         
 <a href="https://arxiv.org/html/2501.00656v3">MATH (subset unspecified)</a>   21.6%  ●▃█▂▂▆·····▁ beats 2/22   medium · avg 50%        4.9%  several runs
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">MATH-500</a>                    23.4%  ●··█▄·▄···▄▄ beats 0/6    easy · avg 79%          1.2%  at its level
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">AIME 2025</a>                    0.3%  ●█··▄···▄··█ beats 0/6    hard · avg 32%          0.4%  sharp · too hard for it · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>     0.6%  ●▃▄▃▃▃▆▇█▄▃█ beats 5/220  very hard · avg 7.6%    0.0%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>     0.6%  ●▃▄▃▃▃▆▆█▄▃█ beats 5/223  very hard · avg 7.5%    0.0%  sharp · too hard for it · noisy
 </pre>
 
 </details>
@@ -108,11 +108,11 @@ test                                result  vs the others in its run   difficult
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   32.4%  ▁▁▁▁●▁▁▂▄█▄▃ beats 7/146   easy · avg 82%          0.6%  at its level · noisy
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   10.5%  ▁▁·▁▂●▄█▄▅▄▄ beats 7/66    hard · avg 30%          0.5%  too hard for it
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   79.3%  ▁●▂▃▄▄█▆▃▂▂▁ beats 4/140   very easy · avg 94%     0.5%  blunt · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         23.9%  ●▁▁▁▂▃▆▅▅██▃ beats 5/233   hard · avg 39%          0.4%  sharp · too hard for it
-<a href="https://arxiv.org/html/2502.02737v1">PIQA</a>                                 72.3%  ▁▁▂▂●▆█▄▁▁·▁ beats 28/125  easy · avg 84%          0.4%  blunt · at its level · small run
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         23.9%  ●▁▁▁▂▃▅▄▅██▃ beats 5/236   hard · avg 39%          0.4%  sharp · too hard for it
+<a href="https://arxiv.org/html/2502.02737v1">PIQA</a>                                 72.3%  ▁▁▂▂●▆█▄▂▁·▁ beats 28/127  easy · avg 84%          0.4%  blunt · at its level · small run
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">Social IQA</a>                           35.5%  ●·····▃··█▃▅ beats 0/7     medium · avg 66%        0.2%  blunt · at its level
 <a href="https://arxiv.org/html/2501.00656v3">TruthfulQA MC2</a>                       41.5%  ●▃▂·▃▃·▅█▂▅▂ beats 0/21    medium · avg 61%        0.2%  blunt · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 40/170  very hard · avg 5.6%    0.0%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 40/173  very hard · avg 5.6%    0.0%  sharp · too hard for it · noisy
 </pre>
 
 </details>

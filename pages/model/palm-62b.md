@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  █·●······█·█      #3 of 4*    2.6%      2
-math    ▁▁▃▆●▇▅█▄▁▁▁   #407 of 556     18%      3
+math    ▁▁▃▆●▇▆█▄▁▁▁   #409 of 559     18%      3
 </pre>
 
 <details><summary>coding · #3 of 4 · 2.6% of its score</summary>
@@ -30,7 +30,7 @@ test               result  vs the others in its run   difficulty        counts  
 
 </details>
 
-<details><summary>math · #407 of 556 · 18% of its score</summary>
+<details><summary>math · #409 of 559 · 18% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [StarCoder2 7B](starcoder2-7b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md), [Gemma 7B (base)](gemma-7b-base.md) here, though they rank lower overall.
 
@@ -69,7 +69,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   40.5%  ▂··▂·▂▄▄·●██ beats 7/18     medium · avg 62%        1.1%  at its level
 <a href="https://arxiv.org/html/2201.11903v6">StrategyQA (maker)</a>                   58.4%  █·····▅▃▃●▃█ beats 7/12     medium · avg 70%        1.0%  several runs
 <a href="https://arxiv.org/html/2204.02311v5">COPA (maker)</a>                         93.0%  ▁·▁▁▁▅▄█▆●▁▁ beats 62/68    very easy · avg 96%     0.9%  small run · several runs
-<a href="https://arxiv.org/html/2204.02311v5">PIQA (maker)</a>                         80.5%  ▁▁▂▂▄▆●▄▁▁·▁ beats 98/125   easy · avg 86%          0.7%  blunt · at its level · several runs
+<a href="https://arxiv.org/html/2204.02311v5">PIQA (maker)</a>                         80.5%  ▁▁▂▂▄▆●▄▂▁·▁ beats 98/127   easy · avg 86%          0.7%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2204.02311v5">WiC (prompted) (maker)</a>               49.4%  ●·▂▁······▁▁ beats 5/13     hard · avg 61%          0.7%  sharp · too hard for it · noisy · small…
 <a href="https://arxiv.org/html/2204.02311v5">ANLI Round 2 (prompted) (maker)</a>      37.2%  █▅▃▅▃▃▅▃●··▃ beats 13/16    hard · avg 45%          0.7%  small run
 <a href="https://arxiv.org/html/2204.02311v5">LAMBADA (OpenAI version), last-wo…</a>   75.4%  ▁·····▁▁▃▃█● beats 77/86    easy · avg 84%          0.7%  blunt · several runs

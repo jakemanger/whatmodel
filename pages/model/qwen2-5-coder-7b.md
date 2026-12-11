@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-09 · 7.62B params · apache-2.0
 
-**score 52.0** ±1.0 · #351 of 760 · from 15 benchmark results across 5 sources
+**score 52.0** ±1.0 · #352 of 760 · from 15 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃▅▆●▇▆▃▃▁   #266 of 484     94%     13
+coding  ▁▁▁▃▅▇●▇▆▄▄▁   #266 of 484     94%     13
 </pre>
 
 <details><summary>coding · #266 of 484 · 94% of its score</summary>

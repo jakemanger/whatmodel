@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●▆█▇▆▃▃▁   #430 of 484*    6.6%      1
+coding          ▁▁▁▃●▇█▇▆▄▄▁   #430 of 484*    6.6%      1
 chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄    #390 of 411     17%      4
-math            ▁▁●▅▇▅▄█▄▁▁▁    #415 of 456     30%      2
+math            ▁▁●▅█▆▅█▄▂▁▁    #418 of 459     30%      2
 </pre>
 
 <details><summary>coding · #430 of 484 · 6.6% of its score</summary>
@@ -41,12 +41,12 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1114.8  ▁▁▁●▃▃▃▆▆▇█▃ beats 19/394  avg 1264             10%  blunt
 <a href="https://arxiv.org/html/2501.00656v3">IFEval prompt-level loose</a>            51.6%  ▁●▁▃▁▄▁▁█▃▃▁ beats 1/22    easy · avg 79%      3.2%  at its level
 <a href="https://arxiv.org/html/2501.00656v3">AlpacaEval 2 length-controlled</a>        5.8%  ●▃·▁▁█▇▅·▁·▁ beats 0/22    medium · avg 41%    2.5%  sharp
-<a href="https://arxiv.org/html/2502.02737v1">IFEval (aggregation unspecified) …</a>   56.7%  ▁▂▄●▂▅▆██▅▂▁ beats 22/150  easy · avg 77%      2.1%  at its level · small run
+<a href="https://arxiv.org/html/2502.02737v1">IFEval (aggregation unspecified) …</a>   56.7%  ▁▂▄●▂▅▆██▅▂▁ beats 22/151  easy · avg 77%      2.1%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>math · #415 of 456 · 30% of its score</summary>
+<details><summary>math · #418 of 459 · 30% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 
@@ -68,7 +68,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2502.02737v1">HellaSwag (maker)</a>                    66.1%  ▁▁▁▂▂▂▄●██▄▂ beats 58/137  easy · avg 83%      2.6%  at its level · small run
 <a href="https://arxiv.org/html/2501.00656v3">PopQA</a>                                16.4%  ▁▁▁●▃▃▁█▁▃·▄ beats 4/21    hard · avg 31%      1.8%  typical
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   50.2%  ▁▁▁▁▁▁●▂▄█▄▃ beats 19/146  easy · avg 82%      1.8%  at its level · noisy
-<a href="https://arxiv.org/html/2502.02737v1">PIQA (maker)</a>                         74.4%  ▁▁▂▂▄●█▄▁▁·▁ beats 42/125  easy · avg 84%      1.1%  blunt · at its level · small run
+<a href="https://arxiv.org/html/2502.02737v1">PIQA (maker)</a>                         74.4%  ▁▁▂▂▄●█▄▂▁·▁ beats 42/127  easy · avg 84%      1.1%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2501.00656v3">TruthfulQA MC2</a>                       45.3%  ▃●▂·▃▃·▅█▂▅▂ beats 2/21    medium · avg 61%    0.5%  blunt · at its level
 </pre>
 

@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃●▆█▇▆▃▃▁    #412 of 484     87%      9
-math    ▁▁▃▅▇●▄█▄▁▁▁   #264 of 456*    2.8%      1
+coding  ▁▁▁▃●▇█▇▆▄▄▁    #412 of 484     87%      9
+math    ▁▁▃▅█●▅█▄▂▁▁   #267 of 459*    2.8%      1
 </pre>
 
 <details><summary>coding · #412 of 484 · 87% of its score</summary>
@@ -39,7 +39,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #264 of 456 · 2.8% of its score</summary>
+<details><summary>math · #267 of 459 · 2.8% of its score</summary>
 
 Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 

@@ -36,7 +36,7 @@ test                                                      result  vs the others 
 
 <pre>
 test  result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2402.00838v4#S4.T4">MMLU</a>   33.8%  ▁▁▁▁▁●▂▅█▇▆▃ beats 17/221  medium · avg 72%     10%  noisy · small run
+<a href="https://arxiv.org/html/2402.00838v4#S4.T4">MMLU</a>   33.8%  ▁▁▁▁▁●▂▅█▇▆▄ beats 17/223  medium · avg 72%     10%  noisy · small run
 </pre>
 
 </details>

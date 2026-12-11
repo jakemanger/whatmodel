@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▁●▅▇▅▄█▄▁▁▁   #422 of 456*    1.1%      1
+math  ▁▁●▅█▆▅█▄▂▁▁   #425 of 459*    1.1%      1
 </pre>
 
-<details><summary>math · #422 of 456 · 1.1% of its score</summary>
+<details><summary>math · #425 of 459 · 1.1% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Mistral 7B Instruct v0.3](mistral-7b-instruct-v0-3.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md) here, though they rank lower overall.
 
