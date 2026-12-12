@@ -6,7 +6,7 @@
 
 mohit67890 · 4.690992128B params · apache-2.0
 
-**score 57.3** ±1.7 · #201 of 534 · from 27 benchmark results across 1 source · † no independently run results verified
+**score 57.2** ±1.7 · #202 of 535 · from 27 benchmark results across 1 source · † no independently run results verified
 
 ## What it's good at
 
@@ -34,7 +34,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/mohit67890__imajev-4b/712891d1192c6491441a19bdea254d8a6e1048d0/DecisionBench.json">DecisionBench v1 · completion ass…</a>   90.0%  ▁▁▂▃▄·▂▁▁●█▂ beats 30/56  very easy · avg 90%    3.1%  sharp · maxed out
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/mohit67890__imajev-4b/712891d1192c6491441a19bdea254d8a6e1048d0/DecisionBench.json">DecisionBench v1 · review scoring…</a>   59.0%  ▁······▂▃▅▇● beats 40/56  medium · avg 55%       3.1%  at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/mohit67890__imajev-4b/712891d1192c6491441a19bdea254d8a6e1048d0/DecisionBench.json">DecisionBench v1 · content classi…</a>   80.0%  ▁····▁▁▁▁▁▁● beats 44/56  easy · avg 77%         2.9%  typical
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/mohit67890__imajev-4b/712891d1192c6491441a19bdea254d8a6e1048d0/DecisionBench.json">DecisionBench v1 · retrieval rank…</a>   62.0%  ▁▁·▁▁▂▃▂▃▁▁● beats 56/56  medium · avg 40%       2.6%  at its level · noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/mohit67890__imajev-4b/712891d1192c6491441a19bdea254d8a6e1048d0/DecisionBench.json">DecisionBench v1 · retrieval rank…</a>   62.0%  ▁▁·▁▁▂▃▂▃▁▁● beats 56/56  medium · avg 41%       2.6%  at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/mohit67890__imajev-4b/712891d1192c6491441a19bdea254d8a6e1048d0/DecisionBench.json">DecisionBench v1 · target selecti…</a>   47.0%  ▁▁·▁▁▁▃▁▂▁▁● beats 45/56  hard · avg 33%         2.5%  at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/mohit67890__imajev-4b/712891d1192c6491441a19bdea254d8a6e1048d0/DecisionBench.json">DecisionBench v1 · bounded extrac…</a>   93.9%  ▃▃▂·▁▁▁▁▁▁●▅ beats 38/56  very easy · avg 90%    2.3%  sharp · maxed out · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/mohit67890__imajev-4b/712891d1192c6491441a19bdea254d8a6e1048d0/DecisionBench.json">DecisionBench v1 · risk scoring (…</a>   70.0%  ▁▁·▁▂▂▁▃▃█●▃ beats 49/56  medium · avg 64%       2.0%  blunt · at its level
@@ -43,13 +43,13 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/mohit67890__imajev-4b/712891d1192c6491441a19bdea254d8a6e1048d0/DecisionBench.json">DecisionBench v1 · retrieval veri…</a>   87.9%  █▁▂▁▁▁▁▁▂●▁▁ beats 49/56  easy · avg 76%         0.7%  noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/mohit67890__imajev-4b/712891d1192c6491441a19bdea254d8a6e1048d0/DecisionBench.json">DecisionBench v1 · guardrails mod…</a>   62.4%  ▁▁▁▂▆▃▃●···▁ beats 43/56  medium · avg 54%       0.6%  blunt · at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/mohit67890__imajev-4b/712891d1192c6491441a19bdea254d8a6e1048d0/DecisionBench.json">DecisionBench v1 · document class…</a>   35.0%  ▂▁·▂▁▁▁▄▁▂▂● beats 48/56  hard · avg 23%         0.4%  blunt · at its level · noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/mohit67890__imajev-4b/712891d1192c6491441a19bdea254d8a6e1048d0/DecisionBench.json">DecisionBench v1 · safety gating …</a>   95.0%  ▂·····▆█▂▂●▇ beats 41/56  easy · avg 80%         0.4%  noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/mohit67890__imajev-4b/712891d1192c6491441a19bdea254d8a6e1048d0/DecisionBench.json">DecisionBench v1 · safety gating …</a>   95.0%  ▂·····▆█▂▂●▇ beats 41/56  easy · avg 81%         0.4%  noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/mohit67890__imajev-4b/712891d1192c6491441a19bdea254d8a6e1048d0/DecisionBench.json">DecisionBench v1 · semantic filte…</a>   84.0%  ▁·▁▁·▁▁█▂▃●▂ beats 44/56  easy · avg 73%         0.3%  blunt · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/mohit67890__imajev-4b/712891d1192c6491441a19bdea254d8a6e1048d0/DecisionBench.json">DecisionBench v1 · context manage…</a>   88.5%  ▁·····▁▇▆▁●▃ beats 39/56  easy · avg 75%         0.2%  blunt · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/mohit67890__imajev-4b/712891d1192c6491441a19bdea254d8a6e1048d0/DecisionBench.json">DecisionBench v1 · content modera…</a>  100.0%  ▁····▃▅▃▂▂·● beats 48/56  easy · avg 84%         0.2%  noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/mohit67890__imajev-4b/712891d1192c6491441a19bdea254d8a6e1048d0/DecisionBench.json">DecisionBench v1 · entity alignme…</a>   88.7%  ▁·▁▄▇▄▅▄●▁▄█ beats 36/56  easy · avg 69%         0.2%  at its level · noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/mohit67890__imajev-4b/712891d1192c6491441a19bdea254d8a6e1048d0/DecisionBench.json">DecisionBench v1 · entity alignme…</a>   88.7%  ▁·▁▄▇▄▅▄●▁▄█ beats 36/56  easy · avg 70%         0.2%  at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/mohit67890__imajev-4b/712891d1192c6491441a19bdea254d8a6e1048d0/DecisionBench.json">DecisionBench v1 · function agent…</a>   86.9%  ▃▃▄▅▆▂▅●▃▄█▃ beats 36/56  easy · avg 71%         0.1%  blunt · noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/mohit67890__imajev-4b/712891d1192c6491441a19bdea254d8a6e1048d0/DecisionBench.json">DecisionBench v1 · routing triage…</a>   91.8%  █▁···▁·▂▆▅▂● beats 56/56  medium · avg 43%       0.0%  blunt · at its level · noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/mohit67890__imajev-4b/712891d1192c6491441a19bdea254d8a6e1048d0/DecisionBench.json">DecisionBench v1 · routing triage…</a>   91.8%  █▁···▁·▂▆▅▂● beats 56/56  medium · avg 44%       0.0%  blunt · at its level · noisy
 </pre>
 
 </details>
@@ -62,7 +62,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="decisionbench-results-20261031"></a><a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/mohit67890__imajev-4b/712891d1192c6491441a19bdea254d8a6e1048d0/DecisionBench.json">Hanno Labs DecisionBench v1 reviewed re…</a>       27   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 57.3
+weighted average                                   = 57.2
 </pre>
 
 <sub>Licences: Hanno Labs DecisionBench v1 reviewed results ([CC0 1.0](../../licenses/decisionbench-results-CC0.txt))</sub>

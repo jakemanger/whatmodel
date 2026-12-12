@@ -68,7 +68,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   68.1%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 144/276  medium · avg 72%        2.3%  at its level · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   90.5%  ▁▁▂▃●▄█▆▃▂▂▁ beats 26/140   very easy · avg 94%     1.0%  blunt · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 12/173   very hard · avg 5.6%    0.1%  sharp · too hard for it · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         15.2%  ▁▁▁▁▂▃▅▆▇██▂ beats 0/358    hard · avg 39%             —  failed run: Below the 25% guess rate, w…
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         15.2%  ▁▁▁▁▂▃▅▆▆██▂ beats 0/361    hard · avg 39%             —  failed run: Below the 25% guess rate, w…
 </pre>
 
 </details>

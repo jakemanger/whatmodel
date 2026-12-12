@@ -47,9 +47,9 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                        result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">AIME 2026 (maker)</a>            95.8%  ▁▁▁▂▂▂▅█●▂·▁ beats 51/57  medium · avg 61%     12%  sharp · maxed out · small run
+<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">AIME 2026 (maker)</a>            95.8%  ▁▁▁▂▂▂▅█●▂·▁ beats 52/58  medium · avg 61%     12%  sharp · maxed out · small run
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">IMO-AnswerBench (maker)</a>      86.1%  ▁▁·▁▁▁▄▆█●▄▃ beats 36/46  medium · avg 41%     10%  small run
-<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">HMMT February 2026 (maker)</a>   93.5%  ▃▃▁▄▇▇██▇●▃▃ beats 36/40  medium · avg 44%     10%  sharp · small run
+<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">HMMT February 2026 (maker)</a>   93.5%  ▂▂▁▃▆▆▇█▆●▂▂ beats 37/41  medium · avg 44%     10%  sharp · small run
 </pre>
 
 </details>

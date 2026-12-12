@@ -30,7 +30,7 @@ Beats [Muse Spark 1.1](muse-spark-1-1.md) here, though they rank higher overall.
 <pre>
 test                                     result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.1210 IPS  ▁▁▁●▄█▂▂▂▁▁▁ beats 9/76   avg -0.489 IPS       25%  sharp
-<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=3">Terminal-Bench 2.1 (maker)</a>                82.9%  ▁·▁·▁▁▄▃▅█●█ beats 57/75  hard · avg 28%      5.8%  sharp · small run
+<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=3">Terminal-Bench 2.1 (maker)</a>                82.9%  ▁·▁·▁▁▄▃▅█●█ beats 58/77  hard · avg 28%      5.8%  sharp · small run
 <a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">JobBench (maker)</a>                          61.6%  ▃······▃·●▅▃ beats 2/7    hard · avg 27%      3.8%  at its level
 <a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">DeepSearchQA (maker)</a>                      85.9%  ▅··▃▃··▃●··█ beats 5/8    medium · avg 56%    2.6%  small run
 </pre>

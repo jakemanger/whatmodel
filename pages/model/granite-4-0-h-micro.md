@@ -28,7 +28,7 @@ Trails [Granite 4.0 Micro 3B](granite-4-0-micro.md) here, though they rank lower
 
 <pre>
 test             result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">BFCL v3 (maker)</a>   57.6%  ▁▁▁▁▁▃▅●▇▅▄▁ beats 84/174  medium · avg 60%    1.3%  blunt · at its level
+<a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">BFCL v3 (maker)</a>   57.6%  ▁▁▁▁▁▃▅●▇▅▄▁ beats 84/175  medium · avg 60%    1.3%  blunt · at its level
 </pre>
 
 </details>
@@ -84,7 +84,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">BIG-Bench Hard (maker)</a>               69.4%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 112/156  easy · avg 75%         7.0%  sharp · at its level
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">MMLU (maker)</a>                         67.4%  ▁▁▁▁▁▂▂▅●▇▆▄ beats 122/223  medium · avg 73%       6.7%  at its level
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">GPQA (subset unspecified) (maker)</a>    32.1%  ▂▁▂▂▄●▆▃▅█▃▃ beats 27/108   very hard · avg 36%    6.6%  sharp
-<a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">MMLU-Pro (maker)</a>                     43.5%  ▁▁·▁▁▁●▂▄▅█▁ beats 35/199   medium · avg 51%       4.9%  at its level
+<a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">MMLU-Pro (maker)</a>                     43.5%  ▁▁·▁▁▁●▂▄▅█▁ beats 35/200   medium · avg 51%       4.9%  at its level
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">INCLUDE (maker)</a>                      50.5%  ▂····▂●▅▄▄█▄ beats 5/37     medium · avg 57%       4.0%  at its level
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">MMMLU (maker)</a>                        55.2%  ▂▁▁▂▂▂●▅▅█▇▂ beats 12/48    medium · avg 63%       3.6%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   67.7%  ▃·▁▁▂▁▂▅●▇▄▁ beats 43/100   medium · avg 68%       1.5%  sharp · at its level · noisy

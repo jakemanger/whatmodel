@@ -63,7 +63,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">GPQA Diamond (maker)</a>                 91.0%  ▁▁▁▁▂▃▅▆▇█●▂ beats 308/358  hard · avg 41%           26%  sharp
+<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">GPQA Diamond (maker)</a>                 91.0%  ▁▁▁▁▂▃▅▆▆█●▂ beats 310/361  hard · avg 41%           26%  sharp
 <a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">Humanity's Last Exam (maker)</a>         36.5%  ▁▁▁▄▆▆▅█●▂▂▁ beats 94/120   very hard · avg 5.6%     16%  at its level
 <a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">IFBench (aggregation unspecified)…</a>   81.5%  ▅▃▁▄▅▁▃▅█●▁▁ beats 90/92    medium · avg 45%        7.1%  typical
 </pre>

@@ -6,7 +6,7 @@
 
 com-kotobalabs · 0.43401216B params · apache-2.0
 
-**score 24.2** ±1.5 · #498 of 534 · from 29 benchmark results across 2 sources
+**score 24.2** ±1.5 · #499 of 535 · from 29 benchmark results across 2 sources
 
 ## What it's good at
 
@@ -40,18 +40,18 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/com-kotobalabs__open-jev-deberta-v3-large/19bf9a64815add579fbf6c907bef584d9277a8e4/DecisionBench.json">DecisionBench v1 · risk scoring (…</a>   53.0%  ▁▁·▁▂▂▁●▃█▇▃ beats 17/56  medium · avg 64%       1.9%  blunt · at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/com-kotobalabs__open-jev-deberta-v3-large/19bf9a64815add579fbf6c907bef584d9277a8e4/DecisionBench.json">DecisionBench v1 · reasoning (all…</a>   29.7%  ▂·▁●▆█▅▃▃▂▁▁ beats 5/56   medium · avg 56%       1.0%  at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/com-kotobalabs__open-jev-deberta-v3-large/19bf9a64815add579fbf6c907bef584d9277a8e4/DecisionBench.json">DecisionBench v1 · retrieval veri…</a>   59.9%  █▁●▁▁▁▁▁▂▅▁▁ beats 24/56  easy · avg 76%         0.9%  at its level · noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/com-kotobalabs__open-jev-deberta-v3-large/19bf9a64815add579fbf6c907bef584d9277a8e4/DecisionBench.json">DecisionBench v1 · retrieval rank…</a>   11.0%  ▁▁·▁▁▂●▂▃▁▁█ beats 14/56  medium · avg 40%       0.9%  noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/com-kotobalabs__open-jev-deberta-v3-large/19bf9a64815add579fbf6c907bef584d9277a8e4/DecisionBench.json">DecisionBench v1 · retrieval rank…</a>   11.0%  ▁▁·▁▁▂●▂▃▁▁█ beats 14/56  medium · avg 41%       0.9%  noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/com-kotobalabs__open-jev-deberta-v3-large/19bf9a64815add579fbf6c907bef584d9277a8e4/DecisionBench.json">DecisionBench v1 · target selecti…</a>   10.0%  ▁▁·▁▁▁▃●▂▁▁█ beats 19/56  hard · avg 33%         0.9%  noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/com-kotobalabs__open-jev-deberta-v3-large/19bf9a64815add579fbf6c907bef584d9277a8e4/DecisionBench.json">DecisionBench v1 · document workf…</a>   66.5%  █▄▃●▁▃▂▂▁·▁▁ beats 36/56  easy · avg 68%         0.8%  blunt · at its level
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/com-kotobalabs__open-jev-deberta-v3-large/19bf9a64815add579fbf6c907bef584d9277a8e4/DecisionBench.json">DecisionBench v1 · safety gating …</a>    0.0%  ●·····▆█▂▂▄▇ beats 0/56   easy · avg 80%         0.6%  at its level · noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/com-kotobalabs__open-jev-deberta-v3-large/19bf9a64815add579fbf6c907bef584d9277a8e4/DecisionBench.json">DecisionBench v1 · safety gating …</a>    0.0%  ●·····▆█▂▂▄▇ beats 0/56   easy · avg 81%         0.6%  at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/com-kotobalabs__open-jev-deberta-v3-large/19bf9a64815add579fbf6c907bef584d9277a8e4/DecisionBench.json">DecisionBench v1 · guardrails mod…</a>   53.0%  ▁▁▁▂▆▃●█···▁ beats 30/56  medium · avg 54%       0.5%  blunt · at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/com-kotobalabs__open-jev-deberta-v3-large/19bf9a64815add579fbf6c907bef584d9277a8e4/DecisionBench.json">DecisionBench v1 · semantic filte…</a>   11.0%  ▁·●▁·▁▁█▂▃█▂ beats 1/56   easy · avg 73%         0.3%  blunt · at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/com-kotobalabs__open-jev-deberta-v3-large/19bf9a64815add579fbf6c907bef584d9277a8e4/DecisionBench.json">DecisionBench v1 · content modera…</a>    0.0%  ●····▃▅▃▂▂·█ beats 0/56   easy · avg 84%         0.3%  at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/com-kotobalabs__open-jev-deberta-v3-large/19bf9a64815add579fbf6c907bef584d9277a8e4/DecisionBench.json">DecisionBench v1 · context manage…</a>    0.0%  ●·····▁▇▆▁█▃ beats 0/56   easy · avg 75%         0.2%  blunt · at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/com-kotobalabs__open-jev-deberta-v3-large/19bf9a64815add579fbf6c907bef584d9277a8e4/DecisionBench.json">DecisionBench v1 · document class…</a>   11.0%  ▂▁·▂▁▁▁●▁▂▂█ beats 21/56  hard · avg 23%         0.2%  blunt · noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/com-kotobalabs__open-jev-deberta-v3-large/19bf9a64815add579fbf6c907bef584d9277a8e4/DecisionBench.json">DecisionBench v1 · entity alignme…</a>   40.1%  ▁·▁▄▇●▅▄▂▁▄█ beats 19/56  easy · avg 69%         0.2%  at its level · noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/com-kotobalabs__open-jev-deberta-v3-large/19bf9a64815add579fbf6c907bef584d9277a8e4/DecisionBench.json">DecisionBench v1 · entity alignme…</a>   40.1%  ▁·▁▄▇●▅▄▂▁▄█ beats 19/56  easy · avg 70%         0.2%  at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/com-kotobalabs__open-jev-deberta-v3-large/19bf9a64815add579fbf6c907bef584d9277a8e4/DecisionBench.json">DecisionBench v1 · function agent…</a>   49.9%  ▃▃▄▅●▂▅▄▃▄█▃ beats 23/56  easy · avg 71%         0.1%  blunt · at its level · noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/com-kotobalabs__open-jev-deberta-v3-large/19bf9a64815add579fbf6c907bef584d9277a8e4/DecisionBench.json">DecisionBench v1 · routing triage…</a>    1.4%  █●···▁·▂▆▅▂▂ beats 17/56  medium · avg 43%       0.0%  blunt · at its level · noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/com-kotobalabs__open-jev-deberta-v3-large/19bf9a64815add579fbf6c907bef584d9277a8e4/DecisionBench.json">DecisionBench v1 · routing triage…</a>    1.4%  █●···▁·▂▆▅▂▂ beats 17/56  medium · avg 44%       0.0%  blunt · at its level · noisy
 </pre>
 
 </details>
@@ -62,7 +62,7 @@ Beats [Jev 1.13](jev-1-13.md), [decider-2b (DecisionBench fa996cea)](decisionben
 
 <pre>
 test                                      result  vs the others in its run  difficulty       counts  why
-<a href="https://github.com/ickma2311/jev-baselines-eval/blob/3b828cb68992c00835b3f126a3d13534da875277/injection/results/b1_verdict.json">Chao Ma · confidence under author…</a>  0.5714 auroc  █····█·····● beats 2/2    avg 0.465 auroc    0.1%  blunt · small run
+<a href="https://github.com/ickma2311/jev-baselines-eval/blob/3b828cb68992c00835b3f126a3d13534da875277/injection/results/b1_verdict.json">Chao Ma · confidence under author…</a>  0.5714 auroc  █····█·····● beats 2/2    avg 0.466 auroc    0.1%  blunt · small run
 </pre>
 
 </details>

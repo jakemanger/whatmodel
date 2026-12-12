@@ -29,7 +29,7 @@ Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md) here, though the
 <pre>
 test                             result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">BFCL V4 (December 2025 archive)</a>   35.9%  ▁▁▁▂▆▆●▆█▂▄▃ beats 43/114  hard · avg 32%      2.1%  at its level
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">BFCL v3</a>                           52.2%  ▁▁▁▁▁▃●█▇▅▄▁ beats 50/174  medium · avg 58%    0.9%  blunt · at its level
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">BFCL v3</a>                           52.2%  ▁▁▁▁▁▃●█▇▅▄▁ beats 50/175  medium · avg 58%    0.9%  blunt · at its level
 </pre>
 
 </details>
@@ -61,7 +61,7 @@ test                              result  vs the others in its run   difficulty 
 
 <pre>
 test               result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/mistralai/Ministral-3-8B-Reasoning-2512/blob/81eaece1948f3875421d9a45bc55487d10e2d894/README.md">AIME 2025 (maker)</a>   85.0%  ▁·▁▁▂▃▅▇█●▃▁ beats 101/138  easy · avg 68%     15%  sharp · small run · several runs
+<a href="https://huggingface.co/mistralai/Ministral-3-8B-Reasoning-2512/blob/81eaece1948f3875421d9a45bc55487d10e2d894/README.md">AIME 2025 (maker)</a>   85.0%  ▁·▁▁▂▃▅▇█●▃▁ beats 101/139  easy · avg 68%     15%  sharp · small run · several runs
 <a href="https://huggingface.co/mistralai/Ministral-3-8B-Reasoning-2512/blob/81eaece1948f3875421d9a45bc55487d10e2d894/README.md">AIME 2024 (maker)</a>   89.8%  ▁▂·▂▁▂▂▄█▅●▁ beats 74/88    easy · avg 76%     12%  sharp · small run · several runs
 </pre>
 
@@ -71,7 +71,7 @@ test               result  vs the others in its run    difficulty      counts  w
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">GPQA Diamond</a>                         46.0%  ▁▁▁▁▂▃▅▆●██▂ beats 164/358  medium · avg 54%     23%  sharp · at its level · small run · seve…
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">GPQA Diamond</a>                         46.0%  ▁▁▁▁▂▃▅▆●██▂ beats 164/361  medium · avg 54%     23%  sharp · at its level · small run · seve…
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.4807  ▁▄▃▃▇●█▃▅▁▁▁ beats 14/30    avg 0.423            15%  sharp
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   48.1%  ▂▃▅▂▆▃●▅█▅▃▆ beats 13/34    medium · avg 42%    6.9%  blunt · at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   93.2%  ▂·▂▂·▂·▃▃·●▃ beats 10/14    easy · avg 81%      4.6%  typical

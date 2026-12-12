@@ -39,7 +39,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2606.15007v1">τ³-bench</a>                             69.7%  ▄····●·█·▄·█ beats 1/6    medium · avg 43%        1.1%  at its level · several runs
 <a href="https://arxiv.org/html/2606.02404v1">K-BrowseComp-Verified (Korean web…</a>   30.7%  ▃····█··▃●·▃ beats 6/8    very hard · avg 4.0%    1.0%  typical
 <a href="https://huggingface.co/zai-org/GLM-5.2/blob/cf457fa734ab149ffef225f80893eb38c6ff5cdc/README.md">Toolathlon (Tool Decathlon) (make…</a>   40.7%  ▂▂▄▂▄▄●▂█▆██ beats 11/27  very hard · avg 13%     1.0%  at its level · small run · several runs
-<a href="https://huggingface.co/zai-org/GLM-5.1/blob/26e1bd6e011feb778d25ae34b09b07074139d92d/README.md">Terminal-Bench 2.0 (maker)</a>           63.5%  ▁▁▃▃▆█▆▇●▁▂▂ beats 31/39  hard · avg 17%          0.8%  at its level · small run
+<a href="https://huggingface.co/zai-org/GLM-5.1/blob/26e1bd6e011feb778d25ae34b09b07074139d92d/README.md">Terminal-Bench 2.0 (maker)</a>           63.5%  ▁▁▃▃▅█▅▆●▁▂▂ beats 32/40  hard · avg 17%          0.8%  at its level · small run
 <a href="https://arxiv.org/html/2608.19741v4">Thinkingbox-bench pass@1 (507 sta…</a>   33.2%  ▅··▃·▃·●▃▅██ beats 6/15   very hard · avg 5.6%    0.7%  sharp · at its level
 <a href="https://arxiv.org/html/2609.31632v1">EEGAgentBench overall (tool-based…</a>   46.7%  ▂·▁▁··▇●█▂·▁ beats 14/25  hard · avg 29%          0.6%  blunt · at its level
 <a href="https://arxiv.org/abs/2610.00609v1">Legal Research Bench (agentic, al…</a>   27.6%  ▄█··▄▄▄●█·▄█ beats 6/12   very hard · avg 6.8%    0.5%  typical
@@ -47,7 +47,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2606.15007v1">τ³-bench telecom (tau2-bench ≥ v1…</a>   96.9%  ▄·▄···▄·●·█▄ beats 3/6    easy · avg 81%          0.4%  maxed out
 <a href="https://huggingface.co/zai-org/GLM-5.1/blob/26e1bd6e011feb778d25ae34b09b07074139d92d/README.md">BrowseComp with context managemen…</a>   79.3%  ▄·▄▂·█●·▆▄·▂ beats 9/15   medium · avg 47%        0.4%  small run
 <a href="https://arxiv.org/html/2605.22535v1">TerminalWorld-Verified (200 tasks…</a>   57.0%  ▄··▄·▄·●···▄ beats 3/5    hard · avg 29%          0.4%  blunt · at its level
-<a href="https://huggingface.co/zai-org/GLM-5.2/blob/cf457fa734ab149ffef225f80893eb38c6ff5cdc/README.md">SWE-bench Pro (maker)</a>                58.4%  ▄▂▂▂▄▂▆●·▂·▂ beats 11/16  hard · avg 33%          0.3%  blunt · at its level · small run
+<a href="https://huggingface.co/zai-org/GLM-5.2/blob/cf457fa734ab149ffef225f80893eb38c6ff5cdc/README.md">SWE-bench Pro (maker)</a>                58.4%  ▄▂▂▂▆▂▆●·▂·▂ beats 12/17  hard · avg 33%          0.3%  blunt · at its level · small run
 </pre>
 
 </details>
@@ -66,7 +66,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2606.15007v1">SciCode subproblems</a>                  47.7%  ▃····▃··●·▃▃ beats 2/6     hard · avg 20%          1.0%  at its level
 <a href="https://arxiv.org/html/2608.30181v1">SciCode (level unspecified)</a>          43.8%  ▄·····▄█●▄·▄ beats 4/6     hard · avg 17%          0.9%  at its level
 <a href="https://arxiv.org/html/2608.30181v1">LiveCodeBench v6 (Feb–May 2025)</a>      86.4%  ▄··█····▄▄·● beats 5/6     medium · avg 48%        0.8%  typical
-<a href="https://huggingface.co/zai-org/GLM-5.2/blob/cf457fa734ab149ffef225f80893eb38c6ff5cdc/README.md">SWE-bench Pro (maker)</a>                58.4%  ▄▂▂▂▄▂▆●·▂·▂ beats 11/16   hard · avg 33%          0.3%  blunt · at its level · small run
+<a href="https://huggingface.co/zai-org/GLM-5.2/blob/cf457fa734ab149ffef225f80893eb38c6ff5cdc/README.md">SWE-bench Pro (maker)</a>                58.4%  ▄▂▂▂▆▂▆●·▂·▂ beats 12/17   hard · avg 33%          0.3%  blunt · at its level · small run
 </pre>
 
 </details>
@@ -92,7 +92,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>            36.8%  ▁··▁▁▂●▄█▅▄▃ beats 27/102   very hard · avg 1.4%     11%  sharp · at its level
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0426_outputs/blob/31b49f173ea747a53fb613b8c8f24b6b4bdf6fcf/data/train-00000-of-00001.parquet">MathArena ArXivMath April 2026 (4…</a>   36.3%  ▁·····●██▄·▁ beats 4/20     very hard · avg 8.2%    3.9%  sharp · at its level
 <a href="https://arxiv.org/html/2608.30181v1">AIME 2026</a>                            95.4%  ▄·▄·▄▄··●··▄ beats 5/6      easy · avg 65%          2.7%  sharp · maxed out · small run · several…
-<a href="https://huggingface.co/zai-org/GLM-5.2/blob/cf457fa734ab149ffef225f80893eb38c6ff5cdc/README.md">HMMT February 2026 (maker)</a>           82.6%  ▃▃▁▄▇▇█●▇▃▃▃ beats 24/40    hard · avg 33%          2.1%  sharp · small run · several runs
+<a href="https://huggingface.co/zai-org/GLM-5.2/blob/cf457fa734ab149ffef225f80893eb38c6ff5cdc/README.md">HMMT February 2026 (maker)</a>           82.6%  ▂▂▁▃▆▆▇●▆▂▂▂ beats 24/41    hard · avg 33%          2.1%  sharp · small run · several runs
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0226_outputs/blob/92e08f2fb94f5fd7fdbf02b335f5ce6ff9a589a8/data/train-00000-of-00001.parquet">MathArena ArXivMath February 2026…</a>   39.1%  ▁▁▁▁█●▄▃▁▃·▃ beats 11/24    very hard · avg 9.9%    2.1%  at its level
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0326_outputs/blob/69bc5be7b2280c8521854515a981ed074aaa7b40/data/train-00000-of-00001.parquet">MathArena ArXivMath March 2026 (3…</a>   49.2%  █●▅·█▃▃·▅·▃▃ beats 3/14     hard · avg 18%          1.7%  at its level
 <a href="https://arxiv.org/html/2606.15007v1">IMO-AnswerBench</a>                      86.8%  ▄····▄·●▄·█▄ beats 2/6      medium · avg 42%        1.7%  small run · several runs

@@ -30,7 +30,7 @@ Beats [Muse Spark 1.1](muse-spark-1-1.md), [Qwen3.7 Max](qwen3-7-max.md), [GPT-5
 <pre>
 test                                     result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/46919c467f7f93d9609b668a283bcd20d87c28bc/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0768 IPS  ▁▁▁▃●█▂▂▂▁▁▁ beats 17/76  avg -0.489 IPS          6.2%  sharp
-<a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/guides/gemini-3-7-flash#whats-new">Terminal-Bench 2.1 (maker)</a>                73.0%  ▁·▁·▁▁▄▃▅█●█ beats 47/75  hard · avg 27%          3.3%  sharp · small run · several runs
+<a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/guides/gemini-3-7-flash#whats-new">Terminal-Bench 2.1 (maker)</a>                73.0%  ▁·▁·▁▁▄▃▅█●█ beats 47/77  hard · avg 27%          3.3%  sharp · small run · several runs
 <a href="https://arxiv.org/html/2609.38335v1">E2E-SWE (build a working codebase…</a>        11.7%  ●··▅··▃█▃▅▃▅ beats 0/12   very hard · avg 4.3%    1.6%  sharp · at its level
 <a href="https://deepmind.google/models/model-cards/gemini-3-7-flash/#evaluation">Terminal-Bench 3.0 (maker)</a>                 5.4%  ●·█··██···██ beats 0/5    very hard · avg 2.1%    0.5%  small run
 </pre>

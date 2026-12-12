@@ -6,7 +6,7 @@
 
 Shanghua Gao
 
-**score 43.9** ±2.3 · #379 of 534 · from 6 benchmark results across 1 source
+**score 43.9** ±2.3 · #379 of 535 · from 6 benchmark results across 1 source
 
 ## What it's good at
 

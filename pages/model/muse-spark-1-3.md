@@ -33,10 +33,10 @@ test                                    result  vs the others in its run  diffic
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0117 IPS  ▁▁▁▃▄●▂▂▂▁▁▁ beats 48/76  avg -0.489 IPS          8.1%  sharp
 <a href="https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/leaderboard/submissions/2026-09-30-meta-muse-spark-1-3-xhigh-muse-code.json">Terminal-Bench 4.0</a>                       14.5%  ▁····▁▄●▅▇██ beats 5/30   very hard · avg 0.6%    4.1%  sharp · at its level
 <a href="https://arxiv.org/html/2609.38335v1">E2E-SWE (build a working codebase…</a>       45.2%  ▃··▅··▃●▃▅▃▅ beats 6/12   very hard · avg 4.3%    2.2%  sharp · at its level
-<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=3">Terminal-Bench 2.1 (maker)</a>               88.8%  ▁·▁·▁▁▄▃▅█▆● beats 71/75  hard · avg 28%          1.7%  sharp · small run
+<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=3">Terminal-Bench 2.1 (maker)</a>               88.8%  ▁·▁·▁▁▄▃▅█▇● beats 73/77  hard · avg 28%          1.7%  sharp · small run
 <a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">JobBench (maker)</a>                         64.9%  ▃······▃·●▅▃ beats 3/7    hard · avg 27%          1.2%  at its level
 <a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">DeepSearchQA (maker)</a>                     90.3%  ▅··▃▃··▃▃··● beats 6/8    medium · avg 56%        0.8%  small run
-<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">DeepSWE v1.1 (resolved) (maker)</a>          75.4%  ▁····▂▁▁▅▆▆● beats 40/45                             —  not counted yet: no other model in the …
+<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">DeepSWE v1.1 (resolved) (maker)</a>          75.4%  ▁····▂▁▁▆▆▆● beats 42/47                             —  not counted yet: no other model in the …
 <a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">OSWorld 2.0, 2026.08.08 release (…</a>       66.9%  ●·····█·█··█ beats 0/3                               —  not counted yet: no other model in the …
 </pre>
 
@@ -50,7 +50,7 @@ Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Fable 5](claude-fable-5.md), [Muse 
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1651.6  ▁▂▃▂▅█▄▆█●▂▂ beats 122/147  avg 1005                6.2%  sharp
 <a href="https://arxiv.org/html/2609.38335v1">E2E-SWE (build a working codebase…</a>   45.2%  ▃··▅··▃●▃▅▃▅ beats 6/12     very hard · avg 4.3%    2.2%  sharp · at its level
-<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">DeepSWE v1.1 (resolved) (maker)</a>      75.4%  ▁····▂▁▁▅▆▆● beats 40/45                               —  not counted yet: no other model in the …
+<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">DeepSWE v1.1 (resolved) (maker)</a>      75.4%  ▁····▂▁▁▆▆▆● beats 42/47                               —  not counted yet: no other model in the …
 </pre>
 
 </details>

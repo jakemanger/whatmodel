@@ -32,7 +32,7 @@ test                               result  vs the others in its run    difficult
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SWE-bench Pro (split unspecified)</a>   19.8%  ▄···●···▄▄██ beats 1/7      very hard · avg 6.1%    7.7%  sharp
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">τ-bench Retail (maker)</a>              68.7%  ▁····▃·▂▇●▂▆ beats 19/28    medium · avg 47%        5.3%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">τ-bench Airline (maker)</a>             48.0%  ▁▁▁·▅▄▁█●▁▁▇ beats 19/28    hard · avg 30%          3.8%  at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">BFCL v3 (maker)</a>                     62.2%  ▁▁▁▁▁▃▅█●▅▄▁ beats 107/174  medium · avg 57%        1.5%  blunt · at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">BFCL v3 (maker)</a>                     62.2%  ▁▁▁▁▁▃▅█●▅▄▁ beats 107/175  medium · avg 57%        1.5%  blunt · at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">SWE-bench Live (maker)</a>              20.7%  ●··········█ beats 0/1                                 —  not counted yet: no other model in the …
 </pre>
 

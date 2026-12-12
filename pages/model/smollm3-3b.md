@@ -62,7 +62,7 @@ Beats [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gp
 
 <pre>
 test                            result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md#evaluation">AIME 2025 (maker)</a>                36.7%  ▁·▁▁▂▃●▇█▆▃▁ beats 25/138  medium · avg 54%    8.2%  sharp · at its level · small run
+<a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md#evaluation">AIME 2025 (maker)</a>                36.7%  ▁·▁▁▂▃●▇█▆▃▁ beats 25/139  medium · avg 54%    8.2%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2511.23404v1">MATH-500</a>                         73.6%  ▃····▃·●···▃ beats 3/5     easy · avg 80%      4.5%  at its level
 <a href="https://arxiv.org/html/2511.23404v1">GSM8K loose substring accuracy</a>   81.1%  █·█··●██···█ beats 2/5     easy · avg 84%      0.5%  blunt
 </pre>

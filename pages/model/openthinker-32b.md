@@ -39,7 +39,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [Mistral Medium 3.5 (128B)](mistral-mediu
 test               result  vs the others in its run   difficulty           counts  why
 <a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">AIME 2024 (maker)</a>   68.0%  ▁▂·▂▁▂▂●█▅▆▁ beats 36/88   medium · avg 57%        25%  sharp · at its level · several runs
 <a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">MATH-500 (maker)</a>    90.6%  ▁▃▂▃▆▇●▇█▄▂▁ beats 46/91   very easy · avg 85%     18%  several runs
-<a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">AIME 2025 (maker)</a>   49.3%  ▁·▁▁▂▃●▇█▆▃▁ beats 37/138  medium · avg 36%        16%  sharp · at its level
+<a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">AIME 2025 (maker)</a>   49.3%  ▁·▁▁▂▃●▇█▆▃▁ beats 37/139  medium · avg 36%        16%  sharp · at its level
 </pre>
 
 </details>
@@ -48,7 +48,7 @@ test               result  vs the others in its run   difficulty           count
 
 <pre>
 test                  result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">GPQA Diamond (maker)</a>   63.5%  ▁▁▁▁▂▃▅●▇██▂ beats 128/358  medium · avg 52%     36%  sharp · at its level · several runs
+<a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">GPQA Diamond (maker)</a>   63.5%  ▁▁▁▁▂▃▅●▆██▂ beats 128/361  medium · avg 52%     36%  sharp · at its level · several runs
 </pre>
 
 </details>

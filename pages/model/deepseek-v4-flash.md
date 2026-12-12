@@ -29,10 +29,10 @@ Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Muse Spark 1.1](muse-spark
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">Terminal-Bench 2.1 (maker)</a>           82.7%  ▁·▁·▁▁▄▃▅█●█ beats 56/75  hard · avg 31%          3.7%  sharp · small run · several runs
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">Terminal-Bench 2.1 (maker)</a>           82.7%  ▁·▁·▁▁▄▃▅█●█ beats 57/77  hard · avg 31%          3.7%  sharp · small run · several runs
 <a href="https://arxiv.org/html/2609.21562v2">GameLogicBench solve rate (72 God…</a>   31.9%  █▄·█·●·██▄·▄ beats 5/11   very hard · avg 5.7%    2.0%  at its level
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">Terminal-Bench 4.0 (maker)</a>            7.0%  ▁·▁··●▄▄▅█▇▃ beats 4/46   very hard · avg 0.4%    2.0%  sharp · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">DeepSWE v1.1 (resolved) (maker)</a>      54.4%  ▁····▂▁●▅▆▆█ beats 6/45   hard · avg 24%          1.5%  at its level · small run · several runs
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">DeepSWE v1.1 (resolved) (maker)</a>      54.4%  ▁····▂▁●▆▆▆█ beats 6/47   hard · avg 24%          1.5%  at its level · small run · several runs
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">Humanity's Last Exam with tools (…</a>   51.5%  ▁·▁▂▁▂▃▃●▅▄▁ beats 40/68  hard · avg 16%          1.2%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813/blob/72e1d3230f6c080a530b0a1d46f8eb4602340597/README.md">Toolathlon-Verified (maker)</a>          70.3%  ▁·▁▁▄▃··▁●█▇ beats 9/21   medium · avg 35%        1.1%  at its level · small run · several runs
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">Agents' Last Exam (pass@1, offici…</a>   25.2%  ●··········▄ beats 0/2    very hard · avg 7.5%    0.7%  at its level · small run
@@ -51,7 +51,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1582.4  ▁▂▃▂▅█▄▆●▆▂▂ beats 98/147  avg 1005                5.1%  sharp
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   77.9%  ▁▁▁▁·▁▂▃▅▃●▇ beats 29/49   hard · avg 18%          2.5%  sharp · at its level
 <a href="https://arxiv.org/html/2609.21562v2">GameLogicBench solve rate (72 God…</a>   31.9%  █▄·█·●·██▄·▄ beats 5/11    very hard · avg 5.7%    2.0%  at its level
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">DeepSWE v1.1 (resolved) (maker)</a>      54.4%  ▁····▂▁●▅▆▆█ beats 6/45    hard · avg 24%          1.5%  at its level · small run · several runs
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">DeepSWE v1.1 (resolved) (maker)</a>      54.4%  ▁····▂▁●▆▆▆█ beats 6/47    hard · avg 24%          1.5%  at its level · small run · several runs
 </pre>
 
 </details>

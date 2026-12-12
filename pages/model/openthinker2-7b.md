@@ -37,7 +37,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen
 
 <pre>
 test               result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">AIME 2025 (maker)</a>   33.3%  ▁·▁▁▂●▅▇█▆▃▁ beats 23/138  medium · avg 38%        29%  sharp · at its level · small run
+<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">AIME 2025 (maker)</a>   33.3%  ▁·▁▁▂●▅▇█▆▃▁ beats 23/139  medium · avg 38%        29%  sharp · at its level · small run
 <a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">AIME 2024 (maker)</a>   50.0%  ▁▂·▂▁▂●▄█▅▆▁ beats 24/88   medium · avg 54%        18%  sharp · at its level · small run
 <a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">MATH-500 (maker)</a>    88.4%  ▁▃▂▃▆●▅▇█▄▂▁ beats 40/91   very easy · avg 89%     14%  small run
 </pre>
@@ -48,7 +48,7 @@ test               result  vs the others in its run   difficulty           count
 
 <pre>
 test                  result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">GPQA Diamond (maker)</a>   49.3%  ▁▁▁▁▂▃●▆▇██▂ beats 86/358  medium · avg 52%     33%  sharp · at its level · small run
+<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">GPQA Diamond (maker)</a>   49.3%  ▁▁▁▁▂▃●▆▆██▂ beats 86/361  medium · avg 52%     33%  sharp · at its level · small run
 </pre>
 
 </details>

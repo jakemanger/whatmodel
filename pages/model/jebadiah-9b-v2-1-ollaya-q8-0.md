@@ -6,7 +6,7 @@
 
 frontier-infra · released 2026-10 · apache-2.0
 
-**score 51.6** ±3.4 · #289 of 534 · from 9 benchmark results across 1 source
+**score 51.6** ±3.4 · #290 of 535 · from 9 benchmark results across 1 source
 
 ## What it's good at
 
@@ -14,11 +14,11 @@ frontier-infra · released 2026-10 · apache-2.0
 
 <pre>
 task                   vs the others         rank  counts  tests
-knowledge &amp; reasoning  ▁▂▃▃▃●▆█▄▁·▁   #235 of 424     45%      5
+knowledge &amp; reasoning  ▁▂▃▃▃●▆█▃▁·▁   #236 of 425     45%      5
 workflows              ▁▁▁▂▁▂▂▆●▄▁▁    #46 of 114     50%      4
 </pre>
 
-<details><summary>knowledge &amp; reasoning · #235 of 424 · 45% of its score</summary>
+<details><summary>knowledge &amp; reasoning · #236 of 425 · 45% of its score</summary>
 
 Beats [OneJev1.6-4B](decision-onejev1-6-4b.md), [VLX-Decide 1.0 (2B, preview)](vlx-decide-1-0-2b.md), [Cerno 2B v1.0](decision-cerno-2b-v1-0.md) here, though they rank higher overall. Trails [razorback16 diffgemma (decision readout)](decision-razorback-one-read-3e296f08.md), [mmastrac diffgemma (decision readout)](decision-vllm-pr57250.md), [djev diffgemma (decision readout)](decision-djev.md) here, though they rank lower overall.
 

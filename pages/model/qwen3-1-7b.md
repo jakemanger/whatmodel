@@ -99,7 +99,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MMLU-Redux (maker)</a>                   73.9%  ▁▁▂●▂▄▄▅▆▇█▄ beats 7/71     easy · avg 81%          1.2%  at its level · small run
 <a href="https://arxiv.org/html/2604.25578v1">GlobalMMLU (Marco evaluation)</a>        46.3%  ▃··●▃··▅···█ beats 1/7      medium · avg 57%        1.1%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">MMMLU (Marco evaluation)</a>             49.0%  ▄···●·█·▄·▄█ beats 1/7      medium · avg 59%        1.0%  at its level
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MultiChallenge (maker)</a>               27.2%  ▁·●·▂▅█▃▆▃█▆ beats 1/37     medium · avg 36%        0.9%  at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MultiChallenge (maker)</a>               27.2%  ▁·●·▂▅█▃▇▃█▆ beats 1/38     medium · avg 36%        0.9%  at its level · small run
 <a href="https://arxiv.org/html/2604.25578v1">AGIEval (Marco suite unspecified)</a>    39.6%  ●··▄█▄··▄··█ beats 0/7      medium · avg 47%        0.9%  blunt · at its level
 <a href="https://arxiv.org/html/2606.05104v2">KINA (Knowledge Index of Noah's A…</a>   18.3%  ▁▁●▁▃▄█▆▄▅▂▃ beats 3/39     very hard · avg 22%     0.9%  typical
 <a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md#evaluation">Global-MMLU</a>                          62.3%  ▅●▃▃···▃▃▅█▃ beats 3/13     medium · avg 70%        0.9%  at its level · small run

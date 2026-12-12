@@ -71,8 +71,8 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiMo-V2.5 (310B-A15B)](mimo-v2
 
 <pre>
 test                        result  vs the others in its run    difficulty        counts  why
-<a href="https://arxiv.org/html/2603.19220v2">AIME 2025 (maker)</a>            89.1%  ▁·▁▁▂▃▅▇█●▃▁ beats 113/138  medium · avg 64%    8.8%  sharp
-<a href="https://arxiv.org/html/2603.19220v2">AIME 2026 (maker)</a>            89.9%  ▁▁▁▂▂▂●█▇▂·▁ beats 23/57    easy · avg 67%      6.7%  sharp
+<a href="https://arxiv.org/html/2603.19220v2">AIME 2025 (maker)</a>            89.1%  ▁·▁▁▂▃▅▇█●▃▁ beats 113/139  medium · avg 64%    8.8%  sharp
+<a href="https://arxiv.org/html/2603.19220v2">AIME 2026 (maker)</a>            89.9%  ▁▁▁▂▂▂●██▂·▁ beats 23/58    easy · avg 67%      6.7%  sharp
 <a href="https://arxiv.org/html/2603.19220v2">IMO-AnswerBench (maker)</a>      70.4%  ▁▁·▁▁▁●▆█▄▄▃ beats 11/46    medium · avg 44%    5.8%  at its level
 <a href="https://arxiv.org/html/2603.19220v2">HMMT February 2025 (maker)</a>   84.6%  ▁▁▁▂▁▅▅●█▇▁▃ beats 15/32    easy · avg 73%      3.2%  small run
 </pre>
@@ -99,11 +99,11 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2512.20848v1">MMLU-ProX (maker)</a>                    59.5%  ▁·▁▁●▂▁▃▃█▅▄ beats 3/36     medium · avg 55%        3.8%  at its level · small run · several runs
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>      45.8%  ▁··▁▁▂▂●▅▆█▆ beats 17/70    medium · avg 63%        3.6%  typical
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), val…</a>   69.2%  ▂··▂▂·●▆▆█·▄ beats 3/15     medium · avg 64%        2.9%  at its level
-<a href="https://arxiv.org/html/2603.19220v2">MultiChallenge (maker)</a>               38.5%  ▁·▁·▂●█▃▆▃█▆ beats 4/37     hard · avg 28%          2.1%  at its level · small run
+<a href="https://arxiv.org/html/2603.19220v2">MultiChallenge (maker)</a>               38.5%  ▁·▁·▂●█▃▇▃█▆ beats 4/38     hard · avg 28%          2.1%  at its level · small run
 <a href="https://arxiv.org/html/2603.19220v2">CL-bench (maker)</a>                     12.0%  ●··········▄ beats 0/2      very hard · avg 7.5%    1.1%  blunt · small run
 <a href="https://arxiv.org/html/2512.20848v1">miniF2F (pass@1) (maker)</a>             50.0%  ▃·█▅·····●·▃ beats 7/8      very hard · avg 15%     0.2%  blunt · noisy · small run
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   90.4%  ▁▂▁▂▅●▂▃▃▃▁▁ beats 50/100   very easy · avg 90%     0.0%  blunt
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16/blob/bf77c3174f68ad409e1c2aa60daeb46e32d1c606/README.md">MMLU-Pro (maker)</a>                     78.3%  ▁▁·▁▁▁▃▂▄●█▁ beats 123/199  medium · avg 55%           —  not counted yet: no other model in the …
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16/blob/bf77c3174f68ad409e1c2aa60daeb46e32d1c606/README.md">MMLU-Pro (maker)</a>                     78.3%  ▁▁·▁▁▁▃▂▄●█▁ beats 123/200  medium · avg 55%           —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16/blob/bf77c3174f68ad409e1c2aa60daeb46e32d1c606/README.md">Humanity's Last Exam (maker)</a>         10.6%  ▁▁▁▄●▆▅█▆▂▂▁ beats 22/120   very hard · avg 3.9%       —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16/blob/bf77c3174f68ad409e1c2aa60daeb46e32d1c606/README.md">GPQA (subset unspecified) (maker)</a>    73.0%  ▂▁▂▂▄▃▆▃▅●▃▃ beats 85/108   very hard · avg 32%        —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16/blob/bf77c3174f68ad409e1c2aa60daeb46e32d1c606/README.md">IFBench prompt-level (maker)</a>         71.5%  ▄·····▄●█▄▄▄ beats 2/8                                 —  not counted yet: no other model in the …

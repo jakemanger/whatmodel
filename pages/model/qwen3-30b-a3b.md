@@ -72,7 +72,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">AIME 2025 (maker)</a>                    70.9%  ▁·▁▁▂▃▅●█▆▃▁ beats 68/138  medium · avg 55%        6.3%  sharp · at its level · small run · seve…
+<a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">AIME 2025 (maker)</a>                    70.9%  ▁·▁▁▂▃▅●█▆▃▁ beats 68/139  medium · avg 55%        6.3%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">HMMT 2025 (edition unspecified) (…</a>   49.8%  ▃●▇▅▇▅▁·▁··▁ beats 8/32    medium · avg 36%        5.5%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">PolyMATH (maker)</a>                     46.1%  ▁···▃▁·●█▄▄▄ beats 7/23    medium · avg 35%        2.4%  at its level · small run · several runs
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             62.8%  ▃▃▄▃▃▃●▆█▄▃█ beats 91/223  very hard · avg 7.5%    1.4%  sharp · noisy
@@ -85,7 +85,7 @@ test                                result  vs the others in its run   difficult
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">GPQA (subset unspecified) (maker)</a>    65.8%  ▂▁▂▂▄▃▆▃▅●▃▃ beats 72/108   medium · avg 52%        6.7%  sharp · at its level · small run · seve…
-<a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">MMLU-Pro (maker)</a>                     78.5%  ▁▁·▁▁▁▃▂▄●█▁ beats 126/199  medium · avg 59%        4.1%  at its level · small run · several runs
+<a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">MMLU-Pro (maker)</a>                     78.5%  ▁▁·▁▁▁▃▂▄●█▁ beats 126/200  medium · avg 59%        4.1%  at its level · small run · several runs
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">MMLU-Redux (maker)</a>                   89.5%  ▁▁▂▁▂▄▄▅●▇█▄ beats 38/71    easy · avg 79%          3.6%  small run · several runs
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         61.7%  ▁▁▁▁▂▃▅●▅██▃ beats 89/236   hard · avg 39%          3.4%  sharp · at its level
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">INCLUDE (maker)</a>                      71.9%  ▂····▂▂▅▄●█▄ beats 20/37    medium · avg 59%        3.3%  at its level · small run · several runs

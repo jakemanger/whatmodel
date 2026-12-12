@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-10-06 · proprietary
 
-**score 57.2** ±0.9 · #203 of 534 · from 64 benchmark results across 10 sources
+**score 57.2** ±0.9 · #203 of 535 · from 64 benchmark results across 10 sources
 
 ## What it's good at
 
@@ -14,15 +14,15 @@ OpenAI · released 2026-10-06 · proprietary
 
 <pre>
 task                    vs the others          rank  counts  tests
-tools &amp; automation      ▁▁▁▁▁▂▂▄▅●▄▁   #184 of 411*    1.8%      2
-retrieval &amp; classific…  ▁▁▁▁▁▁▁▁▂●█▁    #218 of 419    9.1%      9
-language understanding  ▁▁▂▂▃▅▄●█▅·▁    #217 of 417    8.7%     12
-knowledge &amp; reasoning   ▁▂▃▃▃▅▆●▄▁·▁     #63 of 424     41%     14
+tools &amp; automation      ▁▁▁▁▁▁▂▄●█▁▁   #184 of 412*    1.8%      2
+retrieval &amp; classific…  ▁▁▁▁▁▁▁▁▃●▆▁    #219 of 420    9.1%      9
+language understanding  ▁▁▂▂▃▅▄●█▅·▁    #218 of 418    8.7%     12
+knowledge &amp; reasoning   ▁▂▃▃▃▅▆●▃▁·▁     #64 of 425     41%     14
 vision                  ▁···▁▁▂▃▅●█▅     #57 of 124     16%      6
 workflows               ▁▁▁▂▁▂▂▆█●▁▁     #12 of 114     23%     21
 </pre>
 
-<details><summary>tools &amp; automation · #184 of 411 · 1.8% of its score</summary>
+<details><summary>tools &amp; automation · #184 of 412 · 1.8% of its score</summary>
 
 Beats [mentat-Spice-4B](decision-mentat-spice-4b.md), [Sieve 27B v2](decision-sieve-27b-v2.md), [Adjudex-4B v7](decision-adjudex-4b-v7.md) here, though they rank higher overall. Trails [Valen-Decision 1.5 0.8B](decision-valen-1-5-0-8b.md), [Jev-Omni](decision-jev-omni.md), [MetaEncoder v1](decision-meta-encoder-v1.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                           result  vs the others in its run  difficulty     
 
 </details>
 
-<details><summary>retrieval &amp; classification · #218 of 419 · 9.1% of its score</summary>
+<details><summary>retrieval &amp; classification · #219 of 420 · 9.1% of its score</summary>
 
 Beats [liquamen (Gemma 4 31B)](decision-liquamen.md), [Chon-1.1-31B](decision-chon-1-1-31b.md), [Sieve 27B v2](decision-sieve-27b-v2.md) here, though they rank higher overall. Trails [DM-JEPA 1.1](decision-dm-jepa-1-1.md), [DecisionTune 1.0](decision-decisiontune-1-0.md), [vLLM-SR d3-edge (0.6B)](decision-vllm-sr-d3-edge.md) here, though they rank lower overall.
 
@@ -42,8 +42,8 @@ Beats [liquamen (Gemma 4 31B)](decision-liquamen.md), [Chon-1.1-31B](decision-ch
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: MIRACL pairwise…</a>   87.5%  ▂···▁··▃▄●█▇ beats 11/29  easy · avg 86%         2.1%  typical
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: MASSIVE intent …</a>   84.5%  ▄·▁·▁▃▃▃●▄▇▇ beats 13/29  easy · avg 80%         1.9%  typical
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-openai-gpt-6-luna-decisions-full.md">LeanMCP · scifact rank noul</a>          72.9%  ▂····▂···▃●█ beats 4/11   easy · avg 65%         1.5%  at its level
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-openai-gpt-6-luna-decisions-full.md">LeanMCP · nfcorpus rank noul</a>         36.8%  ▃▃·····▃●▅██ beats 3/11   hard · avg 31%         1.2%  blunt · at its level
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-openai-gpt-6-luna-decisions-full.md">LeanMCP · scifact rank noul</a>          72.9%  ▂····▂···▃●█ beats 4/11   easy · avg 66%         1.5%  at its level
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-openai-gpt-6-luna-decisions-full.md">LeanMCP · nfcorpus rank noul</a>         36.8%  ▃▃·····▃●▅██ beats 3/11   hard · avg 32%         1.3%  blunt · at its level
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: MIRACL rerank (…</a>   86.0%  ▁▂·▁▁·▂·▄●█▇ beats 12/29  easy · avg 82%         1.1%  typical
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: MASSIVE scenari…</a>   66.0%  ▃▁·▄▃●█▂▁▁·▃ beats 13/29  medium · avg 64%       0.8%  at its level
 <a href="https://huggingface.co/datasets/choyiny/decidebench/blob/09c3577ba8c502e3db4b263daec263b93779a977/README.md">DecideBench v1: support intent</a>      100.0%  ▃····▂▂·▃··● beats 6/10   very easy · avg 97%    0.3%  sharp · maxed out · noisy
@@ -53,13 +53,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>language understanding · #217 of 417 · 8.7% of its score</summary>
+<details><summary>language understanding · #218 of 418 · 8.7% of its score</summary>
 
 Trails [Nischay-1](decision-nischay-1.md), [Diorite G4 E4B v1.0](decision-diorite-g4-e4b-v1-0.md), [muria (Gemma 4 12B)](decision-muria.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/09c3577ba8c502e3db4b263daec263b93779a977/README.md">DecideBench v1: review sentiment</a>     96.0%  ▂··▂···▂▂█●▂ beats 8/10   very easy · avg 89%    1.8%  sharp · maxed out
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/09c3577ba8c502e3db4b263daec263b93779a977/README.md">DecideBench v1: review sentiment</a>     96.0%  ▂··▂···▂▂█●▂ beats 8/10   very easy · avg 90%    1.8%  sharp · maxed out
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: BoolQ (English)</a>    85.5%  ▁▁▁▃·▁●▃▇▇█▅ beats 6/29   easy · avg 87%         1.3%  typical
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: OSACT4 offensiv…</a>   93.5%  ▁······▁▃█●▄ beats 23/29  easy · avg 86%         1.3%  sharp
 <a href="https://huggingface.co/datasets/choyiny/decidebench/blob/09c3577ba8c502e3db4b263daec263b93779a977/README.md">DecideBench v1: content moderation</a>   98.0%  ▂··▂···▄▄▂·● beats 7/10   very easy · avg 88%    1.2%  sharp · noisy
@@ -75,16 +75,16 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>knowledge &amp; reasoning · #63 of 424 · 41% of its score</summary>
+<details><summary>knowledge &amp; reasoning · #64 of 425 · 41% of its score</summary>
 
 Beats [lg-decision-4B](decision-lg-decision-4b.md), [Valen-Decision 1.5 27B](decision-valen-1-5-27b.md), [SearchJev-27B](decision-searchjev-27b.md) here, though they rank higher overall. Trails [Solar Decide](solar-decide.md), [Clef-flash](clef-flash.md), [Clef-omni](clef-omni.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://github.com/etsabary/system-1-decision-benchmark/blob/5d7770b94824d273694be55a7d11da2666a15c50/README.md">Etsabary · 1342 text decisions</a>       56.5%  ▁··●·▃▅▁▃▂▂█ beats 1/24   medium · avg 55%        10%  sharp · at its level
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-openai-gpt-6-luna-decisions-full.md">LeanMCP · scienceqa text</a>             94.0%  ▄··▄█▄●▄·█▄▄ beats 6/11   very easy · avg 90%    3.3%  sharp · maxed out
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-openai-gpt-6-luna-decisions-full.md">LeanMCP · scienceqa text</a>             94.0%  ▄··▄█▄●▄·█▄▄ beats 6/11   very easy · avg 91%    3.3%  sharp · maxed out
 <a href="https://arxiv.org/html/2610.37229v1">Hallucination judging · Context i…</a>   64.0%  ●·▄···▄····█ beats 0/4    medium · avg 57%       3.1%  sharp · at its level
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-openai-gpt-6-luna-decisions-full.md">LeanMCP · medqa usmle</a>                87.5%  ▄▄▄·▄▄▄▄▄·●█ beats 9/11   easy · avg 76%         3.0%  typical
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-openai-gpt-6-luna-decisions-full.md">LeanMCP · medqa usmle</a>                87.5%  ▄▄▄·▄▄▄▄▄·●█ beats 9/11   easy · avg 77%         3.0%  typical
 <a href="https://arxiv.org/html/2610.29961v1">CaseHOLD · missing authority</a>         58.2%  ●···▄······█ beats 0/3    medium · avg 47%       3.0%  sharp · at its level
 <a href="https://arxiv.org/html/2610.37229v1">Hallucination judging · Instructi…</a>   54.2%  ●····█·▄···▄ beats 0/4    medium · avg 45%       2.9%  sharp · at its level
 <a href="https://github.com/oscarfreyer/decision-model-benchmark/blob/f7ef9e81cfdc89fb98e07cef8212d0778b015595/results/verified_exports/primary.csv">MedQA · Freyer et al. (first-vali…</a>   89.1%  █··▃▃·▃▃▃·▃● beats 11/11  easy · avg 76%         2.3%  typical
@@ -121,25 +121,25 @@ Beats [Nace.AI Drex Max v1 (27B)](decision-drex-max-v1.md), [Perplexity Decider 
 
 <pre>
 test                                               result  vs the others in its run  difficulty                counts  why
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-openai-gpt-6-luna-decisions-full.md">LeanMCP · mcpbench server routing</a>                   94.6%  █·█●█··▄···▄ beats 5/9    very easy · avg 87%         3.4%  sharp · maxed out
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-openai-gpt-6-luna-decisions-full.md">LeanMCP · mcpbench server routing</a>                   94.6%  █·█●█··▄···▄ beats 5/9    very easy · avg 87%         3.3%  sharp · maxed out
 <a href="https://decisionmodelhub.com/benchmarks/support-routing">Support routing · DecisionModelHub</a>                  94.0%  ▄······█···● beats 3/3    very easy · avg 86%         2.2%  sharp
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-openai-gpt-6-luna-decisions-full.md">LeanMCP · mcpmark server routing</a>                    48.8%  ▂··▂··▄●▂·▂▄ beats 7/11   medium · avg 41%            2.0%  at its level
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-openai-gpt-6-luna-decisions-full.md">LeanMCP · rewardbench2</a>                              71.3%  ▄▄▄·▄▄●▄█·█▄ beats 5/11   medium · avg 63%            1.9%  at its level
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-openai-gpt-6-luna-decisions-full.md">LeanMCP · mcpbench tool selection</a>                  100.0%  ▂··········● beats 5/9    very easy · avg 94%         1.7%  sharp · maxed out · noisy
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-openai-gpt-6-luna-decisions-full.md">LeanMCP · mcpbench tool selection</a>                  100.0%  ▂··········● beats 5/9    very easy · avg 95%         1.7%  sharp · maxed out · noisy
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: Typed decisions…</a>                  71.0%  ▁▁·▁▁▁▅▄●██▁ beats 15/29  easy · avg 66%              1.7%  blunt · at its level
 <a href="https://huggingface.co/datasets/choyiny/decidebench/blob/09c3577ba8c502e3db4b263daec263b93779a977/README.md">DecideBench v1: ticket triage</a>                       98.0%  ▄·····▂█·●·▂ beats 7/10   very easy · avg 93%         1.6%  sharp · maxed out
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-openai-gpt-6-luna-decisions-full.md">LeanMCP · aegis2 response</a>                           72.6%  ●··▃·▃·█··▅▅ beats 1/11   easy · avg 73%              1.6%  typical
 <a href="https://decisionmodelhub.com/benchmarks/support-urgency">Support urgency · DecisionModelHub</a>                  99.5%  █···█·····█● beats 3/3    very easy · avg 96%         1.5%  sharp · maxed out · noisy
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-openai-gpt-6-luna-decisions-full.md">LeanMCP · sst5</a>                      0.5424 ordinal levels  ▂·····▂▂●█▄▂ beats 3/11   avg 0.758 ordinal levels    1.1%  blunt
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-openai-gpt-6-luna-decisions-full.md">LeanMCP · sst5</a>                      0.5424 ordinal levels  ▂·····▂▂●█▄▂ beats 3/11   avg 0.757 ordinal levels    1.1%  blunt
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-openai-gpt-6-luna-decisions-full.md">LeanMCP · atbench500</a>                                87.8%  ▃··▅▅█··●··▅ beats 9/11   easy · avg 69%              1.1%  sharp · noisy
 <a href="https://huggingface.co/datasets/choyiny/decidebench/blob/09c3577ba8c502e3db4b263daec263b93779a977/README.md">DecideBench v1: returns policy</a>                      94.0%  ▃··▃··▃·▅▅●▃ beats 7/10   easy · avg 85%              0.9%  sharp · noisy
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-openai-gpt-6-luna-decisions-full.md">LeanMCP · mcpmark tool selection</a>                   100.0%  ▂··········● beats 5/11   very easy · avg 98%         0.9%  sharp · maxed out · noisy
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-openai-gpt-6-luna-decisions-full.md">LeanMCP · prompt injections</a>                         63.8%  ▂▂●▂█·▄▂···▂ beats 2/11   easy · avg 66%              0.8%  at its level
-<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch semantic lint · private (Yo…</a>               0.7746 J  █····▄█▄···● beats 6/7    avg 0.453 J                 0.3%  blunt
-<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch semantic lint · public (You…</a>               0.7196 J  █····▄█▄···● beats 6/7    avg 0.433 J                 0.2%  blunt
-<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch security detection · public…</a>               0.0966 J  █···▄▄···▄●█ beats 5/7    avg 0.082 J                 0.1%  blunt
+<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch semantic lint · private (Yo…</a>               0.7746 J  █····▄█▄···● beats 6/7    avg 0.454 J                 0.3%  blunt
+<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch semantic lint · public (You…</a>               0.7196 J  █····▄█▄···● beats 6/7    avg 0.434 J                 0.2%  blunt
+<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch security detection · public…</a>               0.0966 J  █···▄▄···▄●█ beats 5/7    avg 0.083 J                 0.1%  blunt
 <a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch bug detection · private (Yo…</a>               0.1110 J  ▅··▃▃█·····● beats 7/7    avg 0.054 J                 0.0%  blunt
-<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch bug detection · public (You…</a>               0.1003 J  █▄·█·▄▄····● beats 7/7    avg 0.051 J                 0.0%  blunt
+<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch bug detection · public (You…</a>               0.1003 J  █▄·█·▄▄····● beats 7/7    avg 0.052 J                 0.0%  blunt
 <a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch security detection · privat…</a>               0.0899 J  █▃▃··▃·▃···● beats 7/7    avg 0.043 J                 0.0%  blunt
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-openai-gpt-6-luna-decisions-full.md">LeanMCP · jailbreak classification</a>                  96.8%  ▂·▄··▂···●▆▂ beats 7/11   very easy · avg 95%         0.0%  blunt · maxed out · noisy
 </pre>
@@ -153,7 +153,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="leanmcp-jevbench-original-20261015"></a><a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-openai-gpt-6-luna-decisions-full.md">LeanMCP · JevBench</a>                             17   29% ▇▇▇▇
-<a name="system-one-bench-20261031"></a><a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results_vision.json">System One Bench</a>                               21   22% ▇▇▇
+<a name="system-one-bench-20261031"></a><a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results_vision.json">System One Bench</a>                               21   23% ▇▇▇
 <a name="etsabary-decision-benchmarks-20261030"></a><a href="https://github.com/etsabary/system-1-decision-benchmark/blob/5d7770b94824d273694be55a7d11da2666a15c50/README.md">Etsabary · decision benchmarks</a>                  2   16% ▇▇
 <a name="paper-2610.37229v1"></a><a href="https://arxiv.org/html/2610.37229v1">Decision Models as Judges for Hallucina…</a>        5   12% ▇
 <a name="decidebench-v1-20261031"></a><a href="https://huggingface.co/datasets/choyiny/decidebench/blob/09c3577ba8c502e3db4b263daec263b93779a977/README.md">DecideBench</a>                                     8    8% ▇

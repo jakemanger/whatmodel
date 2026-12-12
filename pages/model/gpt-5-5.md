@@ -33,7 +33,7 @@ test                                     result  vs the others in its run  diffi
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0050 IPS  ▁▁▁▃▄●▂▂▂▁▁▁ beats 36/76  avg -0.489 IPS          3.8%  sharp
 <a href="https://openai.com/index/gpt-5-6">SWE-bench Pro (split unspecified)…</a>        59.4%  ▁·▁▁▁▁▁▄●▁▁▁ beats 44/66  very hard · avg 4.6%    1.8%  sharp · at its level
 <a href="https://arxiv.org/html/2606.05405v2">Agents' Last Exam overall full-pa…</a>        21.1%  ▄···█▄▄▄█▄·● beats 10/10  very hard · avg 2.0%    1.7%  typical
-<a href="https://openai.com/index/gpt-5-6">Terminal-Bench 2.1 (maker)</a>                85.6%  ▁·▁·▁▁▄▃▅█▆● beats 65/75  hard · avg 25%          1.4%  sharp
+<a href="https://openai.com/index/gpt-5-6">Terminal-Bench 2.1 (maker)</a>                85.6%  ▁·▁·▁▁▄▃▅█▇● beats 67/77  hard · avg 25%          1.4%  sharp
 <a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/gpt-5-5_sierra_2026-05-05/submission.json">τ³-bench banking_knowledge (v1.0.…</a>        44.6%  ▃▃▂▃·▆▃▂█●▅▂ beats 21/25  very hard · avg 4.6%    1.3%  at its level
 <a href="https://openai.com/index/introducing-gpt-5-5">Humanity's Last Exam with tools (…</a>        52.2%  ▃·▃·▅····●·█ beats 5/8    very hard · avg 11%     1.3%  at its level
 <a href="https://arxiv.org/html/2606.02404v1">K-BrowseComp-Verified (Korean web…</a>        45.7%  ▃····█··▃█·● beats 8/8    very hard · avg 4.0%    1.2%  at its level

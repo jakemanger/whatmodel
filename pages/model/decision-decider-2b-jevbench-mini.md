@@ -6,7 +6,7 @@
 
 Mapika
 
-**score 45.7** ±2.3 · #356 of 534 · from 6 benchmark results across 1 source
+**score 45.7** ±2.3 · #356 of 535 · from 6 benchmark results across 1 source
 
 ## What it's good at
 

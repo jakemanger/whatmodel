@@ -25,7 +25,7 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (
 
 <pre>
 test             result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/blob/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/README.md#benchmarks">BFCL v3 (maker)</a>   62.3%  ▁▁▁▁▁▃▅█●▅▄▁ beats 109/174  medium · avg 58%     26%  blunt · at its level
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/blob/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/README.md#benchmarks">BFCL v3 (maker)</a>   62.3%  ▁▁▁▁▁▃▅█●▅▄▁ beats 109/175  medium · avg 58%     26%  blunt · at its level
 </pre>
 
 </details>
@@ -35,7 +35,7 @@ test             result  vs the others in its run    difficulty        counts  w
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/blob/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/README.md#benchmarks">RULER 64k (maker)</a>                    79.2%  ▁▁·▂·▂●▄█▂▁▁ beats 8/27   easy · avg 76%     36%  small run
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/blob/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/README.md#benchmarks">MultiChallenge (maker)</a>               33.7%  ▁·▁·●▅█▃▆▃█▆ beats 2/37   hard · avg 32%     32%  at its level · small run
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/blob/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/README.md#benchmarks">MultiChallenge (maker)</a>               33.7%  ▁·▁·●▅█▃▇▃█▆ beats 2/38   hard · avg 32%     32%  at its level · small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/blob/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/README.md#benchmarks">SysBench (aggregation unspecified…</a>   65.3%  ▄··●····▄··▄ beats 1/4                         —  not counted yet: no other model in the …
 </pre>
 

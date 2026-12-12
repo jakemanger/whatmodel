@@ -72,8 +72,8 @@ test                             result  vs the others in its run   difficulty  
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">GPQA Diamond (maker)</a>                 64.1%  ▁▁▁▁▂▃▅●▇██▂ beats 132/358  hard · avg 43%          10%  sharp · at its level · small run
-<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">MMLU-Pro (maker)</a>                     80.9%  ▁▁·▁▁▁▃▂▄▅●▁ beats 137/199  medium · avg 60%       5.8%  small run
+<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">GPQA Diamond (maker)</a>                 64.1%  ▁▁▁▁▂▃▅●▆██▂ beats 132/361  hard · avg 43%          10%  sharp · at its level · small run
+<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">MMLU-Pro (maker)</a>                     80.9%  ▁▁·▁▁▁▃▂▄▅●▁ beats 137/200  medium · avg 60%       5.8%  small run
 <a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/7b12ee6799a4735154be85170c53d7266b2de4e6/leaderboard.json">Icelandic LLM Leaderboard average…</a>   25.7%  ▂▂▄▂●▃▂▇▇█▇▁ beats 10/47    very hard · avg 14%    5.6%  at its level
 <a href="https://arxiv.org/html/2610.04118v1">LongSocialBench (full-context, 4-…</a>   42.0%  ▆▂·▄●·▂▂·▄▄▂ beats 9/16     very hard · avg 36%    5.1%  blunt
 <a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">IFBench (aggregation unspecified)…</a>   37.8%  ▅▃▁●▅▁▃▅█▇▁▁ beats 26/92    hard · avg 30%         4.3%  at its level · small run

@@ -26,7 +26,7 @@ math            ▁▁▃▆█▇●█▄▁▁▁      #233 of 559     15%   
 
 <pre>
 test                        result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/html/2412.16720v2#S5.SS8.SSS2">SWE-bench Verified (maker)</a>   41.3%  ▁▁▁▁▁▁▂●█▆▁▁ beats 28/144  hard · avg 20%       —  not counted yet: no other model in the …
+<a href="https://arxiv.org/html/2412.16720v2#S5.SS8.SSS2">SWE-bench Verified (maker)</a>   41.3%  ▁▁▁▁▁▁▂●█▆▁▁ beats 28/145  hard · avg 20%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -47,7 +47,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results_duo.csv">WebApp1K-Duo-React pass@1 (onekq-…</a>   65.2%  ▁··▁·▁▁▁▆●▇█ beats 21/45   hard · avg 31%          2.2%  at its level
 <a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results.csv">WebApp1K-React pass@1 (onekq-ai)</a>     95.2%  ▃▁▁█▁▄▅▃▄▇▁● beats 30/31   medium · avg 42%        0.9%  sharp · noisy
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">HumanEval (simple-evals) (maker)</a>     92.4%  ▆█▆●▂··▂···▂ beats 11/15   easy · avg 84%          0.8%  maxed out
-<a href="https://arxiv.org/html/2412.16720v2#S5.SS8.SSS2">SWE-bench Verified (maker)</a>           41.3%  ▁▁▁▁▁▁▂●█▆▁▁ beats 28/144  hard · avg 20%             —  not counted yet: no other model in the …
+<a href="https://arxiv.org/html/2412.16720v2#S5.SS8.SSS2">SWE-bench Verified (maker)</a>           41.3%  ▁▁▁▁▁▁▂●█▆▁▁ beats 28/145  hard · avg 20%             —  not counted yet: no other model in the …
 </pre>
 
 </details>

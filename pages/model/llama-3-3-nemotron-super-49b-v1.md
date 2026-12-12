@@ -59,7 +59,7 @@ Beats [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here,
 
 <pre>
 test               result  vs the others in its run   difficulty           counts  why
-<a href="https://arxiv.org/html/2505.00949v5">AIME 2025 (maker)</a>   60.0%  ▁·▁▁▂▃▅●█▆▃▁ beats 49/138  medium · avg 37%        18%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2505.00949v5">AIME 2025 (maker)</a>   60.0%  ▁·▁▁▂▃▅●█▆▃▁ beats 49/139  medium · avg 37%        18%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2505.00949v5">AIME 2024 (maker)</a>   67.5%  ▁▂·▂▁▂▂●█▅▆▁ beats 34/88   medium · avg 49%        15%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2505.00949v5">MATH-500 (maker)</a>    96.6%  ▁▃▂▃▆▇▅▇●▄▂▁ beats 69/91   very easy · avg 91%     11%  maxed out · small run
 </pre>
@@ -70,7 +70,7 @@ test               result  vs the others in its run   difficulty           count
 
 <pre>
 test                  result  vs the others in its run    difficulty      counts  why
-<a href="https://arxiv.org/html/2505.00949v5">GPQA Diamond (maker)</a>   66.7%  ▁▁▁▁▂▃▅●▇██▂ beats 146/358  hard · avg 47%     21%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2505.00949v5">GPQA Diamond (maker)</a>   66.7%  ▁▁▁▁▂▃▅●▆██▂ beats 146/361  hard · avg 47%     21%  sharp · at its level · small run
 </pre>
 
 </details>

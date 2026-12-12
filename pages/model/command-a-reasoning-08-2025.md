@@ -51,7 +51,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.m
 
 <pre>
 test               result  vs the others in its run   difficulty        counts  why
-<a href="https://cohere.com/blog/command-a-plus">AIME 2025 (maker)</a>   57.0%  ▁·▁▁▂▃▅●█▆▃▁ beats 45/138  medium · avg 47%     27%  sharp · at its level · small run
+<a href="https://cohere.com/blog/command-a-plus">AIME 2025 (maker)</a>   57.0%  ▁·▁▁▂▃▅●█▆▃▁ beats 45/139  medium · avg 47%     27%  sharp · at its level · small run
 </pre>
 
 </details>

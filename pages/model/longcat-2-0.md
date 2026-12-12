@@ -31,10 +31,10 @@ Beats [GPT-5 Pro](gpt-5-pro.md) here, though they rank higher overall. Trails [M
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">RWSearch (maker)</a>                     78.8%  ██●█··█····█ beats 2/5    medium · avg 46%         12%  typical
 <a href="https://arxiv.org/html/2609.31632v1">EEGAgentBench overall (tool-based…</a>   44.5%  ▂·▁▁··●▇█▂·▁ beats 9/25   hard · avg 29%           11%  blunt · at its level
-<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">Terminal-Bench 2.1 (maker)</a>           70.8%  ▁·▁·▁▁▄▃▅●▆█ beats 44/75  very hard · avg 7.8%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">Terminal-Bench 2.1 (maker)</a>           70.8%  ▁·▁·▁▁▄▃▅●▇█ beats 44/77  very hard · avg 7.8%       —  not counted yet: no other model in the …
 <a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">SWE-bench Multilingual (maker)</a>       77.3%  ▁··▂▂▃▆●▃▂▁▁ beats 53/69  hard · avg 18%             —  not counted yet: no other model in the …
 <a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">BrowseComp (maker)</a>                   79.9%  ▁·▃▁▁▃██▄●▄▄ beats 43/54  very hard · avg 12%        —  not counted yet: no other model in the …
-<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">SWE-bench Pro (maker)</a>                59.5%  ▄▂▂▂▄▂▆●·▂·▂ beats 14/16                             —  not counted yet: no other model in the …
+<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">SWE-bench Pro (maker)</a>                59.5%  ▄▂▂▂▆▂▆●·▂·▂ beats 15/17                             —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -44,7 +44,7 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                            result  vs the others in its run  difficulty      counts  why
 <a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">SWE-bench Multilingual (maker)</a>   77.3%  ▁··▂▂▃▆●▃▂▁▁ beats 53/69  hard · avg 18%       —  not counted yet: no other model in the …
-<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">SWE-bench Pro (maker)</a>            59.5%  ▄▂▂▂▄▂▆●·▂·▂ beats 14/16                       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">SWE-bench Pro (maker)</a>            59.5%  ▄▂▂▂▆▂▆●·▂·▂ beats 15/17                       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -87,7 +87,7 @@ test                result  vs the others in its run  difficulty           count
 
 <pre>
 test                      result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">GPQA Diamond (maker)</a>       88.9%  ▁▁▁▁▂▃▅▆▇█●▂ beats 278/358  hard · avg 40%       28%  sharp · small run
+<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">GPQA Diamond (maker)</a>       88.9%  ▁▁▁▁▂▃▅▆▆█●▂ beats 279/361  hard · avg 40%       28%  sharp · small run
 <a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">FORTE (AGI-Eval) (maker)</a>   73.2%  ▄···●·····▄█ beats 2/5      medium · avg 40%     13%  at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">WritingBench (maker)</a>       83.8%  ▁▁▁▂▁··●█▂▂▁ beats 9/21     medium · avg 56%     13%  typical
 </pre>

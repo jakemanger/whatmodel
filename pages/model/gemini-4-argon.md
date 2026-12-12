@@ -31,7 +31,7 @@ test                                    result  vs the others in its run  diffic
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.1280 IPS  ▁▁▁▃▄█▂▂●▁▁▁ beats 65/76  avg -0.489 IPS          8.0%  sharp
 <a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-13-4-0-0-gemini-4-argon-high-antigravity-cli-1-5-2.json">Terminal-Bench 4.0</a>                       54.9%  ▁····▁▄▇▅▇█● beats 25/30  very hard · avg 0.6%    5.0%  sharp · at its level
 <a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-13-4-1-0-gemini-4-argon-high-antigravity-cli-regrade.json">Terminal-Bench 4.1</a>                       55.5%  ▁▁▁··▄·▁▄█▄● beats 19/22  very hard · avg 1.1%    3.2%  sharp · at its level · noisy
-<a href="https://deepmind.google/models/gemini/#performance">DeepSWE v1.1 (resolved) (maker)</a>          77.9%  ▁····▂▁▁▅▆▆● beats 45/45  hard · avg 27%          0.9%  small run
+<a href="https://deepmind.google/models/gemini/#performance">DeepSWE v1.1 (resolved) (maker)</a>          77.9%  ▁····▂▁▁▆▆▆● beats 47/47  hard · avg 27%          0.9%  small run
 <a href="https://deepmind.google/models/model-cards/gemini-4-argon/">Agents' Last Exam (pass@1, offici…</a>       39.5%  █····▄·····● beats 3/3                               —  not counted yet: no other model in the …
 </pre>
 
@@ -44,7 +44,7 @@ Trails [GLM-5.4](glm-5-4.md), [Qwen4-Max](qwen4-max.md), [Claude Opus 5](claude-
 <pre>
 test                             result  vs the others in its run    difficulty      counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1684.8  ▁▂▃▂▅█▄▆█●▂▂ beats 130/147  avg 1005          6.1%  sharp
-<a href="https://deepmind.google/models/gemini/#performance">DeepSWE v1.1 (resolved) (maker)</a>   77.9%  ▁····▂▁▁▅▆▆● beats 45/45    hard · avg 27%    0.9%  small run
+<a href="https://deepmind.google/models/gemini/#performance">DeepSWE v1.1 (resolved) (maker)</a>   77.9%  ▁····▂▁▁▆▆▆● beats 47/47    hard · avg 27%    0.9%  small run
 </pre>
 
 </details>

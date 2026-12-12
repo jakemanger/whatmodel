@@ -29,7 +29,7 @@ Beats [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank higher overal
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Retail (maker)</a>               7.0%  ●····▂▁▃▆█▃▁ beats 0/44    hard · avg 31%      1.2%  small run
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">BFCL V4 (December 2025 archive) (…</a>   25.5%  ▁▁▁▂●▆▅▆█▂▄▃ beats 17/114  medium · avg 39%    1.1%  at its level · small run
-<a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">BFCL v3 (maker)</a>                      45.1%  ▁▁▁▁▁●▅█▇▅▄▁ beats 25/174  medium · avg 57%    0.7%  blunt · at its level · small run
+<a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">BFCL v3 (maker)</a>                      45.1%  ▁▁▁▁▁●▅█▇▅▄▁ beats 25/175  medium · avg 57%    0.7%  blunt · at its level · small run
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Telecom (maker)</a>             13.6%  ●█▄········█ beats 0/5     hard · avg 27%      0.7%  sharp · noisy
 </pre>
 
@@ -56,7 +56,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2604.25578v1">GSM8K</a>                                84.6%  █····●··▄·▄█ beats 3/7     very easy · avg 86%     10%  sharp
 <a href="https://arxiv.org/html/2511.23404v1">MATH-500 (maker)</a>                     74.2%  ▃····▃·●···▃ beats 4/5     easy · avg 80%         5.9%  at its level · several runs
 <a href="https://arxiv.org/html/2604.25578v1">MATH (subset unspecified)</a>            82.6%  █▄··●█▄····▄ beats 3/7     easy · avg 81%         5.1%  at its level
-<a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">AIME 2025 (maker)</a>                    20.0%  ▁·▁▁▂●▅▇█▆▃▁ beats 13/138  medium · avg 35%       4.4%  sharp · small run
+<a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">AIME 2025 (maker)</a>                    20.0%  ▁·▁▁▂●▅▇█▆▃▁ beats 13/139  medium · avg 35%       4.4%  sharp · small run
 <a href="https://arxiv.org/html/2604.25578v1">MGSM (Marco evaluation)</a>              56.5%  ▄·●·▄▄▄·▄··█ beats 1/7     easy · avg 69%         2.7%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">PolyMath (Marco evaluation)</a>          26.5%  ▄··▄●█··▄··▄ beats 3/7     hard · avg 29%         2.4%  typical
 <a href="https://arxiv.org/html/2511.23404v1">GSM8K loose substring accuracy (m…</a>   84.4%  █·█··██●···█ beats 4/5     easy · avg 84%         0.4%  blunt

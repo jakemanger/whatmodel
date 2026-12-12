@@ -6,7 +6,7 @@
 
 FINAL-Bench · 9.653104368B params · apache-2.0
 
-**score 47.2** ±1.6 · #338 of 534 · from 27 benchmark results across 1 source · † no independently run results verified
+**score 47.2** ±1.6 · #338 of 535 · from 27 benchmark results across 1 source · † no independently run results verified
 
 ## What it's good at
 
@@ -19,7 +19,7 @@ workflows  ▁▁▁▂▁▂▂●█▄▁▁   #74 of 114     99%     27
 
 <details><summary>workflows · #74 of 114 · 99% of its score</summary>
 
-Trails [Solar Decide Flash](solar-decide-flash.md), [Kev 4B r10](decision-kev-4b-r10.md), [InternLM Intern-Decision Qwen3.5-4B](decision-intern-decision-4b.md) here, though they rank lower overall.
+Trails [Solar Decide Flash](solar-decide-flash.md), [InternLM Intern-Decision Qwen3.5-4B](decision-intern-decision-4b.md), [Kev 4B r10](decision-kev-4b-r10.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
@@ -35,21 +35,21 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/FINAL-Bench__ZTC-Judge-9B/05d154a56b6d48ea7f2d999cabbafae3f26734b9/DecisionBench.json">DecisionBench v1 · rubric scoring…</a>   42.3%  ▁▁▅▅▃▃●█▃▃·▁ beats 27/56  medium · avg 48%       4.1%  at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/FINAL-Bench__ZTC-Judge-9B/05d154a56b6d48ea7f2d999cabbafae3f26734b9/DecisionBench.json">DecisionBench v1 · content classi…</a>   75.0%  ▁····▁▁▁▁▁▁● beats 26/56  easy · avg 77%         3.5%  at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/FINAL-Bench__ZTC-Judge-9B/05d154a56b6d48ea7f2d999cabbafae3f26734b9/DecisionBench.json">DecisionBench v1 · review scoring…</a>   46.0%  ▁······▂▃▅●█ beats 23/56  medium · avg 55%       2.7%  at its level
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/FINAL-Bench__ZTC-Judge-9B/05d154a56b6d48ea7f2d999cabbafae3f26734b9/DecisionBench.json">DecisionBench v1 · retrieval rank…</a>   35.0%  ▁▁·▁▁▂▃▂▃●▁█ beats 32/56  medium · avg 40%       2.1%  at its level · noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/FINAL-Bench__ZTC-Judge-9B/05d154a56b6d48ea7f2d999cabbafae3f26734b9/DecisionBench.json">DecisionBench v1 · retrieval rank…</a>   35.0%  ▁▁·▁▁▂▃▂▃●▁█ beats 32/56  medium · avg 41%       2.1%  at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/FINAL-Bench__ZTC-Judge-9B/05d154a56b6d48ea7f2d999cabbafae3f26734b9/DecisionBench.json">DecisionBench v1 · risk scoring (…</a>   55.0%  ▁▁·▁▂▂▁●▃█▇▃ beats 18/56  medium · avg 64%       1.9%  blunt · at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/FINAL-Bench__ZTC-Judge-9B/05d154a56b6d48ea7f2d999cabbafae3f26734b9/DecisionBench.json">DecisionBench v1 · target selecti…</a>   39.0%  ▁▁·▁▁▁▃▁▂▁●█ beats 34/56  hard · avg 33%         1.9%  at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/FINAL-Bench__ZTC-Judge-9B/05d154a56b6d48ea7f2d999cabbafae3f26734b9/DecisionBench.json">DecisionBench v1 · reasoning (all…</a>   41.3%  ▂·▁▁▆●▅▃▃▂▁▁ beats 23/56  medium · avg 56%       1.2%  at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/FINAL-Bench__ZTC-Judge-9B/05d154a56b6d48ea7f2d999cabbafae3f26734b9/DecisionBench.json">DecisionBench v1 · retrieval veri…</a>   86.3%  █▁▂▁▁▁▁▁▂●▁▁ beats 40/56  easy · avg 76%         0.8%  at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/FINAL-Bench__ZTC-Judge-9B/05d154a56b6d48ea7f2d999cabbafae3f26734b9/DecisionBench.json">DecisionBench v1 · document workf…</a>   56.8%  █▄●▁▁▃▂▂▁·▁▁ beats 28/56  easy · avg 68%         0.7%  blunt · at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/FINAL-Bench__ZTC-Judge-9B/05d154a56b6d48ea7f2d999cabbafae3f26734b9/DecisionBench.json">DecisionBench v1 · guardrails mod…</a>   61.5%  ▁▁▁▂▆▃▃●···▁ beats 37/56  medium · avg 54%       0.5%  blunt · at its level · noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/FINAL-Bench__ZTC-Judge-9B/05d154a56b6d48ea7f2d999cabbafae3f26734b9/DecisionBench.json">DecisionBench v1 · safety gating …</a>   97.0%  ▂·····▆█▂▂▄● beats 51/56  easy · avg 80%         0.4%  noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/FINAL-Bench__ZTC-Judge-9B/05d154a56b6d48ea7f2d999cabbafae3f26734b9/DecisionBench.json">DecisionBench v1 · safety gating …</a>   97.0%  ▂·····▆█▂▂▄● beats 51/56  easy · avg 81%         0.4%  noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/FINAL-Bench__ZTC-Judge-9B/05d154a56b6d48ea7f2d999cabbafae3f26734b9/DecisionBench.json">DecisionBench v1 · document class…</a>   37.0%  ▂▁·▂▁▁▁▄▁▂▂● beats 52/56  hard · avg 23%         0.3%  blunt · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/FINAL-Bench__ZTC-Judge-9B/05d154a56b6d48ea7f2d999cabbafae3f26734b9/DecisionBench.json">DecisionBench v1 · semantic filte…</a>   71.0%  ▁·▁▁·▁▁█▂●█▂ beats 27/56  easy · avg 73%         0.3%  blunt · at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/FINAL-Bench__ZTC-Judge-9B/05d154a56b6d48ea7f2d999cabbafae3f26734b9/DecisionBench.json">DecisionBench v1 · content modera…</a>   95.0%  ▁····▃▅▃▂●·█ beats 35/56  easy · avg 84%         0.2%  noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/FINAL-Bench__ZTC-Judge-9B/05d154a56b6d48ea7f2d999cabbafae3f26734b9/DecisionBench.json">DecisionBench v1 · context manage…</a>   87.0%  ▁·····▁▇▆▁●▃ beats 37/56  easy · avg 75%         0.2%  blunt · at its level · noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/FINAL-Bench__ZTC-Judge-9B/05d154a56b6d48ea7f2d999cabbafae3f26734b9/DecisionBench.json">DecisionBench v1 · entity alignme…</a>   69.2%  ▁·▁▄▇▄●▄▂▁▄█ beats 27/56  easy · avg 69%         0.2%  at its level · noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/FINAL-Bench__ZTC-Judge-9B/05d154a56b6d48ea7f2d999cabbafae3f26734b9/DecisionBench.json">DecisionBench v1 · entity alignme…</a>   69.2%  ▁·▁▄▇▄●▄▂▁▄█ beats 27/56  easy · avg 70%         0.2%  at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/FINAL-Bench__ZTC-Judge-9B/05d154a56b6d48ea7f2d999cabbafae3f26734b9/DecisionBench.json">DecisionBench v1 · function agent…</a>   74.8%  ▃▃▄▅▆▂●▄▃▄█▃ beats 28/56  easy · avg 71%         0.1%  blunt · at its level · noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/FINAL-Bench__ZTC-Judge-9B/05d154a56b6d48ea7f2d999cabbafae3f26734b9/DecisionBench.json">DecisionBench v1 · routing triage…</a>   52.0%  █▁···▁·▂●▅▂▂ beats 31/56  medium · avg 43%       0.0%  blunt · at its level · noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/FINAL-Bench__ZTC-Judge-9B/05d154a56b6d48ea7f2d999cabbafae3f26734b9/DecisionBench.json">DecisionBench v1 · routing triage…</a>   52.0%  █▁···▁·▂●▅▂▂ beats 31/56  medium · avg 44%       0.0%  blunt · at its level · noisy
 </pre>
 
 </details>

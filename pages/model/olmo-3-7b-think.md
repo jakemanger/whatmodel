@@ -72,7 +72,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   41.3%  ▂▃▅●▆▃█▅█▅▃▆ beats 6/34     medium · avg 42%    5.2%  blunt · at its level
 <a href="https://arxiv.org/html/2512.13961v2">AGIEval English (maker)</a>              81.5%  ▄····▄·●▄··█ beats 2/5      easy · avg 76%      3.2%  typical
 <a href="https://arxiv.org/html/2512.13961v2">ZebraLogic (maker)</a>                   66.5%  █▄····▄·●·▄▄ beats 4/6      medium · avg 53%    2.7%  at its level
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">GPQA Diamond</a>                         29.3%  ▁▁▁●▂▃▅▆▇██▂ beats 17/358   hard · avg 42%      2.6%  sharp · at its level · noisy
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">GPQA Diamond</a>                         29.3%  ▁▁▁●▂▃▅▆▆██▂ beats 17/361   hard · avg 42%      2.6%  sharp · at its level · noisy
 <a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">MMLU-Redux</a>                           71.3%  ▁▁●▁▂▄▄▅▆▇█▄ beats 3/71     easy · avg 77%      2.6%  at its level
 <a href="https://arxiv.org/html/2512.13961v2">PopQA (maker)</a>                        23.7%  ▄··█···●···█ beats 3/5      hard · avg 21%      2.1%  typical
 <a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified)…</a>   41.6%  █·██·●█····█ beats 3/5      medium · avg 36%    1.4%  at its level

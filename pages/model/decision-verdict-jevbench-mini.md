@@ -6,7 +6,7 @@
 
 Heman10x
 
-**score 30.5** ±2.0 · #460 of 534 · from 8 benchmark results across 2 sources
+**score 30.5** ±2.0 · #462 of 535 · from 8 benchmark results across 2 sources
 
 ## What it's good at
 
@@ -14,11 +14,11 @@ Heman10x
 
 <pre>
 task                vs the others          rank  counts  tests
-tools &amp; automation  ▁▁▁●▁▂▂▄▅█▄▁   #382 of 411*     13%      2
+tools &amp; automation  ▁▁▁●▁▁▂▄▄█▁▁   #383 of 412*     13%      2
 consistency         ▃·●▂·▅▃·▃▅▃█      #19 of 21     38%      5
 </pre>
 
-<details><summary>tools &amp; automation · #382 of 411 · 13% of its score</summary>
+<details><summary>tools &amp; automation · #383 of 412 · 13% of its score</summary>
 
 Trails [Prumo (rule-based engine)](decision-prumo.md), [JevK5 Lite](decision-jevk5-lite.md), [ClassOne Gemma 4 E2B](decision-classone-gemma4-e2b.md) here, though they rank lower overall.
 

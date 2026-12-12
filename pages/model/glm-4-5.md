@@ -29,7 +29,7 @@ Beats [o3-pro](o3-pro.md), [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://arxiv.org/html/2508.06471v1">SWE-bench Verified (maker)</a>           64.2%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 66/144   hard · avg 25%         4.1%  sharp · at its level · small run · seve…
+<a href="https://arxiv.org/html/2508.06471v1">SWE-bench Verified (maker)</a>           64.2%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 66/145   hard · avg 25%         4.1%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">τ²-bench Retail</a>                      69.3%  █···█·●·██·█ beats 2/5      medium · avg 36%       2.8%  at its level
 <a href="https://arxiv.org/html/2508.06471v1">BrowseComp (maker)</a>                   26.4%  ▁·▃▁●▃██▄▄▄▄ beats 8/54     very hard · avg 13%    1.9%  at its level · small run · several runs
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">τ²-bench Telecom</a>                     56.1%  █··██·●·█··█ beats 3/5      very hard · avg 10%    1.7%  sharp · at its level · noisy
@@ -38,7 +38,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">τ²-bench Airline</a>                     66.0%  ▄·····█··▄·● beats 4/5      hard · avg 29%         1.3%  at its level
 <a href="https://arxiv.org/html/2508.06471v1">τ-bench Airline (maker)</a>              60.4%  ▁▁▁·▅▄▁█▇▁▁● beats 27/28    hard · avg 31%         1.1%  at its level · small run
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-11-03/score/data_overall.csv">BFCL V4 (2025-11-03 archive, mode…</a>   72.0%  ▃··▅▃▃·▅·▃·● beats 10/10    hard · avg 34%         0.8%  at its level
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">BFCL v3</a>                              79.1%  ▁▁▁▁▁▃▅█▇▅▄● beats 174/174  medium · avg 61%       0.8%  blunt · at its level · small run · seve…
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">BFCL v3</a>                              79.1%  ▁▁▁▁▁▃▅█▇▅▄● beats 175/175  medium · avg 61%       0.8%  blunt · at its level · small run · seve…
 <a href="https://huggingface.co/zai-org/GLM-4.6/blob/be72194883d968d7923a07e2f61681ea9a2826d1/README.md">τ²-bench overall (weighted) (make…</a>   67.5%  ●··········█ beats 0/1                                —  not counted yet: no other model in the …
 </pre>
 
@@ -50,7 +50,7 @@ Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2508.06471v1">SWE-bench Verified (maker)</a>           64.2%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 66/144  hard · avg 25%      4.1%  sharp · at its level · small run · seve…
+<a href="https://arxiv.org/html/2508.06471v1">SWE-bench Verified (maker)</a>           64.2%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 66/145  hard · avg 25%      4.1%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">LiveCodeBench (version unspecifie…</a>   61.1%  ●······▄█▄·▄ beats 0/5     medium · avg 41%    2.2%  at its level
 <a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">LiveCodeBench v6 (Aug 2024–May 20…</a>   64.5%  ▄▄·●·····█·▄ beats 2/5     medium · avg 46%    1.2%  at its level
 <a href="https://huggingface.co/zai-org/GLM-4.6/blob/be72194883d968d7923a07e2f61681ea9a2826d1/README.md">LiveCodeBench v6 (window unspecif…</a>   63.3%  ▂▃▄▄▅●█▆▇▇▄▆ beats 27/72   medium · avg 41%    1.1%  at its level · small run
@@ -114,7 +114,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/spaces/zai-org/RPC-Bench/blob/e9313f371c1646c5c711581490e01fcf165ebfab/data/leaderboard.json">RPC-Bench overall, text input (Z.…</a>   25.7%  ▄··▄●·▄▄█·▄▄ beats 2/8      very hard · avg 12%     1.3%  typical
 <a href="https://arxiv.org/html/2508.06471v1">SimpleQA (maker)</a>                     26.4%  ▃▃▃▅▆▆▅█●▂▂█ beats 25/34    very hard · avg 7.9%    1.1%  small run
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">BeyondAIME</a>                           66.0%  █··●····▄··█ beats 2/5      medium · avg 43%        1.0%  at its level
-<a href="https://arxiv.org/html/2508.06471v1">MultiChallenge (maker)</a>               52.8%  ▁·▁·▂▅█▃●▃█▆ beats 18/37    hard · avg 28%          0.8%  at its level · small run
+<a href="https://arxiv.org/html/2508.06471v1">MultiChallenge (maker)</a>               52.8%  ▁·▁·▂▅█▃●▃█▆ beats 18/38    hard · avg 28%          0.8%  at its level · small run
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   96.3%  ▁▁▂▃▄▄█●▃▂▂▁ beats 93/140   very easy · avg 94%     0.1%  blunt · maxed out · noisy
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">miniF2F (pass@1)</a>                     10.9%  ●█······▄··▄ beats 0/5      very hard · avg 14%     0.1%  blunt · at its level · noisy
 <a href="https://arxiv.org/html/2508.06471v1">SysBench (ISR) (maker)</a>               81.0%  █··········● beats 1/1                                 —  not counted yet: no other model in the …

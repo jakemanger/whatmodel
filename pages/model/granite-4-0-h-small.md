@@ -26,7 +26,7 @@ math            ▁▁▃▅█●▅█▄▂▁▁   #259 of 459     22%      
 
 <pre>
 test             result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">BFCL v3 (maker)</a>   64.7%  ▁▁▁▁▁▃▅█▇●▄▁ beats 126/174  medium · avg 60%    0.7%  blunt · at its level
+<a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">BFCL v3 (maker)</a>   64.7%  ▁▁▁▁▁▃▅█▇●▄▁ beats 126/175  medium · avg 60%    0.7%  blunt · at its level
 </pre>
 
 </details>

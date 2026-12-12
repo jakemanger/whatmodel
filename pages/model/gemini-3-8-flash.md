@@ -31,12 +31,12 @@ Beats [Muse Wonder](muse-wonder.md), [GPT-5.5](gpt-5-5.md), [MiMo-V2.6-Pro](mimo
 test                                    result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0225 IPS  ▁▁▁▃▄●▂▂▂▁▁▁ beats 52/76  avg -0.489 IPS          5.2%  sharp
 <a href="https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/leaderboard/submissions/2026-09-01-gemini-gemini-3-8-flash-high-mini-swe-agent.json">Terminal-Bench 4.0</a>                       19.1%  ▁····▁▄●▅▇██ beats 8/30   very hard · avg 0.6%    2.6%  sharp · at its level
-<a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/guides/gemini-3-8-flash#whats-new">Terminal-Bench 2.1 (maker)</a>               90.8%  ▁·▁·▁▁▄▃▅█▆● beats 75/75  hard · avg 27%          2.5%  sharp · small run · several runs
+<a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/guides/gemini-3-8-flash#whats-new">Terminal-Bench 2.1 (maker)</a>               90.8%  ▁·▁·▁▁▄▃▅█▇● beats 77/77  hard · avg 27%          2.5%  sharp · small run · several runs
 <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/guides/gemini-3-8-flash#whats-new">SWE-bench Pro (split unspecified)…</a>       61.6%  ▁·▁▁▁▁▁▄●▁▁▁ beats 50/66  very hard · avg 5.8%    1.7%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2609.38335v1">E2E-SWE (build a working codebase…</a>       36.7%  ▃··▅··●█▃▅▃▅ beats 3/12   very hard · avg 4.3%    1.4%  sharp · at its level
 <a href="https://arxiv.org/html/2610.04432v2">Video2World V2WScore (coding agen…</a>       30.1%  █··●█·▄····▄ beats 2/6    very hard · avg 7.9%    1.0%  at its level
 <a href="https://arxiv.org/html/2609.38480v2">KlinikeBench strict pass@1 (333 i…</a>       18.9%  ▁▁·▁▁▁▁▅▃█●█ beats 18/27  very hard · avg 2.4%    0.8%  typical
-<a href="https://deepmind.google/models/model-cards/gemini-3-8-flash/#evaluation">DeepSWE v1.1 (resolved) (maker)</a>          73.7%  ▁····▂▁▁▅▆▆● beats 34/45  hard · avg 27%          0.7%  at its level · small run
+<a href="https://deepmind.google/models/model-cards/gemini-3-8-flash/#evaluation">DeepSWE v1.1 (resolved) (maker)</a>          73.7%  ▁····▂▁▁▆▆▆● beats 36/47  hard · avg 27%          0.7%  at its level · small run
 <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/guides/gemini-3-8-flash#whats-new">τ³-bench Banking (maker)</a>                 38.1%  ▂▂▂▆█▆▄█▆▄●▂ beats 25/27  very hard · avg 8.2%    0.3%  blunt · small run
 </pre>
 
@@ -52,7 +52,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   84.6%  ▁▁▁▁·▁▂▃▅▃█● beats 44/49    hard · avg 18%          1.7%  sharp
 <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/guides/gemini-3-8-flash#whats-new">SWE-bench Pro (split unspecified)…</a>   61.6%  ▁·▁▁▁▁▁▄●▁▁▁ beats 50/66    very hard · avg 5.8%    1.7%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2609.38335v1">E2E-SWE (build a working codebase…</a>   36.7%  ▃··▅··●█▃▅▃▅ beats 3/12     very hard · avg 4.3%    1.4%  sharp · at its level
-<a href="https://deepmind.google/models/model-cards/gemini-3-8-flash/#evaluation">DeepSWE v1.1 (resolved) (maker)</a>      73.7%  ▁····▂▁▁▅▆▆● beats 34/45    hard · avg 27%          0.7%  at its level · small run
+<a href="https://deepmind.google/models/model-cards/gemini-3-8-flash/#evaluation">DeepSWE v1.1 (resolved) (maker)</a>      73.7%  ▁····▂▁▁▆▆▆● beats 36/47    hard · avg 27%          0.7%  at its level · small run
 </pre>
 
 </details>

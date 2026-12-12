@@ -34,7 +34,7 @@ test                     result  vs the others in its run    difficulty         
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">Terminal-Bench Hard</a>        3.6%  ▂▅●▂▂▆▂▂█▅▅▂ beats 6/27     very hard · avg 2.2%    4.8%  sharp · too hard for it · small run
 <a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">τ-bench Retail (maker)</a>    62.8%  ▁····▃·▂▇●▂▆ beats 13/28    medium · avg 39%        3.2%  at its level · small run
 <a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">τ-bench Airline (maker)</a>   51.5%  ▁▁▁·▅▄▁█▇●▁▇ beats 22/28    hard · avg 28%          2.3%  at its level · small run
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">BFCL v3 (maker)</a>           63.9%  ▁▁▁▁▁▃▅█●▅▄▁ beats 120/174  medium · avg 57%        0.9%  blunt · at its level · small run
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">BFCL v3 (maker)</a>           63.9%  ▁▁▁▁▁▃▅█●▅▄▁ beats 120/175  medium · avg 57%        0.9%  blunt · at its level · small run
 </pre>
 
 </details>
@@ -82,7 +82,7 @@ test                        result  vs the others in its run  difficulty        
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">GPQA Diamond (maker)</a>                 75.4%  █···▄▄···●·█ beats 4/6      medium · avg 52%         11%  sharp · at its level
 <a href="https://aclanthology.org/2026.eacl-short.17.pdf">KCL-Essay vanilla</a>                    32.6%  ▁···▁▃▂●▂▃▃▂ beats 11/23    hard · avg 18%          5.4%  at its level
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">MMLU-Pro (maker)</a>                     81.8%  ▁▁·▁▁▁▃▂▄▅●▁ beats 143/199  medium · avg 63%        4.7%  typical
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">MMLU-Pro (maker)</a>                     81.8%  ▁▁·▁▁▁▃▂▄▅●▁ beats 143/200  medium · avg 63%        4.7%  typical
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   86.6%  ▂·▂▂·▂·●▃·█▃ beats 5/14     easy · avg 81%          3.9%  typical
 <a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-236B-A23B/blob/61e6d578eb102b578e5704e2916ac841df9eca0a/README.md#evaluation-results">Humanity's Last Exam (maker)</a>         10.6%  ▁▁▁▄●▆▅█▆▂▂▁ beats 21/120   very hard · avg 4.3%    2.9%  small run
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), val…</a>   79.7%  ▂··▂▂·▂▆▆●·▄ beats 11/15    medium · avg 64%        2.9%  at its level

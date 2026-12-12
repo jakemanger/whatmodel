@@ -29,7 +29,7 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (
 
 <pre>
 test                        result  vs the others in its run   difficulty           counts  why
-<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>           39.7%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 54/144  hard · avg 24%          10%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>           39.7%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 54/145  hard · avg 24%          10%  sharp · at its level · small run
 <a href="https://huggingface.co/zai-org/GLM-4.7-Flash/blob/7dd20894a642a0aa287e9827cb1a1f7f91386b67/README.md">BrowseComp (maker)</a>           42.8%  ▁·▃▁▁▃●█▄▄▄▄ beats 16/54   very hard · avg 12%       —  not counted yet: no other model in the …
 <a href="https://huggingface.co/zai-org/GLM-4.7-Flash/blob/7dd20894a642a0aa287e9827cb1a1f7f91386b67/README.md">τ²-bench aggregate (maker)</a>   79.5%  ▁▁▁·▁▁▃▃▃●█▁ beats 22/39   medium · avg 48%          —  not counted yet: no other model in the …
 </pre>
@@ -43,7 +43,7 @@ Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   14.9%  ▁●▁▁·▁▂▃▅▃█▇ beats 1/49    hard · avg 18%       12%  sharp · at its level
-<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>                   39.7%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 54/144  hard · avg 24%       10%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>                   39.7%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 54/145  hard · avg 24%       10%  sharp · at its level · small run
 <a href="https://huggingface.co/zai-org/GLM-4.7-Flash/blob/7dd20894a642a0aa287e9827cb1a1f7f91386b67/README.md">LiveCodeBench v6 (window unspecif…</a>   64.0%  ▂▃▄▄▅●█▆▇▇▄▆ beats 28/72   medium · avg 40%       —  not counted yet: no other model in the …
 </pre>
 
@@ -67,7 +67,7 @@ Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [M
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   58.3%  ▃▃▄▃▃▃●▆█▄▃█ beats 88/223   very hard · avg 7.5%     12%  sharp · at its level · noisy
-<a href="https://huggingface.co/zai-org/GLM-4.7-Flash/blob/7dd20894a642a0aa287e9827cb1a1f7f91386b67/README.md">AIME 2025 (maker)</a>          91.6%  ▁·▁▁▂▃▅▇█●▃▁ beats 120/138  medium · avg 43%           —  not counted yet: no other model in the …
+<a href="https://huggingface.co/zai-org/GLM-4.7-Flash/blob/7dd20894a642a0aa287e9827cb1a1f7f91386b67/README.md">AIME 2025 (maker)</a>          91.6%  ▁·▁▁▂▃▅▇█●▃▁ beats 120/139  medium · avg 43%           —  not counted yet: no other model in the …
 </pre>
 
 </details>

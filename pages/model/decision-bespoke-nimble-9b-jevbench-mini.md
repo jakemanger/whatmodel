@@ -6,7 +6,7 @@
 
 Bespoke Labs
 
-**score 51.2** ±2.4 · #295 of 534 · from 6 benchmark results across 1 source
+**score 51.2** ±2.4 · #296 of 535 · from 6 benchmark results across 1 source
 
 ## What it's good at
 

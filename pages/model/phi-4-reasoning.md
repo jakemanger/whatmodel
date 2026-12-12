@@ -66,7 +66,7 @@ test                        result  vs the others in its run  difficulty        
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2504.21318v1">GPQA Diamond (maker)</a>                 67.1%  ●··▄··▄···█▄ beats 1/6      hard · avg 44%       20%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.4815  ▁▄▃▃▇●█▃▅▁▁▁ beats 15/30    avg 0.423            14%  sharp
-<a href="https://arxiv.org/html/2504.21318v1">MMLU-Pro (maker)</a>                     74.3%  ▁▁·▁▁▁▃▂▄●█▁ beats 107/199  medium · avg 60%    8.6%  at its level · several runs
+<a href="https://arxiv.org/html/2504.21318v1">MMLU-Pro (maker)</a>                     74.3%  ▁▁·▁▁▁▃▂▄●█▁ beats 107/200  medium · avg 60%    8.6%  at its level · several runs
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   48.1%  ▂▃▅▂▆▃●▅█▅▃▆ beats 14/34    medium · avg 42%    6.6%  blunt · at its level
 <a href="https://arxiv.org/html/2504.21318v1">FlenQA (3K-token subset) (maker)</a>     97.7%  ▄···▄····▄·● beats 3/4      easy · avg 86%      3.8%  sharp · noisy · several runs
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   67.9%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 142/276  medium · avg 72%    1.5%  at its level · noisy

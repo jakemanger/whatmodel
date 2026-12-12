@@ -6,7 +6,7 @@
 
 Z.ai · released 2026-08-26 · 320B params
 
-**score 56.6** ±1.7 · comparison only: no current run option verified · from 27 benchmark results across 1 source · † no independently run results verified
+**score 56.5** ±1.7 · comparison only: no current run option verified · from 27 benchmark results across 1 source · † no independently run results verified
 
 ## What it's good at
 
@@ -34,7 +34,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/z-ai__glm-5.3-flash/openrouter-service-snapshot-2026-09-21-reasoning-aware-v1/DecisionBench.json">DecisionBench v1 · completion ass…</a>   90.0%  ▁▁▂▃▄·▂▁▁●█▂ beats 28/56  very easy · avg 90%    3.2%  sharp · maxed out
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/z-ai__glm-5.3-flash/openrouter-service-snapshot-2026-09-21-reasoning-aware-v1/DecisionBench.json">DecisionBench v1 · review scoring…</a>   59.0%  ▁······▂▃▅▇● beats 39/56  medium · avg 55%       3.1%  at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/z-ai__glm-5.3-flash/openrouter-service-snapshot-2026-09-21-reasoning-aware-v1/DecisionBench.json">DecisionBench v1 · content classi…</a>   80.0%  ▁····▁▁▁▁▁▁● beats 41/56  easy · avg 77%         3.0%  typical
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/z-ai__glm-5.3-flash/openrouter-service-snapshot-2026-09-21-reasoning-aware-v1/DecisionBench.json">DecisionBench v1 · retrieval rank…</a>   55.0%  ▁▁·▁▁▂▃▂▃▁▁● beats 36/56  medium · avg 40%       2.6%  at its level · noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/z-ai__glm-5.3-flash/openrouter-service-snapshot-2026-09-21-reasoning-aware-v1/DecisionBench.json">DecisionBench v1 · retrieval rank…</a>   55.0%  ▁▁·▁▁▂▃▂▃▁▁● beats 36/56  medium · avg 41%       2.6%  at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/z-ai__glm-5.3-flash/openrouter-service-snapshot-2026-09-21-reasoning-aware-v1/DecisionBench.json">DecisionBench v1 · target selecti…</a>   45.0%  ▁▁·▁▁▁▃▁▂▁▁● beats 39/56  hard · avg 33%         2.5%  at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/z-ai__glm-5.3-flash/openrouter-service-snapshot-2026-09-21-reasoning-aware-v1/DecisionBench.json">DecisionBench v1 · bounded extrac…</a>   95.2%  ▃▃▂·▁▁▁▁▁▁█● beats 50/56  very easy · avg 90%    2.4%  sharp · maxed out · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/z-ai__glm-5.3-flash/openrouter-service-snapshot-2026-09-21-reasoning-aware-v1/DecisionBench.json">DecisionBench v1 · risk scoring (…</a>   65.0%  ▁▁·▁▂▂▁▃▃●▇▃ beats 35/56  medium · avg 64%       2.0%  blunt · at its level
@@ -43,13 +43,13 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/z-ai__glm-5.3-flash/openrouter-service-snapshot-2026-09-21-reasoning-aware-v1/DecisionBench.json">DecisionBench v1 · retrieval veri…</a>   88.3%  █▁▂▁▁▁▁▁▂●▁▁ beats 53/56  easy · avg 76%         0.7%  noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/z-ai__glm-5.3-flash/openrouter-service-snapshot-2026-09-21-reasoning-aware-v1/DecisionBench.json">DecisionBench v1 · guardrails mod…</a>   64.0%  ▁▁▁▂▆▃▃●···▁ beats 54/56  medium · avg 54%       0.6%  blunt · at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/z-ai__glm-5.3-flash/openrouter-service-snapshot-2026-09-21-reasoning-aware-v1/DecisionBench.json">DecisionBench v1 · document class…</a>   35.0%  ▂▁·▂▁▁▁▄▁▂▂● beats 47/56  hard · avg 23%         0.4%  blunt · at its level · noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/z-ai__glm-5.3-flash/openrouter-service-snapshot-2026-09-21-reasoning-aware-v1/DecisionBench.json">DecisionBench v1 · safety gating …</a>   94.0%  ▂·····▆█▂▂●▇ beats 38/56  easy · avg 80%         0.4%  noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/z-ai__glm-5.3-flash/openrouter-service-snapshot-2026-09-21-reasoning-aware-v1/DecisionBench.json">DecisionBench v1 · safety gating …</a>   94.0%  ▂·····▆█▂▂●▇ beats 38/56  easy · avg 81%         0.4%  noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/z-ai__glm-5.3-flash/openrouter-service-snapshot-2026-09-21-reasoning-aware-v1/DecisionBench.json">DecisionBench v1 · semantic filte…</a>   90.0%  ▁·▁▁·▁▁█▂▃█● beats 54/56  easy · avg 73%         0.3%  blunt · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/z-ai__glm-5.3-flash/openrouter-service-snapshot-2026-09-21-reasoning-aware-v1/DecisionBench.json">DecisionBench v1 · context manage…</a>   89.5%  ▁·····▁▇▆▁●▃ beats 41/56  easy · avg 75%         0.2%  blunt · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/z-ai__glm-5.3-flash/openrouter-service-snapshot-2026-09-21-reasoning-aware-v1/DecisionBench.json">DecisionBench v1 · content modera…</a>  100.0%  ▁····▃▅▃▂▂·● beats 45/56  easy · avg 84%         0.2%  noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/z-ai__glm-5.3-flash/openrouter-service-snapshot-2026-09-21-reasoning-aware-v1/DecisionBench.json">DecisionBench v1 · entity alignme…</a>   78.0%  ▁·▁▄▇▄▅●▂▁▄█ beats 32/56  easy · avg 69%         0.2%  at its level · noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/z-ai__glm-5.3-flash/openrouter-service-snapshot-2026-09-21-reasoning-aware-v1/DecisionBench.json">DecisionBench v1 · entity alignme…</a>   78.0%  ▁·▁▄▇▄▅●▂▁▄█ beats 32/56  easy · avg 70%         0.2%  at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/z-ai__glm-5.3-flash/openrouter-service-snapshot-2026-09-21-reasoning-aware-v1/DecisionBench.json">DecisionBench v1 · function agent…</a>   83.1%  ▃▃▄▅▆▂▅●▃▄█▃ beats 32/56  easy · avg 71%         0.1%  blunt · at its level · noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/z-ai__glm-5.3-flash/openrouter-service-snapshot-2026-09-21-reasoning-aware-v1/DecisionBench.json">DecisionBench v1 · routing triage…</a>   54.2%  █▁···▁·▂●▅▂▂ beats 32/56  medium · avg 43%       0.0%  blunt · at its level · noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/z-ai__glm-5.3-flash/openrouter-service-snapshot-2026-09-21-reasoning-aware-v1/DecisionBench.json">DecisionBench v1 · routing triage…</a>   54.2%  █▁···▁·▂●▅▂▂ beats 32/56  medium · avg 44%       0.0%  blunt · at its level · noisy
 </pre>
 
 </details>
@@ -62,7 +62,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="decisionbench-results-20261031"></a><a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/z-ai__glm-5.3-flash/openrouter-service-snapshot-2026-09-21-reasoning-aware-v1/DecisionBench.json">Hanno Labs DecisionBench v1 reviewed re…</a>       27   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 56.6
+weighted average                                   = 56.5
 </pre>
 
 <sub>Licences: Hanno Labs DecisionBench v1 reviewed results ([CC0 1.0](../../licenses/decisionbench-results-CC0.txt))</sub>

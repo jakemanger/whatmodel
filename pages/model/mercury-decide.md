@@ -6,7 +6,7 @@
 
 Inception · proprietary
 
-**score 58.9** ±1.9 · #174 of 534 · from 23 benchmark results across 2 sources
+**score 58.9** ±1.9 · #174 of 535 · from 23 benchmark results across 2 sources
 
 ## What it's good at
 
@@ -14,13 +14,13 @@ Inception · proprietary
 
 <pre>
 task                    vs the others         rank  counts  tests
-retrieval &amp; classific…  ▁▁▁▁▁▁▁▁▂▅●▁    #99 of 419     24%      6
-language understanding  ▁▁▂▂▃▅▄●█▅·▁   #158 of 417     21%      9
+retrieval &amp; classific…  ▁▁▁▁▁▁▁▁▃█●▁   #100 of 420     24%      6
+language understanding  ▁▁▂▂▃▅▄●█▅·▁   #158 of 418     21%      9
 vision                  ▁···▁▁▂▃▅▅█●    #14 of 124     39%      5
 workflows               ▁▁▁▂▁▂▂▆●▄▁▁   #34 of 114*    7.0%      1
 </pre>
 
-<details><summary>retrieval &amp; classification · #99 of 419 · 24% of its score</summary>
+<details><summary>retrieval &amp; classification · #100 of 420 · 24% of its score</summary>
 
 Beats [Copernicus-31B](decision-copernicus-31b.md), [KnowLine 31B Gen1](decision-knowline-31b-gen1.md), [StartLux-Decision v1.1 27B](decision-startlux-decision-v1-1-27b-instant.md) here, though they rank higher overall. Trails [vLLM-SR vela3.1-fast (Vela 3.1, 0.4B)](decision-vela3-1-fast.md), [MoDe-L](decision-mode-l.md), [vLLM-SR d3-nano (2B)](decision-vllm-sr-d3-nano.md) here, though they rank lower overall.
 
@@ -36,7 +36,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>language understanding · #158 of 417 · 21% of its score</summary>
+<details><summary>language understanding · #158 of 418 · 21% of its score</summary>
 
 Beats [Starlord 2B v2.1 Preview](decision-starlord-2b-v2-1-preview.md), [Jev 1.14](jev-1-14.md), [LP-Decision-2B](decision-lp-decision-2b.md) here, though they rank higher overall. Trails [Decision 4B Preview (EpochEcho)](decision-epochecho-decision-4b-preview.md), [LatentMesh Blitz 4B v1](decision-latentmesh-blitz-4b-v1.md), [Cerno 9B v1.1](decision-cerno-9b-v11.md) here, though they rank lower overall.
 
@@ -85,8 +85,8 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                        result  vs the others in its run  difficulty         counts  why
-<a href="https://benchmarkheaven.com/api/decision-results/jevbench/v1.6.1/json">Benchmark Heaven jevbench v1.6.1:…</a>  65.9070 points  ▃···▃·▃▃█▅●█ beats 10/13  avg 43.677 points    5.6%  blunt
-<a href="https://benchmarkheaven.com/api/decision-results/jevbench/v1.6.1/json">Benchmark Heaven jevbench v1.6.1:…</a>  81.3434 points  ▂······▂●▂██ beats 3/13   avg 76.701 points    1.6%  blunt
+<a href="https://benchmarkheaven.com/api/decision-results/jevbench/v1.6.1/json">Benchmark Heaven jevbench v1.6.1:…</a>  65.9070 points  ▃···▃·▃▃█▅●█ beats 10/13  avg 43.859 points    5.6%  blunt
+<a href="https://benchmarkheaven.com/api/decision-results/jevbench/v1.6.1/json">Benchmark Heaven jevbench v1.6.1:…</a>  81.3434 points  ▂······▂●▂██ beats 3/13   avg 76.802 points    1.6%  blunt
 </pre>
 
 </details>

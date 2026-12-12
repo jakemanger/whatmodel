@@ -28,7 +28,7 @@ Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">SWE-bench Verified (maker)</a>           60.4%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 58/144  hard · avg 18%          7.6%  sharp · at its level
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">SWE-bench Verified (maker)</a>           60.4%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 58/145  hard · avg 18%          7.6%  sharp · at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">τ²-bench Retail (maker)</a>              71.3%  ▅···●·▃····▃ beats 4/6     medium · avg 42%        4.8%  at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">τ²-bench Telecom (maker)</a>             73.7%  ██··███···█● beats 6/6     very hard · avg 9.5%    4.4%  sharp · at its level · noisy
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">τ²-bench Airline (maker)</a>             58.0%  ▄·▄··▄···█●▄ beats 5/6     hard · avg 26%          3.2%  at its level
@@ -43,7 +43,7 @@ Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">SWE-bench Verified (maker)</a>           60.4%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 58/144  hard · avg 18%      7.6%  sharp · at its level
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">SWE-bench Verified (maker)</a>           60.4%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 58/145  hard · avg 18%      7.6%  sharp · at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">LiveCodeBench (version unspecifie…</a>   48.0%  █·······▄▄▄● beats 5/5     hard · avg 21%      6.6%  at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">MBPP+ (maker)</a>                        79.6%  ▃·····▃●▃··▃ beats 2/6     medium · avg 61%    4.4%  typical
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">HumanEval+ (maker)</a>                   88.4%  ▄▄●·····▄▄·█ beats 2/6     easy · avg 67%      4.1%  sharp · maxed out

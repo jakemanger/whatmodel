@@ -29,7 +29,7 @@ Beats [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109
 test                     result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">τ-bench Retail (maker)</a>    28.1%  ▁····●·▂▇█▂▆ beats 1/28    medium · avg 39%    7.1%  at its level · small run
 <a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">τ-bench Airline (maker)</a>   20.5%  ●▁▁·▅▄▁█▇▁▁▇ beats 0/28    hard · avg 28%      4.6%  small run
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">BFCL v3 (maker)</a>           52.9%  ▁▁▁▁▁▃▅●▇▅▄▁ beats 58/174  medium · avg 57%    2.3%  blunt · at its level · small run
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">BFCL v3 (maker)</a>           52.9%  ▁▁▁▁▁▃▅●▇▅▄▁ beats 58/175  medium · avg 57%    2.3%  blunt · at its level · small run
 </pre>
 
 </details>
@@ -62,7 +62,7 @@ test                        result  vs the others in its run  difficulty        
 <pre>
 test                             result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">GPQA Diamond (maker)</a>              52.0%  ●···▄▄···▄·█ beats 0/6     medium · avg 52%     23%  sharp · at its level
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">MMLU-Pro (maker)</a>                  59.3%  ▁▁·▁▁▁▃●▄▅█▁ beats 62/199  medium · avg 63%     13%  at its level
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">MMLU-Pro (maker)</a>                  59.3%  ▁▁·▁▁▁▃●▄▅█▁ beats 62/200  medium · avg 63%     13%  at its level
 <a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md#performance">MMLU-Redux (maker)</a>                71.5%  ▁▁●▁▂▄▄▅▆▇█▄ beats 4/71    easy · avg 80%      5.7%  at its level · small run
 <a href="https://aclanthology.org/2026.findings-acl.324.pdf">Thunder-KoNUBench symbol 0-shot</a>   26.5%  ●··········█ beats 0/1                            —  not counted yet: no other model in the …
 </pre>

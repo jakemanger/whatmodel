@@ -6,7 +6,7 @@
 
 KaLM-Embedding · 0.786029296B params · apache-2.0
 
-**score 14.7** ±1.7 · #525 of 534 · from 27 benchmark results across 1 source · † no independently run results verified
+**score 14.6** ±1.7 · #526 of 535 · from 27 benchmark results across 1 source · † no independently run results verified
 
 ## What it's good at
 
@@ -39,17 +39,17 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/KaLM-Embedding__KaLM-Reranker-V1-Nano-R2/3902d6453ea915007dcbf88fbc8a1d7dd5f8df10/DecisionBench.json">DecisionBench v1 · retrieval veri…</a>   49.1%  ●▁▂▁▁▁▁▁▂▅▁▁ beats 5/56   easy · avg 76%         1.2%  at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/KaLM-Embedding__KaLM-Reranker-V1-Nano-R2/3902d6453ea915007dcbf88fbc8a1d7dd5f8df10/DecisionBench.json">DecisionBench v1 · reasoning (all…</a>    9.9%  ●·▁▁▆█▅▃▃▂▁▁ beats 1/56   medium · avg 56%       1.1%  at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/KaLM-Embedding__KaLM-Reranker-V1-Nano-R2/3902d6453ea915007dcbf88fbc8a1d7dd5f8df10/DecisionBench.json">DecisionBench v1 · document workf…</a>   44.1%  ●▄▃▁▁▃▂▂▁·▁▁ beats 0/56   easy · avg 68%         1.0%  blunt · at its level
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/KaLM-Embedding__KaLM-Reranker-V1-Nano-R2/3902d6453ea915007dcbf88fbc8a1d7dd5f8df10/DecisionBench.json">DecisionBench v1 · safety gating …</a>   48.0%  ▂·····●█▂▂▄▇ beats 9/56   easy · avg 80%         0.8%  at its level · noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/KaLM-Embedding__KaLM-Reranker-V1-Nano-R2/3902d6453ea915007dcbf88fbc8a1d7dd5f8df10/DecisionBench.json">DecisionBench v1 · retrieval rank…</a>    0.0%  ●▁·▁▁▂▃▂▃▁▁█ beats 2/56   medium · avg 40%       0.7%  too hard for it · noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/KaLM-Embedding__KaLM-Reranker-V1-Nano-R2/3902d6453ea915007dcbf88fbc8a1d7dd5f8df10/DecisionBench.json">DecisionBench v1 · safety gating …</a>   48.0%  ▂·····●█▂▂▄▇ beats 9/56   easy · avg 81%         0.8%  at its level · noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/KaLM-Embedding__KaLM-Reranker-V1-Nano-R2/3902d6453ea915007dcbf88fbc8a1d7dd5f8df10/DecisionBench.json">DecisionBench v1 · retrieval rank…</a>    0.0%  ●▁·▁▁▂▃▂▃▁▁█ beats 2/56   medium · avg 41%       0.7%  too hard for it · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/KaLM-Embedding__KaLM-Reranker-V1-Nano-R2/3902d6453ea915007dcbf88fbc8a1d7dd5f8df10/DecisionBench.json">DecisionBench v1 · target selecti…</a>    3.0%  ▁▁·▁●▁▃▁▂▁▁█ beats 4/56   hard · avg 33%         0.7%  too hard for it · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/KaLM-Embedding__KaLM-Reranker-V1-Nano-R2/3902d6453ea915007dcbf88fbc8a1d7dd5f8df10/DecisionBench.json">DecisionBench v1 · guardrails mod…</a>   21.0%  ▁●▁▂▆▃▃█···▁ beats 2/56   medium · avg 54%       0.5%  blunt · at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/KaLM-Embedding__KaLM-Reranker-V1-Nano-R2/3902d6453ea915007dcbf88fbc8a1d7dd5f8df10/DecisionBench.json">DecisionBench v1 · semantic filte…</a>   38.0%  ▁·▁▁·▁●█▂▃█▂ beats 4/56   easy · avg 73%         0.4%  blunt · at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/KaLM-Embedding__KaLM-Reranker-V1-Nano-R2/3902d6453ea915007dcbf88fbc8a1d7dd5f8df10/DecisionBench.json">DecisionBench v1 · content modera…</a>   71.0%  ▁····▃▅●▂▂·█ beats 22/56  easy · avg 84%         0.4%  at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/KaLM-Embedding__KaLM-Reranker-V1-Nano-R2/3902d6453ea915007dcbf88fbc8a1d7dd5f8df10/DecisionBench.json">DecisionBench v1 · context manage…</a>   82.5%  ▁·····▁▇▆●█▃ beats 32/56  easy · avg 75%         0.3%  blunt · at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/KaLM-Embedding__KaLM-Reranker-V1-Nano-R2/3902d6453ea915007dcbf88fbc8a1d7dd5f8df10/DecisionBench.json">DecisionBench v1 · document class…</a>   15.0%  ▂▁·▂▁▁▁▄●▂▂█ beats 25/56  hard · avg 23%         0.2%  blunt · noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/KaLM-Embedding__KaLM-Reranker-V1-Nano-R2/3902d6453ea915007dcbf88fbc8a1d7dd5f8df10/DecisionBench.json">DecisionBench v1 · entity alignme…</a>   99.9%  ▁·▁▄▇▄▅▄▂▁▄● beats 53/56  easy · avg 69%         0.2%  at its level · noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/KaLM-Embedding__KaLM-Reranker-V1-Nano-R2/3902d6453ea915007dcbf88fbc8a1d7dd5f8df10/DecisionBench.json">DecisionBench v1 · entity alignme…</a>   99.9%  ▁·▁▄▇▄▅▄▂▁▄● beats 53/56  easy · avg 70%         0.2%  at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/KaLM-Embedding__KaLM-Reranker-V1-Nano-R2/3902d6453ea915007dcbf88fbc8a1d7dd5f8df10/DecisionBench.json">DecisionBench v1 · function agent…</a>   93.5%  ▃▃▄▅▆▂▅▄●▄█▃ beats 38/56  easy · avg 71%         0.2%  blunt · at its level · noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/KaLM-Embedding__KaLM-Reranker-V1-Nano-R2/3902d6453ea915007dcbf88fbc8a1d7dd5f8df10/DecisionBench.json">DecisionBench v1 · routing triage…</a>   51.7%  █▁···▁·▂●▅▂▂ beats 29/56  medium · avg 43%       0.0%  blunt · at its level · noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/KaLM-Embedding__KaLM-Reranker-V1-Nano-R2/3902d6453ea915007dcbf88fbc8a1d7dd5f8df10/DecisionBench.json">DecisionBench v1 · routing triage…</a>   51.7%  █▁···▁·▂●▅▂▂ beats 29/56  medium · avg 44%       0.0%  blunt · at its level · noisy
 </pre>
 
 </details>
@@ -62,7 +62,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="decisionbench-results-20261031"></a><a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/KaLM-Embedding__KaLM-Reranker-V1-Nano-R2/3902d6453ea915007dcbf88fbc8a1d7dd5f8df10/DecisionBench.json">Hanno Labs DecisionBench v1 reviewed re…</a>       27   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 14.7
+weighted average                                   = 14.6
 </pre>
 
 <sub>Licences: Hanno Labs DecisionBench v1 reviewed results ([CC0 1.0](../../licenses/decisionbench-results-CC0.txt))</sub>

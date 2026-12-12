@@ -27,7 +27,7 @@ Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md) here, though they rank highe
 <pre>
 test                                     result  vs the others in its run  difficulty      counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0541 IPS  ▁▁▁▃●█▂▂▂▁▁▁ beats 22/76  avg -0.489 IPS     56%  sharp
-<a href="https://www.minimax.io/blog/minimax-m31f">DeepSWE v1.1 (resolved) (maker)</a>           73.7%  ▁····▂▁▁▅▆▆● beats 33/45                       —  not counted yet: no other model in the …
+<a href="https://www.minimax.io/blog/minimax-m31f">DeepSWE v1.1 (resolved) (maker)</a>           73.7%  ▁····▂▁▁▆▆▆● beats 35/47                       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -39,7 +39,7 @@ Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8
 <pre>
 test                             result  vs the others in its run   difficulty  counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1583.0  ▁▂▃▂▅█▄▆●▆▂▂ beats 99/147  avg 1005       43%  sharp
-<a href="https://www.minimax.io/blog/minimax-m31f">DeepSWE v1.1 (resolved) (maker)</a>   73.7%  ▁····▂▁▁▅▆▆● beats 33/45                    —  not counted yet: no other model in the …
+<a href="https://www.minimax.io/blog/minimax-m31f">DeepSWE v1.1 (resolved) (maker)</a>   73.7%  ▁····▂▁▁▆▆▆● beats 35/47                    —  not counted yet: no other model in the …
 </pre>
 
 </details>

@@ -35,7 +35,7 @@ test                                    result  vs the others in its run  diffic
 <a href="https://openai.com/index/gpt-5-6">SWE-bench Pro (split unspecified)…</a>       64.6%  ▁·▁▁▁▁▁▄●▁▁▁ beats 54/66  very hard · avg 4.6%    1.9%  sharp · at its level
 <a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/gpt-5-6-sol_sierra_2026-08-04/submission.json">τ³-bench banking_knowledge (v1.0.…</a>       46.9%  ▃▃▂▃·▆▃▂█▅●▂ beats 22/25  very hard · avg 4.6%    1.5%  at its level
 <a href="https://arxiv.org/html/2609.21562v2">GameLogicBench solve rate (72 God…</a>       41.7%  █▄·█·▄·█●▄·▄ beats 9/11   very hard · avg 5.7%    1.4%  at its level
-<a href="https://openai.com/index/gpt-5-6">Terminal-Bench 2.1 (maker)</a>               88.8%  ▁·▁·▁▁▄▃▅█▆● beats 72/75  hard · avg 25%          1.4%  sharp
+<a href="https://openai.com/index/gpt-5-6">Terminal-Bench 2.1 (maker)</a>               88.8%  ▁·▁·▁▁▄▃▅█▇● beats 74/77  hard · avg 25%          1.4%  sharp
 <a href="https://openai.com/index/gpt-5-6">Toolathlon (Tool Decathlon) (make…</a>       58.0%  ▃··▃··▃··▃█● beats 8/8    very hard · avg 13%     1.3%  at its level
 <a href="https://openai.com/index/gpt-5-6">BrowseComp (maker)</a>                       90.4%  ▄··█▄··▄·▄●▄ beats 7/8    medium · avg 40%        1.3%  typical
 <a href="https://arxiv.org/html/2609.38335v1">E2E-SWE (build a working codebase…</a>       61.2%  ▃··▅··▃█▃▅●▅ beats 10/12  very hard · avg 4.3%    1.2%  sharp · at its level

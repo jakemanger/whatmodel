@@ -4,7 +4,7 @@
 
 [llm](../README.md) · [image](image.md) · [video](video.md) · [tts](tts.md) · **stt** · [decision](decision.md)
 
-updated 2026-12-11 22:18 UTC · 204 models · scores combine 87 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/stt)
+updated 2026-12-12 22:15 UTC · 205 models · scores combine 87 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/stt)
 
 <details><summary>Extra: filter models and choose a score scale</summary>
 
@@ -285,6 +285,7 @@ curl.exe "whatmodel.sh/stt?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory
   —  <a href="model/fish-audio-transcribe-stream-2.md">Fish Audio Transcribe Str…</a>  no reviewed results  api $0.0043/audio…                 <a href="https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits">fish.audio ↗</a>
   —  <a href="model/gemini-transcribe-1.md">Gemini Transcribe 1</a>         no reviewed results  api $0.0032/audio…                 <a href="https://aistudio.google.com/docs/models/gemini-transcribe-1">aistudio.google…</a>
   —  <a href="model/gemini-transcribe-live-1.md">Gemini Transcribe Live 1</a>    no reviewed results  api $0.0064/audio…                 <a href="https://aistudio.google.com/docs/models/gemini-transcribe-live-1">aistudio.google…</a>
+  —  <a href="model/mai-transcribe-2-streaming.md">MAI Transcribe 2 Streaming</a>  no reviewed results  api $0.0090/audio…                 <a href="https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe-2-streaming">learn.microsoft…</a>
   —  <a href="model/mai-transcribe-2-5.md">MAI-Transcribe-2.5</a>          no reviewed results  api $0.0017/audio…                 <a href="https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe">learn.microsoft…</a>
   —  <a href="model/odesa-1-fast.md">Odesa-1 Fast</a>                no reviewed results  model files                        <a href="https://huggingface.co/SperoAI/odesa-1-fast/tree/8fb38e0b0135a1f42e670a4498c3804eb406cd54">huggingface.co ↗</a>
   —  <a href="model/odesa-1-mini.md">Odesa-1 Mini</a>                no reviewed results  model files                        <a href="https://huggingface.co/SperoAI/odesa-1-mini/tree/ccc89bf1a71db2c3f97f521a0a2b59862a6b71a7">huggingface.co ↗</a>
@@ -300,7 +301,7 @@ curl.exe "whatmodel.sh/stt?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory
   —  <a href="model/voxtral-mini-transcribe-realtime-3.md">Voxtral Mini Transcribe R…</a>  no reviewed results  api $0.0080/audio…                 <a href="https://mistral.ai/news/voxtral-3">mistral.ai ↗</a>
 </pre>
 
-\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 204 of 207 catalogue models listed here · [sources and licences](method.md#sources)
+\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 205 of 208 catalogue models listed here · [sources and licences](method.md#sources)
 
 <details><summary>Models without a score (1)</summary>
 

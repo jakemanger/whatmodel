@@ -57,7 +57,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 <pre>
 test               result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">AIME 2025 (maker)</a>   96.3%  ▁·▁▁▂▃▅▇█▆●▁ beats 135/138  medium · avg 36%    3.7%  sharp · at its level · noisy · small run
+<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">AIME 2025 (maker)</a>   96.3%  ▁·▁▁▂▃▅▇█▆●▁ beats 135/139  medium · avg 36%    3.7%  sharp · at its level · noisy · small run
 </pre>
 
 </details>
@@ -66,8 +66,8 @@ test               result  vs the others in its run    difficulty        counts 
 
 <pre>
 test                  result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">GPQA Diamond (maker)</a>   76.3%  ▁▁▁▁▂▃▅▆●██▂ beats 189/358  hard · avg 44%       21%  sharp · at its level · small run
-<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">MMLU-Pro (maker)</a>       83.4%  ▁▁·▁▁▁▃▂▄▅●▁ beats 163/199  medium · avg 60%    9.3%  small run
+<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">GPQA Diamond (maker)</a>   76.3%  ▁▁▁▁▂▃▅▆●██▂ beats 189/361  hard · avg 44%       21%  sharp · at its level · small run
+<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">MMLU-Pro (maker)</a>       83.4%  ▁▁·▁▁▁▃▂▄▅●▁ beats 163/200  medium · avg 60%    9.3%  small run
 </pre>
 
 </details>

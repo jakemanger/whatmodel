@@ -28,7 +28,7 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md) here, though th
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">SWE-bench Verified (maker)</a>           49.2%  ▁▁▁▁▁▁▂●█▆▁▁ beats 40/144  hard · avg 19%          3.1%  sharp · at its level · small run · seve…
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">SWE-bench Verified (maker)</a>           49.2%  ▁▁▁▁▁▁▂●█▆▁▁ beats 40/145  hard · avg 19%          3.1%  sharp · at its level · small run · seve…
 <a href="https://github.com/multi-swe-bench/experiments/tree/6a7d5566f62fa76f4192302cf763051b98e4facc/evaluation">Multi-SWE-bench, 7 languages (Mag…</a>    5.9%  ▄···▄▄·▄▄·●█ beats 5/7     very hard · avg 2.7%    0.6%  blunt · too hard for it
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-04-25/score/data_overall.csv">BFCL v3</a>                              56.9%  ▁▁▁▁▁▃▅●▅▄▁▁ beats 67/114  medium · avg 52%        0.5%  blunt · at its level
 </pre>
@@ -42,7 +42,7 @@ Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, tw…</a>   56.9%  ▂·▂▃▅▂▃█●▄▂▂ beats 32/49   very hard · avg 8.5%     13%  sharp · at its level · several runs
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">SWE-bench Verified (maker)</a>           49.2%  ▁▁▁▁▁▁▂●█▆▁▁ beats 40/144  hard · avg 19%          3.1%  sharp · at its level · small run · seve…
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">SWE-bench Verified (maker)</a>           49.2%  ▁▁▁▁▁▁▂●█▆▁▁ beats 40/145  hard · avg 19%          3.1%  sharp · at its level · small run · seve…
 <a href="https://github.com/scicode-bench/SciCode/blob/e3158ea011d4235245a547460d3688d7ccbf9900/README.md">SciCode main problems (official l…</a>    4.6%  ▃···█··▂·●·▂ beats 15/17   very hard · avg 1.1%    2.8%  sharp · too hard for it
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">LiveCodeBench (version unspecifie…</a>   65.9%  ▄····▄▄··▄█● beats 6/6     medium · avg 42%        1.9%  at its level
 <a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results_duo.csv">WebApp1K-Duo-React pass@1 (onekq-…</a>   68.7%  ▁··▁·▁▁▁▆█●█ beats 28/45   hard · avg 31%          1.5%  at its level
@@ -95,7 +95,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         71.7%  ▁▁▁▁▂▃▅▄●██▃ beats 109/236  hard · avg 39%           16%  sharp · at its level · several runs
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>   78.7%  ▁▁▃▆██▁▁·●▁▁ beats 55/57    hard · avg 17%          6.2%  sharp · at its level
 <a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">GPQA Diamond (Vector Institute, I…</a>   70.5%  ▃··▃▃▃▃·▃·●█ beats 6/9      hard · avg 41%          3.4%  sharp · at its level
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MMLU-Pro (maker)</a>                     84.0%  ▁▁·▁▁▁▃▂▄▅●▁ beats 170/199  medium · avg 61%        2.0%  small run · several runs
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MMLU-Pro (maker)</a>                     84.0%  ▁▁·▁▁▁▃▂▄▅●▁ beats 170/200  medium · avg 61%        2.0%  small run · several runs
 <a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">MMLU-Pro (Vector Institute, Inspe…</a>   83.8%  ▃····▃▅·▃▅·● beats 8/9      medium · avg 59%        1.8%  typical
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1-0528/blob/4236a6af538feda4548eca9ab308586007567f52/README.md">SimpleQA (maker)</a>                     30.1%  ▃▃▃▅▆▆▅█●▂▂█ beats 27/34    very hard · avg 11%     1.8%  at its level · small run · several runs
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   44.3%  ▁▁▁▁▁▂▂▃▄▆█● beats 92/97    hard · avg 32%          1.8%  blunt · at its level

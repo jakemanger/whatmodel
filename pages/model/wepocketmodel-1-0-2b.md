@@ -25,7 +25,7 @@ vision &amp; documents  ●··········█    #2 of 2     20%      7
 
 <pre>
 test             result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2611.27365v2#S4.T1">BFCL v3 (maker)</a>   59.1%  ▁▁▁▁▁▃▅█●▅▄▁ beats 96/174  medium · avg 60%    1.9%  at its level · small run
+<a href="https://arxiv.org/html/2611.27365v2#S4.T1">BFCL v3 (maker)</a>   59.1%  ▁▁▁▁▁▃▅█●▅▄▁ beats 96/175  medium · avg 60%    1.9%  at its level · small run
 </pre>
 
 </details>
@@ -58,9 +58,9 @@ test                    result  vs the others in its run  difficulty           c
 
 <pre>
 test                      result  vs the others in its run   difficulty           counts  why
-<a href="https://arxiv.org/html/2611.27365v2#S4.T1">GPQA Diamond (maker)</a>       35.9%  ▁▁▁▁▂●▅▆▇██▂ beats 36/358  hard · avg 43%          10%  sharp · small run
+<a href="https://arxiv.org/html/2611.27365v2#S4.T1">GPQA Diamond (maker)</a>       35.9%  ▁▁▁▁▂●▅▆▆██▂ beats 36/361  hard · avg 43%          10%  sharp · small run
 <a href="https://arxiv.org/html/2611.27365v2#S4.T1">Global PIQA (maker)</a>        36.5%  ●·····▂▂▂·▆█ beats 1/13    very hard · avg 50%    8.7%  sharp · too hard for it · small run
-<a href="https://arxiv.org/html/2611.27365v2#S4.T1">MMLU-Pro (maker)</a>           47.9%  ▁▁·▁▁▁●▂▄▅█▁ beats 45/199  medium · avg 57%       6.5%  at its level · small run
+<a href="https://arxiv.org/html/2611.27365v2#S4.T1">MMLU-Pro (maker)</a>           47.9%  ▁▁·▁▁▁●▂▄▅█▁ beats 45/200  medium · avg 57%       6.5%  at its level · small run
 <a href="https://arxiv.org/html/2611.27365v2#S4.T1">MMMLU (maker)</a>              65.9%  ▂▁▁▂▂▂▃●▅█▇▂ beats 18/48   medium · avg 73%       5.5%  at its level · small run
 <a href="https://arxiv.org/html/2611.27365v2#S4.T1">C-Eval (maker)</a>             62.9%  ▁···▁▁▂▁●▂█▆ beats 9/38    medium · avg 70%       5.4%  at its level · small run
 <a href="https://arxiv.org/html/2611.27365v2#S4.T1">SuperGPQA (maker)</a>          23.6%  ●▁▂▂▄▅▃▆▆▅█▄ beats 1/55    hard · avg 30%         5.4%  small run

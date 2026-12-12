@@ -67,7 +67,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">GPQA Diamond (maker)</a>                 91.7%  ▁▁▁▁▂▃▅▆▇█●▂ beats 316/358  hard · avg 41%           13%  sharp
+<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">GPQA Diamond (maker)</a>                 91.7%  ▁▁▁▁▂▃▅▆▆█●▂ beats 318/361  hard · avg 41%           13%  sharp
 <a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">Humanity's Last Exam (maker)</a>         35.9%  ▁▁▁▄▆▆▅█●▂▂▁ beats 91/120   very hard · avg 5.6%    7.8%  at its level
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   46.9%  ▁▁▁▁▁▂▂▃▄▆█● beats 97/97    hard · avg 32%          6.0%  blunt · at its level
 <a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">IFBench (aggregation unspecified)…</a>   81.3%  ▅▃▁▄▅▁▃▅█●▁▁ beats 88/92    medium · avg 45%        3.5%  typical

@@ -58,7 +58,7 @@ test               result  vs the others in its run  difficulty        counts  w
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://help.openai.com/en/articles/9624314-model-release-notes">GPQA Diamond (maker)</a>                 84.0%  ▁▁▁▁▂▃▅▆▇●█▂ beats 233/358  hard · avg 38%          37%  sharp
+<a href="https://help.openai.com/en/articles/9624314-model-release-notes">GPQA Diamond (maker)</a>                 84.0%  ▁▁▁▁▂▃▅▆▆●█▂ beats 233/361  hard · avg 38%          37%  sharp
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   76.7%  ●▂▁▂▅█▂▃▃▃▁▁ beats 2/100    very easy · avg 90%    0.0%  blunt
 </pre>
 

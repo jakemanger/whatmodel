@@ -33,7 +33,7 @@ test                                     result  vs the others in its run  diffi
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0334 IPS  ▁▁▁▃●█▂▂▂▁▁▁ beats 27/76  avg -0.489 IPS          4.7%  sharp
 <a href="https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/leaderboard/submissions/2026-08-26-openai-gpt-5-6-terra-max-codex.json">Terminal-Bench 4.0</a>                        21.5%  ▁····▁▄▇●▇██ beats 10/30  very hard · avg 0.6%    2.6%  sharp · at its level
 <a href="https://openai.com/index/gpt-5-6">SWE-bench Pro (split unspecified)…</a>        63.4%  ▁·▁▁▁▁▁▄●▁▁▁ beats 53/66  very hard · avg 4.6%    2.3%  sharp · at its level
-<a href="https://openai.com/index/gpt-5-6">Terminal-Bench 2.1 (maker)</a>                87.4%  ▁·▁·▁▁▄▃▅█▆● beats 67/75  hard · avg 25%          1.8%  sharp
+<a href="https://openai.com/index/gpt-5-6">Terminal-Bench 2.1 (maker)</a>                87.4%  ▁·▁·▁▁▄▃▅█▇● beats 69/77  hard · avg 25%          1.8%  sharp
 <a href="https://openai.com/index/gpt-5-6">BrowseComp (maker)</a>                        87.5%  ▄··█▄··●·▄█▄ beats 4/8    medium · avg 40%        1.6%  typical
 <a href="https://openai.com/index/gpt-5-6">Toolathlon (Tool Decathlon) (make…</a>        53.1%  ▃··▃··▃··▃●▅ beats 4/8    very hard · avg 13%     1.5%  at its level
 <a href="https://arxiv.org/html/2609.38335v1">E2E-SWE (build a working codebase…</a>        51.8%  ▃··▅··▃█▃●▃▅ beats 8/12   very hard · avg 4.3%    1.3%  sharp · at its level

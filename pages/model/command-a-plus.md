@@ -58,7 +58,7 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [M
 <pre>
 test                result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">AIME 2026</a>            96.0%  ▄▄··▄····●·▄ beats 4/5      easy · avg 67%      8.3%  sharp
-<a href="https://cohere.com/blog/command-a-plus">AIME 2025 (maker)</a>    90.0%  ▁·▁▁▂▃▅▇█●▃▁ beats 118/138  medium · avg 47%    5.0%  sharp · small run
+<a href="https://cohere.com/blog/command-a-plus">AIME 2025 (maker)</a>    90.0%  ▁·▁▁▂▃▅▇█●▃▁ beats 118/139  medium · avg 47%    5.0%  sharp · small run
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">HMMT February 2026</a>   73.5%  █▄●········█ beats 3/5      hard · avg 33%      3.7%  sharp · at its level · noisy
 </pre>
 

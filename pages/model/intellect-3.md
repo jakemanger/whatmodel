@@ -63,7 +63,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">GPQA Diamond (maker)</a>                 74.4%  █··█●·██···█ beats 2/5      hard · avg 42%           23%  sharp · at its level
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.5660  ▁▄▃▃▇▄█▃●▁▁▁ beats 24/30    avg 0.423                21%  sharp
 <a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">Humanity's Last Exam (maker)</a>         14.6%  ▄····▄·●·▄·▄ beats 2/5      very hard · avg 4.1%     12%  typical
-<a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">MMLU-Pro (maker)</a>                     81.9%  ▁▁·▁▁▁▃▂▄▅●▁ beats 146/199  medium · avg 51%        6.2%  typical
+<a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">MMLU-Pro (maker)</a>                     81.9%  ▁▁·▁▁▁▃▂▄▅●▁ beats 146/200  medium · avg 51%        6.2%  typical
 </pre>
 
 </details>

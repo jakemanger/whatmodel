@@ -4,7 +4,7 @@
 
 [llm](../README.md) · [image](image.md) · [video](video.md) · **tts** · [stt](stt.md) · [decision](decision.md)
 
-updated 2026-12-11 22:18 UTC · 187 models · scores combine 102 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/tts)
+updated 2026-12-12 22:15 UTC · 189 models · scores combine 102 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/tts)
 
 <details><summary>Extra: filter models and choose a score scale</summary>
 
@@ -263,6 +263,8 @@ curl.exe "whatmodel.sh/tts?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory
   —  <a href="model/kitten-tts-2.md">KittenTTS 2</a>                 no reviewed results  local               ~2.1GB         <a href="model/kitten-tts-2.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/smallest-lightning-v3-1-pro.md">Lightning v3.1 Pro</a>          no reviewed results  api $19.50/M chars                 <a href="https://smallest.ai/pricing">smallest.ai ↗</a>
   —  <a href="model/lightspeech.md">LightSpeech + Parallel Wa…</a>  no reviewed results  local                 ~0GB         <a href="model/lightspeech.md#run-it-on-your-own-machine">how to run ›</a>
+  —  <a href="model/mai-voice-2-1.md">MAI-Voice-2.1</a>               no reviewed results  api $22.00/M chars                 <a href="https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices">learn.microsoft…</a>
+  —  <a href="model/mai-voice-2-1-flash.md">MAI-Voice-2.1 Flash</a>         no reviewed results  api $15.00/M chars                 <a href="https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices">learn.microsoft…</a>
   —  <a href="model/minimax-speech-2-6-hd.md">MiniMax Speech 2.6 HD</a>       no reviewed results  api $100.00/M cha…                 <a href="https://platform.minimax.io/docs/guides/pricing-paygo.md">minimax.io ↗</a>
   —  <a href="model/coqui-en-ljspeech-neural-hmm.md">Neural HMM TTS (Coqui LJ …</a>  no reviewed results  local                 ~4GB         <a href="model/coqui-en-ljspeech-neural-hmm.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/hume-octave-2.md">Octave 2</a>                    no reviewed results  api $25.00/M chars                 <a href="https://www.hume.ai/pricing">hume.ai ↗</a>
@@ -283,7 +285,7 @@ curl.exe "whatmodel.sh/tts?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory
   —  <a href="model/voxtral-mini-tts-3.md">Voxtral Mini TTS 3</a>          no reviewed results  api $13.00/M chars                 <a href="https://mistral.ai/news/voxtral-3">mistral.ai ↗</a>
 </pre>
 
-\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 187 of 195 catalogue models listed here · [sources and licences](method.md#sources)
+\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 189 of 197 catalogue models listed here · [sources and licences](method.md#sources)
 
 <details><summary>Models without a score (1)</summary>
 

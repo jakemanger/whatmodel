@@ -74,7 +74,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Tra
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/Qwen/Qwen3-30B-A3B-Thinking-2507/blob/144afc2f379b542fdd4e85a1fcd5e1f79112d95d/README.md">AIME 2025 (maker)</a>                    81.5%  ▁·▁▁▂▃▅▇●▆▃▁ beats 90/138  medium · avg 55%    5.3%  sharp · small run · several runs
+<a href="https://huggingface.co/Qwen/Qwen3-30B-A3B-Thinking-2507/blob/144afc2f379b542fdd4e85a1fcd5e1f79112d95d/README.md">AIME 2025 (maker)</a>                    81.5%  ▁·▁▁▂▃▅▇●▆▃▁ beats 90/139  medium · avg 55%    5.3%  sharp · small run · several runs
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">HMMT 2025 (edition unspecified) (…</a>   62.5%  ▃█●▅▇▅▁·▁··▁ beats 15/32   medium · avg 35%    4.3%  sharp · at its level · small run · seve…
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                         68.9%  ▂▂▅▆▄█●▃▅▂▃▄ beats 59/92   hard · avg 30%      3.5%  sharp
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">PolyMATH (maker)</a>                     54.7%  ▁···▃▁·▇█●▄▄ beats 15/23   medium · avg 35%    1.7%  at its level · small run · several runs
@@ -88,7 +88,7 @@ test                                result  vs the others in its run   difficult
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/Qwen/Qwen3-30B-A3B-Thinking-2507/blob/144afc2f379b542fdd4e85a1fcd5e1f79112d95d/README.md">GPQA (subset unspecified) (maker)</a>    71.1%  ▂▁▂▂▄▃▆▃▅●▃▃ beats 82/108   hard · avg 51%          4.7%  sharp · at its level · small run · seve…
-<a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">MMLU-Pro (maker)</a>                     82.8%  ▁▁·▁▁▁▃▂▄▅●▁ beats 160/199  medium · avg 59%        3.9%  at its level · several runs
+<a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">MMLU-Pro (maker)</a>                     82.8%  ▁▁·▁▁▁▃▂▄▅●▁ beats 160/200  medium · avg 59%        3.9%  at its level · several runs
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         70.7%  ▁▁▁▁▂▃▅▄●██▃ beats 106/236  hard · avg 39%          3.9%  sharp · at its level
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">MMLU-Redux (maker)</a>                   92.7%  ▁▁▂▁▂▄▄▅▆▇●▄ beats 56/71    easy · avg 82%          2.8%  several runs
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">INCLUDE (maker)</a>                      78.7%  ▂····▂▂▅▄▄●▄ beats 24/37    medium · avg 60%        2.8%  at its level · several runs

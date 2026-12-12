@@ -64,7 +64,7 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [M
 
 <pre>
 test                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">AIME 2025</a>            95.1%  ▁·▁▁▂▃▅▇█▆●▁ beats 132/138  easy · avg 69%       11%  sharp · maxed out · small run
+<a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">AIME 2025</a>            95.1%  ▁·▁▁▂▃▅▇█▆●▁ beats 132/139  easy · avg 69%       11%  sharp · maxed out · small run
 <a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">IMO-AnswerBench</a>      80.9%  ▁▁·▁▁▁▄▆●▄▄▃ beats 26/46    medium · avg 38%    5.5%  at its level · small run
 <a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">HMMT November 2025</a>   91.0%  ▁▁····▁▅▃●▇▁ beats 16/23    easy · avg 68%      2.4%  noisy
 <a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">HMMT February 2025</a>   95.4%  ▁▁▁▂▁▅▅▂█●▁▃ beats 28/32    medium · avg 63%    1.8%  noisy · small run

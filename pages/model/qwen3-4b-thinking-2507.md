@@ -33,7 +33,7 @@ test                      result  vs the others in its run    difficulty        
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">τ²-bench Retail (maker)</a>    53.5%  ▁····▂▁●▆█▃▁ beats 6/44     hard · avg 35%         2.3%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">τ-bench Airline (maker)</a>    48.0%  ▁▁▁·▅▄▁█●▁▁▇ beats 17/28    hard · avg 29%         2.3%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">τ²-bench Airline (maker)</a>   58.0%  ▁▁·▂▁▃▂▁●▅▂▃ beats 25/42    hard · avg 32%         1.5%  at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">BFCL v3 (maker)</a>            71.2%  ▁▁▁▁▁▃▅█▇▅●▁ beats 159/174  medium · avg 62%       0.9%  blunt · at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">BFCL v3 (maker)</a>            71.2%  ▁▁▁▁▁▃▅█▇▅●▁ beats 159/175  medium · avg 62%       0.9%  blunt · at its level · small run
 </pre>
 
 </details>
@@ -68,7 +68,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">HMMT 2025 (edition unspecified) (…</a>   55.5%  ▃█●▅▇▅▁·▁··▁ beats 13/32   medium · avg 36%        6.0%  sharp · at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">AIME 2025 (maker)</a>                    81.3%  ▁·▁▁▂▃▅▇●▆▃▁ beats 89/138  medium · avg 60%        5.8%  sharp · small run
+<a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">AIME 2025 (maker)</a>                    81.3%  ▁·▁▁▂▃▅▇●▆▃▁ beats 89/139  medium · avg 60%        5.8%  sharp · small run
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0126_outputs/blob/306b8e8d1e91c40beb6b2b003adb89e7951bd204/data/train-00000-of-00001.parquet">MathArena ArXivMath January 2026 …</a>   23.9%  ●··▄▂▄█▆▆▄▄█ beats 0/23    hard · avg 24%          5.1%  at its level
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0226_outputs/blob/92e08f2fb94f5fd7fdbf02b335f5ce6ff9a589a8/data/train-00000-of-00001.parquet">MathArena ArXivMath February 2026…</a>   18.0%  ▁●▁▁█▇▄▃▁▃·▃ beats 1/24    very hard · avg 9.9%    4.3%  typical
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-1225_outputs/blob/6e427c4860254adc93ee95ebd37dc2b6c6028b4a/data/train-00000-of-00001.parquet">MathArena ArXivMath December 2025…</a>   32.4%  ▃·●▃█▁·▄·▁▁▁ beats 2/18    hard · avg 20%          3.1%  at its level
@@ -82,7 +82,7 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/Qwen/Qwen3.5-0.8B/blob/2fc06364715b967f1860aea9cf38778875588b17/README.md">MMLU-Pro (maker)</a>                     74.0%  ▁▁·▁▁▁▃▂▄●█▁ beats 105/199  medium · avg 67%       6.2%  several runs
+<a href="https://huggingface.co/Qwen/Qwen3.5-0.8B/blob/2fc06364715b967f1860aea9cf38778875588b17/README.md">MMLU-Pro (maker)</a>                     74.0%  ▁▁·▁▁▁▃▂▄●█▁ beats 105/200  medium · avg 67%       6.2%  several runs
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">GPQA (subset unspecified) (maker)</a>    65.8%  ▂▁▂▂▄▃▆▃▅●▃▃ beats 71/108   medium · avg 52%       5.9%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   48.9%  ▂▃▅▂▆▃●▅█▅▃▆ beats 15/34    medium · avg 42%       5.5%  blunt · at its level
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   40.0%  ▁▁▁▁▁▂▂▃▄▆●▃ beats 76/97    hard · avg 32%         4.2%  blunt · at its level

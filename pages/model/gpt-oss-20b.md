@@ -30,7 +30,7 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/blob/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-oss-20b/workarena-l1.json">BrowserGym WorkArena-L1 (AgentLab…</a>   38.5%  █···●▄▄·▄█·█ beats 2/10    hard · avg 29%          1.6%  at its level
-<a href="https://arxiv.org/html/2508.10925v1">SWE-bench Verified (maker)</a>           60.7%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 59/144  hard · avg 31%          1.5%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2508.10925v1">SWE-bench Verified (maker)</a>           60.7%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 59/145  hard · avg 31%          1.5%  sharp · at its level · small run
 <a href="https://huggingface.co/MultiverseComputingCAI/Hypernova-60B-2602/blob/382391945c26d1ab65fc8bdc174865067cf80cd1/README.md">Terminal-Bench Hard</a>                   9.0%  ▂▅▆▂▂●▂▂█▅▅▂ beats 12/27   very hard · avg 5.0%    1.2%  sharp · small run
 <a href="https://arxiv.org/html/2601.11868v1">Terminal-Bench 2.0 with Terminus …</a>    3.1%  ●··▃·▃▃██▅▃▅ beats 0/14    very hard · avg 6.7%    1.2%  sharp
 <a href="https://arxiv.org/html/2508.10925v1">τ-bench Retail (maker)</a>               54.8%  ▁····▃·▂●█▂▆ beats 6/28    medium · avg 38%        1.1%  at its level · small run
@@ -52,7 +52,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2508.10925v1">Aider polyglot (225 exercises, tw…</a>   34.2%  ▂▁▁▃▆▃●▆█▃▄▂ beats 29/71   very hard · avg 9.0%    3.7%  sharp · at its level · small run
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   52.4%  ▁▁▁▁·▁●▃▅▃█▇ beats 10/49   hard · avg 18%          2.5%  sharp · at its level
 <a href="https://arxiv.org/html/2601.02346v1">LiveCodeBench v6 (window unspecif…</a>   72.0%  █·▄·▄····▄·● beats 5/5     medium · avg 42%        2.0%  at its level
-<a href="https://arxiv.org/html/2508.10925v1">SWE-bench Verified (maker)</a>           60.7%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 59/144  hard · avg 31%          1.5%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2508.10925v1">SWE-bench Verified (maker)</a>           60.7%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 59/145  hard · avg 31%          1.5%  sharp · at its level · small run
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">LiveCodeBench v6 (Feb–May 2025)</a>      63.8%  ▁▁▃▁█▅●▇▅▅▃█ beats 15/38   medium · avg 42%        1.3%  at its level
 <a href="https://arxiv.org/html/2601.02346v1">SciCode main problems</a>                 6.2%  ▄··▄····●▄·▄ beats 2/5     very hard · avg 3.9%    0.4%  too hard for it
 </pre>

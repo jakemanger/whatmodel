@@ -1301,5 +1301,9 @@
 {"id":"hy4-base","name":"Hy4 base","provider":"Tencent","score":65,"n":17,"params_b":770,"variants":[]},
 {"id":"hy4-flash-base","name":"Hy4 flash base","provider":"Tencent","score":35,"n":17,"params_b":220,"variants":[]},
 {"id":"gpt-6-3-astra","name":"GPT-6.3 Astra","provider":"OpenAI","score":null,"n":0,"params_b":null,"variants":[]},
-{"id":"flint-1-1","name":"Recursive Flint 1.1","provider":"Recursive","score":null,"n":0,"params_b":39.8,"variants":[]}
+{"id":"flint-1-1","name":"Recursive Flint 1.1","provider":"Recursive","score":null,"n":0,"params_b":39.8,"variants":[]},
+{"id":"mai-code-2","name":"MAI Code 2","provider":"Microsoft AI","score":65.8,"n":3,"params_b":null,"variants":[]},
+{"id":"mai-code-2-flash","name":"MAI Code 2 Flash","provider":"Microsoft AI","score":54.3,"n":3,"params_b":null,"variants":[]},
+{"id":"mai-thinking-1","name":"MAI-Thinking-1","provider":"Microsoft AI","score":29.9,"n":1,"params_b":1000,"variants":[]},
+{"id":"mai-cyber-2-flash","name":"MAI Cyber 2 Flash (limited preview)","provider":"Microsoft AI","score":null,"n":0,"params_b":null,"variants":[]}
 ]

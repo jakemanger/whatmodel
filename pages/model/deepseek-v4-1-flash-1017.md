@@ -31,7 +31,7 @@ test                                     result  vs the others in its run  diffi
 <a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-10-31-deepseek-v4-1-flash-1017-max-claude-code.json">Terminal-Bench 4.0</a>                        40.0%  ▁····▁▄▇▅●██ beats 18/30  very hard · avg 0.6%    8.0%  sharp · at its level · several runs
 <a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-deepseek-v4-1-flash-1017-max-claude-code-regrade.json">Terminal-Bench 4.1</a>                        38.5%  ▁▁▁··▄·▁▄●▄▅ beats 14/22  very hard · avg 1.1%    2.9%  sharp · at its level · noisy
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/1bae0e1088993b9b82de08f59de5be5a34e42170/README.md">Chartography with tools (maker)</a>           83.0%  ▂·······▂●▆█ beats 3/11   very hard · avg 9.7%    2.7%  sharp · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/1bae0e1088993b9b82de08f59de5be5a34e42170/README.md">DeepSWE v1.1 (resolved) (maker)</a>           77.0%  ▁····▂▁▁▅▆▆● beats 43/45  hard · avg 29%          0.8%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/1bae0e1088993b9b82de08f59de5be5a34e42170/README.md">DeepSWE v1.1 (resolved) (maker)</a>           77.0%  ▁····▂▁▁▆▆▆● beats 45/47  hard · avg 29%          0.8%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/1bae0e1088993b9b82de08f59de5be5a34e42170/README.md">Agents' Last Exam (metric/harness…</a>        35.4%  ▃·▃▃█▅●▃█·▅▃ beats 8/16   very hard · avg 8.4%    0.8%  at its level · small run
 </pre>
 
@@ -44,7 +44,7 @@ Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Fable 5](claude-fable-5.md), [Muse 
 <pre>
 test                             result  vs the others in its run    difficulty      counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1657.4  ▁▂▃▂▅█▄▆█●▂▂ beats 124/147  avg 1005          6.2%  sharp
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/1bae0e1088993b9b82de08f59de5be5a34e42170/README.md">DeepSWE v1.1 (resolved) (maker)</a>   77.0%  ▁····▂▁▁▅▆▆● beats 43/45    hard · avg 29%    0.8%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/1bae0e1088993b9b82de08f59de5be5a34e42170/README.md">DeepSWE v1.1 (resolved) (maker)</a>   77.0%  ▁····▂▁▁▆▆▆● beats 45/47    hard · avg 29%    0.8%  at its level · small run
 </pre>
 
 </details>

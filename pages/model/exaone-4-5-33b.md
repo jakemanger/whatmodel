@@ -72,7 +72,7 @@ test                                result  vs the others in its run   difficult
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/570aa4b15a4f45ba1133072b45f50198f6e3b4fd/README.md#evaluation-results">GPQA Diamond (maker)</a>                 80.5%  █···▄▄···▄·● beats 6/6      medium · avg 52%        28%  sharp
 <a href="https://arxiv.org/html/2609.05395v1">KOPA-Bench (pass@1) (maker)</a>          25.9%  ▄·█··●··█▄·█ beats 3/8      very hard · avg 14%     13%  at its level
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/570aa4b15a4f45ba1133072b45f50198f6e3b4fd/README.md#evaluation-results">MMLU-Pro (maker)</a>                     83.3%  ▁▁·▁▁▁▃▂▄▅●▁ beats 162/199  medium · avg 63%        13%  typical
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/570aa4b15a4f45ba1133072b45f50198f6e3b4fd/README.md#evaluation-results">MMLU-Pro (maker)</a>                     83.3%  ▁▁·▁▁▁▃▂▄▅●▁ beats 162/200  medium · avg 63%        13%  typical
 <a href="https://arxiv.org/html/2609.05395v1">BFCL multi-turn (version not stat…</a>   53.0%  ▄▄···▄·▄●▄▄▄ beats 5/8      hard · avg 27%         6.4%  at its level
 </pre>
 

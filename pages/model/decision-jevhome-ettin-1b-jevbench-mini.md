@@ -6,7 +6,7 @@
 
 Jibril Frej
 
-**score 41.0** ±2.2 · #402 of 534 · from 6 benchmark results across 1 source
+**score 41.0** ±2.2 · #403 of 535 · from 6 benchmark results across 1 source
 
 ## What it's good at
 
@@ -21,7 +21,7 @@ consistency  ▃·▂▂·●▃·▃▅▃█   #15 of 21     55%      5
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Probability…</a>   29.2%  ▄·▁·▃●▁·▃▄▁█ beats 6/20   medium · avg 46%        38%  sharp · at its level
+<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Probability…</a>   29.2%  ▄·▁·▃●▁·▃▄▁█ beats 6/20   medium · avg 46%        37%  sharp · at its level
 <a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Representat…</a>   70.3%  ▃·▂·▂▂●▃▅▅▃█ beats 5/20   easy · avg 80%          14%  at its level
 <a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Logical coh…</a>   70.8%  ▃·▃·█●▅██▃█▅ beats 5/20   easy · avg 79%         2.3%  blunt · at its level
 <a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Choice-set …</a>   50.0%  ▁●▄█▄▄·····▄ beats 2/20   easy · avg 80%         1.3%  at its level · noisy

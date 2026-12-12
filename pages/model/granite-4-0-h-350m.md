@@ -28,7 +28,7 @@ Beats [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109
 
 <pre>
 test             result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">BFCL v3 (maker)</a>   43.3%  ▁▁▁▁▁●▅█▇▅▄▁ beats 23/174  medium · avg 62%    1.7%  blunt · at its level
+<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">BFCL v3 (maker)</a>   43.3%  ▁▁▁▁▁●▅█▇▅▄▁ beats 23/175  medium · avg 62%    1.7%  blunt · at its level
 </pre>
 
 </details>
@@ -84,7 +84,7 @@ test                               result  vs the others in its run   difficulty
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">BIG-Bench Hard (maker)</a>              33.3%  ▁▁▁▁●▄▅▆█▃▃▁ beats 20/156  easy · avg 76%      7.3%  sharp
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MMLU (maker)</a>                        36.2%  ▁▁▁▁▁●▂▅█▇▆▄ beats 25/223  easy · avg 75%      7.0%  typical
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">GPQA (subset unspecified) (maker)</a>   26.1%  ▂●▂▂▄▃▆▃▅█▃▃ beats 7/108   hard · avg 38%      3.7%  sharp · too hard for it
-<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MMLU-Pro (maker)</a>                    14.4%  ▁●·▁▁▁▃▂▄▅█▁ beats 2/199   medium · avg 48%    3.0%  typical
+<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MMLU-Pro (maker)</a>                    14.4%  ▁●·▁▁▁▃▂▄▅█▁ beats 2/200   medium · avg 48%    3.0%  typical
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">INCLUDE (maker)</a>                     27.1%  ●····▂▂▅▄▄█▄ beats 0/37    medium · avg 52%    2.5%  too hard for it
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MMMLU (maker)</a>                       28.0%  ●▁▁▂▂▂▃▅▅█▇▂ beats 0/48    medium · avg 57%    2.2%  typical
 </pre>

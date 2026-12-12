@@ -25,8 +25,8 @@ coding       ▁▁▁▃▅▇██▆●▄▁   #73 of 499*     94%      2
 <pre>
 test                            result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/poolside/Laguna-S-2.1/blob/0f573140834b11cfac0c2af97a101a7a69a13e22/README.md#benchmark-results">SWE-bench Multilingual (maker)</a>   78.5%  ▁··▂▂▃▆█●▂▁▁ beats 56/69  hard · avg 29%           69%  small run
-<a href="https://huggingface.co/poolside/Laguna-S-2.1/blob/0f573140834b11cfac0c2af97a101a7a69a13e22/README.md#benchmark-results">SWE-bench Pro (maker)</a>            59.4%  ▄▂▂▂▄▂▆●·▂·▂ beats 13/16  hard · avg 31%           25%  blunt · at its level · small run
-<a href="https://huggingface.co/poolside/Laguna-S-2.1/blob/0f573140834b11cfac0c2af97a101a7a69a13e22/README.md#benchmark-results">Terminal-Bench 2.1 (maker)</a>       70.2%  ▁·▁·▁▁▄▃▅●▆█ beats 43/75  very hard · avg 7.8%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/poolside/Laguna-S-2.1/blob/0f573140834b11cfac0c2af97a101a7a69a13e22/README.md#benchmark-results">SWE-bench Pro (maker)</a>            59.4%  ▄▂▂▂▆▂▆●·▂·▂ beats 14/17  hard · avg 31%           25%  blunt · at its level · small run
+<a href="https://huggingface.co/poolside/Laguna-S-2.1/blob/0f573140834b11cfac0c2af97a101a7a69a13e22/README.md#benchmark-results">Terminal-Bench 2.1 (maker)</a>       70.2%  ▁·▁·▁▁▄▃▅●▇█ beats 43/77  very hard · avg 7.8%       —  not counted yet: no other model in the …
 <a href="https://huggingface.co/poolside/Laguna-S-2.1/blob/0f573140834b11cfac0c2af97a101a7a69a13e22/README.md#benchmark-results">Toolathlon-Verified (maker)</a>      49.7%  ▁·▁▁▄●··▁▃█▇ beats 6/21   hard · avg 24%             —  not counted yet: no other model in the …
 </pre>
 
@@ -39,7 +39,7 @@ Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Dee
 <pre>
 test                            result  vs the others in its run  difficulty      counts  why
 <a href="https://huggingface.co/poolside/Laguna-S-2.1/blob/0f573140834b11cfac0c2af97a101a7a69a13e22/README.md#benchmark-results">SWE-bench Multilingual (maker)</a>   78.5%  ▁··▂▂▃▆█●▂▁▁ beats 56/69  hard · avg 29%     69%  small run
-<a href="https://huggingface.co/poolside/Laguna-S-2.1/blob/0f573140834b11cfac0c2af97a101a7a69a13e22/README.md#benchmark-results">SWE-bench Pro (maker)</a>            59.4%  ▄▂▂▂▄▂▆●·▂·▂ beats 13/16  hard · avg 31%     25%  blunt · at its level · small run
+<a href="https://huggingface.co/poolside/Laguna-S-2.1/blob/0f573140834b11cfac0c2af97a101a7a69a13e22/README.md#benchmark-results">SWE-bench Pro (maker)</a>            59.4%  ▄▂▂▂▆▂▆●·▂·▂ beats 14/17  hard · avg 31%     25%  blunt · at its level · small run
 </pre>
 
 </details>

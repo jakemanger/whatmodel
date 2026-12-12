@@ -37,7 +37,7 @@ test                               result  vs the others in its run    difficult
 <a href="https://arxiv.org/pdf/2408.11857v1">GPQA (subset unspecified) (maker)</a>   37.7%  ▂▁▂▂▄▃●▃▅█▃▃ beats 34/108   hard · avg 39%      9.1%  sharp · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">MMLU (maker)</a>                        79.1%  ▁▁▁▁▁▂▂▅█▇●▄ beats 168/223  easy · avg 79%      6.9%  at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">ARC Challenge (maker)</a>               65.5%  ▄▁▂▂▄▇█●▂▃▁▁ beats 114/145  medium · avg 68%    6.7%  sharp · at its level · small run
-<a href="https://arxiv.org/pdf/2408.11857v1">MMLU-Pro (maker)</a>                    47.2%  ▁▁·▁▁▁●▂▄▅█▁ beats 43/199   medium · avg 49%    5.5%  at its level · small run
+<a href="https://arxiv.org/pdf/2408.11857v1">MMLU-Pro (maker)</a>                    47.2%  ▁▁·▁▁▁●▂▄▅█▁ beats 43/200   medium · avg 49%    5.5%  at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">WinoGrande (maker)</a>                  83.2%  ▁▁▁▁▂▁▁▄▇█▃● beats 130/133  easy · avg 84%      3.9%  at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">OpenBookQA (maker)</a>                  49.4%  ▅▁▁▁▃▃▆●▁▃▁▁ beats 69/108   hard · avg 50%      3.5%  at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">HellaSwag (maker)</a>                   88.2%  ▁▁▁▂▂▂▄▆██▄● beats 134/137  easy · avg 88%      2.9%  small run

@@ -28,7 +28,7 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0
 
 <pre>
 test             result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md#evaluation-results">BFCL v3 (maker)</a>   66.9%  ▁▁▁▁▁▃▅█▇●▄▁ beats 135/174  medium · avg 58%    1.4%  blunt · at its level · several runs
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md#evaluation-results">BFCL v3 (maker)</a>   66.9%  ▁▁▁▁▁▃▅█▇●▄▁ beats 135/175  medium · avg 58%    1.4%  blunt · at its level · several runs
 </pre>
 
 </details>
@@ -85,10 +85,10 @@ test                         result  vs the others in its run  difficulty       
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://arxiv.org/html/2512.13961v2">GPQA (subset unspecified)</a>            56.2%  ▃······▃·▅·● beats 4/6      hard · avg 49%           15%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2512.13961v2">MMLU</a>                                 84.3%  ▄···▄··█··●█ beats 4/6      easy · avg 77%          6.7%  several runs
-<a href="https://arxiv.org/html/2512.13607v2">GPQA Diamond (maker)</a>                 64.0%  ▁▁▁▁▂▃▅●▇██▂ beats 130/358  hard · avg 46%          5.1%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2512.13607v2">GPQA Diamond (maker)</a>                 64.0%  ▁▁▁▁▂▃▅●▆██▂ beats 130/361  hard · avg 46%          5.1%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2512.13961v2">BIG-Bench Hard</a>                       86.2%  ▄·····▄·▄·●█ beats 3/6      easy · avg 77%          4.9%  sharp
 <a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified)</a>    34.6%  █·█●·██····█ beats 2/5      hard · avg 31%          2.4%  at its level · small run · several runs
-<a href="https://arxiv.org/html/2512.13607v2">MMLU-Pro (maker)</a>                     73.3%  ▁▁·▁▁▁▃▂▄●█▁ beats 101/199  medium · avg 60%        2.3%  at its level · small run
+<a href="https://arxiv.org/html/2512.13607v2">MMLU-Pro (maker)</a>                     73.3%  ▁▁·▁▁▁▃▂▄●█▁ beats 101/200  medium · avg 60%        2.3%  at its level · small run
 <a href="https://arxiv.org/html/2512.13961v2">AGIEval English</a>                      83.1%  ▄····▄·▄●··█ beats 3/5      easy · avg 76%          2.0%  typical
 <a href="https://arxiv.org/html/2512.13961v2">ZebraLogic</a>                           60.8%  █▄····●·▄·▄▄ beats 3/6      medium · avg 53%        1.8%  at its level
 <a href="https://arxiv.org/html/2512.13961v2">PopQA</a>                                17.9%  ▄··●···▄···█ beats 1/5      hard · avg 21%          1.6%  at its level

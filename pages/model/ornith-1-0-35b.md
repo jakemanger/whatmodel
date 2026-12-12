@@ -69,7 +69,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                          result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">GPQA Diamond (maker)</a>           86.2%  ▁▁▁▁▂▃▅▆▇●█▂ beats 250/358  hard · avg 46%          8.8%  sharp · small run
+<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">GPQA Diamond (maker)</a>           86.2%  ▁▁▁▁▂▃▅▆▆●█▂ beats 251/361  hard · avg 46%          8.8%  sharp · small run
 <a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">Humanity's Last Exam (maker)</a>   20.8%  ▁▁▁▄▆▆●█▆▂▂▁ beats 53/120   very hard · avg 4.8%    4.4%  small run
 <a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">NL2Repo (maker)</a>                34.6%  ▂▂▂·▅●▆█▃▆▆▅ beats 7/29     very hard · avg 13%     3.0%  at its level · small run
 </pre>

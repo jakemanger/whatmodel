@@ -31,7 +31,7 @@ Beats [Amazon Ergo 1.0](amazon-ergo-1-0.md), [GPT-5.6 Luna](gpt-5-6-luna.md), [G
 test                                     result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0178 IPS  ▁▁▁▃▄●▂▂▂▁▁▁ beats 30/76  avg -0.489 IPS          4.8%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#swe_bench_verified.csv">SWE-bench Verified</a>                        78.7%  ▁··▁·▁▂▁▄█●▁ beats 26/29  hard · avg 20%          3.9%  sharp
-<a href="https://huggingface.co/zai-org/GLM-5.2/blob/cf457fa734ab149ffef225f80893eb38c6ff5cdc/README.md">Terminal-Bench 2.1 (maker)</a>                81.0%  ▁·▁·▁▁▄▃▅█●█ beats 53/75  hard · avg 27%          2.0%  sharp · small run · several runs
+<a href="https://huggingface.co/zai-org/GLM-5.2/blob/cf457fa734ab149ffef225f80893eb38c6ff5cdc/README.md">Terminal-Bench 2.1 (maker)</a>                81.0%  ▁·▁·▁▁▄▃▅█●█ beats 54/77  hard · avg 27%          2.0%  sharp · small run · several runs
 <a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/glm-5-2_sierra_2026-08-04/submission.json">τ³-bench banking_knowledge (v1.0.…</a>        37.1%  ▃▃▂▃·▆▃▂●▅▅▂ beats 15/25  very hard · avg 4.6%    1.5%  at its level
 <a href="https://arxiv.org/html/2609.21562v2">GameLogicBench solve rate (72 God…</a>        37.5%  █▄·█·▄·●█▄·▄ beats 7/11   very hard · avg 5.7%    1.4%  at its level
 <a href="https://huggingface.co/zai-org/GLM-5.2/blob/cf457fa734ab149ffef225f80893eb38c6ff5cdc/README.md">Humanity's Last Exam with tools (…</a>        54.7%  ▁·▁▂▁▂▃▃█●▄▁ beats 47/68  hard · avg 16%          1.3%  at its level · small run · several runs
@@ -41,8 +41,8 @@ test                                     result  vs the others in its run  diffi
 <a href="https://arxiv.org/abs/2610.00609v1">Legal Research Bench (agentic, al…</a>        31.2%  ▄█··▄▄▄█●·▄█ beats 9/12   very hard · avg 6.8%    0.7%  at its level
 <a href="https://huggingface.co/zai-org/GLM-5.2/blob/cf457fa734ab149ffef225f80893eb38c6ff5cdc/README.md">Toolathlon (Tool Decathlon) (make…</a>        48.2%  ▂▂▄▂▄▄▆▂●▆██ beats 13/27  very hard · avg 14%     0.6%  at its level · small run
 <a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">Agents' Last Exam (metric/harness…</a>        20.4%  ▃·●▃█▅▅▃█·▅▃ beats 1/16   very hard · avg 7.4%    0.4%  at its level · small run
-<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">DeepSWE v1.1 (resolved) (maker)</a>           46.2%  ▁····▂●▁▅▆▆█ beats 5/45   hard · avg 22%          0.4%  at its level · small run
-<a href="https://huggingface.co/zai-org/GLM-5.2/blob/cf457fa734ab149ffef225f80893eb38c6ff5cdc/README.md">SWE-bench Pro (maker)</a>                     62.1%  ▄▂▂▂▄▂▆█·●·▂ beats 15/16  hard · avg 33%          0.3%  blunt · at its level · small run
+<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">DeepSWE v1.1 (resolved) (maker)</a>           46.2%  ▁····▂●▁▆▆▆█ beats 5/47   hard · avg 22%          0.4%  at its level · small run
+<a href="https://huggingface.co/zai-org/GLM-5.2/blob/cf457fa734ab149ffef225f80893eb38c6ff5cdc/README.md">SWE-bench Pro (maker)</a>                     62.1%  ▄▂▂▂▆▂▆█·●·▂ beats 16/17  hard · avg 33%          0.3%  blunt · at its level · small run
 </pre>
 
 </details>
@@ -58,8 +58,8 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   74.0%  ▁▁▁▁·▁▂▃▅●█▇ beats 25/49    hard · avg 18%          1.8%  sharp · at its level
 <a href="https://arxiv.org/html/2609.21562v2">GameLogicBench solve rate (72 God…</a>   37.5%  █▄·█·▄·●█▄·▄ beats 7/11     very hard · avg 5.7%    1.4%  at its level
 <a href="https://arxiv.org/html/2609.38335v1">E2E-SWE (build a working codebase…</a>   22.2%  ▃··●··▃█▃▅▃▅ beats 1/12     very hard · avg 4.3%    1.2%  sharp · at its level
-<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">DeepSWE v1.1 (resolved) (maker)</a>      46.2%  ▁····▂●▁▅▆▆█ beats 5/45     hard · avg 22%          0.4%  at its level · small run
-<a href="https://huggingface.co/zai-org/GLM-5.2/blob/cf457fa734ab149ffef225f80893eb38c6ff5cdc/README.md">SWE-bench Pro (maker)</a>                62.1%  ▄▂▂▂▄▂▆█·●·▂ beats 15/16    hard · avg 33%          0.3%  blunt · at its level · small run
+<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">DeepSWE v1.1 (resolved) (maker)</a>      46.2%  ▁····▂●▁▆▆▆█ beats 5/47     hard · avg 22%          0.4%  at its level · small run
+<a href="https://huggingface.co/zai-org/GLM-5.2/blob/cf457fa734ab149ffef225f80893eb38c6ff5cdc/README.md">SWE-bench Pro (maker)</a>                62.1%  ▄▂▂▂▆▂▆█·●·▂ beats 16/17    hard · avg 33%          0.3%  blunt · at its level · small run
 </pre>
 
 </details>
@@ -91,10 +91,10 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0626_outputs/blob/c4fac0ea2939a252ea72e9712fa49c639becb252/data/train-00000-of-00001.parquet">MathArena BrokenArXiv June 2026 (…</a>   14.2%  ▃·●▃█▃·▂···▃ beats 4/18     very hard · avg 0.7%    1.6%  sharp · at its level · noisy
 <a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0526_outputs/blob/7ca7ebc694e921b56eb9b5968374918bf2a2b4e4/data/train-00000-of-00001.parquet">MathArena BrokenArXiv May 2026 (5…</a>   10.5%  ●·▆··▄▂····▄ beats 2/11     very hard · avg 0.8%    1.5%  sharp · noisy
 <a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0426_outputs/blob/34779f2c3c287fda88ea06b4c7885a1d10ae8b36/data/train-00000-of-00001.parquet">MathArena BrokenArXiv April 2026 …</a>   18.4%  ▂▂●█▃▃▂▂▂··▂ beats 4/18     very hard · avg 1.0%    1.4%  sharp · at its level · noisy
-<a href="https://huggingface.co/zai-org/GLM-5.2/blob/cf457fa734ab149ffef225f80893eb38c6ff5cdc/README.md">HMMT February 2026 (maker)</a>           92.5%  ▃▃▁▄▇▇██▇●▃▃ beats 35/40    medium · avg 36%        1.1%  sharp · small run
+<a href="https://huggingface.co/zai-org/GLM-5.2/blob/cf457fa734ab149ffef225f80893eb38c6ff5cdc/README.md">HMMT February 2026 (maker)</a>           92.5%  ▂▂▁▃▆▆▇█▆●▂▂ beats 36/41    medium · avg 36%        1.1%  sharp · small run
 <a href="https://huggingface.co/datasets/MathArena/arxivlean-0626_outputs/blob/4221f7241f21cf4d39a80b934b7ea76d53ba29ed/data/train-00000-of-00001.parquet">MathArena ArXivLean June 2026 (46…</a>    8.7%  ▄····●▄███·▄ beats 1/9      very hard · avg 1.0%    1.0%  sharp
 <a href="https://huggingface.co/zai-org/GLM-5.2/blob/cf457fa734ab149ffef225f80893eb38c6ff5cdc/README.md">IMO-AnswerBench (maker)</a>              91.0%  ▁▁·▁▁▁▄▆█▄▄● beats 43/46    medium · avg 42%        1.0%  small run
-<a href="https://huggingface.co/zai-org/GLM-5.2/blob/cf457fa734ab149ffef225f80893eb38c6ff5cdc/README.md">AIME 2026 (maker)</a>                    99.2%  ▁▁▁▂▂▂▅█▇▂·● beats 57/57    easy · avg 70%          0.9%  sharp · maxed out · small run
+<a href="https://huggingface.co/zai-org/GLM-5.2/blob/cf457fa734ab149ffef225f80893eb38c6ff5cdc/README.md">AIME 2026 (maker)</a>                    99.2%  ▁▁▁▂▂▂▅██▂·● beats 58/58    easy · avg 70%          0.9%  sharp · maxed out · small run
 <a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0326_outputs/blob/d719c23340e971fe956a2503bd157bfdcb67d146/data/train-00000-of-00001.parquet">MathArena BrokenArXiv March 2026 …</a>   12.1%  █·●█▂·▂▂···▂ beats 5/14     very hard · avg 1.2%    0.8%  sharp · noisy
 <a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0226_outputs/blob/b1346bc6e4bd465b9c163debae81126b1140bfea/data/train-00000-of-00001.parquet">MathArena BrokenArXiv February 20…</a>   10.5%  ▃▂▂●█▃▂·▃··▂ beats 5/16     very hard · avg 1.1%    0.8%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             86.4%  ▃▃▄▃▃▃▆▆●▄▃█ beats 130/223  very hard · avg 7.5%    0.6%  sharp · maxed out · noisy

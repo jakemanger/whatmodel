@@ -6,7 +6,7 @@
 
 Octalab-Inc · 32.762123264B params · apache-2.0
 
-**score 52.9** ±1.6 · #267 of 534 · from 27 benchmark results across 1 source · † no independently run results verified
+**score 52.8** ±1.6 · #268 of 535 · from 27 benchmark results across 1 source · † no independently run results verified
 
 ## What it's good at
 
@@ -19,7 +19,7 @@ workflows  ▁▁▁▂▁▂▂▆●▄▁▁   #40 of 114     99%     27
 
 <details><summary>workflows · #40 of 114 · 99% of its score</summary>
 
-Beats [Jebadiah 27B v2.1 (Ollaya Q4\_K\_M)](jebadiah-27b-v2-1-ollaya-q4-k-m.md), [vLLM-SR d3-mini (4B)](decision-vllm-sr-d3-mini.md), [Clef-omni](clef-omni.md) here, though they rank higher overall. Trails [Solar Decide](solar-decide.md), [StartLux-Decision v1.1 2B](decision-startlux-decision-v1-1-2b-instant.md) here, though they rank lower overall.
+Beats [vLLM-SR d3-mini (4B)](decision-vllm-sr-d3-mini.md), [Jebadiah 27B v2.1 (Ollaya Q4\_K\_M)](jebadiah-27b-v2-1-ollaya-q4-k-m.md), [Clef-omni](clef-omni.md) here, though they rank higher overall. Trails [Solar Decide](solar-decide.md), [StartLux-Decision v1.1 2B](decision-startlux-decision-v1-1-2b-instant.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
@@ -35,21 +35,21 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Octalab-Inc__jqv/9216db5781bf21249d130ec9da846c4624c16137/DecisionBench.json">DecisionBench v1 · content classi…</a>   79.0%  ▁····▁▁▁▁▁▁● beats 39/56  easy · avg 77%         3.2%  typical
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Octalab-Inc__jqv/9216db5781bf21249d130ec9da846c4624c16137/DecisionBench.json">DecisionBench v1 · bounded extrac…</a>   94.5%  ▃▃▂·▁▁▁▁▁▁●▅ beats 43/56  very easy · avg 90%    3.2%  sharp · maxed out · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Octalab-Inc__jqv/9216db5781bf21249d130ec9da846c4624c16137/DecisionBench.json">DecisionBench v1 · review scoring…</a>   60.0%  ▁······▂▃▅▇● beats 43/56  medium · avg 55%       2.9%  at its level
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Octalab-Inc__jqv/9216db5781bf21249d130ec9da846c4624c16137/DecisionBench.json">DecisionBench v1 · retrieval rank…</a>   10.0%  ▁▁·▁▁▂●▂▃▁▁█ beats 12/56  medium · avg 40%       2.4%  at its level · noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Octalab-Inc__jqv/9216db5781bf21249d130ec9da846c4624c16137/DecisionBench.json">DecisionBench v1 · retrieval rank…</a>   10.0%  ▁▁·▁▁▂●▂▃▁▁█ beats 12/56  medium · avg 41%       2.4%  at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Octalab-Inc__jqv/9216db5781bf21249d130ec9da846c4624c16137/DecisionBench.json">DecisionBench v1 · target selecti…</a>    9.0%  ▁▁·▁▁▁●▁▂▁▁█ beats 17/56  hard · avg 33%         2.2%  at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Octalab-Inc__jqv/9216db5781bf21249d130ec9da846c4624c16137/DecisionBench.json">DecisionBench v1 · risk scoring (…</a>   67.0%  ▁▁·▁▂▂▁▃▃█●▃ beats 42/56  medium · avg 64%       1.9%  blunt · at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Octalab-Inc__jqv/9216db5781bf21249d130ec9da846c4624c16137/DecisionBench.json">DecisionBench v1 · reasoning (all…</a>   69.0%  ▂·▁▁▆█▅▃●▂▁▁ beats 48/56  medium · avg 56%       1.2%  at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Octalab-Inc__jqv/9216db5781bf21249d130ec9da846c4624c16137/DecisionBench.json">DecisionBench v1 · document workf…</a>   81.0%  █▄▃▁▁▃●▂▁·▁▁ beats 49/56  easy · avg 68%         0.8%  blunt · at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Octalab-Inc__jqv/9216db5781bf21249d130ec9da846c4624c16137/DecisionBench.json">DecisionBench v1 · retrieval veri…</a>   87.6%  █▁▂▁▁▁▁▁▂●▁▁ beats 46/56  easy · avg 76%         0.7%  noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Octalab-Inc__jqv/9216db5781bf21249d130ec9da846c4624c16137/DecisionBench.json">DecisionBench v1 · guardrails mod…</a>   63.3%  ▁▁▁▂▆▃▃●···▁ beats 50/56  medium · avg 54%       0.5%  blunt · at its level · noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Octalab-Inc__jqv/9216db5781bf21249d130ec9da846c4624c16137/DecisionBench.json">DecisionBench v1 · safety gating …</a>   96.0%  ▂·····▆█▂▂▄● beats 44/56  easy · avg 80%         0.4%  noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Octalab-Inc__jqv/9216db5781bf21249d130ec9da846c4624c16137/DecisionBench.json">DecisionBench v1 · safety gating …</a>   96.0%  ▂·····▆█▂▂▄● beats 44/56  easy · avg 81%         0.4%  noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Octalab-Inc__jqv/9216db5781bf21249d130ec9da846c4624c16137/DecisionBench.json">DecisionBench v1 · document class…</a>    2.0%  ▂▁·●▁▁▁▄▁▂▂█ beats 6/56   hard · avg 23%         0.4%  blunt · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Octalab-Inc__jqv/9216db5781bf21249d130ec9da846c4624c16137/DecisionBench.json">DecisionBench v1 · semantic filte…</a>   85.0%  ▁·▁▁·▁▁█▂▃●▂ beats 47/56  easy · avg 73%         0.3%  blunt · at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Octalab-Inc__jqv/9216db5781bf21249d130ec9da846c4624c16137/DecisionBench.json">DecisionBench v1 · content modera…</a>  100.0%  ▁····▃▅▃▂▂·● beats 53/56  easy · avg 84%         0.2%  noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Octalab-Inc__jqv/9216db5781bf21249d130ec9da846c4624c16137/DecisionBench.json">DecisionBench v1 · context manage…</a>   94.0%  ▁·····▁▇▆▁█● beats 54/56  easy · avg 75%         0.2%  blunt · noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Octalab-Inc__jqv/9216db5781bf21249d130ec9da846c4624c16137/DecisionBench.json">DecisionBench v1 · entity alignme…</a>   12.9%  ▁·▁●▇▄▅▄▂▁▄█ beats 6/56   easy · avg 69%         0.2%  at its level · noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Octalab-Inc__jqv/9216db5781bf21249d130ec9da846c4624c16137/DecisionBench.json">DecisionBench v1 · entity alignme…</a>   12.9%  ▁·▁●▇▄▅▄▂▁▄█ beats 6/56   easy · avg 70%         0.2%  at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Octalab-Inc__jqv/9216db5781bf21249d130ec9da846c4624c16137/DecisionBench.json">DecisionBench v1 · function agent…</a>   12.0%  ▃●▄▅▆▂▅▄▃▄█▃ beats 4/56   easy · avg 71%         0.1%  blunt · at its level · noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Octalab-Inc__jqv/9216db5781bf21249d130ec9da846c4624c16137/DecisionBench.json">DecisionBench v1 · routing triage…</a>    0.0%  ●▁···▁·▂▆▅▂▂ beats 12/56  medium · avg 43%       0.0%  blunt · at its level · noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Octalab-Inc__jqv/9216db5781bf21249d130ec9da846c4624c16137/DecisionBench.json">DecisionBench v1 · routing triage…</a>    0.0%  ●▁···▁·▂▆▅▂▂ beats 12/56  medium · avg 44%       0.0%  blunt · at its level · noisy
 </pre>
 
 </details>
@@ -62,7 +62,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="decisionbench-results-20261031"></a><a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Octalab-Inc__jqv/9216db5781bf21249d130ec9da846c4624c16137/DecisionBench.json">Hanno Labs DecisionBench v1 reviewed re…</a>       27   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 52.9
+weighted average                                   = 52.8
 </pre>
 
 <sub>Licences: Hanno Labs DecisionBench v1 reviewed results ([CC0 1.0](../../licenses/decisionbench-results-CC0.txt))</sub>

@@ -29,8 +29,8 @@ Trails [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen4-35B-A3B](qwen4-35b-a3b.
 test                                     result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0503 IPS  ▁▁▁▃●█▂▂▂▁▁▁ beats 25/76  avg -0.489 IPS           10%  sharp
 <a href="https://github.com/harbor-framework/terminal-bench/blob/9e0eb83d84c68ae926184f8922112411b15c7692/leaderboard/submissions/2026-12-03-4-1-0-bedrock-global-amazon-ergo-1-0-max-mini-swe-agent.json">Terminal-Bench 4.1</a>                        33.9%  ▁▁▁··▄·▁▄●▄▅ beats 11/22  very hard · avg 1.1%    3.4%  sharp · at its level · noisy
+<a href="https://huggingface.co/Amazon-FMR/Ergo/blob/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/README.md">DeepSWE v1.1 (resolved) (maker)</a>           74.2%  ▁····▂▁▁▆▆▆● beats 38/47                             —  not counted yet: no other model in the …
 <a href="https://huggingface.co/Amazon-FMR/Ergo/blob/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/README.md">Terminal-Bench 4.0 (maker)</a>                46.2%  ▁·▁··▁▄▄▅●▇▃ beats 32/46  very hard · avg 0.6%       —  not counted yet: no other model in the …
-<a href="https://huggingface.co/Amazon-FMR/Ergo/blob/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/README.md">DeepSWE v1.1 (resolved) (maker)</a>           74.2%  ▁····▂▁▁▅▆▆● beats 36/45                             —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -42,7 +42,7 @@ Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8
 <pre>
 test                             result  vs the others in its run    difficulty  counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1615.5  ▁▂▃▂▅█▄▆●▆▂▂ beats 107/147  avg 1005      7.5%  sharp
-<a href="https://huggingface.co/Amazon-FMR/Ergo/blob/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/README.md">DeepSWE v1.1 (resolved) (maker)</a>   74.2%  ▁····▂▁▁▅▆▆● beats 36/45                     —  not counted yet: no other model in the …
+<a href="https://huggingface.co/Amazon-FMR/Ergo/blob/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/README.md">DeepSWE v1.1 (resolved) (maker)</a>   74.2%  ▁····▂▁▁▆▆▆● beats 38/47                     —  not counted yet: no other model in the …
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 Mapika
 
-**score 52.0** ±2.2 · #282 of 534 · from 8 benchmark results across 2 sources
+**score 52.0** ±2.2 · #283 of 535 · from 8 benchmark results across 2 sources
 
 ## What it's good at
 
@@ -14,11 +14,11 @@ Mapika
 
 <pre>
 task                vs the others          rank  counts  tests
-tools &amp; automation  ▁▁▁▁▁▂▂▄●█▄▁   #229 of 411*     15%      2
+tools &amp; automation  ▁▁▁▁▁▁▂▄●█▁▁   #230 of 412*     15%      2
 consistency         ▃·▂▂·▅▃·▃▅▃●       #4 of 21     58%      5
 </pre>
 
-<details><summary>tools &amp; automation · #229 of 411 · 15% of its score</summary>
+<details><summary>tools &amp; automation · #230 of 412 · 15% of its score</summary>
 
 Beats [Senova-4B v2](decision-senova-4b-v2.md), [Tern-35B-A3B](decision-tern-35b-a3b.md), [GEV-26B-Decide](decision-jev-gemma4-26b-a4b.md) here, though they rank higher overall. Trails [TokenRhythm NeoHorse-Jev-4B](decision-neohorse-jev-4b.md), [OneJev1.6-0.8B](decision-onejev1-6-0-8b.md), [razorback16 diffgemma (decision readout)](decision-razorback-one-read-3e296f08.md) here, though they rank lower overall.
 

@@ -35,7 +35,7 @@ test               result  vs the others in its run  difficulty           counts
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/microsoft/Phi-4-mini-reasoning/blob/0e3b1e2d02ee478a3743abe3f629e9c0cb722e0a/README.md">GPQA Diamond (maker)</a>                 52.0%  ▁▁▁▁▂▃●▆▇██▂ beats 95/358  medium · avg 53%     31%  sharp · at its level
+<a href="https://huggingface.co/microsoft/Phi-4-mini-reasoning/blob/0e3b1e2d02ee478a3743abe3f629e9c0cb722e0a/README.md">GPQA Diamond (maker)</a>                 52.0%  ▁▁▁▁▂▃●▆▆██▂ beats 95/361  medium · avg 53%     31%  sharp · at its level
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   21.3%  ▁▁▁▁▁●▂▃▄▆█▃ beats 14/97   hard · avg 32%       24%  blunt · at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   41.0%  ▃·▁▁▂●▂▅█▇▄▁ beats 22/100  medium · avg 68%    8.7%  sharp · at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   55.7%  ▁▁▁▁▁▁▁●▄█▄▃ beats 26/146  easy · avg 82%      6.2%  at its level · noisy

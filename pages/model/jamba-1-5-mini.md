@@ -73,7 +73,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2408.12570v1#S6.T2">BIG-Bench Hard (maker)</a>               53.4%  ▁▁▁▁▂▄▅●█▃▃▁ beats 74/156   medium · avg 62%        12%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2408.12570v1#S6.T2">GPQA (subset unspecified) (maker)</a>    32.3%  ▂▁▂▂▄●▆▃▅█▃▃ beats 28/108   very hard · avg 36%     11%  sharp · small run
 <a href="https://arxiv.org/html/2408.12570v1#S6.T2">MMLU (maker)</a>                         69.7%  ▁▁▁▁▁▂▂▅█●▆▄ beats 137/223  easy · avg 76%          11%  at its level · small run
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">MMLU-Pro (maker)</a>                     39.8%  ▁▁·▁▁▁●▂▄▅█▁ beats 26/199   medium · avg 48%       7.5%  at its level · small run
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">MMLU-Pro (maker)</a>                     39.8%  ▁▁·▁▁▁●▂▄▅█▁ beats 26/200   medium · avg 48%       7.5%  at its level · small run
 <a href="https://github.com/NVIDIA/RULER/blob/c3f5e3b4f87f97e048793bb510a3a6b19a46bf3a/README.md">RULER 64k</a>                            92.8%  ▁▁·▁·▂▃▄█▂·● beats 22/22    easy · avg 82%         3.3%  typical
 <a href="https://arxiv.org/html/2408.12570v1#S6.T2">ARC Challenge (maker)</a>                85.7%  ▄▁▂▂▄▇█▅▂●▁▁ beats 135/145  easy · avg 77%         2.5%  sharp · at its level · noisy · small run
 <a href="https://github.com/NVIDIA/RULER/blob/c3f5e3b4f87f97e048793bb510a3a6b19a46bf3a/README.md">RULER 128k</a>                           90.0%  ▄··▂▄▂▆██▄▄● beats 21/21    easy · avg 68%         1.2%  at its level · noisy

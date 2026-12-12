@@ -30,7 +30,7 @@ Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they
 test                                    result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0047 IPS  ▁▁▁▃▄●▂▂▂▁▁▁ beats 45/76  avg -0.489 IPS           26%  sharp
 <a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">SWE-bench Pro (split unspecified)…</a>       65.7%  ▁·▁▁▁▁▁▄█●▁▁ beats 56/66  very hard · avg 6.3%    7.8%  sharp · at its level · small run
-<a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">Terminal-Bench 2.1 (maker)</a>               85.4%  ▁·▁·▁▁▄▃▅█▆● beats 64/75  hard · avg 20%          5.1%  sharp · small run
+<a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">Terminal-Bench 2.1 (maker)</a>               85.4%  ▁·▁·▁▁▄▃▅█▇● beats 66/77  hard · avg 20%          5.1%  sharp · small run
 <a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">APEX-Agents (pass@1) (maker)</a>             37.1%  ▃▃·▃·█▃▃·●·▃ beats 8/9    very hard · avg 3.7%    4.6%  at its level · small run
 <a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">SWE-bench Multilingual (maker)</a>           82.9%  ▁··▂▂▃▆█●▂▁▁ beats 60/69  hard · avg 27%          4.5%  small run
 <a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">Humanity's Last Exam with tools (…</a>       55.4%  ▁·▁▂▁▂▃▃█●▄▁ beats 49/68  very hard · avg 14%     3.4%  at its level · small run
@@ -76,7 +76,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">GPQA Diamond (maker)</a>                 92.3%  ▁▁▁▁▂▃▅▆▇█●▂ beats 319/358  hard · avg 40%          7.6%  sharp · maxed out · small run
+<a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">GPQA Diamond (maker)</a>                 92.3%  ▁▁▁▁▂▃▅▆▆█●▂ beats 321/361  hard · avg 40%          7.6%  sharp · maxed out · small run
 <a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">Humanity's Last Exam (maker)</a>         43.4%  ▁▁▁▄▆▆▅█●▂▂▁ beats 107/120  very hard · avg 5.0%    5.3%  at its level · small run
 <a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">NL2Repo (maker)</a>                      58.9%  ▂▂▂·▅▃▆█▃▆●▅ beats 24/29    very hard · avg 13%     3.6%  at its level · small run
 <a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">SkillsBench 79-task text-only (Cl…</a>   62.9%  █··········● beats 1/1      hard · avg 19%          2.5%  at its level · small run
