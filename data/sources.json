@@ -19365,7 +19365,9 @@
       "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/1acaea5ab2baf7e098616aed6169d06e7f36ff3b/benchmarks.parquet",
       "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/1acaea5ab2baf7e098616aed6169d06e7f36ff3b/leaderboard.parquet",
       "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/059823c239a81a8f23f565818256c1a694c7b815/benchmarks.parquet",
-      "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/059823c239a81a8f23f565818256c1a694c7b815/leaderboard.parquet"
+      "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/059823c239a81a8f23f565818256c1a694c7b815/leaderboard.parquet",
+      "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+      "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/leaderboard.parquet"
     ],
     "exact": true,
     "license": "CC BY 4.0",
@@ -19373,8 +19375,8 @@
     "terms_url": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md",
     "quote": "The dataset README declares 'license: cc-by-4.0' and says 'This repo mirrors the board' and '`benchmarks` the per-benchmark public scores'. CC BY 4.0 section 2(a)(1) permits reproduction, sharing and production of adapted material for any purpose, subject to attribution.",
     "scope": "Pinned publisher text-board numerical dataset: public per-benchmark results and model metadata, plus the separately executed private same_skills_eq and new_domains_eq aggregates from leaderboard.parquet. Private suites are run by the maintainers; public submissions retain their own provenance. No private questions, Full score, public aggregate, ranks or latency.",
-    "attribution": "Apolinário Passos / Decision Index contributors, Decision Index 0.4.1, generated 2026-10-29, 2026-12-06 and 2026-12-11 (revisions ce1e2f1, 1acaea5 and 059823c); CC BY 4.0. All public per-benchmark values and exact tested engine identities retained; whatmodel fits its own category score. No endorsement.",
-    "checked": "2026-12-11",
+    "attribution": "Apolinário Passos / Decision Index contributors, Decision Index 0.4.1, generated 2026-10-29, 2026-12-06, 2026-12-11 and 2026-12-12 (revisions ce1e2f1, 1acaea5, 059823c and f17a220); CC BY 4.0. All public per-benchmark values and exact tested engine identities retained; whatmodel fits its own category score. No endorsement.",
+    "checked": "2026-12-12",
     "verdict": "allowed",
     "icon": "huggingface.co"
   },
@@ -21218,5 +21220,40 @@
     "icon": "huggingface.co",
     "attribution": "Cloudflare, pinned Cloudflare/clef-2 card (0fe0dd3, Apache-2.0), observed 2026-12-11: backbone and licence. The card's 'Decision Index' table is Cloudflare's internal option-scoring run and is not recorded. No endorsement.",
     "quote": "Card YAML 'license: apache-2.0'; repository LICENSE file Apache-2.0."
+  },
+  {
+    "id": "first-party-microsoft-ai-scores",
+    "name": "Microsoft AI vendor-reported benchmark scores for its own models (MAI model card and technical report PDFs)",
+    "match": [
+      "microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf",
+      "microsoft.ai/pdf/mai-thinking-1.pdf"
+    ],
+    "kind": "first-party",
+    "license": "Factual vendor-reported score (not licensed content)",
+    "terms_url": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf",
+    "verdict": "allowed",
+    "checked": "2026-12-12",
+    "exact": true,
+    "attribution": "Microsoft AI, vendor-reported results for its own MAI Code 2, MAI Code 2 Flash and MAI-Thinking-1 models: the MAI Code 2 family model card (last updated 17 November 2026) and the MAI-Thinking-1 technical report. Individual figures hand-recorded 2026-12-12; percentages converted to fractions. Lab-reported, not independent measurements. Other labs' columns and figures Microsoft credits to Artificial Analysis are not used. No endorsement.",
+    "quote": "Owner rule (b), approved 2026-10-07, extending the 2026-09-25 first-party-facts exception: a vendor’s own published score for its own model, from its announcement, system/model card or docs, may be recorded by hand one figure at a time with the exact URL, date and printed settings; no crawling, scripts or programmatic extraction of vendor pages; no tables, charts or prose reproduced; other labs’ cells and cells credited to a third party excluded; rows labelled by: 'lab'; removed if the vendor objects. The microsoft.ai documents carry no open licence; no clause was found that forbids quoting an individual figure with attribution."
+  },
+  {
+    "id": "first-party-microsoft-ai-facts",
+    "name": "Microsoft AI own-model facts (announcements and model card memos: prices, context windows)",
+    "match": [
+      "microsoft.ai/pdf/MAI-Voice-2.1-Model-Card-Memo.pdf",
+      "microsoft.ai/pdf/MAI-Voice-2.1-Flash-Model-Card-Memo.pdf",
+      "microsoft.ai/news/our-first-streaming-transcription-model",
+      "microsoft.ai/news/introducing-mai-thinking-1",
+      "microsoft.ai/news/introducing-mai-cyber-2-flash"
+    ],
+    "kind": "first-party",
+    "license": "Factual vendor-published price or specification (not licensed content)",
+    "terms_url": "https://microsoft.ai/news/our-first-streaming-transcription-model/",
+    "verdict": "allowed",
+    "checked": "2026-12-12",
+    "exact": false,
+    "attribution": "Microsoft AI, its own published list prices and context windows for its own models (MAI-Voice-2.1, MAI-Voice-2.1 Flash, MAI Transcribe 2 Streaming, MAI-Thinking-1, MAI Cyber 2 Flash), observed 2026-12-12. Not endorsed by Microsoft. Matching is non-exact only because the news URLs end in a slash; it covers these paths only. Benchmark figures on these pages are not used.",
+    "quote": "Owner policy 2026-09-25: a vendor’s own published list price, context window or max output for its own service may be recorded by hand from its official page, with the link and observation date."
   }
 ]

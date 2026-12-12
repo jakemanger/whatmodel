@@ -554519,5 +554519,617 @@
     "date": "2026-12-11",
     "note": "Recursive own figure from the pinned RecursiveSI/flint-v1.1 card text (sha db1fdc0): 'scoring 64.5% on Terminal-Bench 2.1, 91.5% on SWE-bench Pro v2, 76.6% on SWE-bench Verified, 66.8% on MCP-Atlas (filtered), 66.6% on WideSearch, and 96.2% on IFEval'. Temperature 1.0, top-p 0.95, top-k 20. WideSearch reports Item F1.",
     "source_id": "card-recursivesi-flint-v1-1"
+  },
+  {
+    "model": "mai-code-2",
+    "bench": "deepswe-v1-1",
+    "score": 0.732,
+    "source": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf",
+    "by": "lab",
+    "date": "2026-11-17",
+    "note": "DeepSWE 1.1, 73.2%. Microsoft AI model card (last updated 17 November 2026), section 3 table; MSBench with GitHub Copilot CLI 1.0.102 harness, subagents disabled, max reasoning effort, mean single-attempt pass rate over three runs per task.",
+    "source_id": "first-party-microsoft-ai-scores"
+  },
+  {
+    "model": "mai-code-2",
+    "bench": "terminal-bench-2.1",
+    "score": 0.846,
+    "source": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf",
+    "by": "lab",
+    "date": "2026-11-17",
+    "note": "TerminalBench 2.1, 84.6%. Microsoft AI model card (last updated 17 November 2026), section 3 table; MSBench with GitHub Copilot CLI 1.0.102 harness, subagents disabled, max reasoning effort, mean single-attempt pass rate over three runs per task.",
+    "source_id": "first-party-microsoft-ai-scores"
+  },
+  {
+    "model": "mai-code-2",
+    "bench": "gpqa-diamond",
+    "score": 0.9343,
+    "source": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf",
+    "by": "lab",
+    "date": "2026-11-17",
+    "note": "93.43%. Microsoft AI model card (17 November 2026), section 3.2.3.1 CBRN automated evaluations table, row 'GPQA' (the card describes it as GPQA Diamond, 198 questions); safety post-trained version; reasoning setting not stated.",
+    "source_id": "first-party-microsoft-ai-scores"
+  },
+  {
+    "model": "mai-code-2-flash",
+    "bench": "deepswe-v1-1",
+    "score": 0.599,
+    "source": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf",
+    "by": "lab",
+    "date": "2026-11-17",
+    "note": "DeepSWE 1.1, 59.9%. Microsoft AI model card (last updated 17 November 2026), section 3 table; MSBench with GitHub Copilot CLI 1.0.102 harness, subagents disabled, max reasoning effort, mean single-attempt pass rate over three runs per task.",
+    "source_id": "first-party-microsoft-ai-scores"
+  },
+  {
+    "model": "mai-code-2-flash",
+    "bench": "terminal-bench-2.1",
+    "score": 0.783,
+    "source": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf",
+    "by": "lab",
+    "date": "2026-11-17",
+    "note": "TerminalBench 2.1, 78.3%. Microsoft AI model card (last updated 17 November 2026), section 3 table; MSBench with GitHub Copilot CLI 1.0.102 harness, subagents disabled, max reasoning effort, mean single-attempt pass rate over three runs per task.",
+    "source_id": "first-party-microsoft-ai-scores"
+  },
+  {
+    "model": "mai-code-2-flash",
+    "bench": "gpqa-diamond",
+    "score": 0.9034,
+    "source": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf",
+    "by": "lab",
+    "date": "2026-11-17",
+    "note": "90.34%. Microsoft AI model card (17 November 2026), section 3.2.3.1 CBRN automated evaluations table, row 'GPQA' (the card describes it as GPQA Diamond, 198 questions); safety post-trained version; reasoning setting not stated.",
+    "source_id": "first-party-microsoft-ai-scores"
+  },
+  {
+    "model": "mai-thinking-1",
+    "bench": "aime-2025",
+    "score": 0.97,
+    "source": "https://microsoft.ai/pdf/mai-thinking-1.pdf",
+    "by": "lab",
+    "date": "2026-06-02",
+    "note": "AIME 2025, 97.0. MAI-Thinking-1 technical report (Microsoft AI), Table 11; max output tokens 256k.",
+    "source_id": "first-party-microsoft-ai-scores"
+  },
+  {
+    "model": "mai-thinking-1",
+    "bench": "aime-2026",
+    "score": 0.945,
+    "source": "https://microsoft.ai/pdf/mai-thinking-1.pdf",
+    "by": "lab",
+    "date": "2026-06-02",
+    "note": "AIME 2026, 94.5. MAI-Thinking-1 technical report (Microsoft AI), Table 11; max output tokens 256k.",
+    "source_id": "first-party-microsoft-ai-scores"
+  },
+  {
+    "model": "mai-thinking-1",
+    "bench": "hmmt-feb-2026",
+    "score": 0.849,
+    "source": "https://microsoft.ai/pdf/mai-thinking-1.pdf",
+    "by": "lab",
+    "date": "2026-06-02",
+    "note": "HMMT Feb 2026, 84.9. MAI-Thinking-1 technical report (Microsoft AI), Table 11; max output tokens 256k.",
+    "source_id": "first-party-microsoft-ai-scores"
+  },
+  {
+    "model": "mai-thinking-1",
+    "bench": "gpqa-diamond",
+    "score": 0.842,
+    "source": "https://microsoft.ai/pdf/mai-thinking-1.pdf",
+    "by": "lab",
+    "date": "2026-06-02",
+    "note": "GPQA Diamond, 84.2. MAI-Thinking-1 technical report (Microsoft AI), Table 11; max output tokens 256k.",
+    "source_id": "first-party-microsoft-ai-scores"
+  },
+  {
+    "model": "mai-thinking-1",
+    "bench": "terminal-bench-2",
+    "score": 0.46,
+    "source": "https://microsoft.ai/pdf/mai-thinking-1.pdf",
+    "by": "lab",
+    "date": "2026-06-02",
+    "note": "Terminal-Bench 2.0, 46.0. MAI-Thinking-1 technical report (Microsoft AI), Table 11; agentic coding with a ReAct-style agent loop, total context 256k, up to 1,000 steps, bash tool only, predefined timeouts ignored.",
+    "source_id": "first-party-microsoft-ai-scores"
+  },
+  {
+    "model": "mai-thinking-1",
+    "bench": "swe-bench-verified",
+    "score": 0.735,
+    "source": "https://microsoft.ai/pdf/mai-thinking-1.pdf",
+    "by": "lab",
+    "date": "2026-06-02",
+    "note": "SWE-bench Verified, 73.5. MAI-Thinking-1 technical report (Microsoft AI), Table 11; agentic coding with a ReAct-style agent loop, total context 256k, up to 1,000 steps, bash and string-replace editor tools.",
+    "source_id": "first-party-microsoft-ai-scores"
+  },
+  {
+    "model": "mai-thinking-1",
+    "bench": "swe-bench-pro",
+    "score": 0.528,
+    "source": "https://microsoft.ai/pdf/mai-thinking-1.pdf",
+    "by": "lab",
+    "date": "2026-06-02",
+    "note": "SWE-Bench Pro, 52.8. MAI-Thinking-1 technical report (Microsoft AI), Table 11; agentic coding with a ReAct-style agent loop, total context 256k, up to 1,000 steps, bash and string-replace editor tools.",
+    "source_id": "first-party-microsoft-ai-scores"
+  },
+  {
+    "model": "mai-thinking-1",
+    "bench": "mmlu-pro",
+    "score": 0.85,
+    "source": "https://microsoft.ai/pdf/mai-thinking-1.pdf",
+    "by": "lab",
+    "date": "2026-06-02",
+    "note": "MMLU Pro, 85. MAI-Thinking-1 technical report (Microsoft AI), Table 12.",
+    "source_id": "first-party-microsoft-ai-scores"
+  },
+  {
+    "model": "mai-thinking-1",
+    "bench": "simpleqa-verified",
+    "score": 0.31,
+    "source": "https://microsoft.ai/pdf/mai-thinking-1.pdf",
+    "by": "lab",
+    "date": "2026-06-02",
+    "note": "SimpleQA Verified, 31. MAI-Thinking-1 technical report (Microsoft AI), Table 12.",
+    "source_id": "first-party-microsoft-ai-scores"
+  },
+  {
+    "model": "mai-thinking-1",
+    "bench": "multichallenge",
+    "score": 0.53,
+    "source": "https://microsoft.ai/pdf/mai-thinking-1.pdf",
+    "by": "lab",
+    "date": "2026-06-02",
+    "note": "Multi-Challenge, 53. MAI-Thinking-1 technical report (Microsoft AI), Table 12.",
+    "source_id": "first-party-microsoft-ai-scores"
+  },
+  {
+    "model": "mai-thinking-1",
+    "bench": "bfcl-v3",
+    "score": 0.72,
+    "source": "https://microsoft.ai/pdf/mai-thinking-1.pdf",
+    "by": "lab",
+    "date": "2026-06-02",
+    "note": "BFCL v3, 72. MAI-Thinking-1 technical report (Microsoft AI), Table 12.",
+    "source_id": "first-party-microsoft-ai-scores"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-bfcl",
+    "score": 0.9935,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; case exact accuracy; 1694/1694 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-toolret",
+    "score": 0.6548,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; nDCG@10; 685/685 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-api-bank",
+    "score": 0.9429,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; accuracy; 508/508 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-banking77",
+    "score": 0.9605,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; macro-F1; 3080/3080 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-clinc150-oos",
+    "score": 0.9905,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; macro-F1; 5500/5500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-routerbench",
+    "score": 0.7994,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-home-appliance-simulator",
+    "score": 0.8977,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; case exact accuracy; 88/88 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-sgd-sgd-x",
+    "score": 0.444,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-contractnli",
+    "score": 0.8436,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; macro-F1; 123/123 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-anli",
+    "score": 0.7025,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; macro-F1; 3200/3200 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-bpomp",
+    "score": 0.9908,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; accuracy; 5000/5000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-humicroedit",
+    "score": 0.8162,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; accuracy; 2628/2628 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-pop909-cl",
+    "score": 0.875,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; accuracy; 2000/2000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-cfcolor",
+    "score": 0.7598,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; accuracy; 5000/5000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-mmlu",
+    "score": 0.9751,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; accuracy; 14033/14033 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-gpqa-diamond",
+    "score": 0.7245,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; accuracy; 196/196 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-arc-easy",
+    "score": 0.9983,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; accuracy; 2376/2376 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-arc-challenge",
+    "score": 0.9966,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; accuracy; 1172/1172 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-winogrande",
+    "score": 0.9834,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; accuracy; 1267/1267 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-hellaswag",
+    "score": 0.9968,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; accuracy; 10042/10042 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-gsm8k",
+    "score": 0.8438,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; accuracy (4- and 10-choice); 2638/2638 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-chessbench",
+    "score": 0.2618,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; accuracy; 5000/5000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-musr",
+    "score": 0.9481,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; accuracy; 752/752 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-sata-bench",
+    "score": 0.4594,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; case exact accuracy; 1650/1650 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-bright",
+    "score": 0.4658,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; nDCG@10; 220/220 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-amazon-esci",
+    "score": 0.7263,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; macro-F1; 5000/5000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-acos",
+    "score": 0.3064,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; per-review F1; 1565/1565 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-finentity",
+    "score": 0.9813,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; macro-F1; 979/979 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-isarcasmeval",
+    "score": 0.9306,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; Sarcasm F1 · track A, English; 4600/4600 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-vast",
+    "score": 0.7034,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; macro-F1; 3006/3006 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-nli4ct",
+    "score": 0.8214,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; macro-F1; 5500/5500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-cruxeval",
+    "score": 0.9491,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; accuracy; 570/570 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-cladder",
+    "score": 0.9862,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; accuracy; 5000/5000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-hle",
+    "score": 0.4591,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; accuracy; 501/501 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-habermas-machine",
+    "score": 0.7768,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; accuracy; 1676/1676 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-phishnchips-phishing-decisions",
+    "score": 0.9975,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; accuracy; 2000/2000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-mmlu-pro",
+    "score": 0.9096,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; accuracy; 12032/12032 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-bbh",
+    "score": 0.9573,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; accuracy; 5507/5507 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-ragtruth",
+    "score": 0.7768,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; F1 on hallucinated class; 2700/2700 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-hover",
+    "score": 0.915,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; accuracy; 4000/4000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-when2call",
+    "score": 0.9685,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; accuracy; 3652/3652 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-new-yorker",
+    "score": 0.8939,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1 text public suite, engine clef-2; accuracy; 528/528 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-12 (revision f17a220); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-private-same-skills",
+    "score": 58.6,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/leaderboard.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1; engine clef-2; field same_skills_eq. Independent execution: maintainers run the private suites themselves using the submitted model and inference settings (https://github.com/apolinario/decision-index/blob/25c6ec7b6b5f44a216c63c3a700de3a9c6d6699d/README.md#submitting-a-model-to-the-leaderboard). Public submissions remain labelled separately. Equated points retained without accuracy conversion. Snapshot date (board export 2026-12-12, revision f17a220), not an invented run date. Publisher note for this model: 'Public and private tests run by the lab on one RTX PRO 6000 with the author's released code (joint_schema_model.py); there is no submitted run to compare against.' Provenance: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json.",
+    "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "clef-2",
+    "bench": "decision-index-041-private-new-domains",
+    "score": 66.43,
+    "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/leaderboard.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Decision Index 0.4.1; engine clef-2; field new_domains_eq. Independent execution: maintainers run the private suites themselves using the submitted model and inference settings (https://github.com/apolinario/decision-index/blob/25c6ec7b6b5f44a216c63c3a700de3a9c6d6699d/README.md#submitting-a-model-to-the-leaderboard). Public submissions remain labelled separately. Equated points retained without accuracy conversion. Snapshot date (board export 2026-12-12, revision f17a220), not an invented run date. Publisher note for this model: 'Public and private tests run by the lab on one RTX PRO 6000 with the author's released code (joint_schema_model.py); there is no submitted run to compare against.' Provenance: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json.",
+    "source_id": "decision-index-public-041"
   }
 ]
