@@ -26,7 +26,7 @@ Beats [LFM2.5 2.6B](lfm2-5-2-6b.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-V
 
 <pre>
 test               result  vs the others in its run    difficulty      counts  why
-<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">HumanEval (maker)</a>   56.0%  ▁▁▁▁▂▂▆●█▅▂▁ beats 107/209  easy · avg 73%     11%  sharp · at its level
+<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">HumanEval (maker)</a>   56.0%  ▁▁▁▁▂▂▆●█▅▂▁ beats 107/210  easy · avg 73%     11%  sharp · at its level
 </pre>
 
 </details>
@@ -37,7 +37,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), 
 
 <pre>
 test   result  vs the others in its run    difficulty           counts  why
-<a href="https://arxiv.org/html/2305.17306v1">GSM8K</a>   81.8%  ▂▂▂▂▃▄▅▇█●█▅ beats 155/215  very easy · avg 91%     30%  sharp · several runs
+<a href="https://arxiv.org/html/2305.17306v1">GSM8K</a>   81.8%  ▂▂▂▁▃▄▅▆█●▇▅ beats 156/216  very easy · avg 91%     30%  sharp · several runs
 </pre>
 
 </details>
@@ -46,10 +46,10 @@ test   result  vs the others in its run    difficulty           counts  why
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">ARC Challenge (maker)</a>                90.0%  ▄▁▂▂▄▇█▅▂▃●▁ beats 137/145  very easy · avg 90%     10%  sharp · small run
-<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">MMLU (maker)</a>                         77.0%  ▁▁▁▁▁▂▂▅█●▆▄ beats 162/223  easy · avg 81%          10%  at its level · small run
+<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">ARC Challenge (maker)</a>                90.0%  ▄▁▂▂▄▇█▅▂▃●▁ beats 137/145  very easy · avg 91%     10%  sharp · small run
+<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">MMLU (maker)</a>                         77.0%  ▁▁▁▁▁▂▂▅█●▆▄ beats 163/224  easy · avg 81%          10%  at its level · small run
 <a href="https://arxiv.org/html/2305.17306v1">BIG-Bench Hard</a>                       67.3%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 106/156  medium · avg 70%       9.5%  sharp · at its level · small run
-<a href="https://aclanthology.org/2023.emnlp-main.689.pdf">clembench v1.0 clemscore (self-pl…</a>   37.1%  ▄······▄·●·▄ beats 3/4      medium · avg 39%       7.5%  at its level
+<a href="https://aclanthology.org/2023.emnlp-main.689.pdf">clembench v1.0 clemscore (self-pl…</a>   37.1%  ▄······▄·●·▄ beats 3/4      medium · avg 39%       7.4%  at its level
 <a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">TriviaQA (maker)</a>                     86.7%  ▁▁▂▂▄▄▃▆▅█▅● beats 81/82    very easy · avg 85%    4.8%  small run
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS Qasper (zero-shot F1)</a>    52.3%  ▂▂··▂·▂··▂●▄ beats 8/10     medium · avg 56%       4.2%  blunt · at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS QuALITY (zero-shot ac…</a>   84.8%  ▃····▃·▃▃█▅● beats 9/10     easy · avg 82%         3.7%  at its level

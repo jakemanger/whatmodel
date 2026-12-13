@@ -39,8 +39,8 @@ Beats [Phi-2 (2.7B)](phi-2.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [Nous-
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1044.0  ▂▁▂▁▃●█▆▇▄▂▂ beats 24/95   avg 1192            7.0%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1116.7  ▁▁▁●▃▃▃▆▆▇█▃ beats 21/394  avg 1264            6.6%  blunt
+<a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1044.0  ▂▁▂▁▃●█▆▇▄▂▂ beats 24/95   avg 1193            7.0%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1116.7  ▁▁▁●▃▃▃▆▆▇█▃ beats 21/394  avg 1265            6.6%  blunt
 <a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>    3.4%  ●▁▁▅█▅▄▃▃▅▃▁ beats 1/60    medium · avg 49%    1.9%  sharp · too hard for it
 </pre>
 

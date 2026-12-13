@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●▇▆▆▄▄▂▁▁   #257 of 330*     14%      2
+agent tasks     ▁▁▄●▇▅▅▄▄▂▁▁   #257 of 330*     14%      2
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #193 of 411*     17%      1
 </pre>
 
@@ -38,7 +38,7 @@ Beats [Seed-OSS 36B Instruct](seed-oss-36b.md), [Gemma 2 9B IT SimPO](gemma-2-9b
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1334.7  ▁▁▁▂▃▃▃●▆▇█▃ beats 170/394  avg 1264       17%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1334.7  ▁▁▁▂▃▃▃●▆▇█▃ beats 170/394  avg 1265       17%  blunt
 </pre>
 
 </details>

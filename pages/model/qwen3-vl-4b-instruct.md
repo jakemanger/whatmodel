@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-10 · 4.44B params · apache-2.0
 
-**score 52.3** ±0.7 · #344 of 760 · from 27 benchmark results across 3 sources
+**score 52.2** ±0.7 · #345 of 760 · from 27 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄●▇▆▆▄▄▂▁▁   #227 of 330*    2.1%      1
+agent tasks         ▁▁▄●▇▅▅▄▄▂▁▁   #227 of 330*    2.1%      1
 coding              ▁▁▁▃▅●█▇▆▄▄▁   #363 of 484*    3.8%      1
 chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄   #220 of 411*    3.1%      1
 math                ▁▁▃▅█●▅█▄▂▁▁   #227 of 459*     11%      2
@@ -51,7 +51,7 @@ Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=23">IFEval (aggregation unspecified) …</a>   82.3%  ▃··▃···●█▅▃▃ beats 3/11   easy · avg 77%    3.1%  typical
+<a href="https://arxiv.org/pdf/2511.21631v2#page=23">IFEval (aggregation unspecified) …</a>   82.3%  ▃··▃···●█▅▃▃ beats 3/11   easy · avg 78%    3.1%  typical
 </pre>
 
 </details>
@@ -103,7 +103,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">SuperGPQA (maker)</a>                    40.3%  ▄··▄·●▄▄█▄██ beats 2/11   medium · avg 38%    3.8%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">AndroidWorld (maker)</a>                 45.3%  ▃··●▅▃▃▃▃▃·█ beats 1/11   medium · avg 43%    2.9%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">Video-MME (without subtitles) (ma…</a>   69.3%  ▃··█··●█▃▃▅▃ beats 5/13   medium · avg 67%    2.8%  blunt · at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=18">LVBench (maker)</a>                      56.2%  ▅··▃·●▃▃·█·▃ beats 4/10   hard · avg 51%      2.7%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=18">LVBench (maker)</a>                      56.2%  ▅··▃·●▃▃·█·▃ beats 4/10   medium · avg 51%    2.7%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MVBench (maker)</a>                      68.9%  ▂▂▂·▂●··▆▄·▂ beats 5/13   medium · avg 67%    1.1%  blunt · at its level
 </pre>
 
@@ -119,7 +119,7 @@ source                                    results  share of the score
 <a name="paper-2606.01348v3-chartarena"></a><a href="https://arxiv.org/html/2606.01348v3">ChartArena: Benchmarking Chart Parsing …</a>        1    2% ▇
 <a name="paper-2605.07492v2-puredocbench"></a><a href="https://arxiv.org/html/2605.07492v2">How Far Is Document Parsing from Solved…</a>        1    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 52.3
+weighted average                                   = 52.2
 </pre>
 
 <sub>Licences: ChartArena: Benchmarking Chart Parsing across Languages ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · How Far Is Document Parsing from Solved? PureDocBench: A Source-Traceable Benchmark across Clean ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

@@ -32,7 +32,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2405.04324v1">MBPP</a>                                 53.0%  █·▅▃▃▃▅▃▃▅·● beats 15/15  easy · avg 68%      6.0%  at its level · several runs
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                52.4%  ▁···▁▁▂▅●█▆▂ beats 22/75  easy · avg 67%      4.9%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   12.4%  ▄●█▃▄▇▄▁▇▃·▁ beats 4/35   medium · avg 47%    3.9%  typical
-<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   10.1%  ▁·▁▁▄●█▄█▁▅▅ beats 6/35   medium · avg 52%    3.5%  sharp
+<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   10.1%  ▁·▁▁▄●█▄█▁▅▅ beats 6/35   medium · avg 53%    3.5%  sharp
 <a href="https://arxiv.org/html/2405.04324v1">CRUXEval-I</a>                           42.6%  ▃▅█▃▃▅·▃▃●·▅ beats 12/15  medium · avg 57%    2.9%  at its level
 <a href="https://arxiv.org/html/2405.04324v1">CRUXEval-O</a>                           43.9%  ▃·▃██▅▃·▃▃●▃ beats 13/15  medium · avg 54%    2.4%  blunt · at its level
 </pre>

@@ -26,7 +26,7 @@ Beats [Athene-70B](athene-70b.md) here, though they rank higher overall. Trails 
 <pre>
 test                      result  vs the others in its run   difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>               22.7%  ▂▂▅●▄█▆▃▅▂▃▄ beats 19/92   hard · avg 30%           57%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    2.5%  ▃●▄▃▃▃▆▆█▄▃█ beats 18/223  very hard · avg 7.5%    6.8%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    2.5%  ▃●▄▃▃▃▆▆█▄▃█ beats 18/223  very hard · avg 7.6%    6.8%  sharp · too hard for it · noisy
 </pre>
 
 </details>

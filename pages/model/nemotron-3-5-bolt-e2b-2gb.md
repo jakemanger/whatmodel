@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄●▇▆▆▄▄▂▁▁   #232 of 330*     26%      1
+agent tasks  ▁▁▄●▇▅▅▄▄▂▁▁   #232 of 330*     26%      1
 </pre>
 
 <details><summary>agent tasks · #232 of 330 · 26% of its score</summary>
@@ -34,7 +34,7 @@ test             result  vs the others in its run    difficulty        counts  w
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/blob/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/README.md#benchmarks">RULER 64k (maker)</a>                    79.2%  ▁▁·▂·▂●▄█▂▁▁ beats 8/27   easy · avg 76%     36%  small run
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/blob/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/README.md#benchmarks">RULER 64k (maker)</a>                    79.2%  ▁▁·▂·▃●▄█▂▁▁ beats 9/28   easy · avg 76%     36%  small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/blob/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/README.md#benchmarks">MultiChallenge (maker)</a>               33.7%  ▁·▁·●▅█▃▇▃█▆ beats 2/38   hard · avg 32%     32%  at its level · small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/blob/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/README.md#benchmarks">SysBench (aggregation unspecified…</a>   65.3%  ▄··●····▄··▄ beats 1/4                         —  not counted yet: no other model in the …
 </pre>

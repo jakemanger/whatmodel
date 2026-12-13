@@ -30,9 +30,9 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           28.7%  ▁·▁▁▁▃●▄▄█▃▁ beats 17/99  easy · avg 72%       16%  sharp · at its level
 <a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   34.4%  ▁·▂▁▂▆●█▄▄▁▂ beats 12/35  medium · avg 62%    4.4%  at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                43.4%  ▁···▁▁●▅▇█▆▂ beats 9/75   easy · avg 67%      3.4%  at its level
-<a href="https://arxiv.org/html/2406.11409v2">MBPP (maker)</a>                         44.4%  ▁▁▁▃●█▆▆▄▁▂▁ beats 25/92  easy · avg 72%      2.8%  at its level · several runs
+<a href="https://arxiv.org/html/2406.11409v2">MBPP (maker)</a>                         44.4%  ▁▁▁▃●█▆▆▄▁▂▁ beats 25/93  easy · avg 72%      2.8%  at its level · several runs
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   15.0%  ▄▇●▃▄▇▄▁▇▃·▁ beats 9/35   medium · avg 47%    2.4%  typical
-<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>    7.4%  ▁·▁▁●██▄█▁▅▅ beats 3/35   medium · avg 52%    2.0%  sharp
+<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>    7.4%  ▁·▁▁●██▄█▁▅▅ beats 3/35   medium · avg 53%    2.0%  sharp
 </pre>
 
 </details>
@@ -58,7 +58,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/google/gemma-7b/results_2024-05-16%2018%3A02%3A08.310603.json">MedQA (USMLE, 4 options)</a>             48.7%  ▁▁··▄▁▁··▄●█ beats 10/17    medium · avg 72%       2.1%  sharp · at its level
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">BIG-Bench Hard (maker)</a>               55.1%  ▁▁▁▁▂▄▅●█▃▃▁ beats 76/156   easy · avg 80%         1.9%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">ARC Challenge (maker)</a>                53.2%  ▄▁▂▂▄▇●▅▂▃▁▁ beats 95/145   easy · avg 79%         1.6%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2403.08295v4#S3.T6">MMLU (maker)</a>                         64.3%  ▁▁▁▁▁▂▂▅●▇▆▄ beats 104/223  easy · avg 82%         1.2%  at its level · small run
+<a href="https://arxiv.org/html/2403.08295v4#S3.T6">MMLU (maker)</a>                         64.3%  ▁▁▁▁▁▂▂▅●▇▆▄ beats 104/224  easy · avg 82%         1.2%  at its level · small run
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">OpenBookQA (maker)</a>                   52.8%  ▅▁▁▁▃▃▆●▁▃▁▁ beats 78/108   medium · avg 69%       1.0%  at its level · small run
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/google/gemma-7b/results_2024-05-16%2018%3A02%3A08.310603.json">MedMCQA</a>                              49.3%  ▂▂··▄▄▂▂·▄●█ beats 12/17    medium · avg 64%       1.0%  at its level
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">WinoGrande (maker)</a>                   72.3%  ▁▁▁▁▂▁▁▄▇●▃▁ beats 103/133  easy · avg 84%         0.8%  at its level · small run

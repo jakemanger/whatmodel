@@ -6,7 +6,7 @@
 
 Mistral · released 2026-10 · 1000B params (52B active) · Mistral Ecosystem Open-Weight License
 
-**score 71.0** ±1.1 · #77 of 760 · from 7 benchmark results across 1 source
+**score 70.9** ±1.1 · #77 of 760 · from 7 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3
 
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   99.4%  ▃▃▄▃▃▃▆▆█▄▃● beats 198/223  very hard · avg 7.5%    3.0%  sharp · maxed out · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   99.4%  ▃▃▄▃▃▃▆▆█▄▃● beats 198/223  very hard · avg 7.6%    3.0%  sharp · maxed out · noisy
 </pre>
 
 </details>
@@ -52,7 +52,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Epoch AI</a>                             7   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 71.0
+weighted average                        = 70.9
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

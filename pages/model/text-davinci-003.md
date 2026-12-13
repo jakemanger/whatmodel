@@ -66,7 +66,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS Qasper (zero-shot F1)</a>    52.7%  ▂▂··▂·▂··▂█● beats 9/10     medium · avg 56%       0.8%  blunt · at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.710.pdf">CoNLL-2003 English NER, few-shot …</a>   77.2%  ▃···▅·▃▅··●█ beats 6/9      easy · avg 83%         0.8%  small run
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS QuALITY (zero-shot ac…</a>   69.0%  ▃····▃·▃▃●▅▅ beats 5/10     easy · avg 82%         0.8%  at its level
-<a href="https://aclanthology.org/2023.emnlp-main.483.pdf">SciTab 3-class claim verification…</a>   41.4%  █···▄▄·▄▄▄·● beats 7/7      medium · avg 51%       0.7%  blunt · at its level
+<a href="https://aclanthology.org/2023.emnlp-main.483.pdf">SciTab 3-class claim verification…</a>   41.4%  █···▄▄·▄▄▄·● beats 7/7      medium · avg 52%       0.7%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.530.pdf">Anthropic HH helpful preference c…</a>   63.0%  █········█·● beats 2/2      hard · avg 65%         0.7%  at its level · small run
 <a href="https://aclanthology.org/2023.nlrse-1.2.pdf">WinoGrande</a>                           73.5%  ▁▁▁▁▂▁▁▄▇●▃▁ beats 109/133  medium · avg 74%       0.7%  at its level
 <a href="https://aclanthology.org/2023.acl-long.202.pdf">ACE05-E event argument extraction…</a>   60.4%  █·····█····● beats 2/2      easy · avg 65%         0.7%  at its level · small run

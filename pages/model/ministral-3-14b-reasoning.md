@@ -6,7 +6,7 @@
 
 Mistral · released 2025-12 · 13.9B params · apache-2.0
 
-**score 56.1** ±0.9 · #273 of 760 · from 20 benchmark results across 6 sources
+**score 56.0** ±0.9 · #275 of 760 · from 20 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●▇▆▆▄▄▂▁▁   #274 of 330*    3.0%      2
+agent tasks     ▁▁▄●▇▅▅▄▄▂▁▁   #274 of 330*    3.0%      2
 coding          ▁▁▁▃▅▇●▇▆▄▄▁    #262 of 484     10%      2
 chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #318 of 411*    0.8%      1
 math            █·····█····●        #1 of 3     27%      2
@@ -41,7 +41,7 @@ Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/mistralai/Ministral-3-8B-Reasoning-2512/blob/81eaece1948f3875421d9a45bc55487d10e2d894/README.md">LiveCodeBench (version unspecifie…</a>   64.6%  ▁···▁▁▁█▇●▄▁ beats 30/39  medium · avg 50%    6.8%  at its level · small run · several runs
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">LiveCodeBench v6 (window unspecif…</a>   42.7%  ▂▃▄●▅██▆▇▇▄▆ beats 12/72  medium · avg 44%    3.0%  at its level
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">LiveCodeBench v6 (window unspecif…</a>   42.7%  ▂▃▄●▇█▇▇██▅▅ beats 12/76  medium · avg 44%    3.0%  at its level
 </pre>
 
 </details>
@@ -61,7 +61,7 @@ test                              result  vs the others in its run   difficulty 
 
 <pre>
 test               result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/mistralai/Ministral-3-8B-Reasoning-2512/blob/81eaece1948f3875421d9a45bc55487d10e2d894/README.md">AIME 2025 (maker)</a>   85.0%  ▁·▁▁▂▃▅▇█●▃▁ beats 101/139  easy · avg 68%     15%  sharp · small run · several runs
+<a href="https://huggingface.co/mistralai/Ministral-3-8B-Reasoning-2512/blob/81eaece1948f3875421d9a45bc55487d10e2d894/README.md">AIME 2025 (maker)</a>   85.0%  ▁·▁▁▂▃▅▇█●▃▂ beats 103/143  easy · avg 68%     15%  sharp · small run · several runs
 <a href="https://huggingface.co/mistralai/Ministral-3-8B-Reasoning-2512/blob/81eaece1948f3875421d9a45bc55487d10e2d894/README.md">AIME 2024 (maker)</a>   89.8%  ▁▂·▂▁▂▂▄█▅●▁ beats 74/88    easy · avg 76%     12%  sharp · small run · several runs
 </pre>
 
@@ -71,7 +71,7 @@ test               result  vs the others in its run    difficulty      counts  w
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">GPQA Diamond</a>                         46.0%  ▁▁▁▁▂▃▅▆●██▂ beats 164/361  medium · avg 54%     23%  sharp · at its level · small run · seve…
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">GPQA Diamond</a>                         46.0%  ▁▁▁▁▂▃▅▆●██▂ beats 164/365  medium · avg 54%     23%  sharp · at its level · small run · seve…
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.4807  ▁▄▃▃▇●█▃▅▁▁▁ beats 14/30    avg 0.423            15%  sharp
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   48.1%  ▂▃▅▂▆▃●▅█▅▃▆ beats 13/34    medium · avg 42%    6.9%  blunt · at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   93.2%  ▂·▂▂·▂·▃▃·●▃ beats 10/14    easy · avg 81%      4.6%  typical
@@ -96,7 +96,7 @@ source                                    results  share of the score
 <a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                           2    8% ▇
 <a name="paper-2606.08071v1-surgiq"></a><a href="https://arxiv.org/html/2606.08071v1">SurgiQ: A Large-Scale Multi-Domain Benc…</a>        1    2% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 56.1
+weighted average                                   = 56.0
 </pre>
 
 <sub>Licences: mistralai/Ministral-3-3B-Reasoning-2512 model card ([Apache-2.0](../../licenses/cards-gap-NOTICE.txt)) · mistralai/Ministral-3-8B-Reasoning-2512 model card ([Apache-2.0](../../licenses/cards-gap-NOTICE.txt)) · Medmarks: A Comprehensive Open-Source LLM Benchmark Suite for Medical Tasks ([CC BY 4.0](../../licenses/paper-2605.01417v1-CC-BY-4.0.txt)) · JetBrains/Mellum2-12B-A2.5B-Thinking model card ([Apache-2.0](https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md)) · EuroEval leaderboards ([MIT](https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/LICENSE)) · SurgiQ: A Large-Scale Multi-Domain Benchmark for Evaluating Surgical Understanding in Large Language Models ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

@@ -6,7 +6,7 @@
 
 Google · released 2026-06 · 11.9B params · apache-2.0
 
-**score 61.3** ±0.8 · #204 of 760 · from 30 benchmark results across 3 sources
+**score 61.2** ±0.8 · #207 of 760 · from 30 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█●▆▆▄▄▂▁▁   #182 of 330     21%      8
+agent tasks         ▁▁▄█●▅▅▄▄▂▁▁   #182 of 330     21%      8
 coding              ▁▁▁▃▅▇█▇●▄▄▁   #149 of 484    6.8%      3
 chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #82 of 411*    0.9%      2
 math                ▁▁▃▅█▆●█▄▂▁▁   #193 of 459     19%      4
@@ -30,7 +30,7 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0
 
 <pre>
 test                             result  vs the others in its run   difficulty            counts  why
-<a href="https://arxiv.org/html/2607.02770v1#S2.T5">Terminal-Bench Hard (maker)</a>       18.0%  ██··█·█·●··█ beats 4/5     very hard · avg 5.0%    5.9%  sharp
+<a href="https://arxiv.org/html/2607.02770v1#S2.T5">Terminal-Bench Hard (maker)</a>       18.0%  ██··█·█·●··█ beats 4/5     very hard · avg 5.1%    5.9%  sharp
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">τ²-bench Telecom (maker)</a>          54.4%  ▄····█··▄·●▄ beats 4/5     very hard · avg 14%     4.8%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">Tau2 – airline (maker)</a>            75.0%  ▃·▃··▃·····● beats 3/5     medium · avg 43%        3.3%  at its level
 <a href="https://huggingface.co/google/gemma-4-31B-it/blob/842da3794eaa0b77d5f08bae87a17459d91ff475/README.md">τ²-bench aggregate (maker)</a>        69.0%  ▄·▄··▄····●▄ beats 4/5     medium · avg 36%        2.2%  at its level
@@ -73,7 +73,7 @@ Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [M
 
 <pre>
 test                 result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">HMMT February 2026</a>    65.6%  █·▄··▄··●█·▄ beats 4/7    hard · avg 34%      9.3%  sharp · at its level
+<a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">HMMT February 2026</a>    65.6%  █·▄··▄··●█·▄ beats 4/7    hard · avg 34%      9.2%  sharp · at its level
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">IMO-AnswerBench</a>       57.2%  ▄▄···▄·●··█▄ beats 3/6    hard · avg 34%      4.9%  at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">AIME 2026 (maker)</a>     77.5%  ▄·▄▄····●··█ beats 3/5    medium · avg 42%    2.5%  sharp · noisy
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>   79.7%  ██·█·····●██ beats 3/5    medium · avg 54%    2.5%  at its level
@@ -83,11 +83,11 @@ test                 result  vs the others in its run  difficulty        counts 
 
 <details><summary>vision &amp; documents · #79 of 158 · 10% of its score</summary>
 
-Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GPT-5.4 nano](gpt-5-4-nano.md) here, though they rank higher overall. Trails [Qwen3.5 9B](qwen3-5-9b.md) here, though they rank lower overall.
+Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GPT-5.4 nano](gpt-5-4-nano.md) here, though they rank higher overall.
 
 <pre>
 test                        result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2607.02770v1#S2.T6">MMMU Pro (maker)</a>             69.1%  ██·█····●·██ beats 3/5    medium · avg 49%    3.7%  at its level
+<a href="https://arxiv.org/html/2607.02770v1#S2.T6">MMMU Pro (maker)</a>             69.1%  ██·█····●·██ beats 3/5    medium · avg 49%    3.8%  at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>          79.7%  ██·█·····●██ beats 3/5    medium · avg 54%    2.5%  at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">InfographicVQA (maker)</a>       88.4%  ▄█·······●·▄ beats 3/5    easy · avg 71%      2.4%  typical
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">OmniDocBench 1.5 ↓ (maker)</a>   16.4%  █·█·····█●██ beats 3/5    avg 30%             1.4%  blunt
@@ -97,7 +97,7 @@ test                        result  vs the others in its run  difficulty        
 
 <details><summary>web search · #8 of 15 · 1.2% of its score</summary>
 
-Trails [Spark-X2.5 1.7B](spark-x2-5-1-7b.md), [Granite 4.2 3B](granite-4-2-3b.md), [Spark-X2.6 1.7B](spark-x2-6-1-7b.md) here, though they rank lower overall.
+Beats [Qwen3.5 9B](qwen3-5-9b.md) here, though they rank higher overall. Trails [Spark-X2.5 1.7B](spark-x2-5-1-7b.md), [Granite 4.2 3B](granite-4-2-3b.md), [Spark-X2.6 1.7B](spark-x2-6-1-7b.md) here, though they rank lower overall.
 
 <pre>
 test        result  vs the others in its run  difficulty           counts  why
@@ -111,15 +111,15 @@ test        result  vs the others in its run  difficulty           counts  why
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">Humanity's Last Exam</a>                 13.1%  ▄▄·▄··▄·▄·▄● beats 6/7    very hard · avg 3.9%    8.9%  typical
-<a href="https://arxiv.org/html/2607.02770v1#S2.T5">GPQA Diamond (maker)</a>                 78.8%  █···▄·····●█ beats 3/5    hard · avg 47%          7.5%  sharp · at its level
+<a href="https://arxiv.org/html/2607.02770v1#S2.T5">GPQA Diamond (maker)</a>                 78.8%  █···▄·····●█ beats 3/5    hard · avg 47%          7.6%  sharp · at its level
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">GPQA (subset unspecified)</a>            72.8%  █···▃···▅·●▃ beats 6/7    hard · avg 45%          5.8%  sharp · at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">MedXPertQA MM (maker)</a>                48.7%  ▂···▃·▅··●▂█ beats 7/15   very hard · avg 31%     5.2%  sharp · at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">MMLU-Pro (maker)</a>                     77.2%  ▄··█···●··▄▄ beats 3/5    medium · avg 62%        3.9%  typical
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">MMMLU (maker)</a>                        83.4%  ██··█···●·██ beats 3/5    medium · avg 70%        3.5%  typical
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">MRCR v2 8-needle, 128k (maker)</a>       43.4%  ▄▄·▄···●···▄ beats 3/5    hard · avg 23%          3.1%  at its level
-<a href="https://arxiv.org/html/2607.02770v1#S2.T5">IFBench (maker)</a>                      74.0%  ▄▄·▄······▄● beats 4/5    medium · avg 41%        2.7%  at its level
+<a href="https://arxiv.org/html/2607.02770v1#S2.T5">IFBench (maker)</a>                      74.0%  ▄▄·▄······▄● beats 4/5    medium · avg 42%        2.7%  at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">Big Bench Extra Hard micro avg (m…</a>   53.0%  █··▄···●·▄·▄ beats 3/5    hard · avg 29%          2.4%  at its level
-<a href="https://arxiv.org/html/2607.02770v1#S2.T5">HLE (maker)</a>                           5.2%  ●···█······█ beats 0/2    very hard · avg 4.3%    1.0%  small run
+<a href="https://arxiv.org/html/2607.02770v1#S2.T5">HLE (maker)</a>                           5.2%  ●···█······█ beats 0/2    very hard · avg 4.4%    1.0%  small run
 </pre>
 
 </details>
@@ -134,7 +134,7 @@ source                                    results  share of the score
 <a name="card3-xhtoken-spark-x2-5-4b"></a><a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">XHToken/Spark-X2.5-4B model card</a>                9   35% ▇▇▇▇
 <a name="card2-google-gemma-4-31b-it"></a><a href="https://huggingface.co/google/gemma-4-31B-it/blob/842da3794eaa0b77d5f08bae87a17459d91ff475/README.md">google/gemma-4-31B-it model card (submi…</a>        1    2% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 61.3
+weighted average                                   = 61.2
 </pre>
 
 <sub>Licences: Gemma Team ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · XHToken/Spark-X2.5-4B model card ([Apache-2.0](https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md)) · google/gemma-4-31B-it model card ([Apache-2.0](../../licenses/google--gemma-4-31B-it.txt))</sub>

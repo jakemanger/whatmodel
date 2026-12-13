@@ -6,7 +6,7 @@
 
 OpenAI · released 2018-06 · 0.117B params · mit
 
-**score -0.7** ±4.7 · #985 of 992 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score -0.7** ±4.7 · #986 of 993 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

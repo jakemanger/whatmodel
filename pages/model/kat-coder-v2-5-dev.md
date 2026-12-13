@@ -6,7 +6,7 @@
 
 Kuaishou (Kwaipilot) · released 2026-07 · 35B params (3B active) · apache-2.0
 
-**score 68.4** ±1.4 · #105 of 760 · from 5 benchmark results across 1 source · † no independently run results verified
+**score 68.4** ±1.4 · #102 of 760 · from 5 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▇▆●▄▄▂▁▁   #100 of 330     88%      4
+agent tasks  ▁▁▄█▇▅●▄▄▂▁▁   #100 of 330     88%      4
 coding       ▁▁▁▃▅▇█▇▆●▄▁    #88 of 484     73%      4
 </pre>
 
@@ -26,7 +26,7 @@ Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [o3-pro
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">Terminal-Bench 2.1 (maker)</a>           32.6%  ▄······█▄●█▄ beats 4/7    very hard · avg 7.8%     26%  sharp · at its level
+<a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">Terminal-Bench 2.1 (maker)</a>           32.6%  ▄······█▄●█▄ beats 4/7    very hard · avg 7.9%     26%  sharp · at its level
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SWE-bench Pro (split unspecified)…</a>   46.0%  ▄···▄···▄▄█● beats 7/7    very hard · avg 6.1%     25%  sharp · at its level
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SWE-bench Verified (maker)</a>           69.4%  ▄▄·····▄▄▄▄● beats 7/7    hard · avg 17%           23%  sharp · at its level
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SWE-bench Multilingual (maker)</a>       63.0%  ▄·▄·····█▄█● beats 7/7    hard · avg 18%           14%  at its level

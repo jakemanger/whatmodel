@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▄█●▆▆▄▄▂▁▁   #170 of 330     21%     11
+agent tasks     ▁▁▄█●▅▅▄▄▂▁▁   #170 of 330     21%     11
 coding          ▁▁▁▃▅▇█▇●▄▄▁   #126 of 484     22%      7
 chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #108 of 411    4.9%      3
 math            ▁▁▃▅█▆▅●▄▂▁▁   #123 of 459     17%      4
-web search      █········●·█       #2 of 3    4.7%      3
+web search      █········●·█       #2 of 3    4.6%      3
 </pre>
 
 <details><summary>agent tasks · #170 of 330 · 21% of its score</summary>
@@ -29,13 +29,13 @@ Beats [o4-mini](o4-mini.md), [o1 (2024-12-17)](o1-2024-12-17.md) here, though th
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">τ²-bench Retail</a>                      64.9%  ●···█·▃····▃ beats 1/6     medium · avg 36%        4.0%  at its level · several runs
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">SWE-bench Verified (maker)</a>           66.0%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 70/145  hard · avg 24%          3.5%  sharp · at its level · small run · seve…
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">τ²-bench Retail</a>                      64.9%  ●···█·▃····▃ beats 1/6     medium · avg 37%        4.0%  at its level · several runs
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">SWE-bench Verified (maker)</a>           66.0%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 72/149  hard · avg 24%          3.5%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">τ²-bench Telecom</a>                     38.5%  ██··█●█···██ beats 3/6     very hard · avg 9.5%    3.0%  sharp · at its level · noisy · several …
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">SWE-bench Multilingual (maker)</a>       54.5%  ▁··▂▂●▆█▃▂▁▁ beats 15/69   hard · avg 23%          2.4%  at its level · small run · several runs
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">BrowseComp-ZH (maker)</a>                49.2%  ▃▁▁▁▁▁▁▄●▄█▁ beats 12/25   hard · avg 18%          2.3%  at its level · small run · several runs
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">τ²-bench Airline</a>                     46.0%  ▄·▄··●···█▄▄ beats 2/6     hard · avg 29%          2.2%  at its level · several runs
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">BrowseComp (maker)</a>                   30.0%  ▁·▃▁▁●██▄▄▄▄ beats 10/54   hard · avg 16%          1.5%  at its level · small run · several runs
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">τ²-bench Airline</a>                     46.0%  ▄·▄··●···█▄▄ beats 2/6     hard · avg 30%          2.2%  at its level · several runs
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">BrowseComp (maker)</a>                   30.0%  ▁·▃▁▂●██▄▄▄▄ beats 12/58   hard · avg 16%          1.5%  at its level · small run · several runs
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">Humanity's Last Exam with tools (…</a>   29.8%  ▁·▁▂▁●▃▃█▅▄▁ beats 12/68   very hard · avg 11%     0.9%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus/blob/19510d6dc61f79dbd925bd51ee8a9081c509a4b6/README.md">Terminal-Bench (pre-2.0 release) …</a>   31.3%  ▃·▃···▃▃●·▅█ beats 5/10    very hard · avg 15%     0.7%  at its level · small run
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">BFCL v3</a>                              55.4%  ▁▁▁▁▁▃▅●▇▅▄▁ beats 69/175  medium · avg 55%        0.3%  blunt · at its level
@@ -51,7 +51,7 @@ Beats [Grok 4.3](grok-4-3.md), [Muse Glimmer 30B](muse-glimmer-30b.md), [Qwen3.5
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">Aider polyglot (225 exercises, tw…</a>   76.3%  ▂▁▁▃▆▃▄▆█▃●▂ beats 64/71   very hard · avg 14%     10%  sharp · small run · several runs
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">SWE-bench Verified (maker)</a>           66.0%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 70/145  hard · avg 24%         3.5%  sharp · at its level · small run · seve…
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">SWE-bench Verified (maker)</a>           66.0%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 72/149  hard · avg 24%         3.5%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">LiveCodeBench (version unspecifie…</a>   73.5%  ▄······●█▄·▄ beats 1/5     medium · avg 41%       2.8%  at its level · several runs
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">SWE-bench Multilingual (maker)</a>       54.5%  ▁··▂▂●▆█▃▂▁▁ beats 15/69   hard · avg 23%         2.4%  at its level · small run · several runs
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">MBPP+</a>                                79.9%  ▃·····▃●▃··▃ beats 4/6     medium · avg 61%       1.5%  typical
@@ -67,7 +67,7 @@ Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B
 
 <pre>
 test                              result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                    1416.0  ▁▁▁▂▃▃▃▆▆●█▃ beats 269/394  avg 1264          2.6%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                    1416.0  ▁▁▁▂▃▃▃▆▆●█▃ beats 269/394  avg 1265          2.6%  blunt
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">IFEval (aggregation unspecified)</a>   86.7%  █··█·●··████ beats 2/6      easy · avg 75%    1.2%  typical
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">IFEval prompt-level strict</a>         86.3%  █●█··█·█···█ beats 1/5      easy · avg 74%    1.0%  typical
 </pre>
@@ -81,19 +81,19 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4
 <pre>
 test                             result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">AIME 2025</a>                         49.3%  ▄▄···●▄··▄·█ beats 2/6    medium · avg 49%       7.2%  sharp · several runs
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">AIME 2024</a>                         93.9%  ▁▂·▂▁▂▂▄█▅●▁ beats 86/88  medium · avg 62%       4.2%  sharp · several runs
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">AIME 2024</a>                         93.9%  ▁▂·▂▁▂▂▄█▅●▁ beats 86/88  medium · avg 63%       4.2%  sharp · several runs
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">HMMT 2025 (edition unspecified)</a>   80.4%  ▄··▄··▄·●··█ beats 3/5    hard · avg 33%         3.6%  sharp · several runs
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">MATH-500</a>                          96.1%  ▄·▄··●··▄·▄▄ beats 2/6    very easy · avg 91%    1.6%  maxed out · noisy · several runs
 </pre>
 
 </details>
 
-<details><summary>web search · #2 of 3 · 4.7% of its score</summary>
+<details><summary>web search · #2 of 3 · 4.6% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">BrowseComp-ZH (maker)</a>                49.2%  ▃▁▁▁▁▁▁▄●▄█▁ beats 12/25  hard · avg 18%         2.3%  at its level · small run · several runs
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">BrowseComp (maker)</a>                   30.0%  ▁·▃▁▁●██▄▄▄▄ beats 10/54  hard · avg 16%         1.5%  at its level · small run · several runs
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">BrowseComp (maker)</a>                   30.0%  ▁·▃▁▂●██▄▄▄▄ beats 12/58  hard · avg 16%         1.5%  at its level · small run · several runs
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">Humanity's Last Exam with tools (…</a>   29.8%  ▁·▁▂▁●▃▃█▅▄▁ beats 12/68  very hard · avg 11%    0.9%  at its level · small run
 </pre>
 
@@ -105,12 +105,12 @@ test                                result  vs the others in its run  difficulty
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">GPQA Diamond</a>                         84.2%  ▄··▄··▄▄···● beats 5/5      hard · avg 42%           10%  sharp · at its level · several runs
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">MMLU-Pro</a>                             84.5%  █▄·▄···▄··●▄ beats 5/6      medium · avg 59%        7.3%  several runs
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">MMLU</a>                                 91.0%  ▄·····█▄▄●·▄ beats 5/6      medium · avg 69%        3.3%  typical
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">MMLU</a>                                 91.0%  ▄·····█▄▄●·▄ beats 5/6      medium · avg 70%        3.3%  typical
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">MMLU-Redux</a>                           90.5%  ███●··█····█ beats 3/5      easy · avg 74%          3.3%  several runs
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.1/blob/c0781d039fb7a1ba2abc4add0bdc293e92d2b8db/README.md">Humanity's Last Exam (maker)</a>         15.9%  ▁▁▁▄▆●▅█▆▂▂▁ beats 40/120   very hard · avg 4.4%    2.6%  small run · several runs
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">VitaBench</a>                            20.3%  █·······▄●·█ beats 4/6      very hard · avg 8.8%    2.3%  several runs
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">VitaBench</a>                            20.3%  █·······▄●·█ beats 4/6      very hard · avg 8.9%    2.3%  several runs
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">ZebraLogic</a>                           85.3%  █···█··●██·█ beats 2/5      easy · avg 76%          2.2%  maxed out · several runs
-<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   80.5%  ▁▂▂▂▃█▃▆▅●▂▃ beats 83/95    easy · avg 65%          1.4%  typical
+<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   80.5%  ▁▂▂▂▃█▃▆▅●▂▃ beats 83/95    easy · avg 66%          1.4%  typical
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">CMMLU</a>                                88.0%  █····▄··▄●▄▄ beats 4/6      medium · avg 68%        1.3%  typical
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">OJBench</a>                              33.6%  ▄······▄●·▄█ beats 2/5      very hard · avg 13%     1.3%  at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">BeyondAIME</a>                           36.5%  █····●·▄▄··▄ beats 2/6      medium · avg 43%        1.3%  at its level · several runs

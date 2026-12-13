@@ -6,7 +6,7 @@
 
 EPFL LLM · released 2023-11 · 6.74B params · llama2
 
-**score 20.8** ±5.1 · #957 of 992 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 20.8** ±5.1 · #959 of 993 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

@@ -6,7 +6,7 @@
 
 Meta · released 2023-07 · 13B params · llama2
 
-**score 35.3** ±0.6 · #649 of 760 · from 55 benchmark results across 10 sources
+**score 35.3** ±0.5 · #649 of 760 · from 55 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

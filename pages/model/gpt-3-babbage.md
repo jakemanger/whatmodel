@@ -43,7 +43,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://huggingface.co/EleutherAI/gpt-j-6b/blob/47e169305d2e8376be1d31e765533382721b2cc1/README.md">PIQA</a>                                 75.5%  █··▃··●▃·▃·▃ beats 4/7    easy · avg 88%         5.2%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2204.06745v1">SciQ</a>                                 86.6%  █●····███··█ beats 1/5    very easy · avg 98%    5.0%  blunt
 <a href="https://arxiv.org/html/2204.06745v1">TriviaQA</a>                             11.5%  █···●·███··█ beats 1/5    easy · avg 68%         4.6%  typical
-<a href="https://arxiv.org/html/2204.06745v1">ARC Easy</a>                             59.8%  ▄···●··█·▄·▄ beats 1/5    easy · avg 87%         4.2%  blunt · at its level
+<a href="https://arxiv.org/html/2204.06745v1">ARC Easy</a>                             59.8%  ▄···●··█·▄·▄ beats 1/5    easy · avg 88%         4.2%  blunt · at its level
 <a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 4.3%  █·▆▂●▂▂····▂ beats 9/12   easy · avg 71%         4.2%  sharp · too hard for it
 <a href="https://aclanthology.org/2023.emnlp-main.927.pdf">DMath (English) few-shot CoT accu…</a>    8.9%  ●·▄······▄·▄ beats 1/4    medium · avg 65%       3.1%  too hard for it
 <a href="https://arxiv.org/html/2204.06745v1">OpenBookQA</a>                           22.4%  ●·······█··▃ beats 0/5    hard · avg 50%         2.7%  too hard for it

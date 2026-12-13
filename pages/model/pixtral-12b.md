@@ -28,7 +28,7 @@ Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
 <a href="https://arxiv.org/html/2608.10408v1">VisEditBench strict pass rate (1,…</a>   35.3%  ▄··●·▄··▄█·▄ beats 2/7      hard · avg 34%     15%  at its level
-<a href="https://arxiv.org/html/2410.07073v2#S3.T3">HumanEval (maker)</a>                    72.0%  ▁▁▁▁▂▂▆▆●▅▂▁ beats 145/209  easy · avg 68%    7.3%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2410.07073v2#S3.T3">HumanEval (maker)</a>                    72.0%  ▁▁▁▁▂▂▆▆●▅▂▁ beats 146/210  easy · avg 68%    7.3%  sharp · at its level · noisy
 </pre>
 
 </details>
@@ -51,10 +51,10 @@ Beats [Llama 3.2 90B Vision Instruct](llama-3-2-90b-vision.md), [Nova Pro](nova-
 
 <pre>
 test                                                         result  vs the others in its run   difficulty                counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>                              1025.6  ▁▁▂▂●▂▃▅▅▆██ beats 17/156  avg 1067                     18%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>                              1025.6  ▁▁▂▂●▂▃▅▅▆██ beats 17/156  avg 1068                     18%  blunt
 <a href="https://arxiv.org/html/2608.10408v1">VisEditBench strict pass rate (1,…</a>                            35.3%  ▄··●·▄··▄█·▄ beats 2/7     hard · avg 34%               15%  at its level
-<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MM-MT-Bench (Mistral, GPT-4o judg…</a>  6.0500 MM-MT-Bench score (1-10)  ▅··▃·█·●▃··▅ beats 6/9     avg 5.678 MM-MT-Bench s…    8.8%  sharp · noisy
-<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MMMU (val) (maker)</a>                                            52.0%  ▂·▂······●▄▄ beats 4/9     medium · avg 51%            6.8%  at its level
+<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MM-MT-Bench (Mistral, GPT-4o judg…</a>  6.0500 MM-MT-Bench score (1-10)  ▅··▃·█·●▃··▅ beats 6/9     avg 5.682 MM-MT-Bench s…    8.8%  sharp · noisy
+<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MMMU (val) (maker)</a>                                            52.0%  ▂·▂······●▄▄ beats 4/9     medium · avg 51%            6.7%  at its level
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">MathVista (testmini) (maker)</a>                                  58.3%  ▂····▂···▂●▆ beats 6/9     medium · avg 52%            6.2%  at its level · noisy
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">VQAv2 (val) (maker)</a>                                           78.6%  ▃···█▃··▅▃●▃ beats 8/9     easy · avg 73%              5.2%  blunt · at its level
 <a href="https://huggingface.co/allenai/Molmo-72B-0924/blob/ab586dd9640de059566975b8e5bcd0c6fdc73956/README.md#evaluations">Ai2 Molmo human preference Elo (S…</a>                           1016.0  ▄▄·▄·●▄▄·▄·█ beats 3/8     avg 1035                    2.9%  blunt
@@ -67,7 +67,7 @@ test                                                         result  vs the othe
 
 <pre>
 test          result  vs the others in its run    difficulty      counts  why
-<a href="https://arxiv.org/html/2410.07073v2#S3.T3">MMLU (maker)</a>   69.2%  ▁▁▁▁▁▂▂▅█●▆▄ beats 136/223  easy · avg 76%     19%  at its level
+<a href="https://arxiv.org/html/2410.07073v2#S3.T3">MMLU (maker)</a>   69.2%  ▁▁▁▁▁▂▂▅█●▆▄ beats 136/224  easy · avg 76%     19%  at its level
 </pre>
 
 </details>

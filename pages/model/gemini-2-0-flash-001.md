@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄●▇▅▅▃▃▁▁▁    #252 of 371    8.0%      3
+agent tasks         ▁▁▃●▇▅▅▃▃▁▁▁    #252 of 371    8.0%      3
 chat &amp; writing      ▁▁▁▃▅▄▇█●▇█▃   #191 of 483*    7.5%      1
 math                ▁▁▃▆█▇●█▄▁▁▁   #236 of 559*     23%      2
 vision &amp; documents  ▁▁▂▃▂▃▅●▆▇█▄   #116 of 194*    5.3%      1
@@ -42,7 +42,7 @@ Beats [INTELLECT-3](intellect-3.md), [MiniMax-M2](minimax-m2.md), [MiniCPM5 2B](
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1360.1  ▁▁▁▂▃▃▃▆●▇█▃ beats 204/394  avg 1264      7.5%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1360.1  ▁▁▁▂▃▃▃▆●▇█▃ beats 204/394  avg 1265      7.5%  blunt
 </pre>
 
 </details>
@@ -54,7 +54,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md) h
 <pre>
 test                      result  vs the others in its run   difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>               82.2%  ▂▂▅▆▄█▆▃●▂▃▄ beats 68/92   hard · avg 30%           14%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   31.1%  ▃▃▄▃▃●▆▆█▄▃█ beats 67/223  very hard · avg 7.5%    9.0%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   31.1%  ▃▃▄▃▃●▆▆█▄▃█ beats 67/223  very hard · avg 7.6%    9.0%  sharp · at its level · noisy
 </pre>
 
 </details>
@@ -65,14 +65,14 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GLM-4.
 
 <pre>
 test                             result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1172.6  ▁▁▂▂▂▂▃▅●▆██ beats 59/156  avg 1067      5.3%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1172.6  ▁▁▂▂▂▂▃▅●▆██ beats 59/156  avg 1068      5.3%  blunt
 </pre>
 
 </details>
 
 <details><summary>web search · #10 of 99 · 4.9% of its score</summary>
 
-Beats [Claude Fable 5.2](claude-fable-5-2.md), [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md) here, though they rank higher overall. Trails [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank lower overall.
+Beats [Claude Fable 5.2](claude-fable-5-2.md), [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md) here, though they rank higher overall. Trails [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [GPT-4.1 mini](gpt-4-1-mini.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
@@ -88,8 +88,8 @@ test                                result  vs the others in its run    difficul
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         64.1%  ▁▁▁▁▂▃▅●▅██▃ beats 92/236   hard · avg 39%          17%  sharp · at its level
 <a href="https://arxiv.org/html/2508.21376v2#A8.T19">AHELM Speech Robust Bench (LibriS…</a>   17.8%  ▂·█··▆●·▂▂·▄ beats 8/13     avg 32%                6.2%  typical
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   43.0%  ▁▁▁▁▁▂▂▃▄▆█● beats 88/97    hard · avg 32%         5.7%  blunt · at its level
-<a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1096.6  ▁·▂▁●▅▅▃█▄▁▁ beats 12/62    avg 1040               5.5%  typical
-<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   85.8%  ▁▂▂▂▃█▃▆▅▄▂● beats 90/95    easy · avg 65%         4.9%  typical
+<a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1096.6  ▁·▂▁●▅▅▃█▄▁▁ beats 12/62    avg 1041               5.5%  typical
+<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   85.8%  ▁▂▂▂▃█▃▆▅▄▂● beats 90/95    easy · avg 66%         4.9%  typical
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   73.8%  ▂▄▂▃█▄▃▆▃▅●▂ beats 77/81    medium · avg 57%       3.6%  blunt · at its level
 <a href="https://arxiv.org/html/2508.21376v2#A8.T10">AHELM CoRe-Bench conversational a…</a>   75.6%  ▂·▄··▂▂·▄▂●▄ beats 10/13    medium · avg 53%       2.6%  at its level
 <a href="https://arxiv.org/html/2605.08614v1">DiagnosticIQ industrial maintenan…</a>   57.6%  ▁··▃▁▁▁●█▅▁▅ beats 7/24     medium · avg 51%       1.9%  blunt · at its level

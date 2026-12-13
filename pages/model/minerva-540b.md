@@ -26,7 +26,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), 
 <pre>
 test                  result  vs the others in its run  difficulty      counts  why
 <a href="https://arxiv.org/html/2206.14858v2">GSM8K (maker)</a>          58.8%  ▃····▃··▃··● beats 5/5    easy · avg 67%     47%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2206.14858v2">Minerva MATH (maker)</a>   33.6%  ▄··▄··▄·▄··● beats 5/5    hard · avg 34%    6.4%  at its level
+<a href="https://arxiv.org/html/2206.14858v2">Minerva MATH (maker)</a>   33.6%  ▄··▄··▄·▄··● beats 5/5    hard · avg 34%    6.3%  at its level
 </pre>
 
 </details>
@@ -36,7 +36,7 @@ test                  result  vs the others in its run  difficulty      counts  
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2210.11399v2">CommonsenseQA (maker)</a>                72.2%  █·····▂▂▃▂●▄ beats 32/38   easy · avg 84%       17%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2206.14858v2">MMLU-STEM (Minerva subset) (maker)</a>   63.9%  ▄······▄▄·▄● beats 5/5     medium · avg 63%     13%  sharp · at its level
+<a href="https://arxiv.org/html/2206.14858v2">MMLU-STEM (Minerva subset) (maker)</a>   63.9%  ▄······▄▄·▄● beats 5/5     medium · avg 63%     13%  at its level
 <a href="https://arxiv.org/html/2210.11399v2">BIG-Bench Hard (maker)</a>               37.2%  ▁▁▁▁▂●▅▆█▃▃▁ beats 28/156  medium · avg 53%     10%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2206.14858v2">OCWCourses (Minerva) (maker)</a>         17.6%  ▄·····▄█··▄● beats 5/5     hard · avg 16%      5.8%  typical
 </pre>
@@ -50,7 +50,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="paper-2206.14858v2"></a><a href="https://arxiv.org/html/2206.14858v2">Solving Quantitative Reasoning Problems…</a>        4   56% ▇▇▇▇▇▇▇
-<a name="paper-2210.11399v2"></a><a href="https://arxiv.org/html/2210.11399v2">Transcending Scaling Laws with 0.1% Ext…</a>        3   43% ▇▇▇▇▇
+<a name="paper-2210.11399v2"></a><a href="https://arxiv.org/html/2210.11399v2">Transcending Scaling Laws with 0.1% Ext…</a>        3   44% ▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 47.2
 </pre>

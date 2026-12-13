@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█▇●▆▄▄▂▁▁    #142 of 330     32%     10
+agent tasks         ▁▁▄█▇●▅▄▄▂▁▁    #142 of 330     32%     10
 coding              ▁▁▁▃▅▇█▇●▄▄▁    #146 of 484     27%      4
 chat &amp; writing      ▁▁▁▄▆▄▆█▇●█▄   #106 of 411*    4.7%      1
 math                ▁▁▃▅█▆▅●▄▂▁▁   #131 of 459*     11%      2
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄    #74 of 158*    2.0%      1
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄    #74 of 158*    2.1%      1
 web search          ●▁▁▅▄█▃▃▁▁▁▁     #86 of 87*    4.0%      1
 </pre>
 
@@ -31,12 +31,12 @@ Beats [o3-pro](o3-pro.md), [o3](o3.md), [GPT-5 mini](gpt-5-mini.md) here, though
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://www-cdn.anthropic.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5/Claude%20Haiku%205.5%20System%20Card.pdf#page=111">SWE-bench Multilingual (maker)</a>       67.4%  ●·▃·▅▅█··▃·▃ beats 0/10   hard · avg 32%           11%  at its level
-<a href="https://www-cdn.anthropic.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5/Claude%20Haiku%205.5%20System%20Card.pdf#page=124">Chartography with tools (maker)</a>       8.8%  ●·······▃▃██ beats 0/8    very hard · avg 6.6%    5.4%  sharp · at its level
-<a href="https://www-cdn.anthropic.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5/Claude%20Haiku%205.5%20System%20Card.pdf#page=111">Humanity's Last Exam with tools (…</a>   18.7%  ●·····▂·▅█▂▂ beats 0/11   very hard · avg 13%     4.0%  at its level
-<a href="https://arxiv.org/html/2601.11868v1">Terminal-Bench 2.0 with Terminus …</a>   28.3%  ▃··▃·▃▃█●▅▃▅ beats 7/14   very hard · avg 6.7%    3.3%  sharp
+<a href="https://www-cdn.anthropic.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5/Claude%20Haiku%205.5%20System%20Card.pdf#page=124">Chartography with tools (maker)</a>       8.8%  ●·······▃▃██ beats 0/8    very hard · avg 6.7%    5.4%  sharp · at its level
+<a href="https://www-cdn.anthropic.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5/Claude%20Haiku%205.5%20System%20Card.pdf#page=111">Humanity's Last Exam with tools (…</a>   18.7%  ●·····▂·▅█▂▂ beats 0/11   very hard · avg 14%     4.0%  at its level
+<a href="https://arxiv.org/html/2601.11868v1">Terminal-Bench 2.0 with Terminus …</a>   28.3%  ▃··▃·▃▃█●▅▃▅ beats 7/14   very hard · avg 6.8%    3.3%  sharp
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>      68.7%  ▁▁▁▂██▅▅▆▂●▂ beats 73/77  hard · avg 32%          2.6%  at its level
 <a href="https://www-cdn.anthropic.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5/Claude%20Haiku%205.5%20System%20Card.pdf#page=115">Terminal-Bench 4.0 (maker)</a>            0.0%  ●·····▃··▅▅█ beats 0/8    very hard · avg 0.7%    1.9%  sharp · too hard for it
-<a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   11.4%  ▃··▃·●██▃▃▃█ beats 2/14   very hard · avg 3.1%    1.4%  sharp · noisy
+<a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   11.4%  ▃··▃·●██▃▃▃█ beats 2/14   very hard · avg 3.2%    1.4%  sharp · noisy
 <a href="https://github.com/amazon-agi/tau2-bench-verified/blob/864350a8971a8f8ee9e7b8472e2edc380a806b0c/README.md">τ²-Bench-Verified (GPT-5.1 user)</a>     53.4%  ▂··●···▂▄▄█▄ beats 1/13   medium · avg 45%        1.1%  at its level
 <a href="https://arxiv.org/html/2609.38480v2">KlinikeBench strict pass@1 (333 i…</a>    2.7%  ▁▁·▁●▁▁▅▃█▅█ beats 3/27   very hard · avg 2.4%    0.8%  too hard for it
 <a href="https://arxiv.org/html/2606.11070v1">T1-Bench multi-domain conversatio…</a>   34.3%  ▂▂··▂·▂·▂▂●▄ beats 7/11   hard · avg 25%          0.0%  blunt · at its level · noisy
@@ -51,9 +51,9 @@ Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://www-cdn.anthropic.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5/Claude%20Haiku%205.5%20System%20Card.pdf#page=111">SWE-bench Multilingual (maker)</a>       67.4%  ●·▃·▅▅█··▃·▃ beats 0/10    hard · avg 32%           11%  at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1330.1  ▁▂▃▂●█▄▆█▆▂▂ beats 23/147  avg 1005                9.0%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1330.1  ▁▂▃▂●█▄▆█▆▂▂ beats 23/147  avg 1006                9.0%  sharp
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   59.6%  ▁▁▁▁·▁▂●▅▃█▇ beats 15/49   hard · avg 18%          5.4%  sharp · at its level
-<a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   11.4%  ▃··▃·●██▃▃▃█ beats 2/14    very hard · avg 3.1%    1.4%  sharp · noisy
+<a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   11.4%  ▃··▃·●██▃▃▃█ beats 2/14    very hard · avg 3.2%    1.4%  sharp · noisy
 </pre>
 
 </details>
@@ -64,7 +64,7 @@ Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1414.0  ▁▁▁▂▃▃▃▆▆●█▃ beats 263/394  avg 1264      4.7%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1414.0  ▁▁▁▂▃▃▃▆▆●█▃ beats 263/394  avg 1265      4.7%  blunt
 </pre>
 
 </details>
@@ -76,18 +76,18 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4
 <pre>
 test                      result  vs the others in its run   difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>               96.4%  ▂▂▅▆▄█▆▃▅▂●▄ beats 84/92   hard · avg 30%          6.0%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   66.7%  ▃▃▄▃▃▃●▆█▄▃█ beats 95/223  very hard · avg 7.5%    5.3%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   66.7%  ▃▃▄▃▃▃●▆█▄▃█ beats 95/223  very hard · avg 7.6%    5.2%  sharp · at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #74 of 158 · 2.0% of its score</summary>
+<details><summary>vision &amp; documents · #74 of 158 · 2.1% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5](gpt-5.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank higher overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>  1418.2  ▁▁▁●▃▄▆▃█▃▄▄ beats 3/42   avg 1329      2.0%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>  1418.2  ▁▁▁●▃▄▆▃█▃▄▄ beats 3/42   avg 1329      2.1%  blunt
 </pre>
 
 </details>
@@ -98,7 +98,7 @@ Trails [GPT-4.1 nano](gpt-4-1-nano-2025-04-14.md), [GPT-4o mini (2024-07-18)](gp
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://www-cdn.anthropic.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5/Claude%20Haiku%205.5%20System%20Card.pdf#page=111">Humanity's Last Exam with tools (…</a>   18.7%  ●·····▂·▅█▂▂ beats 0/11   very hard · avg 13%    4.0%  at its level
+<a href="https://www-cdn.anthropic.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5/Claude%20Haiku%205.5%20System%20Card.pdf#page=111">Humanity's Last Exam with tools (…</a>   18.7%  ●·····▂·▅█▂▂ beats 0/11   very hard · avg 14%    4.0%  at its level
 </pre>
 
 </details>
@@ -108,12 +108,12 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         71.2%  ▁▁▁▁▂▃▅▄●██▃ beats 107/236  hard · avg 39%           10%  sharp · at its level
-<a href="https://www-cdn.anthropic.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5/Claude%20Haiku%205.5%20System%20Card.pdf#page=111">Humanity's Last Exam (maker)</a>         10.2%  ●····▂·▃▂█▂▂ beats 0/11     very hard · avg 5.8%    5.2%  typical
-<a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/tree/3e9c9d1a8402aff82356815c106cecaea65cb7d9/claude-haiku-4-5-20251001-thinking-32k">ARC-AGI-1 public evaluation set (…</a>   62.9%  ▁·▇▃▁·●▇▁·▇▃ beats 14/27    very hard · avg 4.8%    3.8%  sharp · at its level · noisy
+<a href="https://www-cdn.anthropic.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5/Claude%20Haiku%205.5%20System%20Card.pdf#page=111">Humanity's Last Exam (maker)</a>         10.2%  ●····▂·▃▂█▂▂ beats 0/11     very hard · avg 5.9%    5.2%  typical
+<a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/tree/3e9c9d1a8402aff82356815c106cecaea65cb7d9/claude-haiku-4-5-20251001-thinking-32k">ARC-AGI-1 public evaluation set (…</a>   62.9%  ▁·▇▃▁·●▇▁·▇▃ beats 14/27    very hard · avg 4.9%    3.8%  sharp · at its level · noisy
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   65.8%  ▁▁·▁▂▂▄█▄▅●▄ beats 52/66    hard · avg 30%          3.2%  at its level
-<a href="https://arxiv.org/html/2602.17831v2">The Token Games Elo (10-model puz…</a>  1000.0  ●··▄█··▄·▄·▄ beats 0/7      avg 834                 2.8%  typical
+<a href="https://arxiv.org/html/2602.17831v2">The Token Games Elo (10-model puz…</a>  1000.0  ●··▄█··▄·▄·▄ beats 0/7      avg 835                 2.8%  typical
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 5.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 1/173    very hard · avg 5.6%    2.7%  sharp · too hard for it · noisy
-<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">RobloxQA v2.0 multiple choice (To…</a>   89.5%  ▁▁▃▁●▄▃▃▆▂▂▂ beats 12/49    easy · avg 77%          2.6%  typical
+<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">RobloxQA v2.0 multiple choice (To…</a>   89.5%  ▁▁▃▁●▄▃▃▆▂▂▂ beats 12/49    easy · avg 78%          2.6%  typical
 <a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/f8e42e15da1b985242bbb29eff139ec62405b53b/leaderboard.json">Icelandic LLM Leaderboard average…</a>   15.7%  ▂▂●▂▃▃▂▇▇█▇▁ beats 5/47     very hard · avg 14%     2.1%  at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    12.6%  ▁●▁▂▆█▄▄▂··▁ beats 9/106    very hard · avg 6.3%    1.6%  typical
 <a href="https://huggingface.co/datasets/arcprize/arc_agi_v2_public_eval/tree/026789c1c12a4c34580a32e84dcaf5630d7e8f31/claude-haiku-4-5-20251001-thinking-32k">ARC-AGI-2 public evaluation set (…</a>    5.1%  █··▂●▁▃▁▃·▁▃ beats 10/24    very hard · avg 0.4%    1.4%  sharp · too hard for it · noisy

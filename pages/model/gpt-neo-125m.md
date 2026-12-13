@@ -40,9 +40,9 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.emnlp-main.265.pdf">ARC Easy</a>                             43.7%  ●·······▄▄·█ beats 1/5     easy · avg 87%          11%  blunt
 <a href="https://aclanthology.org/2023.acl-long.367.pdf">CoNLL-2003 English NER, few-shot …</a>   15.5%  ●···▅·▃▅··▃█ beats 0/9     very easy · avg 86%     11%  typical
 <a href="https://aclanthology.org/2023.emnlp-main.265.pdf">LAMBADA (OpenAI version), last-wo…</a>   37.4%  ▁·····▁▁●▃██ beats 5/86    very easy · avg 87%    8.1%  blunt · at its level
-<a href="https://aclanthology.org/2023.acl-long.367.pdf">UD English-GUM UPOS tagging, few-…</a>   64.3%  ●·▄▄·······█ beats 0/4     very easy · avg 92%    6.5%  blunt · at its level
+<a href="https://aclanthology.org/2023.acl-long.367.pdf">UD English-GUM UPOS tagging, few-…</a>   64.3%  ●·▄▄·······█ beats 0/4     very easy · avg 92%    6.4%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.265.pdf">WinoGrande</a>                           50.4%  ▁●▁▁▂▁▁▄▇█▃▁ beats 4/133   easy · avg 85%         4.8%  too hard for it
-<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/EleutherAI/gpt-neo-125m/results_2024-02-12%2009%3A09%3A48.570004.json">Natural Questions (closed book)</a>       0.5%  ●·▁·▁▂▁▂·▅▂█ beats 0/28    medium · avg 49%       4.0%  too hard for it
+<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/EleutherAI/gpt-neo-125m/results_2024-02-12%2009%3A09%3A48.570004.json">Natural Questions (closed book)</a>       0.5%  ●·▁·▁▂▁▂·▅▂█ beats 0/28    medium · avg 49%       4.1%  too hard for it
 <a href="https://aclanthology.org/2023.emnlp-main.265.pdf">PIQA</a>                                 63.0%  ▁●▂▂▄▆█▄▂▁·▁ beats 4/127   easy · avg 87%         3.9%  blunt · small run
 <a href="https://aclanthology.org/2023.emnlp-main.265.pdf">ARC Challenge</a>                        19.1%  ●·········▂▂ beats 3/5     medium · avg 61%       2.5%  sharp · too hard for it · noisy
 <a href="https://aclanthology.org/2022.emnlp-main.335.pdf">COPEN conceptual similarity judgm…</a>    7.9%  ▄···●···██·▄ beats 1/7     hard · avg 22%         1.5%  blunt · too hard for it

@@ -27,7 +27,7 @@ Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepse
 <pre>
 test          result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/declare-lab/instruct-eval/blob/49bbd2ce7e3a5bdc4024ba62a5c9c68c107ee966/README.md">HumanEval</a>      10.3%  ▄··▄····▄▄●▄ beats 4/6    medium · avg 64%    5.4%  sharp · several runs
-<a href="https://arxiv.org/html/2302.13971v1">MBPP (maker)</a>   17.7%  ●▁▁▃▅█▆▆▄▁▂▁ beats 2/92   medium · avg 60%    1.0%  typical
+<a href="https://arxiv.org/html/2302.13971v1">MBPP (maker)</a>   17.7%  ●▁▁▃▅█▆▆▄▁▂▁ beats 2/93   medium · avg 60%    1.0%  typical
 </pre>
 
 </details>
@@ -73,7 +73,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-7B/llama-7B_common_sense_reasoning_0-shot.json">Winograd Schema Challenge (WSC273)</a>   81.0%  ▄▄·▄·▄··●··█ beats 4/7    very easy · avg 93%     0.5%  blunt · at its level
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/huggyllama-llama-7b.json">LAMBADA (OpenAI version), last-wo…</a>   73.5%  ▁··▂▁▁▁▂▆█●▃ beats 22/26  very easy · avg 86%     0.5%  blunt · at its level · several runs
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-7B/llama-7B_reading_comprehension_0-shot.json">RACE-high</a>                            39.9%  ▄···█··▄▄··● beats 6/6    medium · avg 52%        0.4%  blunt
-<a href="https://aclanthology.org/2023.emnlp-main.483.pdf">SciTab 3-class claim verification…</a>   32.3%  █···●▄·▄▄▄·▄ beats 2/7    medium · avg 51%        0.4%  blunt · at its level
+<a href="https://aclanthology.org/2023.emnlp-main.483.pdf">SciTab 3-class claim verification…</a>   32.3%  █···●▄·▄▄▄·▄ beats 2/7    medium · avg 52%        0.4%  blunt · at its level
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-7B/llama-7B_reading_comprehension_0-shot.json">DROP</a>                                 11.3%  ▄▄···█·▄·●·▄ beats 5/6    hard · avg 35%          0.4%  blunt
 <a href="https://aclanthology.org/2023.findings-emnlp.750.pdf">Spider dev execution accuracy, ze…</a>    4.1%  ●·█▄··▄····▄ beats 0/6    medium · avg 55%        0.3%  sharp · noisy
 <a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset (negation),…</a>   50.4%  █●····▃▁·▁·▁ beats 8/14   hard · avg 67%          0.2%  sharp · too hard for it · noisy

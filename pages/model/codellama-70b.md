@@ -25,11 +25,11 @@ Beats [LFM2.5 2.6B](lfm2-5-2-6b.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-V
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2308.12950v3">HumanEval (maker)</a>                    53.0%  █▃▃▅·▃●·▃··▃ beats 8/11   easy · avg 74%       28%  sharp · at its level
+<a href="https://arxiv.org/html/2308.12950v3">HumanEval (maker)</a>                    53.0%  █▃▃▅·▃●·▃··▃ beats 8/11   easy · avg 74%       29%  sharp · at its level
 <a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   52.8%  ▁·▂▁▂▆▅█▄●▁▂ beats 31/35  medium · avg 62%     19%  at its level
 <a href="https://arxiv.org/html/2308.12950v3">MBPP (maker)</a>                         62.4%  ▃▃▃█··▃▅··●▃ beats 10/11  easy · avg 72%       13%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   28.2%  ▄▇█▃▄▇●▁▇▃·▁ beats 24/35  medium · avg 47%     13%  at its level
-<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   32.8%  ▁·▁▁▄██▄█●▅▅ beats 27/35  medium · avg 52%     13%  sharp · at its level
+<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   32.8%  ▁·▁▁▄██▄█●▅▅ beats 27/35  medium · avg 53%     13%  sharp · at its level
 </pre>
 
 </details>

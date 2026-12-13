@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▂●▆█▇▆▃▃▁   #447 of 554*     20%      1
+coding  ▁▁▁▂●▆█▇▆▃▃▁   #447 of 554*     21%      1
 math    ▁▁▃▆●▇▆█▄▁▁▁   #398 of 559*     28%      1
 </pre>
 
-<details><summary>coding · #447 of 554 · 20% of its score</summary>
+<details><summary>coding · #447 of 554 · 21% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [Code Tulu 2 13B](code-tulu-2-13b.md), [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md) here, though they rank lower overall.
 
 <pre>
 test               result  vs the others in its run   difficulty      counts  why
-<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">HumanEval (maker)</a>   52.8%  ▁▁▁▁▂▂▆●█▅▂▁ beats 99/209  easy · avg 73%     20%  sharp · at its level
+<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">HumanEval (maker)</a>   52.8%  ▁▁▁▁▂▂▆●█▅▂▁ beats 99/210  easy · avg 73%     21%  sharp · at its level
 </pre>
 
 </details>
@@ -37,7 +37,7 @@ Beats [Molmo 2 8B](molmo-2-8b.md), [Llama 3.1 Nemotron 70B Instruct](llama-3-1-n
 
 <pre>
 test           result  vs the others in its run    difficulty           counts  why
-<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">GSM8K (maker)</a>   80.9%  ▂▂▂▂▃▄▅▇█●█▅ beats 142/215  very easy · avg 91%     28%  sharp
+<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">GSM8K (maker)</a>   80.9%  ▂▂▂▁▃▄▅▆█●▇▅ beats 142/216  very easy · avg 91%     28%  sharp
 </pre>
 
 </details>
@@ -46,8 +46,8 @@ test           result  vs the others in its run    difficulty           counts  
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">ARC Challenge (maker)</a>                85.7%  ▄▁▂▂▄▇█▅▂●▁▁ beats 134/145  very easy · avg 90%     21%  sharp · small run
-<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">MMLU (maker)</a>                         73.4%  ▁▁▁▁▁▂▂▅█●▆▄ beats 153/223  easy · avg 81%          18%  at its level · small run
+<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">ARC Challenge (maker)</a>                85.7%  ▄▁▂▂▄▇█▅▂●▁▁ beats 134/145  very easy · avg 91%     21%  sharp · small run
+<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">MMLU (maker)</a>                         73.4%  ▁▁▁▁▁▂▂▅█●▆▄ beats 154/224  easy · avg 81%          18%  at its level · small run
 <a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">TriviaQA (maker)</a>                     78.9%  ▁▁▂▂▄▄▃▆▅█●▃ beats 76/82    very easy · avg 85%    9.1%  small run
 <a href="https://aclanthology.org/2023.emnlp-main.429.pdf">ConvRe Re2Text, normal relation, …</a>   65.7%  ▂▂▄··●▂█▄··▂ beats 4/12     easy · avg 90%         2.6%  at its level · noisy
 </pre>

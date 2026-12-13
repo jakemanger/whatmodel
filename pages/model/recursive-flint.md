@@ -6,7 +6,7 @@
 
 Recursive · released 2026-10 · 39.8B params (2.5B active) · apache-2.0
 
-**score 62.8** ±1.7 · #183 of 760 · from 4 benchmark results across 1 source
+**score 62.8** ±1.7 · #182 of 760 · from 4 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,8 +26,8 @@ math            ▁▁▃▅█▆▅●▄▂▁▁     #130 of 459*     28%   
 
 <pre>
 test                        result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">SWE-bench Verified (maker)</a>   74.2%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 104/145  hard · avg 20%             —  not counted yet: no other model in the …
-<a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">Terminal-Bench 2.1 (maker)</a>   54.9%  ▁·▁·▁▁▄▃●█▇█ beats 24/77    very hard · avg 7.8%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">SWE-bench Verified (maker)</a>   74.2%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 108/149  hard · avg 20%             —  not counted yet: no other model in the …
+<a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">Terminal-Bench 2.1 (maker)</a>   54.9%  ▁·▁·▁▁▄▃●█▇█ beats 28/81    very hard · avg 7.9%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -36,8 +36,8 @@ test                        result  vs the others in its run    difficulty      
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">SWE-bench Verified (maker)</a>           74.2%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 104/145  hard · avg 20%         —  not counted yet: no other model in the …
-<a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">LiveCodeBench v6 (window unspecif…</a>   80.3%  ▂▃▄▄▅██▆●▇▄▆ beats 48/72    medium · avg 40%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">SWE-bench Verified (maker)</a>           74.2%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 108/149  hard · avg 20%         —  not counted yet: no other model in the …
+<a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">LiveCodeBench v6 (window unspecif…</a>   80.3%  ▂▃▄▄▇█▇▇●█▅▅ beats 50/76    medium · avg 40%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -57,7 +57,7 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4
 
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   82.5%  ▃▃▄▃▃▃▆●█▄▃█ beats 119/223  very hard · avg 7.5%     28%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   82.5%  ▃▃▄▃▃▃▆●█▄▃█ beats 119/223  very hard · avg 7.6%     28%  sharp · at its level · noisy
 </pre>
 
 </details>

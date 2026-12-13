@@ -51,7 +51,7 @@ test               result  vs the others in its run  difficulty            count
 test                    result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/ibm-granite/granite-3.3-8b-instruct/blob/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b/README.md">BIG-Bench Hard (maker)</a>   63.9%  █·●·····▄▄·▄ beats 2/5    easy · avg 82%       18%  sharp · at its level
 <a href="https://huggingface.co/ibm-granite/granite-3.3-8b-instruct/blob/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b/README.md">MMLU (maker)</a>             55.9%  ●█········▄█ beats 0/5    easy · avg 77%       16%  at its level
-<a href="https://huggingface.co/ibm-granite/granite-3.3-8b-instruct/blob/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b/README.md">PopQA (maker)</a>            18.4%  ●·█······▄·█ beats 0/5    hard · avg 33%      5.8%  typical
+<a href="https://huggingface.co/ibm-granite/granite-3.3-8b-instruct/blob/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b/README.md">PopQA (maker)</a>            18.4%  ●·█······▄·█ beats 0/5    hard · avg 34%      5.8%  typical
 <a href="https://huggingface.co/ibm-granite/granite-3.3-8b-instruct/blob/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b/README.md">DROP (maker)</a>             44.3%  ▃▃·····●···█ beats 2/5    medium · avg 54%    0.7%  blunt · at its level
 </pre>
 

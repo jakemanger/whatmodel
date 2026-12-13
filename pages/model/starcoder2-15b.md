@@ -28,12 +28,12 @@ Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [DeepSeek R1 Distill Qwen 7B](deepseek-
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>                            46.3%  ▁·▁▁▃▄●▅█▃▁▁ beats 30/99  easy · avg 77%       45%  sharp · at its level · several runs
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           37.8%  ▁·▁▁▁▃●▄▄█▃▁ beats 27/99  easy · avg 72%       18%  sharp · at its level
-<a href="https://arxiv.org/html/2405.04324v1">MBPP</a>                                 51.2%  █·▅▃▃▃▅▃▃▅·● beats 14/15  easy · avg 81%      6.0%  at its level · several runs
+<a href="https://arxiv.org/html/2405.04324v1">MBPP</a>                                 51.2%  █·▅▃▃▃▅▃▃▅·● beats 14/15  easy · avg 82%      6.0%  at its level · several runs
 <a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   44.4%  ▁·▂▁▂▆▅█●▄▁▂ beats 26/35  medium · avg 62%    4.8%  at its level
-<a href="https://arxiv.org/html/2402.19173v1">DS-1000 (maker)</a>                      33.8%  ▄▄·▄██▄█·●·▄ beats 10/12  medium · avg 50%    2.9%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   17.0%  ▄▇●▃▄▇▄▁▇▃·▁ beats 12/35  medium · avg 47%    2.8%  at its level
+<a href="https://arxiv.org/html/2402.19173v1">DS-1000 (maker)</a>                      33.8%  ▄▄·▄██▄█·●·▄ beats 10/12  medium · avg 50%    2.8%  at its level
 <a href="https://arxiv.org/html/2405.04324v1">CRUXEval-I</a>                           47.4%  ▃▅█▃▃▅·▃▃▅·● beats 14/15  medium · avg 57%    2.7%  at its level · several runs
-<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   21.9%  ▁·▁▁▄██●█▁▅▅ beats 20/35  medium · avg 52%    2.6%  sharp
+<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   21.9%  ▁·▁▁▄██●█▁▅▅ beats 20/35  medium · avg 53%    2.6%  sharp
 <a href="https://arxiv.org/html/2405.04324v1">CRUXEval-O</a>                           46.7%  ▃·▃██▅▃·▃▃▅● beats 15/15  medium · avg 54%    2.2%  blunt · at its level · several runs
 </pre>
 

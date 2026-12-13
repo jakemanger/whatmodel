@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-04 · 111B params · tongyi-qianwen
 
-**score 47.9** ±0.8 · #429 of 760 · from 8 benchmark results across 7 sources
+**score 47.9** ±0.8 · #428 of 760 · from 8 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -38,8 +38,8 @@ Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       43.9%  ▁▂▂▃▆▆█▆●▄▁▁ beats 100/122  medium · avg 36%     27%  sharp · at its level
-<a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1161.0  ▂▁▂▁▃▇█▆●▄▂▂ beats 71/95    avg 1192            6.4%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1234.3  ▁▁▁▂▃●▃▆▆▇█▃ beats 86/394   avg 1264            6.0%  blunt
+<a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1161.0  ▂▁▂▁▃▇█▆●▄▂▂ beats 71/95    avg 1193            6.4%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1234.3  ▁▁▁▂▃●▃▆▆▇█▃ beats 86/394   avg 1265            6.0%  blunt
 </pre>
 
 </details>

@@ -40,7 +40,7 @@ Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Cod
 
 <pre>
 test                              result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                    1200.1  ▁▁▁▂▃●▃▆▆▇█▃ beats 69/394  avg 1264          3.3%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                    1200.1  ▁▁▁▂▃●▃▆▆▇█▃ beats 69/394  avg 1265          3.3%  blunt
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">IFEval (aggregation unspecified)</a>   53.8%  ▄····█·▄··█● beats 7/7     easy · avg 66%    1.5%  at its level
 </pre>
 
@@ -67,9 +67,9 @@ test                                          result  vs the others in its run  
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">MMLU-Redux (ZeroEval, 2,778 quest…</a>             51.9%  ▁·●▁▄▄▄▅█▄▂▁ beats 1/53     easy · avg 76%          19%  at its level
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">BIG-Bench Hard</a>                                 43.5%  ▃▃···▃··●··▅ beats 3/7      medium · avg 64%       6.7%  sharp
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">MMLU</a>                                           56.8%  ▄····▄·▄▄●·█ beats 4/7      easy · avg 77%         4.4%  at its level
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  27.8260 WB-Score  ▁·▁▁·▃●▄▇▆▅▆ beats 9/52     avg 43.868 WB-Score    4.1%  sharp
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  27.8260 WB-Score  ▁·▁▁·▃●▄▇▆▅▆ beats 9/52     avg 43.910 WB-Score    4.1%  sharp
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">GPQA (subset unspecified)</a>                      29.4%  ▄·▄··▄··▄●·█ beats 5/7      hard · avg 38%         3.7%  sharp · too hard for it
-<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>             53.0%  ▁▂▂▂●█▃▆▅▄▂▃ beats 19/95    easy · avg 65%         3.2%  at its level
+<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>             53.0%  ▁▂▂▂●█▃▆▅▄▂▃ beats 19/95    easy · avg 66%         3.2%  at its level
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">MMLU-Pro</a>                                       27.2%  ▄·····█··●▄█ beats 3/7      medium · avg 45%       3.0%  typical
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">WinoGrande</a>                                     68.9%  █···▄●▄▄···█ beats 3/7      medium · avg 81%       2.8%  at its level
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">HellaSwag</a>                                      71.2%  ▄·▄··●▄·▄·▄▄ beats 2/7      easy · avg 85%         1.9%  at its level

@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄●▇▆▆▄▄▂▁▁   #286 of 330*     26%      2
+agent tasks  ▁▁▄●▇▅▅▄▄▂▁▁   #285 of 330*     26%      2
 coding       ▁▁▁▃▅▇●▇▆▄▄▁   #311 of 484*     72%      1
 </pre>
 
-<details><summary>agent tasks · #286 of 330 · 26% of its score</summary>
+<details><summary>agent tasks · #285 of 330 · 26% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank higher overall. Trails [Granite 4.0 H 1B](granite-4-0-h-1b.md), [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
@@ -38,7 +38,7 @@ Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/aa37a9f8317713b146ff5ada8ab8b2513bb20b70/src/mocks/performances_generation.json">LiveCodeBench official (Jan 1–Nov…</a>   21.5%  ▁▁·▁▂●▆█▅▂·▂ beats 6/31   hard · avg 24%     72%  sharp
+<a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/aa37a9f8317713b146ff5ada8ab8b2513bb20b70/src/mocks/performances_generation.json">LiveCodeBench official (Jan 1–Nov…</a>   21.5%  ▁▁·▁▂●▆█▅▂·▂ beats 6/31   hard · avg 25%     72%  sharp
 </pre>
 
 </details>

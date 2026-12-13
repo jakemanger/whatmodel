@@ -6,7 +6,7 @@
 
 ajibawa-2023 · released 2024-03 · 13.02B params · apache-2.0
 
-**score 41.7** ±0.8 · #560 of 760 · from 3 benchmark results across 1 source
+**score 41.7** ±0.8 · #559 of 760 · from 3 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

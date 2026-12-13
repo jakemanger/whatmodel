@@ -49,7 +49,7 @@ test                          result  vs the others in its run  difficulty      
 <a href="https://arxiv.org/html/2409.12191v2">RealWorldQA (maker)</a>            62.9%  ●▃·▃▅▅·█·▃▅█ beats 0/16   easy · avg 71%         4.6%  blunt · at its level
 <a href="https://arxiv.org/html/2409.12191v2">MATH-Vision (maker)</a>            12.4%  ●▁▁▁··▄▁▃▇▇█ beats 0/25   hard · avg 26%         3.7%  too hard for it · small run
 <a href="https://arxiv.org/html/2409.12191v2">OCRBench (maker)</a>               80.9%  ▅●·▃▃█▃▅▅▃·▃ beats 3/16   easy · avg 84%         1.9%  blunt
-<a href="https://arxiv.org/html/2409.12191v2">TextVQA (maker)</a>                79.7%  ●······▄·▄▄▄ beats 1/5    easy · avg 80%         1.0%  blunt · at its level
+<a href="https://arxiv.org/html/2409.12191v2">TextVQA (maker)</a>                79.7%  ●······▄·▄▄▄ beats 1/5    easy · avg 81%         1.0%  blunt · at its level
 </pre>
 
 </details>
@@ -59,7 +59,7 @@ test                          result  vs the others in its run  difficulty      
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://arxiv.org/html/2409.12191v2">Video-MME (without subtitles) (ma…</a>   55.6%  ●··█··▅█▃▃▅▃ beats 0/13    medium · avg 67%       7.1%  blunt · at its level
-<a href="https://arxiv.org/html/2409.12191v2">Video-MME (with subtitles) (maker)</a>   60.4%  ▁▁●▁▁·▁▃▁▁▁█ beats 2/16    medium · avg 74%       3.2%  at its level · small run
+<a href="https://arxiv.org/html/2409.12191v2">Video-MME (with subtitles) (maker)</a>   60.4%  ▁▁●▁▁·▁▃▁▁▁█ beats 2/16    easy · avg 74%         3.2%  at its level · small run
 <a href="https://arxiv.org/html/2409.12191v2">MVBench (maker)</a>                      63.2%  ▂●▂·▂█··▆▄·▂ beats 1/13    medium · avg 67%       3.0%  blunt · at its level
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   91.7%  ▁▁▂▃●▄█▆▃▂▂▁ beats 33/140  very easy · avg 94%    1.4%  blunt · noisy
 </pre>

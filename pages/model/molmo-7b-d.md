@@ -6,7 +6,7 @@
 
 Ai2 · released 2024-09 · 8.02B params · apache-2.0
 
-**score 41.3** ±1.4 · #565 of 760 · from 21 benchmark results across 5 sources
+**score 41.3** ±1.4 · #564 of 760 · from 21 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -27,7 +27,7 @@ Trails [Phi-1 (1.3B)](phi-1.md), [Pythia 6.9B](pythia-6-9b.md), [GPT-J 6B](gpt-j
 
 <pre>
 test       result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2410.07073v2#S3.T3">HumanEval</a>    3.7%  ▁▁●▁▂▂▆▆█▅▂▁ beats 8/209  easy · avg 68%    5.3%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2410.07073v2#S3.T3">HumanEval</a>    3.7%  ▁▁●▁▂▂▆▆█▅▂▁ beats 8/210  easy · avg 68%    5.3%  sharp · at its level · noisy
 </pre>
 
 </details>
@@ -50,13 +50,13 @@ Beats [LLaVA-OneVision Qwen2 72B (ov-sft)](llava-onevision-qwen2-72b-ov.md), [Ge
 
 <pre>
 test                                                         result  vs the others in its run  difficulty                counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>                               994.8  ▁▁▂●▂▂▃▅▅▆██ beats 9/156  avg 1067                     12%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>                               994.8  ▁▁▂●▂▂▃▅▅▆██ beats 9/156  avg 1068                     12%  blunt
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">MathVista (testmini)</a>                                          12.3%  ●····▂···▂█▆ beats 0/9    medium · avg 60%            8.9%  at its level · small run · several runs
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">MMMU (val)</a>                                                    24.3%  ▂·●······█▄▄ beats 1/9    medium · avg 54%            8.8%  small run · several runs
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">VQAv2 (val)</a>                                                   57.1%  ●···█▃··▅▃▃▃ beats 0/9    easy · avg 73%              6.9%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2504.07072v2">Kaleidoscope (in-language multimo…</a>                            32.9%  ●·█···█·█·██ beats 0/5    medium · avg 47%            6.8%  at its level
 <a href="https://arxiv.org/html/2601.10611v4#S4.T6">InfographicVQA (maker)</a>                                        72.6%  ▃·▃▅●▃▃▃▃▃▃▃ beats 6/13   easy · avg 79%              6.5%  at its level · small run
-<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MM-MT-Bench (Mistral, GPT-4o judg…</a>  3.7200 MM-MT-Bench score (1-10)  ●··▃·█·▃▃··▅ beats 1/9    avg 5.678 MM-MT-Bench s…    6.0%  sharp · noisy
+<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MM-MT-Bench (Mistral, GPT-4o judg…</a>  3.7200 MM-MT-Bench score (1-10)  ●··▃·█·▃▃··▅ beats 1/9    avg 5.682 MM-MT-Bench s…    6.0%  sharp · noisy
 <a href="https://arxiv.org/html/2601.10611v4#S4.T6">CountBench (maker)</a>                                            88.5%  ▂▂▃▂▂▅●▃▃·▅█ beats 9/22   very easy · avg 92%         5.8%  small run
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">ChartQA</a>                                                       27.0%  ▄·●▄▄··▄▄▄▄█ beats 1/9    easy · avg 83%              2.9%  blunt · small run · several runs
 <a href="https://arxiv.org/html/2601.10611v4#S4.T6">DocVQA (maker)</a>                                                92.2%  ▁··▃▁▁●▇█▇▄▅ beats 5/28   very easy · avg 93%         2.8%  blunt · small run
@@ -72,7 +72,7 @@ test                                                         result  vs the othe
 
 <pre>
 test  result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/html/2410.07073v2#S3.T3">MMLU</a>   61.2%  ▁▁▁▁▁▂▂▅●▇▆▄ beats 92/223  easy · avg 76%     14%  at its level
+<a href="https://arxiv.org/html/2410.07073v2#S3.T3">MMLU</a>   61.2%  ▁▁▁▁▁▂▂▅●▇▆▄ beats 92/224  easy · avg 76%     14%  at its level
 </pre>
 
 </details>
@@ -84,7 +84,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="paper-2410.07073v2-pixtral"></a><a href="https://arxiv.org/html/2410.07073v2#S3.T3">Pixtral 12B</a>                                     8   43% ▇▇▇▇▇
-<a name="paper-2601.10611v4-molmo2"></a><a href="https://arxiv.org/html/2601.10611v4#S4.T6">Molmo2: Open Weights and Data for Visio…</a>       10   36% ▇▇▇▇
+<a name="paper-2601.10611v4-molmo2"></a><a href="https://arxiv.org/html/2601.10611v4#S4.T6">Molmo2: Open Weights and Data for Visio…</a>       10   35% ▇▇▇▇
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   12% ▇
 <a name="paper-2504.07072v2-kaleidoscope"></a><a href="https://arxiv.org/html/2504.07072v2">Kaleidoscope: In-language Exams for Mas…</a>        1    7% ▇
 <a name="molmo-card-human-elo"></a><a href="https://huggingface.co/allenai/Molmo-72B-0924/blob/ab586dd9640de059566975b8e5bcd0c6fdc73956/README.md#evaluations">Ai2 Molmo-72B-0924 model card: Human Pr…</a>        1    2% ▇

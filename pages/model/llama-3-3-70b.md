@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▄●▇▆▆▄▄▂▁▁   #276 of 330     11%     10
+agent tasks     ▁▁▄●▇▅▅▄▄▂▁▁   #276 of 330     11%     10
 coding          ▁▁▁▃▅▇●▇▆▄▄▁   #252 of 484     29%     14
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #222 of 411    8.6%      6
 math            ▁▁▃▅●▆▅█▄▂▁▁   #314 of 459     14%      7
@@ -49,7 +49,7 @@ Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/aa37a9f8317713b146ff5ada8ab8b2513bb20b70/src/mocks/performances_generation.json">LiveCodeBench official (Jan 1–Nov…</a>   31.8%  ▁▁·▁▂▄▆●▅▂·▂ beats 15/31    hard · avg 24%          6.7%  sharp · at its level
+<a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/aa37a9f8317713b146ff5ada8ab8b2513bb20b70/src/mocks/performances_generation.json">LiveCodeBench official (Jan 1–Nov…</a>   31.8%  ▁▁·▁▂▄▆●▅▂·▂ beats 15/31    hard · avg 25%          6.7%  sharp · at its level
 <a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml">Aider code editing (133 Exercism …</a>   59.4%  ▁·▁▂▄▁▆●█▆▂▂ beats 29/62    medium · avg 52%        5.2%  sharp · at its level
 <a href="https://arxiv.org/pdf/2504.00698v2">SWE-bench Verified</a>                   29.4%  ▃···▃·▃·▃●·▃ beats 4/7      hard · avg 18%          3.2%  sharp · at its level
 <a href="https://arxiv.org/pdf/2504.00698v2">Aider polyglot (225 exercises, tw…</a>    8.4%  █▄··●·█····▄ beats 4/7      very hard · avg 6.2%    2.7%  sharp · noisy
@@ -73,7 +73,7 @@ Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1318.1  ▁▁▁▂▃▃▃●▆▇█▃ beats 151/394  avg 1264            2.4%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1318.1  ▁▁▁▂▃▃▃●▆▇█▃ beats 151/394  avg 1265            2.4%  blunt
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/ifeval_results.jsonl">Arabic IFEval prompt-level (Incep…</a>   58.2%  ▁·▁▁▂▁▄▄▆▄●▄ beats 32/38    medium · avg 47%    2.2%  sharp · at its level
 <a href="https://arxiv.org/html/2501.00656v3">AlpacaEval 2 length-controlled</a>       36.5%  ▃▃·▁▁█●▅·▁·▁ beats 12/22    medium · avg 41%    1.9%  sharp · at its level
 <a href="https://arxiv.org/html/2412.08905v1">Arena-Hard (version/judge unspeci…</a>   65.5%  ▃▃▂▅▃▆●█▅▅▂▃ beats 16/30    easy · avg 66%      1.2%  at its level
@@ -91,7 +91,7 @@ Beats [Molmo 2 8B](molmo-2-8b.md) here, though they rank higher overall. Trails 
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                         41.6%  ▂▂▅▆●█▆▃▅▂▃▄ beats 34/92   hard · avg 30%          6.5%  sharp · at its level
 <a href="https://arxiv.org/pdf/2504.00698v2">AIME 2024</a>                            20.0%  ▁▂·▂●▂▂▄█▅▆▁ beats 13/88   very hard · avg 14%     2.4%  sharp · small run
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>              5.1%  ▃▃●▃▃▃▆▆█▄▃█ beats 32/223  very hard · avg 7.5%    1.9%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>              5.1%  ▃▃●▃▃▃▆▆█▄▃█ beats 32/223  very hard · avg 7.6%    1.9%  sharp · noisy
 <a href="https://arxiv.org/html/2501.00656v3">MATH (subset unspecified)</a>            71.8%  ▃▃█▂▂●·····▁ beats 18/22   medium · avg 59%        0.9%  at its level
 <a href="https://arxiv.org/html/2501.00656v3">GSM8K</a>                                93.6%  ▂▃··▃▂▅█▆▃●▃ beats 20/22   very easy · avg 88%     0.9%  sharp · maxed out
 <a href="https://arxiv.org/html/2412.08905v1">MGSM (simple-evals)</a>                  89.1%  ▁·▁▁·▁▇●█▁▃▁ beats 10/20   easy · avg 81%          0.7%  typical
@@ -122,8 +122,8 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2412.08905v1">GPQA Diamond (simple-evals)</a>          49.1%  ▁·····▄●▂▂▃▃ beats 7/22     hard · avg 40%         2.5%  sharp · at its level
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   53.6%  ▂▃▅▂▆▃█▅●▅▃▆ beats 22/34    medium · avg 42%       2.4%  blunt · at its level
 <a href="https://arxiv.org/html/2606.12250v1">Polish medical board exams, bias-…</a>   65.8%  ▄·▂▂▂··█▂●·▄ beats 11/13    hard · avg 47%         2.0%  at its level
-<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   72.9%  ▁▂▂▂▃█▃●▅▄▂▃ beats 62/95    easy · avg 65%         1.9%  at its level
-<a href="https://arxiv.org/html/2412.08905v1">MMLU-Pro</a>                             64.4%  ▁▁·▁▁▁▃▂●▅█▁ beats 74/200   medium · avg 59%       1.8%  at its level
+<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   72.9%  ▁▂▂▂▃█▃●▅▄▂▃ beats 62/95    easy · avg 66%         1.9%  at its level
+<a href="https://arxiv.org/html/2412.08905v1">MMLU-Pro</a>                             64.4%  ▁▁·▁▁▁▃▂●▅█▁ beats 75/202   medium · avg 59%       1.8%  at its level
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   39.9%  ▁▁▁▁▁▂▂▃▄▆●▃ beats 72/97    hard · avg 32%         1.8%  blunt · at its level
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   52.1%  ▁▁·▁▂▂▄█▄●▄▄ beats 48/66    hard · avg 30%         1.7%  at its level
 <a href="https://arxiv.org/pdf/2504.00698v2">RepoQA (32K, threshold 0.8)</a>          85.6%  ▄▄▄··▄●··▄·█ beats 4/7      easy · avg 81%         1.6%  typical

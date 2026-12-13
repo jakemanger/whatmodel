@@ -50,7 +50,7 @@ Beats [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md), [
 
 <pre>
 test           result  vs the others in its run    difficulty           counts  why
-<a href="https://www.anthropic.com/news/releasing-claude-instant-1-2">GSM8K (maker)</a>   86.7%  ▂▂▂▂▃▄▅▇█●█▅ beats 160/215  very easy · avg 91%    5.6%  sharp
+<a href="https://www.anthropic.com/news/releasing-claude-instant-1-2">GSM8K (maker)</a>   86.7%  ▂▂▂▁▃▄▅▆█●▇▅ beats 161/216  very easy · avg 91%    5.6%  sharp
 </pre>
 
 </details>

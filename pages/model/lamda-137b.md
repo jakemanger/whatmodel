@@ -24,7 +24,7 @@ math    ▁▁▃●█▇▆█▄▁▁▁   #480 of 559*     13%      1
 
 <pre>
 test               result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2204.02311v5">HumanEval (maker)</a>   14.0%  ▁▁▁▁●▂▆▆█▅▂▁ beats 24/209  medium · avg 47%    1.9%  sharp
+<a href="https://arxiv.org/html/2204.02311v5">HumanEval (maker)</a>   14.0%  ▁▁▁▁●▂▆▆█▅▂▁ beats 24/210  medium · avg 48%    1.9%  sharp
 </pre>
 
 </details>

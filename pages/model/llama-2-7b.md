@@ -27,7 +27,7 @@ Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepse
 <pre>
 test                       result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">HumanEval</a>                   11.6%  ●···█·███··█ beats 0/5    medium · avg 62%    6.1%  sharp · several runs
-<a href="https://arxiv.org/html/2401.04088v1#S3.T2">MBPP</a>                        26.1%  ●··▄·▄··█··▄ beats 0/5    easy · avg 70%      3.7%  at its level · several runs
+<a href="https://arxiv.org/html/2401.04088v1#S3.T2">MBPP</a>                        26.1%  ●··▄·▄··█··▄ beats 0/5    easy · avg 70%      3.6%  at its level · several runs
 <a href="https://arxiv.org/html/2311.10702v2">Tulu 2: CodexEval pass@10</a>   26.8%  ●▃▃·▆▃▃█▃▂▂▅ beats 1/25   easy · avg 84%      1.8%  sharp · at its level
 </pre>
 

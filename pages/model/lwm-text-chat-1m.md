@@ -6,7 +6,7 @@
 
 Large World Model (UC Berkeley) · released 2024-02
 
-**score 42.6** ±5.0 · #724 of 992 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 42.6** ±5.0 · #725 of 993 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

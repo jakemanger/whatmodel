@@ -27,7 +27,7 @@ Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   50.5%  ▁·▂▁▂▆▅█▄●▁▂ beats 30/35  medium · avg 62%     26%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   38.2%  ▄▇█▃▄▇▄▁●▃·▁ beats 29/35  medium · avg 47%     18%  at its level
-<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   41.1%  ▁·▁▁▄██▄█▁●▅ beats 30/35  medium · avg 52%     17%  sharp · at its level
+<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   41.1%  ▁·▁▁▄██▄█▁●▅ beats 30/35  medium · avg 53%     17%  sharp · at its level
 </pre>
 
 </details>

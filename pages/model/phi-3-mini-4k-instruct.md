@@ -25,8 +25,8 @@ Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-
 
 <pre>
 test                                result  vs the others in its run   difficulty  counts  why
-<a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1068.0  ▂▁▂▁▃●█▆▇▄▂▂ beats 32/95   avg 1192       23%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1128.2  ▁▁▁●▃▃▃▆▆▇█▃ beats 26/394  avg 1264       21%  blunt
+<a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1068.0  ▂▁▂▁▃●█▆▇▄▂▂ beats 32/95   avg 1193       23%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1128.2  ▁▁▁●▃▃▃▆▆▇█▃ beats 26/394  avg 1265       21%  blunt
 </pre>
 
 </details>

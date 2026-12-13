@@ -6,7 +6,7 @@
 
 MiniMax · released 2025-12 · 228.7B params (10B active) · other
 
-**score 63.8** ±1.2 · #170 of 760 · from 12 benchmark results across 5 sources
+**score 63.7** ±1.2 · #170 of 760 · from 12 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█▇▆●▄▄▂▁▁    #118 of 330     42%      4
+agent tasks     ▁▁▄█▇▅●▄▄▂▁▁    #118 of 330     42%      4
 coding          ▁▁▁▃▅▇█▇●▄▄▁   #121 of 484*     25%      1
 chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #140 of 411*     13%      1
 math            ▁▁▃▅█●▅█▄▂▁▁    #266 of 459     10%      3
@@ -30,7 +30,7 @@ Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2605.17281v2">ContractBench success rate (33 ob…</a>   60.6%  ▆··▆▄▂▄▂▆●█▄ beats 16/23  very hard · avg 14%     13%  sharp · at its level
-<a href="https://huggingface.co/MiniMaxAI/MiniMax-M2.1/blob/cd97f59135f37b2a6bf09356e485d5e4aeb7dc9c/README.md">τ²-bench Telecom (maker)</a>             87.0%  ▁·▅█▆▅▂●▃▂▃▁ beats 65/89  medium · avg 40%        12%  sharp · small run
+<a href="https://huggingface.co/MiniMaxAI/MiniMax-M2.1/blob/cd97f59135f37b2a6bf09356e485d5e4aeb7dc9c/README.md">τ²-bench Telecom (maker)</a>             87.0%  ▁·▄█▆▄▂●▄▂▃▁ beats 67/93  medium · avg 40%        12%  sharp · small run
 <a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">BrowseComp-ZH</a>                        47.8%  ▃▁▁▁▁▁▁▄●▄█▁ beats 11/25  hard · avg 22%         9.0%  at its level
 <a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">τ²-bench aggregate</a>                   86.6%  ▄······▄█·●▄ beats 4/5    medium · avg 53%       7.9%  typical
 </pre>
@@ -43,7 +43,7 @@ Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [Grok 4.3](grok-4-3.md), [Muse
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1383.9  ▁▂▃▂▅●▄▆█▆▂▂ beats 38/147  avg 1005       25%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1383.9  ▁▂▃▂▅●▄▆█▆▂▂ beats 38/147  avg 1006       25%  sharp
 </pre>
 
 </details>
@@ -54,7 +54,7 @@ Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1384.3  ▁▁▁▂▃▃▃▆▆●█▃ beats 226/394  avg 1264       13%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1384.3  ▁▁▁▂▃▃▃▆▆●█▃ beats 226/394  avg 1265       13%  blunt
 </pre>
 
 </details>
@@ -65,8 +65,8 @@ Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.m
 
 <pre>
 test                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">IMO-AnswerBench</a>      60.4%  ▁▁·▁▁●▄▆█▄▄▃ beats 6/46   medium · avg 38%    5.6%  at its level · small run
-<a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">HMMT November 2025</a>   74.3%  ▁▁····▁●▃█▇▁ beats 3/23   easy · avg 68%      2.5%  noisy
+<a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">IMO-AnswerBench</a>      60.4%  ▁▁·▁▁●▄▆█▄▄▃ beats 6/46   medium · avg 38%    5.5%  at its level · small run
+<a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">HMMT November 2025</a>   74.3%  ▁▁····▁●▃█▇▁ beats 3/23   easy · avg 68%      2.4%  noisy
 <a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">HMMT February 2025</a>   71.0%  ▁▁▁▂▁●▅▂█▇▁▃ beats 9/32   medium · avg 63%    1.8%  noisy · small run
 </pre>
 
@@ -104,7 +104,7 @@ source                                    results  share of the score
 <a name="first-party-minimax-scores"></a><a href="https://huggingface.co/MiniMaxAI/MiniMax-M2.1/blob/cd97f59135f37b2a6bf09356e485d5e4aeb7dc9c/README.md">MiniMax vendor-reported benchmark score…</a>        1   12% ▇
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard</a>               1    0% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 63.8
+weighted average                                   = 63.7
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · stepfun-ai/Step-3.5-Flash model card ([Apache-2.0](../../licenses/stepfun-ai--Step-3.5-Flash.txt)) · ContractBench: Can LLM Agents Preserve Observation Contracts? ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Vectara hallucination leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

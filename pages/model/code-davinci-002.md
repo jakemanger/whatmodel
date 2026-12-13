@@ -26,7 +26,7 @@ Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thin
 
 <pre>
 test       result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/html/2305.06161v2">HumanEval</a>   45.9%  ▁▁▁▁▂▂▆●█▅▂▁ beats 83/209  easy · avg 70%    1.0%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2305.06161v2">HumanEval</a>   45.9%  ▁▁▁▁▂▂▆●█▅▂▁ beats 83/210  easy · avg 70%    1.0%  sharp · at its level · small run
 </pre>
 
 </details>

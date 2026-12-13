@@ -30,7 +30,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   39.4%  ▁·▂▁▂▆▅●▄▄▁▂ beats 17/35  medium · avg 62%    8.3%  at its level
 <a href="https://arxiv.org/html/2308.12950v3">MBPP (maker)</a>                         49.4%  ▃▃▃●··▃▅··▅▃ beats 5/11   easy · avg 72%      6.1%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   27.7%  ▄▇█▃▄●▄▁▇▃·▁ beats 23/35  medium · avg 47%    4.9%  typical
-<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   15.8%  ▁·▁▁▄█●▄█▁▅▅ beats 15/35  medium · avg 52%    4.5%  sharp
+<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   15.8%  ▁·▁▁▄█●▄█▁▅▅ beats 15/35  medium · avg 53%    4.5%  sharp
 <a href="https://arxiv.org/html/2311.10702v2">Tulu 2: CodexEval pass@10</a>            69.2%  ▃▃▃·▆▃▃●▃▂▂▅ beats 17/25  easy · avg 84%      3.3%  sharp · at its level
 </pre>
 

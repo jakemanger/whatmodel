@@ -6,7 +6,7 @@
 
 Arcee AI · released 2026-04 · 398B params (13B active) · openmdw-1.1
 
-**score 61.3** ±1.6 · #206 of 760 · from 5 benchmark results across 2 sources
+**score 61.3** ±1.6 · #205 of 760 · from 5 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,7 +26,7 @@ math            █··········●         #1 of 2*    3.7%      1
 
 <pre>
 test                      result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">τ²-bench Telecom (maker)</a>   94.7%  ▁·▅█▆▅▂▃●▂▃▁ beats 74/89  very hard · avg 9.5%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">τ²-bench Telecom (maker)</a>   94.7%  ▁·▄█▆▄▂▃●▂▃▁ beats 78/93  very hard · avg 9.5%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -37,7 +37,7 @@ Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](mi
 
 <pre>
 test                       result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1237.0  ▁▂●▂▅█▄▆█▆▂▂ beats 9/147  avg 1005       43%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1237.0  ▁▂●▂▅█▄▆█▆▂▂ beats 9/147  avg 1006       43%  sharp
 </pre>
 
 </details>
@@ -48,7 +48,7 @@ Beats [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [INTELLECT-3](intellect
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1367.3  ▁▁▁▂▃▃▃▆●▇█▃ beats 212/394  avg 1264       22%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1367.3  ▁▁▁▂▃▃▃▆●▇█▃ beats 212/394  avg 1265       22%  blunt
 </pre>
 
 </details>
@@ -57,7 +57,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 <pre>
 test               result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">AIME 2025 (maker)</a>   96.3%  ▁·▁▁▂▃▅▇█▆●▁ beats 135/139  medium · avg 36%    3.7%  sharp · at its level · noisy · small run
+<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">AIME 2025 (maker)</a>   96.3%  ▁·▁▁▂▃▅▇█▆●▂ beats 137/143  medium · avg 36%    3.7%  sharp · at its level · noisy · small run
 </pre>
 
 </details>
@@ -66,8 +66,8 @@ test               result  vs the others in its run    difficulty        counts 
 
 <pre>
 test                  result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">GPQA Diamond (maker)</a>   76.3%  ▁▁▁▁▂▃▅▆●██▂ beats 189/361  hard · avg 44%       21%  sharp · at its level · small run
-<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">MMLU-Pro (maker)</a>       83.4%  ▁▁·▁▁▁▃▂▄▅●▁ beats 163/200  medium · avg 60%    9.3%  small run
+<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">GPQA Diamond (maker)</a>   76.3%  ▁▁▁▁▂▃▅▆●██▂ beats 191/365  hard · avg 44%       21%  sharp · at its level · small run
+<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">MMLU-Pro (maker)</a>       83.4%  ▁▁·▁▁▁▃▂▄▅●▁ beats 165/202  medium · avg 60%    9.2%  small run
 </pre>
 
 </details>

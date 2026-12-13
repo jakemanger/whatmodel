@@ -6,7 +6,7 @@
 
 uukuguy · released 2023-10 · 34B params · llama2
 
-**score 49.8** ±0.9 · #393 of 760 · from 3 benchmark results across 1 source
+**score 49.8** ±0.9 · #392 of 760 · from 3 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

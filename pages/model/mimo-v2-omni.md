@@ -26,7 +26,7 @@ Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [Inkling 2 Small (594B-A17B)](ink
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1430.2  ▁▁▁▂▃▃▃▆▆●█▃ beats 289/394  avg 1264       28%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1430.2  ▁▁▁▂▃▃▃▆▆●█▃ beats 289/394  avg 1265       28%  blunt
 </pre>
 
 </details>
@@ -37,8 +37,8 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5]
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://mimo.xiaomi.com/mimo-v2-omni">CharXiv (reasoning questions) (ma…</a>   80.1%  ▂▄▃▅▅▅▅▅▅●▆▂ beats 78/106  medium · avg 44%     23%  small run · several runs
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1215.9  ▁▁▂▂▂▂▃▅▅●██ beats 84/156  avg 1067             20%  blunt
+<a href="https://mimo.xiaomi.com/mimo-v2-omni">CharXiv (reasoning questions) (ma…</a>   80.1%  ▂▄▃▅▅▅▅▅▅●▆▂ beats 78/106  medium · avg 45%     23%  small run · several runs
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1215.9  ▁▁▂▂▂▂▃▅▅●██ beats 84/156  avg 1068             20%  blunt
 <a href="https://arxiv.org/html/2606.01348v3">ChartArena chart parsing (English…</a>   43.9%  ▁·▁·▃▃▁▇▃●·▄ beats 15/22   hard · avg 27%       19%  blunt · at its level
 <a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.5/blob/63651580ca774f8504f676040460aed3e1244ac1/README.md">MMMU Pro (maker)</a>                     76.8%  ▃▁▂▄▅▇▄▇▅█●▅ beats 46/58   medium · avg 49%    9.1%  at its level · small run
 </pre>

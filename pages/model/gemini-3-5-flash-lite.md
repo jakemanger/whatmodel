@@ -6,7 +6,7 @@
 
 Google · released 2026-07 · closed weights
 
-**score 66.4** ±0.8 · #130 of 760 · from 11 benchmark results across 4 sources
+**score 66.4** ±0.8 · #129 of 760 · from 11 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -28,7 +28,7 @@ Beats [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md), [Grok 4.20 (0309 reasoning)](gro
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1433.5  ▁▂▃▂▅●▄▆█▆▂▂ beats 53/147  avg 1005       10%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1433.5  ▁▂▃▂▅●▄▆█▆▂▂ beats 53/147  avg 1006       10%  sharp
 </pre>
 
 </details>
@@ -39,7 +39,7 @@ Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-5.6 Luna](gpt-5-6-luna.md), 
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1455.2  ▁▁▁▂▃▃▃▆▆▇●▃ beats 328/394  avg 1264      5.4%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1455.2  ▁▁▁▂▃▃▃▆▆▇●▃ beats 328/394  avg 1265      5.4%  blunt
 </pre>
 
 </details>
@@ -52,7 +52,7 @@ Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overal
 test                       result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   26.0%  ▁··▁▁▂●▄█▅▄▃ beats 17/102   very hard · avg 1.4%     34%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>       0.0%  ●▂▁▂█▆▃▃▂▁▁▁ beats 2/84     very hard · avg 0.0%     12%  sharp · too hard for it
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    71.1%  ▃▃▄▃▃▃▆●█▄▃█ beats 104/223  very hard · avg 7.5%    3.8%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    71.1%  ▃▃▄▃▃▃▆●█▄▃█ beats 104/223  very hard · avg 7.6%    3.8%  sharp · noisy
 </pre>
 
 </details>
@@ -64,7 +64,7 @@ Beats [GPT-6 Sol](gpt-6-sol.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md), [GPT-5.6 Lun
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://deepmind.google/models/model-cards/gemini-3-5-flash-lite/#evaluation">CharXiv (reasoning questions) (ma…</a>   74.5%  ▃·▃·▃▃●·▃▃█▅ beats 4/11     medium · avg 39%    9.3%  at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1265.9  ▁▁▂▂▂▂▃▅▅▆●█ beats 125/156  avg 1067            3.8%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1265.9  ▁▁▂▂▂▂▃▅▅▆●█ beats 125/156  avg 1068            3.9%  blunt
 </pre>
 
 </details>

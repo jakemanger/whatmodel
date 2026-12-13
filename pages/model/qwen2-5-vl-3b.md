@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-01 · 3.75B params · qwen-research
 
-**score 44.2** ±1.0 · #512 of 760 · from 14 benchmark results across 2 sources
+**score 44.2** ±1.0 · #511 of 760 · from 14 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -50,7 +50,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2502.13923v1">RealWorldQA (maker)</a>                  65.4%  ▅●·▃▅▅·█·▃▅█ beats 2/16   easy · avg 71%         3.2%  blunt · at its level
 <a href="https://arxiv.org/html/2502.13923v1">CC-OCR (maker)</a>                       74.5%  ▃··▃●·▅▅·█▅▃ beats 3/13   easy · avg 74%         2.2%  blunt · at its level
 <a href="https://arxiv.org/html/2502.13923v1">OCRBench (maker)</a>                     79.7%  ●█·▃▃█▃▅▅▃·▃ beats 1/16   easy · avg 84%         1.2%  blunt
-<a href="https://arxiv.org/html/2502.13923v1">TextVQA (maker)</a>                      79.3%  ●······▄·▄▄▄ beats 0/5    easy · avg 80%         0.7%  blunt
+<a href="https://arxiv.org/html/2502.13923v1">TextVQA (maker)</a>                      79.3%  ●······▄·▄▄▄ beats 0/5    easy · avg 81%         0.7%  blunt
 </pre>
 
 </details>

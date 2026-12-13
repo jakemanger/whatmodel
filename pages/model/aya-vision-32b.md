@@ -6,7 +6,7 @@
 
 Cohere · released 2025-03 · 33.1B params · cc-by-nc-4.0
 
-**score 42.9** ±3.0 · #539 of 760 · from 3 benchmark results across 3 sources
+**score 42.9** ±2.9 · #539 of 760 · from 3 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [LLaVA-OneVision Qwen2 72B (ov-sft)](llava-onevision-qwen2-72b-ov.md), [Ge
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1001.0  ▁▁▂●▂▂▃▅▅▆██ beats 11/156  avg 1067                56%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1001.0  ▁▁▂●▂▂▃▅▅▆██ beats 11/156  avg 1068                56%  blunt
 <a href="https://arxiv.org/html/2504.07072v2">Kaleidoscope (in-language multimo…</a>   39.3%  █·●···█·█·██ beats 1/5     medium · avg 47%        32%  at its level
 <a href="https://arxiv.org/html/2508.13680v5">VMMU (Vietnamese multimodal under…</a>   22.5%  ●······▃·▅·█ beats 1/7     very hard · avg 37%    8.3%  too hard for it · noisy
 </pre>

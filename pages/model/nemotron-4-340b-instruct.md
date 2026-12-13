@@ -25,8 +25,8 @@ Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Ins
 
 <pre>
 test                                result  vs the others in its run    difficulty  counts  why
-<a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1222.0  ▂▁▂▁▃▇█▆▇▄●▂ beats 88/95    avg 1192       30%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1277.3  ▁▁▁▂▃▃●▆▆▇█▃ beats 110/394  avg 1264       28%  blunt
+<a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1222.0  ▂▁▂▁▃▇█▆▇▄●▂ beats 88/95    avg 1193       30%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1277.3  ▁▁▁▂▃▃●▆▆▇█▃ beats 110/394  avg 1265       28%  blunt
 </pre>
 
 </details>
@@ -35,7 +35,7 @@ test                                result  vs the others in its run    difficul
 
 <pre>
 test                                          result  vs the others in its run    difficulty           counts  why
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  47.6725 WB-Score  ▁·▁▁·▃█▄▇●▅▆ beats 37/52    avg 43.868 WB-Score     34%  sharp
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  47.6725 WB-Score  ▁·▁▁·▃█▄▇●▅▆ beats 37/52    avg 43.910 WB-Score     34%  sharp
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>             77.8%  ▃▁▁▁▁▁▁▁▂█●▁ beats 241/276  medium · avg 72%       7.3%  at its level · noisy
 </pre>
 

@@ -38,7 +38,7 @@ Beats [Athene-70B](athene-70b.md), [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md)
 
 <pre>
 test   result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/html/2211.10435v2">GSM8K</a>   26.5%  ▂▂▂▂▃●▅▇███▅ beats 55/215  easy · avg 77%     10%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2211.10435v2">GSM8K</a>   26.5%  ▂▂▂▁▃●▅▆██▇▅ beats 55/216  easy · avg 77%     10%  sharp · at its level · small run
 </pre>
 
 </details>

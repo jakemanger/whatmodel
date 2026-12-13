@@ -6,7 +6,7 @@
 
 Liquid AI · released 2025-10 · 8.3B params (1.5B active) · lfm1.0
 
-**score 46.2** ±0.8 · comparison only: no current run option verified · from 31 benchmark results across 3 sources
+**score 46.1** ±0.8 · comparison only: no current run option verified · from 31 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁●▄█▇▅▅▃▃▁▁▁    #361 of 371    3.7%      4
+agent tasks     ▁●▃█▇▅▅▃▃▁▁▁    #361 of 371    3.7%      4
 chat &amp; writing  ▁▁▁▃▅▄●█▇▇█▃   #300 of 483*    4.7%      2
 math            ▁▁▃▆█●▆█▄▁▁▁    #320 of 559     31%      7
 </pre>
@@ -27,7 +27,7 @@ Beats [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank higher overal
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Retail (maker)</a>               7.0%  ●····▂▁▃▆█▃▁ beats 0/44    hard · avg 31%      1.2%  small run
+<a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Retail (maker)</a>               7.0%  ●····▂▁▃▆█▃▁ beats 0/48    hard · avg 31%      1.2%  small run
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">BFCL V4 (December 2025 archive) (…</a>   25.5%  ▁▁▁▂●▆▅▆█▂▄▃ beats 17/114  medium · avg 39%    1.1%  at its level · small run
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">BFCL v3 (maker)</a>                      45.1%  ▁▁▁▁▁●▅█▇▅▄▁ beats 25/175  medium · avg 57%    0.7%  blunt · at its level · small run
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Telecom (maker)</a>             13.6%  ●█▄········█ beats 0/5     hard · avg 27%      0.7%  sharp · noisy
@@ -56,9 +56,9 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2604.25578v1">GSM8K</a>                                84.6%  █····●··▄·▄█ beats 3/7     very easy · avg 86%     10%  sharp
 <a href="https://arxiv.org/html/2511.23404v1">MATH-500 (maker)</a>                     74.2%  ▃····▃·●···▃ beats 4/5     easy · avg 80%         5.9%  at its level · several runs
 <a href="https://arxiv.org/html/2604.25578v1">MATH (subset unspecified)</a>            82.6%  █▄··●█▄····▄ beats 3/7     easy · avg 81%         5.1%  at its level
-<a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">AIME 2025 (maker)</a>                    20.0%  ▁·▁▁▂●▅▇█▆▃▁ beats 13/139  medium · avg 35%       4.4%  sharp · small run
+<a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">AIME 2025 (maker)</a>                    20.0%  ▁·▁▁▂●▅▇█▆▃▂ beats 13/143  medium · avg 35%       4.4%  sharp · small run
 <a href="https://arxiv.org/html/2604.25578v1">MGSM (Marco evaluation)</a>              56.5%  ▄·●·▄▄▄·▄··█ beats 1/7     easy · avg 69%         2.7%  at its level
-<a href="https://arxiv.org/html/2604.25578v1">PolyMath (Marco evaluation)</a>          26.5%  ▄··▄●█··▄··▄ beats 3/7     hard · avg 29%         2.4%  typical
+<a href="https://arxiv.org/html/2604.25578v1">PolyMath (Marco evaluation)</a>          26.5%  ▄··▄●█··▄··▄ beats 3/7     hard · avg 29%         2.3%  typical
 <a href="https://arxiv.org/html/2511.23404v1">GSM8K loose substring accuracy (m…</a>   84.4%  █·█··██●···█ beats 4/5     easy · avg 84%         0.4%  blunt
 </pre>
 
@@ -69,7 +69,7 @@ test                                result  vs the others in its run   difficult
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2604.25578v1">MMLU</a>                                 72.1%  ▄···▄●·▄█··█ beats 2/7    easy · avg 75%       15%  at its level · several runs
-<a href="https://arxiv.org/html/2604.25578v1">GPQA Diamond</a>                         31.9%  ▄···●·▄·█·▄▄ beats 2/7    hard · avg 37%       11%  sharp · several runs
+<a href="https://arxiv.org/html/2604.25578v1">GPQA Diamond</a>                         31.9%  ▄···●·▄·█·▄▄ beats 2/7    hard · avg 37%       12%  sharp · several runs
 <a href="https://arxiv.org/html/2604.25578v1">MMLU-Pro</a>                             49.5%  ▄····●·▄█·▄▄ beats 1/7    medium · avg 55%    9.4%  at its level · several runs
 <a href="https://arxiv.org/html/2511.23404v1">IFBench (aggregation unspecified)…</a>   25.9%  █··███··●··█ beats 4/5    hard · avg 32%      4.5%  at its level · several runs
 <a href="https://arxiv.org/html/2604.25578v1">MMLU-ProX-Lite (Marco)</a>               33.8%  █··●··█··█·▄ beats 2/7    medium · avg 43%    3.8%  at its level
@@ -95,7 +95,7 @@ source                                    results  share of the score
 <a name="report-2511.23404v1"></a><a href="https://arxiv.org/html/2511.23404v1">LFM2 Technical Report (submitted / make…</a>       11   32% ▇▇▇▇
 <a name="card-liquidai-lfm2-5-8b-a1b"></a><a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">LiquidAI/LFM2.5-8B-A1B model card (subm…</a>        9   14% ▇▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 46.2
+weighted average                                   = 46.1
 </pre>
 
 <sub>Licences: Marco-MoE: Open Multilingual Mixture-of-Expert Language Models with Efficient Upcycling ([CC BY 4.0](../../licenses/cards-final-NOTICE.txt)) · LFM2 Technical Report ([CC BY 4.0](../../licenses/cards-gap-NOTICE.txt)) · LiquidAI/LFM2.5-8B-A1B model card ([LFM Open License v1.0](../../licenses/cards-gap-NOTICE.txt))</sub>

@@ -6,7 +6,7 @@
 
 JetBrains · released 2026-05 · 12.15B params (2.5B active) · apache-2.0
 
-**score 50.0** ±1.6 · #388 of 760 · from 8 benchmark results across 1 source · † no independently run results verified
+**score 50.0** ±1.6 · #387 of 760 · from 8 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█●▆▆▄▄▂▁▁   #206 of 330*     10%      2
+agent tasks     ▁▁▄█●▅▅▄▄▂▁▁   #207 of 330*     10%      2
 coding          ▁▁▁▃▅●█▇▆▄▄▁   #351 of 484*     25%      2
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #257 of 411*    4.0%      1
 </pre>
 
-<details><summary>agent tasks · #206 of 330 · 10% of its score</summary>
+<details><summary>agent tasks · #207 of 330 · 10% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md) here, though they rank lower overall.
 
@@ -35,11 +35,11 @@ test                                result  vs the others in its run    difficul
 
 <details><summary>coding · #351 of 484 · 25% of its score</summary>
 
-Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507](qwen3-4b-instruct-2507.md), [Qwen3-VL 8B Instruct](qwen3-vl-8b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Llama 3.2 11B Vision Instruct](llama-3-2-11b-vision.md) here, though they rank lower overall.
+Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507](qwen3-4b-instruct-2507.md), [Qwen3-VL 8B Instruct](qwen3-vl-8b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Qwen2.5 3B Instruct](qwen2-5-3b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">LiveCodeBench v6 (window unspecif…</a>   37.2%  ▂▃●▄▅██▆▇▇▄▆ beats 6/72   hard · avg 34%       20%  at its level
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">LiveCodeBench v6 (window unspecif…</a>   37.2%  ▂▃●▄▇█▇▇██▅▅ beats 6/76   hard · avg 34%       20%  at its level
 <a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">MultiPL-E (maker)</a>                    67.1%  ▃··▄·▅▅●▄█▃▄ beats 17/31  medium · avg 55%    4.8%  at its level
 </pre>
 
@@ -60,7 +60,7 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                  result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">GPQA Diamond (maker)</a>   40.9%  ▁▁▁▁▂●▅▆▆██▂ beats 54/361  hard · avg 47%     36%  sharp · at its level
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">GPQA Diamond (maker)</a>   40.9%  ▁▁▁▁▂●▅▆▆██▂ beats 54/365  hard · avg 47%     36%  sharp · at its level
 <a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">MMLU-Redux (maker)</a>     78.1%  ▁▁▂▁●▄▄▅▆▇█▄ beats 10/71   easy · avg 79%     19%  at its level
 <a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">GSM-Plus (maker)</a>       80.5%  ▁··▃▁▁·●▁▄█▁ beats 6/17    easy · avg 82%    4.0%  blunt
 </pre>

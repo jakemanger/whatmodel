@@ -23,7 +23,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://aclanthology.org/2023.acl-long.9.pdf">ARCADE New Tasks pass@1 (notebook…</a>    8.9%  █·●········█ beats 1/2    hard · avg 24%       47%  small run
-<a href="https://aclanthology.org/2023.findings-emnlp.89.pdf">ODEX English pass@1 (zero-shot)</a>      31.9%  ●▄········▄█ beats 0/4    medium · avg 58%     42%  blunt · at its level
+<a href="https://aclanthology.org/2023.findings-emnlp.89.pdf">ODEX English pass@1 (zero-shot)</a>      31.9%  ●▄········▄█ beats 0/4    medium · avg 58%     43%  blunt · at its level
 </pre>
 
 </details>
@@ -35,7 +35,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="acl-2023-acl-long-9"></a><a href="https://aclanthology.org/2023.acl-long.9.pdf">Natural Language to Code Generation in …</a>        1   47% ▇▇▇▇▇▇
-<a name="acl-2023-findings-emnlp-89"></a><a href="https://aclanthology.org/2023.findings-emnlp.89.pdf">Execution-Based Evaluation for Open-Dom…</a>        1   42% ▇▇▇▇▇
+<a name="acl-2023-findings-emnlp-89"></a><a href="https://aclanthology.org/2023.findings-emnlp.89.pdf">Execution-Based Evaluation for Open-Dom…</a>        1   43% ▇▇▇▇▇
 prior: pull toward the middle                       11% ▇
 weighted average                                   = 34.4
 </pre>

@@ -6,7 +6,7 @@
 
 Upstage · released 2025-12 · 102.6B params (12B active) · upstage-solar-license
 
-**score 58.6** ±1.1 · #237 of 760 · from 14 benchmark results across 2 sources · † no independently run results verified
+**score 58.6** ±1.0 · #237 of 760 · from 14 benchmark results across 2 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,22 +16,22 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█●▆▆▄▄▂▁▁    #204 of 330     19%      6
+agent tasks  ▁▁▄█●▅▅▄▄▂▁▁    #205 of 330     19%      6
 coding       ▁▁▁▃▅●█▇▆▄▄▁   #354 of 484*    9.3%      2
 math         ▁▁▃▅█▆●█▄▂▁▁   #208 of 459*     19%      2
 </pre>
 
-<details><summary>agent tasks · #204 of 330 · 19% of its score</summary>
+<details><summary>agent tasks · #205 of 330 · 19% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
 <pre>
 test                            result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2601.07022v1">τ²-bench Telecom (maker)</a>         55.6%  ▁·▅█▆●▂▃▃▂▃▁ beats 46/89  hard · avg 16%          5.1%  sharp · at its level · noisy · small run
+<a href="https://arxiv.org/html/2601.07022v1">τ²-bench Telecom (maker)</a>         55.6%  ▁·▄█▆●▂▃▄▂▃▁ beats 47/93  hard · avg 16%          5.1%  sharp · at its level · noisy · small run
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">Terminal-Bench Hard (maker)</a>       2.3%  ●········██▄ beats 0/5    very hard · avg 5.0%    3.8%  sharp
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MCP-Atlas (public set) (maker)</a>   34.4%  ▄▄●·······█▄ beats 2/5    hard · avg 21%          3.5%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">SWE-bench Verified (maker)</a>       15.4%  ●··········█ beats 1/5    hard · avg 16%          3.0%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">APEX-Agents (pass@1) (maker)</a>      2.4%  ▄●····▄···█▄ beats 1/5    very hard · avg 2.1%    3.0%  too hard for it
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">APEX-Agents (pass@1) (maker)</a>      2.4%  ▄●····▄···█▄ beats 1/5    very hard · avg 2.1%    2.9%  too hard for it
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">τ³-bench Banking (maker)</a>          7.4%  █·●▄······▄▄ beats 2/5    very hard · avg 5.5%    1.0%  blunt
 </pre>
 

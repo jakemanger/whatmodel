@@ -50,7 +50,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2502.13923v1">RealWorldQA (maker)</a>                  68.5%  ▅▃·●▅▅·█·▃▅█ beats 3/16   easy · avg 71%         3.0%  blunt · at its level
 <a href="https://arxiv.org/html/2502.13923v1">CC-OCR (maker)</a>                       77.8%  ▃··▃▅·▅●·█▅▃ beats 7/13   easy · avg 74%         2.0%  blunt · at its level
 <a href="https://arxiv.org/html/2502.13923v1">OCRBench (maker)</a>                     86.4%  ▅█·▃▃●▃▅▅▃·▃ beats 8/16   easy · avg 84%         1.1%  blunt
-<a href="https://arxiv.org/html/2502.13923v1">TextVQA (maker)</a>                      84.9%  █······▄·▄●▄ beats 4/5    easy · avg 80%         0.6%  blunt
+<a href="https://arxiv.org/html/2502.13923v1">TextVQA (maker)</a>                      84.9%  █······▄·▄●▄ beats 4/5    easy · avg 81%         0.6%  blunt
 </pre>
 
 </details>

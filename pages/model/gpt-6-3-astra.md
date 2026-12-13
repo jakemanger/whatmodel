@@ -4,19 +4,64 @@
 
 # GPT-6.3 Astra
 
-OpenAI · released 2026-12
+OpenAI · released 2026-12 · proprietary
 
-Official API model gpt-6.3-astra (docs page observed 2026-12-11). OpenAI's announcement (News list dated Dec 11) says it 'is rolling out starting today in ChatGPT and Codex ... as well as in the API as gpt-6.3-astra'. Successor to gpt-6-2-astra, which is a separate entry. Reasoning effort low, medium, high, xhigh or max, or persistent reasoning. Knowledge cutoff May 18, 2026. Not yet on any Arena board or Epoch file. Launch-post table rows run by Vals, Artificial Analysis, Harvey/AA or Julius, and OpenAI's internal evals, are not recorded.
+**score 87.7** ±2.0 · #1 of 993 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
-[Catalogue source](https://developers.openai.com/api/docs/models/gpt-6.3-astra)
+Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
-Published measurements are available, but there is not enough shared evaluation data to calculate a comparable overall score yet.
+## What it's good at
+
+<sub>● marks GPT-6.3 Astra among every model on that task or test, worst to best.</sub>
 
 <pre>
-test                result  reported by  source
-Terminal-Bench 4.1   67.3%  maker        <a href="https://openai.com/index/introducing-gpt-6-3-astra#benchmarks">OpenAI vendor-reported benchm…</a>
-LVBench              90.6%  maker        <a href="https://openai.com/index/introducing-gpt-6-3-astra#benchmarks">OpenAI vendor-reported benchm…</a>
+task         vs the others        rank  counts  tests
+agent tasks  ▁▁▄█▇▅▅▃▃▂▁●   #2 of 367*     98%      2
 </pre>
+
+<details><summary>agent tasks · #2 of 367 · 98% of its score</summary>
+
+Trails [Claude Fable 5.2](claude-fable-5-2.md) here, though they rank lower overall.
+
+<pre>
+test                                    result  vs the others in its run  difficulty            counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/6b12ecd7d234330e9f335d905dae9d00c2c6a410/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.2839 IPS  ▁▁▁▃▄█▂▂▂▁▁● beats 76/77  avg -0.492 IPS           98%  sharp
+<a href="https://openai.com/index/introducing-gpt-6-3-astra#benchmarks">Terminal-Bench 4.1 (maker)</a>               67.3%  ▂▂▂··▅▂▂▆██● beats 26/26  very hard · avg 1.1%       —  not counted yet: no other model in the …
+</pre>
+
+</details>
+
+<details><summary>other tests (1)</summary>
+
+<pre>
+test             result  vs the others in its run  counts  why
+<a href="https://openai.com/index/introducing-gpt-6-3-astra#benchmarks">LVBench (maker)</a>   90.6%  ▇·█▅▅▄▄··▃▁● beats 28/29       —  not counted yet: no other model in the …
+</pre>
+
+</details>
+
+## How the score was worked out
+
+Each result implies a score on its own, after adjusting for how hard that test is and who ran it. The model's score is their weighted average, with a small pull toward the middle for thinly tested models. Each test's weight is its *counts* column above; here it is added up by who ran the tests. [Method](../method.md)
+
+<pre>
+source                         results  share of the score
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/6b12ecd7d234330e9f335d905dae9d00c2c6a410/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle             2% ▇
+weighted average                        = 87.7
+</pre>
+
+<sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>
+
+<details><summary>Not counted (2)</summary>
+
+<pre>
+source                  test                score  why
+OpenAI vendor-reporte…  <a href="https://openai.com/index/introducing-gpt-6-3-astra#benchmarks">Terminal-Bench 4.1</a>  67.3%  too few models have it yet
+OpenAI vendor-reporte…  <a href="https://openai.com/index/introducing-gpt-6-3-astra#benchmarks">LVBench</a>             90.6%  too few models have it yet
+</pre>
+
+</details>
 
 ## How to run it
 
@@ -26,4 +71,4 @@ api (OpenAI) · $16.00/M blended · $8 in / $40 out per 1M tokens · [developers
 
 <sub>[price source](https://developers.openai.com/api/docs/models/gpt-6.3-astra): Observed 2026-12-11. USD per million tokens, Standard, prompts up to 272K input tokens ('Above 272,000 input tokens, long-context rates apply to the entire request. Standard input costs $16, cached input costs $0.80, and output costs $60'). Cached input ($0.40), cache writes ($10), batch, fast and regional premiums excluded. Launch post: 'prices per million tokens are unchanged from GPT-6.2 Astra'. · [context source](https://developers.openai.com/api/docs/models/gpt-6.3-astra): Official '1,050,000 context window', 'Maximum input tokens: 922,000', '128,000 max output tokens'. Observed 2026-12-11.</sub>
 
-[Sources and licences](../method.md#sources) · [raw data](../../data/results.json) · [interactive version](https://whatmodel.sh/model/gpt-6-3-astra)
+[interactive version](https://whatmodel.sh/model/gpt-6-3-astra) · [JSON](https://whatmodel.sh/api?format=json&all=1)

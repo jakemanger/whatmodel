@@ -6,7 +6,7 @@
 
 UCLA AGI (SPPO) · released 2024-05 · 7.24B params · apache-2.0
 
-**score 47.6** ±1.5 · #564 of 992 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 47.6** ±1.5 · #565 of 993 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

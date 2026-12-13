@@ -34,7 +34,7 @@ test          result  vs the others in its run  difficulty        counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         59.6%  ▁···▁··▃▁▅●█ beats 9/18   easy · avg 75%       25%  at its level
+<a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         59.6%  ▁···▁··▃▁▅●█ beats 9/18   easy · avg 75%       26%  at its level
 <a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               47.5%  ▂▂▂▂·▅·▃▂●▃▃ beats 10/18  medium · avg 61%     20%  sharp · at its level
 <a href="https://arxiv.org/html/2212.13138v1">MedQA USMLE 4-option (few-shot pr…</a>   46.1%  ▄······▄▄●·█ beats 3/5    medium · avg 59%     11%  at its level
 <a href="https://arxiv.org/html/2212.13138v1">MedMCQA (few-shot prompted) (make…</a>   46.2%  ▄·····▄··●·█ beats 3/5    medium · avg 56%     10%  at its level

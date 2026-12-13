@@ -6,7 +6,7 @@
 
 OpenAI · released 2025-08 · closed weights
 
-**score 61.2** ±0.7 · #208 of 760 · from 26 benchmark results across 13 sources
+**score 61.1** ±0.7 · #208 of 760 · from 26 benchmark results across 13 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,20 +16,20 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█●▆▆▄▄▂▁▁    #196 of 330     17%      6
+agent tasks         ▁▁▄█●▅▅▄▄▂▁▁    #197 of 330     17%      6
 chat &amp; writing      ▁▁▁▄▆▄▆█●▇█▄   #189 of 411*    4.9%      1
 math                ▁▁▃▅█▆●█▄▂▁▁    #163 of 459     36%      7
 vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄   #104 of 158*    5.2%      2
 </pre>
 
-<details><summary>agent tasks · #196 of 330 · 17% of its score</summary>
+<details><summary>agent tasks · #197 of 330 · 17% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/blob/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5-nano/workarena-l1.json">BrowserGym WorkArena-L1 (AgentLab…</a>   40.6%  █···●▄▄·▄█·█ beats 3/10   hard · avg 29%          3.4%  at its level
-<a href="https://arxiv.org/html/2601.11868v1">Terminal-Bench 2.0 with Terminus …</a>    7.9%  ▃··●·▃▃██▅▃▅ beats 1/14   very hard · avg 6.7%    3.2%  sharp
+<a href="https://arxiv.org/html/2601.11868v1">Terminal-Bench 2.0 with Terminus …</a>    7.9%  ▃··●·▃▃██▅▃▅ beats 1/14   very hard · avg 6.8%    3.2%  sharp
 <a href="https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/blob/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-5-nano/workarena-l2.json">BrowserGym WorkArena-L2 (AgentLab…</a>    3.4%  ▃▅●·▅▃▃··█·▃ beats 3/11   very hard · avg 4.0%    3.2%  sharp · noisy
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>      51.4%  ▁▁▁▂██▅▅●▂▂▂ beats 59/77  hard · avg 32%          2.8%  at its level
 <a href="https://openai.com/index/introducing-gpt-5-for-developers">τ²-bench Telecom (maker)</a>             35.5%  ▃·●▅▃▃··█▃▃▅ beats 2/13   hard · avg 17%          2.7%  sharp · at its level · noisy
@@ -44,7 +44,7 @@ Beats [Seed-OSS 36B Instruct](seed-oss-36b.md) here, though they rank higher ove
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1337.9  ▁▁▁▂▃▃▃▆●▇█▃ beats 176/394  avg 1264      4.9%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1337.9  ▁▁▁▂▃▃▃▆●▇█▃ beats 176/394  avg 1265      4.9%  blunt
 </pre>
 
 </details>
@@ -57,11 +57,11 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [M
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>            20.0%  ▁··▁▁●▄▄█▅▄▃ beats 14/102   very hard · avg 1.4%     16%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                         94.9%  ▂▂▅▆▄█▆▃▅▂●▄ beats 82/92    hard · avg 30%          7.6%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             81.1%  ▃▃▄▃▃▃▆●█▄▃█ beats 116/223  very hard · avg 7.5%    5.9%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             81.1%  ▃▃▄▃▃▃▆●█▄▃█ beats 116/223  very hard · avg 7.6%    5.9%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>                2.4%  ▁●▁▂█▆▃▃▂▁▁▁ beats 7/84     very hard · avg 0.0%    2.4%  sharp · too hard for it
 <a href="https://arxiv.org/html/2604.18584v2">MathNet-Solve-Test micro-average …</a>   42.2%  ▃▃···●▃·▃·▃▃ beats 4/8      hard · avg 16%          1.9%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3.5-4B/blob/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/README.md">MATH-Vision</a>                          62.2%  ▁▁▁▁··▄▁●▇▇█ beats 8/25     medium · avg 48%        1.7%  at its level
-<a href="https://arxiv.org/abs/2603.26996v1">FormalProofBench (200 graduate-le…</a>   12.5%  ▃▅·▃··●▃█··▃ beats 4/10     very hard · avg 3.4%    0.6%  noisy
+<a href="https://arxiv.org/abs/2603.26996v1">FormalProofBench (200 graduate-le…</a>   12.5%  ▃▅·▃··●▃█··▃ beats 4/10     very hard · avg 3.5%    0.6%  noisy
 </pre>
 
 </details>
@@ -72,7 +72,7 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, th
 
 <pre>
 test                             result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1148.4  ▁▁▂▂▂▂▃●▅▆██ beats 47/156  avg 1067            3.5%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1148.4  ▁▁▂▂▂▂▃●▅▆██ beats 47/156  avg 1068            3.5%  blunt
 <a href="https://huggingface.co/Qwen/Qwen3.5-4B/blob/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/README.md">MATH-Vision</a>                       62.2%  ▁▁▁▁··▄▁●▇▇█ beats 8/25    medium · avg 48%    1.7%  at its level
 </pre>
 
@@ -117,7 +117,7 @@ source                                    results  share of the score
 <a name="paper-2603.26996v1-formalproofbench"></a><a href="https://arxiv.org/abs/2603.26996v1">FormalProofBench</a>                                1    1% ▇
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard</a>               2    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 61.2
+weighted average                                   = 61.1
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Daekeun Kim Korean LLM benchmark runs ([MIT](../../licenses/korean-personal-benchmark-runs-MIT.txt)) · ServiceNow BrowserGym leaderboard ([MIT](../../licenses/hf-leaderboard-spaces-MIT.txt)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Terminal-Bench: Benchmarking Agents on Hard ([CC BY 4.0](../../licenses/paper-2601.11868v1-CC-BY-4.0.txt)) · Berkeley Function Calling Leaderboard result archive ([Apache-2.0](../../licenses/bfcl-result-archive-v4-Apache-2.0.txt)) · MathNet: a Global Multimodal Benchmark for Mathematical Reasoning and Retrieval ([CC BY 4.0](../../licenses/paper-2604.18584v2-CC-BY-4.0.txt)) · Qwen/Qwen3.5-4B model card ([apache-2.0](../../licenses/Qwen--Qwen3.5-4B.txt)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · FormalProofBench ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Vectara hallucination leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

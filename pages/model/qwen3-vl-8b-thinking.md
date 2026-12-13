@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-10 · 8.77B params · apache-2.0
 
-**score 56.9** ±0.7 · #261 of 760 · from 28 benchmark results across 3 sources
+**score 56.9** ±0.7 · #260 of 760 · from 28 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄●▇▆▆▄▄▂▁▁   #228 of 330*    2.0%      1
+agent tasks         ▁▁▄●▇▅▅▄▄▂▁▁   #228 of 330*    2.0%      1
 coding              ▁▁▁▃▅▇●▇▆▄▄▁   #244 of 484*    3.9%      1
 chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄   #211 of 411*    2.6%      1
 math                ▁▁▃▅█▆●█▄▂▁▁    #172 of 459     16%      4
@@ -51,7 +51,7 @@ Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=24">IFEval (aggregation unspecified) …</a>   83.2%  ▃··▃···█●▅▃▃ beats 5/11   easy · avg 77%    2.6%  typical
+<a href="https://arxiv.org/pdf/2511.21631v2#page=24">IFEval (aggregation unspecified) …</a>   83.2%  ▃··▃···█●▅▃▃ beats 5/11   easy · avg 78%    2.6%  typical
 </pre>
 
 </details>
@@ -103,7 +103,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/pdf/2511.21631v2#page=24">MMLU-Redux (maker)</a>                   88.8%  ▃··▃·▃·█▃●▃▅ beats 8/11   easy · avg 80%      4.7%  typical
 <a href="https://arxiv.org/pdf/2511.21631v2#page=24">SuperGPQA (maker)</a>                    51.2%  ▄··▄·▄▄▄█●██ beats 7/11   medium · avg 38%    3.9%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">AndroidWorld (maker)</a>                 50.0%  ▃··▃▅●▃▃▃▃·█ beats 4/11   medium · avg 43%    2.9%  at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=18">LVBench (maker)</a>                      55.8%  ▅··▃·●▃▃·█·▃ beats 3/10   hard · avg 51%      2.8%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=18">LVBench (maker)</a>                      55.8%  ▅··▃·●▃▃·█·▃ beats 3/10   medium · avg 51%    2.8%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">Video-MME (without subtitles) (ma…</a>   71.8%  ▃··█··▅●▃▃▅▃ beats 8/13   medium · avg 67%    2.6%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MVBench (maker)</a>                      69.0%  ▂▂▂·▂●··▆▄·▂ beats 6/13   medium · avg 67%    1.1%  blunt · at its level
 </pre>

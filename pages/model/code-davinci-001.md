@@ -25,7 +25,7 @@ Beats [Command R Plus (04-2024)](command-r-plus-04-2024.md), [Yi 34B Chat](yi-34
 
 <pre>
 test   result  vs the others in its run   difficulty      counts  why
-<a href="https://aclanthology.org/2023.ijcnlp-main.20.pdf">GSM8K</a>   14.7%  ▂▂▂▂●▄▅▇███▅ beats 41/215  easy · avg 71%     28%  sharp · several runs
+<a href="https://aclanthology.org/2023.ijcnlp-main.20.pdf">GSM8K</a>   14.7%  ▂▂▂▁●▄▅▆██▇▅ beats 41/216  easy · avg 71%     28%  sharp · several runs
 </pre>
 
 </details>

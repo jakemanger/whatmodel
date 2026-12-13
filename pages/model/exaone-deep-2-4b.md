@@ -35,7 +35,7 @@ Beats [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md), [GPT-4o (2024-11-20)](gpt-4o-
 
 <pre>
 test               result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-Deep-32B/blob/4e9a4c20b6c3f9093777bfe6a98b2be508abb919/README.md#evaluation">AIME 2025 (maker)</a>   47.9%  ●·▄▄····▄··█ beats 1/6    medium · avg 54%        32%  sharp · at its level
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-Deep-32B/blob/4e9a4c20b6c3f9093777bfe6a98b2be508abb919/README.md#evaluation">AIME 2025 (maker)</a>   47.9%  ●·▄▄····▄··█ beats 1/6    medium · avg 55%        32%  sharp · at its level
 <a href="https://huggingface.co/LGAI-EXAONE/EXAONE-Deep-32B/blob/4e9a4c20b6c3f9093777bfe6a98b2be508abb919/README.md#evaluation">AIME 2024 (maker)</a>   52.5%  ▁▂·▂▁▂▂●█▅▆▁ beats 26/88  medium · avg 57%        18%  sharp · at its level · small run
 <a href="https://huggingface.co/LGAI-EXAONE/EXAONE-Deep-32B/blob/4e9a4c20b6c3f9093777bfe6a98b2be508abb919/README.md#evaluation">MATH-500 (maker)</a>    92.3%  ▁▃▂▃▆▇●▇█▄▂▁ beats 48/91  very easy · avg 92%     13%  small run
 </pre>

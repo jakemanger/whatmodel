@@ -16,18 +16,18 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▃▅●▇█▇▇█▃   #352 of 483*     40%      2
+chat &amp; writing  ▁▁▁▃▅●▇█▇▇█▃   #352 of 483*     41%      2
 math            ▁▁▃●█▇▆█▄▁▁▁   #486 of 559*     34%      2
 </pre>
 
-<details><summary>chat &amp; writing · #352 of 483 · 40% of its score</summary>
+<details><summary>chat &amp; writing · #352 of 483 · 41% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 8B](ministral-3-8b.md), [Gemma 4 E4B](gemma-4-e4b.md) here, though they rank higher overall. Trails [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [LFM2 700M](lfm2-700m.md), [Flan-T5 XXL](flan-t5-xxl.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty  counts  why
-<a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1182.0  ▂▁▂▁▃▇█▆●▄▂▂ beats 77/95   avg 1192       21%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1236.9  ▁▁▁▂▃●▃▆▆▇█▃ beats 87/394  avg 1264       20%  blunt
+<a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1182.0  ▂▁▂▁▃▇█▆●▄▂▂ beats 77/95   avg 1193       21%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1236.9  ▁▁▁▂▃●▃▆▆▇█▃ beats 87/394  avg 1265       20%  blunt
 </pre>
 
 </details>
@@ -39,7 +39,7 @@ Trails [GPT-Neo 1.3B](gpt-neo-1-3b.md), [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-
 <pre>
 test                      result  vs the others in its run  difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>               11.2%  ▂▂●▆▄█▆▃▅▂▃▄ beats 7/92   hard · avg 30%           30%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    1.1%  ●▃▄▃▃▃▆▆█▄▃█ beats 9/223  very hard · avg 7.5%    3.1%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    1.1%  ●▃▄▃▃▃▆▆█▄▃█ beats 9/223  very hard · avg 7.6%    3.1%  sharp · too hard for it · noisy
 </pre>
 
 </details>

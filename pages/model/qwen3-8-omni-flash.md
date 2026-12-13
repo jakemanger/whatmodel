@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-09 · proprietary
 
-**score 72.2** ±1.3 · #63 of 760 · from 8 benchmark results across 1 source · † no independently run results verified
+**score 72.1** ±1.3 · #63 of 760 · from 8 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█▇▆▆●▄▂▁▁    #63 of 330     22%      3
+agent tasks         ▁▁▄█▇▅▅●▄▂▁▁    #64 of 330     22%      3
 coding              ▁▁▁▃▅▇█▇▆▄●▁    #42 of 484     30%      4
 vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄   #20 of 158*     20%      1
 </pre>
 
-<details><summary>agent tasks · #63 of 330 · 22% of its score</summary>
+<details><summary>agent tasks · #64 of 330 · 22% of its score</summary>
 
-Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Claude Opus 4.6](claude-opus-4-6.md), [Muse Spark 1.1](muse-spark-1-1.md) here, though they rank higher overall. Trails [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md), [GLM-5.2](glm-5-2.md) here, though they rank lower overall.
+Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Muse Spark 1.1](muse-spark-1-1.md) here, though they rank higher overall. Trails [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md), [GLM-5.2](glm-5-2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
@@ -63,8 +63,8 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">GPQA Diamond (maker)</a>                 91.0%  ▁▁▁▁▂▃▅▆▆█●▂ beats 310/361  hard · avg 41%           26%  sharp
-<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">Humanity's Last Exam (maker)</a>         36.5%  ▁▁▁▄▆▆▅█●▂▂▁ beats 94/120   very hard · avg 5.6%     16%  at its level
+<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">GPQA Diamond (maker)</a>                 91.0%  ▁▁▁▁▂▃▅▆▆█●▂ beats 314/365  hard · avg 41%           27%  sharp
+<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">Humanity's Last Exam (maker)</a>         36.5%  ▁▁▁▄▆▆▅█●▂▂▁ beats 94/120   very hard · avg 5.7%     16%  at its level
 <a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">IFBench (aggregation unspecified)…</a>   81.5%  ▅▃▁▄▅▁▃▅█●▁▁ beats 90/92    medium · avg 45%        7.1%  typical
 </pre>
 
@@ -78,7 +78,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                             results  share of the score
 <a name="first-party-qwen-scores"></a><a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">Qwen (submitted / maker-reported)</a>        8   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                 1% ▇
-weighted average                            = 72.2
+weighted average                            = 72.1
 </pre>
 
 ## How to run it

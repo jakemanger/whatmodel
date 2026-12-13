@@ -26,7 +26,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), 
 <pre>
 test           result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    49.9%  ▆·▂·▄▂▂▂▂█▄● beats 16/18   medium · avg 49%     18%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2210.11399v2">GSM8K (maker)</a>   58.5%  ▂▂▂▂▃▄▅●███▅ beats 98/215  easy · avg 68%      8.1%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2210.11399v2">GSM8K (maker)</a>   58.5%  ▂▂▂▁▃▄▅●██▇▅ beats 98/216  easy · avg 68%      8.1%  sharp · at its level · small run
 </pre>
 
 </details>
@@ -36,7 +36,7 @@ test           result  vs the others in its run   difficulty        counts  why
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               49.2%  ▂▂▂▂·▅·▃▂●▃▃ beats 13/18    medium · avg 61%        17%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         71.5%  ▁···▁··▃▁▅▅● beats 16/18    easy · avg 75%          16%  at its level · several runs
+<a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         71.5%  ▁···▁··▃▁▅▅● beats 16/18    easy · avg 75%          17%  at its level · several runs
 <a href="https://arxiv.org/html/2210.11399v2">CommonsenseQA (maker)</a>                80.1%  █·····▂▂▃▂▄● beats 36/38    easy · avg 84%         8.3%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   54.6%  ▂··▂·▂▄▄·█●█ beats 14/18    medium · avg 62%       4.4%  at its level
 <a href="https://arxiv.org/html/2210.11399v2">ARC Challenge (maker)</a>                60.3%  ▄▁▂▂▄▇█●▂▃▁▁ beats 108/145  medium · avg 66%       4.2%  sharp · at its level · small run

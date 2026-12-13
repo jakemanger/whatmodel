@@ -6,7 +6,7 @@
 
 LG AI Research · released 2026-04 · 34.4B params · exaone
 
-**score 62.8** ±1.6 · #182 of 760 · from 7 benchmark results across 2 sources · † no independently run results verified
+**score 62.7** ±1.6 · #183 of 760 · from 7 benchmark results across 2 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others            rank  counts  tests
-agent tasks         ▁▁▄█▇●▆▄▄▂▁▁     #135 of 330*     14%      1
+agent tasks         ▁▁▄█▇●▅▄▄▂▁▁     #135 of 330*     14%      1
 chat &amp; writing      ▁▁▁▄▆▄▆█●▇█▄     #153 of 411*    4.5%      1
 math                ▁▁▃▅█▆▅●▄▂▁▁     #105 of 459*     21%      1
 vision &amp; documents                 not ranked yet       —      3
@@ -28,7 +28,7 @@ Beats [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md), [Qwen3.6 Plus](qwen3-6-plus.
 
 <pre>
 test                      result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/570aa4b15a4f45ba1133072b45f50198f6e3b4fd/README.md#evaluation-results">τ²-bench Telecom (maker)</a>   73.0%  ▁·▅█▆▅●▃▃▂▃▁ beats 57/89  hard · avg 19%     14%  sharp · at its level · noisy · small run
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/570aa4b15a4f45ba1133072b45f50198f6e3b4fd/README.md#evaluation-results">τ²-bench Telecom (maker)</a>   73.0%  ▁·▄█▆▄●▃▄▂▃▁ beats 58/93  hard · avg 19%     14%  sharp · at its level · noisy · small run
 </pre>
 
 </details>
@@ -50,7 +50,7 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4
 
 <pre>
 test               result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/570aa4b15a4f45ba1133072b45f50198f6e3b4fd/README.md#evaluation-results">AIME 2025 (maker)</a>   92.9%  █·▄▄····▄··● beats 6/6    medium · avg 54%     21%  sharp
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/570aa4b15a4f45ba1133072b45f50198f6e3b4fd/README.md#evaluation-results">AIME 2025 (maker)</a>   92.9%  █·▄▄····▄··● beats 6/6    medium · avg 55%     21%  sharp
 </pre>
 
 </details>
@@ -72,7 +72,7 @@ test                                result  vs the others in its run   difficult
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/570aa4b15a4f45ba1133072b45f50198f6e3b4fd/README.md#evaluation-results">GPQA Diamond (maker)</a>                 80.5%  █···▄▄···▄·● beats 6/6      medium · avg 52%        28%  sharp
 <a href="https://arxiv.org/html/2609.05395v1">KOPA-Bench (pass@1) (maker)</a>          25.9%  ▄·█··●··█▄·█ beats 3/8      very hard · avg 14%     13%  at its level
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/570aa4b15a4f45ba1133072b45f50198f6e3b4fd/README.md#evaluation-results">MMLU-Pro (maker)</a>                     83.3%  ▁▁·▁▁▁▃▂▄▅●▁ beats 162/200  medium · avg 63%        13%  typical
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/570aa4b15a4f45ba1133072b45f50198f6e3b4fd/README.md#evaluation-results">MMLU-Pro (maker)</a>                     83.3%  ▁▁·▁▁▁▃▂▄▅●▁ beats 164/202  medium · avg 63%        13%  typical
 <a href="https://arxiv.org/html/2609.05395v1">BFCL multi-turn (version not stat…</a>   53.0%  ▄▄···▄·▄●▄▄▄ beats 5/8      hard · avg 27%         6.4%  at its level
 </pre>
 
@@ -87,7 +87,7 @@ source                                    results  share of the score
 <a name="first-party-lgai-scores"></a><a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/570aa4b15a4f45ba1133072b45f50198f6e3b4fd/README.md#evaluation-results">LG AI Research vendor-reported benchmar…</a>        5   80% ▇▇▇▇▇▇▇▇▇▇
 <a name="paper-2609.05395v1-kopa"></a><a href="https://arxiv.org/html/2609.05395v1">Multi-Step Tool-Calling over Korean Ope…</a>        2   19% ▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 62.8
+weighted average                                   = 62.7
 </pre>
 
 <sub>Licences: Multi-Step Tool-Calling over Korean Open Public APIs: A Benchmark and a Data-Synthesis Recipe ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

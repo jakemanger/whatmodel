@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●█▇▆▆▄▄▂▁▁   #295 of 330*    3.3%      2
+agent tasks     ▁▁●█▇▅▅▄▄▂▁▁   #295 of 330*    3.3%      2
 coding          ▁●▁▃▅▇█▇▆▄▄▁   #477 of 484*    6.9%      2
 chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #317 of 411*    3.4%      1
 math            ▁▁▃▅●▆▅█▄▂▁▁    #348 of 459     35%      4
@@ -66,7 +66,7 @@ test       result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2604.19444v1">GSM8K</a>       80.9%  ●··▃··▃▃·▃·█ beats 0/7    very easy · avg 93%     12%  sharp · at its level · noisy · several …
 <a href="https://huggingface.co/LiquidAI/LFM2-1.2B/blob/40f3da0d0164913923aee9462c23077868b816a3/README.md">MGSM</a>        41.3%  █···●▄··▄··▄ beats 2/6    easy · avg 83%          11%  sharp · at its level
 <a href="https://arxiv.org/html/2512.13961v2">AIME 2024</a>   11.2%  ●·····▄··▄██ beats 0/6    medium · avg 59%       6.7%  sharp
-<a href="https://arxiv.org/html/2512.13961v2">AIME 2025</a>   15.2%  ●··▄····█▄▄▄ beats 0/6    medium · avg 50%       5.7%  sharp
+<a href="https://arxiv.org/html/2512.13961v2">AIME 2025</a>   15.2%  ●··▄····█▄▄▄ beats 0/6    medium · avg 51%       5.7%  sharp
 </pre>
 
 </details>
@@ -79,8 +79,8 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2512.13961v2">BIG-Bench Hard</a>                       41.5%  ●·····▄·▄·██ beats 0/6     easy · avg 77%          10%  sharp · at its level
 <a href="https://arxiv.org/html/2512.13961v2">GPQA (subset unspecified)</a>            27.2%  ●······▃·▅·█ beats 0/6     hard · avg 43%         4.3%  sharp · too hard for it · several runs
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   36.3%  ▂●▂▃█▄▃▆▃▅▂▂ beats 7/81    medium · avg 57%       3.3%  blunt · at its level
-<a href="https://huggingface.co/LiquidAI/LFM2-1.2B/blob/40f3da0d0164913923aee9462c23077868b816a3/README.md">IFBench (aggregation unspecified)</a>    19.8%  ▄▄·▄····●·█▄ beats 3/6     medium · avg 39%       3.0%  typical
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   20.4%  ▁▁▁▁▁●▂▃▄▆█▃ beats 11/97   hard · avg 32%         3.0%  blunt
+<a href="https://huggingface.co/LiquidAI/LFM2-1.2B/blob/40f3da0d0164913923aee9462c23077868b816a3/README.md">IFBench (aggregation unspecified)</a>    19.8%  ▄▄·▄····●·█▄ beats 3/6     medium · avg 39%       3.0%  typical
 <a href="https://huggingface.co/LiquidAI/LFM2-1.2B/blob/40f3da0d0164913923aee9462c23077868b816a3/README.md">MMMLU</a>                                30.8%  ●···▄·▄▄··▄█ beats 0/6     medium · avg 58%       2.9%  typical
 <a href="https://arxiv.org/html/2512.13961v2">ZebraLogic</a>                           29.8%  ●▄····▄·▄·▄▄ beats 0/6     medium · avg 53%       2.2%  typical
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   50.3%  ▃▁▁▁▁▁▁●▂█▅▁ beats 68/276  medium · avg 72%       1.5%  at its level · noisy

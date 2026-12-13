@@ -41,8 +41,8 @@ Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Gemma 4 E
 test                                                      result  vs the others in its run   difficulty                counts  why
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>                             28.2%  ▁▂▂▃▆▆●▆▄▄▁▁ beats 75/122  medium · avg 36%             14%  sharp · at its level
 <a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>                         24.0%  ▂▁▁▅●▅▄▃▃▅▃▁ beats 22/60   medium · avg 49%            8.8%  sharp · at its level
-<a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>                        1164.0  ▂▁▂▁▃▇█▆●▄▂▂ beats 73/95   avg 1192                    3.5%  typical
-<a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  8.0600 MT-Bench score (1-10)  ▆▂▂▆▆▄██▂●▄▆ beats 22/28   avg 8.616 MT-Bench scor…    2.7%  sharp · noisy
+<a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>                        1164.0  ▂▁▂▁▃▇█▆●▄▂▂ beats 73/95   avg 1193                    3.5%  typical
+<a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  8.0600 MT-Bench score (1-10)  ▆▂▂▆▆▄██▂●▄▆ beats 22/28   avg 8.619 MT-Bench scor…    2.7%  sharp · noisy
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval/alpaca_eval_gpt4_leaderboard.csv">AlpacaEval 1.0 win rate (vs text-…</a>                         91.4%  ▂▂·▆·▇▃▆●▆▄▂ beats 33/45   very easy · avg 94%         0.4%  sharp · noisy
 </pre>
 
@@ -55,8 +55,8 @@ Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md) here, though they rank highe
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>               11.7%  ▂▂●▆▄█▆▃▅▂▃▄ beats 10/92    hard · avg 30%          5.2%  sharp
-<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">GSM8K (maker)</a>              88.0%  ▂▂▂▂▃▄▅▇██●▅ beats 174/215  very easy · avg 91%     3.4%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    2.5%  ▃●▄▃▃▃▆▆█▄▃█ beats 20/223   very hard · avg 7.5%    0.5%  sharp · too hard for it · noisy
+<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">GSM8K (maker)</a>              88.0%  ▂▂▂▁▃▄▅▆██●▅ beats 175/216  very easy · avg 91%     3.4%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    2.5%  ▃●▄▃▃▃▆▆█▄▃█ beats 20/223   very hard · avg 7.6%    0.5%  sharp · too hard for it · noisy
 </pre>
 
 </details>
@@ -66,8 +66,8 @@ test                      result  vs the others in its run    difficulty        
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         34.7%  ▁▁▁▁●▃▅▄▅██▃ beats 27/236   hard · avg 39%         3.3%  sharp
-<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">ARC Challenge (maker)</a>                91.0%  ▄▁▂▂▄▇█▅▂▃●▁ beats 139/145  very easy · avg 90%    2.7%  sharp · small run
-<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">MMLU (maker)</a>                         78.5%  ▁▁▁▁▁▂▂▅█●▆▄ beats 167/223  easy · avg 81%         2.4%  at its level · small run
+<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">ARC Challenge (maker)</a>                91.0%  ▄▁▂▂▄▇█▅▂▃●▁ beats 139/145  very easy · avg 91%    2.7%  sharp · small run
+<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">MMLU (maker)</a>                         78.5%  ▁▁▁▁▁▂▂▅█●▆▄ beats 168/224  easy · avg 81%         2.4%  at its level · small run
 <a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">TriviaQA (maker)</a>                     87.5%  ▁▁▂▂▄▄▃▆▅█▅● beats 82/82    very easy · avg 85%    1.2%  small run
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   82.6%  ▁▁●▃▄▄█▆▃▂▂▁ beats 7/140    very easy · avg 94%    0.3%  blunt · maxed out · noisy
 </pre>

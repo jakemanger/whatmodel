@@ -6,7 +6,7 @@
 
 Mistral · released 2026-03 · 119B params (6.5B active) · apache-2.0
 
-**score 58.7** ±1.5 · #236 of 760 · from 10 benchmark results across 4 sources
+**score 58.6** ±1.5 · #236 of 760 · from 10 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others            rank  counts  tests
-agent tasks         ▁▁▄█▇●▆▄▄▂▁▁     #163 of 330*     18%      1
+agent tasks         ▁▁▄█▇●▅▄▄▂▁▁     #163 of 330*     18%      1
 coding              ██········█●         #1 of 4*    7.5%      1
 chat &amp; writing      ▁▁▁▄▆▄●█▇▇█▄     #272 of 411*    7.3%      1
 math                               not ranked yet       —      1
@@ -57,8 +57,8 @@ test                                result  vs the others in its run  difficulty
 <details><summary>math · 0.0% of its score</summary>
 
 <pre>
-test               result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">AIME 2025 (maker)</a>   83.8%  ▁·▁▁▂▃▅▇●▆▃▁ beats 98/139  medium · avg 43%       —  not counted yet: no other model in the …
+test               result  vs the others in its run    difficulty        counts  why
+<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">AIME 2025 (maker)</a>   83.8%  ▁·▁▁▂▃▅▇●▆▃▂ beats 100/143  medium · avg 43%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -78,11 +78,11 @@ test              result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">GPQA Diamond (maker)</a>                 71.2%  ▁▁▁▁▂▃▅▆●██▂ beats 163/361  hard · avg 43%          16%  sharp · at its level · small run
+<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">GPQA Diamond (maker)</a>                 71.2%  ▁▁▁▁▂▃▅▆●██▂ beats 163/365  hard · avg 43%          16%  sharp · at its level · small run
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   33.9%  ▁▁·▁▂▂▄●▄▅▄▄ beats 31/66    hard · avg 30%          15%  at its level
-<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">MMLU-Pro (maker)</a>                     78.0%  ▁▁·▁▁▁▃▂▄●█▁ beats 122/200  medium · avg 60%       9.2%  at its level · small run
+<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">MMLU-Pro (maker)</a>                     78.0%  ▁▁·▁▁▁▃▂▄●█▁ beats 123/202  medium · avg 60%       9.2%  at its level · small run
 <a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/7b12ee6799a4735154be85170c53d7266b2de4e6/leaderboard.json">Icelandic LLM Leaderboard average…</a>   20.6%  ▂▂▄●▃▃▂▇▇█▇▁ beats 8/47     very hard · avg 14%    8.1%  typical
-<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">IFBench (aggregation unspecified)…</a>   48.0%  ▅▃▁▄●▁▃▅█▇▁▁ beats 37/92    hard · avg 30%         6.5%  at its level · small run
+<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">IFBench (aggregation unspecified)…</a>   48.0%  ▅▃▁▄●▁▃▅█▇▁▁ beats 37/92    hard · avg 31%         6.5%  at its level · small run
 <a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">COLLIE (constrained text generati…</a>   62.9%  ▄·▄█▄··▄▄·▄● beats 8/8      medium · avg 43%       4.1%  at its level · small run
 </pre>
 
@@ -99,7 +99,7 @@ source                                    results  share of the score
 <a name="inception-leaderboards-space"></a><a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">Inception Arabic/Hindi leaderboards</a>             1   15% ▇▇
 <a name="mideind-icelandic-llm-leaderboard"></a><a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/7b12ee6799a4735154be85170c53d7266b2de4e6/leaderboard.json">Miðeind Icelandic LLM Leaderboard</a>               1    8% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 58.7
+weighted average                                   = 58.6
 </pre>
 
 <sub>Licences: mistralai/Mistral-Small-4-119B-2603 model card ([Apache-2.0](../../licenses/cards-gap-NOTICE.txt)) · ContractBench: Can LLM Agents Preserve Observation Contracts? ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Inception Arabic/Hindi leaderboards ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · Miðeind Icelandic LLM Leaderboard ([CC BY 4.0](../../licenses/mideind-icelandic-llm-leaderboard-CC-BY-4.0.txt))</sub>

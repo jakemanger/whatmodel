@@ -29,7 +29,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2405.04324v1">MBPP (maker)</a>                         36.0%  █·▅●▃▃▅▃▃▅·▅ beats 5/15   easy · avg 68%       15%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   21.9%  ▄▇█▃●▇▄▁▇▃·▁ beats 18/35  medium · avg 47%     12%  typical
 <a href="https://arxiv.org/html/2405.04324v1">CRUXEval-I (maker)</a>                   30.6%  ▃▅●▃▃▅·▃▃▅·▅ beats 3/15   medium · avg 57%     11%  at its level
-<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   19.3%  ▁·▁▁▄██●█▁▅▅ beats 18/35  medium · avg 52%     10%  sharp
+<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   19.3%  ▁·▁▁▄██●█▁▅▅ beats 18/35  medium · avg 53%     10%  sharp
 <a href="https://arxiv.org/html/2405.04324v1">CRUXEval-O (maker)</a>                   31.4%  ▃·●██▅▃·▃▃▅▃ beats 1/15   medium · avg 54%    9.3%  blunt · at its level
 </pre>
 

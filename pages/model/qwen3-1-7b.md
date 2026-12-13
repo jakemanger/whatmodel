@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-04 · 2.03B params · apache-2.0
 
-**score 44.2** ±0.5 · #510 of 760 · from 73 benchmark results across 17 sources
+**score 44.1** ±0.5 · #513 of 760 · from 73 benchmark results across 17 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●▇▆▆▄▄▂▁▁    #263 of 330    4.4%      4
+agent tasks     ▁▁▄●▇▅▅▄▄▂▁▁    #263 of 330    4.4%      4
 coding          ▁▁▁▃●▇█▇▆▄▄▁   #392 of 484*    2.3%      2
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄    #290 of 411    3.0%      2
 math            ▁▁▃▅●▆▅█▄▂▁▁    #281 of 459     30%     11
@@ -72,11 +72,11 @@ test                         result  vs the others in its run   difficulty      
 <a href="https://arxiv.org/html/2604.25578v1">MATH (subset unspecified)</a>     70.6%  ●▄··▄█▄····▄ beats 1/7     easy · avg 81%          2.4%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">MGSM (Marco evaluation)</a>       63.6%  ▄·▄·●▄▄·▄··█ beats 2/7     easy · avg 69%          1.2%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">HMMT February 2025 (maker)</a>    10.2%  ●▁▁▂▁▅▅▂█▇▁▃ beats 0/32    medium · avg 35%        1.0%  small run
-<a href="https://arxiv.org/html/2604.25578v1">PolyMath (Marco evaluation)</a>   23.4%  ▄··●██··▄··▄ beats 1/7     hard · avg 29%          1.0%  typical
+<a href="https://arxiv.org/html/2604.25578v1">PolyMath (Marco evaluation)</a>   23.4%  ▄··●██··▄··▄ beats 1/7     hard · avg 29%          0.9%  typical
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">MATH-500</a>                      81.9%  ▄··█▄·▄···●▄ beats 5/6     easy · avg 79%          0.9%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">PolyMATH (maker)</a>              25.2%  ▁···●▁·▇█▄▄▄ beats 1/23    hard · avg 30%          0.8%  small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">HMMT November 2025 (maker)</a>     8.9%  ●▁····▁▅▃█▇▁ beats 0/23    medium · avg 39%        0.7%  at its level · small run
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>       8.1%  ▃▃▄●▃▃▆▆█▄▃█ beats 47/223  very hard · avg 7.5%    0.2%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>       8.1%  ▃▃▄●▃▃▆▆█▄▃█ beats 47/223  very hard · avg 7.6%    0.2%  sharp · too hard for it · noisy
 </pre>
 
 </details>
@@ -86,7 +86,7 @@ test                         result  vs the others in its run   difficulty      
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://arxiv.org/pdf/2511.21631v2#page=24">MMLU-Pro (maker)</a>                     58.1%  ▄·●·▄▄▄▄█▄██ beats 1/12     medium · avg 64%         11%  at its level · several runs
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         38.0%  ▁▁▁▁▂●▅▄▅██▃ beats 34/236   medium · avg 53%        8.4%  sharp · small run · several runs
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         38.0%  ▁▁▁▁▂●▅▄▅██▃ beats 34/236   medium · avg 54%        8.4%  sharp · small run · several runs
 <a href="https://arxiv.org/html/2604.25578v1">MMLU</a>                                 62.4%  ●···▄▄·▄█··█ beats 0/7      easy · avg 75%          7.4%  at its level · several runs
 <a href="https://arxiv.org/pdf/2511.21631v2#page=24">GPQA (subset unspecified) (maker)</a>    27.9%  ●····▂·▂▂█▆█ beats 0/14     hard · avg 50%          6.0%  sharp · several runs
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">IFBench (aggregation unspecified)</a>    25.9%  ▄·█·●······█ beats 4/6      medium · avg 39%        3.4%  at its level · several runs
@@ -100,16 +100,16 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2604.25578v1">GlobalMMLU (Marco evaluation)</a>        46.3%  ▃··●▃··▅···█ beats 1/7      medium · avg 57%        1.1%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">MMMLU (Marco evaluation)</a>             49.0%  ▄···●·█·▄·▄█ beats 1/7      medium · avg 59%        1.0%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MultiChallenge (maker)</a>               27.2%  ▁·●·▂▅█▃▇▃█▆ beats 1/38     medium · avg 36%        0.9%  at its level · small run
-<a href="https://arxiv.org/html/2604.25578v1">AGIEval (Marco suite unspecified)</a>    39.6%  ●··▄█▄··▄··█ beats 0/7      medium · avg 47%        0.9%  blunt · at its level
 <a href="https://arxiv.org/html/2606.05104v2">KINA (Knowledge Index of Noah's A…</a>   18.3%  ▁▁●▁▃▄█▆▄▅▂▃ beats 3/39     very hard · avg 22%     0.9%  typical
+<a href="https://arxiv.org/html/2604.25578v1">AGIEval (Marco suite unspecified)</a>    39.6%  ●··▄█▄··▄··█ beats 0/7      medium · avg 47%        0.9%  blunt · at its level
 <a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md#evaluation">Global-MMLU</a>                          62.3%  ▅●▃▃···▃▃▅█▃ beats 3/13     medium · avg 70%        0.9%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">SuperGPQA (maker)</a>                    31.2%  ▃▁●▂▄▅▃▆▆▅█▄ beats 5/55     medium · avg 40%        0.8%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">Global PIQA (maker)</a>                  63.1%  ▃·····▂●▂·▆█ beats 3/13     medium · avg 70%        0.8%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MMLU-ProX (maker)</a>                    49.4%  ▁·●▁▁▂▁▃▃█▅▄ beats 1/36     medium · avg 58%        0.8%  at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MAXIFE (maker)</a>                       50.7%  ▂·●·▂···▆·▄█ beats 1/11     medium · avg 63%        0.8%  at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MAXIFE (maker)</a>                       50.7%  ▂·●·▂···▆·▄█ beats 1/11     medium · avg 64%        0.8%  at its level · small run
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   68.1%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 148/276  medium · avg 72%        0.7%  at its level · noisy
-<a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md#evaluation">MixEval-Hard</a>                         33.9%  █····●·····█ beats 1/2      medium · avg 40%        0.5%  at its level · small run
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   46.3%  ▃·▁▁▂▁●▅█▇▄▁ beats 24/100   medium · avg 68%        0.5%  sharp · at its level · noisy
+<a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md#evaluation">MixEval-Hard</a>                         33.9%  █····●·····█ beats 1/2      medium · avg 40%        0.5%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">LongBench v2 (maker)</a>                 26.5%  ●·▁·▂▂▂▃▃▄█▅ beats 1/38     very hard · avg 35%     0.5%  too hard for it · noisy · small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">NOVA-63 (maker)</a>                      40.3%  ●▃·▃···▃█▃▃█ beats 0/11     medium · avg 48%        0.5%  blunt · at its level · small run
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   68.4%  ▁▁▁▁▁▁▁▂●█▄▃ beats 36/146   easy · avg 82%          0.4%  at its level · noisy
@@ -145,7 +145,7 @@ source                                    results  share of the score
 <a name="paper-2609.31632v1-eegagentbench"></a><a href="https://arxiv.org/html/2609.31632v1">EEGAgentBench: Benchmarking LLM Agents …</a>        1    1% ▇
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard</a>               1    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 44.2
+weighted average                                   = 44.1
 </pre>
 
 <sub>Licences: Marco-MoE: Open Multilingual Mixture-of-Expert Language Models with Efficient Upcycling ([CC BY 4.0](../../licenses/cards-final-NOTICE.txt)) · Qwen/Qwen3.5-2B model card ([apache-2.0](../../licenses/Qwen--Qwen3.5-2B.txt)) · LiquidAI/LFM2-1.2B model card ([LFM Open License v1.0](https://huggingface.co/LiquidAI/LFM2-1.2B/blob/40f3da0d0164913923aee9462c23077868b816a3/LICENSE)) · HuggingFaceTB/SmolLM3-3B model card ([Apache-2.0](../../licenses/HuggingFaceTB--SmolLM3-3B.txt)) · LiquidAI/LFM2.5-1.2B-Thinking model card ([LFM Open License v1.0](../../licenses/cards-gap-NOTICE.txt)) · Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Unsupervised Confidence Calibration for Reasoning LLMs from a Single Generation ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Qwen/Qwen3.5-0.8B model card ([apache-2.0](../../licenses/Qwen--Qwen3.5-0.8B.txt)) · Berkeley Function Calling Leaderboard result archive ([Apache-2.0](../../licenses/bfcl-result-archive-v4-Apache-2.0.txt)) · BRIDGE Medical Leaderboard ([MIT](../../licenses/bridge-medical-leaderboard-MIT.txt)) · Open Persian LLM Leaderboard v2 ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · EuroEval leaderboards ([MIT](https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/LICENSE)) · Knowledge Index of Noah's Ark ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · EEGAgentBench: Benchmarking LLM Agents on Short- and Long-Horizon EEG Analysis ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Vectara hallucination leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

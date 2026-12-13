@@ -37,7 +37,7 @@ Beats [Command R (03-2024)](command-r-03-2024.md), [Molmo 7B-D (0924)](molmo-7b-
 
 <pre>
 test          result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2305.17306v1">GSM8K</a>          16.1%  ▂▂▂▂▃●▅▇███▅ beats 44/215  medium · avg 51%     16%  sharp · several runs
+<a href="https://arxiv.org/html/2305.17306v1">GSM8K</a>          16.1%  ▂▂▂▁▃●▅▆██▇▅ beats 44/216  medium · avg 51%     16%  sharp · several runs
 <a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    4.9%  ▆·▂·●▂▂▂▂█▄▆ beats 5/18    medium · avg 49%    7.1%  sharp
 </pre>
 
@@ -55,7 +55,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS QuALITY (zero-shot ac…</a>   75.2%  ▃····▃·▃▃█●▅ beats 7/10   easy · avg 82%         2.3%  at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS Qasper (zero-shot F1)</a>    48.3%  ▂▂··▂·▂··▂●▄ beats 5/10   medium · avg 56%       2.0%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset (negation),…</a>   66.1%  █▁····▃▁·▁·● beats 14/14  hard · avg 67%         1.9%  sharp · noisy
-<a href="https://aclanthology.org/2023.emnlp-main.483.pdf">SciTab 3-class claim verification…</a>   34.9%  █···▄▄·●▄▄·▄ beats 4/7    medium · avg 51%       1.8%  blunt · at its level
+<a href="https://aclanthology.org/2023.emnlp-main.483.pdf">SciTab 3-class claim verification…</a>   34.9%  █···▄▄·●▄▄·▄ beats 4/7    medium · avg 52%       1.8%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.782.pdf">BIG-Bench Hard, 27 subsets, zero-…</a>   41.0%  █····█··█··● beats 3/3    medium · avg 57%       1.6%  blunt · at its level
 <a href="https://aclanthology.org/2023.acl-long.550.pdf">CSK-PN boolean commonsense QA (10…</a>   83.1%  ▃·▃·····▃▃●█ beats 4/7    easy · avg 87%         1.6%  blunt · at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.700.pdf">HateCheck functional tests, zero-…</a>   80.9%  █·····█·█··● beats 3/3    easy · avg 84%         1.1%  blunt · at its level

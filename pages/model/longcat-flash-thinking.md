@@ -6,7 +6,7 @@
 
 Meituan · released 2025-09 · 560B params (27B active) · mit
 
-**score 66.9** ±1.0 · comparison only: no current run option verified · from 18 benchmark results across 1 source · † no independently run results verified
+**score 66.8** ±1.0 · comparison only: no current run option verified · from 18 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,21 +16,21 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█▇▅●▃▃▁▁▁    #124 of 371     16%      4
+agent tasks     ▁▁▃█▇▅●▃▃▁▁▁    #122 of 371     16%      4
 coding          ▁▁▁▂▅▆█▇▆●▃▁    #72 of 554*    5.5%      1
 chat &amp; writing  ▁▁▁▃▅▄▇█▇●█▃   #161 of 483*    3.0%      1
 math            ▁▁▃▆█▇▆●▄▁▁▁    #108 of 559     31%      4
 </pre>
 
-<details><summary>agent tasks · #124 of 371 · 16% of its score</summary>
+<details><summary>agent tasks · #122 of 371 · 16% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">τ²-bench Retail (maker)</a>    71.5%  █···█·█·█●·█ beats 4/5      medium · avg 36%       7.2%  at its level
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">τ²-bench Retail (maker)</a>    71.5%  █···█·█·█●·█ beats 4/5      medium · avg 37%       7.2%  at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">τ²-bench Telecom (maker)</a>   83.1%  █··██·█·█··● beats 5/5      very hard · avg 10%    4.7%  sharp · at its level · noisy
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">τ²-bench Airline (maker)</a>   67.5%  ▄·····█··▄·● beats 5/5      hard · avg 29%         3.6%  at its level
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">τ²-bench Airline (maker)</a>   67.5%  ▄·····█··▄·● beats 5/5      hard · avg 30%         3.6%  at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">BFCL v3 (maker)</a>            74.4%  ▁▁▁▁▁▃▅█▇▅●▁ beats 170/175  medium · avg 55%       0.9%  blunt · at its level
 </pre>
 
@@ -64,8 +64,8 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.7 Plus](qwen3-7-plus.md)
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">AIME 2025 (maker)</a>                    90.6%  ▁·▁▁▂▃▅▇█●▃▁ beats 119/139  medium · avg 49%        12%  sharp
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">AIME 2024 (maker)</a>                    93.3%  ▁▂·▂▁▂▂▄█▅●▁ beats 84/88    medium · avg 62%       8.9%  sharp · maxed out
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">AIME 2025 (maker)</a>                    90.6%  ▁·▁▁▂▃▅▇█●▃▂ beats 121/143  medium · avg 49%        12%  sharp
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">AIME 2024 (maker)</a>                    93.3%  ▁▂·▂▁▂▂▄█▅●▁ beats 84/88    medium · avg 63%       8.9%  sharp · maxed out
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">HMMT 2025 (edition unspecified) (…</a>   83.7%  ▄··▄··▄·▄··● beats 4/5      hard · avg 33%         7.7%  sharp
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">MATH-500 (maker)</a>                     99.2%  █···██·█·●·█ beats 4/5      very easy · avg 91%    2.5%  maxed out · noisy
 </pre>
@@ -81,7 +81,7 @@ test                      result  vs the others in its run  difficulty          
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">MMLU-Redux (maker)</a>         89.3%  ●███··█····█ beats 0/5    easy · avg 74%          5.9%  typical
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">ZebraLogic (maker)</a>         95.5%  ██··█·●█···█ beats 3/5    easy · avg 76%          4.6%  maxed out
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">OJBench (maker)</a>            40.7%  ▄······▄▄·▄● beats 4/5    very hard · avg 13%     4.4%  at its level
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">VitaBench (maker)</a>          29.5%  █····██·█●·█ beats 4/5    very hard · avg 8.8%    4.2%  at its level
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">VitaBench (maker)</a>          29.5%  █····██·█●·█ beats 4/5    very hard · avg 8.9%    4.2%  at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">BeyondAIME (maker)</a>         69.5%  █··▄····●··█ beats 3/5    medium · avg 43%        2.7%  at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">miniF2F (pass@1) (maker)</a>   67.6%  ██······▄··● beats 5/5    very hard · avg 14%     0.3%  blunt · at its level · noisy
 </pre>
@@ -96,7 +96,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="card-meituan-longcat-flash-thinking"></a><a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">Meituan LongCat-Flash-Thinking model ca…</a>       18  100% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 66.9
+weighted average                                   = 66.8
 </pre>
 
 <sub>Licences: Meituan LongCat-Flash-Thinking model card ([MIT](https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/LICENSE))</sub>

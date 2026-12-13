@@ -6,7 +6,7 @@
 
 Meta · released 2023-08 · 6.74B params · llama2
 
-**score 37.5** ±0.7 · #628 of 760 · from 14 benchmark results across 5 sources
+**score 37.5** ±0.7 · #627 of 760 · from 14 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -30,7 +30,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   37.9%  ▁·▂▁▂▆●█▄▄▁▂ beats 16/35  medium · avg 62%    8.5%  at its level
 <a href="https://arxiv.org/html/2308.12950v3">MBPP (maker)</a>                         44.4%  ▃●▃█··▃▅··▅▃ beats 1/11   easy · avg 72%      6.5%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   25.1%  ▄▇█▃▄●▄▁▇▃·▁ beats 20/35  medium · avg 47%    4.6%  typical
-<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   12.8%  ▁·▁▁▄●█▄█▁▅▅ beats 10/35  medium · avg 52%    4.0%  sharp
+<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   12.8%  ▁·▁▁▄●█▄█▁▅▅ beats 10/35  medium · avg 53%    4.0%  sharp
 <a href="https://arxiv.org/html/2311.10702v2">Tulu 2: CodexEval pass@10</a>            64.1%  ▃▃▃·▆▃●█▃▂▂▅ beats 12/25  easy · avg 84%      3.7%  sharp · at its level
 </pre>
 

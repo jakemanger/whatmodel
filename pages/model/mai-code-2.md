@@ -25,7 +25,7 @@ coding       █··········●   #1 of 2*     39%      1
 <pre>
 test                             result  vs the others in its run  difficulty        counts  why
 <a href="https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf">DeepSWE v1.1 (resolved) (maker)</a>   73.2%  ▁····▂▁▁▆▆●█ beats 34/47  medium · avg 52%     39%  at its level · small run
-<a href="https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf">Terminal-Bench 2.1 (maker)</a>        84.6%  ▁·▁·▁▁▄▃▅█▇● beats 64/77  easy · avg 71%       33%  small run
+<a href="https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf">Terminal-Bench 2.1 (maker)</a>        84.6%  ▁·▁·▁▁▄▃▆█▇● beats 68/81  easy · avg 71%       33%  small run
 </pre>
 
 </details>
@@ -43,7 +43,7 @@ test                             result  vs the others in its run  difficulty   
 
 <pre>
 test                  result  vs the others in its run    difficulty           counts  why
-<a href="https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf">GPQA Diamond (maker)</a>   93.4%  ▁▁▁▁▂▃▅▆▆█●▂ beats 338/361  very easy · avg 90%     14%  blunt · maxed out · small run
+<a href="https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf">GPQA Diamond (maker)</a>   93.4%  ▁▁▁▁▂▃▅▆▆█●▂ beats 342/365  very easy · avg 90%     14%  blunt · maxed out · small run
 </pre>
 
 </details>

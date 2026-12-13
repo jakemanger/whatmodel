@@ -37,7 +37,7 @@ test                result  vs the others in its run  difficulty        counts  
 
 <pre>
 test               result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>   32.2%  ▂▂▃▄▄●▁▄▅▃▁▃ beats 18/42  medium · avg 53%     23%  at its level
+<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>   32.2%  ▂▂▃▄▄●▁▄▅▃▁▃ beats 18/42  medium · avg 53%     22%  at its level
 </pre>
 
 </details>

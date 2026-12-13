@@ -6,7 +6,7 @@
 
 Google · released 2025-04 · proprietary
 
-**score 65.5** ±1.8 · comparison only: no current run option verified · from 3 benchmark results across 3 sources
+**score 65.4** ±1.8 · comparison only: no current run option verified · from 3 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█▇●▅▃▃▁▁▁   #174 of 371*    3.4%      1
+agent tasks  ▁▁▃█▇●▅▃▃▁▁▁   #173 of 371*    3.4%      1
 coding       ▁▁▁▂▅▆█▇●▃▃▁   #146 of 554*     95%      2
 </pre>
 
-<details><summary>agent tasks · #174 of 371 · 3.4% of its score</summary>
+<details><summary>agent tasks · #173 of 371 · 3.4% of its score</summary>
 
 Beats [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
@@ -53,7 +53,7 @@ source                         results  share of the score
 <a name="webapp1k-leaderboard"></a><a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results_duo.csv">WebApp1K models leaderboard</a>          1   17% ▇▇
 <a name="galileo-agent-leaderboard"></a><a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v1.csv">Galileo Agent Leaderboard</a>            1    3% ▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 65.5
+weighted average                        = 65.4
 </pre>
 
 <sub>Licences: Aider polyglot benchmark runs ([Apache-2.0](../../licenses/aider-polyglot-runs-Apache-2.0.txt)) · WebApp1K models leaderboard ([MIT](../../licenses/webapp1k-leaderboard-MIT.txt)) · Galileo Agent Leaderboard ([Apache-2.0](../../licenses/galileo-agent-leaderboard-Apache-2.0.txt))</sub>

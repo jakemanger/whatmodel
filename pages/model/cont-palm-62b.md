@@ -24,8 +24,8 @@ math    ▁▁▃▆●▇▆█▄▁▁▁   #326 of 559*     23%      2
 
 <pre>
 test               result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2204.02311v5">HumanEval (maker)</a>   23.7%  ▁▁▁▁▂●▆▆█▅▂▁ beats 34/209  medium · avg 47%     10%  sharp · at its level
-<a href="https://arxiv.org/html/2204.02311v5">MBPP (maker)</a>        31.2%  ▁▁▁●▅█▆▆▄▁▂▁ beats 8/92    medium · avg 51%    4.5%  at its level · small run
+<a href="https://arxiv.org/html/2204.02311v5">HumanEval (maker)</a>   23.7%  ▁▁▁▁▂●▆▆█▅▂▁ beats 34/210  medium · avg 48%     10%  sharp · at its level
+<a href="https://arxiv.org/html/2204.02311v5">MBPP (maker)</a>        31.2%  ▁▁▁●▅█▆▆▄▁▂▁ beats 8/93    medium · avg 51%    4.5%  at its level · small run
 </pre>
 
 </details>
@@ -37,7 +37,7 @@ Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command
 <pre>
 test           result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    32.0%  ▆·▂·▄▂▂▂▂●▄▆ beats 11/18   medium · avg 49%     13%  sharp · at its level
-<a href="https://arxiv.org/html/2204.02311v5">GSM8K (maker)</a>   48.7%  ▂▂▂▂▃▄▅●███▅ beats 84/215  easy · avg 70%       10%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2204.02311v5">GSM8K (maker)</a>   48.7%  ▂▂▂▁▃▄▅●██▇▅ beats 84/216  easy · avg 70%       10%  sharp · at its level · small run
 </pre>
 
 </details>
@@ -46,8 +46,8 @@ test           result  vs the others in its run   difficulty        counts  why
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         61.2%  ▁···▁··▃▁▅●█ beats 10/18    easy · avg 75%          22%  at its level · several runs
-<a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               41.7%  ▂▂▂▂·▅·●▂█▃▃ beats 8/18     medium · avg 61%        13%  sharp · at its level
+<a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         61.2%  ▁···▁··▃▁▅●█ beats 10/18    easy · avg 75%          23%  at its level · several runs
+<a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               41.7%  ▂▂▂▂·▅·●▂█▃▃ beats 8/18     medium · avg 61%        12%  sharp · at its level
 <a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   45.7%  ▂··▂·▂▄▄·●██ beats 10/18    medium · avg 62%       5.7%  at its level
 <a href="https://arxiv.org/html/2204.02311v5">TriviaQA (maker)</a>                     71.8%  ▁▁▂▂▄▄▃▆▅█●▃ beats 71/82    easy · avg 81%         4.4%  at its level
 <a href="https://arxiv.org/html/2204.02311v5">Natural Questions (closed book) (…</a>   21.8%  ▂▁▁▁▂▄▄▃▅●▅▁ beats 45/68    hard · avg 33%         4.4%  typical

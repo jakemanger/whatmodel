@@ -6,7 +6,7 @@
 
 SpaceXAI (xAI) · released 2026-09 · closed weights
 
-**score 72.3** ±0.5 · #59 of 760 · from 22 benchmark results across 5 sources
+**score 72.2** ±0.5 · #59 of 760 · from 22 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,20 +16,20 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█▇▆▆▄●▂▁▁   #29 of 330*    7.7%      2
+agent tasks         ▁▁▄█▇▅▅▄●▂▁▁   #29 of 330*    8.0%      2
 coding              ▁▁▁▃▅▇█▇▆▄●▁   #29 of 484*    5.2%      1
 chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #67 of 411*    2.7%      1
 math                ▁▁▃▅█▆▅█●▂▁▁    #63 of 459     57%     10
 vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄   #51 of 158*    1.9%      1
 </pre>
 
-<details><summary>agent tasks · #29 of 330 · 7.7% of its score</summary>
+<details><summary>agent tasks · #29 of 330 · 8.0% of its score</summary>
 
 Beats [Muse Wonder](muse-wonder.md), [GPT-5.5](gpt-5-5.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md) here, though they rank higher overall.
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0200 IPS  ▁▁▁▃▄●▂▂▂▁▁▁ beats 51/76  avg -0.489 IPS          6.8%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0200 IPS  ▁▁▁▃▄●▂▂▂▁▁▁ beats 51/77  avg -0.492 IPS          7.1%  sharp
 <a href="https://arxiv.org/html/2609.38480v2">KlinikeBench strict pass@1 (333 i…</a>       22.2%  ▁▁·▁▁▁▁▅▃█●█ beats 21/27  very hard · avg 2.4%    0.9%  typical
 </pre>
 
@@ -41,7 +41,7 @@ Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Fable 5](claude-fable-5.md), [GPT-5
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1640.2  ▁▂▃▂▅█▄▆█●▂▂ beats 119/147  avg 1005      5.2%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1640.2  ▁▂▃▂▅█▄▆█●▂▂ beats 119/147  avg 1006      5.2%  sharp
 </pre>
 
 </details>
@@ -52,7 +52,7 @@ Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-6 Luna](gpt-6-luna.md), [Ink
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1443.8  ▁▁▁▂▃▃▃▆▆▇●▃ beats 312/394  avg 1264      2.7%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1443.8  ▁▁▁▂▃▃▃▆▆▇●▃ beats 312/394  avg 1265      2.7%  blunt
 </pre>
 
 </details>
@@ -68,10 +68,10 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0626_outputs/blob/495c9bbb7e3c84b98925e3da6e1be081adfa636b/data/train-00000-of-00001.parquet">MathArena ArXivMath June 2026 (48…</a>   70.1%  ▂···▃·▆█●▅▃▃ beats 13/22    very hard · avg 5.7%    6.9%  sharp · at its level
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0826_outputs/blob/abee8f419908493ffff061bebfe8e9c34c151440/data/train-00000-of-00001.parquet">MathArena ArXivMath August 2026, …</a>   46.5%  ▃▅●▃···▅▅·▃▃ beats 5/12     very hard · avg 2.2%    3.0%  sharp · at its level
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0526_outputs/blob/0135ad445cc6d27de16e3830ceebe8d15d25681c/data/train-00000-of-00001.parquet">MathArena ArXivMath May 2026 (40 …</a>   60.8%  ▁··▁▄█●▁·▃·▃ beats 11/19    very hard · avg 11%     2.5%  sharp · at its level
-<a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0626_outputs/blob/16404f56adae6e50d1a6d38006023367e5a8f30c/data/train-00000-of-00001.parquet">MathArena BrokenArXiv June 2026 (…</a>   52.8%  ▃·█▃●▃·▂···▃ beats 13/18    very hard · avg 0.7%    2.4%  sharp · at its level · noisy
+<a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0626_outputs/blob/16404f56adae6e50d1a6d38006023367e5a8f30c/data/train-00000-of-00001.parquet">MathArena BrokenArXiv June 2026 (…</a>   52.8%  ▃·█▃●▃·▂···▃ beats 13/18    very hard · avg 0.8%    2.4%  sharp · at its level · noisy
 <a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0526_outputs/blob/e44f57daa8e61956e58f19005138c218f00ef800/data/train-00000-of-00001.parquet">MathArena BrokenArXiv May 2026 (5…</a>   40.0%  █·▆··●▂····▄ beats 7/11     very hard · avg 0.8%    2.3%  sharp · at its level · noisy
 <a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0826_outputs/blob/107d15fa81cf14a0537907b7f711617e94e0be67/data/train-00000-of-00001.parquet">MathArena BrokenArXiv August 2026…</a>   35.1%  ▂·▂▂●·▄▂▂·█▂ beats 3/12     very hard · avg 3.1%    1.4%  sharp · at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             98.1%  ▃▃▄▃▃▃▆▆█▄●█ beats 184/223  very hard · avg 7.5%    0.6%  sharp · maxed out · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             98.1%  ▃▃▄▃▃▃▆▆█▄●█ beats 184/223  very hard · avg 7.6%    0.6%  sharp · maxed out · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_erdos.csv">FrontierMath: Erdős problems</a>          0.0%  ●···▃·▆·▁·▁▁ beats 3/19     very hard · avg 0.0%    0.4%  sharp · too hard for it · noisy
 </pre>
 
@@ -83,7 +83,7 @@ Beats [MiMo-V2.6-Pro](mimo-v2-6-pro.md), [GPT-6 Luna](gpt-6-luna.md), [MiMo-V2.6
 
 <pre>
 test                             result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1249.4  ▁▁▂▂▂▂▃▅▅▆●█ beats 108/156  avg 1067      1.9%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1249.4  ▁▁▂▂▂▂▃▅▅▆●█ beats 108/156  avg 1068      1.9%  blunt
 </pre>
 
 </details>
@@ -98,7 +98,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         92.7%  ▁▁▁▁▂▃▅▄▅█●▃ beats 207/236  hard · avg 39%          2.7%  sharp
 <a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/5fca40ef224413d3a36e7e5592873fe8b67d83f8/leaderboard.json">Icelandic LLM Leaderboard average…</a>   51.8%  ▂▂▄▂▃▃▂▇●█▇▁ beats 26/47    very hard · avg 14%     1.4%  at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    56.0%  ▁▂▁▂▆█●▄▂··▁ beats 78/106   very hard · avg 6.3%    1.4%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv">MirrorCode (Epoch)</a>                   54.4%  ▁▁▃▃█●▃·▁▁▁▁ beats 29/46    very hard · avg 2.4%    1.1%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv">MirrorCode (Epoch)</a>                   54.4%  ▁▁▃▃█●▃·▁▁▁▁ beats 29/46    very hard · avg 2.5%    1.1%  sharp · at its level · noisy
 </pre>
 
 </details>
@@ -115,7 +115,7 @@ source                                    results  share of the score
 <a name="mideind-icelandic-llm-leaderboard"></a><a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/5fca40ef224413d3a36e7e5592873fe8b67d83f8/leaderboard.json">Miðeind Icelandic LLM Leaderboard</a>               1    1% ▇
 <a name="paper-2609.38480v2-klinikebench"></a><a href="https://arxiv.org/html/2609.38480v2">KlinikeBench: Evaluating Language Model…</a>        1    1% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 72.3
+weighted average                                   = 72.2
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · MathArena ArXivMath / BrokenArXiv / ArXivLean model-output datasets ([CC BY-SA 4.0](../../licenses/matharena-sharealike-NOTICE.txt)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Miðeind Icelandic LLM Leaderboard ([CC BY 4.0](../../licenses/mideind-icelandic-llm-leaderboard-CC-BY-4.0.txt)) · KlinikeBench: Evaluating Language Models Beyond Diagnostic Accuracy ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

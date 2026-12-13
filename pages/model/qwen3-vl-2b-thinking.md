@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄●▇▆▆▄▄▂▁▁   #256 of 330*    2.1%      1
+agent tasks         ▁▁▄●▇▅▅▄▄▂▁▁   #256 of 330*    2.1%      1
 coding              ▁▁▁▃●▇█▇▆▄▄▁   #404 of 484*    3.4%      1
 chat &amp; writing      ▁▁▁▄▆▄●█▇▇█▄   #268 of 411*    3.4%      1
 math                ▁▁▃▅█●▅█▄▂▁▁   #248 of 459*     11%      2
@@ -51,7 +51,7 @@ Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Ins
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=24">IFEval (aggregation unspecified) …</a>   75.1%  ▃··●···██▅▃▃ beats 1/11   easy · avg 77%    3.4%  typical
+<a href="https://arxiv.org/pdf/2511.21631v2#page=24">IFEval (aggregation unspecified) …</a>   75.1%  ▃··●···██▅▃▃ beats 1/11   easy · avg 78%    3.4%  typical
 </pre>
 
 </details>
@@ -99,10 +99,10 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/pdf/2511.21631v2#page=24">MMLU-Pro (maker)</a>                     62.3%  ▄·▄·●▄▄▄█▄██ beats 2/12   medium · avg 64%    8.0%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=24">GPQA (subset unspecified) (maker)</a>    49.5%  ▂····▂·●▂█▆█ beats 2/14   hard · avg 50%      7.0%  sharp · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=24">MMLU-Redux (maker)</a>                   76.9%  ▃··●·▃·█▃▅▃▅ beats 1/11   easy · avg 80%      6.7%  at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=24">SuperGPQA (maker)</a>                    34.6%  ▄··●·▄▄▄█▄██ beats 1/11   medium · avg 38%    3.6%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=24">SuperGPQA (maker)</a>                    34.6%  ▄··●·▄▄▄█▄██ beats 1/11   medium · avg 38%    3.5%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">AndroidWorld (maker)</a>                 46.1%  ▃··▃●▃▃▃▃▃·█ beats 2/11   medium · avg 43%    2.8%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">Video-MME (without subtitles) (ma…</a>   62.1%  ▃··●··▅█▃▃▅▃ beats 2/13   medium · avg 67%    2.8%  blunt · at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=18">LVBench (maker)</a>                      47.6%  ●··▃·▅▃▃·█·▃ beats 1/10   hard · avg 51%      2.5%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=18">LVBench (maker)</a>                      47.6%  ●··▃·▅▃▃·█·▃ beats 1/10   medium · avg 51%    2.5%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MVBench (maker)</a>                      64.5%  ▂▂●·▂█··▆▄·▂ beats 2/13   medium · avg 67%    1.1%  blunt · at its level
 </pre>
 

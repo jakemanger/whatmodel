@@ -24,8 +24,8 @@ math    ▁▁▃●█▆▅█▄▂▁▁   #356 of 459*     46%      2
 
 <pre>
 test                result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">HumanEval (maker)</a>    65.2%  ▁▁▁▁▂▂▆▆●▅▂▁ beats 125/209  very easy · avg 85%     36%  sharp · at its level · small run
-<a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">MBPP (maker)</a>         62.6%  ▁▁▁▃▅█▆●▄▁▂▁ beats 60/92    easy · avg 80%          16%  at its level · small run
+<a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">HumanEval (maker)</a>    65.2%  ▁▁▁▁▂▂▆▆●▅▂▁ beats 125/210  very easy · avg 86%     36%  sharp · at its level · small run
+<a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">MBPP (maker)</a>         62.6%  ▁▁▁▃▅█▆●▄▁▂▁ beats 61/93    easy · avg 80%          16%  at its level · small run
 <a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">HumanEval+ (maker)</a>   62.1%  ▁·▁▁▂▃▄●█▅▄▃ beats 59/149   easy · avg 72%            —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">MBPP+ (maker)</a>        79.4%  ▁··▁▁▂▄█▆●▁▁ beats 114/128  easy · avg 67%            —  not counted yet: no other model in the …
 </pre>
@@ -38,7 +38,7 @@ Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B I
 
 <pre>
 test                  result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">GSM8K (maker)</a>          88.4%  ▂▂▂▂▃▄▅▇██●▅ beats 175/215  very easy · avg 94%     46%  sharp · small run
+<a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">GSM8K (maker)</a>          88.4%  ▂▂▂▁▃▄▅▆██●▅ beats 176/216  very easy · avg 94%     46%  sharp · small run
 <a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">Minerva MATH (maker)</a>   64.4%  ▁·▃▁▁▂▁█▄▁●▃ beats 22/28                              —  not counted yet: no other model in the …
 </pre>
 

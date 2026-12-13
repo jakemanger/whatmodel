@@ -25,8 +25,8 @@ Beats [Phi-2 (2.7B)](phi-2.md) here, though they rank higher overall. Trails [Ge
 
 <pre>
 test                                result  vs the others in its run   difficulty  counts  why
-<a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1026.0  ▂▁▂▁●▇█▆▇▄▂▂ beats 17/95   avg 1192       22%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1091.3  ▁▁●▂▃▃▃▆▆▇█▃ beats 14/394  avg 1264       21%  blunt
+<a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1026.0  ▂▁▂▁●▇█▆▇▄▂▂ beats 17/95   avg 1193       22%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1091.3  ▁▁●▂▃▃▃▆▆▇█▃ beats 14/394  avg 1265       21%  blunt
 </pre>
 
 </details>

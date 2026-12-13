@@ -6,7 +6,7 @@
 
 Cohere · released 2026-05 · 218B params (25B active) · apache-2.0
 
-**score 62.9** ±0.9 · #181 of 760 · from 23 benchmark results across 3 sources
+**score 62.8** ±0.9 · #181 of 760 · from 23 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█▇●▆▄▄▂▁▁   #154 of 330     23%      6
+agent tasks         ▁▁▄█▇●▅▄▄▂▁▁   #154 of 330     23%      6
 coding              ▁▁▁▃▅▇█●▆▄▄▁   #176 of 484    9.1%      3
 math                ▁▁▃▅█▆▅●▄▂▁▁   #149 of 459     17%      3
 vision &amp; documents  ······●·····      #1 of 1*    5.9%      2
@@ -29,7 +29,7 @@ Beats [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](
 <pre>
 test                      result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">Terminal-Bench Hard</a>        25.0%  ▄········●█▄ beats 1/5    very hard · avg 5.0%    8.1%  sharp · several runs
-<a href="https://cohere.com/blog/command-a-plus">τ²-bench Telecom (maker)</a>   85.0%  ▁·▅█▆▅▂●▃▂▃▁ beats 63/89  hard · avg 28%          5.5%  sharp · at its level · small run
+<a href="https://cohere.com/blog/command-a-plus">τ²-bench Telecom (maker)</a>   85.0%  ▁·▄█▆▄▂●▄▂▃▁ beats 65/93  hard · avg 28%          5.5%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">APEX-Agents (pass@1)</a>        1.6%  ●▄····▄···█▄ beats 0/5    very hard · avg 2.1%    3.3%  too hard for it
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MCP-Atlas (public set)</a>     27.2%  ●▄▄·······█▄ beats 0/5    hard · avg 21%          3.0%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">SWE-bench Verified</a>         14.4%  ●··········█ beats 0/5    hard · avg 16%          2.6%  sharp · at its level · noisy
@@ -46,7 +46,7 @@ Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">LiveCodeBench v6 (window unspecif…</a>   86.1%  ▄······▄●▄·█ beats 2/5    medium · avg 51%    4.2%  typical
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">SWE-bench Verified</a>                   14.4%  ●··········█ beats 0/5    hard · avg 16%      2.6%  sharp · at its level · noisy
-<a href="https://cohere.com/blog/command-a-plus">SciCode (level unspecified) (make…</a>   38.0%  ▁····▃▃▄▅●▇▄ beats 25/45  hard · avg 19%      2.3%  at its level · small run
+<a href="https://cohere.com/blog/command-a-plus">SciCode (level unspecified) (make…</a>   38.0%  ▁····▃▃▄▅●▇▄ beats 25/45  hard · avg 20%      2.3%  at its level · small run
 </pre>
 
 </details>
@@ -58,7 +58,7 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [M
 <pre>
 test                result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">AIME 2026</a>            96.0%  ▄▄··▄····●·▄ beats 4/5      easy · avg 67%      8.3%  sharp
-<a href="https://cohere.com/blog/command-a-plus">AIME 2025 (maker)</a>    90.0%  ▁·▁▁▂▃▅▇█●▃▁ beats 118/139  medium · avg 47%    5.0%  sharp · small run
+<a href="https://cohere.com/blog/command-a-plus">AIME 2025 (maker)</a>    90.0%  ▁·▁▁▂▃▅▇█●▃▂ beats 120/143  medium · avg 47%    5.0%  sharp · small run
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">HMMT February 2026</a>   73.5%  █▄●········█ beats 3/5      hard · avg 33%      3.7%  sharp · at its level · noisy
 </pre>
 
@@ -78,15 +78,15 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">GPQA Diamond</a>                         75.6%  █···●█·█··██ beats 1/5    hard · avg 42%           21%  sharp · at its level
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">GPQA Diamond</a>                         75.6%  █···●█·█··██ beats 1/5    hard · avg 42%           22%  sharp · at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MMLU-Pro</a>                             79.0%  ●·▄▄····▄··█ beats 0/5    medium · avg 56%        6.7%  typical
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">Humanity's Last Exam</a>                 11.4%  ●▄······▄·▄▄ beats 0/5    very hard · avg 4.7%    6.5%  typical
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">IFBench (aggregation unspecified)</a>    73.9%  ▄···▄▄··●··█ beats 3/5    medium · avg 44%        4.1%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MultiChallenge</a>                       45.8%  █··●·▄·····█ beats 2/5    hard · avg 25%          3.3%  at its level
 <a href="https://arxiv.org/html/2609.13916v1">WMT25 Terminology Translation (te…</a>   68.7%  ▂·●··▂·▄▂·█▆ beats 1/12   medium · avg 64%        1.8%  typical
-<a href="https://cohere.com/blog/command-a-plus">IFBench prompt-level (loose) (mak…</a>   74.0%  ▃········●█▅ beats 2/8    medium · avg 44%        1.2%  at its level · small run
+<a href="https://cohere.com/blog/command-a-plus">IFBench prompt-level (loose) (mak…</a>   74.0%  ▃········●▅▅ beats 3/12   medium · avg 44%        1.2%  at its level · small run
 <a href="https://arxiv.org/html/2609.13916v1">WMT24++ (maker)</a>                      81.0%  █·▃·▅▅▃···▃● beats 10/10  easy · avg 71%          0.9%  blunt
-<a href="https://arxiv.org/html/2609.13916v1">WMT26 General MT (GEMBA-ESA, LLM …</a>   76.5%  ▄·▄▄▄·▄●█▄█▄ beats 6/12   medium · avg 65%        0.8%  blunt · at its level
+<a href="https://arxiv.org/html/2609.13916v1">WMT26 General MT (GEMBA-ESA, LLM …</a>   76.5%  ▄·▄▄▄·▄●█▄█▄ beats 6/12   easy · avg 65%          0.8%  blunt · at its level
 </pre>
 
 </details>
@@ -101,7 +101,7 @@ source                                    results  share of the score
 <a name="first-party-cohere-scores"></a><a href="https://cohere.com/blog/command-a-plus">Cohere vendor-reported benchmark scores…</a>        7   24% ▇▇▇
 <a name="paper-2609.13916v1-north-small-translate"></a><a href="https://arxiv.org/html/2609.13916v1">Cohere (submitted / maker-reported)</a>             3    3% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 62.9
+weighted average                                   = 62.8
 </pre>
 
 <sub>Licences: Solar Open 2 Technical Report ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Cohere ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

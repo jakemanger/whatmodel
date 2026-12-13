@@ -33,7 +33,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   17.3%  ▄▇█●▄▇▄▁▇▃·▁ beats 14/35  medium · avg 47%    3.4%  typical
 <a href="https://arxiv.org/html/2405.04324v1">CRUXEval-I</a>                           29.6%  ▃●█▃▃▅·▃▃▅·▅ beats 1/15   medium · avg 57%    3.3%  at its level
 <a href="https://arxiv.org/html/2405.04324v1">CRUXEval-O</a>                           32.1%  ▃·▃●█▅▃·▃▃▅▃ beats 3/15   medium · avg 54%    2.8%  blunt · at its level
-<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>    4.4%  ▁·●▁▄██▄█▁▅▅ beats 1/35   medium · avg 52%    2.6%  sharp
+<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>    4.4%  ▁·●▁▄██▄█▁▅▅ beats 1/35   medium · avg 53%    2.6%  sharp
 </pre>
 
 </details>

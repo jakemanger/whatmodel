@@ -36,7 +36,7 @@ test          result  vs the others in its run  difficulty        counts  why
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               57.9%  ▂▂▂▂·▅·▃▂█▃● beats 17/18  medium · avg 61%     22%  sharp · at its level
 <a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         73.5%  ▁···▁··▃▁▅▅● beats 17/18  easy · avg 75%       21%  at its level
-<a href="https://arxiv.org/html/2212.13138v1">MedQA USMLE 4-option (few-shot pr…</a>   60.3%  ▄······▄▄▄·● beats 5/5    medium · avg 59%     12%  at its level
+<a href="https://arxiv.org/html/2212.13138v1">MedQA USMLE 4-option (few-shot pr…</a>   60.3%  ▄······▄▄▄·● beats 5/5    medium · avg 59%     11%  at its level
 <a href="https://arxiv.org/html/2212.13138v1">MedMCQA (few-shot prompted) (make…</a>   56.5%  ▄·····▄··█·● beats 5/5    medium · avg 56%     10%  at its level
 <a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   67.8%  ▂··▂·▂▄▄·██● beats 17/18  medium · avg 62%    7.7%  at its level
 <a href="https://arxiv.org/html/2212.13138v1">PubMedQA (few-shot prompted) (mak…</a>   79.0%  ▄·······▄▄▄● beats 5/5    medium · avg 75%    2.8%  at its level · noisy

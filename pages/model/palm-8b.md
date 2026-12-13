@@ -6,7 +6,7 @@
 
 Google · released 2022-04 · 8.63B params · proprietary
 
-**score 25.5** ±0.7 · comparison only: no current run option verified · from 51 benchmark results across 6 sources · † no independently run results verified
+**score 25.6** ±0.7 · comparison only: no current run option verified · from 51 benchmark results across 6 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -52,7 +52,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               30.8%  ▂●▂▂·▅·▃▂█▃▃ beats 1/18    medium · avg 61%        1.1%  sharp · too hard for it
 <a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   25.0%  ▂··▂·▂▄●·███ beats 6/18    medium · avg 62%        1.1%  typical
 <a href="https://arxiv.org/html/2201.11903v6">AQuA-RAT (maker)</a>                     21.7%  █▁·●▁·····▂▁ beats 8/12    medium · avg 49%        1.1%  sharp · too hard for it
-<a href="https://arxiv.org/html/2206.14858v2">MMLU-STEM (Minerva subset) (maker)</a>   22.0%  ●······▄▄·▄█ beats 0/5     medium · avg 63%        1.0%  sharp · too hard for it
+<a href="https://arxiv.org/html/2206.14858v2">MMLU-STEM (Minerva subset) (maker)</a>   22.0%  ●······▄▄·▄█ beats 0/5     medium · avg 63%        1.0%  too hard for it
 <a href="https://arxiv.org/html/2201.11903v6">StrategyQA (maker)</a>                   55.6%  █·····▅▃●▅▃█ beats 6/12    medium · avg 70%        1.0%  typical
 <a href="https://arxiv.org/html/2204.02311v5">SQuAD 2.0 (prompted, F1) (maker)</a>     56.4%  ▃▃···▃▃●▃▃▃▃ beats 5/10    very easy · avg 85%     1.0%  at its level · small run
 <a href="https://arxiv.org/html/2212.13138v1">MedMCQA (few-shot prompted) (make…</a>   26.7%  ●·····▄··█·█ beats 0/5     medium · avg 56%        1.0%  too hard for it
@@ -98,7 +98,7 @@ source                                    results  share of the score
 <a name="paper-2212.13138v1"></a><a href="https://arxiv.org/html/2212.13138v1">Large Language Models Encode Clinical K…</a>        3    2% ▇
 <a name="acl-2023-eacl-main-7"></a><a href="https://aclanthology.org/2023.eacl-main.7.pdf">WinoDict: Probing language models for i…</a>        1    1% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 25.5
+weighted average                                   = 25.6
 </pre>
 
 <sub>Licences: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models ([CC BY 4.0](../../licenses/paper-2201.11903v6-CC-BY-4-0.txt)) · PaLM: Scaling Language Modeling with Pathways ([CC BY 4.0](../../licenses/paper-2204.02311v5-CC-BY-4-0.txt)) · Scaling Instruction-Finetuned Language Models ([CC BY 4.0](../../licenses/paper-2210.11416v5-CC-BY-4.0.txt)) · Solving Quantitative Reasoning Problems with Language Models ([CC BY 4.0](../../licenses/paper-2206.14858v2-CC-BY-4-0.txt)) · Large Language Models Encode Clinical Knowledge ([CC BY 4.0](../../licenses/paper-2212.13138v1-CC-BY-4-0.txt)) · WinoDict: Probing language models for in-context word acquisition ([CC BY 4.0](../../licenses/acl-2023-eacl-main-7-CC-BY-4-0.txt))</sub>

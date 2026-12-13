@@ -45,10 +45,10 @@ test                                result  vs the others in its run  difficulty
 <a href="https://aclanthology.org/2023.emnlp-main.927.pdf">DMath (English) few-shot CoT accu…</a>    8.2%  ●·▄······▄·▄ beats 0/4    medium · avg 65%       3.7%  typical
 <a href="https://arxiv.org/html/2204.06745v1">OpenBookQA</a>                           29.0%  ▅·······●··▃ beats 3/5    hard · avg 50%         3.4%  too hard for it
 <a href="https://huggingface.co/EleutherAI/gpt-j-6b/blob/47e169305d2e8376be1d31e765533382721b2cc1/README.md">PIQA</a>                                 77.9%  █··▃··▃▃·●·▃ beats 6/7    easy · avg 88%         3.2%  blunt · at its level · several runs
-<a href="https://arxiv.org/html/2204.06745v1">ARC Easy</a>                             68.2%  ▄···▄··●·▄·▄ beats 3/5    easy · avg 87%         2.6%  blunt · at its level
+<a href="https://arxiv.org/html/2204.06745v1">ARC Easy</a>                             68.2%  ▄···▄··●·▄·▄ beats 3/5    easy · avg 88%         2.6%  blunt · at its level
 <a href="https://arxiv.org/html/2204.06745v1">SciQ</a>                                 91.8%  ██····█●█··█ beats 3/5    very easy · avg 98%    2.3%  blunt
 <a href="https://arxiv.org/html/2204.06745v1">ANLI Round 1 (prompted)</a>              32.5%  ●··▂·······▂ beats 0/5    hard · avg 47%         2.1%  sharp · too hard for it · noisy
-<a href="https://aclanthology.org/2023.emnlp-main.522.pdf">MMLU</a>                                 27.1%  ▁▁●▁▁▂▂▅█▇▆▄ beats 9/223  medium · avg 73%       2.0%  typical
+<a href="https://aclanthology.org/2023.emnlp-main.522.pdf">MMLU</a>                                 27.1%  ▁▁●▁▁▂▂▅█▇▆▄ beats 9/224  medium · avg 73%       2.0%  typical
 <a href="https://arxiv.org/html/2204.06745v1">ANLI Round 3 (prompted)</a>              35.3%  ▃······●█··▃ beats 1/5    hard · avg 44%         1.5%  too hard for it
 <a href="https://arxiv.org/html/2204.06745v1">QA4MRE 2013 (harness)</a>                37.7%  ▄····▄█●···▄ beats 4/5    medium · avg 57%       1.3%  blunt
 <a href="https://arxiv.org/html/2204.06745v1">ANLI Round 2 (prompted)</a>              33.8%  █●·███·····█ beats 1/5    very hard · avg 43%    1.3%  too hard for it · noisy

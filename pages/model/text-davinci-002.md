@@ -83,7 +83,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="paper-2201.11903v6"></a><a href="https://arxiv.org/html/2201.11903v6">Chain-of-Thought Prompting Elicits Reas…</a>        9   41% ▇▇▇▇▇
+<a name="paper-2201.11903v6"></a><a href="https://arxiv.org/html/2201.11903v6">Chain-of-Thought Prompting Elicits Reas…</a>        9   40% ▇▇▇▇▇
 <a name="acl-2023-acl-long-830"></a><a href="https://aclanthology.org/2023.acl-long.830.pdf">Large Language Models Are Reasoning Tea…</a>        5   11% ▇
 <a name="paper-2210.11416v5"></a><a href="https://arxiv.org/html/2210.11416v5">Scaling Instruction-Finetuned Language …</a>        4    9% ▇
 <a name="acl-2023-ijcnlp-main-20"></a><a href="https://aclanthology.org/2023.ijcnlp-main.20.pdf">Faithful Chain-of-Thought Reasoning</a>             3    8% ▇

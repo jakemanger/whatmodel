@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄●▇▅▅▃▃▁▁▁   #253 of 371*    6.5%      1
+agent tasks         ▁▁▃●▇▅▅▃▃▁▁▁   #253 of 371*    6.5%      1
 coding              ▁▁▁▂▅▆█●▆▃▃▁   #220 of 554*    8.1%      1
 chat &amp; writing      ▁▁▁▃▅▄▇█▇●█▃   #157 of 483*     11%      1
 math                ▁▁▃▆█●▆█▄▁▁▁   #237 of 559*     36%      2
-vision &amp; documents  ▁▁▂▃▂▃▅●▆▇█▄   #125 of 194*    8.1%      1
+vision &amp; documents  ▁▁▂▃▂▃▅●▆▇█▄   #125 of 194*    8.2%      1
 </pre>
 
 <details><summary>agent tasks · #253 of 371 · 6.5% of its score</summary>
@@ -51,7 +51,7 @@ Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1387.2  ▁▁▁▂▃▃▃▆▆●█▃ beats 228/394  avg 1264       11%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1387.2  ▁▁▁▂▃▃▃▆▆●█▃ beats 228/394  avg 1265       11%  blunt
 </pre>
 
 </details>
@@ -63,18 +63,18 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md) h
 <pre>
 test                      result  vs the others in its run   difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>               81.6%  ▂▂▅▆▄█▆●▅▂▃▄ beats 66/92   hard · avg 30%           23%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   32.2%  ▃▃▄▃▃●▆▆█▄▃█ beats 68/223  very hard · avg 7.5%     14%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   32.2%  ▃▃▄▃▃●▆▆█▄▃█ beats 68/223  very hard · avg 7.6%     14%  sharp · at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #125 of 194 · 8.1% of its score</summary>
+<details><summary>vision &amp; documents · #125 of 194 · 8.2% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5 nano](gpt-5-nano.md) here, though they rank higher overall. Trails [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [Qwen3-VL 30B-A3B Thinking](qwen3-vl-30b-a3b-thinking.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1155.3  ▁▁▂▂▂▂▃●▅▆██ beats 52/156  avg 1067      8.1%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1155.3  ▁▁▂▂▂▂▃●▅▆██ beats 52/156  avg 1068      8.2%  blunt
 </pre>
 
 </details>

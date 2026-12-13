@@ -24,8 +24,8 @@ math    ▁▁▃▆█●▆█▄▁▁▁   #299 of 559     21%      3
 
 <pre>
 test               result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2204.02311v5">HumanEval (maker)</a>   26.2%  ▁▁▁▁▂●▆▆█▅▂▁ beats 39/209  medium · avg 47%    1.8%  sharp · at its level
-<a href="https://arxiv.org/html/2204.02311v5">MBPP (maker)</a>        36.8%  ▁▁▁●▅█▆▆▄▁▂▁ beats 14/92   medium · avg 51%    0.8%  at its level · small run
+<a href="https://arxiv.org/html/2204.02311v5">HumanEval (maker)</a>   26.2%  ▁▁▁▁▂●▆▆█▅▂▁ beats 39/210  medium · avg 48%    1.8%  sharp · at its level
+<a href="https://arxiv.org/html/2204.02311v5">MBPP (maker)</a>        36.8%  ▁▁▁●▅█▆▆▄▁▂▁ beats 14/93   medium · avg 51%    0.8%  at its level · small run
 </pre>
 
 </details>
@@ -55,15 +55,15 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         71.3%  ▁···▁··▃▁▅▅● beats 15/18    easy · avg 75%          4.5%  at its level · several runs
 <a href="https://arxiv.org/html/2201.11903v6">MAWPS (CoT-paper union) (maker)</a>      93.3%  ▅▃█···▅·▃▃▃● beats 12/12    very easy · avg 94%     4.3%  sharp
 <a href="https://arxiv.org/html/2203.11171v4">ARC Challenge (maker)</a>                85.2%  ▄▁▂▂▄▇█▅▂●▁▁ beats 133/145  easy · avg 86%          3.8%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2201.11903v6">BIG-bench Sports Understanding (m…</a>   80.5%  █·····▃·▁·▄● beats 12/12    medium · avg 81%        2.4%  sharp · at its level
 <a href="https://aclanthology.org/2023.eacl-main.7.pdf">WinoGrande (maker)</a>                   80.1%  ▄····▄··▄·█● beats 6/6      easy · avg 85%          2.4%  at its level · several runs
+<a href="https://arxiv.org/html/2201.11903v6">BIG-bench Sports Understanding (m…</a>   80.5%  █·····▃·▁·▄● beats 12/12    medium · avg 81%        2.4%  sharp · at its level
 <a href="https://arxiv.org/html/2204.02311v5">Natural Questions (closed book) (…</a>   21.2%  ▂▁▁▁▂▄▄▃▅●▅▁ beats 43/68    hard · avg 33%          2.0%  at its level · several runs
 <a href="https://arxiv.org/html/2204.02311v5">TriviaQA (maker)</a>                     76.9%  ▁▁▂▂▄▄▃▆▅█●▃ beats 75/82    easy · avg 80%          1.8%  several runs
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Date Understanding (mak…</a>   49.0%  ▃·▅·▅▃▅·▃▃·● beats 11/12    medium · avg 53%        1.7%  at its level
 <a href="https://arxiv.org/html/2204.02311v5">BoolQ (maker)</a>                        88.0%  ▁····▁▂█▆▅▆● beats 97/103   easy · avg 90%          1.4%  several runs
-<a href="https://arxiv.org/html/2206.14858v2">MMLU-STEM (Minerva subset) (maker)</a>   58.7%  ▄······▄▄·▄● beats 4/5      medium · avg 63%        1.4%  sharp · at its level
 <a href="https://arxiv.org/html/2201.11903v6">StrategyQA (maker)</a>                   68.6%  █·····▅▃▃▅▃● beats 12/12    medium · avg 70%        1.4%  at its level · several runs
-<a href="https://arxiv.org/html/2212.13138v1">MedQA USMLE 4-option (few-shot pr…</a>   58.9%  ▄······▄▄▄·● beats 4/5      medium · avg 59%        1.3%  at its level
+<a href="https://arxiv.org/html/2206.14858v2">MMLU-STEM (Minerva subset) (maker)</a>   58.7%  ▄······▄▄·▄● beats 4/5      medium · avg 63%        1.4%  at its level
+<a href="https://arxiv.org/html/2212.13138v1">MedQA USMLE 4-option (few-shot pr…</a>   58.9%  ▄······▄▄▄·● beats 4/5      medium · avg 59%        1.2%  at its level
 <a href="https://arxiv.org/html/2204.02311v5">ANLI Round 1 (prompted) (maker)</a>      48.4%  █▁▃·▃·▄·▃··● beats 16/16    hard · avg 51%          1.1%  sharp · small run
 <a href="https://arxiv.org/html/2212.13138v1">MedMCQA (few-shot prompted) (make…</a>   54.5%  ▄·····▄··█·● beats 4/5      medium · avg 56%        1.1%  at its level
 <a href="https://arxiv.org/html/2204.02311v5">HellaSwag (maker)</a>                    83.4%  ▁▁▁▂▂▂▄▆██●▂ beats 122/137  easy · avg 87%          1.0%  several runs

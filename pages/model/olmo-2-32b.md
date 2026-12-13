@@ -6,7 +6,7 @@
 
 Ai2 · released 2025-03 · 32.2B params · apache-2.0
 
-**score 49.7** ±1.2 · #394 of 760 · from 14 benchmark results across 5 sources
+**score 49.7** ±1.2 · #393 of 760 · from 14 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,7 +26,7 @@ Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1251.7  ▁▁▁▂▃▃●▆▆▇█▃ beats 93/394  avg 1264             13%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1251.7  ▁▁▁▂▃▃●▆▆▇█▃ beats 93/394  avg 1265             13%  blunt
 <a href="https://arxiv.org/html/2501.00656v3">AlpacaEval 2 length-controlled (m…</a>   42.8%  ▃▃·▁▁█●▅·▁·▁ beats 16/22   medium · avg 41%     10%  sharp · at its level
 <a href="https://arxiv.org/html/2501.00656v3">IFEval prompt-level loose (maker)</a>    85.6%  ▁▃▁▃▁▄▁▁█●▃▁ beats 18/22   easy · avg 79%      2.9%  typical
 </pre>
@@ -39,7 +39,7 @@ Beats [Athene-70B](athene-70b.md) here, though they rank higher overall. Trails 
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2501.00656v3">MATH (subset unspecified) (maker)</a>    49.7%  ▃▃█●▂▆·····▁ beats 13/22  medium · avg 59%       8.6%  at its level · several runs
+<a href="https://arxiv.org/html/2501.00656v3">MATH (subset unspecified) (maker)</a>    49.7%  ▃▃█●▂▆·····▁ beats 13/22  medium · avg 59%       8.5%  at its level · several runs
 <a href="https://arxiv.org/html/2501.00656v3">GSM8K (maker)</a>                        87.6%  ▂▃··▃▂▅█●▃▂▃ beats 16/22  very easy · avg 88%    7.7%  sharp
 <a href="https://huggingface.co/allenai/Olmo-3.1-32B-Think/blob/832c3f543499af8fe68b88359501de9cb7840544/README.md">OMEGA (math generalisation) (make…</a>    9.8%  ●···▃▃···▃▃█ beats 1/8    hard · avg 24%         3.1%  typical
 </pre>

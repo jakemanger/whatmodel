@@ -6,7 +6,7 @@
 
 Meta · released 2026-12 · proprietary
 
-**score 76.0** ±0.6 · #26 of 760 · from 11 benchmark results across 3 sources
+**score 75.9** ±0.6 · #26 of 760 · from 11 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,19 +16,19 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▇▆▆▄●▂▁▁   #26 of 330*     10%      2
+agent tasks  ▁▁▄█▇▅▅▄●▂▁▁   #26 of 330*     11%      2
 coding       ▁▁▁▃▅▇█▇▆▄●▁   #27 of 484*    7.0%      1
-math         ▁▁▃▅█▆▅█▄●▁▁    #23 of 459     48%      3
+math         ▁▁▃▅█▆▅█▄●▁▁    #23 of 459     47%      3
 </pre>
 
-<details><summary>agent tasks · #26 of 330 · 10% of its score</summary>
+<details><summary>agent tasks · #26 of 330 · 11% of its score</summary>
 
 Beats [Muse Wonder](muse-wonder.md), [GPT-5.5](gpt-5-5.md) here, though they rank higher overall. Trails [Claude Opus 4.8](claude-opus-4-8.md), [Qwen4-Max](qwen4-max.md) here, though they rank lower overall.
 
 <pre>
 test                                    result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0251 IPS  ▁▁▁▃▄█●▂▂▁▁▁ beats 53/76  avg -0.489 IPS    9.1%  sharp
-<a href="https://research.meta.ai/blog/muse-ember-1-1">OSWorld 2.1 (partial score) (make…</a>       75.7%  █·██·●··████ beats 3/7    hard · avg 31%    1.3%  at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0251 IPS  ▁▁▁▃▄█●▂▂▁▁▁ beats 53/77  avg -0.492 IPS    9.4%  sharp
+<a href="https://research.meta.ai/blog/muse-ember-1-1">OSWorld 2.1 (partial score) (make…</a>       75.7%  █·██·●··████ beats 3/7    hard · avg 32%    1.3%  at its level
 </pre>
 
 </details>
@@ -39,12 +39,12 @@ Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Fable 5](claude-fable-5.md), [Muse 
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1645.5  ▁▂▃▂▅█▄▆█●▂▂ beats 121/147  avg 1005      7.0%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1645.5  ▁▂▃▂▅█▄▆█●▂▂ beats 121/147  avg 1006      7.0%  sharp
 </pre>
 
 </details>
 
-<details><summary>math · #23 of 459 · 48% of its score</summary>
+<details><summary>math · #23 of 459 · 47% of its score</summary>
 
 Beats [GPT-5.4 Pro](gpt-5-4-pro.md), [Kimi K3.1 Pro](kimi-k3-1-pro.md), [Hy4](hy4.md) here, though they rank higher overall. Trails [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank lower overall.
 
@@ -52,7 +52,7 @@ Beats [GPT-5.4 Pro](gpt-5-4-pro.md), [Kimi K3.1 Pro](kimi-k3-1-pro.md), [Hy4](hy
 test                       result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      65.8%  ▁▂▁▂█▆●▃▂▁▁▁ beats 62/84    very hard · avg 0.0%     29%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   80.0%  ▁··▁▁▂▄▄█●▄▃ beats 78/102   very hard · avg 1.4%     18%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    99.7%  ▃▃▄▃▃▃▆▆█▄▃● beats 203/223  very hard · avg 7.5%    0.3%  sharp · maxed out · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    99.7%  ▃▃▄▃▃▃▆▆█▄▃● beats 203/223  very hard · avg 7.6%    0.3%  sharp · maxed out · noisy
 </pre>
 
 </details>
@@ -80,7 +80,7 @@ source                                    results  share of the score
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   16% ▇▇
 <a name="first-party-meta-scores"></a><a href="https://research.meta.ai/blog/muse-ember-1-1">Meta vendor-reported benchmark scores f…</a>        1    1% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 76.0
+weighted average                                   = 75.9
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

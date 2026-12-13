@@ -6,7 +6,7 @@
 
 Shanghai AI Laboratory (InternLM) · released 2024-06 · 7.74B params · other
 
-**score 49.2** ±1.6 · #404 of 760 · from 7 benchmark results across 2 sources
+**score 49.1** ±1.6 · #406 of 760 · from 7 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B I
 
 <pre>
 test                               result  vs the others in its run    difficulty           counts  why
-<a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">GSM8K (maker)</a>                       86.0%  ▂▂▂▂▃▄▅▇█●█▅ beats 159/215  very easy · avg 88%     23%  sharp
+<a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">GSM8K (maker)</a>                       86.0%  ▂▂▂▁▃▄▅▆█●▇▅ beats 160/216  very easy · avg 88%     23%  sharp
 <a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">MATH (subset unspecified) (maker)</a>   60.1%  ▂▄▃▃█●▅▅▃▃▄▁ beats 35/82    medium · avg 58%        14%  at its level
 </pre>
 
@@ -36,7 +36,7 @@ test                               result  vs the others in its run    difficult
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">BIG-Bench Hard (maker)</a>               71.6%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 121/156  medium · avg 73%     20%  sharp · at its level · small run
-<a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">MMLU (maker)</a>                         72.8%  ▁▁▁▁▁▂▂▅█●▆▄ beats 152/223  easy · avg 77%       18%  at its level
+<a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">MMLU (maker)</a>                         72.8%  ▁▁▁▁▁▂▂▅█●▆▄ beats 153/224  easy · avg 77%       18%  at its level
 <a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">GPQA (subset unspecified) (maker)</a>    38.4%  ▂▁▂▂▄▃●▃▅█▃▃ beats 36/108   hard · avg 39%       14%  sharp
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   69.2%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 159/276  medium · avg 72%    6.2%  at its level · noisy
 <a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">CMMLU (maker)</a>                        78.0%  ▄·▄···●·▆▆▆▄ beats 5/18     medium · avg 74%    4.3%  at its level · noisy
@@ -53,7 +53,7 @@ source                                    results  share of the score
 <a name="internlm-github-model-cards"></a><a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">InternLM GitHub repository model cards …</a>        6   93% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="open-pt-llm-leaderboard"></a><a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open Portuguese LLM Leaderboard</a>                 1    6% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 49.2
+weighted average                                   = 49.1
 </pre>
 
 <sub>Licences: InternLM GitHub repository model cards ([Apache-2.0](https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/LICENSE)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt))</sub>

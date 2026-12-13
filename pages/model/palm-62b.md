@@ -24,8 +24,8 @@ math    ▁▁▃▆●▇▆█▄▁▁▁   #409 of 559     18%      3
 
 <pre>
 test               result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2204.02311v5">HumanEval (maker)</a>   15.9%  ▁▁▁▁●▂▆▆█▅▂▁ beats 27/209  medium · avg 47%    1.7%  sharp
-<a href="https://arxiv.org/html/2204.02311v5">MBPP (maker)</a>        21.4%  ▁●▁▃▅█▆▆▄▁▂▁ beats 3/92    medium · avg 51%    0.9%  at its level · small run
+<a href="https://arxiv.org/html/2204.02311v5">HumanEval (maker)</a>   15.9%  ▁▁▁▁●▂▆▆█▅▂▁ beats 27/210  medium · avg 48%    1.7%  sharp
+<a href="https://arxiv.org/html/2204.02311v5">MBPP (maker)</a>        21.4%  ▁●▁▃▅█▆▆▄▁▂▁ beats 3/93    medium · avg 51%    0.9%  at its level · small run
 </pre>
 
 </details>
@@ -62,7 +62,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2204.02311v5">Natural Questions (closed book) (…</a>   18.1%  ▂▁▁▁▂▄▄▃●█▅▁ beats 40/68    hard · avg 33%          2.0%  several runs
 <a href="https://arxiv.org/html/2204.02311v5">ARC Challenge (maker)</a>                52.5%  ▄▁▂▂▄▇●▅▂▃▁▁ beats 91/145   medium · avg 67%        1.6%  sharp · at its level · small run · seve…
 <a href="https://arxiv.org/html/2204.02311v5">HellaSwag (maker)</a>                    79.7%  ▁▁▁▂▂▂▄▆█●▄▂ beats 110/137  easy · avg 87%          1.5%  at its level · several runs
-<a href="https://arxiv.org/html/2206.14858v2">MMLU-STEM (Minerva subset) (maker)</a>   39.1%  ▄······▄●·▄█ beats 2/5      medium · avg 63%        1.4%  sharp
+<a href="https://arxiv.org/html/2206.14858v2">MMLU-STEM (Minerva subset) (maker)</a>   39.1%  ▄······▄●·▄█ beats 2/5      medium · avg 63%        1.4%  typical
 <a href="https://arxiv.org/html/2212.13138v1">MedQA USMLE 4-option (few-shot pr…</a>   40.9%  ▄······▄●▄·█ beats 2/5      medium · avg 59%        1.2%  typical
 <a href="https://arxiv.org/html/2204.02311v5">ANLI Round 1 (prompted) (maker)</a>      36.4%  █▁▃·▃·●·▃··▁ beats 13/16    hard · avg 51%          1.2%  sharp · small run
 <a href="https://arxiv.org/html/2212.13138v1">MedMCQA (few-shot prompted) (make…</a>   43.4%  ▄·····▄··●·█ beats 2/5      medium · avg 56%        1.1%  typical

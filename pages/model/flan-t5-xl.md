@@ -25,7 +25,7 @@ Beats [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher 
 
 <pre>
 test          result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2305.17306v1">GSM8K</a>          13.5%  ▂▂▂▂●▄▅▇███▅ beats 40/215  medium · avg 51%     17%  sharp · several runs
+<a href="https://arxiv.org/html/2305.17306v1">GSM8K</a>          13.5%  ▂▂▂▁●▄▅▆██▇▅ beats 40/216  medium · avg 51%     17%  sharp · several runs
 <a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    1.9%  ▆·●·▄▂▂▂▂█▄▆ beats 3/18    medium · avg 49%    6.9%  sharp
 </pre>
 
@@ -41,7 +41,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://aclanthology.org/2023.findings-emnlp.504.pdf">POSQA general (yes/no) size quest…</a>   58.0%  █···█·····█● beats 3/3    medium · avg 68%       3.3%  typical
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS QuALITY (zero-shot ac…</a>   69.6%  ▃····▃·▃▃●▅▅ beats 6/10   easy · avg 82%         2.6%  at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS Qasper (zero-shot F1)</a>    46.6%  ▂▂··▂·▂··●█▄ beats 4/10   medium · avg 56%       2.3%  blunt · at its level
-<a href="https://aclanthology.org/2023.emnlp-main.483.pdf">SciTab 3-class claim verification…</a>   38.0%  █···▄▄·▄▄●·▄ beats 6/7    medium · avg 51%       2.0%  blunt · at its level
+<a href="https://aclanthology.org/2023.emnlp-main.483.pdf">SciTab 3-class claim verification…</a>   38.0%  █···▄▄·▄▄●·▄ beats 6/7    medium · avg 52%       2.0%  blunt · at its level
 <a href="https://aclanthology.org/2023.acl-long.550.pdf">CSK-PN boolean commonsense QA (10…</a>   81.4%  ▃·▃·····▃●▃█ beats 3/7    easy · avg 87%         1.9%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.782.pdf">BIG-Bench Hard, 27 subsets, zero-…</a>   37.1%  █····█··●··█ beats 2/3    medium · avg 57%       1.8%  blunt · at its level
 <a href="https://aclanthology.org/2023.acl-long.136.pdf">PopQA</a>                                11.3%  ▁▂●▃▃█▂█▆▅▁▆ beats 3/40   hard · avg 32%         1.5%  typical

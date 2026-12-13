@@ -29,7 +29,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   43.3%  ▁·▂▁▂▆▅●▄▄▁▂ beats 22/35  medium · avg 62%     13%  at its level
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">HumanEval (maker)</a>                    40.2%  █···█·███··● beats 5/5    medium · avg 62%     12%  sharp · at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   20.7%  ▄▇█▃●▇▄▁▇▃·▁ beats 16/35  medium · avg 47%    8.3%  at its level
-<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   14.3%  ▁·▁▁▄█●▄█▁▅▅ beats 14/35  medium · avg 52%    7.9%  sharp · at its level
+<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   14.3%  ▁·▁▁▄█●▄█▁▅▅ beats 14/35  medium · avg 53%    7.9%  sharp · at its level
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">MBPP (maker)</a>                         60.7%  ▄··▄·▄··█··● beats 5/5    easy · avg 70%      4.2%  at its level
 <a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-I</a>                           39.3%  ▁··▁▅▂●▇▁··▁ beats 10/22  medium · avg 53%    2.8%  at its level
 <a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-O</a>                           40.5%  ▁·▂▃▁●▁▂···▁ beats 11/22  medium · avg 51%    2.7%  blunt · at its level
@@ -56,7 +56,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">ARC Challenge (maker)</a>                59.7%  ▄···▄···█▄·● beats 5/5      easy · avg 78%         8.5%  sharp · at its level
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">MMLU (maker)</a>                         70.6%  ▄····▄▄·▄··● beats 5/5      easy · avg 83%         8.1%  at its level
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">WinoGrande (maker)</a>                   77.2%  █··█·█·█●··█ beats 4/5      easy · avg 86%         4.5%  at its level
-<a href="https://arxiv.org/html/2401.04088v1#S3.T2">Natural Questions (closed book) (…</a>   30.6%  █·····▄▄▄··● beats 5/5      medium · avg 42%       4.4%  at its level
+<a href="https://arxiv.org/html/2401.04088v1#S3.T2">Natural Questions (closed book) (…</a>   30.6%  █·····▄▄▄··● beats 5/5      medium · avg 42%       4.5%  at its level
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">TriviaQA (maker)</a>                     71.5%  █···██··█·●█ beats 4/5      easy · avg 83%         3.8%  at its level
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">HellaSwag (maker)</a>                    84.4%  █···██···█●█ beats 4/5      very easy · avg 91%    3.0%  typical
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   67.9%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 141/276  medium · avg 72%       1.8%  at its level · noisy

@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 coding          ▁▁▁▃●▇█▇▆▄▄▁    #389 of 484     18%      6
-chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #357 of 411*    9.1%      2
+chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #357 of 411*    9.2%      2
 math            ▁▁▃●█▆▅█▄▂▁▁   #393 of 459*     16%      2
 </pre>
 
@@ -37,13 +37,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #357 of 411 · 9.1% of its score</summary>
+<details><summary>chat &amp; writing · #357 of 411 · 9.2% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md), [LFM2 350M](lfm2-350m.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1156.8  ▁▁▁▂●▃▃▆▆▇█▃ beats 45/394  avg 1264          6.3%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1156.8  ▁▁▁▂●▃▃▆▆▇█▃ beats 45/394  avg 1265          6.3%  blunt
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">IFEval (aggregation unspecified) …</a>   46.1%  ▄····█·●··██ beats 3/7     easy · avg 66%    2.8%  at its level
 </pre>
 

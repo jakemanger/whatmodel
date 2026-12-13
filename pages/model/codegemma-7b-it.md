@@ -6,7 +6,7 @@
 
 Google · released 2024-03 · 8.54B params · gemma
 
-**score 43.7** ±0.6 · #524 of 760 · from 10 benchmark results across 4 sources
+**score 43.7** ±0.6 · #523 of 760 · from 10 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -30,8 +30,8 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   41.6%  ▁·▂▁▂▆▅●▄▄▁▂ beats 21/35  medium · avg 62%    7.4%  at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                56.9%  ▁···▁▁▂▅●█▆▂ beats 33/75  easy · avg 67%      5.2%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   38.4%  ▄▇█▃▄▇▄▁●▃·▁ beats 30/35  medium · avg 47%    4.9%  at its level
-<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   45.8%  ▁·▁▁▄██▄█▁●▅ beats 31/35  medium · avg 52%    4.8%  sharp · at its level
-<a href="https://arxiv.org/html/2406.11409v2">MBPP (maker)</a>                         54.2%  ▁▁▁▃▅●▆▆▄▁▂▁ beats 45/92  easy · avg 72%      2.2%  at its level
+<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   45.8%  ▁·▁▁▄██▄█▁●▅ beats 31/35  medium · avg 53%    4.8%  sharp · at its level
+<a href="https://arxiv.org/html/2406.11409v2">MBPP (maker)</a>                         54.2%  ▁▁▁▃▅●▆▆▄▁▂▁ beats 45/93  easy · avg 72%      2.2%  at its level
 </pre>
 
 </details>

@@ -41,8 +41,8 @@ Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   78.0%  ▂▁▁▅█▅▄▃▃●▃▁ beats 51/60    medium · avg 49%    9.3%  sharp · at its level
-<a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1255.0  ▂▁▂▁▃▇█▆▇▄●▂ beats 90/95    avg 1192            3.8%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1313.3  ▁▁▁▂▃▃▃●▆▇█▃ beats 142/394  avg 1264            3.5%  blunt
+<a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1255.0  ▂▁▂▁▃▇█▆▇▄●▂ beats 90/95    avg 1193            3.8%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1313.3  ▁▁▁▂▃▃▃●▆▇█▃ beats 142/394  avg 1265            3.5%  blunt
 </pre>
 
 </details>
@@ -68,7 +68,7 @@ test                                          result  vs the others in its run  
 <a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>                              65.1%  ▂▂▃▄▄█▁▄▅▃▁● beats 41/42   medium · avg 53%        11%  at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                                   42.3%  ▁▁▁▁▂●▅▄▅██▃ beats 45/236  hard · avg 39%         6.8%  sharp · at its level
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">GPQA Diamond (simple-evals) (make…</a>             41.4%  ●▃▃█·▃▃▅▃▃▃▅ beats 1/16    hard · avg 40%         6.4%  sharp · at its level
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  52.2775 WB-Score  ▁·▁▁·▃█▄▇▆●▆ beats 42/52   avg 43.868 WB-Score    4.4%  sharp
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  52.2775 WB-Score  ▁·▁▁·▃█▄▇▆●▆ beats 42/52   avg 43.910 WB-Score    4.4%  sharp
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">MMLU (simple-evals, zero-shot CoT…</a>             85.4%  ▂▂·●▄▄▂·█▂·▂ beats 4/16    easy · avg 80%         3.3%  typical
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">DROP F1, 3-shot (simple-evals) (m…</a>             81.5%  ▂▂▄▆●█·▂···▄ beats 7/16    easy · avg 78%         0.4%  blunt
 </pre>

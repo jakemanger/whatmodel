@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-10 · 2.13B params · apache-2.0
 
-**score 44.2** ±0.6 · #513 of 760 · from 41 benchmark results across 5 sources
+**score 44.1** ±0.6 · #514 of 760 · from 41 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄●▇▆▆▄▄▂▁▁   #264 of 330*    1.9%      1
+agent tasks         ▁▁▄●▇▅▅▄▄▂▁▁   #264 of 330*    1.9%      1
 coding              ▁▁▁●▅▇█▇▆▄▄▁   #441 of 484*    2.5%      1
 chat &amp; writing      ▁▁▁▄▆▄●█▇▇█▄   #295 of 411*    4.2%      1
 math                ▁▁▃▅●▆▅█▄▂▁▁   #324 of 459*    9.1%      2
@@ -51,7 +51,7 @@ Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=23">IFEval (aggregation unspecified) …</a>   68.2%  ●··▃···██▅▃▃ beats 0/11   easy · avg 77%    4.2%  at its level · several runs
+<a href="https://arxiv.org/pdf/2511.21631v2#page=23">IFEval (aggregation unspecified) …</a>   68.2%  ●··▃···██▅▃▃ beats 0/11   easy · avg 78%    4.2%  at its level · several runs
 </pre>
 
 </details>
@@ -101,14 +101,14 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=23">MMLU-Pro (maker)</a>                     49.0%  ●·▄·▄▄▄▄█▄██ beats 0/12   medium · avg 64%    9.2%  at its level · several runs
+<a href="https://arxiv.org/pdf/2511.21631v2#page=23">MMLU-Pro (maker)</a>                     49.0%  ●·▄·▄▄▄▄█▄██ beats 0/12   medium · avg 64%    9.3%  at its level · several runs
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">MMLU-Redux (maker)</a>                   66.5%  ●··▃·▃·█▃▅▃▅ beats 0/11   easy · avg 80%      6.6%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">GPQA (subset unspecified) (maker)</a>    42.0%  ▂····●·▂▂█▆█ beats 1/14   hard · avg 50%      4.6%  sharp
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">SuperGPQA (maker)</a>                    24.3%  ●··▄·▄▄▄█▄██ beats 0/11   medium · avg 38%    2.8%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">Video-MME (without subtitles) (ma…</a>   61.9%  ▃··●··▅█▃▃▅▃ beats 1/13   medium · avg 67%    2.5%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">AndroidWorld (maker)</a>                 36.4%  ●··▃▅▃▃▃▃▃·█ beats 0/11   medium · avg 43%    2.3%  at its level
 <a href="https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct/blob/fa548d9aa62c1220bfd21fc6cfc465f1bd2a1a40/README.md">MMLU</a>                                 63.0%  ▄·····▄▄··●█ beats 3/5    medium · avg 70%    2.3%  at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=18">LVBench (maker)</a>                      47.4%  ●··▃·▅▃▃·█·▃ beats 0/10   hard · avg 51%      2.0%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=18">LVBench (maker)</a>                      47.4%  ●··▃·▅▃▃·█·▃ beats 0/10   medium · avg 51%    2.0%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MVBench (maker)</a>                      61.7%  ●▂▂·▂█··▆▄·▂ beats 0/13   medium · avg 67%    1.0%  blunt · at its level
 <a href="https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct/blob/fa548d9aa62c1220bfd21fc6cfc465f1bd2a1a40/README.md">Multi-IF (aggregation unspecified)</a>   52.3%  ▄·▄··█●····▄ beats 4/5    medium · avg 58%    0.8%  at its level
 </pre>
@@ -127,7 +127,7 @@ source                                    results  share of the score
 <a name="paper-2608.17895v1-bear-bench"></a><a href="https://arxiv.org/html/2608.17895v1">BEAR-Bench: A Bilingual Enterprise and …</a>        1    1% ▇
 <a name="paper-2605.07492v2-puredocbench"></a><a href="https://arxiv.org/html/2605.07492v2">How Far Is Document Parsing from Solved…</a>        1    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 44.2
+weighted average                                   = 44.1
 </pre>
 
 <sub>Licences: CohereLabs/North-Micro-Vision-Instruct model card ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · ChartArena: Benchmarking Chart Parsing across Languages ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · BEAR-Bench: A Bilingual Enterprise and Academic Reasoning Benchmark for Multimodal Models ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · How Far Is Document Parsing from Solved? PureDocBench: A Source-Traceable Benchmark across Clean ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

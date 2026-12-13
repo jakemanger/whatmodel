@@ -35,7 +35,7 @@ test                  result  vs the others in its run  difficulty      counts  
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2206.14858v2">MMLU-STEM (Minerva subset) (maker)</a>   53.9%  ▄······▄▄·●█ beats 3/5    medium · avg 63%     23%  sharp · at its level
+<a href="https://arxiv.org/html/2206.14858v2">MMLU-STEM (Minerva subset) (maker)</a>   53.9%  ▄······▄▄·●█ beats 3/5    medium · avg 63%     23%  at its level
 <a href="https://arxiv.org/html/2206.14858v2">OCWCourses (Minerva) (maker)</a>         12.9%  ▄·····▄█··●▄ beats 4/5    hard · avg 16%       10%  typical
 </pre>
 

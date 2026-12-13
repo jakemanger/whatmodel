@@ -35,7 +35,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test           result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">GSM8K (maker)</a>    7.4%  ▂▂▂●▃▄▅▇███▅ beats 29/215  easy · avg 83%     36%  sharp · small run
+<a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">GSM8K (maker)</a>    7.4%  ▂▂▂●▃▄▅▆██▇▅ beats 29/216  easy · avg 83%     36%  sharp · small run
 </pre>
 
 </details>

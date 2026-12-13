@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●█▇▆▆▄▄▂▁▁   #316 of 330*     11%      1
+agent tasks     ▁▁●█▇▅▅▄▄▂▁▁   #316 of 330*     11%      1
 chat &amp; writing  ▁▁●▄▆▄▆█▇▇█▄   #403 of 411*     80%      2
 </pre>
 
@@ -37,8 +37,8 @@ Beats [Phi-2 (2.7B)](phi-2.md) here, though they rank higher overall. Trails [Ge
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>   946.0  ▂▁●▁▃▇█▆▇▄▂▂ beats 9/95   avg 1192       41%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1056.7  ▁▁●▂▃▃▃▆▆▇█▃ beats 8/394  avg 1264       39%  blunt
+<a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>   946.0  ▂▁●▁▃▇█▆▇▄▂▂ beats 9/95   avg 1193       41%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1056.7  ▁▁●▂▃▃▃▆▆▇█▃ beats 8/394  avg 1265       39%  blunt
 </pre>
 
 </details>

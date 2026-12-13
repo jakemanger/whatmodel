@@ -6,7 +6,7 @@
 
 Cognitive Computations · released 2023-12 · 46.7B params (12.9B active) · apache-2.0
 
-**score 45.0** ±0.8 · #494 of 760 · from 3 benchmark results across 1 source
+**score 45.0** ±0.8 · #493 of 760 · from 3 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄●▇▅▅▃▃▁▁▁   #283 of 371*     11%      2
+agent tasks  ▁▁▃●▇▅▅▃▃▁▁▁   #283 of 371*     11%      2
 </pre>
 
 <details><summary>agent tasks · #283 of 371 · 11% of its score</summary>
@@ -36,15 +36,15 @@ test                                result  vs the others in its run   difficult
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://arxiv.org/html/2508.21376v2#A8.T19">AHELM Speech Robust Bench (LibriS…</a>    4.9%  ▂·█··▆▄·▂▂·● beats 12/13    avg 32%                 22%  typical
-<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   81.9%  ▁▂▂▂▃█▃▆▅●▂▃ beats 85/95    easy · avg 65%          16%  typical
+<a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   81.9%  ▁▂▂▂▃█▃▆▅●▂▃ beats 85/95    easy · avg 66%          16%  typical
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   69.1%  ▂▄▂▃█▄▃▆▃●▂▂ beats 71/81    medium · avg 57%        13%  blunt · at its level
-<a href="https://arxiv.org/html/2508.21376v2#A8.T10">AHELM CoRe-Bench conversational a…</a>   73.7%  ▂·▄··▂▂·▄▂●▄ beats 8/13     medium · avg 53%       8.7%  typical
+<a href="https://arxiv.org/html/2508.21376v2#A8.T10">AHELM CoRe-Bench conversational a…</a>   73.7%  ▂·▄··▂▂·▄▂●▄ beats 8/13     medium · avg 53%       8.8%  typical
 <a href="https://arxiv.org/html/2508.21376v2#A8.T8">AHELM VoxCeleb2 same-speaker dete…</a>   52.7%  ▂·▂·▂●▂▄▄··▄ beats 4/13     very hard · avg 54%    7.5%  sharp · noisy
 <a href="https://arxiv.org/html/2508.21376v2#A8.T8">AHELM LibriSpeech transcription b…</a>    4.9%  ▃···▃·█▃▅▃●█ beats 10/13    avg 11%                5.6%  typical
 <a href="https://arxiv.org/html/2508.21376v2#A8.T11">AHELM MUStARD audio sarcasm detec…</a>   66.1%  ▂·······▆█▆● beats 13/13    very hard · avg 57%    5.2%  blunt
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   80.6%  ▃▁▁▁▁▁▁▁▂█●▁ beats 262/276  medium · avg 72%       5.1%  noisy
 <a href="https://arxiv.org/html/2508.21376v2#A8.T9">AHELM AIR-Bench Foundation music …</a>   64.1%  ▃█▃▅▃·●·▃▅▃▃ beats 8/13     medium · avg 57%       2.0%  blunt · at its level
-<a href="https://arxiv.org/html/2508.21376v2#A8.T11">AHELM MELD audio emotion classifi…</a>   36.8%  ▃··▃▃●·▃▅▅█▅ beats 3/13     medium · avg 40%       1.7%  blunt · at its level
+<a href="https://arxiv.org/html/2508.21376v2#A8.T11">AHELM MELD audio emotion classifi…</a>   36.8%  ▃··▃▃●·▃▅▅█▅ beats 3/13     medium · avg 40%       1.8%  blunt · at its level
 <a href="https://arxiv.org/html/2508.21376v2#A8.T15">AHELM FLEURS 7-language transcrip…</a>   44.3%  ▄▂···▂▆▂●▂·▂ beats 11/13    avg 81%                1.1%  blunt · noisy
 <a href="https://arxiv.org/html/2508.21376v2#A8.T15">AHELM Multilingual LibriSpeech 7-…</a>    6.7%  ▂▂▂··▂▂·▂▂●▆ beats 10/13    avg 13%                0.2%  blunt · noisy
 <a href="https://arxiv.org/html/2508.21376v2#A8.T8">AHELM VocalSound human-sound reco…</a>   50.6%  █●▄▄·█·█·█▄▄ beats 3/13     easy · avg 67%         0.0%  blunt · at its level · noisy

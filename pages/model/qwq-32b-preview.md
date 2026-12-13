@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ●▁▄█▇▆▆▄▄▂▁▁   #328 of 330*    7.0%      1
+agent tasks     ●▁▄█▇▅▅▄▄▂▁▁   #328 of 330*    7.0%      1
 coding          ▁▁▁▃▅▇█●▆▄▄▁   #160 of 484*    3.1%      1
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #359 of 411*     26%      1
 </pre>
@@ -49,7 +49,7 @@ Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-
 
 <pre>
 test            result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1154.3  ▁▁▁▂●▃▃▆▆▇█▃ beats 43/394  avg 1264       26%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1154.3  ▁▁▁▂●▃▃▆▆▇█▃ beats 43/394  avg 1265       26%  blunt
 </pre>
 
 </details>

@@ -27,7 +27,7 @@ Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thin
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   39.6%  ▁·▂▁▂▆▅●▄▄▁▂ beats 18/35  medium · avg 62%     34%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   26.0%  ▄▇█▃▄●▄▁▇▃·▁ beats 21/35  medium · avg 47%     20%  typical
-<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   27.3%  ▁·▁▁▄██▄●▁▅▅ beats 22/35  medium · avg 52%     18%  sharp
+<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   27.3%  ▁·▁▁▄██▄●▁▅▅ beats 22/35  medium · avg 53%     18%  sharp
 </pre>
 
 </details>

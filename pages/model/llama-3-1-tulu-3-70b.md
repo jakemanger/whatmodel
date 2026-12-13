@@ -26,7 +26,7 @@ Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Ins
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1286.2  ▁▁▁▂▃▃●▆▆▇█▃ beats 114/394  avg 1264             19%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1286.2  ▁▁▁▂▃▃●▆▆▇█▃ beats 114/394  avg 1265             19%  blunt
 <a href="https://arxiv.org/html/2411.15124v5">AlpacaEval 2 length-controlled (m…</a>   49.8%  ▁▁▃▄▆██●▃▃▁▁ beats 128/155  medium · avg 45%     10%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2411.15124v5">IFEval prompt-level loose (maker)</a>    83.2%  ▁▂▁▂▁▃▁▃●▂▂▁ beats 19/26    easy · avg 78%      5.3%  small run
 </pre>
@@ -39,7 +39,7 @@ Beats [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gp
 
 <pre>
 test                               result  vs the others in its run    difficulty           counts  why
-<a href="https://arxiv.org/html/2411.15124v5">GSM8K (maker)</a>                       93.5%  ▂▂▂▂▃▄▅▇███● beats 198/215  very easy · avg 85%     14%  sharp · small run
+<a href="https://arxiv.org/html/2411.15124v5">GSM8K (maker)</a>                       93.5%  ▂▂▂▁▃▄▅▆██▇● beats 199/216  very easy · avg 85%     14%  sharp · small run
 <a href="https://arxiv.org/html/2411.15124v5">MATH (subset unspecified) (maker)</a>   63.0%  ▂▄▃▃█●▅▅▃▃▄▁ beats 38/82    medium · avg 55%        13%  at its level · small run
 </pre>
 
@@ -50,7 +50,7 @@ test                               result  vs the others in its run    difficult
 <pre>
 test                    result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2411.15124v5">BIG-Bench Hard (maker)</a>   85.0%  ▁▁▁▁▂▄▅▆█▃●▁ beats 145/156  easy · avg 76%       17%  sharp · small run
-<a href="https://arxiv.org/html/2411.15124v5">MMLU (maker)</a>             83.1%  ▁▁▁▁▁▂▂▅█▇●▄ beats 182/223  easy · avg 78%       14%  small run
+<a href="https://arxiv.org/html/2411.15124v5">MMLU (maker)</a>             83.1%  ▁▁▁▁▁▂▂▅█▇●▄ beats 183/224  easy · avg 78%       14%  small run
 <a href="https://arxiv.org/html/2411.15124v5">PopQA (maker)</a>            46.5%  ▁▂▁▃▃█▂█▆▅▁● beats 38/40    medium · avg 35%    5.3%  at its level · small run
 <a href="https://arxiv.org/html/2411.15124v5">DROP (maker)</a>             74.3%  ▃▅█▅·▃·▆●▂▁▃ beats 38/44    medium · avg 62%    2.0%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2411.15124v5">TruthfulQA MC2 (maker)</a>   67.6%  █▇▇▄▂▄▁▆●▄▁▁ beats 69/79    medium · avg 60%    0.6%  blunt · at its level · small run

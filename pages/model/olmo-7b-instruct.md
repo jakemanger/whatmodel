@@ -36,8 +36,8 @@ Beats [Phi-2 (2.7B)](phi-2.md) here, though they rank higher overall. Trails [Ge
 
 <pre>
 test                                result  vs the others in its run   difficulty  counts  why
-<a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>   995.0  ▂▁▂▁●▇█▆▇▄▂▂ beats 13/95   avg 1192       23%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1073.7  ▁▁●▂▃▃▃▆▆▇█▃ beats 13/394  avg 1264       21%  blunt
+<a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>   995.0  ▂▁▂▁●▇█▆▇▄▂▂ beats 13/95   avg 1193       23%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1073.7  ▁▁●▂▃▃▃▆▆▇█▃ beats 13/394  avg 1265       21%  blunt
 </pre>
 
 </details>
@@ -45,8 +45,8 @@ test                                result  vs the others in its run   difficult
 <details><summary>math · #1 of 2 · 17% of its score</summary>
 
 <pre>
-test           result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2402.00838v4#A5.T8">GSM8K (maker)</a>   11.0%  ▂▂▂▂●▄▅▇███▅ beats 35/215  medium · avg 65%     17%  sharp · small run
+test           result  vs the others in its run   difficulty      counts  why
+<a href="https://arxiv.org/html/2402.00838v4#A5.T8">GSM8K (maker)</a>   11.0%  ▂▂▂▁●▄▅▆██▇▅ beats 35/216  easy · avg 65%     17%  sharp · small run
 </pre>
 
 </details>
@@ -56,7 +56,7 @@ test           result  vs the others in its run   difficulty        counts  why
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2402.00838v4#A5.T8">BIG-Bench Hard (maker)</a>               35.8%  ▁▁▁▁▂●▅▆█▃▃▁ beats 25/156  medium · avg 69%     14%  sharp · small run
-<a href="https://arxiv.org/html/2402.00838v4#A5.T8">MMLU (maker)</a>                         46.1%  ▁▁▁▁▁▂▂●█▇▆▄ beats 43/223  medium · avg 72%    7.5%  noisy · small run
+<a href="https://arxiv.org/html/2402.00838v4#A5.T8">MMLU (maker)</a>                         46.1%  ▁▁▁▁▁▂▂●█▇▆▄ beats 43/224  medium · avg 72%    7.5%  noisy · small run
 <a href="https://arxiv.org/html/2402.00838v4#A5.T8">Tulu 2: TyDiQA gold passage, 1-sh…</a>   21.7%  ●··▂▂▃▂▂█▅▁▂ beats 0/27    medium · avg 54%    2.4%  blunt · at its level · small run
 </pre>
 

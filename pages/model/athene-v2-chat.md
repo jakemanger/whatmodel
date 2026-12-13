@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #218 of 411     86%      4
+chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #218 of 411     85%      4
 </pre>
 
-<details><summary>chat &amp; writing · #218 of 411 · 86% of its score</summary>
+<details><summary>chat &amp; writing · #218 of 411 · 85% of its score</summary>
 
 Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Gemma 3n E4B](gemma-3n-e4b.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
 
@@ -27,7 +27,7 @@ Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   85.0%  ▂▁▁▅█▅▄▃▃▅●▁ beats 57/60    medium · avg 49%        40%  sharp
 <a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard v2.0 hard prompts (sty…</a>   16.4%  ▂·▃▅●·▃█▆▂▂▂ beats 6/22     very hard · avg 13%     22%  sharp · at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1314.1  ▁▁▁▂▃▃▃●▆▇█▃ beats 144/394  avg 1264                18%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1314.1  ▁▁▁▂▃▃▃●▆▇█▃ beats 144/394  avg 1265                18%  blunt
 <a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard v2.0 creative writing …</a>   18.1%  ▆▂●▆▂▂▃█▂▃·▂ beats 5/22     hard · avg 20%         5.1%  sharp · at its level · noisy
 </pre>
 

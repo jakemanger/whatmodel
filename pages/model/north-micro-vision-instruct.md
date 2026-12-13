@@ -6,7 +6,7 @@
 
 Cohere · released 2026-08 · 2.4B params · apache-2.0
 
-**score 41.3** ±1.7 · #567 of 760 · from 13 benchmark results across 1 source · † no independently run results verified
+**score 41.3** ±1.7 · #566 of 760 · from 13 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

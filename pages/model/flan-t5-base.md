@@ -25,7 +25,7 @@ Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [BLOOM 560M](bl
 
 <pre>
 test          result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2301.12726v1">GSM8K</a>           3.0%  ▂▂●▂▃▄▅▇███▅ beats 22/215  medium · avg 51%     11%  sharp · too hard for it
+<a href="https://arxiv.org/html/2301.12726v1">GSM8K</a>           3.0%  ▂▂●▁▃▄▅▆██▇▅ beats 22/216  medium · avg 51%     11%  sharp · too hard for it
 <a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    0.4%  ●·▂·▄▂▂▂▂█▄▆ beats 0/18    medium · avg 49%    3.8%  sharp · too hard for it
 </pre>
 
@@ -42,7 +42,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS QuALITY (zero-shot ac…</a>   48.4%  ▃····▃·●▃█▅▅ beats 2/10   easy · avg 82%      4.7%  at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.504.pdf">POSQA general (yes/no) size quest…</a>   50.0%  ●···█·····██ beats 0/3    medium · avg 68%    4.4%  too hard for it
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS Qasper (zero-shot F1)</a>    14.2%  ●▂··▂·▂··▂█▄ beats 0/10   medium · avg 56%    4.3%  blunt
-<a href="https://aclanthology.org/2023.emnlp-main.483.pdf">SciTab 3-class claim verification…</a>   26.6%  ●···▄▄·▄▄▄·▄ beats 0/7    medium · avg 51%    3.9%  blunt
+<a href="https://aclanthology.org/2023.emnlp-main.483.pdf">SciTab 3-class claim verification…</a>   26.6%  ●···▄▄·▄▄▄·▄ beats 0/7    medium · avg 52%    3.9%  blunt
 <a href="https://aclanthology.org/2023.acl-long.136.pdf">PopQA</a>                                 8.8%  ▁●▁▃▃█▂█▆▅▁▆ beats 1/40   hard · avg 32%      2.1%  too hard for it
 <a href="https://aclanthology.org/2023.emnlp-main.429.pdf">ConvRe Re2Text, normal relation, …</a>   84.6%  ▂▂▄··▂▂●▄··▂ beats 8/12   easy · avg 90%      2.1%  at its level · noisy
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS NarrativeQA (zero-sho…</a>   16.5%  ▃··●·█▃·█▃·▃ beats 1/10   hard · avg 29%      2.1%  blunt

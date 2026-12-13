@@ -6,7 +6,7 @@
 
 Google · released 2025-03 · 1B params · gemma
 
-**score 33.0** ±0.7 · #670 of 760 · from 51 benchmark results across 13 sources
+**score 33.0** ±0.6 · #670 of 760 · from 51 benchmark results across 13 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ●▁▄█▇▆▆▄▄▂▁▁   #330 of 330    2.3%      2
+agent tasks     ●▁▄█▇▅▅▄▄▂▁▁   #330 of 330    2.3%      2
 coding          ▁▁▁●▅▇█▇▆▄▄▁   #462 of 484     10%      4
 chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #316 of 411    7.5%      4
 math            ▁▁▃●█▆▅█▄▂▁▁   #396 of 459     34%      6
@@ -40,10 +40,10 @@ Beats [Qwen3.5 2B](qwen3-5-2b.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://ai.google.dev/gemma/docs/core/model_card_3">HumanEval (maker)</a>                    41.5%  ▁▁▁▁▂▂●▆█▅▂▁ beats 70/209  easy · avg 84%      5.8%  sharp · at its level
-<a href="https://ai.google.dev/gemma/docs/core/model_card_3">MBPP (maker)</a>                         35.2%  ▁▁▁●▅█▆▆▄▁▂▁ beats 10/92   easy · avg 71%      2.5%  at its level
+<a href="https://ai.google.dev/gemma/docs/core/model_card_3">HumanEval (maker)</a>                    41.5%  ▁▁▁▁▂▂●▆█▅▂▁ beats 70/210  easy · avg 84%      5.8%  sharp · at its level
+<a href="https://ai.google.dev/gemma/docs/core/model_card_3">MBPP (maker)</a>                         35.2%  ▁▁▁●▅█▆▆▄▁▂▁ beats 10/93   easy · avg 71%      2.5%  at its level
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">LiveCodeBench (version unspecifie…</a>    1.9%  ●···▁▁▁█▇▃▄▁ beats 0/39    hard · avg 24%      0.9%  too hard for it
-<a href="https://ai.google.dev/gemma/docs/core/model_card_3">BIRD-SQL (dev) (maker)</a>                6.4%  ●·······▂▂█▆ beats 0/11    medium · avg 43%    0.6%  typical
+<a href="https://ai.google.dev/gemma/docs/core/model_card_3">BIRD-SQL (dev) (maker)</a>                6.4%  ●·······▂▂█▆ beats 0/11    medium · avg 44%    0.6%  typical
 </pre>
 
 </details>
@@ -71,9 +71,9 @@ test                       result  vs the others in its run   difficulty        
 <a href="https://arxiv.org/html/2501.00656v3">GSM8K</a>                       35.0%  ●▃··▃▂▅█▆▃▂▃ beats 0/22    very easy · avg 94%      21%  sharp · at its level · several runs
 <a href="https://huggingface.co/LiquidAI/LFM2-1.2B/blob/40f3da0d0164913923aee9462c23077868b816a3/README.md">MGSM</a>                        43.6%  █···●▄··▄··▄ beats 3/6     easy · avg 83%          6.4%  sharp · at its level
 <a href="https://arxiv.org/html/2501.00656v3">MATH (subset unspecified)</a>   40.3%  ▃▃●▂▂▆·····▁ beats 8/22    easy · avg 83%          5.1%  at its level · several runs
-<a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">MATH-500</a>                    45.2%  ▄··●▄·▄···▄▄ beats 2/6     easy · avg 79%          1.6%  at its level
+<a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">MATH-500</a>                    45.2%  ▄··●▄·▄···▄▄ beats 2/6     easy · avg 79%          1.5%  at its level
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">AIME 2025</a>                    1.0%  ▄●··▄···▄··█ beats 2/6     hard · avg 32%          0.5%  sharp · too hard for it · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>     1.1%  ●▃▄▃▃▃▆▆█▄▃█ beats 10/223  very hard · avg 7.5%    0.0%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>     1.1%  ●▃▄▃▃▃▆▆█▄▃█ beats 10/223  very hard · avg 7.6%    0.0%  sharp · too hard for it · noisy
 </pre>
 
 </details>
@@ -92,12 +92,12 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/spaces/MIMIC-CDM/leaderboard/blob/43e1ef313f61a726cfa30655284333ce7cfa641c/data/leaderboards.json">MIMIC-CDM clinical decision makin…</a>   21.4%  ●······█··██ beats 0/3     medium · avg 61%        1.8%  at its level
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">Global-MMLU-Lite (maker)</a>             34.2%  ●···▂·▂▂▂·██ beats 0/12    medium · avg 65%        1.8%  typical
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   15.7%  ▁▁▁●▁▂▂▃▄▆█▃ beats 5/97    hard · avg 32%          1.7%  blunt
-<a href="https://ai.google.dev/gemma/docs/core/model_card_3">FACTS Grounding (maker)</a>              36.4%  ●········▄·█ beats 0/3     easy · avg 73%          1.7%  at its level
+<a href="https://ai.google.dev/gemma/docs/core/model_card_3">FACTS Grounding (maker)</a>              36.4%  ●········▄·█ beats 0/3     easy · avg 73%          1.6%  at its level
 <a href="https://huggingface.co/LiquidAI/LFM2-1.2B/blob/40f3da0d0164913923aee9462c23077868b816a3/README.md">MMMLU</a>                                34.4%  ▄···●·▄▄··▄█ beats 1/6     medium · avg 58%        1.6%  typical
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   54.2%  ▃▁▁▁▁▁▁●▂█▅▁ beats 74/276  medium · avg 72%        0.8%  noisy
 <a href="https://arxiv.org/html/2503.19786v1">Big Bench Extra Hard micro avg (m…</a>    7.2%  ●▄·█▄·▄·▄·▄▄ beats 0/8     hard · avg 18%          0.8%  too hard for it · small run
 <a href="https://huggingface.co/LiquidAI/LFM2-1.2B/blob/40f3da0d0164913923aee9462c23077868b816a3/README.md">GPQA (subset unspecified)</a>            21.1%  ●······▄▄█·▄ beats 0/6     hard · avg 38%          0.8%  sharp · too hard for it · noisy
-<a href="https://ai.google.dev/gemma/docs/core/model_card_3">SimpleQA (maker)</a>                      2.2%  ●▃▃▅▆▆▅█▅▂▂█ beats 0/34    very hard · avg 7.1%    0.7%  too hard for it
+<a href="https://ai.google.dev/gemma/docs/core/model_card_3">SimpleQA (maker)</a>                      2.2%  ●▃▃▅▆▆▅█▅▂▂█ beats 0/34    very hard · avg 7.2%    0.7%  too hard for it
 <a href="https://arxiv.org/html/2501.00656v3">PopQA</a>                                 9.6%  ●▁▁▃▃▃▁█▁▃·▄ beats 0/21    hard · avg 31%          0.7%  typical
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   43.7%  ▁▁▁▁▁▁●▂▄█▄▃ beats 15/146  easy · avg 82%          0.7%  at its level · noisy
 <a href="https://arxiv.org/html/2503.19786v1">WMT24++ (chrF) (maker)</a>               35.9%  ●······█··██ beats 0/3     medium · avg 52%        0.7%  blunt · at its level

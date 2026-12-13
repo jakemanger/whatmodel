@@ -6,7 +6,7 @@
 
 Mistral · released 2025-12 · 675B params (41B active) · apache-2.0
 
-**score 60.5** ±1.2 · #215 of 760 · from 15 benchmark results across 7 sources
+**score 60.5** ±1.2 · #214 of 760 · from 15 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄●▇▆▆▄▄▂▁▁   #255 of 330*    4.0%      1
+agent tasks         ▁▁▄●▇▅▅▄▄▂▁▁   #255 of 330*    4.0%      1
 coding              ▁▁▁▃▅▇█●▆▄▄▁   #200 of 484*     26%      1
 chat &amp; writing      ▁▁▁▄▆▄▆█▇●█▄   #109 of 411*     18%      2
 vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄    #90 of 158*     15%      2
@@ -39,7 +39,7 @@ Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md), [Qwe
 
 <pre>
 test                       result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1232.9  ▁▂●▂▅█▄▆█▆▂▂ beats 8/147  avg 1005       26%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1232.9  ▁▂●▂▅█▄▆█▆▂▂ beats 8/147  avg 1006       26%  sharp
 </pre>
 
 </details>
@@ -50,7 +50,7 @@ Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1414.7  ▁▁▁▂▃▃▃▆▆●█▃ beats 266/394  avg 1264             13%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1414.7  ▁▁▁▂▃▃▃▆▆●█▃ beats 266/394  avg 1265             13%  blunt
 <a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">Arena-Hard (version/judge unspeci…</a>   66.7%  ▃▃▂▅▃▆▅●▅▅▂▃ beats 17/30    medium · avg 49%    4.6%  at its level · small run
 </pre>
 
@@ -62,8 +62,8 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inklin
 
 <pre>
 test                             result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1199.6  ▁▁▂▂▂▂▃▅●▆██ beats 74/156  avg 1067          9.5%  blunt
-<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">MMMU Pro (maker)</a>                  54.0%  ▃▁▂▄▅●▄▇▅██▅ beats 18/58   hard · avg 42%    5.2%  at its level · small run
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1199.6  ▁▁▂▂▂▂▃▅●▆██ beats 74/156  avg 1068          9.5%  blunt
+<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">MMMU Pro (maker)</a>                  54.0%  ▃▁▂▄▅●▄▇▅██▅ beats 18/58   hard · avg 42%    5.1%  at its level · small run
 </pre>
 
 </details>
@@ -72,14 +72,14 @@ test                             result  vs the others in its run   difficulty  
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">GPQA Diamond (maker)</a>                 64.1%  ▁▁▁▁▂▃▅●▆██▂ beats 132/361  hard · avg 43%          10%  sharp · at its level · small run
-<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">MMLU-Pro (maker)</a>                     80.9%  ▁▁·▁▁▁▃▂▄▅●▁ beats 137/200  medium · avg 60%       5.8%  small run
-<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/7b12ee6799a4735154be85170c53d7266b2de4e6/leaderboard.json">Icelandic LLM Leaderboard average…</a>   25.7%  ▂▂▄▂●▃▂▇▇█▇▁ beats 10/47    very hard · avg 14%    5.6%  at its level
+<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">GPQA Diamond (maker)</a>                 64.1%  ▁▁▁▁▂▃▅●▆██▂ beats 132/365  hard · avg 43%          10%  sharp · at its level · small run
+<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">MMLU-Pro (maker)</a>                     80.9%  ▁▁·▁▁▁▃▂▄▅●▁ beats 139/202  medium · avg 60%       5.7%  small run
+<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/7b12ee6799a4735154be85170c53d7266b2de4e6/leaderboard.json">Icelandic LLM Leaderboard average…</a>   25.7%  ▂▂▄▂●▃▂▇▇█▇▁ beats 10/47    very hard · avg 14%    5.7%  at its level
 <a href="https://arxiv.org/html/2610.04118v1">LongSocialBench (full-context, 4-…</a>   42.0%  ▆▂·▄●·▂▂·▄▄▂ beats 9/16     very hard · avg 36%    5.1%  blunt
-<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">IFBench (aggregation unspecified)…</a>   37.8%  ▅▃▁●▅▁▃▅█▇▁▁ beats 26/92    hard · avg 30%         4.3%  at its level · small run
+<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">IFBench (aggregation unspecified)…</a>   37.8%  ▅▃▁●▅▁▃▅█▇▁▁ beats 26/92    hard · avg 31%         4.3%  at its level · small run
 <a href="https://arxiv.org/html/2609.13916v1">WMT25 Terminology Translation (te…</a>   91.2%  ▂·▂··▂·▄▂·█● beats 11/12    medium · avg 64%       3.4%  typical
 <a href="https://arxiv.org/html/2609.13916v1">WMT24++</a>                              78.3%  █·▃·●▅▃···▃▃ beats 4/10     easy · avg 71%         1.5%  blunt
-<a href="https://arxiv.org/html/2609.13916v1">WMT26 General MT (GEMBA-ESA, LLM …</a>   81.6%  ▄·▄▄▄·▄██▄●▄ beats 11/12    medium · avg 65%       1.3%  blunt · at its level
+<a href="https://arxiv.org/html/2609.13916v1">WMT26 General MT (GEMBA-ESA, LLM …</a>   81.6%  ▄·▄▄▄·▄██▄●▄ beats 11/12    easy · avg 65%         1.3%  blunt · at its level
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   85.5%  ▁▂▁●▅█▂▃▃▃▁▁ beats 12/100   very easy · avg 90%    0.0%  blunt
 </pre>
 

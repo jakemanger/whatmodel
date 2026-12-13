@@ -6,7 +6,7 @@
 
 ByteDance Seed · released 2026-02 · proprietary
 
-**score 69.6** ±1.1 · #91 of 760 · from 15 benchmark results across 2 sources
+**score 69.5** ±1.1 · #91 of 760 · from 15 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -30,7 +30,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://seed.bytedance.com/en/seed2">SWE-bench Pro (split unspecified)…</a>   46.9%  ▁·▁▁▁▁▁●█▁▁▁ beats 28/66  very hard · avg 6.2%    9.0%  sharp · at its level · small run
 <a href="https://seed.bytedance.com/en/seed2">Terminal-Bench 2.0 (maker)</a>           55.8%  ▁▁▃▃▅█▅●▄▁▂▂ beats 26/40  very hard · avg 12%     5.4%  at its level · small run
 <a href="https://seed.bytedance.com/en/seed2">SWE-bench Multilingual (maker)</a>       71.7%  ▁··▂▂▃▆●▃▂▁▁ beats 42/69  hard · avg 25%          5.1%  at its level · small run
-<a href="https://seed.bytedance.com/en/seed2">BrowseComp (maker)</a>                   77.3%  ▁·▃▁▁▃██▄●▄▄ beats 40/54  hard · avg 28%          3.3%  at its level · small run
+<a href="https://seed.bytedance.com/en/seed2">BrowseComp (maker)</a>                   77.3%  ▁·▃▁▂▄██▄●▄▄ beats 44/58  hard · avg 28%          3.3%  at its level · small run
 </pre>
 
 </details>
@@ -47,11 +47,11 @@ test                                result  vs the others in its run  difficulty
 
 <details><summary>math · #76 of 459 · 4.4% of its score</summary>
 
-Beats [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.6 Max Preview](qwen3-6-max-preview.md) here, though they rank higher overall. Trails [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [A.X K2 (688B-A33B)](ax-k2.md), [DeepSeek V4 Flash (Preview, Apr 2026)](deepseek-v4-flash-preview.md) here, though they rank lower overall.
+Beats [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md) here, though they rank higher overall. Trails [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [A.X K2 (688B-A33B)](ax-k2.md), [DeepSeek V4 Flash (Preview, Apr 2026)](deepseek-v4-flash-preview.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   93.9%  ▃▃▄▃▃▃▆▆█●▃█ beats 162/223  very hard · avg 7.5%    4.4%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   93.9%  ▃▃▄▃▃▃▆▆█●▃█ beats 162/223  very hard · avg 7.6%    4.4%  sharp · noisy
 </pre>
 
 </details>
@@ -63,7 +63,7 @@ Trails [Doubao Seed 2.0 Lite (260428)](doubao-seed-2-0-lite-260428.md) here, tho
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://seed.bytedance.com/en/seed2">CharXiv (reasoning questions) (ma…</a>   80.5%  ▂▄▃▅▅▅▅▅▅●▆▂ beats 81/106  medium · avg 42%    4.4%  small run
-<a href="https://seed.bytedance.com/en/seed2">CharXiv descriptive questions (ma…</a>   93.5%  ▂▄▄▅█▄██▇●▂▂ beats 58/62   easy · avg 72%      4.3%  maxed out · small run
+<a href="https://seed.bytedance.com/en/seed2">CharXiv descriptive questions (ma…</a>   93.5%  ▂▄▄▅█▄██▇●▂▂ beats 58/62   easy · avg 73%      4.3%  maxed out · small run
 <a href="https://seed.bytedance.com/en/seed2">MMMU Pro (maker)</a>                     78.2%  ▃▁▂▄▅▇▄▇▅█●▅ beats 50/58   medium · avg 47%    3.6%  small run
 </pre>
 
@@ -73,7 +73,7 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                result  vs the others in its run  difficulty      counts  why
-<a href="https://seed.bytedance.com/en/seed2">BrowseComp (maker)</a>   77.3%  ▁·▃▁▁▃██▄●▄▄ beats 40/54  hard · avg 28%    3.3%  at its level · small run
+<a href="https://seed.bytedance.com/en/seed2">BrowseComp (maker)</a>   77.3%  ▁·▃▁▂▄██▄●▄▄ beats 44/58  hard · avg 28%    3.3%  at its level · small run
 </pre>
 
 </details>
@@ -101,7 +101,7 @@ source                                    results  share of the score
 <a name="first-party-bytedance-seed-scores"></a><a href="https://seed.bytedance.com/en/seed2">ByteDance Seed model page (submitted / …</a>       11   57% ▇▇▇▇▇▇▇
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Epoch AI</a>                                        4   42% ▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 69.6
+weighted average                                   = 69.5
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

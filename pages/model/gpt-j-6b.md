@@ -6,7 +6,7 @@
 
 EleutherAI · released 2021-06 · 6.05B params · apache-2.0
 
-**score 24.5** ±0.7 · #717 of 760 · from 44 benchmark results across 12 sources
+**score 24.5** ±0.7 · #718 of 760 · from 44 benchmark results across 12 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -28,7 +28,7 @@ Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepse
 test        result  vs the others in its run  difficulty      counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    12.2%  ▁·●▁▃▄▆▅█▃▁▁ beats 3/99   easy · avg 77%     15%  sharp
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   11.0%  ▁·▁●▁▃▄▄▄█▃▁ beats 3/99   easy · avg 72%     10%  sharp
-<a href="https://aclanthology.org/2023.acl-long.773.pdf">MBPP</a>         13.3%  ●▁▁▃▅█▆▆▄▁▂▁ beats 0/92   easy · avg 68%       —  not counted yet: no other model in the …
+<a href="https://aclanthology.org/2023.acl-long.773.pdf">MBPP</a>         13.3%  ●▁▁▃▅█▆▆▄▁▂▁ beats 0/93   easy · avg 68%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -37,7 +37,7 @@ test        result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test   result  vs the others in its run   difficulty      counts  why
-<a href="https://aclanthology.org/2023.emnlp-main.120.pdf">GSM8K</a>    2.7%  ▂▂●▂▃▄▅▇███▅ beats 21/215  easy · avg 73%       —  not counted yet: no other model in the …
+<a href="https://aclanthology.org/2023.emnlp-main.120.pdf">GSM8K</a>    2.7%  ▂▂●▁▃▄▅▆██▇▅ beats 21/216  easy · avg 73%       —  not counted yet: no other model in the …
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 StepFun · proprietary
 
-**score 71.7** ±1.3 · comparison only: no current run option verified · from 4 benchmark results across 1 source
+**score 71.6** ±1.3 · comparison only: no current run option verified · from 4 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█▇▅▅●▃▁▁▁   #65 of 371*     41%      1
+agent tasks         ▁▁▃█▇▅▅●▃▁▁▁   #65 of 371*     41%      1
 coding              ▁▁▁▂▅▆█▇▆▃●▁   #52 of 554*     31%      1
 chat &amp; writing      ▁▁▁▃▅▄▇█▇▇●▃   #68 of 483*     16%      1
 vision &amp; documents  ▁▁▂▃▂▃▅▃▆●█▄   #59 of 194*     11%      1
@@ -28,7 +28,7 @@ Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Muse Spark 1.1](muse-spark
 
 <pre>
 test                                     result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0614 IPS  ▁▁▁▃●█▂▂▂▁▁▁ beats 21/76  avg -0.489 IPS     41%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0614 IPS  ▁▁▁▃●█▂▂▂▁▁▁ beats 21/77  avg -0.492 IPS     41%  sharp
 </pre>
 
 </details>
@@ -39,7 +39,7 @@ Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1575.8  ▁▂▃▂▅█▄▆●▆▂▂ beats 94/147  avg 1005       31%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1575.8  ▁▂▃▂▅█▄▆●▆▂▂ beats 94/147  avg 1006       31%  sharp
 </pre>
 
 </details>
@@ -50,7 +50,7 @@ Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-6 Luna](gpt-6-luna.md), [MiM
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1449.1  ▁▁▁▂▃▃▃▆▆▇●▃ beats 321/394  avg 1264       16%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1449.1  ▁▁▁▂▃▃▃▆▆▇●▃ beats 321/394  avg 1265       16%  blunt
 </pre>
 
 </details>
@@ -61,7 +61,7 @@ Beats [GPT-6 Luna](gpt-6-luna.md), [MiMo-V2.6-Flash (309B-A15B)](mimo-v2-6-flash
 
 <pre>
 test                             result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1246.5  ▁▁▂▂▂▂▃▅▅▆●█ beats 104/156  avg 1067       11%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1246.5  ▁▁▂▂▂▂▃▅▅▆●█ beats 104/156  avg 1068       11%  blunt
 </pre>
 
 </details>
@@ -74,7 +74,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          4   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 71.7
+weighted average                        = 71.6
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>
