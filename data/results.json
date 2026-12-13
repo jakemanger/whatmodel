@@ -555131,5 +555131,836 @@
     "date": "2026-12-12",
     "note": "Decision Index 0.4.1; engine clef-2; field new_domains_eq. Independent execution: maintainers run the private suites themselves using the submitted model and inference settings (https://github.com/apolinario/decision-index/blob/25c6ec7b6b5f44a216c63c3a700de3a9c6d6699d/README.md#submitting-a-model-to-the-leaderboard). Public submissions remain labelled separately. Equated points retained without accuracy conversion. Snapshot date (board export 2026-12-12, revision f17a220), not an invented run date. Publisher note for this model: 'Public and private tests run by the lab on one RTX PRO 6000 with the author's released code (joint_schema_model.py); there is no submitted run to compare against.' Provenance: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/db6b74e7c03a7d6b3f19c63aed1c6075382de82d/data/index.json.",
     "source_id": "decision-index-public-041"
+  },
+  {
+    "model": "bienenelfe-mini",
+    "bench": "gpqa-diamond",
+    "score": 0.739,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'GPQA Diamond (EN)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table, 'Bienenelfe-Mini' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini"
+  },
+  {
+    "model": "bienenelfe-mini",
+    "bench": "aime-2025",
+    "score": 0.821,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'AIME 2025 (EN)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table, 'Bienenelfe-Mini' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini"
+  },
+  {
+    "model": "bienenelfe-mini",
+    "bench": "aime-2026",
+    "score": 0.869,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'AIME 2026 (EN)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table, 'Bienenelfe-Mini' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini"
+  },
+  {
+    "model": "bienenelfe-mini",
+    "bench": "beyondaime",
+    "score": 0.626,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'BeyondAIME'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table, 'Bienenelfe-Mini' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini"
+  },
+  {
+    "model": "bienenelfe-mini",
+    "bench": "tau2-telecom",
+    "score": 0.825,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'Tau2-Bench (Telecom)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table, 'Bienenelfe-Mini' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini"
+  },
+  {
+    "model": "bienenelfe-mini",
+    "bench": "tau2-retail",
+    "score": 0.646,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'Tau2-Bench (Retail)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table, 'Bienenelfe-Mini' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini"
+  },
+  {
+    "model": "bienenelfe-mini",
+    "bench": "tau2-airline",
+    "score": 0.633,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'Tau2-Bench (Airline)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table, 'Bienenelfe-Mini' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini"
+  },
+  {
+    "model": "bienenelfe-mini",
+    "bench": "tau3-banking",
+    "score": 0.209,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'Tau3-Bench (Banking)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table, 'Bienenelfe-Mini' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini"
+  },
+  {
+    "model": "bienenelfe-mini",
+    "bench": "browsecomp",
+    "score": 0.2,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'BrowseComp'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table, 'Bienenelfe-Mini' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini"
+  },
+  {
+    "model": "bienenelfe-mini",
+    "bench": "terminal-bench-2.1",
+    "score": 0.18,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'TerminalBench 2.1 (mini-swe-agent)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table, 'Bienenelfe-Mini' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini"
+  },
+  {
+    "model": "bienenelfe-mini",
+    "bench": "livecodebench-v6-window-unspecified",
+    "score": 0.765,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'LiveCodeBench v6 (date window not stated)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table, 'Bienenelfe-Mini' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini"
+  },
+  {
+    "model": "bienenelfe-mini",
+    "bench": "scicode-subtask",
+    "score": 0.316,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'SciCode (sub-step)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table, 'Bienenelfe-Mini' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini"
+  },
+  {
+    "model": "bienenelfe-mini",
+    "bench": "swe-bench-verified",
+    "score": 0.578,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'SWE-Bench Verified (opencode)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table, 'Bienenelfe-Mini' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini"
+  },
+  {
+    "model": "bienenelfe-mini",
+    "bench": "ifbench-prompt-loose",
+    "score": 0.753,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'IFBench (loose-prompt)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table, 'Bienenelfe-Mini' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini"
+  },
+  {
+    "model": "bienenelfe-mini",
+    "bench": "frames",
+    "score": 0.716,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'FRAMES'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table, 'Bienenelfe-Mini' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini"
+  },
+  {
+    "model": "bienenelfe-mini-sft",
+    "bench": "gpqa-diamond",
+    "score": 0.737,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'GPQA Diamond (EN)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table (the same comparison table is reproduced on the Bienenelfe-Mini SFT card), 'Bienenelfe-Mini SFT' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini-sft"
+  },
+  {
+    "model": "bienenelfe-mini-sft",
+    "bench": "aime-2025",
+    "score": 0.654,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'AIME 2025 (EN)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table (the same comparison table is reproduced on the Bienenelfe-Mini SFT card), 'Bienenelfe-Mini SFT' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini-sft"
+  },
+  {
+    "model": "bienenelfe-mini-sft",
+    "bench": "aime-2026",
+    "score": 0.715,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'AIME 2026 (EN)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table (the same comparison table is reproduced on the Bienenelfe-Mini SFT card), 'Bienenelfe-Mini SFT' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini-sft"
+  },
+  {
+    "model": "bienenelfe-mini-sft",
+    "bench": "beyondaime",
+    "score": 0.534,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'BeyondAIME'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table (the same comparison table is reproduced on the Bienenelfe-Mini SFT card), 'Bienenelfe-Mini SFT' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini-sft"
+  },
+  {
+    "model": "bienenelfe-mini-sft",
+    "bench": "tau2-telecom",
+    "score": 0.231,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'Tau2-Bench (Telecom)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table (the same comparison table is reproduced on the Bienenelfe-Mini SFT card), 'Bienenelfe-Mini SFT' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini-sft"
+  },
+  {
+    "model": "bienenelfe-mini-sft",
+    "bench": "tau2-retail",
+    "score": 0.506,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'Tau2-Bench (Retail)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table (the same comparison table is reproduced on the Bienenelfe-Mini SFT card), 'Bienenelfe-Mini SFT' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini-sft"
+  },
+  {
+    "model": "bienenelfe-mini-sft",
+    "bench": "tau2-airline",
+    "score": 0.453,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'Tau2-Bench (Airline)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table (the same comparison table is reproduced on the Bienenelfe-Mini SFT card), 'Bienenelfe-Mini SFT' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini-sft"
+  },
+  {
+    "model": "bienenelfe-mini-sft",
+    "bench": "tau3-banking",
+    "score": 0.044,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'Tau3-Bench (Banking)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table (the same comparison table is reproduced on the Bienenelfe-Mini SFT card), 'Bienenelfe-Mini SFT' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini-sft"
+  },
+  {
+    "model": "bienenelfe-mini-sft",
+    "bench": "browsecomp",
+    "score": 0.156,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'BrowseComp'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table (the same comparison table is reproduced on the Bienenelfe-Mini SFT card), 'Bienenelfe-Mini SFT' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini-sft"
+  },
+  {
+    "model": "bienenelfe-mini-sft",
+    "bench": "terminal-bench-2.1",
+    "score": 0.094,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'TerminalBench 2.1 (mini-swe-agent)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table (the same comparison table is reproduced on the Bienenelfe-Mini SFT card), 'Bienenelfe-Mini SFT' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini-sft"
+  },
+  {
+    "model": "bienenelfe-mini-sft",
+    "bench": "livecodebench-v6-window-unspecified",
+    "score": 0.568,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'LiveCodeBench v6 (date window not stated)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table (the same comparison table is reproduced on the Bienenelfe-Mini SFT card), 'Bienenelfe-Mini SFT' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini-sft"
+  },
+  {
+    "model": "bienenelfe-mini-sft",
+    "bench": "scicode-subtask",
+    "score": 0.207,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'SciCode (sub-step)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table (the same comparison table is reproduced on the Bienenelfe-Mini SFT card), 'Bienenelfe-Mini SFT' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini-sft"
+  },
+  {
+    "model": "bienenelfe-mini-sft",
+    "bench": "swe-bench-verified",
+    "score": 0.442,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'SWE-Bench Verified (opencode)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table (the same comparison table is reproduced on the Bienenelfe-Mini SFT card), 'Bienenelfe-Mini SFT' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini-sft"
+  },
+  {
+    "model": "bienenelfe-mini-sft",
+    "bench": "ifbench-prompt-loose",
+    "score": 0.385,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'IFBench (loose-prompt)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table (the same comparison table is reproduced on the Bienenelfe-Mini SFT card), 'Bienenelfe-Mini SFT' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini-sft"
+  },
+  {
+    "model": "bienenelfe-mini-sft",
+    "bench": "frames",
+    "score": 0.62,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'FRAMES'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table (the same comparison table is reproduced on the Bienenelfe-Mini SFT card), 'Bienenelfe-Mini SFT' column; card setup: same eval setup for every model (eval-framework; TerminalBench with mini-swe-agent and SWE-Bench with opencode in Harbor), highest reasoning setting (thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini-sft"
+  },
+  {
+    "model": "bienenelfe-1-1",
+    "bench": "gpqa-diamond",
+    "score": 0.871,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'GPQA Diamond (EN)'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.1' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting (highest reasoning effort or thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1-1"
+  },
+  {
+    "model": "bienenelfe-1-1",
+    "bench": "aime-2025",
+    "score": 0.983,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'AIME 2025 (EN)'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.1' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting (highest reasoning effort or thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1-1"
+  },
+  {
+    "model": "bienenelfe-1-1",
+    "bench": "aime-2026",
+    "score": 0.958,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'AIME 2026 (EN)'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.1' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting (highest reasoning effort or thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1-1"
+  },
+  {
+    "model": "bienenelfe-1-1",
+    "bench": "beyondaime",
+    "score": 0.838,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'BeyondAIME'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.1' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting (highest reasoning effort or thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1-1"
+  },
+  {
+    "model": "bienenelfe-1-1",
+    "bench": "tau2-telecom",
+    "score": 0.93,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'Tau2-Bench (Telecom)'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.1' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting (highest reasoning effort or thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1-1"
+  },
+  {
+    "model": "bienenelfe-1-1",
+    "bench": "tau2-retail",
+    "score": 0.708,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'Tau2-Bench (Retail)'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.1' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting (highest reasoning effort or thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1-1"
+  },
+  {
+    "model": "bienenelfe-1-1",
+    "bench": "tau2-airline",
+    "score": 0.76,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'Tau2-Bench (Airline)'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.1' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting (highest reasoning effort or thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1-1"
+  },
+  {
+    "model": "bienenelfe-1-1",
+    "bench": "tau3-banking",
+    "score": 0.286,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'Tau3-Bench (Banking)'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.1' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting (highest reasoning effort or thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1-1"
+  },
+  {
+    "model": "bienenelfe-1-1",
+    "bench": "browsecomp",
+    "score": 0.348,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'BrowseComp'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.1' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting (highest reasoning effort or thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1-1"
+  },
+  {
+    "model": "bienenelfe-1-1",
+    "bench": "terminal-bench-2.1",
+    "score": 0.356,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'TerminalBench 2.1'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.1' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting (highest reasoning effort or thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1-1"
+  },
+  {
+    "model": "bienenelfe-1-1",
+    "bench": "livecodebench-v6-window-unspecified",
+    "score": 0.93,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'LiveCodeBench v6 (date window not stated)'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.1' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting (highest reasoning effort or thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1-1"
+  },
+  {
+    "model": "bienenelfe-1-1",
+    "bench": "scicode-subtask",
+    "score": 0.451,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'SciCode (sub-step)'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.1' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting (highest reasoning effort or thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1-1"
+  },
+  {
+    "model": "bienenelfe-1-1",
+    "bench": "swe-bench-verified",
+    "score": 0.704,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'SWE-Bench Verified'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.1' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting (highest reasoning effort or thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1-1"
+  },
+  {
+    "model": "bienenelfe-1-1",
+    "bench": "ifbench-prompt-loose",
+    "score": 0.827,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'IFBench (loose-prompt)'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.1' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting (highest reasoning effort or thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1-1"
+  },
+  {
+    "model": "bienenelfe-1-1",
+    "bench": "frames",
+    "score": 0.784,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'FRAMES'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.1' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting (highest reasoning effort or thinking enabled). Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1-1"
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "gpqa-diamond",
+    "score": 0.843,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'GPQA Diamond (EN)'. Aleph Alpha own published result, Bienenelfe 1 model card, post-training Evaluation table, 'Bienenelfe' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, Bienenelfe at reasoning effort high. Hand-recorded; 'Bienenelfe Origin' and other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1"
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "mmlu-pro",
+    "score": 0.8,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'MMLU-Pro CoT (EN)'. Aleph Alpha own published result, Bienenelfe 1 model card, post-training Evaluation table, 'Bienenelfe' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, Bienenelfe at reasoning effort high. Hand-recorded; 'Bienenelfe Origin' and other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1"
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "aime-2025",
+    "score": 0.969,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'AIME 2025 (EN)'. Aleph Alpha own published result, Bienenelfe 1 model card, post-training Evaluation table, 'Bienenelfe' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, Bienenelfe at reasoning effort high. Hand-recorded; 'Bienenelfe Origin' and other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1"
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "aime-2026",
+    "score": 0.96,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'AIME 2026 (EN)'. Aleph Alpha own published result, Bienenelfe 1 model card, post-training Evaluation table, 'Bienenelfe' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, Bienenelfe at reasoning effort high. Hand-recorded; 'Bienenelfe Origin' and other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1"
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "terminal-bench-2.1",
+    "score": 0.277,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'TerminalBench 2.1'. Aleph Alpha own published result, Bienenelfe 1 model card, post-training Evaluation table, 'Bienenelfe' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, Bienenelfe at reasoning effort high. Hand-recorded; 'Bienenelfe Origin' and other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1"
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "tau2-telecom",
+    "score": 0.947,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'Tau2-Bench (Telecom)'. Aleph Alpha own published result, Bienenelfe 1 model card, post-training Evaluation table, 'Bienenelfe' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, Bienenelfe at reasoning effort high. Hand-recorded; 'Bienenelfe Origin' and other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1"
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "tau2-retail",
+    "score": 0.699,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'Tau2-Bench (Retail)'. Aleph Alpha own published result, Bienenelfe 1 model card, post-training Evaluation table, 'Bienenelfe' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, Bienenelfe at reasoning effort high. Hand-recorded; 'Bienenelfe Origin' and other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1"
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "tau2-airline",
+    "score": 0.767,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'Tau2-Bench (Airline)'. Aleph Alpha own published result, Bienenelfe 1 model card, post-training Evaluation table, 'Bienenelfe' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, Bienenelfe at reasoning effort high. Hand-recorded; 'Bienenelfe Origin' and other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1"
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "tau3-banking",
+    "score": 0.381,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'Tau3-Bench (Banking)'. Aleph Alpha own published result, Bienenelfe 1 model card, post-training Evaluation table, 'Bienenelfe' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, Bienenelfe at reasoning effort high. Hand-recorded; 'Bienenelfe Origin' and other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1"
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "browsecomp",
+    "score": 0.294,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'BrowseComp'. Aleph Alpha own published result, Bienenelfe 1 model card, post-training Evaluation table, 'Bienenelfe' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, Bienenelfe at reasoning effort high. Hand-recorded; 'Bienenelfe Origin' and other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1"
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "livecodebench-v6-window-unspecified",
+    "score": 0.859,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'LiveCodeBench v6 (date window not stated)'. Aleph Alpha own published result, Bienenelfe 1 model card, post-training Evaluation table, 'Bienenelfe' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, Bienenelfe at reasoning effort high. Hand-recorded; 'Bienenelfe Origin' and other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1"
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "swe-bench-verified",
+    "score": 0.664,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'SWE-Bench Verified'. Aleph Alpha own published result, Bienenelfe 1 model card, post-training Evaluation table, 'Bienenelfe' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, Bienenelfe at reasoning effort high. Hand-recorded; 'Bienenelfe Origin' and other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1"
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "ifbench-prompt-loose",
+    "score": 0.781,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'IFBench (loose-prompt)'. Aleph Alpha own published result, Bienenelfe 1 model card, post-training Evaluation table, 'Bienenelfe' column; card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, Bienenelfe at reasoning effort high. Hand-recorded; 'Bienenelfe Origin' and other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-1"
+  },
+  {
+    "model": "bienenelfe-mini-base",
+    "bench": "mmlu",
+    "score": 0.709,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-Base/blob/5eb1418936f36fd7d421c4a249331554791384d2/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'MMLU (EN)'. Aleph Alpha own published base-model result, Bienenelfe-Mini Base model card, Evaluation tables, 'Bienenelfe-Mini Base' column; card setup: eval-framework, temperature 0.6, top_p 0.6, max_tokens 1024 for the pre-training table; shot counts not stated on the card. Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini-base"
+  },
+  {
+    "model": "bienenelfe-mini-base",
+    "bench": "mmlu-pro",
+    "score": 0.477,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-Base/blob/5eb1418936f36fd7d421c4a249331554791384d2/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'MMLU-Pro (EN)'. Aleph Alpha own published base-model result, Bienenelfe-Mini Base model card, Evaluation tables, 'Bienenelfe-Mini Base' column; card setup: eval-framework, temperature 0.6, top_p 0.6, max_tokens 1024 for the pre-training table; shot counts not stated on the card. Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini-base"
+  },
+  {
+    "model": "bienenelfe-mini-base",
+    "bench": "gsm8k",
+    "score": 0.811,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-Base/blob/5eb1418936f36fd7d421c4a249331554791384d2/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'GSM8K (EN)'. Aleph Alpha own published base-model result, Bienenelfe-Mini Base model card, Evaluation tables, 'Bienenelfe-Mini Base' column; card setup: eval-framework, temperature 0.6, top_p 0.6, max_tokens 1024 for the pre-training table; shot counts not stated on the card. Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini-base"
+  },
+  {
+    "model": "bienenelfe-mini-base",
+    "bench": "humaneval",
+    "score": 0.686,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-Base/blob/5eb1418936f36fd7d421c4a249331554791384d2/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'HumanEval (EN)'. Aleph Alpha own published base-model result, Bienenelfe-Mini Base model card, Evaluation tables, 'Bienenelfe-Mini Base' column; card setup: eval-framework, temperature 0.6, top_p 0.6, max_tokens 1024 for the pre-training table; shot counts not stated on the card. Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini-base"
+  },
+  {
+    "model": "bienenelfe-mini-base",
+    "bench": "mbpp",
+    "score": 0.562,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-Base/blob/5eb1418936f36fd7d421c4a249331554791384d2/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'MBPP (EN)'. Aleph Alpha own published base-model result, Bienenelfe-Mini Base model card, Evaluation tables, 'Bienenelfe-Mini Base' column; card setup: eval-framework, temperature 0.6, top_p 0.6, max_tokens 1024 for the pre-training table; shot counts not stated on the card. Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini-base"
+  },
+  {
+    "model": "bienenelfe-mini-base",
+    "bench": "ruler-64k",
+    "score": 0.731,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-Base/blob/5eb1418936f36fd7d421c4a249331554791384d2/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'RULER 64k (mean of NIAH, VT, WE and QA; temperature 0)'. Aleph Alpha own published base-model result, Bienenelfe-Mini Base model card, Evaluation tables, 'Bienenelfe-Mini Base' column; card setup: eval-framework, temperature 0.6, top_p 0.6, max_tokens 1024 for the pre-training table; shot counts not stated on the card. Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini-base"
+  },
+  {
+    "model": "bienenelfe-mini-base",
+    "bench": "ruler-128k",
+    "score": 0.726,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-Base/blob/5eb1418936f36fd7d421c4a249331554791384d2/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'RULER 128k (mean of NIAH, VT, WE and QA; temperature 0)'. Aleph Alpha own published base-model result, Bienenelfe-Mini Base model card, Evaluation tables, 'Bienenelfe-Mini Base' column; card setup: eval-framework, temperature 0.6, top_p 0.6, max_tokens 1024 for the pre-training table; shot counts not stated on the card. Hand-recorded; other models' columns not used.",
+    "source_id": "card-aleph-alpha-bienenelfe-mini-base"
+  },
+  {
+    "model": "gpt-6-3-astra",
+    "bench": "arena-agent-ips-202610",
+    "score": 0.2839390357,
+    "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/6b12ecd7d234330e9f335d905dae9d00c2c6a410/agent/latest-00000-of-00001.parquet",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Arena CC BY 4.0 dataset revision 6b12ecd7d234330e9f335d905dae9d00c2c6a410, agent, overall, entry \"GPT-6.3 Astra (Max)\"; published 2026-12-12. Highest available reviewed effort; no averaging across variants. IPS original signed units; observations 70997, sessions 4631, CI [0.242579886, 0.3252981855].",
+    "source_id": "lmarena-dataset"
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "gpqa-diamond",
+    "score": 0.847,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'GPQA Diamond (EN)'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.0' column (Aleph Alpha's re-run of its own Bienenelfe 1 in the 1.1 comparison; values differ from the Bienenelfe 1 card, so not a copy); card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting. Hand-recorded; other models' columns not used."
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "aime-2025",
+    "score": 0.956,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'AIME 2025 (EN)'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.0' column (Aleph Alpha's re-run of its own Bienenelfe 1 in the 1.1 comparison; values differ from the Bienenelfe 1 card, so not a copy); card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting. Hand-recorded; other models' columns not used."
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "aime-2026",
+    "score": 0.956,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'AIME 2026 (EN)'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.0' column (Aleph Alpha's re-run of its own Bienenelfe 1 in the 1.1 comparison; values differ from the Bienenelfe 1 card, so not a copy); card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting. Hand-recorded; other models' columns not used."
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "beyondaime",
+    "score": 0.811,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'BeyondAIME'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.0' column (Aleph Alpha's re-run of its own Bienenelfe 1 in the 1.1 comparison; values differ from the Bienenelfe 1 card, so not a copy); card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting. Hand-recorded; other models' columns not used."
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "tau2-telecom",
+    "score": 0.939,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'Tau2-Bench (Telecom)'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.0' column (Aleph Alpha's re-run of its own Bienenelfe 1 in the 1.1 comparison; values differ from the Bienenelfe 1 card, so not a copy); card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting. Hand-recorded; other models' columns not used."
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "tau2-retail",
+    "score": 0.708,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'Tau2-Bench (Retail)'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.0' column (Aleph Alpha's re-run of its own Bienenelfe 1 in the 1.1 comparison; values differ from the Bienenelfe 1 card, so not a copy); card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting. Hand-recorded; other models' columns not used."
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "tau2-airline",
+    "score": 0.753,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'Tau2-Bench (Airline)'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.0' column (Aleph Alpha's re-run of its own Bienenelfe 1 in the 1.1 comparison; values differ from the Bienenelfe 1 card, so not a copy); card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting. Hand-recorded; other models' columns not used."
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "tau3-banking",
+    "score": 0.387,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'Tau3-Bench (Banking)'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.0' column (Aleph Alpha's re-run of its own Bienenelfe 1 in the 1.1 comparison; values differ from the Bienenelfe 1 card, so not a copy); card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting. Hand-recorded; other models' columns not used."
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "browsecomp",
+    "score": 0.319,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'BrowseComp'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.0' column (Aleph Alpha's re-run of its own Bienenelfe 1 in the 1.1 comparison; values differ from the Bienenelfe 1 card, so not a copy); card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting. Hand-recorded; other models' columns not used."
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "terminal-bench-2.1",
+    "score": 0.258,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'TerminalBench 2.1'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.0' column (Aleph Alpha's re-run of its own Bienenelfe 1 in the 1.1 comparison; values differ from the Bienenelfe 1 card, so not a copy); card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting. Hand-recorded; other models' columns not used."
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "livecodebench-v6-window-unspecified",
+    "score": 0.854,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'LiveCodeBench v6 (date window not stated)'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.0' column (Aleph Alpha's re-run of its own Bienenelfe 1 in the 1.1 comparison; values differ from the Bienenelfe 1 card, so not a copy); card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting. Hand-recorded; other models' columns not used."
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "scicode-subtask",
+    "score": 0.416,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'SciCode (sub-step)'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.0' column (Aleph Alpha's re-run of its own Bienenelfe 1 in the 1.1 comparison; values differ from the Bienenelfe 1 card, so not a copy); card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting. Hand-recorded; other models' columns not used."
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "swe-bench-verified",
+    "score": 0.64,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'SWE-Bench Verified'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.0' column (Aleph Alpha's re-run of its own Bienenelfe 1 in the 1.1 comparison; values differ from the Bienenelfe 1 card, so not a copy); card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting. Hand-recorded; other models' columns not used."
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "ifbench-prompt-loose",
+    "score": 0.788,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'IFBench (loose-prompt)'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.0' column (Aleph Alpha's re-run of its own Bienenelfe 1 in the 1.1 comparison; values differ from the Bienenelfe 1 card, so not a copy); card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting. Hand-recorded; other models' columns not used."
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "frames",
+    "score": 0.713,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'FRAMES'. Aleph Alpha own published result, Bienenelfe 1.1 model card, Evaluation table, 'Bienenelfe 1.0' column (Aleph Alpha's re-run of its own Bienenelfe 1 in the 1.1 comparison; values differ from the Bienenelfe 1 card, so not a copy); card setup: eval-framework for most benchmarks and Harbor for TerminalBench and SWE-Bench, each model at its highest reasoning setting. Hand-recorded; other models' columns not used."
+  },
+  {
+    "model": "bienenelfe-1-1",
+    "bench": "gpqa-diamond",
+    "score": 0.881,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'GPQA Diamond (EN)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table, greyed-out 'Bienenelfe 1.1' column. Differs from the 87.1 on the Bienenelfe 1.1 card, so recorded as Aleph Alpha's own re-run for the Mini comparison; the column's other cells equal the 1.1 card's and are held back as copies. Card setup: same setup for every model, highest reasoning setting (thinking enabled); TerminalBench with mini-swe-agent in Harbor. Hand-recorded."
+  },
+  {
+    "model": "bienenelfe-1-1",
+    "bench": "terminal-bench-2.1",
+    "score": 0.513,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'TerminalBench 2.1'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table, greyed-out 'Bienenelfe 1.1' column. Differs from the 35.6 on the Bienenelfe 1.1 card, so recorded as Aleph Alpha's own re-run for the Mini comparison; the column's other cells equal the 1.1 card's and are held back as copies. Card setup: same setup for every model, highest reasoning setting (thinking enabled); TerminalBench with mini-swe-agent in Harbor. Hand-recorded."
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "gpqa-diamond",
+    "score": 0.856,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'GPQA Diamond (EN)'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table, greyed-out 'Bienenelfe 1.0' column. Differs from the 84.7 on the Bienenelfe 1.1 card, so recorded as Aleph Alpha's own re-run for the Mini comparison; the column's other cells equal the 1.1 card's and are held back as copies. Card setup: same setup for every model, highest reasoning setting (thinking enabled); TerminalBench with mini-swe-agent in Harbor. Hand-recorded."
+  },
+  {
+    "model": "bienenelfe-1",
+    "bench": "terminal-bench-2.1",
+    "score": 0.318,
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "by": "lab",
+    "date": "2026-12-13",
+    "note": "Row 'TerminalBench 2.1'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table, greyed-out 'Bienenelfe 1.0' column. Differs from the 25.8 on the Bienenelfe 1.1 card, so recorded as Aleph Alpha's own re-run for the Mini comparison; the column's other cells equal the 1.1 card's and are held back as copies. Card setup: same setup for every model, highest reasoning setting (thinking enabled); TerminalBench with mini-swe-agent in Harbor. Hand-recorded."
   }
 ]

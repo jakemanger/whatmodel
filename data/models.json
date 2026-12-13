@@ -98008,5 +98008,253 @@
     "identity_sources": [
       "https://microsoft.ai/news/our-first-streaming-transcription-model/"
     ]
+  },
+  {
+    "id": "bienenelfe-1-1",
+    "name": "Bienenelfe 1.1",
+    "provider": "Aleph Alpha",
+    "category": "llm",
+    "released": "2026-11",
+    "released_source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "open_weights": true,
+    "license": "apache-2.0",
+    "license_source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "params_b": 75.1,
+    "active_b": 3.44,
+    "params_b_source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "params_note": "Card: 'Total parameters 75B (75,128,393,984)'; 'Active parameters / token 3.44B (3,439,874,304)'. Mixture-of-Experts.",
+    "context_k": 1048.576,
+    "context_source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "context_note": "Card: '262,144 tokens native, up to 1,048,576 tokens; we recommend ≤262,144 tokens for complex tasks'. Contexts beyond 262,144 need vLLM overrides the card gives. Observed 2026-12-13.",
+    "api": null,
+    "model_repo": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1",
+    "local": {
+      "variants": [
+        {
+          "quant": "fp8",
+          "platform": "nvidia",
+          "cmd": "pip install 'aleph-alpha-inference>=3' && vllm serve Aleph-Alpha/Bienenelfe-1.1 --reasoning-parser bienenelfe1 --tool-call-parser bienenelfe1 --enable-auto-tool-choice",
+          "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+          "size_source": "https://huggingface.co/api/models/Aleph-Alpha/Bienenelfe-1.1/revision/bedf8f6910453e42025b63ce207366ecd13b8609?blobs=true",
+          "note": "Official FP8 checkpoint (config quantization fp8; card: 'Model memory footprint: ~77.6 GB', minimum 2x H100 SXM5, 2x H200, 1x B200 or 1x B300). Command from the card's 'Serving with vLLM' section, which needs Aleph Alpha's aleph-alpha-inference vLLM plugin. Not freshly executed.",
+          "gb": 77.5
+        }
+      ]
+    },
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/tree/bedf8f6910453e42025b63ce207366ecd13b8609",
+      "source": "https://huggingface.co/api/models/Aleph-Alpha/Bienenelfe-1.1/revision/bedf8f6910453e42025b63ce207366ecd13b8609",
+      "checked": "2026-12-13",
+      "revision": "bedf8f6910453e42025b63ce207366ecd13b8609",
+      "note": "Public, ungated repository (created 2026-11-20)."
+    },
+    "identity_note": "Aleph Alpha's Bienenelfe 1.1 (German/English MoE reasoning model, architecture Kolibri1_1ForCausalLM), released 23 November 2026 per its card; continued from a Bienenelfe 1 checkpoint. Blog: https://aleph-alpha.com/en/blog/bienenelfe-1-1/. Official GGUF builds (Aleph-Alpha/Bienenelfe-1.1-GGUF) are not listed as a local route: the GGUF card says llama.cpp can't load Bienenelfe 1.1 until ggml-org/llama.cpp#32891 merges."
+  },
+  {
+    "id": "bienenelfe-1",
+    "name": "Bienenelfe 1",
+    "provider": "Aleph Alpha",
+    "category": "llm",
+    "released": "2026-10",
+    "released_source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md",
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md",
+    "open_weights": true,
+    "license": "apache-2.0",
+    "license_source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md",
+    "params_b": 78.1,
+    "active_b": 3.46,
+    "params_b_source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md",
+    "params_note": "Card: 'Total parameters 78B (78,103,074,560)'; 'Active parameters / token 3.46B (3,457,573,120)'. Mixture-of-Experts.",
+    "context_k": 1048.576,
+    "context_source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md",
+    "context_note": "Card: 'Context length 1,048,576 tokens; we recommend ≤262,144 tokens for serving efficiency and complex tasks'. Observed 2026-12-13.",
+    "api": null,
+    "model_repo": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1",
+    "local": {
+      "variants": [
+        {
+          "quant": "fp8",
+          "platform": "nvidia",
+          "cmd": "pip install \"transformers[kernels,torch]>=5.20\" && python -c \"from transformers import pipeline; pipe = pipeline('text-generation', model='Aleph-Alpha/Bienenelfe-1', device_map='auto'); print(pipe([{'role': 'user', 'content': 'Erkläre kurz, was ein Mixture-of-Experts-Modell ist.'}], max_new_tokens=1024)[0]['generated_text'][-1]['content'])\"",
+          "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md",
+          "size_source": "https://huggingface.co/api/models/Aleph-Alpha/Bienenelfe-1/revision/89dc958db810bb8d6371403b129b246d88095ddb?blobs=true",
+          "note": "Official FP8 checkpoint (card: 'Model memory footprint: ~78 GB (FP8 weights)'; minimum 2x A100 80 GB, 2x H100 SXM5, 1x H200, 1x B200 or 1x B300). The card's Transformers 'Pipeline Usage' example as a one-liner. A BF16 copy is published as Aleph-Alpha/Bienenelfe-1-BF16. Not freshly executed.",
+          "gb": 78.8
+        }
+      ]
+    },
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/tree/89dc958db810bb8d6371403b129b246d88095ddb",
+      "source": "https://huggingface.co/api/models/Aleph-Alpha/Bienenelfe-1/revision/89dc958db810bb8d6371403b129b246d88095ddb",
+      "checked": "2026-12-13",
+      "revision": "89dc958db810bb8d6371403b129b246d88095ddb",
+      "note": "Public, ungated repository (created 2026-10-02)."
+    },
+    "identity_note": "Aleph Alpha's Bienenelfe 1 (German/English MoE reasoning model trained from scratch, architecture Kolibri1ForCausalLM), released 3 October 2026 per its card. Tech report: https://arxiv.org/pdf/2610.31945. Not 'Bienenelfe Origin', a separate comparison checkpoint on the same card that has no public repository."
+  },
+  {
+    "id": "bienenelfe-mini",
+    "name": "Bienenelfe-Mini",
+    "provider": "Aleph Alpha",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "open_weights": true,
+    "license": "apache-2.0",
+    "license_source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "params_b": 11.9,
+    "active_b": 0.65,
+    "params_b_source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "params_note": "Card: 'Total parameters 11.9B (11,924,513,024)'; 'Active parameters / token 0.65B (645,767,424)'.",
+    "context_k": 1048.576,
+    "context_source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "context_note": "Card: '262,144 tokens native, up to 1,048,576 tokens; we recommend ≤262,144 tokens for complex tasks'. Observed 2026-12-13.",
+    "api": null,
+    "model_repo": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+    "local": {
+      "variants": [
+        {
+          "quant": "q4_k_m",
+          "cmd": "llama-server --temp 1.0 --top-p 0.99 --top-k 128 -hf Aleph-Alpha/Bienenelfe-Mini-GGUF:Q4_K_M",
+          "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-GGUF/blob/f6781ff8130aed18b546452ba1e925618be47099/README.md",
+          "size_source": "https://huggingface.co/api/models/Aleph-Alpha/Bienenelfe-Mini-GGUF/revision/f6781ff8130aed18b546452ba1e925618be47099?blobs=true",
+          "note": "Aleph Alpha's own GGUF repository; command from its 'Run with llama.cpp' section. Not freshly executed.",
+          "gb": 8
+        },
+        {
+          "quant": "fp8",
+          "platform": "nvidia",
+          "cmd": "pip install 'aleph-alpha-inference>=3' && vllm serve Aleph-Alpha/Bienenelfe-Mini --kv-cache-dtype fp8 --reasoning-parser bienenelfe1 --tool-call-parser bienenelfe1 --enable-auto-tool-choice",
+          "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+          "size_source": "https://huggingface.co/api/models/Aleph-Alpha/Bienenelfe-Mini/revision/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f?blobs=true",
+          "note": "Official FP8 checkpoint (card: 'FP8: weights require ~12.2 GB, 1 GPU with native FP8 support, e.g. H100 or B200'). Command from the card's 'Serving with vLLM' section (needs the aleph-alpha-inference plugin). Not freshly executed.",
+          "gb": 12.2
+        }
+      ]
+    },
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/tree/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f",
+      "source": "https://huggingface.co/api/models/Aleph-Alpha/Bienenelfe-Mini/revision/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f",
+      "checked": "2026-12-13",
+      "revision": "ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f",
+      "note": "Public, ungated repository; card release date 12 December 2026."
+    },
+    "identity_note": "Aleph Alpha's Bienenelfe-Mini, the final RL checkpoint ('main', step 2,000 of RL from Bienenelfe-Mini SFT, FP8) of the smallest Bienenelfe MoE. Card: 'Release Date 12th of December 2026'. Not the '+OPD' branch (rl-opd-step2000-fp8), whose scores are not recorded. Research model: the card says it is not intended for production use. Blog: https://aleph-alpha.com/en/blog/bienenelfe-mini/."
+  },
+  {
+    "id": "bienenelfe-mini-sft",
+    "name": "Bienenelfe-Mini SFT",
+    "provider": "Aleph Alpha",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-SFT/blob/ed1206971b5c989fc99184adb6b55be824337e21/README.md",
+    "open_weights": true,
+    "license": "apache-2.0",
+    "license_source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-SFT/blob/ed1206971b5c989fc99184adb6b55be824337e21/README.md",
+    "params_b": 11.9,
+    "active_b": 0.65,
+    "params_b_source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "params_note": "Same weights shape as Bienenelfe-Mini (card: 11.9B total, 0.65B active); HF safetensors metadata 11,924,513,024 BF16 parameters.",
+    "context_k": 262.144,
+    "context_source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-SFT/blob/ed1206971b5c989fc99184adb6b55be824337e21/README.md",
+    "context_note": "Card: 'Bienenelfe-Mini SFT has a native context length of 262,144 tokens.' Observed 2026-12-13.",
+    "api": null,
+    "model_repo": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-SFT",
+    "local": {
+      "variants": [
+        {
+          "quant": "bf16",
+          "platform": "nvidia",
+          "cmd": "pip install 'aleph-alpha-inference>=3' && vllm serve Aleph-Alpha/Bienenelfe-Mini-SFT --reasoning-parser bienenelfe1 --tool-call-parser bienenelfe1 --enable-auto-tool-choice",
+          "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-SFT/blob/ed1206971b5c989fc99184adb6b55be824337e21/README.md",
+          "size_source": "https://huggingface.co/api/models/Aleph-Alpha/Bienenelfe-Mini-SFT/revision/ed1206971b5c989fc99184adb6b55be824337e21?blobs=true",
+          "note": "BF16 checkpoint; command from the card's getting-started section (needs the aleph-alpha-inference plugin). Not freshly executed.",
+          "gb": 23.9
+        }
+      ]
+    },
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-SFT/tree/ed1206971b5c989fc99184adb6b55be824337e21",
+      "source": "https://huggingface.co/api/models/Aleph-Alpha/Bienenelfe-Mini-SFT/revision/ed1206971b5c989fc99184adb6b55be824337e21",
+      "checked": "2026-12-13",
+      "revision": "ed1206971b5c989fc99184adb6b55be824337e21",
+      "note": "Public, ungated repository (created 2026-11-27)."
+    },
+    "identity_note": "Supervised fine-tuning stage of Aleph Alpha's Bienenelfe-Mini release (published as its own checkpoint for research), before RL. Release date taken from the Bienenelfe-Mini release (card: 12 December 2026)."
+  },
+  {
+    "id": "bienenelfe-mini-base",
+    "name": "Bienenelfe-Mini Base",
+    "provider": "Aleph Alpha",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-Base/blob/5eb1418936f36fd7d421c4a249331554791384d2/README.md",
+    "open_weights": true,
+    "license": "apache-2.0",
+    "license_source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-Base/blob/5eb1418936f36fd7d421c4a249331554791384d2/README.md",
+    "params_b": 11.9,
+    "active_b": 0.65,
+    "params_b_source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "params_note": "Same architecture as Bienenelfe-Mini (11.9B total, 0.65B active per its card); HF safetensors metadata 11,924,513,024 BF16 parameters.",
+    "api": null,
+    "model_repo": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-Base",
+    "local": {
+      "variants": [
+        {
+          "quant": "bf16",
+          "platform": "nvidia",
+          "cmd": "pip install 'aleph-alpha-inference>=3' && vllm serve Aleph-Alpha/Bienenelfe-Mini-Base",
+          "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-Base/blob/5eb1418936f36fd7d421c4a249331554791384d2/README.md",
+          "size_source": "https://huggingface.co/api/models/Aleph-Alpha/Bienenelfe-Mini-Base/revision/5eb1418936f36fd7d421c4a249331554791384d2?blobs=true",
+          "note": "Card's getting-started command (aleph-alpha-inference plugin). Base model: plain-text completions endpoint only, no chat template. Not freshly executed.",
+          "gb": 23.9
+        }
+      ]
+    },
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-Base/tree/5eb1418936f36fd7d421c4a249331554791384d2",
+      "source": "https://huggingface.co/api/models/Aleph-Alpha/Bienenelfe-Mini-Base/revision/5eb1418936f36fd7d421c4a249331554791384d2",
+      "checked": "2026-12-13",
+      "revision": "5eb1418936f36fd7d421c4a249331554791384d2",
+      "note": "Public, ungated repository (created 2026-11-27)."
+    },
+    "identity_note": "Pre-trained base model of Aleph Alpha's Bienenelfe-Mini after long-context extension ('main': merge of the last 17 mid-training checkpoints and long-context steps 500, 1,000 and 1,491). Not the pre-step291419 or mid-m20 branches. Release date from the Bienenelfe-Mini release (12 December 2026)."
+  },
+  {
+    "id": "inkling-2-mini-base",
+    "name": "Inkling 2 Mini Base (26.4B-A3.4B)",
+    "provider": "Thinking Machines",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base/blob/b733a3f3232b24bf3f8015d80ca16705d972d40a/README.md",
+    "source": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base/blob/b733a3f3232b24bf3f8015d80ca16705d972d40a/README.md",
+    "open_weights": true,
+    "license": "apache-2.0",
+    "license_source": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base/blob/b733a3f3232b24bf3f8015d80ca16705d972d40a/README.md",
+    "params_b": 26.4,
+    "active_b": 3.4,
+    "params_b_source": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base/blob/b733a3f3232b24bf3f8015d80ca16705d972d40a/README.md",
+    "params_note": "Card: '26.4B, 5.4B active', where 5.4B counts the three passes through the looped middle layers; 'With a single pass through the looped layers, the model has 3.4B active parameters per token'. 3.4B recorded for consistency with inkling-2-mini.",
+    "api": null,
+    "model_repo": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+    "local": null,
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base/tree/b733a3f3232b24bf3f8015d80ca16705d972d40a",
+      "source": "https://huggingface.co/api/models/thinkingmachines/Inkling-2-Mini-Base/revision/b733a3f3232b24bf3f8015d80ca16705d972d40a",
+      "checked": "2026-12-13",
+      "revision": "b733a3f3232b24bf3f8015d80ca16705d972d40a",
+      "note": "Public, ungated repository (created 2026-12-09); card 'Date of release: December 11, 2026'. Also on Tinker for LoRA fine-tuning and raw sampling."
+    },
+    "identity_note": "Thinking Machines' pretrained (pre-post-training) base checkpoint of Inkling 2 Mini, released as a research and fine-tuning checkpoint (card: 'not intended for direct end-user or production deployment'). Mixed NVFP4/MXFP8 single checkpoint of about 20GB. The card publishes no benchmark results for the base model. No local command recorded: the card names SGLang, vLLM and Transformers but gives no command for this checkpoint."
   }
 ]

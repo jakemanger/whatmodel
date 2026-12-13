@@ -89,14 +89,15 @@
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/image_edit/latest-00000-of-00001.parquet",
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ffe031f9e47ece0bec0b26e9c9b2fb94b9c1c880/agent/latest-00000-of-00001.parquet",
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet",
-      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet"
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/6b12ecd7d234330e9f335d905dae9d00c2c6a410/agent/latest-00000-of-00001.parquet"
     ],
     "name": "LMArena leaderboard dataset",
     "kind": "dataset",
     "license": "CC BY 4.0",
     "terms_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
     "verdict": "allowed",
-    "checked": "2026-12-11",
+    "checked": "2026-12-13",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "Arena Leaderboard Dataset by LMArena (lmarena-ai), CC BY 4.0. Selected snapshots; ratings rounded to one decimal and transformed into relative scores. No endorsement. Refreshed exact model/task rows from revision 46919c467f7f93d9609b668a283bcd20d87c28bc, observed 2026-10-06. Earlier rows are retained only when their exact entry is absent from the new snapshot. Agent aggregate IPS values from the October 2 snapshot retained in their original signed units; one highest available effort per model, with no component-signal duplication. Latent fit uses a fixed 0.1 IPS unit conversion.",
     "icon": "arena.ai",
@@ -21255,5 +21256,130 @@
     "exact": false,
     "attribution": "Microsoft AI, its own published list prices and context windows for its own models (MAI-Voice-2.1, MAI-Voice-2.1 Flash, MAI Transcribe 2 Streaming, MAI-Thinking-1, MAI Cyber 2 Flash), observed 2026-12-12. Not endorsed by Microsoft. Matching is non-exact only because the news URLs end in a slash; it covers these paths only. Benchmark figures on these pages are not used.",
     "quote": "Owner policy 2026-09-25: a vendor’s own published list price, context window or max output for its own service may be recorded by hand from its official page, with the link and observation date."
+  },
+  {
+    "id": "card-aleph-alpha-bienenelfe-mini",
+    "name": "Aleph-Alpha/Bienenelfe-Mini model card",
+    "kind": "first-party",
+    "match": [
+      "huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md"
+    ],
+    "exact": true,
+    "license": "Apache-2.0",
+    "license_url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/LICENSE",
+    "terms_url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md",
+    "quote": "README front matter at the pinned revision: 'license: \"apache-2.0\"'; root LICENSE file at the same revision is the Apache License, Version 2.0, whose section 2 grants 'a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work'. Owner rule (b) also applies: own-model cells only.",
+    "attribution": "Aleph Alpha. Aleph-Alpha/Bienenelfe-Mini model card. Source: https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md. Licence: Apache-2.0. Changes: selected own-model numerical cells and stated facts (parameters, context window, release date) transcribed into JSON; percentages divided by 100. Lab-reported, not independent. No endorsement.",
+    "scope": "Own-model cells of the post-training comparison table for existing benchmark ids: Bienenelfe-Mini and Bienenelfe-Mini SFT columns, and the greyed-out Bienenelfe 1.1 / 1.0 cells that differ from the Bienenelfe 1.1 card (GPQA Diamond EN, TerminalBench 2.1); their other cells equal the 1.1 card and are held back as copies. Not used: '+OPD' column, other labs' models (Aleph Alpha runs), the LFM2.5 column credited to Liquid AI, AA-Omniscience and AA-LCR rows, HLE rows, BFCL v4, miniF2F (pass@k not stated), and benchmarks with no existing id.",
+    "verdict": "allowed",
+    "checked": "2026-12-13",
+    "icon": "huggingface.co"
+  },
+  {
+    "id": "card-aleph-alpha-bienenelfe-mini-base",
+    "name": "Aleph-Alpha/Bienenelfe-Mini-Base model card",
+    "kind": "first-party",
+    "match": [
+      "huggingface.co/Aleph-Alpha/Bienenelfe-Mini-Base/blob/5eb1418936f36fd7d421c4a249331554791384d2/README.md"
+    ],
+    "exact": true,
+    "license": "Apache-2.0",
+    "license_url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-Base/blob/5eb1418936f36fd7d421c4a249331554791384d2/LICENSE",
+    "terms_url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-Base/blob/5eb1418936f36fd7d421c4a249331554791384d2/README.md",
+    "quote": "README front matter at the pinned revision: 'license: \"apache-2.0\"'; root LICENSE file at the same revision is the Apache License, Version 2.0, whose section 2 grants 'a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work'. Owner rule (b) also applies: own-model cells only.",
+    "attribution": "Aleph Alpha. Aleph-Alpha/Bienenelfe-Mini-Base model card. Source: https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-Base/blob/5eb1418936f36fd7d421c4a249331554791384d2/README.md. Licence: Apache-2.0. Changes: selected own-model numerical cells and stated facts (parameters, context window, release date) transcribed into JSON; percentages divided by 100. Lab-reported, not independent. No endorsement.",
+    "scope": "Own-model column cells for existing benchmark ids, plus the model's stated facts. Not used: other models' columns (Aleph Alpha runs of third-party models), the '+OPD' and other branch columns, rows credited to third parties (LFM2.5 column), AA-Omniscience and AA-LCR rows, HLE rows, BFCL v4 (no matching id for a lab-run BFCL v4), miniF2F (pass@k not stated), and benchmarks with no existing id.",
+    "verdict": "allowed",
+    "checked": "2026-12-13",
+    "icon": "huggingface.co"
+  },
+  {
+    "id": "card-aleph-alpha-bienenelfe-mini-sft",
+    "name": "Aleph-Alpha/Bienenelfe-Mini-SFT model card",
+    "kind": "first-party",
+    "match": [
+      "huggingface.co/Aleph-Alpha/Bienenelfe-Mini-SFT/blob/ed1206971b5c989fc99184adb6b55be824337e21/README.md"
+    ],
+    "exact": true,
+    "license": "Apache-2.0",
+    "license_url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-SFT/blob/ed1206971b5c989fc99184adb6b55be824337e21/LICENSE",
+    "terms_url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-SFT/blob/ed1206971b5c989fc99184adb6b55be824337e21/README.md",
+    "quote": "README front matter at the pinned revision: 'license: \"apache-2.0\"'; root LICENSE file at the same revision is the Apache License, Version 2.0, whose section 2 grants 'a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work'. Owner rule (b) also applies: own-model cells only.",
+    "attribution": "Aleph Alpha. Aleph-Alpha/Bienenelfe-Mini-SFT model card. Source: https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-SFT/blob/ed1206971b5c989fc99184adb6b55be824337e21/README.md. Licence: Apache-2.0. Changes: stated facts transcribed into JSON. No endorsement.",
+    "scope": "Stated facts only (context window, local run command); its comparison table reproduces the Bienenelfe-Mini card's run, so scores are cited to that card.",
+    "verdict": "allowed",
+    "checked": "2026-12-13",
+    "icon": "huggingface.co"
+  },
+  {
+    "id": "card-aleph-alpha-bienenelfe-1-1",
+    "name": "Aleph-Alpha/Bienenelfe-1.1 model card",
+    "kind": "first-party",
+    "match": [
+      "huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md"
+    ],
+    "exact": true,
+    "license": "Apache-2.0",
+    "license_url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/LICENSE",
+    "terms_url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md",
+    "quote": "README front matter at the pinned revision: 'license: \"apache-2.0\"'; root LICENSE file at the same revision is the Apache License, Version 2.0, whose section 2 grants 'a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work'. Owner rule (b) also applies: own-model cells only.",
+    "attribution": "Aleph Alpha. Aleph-Alpha/Bienenelfe-1.1 model card. Source: https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md. Licence: Apache-2.0. Changes: selected own-model numerical cells and stated facts (parameters, context window, release date) transcribed into JSON; percentages divided by 100. Lab-reported, not independent. No endorsement.",
+    "scope": "Own-model cells (Bienenelfe 1.1 and Aleph Alpha's re-run 'Bienenelfe 1.0' column) of the Evaluation table for existing benchmark ids. Not used: other labs' columns, AA-Omniscience and AA-LCR rows, HLE rows, BFCL v4, miniF2F, LongBench Pro, and benchmarks with no existing id.",
+    "verdict": "allowed",
+    "checked": "2026-12-13",
+    "icon": "huggingface.co"
+  },
+  {
+    "id": "card-aleph-alpha-bienenelfe-1",
+    "name": "Aleph-Alpha/Bienenelfe-1 model card",
+    "kind": "first-party",
+    "match": [
+      "huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md"
+    ],
+    "exact": true,
+    "license": "Apache-2.0",
+    "license_url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/LICENSE",
+    "terms_url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md",
+    "quote": "README front matter at the pinned revision: 'license: \"apache-2.0\"'; root LICENSE file at the same revision is the Apache License, Version 2.0, whose section 2 grants 'a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work'. Owner rule (b) also applies: own-model cells only.",
+    "attribution": "Aleph Alpha. Aleph-Alpha/Bienenelfe-1 model card. Source: https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md. Licence: Apache-2.0. Changes: selected own-model numerical cells and stated facts (parameters, context window, release date) transcribed into JSON; percentages divided by 100. Lab-reported, not independent. No endorsement.",
+    "scope": "Own-model column cells for existing benchmark ids, plus the model's stated facts. Not used: other models' columns (Aleph Alpha runs of third-party models), the '+OPD' and other branch columns, rows credited to third parties (LFM2.5 column), AA-Omniscience and AA-LCR rows, HLE rows, BFCL v4 (no matching id for a lab-run BFCL v4), miniF2F (pass@k not stated), and benchmarks with no existing id.",
+    "verdict": "allowed",
+    "checked": "2026-12-13",
+    "icon": "huggingface.co"
+  },
+  {
+    "id": "card-aleph-alpha-bienenelfe-mini-gguf",
+    "name": "Aleph-Alpha/Bienenelfe-Mini-GGUF model card",
+    "kind": "first-party",
+    "match": [
+      "huggingface.co/Aleph-Alpha/Bienenelfe-Mini-GGUF/blob/f6781ff8130aed18b546452ba1e925618be47099/README.md"
+    ],
+    "exact": true,
+    "license": "Apache-2.0",
+    "license_url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-GGUF/blob/f6781ff8130aed18b546452ba1e925618be47099/LICENSE",
+    "terms_url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-GGUF/blob/f6781ff8130aed18b546452ba1e925618be47099/README.md",
+    "quote": "README front matter at the pinned revision: 'license: \"apache-2.0\"'; root LICENSE file at the same revision is the Apache License, Version 2.0, whose section 2 grants 'a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work'. Owner rule (b) also applies: own-model cells only.",
+    "attribution": "Aleph Alpha. Aleph-Alpha/Bienenelfe-Mini-GGUF model card. Source: https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-GGUF/blob/f6781ff8130aed18b546452ba1e925618be47099/README.md. Licence: Apache-2.0. Changes: run command and download listing recorded; no scores used.",
+    "scope": "Local run command for the official GGUF build only.",
+    "verdict": "allowed",
+    "checked": "2026-12-13",
+    "icon": "huggingface.co"
+  },
+  {
+    "id": "card-thinkingmachines-inkling-2-mini-base",
+    "name": "thinkingmachines/Inkling-2-Mini-Base model card",
+    "kind": "first-party",
+    "match": [
+      "huggingface.co/thinkingmachines/Inkling-2-Mini-Base/blob/b733a3f3232b24bf3f8015d80ca16705d972d40a/README.md"
+    ],
+    "exact": true,
+    "license": "Apache-2.0",
+    "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+    "terms_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base/blob/b733a3f3232b24bf3f8015d80ca16705d972d40a/README.md",
+    "quote": "README front matter at the pinned revision declares 'license: apache-2.0; license_link: https://www.apache.org/licenses/LICENSE-2.0'; card: 'License: Apache 2.0'. Stated facts only (parameters, release date); the card publishes no benchmark results.",
+    "attribution": "Thinking Machines Lab. thinkingmachines/Inkling-2-Mini-Base model card. Source: https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base/blob/b733a3f3232b24bf3f8015d80ca16705d972d40a/README.md. Licence: Apache-2.0. Changes: stated facts transcribed into JSON. No endorsement.",
+    "verdict": "allowed",
+    "checked": "2026-12-13",
+    "icon": "huggingface.co"
   }
 ]
