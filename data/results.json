@@ -555962,5 +555962,463 @@
     "by": "lab",
     "date": "2026-12-13",
     "note": "Row 'TerminalBench 2.1'. Aleph Alpha own published result, Bienenelfe-Mini model card, Evaluation > Post-training table, greyed-out 'Bienenelfe 1.0' column. Differs from the 25.8 on the Bienenelfe 1.1 card, so recorded as Aleph Alpha's own re-run for the Mini comparison; the column's other cells equal the 1.1 card's and are held back as copies. Card setup: same setup for every model, highest reasoning setting (thinking enabled); TerminalBench with mini-swe-agent in Harbor. Hand-recorded."
+  },
+  {
+    "model": "gemini-4-carbon",
+    "bench": "terminal-bench-4-1",
+    "score": 0.6455,
+    "source": "https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-14-4-1-0-gemini-gemini-4-carbon-high-antigravity-cli.json",
+    "by": "independent",
+    "date": "2026-11-14",
+    "note": "Official Terminal-Bench 4.1 leaderboard submission file (leaderboard '4-1-0'; dataset terminal-bench/terminal-bench@4.1.0 per the v4.1.0 release), repo commit 4ff9a5c (2026-12-14). source_filter model_name 'gemini/gemini-4-carbon' (display 'Gemini 4 Carbon', org Google), agent Antigravity CLI (antigravity-cli 1.5.7), reasoning_effort high. metrics.accuracy 64.55% ± 3.23 (95% CI half-width); 213/330 trials, 0 disqualified. metadata.date 2026-10-28. Harness differs by vendor (agent per note). Date = submission file date. file sha256 7a15182730bc0e23da2d292349f08cfe26c4b3c2cc80fa127bceca6d6d5a4d03.",
+    "source_id": "terminal-bench-leaderboard-submissions"
+  },
+  {
+    "model": "gemini-3-1-pro",
+    "bench": "terminal-bench-4-1",
+    "score": 0.0273,
+    "source": "https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-15-4-1-0-gemini-3-1-pro-regrade.json",
+    "by": "independent",
+    "date": "2026-11-15",
+    "note": "Official Terminal-Bench 4.1 leaderboard submission file (leaderboard '4-1-0'; dataset terminal-bench/terminal-bench@4.1.0 per the v4.1.0 release), repo commit 4ff9a5c (2026-12-14). source_filter model_name 'gemini/gemini-3.1-pro-preview' (display 'Gemini 3.1 Pro', org Google), agent Antigravity CLI (antigravity-cli 1.5.2), reasoning_effort high. metrics.accuracy 2.73% ± 1.68 (95% CI half-width); 9/330 trials, 4 disqualified. metadata.date 2026-02-19. Harness differs by vendor (agent per note). Date = submission file date. file sha256 562ce3a6460e639f789919a8792767b6c250a127c4aeb20c2798023aa8d95c67.",
+    "source_id": "terminal-bench-leaderboard-submissions"
+  },
+  {
+    "model": "hy4-preview",
+    "bench": "terminal-bench-4-1",
+    "score": 0.1909,
+    "source": "https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-15-4-1-0-hy4-preview-regrade.json",
+    "by": "independent",
+    "date": "2026-11-15",
+    "note": "Official Terminal-Bench 4.1 leaderboard submission file (leaderboard '4-1-0'; dataset terminal-bench/terminal-bench@4.1.0 per the v4.1.0 release), repo commit 4ff9a5c (2026-12-14). source_filter model_name 'openrouter/tencent/hy4-preview' (display 'Hy4 Preview', org Tencent), agent Claude Code (claude-code 2.1.311), reasoning_effort max. metrics.accuracy 19.09% ± 3.09 (95% CI half-width); 63/330 trials, 0 disqualified. metadata.date 2026-08-28. Harness differs by vendor (agent per note). Date = submission file date. file sha256 59f469885d1e25095f3d0b4d473b31804b2736f5893880d35029b492469621b4.",
+    "source_id": "terminal-bench-leaderboard-submissions"
+  },
+  {
+    "model": "inkling",
+    "bench": "terminal-bench-4-1",
+    "score": 0,
+    "source": "https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-12-4-1-0-inkling-none-mini-swe-agent-regrade.json",
+    "by": "independent",
+    "date": "2026-11-12",
+    "note": "Official Terminal-Bench 4.1 leaderboard submission file (leaderboard '4-1-0'; dataset terminal-bench/terminal-bench@4.1.0 per the v4.1.0 release), repo commit 4ff9a5c (2026-12-14). source_filter model_name 'openrouter/thinkingmachines/inkling' (display 'Inkling', org Thinking Machines Lab), agent mini-swe-agent (mini-swe-agent 2.4.6), no reasoning_effort set. metrics.accuracy 0% ± 0 (95% CI half-width); 0/330 trials, 0 disqualified. metadata.date 2026-07-17. Harness differs by vendor (agent per note). Date = submission file date. file sha256 0d5667a1fd521919e191b3e48e419464b83de5a31145e121fbc01d0081f2e3ec.",
+    "source_id": "terminal-bench-leaderboard-submissions",
+    "invalid": "0 of 330 trials succeeded (accuracy 0.0%): a failed run, not a measurement of ability."
+  },
+  {
+    "model": "gpt-6-2-astra",
+    "bench": "terminal-bench-4-1",
+    "score": 0.6212,
+    "source": "https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-17-4-1-0-gpt-6-2-astra-max-codex.json",
+    "by": "independent",
+    "date": "2026-11-17",
+    "note": "Official Terminal-Bench 4.1 leaderboard submission file (leaderboard '4-1-0'; dataset terminal-bench/terminal-bench@4.1.0 per the v4.1.0 release), repo commit 4ff9a5c (2026-12-14). source_filter model_name 'openai/gpt-6.2-astra' (display 'GPT-6.2 Astra', org OpenAI), agent Codex (codex 0.169.0), reasoning_effort max. metrics.accuracy 62.12% ± 2.3 (95% CI half-width); 205/330 trials, 0 disqualified. metadata.date 2026-11-17. Harness differs by vendor (agent per note). Date = submission file date. file sha256 dec1addf306108983cb22289d9222edc0d38ed86f45283baa1746f0601c4fc6d.",
+    "source_id": "terminal-bench-leaderboard-submissions"
+  },
+  {
+    "model": "gpt-6-2-sol",
+    "bench": "terminal-bench-4-1",
+    "score": 0.6152,
+    "source": "https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-17-4-1-0-gpt-6-2-sol-max-codex.json",
+    "by": "independent",
+    "date": "2026-11-17",
+    "note": "Official Terminal-Bench 4.1 leaderboard submission file (leaderboard '4-1-0'; dataset terminal-bench/terminal-bench@4.1.0 per the v4.1.0 release), repo commit 4ff9a5c (2026-12-14). source_filter model_name 'openai/gpt-6.2-sol' (display 'GPT-6.2 Sol', org OpenAI), agent Codex (codex 0.169.0), reasoning_effort max. metrics.accuracy 61.52% ± 2.75 (95% CI half-width); 203/330 trials, 0 disqualified. metadata.date 2026-11-17. Harness differs by vendor (agent per note). Date = submission file date. file sha256 f42b7635b193f496b48eefe7f02ba4c10c7a2aadfd5205eaee563b0e577a3c23.",
+    "source_id": "terminal-bench-leaderboard-submissions"
+  },
+  {
+    "model": "hy4-flash",
+    "bench": "terminal-bench-4-1",
+    "score": 0.1182,
+    "source": "https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-19-4-1-0-openrouter-tencent-hy4-flash-none-mini-swe-agent.json",
+    "by": "independent",
+    "date": "2026-11-19",
+    "note": "Official Terminal-Bench 4.1 leaderboard submission file (leaderboard '4-1-0'; dataset terminal-bench/terminal-bench@4.1.0 per the v4.1.0 release), repo commit 4ff9a5c (2026-12-14). source_filter model_name 'openrouter/tencent/hy4-flash' (display 'Hy4 Flash', org Tencent), agent mini-swe-agent (mini-swe-agent 2.4.6), no reasoning_effort set. metrics.accuracy 11.82% ± 2.85 (95% CI half-width); 39/330 trials, 0 disqualified. metadata.date 2026-11-16. Harness differs by vendor (agent per note). Date = submission file date. file sha256 969375845d6c3a33659d81163aa97b1c0d8de40a0d2edecc6fcc33aee78fa242.",
+    "source_id": "terminal-bench-leaderboard-submissions"
+  },
+  {
+    "model": "gemini-4-neon",
+    "bench": "terminal-bench-4-1",
+    "score": 0.6121,
+    "source": "https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-20-4-1-0-gemini-gemini-4-neon-xhigh-antigravity-cli.json",
+    "by": "independent",
+    "date": "2026-11-20",
+    "note": "Official Terminal-Bench 4.1 leaderboard submission file (leaderboard '4-1-0'; dataset terminal-bench/terminal-bench@4.1.0 per the v4.1.0 release), repo commit 4ff9a5c (2026-12-14). source_filter model_name 'gemini/gemini-4-neon' (display 'Gemini 4 Neon', org Google), agent Antigravity CLI (antigravity-cli 1.5.12), reasoning_effort xhigh. metrics.accuracy 61.21% ± 2.85 (95% CI half-width); 202/330 trials, 0 disqualified. metadata.date 2026-11-18. Harness differs by vendor (agent per note). Date = submission file date. file sha256 bbf3e1b394b3314146ad181bc5f973802c90ceaa32cea1a25228d0fd667fca5c.",
+    "source_id": "terminal-bench-leaderboard-submissions"
+  },
+  {
+    "model": "qwen4-max",
+    "bench": "terminal-bench-4-1",
+    "score": 0.4515,
+    "source": "https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-12-01-4-1-0-dashscope-qwen4-max-xhigh-mini-swe-agent.json",
+    "by": "independent",
+    "date": "2026-12-01",
+    "note": "Official Terminal-Bench 4.1 leaderboard submission file (leaderboard '4-1-0'; dataset terminal-bench/terminal-bench@4.1.0 per the v4.1.0 release), repo commit 4ff9a5c (2026-12-14). source_filter model_name 'dashscope/qwen4-max' (display 'Qwen4 Max', org Alibaba), agent mini-swe-agent (mini-swe-agent 2.4.6), reasoning_effort xhigh. metrics.accuracy 45.15% ± 3.54 (95% CI half-width); 149/330 trials, 1 disqualified. metadata.date 2026-11-16. Harness differs by vendor (agent per note). Date = submission file date. file sha256 1c4b698c6d2195d1fcfe688837f529f5877fd48c27f89f6acf05e78452fa6682.",
+    "source_id": "terminal-bench-leaderboard-submissions"
+  },
+  {
+    "model": "muse-ember-1-1",
+    "bench": "terminal-bench-4-1",
+    "score": 0.4727,
+    "source": "https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-12-09-4-1-0-meta-muse-ember-1-1-xhigh-muse-code.json",
+    "by": "independent",
+    "date": "2026-12-09",
+    "note": "Official Terminal-Bench 4.1 leaderboard submission file (leaderboard '4-1-0'; dataset terminal-bench/terminal-bench@4.1.0 per the v4.1.0 release), repo commit 4ff9a5c (2026-12-14). source_filter model_name 'meta/muse-ember-1.1' (display 'Muse Ember 1.1', org Meta), agent Muse Code (muse-code 1.4.14), reasoning_effort xhigh. metrics.accuracy 47.27% ± 3.64 (95% CI half-width); 156/330 trials, 3 disqualified. metadata.date 2026-12-07. Harness differs by vendor (agent per note). Date = submission file date. file sha256 45b1d2ccaa24cf848cd1c12fd3f4b1612f204fdc2420b5fb8a2323299ddda84f.",
+    "source_id": "terminal-bench-leaderboard-submissions"
+  },
+  {
+    "model": "gpt-6-3-astra",
+    "bench": "terminal-bench-4-1",
+    "score": 0.6818,
+    "source": "https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-12-12-4-1-0-openai-gpt-6-3-astra-max-codex.json",
+    "by": "independent",
+    "date": "2026-12-12",
+    "note": "Official Terminal-Bench 4.1 leaderboard submission file (leaderboard '4-1-0'; dataset terminal-bench/terminal-bench@4.1.0 per the v4.1.0 release), repo commit 4ff9a5c (2026-12-14). source_filter model_name 'openai/gpt-6.3-astra' (display 'GPT-6.3 Astra', org OpenAI), agent Codex (codex 0.177.1), reasoning_effort max. metrics.accuracy 68.18% ± 2.1 (95% CI half-width); 225/330 trials, 0 disqualified. metadata.date 2026-12-11. Harness differs by vendor (agent per note). Date = submission file date. file sha256 01704eb2dbbe504f033f6ae8eb3f32ca90a0881eef7b865cc3084269d702a196.",
+    "source_id": "terminal-bench-leaderboard-submissions"
+  },
+  {
+    "model": "gpt-6-3-astra",
+    "bench": "lmarena-webdev",
+    "score": 1951.279963333168,
+    "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8e9e86d276a5d1c4cce4e28798bf0d486053e2af/webdev/latest-00000-of-00001.parquet",
+    "source_id": "lmarena-dataset",
+    "by": "independent",
+    "date": "2026-12-13",
+    "note": "Arena CC BY 4.0 dataset revision 8e9e86d276a5d1c4cce4e28798bf0d486053e2af, webdev, overall, entry \"GPT-6.3 Astra (Max)\"; published 2026-12-13. Highest available reviewed effort; no averaging across variants. Votes 1576; rating CI [1929.4702680580979, 1973.0896586082383]."
+  },
+  {
+    "model": "gpt-6-3-astra",
+    "bench": "gpqa-diamond",
+    "score": 0.9653,
+    "source": "https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv",
+    "by": "independent",
+    "date": "2026-12-11",
+    "note": "Epoch AI internal evaluation; file gpqa_diamond.csv; snapshot 2026-12-14 (22:10 UTC) SHA256 c6b24c51d3f9a30fd67bda4d86d0816609c81aec1f791891c7fce41972d76420; exact model version 'gpt-6.3-astra_max'; run id gvdQyWPUD5FSEbqUcERZfi; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.012462485080633932. Date = Epoch 'Release date' column. GPT-6.3 Astra via OpenAI's API ('max' effort).",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-3-astra",
+    "bench": "otis-mock-aime",
+    "score": 1,
+    "source": "https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv",
+    "by": "independent",
+    "date": "2026-12-11",
+    "note": "Epoch AI internal evaluation; file otis_mock_aime_2024_2025.csv; snapshot 2026-12-14 (22:10 UTC) SHA256 c6b24c51d3f9a30fd67bda4d86d0816609c81aec1f791891c7fce41972d76420; exact model version 'gpt-6.3-astra_max'; run id mn3ULH3NFWkMLeegb46cG4; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.0. Date = Epoch 'Release date' column. GPT-6.3 Astra via OpenAI's API ('max' effort).",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-3-astra",
+    "bench": "simpleqa-verified",
+    "score": 0.764,
+    "source": "https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv",
+    "by": "independent",
+    "date": "2026-12-11",
+    "note": "Epoch AI internal evaluation; file simpleqa_verified.csv; snapshot 2026-12-14 (22:10 UTC) SHA256 c6b24c51d3f9a30fd67bda4d86d0816609c81aec1f791891c7fce41972d76420; exact model version 'gpt-6.3-astra_max'; run id cnzrMBAd97Wsv2tLZjbGPD; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.013434451402438602. Date = Epoch 'Release date' column. GPT-6.3 Astra via OpenAI's API ('max' effort).",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-3-astra",
+    "bench": "epoch-furniture",
+    "score": 0.8917,
+    "source": "https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv",
+    "by": "independent",
+    "date": "2026-12-11",
+    "note": "Epoch AI internal evaluation; file furniture_assembly.csv; snapshot 2026-12-14 (22:10 UTC) SHA256 c6b24c51d3f9a30fd67bda4d86d0816609c81aec1f791891c7fce41972d76420; exact model version 'gpt-6.3-astra_max'; run id Y6mYeUHY3FT4Nhjjd6sRtc; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.03958054554560084. Date = Epoch 'Release date' column. GPT-6.3 Astra via OpenAI's API ('max' effort).",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-3-astra",
+    "bench": "epoch-ebr",
+    "score": 1,
+    "source": "https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv",
+    "by": "independent",
+    "date": "2026-12-11",
+    "note": "Epoch AI internal evaluation; file ebr_bench.csv; snapshot 2026-12-14 (22:10 UTC) SHA256 c6b24c51d3f9a30fd67bda4d86d0816609c81aec1f791891c7fce41972d76420; exact model version 'gpt-6.3-astra_max'; run id hdqPtpHmN8xhsy9xxHyKVy; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.0. Date = Epoch 'Release date' column. GPT-6.3 Astra via OpenAI's API ('max' effort).",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "gpt-6-3-astra",
+    "bench": "frontiermath-erdos",
+    "score": 0.3088,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_erdos.csv",
+    "by": "independent",
+    "date": "2026-12-11",
+    "note": "Epoch AI internal evaluation; file frontiermath_erdos.csv; snapshot 2026-12-14 (22:10 UTC) SHA256 c6b24c51d3f9a30fd67bda4d86d0816609c81aec1f791891c7fce41972d76420; exact model version 'gpt-6.3-astra_max'; run id 01a269b4-94cd-723a-b0c3-a95c32da48f7; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.05644328246764861. Date = Epoch 'Release date' column. GPT-6.3 Astra via OpenAI's API ('max' effort).",
+    "source_id": "epoch-internal"
+  },
+  {
+    "model": "cohere-transcribe-2-0",
+    "bench": "aura-ar-en-22set-avg-wer",
+    "score": 0.1724,
+    "source": "https://huggingface.co/spaces/QCRI/AURA-Arabic-English-ASR-leaderboard/blob/54835f10214702653ac6e0f8e6c56148a5ff4aeb/leaderboard.tsv",
+    "by": "independent",
+    "date": "2026-12-14",
+    "note": "QCRI 'ASR Leaderboard — Arabic + English short-form' (Space QCRI/AURA-Arabic-English-ASR-leaderboard, cc-by-4.0), leaderboard.tsv @54835f1 (committed 2026-12-14), row 'cohere-transcribe-2.0', column 'Average WER' = 17.24 (Average CER 7.66); read 2026-12-14. QCRI's own scoring with its bilingual Arabic–English normalizer, as for the other rows. Average over the same 22 sets as the 208ff13 file (header unchanged). Date = file commit date.",
+    "source_id": "speech-stt-qcri-aura-ccby"
+  },
+  {
+    "model": "jais-asr",
+    "bench": "aura-ar-en-22set-avg-wer",
+    "score": 0.2067,
+    "source": "https://huggingface.co/spaces/QCRI/AURA-Arabic-English-ASR-leaderboard/blob/54835f10214702653ac6e0f8e6c56148a5ff4aeb/leaderboard.tsv",
+    "by": "independent",
+    "date": "2026-12-14",
+    "note": "QCRI 'ASR Leaderboard — Arabic + English short-form' (Space QCRI/AURA-Arabic-English-ASR-leaderboard, cc-by-4.0), leaderboard.tsv @54835f1 (committed 2026-12-14), row 'jais_asr', column 'Average WER' = 20.67 (Average CER 8.70); read 2026-12-14. QCRI's own scoring with its bilingual Arabic–English normalizer, as for the other rows. Average over the same 22 sets as the 208ff13 file (header unchanged). The row label names no revision or precision; IFM/Jais-ASR is the only Jais ASR model (its FP8 and W4A16 repos are builds of it), so it is mapped to the catalogue entry. Date = file commit date.",
+    "source_id": "speech-stt-qcri-aura-ccby"
+  },
+  {
+    "model": "jais-asr",
+    "bench": "oual-arabic-6set-avg-wer",
+    "score": 0.2282,
+    "raw_value": 22.82,
+    "scale_divisor": 100,
+    "source": "https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py",
+    "source_id": "speech-stt-arabic-oual-elm-apache",
+    "by": "independent",
+    "date": "2026-12-09",
+    "date_basis": "Space UPDATES line 'Oct 18th 2026: New model(s) included'; pinned revision ca9eff72ad committed 2026-12-09; run date not stated",
+    "note": "Row 'IFM/Jais-ASR': Average WER 22.82% over six Arabic test sets (sada 30.52, commonvoice18 8.59, masc_clean 16.14, masc_noisy 25.47, mgb2 9.6, casablanca 46.61); Average CER 8.31%. HF id IFM/Jais-ASR. Added to the board by the Elm maintainer with the open evaluation scripts; per-row runner not stated.",
+    "engine_label": "IFM/Jais-ASR",
+    "components": {
+      "sada": 30.52,
+      "commonvoice18": 8.59,
+      "masc_clean": 16.14,
+      "masc_noisy": 25.47,
+      "mgb2": 9.6,
+      "casablanca": 46.61
+    },
+    "data_license": "Apache-2.0"
+  },
+  {
+    "model": "cohere-transcribe-2-0",
+    "bench": "oual-arabic-6set-avg-wer",
+    "score": 0.1996,
+    "raw_value": 19.96,
+    "scale_divisor": 100,
+    "source": "https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py",
+    "source_id": "speech-stt-arabic-oual-elm-apache",
+    "by": "independent",
+    "date": "2026-12-09",
+    "date_basis": "Space UPDATES line 'Dec 7th 2026: New model(s) included'; pinned revision ca9eff72ad committed 2026-12-09; run date not stated",
+    "note": "Row 'CohereLabs/cohere-transcribe-2.0': Average WER 19.96% over six Arabic test sets (sada 26.89, commonvoice18 4.27, masc_clean 14.98, masc_noisy 22.75, mgb2 8.46, casablanca 42.42); Average CER 7.35%. HF id CohereLabs/cohere-transcribe-2.0. Added to the board by the Elm maintainer with the open evaluation scripts; per-row runner not stated.",
+    "engine_label": "CohereLabs/cohere-transcribe-2.0",
+    "components": {
+      "sada": 26.89,
+      "commonvoice18": 4.27,
+      "masc_clean": 14.98,
+      "masc_noisy": 22.75,
+      "mgb2": 8.46,
+      "casablanca": 42.42
+    },
+    "data_license": "Apache-2.0"
+  },
+  {
+    "model": "cohere-transcribe-2-0-nano",
+    "bench": "oual-arabic-6set-avg-wer",
+    "score": 0.2229,
+    "raw_value": 22.29,
+    "scale_divisor": 100,
+    "source": "https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py",
+    "source_id": "speech-stt-arabic-oual-elm-apache",
+    "by": "independent",
+    "date": "2026-12-09",
+    "date_basis": "Space UPDATES line 'Dec 7th 2026: New model(s) included'; pinned revision ca9eff72ad committed 2026-12-09; run date not stated",
+    "note": "Row 'CohereLabs/cohere-transcribe-2.0-nano': Average WER 22.29% over six Arabic test sets (sada 30.61, commonvoice18 6.13, masc_clean 15.61, masc_noisy 24.35, mgb2 9.51, casablanca 47.53); Average CER 8.51%. HF id CohereLabs/cohere-transcribe-2.0-nano. Added to the board by the Elm maintainer with the open evaluation scripts; per-row runner not stated.",
+    "engine_label": "CohereLabs/cohere-transcribe-2.0-nano",
+    "components": {
+      "sada": 30.61,
+      "commonvoice18": 6.13,
+      "masc_clean": 15.61,
+      "masc_noisy": 24.35,
+      "mgb2": 9.51,
+      "casablanca": 47.53
+    },
+    "data_license": "Apache-2.0"
+  },
+  {
+    "model": "sirocco-asr-v1",
+    "bench": "oual-arabic-6set-avg-wer",
+    "score": 0.1934,
+    "raw_value": 19.34,
+    "scale_divisor": 100,
+    "source": "https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py",
+    "source_id": "speech-stt-arabic-oual-elm-apache",
+    "by": "independent",
+    "date": "2026-12-09",
+    "date_basis": "Space UPDATES line 'Dec 1st 2026: New model(s) included'; pinned revision ca9eff72ad committed 2026-12-09; run date not stated",
+    "note": "Row 'AI71ai/Sirocco-ASR-v1': Average WER 19.34% over six Arabic test sets (sada 26.26, commonvoice18 4.93, masc_clean 14.82, masc_noisy 22.19, mgb2 7.38, casablanca 40.46); Average CER 6.91%. HF id AI71ai/Sirocco-ASR-v1. Added to the board by the Elm maintainer with the open evaluation scripts; per-row runner not stated. The Sirocco card says 'The leaderboard's maintainers ran this repository's' code for the listing.",
+    "engine_label": "AI71ai/Sirocco-ASR-v1",
+    "components": {
+      "sada": 26.26,
+      "commonvoice18": 4.93,
+      "masc_clean": 14.82,
+      "masc_noisy": 22.19,
+      "mgb2": 7.38,
+      "casablanca": 40.46
+    },
+    "data_license": "Apache-2.0"
+  },
+  {
+    "model": "nemotron-3-5-transcribe-30b-a4b",
+    "bench": "oual-arabic-6set-avg-wer",
+    "score": 0.3755,
+    "raw_value": 37.55,
+    "scale_divisor": 100,
+    "source": "https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py",
+    "source_id": "speech-stt-arabic-oual-elm-apache",
+    "by": "independent",
+    "date": "2026-12-09",
+    "date_basis": "Space UPDATES line 'Nov 25th 2026: New model(s) included'; pinned revision ca9eff72ad committed 2026-12-09; run date not stated",
+    "note": "Row 'nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B': Average WER 37.55% over six Arabic test sets (sada 58.94, commonvoice18 14.03, masc_clean 24.32, masc_noisy 38.45, mgb2 15.16, casablanca 74.42); Average CER 20.8%. HF id nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B. Added to the board by the Elm maintainer with the open evaluation scripts; per-row runner not stated.",
+    "engine_label": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+    "components": {
+      "sada": 58.94,
+      "commonvoice18": 14.03,
+      "masc_clean": 24.32,
+      "masc_noisy": 38.45,
+      "mgb2": 15.16,
+      "casablanca": 74.42
+    },
+    "data_license": "Apache-2.0"
+  },
+  {
+    "model": "deepseek-v4-1-flash-1214",
+    "bench": "terminal-bench-4-1",
+    "score": 0.611,
+    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md",
+    "by": "lab",
+    "date": "2026-12-14",
+    "note": "DeepSeek own 1214 card run; Claude Code harness for coding-agent benchmarks (card footnote); card's recommended sampling temperature 1.0, top_p 1.0, 1M context, max_tokens at least 256K; reasoning setting not printed. Row 'Terminal-Bench 4.1'. Column 'DS-V4.1-Flash-1214' = 61.1.",
+    "source_id": "deepseek-1214-card"
+  },
+  {
+    "model": "deepseek-v4-1-flash-1017",
+    "bench": "terminal-bench-4-1",
+    "score": 0.392,
+    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md",
+    "by": "lab",
+    "date": "2026-12-14",
+    "note": "DeepSeek own 1214 card run; Claude Code harness for coding-agent benchmarks (card footnote); card's recommended sampling temperature 1.0, top_p 1.0, 1M context, max_tokens at least 256K; reasoning setting not printed. Row 'Terminal-Bench 4.1'. Column 'DS-V4.1-Flash-1017' = 39.2: DeepSeek's re-run of its own earlier checkpoint in the 1214 comparison (the 1017 card reports only Terminal-Bench 4.0), so an original same-maker measurement.",
+    "source_id": "deepseek-1214-card"
+  },
+  {
+    "model": "jais-asr",
+    "bench": "oual-arabic-6set-avg-wer",
+    "score": 0.2285,
+    "raw_value": 22.85,
+    "scale_divisor": 100,
+    "source": "https://huggingface.co/IFM/Jais-ASR/blob/1323995fa189c479369a3929be0e95039eba5cba/README.md",
+    "by": "lab",
+    "date": "2026-10-15",
+    "note": "IFM own run in the pinned Jais-ASR card (HTML table, 'Average, macro-average, six test sets' WER 22.85, CER 8.37); card: 'Jais-ASR was measured with the leaderboard's evaluation script.' Other open-weight columns are copied from the leaderboard and the Speechmatics / ElevenLabs columns are IFM runs of other makers' systems: not used. Date = launch (Jais 3 release, 15 Oct 2026).",
+    "source_id": "card-ifm-jais-asr"
+  },
+  {
+    "model": "nemotron-3-5-transcribe-30b-a4b",
+    "bench": "ami-wer",
+    "score": 0.0781,
+    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c889ab03f31f12d73b74227bc56f3d3b22ac1fa6/README.md#english-single-speaker-asr",
+    "by": "lab",
+    "date": "2026-10-12",
+    "note": "NVIDIA own result in the pinned Nemotron 3.5 Transcribe card, Benchmark Results > English Single-Speaker ASR > English Open ASR Leaderboard table, row 'AMI' = 7.81% WER. Card settings: transcription with reasoning disabled, temperature 0; 'Results captured on October 12, 2026'. Components of the card's nine-set mean (4.71, not used: different set mix from open-asr-wer). Correlated per-set rows from one run.",
+    "source_id": "first-party-nvidia-scores"
+  },
+  {
+    "model": "nemotron-3-5-transcribe-30b-a4b",
+    "bench": "earnings22-wer",
+    "score": 0.0529,
+    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c889ab03f31f12d73b74227bc56f3d3b22ac1fa6/README.md#english-single-speaker-asr",
+    "by": "lab",
+    "date": "2026-10-12",
+    "note": "NVIDIA own result in the pinned Nemotron 3.5 Transcribe card, Benchmark Results > English Single-Speaker ASR > English Open ASR Leaderboard table, row 'Earnings22 — Open ASR subset' = 5.29% WER. Card settings: transcription with reasoning disabled, temperature 0; 'Results captured on October 12, 2026'. Components of the card's nine-set mean (4.71, not used: different set mix from open-asr-wer). Correlated per-set rows from one run.",
+    "source_id": "first-party-nvidia-scores"
+  },
+  {
+    "model": "nemotron-3-5-transcribe-30b-a4b",
+    "bench": "gigaspeech-wer",
+    "score": 0.0718,
+    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c889ab03f31f12d73b74227bc56f3d3b22ac1fa6/README.md#english-single-speaker-asr",
+    "by": "lab",
+    "date": "2026-10-12",
+    "note": "NVIDIA own result in the pinned Nemotron 3.5 Transcribe card, Benchmark Results > English Single-Speaker ASR > English Open ASR Leaderboard table, row 'GigaSpeech' = 7.18% WER. Card settings: transcription with reasoning disabled, temperature 0; 'Results captured on October 12, 2026'. Components of the card's nine-set mean (4.71, not used: different set mix from open-asr-wer). Correlated per-set rows from one run.",
+    "source_id": "first-party-nvidia-scores"
+  },
+  {
+    "model": "nemotron-3-5-transcribe-30b-a4b",
+    "bench": "librispeech-test-clean-wer",
+    "score": 0.0109,
+    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c889ab03f31f12d73b74227bc56f3d3b22ac1fa6/README.md#english-single-speaker-asr",
+    "by": "lab",
+    "date": "2026-10-12",
+    "note": "NVIDIA own result in the pinned Nemotron 3.5 Transcribe card, Benchmark Results > English Single-Speaker ASR > English Open ASR Leaderboard table, row 'LibriSpeech test-clean' = 1.09% WER. Card settings: transcription with reasoning disabled, temperature 0; 'Results captured on October 12, 2026'. Components of the card's nine-set mean (4.71, not used: different set mix from open-asr-wer). Correlated per-set rows from one run.",
+    "source_id": "first-party-nvidia-scores"
+  },
+  {
+    "model": "nemotron-3-5-transcribe-30b-a4b",
+    "bench": "librispeech-test-other-wer",
+    "score": 0.026,
+    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c889ab03f31f12d73b74227bc56f3d3b22ac1fa6/README.md#english-single-speaker-asr",
+    "by": "lab",
+    "date": "2026-10-12",
+    "note": "NVIDIA own result in the pinned Nemotron 3.5 Transcribe card, Benchmark Results > English Single-Speaker ASR > English Open ASR Leaderboard table, row 'LibriSpeech test-other' = 2.6% WER. Card settings: transcription with reasoning disabled, temperature 0; 'Results captured on October 12, 2026'. Components of the card's nine-set mean (4.71, not used: different set mix from open-asr-wer). Correlated per-set rows from one run.",
+    "source_id": "first-party-nvidia-scores"
+  },
+  {
+    "model": "nemotron-3-5-transcribe-30b-a4b",
+    "bench": "spgispeech-wer",
+    "score": 0.0191,
+    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c889ab03f31f12d73b74227bc56f3d3b22ac1fa6/README.md#english-single-speaker-asr",
+    "by": "lab",
+    "date": "2026-10-12",
+    "note": "NVIDIA own result in the pinned Nemotron 3.5 Transcribe card, Benchmark Results > English Single-Speaker ASR > English Open ASR Leaderboard table, row 'SPGISpeech' = 1.91% WER. Card settings: transcription with reasoning disabled, temperature 0; 'Results captured on October 12, 2026'. Components of the card's nine-set mean (4.71, not used: different set mix from open-asr-wer). Correlated per-set rows from one run.",
+    "source_id": "first-party-nvidia-scores"
+  },
+  {
+    "model": "nemotron-3-5-transcribe-30b-a4b",
+    "bench": "voxpopuli-en-wer",
+    "score": 0.0184,
+    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c889ab03f31f12d73b74227bc56f3d3b22ac1fa6/README.md#english-single-speaker-asr",
+    "by": "lab",
+    "date": "2026-10-12",
+    "note": "NVIDIA own result in the pinned Nemotron 3.5 Transcribe card, Benchmark Results > English Single-Speaker ASR > English Open ASR Leaderboard table, row 'VoxPopuli — Open ASR subset' = 1.84% WER. Card settings: transcription with reasoning disabled, temperature 0; 'Results captured on October 12, 2026'. Components of the card's nine-set mean (4.71, not used: different set mix from open-asr-wer). Correlated per-set rows from one run.",
+    "source_id": "first-party-nvidia-scores"
+  },
+  {
+    "model": "ember-1",
+    "bench": "terminal-bench-4-1",
+    "score": 0.2182,
+    "source": "https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-15-4-1-0-ember-1-regrade.json",
+    "by": "independent",
+    "date": "2026-11-15",
+    "note": "Official Terminal-Bench 4.1 leaderboard submission file (leaderboard '4-1-0'; terminal-bench/terminal-bench@4.1.0 per the v4.1.0 release), repo commit 4ff9a5c (2026-12-14). source_filter model_name 'openrouter/fireworks/ember-1' (display 'Ember-1', org Fireworks), agent mini-swe-agent (mini-swe-agent 2.4.6), no reasoning_effort set. metrics.accuracy 21.82% ± 3.46 (95% CI half-width); 72/330 trials, 1 disqualified. metadata.date 2026-09-24. Harness differs by vendor (agent per note). Date = submission file date. file sha256 1cdba45787425fc5676854eebcdc44f77edf4a86d145b6d8e26c316716751ed6.",
+    "source_id": "terminal-bench-leaderboard-submissions"
+  },
+  {
+    "model": "ember-1",
+    "bench": "terminal-bench-4",
+    "score": 0.2182,
+    "source": "https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-16-4-0-0-ember-1-mini-swe-agent.json",
+    "by": "independent",
+    "date": "2026-11-16",
+    "note": "Official Terminal-Bench 4.0 leaderboard submission file (leaderboard '4-0-0'; leaderboard 4-0-0 per leaderboard/SUBMIT.md), repo commit 4ff9a5c (2026-12-14). source_filter model_name 'openrouter/fireworks/ember-1' (display 'Ember-1', org Fireworks), agent mini-swe-agent (mini-swe-agent 2.4.6), no reasoning_effort set. metrics.accuracy 21.82% ± 3.39 (95% CI half-width); 72/330 trials, 1 disqualified. metadata.date 2026-09-24. Harness differs by vendor (agent per note). Date = submission file date. file sha256 c40e4f42e8ce6a58494efdf3c03e9d2feb174a642f75091139103c22a18890ef.",
+    "source_id": "terminal-bench-leaderboard-submissions"
+  },
+  {
+    "model": "hy4-preview",
+    "bench": "terminal-bench-4",
+    "score": 0.1939,
+    "source": "https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-12-4-0-0-openrouter-tencent-hy4-preview-max-claude-code.json",
+    "by": "independent",
+    "date": "2026-11-12",
+    "note": "Official Terminal-Bench 4.0 leaderboard submission file (leaderboard '4-0-0'; leaderboard 4-0-0 per leaderboard/SUBMIT.md), repo commit 4ff9a5c (2026-12-14). source_filter model_name 'openrouter/tencent/hy4-preview' (display 'Hy4 Preview', org Tencent), agent Claude Code (claude-code 2.1.311), reasoning_effort max. metrics.accuracy 19.39% ± 3.11 (95% CI half-width); 64/330 trials, 0 disqualified. metadata.date 2026-08-28. Harness differs by vendor (agent per note). Date = submission file date. file sha256 2fcde66f09e5c3fec8f4f7bed2b879abaf21938aaf8488a89fafca0046b4e042.",
+    "source_id": "terminal-bench-leaderboard-submissions"
+  },
+  {
+    "model": "gemini-3-1-pro",
+    "bench": "terminal-bench-4",
+    "score": 0.0273,
+    "source": "https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-14-4-0-0-gemini-3-1-pro-high-antigravity-cli-1-5-2.json",
+    "by": "independent",
+    "date": "2026-11-14",
+    "note": "Official Terminal-Bench 4.0 leaderboard submission file (leaderboard '4-0-0'; leaderboard 4-0-0 per leaderboard/SUBMIT.md), repo commit 4ff9a5c (2026-12-14). source_filter model_name 'gemini/gemini-3.1-pro-preview' (display 'Gemini 3.1 Pro', org Google), agent Antigravity CLI (antigravity-cli 1.5.2), reasoning_effort high. metrics.accuracy 2.73% ± 1.68 (95% CI half-width); 9/330 trials, 4 disqualified. metadata.date 2026-02-19. Harness differs by vendor (agent per note). Date = submission file date. file sha256 e4f9ce8862cf05953677a77f7f37e3178ecba7445b7ea724a975b7a21a53291e.",
+    "source_id": "terminal-bench-leaderboard-submissions"
   }
 ]

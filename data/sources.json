@@ -90,14 +90,15 @@
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ffe031f9e47ece0bec0b26e9c9b2fb94b9c1c880/agent/latest-00000-of-00001.parquet",
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet",
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet",
-      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/6b12ecd7d234330e9f335d905dae9d00c2c6a410/agent/latest-00000-of-00001.parquet"
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/6b12ecd7d234330e9f335d905dae9d00c2c6a410/agent/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8e9e86d276a5d1c4cce4e28798bf0d486053e2af/webdev/latest-00000-of-00001.parquet"
     ],
     "name": "LMArena leaderboard dataset",
     "kind": "dataset",
     "license": "CC BY 4.0",
     "terms_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
     "verdict": "allowed",
-    "checked": "2026-12-13",
+    "checked": "2026-12-14",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "Arena Leaderboard Dataset by LMArena (lmarena-ai), CC BY 4.0. Selected snapshots; ratings rounded to one decimal and transformed into relative scores. No endorsement. Refreshed exact model/task rows from revision 46919c467f7f93d9609b668a283bcd20d87c28bc, observed 2026-10-06. Earlier rows are retained only when their exact entry is absent from the new snapshot. Agent aggregate IPS values from the October 2 snapshot retained in their original signed units; one highest available effort per model, with no component-signal duplication. Latent fit uses a fixed 0.1 IPS unit conversion.",
     "icon": "arena.ai",
@@ -7262,13 +7263,14 @@
       "huggingface.co/deepseek-ai/DeepSeek-V2.5/blob/c85b5ede86f2a598af339624cac5723861e557ed/config.json",
       "huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus/blob/19510d6dc61f79dbd925bd51ee8a9081c509a4b6/config.json",
       "huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/config.json",
-      "api-docs.deepseek.com/quick_start/pricing/"
+      "api-docs.deepseek.com/quick_start/pricing/",
+      "api-docs.deepseek.com/news/news261214"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-70B/blob/b1c0b44b4369b597ad119a196caf79a9c40e141e/config.json",
     "verdict": "allowed",
-    "checked": "2026-10-21",
+    "checked": "2026-12-14",
     "exact": true,
     "icon": "deepseek.com",
     "attribution": "DeepSeek official pricing/docs, observed 2026-09-25",
@@ -9318,11 +9320,12 @@
     "license": "Apache-2.0",
     "terms_url": "https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/667db1e1e40c38f1c5667f7dca1a90eac113231d/README.md",
     "license_url": "/licenses/speech-stt-arabic-oual-elm-apache.txt",
-    "checked": "2026-09-26",
+    "checked": "2026-12-14",
     "attribution": "Open Universal Arabic ASR Leaderboard, Elm Research Center (Yingzhi Wang, Anas Alhmoud, Muhammad Alqurishi; arXiv:2412.13788), Hugging Face Space elmresearchcenter/open_universal_arabic_asr_leaderboard, Apache-2.0. Selected Average WER rows from the committed results table in app.py, percent divided by 100; catalogue IDs mapped. No endorsement.",
     "verdict": "allowed",
     "match": [
-      "huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/667db1e1e40c38f1c5667f7dca1a90eac113231d/app.py"
+      "huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/667db1e1e40c38f1c5667f7dca1a90eac113231d/app.py",
+      "huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py"
     ],
     "exact": true,
     "icon": "huggingface.co",
@@ -11308,7 +11311,8 @@
       "huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/blob/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/README.md",
       "huggingface.co/nvidia/Nemotron-Labs-Sigma-8B-instruct/blob/cd032e1bb5e3890d285b0e30ea189ebd1f889f12/README.md",
       "huggingface.co/nvidia/Nemotron-Labs-Sigma-3B-instruct/blob/82ec3a7ae90ae4b9d50311ae9cc055202b7d0f30/README.md",
-      "huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md"
+      "huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md",
+      "huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c889ab03f31f12d73b74227bc56f3d3b22ac1fa6/README.md"
     ],
     "exact": true,
     "license": "Factual first-party specification (not licensed content)",
@@ -11316,7 +11320,7 @@
     "quote": "Owner policy 2026-09-25: the vendor's own published list price/context limit for its own service, recorded manually as a fact with link and observation date; no page text or compilation reproduced; not scraped. Extended 2026-10-06 (llm-context lane) to the maker's own pinned model card / official technical report / official docs stating the context window of its own model; never used for benchmark scores.",
     "attribution": "NVIDIA official model cards, observed 2026-10-06 Additional own-model facts reviewed 2026-10-29; see docs/research/refresh-2026-10-29.md.",
     "verdict": "allowed",
-    "checked": "2026-12-10"
+    "checked": "2026-12-14"
   },
   {
     "id": "first-party-openchat",
@@ -11752,13 +11756,14 @@
     "match": [
       "github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/leaderboard/submissions",
       "github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions",
-      "github.com/harbor-framework/terminal-bench/blob/9e0eb83d84c68ae926184f8922112411b15c7692/leaderboard/submissions"
+      "github.com/harbor-framework/terminal-bench/blob/9e0eb83d84c68ae926184f8922112411b15c7692/leaderboard/submissions",
+      "github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions"
     ],
     "license": "Apache-2.0",
     "terms_url": "https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/LICENSE",
     "license_url": "/licenses/terminal-bench-leaderboard-submissions-Apache-2.0.txt",
     "verdict": "allowed",
-    "checked": "2026-11-14",
+    "checked": "2026-12-14",
     "attribution": "Terminal-Bench maintainers (harbor-framework/terminal-bench), official Terminal-Bench 4.0 leaderboard submission files, Apache-2.0. Selected published accuracy per submission; model IDs mapped; percentages converted to fractions. No endorsement.",
     "quote": "Root LICENSE at the pinned commit is the Apache License, Version 2.0; the leaderboard/submissions files are in the same repository with no nested licence override.",
     "icon": "github.com"
@@ -12377,13 +12382,14 @@
       "huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/blob/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/README.md#benchmarks",
       "huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results",
       "arxiv.org/html/2610.02665v2#S7.T4",
-      "arxiv.org/html/2610.02665v2#S7.T5"
+      "arxiv.org/html/2610.02665v2#S7.T5",
+      "huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c889ab03f31f12d73b74227bc56f3d3b22ac1fa6/README.md#english-single-speaker-asr"
     ],
     "kind": "first-party",
     "license": "Factual vendor-reported score (not licensed content)",
     "terms_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16/blob/dfaf35de3e30f1867dd8dbc38a7fc9fb52d3914f/README.md",
     "verdict": "allowed",
-    "checked": "2026-12-10",
+    "checked": "2026-12-14",
     "exact": true,
     "icon": "huggingface.co",
     "attribution": "NVIDIA, vendor-reported results for NVIDIA's own Nemotron models from pinned Hugging Face cards; individual figures hand-recorded 2026-10-07; percentages converted to fractions. Lab-reported. No endorsement. Additional own-model facts reviewed 2026-10-29; see docs/research/refresh-2026-10-29.md. SANA-Video 2.5 card (Efficient-Large-Model/SANA-Video_2.5@4954280, NVIDIA Research), Benchmark table, base-model VBench total hand-recorded 2026-12-09. NVIDIA’s own SANA-Video 2.5 run guide (NVlabs/Sana@21146e6 docs/sana_video25.md): its stated GPU memory for a 5-second clip and its run command, observed 2026-12-09.",
@@ -16373,7 +16379,8 @@
     "name": "QCRI Arabic + English ASR leaderboard (Hugging Face Space QCRI/AURA-Arabic-English-ASR-leaderboard)",
     "kind": "leaderboard",
     "match": [
-      "huggingface.co/spaces/QCRI/AURA-Arabic-English-ASR-leaderboard/blob/208ff13439f377131207a2b32bf73364ba0e2d0c/leaderboard.tsv"
+      "huggingface.co/spaces/QCRI/AURA-Arabic-English-ASR-leaderboard/blob/208ff13439f377131207a2b32bf73364ba0e2d0c/leaderboard.tsv",
+      "huggingface.co/spaces/QCRI/AURA-Arabic-English-ASR-leaderboard/blob/54835f10214702653ac6e0f8e6c56148a5ff4aeb/leaderboard.tsv"
     ],
     "exact": true,
     "license": "CC BY 4.0",
@@ -16381,9 +16388,9 @@
     "terms_url": "https://huggingface.co/spaces/QCRI/AURA-Arabic-English-ASR-leaderboard/blob/208ff13439f377131207a2b32bf73364ba0e2d0c/README.md",
     "quote": "Space README front matter at @208ff13: 'license: cc-by-4.0'; the committed leaderboard.tsv is the data the Space renders. index.html: 'All reported WER/CER scores use the same bilingual Arabic–English text normalizer before scoring.'",
     "attribution": "QCRI (Qatar Computing Research Institute), Bilingual Arabic-English ASR Leaderboard, leaderboard.tsv @208ff13, CC BY 4.0. Average WER converted to a fraction; model labels mapped to catalogue ids. No endorsement.",
-    "scope": "'Average WER' column for rows whose label maps to one catalogued speech model (cohere-transcribe-arabic-07-2026, qwen3_asr_1_7b, qwen3_asr_0_6b). Not used: QCRI's own AURA rows (not catalogued), 'whisper3' (size not stated), the Nemotron streaming variants (checkpoint not stated), Gemma-4 / Qwen2.5-Omni (LLM-category models), per-set columns.",
+    "scope": "'Average WER' column for rows whose label maps to one catalogued speech model (cohere-transcribe-arabic-07-2026, qwen3_asr_1_7b, qwen3_asr_0_6b). Not used: QCRI's own AURA rows (not catalogued), 'whisper3' (size not stated), the Nemotron streaming variants (checkpoint not stated), Gemma-4 / Qwen2.5-Omni (LLM-category models), per-set columns. From @54835f1 (2026-12-14): also cohere-transcribe-2.0 and jais_asr. Still not used there: QCRI's own AURA deployment rows.",
     "verdict": "allowed",
-    "checked": "2026-10-11",
+    "checked": "2026-12-14",
     "icon": "huggingface.co"
   },
   {
@@ -21381,5 +21388,72 @@
     "verdict": "allowed",
     "checked": "2026-12-13",
     "icon": "huggingface.co"
+  },
+  {
+    "id": "deepseek-1214-card",
+    "name": "DeepSeek V4.1 Flash 1214 model card",
+    "match": [
+      "huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md",
+      "huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/README.md"
+    ],
+    "exact": true,
+    "kind": "first-party",
+    "license": "MIT",
+    "terms_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/LICENSE",
+    "quote": "Card section 'License': 'This repository and the model weights are licensed under the MIT License'; README front matter 'license: mit'. MIT grants permission 'to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies'. Owner rule (b) also applies: own-model cells only.",
+    "verdict": "allowed",
+    "checked": "2026-12-14",
+    "icon": "huggingface.co",
+    "attribution": "DeepSeek-AI. DeepSeek-V4.1-Flash-1214 model card, MIT. Selected original measurements of DeepSeek's own checkpoints (1214 and its re-run of 1017); percentages normalized to fractions. Lab-reported. No endorsement.",
+    "scope": "Terminal-Bench 4.1 row, DS-V4.1-Flash-1214 and DS-V4.1-Flash-1017 columns; inference/README.md for the run command. Not used: Minimax M4, Kimi K3.1 Pro, GPT 6.2 Sol and Claude Opus 5.5 columns (other makers; some cited from their reports); OSWorld V2.1 (DeepSeek's 82-task offline subset, not the 108-task osworld-2-1 release); Terminal-Bench Science 0.1, SWE-sweep and THU-ResearchMath (no defined benchmark id; THU-ResearchMath is private); the Pareto chart image."
+  },
+  {
+    "id": "card-ifm-jais-asr",
+    "name": "IFM/Jais-ASR model card",
+    "kind": "first-party",
+    "match": [
+      "huggingface.co/IFM/Jais-ASR/blob/1323995fa189c479369a3929be0e95039eba5cba/README.md"
+    ],
+    "exact": true,
+    "license": "Apache-2.0",
+    "terms_url": "https://huggingface.co/IFM/Jais-ASR/blob/1323995fa189c479369a3929be0e95039eba5cba/README.md",
+    "quote": "README front matter at the pinned revision: 'license: apache-2.0'; card: 'The weights are released under Apache 2.0'. Apache License 2.0 section 2 grants 'a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work'. Owner rule (b) also applies: own-model cells only.",
+    "attribution": "IFM (MBZUAI). IFM/Jais-ASR model card. Source: https://huggingface.co/IFM/Jais-ASR/blob/1323995fa189c479369a3929be0e95039eba5cba/README.md. Licence: Apache-2.0. Changes: Jais-ASR's own six-set average WER and stated facts transcribed into JSON; percent divided by 100. Lab-reported. No endorsement.",
+    "scope": "Jais-ASR column, 'Average' WER row only, plus stated facts (parameters basis, weight size, vLLM command). Not used: other open-weight columns (copied from the leaderboard), Speechmatics Melia 1 and ElevenLabs Scribe v2 columns (IFM runs of other makers' systems), per-set rows.",
+    "verdict": "allowed",
+    "checked": "2026-12-14",
+    "icon": "huggingface.co"
+  },
+  {
+    "id": "first-party-ai71-sirocco",
+    "name": "AI71 Sirocco-ASR-v1 model card (stated facts only)",
+    "kind": "first-party",
+    "match": [
+      "huggingface.co/AI71ai/Sirocco-ASR-v1/blob/c3abe7b714b0ae525bee8271d4f779ea961924e6/README.md"
+    ],
+    "exact": true,
+    "license": "Factual first-party specification (not licensed content)",
+    "terms_url": "https://huggingface.co/AI71ai/Sirocco-ASR-v1/blob/c3abe7b714b0ae525bee8271d4f779ea961924e6/README.md",
+    "quote": "Owner policy 2026-09-25 (first-party facts): the maker's own stated specification for its own model, recorded by hand with link and date. The card is CC BY-NC 4.0, so none of its benchmark figures are used.",
+    "attribution": "AI71, Sirocco-ASR-v1 model card, stated facts (parameter count, weight file size, run command) observed 2026-12-14. No endorsement.",
+    "verdict": "allowed",
+    "checked": "2026-12-14",
+    "icon": "huggingface.co"
+  },
+  {
+    "id": "first-party-fireworks",
+    "name": "Fireworks AI model page for Ember-1 (price, context, parameters)",
+    "kind": "first-party",
+    "match": [
+      "fireworks.ai/models/fireworks/ember-1"
+    ],
+    "exact": true,
+    "license": "Factual vendor-published price or specification (not licensed content)",
+    "terms_url": "https://fireworks.ai/models/fireworks/ember-1",
+    "quote": "Owner policy 2026-09-25: a vendor's own published list price, context window or max output for its own service may be recorded by hand from its official page, with the link and observation date. No benchmark figures used.",
+    "attribution": "Fireworks AI, its own published serverless price, context length and parameter count for its own Ember-1 model, observed 2026-12-14. Not endorsed by Fireworks.",
+    "verdict": "allowed",
+    "checked": "2026-12-14",
+    "icon": "fireworks.ai"
   }
 ]

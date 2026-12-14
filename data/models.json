@@ -78656,14 +78656,7 @@
     "category": "llm",
     "released": "2026-10",
     "open_weights": true,
-    "api": {
-      "url": "https://api-docs.deepseek.com/quick_start/pricing",
-      "provider": "DeepSeek",
-      "price_in": 0.15,
-      "price_out": 0.6,
-      "price_source": "https://api-docs.deepseek.com/quick_start/pricing",
-      "price_note": "USD per 1M tokens, off-peak uncached input/output. Peak rates are $0.30/$1.20, 01:00–04:00 and 06:00–10:00 UTC weekdays excluding Chinese public holidays. Cached input excluded. API deepseek-flash serves the 1017 checkpoint; old Flash aliases also route here. Observed 2026-10-21."
-    },
+    "api": null,
     "params_b": 552,
     "active_b": 16,
     "params_b_source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/314113f8a7dadb388215396ba5fbee2c610a04d6/README.md",
@@ -98256,5 +98249,147 @@
       "note": "Public, ungated repository (created 2026-12-09); card 'Date of release: December 11, 2026'. Also on Tinker for LoRA fine-tuning and raw sampling."
     },
     "identity_note": "Thinking Machines' pretrained (pre-post-training) base checkpoint of Inkling 2 Mini, released as a research and fine-tuning checkpoint (card: 'not intended for direct end-user or production deployment'). Mixed NVFP4/MXFP8 single checkpoint of about 20GB. The card publishes no benchmark results for the base model. No local command recorded: the card names SGLang, vLLM and Transformers but gives no command for this checkpoint."
+  },
+  {
+    "id": "deepseek-v4-1-flash-1214",
+    "name": "DeepSeek V4.1 Flash 1214",
+    "provider": "DeepSeek",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://api-docs.deepseek.com/news/news261214",
+    "open_weights": true,
+    "license": "mit",
+    "api": {
+      "url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "provider": "DeepSeek",
+      "price_in": 0.15,
+      "price_out": 0.6,
+      "price_source": "https://api-docs.deepseek.com/quick_start/pricing",
+      "price_note": "USD per 1M tokens, off-peak uncached input/output. Peak rates are $0.30/$1.20, 01:00–04:00 and 06:00–10:00 UTC weekdays excluding Chinese public holidays. Cached input excluded. Pricing page: deepseek-flash 'is now served by DeepSeek-V4.1-Flash-1214, and the calling method remains unchanged'; legacy deepseek-v4-flash names also route here. Observed 2026-12-14."
+    },
+    "params_b": 552,
+    "active_b": 16,
+    "params_b_source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/314113f8a7dadb388215396ba5fbee2c610a04d6/README.md",
+    "params_note": "Same architecture as DeepSeek-V4.1-Flash: that card states 'a multimodal Mixture-of-Experts (MoE) model with 552B backbone parameters', activating 8B per token in prefill and 16B in decode (active_b = decode); Engram tables (196B) not counted. The 1214 card calls it 'an upgraded release building on' V4.1-Flash and V4.1-Flash-1017, and the repo's safetensors total (763,205,315,794, Hugging Face API at 1589eba) equals both.",
+    "local": {
+      "variants": [
+        {
+          "quant": "fp8 + fp4 experts",
+          "gb": 510.3,
+          "cmd": "hf download deepseek-ai/DeepSeek-V4.1-Flash-1214 --local-dir DeepSeek-V4.1-Flash-1214-HF && cd DeepSeek-V4.1-Flash-1214-HF/inference && python -m pip install -r requirements.txt && python convert.py --hf-ckpt-path .. --save-path ../../DeepSeek-V4.1-Flash-1214-TP8 --model-parallel 8 --expert-dtype fp4 --tokenizer-path .. && torchrun --nproc-per-node 8 generate.py --ckpt-path ../../DeepSeek-V4.1-Flash-1214-TP8 --config config.json --interactive --temperature 0.6",
+          "platform": "nvidia",
+          "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/inference/README.md",
+          "note": "DeepSeek's own reference runtime from the repo's inference/ folder, which the card's 'Minimal Inference' section points to: pip install -r requirements.txt, convert.py to one checkpoint per tensor-parallel rank (MP=8, --expert-dtype fp4, as in the README), then the README's interactive torchrun generate.py command. The README calls it 'A readable reference implementation rather than a production serving engine'; it needs 8 GPUs. Unsloth's 1214 GGUF repo had no files yet on 2026-12-14 ('Work in progress').",
+          "size_source": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1214/revision/1589ebaad349c28fa53ee02584ff0b48c1728522?blobs=true",
+          "size_note": "Sum of the 48 model-*.safetensors files at 1589eba (510.3 GB): the 552B backbone with FP4 experts plus the Engram tables (196B parameters per the DeepSeek-V4.1-Flash card), so larger than 552B parameters at this precision. convert.py writes a second, converted copy of similar size."
+        }
+      ]
+    },
+    "model_repo": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md",
+    "context_k": 1000,
+    "context_source": "https://api-docs.deepseek.com/quick_start/pricing",
+    "context_note": "1M tokens per official API pricing/specification (the card's recommended context_window is also 1M tokens), observed 2026-12-14.",
+    "identity_note": "DeepSeek-V4.1-Flash-1214, released 2026-12-14 (DeepSeek API news 'V4.1-Flash-1214'; HF repo created 2026-12-12, public 2026-12-14). Successor checkpoint to deepseek-v4-1-flash-1017 and now behind the deepseek-flash API alias. MIT licence (card and LICENSE)."
+  },
+  {
+    "id": "ember-1",
+    "name": "Ember-1",
+    "provider": "Fireworks AI",
+    "category": "llm",
+    "released": "2026-09",
+    "released_source": "https://fireworks.ai/models/fireworks/ember-1",
+    "open_weights": false,
+    "license": "proprietary",
+    "params_b": 2780,
+    "params_b_source": "https://fireworks.ai/models/fireworks/ember-1",
+    "params_note": "Fireworks model page: 'Mixture-of-Experts: Yes', 'Parameters: 2.78T'; 'Built on Kimi K3'. Active parameters not stated.",
+    "api": {
+      "url": "https://fireworks.ai/models/fireworks/ember-1",
+      "provider": "Fireworks AI",
+      "price_in": 3,
+      "price_out": 15,
+      "price_source": "https://fireworks.ai/models/fireworks/ember-1",
+      "price_note": "USD per 1M tokens, Fireworks serverless ('$3.00 / $0.30 / $15.00 Per 1M Tokens (input/cached input/output)'); cached input excluded. Model path accounts/fireworks/models/ember-1. Observed 2026-12-14."
+    },
+    "local": null,
+    "context_k": 1040,
+    "context_source": "https://fireworks.ai/models/fireworks/ember-1",
+    "context_note": "Fireworks model page: 'Context Length: 1040k tokens'. Observed 2026-12-14.",
+    "source": "https://fireworks.ai/models/fireworks/ember-1",
+    "identity_note": "Fireworks' Ember-1 ('a specialized model from Fireworks. Built on Kimi K3, it produces shorter reasoning traces'); page metadata 'Created on: 22 SEP, 2026', 'Kind: Base model', vision input. Terminal-Bench lists it as 'Ember-1' (org Fireworks, model_name openrouter/fireworks/ember-1). Weights not distributed. Separate from kimi-k3."
+  },
+  {
+    "id": "jais-asr",
+    "name": "Jais-ASR",
+    "provider": "MBZUAI IFM",
+    "category": "stt",
+    "released": "2026-10",
+    "open_weights": true,
+    "license": "apache-2.0",
+    "params_b": 5.72,
+    "params_note": "Card: 'Based on Jais-3-4B'; 5.718B from Hugging Face safetensors metadata (huggingface.co/api/models/IFM/Jais-ASR, sha 1323995), including the audio encoder.",
+    "api": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "bf16",
+          "gb": 11.44,
+          "cmd": "pip install 'vllm==0.23.0' 'transformers==5.5.4' accelerate soundfile soxr && hf download IFM/Jais-ASR --include \"vllm_plugin/*\" --local-dir Jais-ASR && pip install ./Jais-ASR/vllm_plugin && vllm serve IFM/Jais-ASR --trust-remote-code --reasoning-parser jais_asr_tag --max-model-len 2048",
+          "platform": "nvidia",
+          "source": "https://huggingface.co/IFM/Jais-ASR/blob/1323995fa189c479369a3929be0e95039eba5cba/README.md",
+          "note": "Card 'Serving with vLLM' block joined into one command (unchanged); serves an OpenAI-compatible /v1/audio/transcriptions endpoint. Card: 'The bf16 weights are 11.4 GB; plan on roughly 12 GB of GPU memory.'",
+          "size_source": "https://huggingface.co/api/models/IFM/Jais-ASR/revision/1323995fa189c479369a3929be0e95039eba5cba?blobs=true"
+        }
+      ]
+    },
+    "model_repo": "https://huggingface.co/IFM/Jais-ASR",
+    "source": "https://huggingface.co/IFM/Jais-ASR/blob/1323995fa189c479369a3929be0e95039eba5cba/README.md",
+    "identity_note": "IFM (MBZUAI Institute of Foundation Models) Jais-ASR, released with Jais 3 on 15 October 2026 (HF repo created 2026-10-06). Arabic (MSA and dialects of 19 countries) with code-switching into English, French, Spanish and Italian; optional diacritization and dialect identification. Apache-2.0."
+  },
+  {
+    "id": "sirocco-asr-v1",
+    "name": "Sirocco-ASR-v1",
+    "provider": "AI71",
+    "category": "stt",
+    "open_weights": true,
+    "license": "cc-by-nc-4.0",
+    "params_b": 2.1,
+    "params_note": "Card: 'a 2.1-billion-parameter speech-to-text model for Arabic'; 2.100B from Hugging Face safetensors metadata (sha c3abe7b).",
+    "api": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "bf16",
+          "gb": 4.27,
+          "cmd": "pip install torch \"transformers==5.14.1\" librosa soundfile julius fastapi uvicorn python-multipart && hf download AI71ai/Sirocco-ASR-v1 server.py --local-dir . && python server.py --model AI71ai/Sirocco-ASR-v1",
+          "source": "https://huggingface.co/AI71ai/Sirocco-ASR-v1/blob/c3abe7b714b0ae525bee8271d4f779ea961924e6/README.md",
+          "note": "Card's server commands joined into one (unchanged): an OpenAI-compatible transcription server on 127.0.0.1:8000. Card: 'model.safetensors (one file of 4.3 GB ...)'; a GPU is recommended. Non-commercial licence; commercial use by request to AI71.",
+          "size_source": "https://huggingface.co/api/models/AI71ai/Sirocco-ASR-v1/revision/c3abe7b714b0ae525bee8271d4f779ea961924e6?blobs=true"
+        }
+      ]
+    },
+    "model_repo": "https://huggingface.co/AI71ai/Sirocco-ASR-v1",
+    "source": "https://huggingface.co/AI71ai/Sirocco-ASR-v1/blob/c3abe7b714b0ae525bee8271d4f779ea961924e6/README.md",
+    "identity_note": "AI71's Sirocco-ASR-v1, the first model of its Sirocco audio family: Arabic speech-to-text (MSA and dialects) with word timestamps, CC BY-NC 4.0 open weights. HF repo created 2026-11-23; release date not stated on the card. Card benchmark figures are not used (non-commercial card licence)."
+  },
+  {
+    "id": "nemotron-3-5-transcribe-30b-a4b",
+    "name": "NVIDIA Nemotron 3.5 Transcribe 30B-A4B",
+    "provider": "NVIDIA",
+    "category": "stt",
+    "released": "2026-10",
+    "released_source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c889ab03f31f12d73b74227bc56f3d3b22ac1fa6/README.md",
+    "open_weights": true,
+    "license": "openmdw-1.1",
+    "params_b": 34,
+    "active_b": 4.3,
+    "params_b_source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c889ab03f31f12d73b74227bc56f3d3b22ac1fa6/README.md",
+    "params_note": "Card: 'Total Parameters | 34B (4.3B active), including the audio encoder'.",
+    "api": null,
+    "local": null,
+    "model_repo": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c889ab03f31f12d73b74227bc56f3d3b22ac1fa6/README.md",
+    "identity_note": "NVIDIA Nemotron 3.5 Transcribe, an offline speech-augmented language model for transcription in 40 languages (recordings up to one hour, 65,536-token context), built on Nemotron 3.5 Lightning 30B-A3B. Card 'Release Date': Build.Nvidia.com, GitHub, Hugging Face and NGC 10/28/2026. OpenMDW-1.1 licence. Not the streaming nemotron-3-5-asr-streaming-0-6b. No local route recorded: the card's vLLM example needs NeMo Speech main and a local checkpoint path."
   }
 ]
