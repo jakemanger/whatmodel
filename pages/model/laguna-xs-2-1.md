@@ -6,7 +6,7 @@
 
 Poolside · released 2026-06 · 33B params (3B active) · openmdw-1.1
 
-**score 63.5** ±2.3 · #173 of 760 · from 4 benchmark results across 1 source · † no independently run results verified
+**score 63.4** ±2.3 · #174 of 761 · from 4 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others         rank  counts  tests
 agent tasks  █···●······█       #2 of 3     98%      4
-coding       ▁▁▁▃▅▇█▇●▄▄▁   #131 of 484     73%      3
+coding       ▁▁▁▃▆█▇●▅▃▁▁   #132 of 485     73%      3
 </pre>
 
 <details><summary>agent tasks · #2 of 3 · 98% of its score</summary>
@@ -32,7 +32,7 @@ test                            result  vs the others in its run   difficulty   
 
 </details>
 
-<details><summary>coding · #131 of 484 · 73% of its score</summary>
+<details><summary>coding · #132 of 485 · 73% of its score</summary>
 
 Beats [Grok 4.3](grok-4-3.md), [Muse Glimmer 30B](muse-glimmer-30b.md), [Qwen3.5 122B-A10B](qwen3-5-122b-a10b.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Solar Pro 4](solar-pro-4.md) here, though they rank lower overall.
 
@@ -53,7 +53,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="first-party-poolside-scores"></a><a href="https://huggingface.co/poolside/Laguna-XS-2.1/blob/c5f36269bbdbd3f27fddc9a9f9dbae0cf2cf57db/README.md#benchmark-results">Poolside vendor-reported benchmark scor…</a>        4   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 63.5
+weighted average                                   = 63.4
 </pre>
 
 ## How to run it

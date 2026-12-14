@@ -6,7 +6,7 @@
 
 DeepSeek · released 2026-08 · 304.6B params · mit
 
-**score 72.4** ±2.3 · #57 of 760 · from 8 benchmark results across 2 sources
+**score 72.3** ±2.3 · #58 of 761 · from 8 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,32 +16,32 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█▇▅▅▄●▂▁▁     #53 of 330     59%      4
-coding              ▁▁▁▃▅▇█▇▆●▄▁    #85 of 484*     12%      1
+agent tasks         ▁▁▄██▅▆▄●▂▁▁     #53 of 331     59%      4
+coding              ▁▁▁▃▆█▇▆●▃▁▁    #86 of 485*     13%      1
 vision &amp; documents  ▁▁▂▃●▃▄▂▅▇█▄   #132 of 158*    1.1%      1
 </pre>
 
-<details><summary>agent tasks · #53 of 330 · 59% of its score</summary>
+<details><summary>agent tasks · #53 of 331 · 59% of its score</summary>
 
-Beats [Amazon Ergo 1.0](amazon-ergo-1-0.md), [GPT-5.6 Luna](gpt-5-6-luna.md), [Gemini 3.7 Flash](gemini-3-7-flash.md) here, though they rank higher overall. Trails [Qwen4-35B-A3B](qwen4-35b-a3b.md), [GLM-5.2](glm-5-2.md), [Grok 4.5](grok-4-5.md) here, though they rank lower overall.
+Beats [Amazon Ergo 1.0](amazon-ergo-1-0.md), [GPT-5.6 Luna](gpt-5-6-luna.md), [Gemini 3.7 Flash](gemini-3-7-flash.md) here, though they rank higher overall. Trails [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [Grok 4.5](grok-4-5.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">Terminal-Bench 2.1 (maker)</a>           83.9%  ▁·▁·▁▁▄▃▆█●█ beats 63/81  hard · avg 27%           26%  sharp · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">DeepSWE v1.1 (resolved) (maker)</a>      59.3%  ▁····▂▁▁●▆▆█ beats 10/47  hard · avg 22%           12%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">DeepSWE v1.1 (resolved) (maker)</a>      59.3%  ▁····▂▁▁●▆▆█ beats 10/47  hard · avg 22%           13%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">Agents' Last Exam (metric/harness…</a>   27.3%  ▃·▃▃●▅▅▃█·▅▃ beats 4/16   very hard · avg 7.9%     11%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">Toolathlon-Verified (maker)</a>          75.9%  ▁·▁▁▄▃··▁▃●▇ beats 15/21  medium · avg 36%        9.1%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>coding · #85 of 484 · 12% of its score</summary>
+<details><summary>coding · #86 of 485 · 13% of its score</summary>
 
 Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [MiniMax-M3](minimax-m3.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">DeepSWE v1.1 (resolved) (maker)</a>   59.3%  ▁····▂▁▁●▆▆█ beats 10/47  hard · avg 22%     12%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">DeepSWE v1.1 (resolved) (maker)</a>   59.3%  ▁····▂▁▁●▆▆█ beats 10/47  hard · avg 22%     13%  at its level · small run
 </pre>
 
 </details>
@@ -77,7 +77,7 @@ source                                    results  share of the score
 <a name="card3-deepseek-ai-deepseek-v4-flash-vision-exp"></a><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">deepseek-ai/DeepSeek-V4-Flash-Vision-Ex…</a>        7   97% ▇▇▇▇▇▇▇▇▇▇▇▇
 <a name="paper-2605.07492v2-puredocbench"></a><a href="https://arxiv.org/html/2605.07492v2">How Far Is Document Parsing from Solved…</a>        1    1% ▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 72.4
+weighted average                                   = 72.3
 </pre>
 
 <sub>Licences: deepseek-ai/DeepSeek-V4-Flash-Vision-Exp model card ([MIT](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md)) · How Far Is Document Parsing from Solved? PureDocBench: A Source-Traceable Benchmark across Clean ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

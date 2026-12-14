@@ -6,7 +6,7 @@
 
 Nous Research · released 2023-10 · 7.24B params · apache-2.0
 
-**score 41.2** ±0.9 · #567 of 760 · from 14 benchmark results across 8 sources
+**score 41.2** ±0.9 · #566 of 761 · from 14 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●▇█▇▆▄▄▁   #383 of 484*    6.7%      1
+coding          ▁▁▁▃●█▇▆▅▃▁▁   #384 of 485*    6.7%      1
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄    #348 of 411     35%      3
 math            ●··········█       #2 of 2*    5.6%      1
 </pre>
 
-<details><summary>coding · #383 of 484 · 6.7% of its score</summary>
+<details><summary>coding · #384 of 485 · 6.7% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [Code Tulu 2 13B](code-tulu-2-13b.md), [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md) here, though they rank lower overall.
 
@@ -38,7 +38,7 @@ Beats [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       16.3%  ▁▂▂▃▆●█▆▄▄▁▁ beats 42/122  medium · avg 36%     21%  sharp
+<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       16.3%  ▁▂▂▃▆●█▆▄▄▁▁ beats 42/122  medium · avg 37%     21%  sharp
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1075.0  ▂▁▂▁▃▇●▆▇▄▂▂ beats 35/95   avg 1193            7.5%  typical
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1176.1  ▁▁▁▂●▃▃▆▆▇█▃ beats 53/394  avg 1265            7.0%  blunt
 </pre>
@@ -63,9 +63,9 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>      37.5%  ▁··▁▁▂●▆▅▆█▆ beats 11/70    medium · avg 63%    5.0%  at its level
 <a href="https://huggingface.co/openchat/openchat_3.5/blob/0fc98e324280bc4bf5d2c30ecf7b97b84fb8a19b/README.md#benchmarks">BIG-Bench Hard</a>                       59.9%  ▁▁▁▁▂▄▅●█▃▃▁ beats 87/156   easy · avg 77%      4.8%  sharp · at its level · small run
 <a href="https://huggingface.co/openchat/openchat_3.5/blob/0fc98e324280bc4bf5d2c30ecf7b97b84fb8a19b/README.md#benchmarks">MMLU</a>                                 63.8%  ▁▁▁▁▁▂▂▅●▇▆▄ beats 102/224  easy · avg 76%      4.2%  at its level · small run
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   66.5%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 126/276  medium · avg 72%    1.9%  at its level · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   66.5%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 126/276  medium · avg 73%    1.9%  at its level · noisy
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/teknium/OpenHermes-2.5-Mistral-7B/results_2024-02-02%2017%3A11%3A11.893825.json">TriviaQA</a>                             66.0%  ▁··▁█▃▃▁▄▅▄● beats 27/28    easy · avg 74%      0.9%  at its level · noisy
-<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/teknium/OpenHermes-2.5-Mistral-7B/results_2024-02-12%2023%3A31%3A54.586449.json">HaluEval QA hallucination detecti…</a>   50.6%  █▁●·▁▁·▁▁▁▁▁ beats 17/27    hard · avg 66%      0.9%  noisy
+<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/teknium/OpenHermes-2.5-Mistral-7B/results_2024-02-12%2023%3A31%3A54.586449.json">HaluEval QA hallucination detecti…</a>   50.6%  █▁●·▁▁·▁▁▁▁▁ beats 17/27    hard · avg 67%      0.9%  noisy
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/teknium/OpenHermes-2.5-Mistral-7B/results_2024-03-03%2012%3A10%3A09.275145.json">TruthfulQA MC2</a>                       53.0%  ▅▃█▆▁▂●···▁▁ beats 25/31    medium · avg 57%    0.2%  blunt · at its level
 </pre>
 

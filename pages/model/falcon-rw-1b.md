@@ -6,7 +6,7 @@
 
 TII · released 2023-04 · 1.3B params · apache-2.0
 
-**score 19.4** ±1.8 · #731 of 760 · from 12 benchmark results across 2 sources
+**score 19.4** ±1.8 · #732 of 761 · from 12 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2309.05463v1">ARC Challenge</a>                        28.2%  ▅····▃●···▅█ beats 3/8    easy · avg 76%       17%  sharp · too hard for it
+<a href="https://arxiv.org/html/2309.05463v1">ARC Challenge</a>                        28.2%  ▅····▃●···▅█ beats 3/8    easy · avg 77%       17%  sharp · too hard for it
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-rw-1b/results_2023-12-23%2017%3A09%3A28.422286.json">Natural Questions (closed book)</a>       9.3%  ▁·▁·▁▂▁●·▅▂█ beats 9/28   medium · avg 49%     14%  typical
 <a href="https://arxiv.org/html/2309.05463v1">WinoGrande</a>                           60.7%  █··●···█▄▄·▄ beats 2/8    easy · avg 87%       12%  typical
 <a href="https://arxiv.org/html/2309.05463v1">BoolQ</a>                                63.2%  ▄█●···▄··█▄▄ beats 3/8    easy · avg 89%       12%  at its level
@@ -33,7 +33,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2309.05463v1">OpenBookQA</a>                           24.4%  ●······▂·▆·▂ beats 3/8    hard · avg 49%      4.5%  too hard for it · noisy
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-rw-1b/results_2023-12-20%2023%3A51%3A12.755266.json">TriviaQA</a>                             31.4%  ▁··▁█▃▃▁●▅▄█ beats 13/28  easy · avg 74%      2.9%  noisy
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-rw-1b/results_2023-12-08%2010%3A44%3A07.732591.json">TruthfulQA MC2</a>                       36.0%  ●▃█▆▁▂▅···▁▁ beats 4/31   medium · avg 57%    1.0%  blunt · at its level
-<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-rw-1b/results_2023-12-13%2004%3A45%3A23.642544.json">HaluEval QA hallucination detecti…</a>   42.2%  ●▁▁·▁▁·▁▁▁▁▁ beats 0/27   hard · avg 66%      0.6%  too hard for it · noisy
+<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-rw-1b/results_2023-12-13%2004%3A45%3A23.642544.json">HaluEval QA hallucination detecti…</a>   42.2%  ●▁▁·▁▁·▁▁▁▁▁ beats 0/27   hard · avg 67%      0.6%  too hard for it · noisy
 </pre>
 
 </details>

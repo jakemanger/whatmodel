@@ -74,7 +74,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">IFBench prompt-level (loose) (mak…</a>   75.3%  ▃········●▅▅ beats 5/12     easy · avg 75%     10%  sharp · at its level · small run
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">FRAMES (maker)</a>                       71.6%  ▄···●▄··▄··█ beats 2/6      easy · avg 74%    4.7%  at its level · small run
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">BeyondAIME (maker)</a>                   62.6%  ▄▂·▂▄▂▄●▆▄▂▄ beats 9/20     easy · avg 72%    4.2%  at its level · small run
-<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">GPQA Diamond (maker)</a>                 73.9%  ▁▁▁▁▂▃▅▆●██▂ beats 177/365  easy · avg 81%    3.7%  blunt · at its level
+<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">GPQA Diamond (maker)</a>                 73.9%  ▁▁▁▁▂▃▅▆●██▂ beats 177/366  easy · avg 81%    3.7%  blunt · at its level
 </pre>
 
 </details>

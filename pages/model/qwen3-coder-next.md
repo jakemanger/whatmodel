@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-02 · 79.7B params (3B active) · apache-2.0
 
-**score 65.9** ±1.7 · #135 of 760 · from 5 benchmark results across 2 sources
+**score 65.8** ±1.7 · #136 of 761 · from 5 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others            rank  counts  tests
 agent tasks                 not ranked yet       —      4
-coding       ▁▁▁▃▅▇█●▆▄▄▁     #183 of 484*    9.0%      4
-math         ▁▁▃▅█▆▅●▄▂▁▁      #75 of 459*     16%      1
+coding       ▁▁▁▃▆█▇●▅▃▁▁     #183 of 485*    9.0%      4
+math         ▁▂▃▇▇▅█●▂▁▁▁      #75 of 460*     16%      1
 </pre>
 
 <details><summary>agent tasks · 0.0% of its score</summary>
@@ -33,7 +33,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #183 of 484 · 9.0% of its score</summary>
+<details><summary>coding · #183 of 485 · 9.0% of its score</summary>
 
 Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
@@ -47,7 +47,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #75 of 459 · 16% of its score</summary>
+<details><summary>math · #75 of 460 · 16% of its score</summary>
 
 Beats [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md) here, though they rank higher overall.
 
@@ -64,7 +64,7 @@ test                                result  vs the others in its run  difficulty
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">GPQA Diamond (Vector Institute, I…</a>   75.6%  ▃··▃▃▃▃·▃·▃● beats 9/9    hard · avg 41%       35%  sharp · at its level
 <a href="https://arxiv.org/html/2608.30248v1">DSEffi-Bench Pass (1,000 data-sci…</a>   50.5%  ▅··▃▅·█·●██▃ beats 8/15   hard · avg 23%       22%  at its level
-<a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">MMLU-Pro (Vector Institute, Inspe…</a>   82.5%  ▃····▃▅·▃▅·● beats 7/9    medium · avg 59%     17%  typical
+<a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">MMLU-Pro (Vector Institute, Inspe…</a>   82.5%  ▃····▃▅·▃▅·● beats 7/9    medium · avg 60%     17%  typical
 </pre>
 
 </details>
@@ -78,7 +78,7 @@ source                                    results  share of the score
 <a name="vector-inspect-evals-leaderboard"></a><a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">Vector Institute Evaluation Leaderboard</a>         4   77% ▇▇▇▇▇▇▇▇▇
 <a name="paper-2608.30248v1"></a><a href="https://arxiv.org/html/2608.30248v1">DSEffi-Bench: Demystifying Large Langua…</a>        1   22% ▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 65.9
+weighted average                                   = 65.8
 </pre>
 
 <sub>Licences: Vector Institute Evaluation Leaderboard ([Apache-2.0](../../licenses/vector-inspect-evals-leaderboard-Apache-2.0.txt)) · DSEffi-Bench: Demystifying Large Language Models' Capability in Efficient Data Science Code Generation ([CC BY 4.0](../../licenses/paper-2608.30248v1-CC-BY-4.0.txt))</sub>

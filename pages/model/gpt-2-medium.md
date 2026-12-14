@@ -6,7 +6,7 @@
 
 OpenAI · released 2019-05 · 0.355B params · mit
 
-**score -5.2** ±1.3 · #758 of 760 · from 36 benchmark results across 9 sources
+**score -5.2** ±1.3 · #759 of 761 · from 36 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ●▁▃▅█▆▅█▄▂▁▁   #458 of 459*    0.3%      1
+math  ●▂▃▇▇▅█▄▂▁▁▁   #459 of 460*    0.3%      1
 </pre>
 
-<details><summary>math · #458 of 459 · 0.3% of its score</summary>
+<details><summary>math · #459 of 460 · 0.3% of its score</summary>
 
 Beats [GPT-2 Large (774M)](gpt-2-large.md) here, though they rank higher overall. Trails [GPT-2 Small (124M)](gpt-2-small.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run  difficulty        counts  why
-<a href="https://aclanthology.org/2023.acl-long.830.pdf">GSM8K</a>    0.0%  ●·▂█·······▂ beats 1/9    medium · avg 63%    0.3%  sharp · too hard for it · noisy
+<a href="https://aclanthology.org/2023.acl-long.830.pdf">GSM8K</a>    0.0%  ●·▂█·······▂ beats 1/9    medium · avg 63%    0.3%  sharp · too hard for it
 </pre>
 
 </details>
@@ -49,7 +49,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 0.0%  ●·▆▂▄▂▂····▂ beats 1/12    easy · avg 71%         0.4%  sharp · too hard for it
 <a href="https://aclanthology.org/2023.acl-long.830.pdf">StrategyQA</a>                            0.1%  ●········▁▃▁ beats 1/9     hard · avg 62%         0.3%  too hard for it · noisy
 <a href="https://aclanthology.org/2023.acl-long.830.pdf">CommonsenseQA</a>                         0.0%  ●····▁·····▁ beats 1/9     easy · avg 76%         0.3%  sharp · too hard for it · several runs
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   29.1%  ●▁▁▁▁▁▁▁▂█▅▁ beats 24/276  medium · avg 72%       0.2%  too hard for it · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   29.1%  ●▁▁▁▁▁▁▁▂█▅▁ beats 24/276  medium · avg 73%       0.2%  too hard for it · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   25.9%  ▁●▁▁▁▁▁▂▄█▄▃ beats 2/146   easy · avg 82%         0.2%  too hard for it · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   24.9%  ●·▁▁▂▁▂▅█▇▄▁ beats 3/100   medium · avg 68%       0.0%  sharp · too hard for it · noisy
 <a href="https://aclanthology.org/2022.emnlp-main.335.pdf">COPEN conceptual property judgmen…</a>   47.2%  ●·······▁··▁ beats 5/7     very hard · avg 52%    0.0%  blunt · too hard for it · noisy

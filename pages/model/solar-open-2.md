@@ -6,7 +6,7 @@
 
 Upstage · released 2026-07 · 250.29B params (15B active) · upstage-solar-license
 
-**score 69.4** ±1.2 · #95 of 760 · from 13 benchmark results across 1 source · † no independently run results verified
+**score 69.3** ±1.2 · #96 of 761 · from 13 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,27 +16,27 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▇▅●▄▄▂▁▁    #88 of 330     28%      5
-coding       ▁▁▁▃▅▇█▇▆●▄▁   #84 of 484*    8.3%      2
-math         ▁▁▃▅█▆▅●▄▂▁▁   #83 of 459*     11%      2
+agent tasks  ▁▁▄██▅●▄▄▂▁▁    #88 of 331     28%      5
+coding       ▁▁▁▃▆█▇▆●▃▁▁   #85 of 485*    8.3%      2
+math         ▁▂▃▇▇▅●▄▂▁▁▁   #83 of 460*     11%      2
 </pre>
 
-<details><summary>agent tasks · #88 of 330 · 28% of its score</summary>
+<details><summary>agent tasks · #88 of 331 · 28% of its score</summary>
 
 Beats [GPT-5 Pro](gpt-5-pro.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [GPT-5](gpt-5.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Beam 1.0 501B A23B](beam-1-0-501b-a23b.md), [GLM-5.1](glm-5-1.md) here, though they rank lower overall.
 
 <pre>
 test                            result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Terminal-Bench Hard (maker)</a>      28.3%  ▄········●█▄ beats 2/5    very hard · avg 5.0%    9.1%  sharp · at its level
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">APEX-Agents (pass@1) (maker)</a>     16.6%  ▄▄····▄···█● beats 5/5    very hard · avg 2.1%    8.3%  typical
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Terminal-Bench Hard (maker)</a>      28.3%  ▄········●█▄ beats 2/5    very hard · avg 5.1%    9.0%  sharp · at its level
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">APEX-Agents (pass@1) (maker)</a>     16.6%  ▄▄····▄···█● beats 5/5    very hard · avg 2.1%    8.4%  typical
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MCP-Atlas (public set) (maker)</a>   58.2%  ▄▄▄·······●▄ beats 3/5    hard · avg 21%          4.9%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">SWE-bench Verified (maker)</a>       70.4%  ▄··········● beats 3/5    hard · avg 16%          3.7%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">τ³-bench Banking (maker)</a>         19.6%  █·▄▄······●▄ beats 4/5    very hard · avg 5.5%    1.9%  blunt
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">τ³-bench Banking (maker)</a>         19.6%  █·▄▄······●▄ beats 4/5    very hard · avg 5.6%    1.9%  blunt
 </pre>
 
 </details>
 
-<details><summary>coding · #84 of 484 · 8.3% of its score</summary>
+<details><summary>coding · #85 of 485 · 8.3% of its score</summary>
 
 Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5.2](gpt-5-2.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [MiniMax-M3](minimax-m3.md) here, though they rank lower overall.
 
@@ -48,9 +48,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #83 of 459 · 11% of its score</summary>
+<details><summary>math · #83 of 460 · 11% of its score</summary>
 
-Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [Qwen3.6 Max Preview](qwen3-6-max-preview.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [GPT-5 mini](gpt-5-mini.md) here, though they rank lower overall.
+Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [Qwen3.6 Max Preview](qwen3-6-max-preview.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [A.X K2 (688B-A33B)](ax-k2.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run  difficulty      counts  why
@@ -64,11 +64,11 @@ test                        result  vs the others in its run  difficulty      co
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">GPQA Diamond (maker)</a>                 86.3%  █···██·█··●█ beats 4/5    hard · avg 42%           23%  sharp
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">GPQA Diamond (maker)</a>                 86.3%  █···██·█··●█ beats 4/5    hard · avg 42%           22%  sharp
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">Humanity's Last Exam (maker)</a>         28.8%  █▄······▄·●▄ beats 4/5    very hard · avg 4.7%     15%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MMLU-Pro (maker)</a>                     86.2%  ▄·▄▄····▄··● beats 5/5    medium · avg 56%        7.8%  typical
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">IFBench (aggregation unspecified)…</a>   80.0%  ▄···▄▄··▄··● beats 4/5    medium · avg 44%        5.5%  typical
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">MultiChallenge (maker)</a>               61.0%  █··▄·▄·····● beats 4/5    hard · avg 25%          5.3%  at its level
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">IFBench (aggregation unspecified)…</a>   80.0%  ▄···▄▄··▄··● beats 4/5    medium · avg 45%        5.5%  typical
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">MultiChallenge (maker)</a>               61.0%  █··▄·▄·····● beats 4/5    hard · avg 26%          5.3%  at its level
 </pre>
 
 </details>
@@ -81,7 +81,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="paper-2607.20062v2-solar-open-2"></a><a href="https://arxiv.org/html/2607.20062v2#S5.T3">Solar Open 2 Technical Report (submitte…</a>       13   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 69.4
+weighted average                                   = 69.3
 </pre>
 
 <sub>Licences: Solar Open 2 Technical Report ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

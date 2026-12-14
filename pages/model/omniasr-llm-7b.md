@@ -6,7 +6,7 @@
 
 Meta · released 2025-11 · 7.8B params · apache-2.0
 
-**score 57.6** ±2.3 · #52 of 166 · from 6 benchmark results across 5 sources
+**score 57.0** ±2.2 · #56 of 170 · from 6 benchmark results across 5 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 task                    vs the others        rank  counts  tests
-multilingual transcri…  ▂··▃▄█▆●▄▂·▂   #13 of 36*     60%      1
+multilingual transcri…  ▂··▅▂▆█●▄▂▂▁   #11 of 38*     58%      1
 </pre>
 
-<details><summary>multilingual transcription · #13 of 36 · 60% of its score</summary>
+<details><summary>multilingual transcription · #11 of 38 · 58% of its score</summary>
 
-Beats [Cohere Transcribe Arabic (07-2026)](cohere-transcribe-arabic-07-2026.md), [Qwen3-ASR-1.7B](qwen3-asr-1-7b.md), [Voxtral Mini Transcribe V2](voxtral-mini-transcribe-2.md) here, though they rank higher overall. Trails [SeamlessM4T v2 Large](seamless-m4t-v2-large.md), [Omnilingual ASR LLM 1B v2](omniasr-llm-1b-v2.md), [Whisper large-v3](whisper-large-v3.md) here, though they rank lower overall.
+Beats [Cohere Transcribe 2](cohere-transcribe-2-0.md), [Jais-ASR](jais-asr.md), [Cohere Transcribe Arabic (07-2026)](cohere-transcribe-arabic-07-2026.md) here, though they rank higher overall. Trails [SeamlessM4T v2 Large](seamless-m4t-v2-large.md), [Whisper large-v3](whisper-large-v3.md), [Omnilingual ASR LLM 7B v2](omniasr-llm-7b-v2.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>    4.7%  ▂··▂▃▂█▃●▂▁▁ beats 21/29  avg 8.7%       60%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>    4.7%  ▂··▂▃▂█▃●▂▁▁ beats 21/29  avg 8.4%       58%  typical
 </pre>
 
 </details>
@@ -34,11 +34,11 @@ test                       result  vs the others in its run  difficulty  counts 
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2511.09690v1">Omnilingual ASR paper · FLEURS-81…</a>    5.6%  ▅···▃···▃▃█● beats 10/10  avg 13%        13%  sharp
-<a href="https://arxiv.org/html/2511.09690v1">Omnilingual ASR paper · Common Vo…</a>    6.4%  ▂▂▂····▂▆··● beats 10/10  avg 20%       9.0%  sharp · noisy
-<a href="https://huggingface.co/spaces/idsudd/open_asr_leaderboard_cl/blob/7dfb852bee82c9b602548abb33213449c360e31b/results.csv">Open ASR Leaderboard – Chilean Sp…</a>   14.8%  ▂●·····▂▂·█▂ beats 1/8    avg 13%       8.2%  typical
-<a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/667db1e1e40c38f1c5667f7dca1a90eac113231d/app.py">Open Universal Arabic ASR Leaderb…</a>   28.3%  ▃·▂▂▅█▅▃▂▅●▂ beats 21/22  avg 40%       5.2%  blunt
-<a href="https://huggingface.co/spaces/Quran-Lab/quranic-asr-leaderboard/blob/47d9dd9840ed6897c2c305e4319d16f13360dea0/results.json">Quranic ASR Leaderboard · held-ou…</a>   34.0%  ▃·●·▅▃▃·▃▃▃█ beats 1/12   avg 24%       3.2%  blunt
+<a href="https://arxiv.org/html/2511.09690v1">Omnilingual ASR paper · FLEURS-81…</a>    5.6%  ▅···▃···▃▃█● beats 10/10  avg 12%        12%  sharp · noisy
+<a href="https://arxiv.org/html/2511.09690v1">Omnilingual ASR paper · Common Vo…</a>    6.4%  ▂▂▂····▂▆··● beats 10/10  avg 19%       8.7%  sharp · noisy
+<a href="https://huggingface.co/spaces/idsudd/open_asr_leaderboard_cl/blob/7dfb852bee82c9b602548abb33213449c360e31b/results.csv">Open ASR Leaderboard – Chilean Sp…</a>   14.8%  ▂●·····▂▂·█▂ beats 1/8    avg 12%       8.0%  typical
+<a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/667db1e1e40c38f1c5667f7dca1a90eac113231d/app.py">Open Universal Arabic ASR Leaderb…</a>   28.3%  ▃▁▄▅█▄▁●▁·▃▃ beats 22/27  avg 39%       7.8%  blunt
+<a href="https://huggingface.co/spaces/Quran-Lab/quranic-asr-leaderboard/blob/47d9dd9840ed6897c2c305e4319d16f13360dea0/results.json">Quranic ASR Leaderboard · held-ou…</a>   34.0%  ▃·●·▅▃▃·▃▃▃█ beats 1/12   avg 24%       3.4%  blunt
 </pre>
 
 </details>
@@ -49,13 +49,13 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR Leaderboard</a>                            1   60% ▇▇▇▇▇▇▇
-<a name="speech-omniasr-paper-bysa"></a><a href="https://arxiv.org/html/2511.09690v1">Omnilingual ASR: Open-Source Multilingu…</a>        2   22% ▇▇▇
+<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR Leaderboard</a>                            1   58% ▇▇▇▇▇▇▇
+<a name="speech-omniasr-paper-bysa"></a><a href="https://arxiv.org/html/2511.09690v1">Omnilingual ASR: Open-Source Multilingu…</a>        2   21% ▇▇▇
 <a name="speech-stt-cl-spanish-asr-apache"></a><a href="https://huggingface.co/spaces/idsudd/open_asr_leaderboard_cl/blob/7dfb852bee82c9b602548abb33213449c360e31b/results.csv">Open ASR Leaderboard – Chilean Spanish</a>          1    8% ▇
-<a name="speech-stt-arabic-oual-elm-apache"></a><a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/667db1e1e40c38f1c5667f7dca1a90eac113231d/app.py">Open Universal Arabic ASR Leaderboard</a>           1    5% ▇
+<a name="speech-stt-arabic-oual-elm-apache"></a><a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/667db1e1e40c38f1c5667f7dca1a90eac113231d/app.py">Open Universal Arabic ASR Leaderboard</a>           1    8% ▇
 <a name="speech-stt-quranic-asr-lb-apache"></a><a href="https://huggingface.co/spaces/Quran-Lab/quranic-asr-leaderboard/blob/47d9dd9840ed6897c2c305e4319d16f13360dea0/results.json">Quranic ASR Leaderboard</a>                         1    3% ▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 57.6
+weighted average                                   = 57.0
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · Omnilingual ASR: Open-Source Multilingual Speech Recognition for 1600+ Languages ([CC BY-SA 4.0](http://creativecommons.org/licenses/by-sa/4.0/)) · Open ASR Leaderboard – Chilean Spanish ([Apache-2.0](../../licenses/speech-stt-cl-spanish-asr-apache.txt)) · Open Universal Arabic ASR Leaderboard ([Apache-2.0](../../licenses/speech-stt-arabic-oual-elm-apache.txt)) · Quranic ASR Leaderboard ([Apache-2.0](../../licenses/speech-stt-quranic-asr-lb-apache.txt))</sub>

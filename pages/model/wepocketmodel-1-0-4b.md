@@ -58,7 +58,7 @@ test                    result  vs the others in its run  difficulty           c
 
 <pre>
 test                      result  vs the others in its run   difficulty           counts  why
-<a href="https://arxiv.org/html/2611.27365v2#S4.T1">GPQA Diamond (maker)</a>       54.0%  ▁▁▁▁▂▃●▆▆██▂ beats 98/365  hard · avg 43%          10%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2611.27365v2#S4.T1">GPQA Diamond (maker)</a>       54.0%  ▁▁▁▁▂▃●▆▆██▂ beats 98/366  hard · avg 43%          10%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2611.27365v2#S4.T1">Global PIQA (maker)</a>        46.2%  ●·····▂▂▂·▆█ beats 0/13    very hard · avg 50%    8.7%  sharp · too hard for it · small run
 <a href="https://arxiv.org/html/2611.27365v2#S4.T1">MMLU-Pro (maker)</a>           66.0%  ▁▁·▁▁▁▃▂●▅█▁ beats 79/202  medium · avg 57%       6.5%  at its level · small run
 <a href="https://arxiv.org/html/2611.27365v2#S4.T1">MMMLU (maker)</a>              78.0%  ▂▁▁▂▂▂▃▅▅●▇▂ beats 27/48   medium · avg 73%       5.5%  small run

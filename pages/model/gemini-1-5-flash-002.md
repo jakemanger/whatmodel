@@ -16,27 +16,27 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▃█●▅▅▃▃▁▁▁   #202 of 371*    0.7%      1
-coding              ▁▁▁▂▅▆●▇▆▃▃▁    #311 of 554     56%      5
+agent tasks         ▁▁▄█●▅▅▃▄▂▁▁   #203 of 372*    0.7%      1
+coding              ▁▁▁▃▅█●▆▄▃▁▁    #311 of 555     56%      5
 chat &amp; writing      ▁▁▁▃▅▄▇●▇▇█▃   #265 of 483*    3.5%      1
-math                ▁▁▃▆█●▆█▄▁▁▁   #305 of 559*     12%      2
+math                ▁▂▃▇●▆▇▄▁▁▁▁   #305 of 560*     12%      2
 vision &amp; documents  ▁▁▂▃▂▃●▃▆▇█▄   #130 of 194*    2.5%      1
 </pre>
 
-<details><summary>agent tasks · #202 of 371 · 0.7% of its score</summary>
+<details><summary>agent tasks · #203 of 372 · 0.7% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v1.csv">Galileo Agent Leaderboard v1 (too…</a>   89.5%  ▃▃▃▃▆▅▆●█▂▅▂ beats 21/31  easy · avg 78%    0.7%  typical
+<a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v1.csv">Galileo Agent Leaderboard v1 (too…</a>   89.5%  ▃▃▃▃▆▅▆●█▂▅▂ beats 21/31  easy · avg 79%    0.7%  typical
 </pre>
 
 </details>
 
-<details><summary>coding · #311 of 554 · 56% of its score</summary>
+<details><summary>coding · #311 of 555 · 56% of its score</summary>
 
-Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [InternLM2.5 20B Chat](internlm2-5-20b-chat.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md) here, though they rank lower overall.
+Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [InternLM2.5 20B Chat](internlm2-5-20b-chat.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
@@ -60,14 +60,14 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #305 of 559 · 12% of its score</summary>
+<details><summary>math · #305 of 560 · 12% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>               61.9%  ▂▂▅▆▄█●▃▅▂▃▄ beats 51/92   hard · avg 30%          9.4%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   16.3%  ▃▃▄▃●▃▆▆█▄▃█ beats 55/223  very hard · avg 7.6%    2.2%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>               61.9%  ▂▂▅▆▄█●▃▅▂▃▄ beats 51/92   hard · avg 31%          9.4%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   16.3%  ▃▃▄▃●▃▆▆█▄▃█ beats 55/224  very hard · avg 7.7%    2.2%  sharp · noisy
 </pre>
 
 </details>
@@ -88,12 +88,12 @@ test                             result  vs the others in its run   difficulty  
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro/blob/f418b116db00b065c2aea046518d8fcf74d39872/eval_results/model_outputs_gemini-1.5-flash-002_5shots.zip">MMLU-Pro</a>                             64.0%  ▃▂▅█▃·●▃▅··▂ beats 16/23    medium · avg 55%       7.0%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         47.3%  ▁▁▁▁▂▃●▄▅██▃ beats 58/236   hard · avg 39%         6.4%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         47.3%  ▁▁▁▁▂▃●▄▅██▃ beats 58/237   hard · avg 40%         6.2%  sharp · at its level
 <a href="https://arxiv.org/html/2508.21376v2#A8.T19">AHELM Speech Robust Bench (LibriS…</a>   21.4%  ▂·█··●▄·▂▂·▄ beats 5/13     avg 32%                2.9%  typical
-<a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-08-31</a>                 49.6%  ▄█·●·▄▄·▄··▄ beats 3/7      medium · avg 41%       2.3%  at its level
+<a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-08-31</a>                 49.6%  ▄█·●·▄▄·▄··▄ beats 3/7      medium · avg 42%       2.3%  at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results/evalperf/gemini-1.5-flash-002_google_temp_1.0_evalperf_results.brief.json">EvalPerf correctness (118 tasks, …</a>   77.6%  ▂·▂▂▂▆▅●▆▆▃█ beats 14/29    easy · avg 75%         2.1%  typical
 <a href="https://arxiv.org/html/2508.21376v2#A8.T10">AHELM CoRe-Bench conversational a…</a>   77.6%  ▂·▄··▂▂·▄▂●▄ beats 11/13    medium · avg 53%       1.5%  at its level
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   79.9%  ▃▁▁▁▁▁▁▁▂█●▁ beats 259/276  medium · avg 72%       0.9%  at its level · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   79.9%  ▃▁▁▁▁▁▁▁▂█●▁ beats 259/276  medium · avg 73%       0.9%  at its level · noisy
 <a href="https://arxiv.org/html/2508.21376v2#A8.T8">AHELM LibriSpeech transcription b…</a>    6.2%  ▃···▃·█▃▅●▅█ beats 8/13     avg 11%                0.7%  typical
 <a href="https://arxiv.org/html/2508.21376v2#A8.T8">AHELM VoxCeleb2 same-speaker dete…</a>   54.2%  ▂·▂·▂█●▄▄··▄ beats 7/13     very hard · avg 54%    0.6%  sharp · noisy
 <a href="https://arxiv.org/html/2508.21376v2#A8.T11">AHELM MUStARD audio sarcasm detec…</a>   55.8%  ▂·······●█▆▆ beats 2/13     very hard · avg 57%    0.5%  blunt

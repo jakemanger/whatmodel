@@ -72,7 +72,7 @@ test                result  vs the others in its run  difficulty      counts  wh
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md">IFBench prompt-level (loose) (mak…</a>   82.7%  ▃········█▅● beats 12/12    easy · avg 66%    8.8%  sharp · small run
-<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">GPQA Diamond (maker)</a>                 88.1%  ▁▁▁▁▂▃▅▆▆●█▂ beats 272/365  easy · avg 80%    4.8%  blunt · small run · several runs
+<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">GPQA Diamond (maker)</a>                 88.1%  ▁▁▁▁▂▃▅▆▆●█▂ beats 272/366  easy · avg 80%    4.8%  blunt · small run · several runs
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md">FRAMES (maker)</a>                       78.4%  ▄···█▄··●··█ beats 4/6      easy · avg 67%    4.5%  small run
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md">BeyondAIME (maker)</a>                   83.8%  ▄▂·▂▄▂▄█▆▄▂● beats 20/20    easy · avg 72%    4.1%  small run
 </pre>

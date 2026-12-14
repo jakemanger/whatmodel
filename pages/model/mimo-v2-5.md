@@ -6,7 +6,7 @@
 
 Xiaomi · released 2026-04 · 310B params (15B active) · mit
 
-**score 66.9** ±0.8 · #122 of 760 · from 23 benchmark results across 6 sources
+**score 66.8** ±0.8 · #123 of 761 · from 23 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,38 +16,38 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█▇▅▅●▄▂▁▁     #80 of 330     26%      8
-coding              ▁▁▁▃▅▇█▇●▄▄▁     #91 of 484     23%      4
+agent tasks         ▁▁▄██▅▆●▄▂▁▁     #81 of 331     26%      8
+coding              ▁▁▁▃▆█▇▆●▃▁▁     #92 of 485     22%      4
 chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄    #84 of 411*    6.5%      1
-math                ▁▁▃▅█▆●█▄▂▁▁   #203 of 459*    6.9%      2
+math                ▁▂▃▇▇●█▄▂▁▁▁   #204 of 460*    7.0%      2
 vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄     #68 of 158     15%      4
 </pre>
 
-<details><summary>agent tasks · #80 of 330 · 26% of its score</summary>
+<details><summary>agent tasks · #81 of 331 · 26% of its score</summary>
 
 Beats [Muse Spark 1.1](muse-spark-1-1.md), [Muse Spark 1.2](muse-spark-1-2.md), [GPT-5 Pro](gpt-5-pro.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.5/blob/63651580ca774f8504f676040460aed3e1244ac1/README.md">SWE-bench Pro (split unspecified)…</a>   56.1%  ▁·▁▁▁▁▁▄●▁▁▁ beats 37/66  very hard · avg 9.8%    5.3%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Terminal-Bench Hard</a>                  41.7%  ▄········██● beats 5/5    very hard · avg 5.0%    4.2%  sharp · at its level
-<a href="https://arxiv.org/html/2606.05405v2">Agents' Last Exam overall full-pa…</a>    8.6%  ▄···●▄▄▄█▄·█ beats 2/10   very hard · avg 2.0%    4.2%  typical
+<a href="https://arxiv.org/html/2606.05405v2">Agents' Last Exam overall full-pa…</a>    8.6%  ▄···●▄▄▄█▄·█ beats 2/10   very hard · avg 2.1%    4.2%  typical
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Terminal-Bench Hard</a>                  41.7%  ▄········██● beats 5/5    very hard · avg 5.1%    4.2%  sharp · at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">APEX-Agents (pass@1)</a>                 13.4%  ▄▄····▄···●▄ beats 4/5    very hard · avg 2.1%    3.6%  typical
 <a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.5/blob/63651580ca774f8504f676040460aed3e1244ac1/README.md">Terminal-Bench 2.0 (maker)</a>           65.8%  ▁▁▃▃▅█▅▆●▁▂▂ beats 35/40  hard · avg 18%          3.1%  at its level · small run
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MCP-Atlas (public set)</a>               63.9%  ▄▄▄·······█● beats 5/5    hard · avg 21%          2.5%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">SWE-bench Verified</a>                   73.0%  ▄··········● beats 4/5    hard · avg 16%          2.0%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">τ³-bench Banking</a>                      8.7%  █·▄●······▄▄ beats 3/5    very hard · avg 5.5%    0.9%  blunt
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">τ³-bench Banking</a>                      8.7%  █·▄●······▄▄ beats 3/5    very hard · avg 5.6%    0.9%  blunt
 </pre>
 
 </details>
 
-<details><summary>coding · #91 of 484 · 23% of its score</summary>
+<details><summary>coding · #92 of 485 · 22% of its score</summary>
 
 Beats [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1437.9  ▁▂▃▂▅●▄▆█▆▂▂ beats 59/147  avg 1006                 13%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1437.9  ▁▂▄▅●▅██▄▃▁▁ beats 59/148  avg 1011                 12%  sharp
 <a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.5/blob/63651580ca774f8504f676040460aed3e1244ac1/README.md">SWE-bench Pro (split unspecified)…</a>   56.1%  ▁·▁▁▁▁▁▄●▁▁▁ beats 37/66   very hard · avg 9.8%    5.3%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">LiveCodeBench v6 (window unspecif…</a>   89.1%  ▄······▄▄●·█ beats 3/5     medium · avg 51%        2.7%  typical
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">SWE-bench Verified</a>                   73.0%  ▄··········● beats 4/5     hard · avg 16%          2.0%  sharp · at its level · noisy
@@ -66,7 +66,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #203 of 459 · 6.9% of its score</summary>
+<details><summary>math · #204 of 460 · 7.0% of its score</summary>
 
 Trails [OpenThinker3 7B](openthinker3-7b.md), [Olmo 3 7B Think](olmo-3-7b-think.md), [OpenThinker2 32B](openthinker2-32b.md) here, though they rank lower overall.
 
@@ -97,10 +97,10 @@ test                                result  vs the others in its run   difficult
 <pre>
 test                               result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">GPQA Diamond</a>                        83.0%  █···██·●··██ beats 3/5    hard · avg 42%           14%  sharp
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Humanity's Last Exam</a>                24.3%  █▄······●·▄▄ beats 3/5    very hard · avg 4.7%    6.6%  typical
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Humanity's Last Exam</a>                24.3%  █▄······●·▄▄ beats 3/5    very hard · avg 4.7%    6.7%  typical
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MMLU-Pro</a>                            84.6%  ▄·▄▄····●··█ beats 3/5    medium · avg 56%        4.5%  typical
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">IFBench (aggregation unspecified)</a>   67.1%  ▄···●▄··▄··█ beats 1/5    medium · avg 44%        3.0%  at its level
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">MultiChallenge</a>                      39.0%  ●··▄·▄·····█ beats 0/5    hard · avg 25%          2.7%  at its level
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">IFBench (aggregation unspecified)</a>   67.1%  ▄···●▄··▄··█ beats 1/5    medium · avg 45%        3.0%  at its level
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">MultiChallenge</a>                      39.0%  ●··▄·▄·····█ beats 0/5    hard · avg 26%          2.7%  at its level
 <a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.5/blob/63651580ca774f8504f676040460aed3e1244ac1/README.md">Daily-Omni (maker)</a>                  83.5%  █··········● beats 1/1                               —  not counted yet: no other model in the …
 <a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.5/blob/63651580ca774f8504f676040460aed3e1244ac1/README.md">HR-Bench 4K (maker)</a>                 88.5%  █··········● beats 1/1                               —  not counted yet: no other model in the …
 <a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.5/blob/63651580ca774f8504f676040460aed3e1244ac1/README.md">Video-Holmes (maker)</a>                64.0%  █··········● beats 1/1                               —  not counted yet: no other model in the …
@@ -121,7 +121,7 @@ source                                    results  share of the score
 <a name="first-party-xiaomi-scores"></a><a href="https://mimo.xiaomi.com/mimo-v2-5">Xiaomi MiMo vendor-reported benchmark s…</a>        1    3% ▇
 <a name="paper-2609.05141v2-scidocbench"></a><a href="https://arxiv.org/html/2609.05141v2">SciDocBench: A Workflow-Centered Benchm…</a>        1    3% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 66.9
+weighted average                                   = 66.8
 </pre>
 
 <sub>Licences: Solar Open 2 Technical Report ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · XiaomiMiMo/MiMo-V2.5 model card ([MIT](../../licenses/XiaomiMiMo--MiMo-V2.5.txt)) · Agents' Last Exam ([CC BY 4.0](../../licenses/paper-2606.05405v2-CC-BY-4.0.txt)) · SciDocBench: A Workflow-Centered Benchmark and Data Pipeline for Scientific Document Understanding ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

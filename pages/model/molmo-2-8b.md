@@ -6,7 +6,7 @@
 
 Ai2 · released 2025-12 · 8.66B params · apache-2.0
 
-**score 54.9** ±1.7 · #294 of 760 · from 15 benchmark results across 2 sources
+**score 54.8** ±1.7 · #295 of 761 · from 15 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄   #213 of 411*     27%      1
-math                ▁▁▃▅●▆▅█▄▂▁▁   #341 of 459*    8.9%      1
+math                ▁▂▃●▇▅█▄▂▁▁▁   #344 of 460*    8.9%      1
 vision &amp; documents  ▁▁▂▃▁●▄▂▅▇█▄    #120 of 158     72%     14
 </pre>
 
@@ -32,9 +32,9 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #341 of 459 · 8.9% of its score</summary>
+<details><summary>math · #344 of 460 · 8.9% of its score</summary>
 
-Trails [Tulu 2 DPO 7B](tulu-2-dpo-7b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
+Trails [StarCoder2 7B](starcoder2-7b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md), [Gemma 7B (base)](gemma-7b-base.md) here, though they rank lower overall.
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
@@ -59,7 +59,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2601.10611v4#S4.T6">DocVQA (maker)</a>                       93.2%  ▁··▃▁▁▁●█▇▄▅ beats 8/28    very easy · avg 93%    2.9%  blunt · maxed out · small run
 <a href="https://arxiv.org/html/2601.10611v4#S4.T2">Molmo2-VideoCount accuracy (val) …</a>   35.5%  ▃··▃·▃····●▃ beats 3/6     hard · avg 22%         2.8%  blunt · at its level
 <a href="https://arxiv.org/html/2601.10611v4#S4.T6">RealWorldQA (maker)</a>                  77.6%  ▁▂▁▆▂█▆●▆▁▄▄ beats 28/44   easy · avg 74%         2.7%  blunt · small run
-<a href="https://arxiv.org/html/2601.10611v4#S4.T2">Ai2 Molmo2 human preference Elo (…</a>  1057.0  ▄··▄··●··▄█▄ beats 2/6     avg 971                2.5%  blunt
+<a href="https://arxiv.org/html/2601.10611v4#S4.T2">Ai2 Molmo2 human preference Elo (…</a>  1057.0  ▄··▄··●··▄█▄ beats 2/6     avg 972                2.5%  blunt
 <a href="https://arxiv.org/html/2601.10611v4#S4.T6">AI2D test (maker)</a>                    95.8%  ▁▁▅▇▃▇·▄·█·● beats 27/28   easy · avg 88%         1.5%  blunt · small run
 <a href="https://arxiv.org/html/2601.10611v4#S4.T2">Molmo2-CapTest dense video captio…</a>   43.2%  █···█·█●██·█ beats 3/6     hard · avg 31%         1.4%  blunt · at its level
 <a href="https://arxiv.org/html/2601.10611v4#S4.T6">TextVQA (maker)</a>                      85.7%  ▁▁▁▄▅▃▃▁▃▃▃● beats 26/26   easy · avg 79%         1.3%  blunt · small run
@@ -76,7 +76,7 @@ source                                    results  share of the score
 <a name="paper-2601.10611v4-molmo2"></a><a href="https://arxiv.org/html/2601.10611v4#S4.T6">Molmo2: Open Weights and Data for Visio…</a>       13   53% ▇▇▇▇▇▇
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   46% ▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 54.9
+weighted average                                   = 54.8
 </pre>
 
 <sub>Licences: Molmo2: Open Weights and Data for Vision-Language Models with Video Understanding and Grounding ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

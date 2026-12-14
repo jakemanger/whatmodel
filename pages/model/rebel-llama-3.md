@@ -6,7 +6,7 @@
 
 Cornell AGI (REBEL) · released 2024-05 · 8B params · apache-2.0
 
-**score 48.1** ±1.5 · #552 of 993 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 48.1** ±1.5 · #550 of 996 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral
 
 <pre>
 test                            result  vs the others in its run   difficulty        counts  why
-<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>   31.4%  ▁▂▂▃▆▆█●▄▄▁▁ beats 81/122  medium · avg 36%     99%  sharp · at its level
+<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>   31.4%  ▁▂▂▃▆▆█●▄▄▁▁ beats 81/122  medium · avg 37%     99%  sharp · at its level
 </pre>
 
 </details>

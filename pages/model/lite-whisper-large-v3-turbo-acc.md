@@ -6,7 +6,7 @@
 
 Efficient-Speech (LiteASR) · released 2025-02 · 0.66B params · apache-2.0
 
-**score 52.6** ±4.1 · #88 of 166 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 52.1** ±4.1 · #92 of 170 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -22,8 +22,8 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    7.8%  ▁▁▁▃··▁▁▂●█▆ beats 42/86  avg 8.1%       56%  blunt
-<a href="https://arxiv.org/html/2502.20583v2">LiteASR paper · ESB 8-set average…</a>   10.2%  ▂·······▂··● beats 2/6    avg 13%        38%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    7.8%  ▁▁▁▃··▁▁▂●█▆ beats 42/86  avg 8.0%       55%  blunt
+<a href="https://arxiv.org/html/2502.20583v2">LiteASR paper · ESB 8-set average…</a>   10.2%  ▂·······▂··● beats 2/6    avg 12%        39%  typical
 </pre>
 
 </details>
@@ -34,10 +34,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                results  share of the score
-<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                        1   56% ▇▇▇▇▇▇▇
-<a name="speech-stt-liteasr-report-ccby"></a><a href="https://arxiv.org/html/2502.20583v2">LiteASR (submitted / maker-reported)</a>        1   38% ▇▇▇▇▇
+<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                        1   55% ▇▇▇▇▇▇▇
+<a name="speech-stt-liteasr-report-ccby"></a><a href="https://arxiv.org/html/2502.20583v2">LiteASR (submitted / maker-reported)</a>        1   39% ▇▇▇▇▇
 prior: pull toward the middle                    6% ▇
-weighted average                               = 52.6
+weighted average                               = 52.1
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · LiteASR ([CC BY 4.0](../../licenses/speech-stt-liteasr-report-ccby.txt))</sub>

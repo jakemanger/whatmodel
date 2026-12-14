@@ -6,7 +6,7 @@
 
 Nexusflow · released 2023-12 · 13.02B params · other
 
-**score 30.1** ±2.9 · #688 of 760 · from 5 benchmark results across 2 sources
+**score 30.1** ±2.9 · #689 of 761 · from 5 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁●▄█▇▅▅▄▄▂▁▁   #319 of 330*     17%      1
+agent tasks  ▁●▄██▅▆▄▄▂▁▁   #320 of 331*     17%      1
 </pre>
 
-<details><summary>agent tasks · #319 of 330 · 17% of its score</summary>
+<details><summary>agent tasks · #320 of 331 · 17% of its score</summary>
 
 Beats [QwQ-32B-Preview](qwq-32b-preview.md), [DeepSeek-Coder-V2 Lite Instruct (16B-A2.4B)](deepseek-coder-v2-lite-instruct.md), [Phi-4-mini 3.8B](phi-4-mini.md) here, though they rank higher overall. Trails [Granite 4.0 350M](granite-4-0-350m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md), [ChatGLM3-6B](chatglm3-6b.md) here, though they rank lower overall.
 
@@ -36,7 +36,7 @@ test     result  vs the others in its run   difficulty        counts  why
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/Nexusflow/NexusRaven-V2-13B/results_2024-03-03%2011%3A06%3A20.668175.json">Natural Questions (closed book)</a>      14.2%  ▁·▁·▁▂▁▂·●▂█ beats 12/28  medium · avg 49%     63%  typical
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/Nexusflow/NexusRaven-V2-13B/results_2024-02-08%2018%3A51%3A34.994633.json">TriviaQA</a>                             42.3%  ▁··▁█▃▃▁▄●▄█ beats 18/28  easy · avg 74%       10%  at its level · noisy
-<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/Nexusflow/NexusRaven-V2-13B/results_2024-02-03%2010%3A10%3A35.690425.json">HaluEval QA hallucination detecti…</a>   23.7%  ●▁▁·▁▁·▁▁▁▁▁ beats 12/27  hard · avg 66%      3.8%  too hard for it · noisy
+<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/Nexusflow/NexusRaven-V2-13B/results_2024-02-03%2010%3A10%3A35.690425.json">HaluEval QA hallucination detecti…</a>   23.7%  ●▁▁·▁▁·▁▁▁▁▁ beats 12/27  hard · avg 67%      3.8%  too hard for it · noisy
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/Nexusflow/NexusRaven-V2-13B/results_2024-01-30%2014%3A29%3A26.599300.json">TruthfulQA MC2</a>                       44.4%  ▅▃█●▁▂▅···▁▁ beats 18/31  medium · avg 57%    2.5%  blunt · at its level
 </pre>
 

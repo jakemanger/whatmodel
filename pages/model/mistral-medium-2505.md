@@ -6,7 +6,7 @@
 
 Mistral · released 2025-05 · proprietary
 
-**score 59.2** ±1.1 · comparison only: no current run option verified · from 8 benchmark results across 5 sources
+**score 59.1** ±1.1 · comparison only: no current run option verified · from 8 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▃●▇▅▅▃▃▁▁▁   #253 of 371*    6.5%      1
-coding              ▁▁▁▂▅▆█●▆▃▃▁   #220 of 554*    8.1%      1
-chat &amp; writing      ▁▁▁▃▅▄▇█▇●█▃   #157 of 483*     11%      1
-math                ▁▁▃▆█●▆█▄▁▁▁   #237 of 559*     36%      2
-vision &amp; documents  ▁▁▂▃▂▃▅●▆▇█▄   #125 of 194*    8.2%      1
+agent tasks         ▁▁▄●▇▅▅▃▄▂▁▁   #254 of 372*    6.5%      1
+coding              ▁▁▁▃▅█●▆▄▃▁▁   #221 of 555*    8.3%      1
+chat &amp; writing      ▁▁▁▃▅▄▇█▇●█▃   #157 of 483*     12%      1
+math                ▁▂▃▇█●▇▄▁▁▁▁   #239 of 560*     37%      2
+vision &amp; documents  ▁▁▂▃▂▃▅●▆▇█▄   #125 of 194*    8.3%      1
 </pre>
 
-<details><summary>agent tasks · #253 of 371 · 6.5% of its score</summary>
+<details><summary>agent tasks · #254 of 372 · 6.5% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -34,47 +34,47 @@ test                             result  vs the others in its run  difficulty   
 
 </details>
 
-<details><summary>coding · #220 of 554 · 8.1% of its score</summary>
+<details><summary>coding · #221 of 555 · 8.3% of its score</summary>
 
 Beats [Gemini 2.5 Pro](gemini-2-5-pro.md), [Qwen3.5 Flash](qwen3-5-flash.md), [Qwen3-VL 235B-A22B Instruct](qwen3-vl-235b-a22b-instruct.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [OpenThinker 32B](openthinker-32b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results_duo.csv">WebApp1K-Duo-React pass@1 (onekq-…</a>   53.7%  ▁··▁·▁▁▁●█▇█ beats 7/45   hard · avg 31%    8.1%  at its level
+<a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results_duo.csv">WebApp1K-Duo-React pass@1 (onekq-…</a>   53.7%  ▁··▁·▁▁▁●█▇█ beats 7/45   hard · avg 31%    8.3%  at its level
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #157 of 483 · 11% of its score</summary>
+<details><summary>chat &amp; writing · #157 of 483 · 12% of its score</summary>
 
 Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1387.2  ▁▁▁▂▃▃▃▆▆●█▃ beats 228/394  avg 1265       11%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1387.2  ▁▁▁▂▃▃▃▆▆●█▃ beats 228/394  avg 1265       12%  blunt
 </pre>
 
 </details>
 
-<details><summary>math · #237 of 559 · 36% of its score</summary>
+<details><summary>math · #239 of 560 · 37% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md) here, though they rank higher overall. Trails [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [OpenThinker3 7B](openthinker3-7b.md), [Olmo 3 7B Think](olmo-3-7b-think.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>               81.6%  ▂▂▅▆▄█▆●▅▂▃▄ beats 66/92   hard · avg 30%           23%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   32.2%  ▃▃▄▃▃●▆▆█▄▃█ beats 68/223  very hard · avg 7.6%     14%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>               81.6%  ▂▂▅▆▄█▆●▅▂▃▄ beats 66/92   hard · avg 31%           23%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   32.2%  ▃▃▄▃▃●▆▆█▄▃█ beats 68/224  very hard · avg 7.7%     14%  sharp · at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #125 of 194 · 8.2% of its score</summary>
+<details><summary>vision &amp; documents · #125 of 194 · 8.3% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5 nano](gpt-5-nano.md) here, though they rank higher overall. Trails [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [Qwen3-VL 30B-A3B Thinking](qwen3-vl-30b-a3b-thinking.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1155.3  ▁▁▂▂▂▂▃●▅▆██ beats 52/156  avg 1068      8.2%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1155.3  ▁▁▂▂▂▂▃●▅▆██ beats 52/156  avg 1068      8.3%  blunt
 </pre>
 
 </details>
@@ -83,7 +83,7 @@ test                             result  vs the others in its run   difficulty  
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         59.5%  ▁▁▁▁▂▃▅●▅██▃ beats 87/236  hard · avg 39%       26%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         59.5%  ▁▁▁▁▂▃▅●▅██▃ beats 87/237  hard · avg 40%       25%  sharp · at its level
 <a href="https://arxiv.org/html/2605.08614v1">DiagnosticIQ industrial maintenan…</a>   60.3%  ▁··▃▁▁▁●█▅▁▅ beats 9/24    medium · avg 51%    3.0%  blunt · at its level
 </pre>
 
@@ -98,10 +98,10 @@ source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">Epoch AI</a>                                        3   62% ▇▇▇▇▇▇▇
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   20% ▇▇
 <a name="webapp1k-leaderboard"></a><a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results_duo.csv">WebApp1K models leaderboard</a>                     1    8% ▇
-<a name="bfcl-result-archive-v4"></a><a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">Berkeley Function Calling Leaderboard r…</a>        1    6% ▇
+<a name="bfcl-result-archive-v4"></a><a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">Berkeley Function Calling Leaderboard r…</a>        1    7% ▇
 <a name="paper-2605.08614v1-diagnosticiq"></a><a href="https://arxiv.org/html/2605.08614v1">DiagnosticIQ: A Benchmark for LLM-Based…</a>        1    3% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 59.2
+weighted average                                   = 59.1
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · WebApp1K models leaderboard ([MIT](../../licenses/webapp1k-leaderboard-MIT.txt)) · Berkeley Function Calling Leaderboard result archive ([Apache-2.0](../../licenses/bfcl-result-archive-v4-Apache-2.0.txt)) · DiagnosticIQ: A Benchmark for LLM-Based Industrial Maintenance Action Recommendation from Symbolic Rules ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

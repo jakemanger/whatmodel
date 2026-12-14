@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 2.85B params · apache-2.0
 
-**score 36.9** ±0.9 · #636 of 760 · from 22 benchmark results across 14 sources
+**score 36.9** ±0.9 · #637 of 761 · from 22 benchmark results across 14 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▁●▅█▆▅█▄▂▁▁   #438 of 459     24%      2
+math  ▁●▃▇▇▅█▄▂▁▁▁   #436 of 460     24%      2
 </pre>
 
-<details><summary>math · #438 of 459 · 24% of its score</summary>
+<details><summary>math · #436 of 460 · 24% of its score</summary>
 
-Beats [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
+Beats [Command R (03-2024)](command-r-03-2024.md), [Mistral 7B Instruct v0.3](mistral-7b-instruct-v0-3.md), [Gemma 2 2B IT](gemma-2-2b.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
 <pre>
 test          result  vs the others in its run   difficulty        counts  why
@@ -44,7 +44,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://aclanthology.org/2023.emnlp-main.483.pdf">SciTab 3-class claim verification…</a>   38.0%  █···▄▄·▄▄●·▄ beats 6/7    medium · avg 52%       2.0%  blunt · at its level
 <a href="https://aclanthology.org/2023.acl-long.550.pdf">CSK-PN boolean commonsense QA (10…</a>   81.4%  ▃·▃·····▃●▃█ beats 3/7    easy · avg 87%         1.9%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.782.pdf">BIG-Bench Hard, 27 subsets, zero-…</a>   37.1%  █····█··●··█ beats 2/3    medium · avg 57%       1.8%  blunt · at its level
-<a href="https://aclanthology.org/2023.acl-long.136.pdf">PopQA</a>                                11.3%  ▁▂●▃▃█▂█▆▅▁▆ beats 3/40   hard · avg 32%         1.5%  typical
+<a href="https://aclanthology.org/2023.acl-long.136.pdf">PopQA</a>                                11.3%  ▁▂●▃▃█▂█▆▅▁▆ beats 3/40   hard · avg 32%         1.6%  typical
 <a href="https://aclanthology.org/2023.findings-emnlp.700.pdf">HateCheck functional tests, zero-…</a>   77.7%  █·····█·●··█ beats 2/3    easy · avg 84%         1.3%  blunt · at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS NarrativeQA (zero-sho…</a>   21.6%  ▃··▃·█●·█▃·▃ beats 5/10   hard · avg 29%         1.1%  blunt
 <a href="https://aclanthology.org/2023.emnlp-main.429.pdf">ConvRe Re2Text, normal relation, …</a>   91.5%  ▂▂▄··▂▂█●··▂ beats 11/12  easy · avg 90%         1.0%  at its level · noisy

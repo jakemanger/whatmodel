@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-06 · 7.62B params · apache-2.0
 
-**score 45.0** ±0.6 · #492 of 760 · from 22 benchmark results across 10 sources
+**score 45.0** ±0.6 · #493 of 761 · from 22 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●█▇▅▅▄▄▂▁▁   #307 of 330*    0.9%      1
-coding          ▁▁▁▃▅●█▇▆▄▄▁   #367 of 484*     11%      1
+agent tasks     ▁▁●██▅▆▄▄▂▁▁   #308 of 331*    0.9%      1
+coding          ▁▁▁▃●█▇▆▅▃▁▁   #368 of 485*     11%      1
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #289 of 411*    2.8%      1
-math            ▁▁▃●█▆▅█▄▂▁▁    #384 of 459     28%      5
+math            ▁▂▃●▇▅█▄▂▁▁▁    #385 of 460     28%      5
 </pre>
 
-<details><summary>agent tasks · #307 of 330 · 0.9% of its score</summary>
+<details><summary>agent tasks · #308 of 331 · 0.9% of its score</summary>
 
-Beats [Bielik 11B v2.3 Instruct](bielik-11b-v2-3-instruct.md), [GLM-4 9B Chat](glm-4-9b-chat.md), [Qwen3.5 2B](qwen3-5-2b.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen3 0.6B](qwen3-0-6b.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
+Beats [Bielik 11B v2.3 Instruct](bielik-11b-v2-3-instruct.md), [GLM-4 9B Chat](glm-4-9b-chat.md), [DBRX Instruct](dbrx-instruct.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen3 0.6B](qwen3-0-6b.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
 
 <pre>
 test     result  vs the others in its run   difficulty        counts  why
@@ -33,7 +33,7 @@ test     result  vs the others in its run   difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #367 of 484 · 11% of its score</summary>
+<details><summary>coding · #368 of 485 · 11% of its score</summary>
 
 Beats [LFM2.5 2.6B](lfm2-5-2-6b.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md) here, though they rank higher overall. Trails [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [OpenChat 3.5](openchat-3-5.md) here, though they rank lower overall.
 
@@ -55,7 +55,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #384 of 459 · 28% of its score</summary>
+<details><summary>math · #385 of 460 · 28% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 
@@ -64,7 +64,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2409.12122v1">GSM8K (maker)</a>                        85.7%  ▄···█●▄·▄·▄█ beats 3/8    very easy · avg 92%     10%  sharp · several runs
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/gsm.summary.json">GSM8K (ZeroEval, zero-shot)</a>          80.1%  ▁▄·▁▄●▅▅▅███ beats 10/43  very easy · avg 88%    7.3%  sharp
 <a href="https://arxiv.org/html/2409.12122v1">MATH (subset unspecified) (maker)</a>    52.9%  ▃····●·▅·▅·█ beats 1/8    easy · avg 75%         4.6%  at its level · several runs
-<a href="https://arxiv.org/html/2409.12122v1">Minerva MATH (maker)</a>                 19.5%  ▃·····●··█▅▅ beats 1/8    hard · avg 35%         3.3%  typical
+<a href="https://arxiv.org/html/2409.12122v1">Minerva MATH (maker)</a>                 19.5%  ▃·····●··█▅▅ beats 1/8    medium · avg 35%       3.3%  typical
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/math-l5.summary.json">MATH Level 5 (ZeroEval, 721 probl…</a>   23.9%  ▁▁▁▆●▂▇▇▄··▂ beats 12/38  hard · avg 32%         3.2%  sharp
 </pre>
 
@@ -80,12 +80,12 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Instruct) (maker)</a>      28.0%  ▃▂·●▆██▆▅▃▃▃ beats 3/33     medium · avg 40%    4.2%  at its level
 <a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">BIG-Bench Hard</a>                       65.0%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 96/156   medium · avg 73%    3.0%  sharp · at its level · small run
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>    8.4%  ▁▁●▆██▁▁·▁▁▁ beats 5/57     hard · avg 17%      2.8%  sharp
-<a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">MMLU</a>                                 70.8%  ▁▁▁▁▁▂▂▅█●▆▄ beats 144/224  easy · avg 77%      2.8%  at its level
+<a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">MMLU</a>                                 70.8%  ▁▁▁▁▁▂▂▅█●▆▄ beats 144/224  easy · avg 78%      2.8%  at its level
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>      53.7%  ▁··▁▁▂▂▆●▆█▆ beats 28/70    medium · avg 63%    2.4%  at its level
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   50.0%  ▂▄▂▃●▄▃▆▃▅▂▂ beats 28/81    medium · avg 57%    1.9%  blunt · at its level
 <a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">GPQA (subset unspecified)</a>            38.4%  ▂▁▂▂▄▃●▃▅█▃▃ beats 35/108   hard · avg 39%      1.6%  sharp
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   72.1%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 192/276  medium · avg 72%    0.9%  at its level · noisy
-<a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">CMMLU</a>                                80.9%  ▄·▄···●·▆▆▆▄ beats 7/18     medium · avg 74%    0.7%  at its level · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   72.1%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 192/276  medium · avg 73%    0.9%  at its level · noisy
+<a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">CMMLU</a>                                80.9%  ▄·▄···●·▆▆▆▄ beats 7/18     easy · avg 74%      0.7%  at its level · noisy
 </pre>
 
 </details>

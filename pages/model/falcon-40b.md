@@ -6,7 +6,7 @@
 
 TII · released 2023-05 · 41.8B params · apache-2.0
 
-**score 36.1** ±1.1 · #644 of 760 · from 16 benchmark results across 8 sources
+**score 36.1** ±1.1 · #644 of 761 · from 16 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁●▅▇█▇▆▄▄▁   #458 of 484*     17%      2
-math    ▁▁▃▅●▆▅█▄▂▁▁   #354 of 459*     10%      1
+coding  ▁▁▁●▆█▇▆▅▃▁▁   #459 of 485*     17%      2
+math    ▁▂▃●▇▅█▄▂▁▁▁   #354 of 460*     10%      1
 </pre>
 
-<details><summary>coding · #458 of 484 · 17% of its score</summary>
+<details><summary>coding · #459 of 485 · 17% of its score</summary>
 
 Beats [Qwen3.5 2B](qwen3-5-2b.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7B](tulu-2-7b.md) here, though they rank higher overall. Trails [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md), [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test       result  vs the others in its run   difficulty      counts  why
 
 </details>
 
-<details><summary>math · #354 of 459 · 10% of its score</summary>
+<details><summary>math · #354 of 460 · 10% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 
@@ -54,7 +54,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2404.06395v3">MMLU</a>                                 53.5%  ▁▁▁▁▁▂▂●█▇▆▄ beats 62/224   easy · avg 80%      8.3%  at its level
 <a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   26.6%  ▅····▃▅·█●·█ beats 8/13     medium · avg 53%    6.6%  at its level
 <a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   42.3%  ▃▅▃··▅▃·●▃▃▅ beats 9/13     medium · avg 61%    3.9%  at its level
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   60.3%  ▃▁▁▁▁▁▁▁●█▅▁ beats 91/276   medium · avg 72%    2.6%  at its level · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   60.3%  ▃▁▁▁▁▁▁▁●█▅▁ beats 91/276   medium · avg 73%    2.6%  at its level · noisy
 <a href="https://arxiv.org/html/2404.06395v3">C-Eval</a>                               40.3%  ▁···▁●▂▁▂▂█▆ beats 3/38     medium · avg 60%    2.5%  noisy
 <a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset (negation),…</a>   49.7%  ●▁····▃▁·▁·▁ beats 0/14     hard · avg 67%      2.2%  sharp · too hard for it · noisy
 <a href="https://arxiv.org/html/2410.14897v1">COPA</a>                                 84.4%  ▅·▃·▃··●▃··▃ beats 5/8      easy · avg 92%      0.6%  at its level · noisy

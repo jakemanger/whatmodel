@@ -6,7 +6,7 @@
 
 Mistral · released 2026-03 · 119B params (6.5B active) · apache-2.0
 
-**score 58.6** ±1.5 · #236 of 760 · from 10 benchmark results across 4 sources
+**score 58.6** ±1.5 · #237 of 761 · from 10 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,20 +16,20 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others            rank  counts  tests
-agent tasks         ▁▁▄█▇●▅▄▄▂▁▁     #163 of 330*     18%      1
+agent tasks         ▁▁▄██●▆▄▄▂▁▁     #165 of 331*     18%      1
 coding              ██········█●         #1 of 4*    7.5%      1
 chat &amp; writing      ▁▁▁▄▆▄●█▇▇█▄     #272 of 411*    7.3%      1
 math                               not ranked yet       —      1
 vision &amp; documents  ▁▁▂▃▁▃▄●▅▇█▄      #97 of 158*    7.9%      1
 </pre>
 
-<details><summary>agent tasks · #163 of 330 · 18% of its score</summary>
+<details><summary>agent tasks · #165 of 331 · 18% of its score</summary>
 
-Beats [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md), [o4-mini](o4-mini.md), [o1 (2024-12-17)](o1-2024-12-17.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
+Beats [o4-mini](o4-mini.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md), [o1 (2024-12-17)](o1-2024-12-17.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2605.17281v2">ContractBench success rate (33 ob…</a>   42.4%  ▆··▆▄▂▄●▆▆█▄ beats 11/23  very hard · avg 14%     18%  sharp · at its level
+<a href="https://arxiv.org/html/2605.17281v2">ContractBench success rate (33 ob…</a>   42.4%  ▆··▆▄▂▄●▆▆█▄ beats 11/23  very hard · avg 15%     18%  sharp · at its level
 </pre>
 
 </details>
@@ -78,9 +78,9 @@ test              result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">GPQA Diamond (maker)</a>                 71.2%  ▁▁▁▁▂▃▅▆●██▂ beats 163/365  hard · avg 43%          16%  sharp · at its level · small run
+<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">GPQA Diamond (maker)</a>                 71.2%  ▁▁▁▁▂▃▅▆●██▂ beats 163/366  hard · avg 43%          16%  sharp · at its level · small run
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   33.9%  ▁▁·▁▂▂▄●▄▅▄▄ beats 31/66    hard · avg 30%          15%  at its level
-<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">MMLU-Pro (maker)</a>                     78.0%  ▁▁·▁▁▁▃▂▄●█▁ beats 123/202  medium · avg 60%       9.2%  at its level · small run
+<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">MMLU-Pro (maker)</a>                     78.0%  ▁▁·▁▁▁▃▂▄●█▁ beats 123/202  medium · avg 61%       9.2%  at its level · small run
 <a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/7b12ee6799a4735154be85170c53d7266b2de4e6/leaderboard.json">Icelandic LLM Leaderboard average…</a>   20.6%  ▂▂▄●▃▃▂▇▇█▇▁ beats 8/47     very hard · avg 14%    8.1%  typical
 <a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">IFBench (aggregation unspecified)…</a>   48.0%  ▅▃▁▄●▁▃▅█▇▁▁ beats 37/92    hard · avg 31%         6.5%  at its level · small run
 <a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">COLLIE (constrained text generati…</a>   62.9%  ▄·▄█▄··▄▄·▄● beats 8/8      medium · avg 43%       4.1%  at its level · small run

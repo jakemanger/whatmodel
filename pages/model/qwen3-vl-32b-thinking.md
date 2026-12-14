@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-10 · 33.4B params · apache-2.0
 
-**score 60.9** ±0.7 · #211 of 760 · from 35 benchmark results across 3 sources
+**score 60.8** ±0.7 · #212 of 761 · from 35 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,21 +16,21 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█●▅▅▄▄▂▁▁    #179 of 330     21%      5
-coding              ▁▁▁▃▅▇█●▆▄▄▁   #203 of 484*    3.4%      1
+agent tasks         ▁▁▄█●▅▆▄▄▂▁▁    #180 of 331     21%      5
+coding              ▁▁▁▃▆█●▆▅▃▁▁   #205 of 485*    3.4%      1
 chat &amp; writing      ▁▁▁▄▆▄▆█●▇█▄   #167 of 411*    2.1%      1
-math                ▁▁▃▅█▆▅●▄▂▁▁    #122 of 459    9.1%      4
+math                ▁▂▃▇▇▅●▄▂▁▁▁    #122 of 460    9.1%      4
 vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄     #93 of 158     38%     13
 </pre>
 
-<details><summary>agent tasks · #179 of 330 · 21% of its score</summary>
+<details><summary>agent tasks · #180 of 331 · 21% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">τ²-bench Telecom (maker)</a>   46.9%  ▃·█········● beats 6/6    very hard · avg 11%      11%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2601.03286v1#S5.T5">Terminal-Bench Hard</a>         6.9%  ▂▅▆▂●▆▂▂█▅▅▂ beats 9/27   very hard · avg 2.2%    3.5%  sharp · small run
+<a href="https://arxiv.org/html/2601.03286v1#S5.T5">Terminal-Bench Hard</a>         6.9%  ▂▅▆▂●▆▂▂█▅▅▂ beats 9/27   very hard · avg 2.3%    3.5%  sharp · small run
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">τ²-bench Retail</a>            57.0%  ▁····▂▁●▆█▃▁ beats 8/48   medium · avg 38%        2.4%  at its level
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">τ²-bench Airline</a>           54.4%  ▁▁▁▁▃▂●█▄▂▁▁ beats 16/46  hard · avg 30%          1.9%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">BFCL v3 (maker)</a>            71.7%  █▄··▄█·█▄█▄● beats 12/13  medium · avg 60%        1.8%  blunt · at its level
@@ -38,7 +38,7 @@ test                      result  vs the others in its run  difficulty          
 
 </details>
 
-<details><summary>coding · #203 of 484 · 3.4% of its score</summary>
+<details><summary>coding · #205 of 485 · 3.4% of its score</summary>
 
 Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [OpenThinker 32B](openthinker-32b.md) here, though they rank lower overall.
 
@@ -60,14 +60,14 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #122 of 459 · 9.1% of its score</summary>
+<details><summary>math · #122 of 460 · 9.1% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4-5.md), [MiniMax-M3](minimax-m3.md) here, though they rank higher overall.
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=16">MathVista (testmini) (maker)</a>   85.9%  ▃··▃▅·▃█▅▅▅● beats 16/16  medium · avg 69%    3.8%  typical
-<a href="https://arxiv.org/pdf/2511.21631v2#page=23">AIME 2025 (maker)</a>              83.7%  ▃·▃▃█··▃▅▃·● beats 12/12  medium · avg 45%    3.5%  sharp
+<a href="https://arxiv.org/pdf/2511.21631v2#page=16">MathVista (testmini) (maker)</a>   85.9%  ▃··▃▅·▃█▅▅▅● beats 16/16  medium · avg 70%    3.8%  typical
+<a href="https://arxiv.org/pdf/2511.21631v2#page=23">AIME 2025 (maker)</a>              83.7%  ▃·▃▃█··▃▅▃·● beats 12/12  medium · avg 46%    3.5%  sharp
 <a href="https://huggingface.co/allenai/Olmo-3.1-32B-Think/blob/832c3f543499af8fe68b88359501de9cb7840544/README.md">OMEGA (math generalisation)</a>    50.8%  ▅···▃▃···▃▃● beats 6/8    hard · avg 24%      1.3%  at its level
 <a href="https://huggingface.co/allenai/Olmo-3.1-32B-Think/blob/832c3f543499af8fe68b88359501de9cb7840544/README.md">MATH (subset unspecified)</a>      96.7%  ▅····▃▃··▃▃● beats 8/8    easy · avg 74%      0.5%  noisy
 </pre>
@@ -80,16 +80,16 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inklin
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=16">CharXiv (reasoning questions) (ma…</a>   65.2%  ▄▂▄▆▄▄●··▄█▂ beats 13/21  medium · avg 39%       8.2%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=16">CharXiv (reasoning questions) (ma…</a>   65.2%  ▄▂▄▆▄▄●··▄█▂ beats 13/21  medium · avg 40%       8.2%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">MMMU (val) (maker)</a>                   78.1%  ▂···▆▂▂▂▄▄▄● beats 15/16  medium · avg 62%       6.1%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">CharXiv descriptive questions (ma…</a>   90.2%  ▄··▂▂▂·▂▄▄▂● beats 12/14  easy · avg 75%         4.2%  typical
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">MMStar (maker)</a>                       79.4%  ▂··▄▂▂·▄█▂▄● beats 16/16  medium · avg 65%       4.1%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">MMMU Pro (maker)</a>                     68.1%  ▃·█·▅▃▃▃▅▅▃● beats 15/16  medium · avg 47%       3.9%  at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=16">MathVista (testmini) (maker)</a>         85.9%  ▃··▃▅·▃█▅▅▅● beats 16/16  medium · avg 69%       3.8%  typical
+<a href="https://arxiv.org/pdf/2511.21631v2#page=16">MathVista (testmini) (maker)</a>         85.9%  ▃··▃▅·▃█▅▅▅● beats 16/16  medium · avg 70%       3.8%  typical
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">HallusionBench (maker)</a>               67.4%  ▃·▃·▅▃▅▅▃▅█● beats 16/16  medium · avg 55%       1.8%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">RealWorldQA (maker)</a>                  78.4%  ▅▃·▃▅▅·█·▃▅● beats 14/16  easy · avg 71%         1.2%  blunt
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">ChartQA (maker)</a>                      89.0%  ▂··▂·▂▃·▅▂●█ beats 12/17  easy · avg 85%         1.2%  blunt
-<a href="https://arxiv.org/pdf/2511.21631v2#page=16">ScreenSpot-Pro (maker)</a>               57.1%  ▂····▂▄··▂●▆ beats 5/11   medium · avg 46%       1.1%  blunt · at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=16">ScreenSpot-Pro (maker)</a>               57.1%  ▂····▂▄··▂●▆ beats 5/11   medium · avg 47%       1.1%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">DocVQA (maker)</a>                       96.1%  ▃··▅▃▅▃█▃●▅▅ beats 12/17  very easy · avg 94%    1.0%  blunt · maxed out
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">CC-OCR (maker)</a>                       79.6%  ▃··▃▅·▅▅·●▅▃ beats 8/13   easy · avg 74%         0.8%  blunt
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">OCRBench (maker)</a>                     85.5%  ▅█·▃●█▃▅▅▃·▃ beats 6/16   easy · avg 84%         0.4%  blunt
@@ -105,7 +105,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">MMLU-Pro (maker)</a>                     82.1%  ▄·▄·▄▄▄▄█▄█● beats 12/12    medium · avg 64%    5.1%  typical
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">SuperGPQA (maker)</a>                    59.0%  ▄··▄·▄▄▄█▄█● beats 11/11    medium · avg 38%    3.7%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">MMLU-Redux (maker)</a>                   91.9%  ▃··▃·▃·█▃▅▃● beats 11/11    easy · avg 80%      3.6%  typical
-<a href="https://arxiv.org/pdf/2511.21631v2#page=16">AndroidWorld (maker)</a>                 63.7%  ▃··▃▅▃▃▃▃▃·● beats 10/11    medium · avg 43%    2.7%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=16">AndroidWorld (maker)</a>                 63.7%  ▃··▃▅▃▃▃▃▃·● beats 10/11    medium · avg 44%    2.7%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">LVBench (maker)</a>                      62.6%  ▅··▃·▅▃▃·●·▃ beats 8/10     medium · avg 51%    2.7%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">Video-MME (without subtitles) (ma…</a>   77.3%  ▃··█··▅█▃▃●▃ beats 12/13    medium · avg 67%    2.3%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">MVBench (maker)</a>                      73.2%  ▂▂▂·▂█··▆●·▂ beats 11/13    medium · avg 67%    1.0%  blunt · at its level
@@ -126,7 +126,7 @@ source                                 results  share of the score
 <a name="paper-2601.03286v1-hyperclova-x-32b-think"></a><a href="https://arxiv.org/html/2601.03286v1#S5.T5">HyperCLOVA X 32B Think</a>                       7   13% ▇▇
 <a name="card2-allenai-olmo-3-1-32b-think"></a><a href="https://huggingface.co/allenai/Olmo-3.1-32B-Think/blob/832c3f543499af8fe68b88359501de9cb7840544/README.md">allenai/Olmo-3.1-32B-Think model card</a>        2    2% ▇
 prior: pull toward the middle                     0% ▇
-weighted average                                = 60.9
+weighted average                                = 60.8
 </pre>
 
 <sub>Licences: HyperCLOVA X 32B Think ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · allenai/Olmo-3.1-32B-Think model card ([Apache-2.0](../../licenses/allenai--Olmo-3.1-32B-Think.txt))</sub>

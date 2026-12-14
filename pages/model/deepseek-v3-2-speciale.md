@@ -6,7 +6,7 @@
 
 DeepSeek · 685B params (37B active) · mit
 
-**score 72.7** ±2.6 · comparison only: no current run option verified · from 3 benchmark results across 1 source · † no independently run results verified
+**score 72.6** ±2.6 · comparison only: no current run option verified · from 3 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▁▃▆█▇▆█●▁▁▁   #41 of 559*     67%      2
+math  ▁▂▃▇█▆▇●▁▁▁▁   #42 of 560*     67%      2
 </pre>
 
-<details><summary>math · #41 of 559 · 67% of its score</summary>
+<details><summary>math · #42 of 560 · 67% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md), [Gemini 3.7 Flash](gemini-3-7-flash.md) here, though they rank higher overall.
 
@@ -48,7 +48,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="card2-deepseek-ai-deepseek-v3-2"></a><a href="https://huggingface.co/deepseek-ai/DeepSeek-V3.2/blob/a7e62ac04ecb2c0a54d736dc46601c5606cf10a6/README.md">deepseek-ai/DeepSeek-V3.2 model card (s…</a>        3   97% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        3% ▇
-weighted average                                   = 72.7
+weighted average                                   = 72.6
 </pre>
 
 <sub>Licences: deepseek-ai/DeepSeek-V3.2 model card ([MIT](../../licenses/deepseek-ai--DeepSeek-V3.2.txt))</sub>

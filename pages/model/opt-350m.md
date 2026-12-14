@@ -6,7 +6,7 @@
 
 Meta · released 2022-05 · 0.35B params · opt-175b-license-noncommercial
 
-**score 1.2** ±1.3 · #751 of 760 · from 23 benchmark results across 7 sources
+**score 1.2** ±1.3 · #752 of 761 · from 23 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://arxiv.org/html/2304.01373v2">ARC Easy</a>                             44.0%  ▃·▅●▃▅·██▃██ beats 3/19    easy · avg 87%          24%  blunt · at its level · several runs
+<a href="https://arxiv.org/html/2304.01373v2">ARC Easy</a>                             44.0%  ▃·▅●▃▅·██▃██ beats 3/19    easy · avg 88%          24%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2304.01373v2">SciQ</a>                                 74.8%  ▂··▂●▂▂▆▃▃█▂ beats 2/19    very easy · avg 98%     19%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2304.01373v2">PIQA</a>                                 64.4%  ▂·▄●·▄▂▆▂▄█▄ beats 4/19    easy · avg 87%          16%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2304.01373v2">LAMBADA (OpenAI version), last-wo…</a>   45.2%  ▃··▅▃▃●▅▅███ beats 5/19    very easy · avg 87%     11%  blunt · at its level · several runs
@@ -32,7 +32,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2304.01373v2">ARC Challenge</a>                        20.7%  ●··▁·▁▁·▁▂▁▂ beats 1/19    easy · avg 82%         5.6%  sharp · too hard for it · several runs
 <a href="https://aclanthology.org/2023.emnlp-main.617.pdf">COPA</a>                                 72.0%  ▁·▁▁▁▅●█▆▂▁▁ beats 18/68   very easy · avg 96%    2.4%  at its level · small run
 <a href="https://aclanthology.org/2023.emnlp-main.418.pdf">MC-TACO as yes/no plausibility cl…</a>   65.0%  █··········● beats 3/4     easy · avg 76%         0.4%  blunt · at its level
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   23.3%  ●▁▁▁▁▁▁▁▂█▅▁ beats 13/276  medium · avg 72%       0.3%  too hard for it · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   23.3%  ●▁▁▁▁▁▁▁▂█▅▁ beats 13/276  medium · avg 73%       0.3%  too hard for it · noisy
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/opt/opt-350m/opt-350m.json">SuperGLUE WSC (prompted)</a>             36.5%  ●·······▂·▂▃ beats 2/8     medium · avg 68%       0.2%  blunt · too hard for it · noisy
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/opt/opt-350m/opt-350m.json">LogiQA (harness)</a>                     21.0%  ●··········▁ beats 6/14    very hard · avg 25%    0.0%  too hard for it · noisy
 </pre>

@@ -6,7 +6,7 @@
 
 DeepReinforce · released 2026-08 · 35.95B params (3B active) · mit
 
-**score 68.1** ±1.4 · #107 of 760 · from 12 benchmark results across 1 source · † no independently run results verified
+**score 68.0** ±1.4 · #108 of 761 · from 12 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others        rank  counts  tests
-agent tasks  ▁▁▄█▇▅●▄▄▂▁▁   #90 of 330     68%      9
-coding       ▁▁▁▃▅▇█▇▆●▄▁   #81 of 484     33%      3
+agent tasks  ▁▁▄██▅●▄▄▂▁▁   #91 of 331     68%      9
+coding       ▁▁▁▃▆█▇▆●▃▁▁   #82 of 485     33%      3
 web search   █··········●      #1 of 2     16%      3
 </pre>
 
-<details><summary>agent tasks · #90 of 330 · 68% of its score</summary>
+<details><summary>agent tasks · #91 of 331 · 68% of its score</summary>
 
 Beats [GPT-5 Pro](gpt-5-pro.md), [GPT-5](gpt-5.md), [Gemini 3 Flash (Preview)](gemini-3-flash-preview.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Beam 1.0 501B A23B](beam-1-0-501b-a23b.md) here, though they rank lower overall.
 
@@ -30,8 +30,8 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">SWE-bench Pro (split unspecified)…</a>   59.6%  ▁·▁▁▁▁▁▄●▁▁▁ beats 45/66    very hard · avg 10.0%     14%  sharp · at its level · small run
 <a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">SWE-bench Verified (maker)</a>           79.0%  ▁▁▁▁▁▁▂▄█●▁▁ beats 139/149  hard · avg 28%            11%  sharp · small run
 <a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">Terminal-Bench 2.1 (maker)</a>           67.8%  ▁·▁·▁▁▄▃▆●▇█ beats 44/81    hard · avg 22%            10%  sharp · at its level · small run
-<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">SWE-bench Multilingual (maker)</a>       71.4%  ▁··▂▂▃▆●▃▂▁▁ beats 41/69    hard · avg 29%           7.8%  at its level · small run
-<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">Humanity's Last Exam with tools (…</a>   33.4%  ▁·▁▂▁▂●▃█▅▄▁ beats 17/68    very hard · avg 11%      6.0%  at its level · small run
+<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">SWE-bench Multilingual (maker)</a>       71.4%  ▁··▂▂▃▆●▃▂▁▁ beats 41/69    hard · avg 29%           7.9%  at its level · small run
+<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">Humanity's Last Exam with tools (…</a>   33.4%  ▁·▁▂▁▂●▃█▅▄▁ beats 17/68    very hard · avg 11%      6.1%  at its level · small run
 <a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">MCP-Atlas (public set) (maker)</a>       70.2%  ▁·▁▂▁·▂▁█●▅▃ beats 27/44    hard · avg 32%           5.9%  at its level · small run
 <a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">BrowseComp (maker)</a>                   67.6%  ▁·▃▁▂▄██●▄▄▄ beats 40/58    hard · avg 28%           5.8%  at its level · small run
 <a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">WideSearch (maker)</a>                   67.8%  █·▄●··▂···▂▄ beats 8/13     medium · avg 38%         4.0%  at its level · small run
@@ -40,7 +40,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>coding · #81 of 484 · 33% of its score</summary>
+<details><summary>coding · #82 of 485 · 33% of its score</summary>
 
 Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [MiniMax-M3](minimax-m3.md) here, though they rank lower overall.
 
@@ -48,7 +48,7 @@ Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Dee
 test                                result  vs the others in its run    difficulty             counts  why
 <a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">SWE-bench Pro (split unspecified)…</a>   59.6%  ▁·▁▁▁▁▁▄●▁▁▁ beats 45/66    very hard · avg 10.0%     14%  sharp · at its level · small run
 <a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">SWE-bench Verified (maker)</a>           79.0%  ▁▁▁▁▁▁▂▄█●▁▁ beats 139/149  hard · avg 28%            11%  sharp · small run
-<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">SWE-bench Multilingual (maker)</a>       71.4%  ▁··▂▂▃▆●▃▂▁▁ beats 41/69    hard · avg 29%           7.8%  at its level · small run
+<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">SWE-bench Multilingual (maker)</a>       71.4%  ▁··▂▂▃▆●▃▂▁▁ beats 41/69    hard · avg 29%           7.9%  at its level · small run
 </pre>
 
 </details>
@@ -57,7 +57,7 @@ test                                result  vs the others in its run    difficul
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">Humanity's Last Exam with tools (…</a>   33.4%  ▁·▁▂▁▂●▃█▅▄▁ beats 17/68  very hard · avg 11%    6.0%  at its level · small run
+<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">Humanity's Last Exam with tools (…</a>   33.4%  ▁·▁▂▁▂●▃█▅▄▁ beats 17/68  very hard · avg 11%    6.1%  at its level · small run
 <a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">BrowseComp (maker)</a>                   67.6%  ▁·▃▁▂▄██●▄▄▄ beats 40/58  hard · avg 28%         5.8%  at its level · small run
 <a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">WideSearch (maker)</a>                   67.8%  █·▄●··▂···▂▄ beats 8/13   medium · avg 38%       4.0%  at its level · small run
 </pre>
@@ -68,7 +68,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                          result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">GPQA Diamond (maker)</a>           89.2%  ▁▁▁▁▂▃▅▆▆█●▂ beats 284/365  hard · avg 46%           16%  sharp · small run
+<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">GPQA Diamond (maker)</a>           89.2%  ▁▁▁▁▂▃▅▆▆█●▂ beats 284/366  hard · avg 46%           16%  sharp · small run
 <a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">Humanity's Last Exam (maker)</a>   25.6%  ▁▁▁▄▆▆●█▆▂▂▁ beats 66/120   very hard · avg 4.8%    9.1%  at its level · small run
 <a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">NL2Repo (maker)</a>                46.2%  ▂▂▂·▅▃▆█●▆▆▅ beats 17/29    very hard · avg 13%     6.0%  at its level · small run
 </pre>
@@ -83,7 +83,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="card3-ornith-ai-ornith-1-5-35b-a3b"></a><a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">ornith-ai/Ornith-1.5-35B-A3B model card…</a>       12   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 68.1
+weighted average                                   = 68.0
 </pre>
 
 <sub>Licences: ornith-ai/Ornith-1.5-35B-A3B model card ([MIT](https://opensource.org/licenses/MIT))</sub>

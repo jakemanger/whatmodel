@@ -6,7 +6,7 @@
 
 Z.ai · released 2025-08 · 106B params (12B active) · mit
 
-**score 60.5** ±1.5 · #215 of 760 · from 12 benchmark results across 4 sources
+**score 60.5** ±1.5 · #214 of 761 · from 12 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

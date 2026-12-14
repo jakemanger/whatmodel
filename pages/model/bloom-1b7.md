@@ -6,7 +6,7 @@
 
 BigScience · released 2022-07 · 1.72B params · bigscience-bloom-rail-1.0
 
-**score 10.7** ±1.0 · #745 of 760 · from 37 benchmark results across 7 sources
+**score 10.8** ±1.0 · #746 of 761 · from 37 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  █··█·●·██··█       #4 of 6*    4.1%      1
-math    ▁●▃▅█▆▅█▄▂▁▁   #449 of 459*    2.0%      1
+math    ▁●▃▇▇▅█▄▂▁▁▁   #450 of 460*    2.0%      1
 </pre>
 
 <details><summary>coding · #4 of 6 · 4.1% of its score</summary>
@@ -29,7 +29,7 @@ test               result  vs the others in its run  difficulty      counts  why
 
 </details>
 
-<details><summary>math · #449 of 459 · 2.0% of its score</summary>
+<details><summary>math · #450 of 460 · 2.0% of its score</summary>
 
 Beats [Flan-T5 Large](flan-t5-large.md), [OPT-66B](opt-66b.md), [Flan-T5 Base](flan-t5-base.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -44,7 +44,7 @@ test   result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://arxiv.org/html/2304.01373v2">ARC Easy</a>                             56.2%  ▃·▅▃▃▅·●█▃██ beats 7/19    easy · avg 87%           17%  blunt · at its level · several runs
+<a href="https://arxiv.org/html/2304.01373v2">ARC Easy</a>                             56.2%  ▃·▅▃▃▅·●█▃██ beats 7/19    easy · avg 88%           17%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2304.01373v2">PIQA</a>                                 68.6%  ▂·▄▄·▄●▆▂▄█▄ beats 7/19    easy · avg 87%           11%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2304.01373v2">ARC Challenge</a>                        23.8%  ●··▁·▁▁·▁▂▁▂ beats 3/19    easy · avg 82%           10%  sharp · too hard for it · several runs
 <a href="https://arxiv.org/html/2304.01373v2">WinoGrande</a>                           57.2%  ▄····▄▆▂●▆▆█ beats 8/19    easy · avg 88%           10%  several runs
@@ -62,9 +62,9 @@ test                                result  vs the others in its run   difficult
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-1b7/bloom-1b7_reading_comprehension_0-shot.json">DROP</a>                                  6.9%  ▄●···█·▄·▄·▄ beats 1/6     hard · avg 35%          1.2%  blunt
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-1b7/bloom-1b7_common_sense_reasoning_0-shot.json">OpenBookQA</a>                           21.4%  ●········▂▂▂ beats 2/7     hard · avg 40%          0.8%  too hard for it
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/bigscience/bloom-1b7/results_2024-03-15%2020%3A16%3A48.786685.json">TruthfulQA MC2</a>                       41.3%  ▅▃●▆▁▂▅···▁▁ beats 11/31   medium · avg 57%        0.5%  blunt · at its level · several runs
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   28.6%  ●▁▁▁▁▁▁▁▂█▅▁ beats 29/276  medium · avg 72%        0.4%  too hard for it · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   28.6%  ●▁▁▁▁▁▁▁▂█▅▁ beats 29/276  medium · avg 73%        0.4%  too hard for it · noisy
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-1b7/bloom-1b7_question_answering_0-shot.json">WebQuestions (closed book)</a>            1.3%  █···▄··●▄▄·▄ beats 3/6     very hard · avg 3.6%    0.1%  blunt · too hard for it
-<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/bigscience/bloom-1b7/results_2023-12-13%2014%3A06%3A29.091254.json">HaluEval QA hallucination detecti…</a>   49.5%  ●▁▁·▁▁·▁▁▁▁▁ beats 10/27   hard · avg 66%          0.1%  too hard for it · noisy
+<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/bigscience/bloom-1b7/results_2023-12-13%2014%3A06%3A29.091254.json">HaluEval QA hallucination detecti…</a>   49.5%  ●▁▁·▁▁·▁▁▁▁▁ beats 10/27   hard · avg 67%          0.1%  too hard for it · noisy
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-1b7/bloom-1b7_question_answering_0-shot.json">LogiQA (harness)</a>                     21.7%  ●··········▁ beats 11/14   very hard · avg 25%     0.0%  too hard for it · noisy
 </pre>
 
@@ -84,7 +84,7 @@ source                                    results  share of the score
 <a name="acl-2023-acl-long-891"></a><a href="https://aclanthology.org/2023.acl-long.891.pdf">Crosslingual Generalization through Mul…</a>        3    1% ▇
 <a name="open-pt-llm-leaderboard"></a><a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open Portuguese LLM Leaderboard</a>                 1    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 10.7
+weighted average                                   = 10.8
 </pre>
 
 <sub>Licences: EleutherAI lm-evaluation-harness results folder ([MIT](../../licenses/lm-eval-harness-results-2023-05-MIT.txt)) · Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling ([CC BY-SA 4.0](../../licenses/paper-2304.01373v2-CC-BY-SA-4.0.txt)) · GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers ([CC BY 4.0](../../licenses/paper-2210.17323v2-gptq-CC-BY-4-0.txt)) · BLOOM: A 176B-Parameter Open-Access Multilingual Language Model ([CC BY 4.0](../../licenses/paper-2211.05100v4-CC-BY-4.0.txt)) · Hallucinations Leaderboard results ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · Crosslingual Generalization through Multitask Finetuning ([CC BY 4.0](../../licenses/acl-2023-acl-long-891-CC-BY-4-0.txt)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt))</sub>

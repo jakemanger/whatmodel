@@ -36,7 +36,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="acl-2022-emnlp-main-340"></a><a href="https://aclanthology.org/2022.emnlp-main.340.pdf">Super-NaturalInstructions: Generalizati…</a>        1   64% ▇▇▇▇▇▇▇▇
 <a name="acl-2023-findings-acl-666"></a><a href="https://aclanthology.org/2023.findings-acl.666.pdf">LMentry: A Language Model Benchmark of …</a>        1   21% ▇▇▇
-prior: pull toward the middle                       14% ▇▇
+prior: pull toward the middle                       15% ▇▇
 weighted average                                   = 42.8
 </pre>
 

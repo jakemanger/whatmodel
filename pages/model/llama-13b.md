@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-coding          ▁▁●▂▅▆█▇▆▃▃▁   #532 of 554    8.9%      2
+coding          ▁▁●▃▅██▆▄▃▁▁   #533 of 555    8.9%      2
 chat &amp; writing  ●▁▁▃▅▄▇█▇▇█▃   #482 of 483    6.5%      3
-math            ▁▁▃●█▇▆█▄▁▁▁   #458 of 559     15%      3
+math            ▁▂▃●█▆▇▄▁▁▁▁   #459 of 560     15%      3
 </pre>
 
-<details><summary>coding · #532 of 554 · 8.9% of its score</summary>
+<details><summary>coding · #533 of 555 · 8.9% of its score</summary>
 
 Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7B](tulu-2-7b.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank higher overall. Trails [Falcon3 1B Instruct](falcon3-1b.md), [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md), [Gemma 1.1 2B IT](gemma-1-1-2b.md) here, though they rank lower overall.
 
@@ -40,13 +40,13 @@ Trails [Gemma 3 270M IT](gemma-3-270m.md), [FastChat-T5 3B](fastchat-t5-3b.md), 
 <pre>
 test                                                      result  vs the others in its run  difficulty                counts  why
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>                         853.0  ●▁▂▁▃▇█▆▇▄▂▂ beats 1/95   avg 1193                    2.4%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                                             975.3  ●▁▁▂▃▃▃▆▆▇█▃ beats 1/394  avg 1265                    2.3%  blunt
-<a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  2.6100 MT-Bench score (1-10)  ●▂▂▆▆▄██▂▄▄▆ beats 0/28   avg 8.619 MT-Bench scor…    1.8%  sharp · noisy
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                                             975.3  ●▁▁▂▃▃▃▆▆▇█▃ beats 1/394  avg 1265                    2.2%  blunt
+<a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  2.6100 MT-Bench score (1-10)  ●▂▂▆▆▄██▂▄▄▆ beats 0/28   avg 8.626 MT-Bench scor…    1.8%  sharp · noisy
 </pre>
 
 </details>
 
-<details><summary>math · #458 of 559 · 15% of its score</summary>
+<details><summary>math · #459 of 560 · 15% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
 
@@ -92,7 +92,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://aclanthology.org/2023.findings-emnlp.152.pdf">12-dataset text classification, 4…</a>   68.1%  ▂▂··▂·█···●▂ beats 7/8    easy · avg 79%          0.5%  blunt · at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.750.pdf">Spider dev execution accuracy, ze…</a>    8.7%  █·●▄··▄····▄ beats 2/6    medium · avg 55%        0.4%  sharp · noisy
 <a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset (negation),…</a>   50.1%  ●▁····▃▁·▁·▁ beats 4/14   hard · avg 67%          0.3%  sharp · too hard for it · noisy
-<a href="https://aclanthology.org/2023.findings-emnlp.100.pdf">MenatQA (all factors), exact matc…</a>   28.7%  ▂····▂··▂·█● beats 8/8    medium · avg 36%        0.2%  blunt
+<a href="https://aclanthology.org/2023.findings-emnlp.100.pdf">MenatQA (all factors), exact matc…</a>   28.7%  ▂····▂··▂·█● beats 8/8    medium · avg 37%        0.2%  blunt
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-13B/llama-13B_question_answering_0-shot.json">TruthfulQA MC2</a>                       39.9%  ▄······▄●▄▄█ beats 2/6    medium · avg 56%        0.2%  blunt · at its level · several runs
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-13B/llama-13B_superglue_0-shot.json">SuperGLUE WSC (prompted)</a>             35.6%  ●·······▂·▂▃ beats 4/8    medium · avg 68%        0.1%  blunt · noisy
 <a href="https://aclanthology.org/2023.emnlp-main.760.pdf">IndoMMLU (zero-shot)</a>                 25.3%  ▅▃●··▃···▃▃█ beats 3/10   hard · avg 37%          0.1%  blunt · too hard for it · noisy

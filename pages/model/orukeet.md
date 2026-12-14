@@ -6,7 +6,7 @@
 
 Oruk AI · released 2026-09 · 0.627B params · cc-by-sa-4.0
 
-**score 56.5** ±3.3 · #60 of 166 · from 3 benchmark results across 1 source
+**score 56.0** ±3.3 · #65 of 170 · from 3 benchmark results across 1 source
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -22,9 +22,9 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/orukeet.json">LibriSpeech test-clean WER</a>            1.9%  ▁···▁▁▂·▄▄●█ beats 33/56  avg 2.3%       47%  blunt
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/orukeet.json">FLEURS 25 European languages, mea…</a>   11.6%  █···●·█····█ beats 1/3    avg 19%        30%  typical
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/orukeet.json">FLEURS English test WER</a>               4.4%  ▁··▁▁▁▁▁▁▃●▁ beats 41/56  avg 5.8%       19%  blunt
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/orukeet.json">LibriSpeech test-clean WER</a>            1.9%  ▁···▁▁▂·▄▄●█ beats 33/56  avg 2.2%       47%  blunt
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/orukeet.json">FLEURS 25 European languages, mea…</a>   11.6%  █···●·█····█ beats 1/3    avg 18%        30%  typical
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/orukeet.json">FLEURS English test WER</a>               4.4%  ▁··▁▁▁▁▁▁▃●▁ beats 41/56  avg 5.7%       19%  blunt
 </pre>
 
 </details>
@@ -35,9 +35,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="speech-stt-transcribecpp-mit"></a><a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/orukeet.json">transcribe.cpp model catalog · LibriSpe…</a>        3   96% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="speech-stt-transcribecpp-mit"></a><a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/orukeet.json">transcribe.cpp model catalog · LibriSpe…</a>        3   96% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        4% ▇
-weighted average                                   = 56.5
+weighted average                                   = 56.0
 </pre>
 
 <sub>Licences: transcribe.cpp model catalog · LibriSpeech test-clean WER of validated full-precision ports ([MIT](../../licenses/speech-stt-transcribecpp-mit.txt))</sub>

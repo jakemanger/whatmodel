@@ -6,7 +6,7 @@
 
 Anthropic · released 2026-02 · closed weights
 
-**score 70.1** ±0.6 · #82 of 760 · from 44 benchmark results across 24 sources
+**score 70.0** ±0.6 · #83 of 761 · from 44 benchmark results across 24 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█▇▅▅●▄▂▁▁    #60 of 330     37%     12
-coding              ▁▁▁▃▅▇█▇▆●▄▁    #65 of 484     27%      5
+agent tasks         ▁▁▄██▅▆●▄▂▁▁    #61 of 331     38%     12
+coding              ▁▁▁▃▆█▇▆●▃▁▁    #66 of 485     27%      5
 chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #38 of 411*    3.0%      1
-math                ▁▁▃▅█▆●█▄▂▁▁   #177 of 459    2.8%      3
+math                ▁▂▃▇▇●█▄▂▁▁▁   #178 of 460    2.8%      3
 vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #34 of 158     11%      7
-web search          ▁▁▁▅▄●▃▃▁▁▁▁     #40 of 87    5.1%      3
+web search          ▁▁▁▅▄●▃▃▁▁▁▁     #40 of 87    5.2%      3
 </pre>
 
-<details><summary>agent tasks · #60 of 330 · 37% of its score</summary>
+<details><summary>agent tasks · #61 of 331 · 38% of its score</summary>
 
 Beats [Amazon Ergo 1.0](amazon-ergo-1-0.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Claude Opus 4.6](claude-opus-4-6.md) here, though they rank higher overall.
 
@@ -33,20 +33,20 @@ test                                result  vs the others in its run  difficulty
 <a href="https://www-cdn.anthropic.com/283ef97c476cf442c91d9a37d5b214242a55bb92/Claude%20Sonnet%205%20System%20Card.pdf#page=115">SWE-bench Pro (split unspecified)…</a>   58.1%  ●█▄·▄██··▄·▄ beats 0/10   very hard · avg 7.1%     12%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#swe_bench_verified.csv">SWE-bench Verified</a>                   75.2%  ▁··▁·▁▂▁▄●▄▁ beats 18/29  hard · avg 20%          6.5%  sharp · at its level
 <a href="https://www-cdn.anthropic.com/283ef97c476cf442c91d9a37d5b214242a55bb92/Claude%20Sonnet%205%20System%20Card.pdf#page=115">Terminal-Bench 2.1 (maker)</a>           67.0%  ▁·▁·▁▁▄▃▆●▇█ beats 42/81  hard · avg 20%          3.0%  sharp · at its level
+<a href="https://www-cdn.anthropic.com/283ef97c476cf442c91d9a37d5b214242a55bb92/Claude%20Sonnet%205%20System%20Card.pdf#page=115">Humanity's Last Exam with tools (…</a>   46.8%  ▂·····●·▅█▂▂ beats 1/11   very hard · avg 13%     3.0%  at its level
 <a href="https://www-cdn.anthropic.com/283ef97c476cf442c91d9a37d5b214242a55bb92/Claude%20Sonnet%205%20System%20Card.pdf#page=115">OSWorld-Verified (maker)</a>             78.5%  █▃·▂▅▂▅▂▅●▆▆ beats 19/28  hard · avg 31%          3.0%  typical
-<a href="https://www-cdn.anthropic.com/283ef97c476cf442c91d9a37d5b214242a55bb92/Claude%20Sonnet%205%20System%20Card.pdf#page=115">Humanity's Last Exam with tools (…</a>   46.8%  ▂·····●·▅█▂▂ beats 1/11   very hard · avg 14%     3.0%  at its level
-<a href="https://arxiv.org/html/2606.05405v2">Agents' Last Exam overall full-pa…</a>    9.9%  ▄···█▄●▄█▄·█ beats 4/10   very hard · avg 2.0%    2.4%  typical
+<a href="https://arxiv.org/html/2606.05405v2">Agents' Last Exam overall full-pa…</a>    9.9%  ▄···█▄●▄█▄·█ beats 4/10   very hard · avg 2.1%    2.4%  typical
 <a href="https://www-cdn.anthropic.com/283ef97c476cf442c91d9a37d5b214242a55bb92/Claude%20Sonnet%205%20System%20Card.pdf#page=135">Toolathlon (Tool Decathlon) (make…</a>   49.4%  ●···█··█·███ beats 0/5    hard · avg 17%          2.0%  at its level
 <a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   51.5%  ▃··▃·▃██▃▃●█ beats 11/14  very hard · avg 3.2%    1.5%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2608.19741v4">Thinkingbox-bench pass@1 (507 sta…</a>   59.2%  ▅··▃·▃·█▃▅●█ beats 12/15  very hard · avg 5.6%    1.5%  sharp · at its level
 <a href="https://www-cdn.anthropic.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75/Claude%20Sonnet%204.6%20System%20Card.pdf#page=18">τ²-bench Telecom (maker)</a>             97.9%  ▁·▄█▆▄▂▃▄▂●▁ beats 84/93  hard · avg 33%          1.1%  sharp · noisy
 <a href="https://arxiv.org/abs/2610.00609v1">Legal Research Bench (agentic, al…</a>   38.5%  ▄█··▄▄▄██·●█ beats 10/12  very hard · avg 6.8%    1.1%  at its level
-<a href="https://arxiv.org/html/2609.38480v2">KlinikeBench strict pass@1 (333 i…</a>    8.4%  ▁▁·▁▁▁▁●▃█▅█ beats 9/27   very hard · avg 2.4%    0.9%  typical
+<a href="https://arxiv.org/html/2609.38480v2">KlinikeBench strict pass@1 (333 i…</a>    8.4%  ▁▁·▁▁▁▁●▃█▅█ beats 9/27   very hard · avg 2.5%    0.9%  typical
 </pre>
 
 </details>
 
-<details><summary>coding · #65 of 484 · 27% of its score</summary>
+<details><summary>coding · #66 of 485 · 27% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md) here, though they rank higher overall. Trails [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Qwen3.8 27B](qwen3-8-27b.md) here, though they rank lower overall.
 
@@ -54,7 +54,7 @@ Beats [GPT-5.5](gpt-5-5.md), [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](g
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://www-cdn.anthropic.com/283ef97c476cf442c91d9a37d5b214242a55bb92/Claude%20Sonnet%205%20System%20Card.pdf#page=115">SWE-bench Pro (split unspecified)…</a>   58.1%  ●█▄·▄██··▄·▄ beats 0/10    very hard · avg 7.1%     12%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#swe_bench_verified.csv">SWE-bench Verified</a>                   75.2%  ▁··▁·▁▂▁▄●▄▁ beats 18/29   hard · avg 20%          6.5%  sharp · at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1521.9  ▁▂▃▂▅█▄●█▆▂▂ beats 81/147  avg 1006                5.8%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1521.9  ▁▂▄▅█▅●█▄▃▁▁ beats 81/148  avg 1011                5.7%  sharp
 <a href="https://arxiv.org/html/2608.10408v1">VisEditBench strict pass rate (1,…</a>   74.5%  ▄··█·▄··▄█·● beats 7/7     hard · avg 34%          1.7%  at its level
 <a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   51.5%  ▃··▃·▃██▃▃●█ beats 11/14   very hard · avg 3.2%    1.5%  sharp · at its level · noisy
 </pre>
@@ -72,13 +72,13 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #177 of 459 · 2.8% of its score</summary>
+<details><summary>math · #178 of 460 · 2.8% of its score</summary>
 
 Trails [Olmo 3 7B Think](olmo-3-7b-think.md), [Nemotron 3 Nano 30B-A3B](nemotron-3-nano-30b-a3b.md), [Qwen3-VL 8B Thinking](qwen3-vl-8b-thinking.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             71.1%  ▃▃▄▃▃▃▆●█▄▃█ beats 103/223  very hard · avg 7.6%    1.1%  sharp · maxed out · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             71.1%  ▃▃▄▃▃▃▆●█▄▃█ beats 103/224  very hard · avg 7.7%    1.0%  sharp · maxed out · noisy
 <a href="https://www-cdn.anthropic.com/283ef97c476cf442c91d9a37d5b214242a55bb92/Claude%20Sonnet%205%20System%20Card.pdf#page=120">USAMO 2026 (maker)</a>                   55.0%  ●·██······██ beats 0/4      hard · avg 21%          0.9%  at its level · noisy
 <a href="https://arxiv.org/html/2605.08498v1">MathConstraint full release, no t…</a>   18.5%  ▄··●▄·▄▄█▄·▄ beats 1/8      very hard · avg 12%     0.8%  at its level
 </pre>
@@ -94,7 +94,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://www-cdn.anthropic.com/283ef97c476cf442c91d9a37d5b214242a55bb92/Claude%20Sonnet%205%20System%20Card.pdf#page=129">CharXiv (reasoning questions) (ma…</a>   71.6%  ██●··█·██··█ beats 2/6      hard · avg 29%         2.7%  at its level
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1274.7  ▁▁▂▂▂▂▃▅▅▆█● beats 129/156  avg 1068               2.1%  blunt
 <a href="https://arxiv.org/html/2608.10408v1">VisEditBench strict pass rate (1,…</a>   74.5%  ▄··█·▄··▄█·● beats 7/7      hard · avg 34%         1.7%  at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>   1478.5  ▁▁▁▃▃▄▆▃█●▄▄ beats 33/42    avg 1329               1.3%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>   1478.5  ▁▁▁▃▃▄▆▃█●▄▄ beats 33/42    avg 1330               1.3%  blunt
 <a href="https://arxiv.org/html/2609.05141v2">SciDocBench scientific-document w…</a>   49.6%  ▃▃···●▃▅▃·▃▅ beats 2/11     hard · avg 26%         1.2%  blunt · at its level
 <a href="https://arxiv.org/html/2608.17895v1">BEAR-Bench (bilingual RU/EN enter…</a>   62.7%  ▃▃·▅·▃·█·●▅▅ beats 10/14    hard · avg 25%         1.1%  at its level
 <a href="https://arxiv.org/html/2610.12402v1">SpaceCast-Bench predictive spatia…</a>   36.0%  ▃·▅●▅▃··▅··█ beats 3/11     very hard · avg 33%    0.4%  blunt · at its level · noisy
@@ -102,15 +102,15 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>web search · #40 of 87 · 5.1% of its score</summary>
+<details><summary>web search · #40 of 87 · 5.2% of its score</summary>
 
-Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [GPT-5.2](gpt-5-2.md), [Qwen3.7 Max](qwen3-7-max.md) here, though they rank higher overall. Trails [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md), [Mistral Small 3.1 24B (2503)](mistral-small-3-1.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank lower overall.
+Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [GPT-5.3-Codex](gpt-5-3-codex.md), [GPT-5.2](gpt-5-2.md) here, though they rank higher overall. Trails [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md), [Mistral Small 3.1 24B (2503)](mistral-small-3-1.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://www-cdn.anthropic.com/283ef97c476cf442c91d9a37d5b214242a55bb92/Claude%20Sonnet%205%20System%20Card.pdf#page=115">Humanity's Last Exam with tools (…</a>   46.8%  ▂·····●·▅█▂▂ beats 1/11   very hard · avg 14%     3.0%  at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/search_style_control/latest-00000-of-00001.parquet">Arena search systems (style contr…</a>  1201.0  ▁▁·▁▁▂▂▄●▅▆▃ beats 22/41  avg 1085                1.1%  blunt
+<a href="https://www-cdn.anthropic.com/283ef97c476cf442c91d9a37d5b214242a55bb92/Claude%20Sonnet%205%20System%20Card.pdf#page=115">Humanity's Last Exam with tools (…</a>   46.8%  ▂·····●·▅█▂▂ beats 1/11   very hard · avg 13%     3.0%  at its level
 <a href="https://arxiv.org/abs/2610.00609v1">Legal Research Bench (agentic, al…</a>   38.5%  ▄█··▄▄▄██·●█ beats 10/12  very hard · avg 6.8%    1.1%  at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/search_style_control/latest-00000-of-00001.parquet">Arena search systems (style contr…</a>  1201.0  ▁▁·▁▁▂▂▄●▅▆▃ beats 22/41  avg 1086                1.1%  blunt
 </pre>
 
 </details>
@@ -122,18 +122,18 @@ test                                result  vs the others in its run    difficul
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                23.0%  █▁▁▁▂▂●▂▆▂▁▁ beats 98/173   very hard · avg 5.6%    4.9%  sharp · noisy
 <a href="https://www-cdn.anthropic.com/283ef97c476cf442c91d9a37d5b214242a55bb92/Claude%20Sonnet%205%20System%20Card.pdf#page=115">Humanity's Last Exam (maker)</a>         34.6%  ▂····●·▃▂█▂▂ beats 1/11     very hard · avg 5.9%    4.8%  at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         14.0%  ▇·▂●▇▆█▄▃▁▁▁ beats 21/96    very hard · avg 9.4%    4.2%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         78.8%  ▁▁▁▁▂▃▅▄●██▃ beats 124/236  hard · avg 39%          3.8%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         78.8%  ▁▁▁▁▂▃▅▄●██▃ beats 124/237  hard · avg 40%          3.6%  sharp
 <a href="https://arxiv.org/html/2606.05104v2">KINA (Knowledge Index of Noah's A…</a>   30.0%  ▁▁▂▁▃▄█●▄▅▂▃ beats 20/39    very hard · avg 22%     2.8%  at its level
 <a href="https://arxiv.org/html/2608.30248v1">DSEffi-Bench Pass (1,000 data-sci…</a>   59.7%  ▅··▃▅·█·▃█●▃ beats 12/15    hard · avg 23%          2.6%  at its level
-<a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1384.2  ▁·▂▁▄▅▅▃█▄●▁ beats 61/62    avg 1041                2.2%  typical
+<a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1384.2  ▁·▂▁▄▅▅▃█▄●▁ beats 61/62    avg 1042                2.2%  typical
 <a href="https://arxiv.org/html/2609.05395v1">KOPA-Bench (pass@1)</a>                  46.6%  ▄·█··▄··█▄·● beats 8/8      very hard · avg 14%     1.9%  at its level
-<a href="https://huggingface.co/Qwen/Qwen-AgentWorld-35B-A3B/blob/60d2b0434a53d2e62a7c00a489586815d94ebffb/README.md">AgentWorldBench (open-ended, over…</a>   56.0%  ▄▄··▄▄·▄█●██ beats 7/11     hard · avg 27%          1.8%  blunt · at its level
-<a href="https://arxiv.org/html/2602.17831v2">The Token Games Elo (10-model puz…</a>  1043.0  █··●█··▄·▄·▄ beats 2/7      avg 835                 1.8%  typical
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    32.8%  ▁▂▁▂●█▄▄▂··▁ beats 32/106   very hard · avg 6.3%    1.5%  at its level
+<a href="https://huggingface.co/Qwen/Qwen-AgentWorld-35B-A3B/blob/60d2b0434a53d2e62a7c00a489586815d94ebffb/README.md">AgentWorldBench (open-ended, over…</a>   56.0%  ▄▄··▄▄·▄█●██ beats 7/11     hard · avg 27%          1.9%  blunt · at its level
+<a href="https://arxiv.org/html/2602.17831v2">The Token Games Elo (10-model puz…</a>  1043.0  █··●█··▄·▄·▄ beats 2/7      avg 836                 1.8%  typical
 <a href="https://arxiv.org/html/2610.04118v1">LongSocialBench (full-context, 4-…</a>   44.3%  ▆▂·▄█·●▂·▄▄▂ beats 10/16    very hard · avg 36%     1.4%  blunt · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    32.8%  ▁▂▁▂●█▄▄▃··▁ beats 32/107   very hard · avg 6.7%    1.4%  at its level · noisy
 <a href="https://arxiv.org/abs/2610.00609v1">Legal Research Bench (single-shot…</a>    7.3%  ▃▃█▃·▅···█●▃ beats 11/12    very hard · avg 0.9%    1.3%  too hard for it
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">SkillsBench 87-task subset</a>           54.4%  ▄··▄▄▄···█·● beats 7/7      very hard · avg 10%     1.0%  at its level
-<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">WideSearch corrected dataset</a>         79.5%  ▃······▃▃▃█● beats 7/7      hard · avg 24%          0.9%  at its level · noisy
+<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">WideSearch corrected dataset</a>         79.5%  ▃······▃▃▃█● beats 7/7      hard · avg 24%          0.8%  at its level · noisy
 <a href="https://arxiv.org/html/2609.05395v1">BFCL multi-turn (version not stat…</a>   60.1%  ▄▄···▄·▄█▄●▄ beats 7/8      hard · avg 27%          0.8%  at its level
 <a href="https://arxiv.org/html/2608.18409v2">SCHEDBench subset, solver-mediate…</a>   35.0%  ▄·▄·····●··█ beats 2/4      very hard · avg 6.0%    0.8%  at its level · noisy
 <a href="https://arxiv.org/html/2605.08614v1">DiagnosticIQ industrial maintenan…</a>   64.8%  ▁··▃▁▁▁▅█●▁▅ beats 16/24    medium · avg 51%        0.8%  blunt · at its level
@@ -174,7 +174,7 @@ source                                    results  share of the score
 <a name="paper-2610.12402v1-spacecast-bench"></a><a href="https://arxiv.org/html/2610.12402v1">SpaceCast-Bench: Evaluating Predictive …</a>        1    0% ▇
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard</a>               1    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 70.1
+weighted average                                   = 70.0
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Knowledge Index of Noah's Ark ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Multi-Step Tool-Calling over Korean Open Public APIs: A Benchmark and a Data-Synthesis Recipe ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · DSEffi-Bench: Demystifying Large Language Models' Capability in Efficient Data Science Code Generation ([CC BY 4.0](../../licenses/paper-2608.30248v1-CC-BY-4.0.txt)) · Legal Research Bench ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Agents' Last Exam ([CC BY 4.0](../../licenses/paper-2606.05405v2-CC-BY-4.0.txt)) · EQ-Bench 3 canonical leaderboard results ([MIT](../../licenses/eqbench3-MIT.txt)) · inclusionAI/Ling-3.0-flash model card ([MIT](../../licenses/cards-final-NOTICE.txt)) · Qwen/Qwen-AgentWorld-35B-A3B model card ([Apache-2.0](https://huggingface.co/Qwen/Qwen-AgentWorld-35B-A3B/blob/60d2b0434a53d2e62a7c00a489586815d94ebffb/README.md)) · The Token Games: Evaluating Language Model Reasoning with Puzzle Duels ([CC BY-SA 4.0](../../licenses/paper-2602.17831v2-CC-BY-SA-4.0.txt)) · VisEditBench: Can Vision-Language Models Edit Visualization Code from Multimodal Feedback? ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Vibe Code Bench ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · One Success Isn't Reliability: Thinkingbox ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LongSocialBench: Do Long-Context LLMs Understand Online Discussion Threads? ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · SciDocBench: A Workflow-Centered Benchmark and Data Pipeline for Scientific Document Understanding ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · BEAR-Bench: A Bilingual Enterprise and Academic Reasoning Benchmark for Multimodal Models ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · KlinikeBench: Evaluating Language Models Beyond Diagnostic Accuracy ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · MathConstraint: Automated Generation of Verified Combinatorial Reasoning Instances for LLMs ([CC BY 4.0](../../licenses/paper-2605.08498v1-CC-BY-4.0.txt)) · Improving Natural-Language Combinatorial-Optimization Accuracy in Resource-Constrained Language Models via Formal Abstractions ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · DiagnosticIQ: A Benchmark for LLM-Based Industrial Maintenance Action Recommendation from Symbolic Rules ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · SpaceCast-Bench: Evaluating Predictive Spatial Reasoning in Vision-Language Models ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Vectara hallucination leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

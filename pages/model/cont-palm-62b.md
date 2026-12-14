@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  █·█······●·█       #2 of 4*     14%      2
-math    ▁▁▃▆●▇▆█▄▁▁▁   #326 of 559*     23%      2
+math    ▁▂▃▇●▆▇▄▁▁▁▁   #326 of 560*     23%      2
 </pre>
 
 <details><summary>coding · #2 of 4 · 14% of its score</summary>
@@ -30,14 +30,14 @@ test               result  vs the others in its run   difficulty        counts  
 
 </details>
 
-<details><summary>math · #326 of 559 · 23% of its score</summary>
+<details><summary>math · #326 of 560 · 23% of its score</summary>
 
 Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    32.0%  ▆·▂·▄▂▂▂▂●▄▆ beats 11/18   medium · avg 49%     13%  sharp · at its level
-<a href="https://arxiv.org/html/2204.02311v5">GSM8K (maker)</a>   48.7%  ▂▂▂▁▃▄▅●██▇▅ beats 84/216  easy · avg 70%       10%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2204.02311v5">GSM8K (maker)</a>   48.7%  ▂▂▂▁▃▄▅●██▇▅ beats 84/216  easy · avg 71%       10%  sharp · at its level · small run
 </pre>
 
 </details>

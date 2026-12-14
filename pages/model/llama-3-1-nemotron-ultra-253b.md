@@ -6,7 +6,7 @@
 
 NVIDIA · released 2025-04 · 253B params · nvidia-open-model
 
-**score 60.1** ±1.4 · #218 of 760 · from 10 benchmark results across 5 sources
+**score 60.1** ±1.4 · #218 of 761 · from 10 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●▇▅▅▄▄▂▁▁   #253 of 330*    4.5%      3
-coding          ▁▁▁▃▅▇█▇▆●▄▁    #79 of 484*    2.0%      2
+agent tasks     ▁▁▄●█▅▆▄▄▂▁▁   #255 of 331*    4.5%      3
+coding          ▁▁▁▃▆█▇▆●▃▁▁    #79 of 485*    2.0%      2
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄    #174 of 411     28%      3
 math            ●··········█        #2 of 2     35%      3
 </pre>
 
-<details><summary>agent tasks · #253 of 330 · 4.5% of its score</summary>
+<details><summary>agent tasks · #255 of 331 · 4.5% of its score</summary>
 
 Beats [o3-mini](o3-mini.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test                             result  vs the others in its run   difficulty  
 
 </details>
 
-<details><summary>coding · #79 of 484 · 2.0% of its score</summary>
+<details><summary>coding · #79 of 485 · 2.0% of its score</summary>
 
 Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall.
 
@@ -66,9 +66,9 @@ Trails [Llama 3.3 Nemotron Super 49B v1](llama-3-3-nemotron-super-49b-v1.md) her
 
 <pre>
 test               result  vs the others in its run   difficulty           counts  why
-<a href="https://arxiv.org/html/2505.00949v5">AIME 2025 (maker)</a>   72.5%  ▁·▁▁▂▃▅▇●▆▃▂ beats 73/143  medium · avg 37%        15%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2505.00949v5">AIME 2025 (maker)</a>   72.5%  ▁·▁▁▂▃▅▇●▆▃▂ beats 73/143  medium · avg 38%        15%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2505.00949v5">AIME 2024 (maker)</a>   80.8%  ▁▂·▂▁▂▂▄●▅▆▁ beats 57/88   medium · avg 49%        12%  sharp · small run
-<a href="https://arxiv.org/html/2505.00949v5">MATH-500 (maker)</a>    97.0%  ▁▃▂▃▆▇▅▇●▄▂▁ beats 75/91   very easy · avg 91%    8.4%  maxed out · small run
+<a href="https://arxiv.org/html/2505.00949v5">MATH-500 (maker)</a>    97.0%  ▁▃▂▃▆▇▅▇●▄▂▁ beats 75/91   very easy · avg 91%    8.3%  maxed out · small run
 </pre>
 
 </details>
@@ -77,8 +77,8 @@ test               result  vs the others in its run   difficulty           count
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://arxiv.org/html/2505.00949v5">GPQA Diamond (maker)</a>                 76.0%  ▁▁▁▁▂▃▅▆●██▂ beats 187/365  hard · avg 47%     17%  sharp · at its level · small run
-<a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1139.8  ▁·▂▁▄●▅▃█▄▁▁ beats 17/62    avg 1041           13%  typical
+<a href="https://arxiv.org/html/2505.00949v5">GPQA Diamond (maker)</a>                 76.0%  ▁▁▁▁▂▃▅▆●██▂ beats 187/366  hard · avg 47%     17%  sharp · at its level · small run
+<a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1139.8  ▁·▂▁▄●▅▃█▄▁▁ beats 17/62    avg 1042           13%  typical
 </pre>
 
 </details>

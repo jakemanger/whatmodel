@@ -6,7 +6,7 @@
 
 Allen Institute for AI · released 2023-11 · 70B params · AI2 ImpACT Low-risk; Llama 2 base terms
 
-**score 46.9** ±1.7 · #445 of 760 · from 5 benchmark results across 1 source · † no independently run results verified
+**score 46.8** ±1.6 · #448 of 761 · from 5 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃●▇█▇▆▄▄▁   #403 of 484*     14%      1
-math    ▁▁▃▅█●▅█▄▂▁▁   #233 of 459*     20%      1
+coding  ▁▁▁▃●█▇▆▅▃▁▁   #404 of 485*     14%      1
+math    ▁▂▃▇▇●█▄▂▁▁▁   #231 of 460*     20%      1
 </pre>
 
-<details><summary>coding · #403 of 484 · 14% of its score</summary>
+<details><summary>coding · #404 of 485 · 14% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Falcon3 3B Instruct](falcon3-3b.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test                               result  vs the others in its run  difficulty 
 
 </details>
 
-<details><summary>math · #233 of 459 · 20% of its score</summary>
+<details><summary>math · #231 of 460 · 20% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall. Trails [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Olmo 3 7B Instruct](olmo-3-7b-instruct.md) here, though they rank lower overall.
 
@@ -47,7 +47,7 @@ test           result  vs the others in its run  difficulty      counts  why
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2311.10702v2">BIG-Bench Hard (maker)</a>               68.4%  ▁·····▂█▂●·▁ beats 23/25  easy · avg 75%       42%  sharp · at its level
-<a href="https://arxiv.org/html/2311.10702v2">MMLU (maker)</a>                         67.3%  ▁▁▃▃▄█▄▁●··▁ beats 22/25  medium · avg 73%     18%  at its level
+<a href="https://arxiv.org/html/2311.10702v2">MMLU (maker)</a>                         67.3%  ▁▁▃▃▄█▄▁●··▁ beats 22/25  medium · avg 74%     18%  at its level
 <a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>   53.6%  ▂··▁▃▂▂▂●▅▁▂ beats 18/25  medium · avg 59%    4.3%  blunt · at its level
 </pre>
 
@@ -61,7 +61,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                               results  share of the score
 <a name="paper-tulu2-2311.10702v2"></a><a href="https://arxiv.org/html/2311.10702v2">Tulu 2 (submitted / maker-reported)</a>        5   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                   1% ▇
-weighted average                              = 46.9
+weighted average                              = 46.8
 </pre>
 
 <sub>Licences: Tulu 2 ([CC BY 4.0](../../licenses/CC-BY-4.0.txt))</sub>

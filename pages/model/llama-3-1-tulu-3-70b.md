@@ -6,7 +6,7 @@
 
 Ai2 · released 2024-11 · 70.6B params · llama3.1
 
-**score 54.3** ±1.4 · #308 of 760 · from 10 benchmark results across 2 sources
+**score 54.2** ±1.4 · #309 of 761 · from 10 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄    #255 of 411     34%      3
-math            ▁▁▃▅●▆▅█▄▂▁▁   #291 of 459*     27%      2
+math            ▁▂▃▇●▅█▄▂▁▁▁   #291 of 460*     27%      2
 </pre>
 
 <details><summary>chat &amp; writing · #255 of 411 · 34% of its score</summary>
@@ -28,12 +28,12 @@ Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Ins
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1286.2  ▁▁▁▂▃▃●▆▆▇█▃ beats 114/394  avg 1265             19%  blunt
 <a href="https://arxiv.org/html/2411.15124v5">AlpacaEval 2 length-controlled (m…</a>   49.8%  ▁▁▃▄▆██●▃▃▁▁ beats 128/155  medium · avg 45%     10%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2411.15124v5">IFEval prompt-level loose (maker)</a>    83.2%  ▁▂▁▂▁▃▁▃●▂▂▁ beats 19/26    easy · avg 78%      5.3%  small run
+<a href="https://arxiv.org/html/2411.15124v5">IFEval prompt-level loose (maker)</a>    83.2%  ▁▂▁▂▁▃▁▃●▂▂▁ beats 19/26    easy · avg 79%      5.3%  small run
 </pre>
 
 </details>
 
-<details><summary>math · #291 of 459 · 27% of its score</summary>
+<details><summary>math · #291 of 460 · 27% of its score</summary>
 
 Beats [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Llama 3.1 405B Instruct](llama-3-1-405b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
 
@@ -67,7 +67,7 @@ source                                    results  share of the score
 <a name="paper-2411.15124v5"></a><a href="https://arxiv.org/html/2411.15124v5">Tülu 3: Pushing Frontiers in Open Langu…</a>        9   80% ▇▇▇▇▇▇▇▇▇▇
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   19% ▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 54.3
+weighted average                                   = 54.2
 </pre>
 
 <sub>Licences: Tülu 3: Pushing Frontiers in Open Language Model Post-Training ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

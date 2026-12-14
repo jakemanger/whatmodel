@@ -6,7 +6,7 @@
 
 Yhyu13 · released 2023-12 · 10.73B params · llama2
 
-**score 42.7** ±1.8 · #724 of 993 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 42.7** ±1.8 · #727 of 996 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Cod
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       18.9%  ▁▂▂▃▆●█▆▄▄▁▁ beats 50/122  medium · avg 36%        94%  sharp
+<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       18.9%  ▁▂▂▃▆●█▆▄▄▁▁ beats 50/122  medium · avg 37%        94%  sharp
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval/alpaca_eval_gpt4_leaderboard.csv">AlpacaEval 1.0 win rate (vs text-…</a>   92.2%  ▂▂·▆·▇▃▆█●▄▂ beats 34/45   very easy · avg 94%    4.6%  sharp · noisy
 </pre>
 

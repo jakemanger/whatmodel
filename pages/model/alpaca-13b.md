@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁●▃▅▄▇█▇▇█▃    #466 of 483     68%      3
-math            ▁▁●▆█▇▆█▄▁▁▁   #499 of 559*     31%      1
+math            ▁▂●▇█▆▇▄▁▁▁▁   #498 of 560*     31%      1
 </pre>
 
 <details><summary>chat &amp; writing · #466 of 483 · 68% of its score</summary>
@@ -28,12 +28,12 @@ Beats [Phi-2 (2.7B)](phi-2.md), [Falcon 40B Instruct](falcon-40b-instruct.md), [
 test                                                      result  vs the others in its run   difficulty                counts  why
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>                         955.0  ▂▁●▁▃▇█▆▇▄▂▂ beats 10/95   avg 1193                     25%  typical
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                                            1070.3  ▁▁●▂▃▃▃▆▆▇█▃ beats 11/394  avg 1265                     24%  blunt
-<a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  4.5300 MT-Bench score (1-10)  ▆▂▂●▆▄██▂▄▄▆ beats 7/28    avg 8.619 MT-Bench scor…     19%  sharp · noisy
+<a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  4.5300 MT-Bench score (1-10)  ▆▂▂●▆▄██▂▄▄▆ beats 7/28    avg 8.626 MT-Bench scor…     19%  sharp · noisy
 </pre>
 
 </details>
 
-<details><summary>math · #499 of 559 · 31% of its score</summary>
+<details><summary>math · #498 of 560 · 31% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 

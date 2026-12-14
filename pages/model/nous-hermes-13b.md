@@ -6,7 +6,7 @@
 
 Nous Research · released 2023-06 · 13B params · gpl
 
-**score 36.0** ±2.1 · #646 of 760 · from 3 benchmark results across 2 sources
+**score 36.0** ±2.1 · #647 of 761 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [Phi-2 (2.7B)](phi-2.md) here, though they rank higher overall. Trails [Ge
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>        9.7%  ▁▂▂●▆▆█▆▄▄▁▁ beats 21/122  medium · avg 36%        78%  sharp
+<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>        9.7%  ▁▂▂●▆▆█▆▄▄▁▁ beats 21/122  medium · avg 37%        78%  sharp
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval/alpaca_eval_gpt4_leaderboard.csv">AlpacaEval 1.0 win rate (vs text-…</a>   65.5%  ▂▂·▆·●▃▆█▆▄▂ beats 11/45   very easy · avg 94%     11%  sharp · at its level · noisy
 </pre>
 
@@ -35,7 +35,7 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   55.7%  ▃▁▁▁▁▁▁▁●█▅▁ beats 77/276  medium · avg 72%     10%  at its level · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   55.7%  ▃▁▁▁▁▁▁▁●█▅▁ beats 77/276  medium · avg 73%     10%  at its level · noisy
 </pre>
 
 </details>

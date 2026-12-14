@@ -6,7 +6,7 @@
 
 inclusionAI (Ant Group) · released 2025-09 · 100B params (6.1B active) · mit
 
-**score 58.3** ±1.9 · #275 of 993 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 58.3** ±1.9 · #277 of 996 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -34,7 +34,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.5174  ▁▄▃▃▇▄●▃▅▁▁▁ beats 20/30  avg 0.423      67%  sharp
+<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.5174  ▁▄▃▃▇▄●▃▅▁▁▁ beats 20/30  avg 0.424      67%  sharp
 </pre>
 
 </details>

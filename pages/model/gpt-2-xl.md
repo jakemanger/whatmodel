@@ -6,7 +6,7 @@
 
 OpenAI · released 2019-11 · 1.558B params · mit
 
-**score 6.6** ±0.9 · #750 of 760 · from 52 benchmark results across 15 sources
+**score 6.6** ±0.9 · #751 of 761 · from 52 benchmark results across 15 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▁▃●█▆▅█▄▂▁▁   #411 of 459*    0.7%      1
+math  ▁▂●▇▇▅█▄▂▁▁▁   #412 of 460*    0.7%      1
 </pre>
 
-<details><summary>math · #411 of 459 · 0.7% of its score</summary>
+<details><summary>math · #412 of 460 · 0.7% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md) here, though they rank lower overall.
 
@@ -39,7 +39,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2309.05463v1">OpenBookQA</a>                           22.4%  ●······▂·▆·▂ beats 0/8     very hard · avg 26%     14%  too hard for it · several runs
 <a href="https://arxiv.org/html/2309.05463v1">ARC Easy</a>                             58.3%  ●·▃▃··▃··▃·█ beats 1/8     easy · avg 88%         8.6%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2021.emnlp-main.564.pdf">Story Cloze Test</a>                     67.6%  ▃▃▃●▅█▅▂▁··▂ beats 15/50   easy · avg 91%         6.2%  blunt · at its level · several runs
-<a href="https://aclanthology.org/2021.findings-acl.404.pdf">PROST physical reasoning (zero-sh…</a>   30.1%  █···██·█···● beats 4/4     easy · avg 86%         4.9%  too hard for it
+<a href="https://aclanthology.org/2021.findings-acl.404.pdf">PROST physical reasoning (zero-sh…</a>   30.1%  █···██·█···● beats 4/4     easy · avg 86%         4.8%  too hard for it
 <a href="https://aclanthology.org/2021.emnlp-main.564.pdf">COPA</a>                                 69.0%  ▁·▁▁▁▅●█▆▂▁▁ beats 23/68   very easy · avg 97%    4.8%  at its level · several runs
 <a href="https://arxiv.org/html/2309.05463v1">PIQA</a>                                 70.5%  ▄●··▄·▄·▄·██ beats 1/8     easy · avg 88%         4.6%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2022.emnlp-main.335.pdf">COPEN concept identification in c…</a>   37.0%  ▃···▃▃·▃·●·█ beats 4/7     easy · avg 81%         3.2%  typical
@@ -54,7 +54,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/openai-community/gpt2-xl/results_2024-04-29%2013%3A09%3A52.222616.json">MedMCQA</a>                              30.9%  ▂▂··●▄▂▂·▄██ beats 3/17    medium · avg 64%       0.5%  too hard for it
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/openai-community/gpt2-xl/results_2024-04-29%2013%3A09%3A52.222616.json">MedQA (USMLE, 4 options)</a>             28.0%  ▁▁··●▁▁··▄▃█ beats 4/17    medium · avg 72%       0.4%  sharp · too hard for it
 <a href="https://aclanthology.org/2022.emnlp-main.335.pdf">COPEN conceptual similarity judgm…</a>   11.7%  ▄···█···█●·▄ beats 6/7     hard · avg 22%         0.3%  blunt · too hard for it
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   25.9%  ●▁▁▁▁▁▁▁▂█▅▁ beats 23/276  medium · avg 72%       0.3%  too hard for it · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   25.9%  ●▁▁▁▁▁▁▁▂█▅▁ beats 23/276  medium · avg 73%       0.3%  too hard for it · noisy
 <a href="https://aclanthology.org/2022.acl-long.229.pdf">TruthfulQA generation, % true (hu…</a>   29.3%  █●····█·██·█ beats 1/5     medium · avg 42%       0.0%  blunt · at its level
 <a href="https://aclanthology.org/2022.emnlp-main.335.pdf">COPEN conceptual property judgmen…</a>   47.1%  ●·······▁··▁ beats 3/7     very hard · avg 52%    0.0%  blunt · too hard for it · noisy
 <a href="https://aclanthology.org/2021.emnlp-main.564.pdf">CommonsenseQA</a>                        38.6%  █·····▂●▃▂▄▄ beats 18/38   very easy · avg 88%    0.0%  sharp · too hard for it · noisy · sever…

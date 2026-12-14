@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-12 · proprietary
 
-**score 87.7** ±2.0 · #1 of 993 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 91.3** ±0.9 · #1 of 761 · from 9 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,26 +16,51 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others        rank  counts  tests
-agent tasks  ▁▁▄█▇▅▅▃▃▂▁●   #2 of 367*     98%      2
+agent tasks  ▁▁▄██▅▆▄▄▂▁●   #2 of 331*     20%      2
+coding       ▁▁▁▃▆█▇▆▅▃▁●   #1 of 485*     14%      1
+math         ▁▂▃▇▇▅█▄▂▁▁●   #1 of 460*     53%      2
 </pre>
 
-<details><summary>agent tasks · #2 of 367 · 98% of its score</summary>
+<details><summary>agent tasks · #2 of 331 · 20% of its score</summary>
 
 Trails [Claude Fable 5.2](claude-fable-5-2.md) here, though they rank lower overall.
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/6b12ecd7d234330e9f335d905dae9d00c2c6a410/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.2839 IPS  ▁▁▁▃▄█▂▂▂▁▁● beats 76/77  avg -0.492 IPS           98%  sharp
-<a href="https://openai.com/index/introducing-gpt-6-3-astra#benchmarks">Terminal-Bench 4.1 (maker)</a>               67.3%  ▂▂▂··▅▂▂▆██● beats 26/26  very hard · avg 1.1%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/6b12ecd7d234330e9f335d905dae9d00c2c6a410/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.2839 IPS  ▁▁▁▃▄█▂▂▂▁▁● beats 76/77  avg -0.477 IPS           17%  sharp
+<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-12-12-4-1-0-openai-gpt-6-3-astra-max-codex.json">Terminal-Bench 4.1</a>                       68.2%  ▁▁▁▁·▃▁▃▅▆█● beats 33/33  very hard · avg 1.4%    3.7%  sharp · noisy
 </pre>
 
 </details>
 
-<details><summary>other tests (1)</summary>
+<details><summary>coding · #1 of 485 · 14% of its score</summary>
 
 <pre>
-test             result  vs the others in its run  counts  why
-<a href="https://openai.com/index/introducing-gpt-6-3-astra#benchmarks">LVBench (maker)</a>   90.6%  ▇·█▅▅▄▄··▃▁● beats 28/29       —  not counted yet: no other model in the …
+test                       result  vs the others in its run    difficulty  counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8e9e86d276a5d1c4cce4e28798bf0d486053e2af/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1951.3  ▁▂▄▅█▅██▄▃▁● beats 148/148  avg 1011       14%  sharp
+</pre>
+
+</details>
+
+<details><summary>math · #1 of 460 · 53% of its score</summary>
+
+<pre>
+test                          result  vs the others in its run    difficulty            counts  why
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_erdos.csv">FrontierMath: Erdős problems</a>   30.9%  █·▃·▆▁·▁▁··● beats 20/20    very hard · avg 0.0%     53%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>      100.0%  ▃▃▄▃▃▃▆▆█▄▃● beats 202/224  very hard · avg 7.7%    0.0%  sharp · maxed out · noisy
+</pre>
+
+</details>
+
+<details><summary>other tests (5)</summary>
+
+<pre>
+test                        result  vs the others in its run    difficulty            counts  why
+<a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>   89.2%  ▂▆▆█▅▄▃▁▃▄·● beats 49/51    very hard · avg 0.8%    5.3%  sharp · maxed out
+<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>           100.0%  ▃▃▆▆█▅▄▂▁·▁● beats 39/39    very hard · avg 0.2%    4.9%  sharp · maxed out
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>            76.4%  ▁▂▁▂▆█▄▄●··▁ beats 104/107  very hard · avg 6.7%    1.7%  noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                 96.5%  ▁▁▁▁▂▃▅▄▅██● beats 235/237  hard · avg 40%          0.5%  sharp · maxed out
+<a href="https://openai.com/index/introducing-gpt-6-3-astra#benchmarks">LVBench (maker)</a>              90.6%  ▇·█▅▅▄▄··▃▁● beats 28/29                               —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -45,19 +70,21 @@ test             result  vs the others in its run  counts  why
 Each result implies a score on its own, after adjusting for how hard that test is and who ran it. The model's score is their weighted average, with a small pull toward the middle for thinly tested models. Each test's weight is its *counts* column above; here it is added up by who ran the tests. [Method](../method.md)
 
 <pre>
-source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/6b12ecd7d234330e9f335d905dae9d00c2c6a410/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle             2% ▇
-weighted average                        = 87.7
+source                                    results  share of the score
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_erdos.csv">Epoch AI</a>                                        6   66% ▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/6b12ecd7d234330e9f335d905dae9d00c2c6a410/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   30% ▇▇▇▇
+<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-12-12-4-1-0-openai-gpt-6-3-astra-max-codex.json">Terminal-Bench 4.0 official leaderboard…</a>        1    4% ▇
+prior: pull toward the middle                        0% ▇
+weighted average                                   = 91.3
 </pre>
 
-<sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>
+<sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Terminal-Bench 4.0 official leaderboard submissions ([Apache-2.0](../../licenses/terminal-bench-leaderboard-submissions-Apache-2.0.txt))</sub>
 
 <details><summary>Not counted (2)</summary>
 
 <pre>
 source                  test                score  why
-OpenAI vendor-reporte…  <a href="https://openai.com/index/introducing-gpt-6-3-astra#benchmarks">Terminal-Bench 4.1</a>  67.3%  too few models have it yet
+OpenAI vendor-reporte…  <a href="https://openai.com/index/introducing-gpt-6-3-astra#benchmarks">Terminal-Bench 4.1</a>  67.3%  only model in this source's run
 OpenAI vendor-reporte…  <a href="https://openai.com/index/introducing-gpt-6-3-astra#benchmarks">LVBench</a>             90.6%  too few models have it yet
 </pre>
 

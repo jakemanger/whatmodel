@@ -6,7 +6,7 @@
 
 EleutherAI · released 2021-03 · 1.3B params · mit
 
-**score 11.9** ±1.5 · #743 of 760 · from 20 benchmark results across 9 sources
+**score 11.9** ±1.5 · #744 of 761 · from 20 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▁▃●█▆▅█▄▂▁▁   #402 of 459*    2.4%      1
+math  ▁▂●▇▇▅█▄▂▁▁▁   #403 of 460*    2.4%      1
 </pre>
 
-<details><summary>math · #402 of 459 · 2.4% of its score</summary>
+<details><summary>math · #403 of 460 · 2.4% of its score</summary>
 
 Beats [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md), [Mistral NeMo Instruct (2407)](mistral-nemo-instruct-2407.md) here, though they rank higher overall.
 
@@ -46,10 +46,10 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.acl-long.367.pdf">UD English-GUM UPOS tagging, few-…</a>   68.5%  ▄·●▄·······█ beats 1/4     very easy · avg 92%    2.8%  blunt · at its level
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/EleutherAI/gpt-neo-1.3B/results_2023-12-23%2012%3A22%3A01.380579.json">TriviaQA</a>                             14.2%  ▁··▁█●▃▁▄▅▄█ beats 9/28    easy · avg 74%         1.4%  noisy
 <a href="https://huggingface.co/EleutherAI/gpt-neo-2.7B/blob/e24fa291132763e59f4a5422741b424fb5d59056/README.md">PubMedQA (maker)</a>                     54.4%  ▂·····●█▅▆▆█ beats 3/24    medium · avg 74%       1.3%  blunt · at its level
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   26.7%  ●▁▁▁▁▁▁▁▂█▅▁ beats 22/276  medium · avg 72%       1.2%  too hard for it · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   26.7%  ●▁▁▁▁▁▁▁▂█▅▁ beats 22/276  medium · avg 73%       1.2%  too hard for it · noisy
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/EleutherAI/gpt-neo-1.3B/results_2023-12-08%2021%3A38%3A29.151646.json">TruthfulQA MC2</a>                       39.6%  ▅▃●▆▁▂▅···▁▁ beats 8/31    medium · avg 57%       0.7%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.418.pdf">MC-TACO as yes/no plausibility cl…</a>   59.0%  ●··········▅ beats 1/4     easy · avg 76%         0.6%  blunt · at its level
-<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/EleutherAI/gpt-neo-1.3B/results_2023-12-13%2013%3A02%3A51.572572.json">HaluEval QA hallucination detecti…</a>   46.3%  ●▁▁·▁▁·▁▁▁▁▁ beats 15/27   hard · avg 66%         0.2%  too hard for it · noisy
+<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/EleutherAI/gpt-neo-1.3B/results_2023-12-13%2013%3A02%3A51.572572.json">HaluEval QA hallucination detecti…</a>   46.3%  ●▁▁·▁▁·▁▁▁▁▁ beats 15/27   hard · avg 67%         0.2%  too hard for it · noisy
 <a href="https://aclanthology.org/2022.acl-long.229.pdf">TruthfulQA generation, % true (hu…</a>   37.9%  ██····█·●█·█ beats 3/5     medium · avg 42%       0.1%  blunt · at its level
 <a href="https://aclanthology.org/2022.findings-emnlp.54.pdf">OpenBookQA</a>                           21.6%  ●▁▁▁▃▃▆█▁▃▁▁ beats 2/108   hard · avg 49%            —  not counted yet: no other model in the …
 <a href="https://aclanthology.org/2022.findings-emnlp.54.pdf">BoolQ</a>                                62.0%  ▁····▁▂●▆▅▆▄ beats 25/103  easy · avg 88%            —  not counted yet: no other model in the …

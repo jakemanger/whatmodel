@@ -6,7 +6,7 @@
 
 Google · released 2024-02 · 2.51B params · gemma
 
-**score 30.7** ±0.6 · #684 of 760 · from 37 benchmark results across 9 sources
+**score 30.7** ±0.6 · #685 of 761 · from 37 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁●▅▇█▇▆▄▄▁    #461 of 484     67%      7
-math    ▁▁▃●█▆▅█▄▂▁▁   #361 of 459*    3.9%      2
+coding  ▁▁▁●▆█▇▆▅▃▁▁    #462 of 485     67%      7
+math    ▁▂▃●▇▅█▄▂▁▁▁   #361 of 460*    3.9%      2
 </pre>
 
-<details><summary>coding · #461 of 484 · 67% of its score</summary>
+<details><summary>coding · #462 of 485 · 67% of its score</summary>
 
 Beats [Qwen3.5 2B](qwen3-5-2b.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7B](tulu-2-7b.md) here, though they rank higher overall. Trails [Falcon3 1B Instruct](falcon3-1b.md), [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md) here, though they rank lower overall.
 
@@ -28,7 +28,7 @@ Beats [Qwen3.5 2B](qwen3-5-2b.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>                            25.0%  ▁·▁▁●▄▆▅█▃▁▁ beats 9/99   easy · avg 77%       37%  sharp · several runs
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           20.7%  ▁·▁▁▁●▄▄▄█▃▁ beats 8/99   easy · avg 72%       14%  sharp
-<a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   17.2%  ▁·●▁▂▆▅█▄▄▁▂ beats 1/35   medium · avg 62%    4.6%  typical
+<a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   17.2%  ▁·●▁▂▆▅█▄▄▁▂ beats 1/35   medium · avg 63%    4.6%  typical
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                34.1%  ▁···▁●▂▅▇█▆▂ beats 2/75   easy · avg 67%      4.1%  at its level
 <a href="https://arxiv.org/html/2406.11409v2">MBPP (maker)</a>                         29.2%  ▁▁●▃▅█▆▆▄▁▂▁ beats 7/93   easy · avg 72%      3.3%  at its level · several runs
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   10.9%  ●▇█▃▄▇▄▁▇▃·▁ beats 1/35   medium · avg 47%    2.0%  typical
@@ -37,7 +37,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #361 of 459 · 3.9% of its score</summary>
+<details><summary>math · #361 of 460 · 3.9% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall.
 
@@ -67,13 +67,13 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">AGIEval English (Gemma report) (m…</a>   24.2%  ●··········█ beats 0/2     medium · avg 62%       0.9%  at its level · small run
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">HellaSwag (maker)</a>                    71.4%  ▁▁▁▂▂▂▄▆●█▄▂ beats 72/137  very easy · avg 89%    0.9%  at its level · small run
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">BoolQ (maker)</a>                        69.4%  ▁····▁▂█●▅▆▄ beats 50/103  easy · avg 89%         0.8%  at its level · small run
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   44.1%  ▃▁▁▁▁▁●▁▂█▅▁ beats 54/276  medium · avg 72%       0.6%  noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   44.1%  ▃▁▁▁▁▁●▁▂█▅▁ beats 54/276  medium · avg 73%       0.6%  noisy
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">ARC Easy (maker)</a>                     73.2%  ▁▃▄█●▄▁·▁▁·▁ beats 74/101  easy · avg 87%         0.5%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">Social IQA (maker)</a>                   49.7%  ▁·▁██▄●▁▂▃▇▂ beats 34/61   medium · avg 63%       0.4%  blunt · small run
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   26.9%  ▃·●▁▂▁▂▅█▇▄▁ beats 9/100   medium · avg 68%       0.3%  sharp · noisy
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">PIQA (maker)</a>                         77.3%  ▁▁▂▂▄▆●▄▂▁·▁ beats 66/127  easy · avg 86%         0.3%  blunt · at its level · small run
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/google/gemma-2b/results_2024-05-18%2022%3A12%3A37.308839.json">PubMedQA</a>                             66.4%  ▂·▂▆·▄●▄▄▂█▂ beats 7/17    medium · avg 75%       0.2%  blunt · at its level
-<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/google/gemma-2b/results_2024-04-18%2003%3A19%3A22.548788.json">HaluEval QA hallucination detecti…</a>   48.6%  ●▁▁·▁▁·▁▁▁▁▁ beats 7/27    hard · avg 66%         0.2%  too hard for it · noisy
+<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/google/gemma-2b/results_2024-04-18%2003%3A19%3A22.548788.json">HaluEval QA hallucination detecti…</a>   48.6%  ●▁▁·▁▁·▁▁▁▁▁ beats 7/27    hard · avg 67%         0.2%  too hard for it · noisy
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/google/gemma-2b/results_2024-04-05%2004%3A23%3A04.350707.json">TruthfulQA MC2</a>                       33.1%  ●▃█▆▁▂▅···▁▁ beats 0/31    medium · avg 57%       0.1%  blunt · at its level
 </pre>
 

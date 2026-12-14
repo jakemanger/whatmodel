@@ -6,7 +6,7 @@
 
 Xiaomi · released 2025-12 · 309.8B params (15B active) · mit
 
-**score 64.1** ±1.2 · #163 of 760 · from 12 benchmark results across 3 sources
+**score 64.0** ±1.2 · #164 of 761 · from 12 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█▇▅●▄▄▂▁▁   #123 of 330*     17%      2
-coding          ▁▁▁▃▅▇█●▆▄▄▁   #163 of 484*     32%      2
+agent tasks     ▁▁▄██▅●▄▄▂▁▁   #124 of 331*     17%      2
+coding          ▁▁▁▃▆█▇●▅▃▁▁   #165 of 485*     32%      2
 chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #138 of 411*     13%      1
-math            ▁▁▃▅█▆▅●▄▂▁▁    #141 of 459     21%      4
+math            ▁▂▃▇▇▅●▄▂▁▁▁    #142 of 460     21%      4
 web search      █●···█····██       #4 of 5*    9.0%      1
 </pre>
 
-<details><summary>agent tasks · #123 of 330 · 17% of its score</summary>
+<details><summary>agent tasks · #124 of 331 · 17% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md) here, though they rank lower overall.
 
@@ -35,14 +35,14 @@ test                result  vs the others in its run  difficulty        counts  
 
 </details>
 
-<details><summary>coding · #163 of 484 · 32% of its score</summary>
+<details><summary>coding · #165 of 485 · 32% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1290.8  ▁▂▃●▅█▄▆█▆▂▂ beats 19/147  avg 1006             26%  sharp
-<a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">LiveCodeBench v6 (window unspecif…</a>   81.6%  ▂▃▄▄▇█▇▇●█▅▅ beats 52/76   medium · avg 50%    6.9%  small run
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1290.8  ▁▂●▅█▅██▄▃▁▁ beats 19/148  avg 1011             25%  sharp
+<a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">LiveCodeBench v6 (window unspecif…</a>   81.6%  ▂▃▄▄▇█▇▇●█▅▅ beats 52/76   medium · avg 50%    7.0%  small run
 </pre>
 
 </details>
@@ -58,7 +58,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #141 of 459 · 21% of its score</summary>
+<details><summary>math · #142 of 460 · 21% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md), [gpt-oss-120b](gpt-oss-120b.md) here, though they rank lower overall.
 
@@ -87,7 +87,7 @@ test           result  vs the others in its run  difficulty      counts  why
 test                   result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2605.10912v1">WildClawBench</a>           30.8%  ▃·▅●█·▅█▅▃▃▃ beats 3/17   very hard · avg 12%    6.9%  at its level
 <a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">ResearchRubrics</a>         54.3%  ●██··██·█··█ beats 0/6    hard · avg 34%         6.1%  at its level
-<a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">GAIA (no-file subset)</a>   78.2%  ▃▃····█●···▃ beats 5/6    medium · avg 50%       3.1%  at its level
+<a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">GAIA (no-file subset)</a>   78.2%  ▃▃····█●···▃ beats 5/6    medium · avg 51%       3.1%  at its level
 </pre>
 
 </details>
@@ -102,7 +102,7 @@ source                                    results  share of the score
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   39% ▇▇▇▇▇
 <a name="paper-2605.10912v1-wildclawbench"></a><a href="https://arxiv.org/html/2605.10912v1">WildClawBench: A Benchmark for Real-Wor…</a>        1    7% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 64.1
+weighted average                                   = 64.0
 </pre>
 
 <sub>Licences: stepfun-ai/Step-3.5-Flash model card ([Apache-2.0](../../licenses/stepfun-ai--Step-3.5-Flash.txt)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · WildClawBench: A Benchmark for Real-World ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

@@ -6,7 +6,7 @@
 
 AssemblyAI · released 2026-02 · proprietary
 
-**score 62.3** ±2.0 · comparison only: no current run option verified · from 6 benchmark results across 3 sources
+**score 61.8** ±2.0 · comparison only: no current run option verified · from 6 benchmark results across 3 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 <pre>
 task                    vs the others       rank  counts  tests
 long-form transcripti…  ▁▁▅▁·▃▅█▆▁●▂   #3 of 31*     13%      1
-multilingual transcri…  ▂··▃▄█▆▅▄●·▂   #3 of 37*     45%      1
+multilingual transcri…  ▂··▅▂▆█▆▄▂●▁   #4 of 39*     45%      1
 </pre>
 
 <details><summary>long-form transcription · #3 of 31 · 13% of its score</summary>
@@ -29,13 +29,13 @@ test                            result  vs the others in its run  difficulty  co
 
 </details>
 
-<details><summary>multilingual transcription · #3 of 37 · 45% of its score</summary>
+<details><summary>multilingual transcription · #4 of 39 · 45% of its score</summary>
 
-Beats [Universal-3.5 Pro](assemblyai-universal-3-5-pro.md), [Cohere Transcribe Arabic (07-2026)](cohere-transcribe-arabic-07-2026.md) here, though they rank higher overall. Trails [SeamlessM4T v2 Large](seamless-m4t-v2-large.md) here, though they rank lower overall.
+Beats [Cohere Transcribe 2](cohere-transcribe-2-0.md), [Jais-ASR](jais-asr.md), [Cohere Transcribe Arabic (07-2026)](cohere-transcribe-arabic-07-2026.md) here, though they rank higher overall. Trails [SeamlessM4T v2 Large](seamless-m4t-v2-large.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>    3.2%  ▂··▂▃▂█▃█▂●▁ beats 28/29  avg 8.7%       45%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>    3.2%  ▂··▂▃▂█▃█▂●▁ beats 28/29  avg 8.4%       45%  typical
 </pre>
 
 </details>
@@ -44,9 +44,9 @@ test                       result  vs the others in its run  difficulty  counts 
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    6.2%  ▁▁▁▃··▁▁▂██● beats 76/86  avg 8.1%           13%  blunt
-<a href="https://arxiv.org/html/2607.14846v1/avg_wer_bar_top10.svg">RW-Voice-EQ ASR · 4 real-world En…</a>    9.4%  ●▃▃▅▃···▃··▃ beats 2/9    avg 15%            10%  typical
-<a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench · batch canonical …</a>   84.5%  ▄···●··▄▄▄·█ beats 1/6    easy · avg 77%     10%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    6.2%  ▁▁▁▃··▁▁▂██● beats 76/86  avg 8.0%           13%  blunt
+<a href="https://arxiv.org/html/2607.14846v1/avg_wer_bar_top10.svg">RW-Voice-EQ ASR · 4 real-world En…</a>    9.4%  ●▃▃▅▃···▃··▃ beats 2/9    avg 14%            10%  typical
+<a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench · batch canonical …</a>   84.5%  ▄···●··▄▄▄·█ beats 1/6    easy · avg 78%     10%  typical
 <a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench · batch WER (300 E…</a>    4.3%  ▄·▄·▄·▄█···● beats 6/6    avg 12%           7.3%  typical
 </pre>
 
@@ -62,7 +62,7 @@ source                         results  share of the score
 <a name="speech-stt-voicecodebench-report"></a><a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench</a>                       2   17% ▇▇
 <a name="speech-rw-voice-eq-report"></a><a href="https://arxiv.org/html/2607.14846v1/avg_wer_bar_top10.svg">RW-Voice-EQ Bench</a>                    1   10% ▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 62.3
+weighted average                        = 61.8
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · VoiceCodeBench ([CC BY 4.0](../../licenses/speech-stt-voicecodebench-report.txt)) · RW-Voice-EQ Bench ([CC BY 4.0](../../licenses/speech-rw-voice-eq-report.txt))</sub>

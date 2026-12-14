@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-coding          ▁▁▁▂▅▆●▇▆▃▃▁   #366 of 554     33%      5
+coding          ▁▁▁▃▅●█▆▄▃▁▁   #366 of 555     33%      5
 chat &amp; writing  ▁▁▁▃●▄▇█▇▇█▃   #400 of 483     14%      3
-math            ▁▁▃▆█●▆█▄▁▁▁   #263 of 559    7.9%      3
+math            ▁▂▃▇█●▇▄▁▁▁▁   #258 of 560    7.9%      3
 </pre>
 
-<details><summary>coding · #366 of 554 · 33% of its score</summary>
+<details><summary>coding · #366 of 555 · 33% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3-VL 30B-A3B Instruct](qwen3-vl-30b-a3b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Yi 1.5 9B Chat](yi-1-5-9b-chat.md) here, though they rank lower overall.
 
@@ -42,14 +42,14 @@ Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Cod
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       18.1%  ▁▂▂▃▆●█▆▄▄▁▁ beats 48/122  medium · avg 36%       8.2%  sharp · at its level
+<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       18.1%  ▁▂▂▃▆●█▆▄▄▁▁ beats 48/122  medium · avg 37%       8.2%  sharp · at its level
 <a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   18.1%  ▂▁▁●█▅▄▃▃▅▃▁ beats 12/60   medium · avg 49%       5.1%  sharp · at its level
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval/alpaca_eval_gpt4_leaderboard.csv">AlpacaEval 1.0 win rate (vs text-…</a>   89.4%  ▂▂·▆·▇▃▆●▆▄▂ beats 30/45   very easy · avg 94%    0.2%  sharp · noisy
 </pre>
 
 </details>
 
-<details><summary>math · #263 of 559 · 7.9% of its score</summary>
+<details><summary>math · #258 of 560 · 7.9% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall. Trails [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Olmo 3 7B Instruct](olmo-3-7b-instruct.md) here, though they rank lower overall.
 
@@ -75,7 +75,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://aclanthology.org/2023.findings-emnlp.508.pdf">StrategyQA</a>                           69.2%  █····▂▂▁▂▂●▂ beats 22/25    medium · avg 73%       1.6%  at its level · small run · several runs
 <a href="https://aclanthology.org/2023.emnlp-main.927.pdf">DMath (English) few-shot CoT accu…</a>   61.0%  █·▄······●·▄ beats 3/4      medium · avg 65%       1.5%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.392.pdf">OpenBookQA</a>                           80.0%  ▅▁▁▁▃▃▆█▁●▁▁ beats 101/108  easy · avg 78%         1.5%  at its level · small run · several runs
-<a href="https://arxiv.org/html/2311.10702v2">MMLU</a>                                 67.9%  ▁▁▃▃▄█▄▁●··▁ beats 24/25    medium · avg 73%       1.4%  at its level
+<a href="https://arxiv.org/html/2311.10702v2">MMLU</a>                                 67.9%  ▁▁▃▃▄█▄▁●··▁ beats 24/25    medium · avg 74%       1.4%  at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.743.pdf">COPA</a>                                 96.3%  ▁·▁▁▁▅▄█▆▂▁● beats 66/68    very easy · avg 96%    1.1%  several runs
 <a href="https://arxiv.org/html/2312.06281v2">EQ-Bench v1 (60 questions, paper …</a>   47.6%  ▂··▄·▂▆▄●█·▂ beats 9/14     medium · avg 54%       1.0%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.689.pdf">clembench v1.0 clemscore (self-pl…</a>   37.0%  ▄······▄·●·▄ beats 2/4      medium · avg 39%       1.0%  at its level
@@ -96,7 +96,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://aclanthology.org/2023.findings-emnlp.508.pdf">PIQA</a>                                 80.8%  ▁▁▂▂▄▆█●▂▁·▁ beats 115/127  easy · avg 84%         0.3%  blunt · at its level · small run · seve…
 <a href="https://aclanthology.org/2023.findings-acl.50.pdf">Zero-shot relation extraction, va…</a>   40.1%  ●····▄····█▄ beats 1/5      medium · avg 51%       0.2%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.429.pdf">ConvRe Re2Text, normal relation, …</a>   83.5%  ▂▂▄··▂▂●▄··▂ beats 7/12     easy · avg 90%         0.2%  noisy
-<a href="https://aclanthology.org/2023.findings-emnlp.100.pdf">MenatQA (all factors), exact matc…</a>   24.4%  ▂····▂··▂·●▄ beats 5/8      medium · avg 36%       0.2%  blunt · at its level
+<a href="https://aclanthology.org/2023.findings-emnlp.100.pdf">MenatQA (all factors), exact matc…</a>   24.4%  ▂····▂··▂·●▄ beats 5/8      medium · avg 37%       0.2%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.81.pdf">HellaSwag</a>                            43.0%  ▁▁▁▂▂▂▄▆●█▄▂ beats 77/137   easy · avg 81%         0.2%  at its level · noisy · small run
 <a href="https://aclanthology.org/2023.findings-emnlp.490.pdf">CAIL charge prediction, zero-shot…</a>   46.6%  █···●··█···█ beats 1/3      medium · avg 54%       0.1%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.81.pdf">ARC Easy</a>                             65.4%  ▁▃▄█▆▄▁·●▁·▁ beats 98/101   easy · avg 85%         0.1%  blunt · noisy · small run

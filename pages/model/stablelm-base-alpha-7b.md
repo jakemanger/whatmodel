@@ -6,7 +6,7 @@
 
 Stability AI · released 2023-04 · 7.9B params · cc-by-sa-4.0
 
-**score 8.4** ±1.4 · #747 of 760 · from 16 benchmark results across 4 sources
+**score 8.4** ±1.4 · #748 of 761 · from 16 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ●▁▁▃▅▇█▇▆▄▄▁   #483 of 484     18%      2
+coding  ●▁▁▃▆█▇▆▅▃▁▁   #484 of 485     18%      2
 </pre>
 
-<details><summary>coding · #483 of 484 · 18% of its score</summary>
+<details><summary>coding · #484 of 485 · 18% of its score</summary>
 
 Beats [Zyte-1B](zyte-1b.md) here, though they rank higher overall.
 
 <pre>
 test        result  vs the others in its run  difficulty      counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>     2.4%  ●·▁▁▃▄▆▅█▃▁▁ beats 1/99   easy · avg 77%     11%  sharp · too hard for it · several runs
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>    2.4%  ●·▁▁▁▃▄▄▄█▃▁ beats 1/99   easy · avg 72%    7.0%  sharp · too hard for it
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>    2.4%  ●·▁▁▁▃▄▄▄█▃▁ beats 1/99   easy · avg 72%    7.1%  sharp · too hard for it
 </pre>
 
 </details>
@@ -36,7 +36,7 @@ test        result  vs the others in its run  difficulty      counts  why
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/stablelm-base-alpha-7b.json">SciQ (maker)</a>                         80.1%  ▁·●·▁·▃▅▃█▄▁ beats 1/26   very easy · avg 98%     17%  blunt
-<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/stablelm-base-alpha-7b.json">ARC Challenge (maker)</a>                27.0%  ▁·●··▁▁▇▂█▆▃ beats 1/26   easy · avg 82%          12%  sharp · too hard for it
+<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/stablelm-base-alpha-7b.json">ARC Challenge (maker)</a>                27.0%  ▁·●··▁▁▇▂█▆▃ beats 1/26   easy · avg 83%          12%  sharp · too hard for it
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/stablelm-base-alpha-7b.json">HellaSwag (maker)</a>                    41.2%  ●···▁▇▅█▇▃▁▁ beats 1/26   very easy · avg 91%     10%  at its level
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/stablelm-base-alpha-7b.json">ARC Easy (maker)</a>                     44.9%  ▁●·▁▁▄▅▄█▅▁▃ beats 1/26   easy · avg 85%         9.0%  blunt · at its level
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/stablelm-base-alpha-7b.json">BoolQ (maker)</a>                        60.1%  ▂●▂▅▆▂▅▆█▂▂▂ beats 1/26   easy · avg 88%         7.9%  typical
@@ -46,7 +46,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/stablelm-base-alpha-7b.json">Social IQA (maker)</a>                   39.5%  ▁···●▃█▁▁▁·▁ beats 1/26   hard · avg 56%         2.0%  blunt · too hard for it
 <a href="https://github.com/declare-lab/instruct-eval/blob/49bbd2ce7e3a5bdc4024ba62a5c9c68c107ee966/README.md">MMLU</a>                                 26.2%  ▄●·▄···▄▄·██ beats 1/8    easy · avg 75%         1.6%  too hard for it
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/stablelm-base-alpha-7b.json">OpenBookQA (maker)</a>                   21.4%  ●·▁▁▃·▁▃▅▇▃▄ beats 4/26   hard · avg 49%         1.2%  too hard for it
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   25.4%  ●▁▁▁▁▁▁▁▂█▅▁ beats 1/276  medium · avg 72%       0.7%  too hard for it · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   25.4%  ●▁▁▁▁▁▁▁▂█▅▁ beats 1/276  medium · avg 73%       0.7%  too hard for it · noisy
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/stablelm-base-alpha-7b.json">TruthfulQA MC2 (maker)</a>               40.0%  █·█·█▄···▄·● beats 8/9    medium · avg 55%       0.6%  blunt · at its level
 </pre>
 

@@ -6,7 +6,7 @@
 
 OpenAccess AI Collective · released 2023-06 · 13B params · apache-2.0
 
-**score 37.2** ±2.1 · #837 of 993 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 37.2** ±2.1 · #839 of 996 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [Phi-2 (2.7B)](phi-2.md) here, though they rank higher overall. Trails [Ge
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       11.5%  ▁▂▂▃●▆█▆▄▄▁▁ beats 27/122  medium · avg 36%        88%  sharp
+<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       11.5%  ▁▂▂▃●▆█▆▄▄▁▁ beats 27/122  medium · avg 37%        88%  sharp
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval/alpaca_eval_gpt4_leaderboard.csv">AlpacaEval 1.0 win rate (vs text-…</a>   66.0%  ▂▂·▆·●▃▆█▆▄▂ beats 13/45   very easy · avg 94%     10%  sharp · noisy
 </pre>
 

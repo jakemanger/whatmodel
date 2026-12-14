@@ -6,7 +6,7 @@
 
 UIUC (ise-uiuc) · released 2023-12 · 6.74B params · deepseek
 
-**score 49.4** ±0.7 · #398 of 760 · from 10 benchmark results across 4 sources
+**score 49.4** ±0.6 · #398 of 761 · from 10 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃▅▇●▇▆▄▄▁   #295 of 484     74%      5
+coding  ▁▁▁▃▆●▇▆▅▃▁▁   #296 of 485     74%      5
 </pre>
 
-<details><summary>coding · #295 of 484 · 74% of its score</summary>
+<details><summary>coding · #296 of 485 · 74% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [Mistral NeMo Instruct (2407)](mistral-nemo-instruct-2407.md), [Phi-3 Medium 128K Instruct](phi-3-medium-128k-instruct.md) here, though they rank lower overall.
 
@@ -29,7 +29,7 @@ test        result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   71.3%  ▁·▁▁▁▃▄▄▄●▃▁ beats 74/99  easy · avg 72%       24%  sharp · at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>        69.0%  ▁···▁▁▂▅▇█●▂ beats 59/75  easy · avg 67%      4.9%  at its level
 <a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-I</a>   41.7%  ▁··▁▅▂●▇▁··▁ beats 12/22  medium · avg 53%    1.7%  at its level
-<a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-O</a>   44.4%  ▁·▂▃▁█●▂···▁ beats 18/22  medium · avg 51%    1.6%  blunt · at its level
+<a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-O</a>   44.4%  ▁·▂▃▁█●▂···▁ beats 18/22  medium · avg 52%    1.6%  blunt · at its level
 </pre>
 
 </details>

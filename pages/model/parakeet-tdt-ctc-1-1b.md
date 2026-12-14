@@ -6,7 +6,7 @@
 
 NVIDIA · released 2024-05 · 1.071B params · cc-by-4.0
 
-**score 55.7** ±3.9 · #66 of 166 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 55.2** ±3.9 · #70 of 170 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -22,8 +22,8 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 test                        result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/parakeet-tdt_ctc-1.1b.json">LibriSpeech test-clean WER</a>    1.9%  ▁···▁▁▂·▄▄●█ beats 31/56  avg 2.3%       67%  blunt
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/parakeet-tdt_ctc-1.1b.json">FLEURS English test WER</a>       4.7%  ▁··▁▁▁▁▁▁▃●▁ beats 31/56  avg 5.8%       27%  blunt
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/parakeet-tdt_ctc-1.1b.json">LibriSpeech test-clean WER</a>    1.9%  ▁···▁▁▂·▄▄●█ beats 31/56  avg 2.2%       67%  blunt
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/parakeet-tdt_ctc-1.1b.json">FLEURS English test WER</a>       4.7%  ▁··▁▁▁▁▁▁▃●▁ beats 31/56  avg 5.7%       27%  blunt
 </pre>
 
 </details>
@@ -36,7 +36,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="speech-stt-transcribecpp-mit"></a><a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/parakeet-tdt_ctc-1.1b.json">transcribe.cpp model catalog · LibriSpe…</a>        2   94% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        6% ▇
-weighted average                                   = 55.7
+weighted average                                   = 55.2
 </pre>
 
 <sub>Licences: transcribe.cpp model catalog · LibriSpeech test-clean WER of validated full-precision ports ([MIT](../../licenses/speech-stt-transcribecpp-mit.txt))</sub>

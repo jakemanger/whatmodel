@@ -6,7 +6,7 @@
 
 EleutherAI · released 2023-02 · 2.91B params · apache-2.0
 
-**score 19.8** ±1.2 · #730 of 760 · from 15 benchmark results across 3 sources
+**score 19.8** ±1.2 · #731 of 761 · from 15 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI-pythia-2.8b-deduped.json">ARC Challenge</a>                        32.9%  ▁·▁··▁▁●▂█▆▃ beats 4/26    easy · avg 82%          30%  sharp
+<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI-pythia-2.8b-deduped.json">ARC Challenge</a>                        32.9%  ▁·▁··▁▁●▂█▆▃ beats 4/26    easy · avg 83%          30%  sharp
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI-pythia-2.8b-deduped.json">WinoGrande</a>                           58.2%  ▁····▁··●▂█▄ beats 2/26    easy · avg 87%          11%  typical
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI-pythia-2.8b-deduped.json">BoolQ</a>                                64.1%  ▂▃▂●▆▂▅▆█▂▂▂ beats 6/26    easy · avg 88%          10%  at its level
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI-pythia-2.8b-deduped.json">SciQ</a>                                 88.2%  ▁·▁·▁·●▅▃█▄▁ beats 3/26    very easy · avg 98%    9.5%  blunt
@@ -34,7 +34,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI-pythia-2.8b-deduped.json">OpenBookQA</a>                           23.8%  ●·▁▁▃·▁▃▅▇▃▄ beats 0/26    hard · avg 49%         2.4%  too hard for it
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI-pythia-2.8b-deduped.json">Social IQA</a>                           40.9%  ▁···▁●█▁▁▁·▁ beats 5/26    hard · avg 56%         2.4%  blunt
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/EleutherAI/pythia-2.8b-deduped/results_2024-05-18%2020%3A42%3A45.067839.json">MedMCQA</a>                              26.3%  ●▂··▄▄▂▂·▄██ beats 0/17    medium · avg 64%       2.1%  typical
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   24.7%  ●▁▁▁▁▁▁▁▂█▅▁ beats 34/276  medium · avg 72%       1.3%  noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   24.7%  ●▁▁▁▁▁▁▁▂█▅▁ beats 34/276  medium · avg 73%       1.3%  noisy
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/EleutherAI/pythia-2.8b-deduped/results_2024-05-18%2020%3A42%3A45.067839.json">PubMedQA</a>                             64.8%  ▂·▂▆·●▂▄▄▂█▂ beats 6/17    medium · avg 75%       0.7%  blunt · at its level
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI-pythia-2.8b-deduped.json">TruthfulQA MC2</a>                       35.6%  █·█·●▄···▄·█ beats 4/9     medium · avg 55%       0.5%  blunt · at its level
 </pre>

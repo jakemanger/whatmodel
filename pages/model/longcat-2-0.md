@@ -6,7 +6,7 @@
 
 Meituan · released 2026-06 · 1600B params (48B active) · mit
 
-**score 70.6** ±1.8 · #78 of 760 · from 7 benchmark results across 2 sources
+**score 70.5** ±1.8 · #79 of 761 · from 7 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others            rank  counts  tests
-agent tasks     ▁▁▄█▇▅●▄▄▂▁▁      #89 of 330*     23%      6
+agent tasks     ▁▁▄██▅●▄▄▂▁▁      #90 of 331*     24%      6
 coding                         not ranked yet       —      2
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄     #145 of 411*    5.2%      1
-math            ▁▁▃▅█▆▅█●▂▁▁      #69 of 459*     15%      1
+math            ▁▂▃▇▇▅█●▂▁▁▁      #69 of 460*     15%      1
 web search      ▁▁▁▅▄●▃▃▁▁▁▁       #44 of 87*     12%      2
 </pre>
 
-<details><summary>agent tasks · #89 of 330 · 23% of its score</summary>
+<details><summary>agent tasks · #90 of 331 · 24% of its score</summary>
 
 Beats [GPT-5 Pro](gpt-5-pro.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Beam 1.0 501B A23B](beam-1-0-501b-a23b.md), [GLM-5.1](glm-5-1.md) here, though they rank lower overall.
 
@@ -60,9 +60,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #69 of 459 · 15% of its score</summary>
+<details><summary>math · #69 of 460 · 15% of its score</summary>
 
-Beats [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md), [Doubao Seed 2.1 Turbo (260628)](doubao-seed-2-1-turbo-260628.md), [GPT-5](gpt-5.md) here, though they rank lower overall.
+Beats [GLM-5.3-Flash](glm-5-3-flash.md), [GPT-5 Pro](gpt-5-pro.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md), [Doubao Seed 2.1 Turbo (260628)](doubao-seed-2-1-turbo-260628.md), [GPT-5](gpt-5.md) here, though they rank lower overall.
 
 <pre>
 test                     result  vs the others in its run  difficulty      counts  why
@@ -87,8 +87,8 @@ test                result  vs the others in its run  difficulty           count
 
 <pre>
 test                      result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">GPQA Diamond (maker)</a>       88.9%  ▁▁▁▁▂▃▅▆▆█●▂ beats 283/365  hard · avg 40%       28%  sharp · small run
-<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">FORTE (AGI-Eval) (maker)</a>   73.2%  ▄···●·····▄█ beats 2/5      medium · avg 40%     13%  at its level
+<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">GPQA Diamond (maker)</a>       88.9%  ▁▁▁▁▂▃▅▆▆█●▂ beats 283/366  hard · avg 40%       28%  sharp · small run
+<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">FORTE (AGI-Eval) (maker)</a>   73.2%  ▄···●·····▄█ beats 2/5      medium · avg 40%     14%  at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">WritingBench (maker)</a>       83.8%  ▁▁▁▂▁··●█▂▂▁ beats 9/21     medium · avg 56%     13%  typical
 </pre>
 
@@ -103,7 +103,7 @@ source                                    results  share of the score
 <a name="card-meituan-longcat--longcat-2.0"></a><a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">meituan-longcat/LongCat-2.0 model card …</a>        6   87% ▇▇▇▇▇▇▇▇▇▇
 <a name="paper-2609.31632v1-eegagentbench"></a><a href="https://arxiv.org/html/2609.31632v1">EEGAgentBench: Benchmarking LLM Agents …</a>        1   11% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 70.6
+weighted average                                   = 70.5
 </pre>
 
 <sub>Licences: meituan-longcat/LongCat-2.0 model card ([mit](../../licenses/meituan-longcat--LongCat-2.0.txt)) · EEGAgentBench: Benchmarking LLM Agents on Short- and Long-Horizon EEG Analysis ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

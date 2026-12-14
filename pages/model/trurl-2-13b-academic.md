@@ -6,7 +6,7 @@
 
 Voicelab · released 2023-09 · 13B params
 
-**score 37.4** ±2.6 · #834 of 993 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 37.4** ±2.6 · #836 of 996 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

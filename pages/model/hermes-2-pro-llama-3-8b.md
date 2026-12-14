@@ -6,7 +6,7 @@
 
 Nous Research · released 2024-04 · 8.03B params · llama3
 
-**score 46.8** ±2.9 · #450 of 760 · from 3 benchmark results across 3 sources
+**score 46.8** ±2.9 · #449 of 761 · from 3 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁●█▇▅▅▄▄▂▁▁   #297 of 330*     20%      1
+agent tasks  ▁▁●██▅▆▄▄▂▁▁   #298 of 331*     20%      1
 </pre>
 
-<details><summary>agent tasks · #297 of 330 · 20% of its score</summary>
+<details><summary>agent tasks · #298 of 331 · 20% of its score</summary>
 
 Beats [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md), [Bielik 11B v2.3 Instruct](bielik-11b-v2-3-instruct.md) here, though they rank higher overall. Trails [Qwen3 0.6B](qwen3-0-6b.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test     result  vs the others in its run   difficulty        counts  why
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>      54.6%  ▁··▁▁▂▂▆●▆█▆ beats 29/70    medium · avg 63%     55%  at its level
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   69.4%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 161/276  medium · avg 72%     21%  at its level · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   69.4%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 161/276  medium · avg 73%     21%  at its level · noisy
 </pre>
 
 </details>

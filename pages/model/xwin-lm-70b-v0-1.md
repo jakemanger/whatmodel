@@ -6,7 +6,7 @@
 
 Xwin-LM · released 2023-09 · 70B params · llama2
 
-**score 45.2** ±1.2 · #488 of 760 · from 7 benchmark results across 2 sources
+**score 45.2** ±1.2 · #488 of 761 · from 7 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●▇█▇▆▄▄▁   #416 of 484*    7.4%      1
+coding          ▁▁▁▃●█▇▆▅▃▁▁   #418 of 485*    7.4%      1
 chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #309 of 411*     49%      2
-math            ▁▁▃▅█●▅█▄▂▁▁   #256 of 459*     11%      1
+math            ▁▂▃▇●▅█▄▂▁▁▁   #256 of 460*     11%      1
 </pre>
 
-<details><summary>coding · #416 of 484 · 7.4% of its score</summary>
+<details><summary>coding · #418 of 485 · 7.4% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Falcon3 3B Instruct](falcon3-3b.md) here, though they rank lower overall.
 
@@ -38,13 +38,13 @@ Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Gemma 4 E
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       24.6%  ▁▂▂▃▆▆●▆▄▄▁▁ beats 63/122  medium · avg 36%        48%  sharp
+<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       24.6%  ▁▂▂▃▆▆●▆▄▄▁▁ beats 63/122  medium · avg 37%        48%  sharp
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval/alpaca_eval_gpt4_leaderboard.csv">AlpacaEval 1.0 win rate (vs text-…</a>   95.6%  ▂▂·▆·▇▃▆█▆●▂ beats 43/45   very easy · avg 94%    1.6%  sharp · noisy
 </pre>
 
 </details>
 
-<details><summary>math · #256 of 459 · 11% of its score</summary>
+<details><summary>math · #256 of 460 · 11% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md) here, though they rank lower overall.
 
@@ -60,7 +60,7 @@ test   result  vs the others in its run  difficulty      counts  why
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2311.10702v2">BIG-Bench Hard</a>                       65.6%  ▁·····▂█▂●·▁ beats 19/25  easy · avg 75%       21%  sharp · at its level
-<a href="https://arxiv.org/html/2311.10702v2">MMLU</a>                                 65.0%  ▁▁▃▃▄█▄▁●··▁ beats 20/25  medium · avg 73%    9.2%  at its level
+<a href="https://arxiv.org/html/2311.10702v2">MMLU</a>                                 65.0%  ▁▁▃▃▄█▄▁●··▁ beats 20/25  medium · avg 74%    9.2%  at its level
 <a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>   38.2%  ▂··▁●▂▂▂█▅▁▂ beats 5/25   medium · avg 59%    2.1%  blunt · at its level
 </pre>
 

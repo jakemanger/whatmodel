@@ -22,7 +22,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/mosaicml-mpt-7b.json">ARC Challenge</a>                        41.9%  ▁·▁··▁▁▇▂●▆▃ beats 16/26  easy · avg 82%          39%  sharp · several runs
+<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/mosaicml-mpt-7b.json">ARC Challenge</a>                        41.9%  ▁·▁··▁▁▇▂●▆▃ beats 16/26  easy · avg 83%          39%  sharp · several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/mosaicml-mpt-7b.json">WinoGrande</a>                           68.0%  ▁····▁··▁▂●▄ beats 19/26  easy · avg 87%          12%  at its level · several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/mosaicml-mpt-7b.json">HellaSwag</a>                            76.2%  ▃···▁▇▅█●▃▁▁ beats 20/26  very easy · avg 91%     10%  at its level · several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/mosaicml-mpt-7b.json">BoolQ</a>                                73.9%  ▂▃▂▅▆▂▅▆●▂▂▂ beats 19/26  easy · avg 88%         7.7%  at its level · several runs

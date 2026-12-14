@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-01 · 1.84B params · tongyi-qianwen-research
 
-**score 26.2** ±2.2 · #709 of 760 · from 4 benchmark results across 4 sources
+**score 26.2** ±2.2 · #710 of 761 · from 4 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [Phi-2 (2.7B)](phi-2.md) here, though they rank higher overall. Trails [Ge
 
 <pre>
 test                            result  vs the others in its run  difficulty        counts  why
-<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>    2.6%  ●▂▂▃▆▆█▆▄▄▁▁ beats 1/122  medium · avg 36%     30%  sharp · too hard for it
+<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>    2.6%  ●▂▂▃▆▆█▆▄▄▁▁ beats 1/122  medium · avg 37%     30%  sharp · too hard for it
 </pre>
 
 </details>
@@ -35,7 +35,7 @@ test                            result  vs the others in its run  difficulty    
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                  6.0%  ●▁▁▂▂▃▂█▆▃▅▃ beats 1/61    medium · avg 39%     55%  too hard for it
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   43.2%  ▃▁▁▁▁▁●▁▂█▅▁ beats 53/276  medium · avg 72%    6.4%  noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   43.2%  ▃▁▁▁▁▁●▁▂█▅▁ beats 53/276  medium · avg 73%    6.4%  noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   57.2%  ▁▁▁▁▁▁▁●▄█▄▃ beats 28/146  easy · avg 82%      6.2%  noisy
 </pre>
 

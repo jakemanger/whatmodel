@@ -6,7 +6,7 @@
 
 Cohere · released 2024-08 · 104B params · cc-by-nc-4.0
 
-**score 47.8** ±0.9 · #430 of 760 · from 17 benchmark results across 7 sources
+**score 47.8** ±0.9 · #431 of 761 · from 17 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,34 +16,34 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●█▇▅▅▄▄▂▁▁   #296 of 330*    6.3%      1
-coding          ▁▁▁▃▅●█▇▆▄▄▁    #348 of 484     38%      6
+agent tasks     ▁▁●██▅▆▄▄▂▁▁   #297 of 331*    6.4%      1
+coding          ▁▁▁▃▆●▇▆▅▃▁▁    #348 of 485     38%      6
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #266 of 411*    7.2%      1
 </pre>
 
-<details><summary>agent tasks · #296 of 330 · 6.3% of its score</summary>
+<details><summary>agent tasks · #297 of 331 · 6.4% of its score</summary>
 
 Beats [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md), [Bielik 11B v2.3 Instruct](bielik-11b-v2-3-instruct.md) here, though they rank higher overall. Trails [Qwen3 0.6B](qwen3-0-6b.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/pdf/2504.00698v2">SWE-bench Verified (maker)</a>   17.0%  ▃···▃·●·▃█·▃ beats 2/7    hard · avg 18%    6.3%  sharp
+<a href="https://arxiv.org/pdf/2504.00698v2">SWE-bench Verified (maker)</a>   17.0%  ▃···▃·●·▃█·▃ beats 2/7    hard · avg 19%    6.4%  sharp
 </pre>
 
 </details>
 
-<details><summary>coding · #348 of 484 · 38% of its score</summary>
+<details><summary>coding · #348 of 485 · 38% of its score</summary>
 
 Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507](qwen3-4b-instruct-2507.md), [Qwen3-VL 8B Instruct](qwen3-vl-8b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Llama 3.2 11B Vision Instruct](llama-3-2-11b-vision.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml">Aider code editing (133 Exercism …</a>   38.3%  ▁·▁▂●▁▆▄█▆▂▂ beats 10/62  medium · avg 52%         17%  sharp · at its level
-<a href="https://arxiv.org/pdf/2504.00698v2">SWE-bench Verified (maker)</a>           17.0%  ▃···▃·●·▃█·▃ beats 2/7    hard · avg 18%          6.3%  sharp
+<a href="https://arxiv.org/pdf/2504.00698v2">SWE-bench Verified (maker)</a>           17.0%  ▃···▃·●·▃█·▃ beats 2/7    hard · avg 19%          6.4%  sharp
 <a href="https://arxiv.org/pdf/2504.00698v2">MBPP+ (maker)</a>                        78.8%  ██·●█···████ beats 2/7    easy · avg 79%          4.8%  typical
 <a href="https://arxiv.org/pdf/2504.00698v2">LiveCodeBench v5 (Oct 2024–Feb 20…</a>   14.4%  ▄▄·●·····█▄█ beats 2/7    hard · avg 19%          4.0%  typical
 <a href="https://arxiv.org/pdf/2504.00698v2">BIRD-SQL (dev) (maker)</a>               52.7%  ▄··▄·▄·●··▄█ beats 3/7    medium · avg 48%        3.0%  at its level
-<a href="https://arxiv.org/pdf/2504.00698v2">Aider polyglot (225 exercises, tw…</a>    2.2%  ●▄··█·█····▄ beats 1/7    very hard · avg 6.2%    2.9%  sharp · too hard for it · noisy
+<a href="https://arxiv.org/pdf/2504.00698v2">Aider polyglot (225 exercises, tw…</a>    2.2%  ●▄··█·█····▄ beats 1/7    very hard · avg 6.3%    2.9%  sharp · too hard for it · noisy
 </pre>
 
 </details>

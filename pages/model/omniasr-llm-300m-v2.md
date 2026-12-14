@@ -6,7 +6,7 @@
 
 Meta · released 2025-12 · 1.63B params · apache-2.0
 
-**score 50.3** ±2.9 · #99 of 166 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 49.7** ±2.9 · #104 of 170 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 task                    vs the others        rank  counts  tests
-multilingual transcri…  ▂··●▄█▆▅▄▂·▂   #32 of 36*     97%      1
+multilingual transcri…  ▂··●▂▆█▆▄▂▂▁   #33 of 38*     97%      1
 </pre>
 
-<details><summary>multilingual transcription · #32 of 36 · 97% of its score</summary>
+<details><summary>multilingual transcription · #33 of 38 · 97% of its score</summary>
 
-Beats [Omnilingual ASR LLM 300M](omniasr-llm-300m.md), [Omnilingual ASR CTC 1B](omniasr-ctc-1b.md) here, though they rank higher overall. Trails [Omnilingual ASR CTC 1B v2](omniasr-ctc-1b-v2.md) here, though they rank lower overall.
+Beats [GPT-4o Mini Transcribe](gpt-4o-mini-transcribe.md), [Omnilingual ASR LLM 300M](omniasr-llm-300m.md), [Omnilingual ASR CTC 1B](omniasr-ctc-1b.md) here, though they rank higher overall. Trails [Omnilingual ASR CTC 1B v2](omniasr-ctc-1b-v2.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>    8.4%  ▂··▂●▂█▃█▂▁▁ beats 4/29   avg 8.7%       97%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>    8.4%  ▂··▂●▂█▃█▂▁▁ beats 4/29   avg 8.4%       97%  typical
 </pre>
 
 </details>
@@ -38,7 +38,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR Leaderboard</a>                 1   97% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             3% ▇
-weighted average                        = 50.3
+weighted average                        = 49.7
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt))</sub>

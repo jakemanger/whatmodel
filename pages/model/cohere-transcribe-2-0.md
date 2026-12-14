@@ -4,13 +4,54 @@
 
 # Cohere Transcribe 2
 
-Cohere · released 2026-12
+Cohere · released 2026-12 · 2.15B params · apache-2.0
 
-Cohere Transcribe 2, model id cohere-transcribe-2.0 (Cohere changelog 'Announcing Cohere Transcribe 2 and Transcribe 2 Nano', technical report dated 2026-12-07); successor to cohere-transcribe-03-2026. 14 languages, word timestamps, Apache 2.0. HF repo created 2026-12-04, made public with card edits through 2026-12-07.
+**score 69.1** ±4.7 · #5 of 170 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
-[Model and usage documentation](https://huggingface.co/CohereLabs/cohere-transcribe-2.0)
+Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
-No reviewed benchmark results yet. This catalogue entry has no score or rank.
+## What it's good at
+
+<sub>● marks Cohere Transcribe 2 among every model on that task or test, worst to best.</sub>
+
+<pre>
+task                    vs the others        rank  counts  tests
+multilingual transcri…  ▂··▅▂▆█●▄▂▂▁   #13 of 38*     57%      1
+</pre>
+
+<details><summary>multilingual transcription · #13 of 38 · 57% of its score</summary>
+
+Trails [SeamlessM4T v2 Large](seamless-m4t-v2-large.md), [Whisper large-v3](whisper-large-v3.md), [Omnilingual ASR LLM 7B v2](omniasr-llm-7b-v2.md) here, though they rank lower overall.
+
+<pre>
+test                                result  vs the others in its run  difficulty  counts  why
+<a href="https://huggingface.co/spaces/QCRI/AURA-Arabic-English-ASR-leaderboard/blob/54835f10214702653ac6e0f8e6c56148a5ff4aeb/leaderboard.tsv">QCRI Arabic-English ASR leaderboa…</a>   17.2%  █··█····██·● beats 4/4    avg 50%        57%  typical
+</pre>
+
+</details>
+
+<details><summary>other tests (1)</summary>
+
+<pre>
+test                                result  vs the others in its run  difficulty  counts  why
+<a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py">Open Universal Arabic ASR Leaderb…</a>   20.0%  ▃▁▄▅█▄▁▄▁·▃● beats 26/27  avg 39%        35%  blunt
+</pre>
+
+</details>
+
+## How the score was worked out
+
+Each result implies a score on its own, after adjusting for how hard that test is and who ran it. The model's score is their weighted average, with a small pull toward the middle for thinly tested models. Each test's weight is its *counts* column above; here it is added up by who ran the tests. [Method](../method.md)
+
+<pre>
+source                                 results  share of the score
+<a name="speech-stt-qcri-aura-ccby"></a><a href="https://huggingface.co/spaces/QCRI/AURA-Arabic-English-ASR-leaderboard/blob/54835f10214702653ac6e0f8e6c56148a5ff4aeb/leaderboard.tsv">QCRI Arabic + English ASR leaderboard</a>        1   57% ▇▇▇▇▇▇▇
+<a name="speech-stt-arabic-oual-elm-apache"></a><a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py">Open Universal Arabic ASR Leaderboard</a>        1   35% ▇▇▇▇
+prior: pull toward the middle                     9% ▇
+weighted average                                = 69.1
+</pre>
+
+<sub>Licences: QCRI Arabic + English ASR leaderboard ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Open Universal Arabic ASR Leaderboard ([Apache-2.0](../../licenses/speech-stt-arabic-oual-elm-apache.txt))</sub>
 
 ## How to run it
 
@@ -24,4 +65,4 @@ No reviewed benchmark results yet. This catalogue entry has no score or rank.
 
 Model repository and documentation: [huggingface.co/CohereLabs](https://huggingface.co/CohereLabs/cohere-transcribe-2.0)
 
-[Sources and licences](../method.md#sources) · [raw data](../../data/results.json) · [interactive version](https://whatmodel.sh/model/cohere-transcribe-2-0)
+[interactive version](https://whatmodel.sh/model/cohere-transcribe-2-0) · [JSON](https://whatmodel.sh/api?format=json&all=1)

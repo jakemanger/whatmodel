@@ -43,7 +43,7 @@ test                             result  vs the others in its run  difficulty   
 
 <pre>
 test                  result  vs the others in its run    difficulty           counts  why
-<a href="https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf">GPQA Diamond (maker)</a>   93.4%  ▁▁▁▁▂▃▅▆▆█●▂ beats 342/365  very easy · avg 90%     14%  blunt · maxed out · small run
+<a href="https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf">GPQA Diamond (maker)</a>   93.4%  ▁▁▁▁▂▃▅▆▆█●▂ beats 342/366  very easy · avg 90%     14%  blunt · maxed out · small run
 </pre>
 
 </details>

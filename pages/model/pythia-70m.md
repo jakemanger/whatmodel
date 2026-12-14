@@ -6,7 +6,7 @@
 
 EleutherAI · released 2023-02 · 0.0704B params · apache-2.0
 
-**score -12.6** ±2.2 · #759 of 760 · from 7 benchmark results across 2 sources
+**score -12.6** ±2.2 · #760 of 761 · from 7 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -23,12 +23,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2304.01373v2">SciQ (maker)</a>                         60.1%  ●··▂▃▂▂▆▃▃█▂ beats 0/19   very easy · avg 98%     41%  blunt · at its level
-<a href="https://arxiv.org/html/2304.01373v2">ARC Easy (maker)</a>                     37.4%  ●·▅▃▃▅·██▃██ beats 0/19   easy · avg 87%          21%  blunt
+<a href="https://arxiv.org/html/2304.01373v2">ARC Easy (maker)</a>                     37.4%  ●·▅▃▃▅·██▃██ beats 0/19   easy · avg 88%          21%  blunt
 <a href="https://arxiv.org/html/2304.01373v2">PIQA (maker)</a>                         59.5%  ●·▄▄·▄▂▆▂▄█▄ beats 0/19   easy · avg 87%          15%  blunt
 <a href="https://arxiv.org/html/2304.01373v2">LAMBADA (OpenAI version), last-wo…</a>   18.5%  ●··▅▃▃▅▅▅███ beats 0/19   very easy · avg 87%     15%  blunt · at its level
 <a href="https://arxiv.org/html/2304.01373v2">WinoGrande (maker)</a>                   52.8%  ▄····●▆▂▄▆▆█ beats 3/19   easy · avg 88%         4.2%  too hard for it
 <a href="https://arxiv.org/html/2304.01373v2">ARC Challenge (maker)</a>                18.1%  ●··▁·▁▁·▁▂▁▂ beats 9/19   medium · avg 72%       1.0%  sharp · too hard for it
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   23.2%  ●▁▁▁▁▁▁▁▂█▅▁ beats 5/276  medium · avg 72%       0.3%  too hard for it · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   23.2%  ●▁▁▁▁▁▁▁▂█▅▁ beats 5/276  medium · avg 73%       0.3%  too hard for it · noisy
 </pre>
 
 </details>

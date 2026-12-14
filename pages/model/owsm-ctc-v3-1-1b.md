@@ -6,7 +6,7 @@
 
 ESPnet (CMU WAVLab) · released 2024-02 · 1.01B params · cc-by-4.0
 
-**score 49.6** ±4.2 · #106 of 166 · from 3 benchmark results across 2 sources
+**score 49.2** ±4.2 · #110 of 170 · from 3 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -22,9 +22,9 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 test                                result  vs the others in its run   difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    8.1%  ▁▁▁▃··▁▁▂●█▆ beats 34/86   avg 8.1%       59%  blunt
-<a href="https://arxiv.org/html/2506.00338v1">LibriSpeech test-other WER (maker)</a>    5.1%  ▁···▁▁▁▆●█▆▁ beats 23/56   avg 4.9%       26%  small run
-<a href="https://arxiv.org/html/2506.00338v1">LibriSpeech test-clean WER (maker)</a>    2.4%  ▁·▁·▁▁▁▁▃●█▆ beats 40/102  avg 2.3%      8.1%  blunt · small run
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    8.1%  ▁▁▁▃··▁▁▂●█▆ beats 34/86   avg 8.0%       58%  blunt
+<a href="https://arxiv.org/html/2506.00338v1">LibriSpeech test-other WER (maker)</a>    5.1%  ▁···▁▁▁▆●█▆▁ beats 23/57   avg 4.7%       27%  small run
+<a href="https://arxiv.org/html/2506.00338v1">LibriSpeech test-clean WER (maker)</a>    2.4%  ▁·▁·▁▁▁▂▅●▇▃ beats 40/103  avg 2.3%      8.2%  blunt · small run
 </pre>
 
 </details>
@@ -35,10 +35,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                            1   59% ▇▇▇▇▇▇▇
-<a name="first-party-espnet-owsm-v4-report"></a><a href="https://arxiv.org/html/2506.00338v1">OWSM v4 technical report (submitted / m…</a>        2   34% ▇▇▇▇
+<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                            1   58% ▇▇▇▇▇▇▇
+<a name="first-party-espnet-owsm-v4-report"></a><a href="https://arxiv.org/html/2506.00338v1">OWSM v4 technical report (submitted / m…</a>        2   35% ▇▇▇▇
 prior: pull toward the middle                        7% ▇
-weighted average                                   = 49.6
+weighted average                                   = 49.2
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt))</sub>

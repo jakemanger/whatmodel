@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 0.783B params · apache-2.0
 
-**score 31.4** ±1.1 · #681 of 760 · from 18 benchmark results across 11 sources
+**score 31.4** ±1.1 · #682 of 761 · from 18 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁●▃▅█▆▅█▄▂▁▁   #451 of 459*     19%      2
+math  ▁●▃▇▇▅█▄▂▁▁▁   #452 of 460*     19%      2
 </pre>
 
-<details><summary>math · #451 of 459 · 19% of its score</summary>
+<details><summary>math · #452 of 460 · 19% of its score</summary>
 
 Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -38,8 +38,8 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         45.1%  ▁···▁··▃●▅▅█ beats 4/18   easy · avg 75%          32%  several runs
 <a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 8.3%  █·▆▂▄●▂····▂ beats 10/12  easy · avg 71%          16%  sharp
 <a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               37.5%  ▂▂▂▂·●·▃▂█▃▃ beats 6/18   medium · avg 61%       6.1%  sharp
-<a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   12.3%  ▂··▂·●▄▄·███ beats 2/18   medium · avg 62%       4.7%  typical
-<a href="https://aclanthology.org/2023.findings-emnlp.504.pdf">POSQA general (yes/no) size quest…</a>   56.0%  █···█·····●█ beats 2/3    medium · avg 68%       4.0%  typical
+<a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   12.3%  ▂··▂·●▄▄·███ beats 2/18   medium · avg 62%       4.6%  typical
+<a href="https://aclanthology.org/2023.findings-emnlp.504.pdf">POSQA general (yes/no) size quest…</a>   56.0%  █···█·····●█ beats 2/3    medium · avg 68%       3.9%  typical
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS QuALITY (zero-shot ac…</a>   62.4%  ▃····▃·▃●█▅▅ beats 3/10   easy · avg 82%         3.5%  at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS Qasper (zero-shot F1)</a>    33.6%  ▂▂··▂·●··▂█▄ beats 3/10   medium · avg 56%       3.0%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.483.pdf">SciTab 3-class claim verification…</a>   32.6%  █···▄●·▄▄▄·▄ beats 3/7    medium · avg 52%       2.7%  blunt · at its level

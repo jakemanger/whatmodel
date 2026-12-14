@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-04 · closed weights
 
-**score 78.6** ±0.9 · #17 of 760 · from 6 benchmark results across 2 sources
+**score 78.5** ±0.9 · #18 of 761 · from 6 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▇▅▅▄▄●▁▁   #19 of 330*     11%      2
-math         ▁▁▃▅█▆▅█▄●▁▁   #18 of 459*     63%      2
+agent tasks  ▁▁▄██▅▆▄▄●▁▁   #20 of 331*     11%      2
+math         ▁▂▃▇▇▅█▄●▁▁▁   #19 of 460*     64%      2
 web search   ▁▁▁▅▄█▃●▁▁▁▁    #16 of 87*     11%      2
 </pre>
 
-<details><summary>agent tasks · #19 of 330 · 11% of its score</summary>
+<details><summary>agent tasks · #20 of 331 · 11% of its score</summary>
 
 Trails [Claude Fable 5](claude-fable-5.md), [Claude Mythos Preview (limited preview)](claude-mythos-preview.md) here, though they rank lower overall.
 
@@ -33,13 +33,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #18 of 459 · 63% of its score</summary>
+<details><summary>math · #19 of 460 · 64% of its score</summary>
 
 Beats [Claude Opus 5](claude-opus-5.md) here, though they rank higher overall. Trails [Claude Fable 5](claude-fable-5.md), [Claude Mythos Preview (limited preview)](claude-mythos-preview.md), [GPT-5.6 Sol](gpt-5-6-sol.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      78.0%  ▁▂▁▂█▆▃●▂▁▁▁ beats 69/84   very hard · avg 0.0%     40%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      78.0%  ▁▂▁▂█▆▃●▂▁▁▁ beats 69/84   very hard · avg 0.1%     41%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   87.7%  ▁··▁▁▂▄▄█▅●▃ beats 88/102  very hard · avg 1.4%     23%  sharp
 </pre>
 
@@ -76,7 +76,7 @@ source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        3   79% ▇▇▇▇▇▇▇▇▇
 <a name="first-party-openai-scores"></a><a href="https://openai.com/index/introducing-gpt-5-5">OpenAI vendor-reported benchmark scores…</a>        3   21% ▇▇▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 78.6
+weighted average                                   = 78.5
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

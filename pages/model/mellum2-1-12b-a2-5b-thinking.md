@@ -6,7 +6,7 @@
 
 JetBrains · released 2026-09 · 12.15B params (2.5B active) · apache-2.0
 
-**score 59.2** ±1.4 · #229 of 760 · from 11 benchmark results across 1 source · † no independently run results verified
+**score 59.2** ±1.4 · #230 of 761 · from 11 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█●▅▅▄▄▂▁▁    #178 of 330     34%      4
-coding          ▁▁▁▃▅▇█●▆▄▄▁    #185 of 484     41%      5
+agent tasks     ▁▁▄█●▅▆▄▄▂▁▁    #179 of 331     35%      4
+coding          ▁▁▁▃▆█●▆▅▃▁▁    #186 of 485     41%      5
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #178 of 411*    3.3%      1
 </pre>
 
-<details><summary>agent tasks · #178 of 330 · 34% of its score</summary>
+<details><summary>agent tasks · #179 of 331 · 35% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #185 of 484 · 41% of its score</summary>
+<details><summary>coding · #186 of 485 · 41% of its score</summary>
 
 Beats [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md), [Grok 4.1 Fast (Reasoning)](grok-4-1-fast-reasoning.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
@@ -65,7 +65,7 @@ test                                result  vs the others in its run    difficul
 
 <pre>
 test                  result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">GPQA Diamond (maker)</a>   64.6%  ▁▁▁▁▂▃▅●▆██▂ beats 134/365  hard · avg 45%     27%  sharp · at its level
+<a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">GPQA Diamond (maker)</a>   64.6%  ▁▁▁▁▂▃▅●▆██▂ beats 134/366  hard · avg 45%     27%  sharp · at its level
 <a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">MMLU-Redux (maker)</a>     87.8%  ▁▁▂▁▂▄▄●▆▇█▄ beats 31/71    easy · avg 80%    8.5%  typical
 <a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">GSM-Plus (maker)</a>       88.3%  ▁··▃▁▁·▃▁▄●▁ beats 15/17    easy · avg 84%    2.8%  blunt
 </pre>

@@ -6,7 +6,7 @@
 
 Google · released 2026-04 · 8B params (4.5B active) · apache-2.0
 
-**score 52.1** ±0.5 · #347 of 760 · from 77 benchmark results across 14 sources
+**score 52.0** ±0.5 · #349 of 761 · from 77 benchmark results across 14 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄●▇▅▅▄▄▂▁▁   #270 of 330     18%     15
-coding              ▁▁▁▃▅▇●▇▆▄▄▁   #297 of 484     16%     10
+agent tasks         ▁▁▄●█▅▆▄▄▂▁▁   #271 of 331     18%     15
+coding              ▁▁▁▃▆●▇▆▅▃▁▁   #298 of 485     16%     10
 chat &amp; writing      ▁▁▁▄●▄▆█▇▇█▄   #339 of 411    1.3%      2
-math                ▁▁▃▅●▆▅█▄▂▁▁   #290 of 459     24%      6
-vision &amp; documents  ▁▁▂▃▁●▄▂▅▇█▄   #122 of 158    5.3%      4
+math                ▁▂▃▇●▅█▄▂▁▁▁   #295 of 460     24%      6
+vision &amp; documents  ▁▁▂▃▁●▄▂▅▇█▄   #122 of 158    5.2%      4
 web search          ▅·●▅█·▃▃▃·▅▃    #13 of 15*    1.1%      2
 </pre>
 
-<details><summary>agent tasks · #270 of 330 · 18% of its score</summary>
+<details><summary>agent tasks · #271 of 331 · 18% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Sky-T1 32B Preview](sky-t1-32b-preview.md), [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3-VL 2B Instruct](qwen3-vl-2b-instruct.md) here, though they rank lower overall.
 
@@ -34,22 +34,22 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">τ²-bench Telecom (maker)</a>             18.4%  ▄····●··▄·▄▄ beats 1/5    very hard · avg 14%     1.9%  sharp · noisy · several runs
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SWE-bench Verified</a>                   15.0%  ▄··▄▄█··●·▄█ beats 5/8    hard · avg 17%          1.8%  sharp · noisy · several runs
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">Tau2 – airline (maker)</a>               52.0%  ▃·▃··●·····█ beats 2/5    medium · avg 43%        1.6%  at its level
-<a href="https://arxiv.org/html/2605.17281v2">ContractBench success rate (33 ob…</a>   17.2%  ▆··●▄▂▄▂▆▆█▄ beats 3/23   very hard · avg 14%     1.4%  sharp
+<a href="https://arxiv.org/html/2605.17281v2">ContractBench success rate (33 ob…</a>   17.2%  ▆··●▄▂▄▂▆▆█▄ beats 3/23   very hard · avg 15%     1.4%  sharp
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SWE-bench Pro (split unspecified)</a>     3.3%  █▂···●···▄·▂ beats 5/8    very hard · avg 7.4%    1.4%  sharp · noisy · several runs
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">Terminal-Bench Hard (maker)</a>           8.0%  ██··●·█·█··█ beats 2/5    very hard · avg 5.1%    1.2%  sharp · too hard for it
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">τ³-bench Banking</a>                      4.1%  ▂▂▂●█▆▄██▆█▂ beats 4/31   very hard · avg 4.2%    1.0%  blunt · too hard for it · several runs
 <a href="https://huggingface.co/google/gemma-4-31B-it/blob/842da3794eaa0b77d5f08bae87a17459d91ff475/README.md">τ²-bench aggregate (maker)</a>           42.2%  ▄·▄··●····█▄ beats 2/5    medium · avg 36%        1.0%  at its level
 <a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">Terminal-Bench 2.1</a>                    3.4%  ▁·●·▁▁▄▃▆█▇█ beats 1/81   very hard · avg 6.8%    0.9%  sharp
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">BrowseComp-ZH</a>                         7.0%  ▄▄·●▄▄·█···█ beats 2/8    very hard · avg 13%     0.8%  noisy
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">BrowseComp-ZH</a>                         7.0%  ▄▄·●▄▄·█···█ beats 2/8    very hard · avg 14%     0.8%  noisy
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">Tau2 – retail (maker)</a>                67.1%  ▄····▄··●·▄█ beats 2/5    medium · avg 42%        0.5%  at its level · noisy
-<a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">τ³-bench</a>                             10.1%  ▃·▃·●·▃··▃·▃ beats 4/7    very hard · avg 13%     0.4%  typical
+<a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">τ³-bench</a>                             10.1%  ▃·▃·●·▃··▃·▃ beats 4/7    very hard · avg 14%     0.4%  typical
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">BrowseComp</a>                            8.3%  ▅···●·▃···▃▃ beats 2/7    very hard · avg 12%     0.4%  noisy
 <a href="https://arxiv.org/html/2606.11070v1">T1-Bench multi-domain conversatio…</a>   35.6%  ▂▂··▂·▂·▂▂●▄ beats 9/11   hard · avg 25%          0.0%  blunt · at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>coding · #297 of 484 · 16% of its score</summary>
+<details><summary>coding · #298 of 485 · 16% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [Mistral NeMo Instruct (2407)](mistral-nemo-instruct-2407.md), [Phi-3 Medium 128K Instruct](phi-3-medium-128k-instruct.md) here, though they rank lower overall.
 
@@ -61,7 +61,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LiveCodeBench Pro 2025Q2 (Easy)</a>      45.8%  ▄···█▄··●█▄▄ beats 4/8      hard · avg 34%          1.5%  at its level
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SWE-bench Pro (split unspecified)</a>     3.3%  █▂···●···▄·▂ beats 5/8      very hard · avg 7.4%    1.4%  sharp · noisy · several runs
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">SciCode (maker)</a>                      24.0%  █●·······▄▄▄ beats 2/5      hard · avg 22%          1.0%  typical
-<a href="https://arxiv.org/html/2607.02770v1#S2.T5">LiveCodeBench v6 (Feb–May 2025) (…</a>   52.0%  ▄··▄·●···▄·█ beats 2/5      medium · avg 44%        0.9%  at its level
+<a href="https://arxiv.org/html/2607.02770v1#S2.T5">LiveCodeBench v6 (Feb–May 2025) (…</a>   52.0%  ▄··▄·●···▄·█ beats 2/5      medium · avg 45%        0.9%  at its level
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LiveCodeBench Pro 2025Q2 (Medium)</a>     1.8%  █···●··▄▂··▂ beats 4/8      very hard · avg 2.2%    0.9%  sharp · too hard for it · noisy
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">SciCode (level unspecified)</a>          27.5%  █·····███●██ beats 4/6      hard · avg 17%          0.7%  typical
 <a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">MBPP+</a>                                70.9%  ▁··▁▁▂▄█●▅▁▁ beats 89/128   easy · avg 66%          0.7%  at its level
@@ -81,9 +81,9 @@ test                              result  vs the others in its run  difficulty  
 
 </details>
 
-<details><summary>math · #290 of 459 · 24% of its score</summary>
+<details><summary>math · #295 of 460 · 24% of its score</summary>
 
-Beats [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Llama 3.1 405B Instruct](llama-3-1-405b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
+Beats [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-2-8b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
 
 <pre>
 test                 result  vs the others in its run  difficulty           counts  why
@@ -92,12 +92,12 @@ test                 result  vs the others in its run  difficulty           coun
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">AIME 2026</a>             45.0%  ▄·▄●·▄▄···█▄ beats 2/8    medium · avg 50%       4.3%  sharp · at its level · several runs
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">IMO-AnswerBench</a>       26.9%  ▄●···▄·▄··█▄ beats 1/6    hard · avg 34%         2.2%  at its level
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">MATH-500</a>              88.2%  █●▄▄▄··▄···▄ beats 2/8    very easy · avg 89%    1.9%  typical
-<a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>   59.5%  ██·●·····███ beats 2/5    medium · avg 54%       1.4%  at its level
+<a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>   59.5%  ██·●·····███ beats 2/5    medium · avg 55%       1.4%  at its level
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #122 of 158 · 5.3% of its score</summary>
+<details><summary>vision &amp; documents · #122 of 158 · 5.2% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Pixtral Large (2411)](pixtral-large.md) here, though they rank higher overall.
 
@@ -105,7 +105,7 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4 
 test                        result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">MMMU Pro (maker)</a>             52.6%  ██·●····█·██ beats 2/5    medium · avg 49%    1.8%  at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">InfographicVQA (maker)</a>       70.0%  ▄●·······█·▄ beats 1/5    easy · avg 71%      1.5%  at its level
-<a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>          59.5%  ██·●·····███ beats 2/5    medium · avg 54%    1.4%  at its level
+<a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>          59.5%  ██·●·····███ beats 2/5    medium · avg 55%    1.4%  at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">OmniDocBench 1.5 ↓ (maker)</a>   18.1%  █·█·····●███ beats 2/5    avg 30%             0.6%  blunt
 </pre>
 
@@ -117,7 +117,7 @@ Beats [Nemotron 3 Nano 4B](nemotron-3-nano-4b.md) here, though they rank higher 
 
 <pre>
 test           result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">BrowseComp-ZH</a>    7.0%  ▄▄·●▄▄·█···█ beats 2/8    very hard · avg 13%    0.8%  noisy
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">BrowseComp-ZH</a>    7.0%  ▄▄·●▄▄·█···█ beats 2/8    very hard · avg 14%    0.8%  noisy
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">BrowseComp</a>       8.3%  ▅···●·▃···▃▃ beats 2/7    very hard · avg 12%    0.4%  noisy
 </pre>
 
@@ -130,14 +130,14 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">GPQA Diamond (maker)</a>                 58.6%  █···●·····▄█ beats 2/5    hard · avg 45%          7.1%  sharp · at its level · several runs
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">MMLU-Pro</a>                             68.3%  ▂··▂█·●▂···▂ beats 6/8    medium · avg 62%        4.1%  at its level · several runs
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">MMLU-Redux</a>                           83.7%  ▂···█··●▂··▂ beats 6/8    easy · avg 80%          3.1%  several runs
-<a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">GPQA (subset unspecified)</a>            54.5%  █···●···▅·▃▃ beats 3/7    hard · avg 45%          2.4%  sharp · at its level
+<a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">GPQA (subset unspecified)</a>            54.5%  █···●···▅·▃▃ beats 3/7    hard · avg 46%          2.4%  sharp · at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">MMMLU (maker)</a>                        76.6%  ██··●···█·██ beats 2/5    medium · avg 70%        2.0%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   81.5%  ▂·▂▂·●·▃▃·█▃ beats 3/14   easy · avg 81%          2.0%  typical
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">Humanity's Last Exam</a>                  3.9%  ▄▄·●··▄·▄·▄█ beats 2/7    very hard · avg 3.9%    1.9%  too hard for it
-<a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   39.2%  ▁▁▁▁▁▂▂▃▄▆●▃ beats 65/97  hard · avg 32%          1.7%  blunt · at its level
+<a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   39.2%  ▁▁▁▁▁▂▂▃▄▆●▃ beats 65/97  hard · avg 32%          1.8%  blunt · at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">MedXPertQA MM (maker)</a>                28.7%  ▂···▃·●··▆▂█ beats 5/15   very hard · avg 31%     1.5%  sharp
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">IFBench (aggregation unspecified)</a>    28.3%  ●····▃▃·█·▃▃ beats 1/8    medium · avg 40%        1.5%  at its level · several runs
-<a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   59.0%  ▂▄▂▃█▄●▆▃▅▂▂ beats 48/81  medium · avg 57%        1.3%  blunt · at its level
+<a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   59.0%  ▂▄▂▃█▄●▆▃▅▂▂ beats 48/81  medium · avg 57%        1.4%  blunt · at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">IFBench (maker)</a>                      44.0%  ▄▄·●······▄█ beats 2/5    medium · avg 42%        1.3%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), val…</a>   70.0%  ▂··▂▂·▂●▆█·▄ beats 4/15   medium · avg 64%        1.2%  at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">MRCR v2 8-needle, 128k (maker)</a>       25.4%  ▄▄·●···█···▄ beats 2/5    hard · avg 23%          1.1%  at its level
@@ -146,10 +146,10 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2609.05395v1">KOPA-Bench (pass@1)</a>                  18.6%  ▄·●··▄··█▄·█ beats 2/8    very hard · avg 14%     0.9%  typical
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">Big Bench Extra Hard micro avg (m…</a>   33.1%  █··●···▄·▄·▄ beats 2/5    hard · avg 29%          0.9%  at its level
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LongBench v2</a>                         42.7%  ▃······▅▅▃·● beats 6/8    very hard · avg 33%     0.8%  typical
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">Multi-IF (aggregation unspecified)</a>   45.9%  ▄●···▄·▄·▄██ beats 1/8    medium · avg 60%        0.7%  at its level · several runs
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">Multi-IF (aggregation unspecified)</a>   45.9%  ▄●···▄·▄·▄██ beats 1/8    medium · avg 61%        0.7%  at its level · several runs
 <a href="https://huggingface.co/LiquidAI/LFM2.5-2.6B/blob/654f9463ce32b05d0429d76fe1f580b27d4c1ac0/README.md#benchmarks">Claw-Eval average score</a>              58.0%  ▄·●··█▄▄▄▄▄▄ beats 1/9    medium · avg 54%        0.6%  blunt · at its level
 <a href="https://arxiv.org/html/2609.05395v1">BFCL multi-turn (version not stat…</a>   20.8%  ●▄···▄·▄█▄▄▄ beats 0/8    hard · avg 27%          0.6%  at its level
-<a href="https://arxiv.org/html/2609.00654v1">NTCIR SciClaimEval Subtask 1 pair…</a>   52.6%  ▃●···▃·▃▃█·▃ beats 1/8    medium · avg 45%        0.5%  blunt · at its level
+<a href="https://arxiv.org/html/2609.00654v1">NTCIR SciClaimEval Subtask 1 pair…</a>   52.6%  ▃●···▃·▃▃█·▃ beats 1/8    medium · avg 46%        0.5%  blunt · at its level
 <a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">GSM-Plus</a>                             87.4%  ▁··▃▁▁·▃▁▄●▁ beats 12/17  easy · avg 84%          0.5%  blunt
 </pre>
 
@@ -176,7 +176,7 @@ source                                    results  share of the score
 <a name="card-liquidai-lfm2-5-8b-a1b"></a><a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">LiquidAI/LFM2.5-8B-A1B model card</a>               1    0% ▇
 <a name="paper-2606.11070v1-t1-bench"></a><a href="https://arxiv.org/html/2606.11070v1">T1-Bench: Benchmarking Multi-Scenario A…</a>        1    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 52.1
+weighted average                                   = 52.0
 </pre>
 
 <sub>Licences: openbmb/MiniCPM5-2B model card ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · Gemma Team ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · JetBrains/Mellum2.1-12B-A2.5B-Thinking model card ([Apache-2.0](https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md)) · XHToken/Spark-X2.5-4B model card ([Apache-2.0](https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md)) · LiquidAI/LFM2.5-2.6B model card ([LFM Open License v1.0](https://huggingface.co/LiquidAI/LFM2.5-2.6B/blob/654f9463ce32b05d0429d76fe1f580b27d4c1ac0/LICENSE)) · EuroEval leaderboards ([MIT](https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/LICENSE)) · BRIDGE Medical Leaderboard ([MIT](../../licenses/bridge-medical-leaderboard-MIT.txt)) · Multi-Step Tool-Calling over Korean Open Public APIs: A Benchmark and a Data-Synthesis Recipe ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · ContractBench: Can LLM Agents Preserve Observation Contracts? ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Open Persian LLM Leaderboard v2 ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · google/gemma-4-31B-it model card ([Apache-2.0](../../licenses/google--gemma-4-31B-it.txt)) · SciTrue: Reliable Scientific Claim Validation with Frontier and Open Language Models at the NTCIR SciClaimEval Task ([CC BY 4.0](../../licenses/paper-2609.00654v1-CC-BY-4.0.txt)) · LiquidAI/LFM2.5-8B-A1B model card ([LFM Open License v1.0](../../licenses/cards-gap-NOTICE.txt)) · T1-Bench: Benchmarking Multi-Scenario Agents in Real-World Domains ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

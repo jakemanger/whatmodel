@@ -6,7 +6,7 @@
 
 Inception (G42) · released 2024-08 · 7B params · apache-2.0
 
-**score 41.9** ±3.8 · #740 of 993 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 41.9** ±3.8 · #743 of 996 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

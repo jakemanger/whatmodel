@@ -6,7 +6,7 @@
 
 Ai2 · released 2024-09 · 8.02B params · apache-2.0
 
-**score 41.3** ±1.4 · #564 of 760 · from 21 benchmark results across 5 sources
+**score 41.2** ±1.4 · #567 of 761 · from 21 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,23 +16,23 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-coding              ▁●▁▃▅▇█▇▆▄▄▁   #478 of 484*    5.3%      1
-math                ▁▁●▅█▆▅█▄▂▁▁    #428 of 459     15%      2
+coding              ▁●▁▃▆█▇▆▅▃▁▁   #480 of 485*    5.3%      1
+math                ▁▂●▇▇▅█▄▂▁▁▁    #429 of 460     15%      2
 vision &amp; documents  ▁▁●▃▁▃▄▂▅▇█▄    #148 of 158     74%     14
 </pre>
 
-<details><summary>coding · #478 of 484 · 5.3% of its score</summary>
+<details><summary>coding · #480 of 485 · 5.3% of its score</summary>
 
-Trails [Phi-1 (1.3B)](phi-1.md), [Pythia 6.9B](pythia-6-9b.md), [GPT-J 6B](gpt-j-6b.md) here, though they rank lower overall.
+Trails [GPT-Neo 2.7B](gpt-neo-2-7b.md), [Phi-1 (1.3B)](phi-1.md), [Pythia 6.9B](pythia-6-9b.md) here, though they rank lower overall.
 
 <pre>
 test       result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2410.07073v2#S3.T3">HumanEval</a>    3.7%  ▁▁●▁▂▂▆▆█▅▂▁ beats 8/210  easy · avg 68%    5.3%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2410.07073v2#S3.T3">HumanEval</a>    3.7%  ▁▁●▁▂▂▆▆█▅▂▁ beats 8/210  easy · avg 69%    5.3%  sharp · at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>math · #428 of 459 · 15% of its score</summary>
+<details><summary>math · #429 of 460 · 15% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -56,7 +56,7 @@ test                                                         result  vs the othe
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">VQAv2 (val)</a>                                                   57.1%  ●···█▃··▅▃▃▃ beats 0/9    easy · avg 73%              6.9%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2504.07072v2">Kaleidoscope (in-language multimo…</a>                            32.9%  ●·█···█·█·██ beats 0/5    medium · avg 47%            6.8%  at its level
 <a href="https://arxiv.org/html/2601.10611v4#S4.T6">InfographicVQA (maker)</a>                                        72.6%  ▃·▃▅●▃▃▃▃▃▃▃ beats 6/13   easy · avg 79%              6.5%  at its level · small run
-<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MM-MT-Bench (Mistral, GPT-4o judg…</a>  3.7200 MM-MT-Bench score (1-10)  ●··▃·█·▃▃··▅ beats 1/9    avg 5.682 MM-MT-Bench s…    6.0%  sharp · noisy
+<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MM-MT-Bench (Mistral, GPT-4o judg…</a>  3.7200 MM-MT-Bench score (1-10)  ●··▃·█·▃▃··▅ beats 1/9    avg 5.691 MM-MT-Bench s…    6.0%  sharp · noisy
 <a href="https://arxiv.org/html/2601.10611v4#S4.T6">CountBench (maker)</a>                                            88.5%  ▂▂▃▂▂▅●▃▃·▅█ beats 9/22   very easy · avg 92%         5.8%  small run
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">ChartQA</a>                                                       27.0%  ▄·●▄▄··▄▄▄▄█ beats 1/9    easy · avg 83%              2.9%  blunt · small run · several runs
 <a href="https://arxiv.org/html/2601.10611v4#S4.T6">DocVQA (maker)</a>                                                92.2%  ▁··▃▁▁●▇█▇▄▅ beats 5/28   very easy · avg 93%         2.8%  blunt · small run
@@ -89,7 +89,7 @@ source                                    results  share of the score
 <a name="paper-2504.07072v2-kaleidoscope"></a><a href="https://arxiv.org/html/2504.07072v2">Kaleidoscope: In-language Exams for Mas…</a>        1    7% ▇
 <a name="molmo-card-human-elo"></a><a href="https://huggingface.co/allenai/Molmo-72B-0924/blob/ab586dd9640de059566975b8e5bcd0c6fdc73956/README.md#evaluations">Ai2 Molmo-72B-0924 model card: Human Pr…</a>        1    2% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 41.3
+weighted average                                   = 41.2
 </pre>
 
 <sub>Licences: Pixtral 12B ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/)) · Molmo2: Open Weights and Data for Vision-Language Models with Video Understanding and Grounding ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Kaleidoscope: In-language Exams for Massively Multilingual Vision Evaluation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Ai2 Molmo-72B-0924 model card: Human Preference Elo Rating column ([Apache-2.0](https://huggingface.co/allenai/Molmo-72B-0924/blob/ab586dd9640de059566975b8e5bcd0c6fdc73956/README.md))</sub>

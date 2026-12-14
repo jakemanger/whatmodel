@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 62.5B params · proprietary
 
-**score 41.9** ±2.1 · comparison only: no current run option verified · from 7 benchmark results across 1 source · † no independently run results verified
+**score 41.9** ±2.0 · comparison only: no current run option verified · from 7 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

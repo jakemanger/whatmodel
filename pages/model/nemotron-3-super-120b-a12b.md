@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-03 · 120.6B params (12.7B active) · nvidia-open-model
 
-**score 62.9** ±0.8 · #179 of 760 · from 26 benchmark results across 5 sources
+**score 62.9** ±0.8 · #179 of 761 · from 26 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others            rank  counts  tests
-agent tasks     ▁▁▄█▇●▅▄▄▂▁▁      #160 of 330     25%     10
-coding          ▁▁▁▃▅▇█▇●▄▄▁      #141 of 484     17%      7
+agent tasks     ▁▁▄██●▆▄▄▂▁▁      #161 of 331     25%     10
+coding          ▁▁▁▃▆█▇●▅▃▁▁      #142 of 485     17%      7
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄     #163 of 411*    5.7%      1
-math            ▁▁▃▅█▆▅●▄▂▁▁      #159 of 459     34%      7
+math            ▁▂▃▇▇▅●▄▂▁▁▁      #160 of 460     34%      7
 web search                     not ranked yet       —      2
 </pre>
 
-<details><summary>agent tasks · #160 of 330 · 25% of its score</summary>
+<details><summary>agent tasks · #161 of 331 · 25% of its score</summary>
 
-Beats [Gemini 2.5 Pro](gemini-2-5-pro.md), [DeepSeek V3.2 Exp](deepseek-v3-2-exp.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
+Beats [Gemini 2.5 Pro](gemini-2-5-pro.md), [DeepSeek V3.2 Exp](deepseek-v3-2-exp.md), [o4-mini](o4-mini.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
@@ -43,7 +43,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #141 of 484 · 17% of its score</summary>
+<details><summary>coding · #142 of 485 · 17% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Solar Pro 4](solar-pro-4.md) here, though they rank lower overall.
 
@@ -52,7 +52,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">SWE-bench Verified (maker)</a>           59.5%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 57/149  hard · avg 23%          5.5%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2603.19220v2">LiveCodeBench Pro 2025Q2 (Medium)…</a>   23.2%  ▆··▅▂▆█▂▃●▃▂ beats 20/23   very hard · avg 3.8%    4.7%  sharp
 <a href="https://arxiv.org/html/2603.19220v2">LiveCodeBench Pro 2025Q2 (Easy) (…</a>   81.7%  ▁··▄·▄▇█·●▁▁ beats 19/21   medium · avg 49%        2.7%  typical
-<a href="https://arxiv.org/html/2603.19220v2">SciCode (level unspecified) (make…</a>   42.1%  ▁····▃▃▄▅█●▄ beats 33/45   hard · avg 19%          2.0%  at its level · small run
+<a href="https://arxiv.org/html/2603.19220v2">SciCode (level unspecified) (make…</a>   42.1%  ▁····▃▃▄▅█●▄ beats 33/45   hard · avg 20%          2.0%  at its level · small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">SciCode subproblems (maker)</a>          42.3%  ▂···▂▂·▂●▄█▄ beats 6/14    hard · avg 22%          1.8%  at its level · small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16/blob/2dc98e2afe4face0e4ce40972a915c45368bd34a/README.md">SWE-bench Multilingual (maker)</a>       45.8%  ▁··▂▂●▆█▃▂▁▁ beats 11/69   hard · avg 18%             —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">LiveCodeBench v5 (Jul–Dec 2024) (…</a>   82.1%  █··········● beats 1/1                                —  not counted yet: no other model in the …
@@ -62,7 +62,7 @@ test                                result  vs the others in its run   difficult
 
 <details><summary>chat &amp; writing · #163 of 411 · 5.7% of its score</summary>
 
-Beats [INTELLECT-3](intellect-3.md), [MiniMax-M2](minimax-m2.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
+Beats [INTELLECT-3](intellect-3.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
@@ -71,19 +71,19 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #159 of 459 · 34% of its score</summary>
+<details><summary>math · #160 of 460 · 34% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3 32B Think](olmo-3-32b-think.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md) here, though they rank lower overall.
 
 <pre>
-test                                result  vs the others in its run  difficulty             counts  why
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">AIME 2025 (maker)</a>                    92.2%  ▄▄·····▄▄··● beats 5/5    medium · avg 64%         7.2%  sharp · several runs
-<a href="https://huggingface.co/datasets/MathArena/arxivmath-0226_outputs/blob/92e08f2fb94f5fd7fdbf02b335f5ce6ff9a589a8/data/train-00000-of-00001.parquet">MathArena ArXivMath February 2026…</a>   30.5%  ▁▁▁▁●▇▄▃▁▃·▃ beats 5/24   very hard · avg 10.0%    6.5%  at its level
-<a href="https://huggingface.co/datasets/MathArena/arxivmath-0126_outputs/blob/306b8e8d1e91c40beb6b2b003adb89e7951bd204/data/train-00000-of-00001.parquet">MathArena ArXivMath January 2026 …</a>   48.9%  ▂··▄▂●█▆▆▄▄█ beats 4/23   hard · avg 24%           5.7%  at its level
-<a href="https://arxiv.org/html/2603.19220v2">IMO-AnswerBench (maker)</a>              77.2%  ▁▁·▁▁▁▄●█▄▄▃ beats 19/46  medium · avg 44%         4.1%  typical
-<a href="https://arxiv.org/html/2603.19220v2">AIME 2026 (maker)</a>                    89.8%  ▁▁▁▁▂▁●▇█▂·▁ beats 24/62  easy · avg 67%           3.9%  sharp
-<a href="https://huggingface.co/datasets/MathArena/arxivmath-1225_outputs/blob/6e427c4860254adc93ee95ebd37dc2b6c6028b4a/data/train-00000-of-00001.parquet">MathArena ArXivMath December 2025…</a>   33.8%  ▃·●▃█▁·▄·▁▁▁ beats 3/18   hard · avg 20%           3.8%  at its level
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">HMMT February 2025 (maker)</a>           94.2%  ▁▁▁▂▁▅▅▂█●▁▃ beats 25/32  easy · avg 76%           2.7%  maxed out · small run
+test                                result  vs the others in its run  difficulty           counts  why
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">AIME 2025 (maker)</a>                    92.2%  ▄▄·····▄▄··● beats 5/5    medium · avg 65%       7.2%  sharp · several runs
+<a href="https://huggingface.co/datasets/MathArena/arxivmath-0226_outputs/blob/92e08f2fb94f5fd7fdbf02b335f5ce6ff9a589a8/data/train-00000-of-00001.parquet">MathArena ArXivMath February 2026…</a>   30.5%  ▁▁▁▁●▇▄▃▁▃·▃ beats 5/24   very hard · avg 10%    6.4%  at its level
+<a href="https://huggingface.co/datasets/MathArena/arxivmath-0126_outputs/blob/306b8e8d1e91c40beb6b2b003adb89e7951bd204/data/train-00000-of-00001.parquet">MathArena ArXivMath January 2026 …</a>   48.9%  ▂··▄▂●█▆▆▄▄█ beats 4/23   hard · avg 24%         5.7%  at its level
+<a href="https://arxiv.org/html/2603.19220v2">IMO-AnswerBench (maker)</a>              77.2%  ▁▁·▁▁▁▄●█▄▄▃ beats 19/46  medium · avg 45%       4.1%  typical
+<a href="https://arxiv.org/html/2603.19220v2">AIME 2026 (maker)</a>                    89.8%  ▁▁▁▁▂▁●▇█▂·▁ beats 24/62  easy · avg 67%         3.9%  sharp
+<a href="https://huggingface.co/datasets/MathArena/arxivmath-1225_outputs/blob/6e427c4860254adc93ee95ebd37dc2b6c6028b4a/data/train-00000-of-00001.parquet">MathArena ArXivMath December 2025…</a>   33.8%  ▃·●▃█▁·▄·▁▁▁ beats 3/18   hard · avg 20%         3.7%  at its level
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">HMMT February 2025 (maker)</a>           94.2%  ▁▁▁▂▁▅▅▂█●▁▃ beats 25/32  easy · avg 76%         2.7%  maxed out · small run
 </pre>
 
 </details>
@@ -103,10 +103,10 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                               result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">GPQA (subset unspecified) (maker)</a>   80.5%  ▄·▄··▄·▄···● beats 5/5      hard · avg 49%           10%  sharp · at its level
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">Humanity's Last Exam (maker)</a>        18.5%  ▁▁▁▄▆●▅█▆▂▂▁ beats 51/120   very hard · avg 5.5%    3.7%  small run
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">MMLU-Pro (maker)</a>                    83.8%  ▁▁·▁▁▁▃▂▄▅●▁ beats 171/202  medium · avg 59%        2.5%  small run
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">Humanity's Last Exam (maker)</a>        18.5%  ▁▁▁▄▆●▅█▆▂▂▁ beats 51/120   very hard · avg 5.6%    3.7%  small run
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">MMLU-Pro (maker)</a>                    83.8%  ▁▁·▁▁▁▃▂▄▅●▁ beats 171/202  medium · avg 60%        2.5%  small run
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">WideSearch corrected dataset</a>        19.5%  ●······▃▃▃█▃ beats 0/7      hard · avg 24%          1.9%  at its level · noisy
-<a href="https://arxiv.org/html/2603.19220v2">MultiChallenge (maker)</a>              55.2%  ▁·▁·▂▅█▃●▃█▆ beats 22/38    hard · avg 28%          1.9%  at its level · small run
+<a href="https://arxiv.org/html/2603.19220v2">MultiChallenge (maker)</a>              55.2%  ▁·▁·▂▅█▃●▃█▆ beats 22/38    hard · avg 29%          1.9%  at its level · small run
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">SkillsBench 87-task subset</a>          20.3%  ▄··●▄▄···█·█ beats 1/7      very hard · avg 10%     1.6%  at its level
 <a href="https://arxiv.org/html/2603.19220v2">MMLU-ProX (maker)</a>                   79.4%  ▁·▁▁▁▂▁▃▃●▅▄ beats 22/36    medium · avg 55%        1.5%  at its level · small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">IFBench prompt-level (maker)</a>        73.4%  ▄·····▄█●▄▄▄ beats 4/8      medium · avg 57%        1.1%  small run

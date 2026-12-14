@@ -4,13 +4,41 @@
 
 # Cohere Transcribe 2 Nano
 
-Cohere · released 2026-12
+Cohere · released 2026-12 · 0.456B params · apache-2.0
 
-Cohere Transcribe 2 Nano, model id cohere-transcribe-2.0-nano, released alongside cohere-transcribe-2.0 (2026-12-07).
+**score 66.9** ±7.2 · #10 of 170 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
-[Model and usage documentation](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano)
+Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
-No reviewed benchmark results yet. This catalogue entry has no score or rank.
+## What it's good at
+
+<sub>● marks Cohere Transcribe 2 Nano among every model on that task or test, worst to best.</sub>
+
+<pre>
+
+</pre>
+
+<details><summary>other tests (1)</summary>
+
+<pre>
+test                                result  vs the others in its run  difficulty  counts  why
+<a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py">Open Universal Arabic ASR Leaderb…</a>   22.3%  ▃▁▄▅█▄▁▄▁·●▃ beats 25/27  avg 39%        80%  blunt
+</pre>
+
+</details>
+
+## How the score was worked out
+
+Each result implies a score on its own, after adjusting for how hard that test is and who ran it. The model's score is their weighted average, with a small pull toward the middle for thinly tested models. Each test's weight is its *counts* column above; here it is added up by who ran the tests. [Method](../method.md)
+
+<pre>
+source                                 results  share of the score
+<a name="speech-stt-arabic-oual-elm-apache"></a><a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py">Open Universal Arabic ASR Leaderboard</a>        1   80% ▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle                    20% ▇▇
+weighted average                                = 66.9
+</pre>
+
+<sub>Licences: Open Universal Arabic ASR Leaderboard ([Apache-2.0](../../licenses/speech-stt-arabic-oual-elm-apache.txt))</sub>
 
 ## How to run it
 
@@ -24,4 +52,4 @@ No reviewed benchmark results yet. This catalogue entry has no score or rank.
 
 Model repository and documentation: [huggingface.co/CohereLabs](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano)
 
-[Sources and licences](../method.md#sources) · [raw data](../../data/results.json) · [interactive version](https://whatmodel.sh/model/cohere-transcribe-2-0-nano)
+[interactive version](https://whatmodel.sh/model/cohere-transcribe-2-0-nano) · [JSON](https://whatmodel.sh/api?format=json&all=1)

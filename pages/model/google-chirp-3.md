@@ -6,7 +6,7 @@
 
 Google · released 2025-03 · proprietary
 
-**score 60.6** ±1.7 · #29 of 166 · from 15 benchmark results across 10 sources
+**score 60.2** ±1.7 · #34 of 170 · from 15 benchmark results across 10 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 <pre>
 task                    vs the others        rank  counts  tests
 long-form transcripti…  ▁▁▄▁·▁▂●▄▁▁▁   #14 of 27*     10%      1
-multilingual transcri…  ▂··▃▄█▆▅▄●·▂    #4 of 36*    4.4%      1
+multilingual transcri…  ▂··▅▂▆█▆▄●▂▁    #5 of 38*    4.4%      1
 </pre>
 
 <details><summary>long-form transcription · #14 of 27 · 10% of its score</summary>
@@ -31,13 +31,13 @@ test                            result  vs the others in its run  difficulty  co
 
 </details>
 
-<details><summary>multilingual transcription · #4 of 36 · 4.4% of its score</summary>
+<details><summary>multilingual transcription · #5 of 38 · 4.4% of its score</summary>
 
-Beats [Cohere Transcribe Arabic (07-2026)](cohere-transcribe-arabic-07-2026.md), [Cohere Transcribe (03-2026)](cohere-transcribe-03-2026.md), [Nova-3](deepgram-nova-3.md) here, though they rank higher overall. Trails [SeamlessM4T v2 Large](seamless-m4t-v2-large.md) here, though they rank lower overall.
+Beats [Cohere Transcribe 2](cohere-transcribe-2-0.md), [Jais-ASR](jais-asr.md), [Cohere Transcribe Arabic (07-2026)](cohere-transcribe-arabic-07-2026.md) here, though they rank higher overall. Trails [SeamlessM4T v2 Large](seamless-m4t-v2-large.md), [Voxtral Small 24B (2507)](voxtral-small-24b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2609.32082v1">mu-bench voice-agent caller utter…</a>   11.9%  █·····▄····● beats 3/3    avg 39%       4.4%  typical
+<a href="https://arxiv.org/html/2609.32082v1">mu-bench voice-agent caller utter…</a>   11.9%  █·····▄····● beats 3/3    avg 38%       4.4%  typical
 </pre>
 
 </details>
@@ -46,19 +46,19 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · Parliamen…</a>   28.2%  ▂▂····▂·●·▃█ beats 3/12   avg 51%            17%  sharp
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    6.6%  ▁▁▁▃··▁▁▂█●▆ beats 67/86  avg 8.1%           10%  blunt
-<a href="https://arxiv.org/html/2607.14846v1/avg_wer_bar_top10.svg">RW-Voice-EQ ASR · 4 real-world En…</a>    8.7%  █▃▃●▃···▃··▃ beats 6/9    avg 15%           8.2%  typical
-<a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench · batch canonical …</a>   88.8%  ▄···▄··▄●▄·█ beats 3/6    easy · avg 77%    8.1%  typical
-<a href="https://arxiv.org/html/2606.28884v1">GigaSpeechBench · 7 Arabic dialec…</a>   38.2%  █··█·██··█·● beats 5/5    avg 78%           6.1%  typical
+<a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · Parliamen…</a>   28.2%  ▂▂····▂·●·▃█ beats 3/12   avg 48%            16%  sharp
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    6.6%  ▁▁▁▃··▁▁▂█●▆ beats 67/86  avg 8.0%           10%  blunt
+<a href="https://arxiv.org/html/2607.14846v1/avg_wer_bar_top10.svg">RW-Voice-EQ ASR · 4 real-world En…</a>    8.7%  █▃▃●▃···▃··▃ beats 6/9    avg 14%           8.1%  typical
+<a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench · batch canonical …</a>   88.8%  ▄···▄··▄●▄·█ beats 3/6    easy · avg 78%    8.1%  typical
+<a href="https://arxiv.org/html/2606.28884v1">GigaSpeechBench · 7 Arabic dialec…</a>   38.2%  █··█·██··█·● beats 5/5    avg 75%           6.1%  typical
 <a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench · batch WER (300 E…</a>    5.8%  ▄·▄·▄·▄●···▄ beats 5/6    avg 12%           5.7%  typical
 <a href="https://arxiv.org/html/2606.28884v1">GigaSpeechBench · 12 English doma…</a>   14.7%  ▄·······▄·●▄ beats 2/4    avg 27%           5.1%  typical
-<a href="https://arxiv.org/pdf/2605.19069v3">Perle code-switching benchmark · …</a>   39.4%  ●··········▄ beats 0/2    avg 54%           4.9%  small run
-<a href="https://arxiv.org/html/2608.24916v1">BOTNOI report · FLEURS Thai CER</a>      10.3%  ●··█·······█ beats 0/2    avg 17%           4.8%  small run
-<a href="https://arxiv.org/html/2606.28884v1">GigaSpeechBench · 6 English accen…</a>   17.2%  ▄······▄··●█ beats 2/4    avg 35%           4.3%  typical
-<a href="https://huggingface.co/datasets/koedesk/stt-bench/blob/c97de119c0511900d559bde5024c2fdc31be0b2c/scores.json">koedesk FLEURS first-200 · 9-lang…</a>    4.2%  ▄····▄···●▄█ beats 2/6    avg 7.7%          4.2%  typical
-<a href="https://arxiv.org/html/2608.24916v1">BOTNOI Thai telephony · CER</a>          13.4%  █·······█··● beats 2/2    avg 51%           4.0%  small run
-<a href="https://huggingface.co/spaces/Quran-Lab/quranic-asr-leaderboard/blob/47d9dd9840ed6897c2c305e4319d16f13360dea0/results.json">Quranic ASR Leaderboard · held-ou…</a>   10.3%  ▃·▅·▅▃▃·▃▃▃● beats 11/12  avg 24%           1.9%  blunt
+<a href="https://arxiv.org/pdf/2605.19069v3">Perle code-switching benchmark · …</a>   39.4%  ●··········▄ beats 0/2    avg 53%           4.9%  small run
+<a href="https://arxiv.org/html/2608.24916v1">BOTNOI report · FLEURS Thai CER</a>      10.3%  ●··█·······█ beats 0/2    avg 16%           4.7%  small run
+<a href="https://arxiv.org/html/2606.28884v1">GigaSpeechBench · 6 English accen…</a>   17.2%  ▄······▄··●█ beats 2/4    avg 34%           4.3%  typical
+<a href="https://huggingface.co/datasets/koedesk/stt-bench/blob/c97de119c0511900d559bde5024c2fdc31be0b2c/scores.json">koedesk FLEURS first-200 · 9-lang…</a>    4.2%  ▄····▄···●▄█ beats 2/6    avg 7.5%          4.2%  typical
+<a href="https://arxiv.org/html/2608.24916v1">BOTNOI Thai telephony · CER</a>          13.4%  █·······█··● beats 2/2    avg 49%           4.0%  small run
+<a href="https://huggingface.co/spaces/Quran-Lab/quranic-asr-leaderboard/blob/47d9dd9840ed6897c2c305e4319d16f13360dea0/results.json">Quranic ASR Leaderboard · held-ou…</a>   10.3%  ▃·▅·▅▃▃·▃▃▃● beats 11/12  avg 24%           2.1%  blunt
 </pre>
 
 </details>
@@ -70,7 +70,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR Leaderboard</a>                            2   21% ▇▇
-<a name="speech-stt-afrispeech-multibench-report"></a><a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench</a>                           1   17% ▇▇
+<a name="speech-stt-afrispeech-multibench-report"></a><a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench</a>                           1   16% ▇▇
 <a name="speech-gigaspeechbench-report"></a><a href="https://arxiv.org/html/2606.28884v1">GigaSpeechBench: A Real-World Multiling…</a>        3   16% ▇▇
 <a name="speech-stt-voicecodebench-report"></a><a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench</a>                                  2   14% ▇▇
 <a name="speech-stt-botnoi-thai-report"></a><a href="https://arxiv.org/html/2608.24916v1">BOTNOI Thai telephony ASR report</a>                2    9% ▇
@@ -80,7 +80,7 @@ source                                    results  share of the score
 <a name="speech-stt-koedesk-ccby"></a><a href="https://huggingface.co/datasets/koedesk/stt-bench/blob/c97de119c0511900d559bde5024c2fdc31be0b2c/scores.json">koedesk STT Bench v1</a>                            1    4% ▇
 <a name="speech-stt-quranic-asr-lb-apache"></a><a href="https://huggingface.co/spaces/Quran-Lab/quranic-asr-leaderboard/blob/47d9dd9840ed6897c2c305e4319d16f13360dea0/results.json">Quranic ASR Leaderboard</a>                         1    2% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 60.6
+weighted average                                   = 60.2
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · AfriSpeech-MultiBench ([CC BY 4.0](../../licenses/speech-stt-afrispeech-multibench-report.txt)) · GigaSpeechBench: A Real-World Multilingual Speech-to-Text Benchmark ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · VoiceCodeBench ([CC BY 4.0](../../licenses/speech-stt-voicecodebench-report.txt)) · BOTNOI Thai telephony ASR report ([CC BY 4.0](../../licenses/speech-stt-botnoi-thai-report.txt)) · RW-Voice-EQ Bench ([CC BY 4.0](../../licenses/speech-rw-voice-eq-report.txt)) · Benchmarking Commercial ASR Systems on Code-Switching Speech ([CC BY 4.0](../../licenses/speech-stt-perle-cs-report.txt)) · mu-bench: A Multilingual Utterance Transcription Benchmark ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · koedesk STT Bench v1 ([CC BY 4.0](../../licenses/speech-stt-koedesk-ccby.txt)) · Quranic ASR Leaderboard ([Apache-2.0](../../licenses/speech-stt-quranic-asr-lb-apache.txt))</sub>

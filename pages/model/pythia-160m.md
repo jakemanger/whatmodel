@@ -6,7 +6,7 @@
 
 EleutherAI · released 2023-02 · 0.162B params · apache-2.0
 
-**score -1.8** ±1.7 · #754 of 760 · from 13 benchmark results across 4 sources
+**score -1.8** ±1.7 · #755 of 761 · from 13 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -23,7 +23,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://arxiv.org/html/2304.01373v2">SciQ (maker)</a>                         74.1%  ▂··●▃▂▂▆▃▃█▂ beats 1/19    very easy · avg 98%     22%  blunt · at its level
-<a href="https://arxiv.org/html/2304.01373v2">ARC Easy (maker)</a>                     43.5%  ▃·●▃▃▅·██▃██ beats 2/19    easy · avg 87%          21%  blunt · at its level · several runs
+<a href="https://arxiv.org/html/2304.01373v2">ARC Easy (maker)</a>                     43.5%  ▃·●▃▃▅·██▃██ beats 2/19    easy · avg 88%          21%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   34.1%  ▂·●·▂█▄▄█▄▂▆ beats 2/21    easy · avg 74%          11%  blunt
 <a href="https://arxiv.org/html/2304.01373v2">PIQA (maker)</a>                         62.7%  ▂·●▄·▄▂▆▂▄█▄ beats 1/19    easy · avg 87%          11%  blunt · at its level
 <a href="https://arxiv.org/html/2304.01373v2">LAMBADA (OpenAI version), last-wo…</a>   32.8%  ▃··●▃▃▅▅▅███ beats 1/19    very easy · avg 87%     10%  blunt · at its level
@@ -32,7 +32,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.emnlp-main.530.pdf">HellaSwag (maker)</a>                    29.4%  ●▁▁▂▂▂▄▆██▄▂ beats 3/137   easy · avg 83%         4.9%  small run
 <a href="https://aclanthology.org/2023.emnlp-main.530.pdf">TriviaQA (maker)</a>                      1.1%  ●▁▂▂▄▄▃▆▅█▅▃ beats 0/82    medium · avg 62%       3.7%  too hard for it · small run
 <a href="https://aclanthology.org/2023.emnlp-main.530.pdf">OpenBookQA (maker)</a>                   17.2%  ●▁▁▁▃▃▆█▁▃▁▁ beats 1/108   very hard · avg 29%    3.1%  too hard for it · small run
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   29.4%  ●▁▁▁▁▁▁▁▂█▅▁ beats 10/276  medium · avg 72%       0.5%  too hard for it · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   29.4%  ●▁▁▁▁▁▁▁▂█▅▁ beats 10/276  medium · avg 73%       0.5%  too hard for it · noisy
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 Google · released 2023-12 · proprietary
 
-**score 46.6** ±1.5 · comparison only: no current run option verified · from 6 benchmark results across 4 sources
+**score 46.5** ±1.5 · comparison only: no current run option verified · from 6 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▃▅●▇█▇▇█▃   #352 of 483*     41%      2
-math            ▁▁▃●█▇▆█▄▁▁▁   #486 of 559*     34%      2
+math            ▁▂●▇█▆▇▄▁▁▁▁   #487 of 560*     34%      2
 </pre>
 
 <details><summary>chat &amp; writing · #352 of 483 · 41% of its score</summary>
@@ -32,14 +32,14 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #486 of 559 · 34% of its score</summary>
+<details><summary>math · #487 of 560 · 34% of its score</summary>
 
 Trails [GPT-Neo 1.3B](gpt-neo-1-3b.md), [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run  difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>               11.2%  ▂▂●▆▄█▆▃▅▂▃▄ beats 7/92   hard · avg 30%           30%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    1.1%  ●▃▄▃▃▃▆▆█▄▃█ beats 9/223  very hard · avg 7.6%    3.1%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>               11.2%  ▂▂●▆▄█▆▃▅▂▃▄ beats 7/92   hard · avg 31%           31%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    1.1%  ●▃▄▃▃▃▆▆█▄▃█ beats 9/224  very hard · avg 7.7%    3.1%  sharp · too hard for it · noisy
 </pre>
 
 </details>
@@ -48,8 +48,8 @@ test                      result  vs the others in its run  difficulty          
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         34.0%  ▁▁▁▁●▃▅▄▅██▃ beats 26/236   hard · avg 39%       19%  sharp
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   69.9%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 163/276  medium · avg 72%    5.6%  at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         34.0%  ▁▁▁▁●▃▅▄▅██▃ beats 26/237   hard · avg 40%       19%  sharp
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   69.9%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 163/276  medium · avg 73%    5.6%  at its level · noisy
 </pre>
 
 </details>
@@ -65,7 +65,7 @@ source                                    results  share of the score
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   20% ▇▇
 <a name="open-pt-llm-leaderboard"></a><a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open Portuguese LLM Leaderboard</a>                 1    6% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 46.6
+weighted average                                   = 46.5
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Polyrating: A Cost-Effective and Bias-Aware Rating System for LLM Evaluation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt))</sub>

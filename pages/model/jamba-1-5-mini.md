@@ -6,7 +6,7 @@
 
 AI21 Labs · released 2024-08 · 52B params (12B active) · jamba-open-model-license
 
-**score 47.4** ±1.2 · #437 of 760 · from 14 benchmark results across 4 sources
+**score 47.4** ±1.2 · #437 of 761 · from 14 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█▇●▅▄▄▂▁▁   #167 of 330*    3.0%      1
+agent tasks     ▁▁▄██●▆▄▄▂▁▁   #166 of 331*    3.0%      1
 coding          ●··········█       #2 of 2*     10%      1
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄    #297 of 411     22%      3
-math            ▁▁▃▅●▆▅█▄▂▁▁   #355 of 459*     16%      1
+math            ▁▂▃●▇▅█▄▂▁▁▁   #356 of 460*     16%      1
 </pre>
 
-<details><summary>agent tasks · #167 of 330 · 3.0% of its score</summary>
+<details><summary>agent tasks · #166 of 331 · 3.0% of its score</summary>
 
-Beats [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md), [o4-mini](o4-mini.md), [o1 (2024-12-17)](o1-2024-12-17.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
+Beats [o4-mini](o4-mini.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md), [o1 (2024-12-17)](o1-2024-12-17.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty      counts  why
@@ -55,7 +55,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #355 of 459 · 16% of its score</summary>
+<details><summary>math · #356 of 460 · 16% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [Qwen3 0.6B](qwen3-0-6b.md), [Falcon 40B (base)](falcon-40b.md) here, though they rank lower overall.
 

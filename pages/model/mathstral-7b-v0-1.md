@@ -6,7 +6,7 @@
 
 Mistral AI · released 2024-07 · 7.25B params · apache-2.0
 
-**score 43.5** ±1.3 · #530 of 760 · from 4 benchmark results across 4 sources
+**score 43.5** ±1.3 · #530 of 761 · from 4 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▁▃●█▆▅█▄▂▁▁   #364 of 459*    4.6%      1
+math  ▁▂▃●▇▅█▄▂▁▁▁   #365 of 460*    4.6%      1
 </pre>
 
-<details><summary>math · #364 of 459 · 4.6% of its score</summary>
+<details><summary>math · #365 of 460 · 4.6% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall. Trails [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/mistralai/Mathstral-7B-v0.1/blob/ec3a48484ef241dfe03282edcb0f25e564923823/README.md#evaluation">MATH (subset unspecified) (maker)</a>   56.6%  ▂▄▃▃●▇▅▅▃▃▄▁ beats 34/82  medium · avg 64%    4.6%  at its level · noisy
+<a href="https://huggingface.co/mistralai/Mathstral-7B-v0.1/blob/ec3a48484ef241dfe03282edcb0f25e564923823/README.md#evaluation">MATH (subset unspecified) (maker)</a>   56.6%  ▂▄▃▃●▇▅▅▃▃▄▁ beats 34/82  medium · avg 65%    4.6%  at its level · noisy
 </pre>
 
 </details>

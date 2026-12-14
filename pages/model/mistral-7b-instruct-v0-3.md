@@ -6,7 +6,7 @@
 
 Mistral · released 2024-05 · 7.25B params · apache-2.0
 
-**score 40.6** ±1.0 · #578 of 760 · from 15 benchmark results across 10 sources
+**score 40.6** ±1.0 · #578 of 761 · from 15 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ●··········█       #2 of 2*    7.8%      2
 chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #327 of 411*     28%      2
-math            ▁▁●▅█▆▅█▄▂▁▁    #437 of 459    7.8%      3
+math            ▁●▃▇▇▅█▄▂▁▁▁    #439 of 460    7.8%      3
 </pre>
 
 <details><summary>coding · #2 of 2 · 7.8% of its score</summary>
@@ -37,21 +37,21 @@ Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Cod
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       20.6%  ▁▂▂▃▆●█▆▄▄▁▁ beats 54/122  medium · avg 36%     25%  sharp
-<a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">Arena-Hard (version/judge unspeci…</a>   44.3%  ▃▃▂●▃▆▅█▅▅▂▃ beats 6/30    easy · avg 70%      3.1%  at its level · small run
+<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       20.6%  ▁▂▂▃▆●█▆▄▄▁▁ beats 54/122  medium · avg 37%     25%  sharp
+<a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">Arena-Hard (version/judge unspeci…</a>   44.3%  ▃▃▂●▃▆▅█▅▅▂▃ beats 6/30    easy · avg 71%      3.1%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>math · #437 of 459 · 7.8% of its score</summary>
+<details><summary>math · #439 of 460 · 7.8% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                         3.6%  ●▂▅▆▄█▆▃▅▂▃▄ beats 1/92   hard · avg 30%          4.8%  sharp · too hard for it
-<a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">MATH (subset unspecified) (maker)</a>   13.2%  ●▄▃▃█▇▅▅▃▃▄▁ beats 2/82   medium · avg 64%        2.7%  at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             0.3%  ●▃▄▃▃▃▆▆█▄▃█ beats 0/223  very hard · avg 7.6%    0.3%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                         3.6%  ●▂▅▆▄█▆▃▅▂▃▄ beats 1/92   hard · avg 31%          4.8%  sharp · too hard for it
+<a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">MATH (subset unspecified) (maker)</a>   13.2%  ●▄▃▃█▇▅▅▃▃▄▁ beats 2/82   medium · avg 65%        2.7%  at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             0.3%  ●▃▄▃▃▃▆▆█▄▃█ beats 0/224  very hard · avg 7.7%    0.3%  sharp · too hard for it · noisy
 </pre>
 
 </details>
@@ -65,10 +65,10 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>      45.2%  ▁··▁▁▂▂●▅▆█▆ beats 15/70    medium · avg 63%        6.2%  at its level
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   41.0%  ▂▄●▃█▄▃▆▃▅▂▂ beats 14/81    medium · avg 57%        4.9%  blunt · at its level
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>    5.1%  ▁▁·▁●▂▄█▄▅▄▄ beats 3/66     hard · avg 30%          3.0%  typical
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   68.1%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 144/276  medium · avg 72%        2.4%  at its level · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   68.1%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 144/276  medium · avg 73%        2.4%  at its level · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   90.5%  ▁▁▂▃●▄█▆▃▂▂▁ beats 26/140   very easy · avg 94%     1.0%  blunt · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 12/173   very hard · avg 5.6%    0.1%  sharp · too hard for it · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         15.2%  ▁▁▁▁▂▃▅▆▆██▂ beats 0/365    hard · avg 39%             —  failed run: Below the 25% guess rate, w…
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         15.2%  ▁▁▁▁▂▃▅▆▆██▂ beats 0/366    hard · avg 40%             —  failed run: Below the 25% guess rate, w…
 </pre>
 
 </details>

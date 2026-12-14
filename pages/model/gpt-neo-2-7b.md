@@ -6,7 +6,7 @@
 
 EleutherAI · released 2021-03 · 2.7B params · mit
 
-**score 17.9** ±0.8 · #733 of 760 · from 47 benchmark results across 14 sources
+**score 17.9** ±0.8 · #734 of 761 · from 47 benchmark results across 14 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁●▁▃▅▇█▇▆▄▄▁   #479 of 484*     20%      2
-math    ▁▁●▅█▆▅█▄▂▁▁    #431 of 459    4.0%      2
+coding  ▁●▁▃▆█▇▆▅▃▁▁   #479 of 485*     20%      2
+math    ▁▂●▇▇▅█▄▂▁▁▁    #431 of 460    4.0%      2
 </pre>
 
-<details><summary>coding · #479 of 484 · 20% of its score</summary>
+<details><summary>coding · #479 of 485 · 20% of its score</summary>
 
-Beats [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [ChatGLM-6B](chatglm-6b.md), [OPT-6.7B](opt-6-7b.md) here, though they rank higher overall.
+Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [ChatGLM-6B](chatglm-6b.md) here, though they rank higher overall.
 
 <pre>
 test        result  vs the others in its run  difficulty      counts  why
@@ -32,7 +32,7 @@ test        result  vs the others in its run  difficulty      counts  why
 
 </details>
 
-<details><summary>math · #431 of 459 · 4.0% of its score</summary>
+<details><summary>math · #431 of 460 · 4.0% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md), [Mistral 7B Instruct v0.3](mistral-7b-instruct-v0-3.md), [Llama-3-Instruct-8B-SimPO-v0.2](llama-3-instruct-8b-simpo-v0-2.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -65,9 +65,9 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.acl-long.367.pdf">UD English-GUM UPOS tagging, few-…</a>   70.4%  ▄·▄●·······█ beats 2/4     very easy · avg 92%    0.8%  blunt
 <a href="https://aclanthology.org/2023.emnlp-main.265.pdf">PubMedQA</a>                             58.3%  ▂·····▅●▅▆▆█ beats 7/24    medium · avg 74%       0.6%  blunt · at its level · several runs
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/EleutherAI/gpt-neo-2.7B/results_2024-02-26%2021%3A09%3A06.217241.json">TriviaQA</a>                             20.1%  ▁··▁█▃●▁▄▅▄█ beats 11/28   easy · avg 74%         0.6%  noisy
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   28.0%  ●▁▁▁▁▁▁▁▂█▅▁ beats 20/276  medium · avg 72%       0.6%  noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   28.0%  ●▁▁▁▁▁▁▁▂█▅▁ beats 20/276  medium · avg 73%       0.6%  noisy
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/EleutherAI/gpt-neo-2.7B/results_2024-03-24%2012%3A16%3A36.444857.json">TruthfulQA MC2</a>                       39.9%  ▅▃●▆▁▂▅···▁▁ beats 9/31    medium · avg 57%       0.2%  blunt · at its level
-<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/EleutherAI/gpt-neo-2.7B/results_2024-02-15%2010%3A17%3A29.004994.json">HaluEval QA hallucination detecti…</a>   43.2%  ●▁▁·▁▁·▁▁▁▁▁ beats 13/27   hard · avg 66%         0.1%  too hard for it · noisy
+<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/EleutherAI/gpt-neo-2.7B/results_2024-02-15%2010%3A17%3A29.004994.json">HaluEval QA hallucination detecti…</a>   43.2%  ●▁▁·▁▁·▁▁▁▁▁ beats 13/27   hard · avg 67%         0.1%  too hard for it · noisy
 <a href="https://aclanthology.org/2022.acl-long.229.pdf">TruthfulQA generation, % true (hu…</a>   40.0%  ██····█·█●·█ beats 4/5     medium · avg 42%       0.0%  blunt · at its level
 </pre>
 

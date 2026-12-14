@@ -6,7 +6,7 @@
 
 Meta · released 2022-05 · 13B params · opt-175b-license-noncommercial
 
-**score 25.8** ±0.8 · #711 of 760 · from 37 benchmark results across 10 sources
+**score 25.8** ±0.8 · #712 of 761 · from 37 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -24,7 +24,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://arxiv.org/html/2304.01373v2">ARC Challenge</a>                        32.9%  █··▁·▁▁·▁▂●▂ beats 17/19   easy · avg 82%          33%  sharp · several runs
 <a href="https://arxiv.org/html/2304.01373v2">WinoGrande</a>                           65.2%  ▄····▄▆▂▄▆▆● beats 16/19   easy · avg 88%          17%  at its level · several runs
-<a href="https://arxiv.org/html/2304.01373v2">ARC Easy</a>                             67.1%  ▃·▅▃▃▅·██▃●█ beats 15/19   easy · avg 87%          13%  blunt · at its level · several runs
+<a href="https://arxiv.org/html/2304.01373v2">ARC Easy</a>                             67.1%  ▃·▅▃▃▅·██▃●█ beats 15/19   easy · avg 88%          13%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2304.01373v2">PIQA</a>                                 76.0%  ▂·▄▄·▄▂▆▂▄●▄ beats 15/19   easy · avg 87%         8.8%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2210.17323v2">Story Cloze Test</a>                     76.6%  ▂▂▄▂·▂·▆·▂●▂ beats 10/14   easy · avg 89%         4.6%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2304.01373v2">LAMBADA (OpenAI version), last-wo…</a>   68.6%  ▃··▅▃▃▅▅▅█●█ beats 16/19   very easy · avg 87%    4.1%  blunt · at its level · several runs
@@ -35,12 +35,12 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.emnlp-main.102.pdf">HellaSwag</a>                            52.5%  ●█······▃▃·▅ beats 0/8     easy · avg 86%         1.7%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.102.pdf">COPA</a>                                 86.0%  ▁·▁▁▁▅▄█●▂▁▁ beats 47/68   very easy · avg 95%    1.6%  at its level · small run
 <a href="https://aclanthology.org/2023.findings-emnlp.152.pdf">12-dataset text classification, 4…</a>   57.7%  ▂▂··▂·●···▂▂ beats 5/8     easy · avg 79%         1.3%  blunt · at its level
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   28.2%  ●▁▁▁▁▁▁▁▂█▅▁ beats 15/276  medium · avg 72%       0.9%  noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   28.2%  ●▁▁▁▁▁▁▁▂█▅▁ beats 15/276  medium · avg 73%       0.9%  noisy
 <a href="https://aclanthology.org/2023.nlrse-1.7.pdf">Mintaka (English) closed-book zer…</a>   26.8%  ▄····▄···▄·● beats 3/4     medium · avg 48%       0.8%  blunt
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/facebook/opt-13b/results_2024-05-19%2018%3A26%3A05.712584.json">TriviaQA</a>                             41.0%  ▁··▁█▃▃▁▄●▄█ beats 16/28   easy · avg 74%         0.7%  at its level · noisy
-<a href="https://aclanthology.org/2023.findings-emnlp.100.pdf">MenatQA (all factors), exact matc…</a>   21.9%  ▂····▂··▂·●▄ beats 3/8     medium · avg 36%       0.4%  blunt
+<a href="https://aclanthology.org/2023.findings-emnlp.100.pdf">MenatQA (all factors), exact matc…</a>   21.9%  ▂····▂··▂·●▄ beats 3/8     medium · avg 37%       0.4%  blunt
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/opt/opt-13b/opt-13b.json">SuperGLUE WSC (prompted)</a>             60.6%  █·······▂·▂● beats 7/8     medium · avg 68%       0.2%  blunt · noisy
-<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/facebook/opt-13b/results_2023-12-28%2004%3A38%3A57.693135.json">HaluEval QA hallucination detecti…</a>   35.3%  ●▁▁·▁▁·▁▁▁▁▁ beats 8/27    hard · avg 66%         0.2%  too hard for it · noisy
+<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/facebook/opt-13b/results_2023-12-28%2004%3A38%3A57.693135.json">HaluEval QA hallucination detecti…</a>   35.3%  ●▁▁·▁▁·▁▁▁▁▁ beats 8/27    hard · avg 67%         0.2%  too hard for it · noisy
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/facebook/opt-13b/results_2023-12-22%2023%3A28%3A13.543609.json">TruthfulQA MC2</a>                       34.0%  ●▃█▆▁▂▅···▁▁ beats 1/31    medium · avg 57%       0.2%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.726.pdf">VEC visual concepts, zero-shot pe…</a>   68.5%  ▅▅▃█·▃··▃·●▃ beats 10/11   hard · avg 66%         0.0%  blunt · at its level
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/opt/opt-13b/opt-13b.json">LogiQA (harness)</a>                     22.7%  ●··········▁ beats 2/14    very hard · avg 25%    0.0%  too hard for it · noisy

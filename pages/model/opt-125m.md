@@ -6,7 +6,7 @@
 
 Meta · released 2022-05 · 0.125B params · opt-175b-license-noncommercial
 
-**score -2.9** ±1.2 · #756 of 760 · from 31 benchmark results across 7 sources
+**score -2.9** ±1.2 · #757 of 761 · from 31 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▁●▅█▆▅█▄▂▁▁   #425 of 459*    1.1%      1
+math  ▁▂●▇▇▅█▄▂▁▁▁   #426 of 460*    1.1%      1
 </pre>
 
-<details><summary>math · #425 of 459 · 1.1% of its score</summary>
+<details><summary>math · #426 of 460 · 1.1% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Mistral 7B Instruct v0.3](mistral-7b-instruct-v0-3.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test    result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://arxiv.org/html/2304.01373v2">ARC Easy</a>                             43.5%  ▃·●▃▃▅·██▃██ beats 1/19    easy · avg 87%          23%  blunt · several runs
+<a href="https://arxiv.org/html/2304.01373v2">ARC Easy</a>                             43.5%  ▃·●▃▃▅·██▃██ beats 1/19    easy · avg 88%          23%  blunt · several runs
 <a href="https://arxiv.org/html/2304.01373v2">SciQ</a>                                 75.1%  ▂··▂●▂▂▆▃▃█▂ beats 3/19    very easy · avg 98%     18%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2304.01373v2">PIQA</a>                                 63.0%  ▂·●▄·▄▂▆▂▄█▄ beats 2/19    easy · avg 87%          14%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2304.01373v2">LAMBADA (OpenAI version), last-wo…</a>   37.9%  ▃··▅●▃▅▅▅███ beats 3/19    very easy · avg 87%     12%  blunt · at its level · several runs
@@ -46,7 +46,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.emnlp-main.265.pdf">HellaSwag</a>                            29.2%  ●·······▄·█▄ beats 1/5     easy · avg 83%         3.5%  too hard for it
 <a href="https://aclanthology.org/2023.emnlp-main.726.pdf">VEC embodied concepts, zero-shot …</a>   50.2%  ●····▁▁·▁·▃█ beats 0/11    hard · avg 63%         0.6%  too hard for it
 <a href="https://aclanthology.org/2023.emnlp-main.265.pdf">PubMedQA</a>                             37.1%  ●·····▅█▅▆▆█ beats 0/24    medium · avg 74%       0.4%  blunt · at its level
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   24.4%  ●▁▁▁▁▁▁▁▂█▅▁ beats 16/276  medium · avg 72%       0.2%  too hard for it · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   24.4%  ●▁▁▁▁▁▁▁▂█▅▁ beats 16/276  medium · avg 73%       0.2%  too hard for it · noisy
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/opt/opt-125m/opt-125m.json">SuperGLUE WSC (prompted)</a>             36.5%  ●·······▂·▂▃ beats 3/8     medium · avg 68%       0.2%  blunt · too hard for it · noisy
 <a href="https://aclanthology.org/2023.emnlp-main.726.pdf">VEC visual concepts, zero-shot pe…</a>   62.5%  ▅●▃█·▃··▃·▃▃ beats 2/11    hard · avg 66%         0.1%  blunt
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/opt/opt-125m/opt-125m.json">LogiQA (harness)</a>                     22.7%  ●··········▁ beats 7/14    very hard · avg 25%    0.0%  too hard for it · noisy

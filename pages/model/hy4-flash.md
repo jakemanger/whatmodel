@@ -4,15 +4,44 @@
 
 # Hy4 flash
 
-Tencent
+Tencent · 220B params (12B active) · tencent-hy-license
 
-Tencent's Hy4 flash instruct model (text and image input, text output), the smaller sibling of Hy4. Card News: 'We release Hy4 flash, Hy4 flash-FP8, and the pre-trained Hy4 flash-base as open-weight models on Hugging Face, ModelScope, and AtomGit.' Reasoning effort 'high' (default, thinking) or 'no\_think'. HF repo created 2026-11-17, card pinned at 1e3e400 (last modified 2026-11-26); the card gives no release date and Tencent's research page (hy.tencent.ai/research/hy4-flash) is script-rendered, so no release date is recorded. The card's instruct benchmark results are only in an image (assets/benchmark.png) and are not recorded. Not on any Arena board or Epoch file yet.
+**score 64.0** ±5.6 · #182 of 996 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
-[Model and usage documentation](https://huggingface.co/tencent/Hy4-flash)
+Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
-[Catalogue source](https://huggingface.co/tencent/Hy4-flash/blob/1e3e4005da28b6ef7f53c1298b09c8e00bfc659e/README.md)
+## What it's good at
 
-No reviewed benchmark results yet. This catalogue entry has no score or rank.
+<sub>● marks Hy4 flash among every model on that task or test, worst to best.</sub>
+
+<pre>
+task         vs the others          rank  counts  tests
+agent tasks  ▁▁▄█▇▅●▃▄▂▁▁   #123 of 370*     86%      1
+</pre>
+
+<details><summary>agent tasks · #123 of 370 · 86% of its score</summary>
+
+Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md) here, though they rank lower overall.
+
+<pre>
+test                result  vs the others in its run  difficulty            counts  why
+<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-19-4-1-0-openrouter-tencent-hy4-flash-none-mini-swe-agent.json">Terminal-Bench 4.1</a>   11.8%  ▁▁▁▁·▃●▃▅▆██ beats 7/33   very hard · avg 1.4%     86%  sharp · noisy
+</pre>
+
+</details>
+
+## How the score was worked out
+
+Each result implies a score on its own, after adjusting for how hard that test is and who ran it. The model's score is their weighted average, with a small pull toward the middle for thinly tested models. Each test's weight is its *counts* column above; here it is added up by who ran the tests. [Method](../method.md)
+
+<pre>
+source                                    results  share of the score
+<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-19-4-1-0-openrouter-tencent-hy4-flash-none-mini-swe-agent.json">Terminal-Bench 4.0 official leaderboard…</a>        1   86% ▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle                       14% ▇▇
+weighted average                                   = 64.0
+</pre>
+
+<sub>Licences: Terminal-Bench 4.0 official leaderboard submissions ([Apache-2.0](../../licenses/terminal-bench-leaderboard-submissions-Apache-2.0.txt))</sub>
 
 ## How to run it
 
@@ -20,4 +49,4 @@ No reviewed benchmark results yet. This catalogue entry has no score or rank.
 
 Model repository and documentation: [huggingface.co/tencent](https://huggingface.co/tencent/Hy4-flash)
 
-[Sources and licences](../method.md#sources) · [raw data](../../data/results.json) · [interactive version](https://whatmodel.sh/model/hy4-flash)
+[interactive version](https://whatmodel.sh/model/hy4-flash) · [JSON](https://whatmodel.sh/api?format=json&all=1)

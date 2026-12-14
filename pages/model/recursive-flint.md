@@ -6,7 +6,7 @@
 
 Recursive · released 2026-10 · 39.8B params (2.5B active) · apache-2.0
 
-**score 62.8** ±1.7 · #182 of 760 · from 4 benchmark results across 1 source
+**score 62.7** ±1.7 · #184 of 761 · from 4 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -19,7 +19,7 @@ task            vs the others            rank  counts  tests
 agent tasks                    not ranked yet       —      2
 coding                         not ranked yet       —      2
 chat &amp; writing                 not ranked yet       —      1
-math            ▁▁▃▅█▆▅●▄▂▁▁     #130 of 459*     28%      1
+math            ▁▂▃▇▇▅●▄▂▁▁▁     #131 of 460*     28%      1
 </pre>
 
 <details><summary>agent tasks · 0.0% of its score</summary>
@@ -51,13 +51,13 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #130 of 459 · 28% of its score</summary>
+<details><summary>math · #131 of 460 · 28% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4-5.md), [MiniMax-M3](minimax-m3.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md), [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   82.5%  ▃▃▄▃▃▃▆●█▄▃█ beats 119/223  very hard · avg 7.6%     28%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   82.5%  ▃▃▄▃▃▃▆●█▄▃█ beats 119/224  very hard · avg 7.7%     28%  sharp · at its level · noisy
 </pre>
 
 </details>
@@ -66,9 +66,9 @@ test                      result  vs the others in its run    difficulty        
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         74.0%  ▁▁▁▁▂▃▅▄●██▃ beats 112/236  hard · avg 39%           54%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                     6.9%  ●▂▁▂▆█▄▄▂··▁ beats 1/106    very hard · avg 6.3%    9.1%  typical
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>          9.0%  ●·▂▁▇▆█▄▃▁▁▁ beats 0/96     very hard · avg 9.4%    8.3%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         74.0%  ▁▁▁▁▂▃▅▄●██▃ beats 112/237  hard · avg 40%           53%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                     6.9%  ●▂▁▂▆█▄▄▃··▁ beats 1/107    very hard · avg 6.7%    9.0%  noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>          9.0%  ●·▂▁▇▆█▄▃▁▁▁ beats 0/96     very hard · avg 9.4%    8.5%  sharp · too hard for it · noisy
 <a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">IFBench (aggregation unspecified)…</a>   89.2%  ▅▃▁▄▅▁▃▅█▇▁● beats 92/92    medium · avg 45%           —  not counted yet: no other model in the …
 </pre>
 
@@ -82,7 +82,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">Epoch AI</a>                             4   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 62.8
+weighted average                        = 62.7
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

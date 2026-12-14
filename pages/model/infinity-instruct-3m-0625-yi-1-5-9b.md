@@ -6,7 +6,7 @@
 
 BAAI · released 2024-07 · 8.83B params · apache-2.0
 
-**score 43.7** ±1.7 · #695 of 993 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 43.7** ±1.7 · #696 of 996 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Cod
 
 <pre>
 test                            result  vs the others in its run   difficulty        counts  why
-<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>   20.5%  ▁▂▂▃▆●█▆▄▄▁▁ beats 53/122  medium · avg 36%     92%  sharp
+<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>   20.5%  ▁▂▂▃▆●█▆▄▄▁▁ beats 53/122  medium · avg 37%     92%  sharp
 </pre>
 
 </details>
@@ -34,7 +34,7 @@ test                            result  vs the others in its run   difficulty   
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   70.7%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 170/276  medium · avg 72%    7.2%  at its level · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   70.7%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 170/276  medium · avg 73%    7.2%  at its level · noisy
 </pre>
 
 </details>

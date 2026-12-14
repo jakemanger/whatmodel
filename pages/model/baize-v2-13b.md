@@ -6,7 +6,7 @@
 
 Project Baize · released 2023-05 · 13B params · cc-by-nc-4.0
 
-**score 33.4** ±2.4 · #881 of 993 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 33.4** ±2.4 · #884 of 996 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [Phi-2 (2.7B)](phi-2.md), [Qwen1.5 4B Chat](qwen1-5-4b-chat.md) here, thou
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>        7.0%  ▁▂▂●▆▆█▆▄▄▁▁ beats 14/122  medium · avg 36%        81%  sharp · too hard for it
+<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>        7.0%  ▁▂▂●▆▆█▆▄▄▁▁ beats 14/122  medium · avg 37%        81%  sharp · too hard for it
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval/alpaca_eval_gpt4_leaderboard.csv">AlpacaEval 1.0 win rate (vs text-…</a>   67.0%  ▂▂·▆·●▃▆█▆▄▂ beats 14/45   very easy · avg 94%     16%  sharp · at its level · noisy
 </pre>
 

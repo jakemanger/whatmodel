@@ -6,7 +6,7 @@
 
 DeepSeek · released 2023-10 · 33.34B params · deepseek
 
-**score 42.2** ±0.6 · #553 of 760 · from 11 benchmark results across 5 sources
+**score 42.2** ±0.6 · #552 of 761 · from 11 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃●▇█▇▆▄▄▁    #390 of 484     84%      6
-math    ▁▁▃▅●▆▅█▄▂▁▁   #286 of 459*    3.3%      1
+coding  ▁▁▁▃●█▇▆▅▃▁▁    #391 of 485     84%      6
+math    ▁▂▃▇●▅█▄▂▁▁▁   #283 of 460*    3.3%      1
 </pre>
 
-<details><summary>coding · #390 of 484 · 84% of its score</summary>
+<details><summary>coding · #391 of 485 · 84% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Granite 3.0 2B Instruct](granite-3-0-2b.md) here, though they rank lower overall.
 
@@ -31,14 +31,14 @@ test        result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2402.19173v1">MBPP</a>         73.2%  ▄▄▄██▄·▄█·▄● beats 12/12  easy · avg 82%      3.6%  at its level
 <a href="https://arxiv.org/html/2402.19173v1">DS-1000</a>      40.2%  ▄▄·▄██▄█·█·● beats 12/12  medium · avg 50%    3.5%  at its level
 <a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-I</a>   46.5%  ▁··▁▅▂█●▁··▁ beats 18/22  medium · avg 53%    1.3%  at its level
-<a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-O</a>   48.6%  ▁·▂▃▁█▁●···▁ beats 19/22  medium · avg 51%    1.2%  blunt · at its level
+<a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-O</a>   48.6%  ▁·▂▃▁█▁●···▁ beats 19/22  medium · avg 52%    1.2%  blunt · at its level
 </pre>
 
 </details>
 
-<details><summary>math · #286 of 459 · 3.3% of its score</summary>
+<details><summary>math · #283 of 460 · 3.3% of its score</summary>
 
-Beats [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Mistral Large 2 (2411)](mistral-large-2.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
+Beats [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md), [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run  difficulty      counts  why

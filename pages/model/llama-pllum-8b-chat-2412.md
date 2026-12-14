@@ -6,7 +6,7 @@
 
 PLLuM consortium (CYFRAGOVPL) · released 2025-02 · 8.03B params · llama3.1
 
-**score 46.0** ±3.3 · #622 of 993 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 46.0** ±3.3 · #623 of 996 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

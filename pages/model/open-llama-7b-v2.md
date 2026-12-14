@@ -6,7 +6,7 @@
 
 OpenLM Research · released 2023-07 · 7B params · apache-2.0
 
-**score 29.5** ±1.0 · #692 of 760 · from 12 benchmark results across 2 sources
+**score 29.5** ±1.0 · #693 of 761 · from 12 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/openlm-research-open_llama_7b_v2.json">ARC Challenge</a>                        42.4%  ▁·▁··▁▁▇▂●▆▃ beats 17/26   easy · avg 82%          48%  sharp
+<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/openlm-research-open_llama_7b_v2.json">ARC Challenge</a>                        42.4%  ▁·▁··▁▁▇▂●▆▃ beats 17/26   easy · avg 83%          48%  sharp
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/openlm-research-open_llama_7b_v2.json">WinoGrande</a>                           65.8%  ▁····▁··▁▂●▄ beats 13/26   easy · avg 87%          11%  at its level
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/openlm-research-open_llama_7b_v2.json">BoolQ</a>                                71.4%  ▂▃▂▅▆▂▅●█▂▂▂ beats 15/26   easy · avg 88%         8.4%  at its level
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/openlm-research-open_llama_7b_v2.json">HellaSwag</a>                            74.6%  ▃···▁▇▅█●▃▁▁ beats 18/26   very easy · avg 91%    6.1%  at its level
@@ -32,8 +32,8 @@ test                                result  vs the others in its run   difficult
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/openlm-research-open_llama_7b_v2.json">OpenBookQA</a>                           30.2%  █·▁▁▃·▁▃●▇▃▄ beats 14/26   hard · avg 49%         3.9%  too hard for it
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/openlm-research-open_llama_7b_v2.json">LAMBADA (OpenAI version), last-wo…</a>   71.0%  ▁··▂▁▁▁▂▆●▅▃ beats 18/26   very easy · avg 86%    2.6%  blunt · at its level
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/openlm-research-open_llama_7b_v2.json">Social IQA</a>                           42.0%  ▁···▁▃●▁▁▁·▁ beats 10/26   hard · avg 56%         2.4%  blunt
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   39.2%  ▃▁▁▁▁●▁▁▂█▅▁ beats 47/276  medium · avg 72%       1.7%  noisy
-<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/openlm-research-open_llama_7b_v2.json">TruthfulQA MC2</a>                       34.6%  █·●·█▄···▄·█ beats 2/9     medium · avg 55%       0.3%  blunt · at its level
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   39.2%  ▃▁▁▁▁●▁▁▂█▅▁ beats 47/276  medium · avg 73%       1.7%  noisy
+<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/openlm-research-open_llama_7b_v2.json">TruthfulQA MC2</a>                       34.6%  █·●·█▄···▄·█ beats 2/9     medium · avg 55%       0.4%  blunt · at its level
 </pre>
 
 </details>
