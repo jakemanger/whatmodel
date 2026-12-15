@@ -211052,71 +211052,71 @@
   {
     "model": "cohere-transcribe-03-2026",
     "bench": "dutch-asr-3set-avg-wer",
-    "score": 0.0837,
-    "source": "https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/939431c9206d1e7676347a95d13317f9a3226181/results/CohereLabs__cohere-transcribe-03-2026.json",
+    "score": 0.0807,
+    "source": "https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/CohereLabs__cohere-transcribe-03-2026.json",
     "by": "independent",
     "date": "2026-05-11",
-    "note": "Dutch ASR Leaderboard Space (tvosch/Dutch-ASR-Leaderboard @939431c, apache-2.0), committed results/CohereLabs__cohere-transcribe-03-2026.json (model_id 'CohereLabs/cohere-transcribe-03-2026', backend vllm, normalize True): WER FLEURS nl 5.8% (364 utt), VoxPopuli nl 9.82% (1,137), MLS nl 9.48% (3,075), 0 failures; Average WER 8.37% = plain mean of the three, as app.py build_dataframe computes ('Average WER' over DATASET_KEYS fleurs_nl/voxpopuli_nl/mls_nl). Per-sample hypotheses are in the same file. Identity: HF repo CohereLabs/cohere-transcribe-03-2026, vLLM.",
+    "note": "Dutch ASR Leaderboard Space (tvosch/Dutch-ASR-Leaderboard @b79414e, apache-2.0), committed results/CohereLabs__cohere-transcribe-03-2026.json (model_id 'CohereLabs/cohere-transcribe-03-2026', backend vllm, normalize True, normalizer_version 2): WER FLEURS nl 5.58% (364 utt), VoxPopuli nl 9.56% (1,137), MLS nl 9.07% (3,075), 0 failures; Average WER 8.07% = plain mean of the three, as app.py build_rows computes ('average' over DATASET_KEYS fleurs_nl/voxpopuli_nl/mls_nl). Per-sample hypotheses are in the same file (sha256 b796e0a1e05238e2). Identity: HF repo CohereLabs/cohere-transcribe-03-2026, vLLM. Updated 2026-12-15 from the @939431c figures after the Space re-scored every file with normalizer v2 (commit 2daa6c0).",
     "source_id": "speech-stt-dutch-asr-tvosch-apache"
   },
   {
     "model": "elevenlabs-scribe-v2",
     "bench": "dutch-asr-3set-avg-wer",
-    "score": 0.0685,
-    "source": "https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/939431c9206d1e7676347a95d13317f9a3226181/results/ElevenLabs-scribe_v2.json",
+    "score": 0.0636,
+    "source": "https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/ElevenLabs-scribe_v2.json",
     "by": "independent",
     "date": "2026-05-12",
-    "note": "Dutch ASR Leaderboard Space (tvosch/Dutch-ASR-Leaderboard @939431c, apache-2.0), committed results/ElevenLabs-scribe_v2.json (model_id 'scribe_v2', backend api, normalize True): WER FLEURS nl 3.8% (364 utt), VoxPopuli nl 10.93% (1,137), MLS nl 5.83% (3,075), 0 failures; Average WER 6.85% = plain mean of the three, as app.py build_dataframe computes ('Average WER' over DATASET_KEYS fleurs_nl/voxpopuli_nl/mls_nl). Per-sample hypotheses are in the same file. Identity: ElevenLabs API model scribe_v2.",
+    "note": "Dutch ASR Leaderboard Space (tvosch/Dutch-ASR-Leaderboard @b79414e, apache-2.0), committed results/ElevenLabs-scribe_v2.json (model_id 'scribe_v2', backend api, normalize True, normalizer_version 2): WER FLEURS nl 3.29% (364 utt), VoxPopuli nl 10.66% (1,137), MLS nl 5.14% (3,075), 0 failures; Average WER 6.36% = plain mean of the three, as app.py build_rows computes ('average' over DATASET_KEYS fleurs_nl/voxpopuli_nl/mls_nl). Per-sample hypotheses are in the same file (sha256 22bd2f3c7a8a6b29). Identity: ElevenLabs API model scribe_v2. Updated 2026-12-15 from the @939431c figures after the Space re-scored every file with normalizer v2 (commit 2daa6c0).",
     "source_id": "speech-stt-dutch-asr-tvosch-apache"
   },
   {
     "model": "qwen3-asr-1-7b",
     "bench": "dutch-asr-3set-avg-wer",
-    "score": 0.1089,
-    "source": "https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/939431c9206d1e7676347a95d13317f9a3226181/results/Qwen__Qwen3-ASR-1.7B.json",
+    "score": 0.105,
+    "source": "https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/Qwen__Qwen3-ASR-1.7B.json",
     "by": "independent",
     "date": "2026-05-11",
-    "note": "Dutch ASR Leaderboard Space (tvosch/Dutch-ASR-Leaderboard @939431c, apache-2.0), committed results/Qwen__Qwen3-ASR-1.7B.json (model_id 'Qwen/Qwen3-ASR-1.7B', backend vllm, normalize True): WER FLEURS nl 7.06% (364 utt), VoxPopuli nl 13.97% (1,137), MLS nl 11.65% (3,075), 0 failures; Average WER 10.89% = plain mean of the three, as app.py build_dataframe computes ('Average WER' over DATASET_KEYS fleurs_nl/voxpopuli_nl/mls_nl). Per-sample hypotheses are in the same file. Identity: HF repo Qwen/Qwen3-ASR-1.7B, vLLM.",
+    "note": "Dutch ASR Leaderboard Space (tvosch/Dutch-ASR-Leaderboard @b79414e, apache-2.0), committed results/Qwen__Qwen3-ASR-1.7B.json (model_id 'Qwen/Qwen3-ASR-1.7B', backend vllm, normalize True, normalizer_version 2): WER FLEURS nl 6.78% (364 utt), VoxPopuli nl 13.69% (1,137), MLS nl 11.03% (3,075), 0 failures; Average WER 10.50% = plain mean of the three, as app.py build_rows computes ('average' over DATASET_KEYS fleurs_nl/voxpopuli_nl/mls_nl). Per-sample hypotheses are in the same file (sha256 ea6cb092b4a4c985). Identity: HF repo Qwen/Qwen3-ASR-1.7B, vLLM. Updated 2026-12-15 from the @939431c figures after the Space re-scored every file with normalizer v2 (commit 2daa6c0).",
     "source_id": "speech-stt-dutch-asr-tvosch-apache"
   },
   {
     "model": "voxtral-mini-4b-realtime",
     "bench": "dutch-asr-3set-avg-wer",
-    "score": 0.1022,
-    "source": "https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/939431c9206d1e7676347a95d13317f9a3226181/results/mistralai__Voxtral-Mini-4B-Realtime-2602.json",
+    "score": 0.098,
+    "source": "https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/mistralai__Voxtral-Mini-4B-Realtime-2602.json",
     "by": "independent",
     "date": "2026-05-11",
-    "note": "Dutch ASR Leaderboard Space (tvosch/Dutch-ASR-Leaderboard @939431c, apache-2.0), committed results/mistralai__Voxtral-Mini-4B-Realtime-2602.json (model_id 'mistralai/Voxtral-Mini-4B-Realtime-2602', backend vllm, normalize True): WER FLEURS nl 8.42% (364 utt), VoxPopuli nl 13.79% (1,137), MLS nl 8.45% (3,075), 0 failures; Average WER 10.22% = plain mean of the three, as app.py build_dataframe computes ('Average WER' over DATASET_KEYS fleurs_nl/voxpopuli_nl/mls_nl). Per-sample hypotheses are in the same file. Identity: HF repo mistralai/Voxtral-Mini-4B-Realtime-2602, vLLM.",
+    "note": "Dutch ASR Leaderboard Space (tvosch/Dutch-ASR-Leaderboard @b79414e, apache-2.0), committed results/mistralai__Voxtral-Mini-4B-Realtime-2602.json (model_id 'mistralai/Voxtral-Mini-4B-Realtime-2602', backend vllm, normalize True, normalizer_version 2): WER FLEURS nl 8.07% (364 utt), VoxPopuli nl 13.54% (1,137), MLS nl 7.78% (3,075), 0 failures; Average WER 9.80% = plain mean of the three, as app.py build_rows computes ('average' over DATASET_KEYS fleurs_nl/voxpopuli_nl/mls_nl). Per-sample hypotheses are in the same file (sha256 f9fe6d731eee047a). Identity: HF repo mistralai/Voxtral-Mini-4B-Realtime-2602, vLLM. Updated 2026-12-15 from the @939431c figures after the Space re-scored every file with normalizer v2 (commit 2daa6c0).",
     "source_id": "speech-stt-dutch-asr-tvosch-apache"
   },
   {
     "model": "parakeet-tdt-0-6b-v3",
     "bench": "dutch-asr-3set-avg-wer",
-    "score": 0.101,
-    "source": "https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/939431c9206d1e7676347a95d13317f9a3226181/results/nvidia__parakeet-tdt-0.6b-v3.json",
+    "score": 0.0974,
+    "source": "https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/nvidia__parakeet-tdt-0.6b-v3.json",
     "by": "independent",
     "date": "2026-05-11",
-    "note": "Dutch ASR Leaderboard Space (tvosch/Dutch-ASR-Leaderboard @939431c, apache-2.0), committed results/nvidia__parakeet-tdt-0.6b-v3.json (model_id 'nvidia/parakeet-tdt-0.6b-v3', backend nemo, normalize True): WER FLEURS nl 7.68% (364 utt), VoxPopuli nl 11.52% (1,137), MLS nl 11.09% (3,075), 0 failures; Average WER 10.10% = plain mean of the three, as app.py build_dataframe computes ('Average WER' over DATASET_KEYS fleurs_nl/voxpopuli_nl/mls_nl). Per-sample hypotheses are in the same file. Identity: HF repo nvidia/parakeet-tdt-0.6b-v3, NeMo.",
+    "note": "Dutch ASR Leaderboard Space (tvosch/Dutch-ASR-Leaderboard @b79414e, apache-2.0), committed results/nvidia__parakeet-tdt-0.6b-v3.json (model_id 'nvidia/parakeet-tdt-0.6b-v3', backend nemo, normalize True, normalizer_version 2): WER FLEURS nl 7.47% (364 utt), VoxPopuli nl 11.29% (1,137), MLS nl 10.46% (3,075), 0 failures; Average WER 9.74% = plain mean of the three, as app.py build_rows computes ('average' over DATASET_KEYS fleurs_nl/voxpopuli_nl/mls_nl). Per-sample hypotheses are in the same file (sha256 84ca93a11f726686). Identity: HF repo nvidia/parakeet-tdt-0.6b-v3, NeMo. Updated 2026-12-15 from the @939431c figures after the Space re-scored every file with normalizer v2 (commit 2daa6c0).",
     "source_id": "speech-stt-dutch-asr-tvosch-apache"
   },
   {
     "model": "whisper-large-v3",
     "bench": "dutch-asr-3set-avg-wer",
-    "score": 0.1301,
-    "source": "https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/939431c9206d1e7676347a95d13317f9a3226181/results/openai__whisper-large-v3.json",
+    "score": 0.1256,
+    "source": "https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/openai__whisper-large-v3.json",
     "by": "independent",
     "date": "2026-05-11",
-    "note": "Dutch ASR Leaderboard Space (tvosch/Dutch-ASR-Leaderboard @939431c, apache-2.0), committed results/openai__whisper-large-v3.json (model_id 'openai/whisper-large-v3', backend vllm, normalize True): WER FLEURS nl 5.73% (364 utt), VoxPopuli nl 23.53% (1,137), MLS nl 9.78% (3,075), 0 failures; Average WER 13.01% = plain mean of the three, as app.py build_dataframe computes ('Average WER' over DATASET_KEYS fleurs_nl/voxpopuli_nl/mls_nl). Per-sample hypotheses are in the same file. Identity: HF repo openai/whisper-large-v3, vLLM.",
+    "note": "Dutch ASR Leaderboard Space (tvosch/Dutch-ASR-Leaderboard @b79414e, apache-2.0), committed results/openai__whisper-large-v3.json (model_id 'openai/whisper-large-v3', backend vllm, normalize True, normalizer_version 2): WER FLEURS nl 5.25% (364 utt), VoxPopuli nl 23.32% (1,137), MLS nl 9.12% (3,075), 0 failures; Average WER 12.56% = plain mean of the three, as app.py build_rows computes ('average' over DATASET_KEYS fleurs_nl/voxpopuli_nl/mls_nl). Per-sample hypotheses are in the same file (sha256 3e30c8a7583bbc97). Identity: HF repo openai/whisper-large-v3, vLLM. Updated 2026-12-15 from the @939431c figures after the Space re-scored every file with normalizer v2 (commit 2daa6c0).",
     "source_id": "speech-stt-dutch-asr-tvosch-apache"
   },
   {
     "model": "voxtral-mini-transcribe-2",
     "bench": "dutch-asr-3set-avg-wer",
-    "score": 0.0824,
-    "source": "https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/939431c9206d1e7676347a95d13317f9a3226181/results/voxtral-mini-2602.json",
+    "score": 0.0783,
+    "source": "https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/voxtral-mini-2602.json",
     "by": "independent",
     "date": "2026-05-12",
-    "note": "Dutch ASR Leaderboard Space (tvosch/Dutch-ASR-Leaderboard @939431c, apache-2.0), committed results/voxtral-mini-2602.json (model_id 'voxtral-mini-2602', backend api, normalize True): WER FLEURS nl 4.38% (364 utt), VoxPopuli nl 12.26% (1,137), MLS nl 8.09% (3,075), 0 failures; Average WER 8.24% = plain mean of the three, as app.py build_dataframe computes ('Average WER' over DATASET_KEYS fleurs_nl/voxpopuli_nl/mls_nl). Per-sample hypotheses are in the same file. Identity: Mistral API model voxtral-mini-2602 (Voxtral Mini Transcribe V2).",
+    "note": "Dutch ASR Leaderboard Space (tvosch/Dutch-ASR-Leaderboard @b79414e, apache-2.0), committed results/voxtral-mini-2602.json (model_id 'voxtral-mini-2602', backend api, normalize True, normalizer_version 2): WER FLEURS nl 4.06% (364 utt), VoxPopuli nl 12.03% (1,137), MLS nl 7.4% (3,075), 0 failures; Average WER 7.83% = plain mean of the three, as app.py build_rows computes ('average' over DATASET_KEYS fleurs_nl/voxpopuli_nl/mls_nl). Per-sample hypotheses are in the same file (sha256 2581fba17702ab02). Identity: Mistral API model voxtral-mini-2602 (Voxtral Mini Transcribe V2). Updated 2026-12-15 from the @939431c figures after the Space re-scored every file with normalizer v2 (commit 2daa6c0).",
     "source_id": "speech-stt-dutch-asr-tvosch-apache"
   },
   {
@@ -556420,5 +556420,807 @@
     "date": "2026-11-14",
     "note": "Official Terminal-Bench 4.0 leaderboard submission file (leaderboard '4-0-0'; leaderboard 4-0-0 per leaderboard/SUBMIT.md), repo commit 4ff9a5c (2026-12-14). source_filter model_name 'gemini/gemini-3.1-pro-preview' (display 'Gemini 3.1 Pro', org Google), agent Antigravity CLI (antigravity-cli 1.5.2), reasoning_effort high. metrics.accuracy 2.73% ± 1.68 (95% CI half-width); 9/330 trials, 4 disqualified. metadata.date 2026-02-19. Harness differs by vendor (agent per note). Date = submission file date. file sha256 e4f9ce8862cf05953677a77f7f37e3178ecba7445b7ea724a975b7a21a53291e.",
     "source_id": "terminal-bench-leaderboard-submissions"
+  },
+  {
+    "model": "gpt-6-3-astra",
+    "bench": "epoch-chess",
+    "score": 0.85,
+    "source": "https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv",
+    "by": "independent",
+    "date": "2026-12-11",
+    "source_id": "epoch-internal",
+    "note": "Epoch AI internal evaluation; file chess_puzzles.csv; snapshot 2026-12-15 (22:10 UTC) SHA256 f5f31f4657117f2599367ddb5111407a7f93e2390702893f5f7e06218aa74c65; exact model version 'gpt-6.3-astra_max'; run id LcJry2TxHKo5jcgH9p3cMr; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.03588702812826367. Date = Epoch 'Release date' column. GPT-6.3 Astra via OpenAI's API ('max' effort)."
+  },
+  {
+    "model": "gpt-6-3-astra",
+    "bench": "epoch-mystery-games",
+    "score": 0.97,
+    "source": "https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv",
+    "by": "independent",
+    "date": "2026-12-11",
+    "source_id": "epoch-internal",
+    "note": "Epoch AI internal evaluation; file mystery_game_puzzles.csv; snapshot 2026-12-15 (22:10 UTC) SHA256 f5f31f4657117f2599367ddb5111407a7f93e2390702893f5f7e06218aa74c65; exact model version 'gpt-6.3-astra_max'; run id KHJs76o9j2A3T6LN8ufyqj; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.01714466079977653. Date = Epoch 'Release date' column. GPT-6.3 Astra via OpenAI's API ('max' effort)."
+  },
+  {
+    "model": "gpt-6-3-astra",
+    "bench": "frontiermath-tier-4-v2",
+    "score": 1,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv",
+    "by": "independent",
+    "date": "2026-12-11",
+    "source_id": "epoch-internal",
+    "note": "Epoch AI internal evaluation; file frontiermath_tier_4_v2.csv; snapshot 2026-12-15 (22:10 UTC) SHA256 f5f31f4657117f2599367ddb5111407a7f93e2390702893f5f7e06218aa74c65; exact model version 'gpt-6.3-astra_max'; run id GAtc4wCcYbhDpHebYv5aUp; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.0. Date = Epoch 'Release date' column. GPT-6.3 Astra via OpenAI's API ('max' effort)."
+  },
+  {
+    "model": "gpt-6-3-astra",
+    "bench": "frontiermath",
+    "score": 0.9438596491228071,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv",
+    "by": "independent",
+    "date": "2026-12-11",
+    "source_id": "epoch-internal",
+    "note": "Epoch AI internal evaluation; file frontiermath_tiers_1_3_v2.csv; snapshot 2026-12-15 (22:10 UTC) SHA256 f5f31f4657117f2599367ddb5111407a7f93e2390702893f5f7e06218aa74c65; exact model version 'gpt-6.3-astra_max'; run id UdTjpZ7cbxxUbK8jjzoKqu; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.01365941504230002. Date = Epoch 'Release date' column. GPT-6.3 Astra via OpenAI's API ('max' effort)."
+  },
+  {
+    "model": "deepseek-v4-1-flash-1017",
+    "bench": "epoch-furniture",
+    "score": 0.3667,
+    "source": "https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv",
+    "by": "independent",
+    "date": "2026-10-17",
+    "source_id": "epoch-internal",
+    "note": "Epoch AI internal evaluation; file furniture_assembly.csv; snapshot 2026-12-15 (22:10 UTC) SHA256 f5f31f4657117f2599367ddb5111407a7f93e2390702893f5f7e06218aa74c65; exact model version 'deepseek-v4.1-flash-1017_max'; run id WFQn3wEkbAsW7ZsVJGKry9; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.061601354938995864. Date = Epoch 'Release date' column. DeepSeek V4.1 Flash 1017 ('max' effort)."
+  },
+  {
+    "model": "gpt-6-2-sol",
+    "bench": "frontiermath-erdos",
+    "score": 0.11764705882352941,
+    "source": "https://epoch.ai/data/benchmark_data.zip#frontiermath_erdos.csv",
+    "by": "independent",
+    "date": "2026-11-17",
+    "source_id": "epoch-internal",
+    "note": "Epoch AI internal evaluation; file frontiermath_erdos.csv; snapshot 2026-12-15 (22:10 UTC) SHA256 f5f31f4657117f2599367ddb5111407a7f93e2390702893f5f7e06218aa74c65; exact model version 'gpt-6.2-sol_max'; run id g62sol-max-bloom68-7rz0k9uqp1959ugo; highest published effort, latest run breaks ties; published 'Best score (across scorers)' column; stderr 0.03936174147754152. Date = Epoch 'Release date' column. GPT-6.2 Sol ('max' effort). The row has no log-viewer or log link in the CSV."
+  },
+  {
+    "model": "nemotron-3-5-transcribe-30b-a4b",
+    "bench": "danish-asr-5set-mean-wer",
+    "score": 0.2552,
+    "source": "https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/074f06e14ee80db2951f265df9555bc5c83c295d/data/results.parquet",
+    "by": "independent",
+    "date": "2026-10-30",
+    "source_id": "speech-stt-danish-asr-ryeai-mit",
+    "note": "Danish ASR Leaderboard results dataset (RyeAI/danish-asr-leaderboard @074f06e, MIT), data/results.parquet row 'nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B' (access open): mean_wer 25.52% = macro-average of corpus WER on the five core Danish test sets (CoRal conversation 49.61, CoRal read-aloud 31.10, FT Speech 23.80, Common Voice 17 da 13.70, FLEURS da 9.40). Harness: github.com/Rye-A1/danish-asr-leaderboard (MIT), identical Danish normalisation for every system. Identity: HF repo nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B; submitted 2026-10-30."
+  },
+  {
+    "model": "soniox-v5-async",
+    "bench": "danish-asr-5set-mean-wer",
+    "score": 0.1621,
+    "source": "https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/074f06e14ee80db2951f265df9555bc5c83c295d/data/results.parquet",
+    "by": "independent",
+    "date": "2026-10-23",
+    "source_id": "speech-stt-danish-asr-ryeai-mit",
+    "note": "Danish ASR Leaderboard results dataset (RyeAI/danish-asr-leaderboard @074f06e, MIT), data/results.parquet row 'soniox-stt-async-v5' (access proprietary): mean_wer 16.21% = macro-average of corpus WER on the five core Danish test sets (CoRal conversation 32.92, CoRal read-aloud 21.82, FT Speech 11.26, Common Voice 17 da 8.65, FLEURS da 6.40). Harness: github.com/Rye-A1/danish-asr-leaderboard (MIT), identical Danish normalisation for every system. Identity: API model name 'soniox-stt-async-v5' linked to soniox.com/docs/stt/models#june-11-2026 (catalogue API model stt-async-v5); submitted 2026-10-23."
+  },
+  {
+    "model": "parakeet-ultra",
+    "bench": "danish-asr-5set-mean-wer",
+    "score": 0.2555,
+    "source": "https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/074f06e14ee80db2951f265df9555bc5c83c295d/data/results.parquet",
+    "by": "independent",
+    "date": "2026-11-16",
+    "source_id": "speech-stt-danish-asr-ryeai-mit",
+    "note": "Danish ASR Leaderboard results dataset (RyeAI/danish-asr-leaderboard @074f06e, MIT), data/results.parquet row 'moondream/parakeet-ultra' (access open): mean_wer 25.55% = macro-average of corpus WER on the five core Danish test sets (CoRal conversation 41.65, CoRal read-aloud 33.49, FT Speech 21.83, Common Voice 17 da 15.35, FLEURS da 15.43). Harness: github.com/Rye-A1/danish-asr-leaderboard (MIT), identical Danish normalisation for every system. Identity: HF repo moondream/parakeet-ultra; submitted 2026-11-16."
+  },
+  {
+    "model": "cohere-transcribe-2-0",
+    "bench": "dutch-asr-3set-avg-wer",
+    "score": 0.0606,
+    "source": "https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/CohereLabs__cohere-transcribe-2.0.json",
+    "by": "independent",
+    "date": "2026-12-14",
+    "source_id": "speech-stt-dutch-asr-tvosch-apache",
+    "note": "Dutch ASR Leaderboard Space (tvosch/Dutch-ASR-Leaderboard @b79414e, apache-2.0), committed results/CohereLabs__cohere-transcribe-2.0.json (model_id 'CohereLabs/cohere-transcribe-2.0', backend transformers, normalize True, normalizer_version 2): WER FLEURS nl 3.19% (364 utt), VoxPopuli nl 9.88% (1,137), MLS nl 5.12% (3,075), 0 failures; Average WER 6.06% = plain mean of the three, as app.py build_rows computes ('average' over DATASET_KEYS fleurs_nl/voxpopuli_nl/mls_nl). Per-sample hypotheses are in the same file (sha256 cbaaaa145df8b33b). Identity: HF repo CohereLabs/cohere-transcribe-2.0, transformers."
+  },
+  {
+    "model": "nemotron-3-5-transcribe-30b-a4b",
+    "bench": "dutch-asr-3set-avg-wer",
+    "score": 0.0786,
+    "source": "https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/nvidia__NVIDIA-Nemotron-3.5-Transcribe-30B-A4B.json",
+    "by": "independent",
+    "date": "2026-10-28",
+    "source_id": "speech-stt-dutch-asr-tvosch-apache",
+    "note": "Dutch ASR Leaderboard Space (tvosch/Dutch-ASR-Leaderboard @b79414e, apache-2.0), committed results/nvidia__NVIDIA-Nemotron-3.5-Transcribe-30B-A4B.json (model_id 'nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B', backend vllm, normalize True, normalizer_version 2): WER FLEURS nl 4.37% (364 utt), VoxPopuli nl 11.91% (1,137), MLS nl 7.31% (3,075), 0 failures; Average WER 7.86% = plain mean of the three, as app.py build_rows computes ('average' over DATASET_KEYS fleurs_nl/voxpopuli_nl/mls_nl). Per-sample hypotheses are in the same file (sha256 af77fbea2d106540). Identity: HF repo nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B, vLLM."
+  },
+  {
+    "model": "apriel-agent-26b-a4b-preview",
+    "bench": "tau3-banking",
+    "score": 0.4055,
+    "source": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/blob/67bf5311e40a1c3c31e097158cc3f7d358aee9af/README.md",
+    "by": "lab",
+    "date": "2026-12-15",
+    "note": "τ³-Banking, avg of three runs, thinking mode; card does not state tau2-bench version (tau3-banking-v101 is the v1.0.1-graded alternative). Announcement page shows '40.55% ± 2.60'. Card text (Apriel Agent Preview column): '| τ³-Banking | **40.55** |'. Card licence MIT.",
+    "source_id": "card-servicenow-apriel-agent-preview"
+  },
+  {
+    "model": "apriel-agent-26b-a4b-preview",
+    "bench": "automationbench-public",
+    "score": 0.3883,
+    "source": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/blob/67bf5311e40a1c3c31e097158cc3f7d358aee9af/README.md",
+    "by": "lab",
+    "date": "2026-12-15",
+    "note": "AutomationBench (Public, strict pass rate), avg of three runs, thinking mode. Check id fit: automationbench-public is described as 'as labelled in the DeepSeek V4-Pro-0813 / V4-Flash-0731 cards'; automationbench-public-zapier is Zapier's own runs. Card text (Apriel Agent Preview column): '| AutomationBench (Public, strict pass rate) | **38.83** |'. Card licence MIT.",
+    "source_id": "card-servicenow-apriel-agent-preview"
+  },
+  {
+    "model": "apriel-agent-26b-a4b-preview",
+    "bench": "ifbench-prompt-loose",
+    "score": 0.712,
+    "source": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/blob/67bf5311e40a1c3c31e097158cc3f7d358aee9af/README.md",
+    "by": "lab",
+    "date": "2026-12-15",
+    "note": "IFBench prompt-level loose accuracy, control table, thinking mode. Card text (Apriel Agent Preview column): '| IFBench | Prompt-level loose accuracy | 72.0 | 71.2 |'. Card licence MIT.",
+    "source_id": "card-servicenow-apriel-agent-preview"
+  },
+  {
+    "model": "apriel-agent-26b-a4b-preview",
+    "bench": "multichallenge",
+    "score": 0.6422,
+    "source": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/blob/67bf5311e40a1c3c31e097158cc3f7d358aee9af/README.md",
+    "by": "lab",
+    "date": "2026-12-15",
+    "note": "MultiChallenge average accuracy macro over four categories, control table. Card text (Apriel Agent Preview column): '| MultiChallenge | Average accuracy (macro over four categories) | 58.97 | 64.22 |'. Card licence MIT.",
+    "source_id": "card-servicenow-apriel-agent-preview"
+  },
+  {
+    "model": "apriel-agent-26b-a4b-preview",
+    "bench": "global-mmlu-lite",
+    "score": 0.8386,
+    "source": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/blob/67bf5311e40a1c3c31e097158cc3f7d358aee9af/README.md",
+    "by": "lab",
+    "date": "2026-12-15",
+    "note": "Global-MMLU-Lite accuracy, control table. Card text (Apriel Agent Preview column): '| Global-MMLU-Lite | Accuracy | 85.23 | 83.86 |'. Card licence MIT.",
+    "source_id": "card-servicenow-apriel-agent-preview"
+  },
+  {
+    "model": "apriel-agent-26b-a4b-preview",
+    "bench": "livecodebench-202407-202501",
+    "score": 0.8201,
+    "source": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/blob/67bf5311e40a1c3c31e097158cc3f7d358aee9af/README.md",
+    "by": "lab",
+    "date": "2026-12-15",
+    "note": "LiveCodeBench problems July–December 2024, pass@1, version not stated; control table. Card text (Apriel Agent Preview column): '| LiveCodeBench (July–December 2024) | Pass@1 | 85.29 | 82.01 |'. Card licence MIT.",
+    "source_id": "card-servicenow-apriel-agent-preview"
+  },
+  {
+    "model": "apriel-agent-26b-a4b-preview",
+    "bench": "aime-2026",
+    "score": 0.8533,
+    "source": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/blob/67bf5311e40a1c3c31e097158cc3f7d358aee9af/README.md",
+    "by": "lab",
+    "date": "2026-12-15",
+    "note": "AIME 2026 accuracy, control table, thinking mode. Card text (Apriel Agent Preview column): '| AIME 2026 | Accuracy | 87.0 | 85.33 |'. Card licence MIT.",
+    "source_id": "card-servicenow-apriel-agent-preview"
+  },
+  {
+    "model": "apriel-agent-26b-a4b-preview",
+    "bench": "mmlu-pro",
+    "score": 0.8335,
+    "source": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/blob/67bf5311e40a1c3c31e097158cc3f7d358aee9af/README.md",
+    "by": "lab",
+    "date": "2026-12-15",
+    "note": "MMLU-Pro accuracy, control table, thinking mode. Card text (Apriel Agent Preview column): '| MMLU-Pro | Accuracy | 84.73 | 83.35 |'. Card licence MIT.",
+    "source_id": "card-servicenow-apriel-agent-preview"
+  },
+  {
+    "model": "apriel-agent-26b-a4b-preview",
+    "bench": "mathvista-mini",
+    "score": 0.769,
+    "source": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/blob/67bf5311e40a1c3c31e097158cc3f7d358aee9af/README.md",
+    "by": "lab",
+    "date": "2026-12-15",
+    "note": "MathVista Mini (testmini assumed from 'Mini'; card says only 'MathVista Mini'), image control table. Card text (Apriel Agent Preview column): '| MathVista Mini | 80.5 | 76.9 |'. Card licence MIT.",
+    "source_id": "card-servicenow-apriel-agent-preview"
+  },
+  {
+    "model": "apriel-agent-26b-a4b-preview",
+    "bench": "mmmu-pro",
+    "score": 0.6919,
+    "source": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/blob/67bf5311e40a1c3c31e097158cc3f7d358aee9af/README.md",
+    "by": "lab",
+    "date": "2026-12-15",
+    "note": "MMMU-Pro, setting (standard/vision/overall) not stated; image control table. Card text (Apriel Agent Preview column): '| MMMU-Pro | 70.23 | 69.19 |'. Card licence MIT.",
+    "source_id": "card-servicenow-apriel-agent-preview"
+  },
+  {
+    "model": "apriel-agent-26b-a4b-preview",
+    "bench": "charxiv-rq",
+    "score": 0.603,
+    "source": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/blob/67bf5311e40a1c3c31e097158cc3f7d358aee9af/README.md",
+    "by": "lab",
+    "date": "2026-12-15",
+    "note": "CharXiv Reasoning (split not stated), image control table. Card text (Apriel Agent Preview column): '| CharXiv Reasoning | 46.8 | 60.3 |'. Card licence MIT.",
+    "source_id": "card-servicenow-apriel-agent-preview"
+  },
+  {
+    "model": "apriel-agent-26b-a4b-preview",
+    "bench": "hallusionbench",
+    "score": 0.6612,
+    "source": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/blob/67bf5311e40a1c3c31e097158cc3f7d358aee9af/README.md",
+    "by": "lab",
+    "date": "2026-12-15",
+    "note": "HallusionBench, image control table. Card text (Apriel Agent Preview column): '| HallusionBench | 64.9 | 66.12 |'. Card licence MIT.",
+    "source_id": "card-servicenow-apriel-agent-preview"
+  },
+  {
+    "model": "molmo3-8b",
+    "bench": "ai2d-test",
+    "score": 0.972,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-8B card @db451fd; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 51 (image benchmarks), row 'Molmo3-8B', column 'AI2D test' = 97.2.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-8b",
+    "bench": "chartqa",
+    "score": 0.88,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-8B card @db451fd; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 51 (image benchmarks), row 'Molmo3-8B', column 'ChartQA test' = 88.0.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-8b",
+    "bench": "docvqa",
+    "score": 0.949,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-8B card @db451fd; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 51 (image benchmarks), row 'Molmo3-8B', column 'DocVQA test' = 94.9.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-8b",
+    "bench": "infographicvqa",
+    "score": 0.845,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-8B card @db451fd; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 51 (image benchmarks), row 'Molmo3-8B', column 'InfographicVQA test' = 84.5.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-8b",
+    "bench": "textvqa",
+    "score": 0.856,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-8B card @db451fd; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 51 (image benchmarks), row 'Molmo3-8B', column 'TextVQA val' = 85.6.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-8b",
+    "bench": "realworldqa",
+    "score": 0.745,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-8B card @db451fd; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 51 (image benchmarks), row 'Molmo3-8B', column 'RealWorldQA' = 74.5.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-8b",
+    "bench": "mmmu",
+    "score": 0.551,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-8B card @db451fd; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 51 (image benchmarks), row 'Molmo3-8B', column 'MMMU val' = 55.1.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-8b",
+    "bench": "mathvista-mini",
+    "score": 0.623,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-8B card @db451fd; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 51 (image benchmarks), row 'Molmo3-8B', column 'MathVista testmini' = 62.3.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-8b",
+    "bench": "countbench",
+    "score": 0.916,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-8B card @db451fd; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 51 (image benchmarks), row 'Molmo3-8B', column 'CountBenchQA (Beyer et al., 2024)' = 91.6.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-8b",
+    "bench": "erqa",
+    "score": 0.535,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-8B card @db451fd; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 48 (spatial and embodied reasoning, %), row 'Molmo3-8B', column 'ERQA' = 53.5.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-8b",
+    "bench": "embspatialbench",
+    "score": 0.88,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-8B card @db451fd; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 48 (spatial and embodied reasoning, %), row 'Molmo3-8B', column 'EmbSpatial' = 88.0.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-8b",
+    "bench": "refspatialbench",
+    "score": 0.675,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-8B card @db451fd; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 48 (spatial and embodied reasoning, %), row 'Molmo3-8B', column 'RefSpatial (RefSpatial-Bench per Sec. D.11; point accuracy against ground-truth mask)' = 67.5.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-8b",
+    "bench": "mvbench",
+    "score": 0.754,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-8B card @db451fd; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 52 (video benchmarks), row 'Molmo3-8B', column 'MVBench test' = 75.4.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-8b",
+    "bench": "videomme-without-sub",
+    "score": 0.687,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-8B card @db451fd; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 52 (video benchmarks), row 'Molmo3-8B', column 'Video-MME test' = 68.7.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-8b",
+    "bench": "videomme-with-sub",
+    "score": 0.754,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-8B card @db451fd; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 52 (video benchmarks), row 'Molmo3-8B', column 'Video-MME-Sub test' = 75.4.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-8b",
+    "bench": "lvbench",
+    "score": 0.481,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-8B card @db451fd; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 52 (video benchmarks), row 'Molmo3-8B', column 'LVBench test' = 48.1.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-8b",
+    "bench": "molmo2-videocount-acc",
+    "score": 0.368,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-8B card @db451fd; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 53 (video counting and pointing), row 'Molmo3-8B', column 'Molmo2-VC Acc.' = 36.8. Same metric as the catalogue's Molmo2-8B row: this table's Molmo2-8B Molmo2-VC Acc. is 35.5, identical to the existing molmo2-videocount-acc value.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-4b",
+    "bench": "ai2d-test",
+    "score": 0.959,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-4B card @820a65d; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 51 (image benchmarks), row 'Molmo3-4B', column 'AI2D test' = 95.9.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-4b",
+    "bench": "chartqa",
+    "score": 0.871,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-4B card @820a65d; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 51 (image benchmarks), row 'Molmo3-4B', column 'ChartQA test' = 87.1.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-4b",
+    "bench": "docvqa",
+    "score": 0.95,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-4B card @820a65d; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 51 (image benchmarks), row 'Molmo3-4B', column 'DocVQA test' = 95.0.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-4b",
+    "bench": "infographicvqa",
+    "score": 0.853,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-4B card @820a65d; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 51 (image benchmarks), row 'Molmo3-4B', column 'InfographicVQA test' = 85.3.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-4b",
+    "bench": "textvqa",
+    "score": 0.849,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-4B card @820a65d; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 51 (image benchmarks), row 'Molmo3-4B', column 'TextVQA val' = 84.9.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-4b",
+    "bench": "realworldqa",
+    "score": 0.736,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-4B card @820a65d; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 51 (image benchmarks), row 'Molmo3-4B', column 'RealWorldQA' = 73.6.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-4b",
+    "bench": "mmmu",
+    "score": 0.506,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-4B card @820a65d; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 51 (image benchmarks), row 'Molmo3-4B', column 'MMMU val' = 50.6.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-4b",
+    "bench": "mathvista-mini",
+    "score": 0.574,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-4B card @820a65d; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 51 (image benchmarks), row 'Molmo3-4B', column 'MathVista testmini' = 57.4.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-4b",
+    "bench": "countbench",
+    "score": 0.914,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-4B card @820a65d; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 51 (image benchmarks), row 'Molmo3-4B', column 'CountBenchQA (Beyer et al., 2024)' = 91.4.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-4b",
+    "bench": "erqa",
+    "score": 0.49,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-4B card @820a65d; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 48 (spatial and embodied reasoning, %), row 'Molmo3-4B', column 'ERQA' = 49.0.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-4b",
+    "bench": "embspatialbench",
+    "score": 0.864,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-4B card @820a65d; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 48 (spatial and embodied reasoning, %), row 'Molmo3-4B', column 'EmbSpatial' = 86.4.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-4b",
+    "bench": "refspatialbench",
+    "score": 0.694,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-4B card @820a65d; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 48 (spatial and embodied reasoning, %), row 'Molmo3-4B', column 'RefSpatial (RefSpatial-Bench per Sec. D.11; point accuracy against ground-truth mask)' = 69.4.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-4b",
+    "bench": "mvbench",
+    "score": 0.754,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-4B card @820a65d; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 52 (video benchmarks), row 'Molmo3-4B', column 'MVBench test' = 75.4.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-4b",
+    "bench": "videomme-without-sub",
+    "score": 0.681,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-4B card @820a65d; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 52 (video benchmarks), row 'Molmo3-4B', column 'Video-MME test' = 68.1.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-4b",
+    "bench": "videomme-with-sub",
+    "score": 0.731,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-4B card @820a65d; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 52 (video benchmarks), row 'Molmo3-4B', column 'Video-MME-Sub test' = 73.1.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-4b",
+    "bench": "lvbench",
+    "score": 0.485,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-4B card @820a65d; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 52 (video benchmarks), row 'Molmo3-4B', column 'LVBench test' = 48.5.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "molmo3-4b",
+    "bench": "molmo2-videocount-acc",
+    "score": 0.373,
+    "source": "https://allenai.org/papers/molmo3",
+    "by": "lab",
+    "date": "2026-12-03",
+    "note": "Ai2's own evaluation of its own model in the Molmo3 technical report 'Molmo3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model' (PDF served at allenai.org/papers/molmo3, linked as 'technical report' from the pinned allenai/Molmo3-4B card @820a65d; PDF CreationDate 2026-12-03, 94 pp., sha256 6c88a0d7350a24ca966eb04a7e58c001a479e271c1be06ea3f3faac293c63db4). Read from PDF text, not figures. Only the Molmo3 rows are used (Molmo2/MolmoPoint rows are copied from their papers; API/open-weight rows are other models). Molmo3 has no thinking mode; open-weight comparators shown without thinking unless marked. Table 53 (video counting and pointing), row 'Molmo3-4B', column 'Molmo2-VC Acc.' = 37.3. Same metric as the catalogue's Molmo2-8B row: this table's Molmo2-8B Molmo2-VC Acc. is 35.5, identical to the existing molmo2-videocount-acc value.",
+    "source_id": "first-party-ai2-scores"
+  },
+  {
+    "model": "ember-1",
+    "bench": "terminal-bench-2.1",
+    "score": 0.82,
+    "source": "https://fireworks.ai/blog/ember-1",
+    "by": "lab",
+    "date": "2026-09-23",
+    "note": "Fireworks' own evaluation in its launch post 'Introducing Ember-1' (dated SEP 23, 2026; markdown copy at fireworks.ai/blog/ember-1.md), table captioned 'Industry Benchmarks'. Column alignment: the printed header is 'N | K3 Low | K3 High | K3 max | Ember-1 | Ember-1 vs. K3 Max' but every row has six cells starting with the benchmark name, then the task count (89, 500, 75, 113, 50), so the five headers after the name are N, K3 Low, K3 High, K3 max, Ember-1 and the last header has no cells; the Ember-1 value is the last cell. Reviewer should confirm this reading. K3 columns are Kimi K3 (another lab's model, run by Fireworks) and not used. Ember-1 reasoning setting not stated (single serving option). Row 'Terminal Bench 2.1 | 89 | 76.4% | 77.6% | 80.9% | 82.0%'; Ember-1 = 82.0%. Harness not stated.",
+    "source_id": "first-party-fireworks-scores"
+  },
+  {
+    "model": "ember-1",
+    "bench": "swe-bench-verified",
+    "score": 0.922,
+    "source": "https://fireworks.ai/blog/ember-1",
+    "by": "lab",
+    "date": "2026-09-23",
+    "note": "Fireworks' own evaluation in its launch post 'Introducing Ember-1' (dated SEP 23, 2026; markdown copy at fireworks.ai/blog/ember-1.md), table captioned 'Industry Benchmarks'. Column alignment: the printed header is 'N | K3 Low | K3 High | K3 max | Ember-1 | Ember-1 vs. K3 Max' but every row has six cells starting with the benchmark name, then the task count (89, 500, 75, 113, 50), so the five headers after the name are N, K3 Low, K3 High, K3 max, Ember-1 and the last header has no cells; the Ember-1 value is the last cell. Reviewer should confirm this reading. K3 columns are Kimi K3 (another lab's model, run by Fireworks) and not used. Ember-1 reasoning setting not stated (single serving option). Row 'SWE-bench Verified | 500 | 80.4% | 86.0% | 93.2% | 92.2%'; Ember-1 = 92.2%. Harness not stated.",
+    "source_id": "first-party-fireworks-scores"
+  },
+  {
+    "model": "ember-1",
+    "bench": "deepswe-v1-1",
+    "score": 0.752,
+    "source": "https://fireworks.ai/blog/ember-1",
+    "by": "lab",
+    "date": "2026-09-23",
+    "note": "Fireworks' own evaluation in its launch post 'Introducing Ember-1' (dated SEP 23, 2026; markdown copy at fireworks.ai/blog/ember-1.md), table captioned 'Industry Benchmarks'. Column alignment: the printed header is 'N | K3 Low | K3 High | K3 max | Ember-1 | Ember-1 vs. K3 Max' but every row has six cells starting with the benchmark name, then the task count (89, 500, 75, 113, 50), so the five headers after the name are N, K3 Low, K3 High, K3 max, Ember-1 and the last header has no cells; the Ember-1 value is the last cell. Reviewer should confirm this reading. K3 columns are Kimi K3 (another lab's model, run by Fireworks) and not used. Ember-1 reasoning setting not stated (single serving option). Row 'DeepSWE 1.1 | 113 | 55.8% | 62.8% | 66.4% | 75.2%'; Ember-1 = 75.2%. Harness not stated.",
+    "source_id": "first-party-fireworks-scores"
+  },
+  {
+    "model": "ember-1",
+    "bench": "tau2-airline",
+    "score": 0.66,
+    "source": "https://fireworks.ai/blog/ember-1",
+    "by": "lab",
+    "date": "2026-09-23",
+    "note": "Fireworks' own evaluation in its launch post 'Introducing Ember-1' (dated SEP 23, 2026; markdown copy at fireworks.ai/blog/ember-1.md), table captioned 'Industry Benchmarks'. Column alignment: the printed header is 'N | K3 Low | K3 High | K3 max | Ember-1 | Ember-1 vs. K3 Max' but every row has six cells starting with the benchmark name, then the task count (89, 500, 75, 113, 50), so the five headers after the name are N, K3 Low, K3 High, K3 max, Ember-1 and the last header has no cells; the Ember-1 value is the last cell. Reviewer should confirm this reading. K3 columns are Kimi K3 (another lab's model, run by Fireworks) and not used. Ember-1 reasoning setting not stated (single serving option). Row 'τ-2 Bench Airline | 50 | 64% | 64% | 64% | 66%'; Ember-1 = 66%. Airline domain, 50 tasks; harness/user simulator not stated.",
+    "source_id": "first-party-fireworks-scores"
+  },
+  {
+    "model": "elevenlabs-scribe-v3",
+    "bench": "koedesk-fleurs200-9lang-headline-mean",
+    "score": 0.035783,
+    "raw_value": 0.035783,
+    "raw_unit": "error ratio (fraction)",
+    "source": "https://huggingface.co/datasets/koedesk/stt-bench/blob/466321ffc93aefcb82ca55e8b701a08ae734d400/scores.json",
+    "by": "independent",
+    "date": "2026-11-28",
+    "source_id": "speech-stt-koedesk-ccby",
+    "note": "Engine 'elevenlabs_v3', model_ids ['scribe_v3'], run_dates ['2026-11-28'] (Amendment 9; card: '| `elevenlabs_v3` | scribe_v3 (Amendment 9, run 2026-11) | 12 |'). Same 200 FLEURS test utterances x 9 languages, same frozen scoring as v1. Derived unweighted mean of per-language headline corpus rates (ja/zh CER, others WER) = 0.035783. Run via company VPN exit in AWS Tokyo per card. Benchmark author's product uses Scribe v3 (disclosed COI). Requires ledger match addition? No: revision 466321f already in speech-stt-koedesk-ccby.",
+    "per_language": {
+      "de": {
+        "metric": "wer",
+        "rate": 0.021919
+      },
+      "en": {
+        "metric": "wer",
+        "rate": 0.024888
+      },
+      "es": {
+        "metric": "wer",
+        "rate": 0.013612
+      },
+      "fr": {
+        "metric": "wer",
+        "rate": 0.029874
+      },
+      "ja": {
+        "metric": "cer",
+        "rate": 0.022234
+      },
+      "ko": {
+        "metric": "wer",
+        "rate": 0.105367
+      },
+      "pt": {
+        "metric": "wer",
+        "rate": 0.024245
+      },
+      "ru": {
+        "metric": "wer",
+        "rate": 0.024532
+      },
+      "zh": {
+        "metric": "cer",
+        "rate": 0.055375
+      }
+    },
+    "derived": "unweighted mean over de,en,es,fr,ja,ko,pt,ru,zh",
+    "data_license": "CC BY 4.0"
+  },
+  {
+    "model": "cohere-transcribe-2-0",
+    "bench": "fleurs-en-wer",
+    "score": 0.0298,
+    "source": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/blob/e7a14c47621a0b2f905fe22e42f601ac0e218201/README.md",
+    "by": "lab",
+    "date": "2026-12-14",
+    "note": "Cohere's own run; FLEURS en, row '| **cohere-transcribe-2.0** | **2.99** | 2.98 | ...' (Avg, en). Cohere card 'Per-language WER / CER on FLEURS (14 languages)': '_Per-language error rate on FLEURS (WER %; CER % for ja, ko, and zh; lower is better) across all 14 supported languages, from our own runs._' Settings: 'our models detect the language and run in verbatim mode, and we score error rates after our text normalization'.",
+    "source_id": "first-party-cohere-scores"
+  },
+  {
+    "model": "cohere-transcribe-2-0",
+    "bench": "fleurs-zh-err",
+    "score": 0.0684,
+    "source": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/blob/e7a14c47621a0b2f905fe22e42f601ac0e218201/README.md",
+    "by": "lab",
+    "date": "2026-12-14",
+    "note": "Cohere's own run; FLEURS zh CER (last column) 6.84 in row '| **cohere-transcribe-2.0** | **2.99** | 2.98 | ... | **6.84** |'. Cohere card 'Per-language WER / CER on FLEURS (14 languages)': '_Per-language error rate on FLEURS (WER %; CER % for ja, ko, and zh; lower is better) across all 14 supported languages, from our own runs._' Language auto-detected, verbatim mode, Cohere normalization.",
+    "source_id": "first-party-cohere-scores"
+  },
+  {
+    "model": "cohere-transcribe-2-0-nano",
+    "bench": "fleurs-en-wer",
+    "score": 0.0395,
+    "source": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano/blob/d99838e261282b5198596c33d7a106ca66230ff0/README.md",
+    "by": "lab",
+    "date": "2026-12-14",
+    "note": "Cohere's own run; row '| **cohere-transcribe-2.0-nano** | **4.51** | **3.95** | 2.68 | ...' (Avg 4.51, en 3.95). Cohere card 'Per-language WER / CER on FLEURS (14 languages)': '_Per-language error rate on FLEURS (WER %; CER % for ja, ko, and zh; lower is better) across all 14 supported languages, from our own runs._' Language auto-detected, verbatim mode, Cohere normalization. Same table on the 2.0 card.",
+    "source_id": "first-party-cohere-scores"
+  },
+  {
+    "model": "cohere-transcribe-2-0-nano",
+    "bench": "fleurs-zh-err",
+    "score": 0.0883,
+    "source": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano/blob/d99838e261282b5198596c33d7a106ca66230ff0/README.md",
+    "by": "lab",
+    "date": "2026-12-14",
+    "note": "Cohere's own run; FLEURS zh CER 8.83 (last column of row '| **cohere-transcribe-2.0-nano** | **4.51** | **3.95** | ... | 5.54 | 8.83 |'). Cohere card 'Per-language WER / CER on FLEURS (14 languages)': '_Per-language error rate on FLEURS (WER %; CER % for ja, ko, and zh; lower is better) across all 14 supported languages, from our own runs._'",
+    "source_id": "first-party-cohere-scores"
+  },
+  {
+    "model": "assemblyai-stt-3-7",
+    "bench": "librispeech-test-clean-wer",
+    "score": 0.016,
+    "source": "https://www.assemblyai.com/benchmarks",
+    "by": "lab",
+    "date": "2026-11-14",
+    "note": "Table 1 'Per-dataset WER, clean-reference datasets (%, lower is better)': 'AssemblyAI-STT-3.7 | 5.2 ≈ | 3.9 | 1.6 | 2.7 | 3.1 | ...' (Mean | Common Voice | LibriSpeech (clean) | LibriSpeech (other) | Meanwhile ...); 'normalized word error rate · every vendor's production pre-recorded API, default settings · AssemblyAI-STT-3.7 measured November 2026'. Snapshot 2026-11-14.",
+    "source_id": "first-party-assemblyai-scores"
+  },
+  {
+    "model": "assemblyai-stt-3-7",
+    "bench": "librispeech-test-other-wer",
+    "score": 0.027,
+    "source": "https://www.assemblyai.com/benchmarks",
+    "by": "lab",
+    "date": "2026-11-14",
+    "note": "Table 1 'Per-dataset WER, clean-reference datasets (%, lower is better)': 'AssemblyAI-STT-3.7 | 5.2 ≈ | 3.9 | 1.6 | 2.7 | 3.1 | ...' (Mean | Common Voice | LibriSpeech (clean) | LibriSpeech (other) | Meanwhile ...); 'normalized word error rate · every vendor's production pre-recorded API, default settings · AssemblyAI-STT-3.7 measured November 2026'. Snapshot 2026-11-14.",
+    "source_id": "first-party-assemblyai-scores"
+  },
+  {
+    "model": "assemblyai-stt-3-7",
+    "bench": "rev16-longform-wer",
+    "score": 0.094,
+    "source": "https://www.assemblyai.com/benchmarks",
+    "by": "lab",
+    "date": "2026-11-14",
+    "note": "Table 2 'Per-dataset WER, verbatim-reference datasets': header 'Mean | AMI (headset) | CORAAL | CORAAL (long-form) | Earnings-21 | Earnings-22 | Earnings-22 (full) | PriMock57 | Rev16 | ...'; row 'AssemblyAI-STT-3.7 | 6.5 | 8.2 | 7.5 | 12.9 | 6.7 | 5.6 | 10.8 | 9.8 | 9.4 | ...'; production pre-recorded API, default settings, verbatim-style references, November 2026. Rev16 described as 'Podcast episodes spanning varied speakers and topics' (full episodes assumed; segmentation not stated).",
+    "source_id": "first-party-assemblyai-scores"
+  },
+  {
+    "model": "assemblyai-stt-3-7",
+    "bench": "earnings22-longform-wer",
+    "score": 0.108,
+    "source": "https://www.assemblyai.com/benchmarks",
+    "by": "lab",
+    "date": "2026-11-14",
+    "note": "Table 2 'Per-dataset WER, verbatim-reference datasets': header 'Mean | AMI (headset) | CORAAL | CORAAL (long-form) | Earnings-21 | Earnings-22 | Earnings-22 (full) | PriMock57 | Rev16 | ...'; row 'AssemblyAI-STT-3.7 | 6.5 | 8.2 | 7.5 | 12.9 | 6.7 | 5.6 | 10.8 | 9.8 | 9.4 | ...'; production pre-recorded API, default settings, verbatim-style references, November 2026. 'Earnings-22 (full)' = 'Full 2022 corporate earnings-call set' (distinct from the segmented 'Earnings-22' column, 5.6).",
+    "source_id": "first-party-assemblyai-scores"
+  },
+  {
+    "model": "assemblyai-stt-3-7-realtime",
+    "bench": "librispeech-test-clean-wer",
+    "score": 0.0174,
+    "source": "https://www.assemblyai.com/benchmarks",
+    "by": "lab",
+    "date": "2026-11-20",
+    "note": "Table 11 'Short-form English WER' (normalized word error rate · runs 2026-08-18 → 2026-11-14): '2 | AssemblyAI AssemblyAI-STT-3.7-Realtime | 3.23% | 4.90% | 1.74% ≈ | 3.04% ≈ |' (Mean 3 sets | Common Voice | LibriSpeech clean | LibriSpeech other); vendor realtime API, default settings.",
+    "source_id": "first-party-assemblyai-scores"
+  },
+  {
+    "model": "assemblyai-stt-3-7-realtime",
+    "bench": "librispeech-test-other-wer",
+    "score": 0.0304,
+    "source": "https://www.assemblyai.com/benchmarks",
+    "by": "lab",
+    "date": "2026-11-20",
+    "note": "Table 11 'Short-form English WER' (normalized word error rate · runs 2026-08-18 → 2026-11-14): '2 | AssemblyAI AssemblyAI-STT-3.7-Realtime | 3.23% | 4.90% | 1.74% ≈ | 3.04% ≈ |' (Mean 3 sets | Common Voice | LibriSpeech clean | LibriSpeech other); vendor realtime API, default settings.",
+    "source_id": "first-party-assemblyai-scores"
+  },
+  {
+    "model": "assemblyai-stt-3-7-realtime",
+    "bench": "tedlium-longform-wer",
+    "score": 0.0696,
+    "source": "https://www.assemblyai.com/benchmarks",
+    "by": "lab",
+    "date": "2026-11-20",
+    "note": "Table 13 'Long-form English WER' ('TED-LIUM references omit sponsor read-outs present in the audio'; runs 2026-08-18 → 2026-11-14): '=4 | AssemblyAI AssemblyAI-STT-3.7-Realtime | 8.31% ≈ | 6.96% ≈ | 7.70% ≈ | 10.80% ≈ |' (Mean 4 sets | TED-LIUM | Rev16 | CALLHOME per channel); streaming API, default settings. Streaming decoding.",
+    "source_id": "first-party-assemblyai-scores"
+  },
+  {
+    "model": "assemblyai-stt-3-7-realtime",
+    "bench": "rev16-longform-wer",
+    "score": 0.077,
+    "source": "https://www.assemblyai.com/benchmarks",
+    "by": "lab",
+    "date": "2026-11-20",
+    "note": "Table 13 'Long-form English WER' ('TED-LIUM references omit sponsor read-outs present in the audio'; runs 2026-08-18 → 2026-11-14): '=4 | AssemblyAI AssemblyAI-STT-3.7-Realtime | 8.31% ≈ | 6.96% ≈ | 7.70% ≈ | 10.80% ≈ |' (Mean 4 sets | TED-LIUM | Rev16 | CALLHOME per channel); streaming API, default settings. Streaming decoding.",
+    "source_id": "first-party-assemblyai-scores"
+  },
+  {
+    "model": "assemblyai-stt-3-7-realtime",
+    "bench": "fleurs-zh-err",
+    "score": 0.073,
+    "source": "https://www.assemblyai.com/benchmarks",
+    "by": "lab",
+    "date": "2026-11-20",
+    "note": "Table 14 'WER on FLEURS (CER for languages marked *)' (runs 2026-08-25 → 2026-11-14), header '... | Hindi | Vietnamese | Japanese* | Chinese* | Korean* |', row 'AssemblyAI-STT-3.7-Realtime | 7.5 ≈ | 18 | 4.0 ≈ | ... | 4.0 ≈ | 7.3 ≈ | 3.0 ≈ |' -> Chinese CER 7.3%. Streaming API, default settings.",
+    "source_id": "first-party-assemblyai-scores"
+  },
+  {
+    "model": "fish-audio-transcribe-2-pro",
+    "bench": "fleurs-en-wer",
+    "score": 0.052,
+    "source": "https://fish.audio/blog/fish-audio-transcribe-2",
+    "by": "lab",
+    "date": "2026-12-02",
+    "note": "Fish Audio blog (Dec 2, 2026): 'On FLEURS, Transcribe 2 Pro averages about half the errors of Transcribe 1 Pro across 39 languages: 12.9% against 26.3%, and 10.1% when you pass the language. ... English is already strong and stays so, at 5.2% against 5.6%.' Metric WER assumed for English; language-hint setting for the English figure not stated (39-language headline is without the hint). Needs a first-party-fish-audio-scores ledger entry (existing entry covers prices only).",
+    "source_id": "first-party-fish-audio-scores"
   }
 ]

@@ -8195,13 +8195,15 @@
       "aistudio.google.com/docs/pricing",
       "aistudio.google.com/docs/models/gemini-transcribe-1",
       "aistudio.google.com/docs/models/gemini-transcribe-live-1",
-      "aistudio.google.com/docs/changelog"
+      "aistudio.google.com/docs/changelog",
+      "aistudio.google.com/docs/models/gemini-decision-1",
+      "aistudio.google.com/docs/models/gemini-decision-2"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://ai.google.dev/gemini-api/docs/models/gemini-3-flash-preview",
     "verdict": "allowed",
-    "checked": "2026-12-10",
+    "checked": "2026-12-15",
     "exact": true,
     "icon": "ai.google.dev",
     "attribution": "Google Gemini API official model documentation, observed 2026-09-26",
@@ -11312,7 +11314,9 @@
       "huggingface.co/nvidia/Nemotron-Labs-Sigma-8B-instruct/blob/cd032e1bb5e3890d285b0e30ea189ebd1f889f12/README.md",
       "huggingface.co/nvidia/Nemotron-Labs-Sigma-3B-instruct/blob/82ec3a7ae90ae4b9d50311ae9cc055202b7d0f30/README.md",
       "huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md",
-      "huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c889ab03f31f12d73b74227bc56f3d3b22ac1fa6/README.md"
+      "huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c889ab03f31f12d73b74227bc56f3d3b22ac1fa6/README.md",
+      "huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16/blob/23d5cfcfa6df559b92b1d4be81c7d980055f829e/README.md",
+      "huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4/blob/ef1a265d1bb1cf78685ef48cf249a9e3e0b28535/README.md"
     ],
     "exact": true,
     "license": "Factual first-party specification (not licensed content)",
@@ -11320,7 +11324,7 @@
     "quote": "Owner policy 2026-09-25: the vendor's own published list price/context limit for its own service, recorded manually as a fact with link and observation date; no page text or compilation reproduced; not scraped. Extended 2026-10-06 (llm-context lane) to the maker's own pinned model card / official technical report / official docs stating the context window of its own model; never used for benchmark scores.",
     "attribution": "NVIDIA official model cards, observed 2026-10-06 Additional own-model facts reviewed 2026-10-29; see docs/research/refresh-2026-10-29.md.",
     "verdict": "allowed",
-    "checked": "2026-12-14"
+    "checked": "2026-12-15"
   },
   {
     "id": "first-party-openchat",
@@ -13169,15 +13173,17 @@
     "name": "Cohere vendor-reported benchmark scores for its own models (cohere.com blog)",
     "kind": "first-party",
     "match": [
-      "cohere.com/blog/command-a-plus"
+      "cohere.com/blog/command-a-plus",
+      "huggingface.co/CohereLabs/cohere-transcribe-2.0/blob/e7a14c47621a0b2f905fe22e42f601ac0e218201/README.md",
+      "huggingface.co/CohereLabs/cohere-transcribe-2.0-nano/blob/d99838e261282b5198596c33d7a106ca66230ff0/README.md"
     ],
     "exact": true,
     "license": "Factual vendor-reported score (not licensed content)",
     "terms_url": "https://cohere.com/terms-of-use",
     "verdict": "allowed",
-    "checked": "2026-10-09",
+    "checked": "2026-12-15",
     "icon": "cohere.com",
-    "attribution": "Cohere, vendor-reported results for Cohere's own models from the 'Introducing Command A+' blog post (May 20, 2026); individual figures from the post's text (2026-10-08) and printed chart labels (2026-10-09) hand-recorded; percentages converted to fractions. Lab-reported, not independent measurements. No endorsement.",
+    "attribution": "Cohere, vendor-reported results for Cohere's own models from the 'Introducing Command A+' blog post (May 20, 2026); individual figures from the post's text (2026-10-08) and printed chart labels (2026-10-09) hand-recorded; percentages converted to fractions. Lab-reported, not independent measurements. No endorsement. Cohere Transcribe 2.0 and 2.0 Nano cards (pinned): each model's own FLEURS en WER and zh CER from the 'Per-language WER / CER on FLEURS' table, hand-recorded 2026-12-15. Cohere's runs of other vendors' APIs on the same cards are not used.",
     "quote": "Owner rule (b), approved 2026-10-07 (UPDATING.md 'Vendor-reported scores'): a vendor's own published score for its own model, from its announcement, system/model card or docs, may be recorded by hand one figure at a time with the exact URL, date and printed settings; other labs' cells and cells credited to a third party excluded. The post's Artificial Analysis Intelligence Index (37) is credited to Artificial Analysis and is not recorded; MMMU / MMMU Pro / MathVista figures are not recorded because the post gives no split (val/test, testmini, standard/vision).",
     "scope": "Command A+ (05-2026) with its printed comparators Command A Reasoning (08-2025) and Command A Vision (07-2025). Body text: τ²-Bench Telecom 85% vs 37%, Terminal-Bench Hard 25% vs 3%, CharXiv reasoning 52.7% vs 46.9%. Chart data labels (Image 3 and Image 5, values printed on the charts, settings in footnote 1): AIME 2025 90% vs 57%, IFBench (loose, prompt-level) 74% vs 36%, SciCode (level unspecified) 38% vs 30%, CharXiv descriptive 88% vs 82%. Not recorded: MT-AIME (internal translation) and WMT24++ (includes internal translations), internal North evaluations, and the Artificial Analysis Intelligence Index."
   },
@@ -14743,13 +14749,14 @@
     "kind": "leaderboard",
     "match": [
       "huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet",
-      "huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/ed00839c67fe9763f85e49cc4f2a3b239f4d77de/data/results.parquet"
+      "huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/ed00839c67fe9763f85e49cc4f2a3b239f4d77de/data/results.parquet",
+      "huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/074f06e14ee80db2951f265df9555bc5c83c295d/data/results.parquet"
     ],
     "exact": true,
     "license": "MIT",
     "license_url": "https://github.com/Rye-A1/danish-asr-leaderboard/blob/f4a0ddc2d6703c43130788507a89231a44f32d1d/LICENSE",
     "terms_url": "https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/README.md",
-    "quote": "Results dataset RyeAI/danish-asr-leaderboard @344e5a7: card 'license: mit'. Space RyeAI/danish-asr-leaderboard @feb3f84: 'license: mit' with the same numbers baked into the committed leaderboard.json. Harness github.com/Rye-A1/danish-asr-leaderboard @f4a0ddc README: 'every model is transcribed and scored the same way on the same five public Danish test sets' ... 'License: MIT'.",
+    "quote": "Results dataset RyeAI/danish-asr-leaderboard @344e5a7: card 'license: mit'. Space RyeAI/danish-asr-leaderboard @feb3f84: 'license: mit' with the same numbers baked into the committed leaderboard.json. Harness github.com/Rye-A1/danish-asr-leaderboard @f4a0ddc README: 'every model is transcribed and scored the same way on the same five public Danish test sets' ... 'License: MIT'. Re-checked at @074f06e (2026-12-15): card still 'license: mit'.",
     "attribution": "RyeAI, Danish Speech-to-Text Leaderboard (huggingface.co/datasets/RyeAI/danish-asr-leaderboard @344e5a7, MIT). mean_wer column; percentages converted to fractions; catalogue ids mapped. No endorsement.",
     "scope": "mean_wer of catalogue models. OWNER REVIEW FLAG: the README invites outside contributors to 'Run the eval and open a PR with the result JSON', and rows carry no submitter field; the imported rows are general-purpose models (Whisper, NVIDIA, Mistral, Qwen, Meta, OpenAI/ElevenLabs APIs) run with the published harness, and per-sample hypotheses are published under outputs/ for re-scoring.",
     "verdict": "allowed",
@@ -14766,17 +14773,26 @@
       "huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/939431c9206d1e7676347a95d13317f9a3226181/results/mistralai__Voxtral-Mini-4B-Realtime-2602.json",
       "huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/939431c9206d1e7676347a95d13317f9a3226181/results/nvidia__parakeet-tdt-0.6b-v3.json",
       "huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/939431c9206d1e7676347a95d13317f9a3226181/results/openai__whisper-large-v3.json",
-      "huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/939431c9206d1e7676347a95d13317f9a3226181/results/voxtral-mini-2602.json"
+      "huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/939431c9206d1e7676347a95d13317f9a3226181/results/voxtral-mini-2602.json",
+      "huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/CohereLabs__cohere-transcribe-03-2026.json",
+      "huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/CohereLabs__cohere-transcribe-2.0.json",
+      "huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/ElevenLabs-scribe_v2.json",
+      "huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/Qwen__Qwen3-ASR-1.7B.json",
+      "huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/mistralai__Voxtral-Mini-4B-Realtime-2602.json",
+      "huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/nvidia__NVIDIA-Nemotron-3.5-Transcribe-30B-A4B.json",
+      "huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/nvidia__parakeet-tdt-0.6b-v3.json",
+      "huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/openai__whisper-large-v3.json",
+      "huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/voxtral-mini-2602.json"
     ],
     "exact": true,
     "license": "Apache-2.0",
     "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
     "terms_url": "https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/939431c9206d1e7676347a95d13317f9a3226181/README.md",
-    "quote": "Space card at 939431c: 'license: apache-2.0'; results/<model>.json files are committed in the Space and read by app.py; README: 'Local models are benchmarked on H100 HBM2e GPUs' and 'How to Submit: 1. Run eval.py to generate results JSON 2. Add your results/<model>.json file 3. Open a PR'.",
+    "quote": "Space card at 939431c: 'license: apache-2.0'; results/<model>.json files are committed in the Space and read by app.py; README: 'Local models are benchmarked on H100 HBM2e GPUs' and 'How to Submit: 1. Run eval.py to generate results JSON 2. Add your results/<model>.json file 3. Open a PR'. Re-checked at @b79414e (2026-12-15): Space card still 'license: apache-2.0'; every result file now carries normalizer_version 2 (re-scored in commit 2daa6c0, 2026-10-28), and app.py build_rows still averages fleurs_nl/voxpopuli_nl/mls_nl. A private Medical score set (scores/private.json) is shown separately and not used.",
     "attribution": "tvosch, Dutch ASR Leaderboard Space (@939431c, Apache-2.0). Three-set average WER recomputed as app.py does; catalogue ids mapped. No endorsement.",
-    "scope": "Seven result files of catalogue models. OWNER REVIEW FLAG: community-PR leaderboard; files carry per-sample outputs but no submitter field. Vendor-looking entries (Murmel, Resonate-1) and the community fine-tune Qwen3-ASR-1.7B-NL are not imported.",
+    "scope": "Seven result files of catalogue models. OWNER REVIEW FLAG: community-PR leaderboard; files carry per-sample outputs but no submitter field. Vendor-looking entries (Murmel, Resonate-1) and the community fine-tune Qwen3-ASR-1.7B-NL are not imported. 2026-12-15: rows moved to @b79414e (normalizer v2); adds Cohere Transcribe 2.0 and Nemotron 3.5 Transcribe result files.",
     "verdict": "allowed",
-    "checked": "2026-10-09"
+    "checked": "2026-12-15"
   },
   {
     "id": "card3-kwaipilot-kat-coder-v2-5-dev",
@@ -21455,5 +21471,102 @@
     "verdict": "allowed",
     "checked": "2026-12-14",
     "icon": "fireworks.ai"
+  },
+  {
+    "id": "first-party-ai2-scores",
+    "name": "Ai2 vendor-reported benchmark scores for its own Molmo3 models (technical report PDF)",
+    "kind": "first-party",
+    "match": [
+      "allenai.org/papers/molmo3"
+    ],
+    "exact": true,
+    "license": "Factual vendor-reported score (not licensed content)",
+    "terms_url": "https://allenai.org/papers/molmo3",
+    "verdict": "allowed",
+    "checked": "2026-12-15",
+    "icon": "allenai.org",
+    "attribution": "Ai2, Molmo3 technical report (PDF served at allenai.org/papers/molmo3, linked from the allenai/Molmo3-8B card; PDF dated 2026-12-03, sha256 6c88a0d7…3c63db4). Only the Molmo3-4B and Molmo3-8B rows of Tables 48, 51, 52 and 53, hand-recorded 2026-12-15 from the PDF text; percentages converted to fractions. Molmo2/MolmoPoint rows (copied from earlier papers) and other models' rows not used. Lab-reported. No endorsement.",
+    "quote": "Owner rule (b), approved 2026-10-07 (UPDATING.md 'Vendor-reported scores'): a vendor's own published score for its own model, from its announcement, system/model card or docs, may be recorded by hand, one figure at a time, with the exact page URL, date and printed settings. Never other makers' rows or figures credited to third parties; removed if the vendor objects."
+  },
+  {
+    "id": "first-party-fireworks-scores",
+    "name": "Fireworks AI vendor-reported benchmark scores for its own Ember-1 model (launch blog)",
+    "kind": "first-party",
+    "match": [
+      "fireworks.ai/blog/ember-1"
+    ],
+    "exact": true,
+    "license": "Factual vendor-reported score (not licensed content)",
+    "terms_url": "https://fireworks.ai/blog/ember-1",
+    "verdict": "allowed",
+    "checked": "2026-12-15",
+    "icon": "fireworks.ai",
+    "attribution": "Fireworks AI, 'Ember-1' launch post (Sep 23, 2026): the Ember-1 column of the benchmark table (Terminal Bench 2.1, SWE-bench Verified, DeepSWE 1.1, τ-2 Bench Airline), hand-recorded 2026-12-15; percentages converted to fractions. The K3 columns are other runs and not used. Lab-reported. No endorsement.",
+    "quote": "Owner rule (b), approved 2026-10-07 (UPDATING.md 'Vendor-reported scores'): a vendor's own published score for its own model, from its announcement, system/model card or docs, may be recorded by hand, one figure at a time, with the exact page URL, date and printed settings. Never other makers' rows or figures credited to third parties; removed if the vendor objects."
+  },
+  {
+    "id": "first-party-assemblyai-scores",
+    "name": "AssemblyAI vendor-reported WER for its own STT 3.7 models (benchmarks page)",
+    "kind": "first-party",
+    "match": [
+      "assemblyai.com/benchmarks"
+    ],
+    "exact": true,
+    "license": "Factual vendor-reported score (not licensed content)",
+    "terms_url": "https://assemblyai.com/benchmarks",
+    "verdict": "allowed",
+    "checked": "2026-12-15",
+    "icon": "assemblyai.com",
+    "attribution": "AssemblyAI, benchmarks page (observed 2026-12-15): only the AssemblyAI-STT-3.7 and AssemblyAI-STT-3.7-Realtime rows, one figure at a time, with table name and run window in each note; percentages converted to fractions. Other vendors' rows on the page are not used. Lab-reported. No endorsement.",
+    "quote": "Owner rule (b), approved 2026-10-07 (UPDATING.md 'Vendor-reported scores'): a vendor's own published score for its own model, from its announcement, system/model card or docs, may be recorded by hand, one figure at a time, with the exact page URL, date and printed settings. Never other makers' rows or figures credited to third parties; removed if the vendor objects."
+  },
+  {
+    "id": "first-party-fish-audio-scores",
+    "name": "Fish Audio vendor-reported WER for its own Transcribe 2 Pro (blog)",
+    "kind": "first-party",
+    "match": [
+      "fish.audio/blog/fish-audio-transcribe-2"
+    ],
+    "exact": true,
+    "license": "Factual vendor-reported score (not licensed content)",
+    "terms_url": "https://fish.audio/blog/fish-audio-transcribe-2/",
+    "verdict": "allowed",
+    "checked": "2026-12-15",
+    "icon": "fish.audio",
+    "attribution": "Fish Audio, 'Fish Audio Transcribe 2' blog post (Dec 2, 2026): the English FLEURS figure for Transcribe 2 Pro stated in the post's text, hand-recorded 2026-12-15. Lab-reported. No endorsement.",
+    "quote": "Owner rule (b), approved 2026-10-07 (UPDATING.md 'Vendor-reported scores'): a vendor's own published score for its own model, from its announcement, system/model card or docs, may be recorded by hand, one figure at a time, with the exact page URL, date and printed settings. Never other makers' rows or figures credited to third parties; removed if the vendor objects."
+  },
+  {
+    "id": "card-servicenow-apriel-agent-preview",
+    "name": "ServiceNow Apriel Agent Preview (26B-A4B) model card",
+    "kind": "first-party",
+    "match": [
+      "huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/blob/67bf5311e40a1c3c31e097158cc3f7d358aee9af/README.md"
+    ],
+    "exact": true,
+    "license": "MIT",
+    "license_url": "https://opensource.org/license/mit",
+    "terms_url": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/blob/67bf5311e40a1c3c31e097158cc3f7d358aee9af/README.md",
+    "verdict": "allowed",
+    "checked": "2026-12-15",
+    "icon": "huggingface.co",
+    "attribution": "ServiceNow AI, Apriel Agent Preview model card (@67bf531, MIT). Only the 'Apriel Agent Preview' column of its own evaluation tables (thinking mode), hand-recorded 2026-12-15; percentages converted to fractions. Gemma and other models' columns not used. Lab-reported. No endorsement.",
+    "quote": "Card front matter 'license: mit'. MIT grants permission 'to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies'. Also covered by owner rule (b) for vendor-reported own-model scores."
+  },
+  {
+    "id": "first-party-tencent-youtu",
+    "name": "Tencent Youtu-VL 2.0 32B-A4B Base model card (specifications)",
+    "kind": "first-party",
+    "match": [
+      "huggingface.co/tencent/Youtu-VL-A4B-Base/blob/f1abde6a701ed04901709c4fdc6f673f91c5b684/README.md"
+    ],
+    "exact": true,
+    "license": "Factual first-party specification (not licensed content)",
+    "terms_url": "https://huggingface.co/tencent/Youtu-VL-A4B-Base/blob/f1abde6a701ed04901709c4fdc6f673f91c5b684/README.md",
+    "verdict": "allowed",
+    "checked": "2026-12-15",
+    "icon": "huggingface.co",
+    "attribution": "Tencent Youtu, Youtu-VL-A4B-Base card (@f1abde6): stated parameter counts and context length, observed 2026-12-15. No benchmark figures used (the card's licence is not an open licence).",
+    "quote": "Owner policy 2026-09-25: the maker's own published context window or specification for its own model may be recorded by hand from its official page, with the link and observation date."
   }
 ]
