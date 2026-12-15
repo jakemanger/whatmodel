@@ -6,7 +6,7 @@
 
 Kuaishou (Kwaipilot) · released 2026-07 · 35B params (3B active) · apache-2.0
 
-**score 68.3** ±1.4 · #103 of 761 · from 5 benchmark results across 1 source · † no independently run results verified
+**score 68.3** ±1.4 · #104 of 761 · from 5 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

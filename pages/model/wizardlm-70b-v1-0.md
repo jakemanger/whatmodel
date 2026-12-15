@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▁▁▁▃▆●▇▆▅▃▁▁    #308 of 485    7.3%      4
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄    #331 of 411     51%      3
-math            ▁▂▃●▇▅█▄▂▁▁▁   #367 of 460*    8.4%      1
+math            ▁▁▃●▇▅█▅▂▁▁▁   #368 of 460*    8.4%      1
 </pre>
 
 <details><summary>coding · #308 of 485 · 7.3% of its score</summary>
@@ -28,8 +28,8 @@ Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   49.0%  ▃··▁▂▂▃▂●▃▄▂ beats 24/47  medium · avg 53%    2.8%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   19.2%  █▂▁▁▂▂▂●▅▅▅▇ beats 19/47  hard · avg 35%      2.3%  sharp · noisy
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   30.9%  ▁▁▁▁▁▁▂▂▃●▅▄ beats 23/47  hard · avg 32%      2.2%  typical
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   19.2%  █▂▁▁▂▂▂●▅▅▅▇ beats 19/47  hard · avg 34%      2.3%  sharp · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   30.9%  ▁▁▁▁▁▁▂▂▃●▅▄ beats 23/47  hard · avg 32%      2.1%  typical
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   78.6%  ▁▁▁······▁▃● beats 41/47  easy · avg 67%      0.1%  blunt · at its level · noisy
 </pre>
 
@@ -43,14 +43,14 @@ Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Cod
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       17.6%  ▁▂▂▃▆●█▆▄▄▁▁ beats 45/122  medium · avg 37%     32%  sharp
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1129.0  ▂▁▂▁▃▇█●▇▄▂▂ beats 62/95   avg 1193             10%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1184.9  ▁▁▁▂●▃▃▆▆▇█▃ beats 62/394  avg 1265            9.0%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1184.9  ▁▁▁▂●▃▃▆▆▇█▃ beats 62/394  avg 1265            9.1%  blunt
 </pre>
 
 </details>
 
-<details><summary>math · #367 of 460 · 8.4% of its score</summary>
+<details><summary>math · #368 of 460 · 8.4% of its score</summary>
 
-Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall. Trails [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md) here, though they rank lower overall.
+Beats [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md), [OLMo 2 32B Instruct (0325)](olmo-2-32b.md) here, though they rank higher overall. Trails [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run    difficulty      counts  why
@@ -65,7 +65,7 @@ test   result  vs the others in its run    difficulty      counts  why
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2311.11045v2">BIG-Bench Hard</a>                       51.1%  ▁▁▁▁▂▄▅●█▃▃▁ beats 68/156   medium · avg 64%     12%  sharp · at its level
 <a href="https://arxiv.org/html/2311.11045v2">MMLU</a>                                 55.0%  ▁▁▁▁▁▂▂●█▇▆▄ beats 65/224   medium · avg 73%    6.5%  at its level
-<a href="https://arxiv.org/html/2311.11045v2">ARC Challenge</a>                        71.9%  ▄▁▂▂▄▇█▅●▃▁▁ beats 122/145  easy · avg 83%      6.4%  sharp · at its level
+<a href="https://arxiv.org/html/2311.11045v2">ARC Challenge</a>                        71.9%  ▄▁▂▂▄▇█▅●▃▁▁ beats 122/145  easy · avg 83%      6.3%  sharp · at its level
 <a href="https://arxiv.org/html/2311.11045v2">AGIEval English</a>                      48.7%  █▄●··▄··▄█·█ beats 3/9      easy · avg 66%      4.5%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   71.1%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 180/276  medium · avg 73%    2.6%  at its level · noisy
 <a href="https://arxiv.org/html/2311.11045v2">ARC Easy</a>                             80.7%  ▁▃▄█▆●▁·▁▁·▁ beats 92/101   easy · avg 86%      1.4%  blunt · at its level

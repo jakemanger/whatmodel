@@ -35,7 +35,7 @@ Beats [Cohere Transcribe 2](cohere-transcribe-2-0.md), [Jais-ASR](jais-asr.md), 
 
 <pre>
 test                       result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>    3.2%  ▂··▂▃▂█▃█▂●▁ beats 28/29  avg 8.4%       45%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>    3.2%  ▂··▂▃▂█▃█▂●▁ beats 28/29  avg 8.3%       45%  typical
 </pre>
 
 </details>
@@ -47,7 +47,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    6.2%  ▁▁▁▃··▁▁▂██● beats 76/86  avg 8.0%           13%  blunt
 <a href="https://arxiv.org/html/2607.14846v1/avg_wer_bar_top10.svg">RW-Voice-EQ ASR · 4 real-world En…</a>    9.4%  ●▃▃▅▃···▃··▃ beats 2/9    avg 14%            10%  typical
 <a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench · batch canonical …</a>   84.5%  ▄···●··▄▄▄·█ beats 1/6    easy · avg 78%     10%  typical
-<a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench · batch WER (300 E…</a>    4.3%  ▄·▄·▄·▄█···● beats 6/6    avg 12%           7.3%  typical
+<a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench · batch WER (300 E…</a>    4.3%  ▄·▄·▄·▄█···● beats 6/6    avg 12%           7.1%  typical
 </pre>
 
 </details>
@@ -58,10 +58,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR Leaderboard</a>                 3   71% ▇▇▇▇▇▇▇▇▇
+<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR Leaderboard</a>                 3   72% ▇▇▇▇▇▇▇▇▇
 <a name="speech-stt-voicecodebench-report"></a><a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench</a>                       2   17% ▇▇
 <a name="speech-rw-voice-eq-report"></a><a href="https://arxiv.org/html/2607.14846v1/avg_wer_bar_top10.svg">RW-Voice-EQ Bench</a>                    1   10% ▇
-prior: pull toward the middle             1% ▇
+prior: pull toward the middle             2% ▇
 weighted average                        = 61.8
 </pre>
 

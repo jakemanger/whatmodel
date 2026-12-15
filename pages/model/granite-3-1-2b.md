@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others         rank  counts  tests
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #341 of 411     16%      3
-math            ▁▂▃●▇▅█▄▂▁▁▁   #386 of 460     36%      3
+math            ▁▁▃●▇▅█▅▂▁▁▁   #386 of 460     36%      3
 </pre>
 
 <details><summary>chat &amp; writing · #341 of 411 · 16% of its score</summary>
@@ -40,7 +40,7 @@ Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instru
 <pre>
 test               result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/ibm-granite/granite-3.3-8b-instruct/blob/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b/README.md">GSM8K (maker)</a>       67.5%  ●··▄·····▄·█ beats 1/5    very easy · avg 90%      27%  sharp · at its level · several runs
-<a href="https://huggingface.co/ibm-granite/granite-3.3-8b-instruct/blob/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b/README.md">MATH-500 (maker)</a>    35.1%  ●···▄·▄▄···▄ beats 0/5    easy · avg 71%          5.4%  at its level
+<a href="https://huggingface.co/ibm-granite/granite-3.3-8b-instruct/blob/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b/README.md">MATH-500 (maker)</a>    35.1%  ●···▄·▄▄···▄ beats 0/5    easy · avg 71%          5.5%  at its level
 <a href="https://huggingface.co/ibm-granite/granite-3.3-8b-instruct/blob/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b/README.md">AIME 2024 (maker)</a>    0.9%  ●···▄▄▄····▄ beats 1/5    very hard · avg 9.3%    3.7%  sharp · too hard for it
 </pre>
 

@@ -27,9 +27,9 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">Terminal-Bench 2.1 (maker)</a>           17.4%  ▁·▁·▁●▄▃▆█▇█ beats 5/81    very hard · avg 6.8%     10%  sharp
+<a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">Terminal-Bench 2.1 (maker)</a>           17.4%  ▁·▁·▁●▄▃▆█▇█ beats 5/82    very hard · avg 6.8%     10%  sharp
 <a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">SWE-bench Pro (split unspecified)…</a>   28.0%  ▁·▁▁▁▁●▄█▁▁▁ beats 14/66   very hard · avg 7.4%     10%  sharp · noisy
-<a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">SWE-bench Verified (maker)</a>           47.0%  ▁▁▁▁▁▁▂●█▆▁▁ beats 38/149  hard · avg 17%          8.5%  sharp · at its level · noisy
+<a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">SWE-bench Verified (maker)</a>           47.0%  ▁▁▁▁▁▁▂●█▆▁▁ beats 38/150  hard · avg 17%          8.6%  sharp · at its level · noisy
 <a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">BFCL V4 (December 2025 archive) (…</a>   62.3%  ▁▁▁▂▆▆▅▆█●▄▃ beats 96/114  medium · avg 43%        6.2%  at its level
 </pre>
 
@@ -43,7 +43,7 @@ Beats [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-fl
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">LiveCodeBench v6 (window unspecif…</a>   82.0%  ▂▃▄▄▇█▇▇●█▅▅ beats 53/76    medium · avg 58%         11%  typical
 <a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">SWE-bench Pro (split unspecified)…</a>   28.0%  ▁·▁▁▁▁●▄█▁▁▁ beats 14/66    very hard · avg 7.4%     10%  sharp · noisy
-<a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">SWE-bench Verified (maker)</a>           47.0%  ▁▁▁▁▁▁▂●█▆▁▁ beats 38/149   hard · avg 17%          8.5%  sharp · at its level · noisy
+<a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">SWE-bench Verified (maker)</a>           47.0%  ▁▁▁▁▁▁▂●█▆▁▁ beats 38/150   hard · avg 17%          8.6%  sharp · at its level · noisy
 <a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">HumanEval+ (maker)</a>                   91.5%  ▁·▁▁▂▃▄▄█▅▄● beats 140/149  easy · avg 81%          7.8%  sharp · maxed out
 <a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">MBPP+ (maker)</a>                        79.4%  ▁··▁▁▂▄█▆●▁▁ beats 116/128  easy · avg 66%          4.2%  typical
 </pre>

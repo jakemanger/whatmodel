@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁●▃▆█▇▆▅▃▁▁   #470 of 485*     19%      1
-math    ▁▂▃●▇▅█▄▂▁▁▁   #339 of 460*     19%      1
+math    ▁▁▃●▇▅█▅▂▁▁▁   #343 of 460*     19%      1
 </pre>
 
 <details><summary>coding · #470 of 485 · 19% of its score</summary>
@@ -31,9 +31,9 @@ test                               result  vs the others in its run  difficulty 
 
 </details>
 
-<details><summary>math · #339 of 460 · 19% of its score</summary>
+<details><summary>math · #343 of 460 · 19% of its score</summary>
 
-Beats [Molmo 2 8B](molmo-2-8b.md), [GPT-4 (0613)](gpt-4-0613.md), [Llama 3.1 Nemotron 70B Instruct](llama-3-1-nemotron-70b.md) here, though they rank higher overall. Trails [StarCoder2 7B](starcoder2-7b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md), [Gemma 7B (base)](gemma-7b-base.md) here, though they rank lower overall.
+Beats [Molmo 2 8B](molmo-2-8b.md), [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md) here, though they rank higher overall. Trails [StarCoder2 7B](starcoder2-7b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md), [Gemma 7B (base)](gemma-7b-base.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run  difficulty      counts  why

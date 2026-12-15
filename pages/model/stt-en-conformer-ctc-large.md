@@ -6,7 +6,7 @@
 
 NVIDIA · released 2022-04 · 0.12B params · cc-by-4.0
 
-**score 49.8** ±3.7 · #103 of 170 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 49.8** ±3.8 · #104 of 171 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -34,7 +34,7 @@ test                            result  vs the others in its run  difficulty  co
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    8.3%  ▁▁▁▃··▁▁▂●█▆ beats 29/86  avg 8.0%       47%  blunt
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    8.3%  ▁▁▁▃··▁▁▂●█▆ beats 29/86  avg 8.0%       46%  blunt
 </pre>
 
 </details>

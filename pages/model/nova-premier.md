@@ -61,7 +61,7 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4 
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">CharXiv (reasoning questions) (ma…</a>   48.8%  ▂▄▃▅●▅▅▅▅█▆▂ beats 28/106  medium · avg 40%    8.4%  at its level · small run
+<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">CharXiv (reasoning questions) (ma…</a>   48.8%  ▂▄▃▅●▆▅▅▅█▆▂ beats 28/107  medium · avg 40%    8.4%  at its level · small run
 <a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">CharXiv descriptive questions (ma…</a>   84.6%  ▂▄▄▅█▄●█▇▃▂▂ beats 35/62   easy · avg 73%      7.1%  small run
 </pre>
 

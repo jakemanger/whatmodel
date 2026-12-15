@@ -6,7 +6,7 @@
 
 Gradient AI · released 2024-04 · 8.03B params · llama3
 
-**score 47.0** ±5.3 · #578 of 996 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 47.0** ±5.3 · #579 of 996 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

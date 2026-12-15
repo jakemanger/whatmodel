@@ -6,7 +6,7 @@
 
 IBM · released 2025-06 · 8.65B params · apache-2.0
 
-**score 58.6** ±4.9 · #44 of 170 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 58.5** ±5.0 · #45 of 171 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -36,8 +36,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                            1   81% ▇▇▇▇▇▇▇▇▇▇
 <a name="speech-stt-sap-dysarthric-report"></a><a href="https://arxiv.org/html/2605.02782v2">Dysarthric ASR with clinical context on…</a>        1   10% ▇
-prior: pull toward the middle                        9% ▇
-weighted average                                   = 58.6
+prior: pull toward the middle                       10% ▇
+weighted average                                   = 58.5
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · Dysarthric ASR with clinical context on the Speech Accessibility Project ([CC BY 4.0](../../licenses/speech-stt-sap-dysarthric-report.txt))</sub>

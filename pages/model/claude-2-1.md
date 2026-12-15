@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▁▁▁▃▅●█▆▄▃▁▁   #390 of 555*     27%      1
 chat &amp; writing  ▁▁▁▃▅●▇█▇▇█▃    #374 of 483     48%      5
-math            ▁▂▃●█▆▇▄▁▁▁▁   #420 of 560*    0.8%      1
+math            ▁▂▃●█▆█▅▂▁▁▁   #418 of 560*    0.8%      1
 </pre>
 
 <details><summary>coding · #390 of 555 · 27% of its score</summary>
@@ -47,9 +47,9 @@ test                                                      result  vs the others 
 
 </details>
 
-<details><summary>math · #420 of 560 · 0.8% of its score</summary>
+<details><summary>math · #418 of 560 · 0.8% of its score</summary>
 
-Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [Qwen3 0.6B](qwen3-0-6b.md), [Falcon 40B (base)](falcon-40b.md) here, though they rank lower overall.
+Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [Qwen3 0.6B](qwen3-0-6b.md), [StarCoder2 7B](starcoder2-7b.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run   difficulty            counts  why
@@ -62,8 +62,8 @@ test                      result  vs the others in its run   difficulty         
 
 <pre>
 test               result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>   46.2%  ▂▂▃▄▄█▁▄●▃▁▃ beats 31/42   medium · avg 53%     19%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>        33.0%  ▁▁▁▁●▃▅▄▅██▃ beats 23/237  hard · avg 40%      5.0%  sharp
+<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>   46.2%  ▂▂▃▄▄█▁▄●▃▁▃ beats 31/42   medium · avg 53%     18%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>        33.0%  ▁▁▁▁●▃▅▄▅██▃ beats 23/237  hard · avg 40%      5.1%  sharp
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 Meta · released 2025-12 · 2.28B params · apache-2.0
 
-**score 54.8** ±2.8 · #73 of 170 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 54.7** ±2.8 · #75 of 171 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -25,8 +25,8 @@ Beats [Jais-ASR](jais-asr.md), [Cohere Transcribe Arabic (07-2026)](cohere-trans
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>             6.1%  ▂··▂▃▂●▃█▂▁▁ beats 13/29  avg 8.4%       93%  typical
-<a href="https://arxiv.org/html/2609.36920v1">Iberian ASR benchmark · 7-languag…</a>   16.6%  █▃▃··▅▃●··▃▃ beats 8/10   avg 36%       3.9%  noisy
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>             6.1%  ▂··▂▃▂●▃█▂▁▁ beats 13/29  avg 8.3%       93%  typical
+<a href="https://arxiv.org/html/2609.36920v1">Iberian ASR benchmark · 7-languag…</a>   16.6%  █▃▃··▅▃●··▃▃ beats 8/10   avg 36%       4.0%  noisy
 </pre>
 
 </details>
@@ -40,7 +40,7 @@ source                                    results  share of the score
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR Leaderboard</a>                            1   93% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="speech-stt-iberian-bench-ccby"></a><a href="https://arxiv.org/html/2609.36920v1">Benchmarking Automatic Speech Recogniti…</a>        1    4% ▇
 prior: pull toward the middle                        3% ▇
-weighted average                                   = 54.8
+weighted average                                   = 54.7
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · Benchmarking Automatic Speech Recognition Tools for Iberian Languages ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

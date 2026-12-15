@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  ▁▁▁▃▆█●▆▅▃▁▁   #268 of 485     14%      5
-math    ▁▂▃▇▇●█▄▂▁▁▁   #197 of 460     37%      5
+math    ▁▁▃▆▇▅●▅▂▁▁▁   #197 of 460     36%      5
 </pre>
 
 <details><summary>coding · #268 of 485 · 14% of its score</summary>
@@ -27,15 +27,15 @@ Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">LiveCodeBench (version unspecifie…</a>   57.5%  ▄····▄▄··▄●▄ beats 5/6    medium · avg 42%    6.8%  at its level
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   47.3%  █▂▁▁▂▂▂▃▅▅●▇ beats 35/47  hard · avg 35%      3.2%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   28.7%  ▁▁▁▁▁▁▂▂▃●▅▄ beats 19/47  hard · avg 32%      2.5%  at its level
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   47.3%  █▂▁▁▂▂▂▃▅▅●▇ beats 35/47  hard · avg 34%      3.1%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   28.7%  ▁▁▁▁▁▁▂▂▃●▅▄ beats 19/47  hard · avg 32%      2.4%  at its level
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   68.8%  ▃··▁▂▂▃▂█●▄▂ beats 37/47  medium · avg 53%    1.9%  sharp · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   61.2%  ▁▁▁······▁●█ beats 11/47  easy · avg 67%      0.1%  blunt · at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>math · #197 of 460 · 37% of its score</summary>
+<details><summary>math · #197 of 460 · 36% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [OpenThinker3 7B](openthinker3-7b.md), [Olmo 3 7B Think](olmo-3-7b-think.md), [OpenThinker2 32B](openthinker2-32b.md) here, though they rank lower overall.
 
@@ -56,7 +56,7 @@ test                      result  vs the others in its run   difficulty         
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         55.7%  ▁▁▁▁▂▃▅●▅██▃ beats 79/237  hard · avg 40%       39%  sharp · at its level · several runs
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   39.8%  ▁▁▁▁▁▂▂▃▄▆●▃ beats 70/97   hard · avg 32%      5.5%  blunt · at its level
-<a href="https://github.com/EQ-bench/Judgemark-v2/blob/2388448a0401c4d6ed5502ff18953adba944a255/results/scores.csv">Judgemark v2 (LLM-as-judge for cr…</a>   59.7%  ▃▃··▃●▅···█▃ beats 3/10    medium · avg 55%    2.7%  at its level
+<a href="https://github.com/EQ-bench/Judgemark-v2/blob/2388448a0401c4d6ed5502ff18953adba944a255/results/scores.csv">Judgemark v2 (LLM-as-judge for cr…</a>   59.7%  ▃▃··▃●▅···█▃ beats 3/10    medium · avg 55%    2.6%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   39.8%  ▃·▁▁▂●▂▅█▇▄▁ beats 21/100  medium · avg 68%    1.3%  sharp · noisy
 <a href="https://arxiv.org/html/2504.21318v1">Omni-MATH</a>                            63.4%  █·●·█·██··██ beats 1/6     medium · avg 64%    0.5%  blunt · at its level · noisy
 </pre>

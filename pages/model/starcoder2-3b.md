@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁●▆█▇▆▅▃▁▁    #443 of 485     88%      9
-math    ▁▂▃●▇▅█▄▂▁▁▁   #382 of 460*    2.8%      1
+math    ▁▁▃●▇▅█▅▂▁▁▁   #383 of 460*    2.8%      1
 </pre>
 
 <details><summary>coding · #443 of 485 · 88% of its score</summary>
@@ -39,7 +39,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #382 of 460 · 2.8% of its score</summary>
+<details><summary>math · #383 of 460 · 2.8% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Phi-3 Medium 128K Instruct](phi-3-medium-128k-instruct.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 

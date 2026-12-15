@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-math                ▁▂▃●▇▅█▄▂▁▁▁   #327 of 460*     12%      1
+math                ▁▁▃▆●▅█▅▂▁▁▁   #327 of 460*     12%      1
 vision &amp; documents  ▁▁●▃▁▃▄▂▅▇█▄    #144 of 158    100%     14
 </pre>
 
@@ -42,7 +42,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2502.13923v1">MMMU (val) (maker)</a>                   53.1%  ▂···●▂▂▂▄▄▄█ beats 1/16   medium · avg 62%        14%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">MathVista (testmini) (maker)</a>         62.3%  ▃··▃●·▃█▅▅▅█ beats 3/16   medium · avg 70%        12%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">MMStar (maker)</a>                       55.9%  ▂··●▂▂·▄█▂▄▆ beats 1/16   medium · avg 65%        10%  at its level
-<a href="https://arxiv.org/html/2502.13923v1">MMMU Pro (maker)</a>                     31.6%  ●·█·▅▃▃▃▅▅▃█ beats 0/16   medium · avg 47%       6.9%  at its level
+<a href="https://arxiv.org/html/2502.13923v1">MMMU Pro (maker)</a>                     31.6%  ●·█·▅▃▃▃▅▅▃█ beats 0/16   medium · avg 47%       6.8%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">HallusionBench (maker)</a>               46.3%  ▃·●·▅▃▅▅▃▅█▅ beats 1/16   medium · avg 55%       4.1%  blunt · at its level
 <a href="https://arxiv.org/html/2502.13923v1">ChartQA (maker)</a>                      84.0%  ▂··▂·▂●·▅▂▆█ beats 3/17   easy · avg 85%         4.0%  blunt
 <a href="https://arxiv.org/html/2502.13923v1">DocVQA (maker)</a>                       93.9%  ▃··▅●▅▃█▃█▅▅ beats 3/17   very easy · avg 94%    3.9%  blunt · maxed out

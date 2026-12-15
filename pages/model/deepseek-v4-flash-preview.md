@@ -19,13 +19,13 @@ task            vs the others         rank  counts  tests
 agent tasks     ▁▁▄██▅●▄▄▂▁▁    #87 of 331     24%     13
 coding          ▁▁▁▃▆█▇▆●▃▁▁    #95 of 485     23%      7
 chat &amp; writing  ▁▁▁▄▆▄▆█▇▇●▄   #75 of 411*    2.4%      1
-math            ▁▂▃▇▇▅█●▂▁▁▁    #71 of 460     27%     13
+math            ▁▁▃▆▇▅█●▂▁▁▁    #72 of 460     27%     13
 web search      ▁▁●▅▄█▃▃▁▁▁▁    #77 of 87*    2.9%      2
 </pre>
 
 <details><summary>agent tasks · #87 of 331 · 24% of its score</summary>
 
-Beats [GPT-5 Pro](gpt-5-pro.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [GPT-5](gpt-5.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Beam 1.0 501B A23B](beam-1-0-501b-a23b.md), [GLM-5.1](glm-5-1.md) here, though they rank lower overall.
+Beats [GPT-5 Pro](gpt-5-pro.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [GPT-5](gpt-5.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Beam 1.0 501B A23B](beam-1-0-501b-a23b.md), [Qwen3.5 397B-A17B](qwen3-5-397b-a17b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
@@ -36,8 +36,8 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2609.21562v2">GameLogicBench solve rate (72 God…</a>   16.7%  ●▄·█·▄·██▄·▄ beats 0/11   very hard · avg 5.7%    1.7%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">Terminal-Bench Hard</a>                  34.1%  ▄········█●▄ beats 4/5    very hard · avg 5.1%    1.7%  sharp · at its level
 <a href="https://arxiv.org/html/2606.15007v1">τ³-bench</a>                             73.7%  ▄····▄·█·▄·● beats 6/6    medium · avg 43%        1.6%  at its level · several runs
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">APEX-Agents (pass@1)</a>                 13.2%  ▄▄····▄···●▄ beats 3/5    very hard · avg 2.1%    1.5%  typical
 <a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">Terminal-Bench 2.0</a>                   56.6%  ▁▁▃▃▅█▅●▄▁▂▂ beats 28/40  very hard · avg 11%     1.5%  at its level · small run
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">APEX-Agents (pass@1)</a>                 13.2%  ▄▄····▄···●▄ beats 3/5    very hard · avg 2.1%    1.5%  typical
 <a href="https://arxiv.org/html/2606.15007v1">BrowseComp</a>                           46.9%  ▄·▄●···▄··█▄ beats 2/6    hard · avg 20%          1.2%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MCP-Atlas (public set)</a>               58.2%  ▄▄▄·······●▄ beats 4/5    hard · avg 21%          0.9%  at its level
 <a href="https://arxiv.org/html/2606.15007v1">τ³-bench telecom (tau2-bench ≥ v1…</a>   98.3%  ▄·▄···▄·▄·█● beats 6/6    easy · avg 81%          0.6%  maxed out
@@ -53,12 +53,12 @@ Beats [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md), [Grok 4.20 (0309 reasoning)](gro
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://arxiv.org/html/2606.15007v1">SWE-bench Verified</a>                   73.5%  █····●█·████ beats 1/6     hard · avg 23%          6.0%  sharp · several runs
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1431.1  ▁▂▄▅●▅██▄▃▁▁ beats 52/148  avg 1011                4.6%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1431.1  ▁▂▄▅●▅██▄▃▁▁ beats 52/148  avg 1006                4.8%  sharp
 <a href="https://arxiv.org/html/2606.15007v1">LiveCodeBench v6 (window unspecif…</a>   90.9%  ██···█··██●█ beats 5/6     medium · avg 48%        3.5%  several runs
 <a href="https://arxiv.org/html/2606.15007v1">SWE-bench Multilingual</a>               75.0%  ▄··▄▄···▄●·█ beats 4/6     hard · avg 30%          2.8%  at its level
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   57.2%  ▁▁▁▁·▁▂●▅▃█▇ beats 13/49   hard · avg 18%          2.5%  sharp · at its level
 <a href="https://arxiv.org/html/2609.21562v2">GameLogicBench solve rate (72 God…</a>   16.7%  ●▄·█·▄·██▄·▄ beats 0/11    very hard · avg 5.7%    1.7%  at its level
-<a href="https://arxiv.org/html/2606.15007v1">SciCode subproblems</a>                  48.2%  ▃····▃··●·▃▃ beats 4/6     hard · avg 20%          1.5%  at its level
+<a href="https://arxiv.org/html/2606.15007v1">SciCode subproblems</a>                  48.2%  ▃····▃··●·▃▃ beats 4/6     hard · avg 20%          1.4%  at its level
 </pre>
 
 </details>
@@ -74,7 +74,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #71 of 460 · 27% of its score</summary>
+<details><summary>math · #72 of 460 · 27% of its score</summary>
 
 Beats [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md) here, though they rank lower overall.
 
@@ -82,7 +82,7 @@ Beats [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Cla
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0426_outputs/blob/31b49f173ea747a53fb613b8c8f24b6b4bdf6fcf/data/train-00000-of-00001.parquet">MathArena ArXivMath April 2026 (4…</a>   47.5%  ▁·····▅●█▄·▁ beats 5/20     very hard · avg 8.3%    5.9%  sharp · at its level
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0226_outputs/blob/92e08f2fb94f5fd7fdbf02b335f5ce6ff9a589a8/data/train-00000-of-00001.parquet">MathArena ArXivMath February 2026…</a>   43.8%  ▁▁▁▁█▇●▃▁▃·▃ beats 16/24    very hard · avg 10%     3.2%  at its level
-<a href="https://huggingface.co/datasets/MathArena/arxivmath-0326_outputs/blob/69bc5be7b2280c8521854515a981ed074aaa7b40/data/train-00000-of-00001.parquet">MathArena ArXivMath March 2026 (3…</a>   52.5%  █▃●·█▃▃·▅·▃▃ beats 5/14     hard · avg 18%          2.6%  at its level
+<a href="https://huggingface.co/datasets/MathArena/arxivmath-0326_outputs/blob/69bc5be7b2280c8521854515a981ed074aaa7b40/data/train-00000-of-00001.parquet">MathArena ArXivMath March 2026 (3…</a>   52.5%  █▃●·█▃▃·▅·▃▃ beats 5/14     hard · avg 18%          2.5%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">AIME 2026</a>                            97.0%  ▄▄··▄····█·● beats 5/5      easy · avg 67%          2.5%  sharp · maxed out · several runs
 <a href="https://arxiv.org/html/2606.15007v1">IMO-AnswerBench</a>                      91.1%  ▄····▄·▄▄·●▄ beats 4/6      medium · avg 44%        2.3%  several runs
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0526_outputs/blob/85f1009458c2d2e1527d3e592d04cf40ee8b3a90/data/train-00000-of-00001.parquet">MathArena ArXivMath May 2026 (40 …</a>   55.8%  ▁··▁▄●▅▁·▃·▃ beats 8/19     very hard · avg 11%     2.3%  sharp · at its level

@@ -26,7 +26,7 @@ Beats [o3-mini](o3-mini.md), [Llama 4 Maverick (402B-A17B)](llama-4-maverick.md)
 <pre>
 test                             result  vs the others in its run   difficulty        counts  why
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>   27.9%  ▁▁▁▂█●▅▅▆▂▂▂ beats 24/77   hard · avg 32%       60%  at its level
-<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                           54.9%  ▁▁▁▁▁▃▅●▅▄▁▁ beats 58/114  medium · avg 52%     34%  blunt · at its level
+<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                           54.9%  ▁▁▁▁▁▃▅●▅▄▁▁ beats 58/114  medium · avg 52%     33%  blunt · at its level
 </pre>
 
 </details>

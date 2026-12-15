@@ -17,9 +17,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 agent tasks         ▁▁▄●▇▅▅▃▄▂▁▁   #254 of 372*    6.5%      1
-coding              ▁▁▁▃▅█●▆▄▃▁▁   #221 of 555*    8.3%      1
+coding              ▁▁▁▃▅█●▆▄▃▁▁   #221 of 555*    8.2%      1
 chat &amp; writing      ▁▁▁▃▅▄▇█▇●█▃   #157 of 483*     12%      1
-math                ▁▂▃▇█●▇▄▁▁▁▁   #239 of 560*     37%      2
+math                ▁▂▃▇█●█▅▂▁▁▁   #238 of 560*     36%      2
 vision &amp; documents  ▁▁▂▃▂▃▅●▆▇█▄   #125 of 194*    8.3%      1
 </pre>
 
@@ -34,13 +34,13 @@ test                             result  vs the others in its run  difficulty   
 
 </details>
 
-<details><summary>coding · #221 of 555 · 8.3% of its score</summary>
+<details><summary>coding · #221 of 555 · 8.2% of its score</summary>
 
 Beats [Gemini 2.5 Pro](gemini-2-5-pro.md), [Qwen3.5 Flash](qwen3-5-flash.md), [Qwen3-VL 235B-A22B Instruct](qwen3-vl-235b-a22b-instruct.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [OpenThinker 32B](openthinker-32b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results_duo.csv">WebApp1K-Duo-React pass@1 (onekq-…</a>   53.7%  ▁··▁·▁▁▁●█▇█ beats 7/45   hard · avg 31%    8.3%  at its level
+<a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results_duo.csv">WebApp1K-Duo-React pass@1 (onekq-…</a>   53.7%  ▁··▁·▁▁▁●█▇█ beats 7/45   hard · avg 31%    8.2%  at its level
 </pre>
 
 </details>
@@ -56,9 +56,9 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #239 of 560 · 37% of its score</summary>
+<details><summary>math · #238 of 560 · 36% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md) here, though they rank higher overall. Trails [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [OpenThinker3 7B](openthinker3-7b.md), [Olmo 3 7B Think](olmo-3-7b-think.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run   difficulty            counts  why
@@ -83,7 +83,7 @@ test                             result  vs the others in its run   difficulty  
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         59.5%  ▁▁▁▁▂▃▅●▅██▃ beats 87/237  hard · avg 40%       25%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         59.5%  ▁▁▁▁▂▃▅●▅██▃ beats 87/237  hard · avg 40%       26%  sharp · at its level
 <a href="https://arxiv.org/html/2605.08614v1">DiagnosticIQ industrial maintenan…</a>   60.3%  ▁··▃▁▁▁●█▅▁▅ beats 9/24    medium · avg 51%    3.0%  blunt · at its level
 </pre>
 

@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others         rank  counts  tests
 coding          ▁▁▁▃▅█●▆▄▃▁▁   #270 of 555     41%      6
 chat &amp; writing  ▁▁▁▃▅▄▇●▇▇█▃   #264 of 483     22%      5
-math            ▁▂▃▇●▆▇▄▁▁▁▁   #377 of 560     10%      3
+math            ▁▂▃▇●▆█▅▂▁▁▁   #377 of 560     10%      3
 </pre>
 
 <details><summary>coding · #270 of 555 · 41% of its score</summary>
@@ -70,7 +70,7 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                 52.0%  ▁▁▁▂▂▃▂█▆▃●▃ beats 54/61   medium · avg 39%     14%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         42.4%  ▁▁▁▁▂●▅▄▅██▃ beats 46/237  hard · avg 40%      5.0%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         42.4%  ▁▁▁▁▂●▅▄▅██▃ beats 46/237  hard · avg 40%      5.1%  sharp · at its level
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">GPQA Diamond (simple-evals) (make…</a>   42.5%  ●▃▃█·▃▃▅▃▃▃▅ beats 2/16    hard · avg 40%      4.8%  sharp · at its level
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">MMLU (simple-evals, zero-shot CoT…</a>   84.7%  ▂▂·●▄▄▂·█▂·▂ beats 2/16    easy · avg 80%      2.4%  typical
 <a href="https://github.com/NVIDIA/RULER/blob/c3f5e3b4f87f97e048793bb510a3a6b19a46bf3a/README.md">RULER 64k</a>                            87.0%  ▁▁·▁·▂▃▄█●·▁ beats 20/22   easy · avg 82%      0.5%  typical

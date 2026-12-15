@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▁▁●▃▆█▇▆▅▃▁▁   #471 of 485*    4.8%      1
 chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄    #374 of 411     32%      6
-math            ▁●▃▇▇▅█▄▂▁▁▁   #445 of 460*     10%      1
+math            ▁●▃▆▇▅█▅▂▁▁▁   #445 of 460*     10%      1
 </pre>
 
 <details><summary>coding · #471 of 485 · 4.8% of its score</summary>
@@ -40,7 +40,7 @@ Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-
 test                                                      result  vs the others in its run   difficulty                counts  why
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>                              8.4%  ▁▂▂●▆▆█▆▄▄▁▁ beats 18/122  medium · avg 37%             11%  sharp
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>                        1081.0  ▂▁▂▁▃▇●▆▇▄▂▂ beats 38/95   avg 1193                    6.5%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                                            1141.5  ▁▁▁●▃▃▃▆▆▇█▃ beats 33/394  avg 1265                    6.0%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                                            1141.5  ▁▁▁●▃▃▃▆▆▇█▃ beats 33/394  avg 1265                    6.1%  blunt
 <a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  6.6500 MT-Bench score (1-10)  ▆▂▂▆▆▄█●▂▄▄▆ beats 19/28   avg 8.626 MT-Bench scor…    5.0%  sharp · noisy
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/ifeval_results.jsonl">Arabic IFEval prompt-level (Incep…</a>                          2.0%  ▁·●▁▂▁▄▄▆▄█▄ beats 1/38    medium · avg 47%            2.5%  sharp
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval/alpaca_eval_gpt4_leaderboard.csv">AlpacaEval 1.0 win rate (vs text-…</a>                         81.1%  ▂▂·▆·▇●▆█▆▄▂ beats 19/45   very easy · avg 94%         1.7%  sharp · at its level · noisy
@@ -81,7 +81,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/meta-llama/Llama-2-13b-chat-hf/results_2023-12-16%2006%3A20%3A50.987097.json">HaluEval QA hallucination detecti…</a>   57.3%  █▁▁·▁▁·▁●▁▁▁ beats 22/27    hard · avg 67%          0.5%  noisy
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/meta-llama/Llama-2-13b-chat-hf/results_2023-12-09%2001%3A44%3A28.882454.json">TruthfulQA MC2</a>                       44.0%  ▅▃█●▁▂▅···▁▁ beats 16/31    medium · avg 57%        0.2%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.726.pdf">VEC visual concepts, zero-shot pe…</a>   64.9%  ▅▅▃█·●··▃·▃▃ beats 8/11     hard · avg 66%          0.0%  blunt · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 15/173   very hard · avg 5.6%    0.0%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▂▂▄▃▄▂▁▁ beats 15/174   very hard · avg 5.7%    0.0%  sharp · too hard for it · noisy
 </pre>
 
 </details>

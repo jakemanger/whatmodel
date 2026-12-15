@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  ▁▁▁●▆█▇▆▅▃▁▁   #438 of 485     86%      9
-math    ▁▂▃●▇▅█▄▂▁▁▁   #337 of 460    4.8%      2
+math    ▁▁▃●▇▅█▅▂▁▁▁   #342 of 460    4.8%      2
 </pre>
 
 <details><summary>coding · #438 of 485 · 86% of its score</summary>
@@ -39,9 +39,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #337 of 460 · 4.8% of its score</summary>
+<details><summary>math · #342 of 460 · 4.8% of its score</summary>
 
-Beats [Molmo 2 8B](molmo-2-8b.md), [GPT-4 (0613)](gpt-4-0613.md), [Llama 3.1 Nemotron 70B Instruct](llama-3-1-nemotron-70b.md) here, though they rank higher overall.
+Beats [Molmo 2 8B](molmo-2-8b.md), [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md) here, though they rank higher overall.
 
 <pre>
 test           result  vs the others in its run  difficulty        counts  why

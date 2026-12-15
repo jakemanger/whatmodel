@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁▃●█▇▆▅▃▁▁    #393 of 485     86%     11
-math    ▁▂▃▇●▅█▄▂▁▁▁   #309 of 460*    4.7%      1
+math    ▁▁▃▆●▅█▅▂▁▁▁   #311 of 460*    4.7%      1
 </pre>
 
 <details><summary>coding · #393 of 485 · 86% of its score</summary>
@@ -33,7 +33,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                56.3%  ▁···▁▁▂▅●█▆▂ beats 32/75  easy · avg 67%      3.3%  at its level
 <a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-I (maker)</a>                   47.2%  ▁··▁▅▂█●▁··▁ beats 20/22  medium · avg 57%    3.0%  at its level · several runs
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   17.1%  ▄▇●▃▄▇▄▁▇▃·▁ beats 13/35  medium · avg 47%    2.8%  at its level
-<a href="https://arxiv.org/html/2402.19173v1">DS-1000</a>                              34.3%  ▄▄·▄██▄█·●·▄ beats 11/12  medium · avg 50%    2.7%  at its level
+<a href="https://arxiv.org/html/2402.19173v1">DS-1000</a>                              34.3%  ▄▄·▄██▄█·●·▄ beats 11/12  medium · avg 50%    2.8%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   19.7%  ▁·▁▁▄██●█▁▅▅ beats 19/35  medium · avg 53%    2.6%  sharp · at its level
 <a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-O (maker)</a>                   42.4%  ▁·▂▃▁●▁▂···▁ beats 15/22  medium · avg 54%    2.6%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2311.10702v2">Tulu 2: CodexEval pass@10</a>            77.6%  ▃▃▃·▆▃▃█▃●▂▅ beats 21/25  easy · avg 84%      1.7%  sharp · at its level
@@ -41,7 +41,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #309 of 460 · 4.7% of its score</summary>
+<details><summary>math · #311 of 460 · 4.7% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md), [DeepSeek-V2.5](deepseek-v2-5.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 

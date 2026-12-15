@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄●█▅▆▄▄▂▁▁   #284 of 331*    0.8%      1
 coding          ▁▁▁▃▆●▇▆▅▃▁▁    #350 of 485     13%      5
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #288 of 411*    2.5%      1
-math            ▁▂▃●▇▅█▄▂▁▁▁    #374 of 460     20%      4
+math            ▁▁▃●▇▅█▅▂▁▁▁    #373 of 460     20%      4
 </pre>
 
 <details><summary>agent tasks · #284 of 331 · 0.8% of its score</summary>
@@ -41,7 +41,7 @@ Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/crux.summary.json">CRUXEval (ZeroEval, 800 problems)</a>    33.1%  ▁●▆▃▆█▆▃▂·▁▁ beats 1/47   medium · avg 59%     10%  sharp · at its level
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   45.2%  ▃··▁▂▂▃▂●▃▄▂ beats 21/47  medium · avg 53%    1.0%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   35.0%  █▂▁▁▂▂▂▃▅●▅▇ beats 29/47  hard · avg 35%      0.8%  sharp · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   35.0%  █▂▁▁▂▂▂▃▅●▅▇ beats 29/47  hard · avg 34%      0.8%  sharp · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   21.3%  ▁▁▁▁▁▁▂●▃█▅▄ beats 13/47  hard · avg 32%      0.8%  typical
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   68.8%  ▁▁▁······▁●█ beats 17/47  easy · avg 67%      0.0%  blunt · at its level · noisy
 </pre>
@@ -59,9 +59,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #374 of 460 · 20% of its score</summary>
+<details><summary>math · #373 of 460 · 20% of its score</summary>
 
-Beats [Athene-70B](athene-70b.md), [Gemma 2 9B IT](gemma-2-9b.md), [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
+Beats [Athene-70B](athene-70b.md), [Gemma 2 9B IT](gemma-2-9b.md), [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md) here, though they rank higher overall. Trails [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why

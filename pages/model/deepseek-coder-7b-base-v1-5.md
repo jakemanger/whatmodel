@@ -6,7 +6,7 @@
 
 DeepSeek · released 2024-01 · 6.91B params · deepseek
 
-**score 39.8** ±1.2 · #788 of 996 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 39.8** ±1.2 · #787 of 996 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

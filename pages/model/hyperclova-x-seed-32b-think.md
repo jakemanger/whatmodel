@@ -29,7 +29,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">Terminal-Bench Hard (maker)</a>           9.9%  ▂▅▆▂▂●▂▂█▅▅▂ beats 13/27  very hard · avg 2.3%     24%  sharp · small run
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">τ²-bench Telecom (maker)</a>             65.1%  ▁·▄█▆●▂▃▄▂▃▁ beats 53/93  very hard · avg 13%      21%  sharp · at its level
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">τ²-bench Retail (maker)</a>              71.6%  ▁····▂▁▃▆●▃▁ beats 34/48  medium · avg 38%         16%  at its level
-<a href="https://arxiv.org/html/2601.03286v1#S5.T5">τ²-bench Airline (maker)</a>             58.0%  ▁▁▁▁▃▂▁●▄▂▁▁ beats 22/46  hard · avg 30%           13%  at its level
+<a href="https://arxiv.org/html/2601.03286v1#S5.T5">τ²-bench Airline (maker)</a>             58.0%  ▁▁▁▁▃▂▁●▄▂▁▁ beats 22/47  hard · avg 30%           13%  at its level
 <a href="https://arxiv.org/html/2606.02404v1">K-BrowseComp-Verified (Korean web…</a>    2.3%  ●····█··▃█·▃ beats 0/8    very hard · avg 4.1%     11%  typical
 </pre>
 

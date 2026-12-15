@@ -19,7 +19,7 @@ task            vs the others         rank  counts  tests
 agent tasks     ▁▁▄█●▅▆▄▄▂▁▁   #219 of 331     15%      6
 coding          ▁▁▁▃▆█●▆▅▃▁▁   #194 of 485     16%      3
 chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #125 of 411    9.1%      3
-math            ▁▂▃▇▇▅●▄▂▁▁▁    #99 of 460    8.3%      3
+math            ▁▁▃▆▇▅█●▂▁▁▁    #99 of 460    8.3%      3
 </pre>
 
 <details><summary>agent tasks · #219 of 331 · 15% of its score</summary>
@@ -31,7 +31,7 @@ test                      result  vs the others in its run    difficulty        
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">τ²-bench Telecom (maker)</a>   13.2%  ▁·●█▆▄▂▃▄▂▃▁ beats 3/93     very hard · avg 5.9%    4.1%  sharp · at its level
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">τ-bench Retail (maker)</a>     60.9%  ▁····▃·▂●█▂▆ beats 11/28    hard · avg 33%          3.3%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">τ²-bench Retail (maker)</a>    57.3%  ▁····▂▁●▆█▃▁ beats 10/48    medium · avg 37%        2.6%  at its level
-<a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">τ²-bench Airline (maker)</a>   45.5%  ▁▁▁▁●▂▁█▄▂▁▁ beats 10/46    hard · avg 23%          2.2%  at its level
+<a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">τ²-bench Airline (maker)</a>   45.5%  ▁▁▁▁●▂▁█▄▂▁▁ beats 10/47    hard · avg 23%          2.2%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">τ-bench Airline (maker)</a>    44.0%  ▁▁▁·▅▄▁●▇▁▁▇ beats 12/28    hard · avg 20%          2.1%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">BFCL v3 (maker)</a>            70.3%  ▁▁▁▁▁▃▅█▇▅●▁ beats 154/175  medium · avg 56%        1.0%  blunt · at its level
 </pre>
@@ -57,7 +57,7 @@ Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1398.7  ▁▁▁▂▃▃▃▆▆●█▃ beats 245/394  avg 1265          5.1%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1398.7  ▁▁▁▂▃▃▃▆▆●█▃ beats 245/394  avg 1265          5.2%  blunt
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">Arena-Hard v2 aggregate (maker)</a>      82.7%  ▁▁··▄▃▁▃█▁▁● beats 21/22    hard · avg 34%    2.3%  sharp · at its level
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">IFEval (aggregation unspecified) …</a>   87.6%  ▁▂▄▂▂▅▆●█▅▂▁ beats 93/151   easy · avg 77%    1.7%  typical
 </pre>
@@ -86,7 +86,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   56.9%  ▂▃▅▂▆▃█▅█●▃▆ beats 26/34    medium · avg 42%       5.0%  blunt · at its level
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   39.8%  ▁▁▁▁▁▂▂▃▄▆●▃ beats 71/97    hard · avg 32%         4.0%  blunt · at its level
 <a href="https://arxiv.org/html/2606.05104v2">KINA (Knowledge Index of Noah's A…</a>   30.1%  ▁▁▂▁▃▄█●▄▅▂▃ beats 21/39    very hard · avg 22%    4.0%  typical
-<a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">MMLU-Pro (maker)</a>                     80.6%  ▁▁·▁▁▁▃▂▄▅●▁ beats 138/202  medium · avg 59%       3.6%  typical
+<a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">MMLU-Pro (maker)</a>                     80.6%  ▁▁·▁▁▁▃▂▄▅●▁ beats 138/203  medium · avg 59%       3.6%  typical
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">INCLUDE (maker)</a>                      78.9%  ▂····▂▂▅▄▄●▄ beats 26/37    medium · avg 59%       3.1%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">MMLU-Redux (maker)</a>                   90.9%  ▁▁▂▁▂▄▄▅▆●█▄ beats 47/71    easy · avg 79%         2.9%  typical
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">Creative Writing v3 (maker)</a>          85.3%  ▂····▂▆··▆●▆ beats 8/14     easy · avg 71%         2.1%  typical

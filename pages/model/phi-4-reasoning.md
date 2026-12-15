@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▁▁▁▃▆█▇●▅▃▁▁   #154 of 485*     12%      3
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄    #190 of 411     10%      3
-math            ▁▂▃▇▇●█▄▂▁▁▁    #202 of 460     20%      3
+math            ▁▁▃▆▇●█▅▂▁▁▁    #202 of 460     20%      3
 </pre>
 
 <details><summary>coding · #154 of 485 · 12% of its score</summary>
@@ -54,7 +54,7 @@ Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.1](minimax-m2-1.md), [M
 <pre>
 test                        result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2504.21318v1">AIME 2025 (maker)</a>            63.1%  █··●··█··▄·▄ beats 2/6    medium · avg 45%    9.1%  sharp · at its level · small run · seve…
-<a href="https://arxiv.org/html/2504.21318v1">AIME 2024 (maker)</a>            74.6%  ▄···▄●·▄▄··▄ beats 3/6    medium · avg 57%    7.5%  sharp · small run · several runs
+<a href="https://arxiv.org/html/2504.21318v1">AIME 2024 (maker)</a>            74.6%  ▄···▄●·▄▄··▄ beats 3/6    medium · avg 57%    7.6%  sharp · small run · several runs
 <a href="https://arxiv.org/html/2504.21318v1">HMMT February 2025 (maker)</a>   43.8%  ▁▁▁●▁▅▅▂█▇▁▃ beats 4/32   hard · avg 34%      2.9%  at its level · small run
 </pre>
 
@@ -66,7 +66,7 @@ test                        result  vs the others in its run  difficulty        
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2504.21318v1">GPQA Diamond (maker)</a>                 67.1%  ●··▄··▄···█▄ beats 1/6      hard · avg 44%       20%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.4815  ▁▄▃▃▇●█▃▅▁▁▁ beats 15/30    avg 0.424            15%  sharp
-<a href="https://arxiv.org/html/2504.21318v1">MMLU-Pro (maker)</a>                     74.3%  ▁▁·▁▁▁▃▂▄●█▁ beats 108/202  medium · avg 60%    8.6%  at its level · several runs
+<a href="https://arxiv.org/html/2504.21318v1">MMLU-Pro (maker)</a>                     74.3%  ▁▁·▁▁▁▃▂▄●█▁ beats 108/203  medium · avg 60%    8.6%  at its level · several runs
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   48.1%  ▂▃▅▂▆▃●▅█▅▃▆ beats 14/34    medium · avg 42%    6.6%  blunt · at its level
 <a href="https://arxiv.org/html/2504.21318v1">FlenQA (3K-token subset) (maker)</a>     97.7%  ▄···▄····▄·● beats 3/4      easy · avg 86%      3.7%  sharp · noisy · several runs
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   67.9%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 142/276  medium · avg 73%    1.5%  at its level · noisy

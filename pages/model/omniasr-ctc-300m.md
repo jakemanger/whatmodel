@@ -6,7 +6,7 @@
 
 Meta · released 2025-11 · 0.33B params · apache-2.0
 
-**score 43.7** ±2.4 · #132 of 170 · from 4 benchmark results across 3 sources
+**score 43.7** ±2.4 · #133 of 171 · from 4 benchmark results across 3 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Trails [Omnilingual ASR CTC 300M v2](omniasr-ctc-300m-v2.md) here, though they r
 
 <pre>
 test                       result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>   14.9%  ●··▂▃▂█▃█▂▁▁ beats 0/29   avg 8.4%       65%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>   14.9%  ●··▂▃▂█▃█▂▁▁ beats 0/29   avg 8.3%       65%  typical
 </pre>
 
 </details>

@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▂▃▇▇▅█●▂▁▁▁   #72 of 460*     10%      1
+math  ▁▁▃▆▇▅█●▂▁▁▁   #71 of 460*     10%      1
 </pre>
 
-<details><summary>math · #72 of 460 · 10% of its score</summary>
+<details><summary>math · #71 of 460 · 10% of its score</summary>
 
-Beats [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md), [DeepSeek V4 Flash (Preview, Apr 2026)](deepseek-v4-flash-preview.md) here, though they rank lower overall.
+Beats [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
@@ -34,9 +34,9 @@ test                      result  vs the others in its run    difficulty        
 
 <pre>
 test                   result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>   21.0%  █▁▁▁▂▂●▂▆▂▁▁ beats 90/173   very hard · avg 5.6%     43%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>            89.3%  ▁▁▁▁▂▃▅▄▅█●▃ beats 176/237  hard · avg 40%           33%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>       44.7%  ▁▂▁▂▆●▄▄▃··▁ beats 56/107   very hard · avg 6.7%     13%  at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>   21.0%  █▁▁▁▂▂●▃▄▂▁▁ beats 90/174   very hard · avg 5.7%     42%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>            89.3%  ▁▁▁▁▂▃▅▄▅█●▃ beats 176/237  hard · avg 40%           34%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>       44.7%  ▁▂▁▂▆●▄▄▃··▁ beats 56/107   very hard · avg 6.6%     13%  at its level
 </pre>
 
 </details>

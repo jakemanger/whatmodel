@@ -27,7 +27,7 @@ Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, tw…</a>   45.3%  ▂·▂▃▅▂▃●▆▄▂▂ beats 23/49  very hard · avg 8.7%     63%  sharp · at its level
+<a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, tw…</a>   45.3%  ▂·▂▃▅▂▃●▆▄▂▂ beats 23/49  very hard · avg 8.6%     63%  sharp · at its level
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 OpenAI · released 2025-04 · closed weights
 
-**score 59.3** ±0.6 · #225 of 761 · from 43 benchmark results across 19 sources
+**score 59.4** ±0.6 · #224 of 761 · from 43 benchmark results across 19 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -19,7 +19,7 @@ task                vs the others          rank  counts  tests
 agent tasks         ▁▁▄█●▅▆▄▄▂▁▁    #192 of 331     15%     10
 coding              ▁▁▁▃▆█●▆▅▃▁▁   #193 of 485*     10%      2
 chat &amp; writing      ▁▁▁▄▆▄▆█●▇█▄    #142 of 411    7.9%      3
-math                ▁▂▃▇▇●█▄▂▁▁▁    #205 of 460     20%      5
+math                ▁▁▃▆▇●█▅▂▁▁▁    #205 of 460     19%      5
 vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄     #87 of 158    6.9%      3
 web search          ▁▁▁▅▄█▃▃▁●▁▁      #5 of 87*    1.9%      1
 </pre>
@@ -35,11 +35,11 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/blob/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-GPT-4.1-Mini/webarena.json">BrowserGym WebArena (AgentLab Gen…</a>   30.7%  █··▄·▄●·▄··▄ beats 4/7     hard · avg 18%          2.1%  at its level
 <a href="https://arxiv.org/abs/2508.00828v1">Finance Agent Benchmark v1 (537 q…</a>   20.3%  █·▃▃·█▅●▅▅▃▅ beats 11/18   very hard · avg 6.0%    1.9%  sharp
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>      50.4%  ▁▁▁▂██▅▅●▂▂▂ beats 57/77   hard · avg 32%          1.7%  at its level
-<a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/gpt-4-1-mini_openai_2024-06-20/submission.json">τ²-bench Airline</a>                     48.7%  ▁▁▁▁▃●▁█▄▂▁▁ beats 13/46   hard · avg 30%          1.4%  at its level
+<a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/gpt-4-1-mini_openai_2024-06-20/submission.json">τ²-bench Airline</a>                     48.7%  ▁▁▁▁▃●▁█▄▂▁▁ beats 13/47   hard · avg 30%          1.4%  at its level
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                              65.2%  ▁▁▁▁▁▃▅█▅●▁▁ beats 98/114  medium · avg 52%        0.7%  blunt · at its level
 <a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v2.csv">Galileo Agent Leaderboard v2 (act…</a>   56.0%  ▅▃·▃▃▅▅█▃█●▅ beats 17/19   hard · avg 27%          0.7%  at its level
 <a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v1.csv">Galileo Agent Leaderboard v1 (too…</a>   91.0%  ▃▃▃▃▆▅▆▅●▂▅▂ beats 25/31   easy · avg 79%          0.5%  typical
-<a href="https://arxiv.org/html/2609.38480v2">KlinikeBench strict pass@1 (333 i…</a>    2.1%  ▁▁·●▁▁▁▅▃█▅█ beats 2/27    very hard · avg 2.5%    0.4%  too hard for it
+<a href="https://arxiv.org/html/2609.38480v2">KlinikeBench strict pass@1 (333 i…</a>    2.1%  ▁▁·●▁▁▁▅▃█▅█ beats 2/27    very hard · avg 2.4%    0.4%  too hard for it
 </pre>
 
 </details>
@@ -50,7 +50,7 @@ Beats [Gemini 2.5 Pro](gemini-2-5-pro.md), [Grok 4.1 Fast (Reasoning)](grok-4-1-
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, tw…</a>   32.4%  ▂·▂▃▅●▃█▆▄▂▂ beats 16/49  very hard · avg 8.7%    8.7%  sharp · at its level
+<a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, tw…</a>   32.4%  ▂·▂▃▅●▃█▆▄▂▂ beats 16/49  very hard · avg 8.6%    8.7%  sharp · at its level
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">HumanEval (simple-evals) (maker)</a>     93.8%  ▆█▆●▂··▂···▂ beats 12/15  easy · avg 84%          0.9%  typical
 </pre>
 
@@ -69,13 +69,13 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #205 of 460 · 20% of its score</summary>
+<details><summary>math · #205 of 460 · 19% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md), [GPT-4.1](gpt-4-1.md) here, though they rank higher overall. Trails [OpenThinker3 7B](openthinker3-7b.md), [Olmo 3 7B Think](olmo-3-7b-think.md), [OpenThinker2 32B](openthinker2-32b.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>          6.7%  ▁··●▁▂▄▄█▅▄▃ beats 5/102   very hard · avg 1.4%    7.4%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>          6.7%  ▁··●▁▂▄▄█▅▄▃ beats 5/103   very hard · avg 1.4%    6.9%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                      87.3%  ▂▂▅▆▄█▆▃●▂▃▄ beats 74/92   hard · avg 31%          5.6%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>          44.7%  ▃▃▄▃▃●▆▆█▄▃█ beats 74/224  very hard · avg 7.7%    3.5%  sharp · at its level · noisy
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">MATH-500 (simple-evals) (maker)</a>   81.4%  ▃··●▅▃···▃·█ beats 1/9     medium · avg 63%        2.3%  sharp
@@ -112,7 +112,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         65.8%  ▁▁▁▁▂▃▅●▅██▃ beats 98/237   hard · avg 40%          6.4%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         65.8%  ▁▁▁▁▂▃▅●▅██▃ beats 98/237   hard · avg 40%          6.5%  sharp · at its level
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">GPQA Diamond (simple-evals) (make…</a>   65.0%  █▃▃█·▃●▅▃▃▃▅ beats 9/16     hard · avg 40%          6.2%  sharp · at its level
 <a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/PREVIOUS_RESULTS.md">CLIcK Korean (Daekeun Kim)</a>           72.1%  ▆▄▄▄●▄▂·▄█·▄ beats 10/23    medium · avg 57%        4.3%  typical
 <a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/PREVIOUS_RESULTS.md">KMMLU-HARD (Daekeun Kim, zero-sho…</a>   35.6%  █···▁●▁▂▃·▆▂ beats 9/23     very hard · avg 29%     3.6%  sharp
@@ -120,14 +120,14 @@ test                                result  vs the others in its run    difficul
 <a href="https://aclanthology.org/2026.eacl-short.17.pdf">KCL-Essay vanilla</a>                    30.9%  ▁···▁▃▂●▂▃▃▂ beats 8/23     hard · avg 18%          2.4%  at its level
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">MMLU (simple-evals, zero-shot CoT…</a>   87.5%  ▂▂·█▄●▂·█▂·▂ beats 9/16     easy · avg 80%          2.2%  typical
 <a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1171.0  ▁·▂▁▄▅●▃█▄▁▁ beats 26/62    avg 1042                2.2%  typical
-<a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/tree/3e9c9d1a8402aff82356815c106cecaea65cb7d9/gpt-4-1-mini-2025-04-14">ARC-AGI-1 public evaluation set (…</a>    7.2%  ▁·●▃▁·█▇▁·▇▃ beats 2/27     very hard · avg 5.0%    1.9%  sharp · at its level · noisy
+<a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/tree/3e9c9d1a8402aff82356815c106cecaea65cb7d9/gpt-4-1-mini-2025-04-14">ARC-AGI-1 public evaluation set (…</a>    7.2%  ▁·●▃▁·█▇▁·▇▃ beats 2/27     very hard · avg 4.9%    1.9%  sharp · at its level · noisy
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/hindigen_v1_results.json">HindiGen-v1 3C3H score (Inception…</a>   65.0%  ▁▁▁▁·▂·█●█▇▁ beats 16/31    medium · avg 48%        1.7%  at its level
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   70.1%  ▂▄▂▃█▄▃▆▃●▂▂ beats 74/81    medium · avg 57%        1.4%  blunt · at its level
 <a href="https://aclanthology.org/2026.eacl-short.17.pdf">KCL-MCQA vanilla</a>                     29.4%  ▂···●▂▆▆██▆▂ beats 4/23     very hard · avg 30%     1.2%  typical
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 1.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 3/173    very hard · avg 5.6%    1.1%  sharp · too hard for it · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    12.7%  ▁●▁▂▆█▄▄▃··▁ beats 10/107   very hard · avg 6.7%    0.8%  noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 1.0%  ●▁▁▁▂▂▄▃▄▂▁▁ beats 3/174    very hard · avg 5.7%    1.1%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    12.7%  ▁●▁▂▆█▄▄▃··▁ beats 10/107   very hard · avg 6.6%    0.8%  typical
 <a href="https://huggingface.co/datasets/arcprize/arc_agi_v2_public_eval/tree/026789c1c12a4c34580a32e84dcaf5630d7e8f31/gpt-4-1-mini-2025-04-14">ARC-AGI-2 public evaluation set (…</a>    0.0%  ●··▂▅▁▃▁▃·▁▃ beats 1/24     very hard · avg 0.4%    0.5%  sharp · too hard for it · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>          7.0%  ●·▂▁▇▆█▄▃▁▁▁ beats 7/96     very hard · avg 9.4%    0.5%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>          7.0%  ●·▂▂█▇▆▄▁▁▁▁ beats 7/97     very hard · avg 9.3%    0.5%  sharp · too hard for it · noisy
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">DROP F1, 3-shot (simple-evals) (m…</a>   81.0%  ▂▂▄●▆█·▂···▄ beats 6/16     easy · avg 78%          0.3%  blunt
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">SimpleQA (simple-evals) (maker)</a>      16.8%  ▄·▁●▁▁··█▁·▁ beats 4/14     hard · avg 17%          0.3%  at its level · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   97.8%  ▁▁▂▃▄▄█▆●▂▂▁ beats 120/140  very easy · avg 94%     0.1%  blunt · maxed out · noisy
@@ -143,7 +143,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">Epoch AI</a>                                        7   25% ▇▇▇
 <a name="openai-simple-evals-readme"></a><a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">OpenAI simple-evals README benchmark re…</a>        7   13% ▇▇
-<a name="korean-personal-benchmark-runs"></a><a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/PREVIOUS_RESULTS.md">Daekeun Kim Korean LLM benchmark runs</a>           3   11% ▇
+<a name="korean-personal-benchmark-runs"></a><a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/PREVIOUS_RESULTS.md">Daekeun Kim Korean LLM benchmark runs</a>           3   12% ▇
 <a name="aider-polyglot-runs"></a><a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot benchmark runs</a>                   1    9% ▇
 <a name="first-party-openai-scores"></a><a href="https://openai.com/index/gpt-4-1">OpenAI vendor-reported benchmark scores…</a>        3    6% ▇
 <a name="tau2-bench-leaderboard-sierra"></a><a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/gpt-4-1-mini_openai_2024-06-20/submission.json">τ²/τ³-bench leaderboard: Sierra's own e…</a>        3    6% ▇
@@ -161,7 +161,7 @@ source                                    results  share of the score
 <a name="paper-2609.38480v2-klinikebench"></a><a href="https://arxiv.org/html/2609.38480v2">KlinikeBench: Evaluating Language Model…</a>        1    0% ▇
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard</a>               1    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 59.3
+weighted average                                   = 59.4
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · OpenAI simple-evals README benchmark results ([MIT](../../licenses/openai-simple-evals-MIT.txt)) · Daekeun Kim Korean LLM benchmark runs ([MIT](../../licenses/korean-personal-benchmark-runs-MIT.txt)) · Aider polyglot benchmark runs ([Apache-2.0](../../licenses/aider-polyglot-runs-Apache-2.0.txt)) · τ²/τ³-bench leaderboard: Sierra's own evaluation runs ([MIT](https://opensource.org/license/mit)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Arena-Hard-Auto v2.0-Preview leaderboard ([Apache-2.0](../../licenses/arena-hard-auto-Apache-2.0.txt)) · Korean Canonical Legal Benchmark: Toward Knowledge-Independent Evaluation of LLMs’ Legal Reasoning Capabilities ([CC BY 4.0](../../licenses/cards-final-NOTICE.txt)) · ARC Prize Foundation model\_baseline outputs on ARC-AGI-1/2 public evaluation sets ([MIT](../../licenses/arcprize-model-baseline-outputs-MIT.txt)) · Berkeley Function Calling Leaderboard result archive ([Apache-2.0](../../licenses/bfcl-result-archive-v4-Apache-2.0.txt)) · EQ-Bench 3 canonical leaderboard results ([MIT](../../licenses/eqbench3-MIT.txt)) · ServiceNow BrowserGym leaderboard ([MIT](../../licenses/hf-leaderboard-spaces-MIT.txt)) · Finance Agent Benchmark ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Inception Arabic/Hindi leaderboards ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · Open Persian LLM Leaderboard v2 ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · Galileo Agent Leaderboard ([Apache-2.0](../../licenses/galileo-agent-leaderboard-Apache-2.0.txt)) · KlinikeBench: Evaluating Language Models Beyond Diagnostic Accuracy ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Vectara hallucination leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

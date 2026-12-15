@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 0.248B params · apache-2.0
 
-**score 24.7** ±1.4 · #717 of 761 · from 16 benchmark results across 9 sources
+**score 24.7** ±1.4 · #716 of 761 · from 16 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ●▂▃▇▇▅█▄▂▁▁▁   #457 of 460*     15%      2
+math  ●▁▃▆▇▅█▅▂▁▁▁   #457 of 460*     15%      2
 </pre>
 
 <details><summary>math · #457 of 460 · 15% of its score</summary>
@@ -40,7 +40,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>    4.1%  ▂··●·▂▄▄·███ beats 1/18   medium · avg 62%    4.8%  typical
 <a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               31.3%  ▂▂●▂·▅·▃▂█▃▃ beats 2/18   medium · avg 61%    4.8%  sharp · too hard for it
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS QuALITY (zero-shot ac…</a>   48.4%  ▃····▃·●▃█▅▅ beats 2/10   easy · avg 82%      4.7%  at its level
-<a href="https://aclanthology.org/2023.findings-emnlp.504.pdf">POSQA general (yes/no) size quest…</a>   50.0%  ●···█·····██ beats 0/3    medium · avg 68%    4.3%  too hard for it
+<a href="https://aclanthology.org/2023.findings-emnlp.504.pdf">POSQA general (yes/no) size quest…</a>   50.0%  ●···█·····██ beats 0/3    medium · avg 68%    4.4%  too hard for it
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS Qasper (zero-shot F1)</a>    14.2%  ●▂··▂·▂··▂█▄ beats 0/10   medium · avg 56%    4.3%  blunt
 <a href="https://aclanthology.org/2023.emnlp-main.483.pdf">SciTab 3-class claim verification…</a>   26.6%  ●···▄▄·▄▄▄·▄ beats 0/7    medium · avg 52%    3.9%  blunt
 <a href="https://aclanthology.org/2023.acl-long.136.pdf">PopQA</a>                                 8.8%  ▁●▁▃▃█▂█▆▅▁▆ beats 1/40   hard · avg 32%      2.1%  too hard for it

@@ -40,7 +40,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/aa37a9f8317713b146ff5ada8ab8b2513bb20b70/src/mocks/performances_generation.json">LiveCodeBench official (Jan 1–Nov…</a>   20.6%  ▁▁·▁▂●▆█▅▂·▂ beats 5/31   hard · avg 25%       19%  sharp
 <a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results.csv">WebApp1K-React pass@1 (onekq-ai)</a>     46.1%  ▃▁▁█▁●▅▃▄▇▁▄ beats 11/31  medium · avg 42%    4.7%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   12.8%  ▃··▁▂●▃▂█▃▄▂ beats 10/47  medium · avg 53%    3.7%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    6.2%  █▂▁▁▂●▂▃▅▅▅▇ beats 15/47  hard · avg 35%      3.4%  sharp · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    6.2%  █▂▁▁▂●▂▃▅▅▅▇ beats 15/47  hard · avg 34%      3.4%  sharp · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   27.0%  ▁▁▁▁▁▁▂▂●█▅▄ beats 18/47  hard · avg 32%      2.9%  at its level
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   75.7%  ▁▁▁······▁▃● beats 31/47  easy · avg 67%      0.1%  blunt · at its level · noisy
 </pre>

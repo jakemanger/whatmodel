@@ -6,7 +6,7 @@
 
 Hugging Face · released 2024-04 · 141B params (39B active) · apache-2.0
 
-**score 46.1** ±1.9 · #472 of 761 · from 4 benchmark results across 3 sources
+**score 46.1** ±1.9 · #473 of 761 · from 4 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

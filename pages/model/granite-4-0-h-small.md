@@ -19,7 +19,7 @@ task            vs the others         rank  counts  tests
 agent tasks     ▄·▄········●      #1 of 4*    0.7%      1
 coding          █···▄······●       #1 of 4     15%      7
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #247 of 411    5.9%      3
-math            ▁▂▃▇●▅█▄▂▁▁▁   #260 of 460     22%      8
+math            ▁▁▃▆●▅█▅▂▁▁▁   #260 of 460     22%      8
 </pre>
 
 <details><summary>agent tasks · #1 of 4 · 0.7% of its score</summary>
@@ -35,7 +35,7 @@ test             result  vs the others in its run    difficulty        counts  w
 
 <pre>
 test                  result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">HumanEval (maker)</a>      88.0%  ▁▁▁▁▂▂▆▆█▅●▁ beats 200/210  very easy · avg 85%    3.9%  sharp
+<a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">HumanEval (maker)</a>      88.0%  ▁▁▁▁▂▂▆▆█▅●▁ beats 200/210  very easy · avg 85%    3.8%  sharp
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">HumanEval+ (maker)</a>     83.0%  ▁·▁▁▂▃▄▄█●▄▃ beats 117/149  easy · avg 80%         3.7%  sharp
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">MBPP (maker)</a>           84.0%  ▁▁▁▃▅█▆▆▄▁●▁ beats 89/93    easy · avg 79%         1.8%  typical
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">BigCodeBench (maker)</a>   46.2%  ▅····▃·█▃▅█● beats 12/12    medium · avg 42%       1.7%  at its level
@@ -70,7 +70,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">Minerva MATH (maker)</a>                 74.0%  ▁·▃▁▁▂▁█▄▁▄● beats 26/28  easy · avg 70%         2.6%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">MATH (subset unspecified)</a>            75.7%  █●··▄█▄····▄ beats 2/7    easy · avg 81%         2.4%  typical
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">GSM-Symbolic (maker)</a>                 87.4%  ▃▃····▃·▅▅█● beats 10/10  easy · avg 83%         1.9%  typical
-<a href="https://arxiv.org/html/2604.25578v1">PolyMath (Marco evaluation)</a>          28.9%  ▄··▄█●··▄··▄ beats 4/7    hard · avg 30%         1.8%  at its level
+<a href="https://arxiv.org/html/2604.25578v1">PolyMath (Marco evaluation)</a>          28.9%  ▄··▄█●··▄··▄ beats 4/7    hard · avg 29%         1.8%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">MGSM (Marco evaluation)</a>              75.7%  ▄·▄·▄▄▄·●··█ beats 5/7    easy · avg 70%         1.5%  at its level
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">MGSM, 5 languages (en, es, fr, ja…</a>   38.7%  █·▄▄●█···█·▄ beats 5/10   medium · avg 45%       1.0%  at its level
 </pre>
@@ -83,7 +83,7 @@ test                                result  vs the others in its run  difficulty
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://arxiv.org/html/2604.25578v1">MMLU</a>                                 76.7%  ▄···▄▄·▄●··█ beats 5/7      easy · avg 75%         8.4%  at its level · several runs
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.4452  ▁▄▃▃●▄█▃▅▁▁▁ beats 10/30    avg 0.424              7.9%  sharp
-<a href="https://arxiv.org/html/2604.25578v1">GPQA Diamond</a>                         38.6%  ▄···█·▄·●·▄▄ beats 4/7      hard · avg 37%         7.6%  sharp
+<a href="https://arxiv.org/html/2604.25578v1">GPQA Diamond</a>                         38.6%  ▄···█·▄·●·▄▄ beats 4/7      hard · avg 37%         7.7%  sharp
 <a href="https://arxiv.org/html/2604.25578v1">MMLU-Pro</a>                             57.1%  ▄····█·▄●·▄▄ beats 4/7      medium · avg 55%       6.6%  at its level · several runs
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">GPQA (subset unspecified) (maker)</a>    40.6%  ▂▁▂▂▄▃●▃▅█▃▃ beats 41/108   very hard · avg 36%    4.9%  sharp
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   44.5%  ▂▃▅▂●▃█▅█▅▃▆ beats 10/34    medium · avg 42%       3.6%  blunt · at its level

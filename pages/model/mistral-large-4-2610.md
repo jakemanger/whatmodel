@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▂▃▇▇▅█●▂▁▁▁   #42 of 460*    3.0%      1
+math  ▁▁▃▆▇▅█▅●▁▁▁   #42 of 460*    3.0%      1
 </pre>
 
 <details><summary>math · #42 of 460 · 3.0% of its score</summary>
@@ -34,12 +34,12 @@ test                      result  vs the others in its run    difficulty        
 
 <pre>
 test                          result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>     30.8%  ▂▆●█▅▄▃▁▃▄·▄ beats 14/51    very hard · avg 0.8%     25%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>              18.1%  ▃▃●▆█▅▄▂▁·▁▁ beats 11/39    very hard · avg 0.2%     20%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          29.0%  █▁▁▁▂▂▄●▆▂▁▁ beats 108/173  very hard · avg 5.6%     18%  sharp · at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   20.0%  ▇·▂▁●▆█▄▃▁▁▁ beats 36/96    very hard · avg 9.4%     17%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   90.2%  ▁▁▁▁▂▃▅▄▅█●▃ beats 185/237  hard · avg 40%           12%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              22.4%  ▁▂▁●▆█▄▄▃··▁ beats 20/107   very hard · avg 6.7%    5.0%  at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>     30.8%  ▂▆●█▅▄▂▁▂▃·▄ beats 14/52    very hard · avg 0.7%     27%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>              18.1%  ▃▃●▆█▅▄▂▁·▁▁ beats 11/39    very hard · avg 0.2%     19%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          29.0%  █▁▁▁▂▂▄●▄▂▁▁ beats 108/174  very hard · avg 5.7%     18%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   20.0%  ▇·▂▂●▇▆▄▁▁▁▁ beats 36/97    very hard · avg 9.3%     17%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   90.2%  ▁▁▁▁▂▃▅▄▅█●▃ beats 185/237  hard · avg 40%           11%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              22.4%  ▁▂▁●▆█▄▄▃··▁ beats 20/107   very hard · avg 6.6%    5.0%  at its level
 </pre>
 
 </details>
@@ -50,8 +50,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Epoch AI</a>                             7   99% ▇▇▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle             1% ▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Epoch AI</a>                             7  100% ▇▇▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle             0% ▇
 weighted average                        = 70.8
 </pre>
 

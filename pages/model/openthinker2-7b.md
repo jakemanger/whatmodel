@@ -6,7 +6,7 @@
 
 Open Thoughts · released 2025-04 · 7.62B params · apache-2.0
 
-**score 48.8** ±1.6 · #413 of 761 · from 5 benchmark results across 1 source · † no independently run results verified
+**score 48.9** ±1.6 · #412 of 761 · from 5 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁▃▆●▇▆▅▃▁▁   #312 of 485*    6.1%      1
-math    ▁▂▃▇▇●█▄▂▁▁▁    #224 of 460     60%      3
+math    ▁▁▃▆▇●█▅▂▁▁▁    #223 of 460     60%      3
 </pre>
 
 <details><summary>coding · #312 of 485 · 6.1% of its score</summary>
@@ -31,15 +31,15 @@ test                      result  vs the others in its run  difficulty        co
 
 </details>
 
-<details><summary>math · #224 of 460 · 60% of its score</summary>
+<details><summary>math · #223 of 460 · 60% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Olmo 3 7B Instruct](olmo-3-7b-instruct.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank lower overall.
 
 <pre>
 test               result  vs the others in its run   difficulty           counts  why
 <a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">AIME 2025 (maker)</a>   33.3%  ▁·▁▁▂●▅▇█▆▃▂ beats 23/143  medium · avg 39%        29%  sharp · at its level · small run
 <a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">AIME 2024 (maker)</a>   50.0%  ▁▂·▂▁▂●▄█▅▆▁ beats 24/88   medium · avg 54%        18%  sharp · at its level · small run
-<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">MATH-500 (maker)</a>    88.4%  ▁▃▂▃▆●▅▇█▄▂▁ beats 40/91   very easy · avg 89%     13%  small run
+<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">MATH-500 (maker)</a>    88.4%  ▁▃▂▃▆●▅▇█▄▂▁ beats 40/91   very easy · avg 89%     14%  small run
 </pre>
 
 </details>
@@ -61,7 +61,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="card3-open-thoughts-openthinker2-7b"></a><a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">open-thoughts/OpenThinker2-7B model car…</a>        5   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 48.8
+weighted average                                   = 48.9
 </pre>
 
 <sub>Licences: open-thoughts/OpenThinker2-7B model card ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

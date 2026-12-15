@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁▃●█▇▆▅▃▁▁    #414 of 485     51%      7
-math    ▁▂▃▇▇●█▄▂▁▁▁   #213 of 460*     11%      2
+math    ▁▁▃▆▇●█▅▂▁▁▁   #214 of 460*     11%      2
 </pre>
 
 <details><summary>coding · #414 of 485 · 51% of its score</summary>
@@ -37,13 +37,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #213 of 460 · 11% of its score</summary>
+<details><summary>math · #214 of 460 · 11% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md) here, though they rank higher overall.
 
 <pre>
 test           result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2401.04088v1#S3.T2">GSM8K (maker)</a>   74.4%  █···█·██··█● beats 5/5    easy · avg 83%    6.8%  sharp · at its level
+<a href="https://arxiv.org/html/2401.04088v1#S3.T2">GSM8K (maker)</a>   74.4%  █···█·██··█● beats 5/5    easy · avg 83%    6.9%  sharp · at its level
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">MATH (maker)</a>    28.4%  █·█·█·██···● beats 5/5    hard · avg 33%    4.0%  typical
 </pre>
 

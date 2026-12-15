@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▁▁▁●▆█▇▆▅▃▁▁   #454 of 485*     11%      1
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #362 of 411*     39%      2
-math            ▁▂▃▇●▅█▄▂▁▁▁   #301 of 460*     12%      1
+math            ▁▁▃▆●▅█▅▂▁▁▁   #304 of 460*     12%      1
 </pre>
 
 <details><summary>coding · #454 of 485 · 11% of its score</summary>
@@ -44,7 +44,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #301 of 460 · 12% of its score</summary>
+<details><summary>math · #304 of 460 · 12% of its score</summary>
 
 Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 

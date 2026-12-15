@@ -33,11 +33,11 @@ test           result  vs the others in its run    difficulty      counts  why
 
 <pre>
 test                 result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">RealWorldQA (maker)</a>   72.3%  ▁▂▁▆▂●▆▄▆▁▄▄ beats 19/44  easy · avg 72%         7.2%  small run
+<a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">RealWorldQA (maker)</a>   72.3%  ▁▂▁▆▂●█▄▆▁▄▄ beats 19/46  easy · avg 72%         7.2%  small run
 <a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">SimpleVQA (maker)</a>     54.5%  ▂·▂▂·▂▂▂▂●▆▂ beats 7/14   medium · avg 52%       4.3%  at its level · small run
-<a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">TextVQA (maker)</a>       78.2%  ▁▁▁▄▅▃▃●▃▃▃█ beats 14/26  easy · avg 76%         3.9%  small run
-<a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">MMMU Pro (maker)</a>      59.6%  ▃▁▂▄▅▇●▇▅██▅ beats 22/58  medium · avg 56%       2.9%  at its level · small run
-<a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">CountBench (maker)</a>    90.6%  ▂▂▃▂▂▅●▃▃·▅█ beats 10/22  very easy · avg 88%    2.3%  small run
+<a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">TextVQA (maker)</a>       78.2%  ▁▁▁▃▄▂▂●▂▂▂█ beats 14/28  easy · avg 76%         3.9%  small run
+<a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">MMMU Pro (maker)</a>      59.6%  ▃▁▂▄▅▇●▇▆██▅ beats 22/59  medium · avg 56%       2.9%  at its level · small run
+<a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">CountBench (maker)</a>    90.6%  ▂▂▃▂▂▅●▆▃·▅█ beats 10/24  very easy · avg 88%    2.3%  small run
 </pre>
 
 </details>
@@ -48,7 +48,7 @@ test                 result  vs the others in its run  difficulty           coun
 test                          result  vs the others in its run    difficulty           counts  why
 <a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">PIQA (maker)</a>                   85.3%  ▁▁▂▂▄▆█▄●▁·▁ beats 123/127  easy · avg 85%         6.7%  small run
 <a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">OCWCourses (Minerva) (maker)</a>   66.7%  ▄··█▄▄▄····● beats 7/7      easy · avg 66%         6.2%  at its level · small run
-<a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">MMLU-Pro (maker)</a>               73.9%  ▁▁·▁▁▁▃▂▄●█▁ beats 105/202  easy · avg 73%         5.7%  small run
+<a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">MMLU-Pro (maker)</a>               73.9%  ▁▁·▁▁▁▃▂▄●█▁ beats 105/203  easy · avg 73%         5.7%  small run
 <a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">Social IQA (maker)</a>             82.7%  ▁·▁██▄▅▁▂▃▇● beats 60/61    easy · avg 82%         4.9%  small run
 <a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">SuperGPQA (maker)</a>              62.7%  ▃▁▂▂▄▅▃▆▆▅●▄ beats 43/55    medium · avg 60%       4.8%  at its level · small run
 <a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">CMMLU (maker)</a>                  93.1%  ▄·▄···█·▆▆▆● beats 18/18    very easy · avg 92%    4.3%  maxed out · small run

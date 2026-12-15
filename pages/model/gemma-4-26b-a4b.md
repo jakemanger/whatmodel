@@ -19,7 +19,7 @@ task                vs the others         rank  counts  tests
 agent tasks         ▁▁▄█●▅▆▄▄▂▁▁   #186 of 331     25%     13
 coding              ▁▁▁▃▆█▇●▅▃▁▁   #144 of 485     22%     10
 chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #76 of 411*    2.9%      2
-math                ▁▂▃▇▇▅●▄▂▁▁▁   #123 of 460    7.5%      3
+math                ▁▁▃▆▇▅●▅▂▁▁▁   #123 of 460    7.5%      3
 vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄    #62 of 158    8.4%      5
 web search          ●▁▁▅▄█▃▃▁▁▁▁    #84 of 87*    0.8%      1
 </pre>
@@ -41,7 +41,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">Tau2 – airline (maker)</a>               76.0%  ▃·▃··▃·····● beats 5/5    medium · avg 43%        1.5%  at its level
 <a href="https://huggingface.co/google/gemma-4-31B-it/blob/842da3794eaa0b77d5f08bae87a17459d91ff475/README.md">Humanity's Last Exam with tools (…</a>   17.2%  ▁·▁●▁▂▃▃█▅▄▁ beats 3/68   very hard · avg 9.8%    0.8%  small run
 <a href="https://huggingface.co/Qwen/Qwen3.6-35B-A3B/blob/995ad96eacd98c81ed38be0c5b274b04031597b0/README.md">SWE-bench Pro public set, Qwen-re…</a>   13.8%  ●·····▂·▂█▃▅ beats 0/12   hard · avg 17%          0.6%  at its level
-<a href="https://arxiv.org/html/2607.02770v1#S2.T5">Tau2 – retail (maker)</a>                85.5%  ▄····▄··▄·▄● beats 4/5    medium · avg 42%        0.5%  at its level · noisy
+<a href="https://arxiv.org/html/2607.02770v1#S2.T5">Tau2 – retail (maker)</a>                85.5%  ▄····▄··▄·▄● beats 4/5    medium · avg 42%        0.4%  at its level · noisy
 <a href="https://arxiv.org/html/2606.11070v1">T1-Bench multi-domain conversatio…</a>   37.7%  ▂▂··▂·▂·▂▂█● beats 10/11  hard · avg 25%          0.0%  blunt · at its level · noisy
 </pre>
 
@@ -53,7 +53,7 @@ Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1357.8  ▁▂▄●█▅██▄▃▁▁ beats 31/148  avg 1011                5.0%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1357.8  ▁▂▄●█▅██▄▃▁▁ beats 31/148  avg 1006                5.2%  sharp
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SWE-bench Verified</a>                   35.8%  ▄●·····▄▄▄▄█ beats 1/7     hard · avg 18%          3.7%  sharp · at its level
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   38.9%  ▁▁▁▁·●▂▃▅▃█▇ beats 7/49    hard · avg 18%          3.0%  sharp · at its level
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SWE-bench Pro (split unspecified)</a>     9.6%  ●···▄···▄▄██ beats 0/7     very hard · avg 6.1%    3.0%  sharp · at its level
@@ -87,7 +87,7 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4
 test                      result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   82.2%  ▃▃▄▃▃▃▆●█▄▃█ beats 118/224  very hard · avg 7.7%    2.9%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">AIME 2026 (maker)</a>          88.3%  ▄·▄▄····▄··● beats 4/5      medium · avg 53%        2.6%  sharp · small run · several runs
-<a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>        82.4%  ██·█·····█●█ beats 4/5      medium · avg 55%        2.0%  several runs
+<a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>        82.4%  ██·█·····█●█ beats 4/5      medium · avg 54%        2.0%  several runs
 </pre>
 
 </details>
@@ -99,7 +99,7 @@ Beats [GPT-6 Luna](gpt-6-luna.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-
 <pre>
 test                             result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">MMMU Pro (maker)</a>                  73.8%  ██·█····█·●█ beats 4/5     medium · avg 49%    2.4%  at its level · several runs
-<a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>               82.4%  ██·█·····█●█ beats 4/5     medium · avg 55%    2.0%  several runs
+<a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>               82.4%  ██·█·····█●█ beats 4/5     medium · avg 54%    2.0%  several runs
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1241.0  ▁▁▂▂▂▂▃▅▅▆●█ beats 99/156  avg 1068            1.9%  blunt
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">InfographicVQA (maker)</a>            89.3%  ▄█·······●·▄ beats 4/5     easy · avg 71%      1.1%  typical
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">OmniDocBench 1.5 ↓ (maker)</a>        14.9%  █·█·····██●█ beats 4/5     avg 30%             1.0%  blunt · several runs
@@ -130,7 +130,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   44.5%  ▁▁▁▁▁▂▂▃▄▆█● beats 93/97    hard · avg 32%          2.0%  blunt · at its level
 <a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1272.3  ▁·▂▁▄▅▅▃●▄▁▁ beats 40/62    avg 1042                1.9%  typical
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   67.3%  ▁▁·▁▂▂▄█▄▅●▄ beats 53/66    hard · avg 30%          1.8%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 6.0%  █●▁▁▂▂▄▂▆▂▁▁ beats 50/173   very hard · avg 5.6%    1.6%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 6.0%  █●▁▁▂▂▄▃▄▂▁▁ beats 50/174   very hard · avg 5.7%    1.6%  sharp · too hard for it · noisy
 <a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   84.3%  ▁▂▂▂▃█▃▆▅▄●▃ beats 88/95    easy · avg 66%          1.5%  typical
 <a href="https://arxiv.org/html/2609.05395v1">KOPA-Bench (pass@1)</a>                  35.3%  ▄·█··▄··●▄·█ beats 5/8      very hard · avg 14%     1.5%  at its level
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">RobloxQA v2.0 multiple choice (To…</a>   90.9%  ▁▁▃▁●▄▃▃▆▂▂▂ beats 19/49    easy · avg 78%          1.4%  typical
@@ -161,7 +161,7 @@ source                                    results  share of the score
 <a name="card3-google-diffusiongemma-26b-a4b-it"></a><a href="https://huggingface.co/google/diffusiongemma-26B-A4B-it/blob/f7f5b7f5fa82ffc52addd066915886d497f5517b/README.md">google/diffusiongemma-26B-A4B-it model …</a>       12   14% ▇▇
 <a name="card3-kwaipilot-kat-coder-v2-5-dev"></a><a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">Kwaipilot/KAT-Coder-V2.5-Dev model card</a>         5   13% ▇▇
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">Epoch AI</a>                                        3   10% ▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3    9% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   10% ▇
 <a name="roblox-llm-leaderboard"></a><a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Roblox LLM Leaderboard</a>                          2    4% ▇
 <a name="card-qwen--qwen3.6-35b-a3b"></a><a href="https://huggingface.co/Qwen/Qwen3.6-35B-A3B/blob/995ad96eacd98c81ed38be0c5b274b04031597b0/README.md">Qwen/Qwen3.6-35B-A3B model card</a>                 4    3% ▇
 <a name="paper-2605.17281v2-contractbench"></a><a href="https://arxiv.org/html/2605.17281v2">ContractBench: Can LLM Agents Preserve …</a>        1    2% ▇

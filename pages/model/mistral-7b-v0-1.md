@@ -6,7 +6,7 @@
 
 Mistral AI · released 2023-09 · 7.24B params · apache-2.0
 
-**score 37.0** ±0.4 · #634 of 761 · from 59 benchmark results across 10 sources
+**score 37.0** ±0.4 · #635 of 761 · from 59 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  ▁▁▁●▆█▇▆▅▃▁▁   #449 of 485     41%      4
-math    ▁▂▃▇●▅█▄▂▁▁▁   #306 of 460    8.6%      2
+math    ▁▁▃▆●▅█▅▂▁▁▁   #308 of 460    8.6%      2
 </pre>
 
 <details><summary>coding · #449 of 485 · 41% of its score</summary>
@@ -34,9 +34,9 @@ test          result  vs the others in its run  difficulty      counts  why
 
 </details>
 
-<details><summary>math · #306 of 460 · 8.6% of its score</summary>
+<details><summary>math · #308 of 460 · 8.6% of its score</summary>
 
-Beats [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md), [Mistral Large 2 (2407)](mistral-large-2407.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md) here, though they rank lower overall.
+Beats [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md), [DeepSeek-V2.5](deepseek-v2-5.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run  difficulty      counts  why

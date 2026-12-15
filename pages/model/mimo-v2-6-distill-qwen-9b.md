@@ -27,8 +27,8 @@ Beats [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">SWE-bench Pro (split unspecified)…</a>   44.6%  ▁·▁▁▁▁▁●█▁▁▁ beats 24/66   very hard · avg 9.6%     33%  sharp · at its level · small run
-<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">SWE-bench Verified (maker)</a>           61.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 64/149  hard · avg 25%           26%  sharp · at its level · small run
-<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">Terminal-Bench 2.1 (maker)</a>           37.1%  ▁·▁·▁▁▄●▆█▇█ beats 18/81   very hard · avg 12%      23%  sharp · at its level · small run
+<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">SWE-bench Verified (maker)</a>           61.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 64/150  hard · avg 25%           26%  sharp · at its level · small run
+<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">Terminal-Bench 2.1 (maker)</a>           37.1%  ▁·▁·▁▁▄●▆█▇█ beats 18/82   very hard · avg 12%      23%  sharp · at its level · small run
 <a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">Toolathlon-Verified (maker)</a>          35.2%  ▁·●▁▄▃··▁▃█▇ beats 1/21    hard · avg 24%          8.0%  at its level · small run
 </pre>
 
@@ -41,7 +41,7 @@ Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">SWE-bench Pro (split unspecified)…</a>   44.6%  ▁·▁▁▁▁▁●█▁▁▁ beats 24/66   very hard · avg 9.6%     33%  sharp · at its level · small run
-<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">SWE-bench Verified (maker)</a>           61.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 64/149  hard · avg 25%           26%  sharp · at its level · small run
+<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">SWE-bench Verified (maker)</a>           61.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 64/150  hard · avg 25%           26%  sharp · at its level · small run
 </pre>
 
 </details>

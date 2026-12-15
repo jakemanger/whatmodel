@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-math                ▁▂▃●▇▅█▄▂▁▁▁   #341 of 460*     15%      1
+math                ▁▁▃●▇▅█▅▂▁▁▁   #340 of 460*     15%      1
 vision &amp; documents  ▁▁▂▃●▃▄▂▅▇█▄    #133 of 158     99%     13
 </pre>
 
-<details><summary>math · #341 of 460 · 15% of its score</summary>
+<details><summary>math · #340 of 460 · 15% of its score</summary>
 
-Beats [Molmo 2 8B](molmo-2-8b.md), [GPT-4 (0613)](gpt-4-0613.md), [Llama 3.1 Nemotron 70B Instruct](llama-3-1-nemotron-70b.md) here, though they rank higher overall. Trails [StarCoder2 7B](starcoder2-7b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md), [Gemma 7B (base)](gemma-7b-base.md) here, though they rank lower overall.
+Beats [Molmo 2 8B](molmo-2-8b.md), [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md) here, though they rank higher overall. Trails [Tulu 2 DPO 7B](tulu-2-dpo-7b.md), [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
 
 <pre>
 test                  result  vs the others in its run  difficulty        counts  why
@@ -40,16 +40,16 @@ test                                                         result  vs the othe
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>                              1045.9  ▁▁▂▂●▂▃▅▅▆██ beats 21/156  avg 1068                     19%  blunt
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">MMMU (val)</a>                                                    52.7%  ▂·▂······●▄▄ beats 5/9     medium · avg 54%             16%  at its level · small run · several runs
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">MathVista (testmini)</a>                                          52.2%  ▂····▂···▂●▆ beats 4/9     medium · avg 60%             15%  at its level · small run · several runs
-<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MM-MT-Bench (Mistral, GPT-4o judg…</a>  3.5100 MM-MT-Bench score (1-10)  ●··▃·█·▃▃··▅ beats 0/9     avg 5.691 MM-MT-Bench s…    9.0%  sharp · noisy
+<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MM-MT-Bench (Mistral, GPT-4o judg…</a>  3.5100 MM-MT-Bench score (1-10)  ●··▃·█·▃▃··▅ beats 0/9     avg 5.690 MM-MT-Bench s…    9.0%  sharp · noisy
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">VQAv2 (val)</a>                                                   75.2%  ▃···█▃··●▃▃▃ beats 5/9     easy · avg 73%              8.9%  blunt · at its level · several runs
-<a href="https://arxiv.org/html/2601.10611v4#S4.T6">InfographicVQA (maker)</a>                                        81.9%  ▃·▃▅█▃▃●▃▃▃▃ beats 9/13    easy · avg 79%              8.1%  small run
-<a href="https://arxiv.org/html/2601.10611v4#S4.T6">CountBench (maker)</a>                                            91.2%  ▂▂▃▂▂▅▃●▃·▅█ beats 11/22   very easy · avg 92%         6.6%  small run
+<a href="https://arxiv.org/html/2601.10611v4#S4.T6">InfographicVQA (maker)</a>                                        81.9%  ▃·▃▅█▃▃●█▃▃▃ beats 9/15    easy · avg 79%              8.1%  small run
+<a href="https://arxiv.org/html/2601.10611v4#S4.T6">CountBench (maker)</a>                                            91.2%  ▂▂▃▂▂▅▃●▃·▅█ beats 11/24   very easy · avg 92%         6.6%  small run
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">ChartQA</a>                                                       75.6%  ▄·▄▄▄··▄▄●▄█ beats 6/9     easy · avg 83%              3.7%  blunt · small run · several runs
-<a href="https://arxiv.org/html/2601.10611v4#S4.T6">DocVQA (maker)</a>                                                93.5%  ▁··▃▁▁▁●█▇▄▅ beats 10/28   very easy · avg 93%         3.3%  blunt · maxed out · small run
+<a href="https://arxiv.org/html/2601.10611v4#S4.T6">DocVQA (maker)</a>                                                93.5%  ▁··▂▁▁▁●▇█▃▅ beats 10/30   very easy · avg 93%         3.3%  blunt · maxed out · small run
 <a href="https://huggingface.co/allenai/Molmo-72B-0924/blob/ab586dd9640de059566975b8e5bcd0c6fdc73956/README.md#evaluations">Ai2 Molmo human preference Elo (S…</a>                           1077.0  ▄▄·▄·▄▄▄·▄·● beats 8/8     avg 1035                    3.0%  blunt
-<a href="https://arxiv.org/html/2601.10611v4#S4.T6">RealWorldQA (maker)</a>                                           75.2%  ▁▂▁▆▂█●▄▆▁▄▄ beats 25/44   easy · avg 74%              2.9%  blunt · at its level · small run
-<a href="https://arxiv.org/html/2601.10611v4#S4.T6">AI2D test (maker)</a>                                             96.3%  ▁▁▅▇▃▇·▄·█·● beats 28/28   easy · avg 88%              1.6%  blunt · small run
-<a href="https://arxiv.org/html/2601.10611v4#S4.T6">TextVQA (maker)</a>                                               83.1%  ▁▁▁▄▅▃▃▁▃▃●█ beats 19/26   easy · avg 79%              1.4%  blunt · small run
+<a href="https://arxiv.org/html/2601.10611v4#S4.T6">RealWorldQA (maker)</a>                                           75.2%  ▁▂▁▆▂█●▄▆▁▄▄ beats 27/46   easy · avg 74%              2.9%  blunt · at its level · small run
+<a href="https://arxiv.org/html/2601.10611v4#S4.T6">AI2D test (maker)</a>                                             96.3%  ▁▃█▅▃▄▃▁▇▁●▁ beats 29/30   easy · avg 88%              1.5%  blunt · small run
+<a href="https://arxiv.org/html/2601.10611v4#S4.T6">TextVQA (maker)</a>                                               83.1%  ▁▁▁▃▄▂▂▁▂▂●█ beats 19/28   easy · avg 79%              1.4%  blunt · small run
 </pre>
 
 </details>

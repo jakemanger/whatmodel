@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁●▃▇█▆▇▄▁▁▁▁   #544 of 560*    3.8%      1
+math  ▁●▃▇█▆█▅▂▁▁▁   #544 of 560*    3.8%      1
 </pre>
 
 <details><summary>math · #544 of 560 · 3.8% of its score</summary>
@@ -25,7 +25,7 @@ Beats [Flan-T5 Large](flan-t5-large.md), [OPT-66B](opt-66b.md), [Flan-T5 Base](f
 
 <pre>
 test   result  vs the others in its run  difficulty        counts  why
-<a href="https://aclanthology.org/2023.acl-long.830.pdf">GSM8K</a>    1.6%  ▅·●█·······▂ beats 3/9    medium · avg 63%    3.8%  sharp · too hard for it
+<a href="https://aclanthology.org/2023.acl-long.830.pdf">GSM8K</a>    1.6%  ▅·●█·······▂ beats 3/9    medium · avg 63%    3.8%  sharp · too hard for it · noisy
 </pre>
 
 </details>
@@ -35,7 +35,7 @@ test   result  vs the others in its run  difficulty        counts  why
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/EleutherAI/gpt-j-6b/blob/47e169305d2e8376be1d31e765533382721b2cc1/README.md">HellaSwag</a>                            54.5%  ▄·█·●··▄▄··▄ beats 3/7    very easy · avg 91%     14%  at its level · several runs
-<a href="https://huggingface.co/EleutherAI/gpt-j-6b/blob/47e169305d2e8376be1d31e765533382721b2cc1/README.md">WinoGrande</a>                           59.0%  ▄·▄·▄●▄··█·▄ beats 3/7    easy · avg 87%          14%  several runs
+<a href="https://huggingface.co/EleutherAI/gpt-j-6b/blob/47e169305d2e8376be1d31e765533382721b2cc1/README.md">WinoGrande</a>                           59.0%  ▄·▄·▄●▄··█·▄ beats 3/7    easy · avg 87%          13%  several runs
 <a href="https://huggingface.co/EleutherAI/gpt-j-6b/blob/47e169305d2e8376be1d31e765533382721b2cc1/README.md">LAMBADA (OpenAI version), last-wo…</a>   62.4%  █·▄··●··█··▄ beats 4/7    very easy · avg 88%    8.0%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2204.06745v1">ARC Challenge</a>                        27.5%  ▄····●···█▄▄ beats 1/5    easy · avg 79%         7.3%  sharp · too hard for it
 <a href="https://arxiv.org/html/2204.06745v1">LogiQA (harness)</a>                     19.8%  ······●····· beats 2/5    very hard · avg 25%    6.9%  too hard for it

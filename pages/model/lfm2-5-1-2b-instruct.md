@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄●█▅▆▄▄▂▁▁   #277 of 331*    3.0%      1
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #177 of 411*     10%      1
-math            ▁▂▃●▇▅█▄▂▁▁▁    #346 of 460     46%      3
+math            ▁▁▃●▇▅█▅▂▁▁▁    #345 of 460     46%      3
 </pre>
 
 <details><summary>agent tasks · #277 of 331 · 3.0% of its score</summary>
@@ -43,7 +43,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #346 of 460 · 46% of its score</summary>
+<details><summary>math · #345 of 460 · 46% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [StarCoder2 7B](starcoder2-7b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md), [Gemma 7B (base)](gemma-7b-base.md) here, though they rank lower overall.
 
@@ -51,7 +51,7 @@ Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B I
 test               result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">GSM8K (maker)</a>       64.5%  █····●▄▄···█ beats 2/6    very easy · avg 88%     27%  sharp
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">AIME 2025 (maker)</a>   14.0%  ▄█··▄···●··█ beats 4/6    hard · avg 32%          10%  sharp · noisy
-<a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">MATH-500 (maker)</a>    63.2%  ▄··█▄·●···▄▄ beats 4/6    easy · avg 79%         8.7%  at its level
+<a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">MATH-500 (maker)</a>    63.2%  ▄··█▄·●···▄▄ beats 4/6    easy · avg 79%         8.8%  at its level
 </pre>
 
 </details>

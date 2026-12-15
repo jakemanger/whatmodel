@@ -26,7 +26,7 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md) here, though th
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                              56.2%  ▁▁▁▁▁▃▅●▅▄▁▁ beats 63/114  medium · avg 52%    6.6%  blunt · at its level
-<a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v1.csv">Galileo Agent Leaderboard v1 (too…</a>   93.3%  ▃▃▃▃▆▅▆▅█▂●▂ beats 28/31   easy · avg 79%      4.0%  typical
+<a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v1.csv">Galileo Agent Leaderboard v1 (too…</a>   93.3%  ▃▃▃▃▆▅▆▅█▂●▂ beats 28/31   easy · avg 79%      3.9%  typical
 </pre>
 
 </details>

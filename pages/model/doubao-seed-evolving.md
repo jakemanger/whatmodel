@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▂▃▇▇▅█●▂▁▁▁   #43 of 460*    4.5%      1
+math  ▁▁▃▆▇▅█▅●▁▁▁   #43 of 460*    4.5%      1
 </pre>
 
 <details><summary>math · #43 of 460 · 4.5% of its score</summary>
@@ -34,9 +34,9 @@ test                      result  vs the others in its run    difficulty        
 
 <pre>
 test                   result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>   40.0%  █▁▁▁▂▂▄▂●▂▁▁ beats 125/173  very hard · avg 5.6%     58%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>   40.0%  █▁▁▁▂▂▄▃●▂▁▁ beats 125/174  very hard · avg 5.7%     57%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>            93.1%  ▁▁▁▁▂▃▅▄▅█●▃ beats 209/237  hard · avg 40%           23%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>       41.9%  ▁▂▁▂▆●▄▄▃··▁ beats 51/107   very hard · avg 6.7%     13%  at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>       41.9%  ▁▂▁▂▆●▄▄▃··▁ beats 51/107   very hard · avg 6.6%     14%  at its level
 </pre>
 
 </details>

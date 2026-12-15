@@ -25,8 +25,8 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [Mistral Large
 
 <pre>
 test                             result  vs the others in its run   difficulty        counts  why
-<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>   30.4%  ▁▁▁▂█●▅▅▆▂▂▂ beats 32/77   hard · avg 32%       61%  at its level
-<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                           58.2%  ▁▁▁▁▁▃▅█●▄▁▁ beats 74/114  medium · avg 52%     33%  blunt · at its level
+<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>   30.4%  ▁▁▁▂█●▅▅▆▂▂▂ beats 32/77   hard · avg 32%       62%  at its level
+<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                           58.2%  ▁▁▁▁▁▃▅█●▄▁▁ beats 74/114  medium · avg 52%     32%  blunt · at its level
 </pre>
 
 </details>

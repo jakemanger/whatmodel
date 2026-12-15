@@ -6,7 +6,7 @@
 
 ESPnet · released 2024-03 · 0.14741B params · cc-by-4.0
 
-**score 45.3** ±3.9 · #124 of 170 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 45.1** ±3.9 · #126 of 171 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/espnet/espnet/blob/b90237261607e61f5e80b4bb8c362f80b209da3c/egs2/librispeech/asr1/README.md">LibriSpeech test-other WER (maker)</a>    4.7%  █▃▃·▃▅·●···▅ beats 8/11   avg 3.6%       74%  typical
+<a href="https://github.com/espnet/espnet/blob/b90237261607e61f5e80b4bb8c362f80b209da3c/egs2/librispeech/asr1/README.md">LibriSpeech test-other WER (maker)</a>    4.7%  █▃▃·▃▅·●···▅ beats 8/11   avg 3.5%       74%  typical
 <a href="https://github.com/espnet/espnet/blob/b90237261607e61f5e80b4bb8c362f80b209da3c/egs2/librispeech/asr1/README.md">LibriSpeech test-clean WER (maker)</a>    2.2%  █··▃▃▅●▃···▅ beats 8/11   avg 1.8%       21%  blunt
 </pre>
 
@@ -36,7 +36,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="speech-espnet-librispeech-20260929"></a><a href="https://github.com/espnet/espnet/blob/b90237261607e61f5e80b4bb8c362f80b209da3c/egs2/librispeech/asr1/README.md">ESPnet LibriSpeech ASR recipe results (…</a>        2   94% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        6% ▇
-weighted average                                   = 45.3
+weighted average                                   = 45.1
 </pre>
 
 <sub>Licences: ESPnet LibriSpeech ASR recipe results ([Apache-2.0](../../licenses/speech-espnet-librispeech-20260929.txt))</sub>

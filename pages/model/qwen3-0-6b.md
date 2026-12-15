@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁▁●██▅▆▄▄▂▁▁   #296 of 331*    3.3%      2
 coding          ▁●▁▃▆█▇▆▅▃▁▁   #478 of 485*    6.9%      2
 chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #317 of 411*    3.4%      1
-math            ▁▂▃●▇▅█▄▂▁▁▁    #349 of 460     35%      4
+math            ▁▁▃●▇▅█▅▂▁▁▁    #348 of 460     35%      4
 </pre>
 
 <details><summary>agent tasks · #296 of 331 · 3.3% of its score</summary>
@@ -57,9 +57,9 @@ test                              result  vs the others in its run  difficulty  
 
 </details>
 
-<details><summary>math · #349 of 460 · 35% of its score</summary>
+<details><summary>math · #348 of 460 · 35% of its score</summary>
 
-Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
+Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall.
 
 <pre>
 test       result  vs the others in its run  difficulty           counts  why

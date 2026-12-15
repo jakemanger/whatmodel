@@ -6,7 +6,7 @@
 
 xDAN-AI · released 2023-12 · 7.24B params · cc-by-4.0
 
-**score 37.1** ±0.8 · #633 of 761 · from 3 benchmark results across 1 source
+**score 37.1** ±0.8 · #634 of 761 · from 3 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

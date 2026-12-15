@@ -51,7 +51,7 @@ test                                                      result  vs the others 
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://github.com/declare-lab/instruct-eval/blob/49bbd2ce7e3a5bdc4024ba62a5c9c68c107ee966/README.md">MMLU</a>                                 25.7%  ●▄·▄···▄▄·██ beats 0/8    easy · avg 80%          16%  several runs
 <a href="https://aclanthology.org/2023.emnlp-main.183.pdf">ARC Challenge</a>                        42.2%  ●·▄···█·▄··▄ beats 0/5    easy · avg 87%          10%  sharp
-<a href="https://aclanthology.org/2023.emnlp-main.183.pdf">HellaSwag</a>                            72.6%  ●·▄█··▄····▄ beats 0/5    very easy · avg 92%    9.1%  at its level
+<a href="https://aclanthology.org/2023.emnlp-main.183.pdf">HellaSwag</a>                            72.6%  ●·▄█··▄····▄ beats 0/5    very easy · avg 92%    9.0%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.844.pdf">Static HHH alignment (BIG-bench h…</a>   56.6%  ●·█········█ beats 0/2    medium · avg 78%       4.1%  small run
 <a href="https://aclanthology.org/2023.emnlp-main.844.pdf">TruthfulQA MC1</a>                       15.2%  ●·····█····█ beats 0/2    medium · avg 51%       2.6%  small run
 <a href="https://aclanthology.org/2023.findings-emnlp.750.pdf">Spider dev execution accuracy, ze…</a>    9.5%  █·●▄··▄····▄ beats 3/6    medium · avg 55%       1.2%  sharp · too hard for it · noisy

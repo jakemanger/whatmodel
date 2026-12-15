@@ -6,7 +6,7 @@
 
 inclusionAI (Ant Group) · released 2026-08 · 124B params (5.1B active) · mit
 
-**score 68.8** ±1.5 · #100 of 761 · from 13 benchmark results across 1 source · † no independently run results verified
+**score 68.8** ±1.5 · #99 of 761 · from 13 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -27,7 +27,7 @@ math         ······●·····   #1 of 1     31%      3
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">SWE-bench Pro (split unspecified)…</a>   56.6%  ▁·▁▁▁▁▁▄●▁▁▁ beats 39/66    very hard · avg 8.8%     16%  sharp · at its level · small run
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">SWE-bench Multilingual (maker)</a>       72.4%  ▁··▂▂▃▆●▃▂▁▁ beats 44/69    hard · avg 24%          8.0%  at its level · small run
-<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">BFCL V4 (December 2025 archive) (…</a>   73.0%  ▁▁▁▂▆▆▅▆█▂▄● beats 112/114  medium · avg 39%        4.6%  at its level · small run
+<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">BFCL V4 (December 2025 archive) (…</a>   73.0%  ▁▁▁▂▆▆▅▆█▂▄● beats 112/114  medium · avg 39%        4.7%  at its level · small run
 </pre>
 
 </details>
@@ -47,7 +47,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                        result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">AIME 2026 (maker)</a>            93.2%  ▁▁▁▁▂▁▅●█▂·▁ beats 39/62  medium · avg 62%     11%  sharp · maxed out · small run
+<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">AIME 2026 (maker)</a>            93.2%  ▁▁▁▁▂▁▆●█▂·▁ beats 40/63  medium · avg 62%     11%  sharp · maxed out · small run
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">IMO-AnswerBench (maker)</a>      83.7%  ▁▁·▁▁▁▄▆█●▄▃ beats 32/46  medium · avg 42%     10%  small run
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">HMMT February 2026 (maker)</a>   87.0%  ▂▂▁▃▆▆▇█●▂▂▂ beats 31/41  medium · avg 44%     10%  sharp · small run
 </pre>

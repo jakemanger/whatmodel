@@ -6,7 +6,7 @@
 
 Soniox · released 2026-06 · proprietary
 
-**score 67.7** ±4.6 · #7 of 170 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 67.8** ±3.9 · #6 of 171 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -18,11 +18,12 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 </pre>
 
-<details><summary>other tests (1)</summary>
+<details><summary>other tests (2)</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/riverbornai/bangla-speech-to-text-benchmark/blob/cc73eb073b065bc4c7301672a2013c70d446450c/results/leaderboard.csv">Bangla STT benchmark · BanSpeech …</a>    8.1%  █·▄··▄··▄·●▄ beats 5/6    avg 35%        92%  sharp
+<a href="https://github.com/riverbornai/bangla-speech-to-text-benchmark/blob/cc73eb073b065bc4c7301672a2013c70d446450c/results/leaderboard.csv">Bangla STT benchmark · BanSpeech …</a>    8.1%  █·▄··▄··▄·●▄ beats 5/6    avg 34%        65%  sharp
+<a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/074f06e14ee80db2951f265df9555bc5c83c295d/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   16.2%  ▁▁···▂▁▃█▂●▂ beats 19/21  avg 31%        29%  blunt
 </pre>
 
 </details>
@@ -33,12 +34,13 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                results  share of the score
-<a name="speech-stt-bangla-riverborn-mit"></a><a href="https://github.com/riverbornai/bangla-speech-to-text-benchmark/blob/cc73eb073b065bc4c7301672a2013c70d446450c/results/leaderboard.csv">Bangla Speech-to-Text Benchmark v1.0</a>        1   92% ▇▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle                    8% ▇
-weighted average                               = 67.7
+<a name="speech-stt-bangla-riverborn-mit"></a><a href="https://github.com/riverbornai/bangla-speech-to-text-benchmark/blob/cc73eb073b065bc4c7301672a2013c70d446450c/results/leaderboard.csv">Bangla Speech-to-Text Benchmark v1.0</a>        1   65% ▇▇▇▇▇▇▇▇
+<a name="speech-stt-danish-asr-ryeai-mit"></a><a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/074f06e14ee80db2951f265df9555bc5c83c295d/data/results.parquet">Danish Speech-to-Text Leaderboard</a>           1   29% ▇▇▇
+prior: pull toward the middle                    6% ▇
+weighted average                               = 67.8
 </pre>
 
-<sub>Licences: Bangla Speech-to-Text Benchmark v1.0 ([MIT](../../licenses/speech-stt-bangla-riverborn-mit.txt))</sub>
+<sub>Licences: Bangla Speech-to-Text Benchmark v1.0 ([MIT](../../licenses/speech-stt-bangla-riverborn-mit.txt)) · Danish Speech-to-Text Leaderboard ([MIT](https://github.com/Rye-A1/danish-asr-leaderboard/blob/f4a0ddc2d6703c43130788507a89231a44f32d1d/LICENSE))</sub>
 
 ## How to run it
 

@@ -49,7 +49,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/pdf/2408.11857v1">ARC Challenge (maker)</a>                58.1%  ▄▁▂▂▄▇█●▂▃▁▁ beats 104/145  medium · avg 69%    8.2%  sharp · at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">GPQA (subset unspecified) (maker)</a>    29.4%  ▂▁▂▂●▃▆▃▅█▃▃ beats 17/108   hard · avg 39%      7.3%  sharp · small run
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   50.4%  ▂▄▂▃●▄▃▆▃▅▂▂ beats 31/81    medium · avg 57%    6.4%  blunt · at its level
-<a href="https://arxiv.org/pdf/2408.11857v1">MMLU-Pro (maker)</a>                     32.1%  ▁▁·▁▁●▃▂▄▅█▁ beats 15/202   medium · avg 49%    6.1%  at its level · small run
+<a href="https://arxiv.org/pdf/2408.11857v1">MMLU-Pro (maker)</a>                     32.1%  ▁▁·▁▁●▃▂▄▅█▁ beats 15/203   medium · avg 49%    6.1%  at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">WinoGrande (maker)</a>                   77.7%  ▁▁▁▁▂▁▁▄▇█●▁ beats 124/133  easy · avg 84%      5.2%  at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">HellaSwag (maker)</a>                    82.8%  ▁▁▁▂▂▂▄▆██●▂ beats 121/137  easy · avg 88%      4.4%  small run
 <a href="https://arxiv.org/pdf/2408.11857v1">BoolQ (maker)</a>                        85.0%  ▁····▁▂█▆▅▆● beats 92/103   easy · avg 88%      4.0%  at its level · small run

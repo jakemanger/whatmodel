@@ -19,7 +19,7 @@ task            vs the others         rank  counts  tests
 agent tasks     ●▁▄██▅▆▄▄▂▁▁   #331 of 331    2.3%      2
 coding          ▁▁●▃▆█▇▆▅▃▁▁   #463 of 485     10%      4
 chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #316 of 411    7.5%      4
-math            ▁▂▃●▇▅█▄▂▁▁▁   #397 of 460     34%      6
+math            ▁▁▃●▇▅█▅▂▁▁▁   #397 of 460     34%      6
 </pre>
 
 <details><summary>agent tasks · #331 of 331 · 2.3% of its score</summary>
@@ -90,7 +90,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         19.9%  ●▁▁▁▂▃▅▄▅██▃ beats 3/237   hard · avg 38%          2.1%  sharp · too hard for it · small run · s…
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   37.5%  ▂▄●▃█▄▃▆▃▅▂▂ beats 12/81   medium · avg 57%        2.0%  blunt · at its level
 <a href="https://huggingface.co/spaces/MIMIC-CDM/leaderboard/blob/43e1ef313f61a726cfa30655284333ce7cfa641c/data/leaderboards.json">MIMIC-CDM clinical decision makin…</a>   21.4%  ●······█··██ beats 0/3     medium · avg 62%        1.8%  at its level
-<a href="https://ai.google.dev/gemma/docs/core/model_card_3">Global-MMLU-Lite (maker)</a>             34.2%  ●···▂·▂▂▂·██ beats 0/12    medium · avg 65%        1.8%  typical
+<a href="https://ai.google.dev/gemma/docs/core/model_card_3">Global-MMLU-Lite (maker)</a>             34.2%  ●···▂·▂▂▂▂██ beats 0/13    medium · avg 65%        1.8%  typical
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   15.7%  ▁▁▁●▁▂▂▃▄▆█▃ beats 5/97    hard · avg 32%          1.7%  blunt
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">FACTS Grounding (maker)</a>              36.4%  ●········▄·█ beats 0/3     easy · avg 73%          1.6%  at its level
 <a href="https://huggingface.co/LiquidAI/LFM2-1.2B/blob/40f3da0d0164913923aee9462c23077868b816a3/README.md">MMMLU</a>                                34.4%  ▄···●·▄▄··▄█ beats 1/6     medium · avg 58%        1.6%  typical
@@ -103,7 +103,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2503.19786v1">WMT24++ (chrF) (maker)</a>               35.9%  ●······█··██ beats 0/3     medium · avg 52%        0.7%  blunt · at its level
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   94.7%  ▁▁▂▃▄●█▆▃▂▂▁ beats 58/140  very easy · avg 94%     0.6%  blunt · noisy
 <a href="https://arxiv.org/html/2501.00656v3">TruthfulQA MC2</a>                       43.8%  ●▃▂·▃▃·▅█▂▅▂ beats 1/21    medium · avg 61%        0.2%  blunt · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 32/173  very hard · avg 5.6%    0.0%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▂▂▄▃▄▂▁▁ beats 32/174  very hard · avg 5.7%    0.0%  sharp · too hard for it · noisy
 </pre>
 
 </details>

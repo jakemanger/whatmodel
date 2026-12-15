@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄█▇▅●▃▄▂▁▁    #123 of 372     16%      4
 coding          ▁▁▁▃▅██▆●▃▁▁    #73 of 555*    5.5%      1
 chat &amp; writing  ▁▁▁▃▅▄▇█▇●█▃   #161 of 483*    3.0%      1
-math            ▁▂▃▇█▆●▄▁▁▁▁    #108 of 560     31%      4
+math            ▁▂▃▇█▆█●▂▁▁▁    #107 of 560     31%      4
 </pre>
 
 <details><summary>agent tasks · #123 of 372 · 16% of its score</summary>
@@ -58,9 +58,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #108 of 560 · 31% of its score</summary>
+<details><summary>math · #107 of 560 · 31% of its score</summary>
 
-Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.7 Plus](qwen3-7-plus.md), [Claude Opus 4.5](claude-opus-4-5.md) here, though they rank higher overall. Trails [Granite 4.2 30B](granite-4-2-30b.md), [Qwen3-Next 80B-A3B Instruct](qwen3-next-80b-a3b-instruct.md), [Qwen3 235B-A22B Instruct 2507](qwen3-235b-a22b-instruct-2507.md) here, though they rank lower overall.
+Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [Qwen3.7 Plus](qwen3-7-plus.md) here, though they rank higher overall. Trails [Granite 4.2 30B](granite-4-2-30b.md), [Qwen3-Next 80B-A3B Instruct](qwen3-next-80b-a3b-instruct.md), [INTELLECT-3](intellect-3.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why

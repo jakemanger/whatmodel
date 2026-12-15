@@ -6,7 +6,7 @@
 
 Soniox · released 2026-06 · proprietary
 
-**score 66.8** ±3.4 · #11 of 170 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 66.8** ±3.4 · #10 of 171 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 

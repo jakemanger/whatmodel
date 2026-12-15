@@ -6,7 +6,7 @@
 
 Google · released 2026-04 · 5.1B params (2.3B active) · apache-2.0
 
-**score 46.5** ±0.6 · #463 of 761 · from 78 benchmark results across 12 sources
+**score 46.5** ±0.6 · #464 of 761 · from 78 benchmark results across 12 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -19,7 +19,7 @@ task                vs the others         rank  counts  tests
 agent tasks         ▁▁●██▅▆▄▄▂▁▁   #310 of 331     14%     15
 coding              ▁▁▁▃●█▇▆▅▃▁▁   #379 of 485     10%      8
 chat &amp; writing      ▁▁▁●▆▄▆█▇▇█▄   #384 of 411    1.7%      2
-math                ▁▂▃●▇▅█▄▂▁▁▁   #325 of 460     25%      6
+math                ▁▁▃▆●▅█▅▂▁▁▁   #323 of 460     25%      6
 vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄   #143 of 158     12%     13
 web search          ●·▅▅█·▃▃▃·▅▃    #14 of 15*    0.9%      2
 </pre>
@@ -36,7 +36,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">MCP-Atlas (public set)</a>               12.6%  ●·▁▂▁·▂▁█▄▅▃ beats 0/44   hard · avg 23%          1.1%  typical
 <a href="https://arxiv.org/html/2605.17281v2">ContractBench success rate (33 ob…</a>    7.1%  ●··▆▄▂▄▂▆▆█▄ beats 2/23   very hard · avg 15%     1.0%  sharp
 <a href="https://huggingface.co/google/gemma-4-31B-it/blob/842da3794eaa0b77d5f08bae87a17459d91ff475/README.md">τ²-bench aggregate (maker)</a>           24.5%  ▄·●··▄····█▄ beats 1/5    medium · avg 36%        1.0%  at its level
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">τ³-bench Banking</a>                      3.9%  ▂▂▂●█▆▄██▆█▂ beats 3/31   very hard · avg 4.2%    0.9%  blunt · too hard for it · several runs
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">τ³-bench Banking</a>                      3.9%  ▂▂▂●▆▅▃▆▆▅█▂ beats 3/32   very hard · avg 4.2%    0.9%  blunt · too hard for it · several runs
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">Terminal-Bench Hard (maker)</a>           3.0%  ●█··█·█·█··█ beats 0/5    very hard · avg 5.1%    0.8%  sharp · too hard for it
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SWE-bench Verified</a>                    2.0%  ▄··●▄█··▄·▄█ beats 1/8    very hard · avg 11%     0.6%  sharp · too hard for it · noisy
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">BrowseComp-ZH</a>                         4.7%  ▄●·▄▄▄·█···█ beats 1/8    very hard · avg 14%     0.6%  noisy
@@ -79,7 +79,7 @@ test                              result  vs the others in its run  difficulty  
 
 </details>
 
-<details><summary>math · #325 of 460 · 25% of its score</summary>
+<details><summary>math · #323 of 460 · 25% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 
@@ -90,7 +90,7 @@ test                 result  vs the others in its run  difficulty           coun
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">AIME 2026</a>             39.8%  ▄·●█·▄▄···█▄ beats 1/8    medium · avg 50%       4.8%  sharp · at its level · several runs
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">MATH-500</a>              85.4%  ●█▄▄▄··▄···▄ beats 0/8    very easy · avg 89%    3.3%  typical
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">IMO-AnswerBench</a>       22.6%  ●▄···▄·▄··█▄ beats 0/6    hard · avg 34%         2.2%  at its level
-<a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>   52.4%  █●·█·····███ beats 1/5    medium · avg 55%       1.6%  at its level
+<a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>   52.4%  █●·█·····███ beats 1/5    medium · avg 54%       1.6%  at its level
 </pre>
 
 </details>
@@ -102,9 +102,9 @@ Trails [Qwen3-VL 2B Instruct](qwen3-vl-2b-instruct.md), [Ministral 3 3B](ministr
 <pre>
 test                           result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">InfographicVQA (maker)</a>          63.9%  ●█·······█·▄ beats 0/5    easy · avg 71%      2.1%  at its level
-<a href="https://arxiv.org/html/2607.02770v1#S2.T6">MMMU Pro (maker)</a>                44.2%  ●█·█····█·██ beats 0/5    medium · avg 49%    2.0%  at its level
+<a href="https://arxiv.org/html/2607.02770v1#S2.T6">MMMU Pro (maker)</a>                44.2%  ●█·█····█·██ beats 0/5    medium · avg 49%    1.9%  at its level
 <a href="https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct/blob/fa548d9aa62c1220bfd21fc6cfc465f1bd2a1a40/README.md">CharXiv descriptive questions</a>   75.1%  █·▄·······●█ beats 3/5    easy · avg 79%      1.8%  at its level
-<a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>             52.4%  █●·█·····███ beats 1/5    medium · avg 55%    1.6%  at its level
+<a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>             52.4%  █●·█·····███ beats 1/5    medium · avg 54%    1.6%  at its level
 <a href="https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct/blob/fa548d9aa62c1220bfd21fc6cfc465f1bd2a1a40/README.md">MMStar</a>                          52.9%  ▄▄▄●·······▄ beats 3/5    medium · avg 62%    1.3%  at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">OmniDocBench 1.5 ↓ (maker)</a>      29.0%  █·●·····████ beats 1/5    avg 30%             0.7%  blunt
 <a href="https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct/blob/fa548d9aa62c1220bfd21fc6cfc465f1bd2a1a40/README.md">MMBench-EN dev v1.1</a>             69.3%  ●·····▃··▃·▃ beats 2/5    easy · avg 79%      0.7%  blunt

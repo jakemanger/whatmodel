@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ●▂▃▇▇▅█▄▂▁▁▁   #458 of 460*    0.1%      1
+math  ●▁▃▆▇▅█▅▂▁▁▁   #458 of 460*    0.1%      1
 </pre>
 
 <details><summary>math · #458 of 460 · 0.1% of its score</summary>
@@ -25,7 +25,7 @@ Beats [GPT-2 Large (774M)](gpt-2-large.md), [GPT-2 Medium (355M)](gpt-2-medium.m
 
 <pre>
 test   result  vs the others in its run  difficulty        counts  why
-<a href="https://aclanthology.org/2023.acl-long.830.pdf">GSM8K</a>    0.4%  ●·▂█·······▂ beats 2/9    medium · avg 63%    0.1%  sharp · too hard for it
+<a href="https://aclanthology.org/2023.acl-long.830.pdf">GSM8K</a>    0.4%  ●·▂█·······▂ beats 2/9    medium · avg 63%    0.1%  sharp · too hard for it · noisy
 </pre>
 
 </details>

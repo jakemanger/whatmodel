@@ -6,7 +6,7 @@
 
 Hugging Face (Distil-Whisper) · released 2025-03 · 0.76B params · mit
 
-**score 56.7** ±1.5 · #58 of 170 · from 17 benchmark results across 4 sources
+**score 56.6** ±1.5 · #59 of 171 · from 17 benchmark results across 4 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -35,20 +35,20 @@ test                            result  vs the others in its run  difficulty  co
 <pre>
 test                                result  vs the others in its run   difficulty  counts  why
 <a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · 7-region …</a>   22.3%  ▂····▂···▂▆● beats 10/11   avg 43%        14%  typical
-<a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · Parliamen…</a>   18.0%  ▂▂····▂·▅·▃● beats 12/12   avg 48%        12%  sharp
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    7.2%  ▁▁▁▃··▁▁▂█●▆ beats 54/86   avg 8.0%      7.1%  blunt
+<a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · Parliamen…</a>   18.0%  ▂▂····▂·▅·▃● beats 12/12   avg 48%        11%  sharp
 <a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">SPGISpeech test WER (maker)</a>           2.9%  ▃···▃▃·▅●·██ beats 7/13    avg 4.9%      7.0%  sharp
-<a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">Meanwhile long-form WER (maker)</a>       6.8%  █·······█●·█ beats 2/3     avg 11%       6.3%  sharp
-<a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">TED-LIUM long-form WER (maker)</a>        4.6%  █······●·█·█ beats 1/3     avg 6.4%      6.0%  typical
-<a href="https://arxiv.org/html/2607.14846v1/avg_wer_bar_top10.svg">RW-Voice-EQ ASR · 4 real-world En…</a>    9.7%  ●▃▃▅▃···▃··▃ beats 0/9     avg 14%       5.7%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    7.2%  ▁▁▁▃··▁▁▂█●▆ beats 54/86   avg 8.0%      7.0%  blunt
+<a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">Meanwhile long-form WER (maker)</a>       6.8%  █·······█●·█ beats 2/3     avg 11%       6.4%  sharp
+<a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">TED-LIUM long-form WER (maker)</a>        4.6%  █·█··●·█████ beats 2/7     avg 6.4%      6.0%  typical
+<a href="https://arxiv.org/html/2607.14846v1/avg_wer_bar_top10.svg">RW-Voice-EQ ASR · 4 real-world En…</a>    9.7%  ●▃▃▅▃···▃··▃ beats 0/9     avg 14%       5.6%  typical
 <a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">AMI WER (Open ASR / ESB test spli…</a>   14.6%  ▂···█●··▄▂·▂ beats 6/10    avg 23%       5.6%  typical
 <a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">Earnings-22 WER (short-form, Open…</a>   11.3%  ▁·▁·●▃·····▁ beats 7/10    avg 17%       5.3%  typical
 <a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">Rev16 long-form WER (maker)</a>          14.0%  █········●██ beats 1/3     avg 19%       4.9%  typical
-<a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">GigaSpeech test WER (maker)</a>           9.8%  ▁····▁·▁█●▂▁ beats 11/18   avg 15%       4.7%  typical
+<a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">GigaSpeech test WER (maker)</a>           9.8%  ▁····▁·▁█●▂▁ beats 11/18   avg 14%       4.7%  typical
 <a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">Earnings-21 long-form WER (maker)</a>    10.6%  █········●██ beats 1/3     avg 14%       4.6%  typical
 <a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">Earnings-22 long-form WER (maker)</a>    14.2%  █······█·●·█ beats 2/3     avg 19%       4.3%  typical
-<a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">LibriSpeech test-other WER (maker)</a>    5.0%  ▁···▁▁▁▆●█▆▁ beats 25/57   avg 6.3%      3.9%  typical
-<a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">LibriSpeech test-clean WER (maker)</a>    2.4%  ▁·▁·▁▁▁▂▅●▇▃ beats 39/103  avg 2.5%      1.2%  blunt
+<a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">LibriSpeech test-other WER (maker)</a>    5.0%  ▁···▁▁▁▆●█▆▂ beats 25/59   avg 6.2%      3.9%  typical
+<a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">LibriSpeech test-clean WER (maker)</a>    2.4%  ▁·▁·▁▁▁▂▅●█▃ beats 39/105  avg 2.5%      1.2%  blunt
 <a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">TED-LIUM test WER (short-form) (m…</a>    3.6%  ▁·▁▇█▃·▃▁▃●▄ beats 24/28   avg 5.3%      0.3%  blunt
 </pre>
 
@@ -60,12 +60,12 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="card2-distil-whisper-distil-large-v3-5"></a><a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">distil-whisper/distil-large-v3.5 model …</a>       12   54% ▇▇▇▇▇▇
+<a name="card2-distil-whisper-distil-large-v3-5"></a><a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">distil-whisper/distil-large-v3.5 model …</a>       12   54% ▇▇▇▇▇▇▇
 <a name="speech-stt-afrispeech-multibench-report"></a><a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench</a>                           2   25% ▇▇▇
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR Leaderboard</a>                            2   14% ▇▇
 <a name="speech-rw-voice-eq-report"></a><a href="https://arxiv.org/html/2607.14846v1/avg_wer_bar_top10.svg">RW-Voice-EQ Bench</a>                               1    6% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 56.7
+weighted average                                   = 56.6
 </pre>
 
 <sub>Licences: distil-whisper/distil-large-v3.5 model card ([MIT](../../licenses/distil-whisper--distil-large-v3.5.txt)) · AfriSpeech-MultiBench ([CC BY 4.0](../../licenses/speech-stt-afrispeech-multibench-report.txt)) · Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · RW-Voice-EQ Bench ([CC BY 4.0](../../licenses/speech-rw-voice-eq-report.txt))</sub>

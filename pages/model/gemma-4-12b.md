@@ -19,7 +19,7 @@ task                vs the others         rank  counts  tests
 agent tasks         ▁▁▄█●▅▆▄▄▂▁▁   #183 of 331     21%      8
 coding              ▁▁▁▃▆█▇●▅▃▁▁   #150 of 485    6.8%      3
 chat &amp; writing      ▁▁▁▄▆▄▆█▇▇●▄   #82 of 411*    0.9%      2
-math                ▁▂▃▇▇●█▄▂▁▁▁   #195 of 460     19%      4
+math                ▁▁▃▆▇▅●▅▂▁▁▁   #195 of 460     19%      4
 vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄    #79 of 158     10%      4
 web search          ▅·▅▅●·▃▃▃·▅▃     #8 of 15*    1.2%      1
 </pre>
@@ -75,8 +75,8 @@ Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [M
 test                 result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">HMMT February 2026</a>    65.6%  █·▄··▄··●█·▄ beats 4/7    hard · avg 34%      9.2%  sharp · at its level
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">IMO-AnswerBench</a>       57.2%  ▄▄···▄·●··█▄ beats 3/6    hard · avg 34%      4.9%  at its level
+<a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>   79.7%  ██·█·····●██ beats 3/5    medium · avg 54%    2.5%  at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">AIME 2026 (maker)</a>     77.5%  ▄·▄▄····●··█ beats 3/5    medium · avg 42%    2.5%  sharp · noisy
-<a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>   79.7%  ██·█·····●██ beats 3/5    medium · avg 55%    2.5%  at its level
 </pre>
 
 </details>
@@ -88,7 +88,7 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inklin
 <pre>
 test                        result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">MMMU Pro (maker)</a>             69.1%  ██·█····●·██ beats 3/5    medium · avg 49%    3.8%  at its level
-<a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>          79.7%  ██·█·····●██ beats 3/5    medium · avg 55%    2.5%  at its level
+<a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>          79.7%  ██·█·····●██ beats 3/5    medium · avg 54%    2.5%  at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">InfographicVQA (maker)</a>       88.4%  ▄█·······●·▄ beats 3/5    easy · avg 71%      2.4%  typical
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">OmniDocBench 1.5 ↓ (maker)</a>   16.4%  █·█·····█●██ beats 3/5    avg 30%             1.4%  blunt
 </pre>

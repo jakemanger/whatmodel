@@ -6,7 +6,7 @@
 
 Cohere · released 2026-03 · 2.07B params · apache-2.0
 
-**score 60.8** ±1.8 · #29 of 170 · from 10 benchmark results across 6 sources
+**score 60.7** ±1.8 · #30 of 171 · from 10 benchmark results across 6 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -37,7 +37,7 @@ Beats [Cohere Transcribe 2](cohere-transcribe-2-0.md), [Jais-ASR](jais-asr.md), 
 
 <pre>
 test                       result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>    3.8%  ▂··▂▃▂█▃█●▁▁ beats 26/29  avg 8.4%       37%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>    3.8%  ▂··▂▃▂█▃█●▁▁ beats 26/29  avg 8.3%       37%  typical
 </pre>
 
 </details>
@@ -48,12 +48,12 @@ test                       result  vs the others in its run  difficulty  counts 
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/cohere-transcribe-03-2026.json">LibriSpeech test-clean WER</a>            1.3%  ▁···▁▁▂·▄▄█● beats 56/56  avg 2.2%       14%  blunt
 <a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    5.4%  ▁▁▁▃··▁▁▂██● beats 86/86  avg 8.0%       10%  blunt
-<a href="https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/939431c9206d1e7676347a95d13317f9a3226181/results/CohereLabs__cohere-transcribe-03-2026.json">Dutch ASR Leaderboard · average W…</a>    8.4%  ▄··▄█···●··▄ beats 4/6    avg 15%       7.9%  typical
+<a href="https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/CohereLabs__cohere-transcribe-03-2026.json">Dutch ASR Leaderboard · average W…</a>    8.1%  ▃·▃·▅··●···▅ beats 4/8    avg 14%       8.1%  typical
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/cohere-transcribe-03-2026.json">FLEURS English test WER</a>               5.1%  ▁··▁▁▁▁▁▁●█▁ beats 24/56  avg 5.7%      5.4%  blunt
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/cohere-transcribe-03-2026.json">FLEURS Mandarin test error rate</a>      11.2%  ▂▂··▂▄▂▂·●██ beats 7/17   avg 11%       5.3%  typical
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/cohere-transcribe-03-2026.json">FLEURS Mandarin test error rate</a>      11.2%  ▂▂··▂▄▂▂·●██ beats 7/17   avg 11%       5.2%  blunt
 <a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/667db1e1e40c38f1c5667f7dca1a90eac113231d/app.py">Open Universal Arabic ASR Leaderb…</a>   30.7%  ▃▁▄▅█▄●▄▁·▃▃ beats 19/27  avg 39%       4.9%  blunt
-<a href="https://huggingface.co/spaces/Quran-Lab/quranic-asr-leaderboard/blob/47d9dd9840ed6897c2c305e4319d16f13360dea0/results.json">Quranic ASR Leaderboard · held-ou…</a>   15.2%  ▃·▅·▅▃▃·●▃▃█ beats 7/12   avg 24%       2.2%  blunt
-<a href="https://arxiv.org/html/2605.02782v2">Speech Accessibility Project dysa…</a>   14.5%  ▂·▂··▂····▆● beats 6/9    avg 18%       1.2%  blunt
+<a href="https://huggingface.co/spaces/Quran-Lab/quranic-asr-leaderboard/blob/47d9dd9840ed6897c2c305e4319d16f13360dea0/results.json">Quranic ASR Leaderboard · held-ou…</a>   15.2%  ▃·▅·▅▃▃·●▃▃█ beats 7/12   avg 24%       2.3%  blunt
+<a href="https://arxiv.org/html/2605.02782v2">Speech Accessibility Project dysa…</a>   14.5%  ▂·▂··▂····▆● beats 6/9    avg 18%       1.3%  blunt
 </pre>
 
 </details>
@@ -66,12 +66,12 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR Leaderboard</a>                            3   58% ▇▇▇▇▇▇▇
 <a name="speech-stt-transcribecpp-mit"></a><a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/cohere-transcribe-03-2026.json">transcribe.cpp model catalog · LibriSpe…</a>        3   24% ▇▇▇
-<a name="speech-stt-dutch-asr-tvosch-apache"></a><a href="https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/939431c9206d1e7676347a95d13317f9a3226181/results/CohereLabs__cohere-transcribe-03-2026.json">Dutch ASR Leaderboard</a>                           1    8% ▇
+<a name="speech-stt-dutch-asr-tvosch-apache"></a><a href="https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/CohereLabs__cohere-transcribe-03-2026.json">Dutch ASR Leaderboard</a>                           1    8% ▇
 <a name="speech-stt-arabic-oual-elm-apache"></a><a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/667db1e1e40c38f1c5667f7dca1a90eac113231d/app.py">Open Universal Arabic ASR Leaderboard</a>           1    5% ▇
 <a name="speech-stt-quranic-asr-lb-apache"></a><a href="https://huggingface.co/spaces/Quran-Lab/quranic-asr-leaderboard/blob/47d9dd9840ed6897c2c305e4319d16f13360dea0/results.json">Quranic ASR Leaderboard</a>                         1    2% ▇
 <a name="speech-stt-sap-dysarthric-report"></a><a href="https://arxiv.org/html/2605.02782v2">Dysarthric ASR with clinical context on…</a>        1    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 60.8
+weighted average                                   = 60.7
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · transcribe.cpp model catalog · LibriSpeech test-clean WER of validated full-precision ports ([MIT](../../licenses/speech-stt-transcribecpp-mit.txt)) · Dutch ASR Leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · Open Universal Arabic ASR Leaderboard ([Apache-2.0](../../licenses/speech-stt-arabic-oual-elm-apache.txt)) · Quranic ASR Leaderboard ([Apache-2.0](../../licenses/speech-stt-quranic-asr-lb-apache.txt)) · Dysarthric ASR with clinical context on the Speech Accessibility Project ([CC BY 4.0](../../licenses/speech-stt-sap-dysarthric-report.txt))</sub>

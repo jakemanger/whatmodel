@@ -19,7 +19,7 @@ task                vs the others          rank  counts  tests
 agent tasks         ▁▁▄█●▅▆▄▄▂▁▁   #185 of 331*    2.1%      1
 coding              ▁▁▁▃▆●▇▆▅▃▁▁   #334 of 485*    4.2%      1
 chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄   #194 of 411*    2.6%      1
-math                ▁▂▃▇▇●█▄▂▁▁▁   #185 of 460*    9.4%      2
+math                ▁▁▃▆▇▅●▅▂▁▁▁   #186 of 460*    9.4%      2
 vision &amp; documents  ▁▁▂▃▁▃▄●▅▇█▄     #96 of 158     46%     13
 </pre>
 
@@ -56,9 +56,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #185 of 460 · 9.4% of its score</summary>
+<details><summary>math · #186 of 460 · 9.4% of its score</summary>
 
-Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md), [Qwen3-VL 4B Thinking](qwen3-vl-4b-thinking.md), [Nemotron 3 Nano 30B-A3B](nemotron-3-nano-30b-a3b.md) here, though they rank lower overall.
+Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md), [Nemotron Nano 9B v2](nemotron-nano-9b-v2.md), [Qwen3-VL 4B Thinking](qwen3-vl-4b-thinking.md) here, though they rank lower overall.
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why

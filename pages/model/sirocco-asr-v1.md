@@ -6,7 +6,7 @@
 
 AI71 · 2.1B params · cc-by-nc-4.0
 
-**score 71.2** ±7.2 · #1 of 170 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 70.8** ±7.2 · #1 of 171 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -35,7 +35,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                 results  share of the score
 <a name="speech-stt-arabic-oual-elm-apache"></a><a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py">Open Universal Arabic ASR Leaderboard</a>        1   80% ▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                    20% ▇▇
-weighted average                                = 71.2
+weighted average                                = 70.8
 </pre>
 
 <sub>Licences: Open Universal Arabic ASR Leaderboard ([Apache-2.0](../../licenses/speech-stt-arabic-oual-elm-apache.txt))</sub>

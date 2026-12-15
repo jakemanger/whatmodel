@@ -38,7 +38,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="acl-2023-findings-emnlp-242"></a><a href="https://aclanthology.org/2023.findings-emnlp.242.pdf">Search Augmented Instruction Learning</a>           3   87% ▇▇▇▇▇▇▇▇▇▇
 <a name="acl-2023-emnlp-main-531"></a><a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset: A Large Negation…</a>        1   11% ▇
-prior: pull toward the middle                        2% ▇
+prior: pull toward the middle                        3% ▇
 weighted average                                   = 36.3
 </pre>
 

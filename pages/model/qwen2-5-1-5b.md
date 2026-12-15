@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁▁●██▅▆▄▄▂▁▁   #294 of 331*    1.8%      1
 coding          ▁▁▁▃●█▇▆▅▃▁▁    #381 of 485    9.1%      5
 chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄    #392 of 411    6.5%      3
-math            ▁▂▃●▇▅█▄▂▁▁▁    #391 of 460     24%      2
+math            ▁▁▃●▇▅█▅▂▁▁▁    #390 of 460     24%      2
 </pre>
 
 <details><summary>agent tasks · #294 of 331 · 1.8% of its score</summary>
@@ -42,7 +42,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2502.02737v1">HumanEval</a>                            30.5%  ▁▁▁▁▂▂●▆█▅▂▁ beats 49/210  easy · avg 77%      5.5%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   37.8%  ▃··▁▂▂▃●█▃▄▂ beats 20/47   medium · avg 53%    1.4%  sharp · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   20.0%  ▁▁▁▁▁▁▂●▃█▅▄ beats 11/47   hard · avg 32%      1.3%  typical
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    1.2%  █●▁▁▂▂▂▃▅▅▅▇ beats 10/47   hard · avg 35%      0.9%  sharp · too hard for it · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    1.2%  █●▁▁▂▂▂▃▅▅▅▇ beats 10/47   hard · avg 34%      0.9%  sharp · too hard for it · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   78.2%  ▁▁▁······▁▃● beats 40/47   easy · avg 67%      0.1%  blunt · at its level · noisy
 </pre>
 
@@ -61,7 +61,7 @@ test                              result  vs the others in its run  difficulty  
 
 </details>
 
-<details><summary>math · #391 of 460 · 24% of its score</summary>
+<details><summary>math · #390 of 460 · 24% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 

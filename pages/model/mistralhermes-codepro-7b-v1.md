@@ -6,7 +6,7 @@
 
 beowolx · released 2023-12 · 7.24B params · mit
 
-**score 39.8** ±0.8 · #596 of 761 · from 3 benchmark results across 1 source
+**score 39.8** ±0.8 · #595 of 761 · from 3 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

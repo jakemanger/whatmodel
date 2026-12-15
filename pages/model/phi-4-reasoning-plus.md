@@ -6,7 +6,7 @@
 
 Microsoft · released 2025-04 · 14.7B params · mit
 
-**score 57.8** ±0.7 · #241 of 761 · from 32 benchmark results across 5 sources
+**score 57.8** ±0.7 · #243 of 761 · from 32 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others         rank  counts  tests
 coding          ▁▁▁▃▆█●▆▅▃▁▁   #191 of 485     13%      5
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #166 of 411    7.1%      3
-math            ▁▂▃▇▇●█▄▂▁▁▁   #190 of 460     36%      5
+math            ▁▁▃▆▇▅●▅▂▁▁▁   #190 of 460     36%      5
 </pre>
 
 <details><summary>coding · #191 of 485 · 13% of its score</summary>
@@ -56,7 +56,7 @@ Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [M
 <pre>
 test                             result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2504.21318v1">AIME 2025 (maker)</a>                 78.0%  █··▄··█··●·▄ beats 5/6    medium · avg 52%        13%  sharp · several runs
-<a href="https://arxiv.org/html/2504.21318v1">AIME 2024 (maker)</a>                 81.3%  ▄···▄█·▄●··▄ beats 5/6    medium · avg 64%        12%  sharp · several runs
+<a href="https://arxiv.org/html/2504.21318v1">AIME 2024 (maker)</a>                 81.3%  ▄···▄█·▄●··▄ beats 5/6    medium · avg 63%        12%  sharp · several runs
 <a href="https://arxiv.org/html/2601.02346v1">HMMT 2025 (edition unspecified)</a>   47.7%  ▄··●▄·▄····█ beats 1/5    hard · avg 31%         6.2%  sharp · at its level
 <a href="https://arxiv.org/html/2601.02346v1">MATH-500</a>                          95.4%  ▄·●·····█··█ beats 1/5    very easy · avg 92%    3.0%  maxed out
 <a href="https://arxiv.org/html/2504.21318v1">HMMT February 2025 (maker)</a>        53.6%  ▁▁▁▂●▅▅▂█▇▁▃ beats 5/32   hard · avg 34%         2.1%  at its level · small run

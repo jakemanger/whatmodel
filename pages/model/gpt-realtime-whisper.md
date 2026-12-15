@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-05 · proprietary
 
-**score 58.4** ±3.4 · #46 of 170 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 58.4** ±3.4 · #47 of 171 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 

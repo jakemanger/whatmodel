@@ -6,7 +6,7 @@
 
 Meta · released 2023-08 · 13.02B params · llama2
 
-**score 39.8** ±0.7 · #594 of 761 · from 14 benchmark results across 5 sources
+**score 39.8** ±0.7 · #593 of 761 · from 14 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁▃●█▇▆▅▃▁▁    #402 of 485     63%      6
-math    ▁▂▃●▇▅█▄▂▁▁▁   #376 of 460*    3.7%      1
+math    ▁▁▃●▇▅█▅▂▁▁▁   #378 of 460*    3.7%      1
 </pre>
 
 <details><summary>coding · #402 of 485 · 63% of its score</summary>
@@ -36,7 +36,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #376 of 460 · 3.7% of its score</summary>
+<details><summary>math · #378 of 460 · 3.7% of its score</summary>
 
 Beats [Athene-70B](athene-70b.md), [Gemma 2 9B IT](gemma-2-9b.md), [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 

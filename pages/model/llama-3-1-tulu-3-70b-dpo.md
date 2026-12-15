@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #245 of 411*    8.5%      2
-math            ▁▂▃▇●▅█▄▂▁▁▁    #316 of 460     50%      4
+math            ▁▁▃▆●▅█▅▂▁▁▁    #313 of 460     50%      4
 </pre>
 
 <details><summary>chat &amp; writing · #245 of 411 · 8.5% of its score</summary>
@@ -32,9 +32,9 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #316 of 460 · 50% of its score</summary>
+<details><summary>math · #313 of 460 · 50% of its score</summary>
 
-Beats [Molmo 2 8B](molmo-2-8b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
+Beats [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md), [DeepSeek-V2.5](deepseek-v2-5.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run    difficulty            counts  why
@@ -67,7 +67,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">Epoch AI</a>                                        3   54% ▇▇▇▇▇▇
-<a name="paper-2411.15124v5"></a><a href="https://arxiv.org/html/2411.15124v5">Tülu 3: Pushing Frontiers in Open Langu…</a>        9   46% ▇▇▇▇▇
+<a name="paper-2411.15124v5"></a><a href="https://arxiv.org/html/2411.15124v5">Tülu 3: Pushing Frontiers in Open Langu…</a>        9   45% ▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 53.5
 </pre>

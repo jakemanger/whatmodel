@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁●▄██▅▆▄▄▂▁▁   #322 of 331*    0.8%      2
 coding          ▁▁▁▃●█▇▆▅▃▁▁    #366 of 485     41%      9
 chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄    #310 of 411     11%      4
-math            ▁▂●▇▇▅█▄▂▁▁▁    #420 of 460     10%      6
+math            ▁▁●▆▇▅█▅▂▁▁▁    #420 of 460     10%      6
 </pre>
 
 <details><summary>agent tasks · #322 of 331 · 0.8% of its score</summary>
@@ -92,7 +92,7 @@ test                                          result  vs the others in its run  
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro/blob/f418b116db00b065c2aea046518d8fcf74d39872/eval_results/model_outputs_Meta-Llama-3-8B-Instruct_5shots.zip">MMLU-Pro</a>                                       40.1%  ▃▂▅●▃·█▃▅··▂ beats 6/23     medium · avg 55%        2.8%  at its level
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>                        36.8%  ▂▁▁▄▂●▇█▆▂▂▂ beats 18/58    medium · avg 49%        1.9%  at its level
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Instruct)</a>                        31.7%  ▃▂·▆●██▆▅▃▃▃ beats 7/33     medium · avg 40%        1.9%  at its level
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  29.2028 WB-Score  ▁·▁▁·▃●▄▇▆▅▆ beats 11/52    avg 43.995 WB-Score     1.8%  sharp
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  29.2028 WB-Score  ▁·▁▁·▃●▄▇▆▅▆ beats 11/52    avg 43.991 WB-Score     1.8%  sharp
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/meta-llama/Meta-Llama-3-8B-Instruct/results_2024-04-22%2022%3A18%3A47.513878.json">MedQA (USMLE, 4 options)</a>                       60.7%  ▁▁··▄▁▁··▄▃● beats 17/17    medium · avg 72%        1.5%  sharp · at its level
 <a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>             60.0%  ▁▂▂▂▃●▃▆▅▄▂▃ beats 30/95    easy · avg 66%          1.5%  at its level
 <a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">BIG-Bench Hard</a>                                 54.4%  ▁▁▁▁▂▄▅●█▃▃▁ beats 75/156   medium · avg 73%        1.4%  sharp · at its level · small run
@@ -110,7 +110,7 @@ test                                          result  vs the others in its run  
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>             83.5%  ▁▁▁▁▁▁▁▂▄●▄▃ beats 87/146   easy · avg 82%          0.3%  at its level · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>             92.6%  ▁▁▂▃●▄█▆▃▂▂▁ beats 40/140   very easy · avg 94%     0.2%  blunt · noisy
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/meta-llama/Meta-Llama-3-8B-Instruct/results_2024-04-22%2022%3A18%3A47.513878.json">PubMedQA</a>                                       74.6%  ▂·▂▆·▄▂▄▄▂●▂ beats 13/17    medium · avg 75%        0.1%  blunt · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                           0.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 13/173   very hard · avg 5.6%    0.0%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                           0.0%  ●▁▁▁▂▂▄▃▄▂▁▁ beats 13/174   very hard · avg 5.7%    0.0%  sharp · too hard for it · noisy
 </pre>
 
 </details>

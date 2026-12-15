@@ -19,7 +19,7 @@ task                vs the others          rank  counts  tests
 agent tasks         ▁▁▄●█▅▆▄▄▂▁▁   #229 of 331*    2.0%      1
 coding              ▁▁▁▃▆█●▆▅▃▁▁   #247 of 485*    3.9%      1
 chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄   #211 of 411*    2.6%      1
-math                ▁▂▃▇▇▅●▄▂▁▁▁    #173 of 460     16%      4
+math                ▁▁▃▆▇▅●▅▂▁▁▁    #172 of 460     16%      4
 vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄    #105 of 158     47%     14
 </pre>
 
@@ -56,7 +56,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #173 of 460 · 16% of its score</summary>
+<details><summary>math · #172 of 460 · 16% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md) here, though they rank higher overall.
 

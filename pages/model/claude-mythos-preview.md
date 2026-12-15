@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task                vs the others         rank  counts  tests
 agent tasks         ▁▁▄██▅▆▄▄●▁▁    #18 of 331     67%      7
 coding              ▁▁▁▃▆█▇▆▅●▁▁    #23 of 485     44%      3
-math                ▁▂▃▇▇▅█▄●▁▁▁   #15 of 460*    1.9%      1
+math                ▁▁▃▆▇▅█▅▂●▁▁   #15 of 460*    1.9%      1
 vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●    #1 of 158*    5.6%      1
 web search          ▁▁▁▅▄█●▃▁▁▁▁    #26 of 87*     13%      2
 </pre>
@@ -30,9 +30,9 @@ Beats [GPT-6.2 Sol](gpt-6-2-sol.md), [GPT-5.5 Pro](gpt-5-5-pro.md), [GPT-5.6 Sol
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=251">SWE-bench Pro (split unspecified)…</a>   77.8%  ▄█▄·●██··▄·▄ beats 4/10     very hard · avg 7.1%     25%  sharp
-<a href="https://www-cdn.anthropic.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5/Claude%20Mythos%20Preview%20System%20Card.pdf#page=188">SWE-bench Multilingual (maker)</a>       87.3%  ▃·▃·▅●█··▃·▃ beats 5/10     hard · avg 32%           10%  typical
-<a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=251">Humanity's Last Exam with tools (…</a>   64.7%  ▂·····▂·▅●▂▂ beats 8/11     very hard · avg 13%     8.7%  at its level
-<a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=251">SWE-bench Verified (maker)</a>           93.9%  ▁▁▁▁▁▁▂▄█▆▁● beats 147/149  hard · avg 30%          8.2%  sharp · maxed out
+<a href="https://www-cdn.anthropic.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5/Claude%20Mythos%20Preview%20System%20Card.pdf#page=188">SWE-bench Multilingual (maker)</a>       87.3%  ▃·▃·▅●█··▃·▃ beats 5/10     hard · avg 32%           11%  typical
+<a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=251">Humanity's Last Exam with tools (…</a>   64.7%  ▂·····▂·▅●▂▂ beats 8/11     very hard · avg 13%     8.6%  at its level
+<a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=251">SWE-bench Verified (maker)</a>           93.9%  ▁▁▁▁▁▁▂▄█▆▁● beats 148/150  hard · avg 30%          8.2%  sharp · maxed out
 <a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=251">OSWorld-Verified (maker)</a>             85.4%  █▃·▂▅▂▅▂▅▃▆● beats 28/28    hard · avg 31%          6.2%  typical
 <a href="https://www-cdn.anthropic.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5/Claude%20Mythos%20Preview%20System%20Card.pdf#page=190">Terminal-Bench 2.0 (maker)</a>           82.0%  ▁▁▃▃▅█▅▆▄▁▂● beats 39/40    hard · avg 16%          4.3%  small run
 <a href="https://www-cdn.anthropic.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5/Claude%20Mythos%20Preview%20System%20Card.pdf#page=193">BrowseComp with context managemen…</a>   86.9%  ▄·▄▂·█▂·▆●·▂ beats 13/15    medium · avg 49%        3.9%  typical
@@ -47,8 +47,8 @@ Beats [GPT-5.6 Sol](gpt-5-6-sol.md) here, though they rank higher overall. Trail
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=251">SWE-bench Pro (split unspecified)…</a>   77.8%  ▄█▄·●██··▄·▄ beats 4/10     very hard · avg 7.1%     25%  sharp
-<a href="https://www-cdn.anthropic.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5/Claude%20Mythos%20Preview%20System%20Card.pdf#page=188">SWE-bench Multilingual (maker)</a>       87.3%  ▃·▃·▅●█··▃·▃ beats 5/10     hard · avg 32%           10%  typical
-<a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=251">SWE-bench Verified (maker)</a>           93.9%  ▁▁▁▁▁▁▂▄█▆▁● beats 147/149  hard · avg 30%          8.2%  sharp · maxed out
+<a href="https://www-cdn.anthropic.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5/Claude%20Mythos%20Preview%20System%20Card.pdf#page=188">SWE-bench Multilingual (maker)</a>       87.3%  ▃·▃·▅●█··▃·▃ beats 5/10     hard · avg 32%           11%  typical
+<a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=251">SWE-bench Verified (maker)</a>           93.9%  ▁▁▁▁▁▁▂▄█▆▁● beats 148/150  hard · avg 30%          8.2%  sharp · maxed out
 </pre>
 
 </details>
@@ -59,7 +59,7 @@ Beats [Claude Sonnet 5.5](claude-sonnet-5-5.md), [Gemini 4 Argon](gemini-4-argon
 
 <pre>
 test                result  vs the others in its run  difficulty      counts  why
-<a href="https://www-cdn.anthropic.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5/Claude%20Mythos%20Preview%20System%20Card.pdf#page=191">USAMO 2026 (maker)</a>   97.6%  █·██······█● beats 4/4    hard · avg 21%    1.9%  noisy
+<a href="https://www-cdn.anthropic.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5/Claude%20Mythos%20Preview%20System%20Card.pdf#page=191">USAMO 2026 (maker)</a>   97.6%  █·██······█● beats 4/4    hard · avg 22%    1.9%  noisy
 </pre>
 
 </details>
@@ -81,7 +81,7 @@ Trails [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md), [Mistral Small 3.1
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=251">Humanity's Last Exam with tools (…</a>   64.7%  ▂·····▂·▅●▂▂ beats 8/11   very hard · avg 13%    8.7%  at its level
+<a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=251">Humanity's Last Exam with tools (…</a>   64.7%  ▂·····▂·▅●▂▂ beats 8/11   very hard · avg 13%    8.6%  at its level
 <a href="https://www-cdn.anthropic.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5/Claude%20Mythos%20Preview%20System%20Card.pdf#page=193">BrowseComp with context managemen…</a>   86.9%  ▄·▄▂·█▂·▆●·▂ beats 13/15  medium · avg 49%       3.9%  typical
 </pre>
 

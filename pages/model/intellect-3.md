@@ -6,7 +6,7 @@
 
 Prime Intellect · released 2025-11 · 106B params (12B active) · mit
 
-**score 63.5** ±1.0 · #172 of 761 · from 9 benchmark results across 3 sources
+**score 63.5** ±1.0 · #173 of 761 · from 9 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▁▁▁▃▆█▇●▅▃▁▁   #170 of 485*    3.8%      1
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #168 of 411*     10%      1
-math            ▁▂▃▇▇▅█●▂▁▁▁     #77 of 460     24%      3
+math            ▁▁▃▆▇▅█●▂▁▁▁     #76 of 460     23%      3
 </pre>
 
 <details><summary>coding · #170 of 485 · 3.8% of its score</summary>
@@ -43,7 +43,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #77 of 460 · 24% of its score</summary>
+<details><summary>math · #76 of 460 · 23% of its score</summary>
 
 Beats [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md) here, though they rank higher overall.
 
@@ -63,7 +63,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">GPQA Diamond (maker)</a>                 74.4%  █··█●·██···█ beats 2/5      hard · avg 42%           23%  sharp · at its level
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.5660  ▁▄▃▃▇▄█▃●▁▁▁ beats 24/30    avg 0.424                21%  sharp
 <a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">Humanity's Last Exam (maker)</a>         14.6%  ▄····▄·●·▄·▄ beats 2/5      very hard · avg 4.1%     12%  typical
-<a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">MMLU-Pro (maker)</a>                     81.9%  ▁▁·▁▁▁▃▂▄▅●▁ beats 148/202  medium · avg 51%        6.2%  typical
+<a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">MMLU-Pro (maker)</a>                     81.9%  ▁▁·▁▁▁▃▂▄▅●▁ beats 148/203  medium · avg 51%        6.2%  typical
 </pre>
 
 </details>

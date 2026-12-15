@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄█●▅▆▄▄▂▁▁   #227 of 331*    0.8%      1
 coding          ▁▁▁▃▆█●▆▅▃▁▁    #213 of 485     20%      6
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄    #241 of 411    5.7%      3
-math            ▁▂▃▇●▅█▄▂▁▁▁    #272 of 460     19%      6
+math            ▁▁▃▆●▅█▅▂▁▁▁    #271 of 460     19%      6
 </pre>
 
 <details><summary>agent tasks · #227 of 331 · 0.8% of its score</summary>
@@ -41,7 +41,7 @@ Beats [Gemini 2.5 Flash](gemini-2-5-flash.md), [Devstral 2 (2512)](devstral-2.md
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/aa37a9f8317713b146ff5ada8ab8b2513bb20b70/src/mocks/performances_generation.json">LiveCodeBench official (Jan 1–Nov…</a>   40.1%  ▁▁·▁▂▄▆█●▂·▂ beats 24/31  hard · avg 25%      8.4%  sharp · at its level
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/crux.summary.json">CRUXEval (ZeroEval, 800 problems)</a>    69.9%  ▁▂▆▃▆●▆▃▂·▁▁ beats 28/47  medium · avg 59%    7.8%  sharp · at its level
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   67.6%  █▂▁▁▂▂▂▃▅▅▅● beats 46/47  hard · avg 35%      1.4%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   67.6%  █▂▁▁▂▂▂▃▅▅▅● beats 46/47  hard · avg 34%      1.4%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   45.0%  ▁▁▁▁▁▁▂▂▃█▅● beats 42/47  hard · avg 32%      1.0%  at its level
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   89.5%  ▃··▁▂▂▃▂█▃▄● beats 46/47  medium · avg 53%    0.9%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   71.0%  ▁▁▁······▁▃● beats 20/47  easy · avg 67%      0.0%  blunt · at its level · noisy
@@ -62,7 +62,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #272 of 460 · 19% of its score</summary>
+<details><summary>math · #271 of 460 · 19% of its score</summary>
 
 Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
@@ -97,7 +97,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2501.00656v3">PopQA</a>                                26.1%  ▁▁▁▃▃▃●█▁▃·▄ beats 9/21     hard · avg 32%          1.2%  at its level
 <a href="https://arxiv.org/html/2606.08071v1">SurgiQ surgical MCQ (zero-shot, l…</a>   64.9%  ▂···▂▂·▃▂▃█● beats 15/17    medium · avg 53%        0.8%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   80.2%  ▃▁▁▁▁▁▁▁▂█●▁ beats 261/276  medium · avg 73%        0.7%  at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 43/173   very hard · avg 5.6%    0.5%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▂▂▄▃▄▂▁▁ beats 43/174   very hard · avg 5.7%    0.5%  sharp · too hard for it · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   97.0%  ▁▁▂▃▄▄█●▃▂▂▁ beats 104/140  very easy · avg 94%     0.2%  blunt · maxed out · noisy
 <a href="https://arxiv.org/html/2501.00656v3">TruthfulQA MC2</a>                       70.6%  ▃▃▂·▃▃·▅█▂●▂ beats 19/21    medium · avg 61%        0.1%  blunt · at its level
 </pre>

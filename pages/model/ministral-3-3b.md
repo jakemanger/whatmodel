@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task                vs the others          rank  counts  tests
 agent tasks         ▁▁●██▅▆▄▄▂▁▁   #318 of 331*    1.7%      1
 chat &amp; writing      ▁▁▁▄●▄▆█▇▇█▄   #345 of 411*    3.6%      2
-math                ▁▂▃▇●▅█▄▂▁▁▁    #299 of 460     28%      4
+math                ▁▁▃▆●▅█▅▂▁▁▁    #300 of 460     28%      4
 vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #141 of 158     10%      9
 </pre>
 
@@ -45,7 +45,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #299 of 460 · 28% of its score</summary>
+<details><summary>math · #300 of 460 · 28% of its score</summary>
 
 Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
 
@@ -54,7 +54,7 @@ test                         result  vs the others in its run  difficulty       
 <a href="https://arxiv.org/html/2604.25578v1">MATH (subset unspecified)</a>     70.2%  ●▄··▄█▄····▄ beats 0/7    easy · avg 81%          13%  at its level · several runs
 <a href="https://arxiv.org/html/2604.25578v1">GSM8K</a>                         79.0%  ●····█··▄·▄█ beats 1/7    very easy · avg 86%     10%  sharp
 <a href="https://arxiv.org/html/2604.25578v1">MGSM (Marco evaluation)</a>       47.0%  ●·▄·▄▄▄·▄··█ beats 0/7    easy · avg 70%         2.6%  at its level
-<a href="https://arxiv.org/html/2604.25578v1">PolyMath (Marco evaluation)</a>   16.3%  ●··▄██··▄··▄ beats 0/7    hard · avg 30%         2.2%  typical
+<a href="https://arxiv.org/html/2604.25578v1">PolyMath (Marco evaluation)</a>   16.3%  ●··▄██··▄··▄ beats 0/7    hard · avg 29%         2.2%  typical
 </pre>
 
 </details>

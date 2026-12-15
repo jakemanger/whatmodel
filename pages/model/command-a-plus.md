@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task                vs the others         rank  counts  tests
 agent tasks         ▁▁▄██●▆▄▄▂▁▁   #155 of 331     23%      6
 coding              ▁▁▁▃▆█▇●▅▃▁▁   #178 of 485    9.1%      3
-math                ▁▂▃▇▇▅●▄▂▁▁▁   #149 of 460     17%      3
+math                ▁▁▃▆▇▅●▅▂▁▁▁   #151 of 460     17%      3
 vision &amp; documents  ······●·····      #1 of 1*    5.9%      2
 </pre>
 
@@ -51,7 +51,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #149 of 460 · 17% of its score</summary>
+<details><summary>math · #151 of 460 · 17% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 30B-A3B Thinking](qwen3-vl-30b-a3b-thinking.md), [Granite 4.2 8B](granite-4-2-8b.md) here, though they rank lower overall.
 
@@ -68,7 +68,7 @@ test                result  vs the others in its run    difficulty        counts
 
 <pre>
 test                                result  vs the others in its run   difficulty      counts  why
-<a href="https://cohere.com/blog/command-a-plus">CharXiv (reasoning questions) (ma…</a>   52.7%  ▂▄▃▅●▅▅▅▅█▆▂ beats 33/106  hard · avg 33%    3.0%  at its level · small run
+<a href="https://cohere.com/blog/command-a-plus">CharXiv (reasoning questions) (ma…</a>   52.7%  ▂▄▃▅●▆▅▅▅█▆▂ beats 33/107  hard · avg 33%    3.0%  at its level · small run
 <a href="https://cohere.com/blog/command-a-plus">CharXiv descriptive questions (ma…</a>   88.0%  ▂▄▄▅█▄█●▇▃▂▂ beats 44/62   easy · avg 71%    2.9%  small run
 </pre>
 
@@ -79,12 +79,12 @@ test                                result  vs the others in its run   difficult
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">GPQA Diamond</a>                         75.6%  █···●█·█··██ beats 1/5    hard · avg 42%           21%  sharp · at its level
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">MMLU-Pro</a>                             79.0%  ●·▄▄····▄··█ beats 0/5    medium · avg 56%        6.7%  typical
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">MMLU-Pro</a>                             79.0%  ●·▄▄····▄··█ beats 0/5    medium · avg 56%        6.8%  typical
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">Humanity's Last Exam</a>                 11.4%  ●▄······▄·▄▄ beats 0/5    very hard · avg 4.7%    6.6%  typical
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">IFBench (aggregation unspecified)</a>    73.9%  ▄···▄▄··●··█ beats 3/5    medium · avg 45%        4.1%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MultiChallenge</a>                       45.8%  █··●·▄·····█ beats 2/5    hard · avg 26%          3.3%  at its level
 <a href="https://arxiv.org/html/2609.13916v1">WMT25 Terminology Translation (te…</a>   68.7%  ▂·●··▂·▄▂·█▆ beats 1/12   medium · avg 64%        1.8%  typical
-<a href="https://cohere.com/blog/command-a-plus">IFBench prompt-level (loose) (mak…</a>   74.0%  ▃········●▅▅ beats 3/12   medium · avg 44%        1.2%  at its level · small run
+<a href="https://cohere.com/blog/command-a-plus">IFBench prompt-level (loose) (mak…</a>   74.0%  ▃·······▂●▅▅ beats 4/13   medium · avg 44%        1.2%  at its level · small run
 <a href="https://arxiv.org/html/2609.13916v1">WMT24++ (maker)</a>                      81.0%  █·▃·▅▅▃···▃● beats 10/10  easy · avg 71%          0.9%  blunt
 <a href="https://arxiv.org/html/2609.13916v1">WMT26 General MT (GEMBA-ESA, LLM …</a>   76.5%  ▄·▄▄▄·▄●█▄█▄ beats 6/12   easy · avg 65%          0.8%  blunt · at its level
 </pre>

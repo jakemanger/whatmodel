@@ -19,7 +19,7 @@ task                vs the others          rank  counts  tests
 agent tasks         ▁▁▄█●▅▆▄▄▂▁▁    #205 of 331     23%     10
 coding              ▁▁▁▃▆█●▆▅▃▁▁    #224 of 485     14%      4
 chat &amp; writing      ▁▁▁▄▆▄▆█▇●█▄   #118 of 411*    6.4%      2
-math                ▁▂▃▇▇▅●▄▂▁▁▁    #103 of 460    7.1%      4
+math                ▁▁▃▆▇▅█●▂▁▁▁    #103 of 460    7.1%      4
 vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄     #85 of 158     18%      7
 </pre>
 
@@ -29,12 +29,12 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">SWE-bench Verified</a>                   40.6%  ▁▁▁▁▁▁●▄█▆▁▁ beats 27/149  hard · avg 18%          4.2%  sharp · at its level
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">SWE-bench Verified</a>                   40.6%  ▁▁▁▁▁▁●▄█▆▁▁ beats 27/150  hard · avg 18%          4.3%  sharp · at its level
 <a href="https://arxiv.org/html/2605.17281v2">ContractBench success rate (33 ob…</a>   19.2%  ▆··●▄▂▄▂▆▆█▄ beats 5/23    very hard · avg 15%     3.9%  sharp · at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">τ²-bench Retail</a>                      64.8%  ●···█·▃····▃ beats 0/6     medium · avg 42%        3.0%  at its level
 <a href="https://arxiv.org/html/2601.11868v1">Terminal-Bench 2.0 with Terminus …</a>   16.9%  ▃··▃·●▃██▅▃▅ beats 2/14    very hard · avg 6.8%    2.7%  sharp
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>      56.2%  ▁▁▁▂██▅▅●▂▂▂ beats 67/77   hard · avg 32%          2.4%  at its level
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">τ²-bench Telecom</a>                     16.5%  ●█··███···██ beats 0/6     very hard · avg 9.7%    2.3%  sharp · at its level · noisy
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">τ²-bench Telecom</a>                     16.5%  ●█··███···██ beats 0/6     very hard · avg 9.6%    2.3%  sharp · at its level · noisy
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">τ²-bench Airline</a>                     41.5%  ▄·●··▄···█▄▄ beats 1/6     hard · avg 26%          1.7%  at its level
 <a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v2.csv">Galileo Agent Leaderboard v2 (act…</a>   38.0%  ▅▃·▃▃▅●█▃█▅▅ beats 8/19    hard · avg 27%          1.0%  at its level
 <a href="https://github.com/amazon-agi/tau2-bench-verified/blob/864350a8971a8f8ee9e7b8472e2edc380a806b0c/README.md">τ²-Bench-Verified (GPT-5.1 user)</a>     41.6%  ●··▄···▂▄▄█▄ beats 0/13    medium · avg 46%        1.0%  at its level
@@ -49,7 +49,7 @@ Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](mi
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">SWE-bench Verified</a>                   40.6%  ▁▁▁▁▁▁●▄█▆▁▁ beats 27/149  hard · avg 18%      4.2%  sharp · at its level
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">SWE-bench Verified</a>                   40.6%  ▁▁▁▁▁▁●▄█▆▁▁ beats 27/150  hard · avg 18%      4.3%  sharp · at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">LiveCodeBench (version unspecifie…</a>   39.6%  ●·······▄▄▄▄ beats 1/5     hard · avg 21%      3.5%  at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">HumanEval+</a>                           87.8%  ▄●▄·····▄▄·█ beats 1/6     easy · avg 68%      3.0%  sharp
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">MBPP+</a>                                76.2%  ●·····▃█▃··▃ beats 0/6     medium · avg 61%    2.7%  typical
@@ -75,8 +75,8 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.7 Plus](qwen3-7-plus.md)
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">AIME 2025</a>                            67.3%  ▄▄···▄▄··▄·● beats 5/6    hard · avg 16%         2.7%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2604.18584v2">MathNet-Solve-Test micro-average …</a>   41.1%  ▃▃···●▃·▃·▃▃ beats 3/8    hard · avg 16%         1.6%  at its level
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">AIME 2025</a>                            67.3%  ▄▄···▄▄··▄·● beats 5/6    hard · avg 16%         2.6%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2604.18584v2">MathNet-Solve-Test micro-average …</a>   41.1%  ▃▃···●▃·▃·▃▃ beats 3/8    hard · avg 16%         1.5%  at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">AIME 2024</a>                            79.7%  ▁▂·▂▁▂▂▄●▅▆▁ beats 54/88  hard · avg 31%         1.5%  sharp · at its level · noisy
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">MATH-500</a>                             98.4%  ▄·▄··█··▄·●▄ beats 5/6    very easy · avg 86%    1.4%  maxed out · noisy
 </pre>
@@ -94,7 +94,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2608.17895v1">BEAR-Bench (bilingual RU/EN enter…</a>   49.0%  ▃▃·▅·▃·●·█▅▅ beats 6/14    hard · avg 25%      1.7%  at its level
 <a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">CharXiv descriptive questions</a>        83.6%  ▄····●···█▄▄ beats 1/5     easy · avg 68%      1.2%  noisy
 <a href="https://arxiv.org/html/2601.10611v4#S4.T2">Molmo2-VideoCount accuracy (val)</a>     31.9%  ▃··▃·●····█▃ beats 2/6     hard · avg 22%      0.5%  blunt · at its level
-<a href="https://arxiv.org/html/2601.10611v4#S4.T2">Ai2 Molmo2 human preference Elo (…</a>  1084.0  ▄··▄··▄··▄●▄ beats 5/6     avg 972             0.4%  blunt
+<a href="https://arxiv.org/html/2601.10611v4#S4.T2">Ai2 Molmo2 human preference Elo (…</a>  1084.0  ▄··▄··▄··▄●▄ beats 5/6     avg 971             0.4%  blunt
 <a href="https://arxiv.org/html/2601.10611v4#S4.T2">Molmo2-CapTest dense video captio…</a>   46.0%  █···█·██●█·█ beats 4/6     hard · avg 31%      0.2%  blunt · at its level
 </pre>
 

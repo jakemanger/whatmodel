@@ -10,7 +10,12 @@ Fish Audio's batch speech-to-text model transcribe-2-pro on POST /v1/asr, announ
 
 [Catalogue source](https://fish.audio/blog/fish-audio-transcribe-2/)
 
-No reviewed benchmark results yet. This catalogue entry has no score or rank.
+Published measurements are available, but there is not enough shared evaluation data to calculate a comparable overall score yet.
+
+<pre>
+test                     result  reported by  source
+FLEURS English test WER    5.2%  maker        <a href="https://fish.audio/blog/fish-audio-transcribe-2">Fish Audio vendor-reported WE…</a>
+</pre>
 
 ## How to run it
 

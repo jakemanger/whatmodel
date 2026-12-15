@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others         rank  counts  tests
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #286 of 411     25%      3
-math            ▁▂▃●▇▅█▄▂▁▁▁   #370 of 460     19%      3
+math            ▁▁▃●▇▅█▅▂▁▁▁   #370 of 460     19%      3
 </pre>
 
 <details><summary>chat &amp; writing · #286 of 411 · 25% of its score</summary>

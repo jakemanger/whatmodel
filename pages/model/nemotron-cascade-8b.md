@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄█●▅▆▄▄▂▁▁   #225 of 331*    7.6%      2
 coding          ▁▁▁▃▆█●▆▅▃▁▁    #222 of 485     49%      4
 chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #120 of 411*    1.9%      1
-math            ▁▂▃▇▇▅●▄▂▁▁▁   #150 of 460*     20%      2
+math            ▁▁▃▆▇▅●▅▂▁▁▁   #153 of 460*     20%      2
 </pre>
 
 <details><summary>agent tasks · #225 of 331 · 7.6% of its score</summary>
@@ -28,7 +28,7 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (
 
 <pre>
 test                        result  vs the others in its run    difficulty        counts  why
-<a href="https://arxiv.org/html/2512.13607v2">SWE-bench Verified (maker)</a>   37.2%  ▁▁▁▁▁▁●▄█▆▁▁ beats 26/149   hard · avg 20%      6.1%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2512.13607v2">SWE-bench Verified (maker)</a>   37.2%  ▁▁▁▁▁▁●▄█▆▁▁ beats 26/150   hard · avg 20%      6.1%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2512.13607v2">BFCL v3 (maker)</a>              64.4%  ▁▁▁▁▁▃▅█●▅▄▁ beats 125/175  medium · avg 58%    1.5%  blunt · at its level · small run
 </pre>
 
@@ -42,7 +42,7 @@ Beats [Gemini 2.5 Flash](gemini-2-5-flash.md), [Qwen3 30B-A3B Instruct 2507](qwe
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Medium)…</a>    6.4%  ▃▃····▃·●·▃▃ beats 5/7     very hard · avg 2.7%     25%  sharp · too hard for it
 <a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Easy) (…</a>   65.7%  ▄·▄····▄▄▄●▄ beats 5/7     medium · avg 47%         12%  at its level
-<a href="https://arxiv.org/html/2512.13607v2">SWE-bench Verified (maker)</a>           37.2%  ▁▁▁▁▁▁●▄█▆▁▁ beats 26/149  hard · avg 20%          6.1%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2512.13607v2">SWE-bench Verified (maker)</a>           37.2%  ▁▁▁▁▁▁●▄█▆▁▁ beats 26/150  hard · avg 20%          6.1%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench v6 (Aug 2024–May 20…</a>   71.1%  ▄▄···▄·▄▄●·▄ beats 5/7     medium · avg 58%        5.3%  at its level
 </pre>
 
@@ -59,7 +59,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #150 of 460 · 20% of its score</summary>
+<details><summary>math · #153 of 460 · 20% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall.
 
@@ -77,7 +77,7 @@ test               result  vs the others in its run   difficulty        counts  
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2512.13607v2">GPQA Diamond (maker)</a>                 66.5%  ▁▁▁▁▂▃▅●▆██▂ beats 144/366  hard · avg 47%       12%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2512.13607v2">MMLU (maker)</a>                         83.7%  ▁▁▁▁▁▂▂▅█▇●▄ beats 186/224  medium · avg 72%    6.7%  small run
-<a href="https://arxiv.org/html/2512.13607v2">MMLU-Pro (maker)</a>                     75.7%  ▁▁·▁▁▁▃▂▄●█▁ beats 112/202  medium · avg 60%    5.3%  at its level · small run
+<a href="https://arxiv.org/html/2512.13607v2">MMLU-Pro (maker)</a>                     75.7%  ▁▁·▁▁▁▃▂▄●█▁ beats 112/203  medium · avg 60%    5.3%  at its level · small run
 <a href="https://arxiv.org/html/2512.13607v2">IFBench (aggregation unspecified)…</a>   40.8%  ▅▃▁▄●▁▃▅█▇▁▁ beats 28/92    hard · avg 31%      3.4%  at its level · small run
 </pre>
 

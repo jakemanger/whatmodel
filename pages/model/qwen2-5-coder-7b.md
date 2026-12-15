@@ -32,7 +32,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2409.12186v3">MBPP (maker)</a>                         83.5%  █···███·●█·█ beats 4/6    easy · avg 78%         6.5%  typical
 <a href="https://arxiv.org/html/2409.12186v3">MultiPL-E (maker)</a>                    76.5%  ▄·▄····▄▄·●█ beats 4/6    easy · avg 70%         5.5%  at its level
 <a href="https://arxiv.org/html/2409.12186v3">MBPP+ (maker)</a>                        71.7%  ▄····▄▄·▄·●▄ beats 4/6    easy · avg 67%         5.0%  at its level
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   10.7%  █▂▁▁▂▂●▃▅▅▅▇ beats 17/47  hard · avg 35%         3.9%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   10.7%  █▂▁▁▂▂●▃▅▅▅▇ beats 17/47  hard · avg 34%         3.9%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   55.2%  ▃··▁▂▂▃▂●▃▄▂ beats 30/47  medium · avg 53%       3.1%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   41.0%  ▁▁▁▁▁▁▂▂▃█●▄ beats 40/47  hard · avg 32%         2.7%  at its level
 <a href="https://arxiv.org/html/2409.12186v3">CRUXEval-I (maker)</a>                   65.8%  █·██·█··●·██ beats 4/6    medium · avg 57%       2.6%  at its level

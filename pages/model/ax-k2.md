@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  ▁▁▁▃▆█▇▆●▃▁▁   #91 of 485*     17%      2
-math    ▁▂▃▇▇▅█●▂▁▁▁   #60 of 460*    7.8%      1
+math    ▁▁▃▆▇▅█●▂▁▁▁   #60 of 460*    7.8%      1
 </pre>
 
 <details><summary>coding · #91 of 485 · 17% of its score</summary>
@@ -38,7 +38,7 @@ Beats [Grok 4.7](grok-4-7.md), [Gemini 3.5 Flash](gemini-3-5-flash.md), [DeepSee
 
 <pre>
 test               result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2608.30181v1">AIME 2026 (maker)</a>   97.1%  ▄·▄·▄▄··█··● beats 6/6    medium · avg 60%    7.8%  sharp · maxed out · noisy
+<a href="https://arxiv.org/html/2608.30181v1">AIME 2026 (maker)</a>   97.1%  ▄·▄·▄▄··█··● beats 6/6    medium · avg 59%    7.8%  sharp · maxed out · noisy
 </pre>
 
 </details>
@@ -49,7 +49,7 @@ test               result  vs the others in its run  difficulty        counts  w
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/html/2608.30181v1">GPQA Diamond (maker)</a>                 85.6%  ▄·····●█▄▄·▄ beats 1/6    hard · avg 46%           35%  sharp
 <a href="https://arxiv.org/html/2608.30181v1">Humanity's Last Exam (maker)</a>         27.8%  ▂········●·▂ beats 3/6    very hard · avg 5.5%     16%  at its level
-<a href="https://arxiv.org/html/2608.30181v1">Global-MMLU-Lite (maker)</a>             87.6%  ▃······●··█▃ beats 2/6    medium · avg 64%         15%  typical
+<a href="https://arxiv.org/html/2608.30181v1">Global-MMLU-Lite (maker)</a>             87.6%  ▃······●··█▃ beats 2/6    medium · avg 63%         15%  typical
 <a href="https://arxiv.org/html/2608.30181v1">IFBench (aggregation unspecified)…</a>   75.9%  ▃······●▃▃·▃ beats 2/6    medium · avg 46%        8.9%  typical
 </pre>
 

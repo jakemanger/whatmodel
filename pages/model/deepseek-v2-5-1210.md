@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▁▁▁▃▆█●▆▅▃▁▁   #215 of 485*     67%      2
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #209 of 411*     24%      2
-math            ▁▂▃▇●▅█▄▂▁▁▁   #265 of 460*    7.0%      1
+math            ▁▁▃▆●▅█▅▂▁▁▁   #265 of 460*    7.0%      1
 </pre>
 
 <details><summary>coding · #215 of 485 · 67% of its score</summary>
@@ -27,7 +27,7 @@ Beats [Gemini 2.5 Flash](gemini-2-5-flash.md), [Devstral 2 (2512)](devstral-2.md
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, tw…</a>   17.8%  ▂·▂●▅▂▃█▆▄▂▂ beats 8/49   very hard · avg 8.7%     35%  sharp
+<a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, tw…</a>   17.8%  ▂·▂●▅▂▃█▆▄▂▂ beats 8/49   very hard · avg 8.6%     35%  sharp
 <a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml">Aider code editing (133 Exercism …</a>   72.2%  ▁·▁▂▄▁▆▄█●▂▂ beats 53/62  medium · avg 52%         32%  sharp · at its level
 </pre>
 

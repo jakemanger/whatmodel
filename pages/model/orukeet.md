@@ -6,7 +6,7 @@
 
 Oruk AI · released 2026-09 · 0.627B params · cc-by-sa-4.0
 
-**score 56.0** ±3.3 · #65 of 170 · from 3 benchmark results across 1 source
+**score 55.9** ±3.3 · #67 of 171 · from 3 benchmark results across 1 source
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -37,7 +37,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="speech-stt-transcribecpp-mit"></a><a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/orukeet.json">transcribe.cpp model catalog · LibriSpe…</a>        3   96% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        4% ▇
-weighted average                                   = 56.0
+weighted average                                   = 55.9
 </pre>
 
 <sub>Licences: transcribe.cpp model catalog · LibriSpeech test-clean WER of validated full-precision ports ([MIT](../../licenses/speech-stt-transcribecpp-mit.txt))</sub>

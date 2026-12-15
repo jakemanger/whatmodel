@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task         vs the others          rank  counts  tests
 agent tasks  ▁▁▄█●▅▆▄▄▂▁▁    #178 of 331     57%      3
 coding       ▁▁▁▃▆█●▆▅▃▁▁   #212 of 485*    9.0%      1
-math         ▁▂▃▇●▅█▄▂▁▁▁   #257 of 460*     27%      1
+math         ▁▁▃▆●▅█▅▂▁▁▁   #256 of 460*     27%      1
 </pre>
 
 <details><summary>agent tasks · #178 of 331 · 57% of its score</summary>
@@ -45,7 +45,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #257 of 460 · 27% of its score</summary>
+<details><summary>math · #256 of 460 · 27% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md) here, though they rank lower overall.
 
@@ -60,7 +60,7 @@ test               result  vs the others in its run   difficulty        counts  
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://cohere.com/blog/command-a-plus">IFBench prompt-level (loose) (mak…</a>   36.0%  ●········█▅▅ beats 0/12   medium · avg 44%    5.6%  at its level · small run
+<a href="https://cohere.com/blog/command-a-plus">IFBench prompt-level (loose) (mak…</a>   36.0%  ●·······▂█▅▅ beats 0/13   medium · avg 44%    5.6%  at its level · small run
 </pre>
 
 </details>

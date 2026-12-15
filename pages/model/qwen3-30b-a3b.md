@@ -19,7 +19,7 @@ task            vs the others         rank  counts  tests
 agent tasks     ▁▁▄●█▅▆▄▄▂▁▁   #232 of 331     22%      6
 coding          ▁▁▁▃▆●▇▆▅▃▁▁   #281 of 485     10%      3
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #207 of 411     10%      5
-math            ▁▂▃▇▇●█▄▂▁▁▁   #223 of 460     16%      4
+math            ▁▁▃▆▇●█▅▂▁▁▁   #222 of 460     16%      4
 </pre>
 
 <details><summary>agent tasks · #232 of 331 · 22% of its score</summary>
@@ -32,7 +32,7 @@ test                      result  vs the others in its run   difficulty         
 <a href="https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507/blob/0d7cf23991f47feeb3a57ecb4c9cee8ea4a17bfe/README.md">τ-bench Retail (maker)</a>     38.3%  ▁····▃·▂●█▂▆ beats 12/28   medium · avg 37%       3.7%  at its level · several runs
 <a href="https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507/blob/0d7cf23991f47feeb3a57ecb4c9cee8ea4a17bfe/README.md">τ²-bench Retail (maker)</a>    31.6%  ▁····●▁▃▆█▃▁ beats 1/48    hard · avg 29%         2.8%  at its level · small run · several runs
 <a href="https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507/blob/0d7cf23991f47feeb3a57ecb4c9cee8ea4a17bfe/README.md">τ-bench Airline (maker)</a>    18.0%  ▁▁▁·●▄▁█▇▁▁▇ beats 4/28    hard · avg 29%         2.4%  at its level · small run · several runs
-<a href="https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507/blob/0d7cf23991f47feeb3a57ecb4c9cee8ea4a17bfe/README.md">τ²-bench Airline (maker)</a>   18.0%  ▁▁●▁▃▂▁█▄▂▁▁ beats 2/46    hard · avg 18%         2.1%  small run · several runs
+<a href="https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507/blob/0d7cf23991f47feeb3a57ecb4c9cee8ea4a17bfe/README.md">τ²-bench Airline (maker)</a>   18.0%  ▁▁●▁▃▂▁█▄▂▁▁ beats 2/47    hard · avg 18%         2.1%  small run · several runs
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                    65.7%  ▁▁▁▁▁▃▅█▅●▁▁ beats 99/114  medium · avg 52%       1.6%  blunt · at its level · several runs
 </pre>
 
@@ -44,7 +44,7 @@ Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md">Aider polyglot (225 exercises, tw…</a>   24.4%  ▂▁▁▃▆●▄▆█▃▄▂ beats 24/71  very hard · avg 9.3%    5.2%  sharp · small run · several runs
+<a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md">Aider polyglot (225 exercises, tw…</a>   24.4%  ▂▁▁▃▆●▄▆█▃▄▂ beats 24/71  very hard · avg 9.2%    5.2%  sharp · small run · several runs
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">LiveCodeBench v6 (Feb–May 2025) (…</a>   57.4%  ▁▁▃▁█●▄▇▅▅▃█ beats 12/38  medium · avg 45%        3.1%  at its level · small run · several runs
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md">MultiPL-E (maker)</a>                    74.6%  ▃··▄·▅▅▇▄●▃▄ beats 21/31  easy · avg 67%          1.3%  at its level · small run · several runs
 </pre>
@@ -66,9 +66,9 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #223 of 460 · 16% of its score</summary>
+<details><summary>math · #222 of 460 · 16% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Olmo 3 7B Instruct](olmo-3-7b-instruct.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
@@ -84,11 +84,11 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">GPQA (subset unspecified) (maker)</a>    65.8%  ▂▁▂▂▄▃▆▃▅●▃▃ beats 72/108   medium · avg 52%        6.8%  sharp · at its level · small run · seve…
-<a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">MMLU-Pro (maker)</a>                     78.5%  ▁▁·▁▁▁▃▂▄●█▁ beats 127/202  medium · avg 59%        4.1%  at its level · small run · several runs
+<a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">GPQA (subset unspecified) (maker)</a>    65.8%  ▂▁▂▂▄▃▆▃▅●▃▃ beats 72/108   medium · avg 52%        6.7%  sharp · at its level · small run · seve…
+<a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">MMLU-Pro (maker)</a>                     78.5%  ▁▁·▁▁▁▃▂▄●█▁ beats 127/203  medium · avg 59%        4.1%  at its level · small run · several runs
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">MMLU-Redux (maker)</a>                   89.5%  ▁▁▂▁▂▄▄▅●▇█▄ beats 38/71    easy · avg 79%          3.6%  small run · several runs
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         61.7%  ▁▁▁▁▂▃▅●▅██▃ beats 89/237   hard · avg 40%          3.4%  sharp · at its level
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">INCLUDE (maker)</a>                      71.9%  ▂····▂▂▅▄●█▄ beats 20/37    medium · avg 59%        3.3%  at its level · small run · several runs
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         61.7%  ▁▁▁▁▂▃▅●▅██▃ beats 89/237   hard · avg 40%          3.3%  sharp · at its level
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">SuperGPQA (maker)</a>                    51.8%  ▃▁▂▂▄▅▃●▆▅█▄ beats 24/55    hard · avg 35%          2.3%  at its level · small run · several runs
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">MMLU-ProX (maker)</a>                    73.1%  ▁·▁▁▁▂▁●▃█▅▄ beats 11/36    medium · avg 58%        2.2%  at its level · small run · several runs
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">Creative Writing v3 (maker)</a>          79.1%  ▂····▂●··▆█▆ beats 4/14     easy · avg 72%          2.2%  small run · several runs
@@ -104,7 +104,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md">ZebraLogic (maker)</a>                   33.2%  ●·▁▁▁▇·▄▄▁▄▁ beats 2/24     medium · avg 47%        0.6%  at its level · noisy · small run · seve…
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   76.8%  ▃▁▁▁▁▁▁▁▂█●▁ beats 237/276  medium · avg 73%        0.4%  at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   81.7%  ▃·▁▁▂▁▂▅█●▄▁ beats 76/100   medium · avg 68%        0.3%  sharp · at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 4.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 9/173    very hard · avg 5.6%    0.3%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 4.0%  ●▁▁▁▂▂▄▃▄▂▁▁ beats 9/174    very hard · avg 5.7%    0.3%  sharp · too hard for it · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   94.8%  ▁▁▁▁▁▁▁▂▄█▄● beats 140/146  easy · avg 82%          0.2%  noisy
 </pre>
 

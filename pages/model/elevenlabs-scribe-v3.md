@@ -4,13 +4,41 @@
 
 # Scribe v3
 
-ElevenLabs · released 2026-11
+ElevenLabs · released 2026-11 · proprietary
 
-ElevenLabs' batch speech-to-text model, API model\_id scribe\_v3 ('Pass scribe\_v3 as model\_id'; 'successor to scribe\_v2'), announced in 'Introducing Scribe v3 and v3 Live' (published Nov 10, 2026). Distinct from elevenlabs-scribe-v2 and from the realtime Scribe v3 Live.
+**score 61.8** ±7.2 · #22 of 171 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
-[Catalogue source](https://elevenlabs.io/blog/scribe-v3)
+Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
-No reviewed benchmark results yet. This catalogue entry has no score or rank.
+## What it's good at
+
+<sub>● marks Scribe v3 among every model on that task or test, worst to best.</sub>
+
+<pre>
+
+</pre>
+
+<details><summary>other tests (1)</summary>
+
+<pre>
+test                                result  vs the others in its run  difficulty  counts  why
+<a href="https://huggingface.co/datasets/koedesk/stt-bench/blob/466321ffc93aefcb82ca55e8b701a08ae734d400/scores.json">koedesk FLEURS first-200 · 9-lang…</a>    3.6%  ▃····▃···▅▃● beats 6/7    avg 7.5%       80%  typical
+</pre>
+
+</details>
+
+## How the score was worked out
+
+Each result implies a score on its own, after adjusting for how hard that test is and who ran it. The model's score is their weighted average, with a small pull toward the middle for thinly tested models. Each test's weight is its *counts* column above; here it is added up by who ran the tests. [Method](../method.md)
+
+<pre>
+source                         results  share of the score
+<a name="speech-stt-koedesk-ccby"></a><a href="https://huggingface.co/datasets/koedesk/stt-bench/blob/466321ffc93aefcb82ca55e8b701a08ae734d400/scores.json">koedesk STT Bench v1</a>                 1   80% ▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle            20% ▇▇
+weighted average                        = 61.8
+</pre>
+
+<sub>Licences: koedesk STT Bench v1 ([CC BY 4.0](../../licenses/speech-stt-koedesk-ccby.txt))</sub>
 
 ## How to run it
 
@@ -20,4 +48,4 @@ api (ElevenLabs) · $0.0033/audio min · [elevenlabs.io](https://elevenlabs.io/d
 
 <sub>[price source](https://elevenlabs.io/pricing/api): USD per input audio minute: ElevenLabs API pricing lists 'Scribe v3 Speech to Text New $0.20 Price per hour' (÷60), same on every tier ('Batch transcription with Scribe v3, Scribe v2 or Scribe v2 Medical costs $0.20 per hour'). Product: ElevenAPI speech to text (POST /v1/speech-to-text). API model: scribe\_v3. Price basis: published list rate, per-hour to per-minute scaling only. Exclusions: keyterm prompting ($0.050/hr) and transcript editing ($0.066/hr) add-ons, subscription fees. Currency: USD. ElevenLabs official API pricing page, observed 2026-12-09.</sub>
 
-[Sources and licences](../method.md#sources) · [raw data](../../data/results.json) · [interactive version](https://whatmodel.sh/model/elevenlabs-scribe-v3)
+[interactive version](https://whatmodel.sh/model/elevenlabs-scribe-v3) · [JSON](https://whatmodel.sh/api?format=json&all=1)

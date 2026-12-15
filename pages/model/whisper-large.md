@@ -6,7 +6,7 @@
 
 OpenAI · released 2022-09 · 1.55B params · apache-2.0
 
-**score 48.6** ±2.4 · #113 of 170 · from 7 benchmark results across 4 sources
+**score 48.5** ±2.4 · #114 of 171 · from 7 benchmark results across 4 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -35,11 +35,11 @@ test                            result  vs the others in its run  difficulty  co
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/whisper-large.json">LibriSpeech test-clean WER</a>            2.7%  ▁···▁▁▂·●▄██ beats 13/56  avg 2.2%       26%  blunt
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    7.9%  ▁▁▁▃··▁▁▂●█▆ beats 37/86  avg 8.0%       20%  blunt
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    7.9%  ▁▁▁▃··▁▁▂●█▆ beats 37/86  avg 8.0%       19%  blunt
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/whisper-large.json">FLEURS English test WER</a>               4.5%  ▁··▁▁▁▁▁▁▃●▁ beats 38/56  avg 5.7%       10%  blunt
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/whisper-large.json">FLEURS Mandarin test error rate</a>      19.3%  ▂▂··▂●▂▂·▆██ beats 3/17   avg 11%        10%  typical
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/whisper-large.json">FLEURS Mandarin test error rate</a>      19.3%  ▂▂··▂●▂▂·▆██ beats 3/17   avg 11%        10%  blunt
 <a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/667db1e1e40c38f1c5667f7dca1a90eac113231d/app.py">Open Universal Arabic ASR Leaderb…</a>   42.6%  ▃▁●▅█▄▁▄▁·▃▃ beats 5/27   avg 39%       9.2%  blunt
-<a href="https://arxiv.org/html/2310.00274v1">AfriSpeech-200 test (108 African …</a>   30.6%  ███····████● beats 7/7    avg 29%       3.2%  blunt
+<a href="https://arxiv.org/html/2310.00274v1">AfriSpeech-200 test (108 African …</a>   30.6%  ███····████● beats 7/7    avg 29%       3.3%  blunt
 </pre>
 
 </details>
@@ -55,7 +55,7 @@ source                                    results  share of the score
 <a name="speech-stt-arabic-oual-elm-apache"></a><a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/667db1e1e40c38f1c5667f7dca1a90eac113231d/app.py">Open Universal Arabic ASR Leaderboard</a>           1    9% ▇
 <a name="speech-stt-afrispeech200-report-ccby"></a><a href="https://arxiv.org/html/2310.00274v1">AfriSpeech-200</a>                                  1    3% ▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 48.6
+weighted average                                   = 48.5
 </pre>
 
 <sub>Licences: transcribe.cpp model catalog · LibriSpeech test-clean WER of validated full-precision ports ([MIT](../../licenses/speech-stt-transcribecpp-mit.txt)) · Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · Open Universal Arabic ASR Leaderboard ([Apache-2.0](../../licenses/speech-stt-arabic-oual-elm-apache.txt)) · AfriSpeech-200 ([CC BY 4.0](../../licenses/speech-stt-afrispeech200-report-ccby.txt))</sub>

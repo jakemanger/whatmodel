@@ -18,14 +18,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task         vs the others            rank  counts  tests
 agent tasks                 not ranked yet       —      4
 coding       ▁▁▁▃▆█▇●▅▃▁▁     #183 of 485*    9.0%      4
-math         ▁▂▃▇▇▅█●▂▁▁▁      #75 of 460*     16%      1
+math         ▁▁▃▆▇▅█●▂▁▁▁      #74 of 460*     16%      1
 </pre>
 
 <details><summary>agent tasks · 0.0% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">SWE-bench Verified (maker)</a>           70.6%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 89/149  hard · avg 20%             —  not counted yet: no other model in the …
+<a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">SWE-bench Verified (maker)</a>           70.6%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 89/150  hard · avg 20%             —  not counted yet: no other model in the …
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">SWE-bench Multilingual (maker)</a>       62.8%  ▁··▂▂▃●█▃▂▁▁ beats 24/69   hard · avg 18%             —  not counted yet: no other model in the …
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">SWE-bench Pro (split unspecified)…</a>   44.3%  ▁·▁▁▁▁▁●█▁▁▁ beats 22/66   very hard · avg 4.0%       —  not counted yet: no other model in the …
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">Terminal-Bench 2.0 (maker)</a>           36.2%  ▁▁▃▃●█▅▆▄▁▂▂ beats 10/40   very hard · avg 11%        —  not counted yet: no other model in the …
@@ -40,16 +40,16 @@ Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](mi
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">HumanEval (Vector Institute, Insp…</a>   91.5%  ▄·▄·█·●·█·▄▄ beats 5/9     easy · avg 78%          9.0%  sharp · maxed out
-<a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">SWE-bench Verified (maker)</a>           70.6%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 89/149  hard · avg 20%             —  not counted yet: no other model in the …
+<a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">SWE-bench Verified (maker)</a>           70.6%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 89/150  hard · avg 20%             —  not counted yet: no other model in the …
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">SWE-bench Multilingual (maker)</a>       62.8%  ▁··▂▂▃●█▃▂▁▁ beats 24/69   hard · avg 18%             —  not counted yet: no other model in the …
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">SWE-bench Pro (split unspecified)…</a>   44.3%  ▁·▁▁▁▁▁●█▁▁▁ beats 22/66   very hard · avg 4.0%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>math · #75 of 460 · 16% of its score</summary>
+<details><summary>math · #74 of 460 · 16% of its score</summary>
 
-Beats [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md) here, though they rank higher overall.
+Beats [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Gemini 3 Flash (Preview)](gemini-3-flash-preview.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why

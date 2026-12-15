@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▁▁▁●▆█▇▆▅▃▁▁   #455 of 485*     18%      2
 chat &amp; writing  ▁▁▁●▆▄▆█▇▇█▄   #393 of 411*    4.8%      1
-math            ▁●▃▇▇▅█▄▂▁▁▁   #432 of 460*     18%      2
+math            ▁▁●▆▇▅█▅▂▁▁▁   #431 of 460*     18%      2
 </pre>
 
 <details><summary>coding · #455 of 485 · 18% of its score</summary>
@@ -28,7 +28,7 @@ Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B
 <pre>
 test               result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">HumanEval (maker)</a>   30.2%  ●·▄█·▄·▄···█ beats 0/7    easy · avg 79%       12%  sharp
-<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">MBPP (maker)</a>        15.4%  ●···▄·▄▄█··█ beats 0/7    medium · avg 62%    6.0%  typical
+<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">MBPP (maker)</a>        15.4%  ●···▄·▄▄█··█ beats 0/7    medium · avg 62%    6.1%  typical
 </pre>
 
 </details>
@@ -44,7 +44,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #432 of 460 · 18% of its score</summary>
+<details><summary>math · #431 of 460 · 18% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md), [Mistral 7B Instruct v0.3](mistral-7b-instruct-v0-3.md), [Llama-3-Instruct-8B-SimPO-v0.2](llama-3-instruct-8b-simpo-v0-2.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 

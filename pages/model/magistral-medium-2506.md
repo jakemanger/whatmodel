@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄●▇▅▅▃▄▂▁▁   #263 of 372*    3.2%      1
 coding          ▃●······▃·▃▃       #4 of 7*    7.5%      1
 chat &amp; writing  ▁▁▁▃▅▄▇●▇▇█▃   #274 of 483*     14%      1
-math            ▁▂▃▇●▆▇▄▁▁▁▁   #268 of 560*     48%      2
+math            ▁▂▃▇█●█▅▂▁▁▁   #267 of 560*     48%      2
 </pre>
 
 <details><summary>agent tasks · #263 of 372 · 3.2% of its score</summary>
@@ -53,7 +53,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #268 of 560 · 48% of its score</summary>
+<details><summary>math · #267 of 560 · 48% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall. Trails [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Olmo 3 7B Instruct](olmo-3-7b-instruct.md) here, though they rank lower overall.
 

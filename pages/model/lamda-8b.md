@@ -6,7 +6,7 @@
 
 Google · released 2022-01 · 8B params · proprietary
 
-**score 12.2** ±1.5 · comparison only: no current run option verified · from 9 benchmark results across 1 source · † no independently run results verified
+**score 12.1** ±1.5 · comparison only: no current run option verified · from 9 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁●▃▇█▆▇▄▁▁▁▁   #549 of 560*    5.9%      1
+math  ▁●▃▇█▆█▅▂▁▁▁   #549 of 560*    5.9%      1
 </pre>
 
 <details><summary>math · #549 of 560 · 5.9% of its score</summary>
@@ -54,7 +54,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="paper-2201.11903v6"></a><a href="https://arxiv.org/html/2201.11903v6">Chain-of-Thought Prompting Elicits Reas…</a>        9   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 12.2
+weighted average                                   = 12.1
 </pre>
 
 <sub>Licences: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models ([CC BY 4.0](../../licenses/paper-2201.11903v6-CC-BY-4-0.txt))</sub>

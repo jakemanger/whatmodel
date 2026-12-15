@@ -27,7 +27,7 @@ Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Magistral Smal
 
 <pre>
 test                             result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/pdf/2504.00698v2">SWE-bench Verified (maker)</a>         3.6%  ●···▃·▃·▃█·▃ beats 0/7     hard · avg 19%       10%  sharp
+<a href="https://arxiv.org/pdf/2504.00698v2">SWE-bench Verified (maker)</a>         3.6%  ●···▃·▃·▃█·▃ beats 0/7     hard · avg 18%       10%  sharp
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>   32.1%  ▁▁▁▂█●▅▅▆▂▂▂ beats 35/77   hard · avg 32%      5.9%  typical
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                           51.7%  ▁▁▁▁▁▃●█▅▄▁▁ beats 42/114  medium · avg 52%    3.7%  blunt · at its level
 </pre>
@@ -41,7 +41,7 @@ Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thin
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/pdf/2504.00698v2">MBPP+ (maker)</a>                        72.0%  ●█·██···████ beats 0/7    easy · avg 79%           10%  at its level
-<a href="https://arxiv.org/pdf/2504.00698v2">SWE-bench Verified (maker)</a>            3.6%  ●···▃·▃·▃█·▃ beats 0/7    hard · avg 19%           10%  sharp
+<a href="https://arxiv.org/pdf/2504.00698v2">SWE-bench Verified (maker)</a>            3.6%  ●···▃·▃·▃█·▃ beats 0/7    hard · avg 18%           10%  sharp
 <a href="https://arxiv.org/pdf/2504.00698v2">LiveCodeBench v5 (Oct 2024–Feb 20…</a>    9.0%  ●▄·▄·····█▄█ beats 0/7    hard · avg 19%          6.6%  typical
 <a href="https://arxiv.org/pdf/2504.00698v2">BIRD-SQL (dev) (maker)</a>               42.2%  ●··▄·▄·█··▄█ beats 0/7    medium · avg 48%        5.5%  at its level
 <a href="https://arxiv.org/pdf/2504.00698v2">Aider polyglot (225 exercises, tw…</a>    2.7%  █●··█·█····▄ beats 2/7    very hard · avg 6.3%    3.3%  sharp · too hard for it · noisy
@@ -68,7 +68,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/pdf/2504.00698v2">RepoQA (32K, threshold 0.8) (make…</a>   69.6%  ●▄▄··▄▄··▄·█ beats 0/7     easy · avg 81%          14%  at its level
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   50.4%  ▂▄▂▃●▄▃▆▃▅▂▂ beats 30/81   medium · avg 57%       7.9%  blunt · at its level
 <a href="https://arxiv.org/pdf/2504.00698v2">BigCodeBench (Instruct) (maker)</a>      30.9%  ▄··●▄···▄▄█▄ beats 1/7     medium · avg 36%       6.4%  at its level
-<a href="https://arxiv.org/pdf/2504.00698v2">MMLU-Pro (maker)</a>                     42.4%  ▁▁·▁▁▁●▂▄▅█▁ beats 34/202  medium · avg 55%       6.2%  at its level · small run
+<a href="https://arxiv.org/pdf/2504.00698v2">MMLU-Pro (maker)</a>                     42.4%  ▁▁·▁▁▁●▂▄▅█▁ beats 34/203  medium · avg 55%       6.2%  at its level · small run
 <a href="https://arxiv.org/pdf/2504.00698v2">GPQA Diamond (simple-evals) (make…</a>   26.3%  ●·····▄█▂▂▃▃ beats 0/22    very hard · avg 36%    5.2%  sharp · too hard for it · small run
 <a href="https://arxiv.org/pdf/2504.00698v2">MMLU (simple-evals, zero-shot CoT…</a>   65.2%  ●···▂▁▅█▂▂▃▁ beats 0/22    easy · avg 77%         3.1%  at its level · small run
 <a href="https://arxiv.org/pdf/2504.00698v2">InFoBench (maker)</a>                    85.6%  ●··········█ beats 0/1                               —  not counted yet: no other model in the …

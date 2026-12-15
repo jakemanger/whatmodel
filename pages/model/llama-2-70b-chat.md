@@ -6,7 +6,7 @@
 
 Meta · released 2023-07 · 68.98B params · llama2
 
-**score 40.2** ±0.7 · #583 of 761 · from 31 benchmark results across 19 sources
+**score 40.2** ±0.7 · #582 of 761 · from 31 benchmark results across 19 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▁▁▁●▆█▇▆▅▃▁▁   #446 of 485*    3.4%      1
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄    #351 of 411     35%      7
-math            ▁▂●▇▇▅█▄▂▁▁▁    #427 of 460     14%      4
+math            ▁▁●▆▇▅█▅▂▁▁▁    #427 of 460     14%      4
 </pre>
 
 <details><summary>coding · #446 of 485 · 3.4% of its score</summary>
@@ -69,7 +69,7 @@ test                      result  vs the others in its run  difficulty          
 test                                          result  vs the others in its run    difficulty           counts  why
 <a href="https://arxiv.org/html/2311.10702v2">BIG-Bench Hard</a>                                 49.0%  ▁·····▂●▂▅·▁ beats 10/25    easy · avg 75%          12%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2311.10702v2">MMLU</a>                                           60.9%  ▁▁▃▃▄█▄●█··▁ beats 18/25    medium · avg 74%       6.2%  at its level · several runs
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  20.6596 WB-Score  ▁·▁▁·●█▄▇▆▅▆ beats 3/52     avg 43.995 WB-Score    5.4%  sharp
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  20.6596 WB-Score  ▁·▁▁·●█▄▇▆▅▆ beats 3/52     avg 43.991 WB-Score    5.4%  sharp
 <a href="https://aclanthology.org/2023.emnlp-industry.17.pdf">F2WTQ free-form table QA, 2-shot …</a>             37.6%  ▄···█·▄●··▄▄ beats 5/7      medium · avg 57%       4.6%  at its level
 <a href="https://arxiv.org/html/2311.11045v2">ARC Challenge</a>                                  67.7%  ▄▁▂▂▄▇█▅●▃▁▁ beats 115/145  easy · avg 83%         3.2%  sharp · at its level
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>             32.6%  ●▄▂▃█▄▃▆▃▅▂▂ beats 3/81     medium · avg 57%       2.5%  blunt · at its level
@@ -78,7 +78,7 @@ test                                          result  vs the others in its run  
 <a href="https://arxiv.org/html/2312.06281v2">EQ-Bench v1 (60 questions, paper …</a>             51.6%  ▂··▄·▂▆▄▂●·▂ beats 12/14    medium · avg 54%       2.2%  at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                                   26.3%  ▁●▁▁▂▃▅▄▅██▃ beats 7/237    hard · avg 40%         1.9%  sharp · too hard for it
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>             65.7%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 118/276  medium · avg 73%       1.2%  at its level · noisy
-<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>             57.5%  ▁▁▁▁▁▁▁●▄█▄▃ beats 29/146   easy · avg 82%         0.9%  at its level · noisy
+<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>             57.5%  ▁▁▁▁▁▁▁●▄█▄▃ beats 29/146   easy · avg 82%         0.8%  at its level · noisy
 <a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>             44.4%  ▂··▁▃▂●▂█▅▁▂ beats 8/25     medium · avg 59%       0.8%  blunt · at its level
 <a href="https://arxiv.org/html/2311.11045v2">ARC Easy</a>                                       82.2%  ▁▃▄█▆●▁·▁▁·▁ beats 94/101   easy · avg 86%         0.7%  blunt · at its level
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>             94.1%  ▁▁▂▃▄●█▆▃▂▂▁ beats 51/140   very easy · avg 94%    0.5%  blunt · noisy

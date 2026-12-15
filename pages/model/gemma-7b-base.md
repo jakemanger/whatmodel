@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  ▁▁▁●▆█▇▆▅▃▁▁   #440 of 485     70%      7
-math    ▁▂▃▇●▅█▄▂▁▁▁   #251 of 460    5.5%      2
+math    ▁▁▃▆▇●█▅▂▁▁▁   #252 of 460    5.5%      2
 </pre>
 
 <details><summary>coding · #440 of 485 · 70% of its score</summary>
@@ -37,7 +37,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #251 of 460 · 5.5% of its score</summary>
+<details><summary>math · #252 of 460 · 5.5% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall.
 

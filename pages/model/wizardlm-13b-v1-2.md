@@ -6,7 +6,7 @@
 
 Microsoft · released 2023-07 · 13B params · llama2
 
-**score 37.7** ±1.1 · #623 of 761 · from 14 benchmark results across 5 sources
+**score 37.7** ±1.1 · #624 of 761 · from 14 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▁▁▁▃●█▇▆▅▃▁▁    #388 of 485    5.7%      4
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄    #360 of 411     50%      4
-math            ▁▂●▇▇▅█▄▂▁▁▁   #417 of 460*     11%      1
+math            ▁▁●▆▇▅█▅▂▁▁▁   #416 of 460*     11%      1
 </pre>
 
 <details><summary>coding · #388 of 485 · 5.7% of its score</summary>
@@ -27,9 +27,9 @@ Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thin
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>    4.6%  ▃··●▂▂▃▂█▃▄▂ beats 5/47   medium · avg 53%    2.2%  sharp · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>    4.6%  ▃··●▂▂▃▂█▃▄▂ beats 5/47   medium · avg 53%    2.1%  sharp · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   22.9%  ▁▁▁▁▁▁▂▂●█▅▄ beats 15/47  hard · avg 32%      2.0%  typical
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    0.1%  ●▂▁▁▂▂▂▃▅▅▅▇ beats 0/47   hard · avg 35%      1.4%  sharp · too hard for it · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    0.1%  ●▂▁▁▂▂▂▃▅▅▅▇ beats 0/47   hard · avg 34%      1.4%  sharp · too hard for it · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   65.1%  ▁▁▁······▁●█ beats 12/47  easy · avg 67%      0.1%  blunt · at its level · noisy
 </pre>
 
@@ -49,7 +49,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #417 of 460 · 11% of its score</summary>
+<details><summary>math · #416 of 460 · 11% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 

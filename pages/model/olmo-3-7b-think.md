@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others         rank  counts  tests
 coding          ▁▁▁▃▆█●▆▅▃▁▁   #255 of 485    9.4%      4
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #210 of 411    4.7%      2
-math            ▁▂▃▇▇▅●▄▂▁▁▁   #177 of 460     28%      4
+math            ▁▁▃▆▇▅●▅▂▁▁▁   #178 of 460     28%      4
 </pre>
 
 <details><summary>coding · #255 of 485 · 9.4% of its score</summary>
@@ -47,7 +47,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #177 of 460 · 28% of its score</summary>
+<details><summary>math · #178 of 460 · 28% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md) here, though they rank higher overall.
 

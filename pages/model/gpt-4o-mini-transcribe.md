@@ -6,7 +6,7 @@
 
 OpenAI · released 2025-03 · proprietary
 
-**score 54.8** ±1.8 · #71 of 170 · from 16 benchmark results across 4 sources
+**score 54.8** ±1.8 · #72 of 171 · from 16 benchmark results across 4 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 task                    vs the others       rank  counts  tests
-long-form transcripti…  █·····●···██    #3 of 4*    7.0%      1
+long-form transcripti…  █·····●···██    #3 of 4*    6.9%      1
 multilingual transcri…  ▂··●▂▆█▆▄▂▂▁   #34 of 38     18%      3
 </pre>
 
-<details><summary>long-form transcription · #3 of 4 · 7.0% of its score</summary>
+<details><summary>long-form transcription · #3 of 4 · 6.9% of its score</summary>
 
 Beats [Kyutai STT 2.6B (en)](kyutai-stt-2-6b-en.md) here, though they rank higher overall. Trails [Voxtral Mini 4B Realtime (2602)](voxtral-mini-4b-realtime.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2602.11298v1">Voxtral report · English long-for…</a>    8.0%  ●··█·······▄ beats 0/3    avg 11%       7.0%  typical
+<a href="https://arxiv.org/html/2602.11298v1">Voxtral report · English long-for…</a>    8.0%  ●··█·······▄ beats 0/3    avg 11%       6.9%  typical
 </pre>
 
 </details>
@@ -37,9 +37,9 @@ Trails [Omnilingual ASR CTC 1B v2](omniasr-ctc-1b-v2.md), [Omnilingual ASR LLM 3
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2602.11298v1">Voxtral report · Common Voice 12-…</a>   12.8%  █··●·······█ beats 1/2    avg 17%       7.0%  small run
-<a href="https://arxiv.org/html/2602.11298v1">Voxtral report · FLEURS 13-langua…</a>    8.0%  █·●········█ beats 1/2    avg 11%       6.5%  small run
-<a href="https://arxiv.org/html/2609.32082v1">mu-bench voice-agent caller utter…</a>   27.2%  ●·····▄····▄ beats 1/3    avg 38%       4.7%  typical
+<a href="https://arxiv.org/html/2602.11298v1">Voxtral report · Common Voice 12-…</a>   12.8%  █··●·······█ beats 1/2    avg 17%       6.9%  small run
+<a href="https://arxiv.org/html/2602.11298v1">Voxtral report · FLEURS 13-langua…</a>    8.0%  █·●········█ beats 1/2    avg 11%       6.4%  small run
+<a href="https://arxiv.org/html/2609.32082v1">mu-bench voice-agent caller utter…</a>   27.2%  ●·····▄····▄ beats 1/3    avg 38%       4.6%  typical
 </pre>
 
 </details>
@@ -48,18 +48,18 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run   difficulty  counts  why
-<a href="https://arxiv.org/html/2507.13264v1">SPGISpeech test WER</a>                   4.5%  ▃···●▃·▅█·██ beats 1/13    avg 5.0%      9.4%  sharp
+<a href="https://arxiv.org/html/2507.13264v1">SPGISpeech test WER</a>                   4.5%  ▃···●▃·▅█·██ beats 1/13    avg 5.0%      9.3%  sharp
 <a href="https://arxiv.org/html/2507.13264v1">SwitchBoard WER</a>                      17.3%  ●······▄···█ beats 0/3     avg 21%       8.5%  typical
-<a href="https://arxiv.org/html/2507.13264v1">CHiME-4 WER</a>                          11.3%  ●··█·█·····█ beats 0/3     avg 17%       8.0%  typical
-<a href="https://arxiv.org/html/2507.13264v1">Earnings-21 10-minute long-form W…</a>   10.1%  ●···█·····██ beats 0/3     avg 16%       7.5%  typical
+<a href="https://arxiv.org/html/2507.13264v1">CHiME-4 WER</a>                          11.3%  ●··█·█·····█ beats 0/3     avg 17%       7.9%  typical
+<a href="https://arxiv.org/html/2507.13264v1">Earnings-21 10-minute long-form W…</a>   10.1%  ●···█·····██ beats 0/3     avg 16%       7.4%  typical
 <a href="https://arxiv.org/html/2602.11298v1">Voxtral report · English short-fo…</a>    7.9%  █··█·●·····█ beats 2/3     avg 11%       7.3%  typical
 <a href="https://arxiv.org/html/2507.13264v1">Earnings-22 10-minute long-form W…</a>   12.3%  █····█·●···█ beats 2/3     avg 20%       7.2%  typical
-<a href="https://arxiv.org/html/2507.13264v1">GigaSpeech test WER</a>                  14.8%  ▁····●·▁█▅▂▁ beats 1/18    avg 18%       7.0%  typical
-<a href="https://arxiv.org/html/2507.13264v1">LibriSpeech test-other WER</a>            4.7%  ▁···▁▁▁▆●█▆▁ beats 29/57   avg 5.7%      6.2%  typical
-<a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   22.2%  ▂▂···▃▂▅█●▃▃ beats 13/18   avg 31%       5.4%  blunt
+<a href="https://arxiv.org/html/2507.13264v1">GigaSpeech test WER</a>                  14.8%  ▁····●·▁█▅▂▁ beats 1/18    avg 18%       6.9%  typical
+<a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   22.2%  ▁▁···▂▁▃█●▃▂ beats 15/21   avg 31%       6.2%  blunt
+<a href="https://arxiv.org/html/2507.13264v1">LibriSpeech test-other WER</a>            4.7%  ▁···▁▁▁▆●█▆▂ beats 29/59   avg 5.7%      6.1%  typical
 <a href="https://arxiv.org/html/2507.13264v1">VoxPopuli English test WER</a>            7.3%  ▅▂●█▅▃·····▂ beats 4/17    avg 10%       3.7%  typical
-<a href="https://arxiv.org/html/2507.13264v1">LibriSpeech test-clean WER</a>            1.9%  ▁·▁·▁▁▁▂▅●▇▃ beats 62/103  avg 2.2%      1.9%  blunt
-<a href="https://arxiv.org/html/2507.13264v1">FLEURS English test WER</a>               3.2%  ▁··▁▁▁▁▂▃█●▁ beats 63/66   avg 4.7%      1.6%  blunt
+<a href="https://arxiv.org/html/2507.13264v1">LibriSpeech test-clean WER</a>            1.9%  ▁·▁·▁▁▁▂▅●█▃ beats 62/105  avg 2.2%      1.8%  blunt
+<a href="https://arxiv.org/html/2507.13264v1">FLEURS English test WER</a>               3.2%  ▁··▁▁▁▁▂▄█●▁ beats 65/69   avg 4.7%      1.6%  blunt
 </pre>
 
 </details>
@@ -70,9 +70,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="report-2507.13264v1"></a><a href="https://arxiv.org/html/2507.13264v1">Mistral AI</a>                                     10   61% ▇▇▇▇▇▇▇
+<a name="report-2507.13264v1"></a><a href="https://arxiv.org/html/2507.13264v1">Mistral AI</a>                                     10   60% ▇▇▇▇▇▇▇
 <a name="speech-voxtral-realtime-report"></a><a href="https://arxiv.org/html/2602.11298v1">Voxtral Realtime</a>                                4   28% ▇▇▇
-<a name="speech-stt-danish-asr-ryeai-mit"></a><a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish Speech-to-Text Leaderboard</a>               1    5% ▇
+<a name="speech-stt-danish-asr-ryeai-mit"></a><a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish Speech-to-Text Leaderboard</a>               1    6% ▇
 <a name="speech-stt-mu-bench-ccby"></a><a href="https://arxiv.org/html/2609.32082v1">mu-bench: A Multilingual Utterance Tran…</a>        1    5% ▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 54.8

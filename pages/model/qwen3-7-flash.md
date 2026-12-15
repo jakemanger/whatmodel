@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▂▃▇▇▅●▄▂▁▁▁   #165 of 460*     66%      2
+math  ▁▁▃▆▇▅●▅▂▁▁▁   #164 of 460*     64%      2
 </pre>
 
-<details><summary>math · #165 of 460 · 66% of its score</summary>
+<details><summary>math · #164 of 460 · 64% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3 32B Think](olmo-3-32b-think.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   19.3%  ▁··▁▁●▄▄█▅▄▃ beats 13/102   very hard · avg 1.4%     58%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    86.7%  ▃▃▄▃▃▃▆▆●▄▃█ beats 132/224  very hard · avg 7.7%    8.5%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   19.3%  ▁··▁▁●▄▄█▅▄▃ beats 13/103   very hard · avg 1.4%     56%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    86.7%  ▃▃▄▃▃▃▆▆●▄▃█ beats 132/224  very hard · avg 7.7%    8.9%  sharp · noisy
 </pre>
 
 </details>
@@ -35,9 +35,9 @@ test                       result  vs the others in its run    difficulty       
 
 <pre>
 test                          result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   82.3%  ▁▁▁▁▂▃▅▄▅●█▃ beats 135/237  hard · avg 40%           19%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          23.0%  █▁▁▁▂▂●▂▆▂▁▁ beats 99/173   very hard · avg 5.6%    9.1%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   15.0%  ▇·▂●▇▆█▄▃▁▁▁ beats 22/96    very hard · avg 9.4%    5.5%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   82.3%  ▁▁▁▁▂▃▅▄▅●█▃ beats 135/237  hard · avg 40%           20%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          23.0%  █▁▁▁▂▂●▃▄▂▁▁ beats 99/174   very hard · avg 5.7%    9.5%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   15.0%  ▇·▂●█▇▆▄▁▁▁▁ beats 22/97    very hard · avg 9.3%    5.9%  sharp · too hard for it · noisy
 </pre>
 
 </details>

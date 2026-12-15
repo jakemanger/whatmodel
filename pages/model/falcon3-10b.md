@@ -39,7 +39,7 @@ Beats [LFM2.5 2.6B](lfm2-5-2-6b.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-V
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   18.0%  ▃··▁▂●▃▂█▃▄▂ beats 12/47  medium · avg 53%     17%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   12.0%  █▂▁▁▂▂●▃▅▅▅▇ beats 18/47  hard · avg 35%       15%  sharp · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   12.0%  █▂▁▁▂▂●▃▅▅▅▇ beats 18/47  hard · avg 34%       15%  sharp · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   22.3%  ▁▁▁▁▁▁▂▂●█▅▄ beats 14/47  hard · avg 32%       13%  typical
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   44.7%  ▁▁▁······●▃█ beats 4/47   easy · avg 67%      0.5%  blunt · at its level · noisy
 </pre>

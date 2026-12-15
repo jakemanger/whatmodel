@@ -6,7 +6,7 @@
 
 AssemblyAI · released 2026-07 · proprietary
 
-**score 66.9** ±2.5 · #9 of 170 · from 5 benchmark results across 3 sources
+**score 66.9** ±2.5 · #9 of 171 · from 5 benchmark results across 3 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -36,7 +36,7 @@ test                                result  vs the others in its run  difficulty
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://github.com/pipecat-ai/stt-benchmark/blob/94f567299a21f8d617039bc69f137a131f5dedd5/README.md">Pipecat STT Benchmark · pooled se…</a>    0.9%  ▃·▃▅·▅▅·▃▅●█ beats 13/16  avg 4.5%       53%  typical
 <a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_librispeech.json">verli STT benchmark · LibriSpeech…</a>    1.6%  ▃·····▃▅█▃▅● beats 10/11  avg 3.3%       13%  typical
-<a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_spgispeech.json">verli STT benchmark · SPGISpeech …</a>    1.9%  ▂·····▄▂█▂▂● beats 11/11  avg 4.5%      6.0%  typical
+<a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_spgispeech.json">verli STT benchmark · SPGISpeech …</a>    1.9%  ▂·····▄▂█▂▂● beats 11/11  avg 4.4%      5.9%  blunt
 <a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_earnings22.json">verli STT benchmark · Earnings-22…</a>   10.4%  ▃·▃▅··▃▃▅▅●▃ beats 10/13  avg 15%       5.5%  blunt
 </pre>
 

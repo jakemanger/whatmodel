@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄██●▆▄▄▂▁▁    #149 of 331     21%      5
 coding          ▁▁▁▃▆█▇●▅▃▁▁    #175 of 485     32%      5
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #188 of 411*    0.3%      1
-math            ▁▂▃▇▇▅●▄▂▁▁▁    #169 of 460     31%      4
+math            ▁▁▃▆▇▅●▅▂▁▁▁    #169 of 460     31%      4
 web search      ▅·▅▅█·▃●▃·▅▃      #5 of 15*    4.3%      1
 </pre>
 
@@ -97,7 +97,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LongBench v2 (maker)</a>                 43.7%  ▃······▅▅▃·● beats 7/8    very hard · avg 33%    5.1%  at its level
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">MMLU-Pro (maker)</a>                     70.8%  ▂··▂█·▂●···▂ beats 7/8    medium · avg 60%       4.3%  typical
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SuperGPQA (maker)</a>                    40.8%  ▃·▃·▃▅●····▃ beats 7/8    hard · avg 33%         3.8%  at its level
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">MMLU-Redux (maker)</a>                   84.7%  ▂···█··▂●··▂ beats 7/8    easy · avg 77%         3.3%  typical
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">MMLU-Redux (maker)</a>                   84.7%  ▂···█··▂●··▂ beats 7/8    easy · avg 77%         3.4%  typical
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">IFBench (aggregation unspecified)…</a>   66.3%  ▅····▃▃·█·●▃ beats 7/8    medium · avg 45%       2.2%  at its level
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">Multi-IF (aggregation unspecified…</a>   71.8%  ▄▄···▄·▄·▄●█ beats 5/8    medium · avg 61%       1.4%  typical
 </pre>

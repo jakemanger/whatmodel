@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁▁●██▅▆▄▄▂▁▁   #308 of 331*    0.9%      1
 coding          ▁▁▁▃●█▇▆▅▃▁▁   #368 of 485*     11%      1
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #289 of 411*    2.8%      1
-math            ▁▂▃●▇▅█▄▂▁▁▁    #385 of 460     28%      5
+math            ▁▁▃●▇▅█▅▂▁▁▁    #385 of 460     28%      5
 </pre>
 
 <details><summary>agent tasks · #308 of 331 · 0.9% of its score</summary>

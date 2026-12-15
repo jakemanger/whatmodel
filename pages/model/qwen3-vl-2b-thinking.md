@@ -19,7 +19,7 @@ task                vs the others          rank  counts  tests
 agent tasks         ▁▁▄●█▅▆▄▄▂▁▁   #257 of 331*    2.1%      1
 coding              ▁▁▁▃●█▇▆▅▃▁▁   #405 of 485*    3.4%      1
 chat &amp; writing      ▁▁▁▄▆▄●█▇▇█▄   #268 of 411*    3.4%      1
-math                ▁▂▃▇●▅█▄▂▁▁▁   #248 of 460*     11%      2
+math                ▁▁▃▆▇●█▅▂▁▁▁   #248 of 460*     11%      2
 vision &amp; documents  ▁▁▂▃●▃▄▂▅▇█▄    #131 of 158     51%     14
 </pre>
 
@@ -80,7 +80,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MathVista (testmini) (maker)</a>         73.6%  ▃··▃▅·▃●▅▅▅█ beats 6/16   medium · avg 70%       5.8%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MMStar (maker)</a>                       68.1%  ▂··▄▂▂·●█▂▄▆ beats 5/16   medium · avg 65%       5.1%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MMMU Pro (maker)</a>                     42.5%  ▃·█·●▃▃▃▅▅▃█ beats 4/16   medium · avg 47%       3.9%  at its level
-<a href="https://arxiv.org/html/2606.01348v3">ChartArena chart parsing (English…</a>   26.5%  ▁·▁·▃●▁▇▃█·▄ beats 4/22   hard · avg 27%         2.1%  blunt · at its level
+<a href="https://arxiv.org/html/2606.01348v3">ChartArena chart parsing (English…</a>   26.5%  ▁·▁·▃●▁▇▃█·▄ beats 4/22   hard · avg 27%         2.2%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">HallusionBench (maker)</a>               54.9%  ▃·▃·▅▃●▅▃▅█▅ beats 5/16   medium · avg 55%       2.0%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">ChartQA (maker)</a>                      86.6%  ▂··▂·▂▃·●▂▆█ beats 5/17   easy · avg 85%         1.8%  blunt
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">DocVQA (maker)</a>                       92.9%  ▃··●▃▅▃█▃█▅▅ beats 1/17   very easy · avg 94%    1.7%  blunt · maxed out
@@ -98,7 +98,7 @@ test                                result  vs the others in its run  difficulty
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/pdf/2511.21631v2#page=24">MMLU-Pro (maker)</a>                     62.3%  ▄·▄·●▄▄▄█▄██ beats 2/12   medium · avg 64%    8.0%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=24">GPQA (subset unspecified) (maker)</a>    49.5%  ▂····▂·●▂█▆█ beats 2/14   hard · avg 50%      7.0%  sharp · at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=24">MMLU-Redux (maker)</a>                   76.9%  ▃··●·▃·█▃▅▃▅ beats 1/11   easy · avg 80%      6.6%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=24">MMLU-Redux (maker)</a>                   76.9%  ▃··●·▃·█▃▅▃▅ beats 1/11   easy · avg 80%      6.7%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=24">SuperGPQA (maker)</a>                    34.6%  ▄··●·▄▄▄█▄██ beats 1/11   medium · avg 38%    3.5%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">AndroidWorld (maker)</a>                 46.1%  ▃··▃●▃▃▃▃▃·█ beats 2/11   medium · avg 44%    2.8%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">Video-MME (without subtitles) (ma…</a>   62.1%  ▃··●··▅█▃▃▅▃ beats 2/13   medium · avg 67%    2.8%  blunt · at its level

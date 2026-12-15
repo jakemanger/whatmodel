@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄●█▅▆▄▄▂▁▁   #262 of 331*    1.8%      1
 coding          █··········●        #2 of 4     24%      7
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄    #262 of 411    5.9%      3
-math            ▁▂▃●▇▅█▄▂▁▁▁    #351 of 460     29%      8
+math            ▁▁▃●▇▅█▅▂▁▁▁    #351 of 460     29%      8
 </pre>
 
 <details><summary>agent tasks · #262 of 331 · 1.8% of its score</summary>
@@ -89,11 +89,11 @@ test                               result  vs the others in its run   difficulty
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">GPQA (subset unspecified) (maker)</a>   29.9%  ▂▁▂▂●▃▆▃▅█▃▃ beats 21/108  hard · avg 38%          7.1%  sharp · too hard for it
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MMLU (maker)</a>                        59.4%  ▁▁▁▁▁▂▂▅●▇▆▄ beats 83/224  easy · avg 76%          6.3%  at its level
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">MMLU-Pro</a>                            33.5%  █···█·█●·███ beats 3/6     medium · avg 48%        5.8%  several runs
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                        24.0%  ●▁▁▁▂▃▅▄▅██▃ beats 1/237   hard · avg 40%          4.9%  sharp · too hard for it · several runs
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                        24.0%  ●▁▁▁▂▃▅▄▅██▃ beats 1/237   hard · avg 40%          5.0%  sharp · too hard for it · several runs
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">INCLUDE (maker)</a>                     42.1%  ▂····●▂▅▄▄█▄ beats 3/37    medium · avg 52%        2.8%  typical
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MMMLU (maker)</a>                       45.0%  ▂▁▁▂●▂▃▅▅█▇▂ beats 8/48    medium · avg 57%        2.3%  at its level
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">IFBench (aggregation unspecified)</a>   21.0%  ▄·●·█······█ beats 2/6     medium · avg 43%        2.0%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                0.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 17/173  very hard · avg 5.6%    0.1%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                0.0%  ●▁▁▁▂▂▄▃▄▂▁▁ beats 17/174  very hard · avg 5.7%    0.1%  sharp · too hard for it · noisy
 </pre>
 
 </details>

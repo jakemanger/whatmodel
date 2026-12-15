@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 chat &amp; writing      ▁▁▁▃▅▄●█▇▇█▃   #334 of 483*     29%      1
-math                ▁▂▃●█▆▇▄▁▁▁▁   #381 of 560*    7.0%      1
+math                ▁▂▃▇●▆█▅▂▁▁▁   #379 of 560*    7.0%      1
 vision &amp; documents  ▁▁▂▃●▃▅▃▆▇█▄   #159 of 194*     21%      1
 </pre>
 
@@ -32,7 +32,7 @@ test            result  vs the others in its run   difficulty  counts  why
 
 </details>
 
-<details><summary>math · #381 of 560 · 7.0% of its score</summary>
+<details><summary>math · #379 of 560 · 7.0% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Llama 3.1 70B Instruct](llama-3-1-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 
@@ -59,7 +59,7 @@ test                             result  vs the others in its run   difficulty  
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         33.0%  ▁▁▁▁●▃▅▄▅██▃ beats 22/237   hard · avg 40%       34%  sharp
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   75.4%  ▃▁▁▁▁▁▁▁▂█●▁ beats 228/276  medium · avg 73%    8.1%  at its level · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   75.4%  ▃▁▁▁▁▁▁▁▂█●▁ beats 228/276  medium · avg 73%    8.0%  at its level · noisy
 </pre>
 
 </details>

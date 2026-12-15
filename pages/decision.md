@@ -4,7 +4,7 @@
 
 [llm](../README.md) · [image](image.md) · [video](video.md) · [tts](tts.md) · [stt](stt.md) · **decision**
 
-updated 2026-12-14 22:17 UTC · 543 models · scores combine 238 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/decision)
+updated 2026-12-15 22:20 UTC · 546 models · scores combine 238 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/decision)
 
 Run `curl "whatmodel.sh/decision?mac=$(sysctl -n hw.memsize)"` to see what your Mac can run, or `curl whatmodel.sh/decision` for this list in your terminal.
 
@@ -626,15 +626,18 @@ curl.exe "whatmodel.sh/decision?ram=$((gcim Win32_ComputerSystem).TotalPhysicalM
 538  <a href="model/decisionbench-alibaba-nlp-gte-reranker-modernbert-base-f7481e60.md">gte-reranker-modernbert-b…</a>                 5±2†  model files                 <a href="https://huggingface.co/Alibaba-NLP/gte-reranker-modernbert-base/tree/f7481e6055501a30fb19d090657df9ec1f79ab2c">huggingface.co ↗</a>
 539  <a href="model/decisionbench-altslate-certo-decision-model-7628c0da.md">certo-decision-model (Dec…</a>                 5±2†  model files                 <a href="https://huggingface.co/altslate/certo-decision-model/tree/7628c0da918c5fce96a6629c548630ac6bed8c58">huggingface.co ↗</a>
   —  <a href="model/gavel-1-nano.md">Gavel-1 Nano</a>                no reviewed results  local               ~4.4GB  <a href="model/gavel-1-nano.md#run-it-on-your-own-machine">how to run ›</a>
+  —  <a href="model/gemini-decision-1.md">Gemini Decision 1</a>           no reviewed results  api $0.10/M input…          <a href="https://aistudio.google.com/docs/models/gemini-decision-1">aistudio.google…</a>
+  —  <a href="model/gemini-decision-2.md">Gemini Decision 2</a>           no reviewed results  api $0.10/M input…          <a href="https://aistudio.google.com/docs/models/gemini-decision-2">aistudio.google…</a>
+  —  <a href="model/nemotron-3-5-decision-8b.md">NVIDIA Nemotron 3.5 Decis…</a>  no reviewed results  api price unknown…  ~4.2GB  <a href="https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b">nvidia.com ↗</a>
   —  <a href="model/singvl-s1-27b.md">SingVL S1 27B</a>               no reviewed results  local                ~56GB  <a href="model/singvl-s1-27b.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/subq-snap-1-3.md">SubQ Snap 1.3</a>               no reviewed results  api $0.040/M inpu…          <a href="https://subq.ai/subq-snap-1-3">subq.ai ↗</a>
   —  <a href="model/vlx-decide-1-0-27b.md">VLX-Decide 1.0 (27B, prev…</a>  no reviewed results  local                ~52GB  <a href="model/vlx-decide-1-0-27b.md#run-it-on-your-own-machine">how to run ›</a>
 </pre>
 
-\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 543 of 544 catalogue models listed here · [sources and licences](method.md#sources)
+\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 546 of 552 catalogue models listed here · [sources and licences](method.md#sources)
 
-<details><summary>Models without a score (1)</summary>
+<details><summary>Models without a score (6)</summary>
 
-No reviewed benchmark results yet: Gavel-1 Flash
+No reviewed benchmark results yet: Gavel-1 Flash · Sage-Decision-1.5-27B · Sage-Decision-1.5-9B · Sage-Decision-1.5-4B · Sage-Decision-1.5-2B · Sage-Decision-1.5-0.8B
 
 </details>

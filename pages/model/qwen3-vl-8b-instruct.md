@@ -19,7 +19,7 @@ task                vs the others          rank  counts  tests
 agent tasks         ▁▁▄█●▅▆▄▄▂▁▁   #217 of 331*    3.0%      2
 coding              ▁▁▁▃▆●▇▆▅▃▁▁   #359 of 485*    3.8%      1
 chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄   #204 of 411*    2.8%      1
-math                ▁▂▃▇▇●█▄▂▁▁▁    #214 of 460     12%      4
+math                ▁▁▃▆▇●█▅▂▁▁▁    #213 of 460     12%      4
 vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄    #115 of 158     50%     16
 </pre>
 
@@ -57,9 +57,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #214 of 460 · 12% of its score</summary>
+<details><summary>math · #213 of 460 · 12% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md) here, though they rank higher overall. Trails [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [OpenThinker3 7B](openthinker3-7b.md), [Olmo 3 7B Think](olmo-3-7b-think.md) here, though they rank lower overall.
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why

@@ -6,7 +6,7 @@
 
 StepFun · released 2026-05 · 198B params (11B active) · apache-2.0
 
-**score 64.5** ±1.0 · #159 of 761 · from 13 benchmark results across 2 sources
+**score 64.5** ±1.0 · #160 of 761 · from 13 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,14 +18,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task         vs the others            rank  counts  tests
 agent tasks                 not ranked yet       —      3
 coding                      not ranked yet       —      1
-math         ▁▂▃▇▇▅●▄▂▁▁▁      #141 of 460     94%     11
+math         ▁▁▃▆▇▅●▅▂▁▁▁      #142 of 460     94%     11
 </pre>
 
 <details><summary>agent tasks · 0.0% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/stepfun-ai/Step-3.7-Flash/blob/5f6244077ac62e04eec3f320501ff8c2b293373a/README.md">Terminal-Bench 2.1 (maker)</a>           59.5%  ▁·▁·▁▁▄▃●█▇█ beats 32/81  very hard · avg 7.9%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/stepfun-ai/Step-3.7-Flash/blob/5f6244077ac62e04eec3f320501ff8c2b293373a/README.md">Terminal-Bench 2.1 (maker)</a>           59.5%  ▁·▁·▁▁▄▃●█▇█ beats 32/82  very hard · avg 7.9%       —  not counted yet: no other model in the …
 <a href="https://huggingface.co/stepfun-ai/Step-3.7-Flash/blob/5f6244077ac62e04eec3f320501ff8c2b293373a/README.md">SWE-bench Pro (split unspecified)…</a>   56.3%  ▁·▁▁▁▁▁▄●▁▁▁ beats 38/66  very hard · avg 4.0%       —  not counted yet: no other model in the …
 <a href="https://huggingface.co/stepfun-ai/Step-3.7-Flash/blob/5f6244077ac62e04eec3f320501ff8c2b293373a/README.md">Toolathlon (Tool Decathlon) (make…</a>   49.5%  ▂▂▄▂▄▄▆▂●▆██ beats 16/27                             —  not counted yet: no other model in the …
 </pre>
@@ -41,9 +41,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #141 of 460 · 94% of its score</summary>
+<details><summary>math · #142 of 460 · 94% of its score</summary>
 
-Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md), [gpt-oss-120b](gpt-oss-120b.md) here, though they rank lower overall.
+Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Nemotron-Cascade-14B-Thinking](nemotron-cascade-14b-thinking.md), [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
@@ -53,7 +53,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0326_outputs/blob/69bc5be7b2280c8521854515a981ed074aaa7b40/data/train-00000-of-00001.parquet">MathArena ArXivMath March 2026 (3…</a>   45.0%  ●▃▅·█▃▃·▅·▃▃ beats 1/14   hard · avg 18%           10%  at its level
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0526_outputs/blob/85f1009458c2d2e1527d3e592d04cf40ee8b3a90/data/train-00000-of-00001.parquet">MathArena ArXivMath May 2026 (40 …</a>   46.7%  ▁··▁●█▅▁·▃·▃ beats 3/19   very hard · avg 11%     8.8%  sharp · at its level
 <a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0626_outputs/blob/c4fac0ea2939a252ea72e9712fa49c639becb252/data/train-00000-of-00001.parquet">MathArena BrokenArXiv June 2026 (…</a>   15.7%  ▃·●▃█▃·▂···▃ beats 5/18   very hard · avg 0.8%    3.9%  sharp · noisy
-<a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0526_outputs/blob/7ca7ebc694e921b56eb9b5968374918bf2a2b4e4/data/train-00000-of-00001.parquet">MathArena BrokenArXiv May 2026 (5…</a>    8.5%  ●·▆··▄▂····▄ beats 0/11   very hard · avg 0.8%    3.7%  sharp · noisy
+<a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0526_outputs/blob/7ca7ebc694e921b56eb9b5968374918bf2a2b4e4/data/train-00000-of-00001.parquet">MathArena BrokenArXiv May 2026 (5…</a>    8.5%  ●·▆··▄▂····▄ beats 0/11   very hard · avg 0.8%    3.6%  sharp · noisy
 <a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0426_outputs/blob/34779f2c3c287fda88ea06b4c7885a1d10ae8b36/data/train-00000-of-00001.parquet">MathArena BrokenArXiv April 2026 …</a>   18.9%  ▂▂●█▃▃▂▂▂··▂ beats 5/18   very hard · avg 1.0%    3.6%  sharp · noisy
 <a href="https://huggingface.co/datasets/MathArena/arxivlean-0626_outputs/blob/4221f7241f21cf4d39a80b934b7ea76d53ba29ed/data/train-00000-of-00001.parquet">MathArena ArXivLean June 2026 (46…</a>    0.0%  ●····▄▄███·▄ beats 0/9    very hard · avg 1.0%    2.8%  sharp · too hard for it
 <a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0326_outputs/blob/d719c23340e971fe956a2503bd157bfdcb67d146/data/train-00000-of-00001.parquet">MathArena BrokenArXiv March 2026 …</a>   10.7%  █·●█▂·▂▂···▂ beats 4/14   very hard · avg 1.2%    2.1%  sharp · noisy

@@ -18,8 +18,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task                vs the others          rank  counts  tests
 agent tasks         ▁▁▄█●▅▆▄▄▂▁▁   #209 of 331*    2.1%      1
 coding              ▁▁▁▃▆●▇▆▅▃▁▁   #336 of 485*    4.1%      1
-chat &amp; writing      ▁▁▁▄▆▄▆█●▇█▄   #187 of 411*    2.8%      1
-math                ▁▂▃▇▇●█▄▂▁▁▁   #191 of 460*     10%      2
+chat &amp; writing      ▁▁▁▄▆▄▆█●▇█▄   #187 of 411*    2.7%      1
+math                ▁▁▃▆▇▅●▅▂▁▁▁   #191 of 460*     10%      2
 vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄    #109 of 158     47%     13
 </pre>
 
@@ -45,13 +45,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #187 of 411 · 2.8% of its score</summary>
+<details><summary>chat &amp; writing · #187 of 411 · 2.7% of its score</summary>
 
 Beats [MiniCPM5 2B](minicpm5-2b.md), [Seed-OSS 36B Instruct](seed-oss-36b.md), [GPT-5 nano](gpt-5-nano.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [Gemma 3 12B](gemma-3-12b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=22">IFEval (aggregation unspecified) …</a>   85.8%  ▃··▃···██▅●▃ beats 10/11  easy · avg 78%    2.8%  typical
+<a href="https://arxiv.org/pdf/2511.21631v2#page=22">IFEval (aggregation unspecified) …</a>   85.8%  ▃··▃···██▅●▃ beats 10/11  easy · avg 78%    2.7%  typical
 </pre>
 
 </details>

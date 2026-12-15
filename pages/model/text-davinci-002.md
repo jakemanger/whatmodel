@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▂▃▇●▆▇▄▁▁▁▁   #340 of 560     25%      2
+math  ▁▂▃▇●▆█▅▂▁▁▁   #343 of 560     25%      2
 </pre>
 
-<details><summary>math · #340 of 560 · 25% of its score</summary>
+<details><summary>math · #343 of 560 · 25% of its score</summary>
 
 Beats [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Llama 3.1 405B Instruct](llama-3-1-405b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
 
@@ -40,7 +40,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2201.11903v6">CommonsenseQA</a>                        79.5%  █······▁·▁▁● beats 11/12    easy · avg 76%         9.1%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2201.11903v6">MAWPS (CoT-paper union)</a>              87.1%  ▅▃█···▅·▃▃●▅ beats 10/12    very easy · avg 94%    5.8%  sharp
 <a href="https://arxiv.org/html/2201.11903v6">ASDiv</a>                                71.3%  ▅▃▃▅··▃▃·▃▃● beats 10/12    easy · avg 84%         5.2%  sharp · at its level
-<a href="https://arxiv.org/html/2210.11416v5">MMLU</a>                                 63.1%  ▁···▁··▃▁▅●█ beats 11/18    easy · avg 75%         4.5%  at its level · several runs
+<a href="https://arxiv.org/html/2210.11416v5">MMLU</a>                                 63.1%  ▁···▁··▃▁▅●█ beats 11/18    easy · avg 75%         4.6%  at its level · several runs
 <a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard</a>                       48.6%  ▂▂▂▂·▅·▃▂●▃▃ beats 11/18    medium · avg 61%       3.8%  sharp · at its level · several runs
 <a href="https://aclanthology.org/2023.acl-long.41.pdf">New Yorker Caption Contest matchi…</a>   57.2%  █·····▃··●·▃ beats 4/6      easy · avg 72%         3.4%  sharp · at its level
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Sports Understanding</a>       69.6%  █·····▃·▁·●▁ beats 9/12     medium · avg 82%       2.6%  sharp · at its level

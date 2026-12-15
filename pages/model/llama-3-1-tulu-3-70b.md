@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄    #255 of 411     34%      3
-math            ▁▂▃▇●▅█▄▂▁▁▁   #291 of 460*     27%      2
+math            ▁▁▃▆●▅█▅▂▁▁▁   #292 of 460*     27%      2
 </pre>
 
 <details><summary>chat &amp; writing · #255 of 411 · 34% of its score</summary>
@@ -33,9 +33,9 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #291 of 460 · 27% of its score</summary>
+<details><summary>math · #292 of 460 · 27% of its score</summary>
 
-Beats [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Llama 3.1 405B Instruct](llama-3-1-405b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
+Beats [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-2-8b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run    difficulty           counts  why

@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  ▁▁▁●▆█▇▆▅▃▁▁   #457 of 485     15%      6
-math    ▁▂▃▇▇●█▄▂▁▁▁   #217 of 460     49%      7
+math    ▁▁▃▆▇●█▅▂▁▁▁   #217 of 460     49%      7
 </pre>
 
 <details><summary>coding · #457 of 485 · 15% of its score</summary>
@@ -28,7 +28,7 @@ Trails [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md), [Llama 3.2 1B I
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">LiveCodeBench (version unspecifie…</a>   37.6%  ▄····●▄··▄█▄ beats 1/6    medium · avg 42%    5.4%  at its level
 <a href="https://huggingface.co/open-thoughts/OpenThinker-7B/blob/4ba9dee9b7e6e4796c6bccf6e15c2f5b60843e1e/README.md">LiveCodeBench v2</a>                     50.1%  ▄··●·▄···▄▄█ beats 1/7    medium · avg 51%    3.3%  at its level · several runs
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    0.2%  ●▂▁▁▂▂▂▃▅▅▅▇ beats 1/47   hard · avg 35%      2.2%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    0.2%  ●▂▁▁▂▂▂▃▅▅▅▇ beats 1/47   hard · avg 34%      2.2%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>    0.1%  ●··▁▂▂▃▂█▃▄▂ beats 0/47   medium · avg 53%    2.1%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>    6.7%  ▁▁▁●▁▁▂▂▃█▅▄ beats 5/47   hard · avg 32%      1.7%  at its level
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>    1.0%  ▁●▁······▁▃█ beats 2/47   easy · avg 67%      0.1%  blunt · at its level · noisy

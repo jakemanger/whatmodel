@@ -6,7 +6,7 @@
 
 Sber · released 2026-09 · 438.09B params (28B active) · mit
 
-**score 64.8** ±1.3 · #154 of 761 · from 10 benchmark results across 1 source · † no independently run results verified
+**score 64.8** ±1.3 · #153 of 761 · from 10 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task         vs the others          rank  counts  tests
 agent tasks  ▁▁▄██●▆▄▄▂▁▁    #151 of 331     26%      3
 coding       ▁▁▁▃▆█▇●▅▃▁▁   #137 of 485*     24%      2
-math         ▁▂▃▇▇▅●▄▂▁▁▁    #113 of 460     41%      4
+math         ▁▁▃▆▇▅●▅▂▁▁▁    #114 of 460     41%      4
 </pre>
 
 <details><summary>agent tasks · #151 of 331 · 26% of its score</summary>
@@ -27,7 +27,7 @@ Beats [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](
 
 <pre>
 test                        result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">SWE-bench Verified (maker)</a>   64.7%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 71/149  hard · avg 26%          14%  sharp · at its level · small run
+<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">SWE-bench Verified (maker)</a>   64.7%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 71/150  hard · avg 26%          14%  sharp · at its level · small run
 <a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">Terminal-Bench 2.0 (maker)</a>   30.3%  ▁▁▃●▅█▅▆▄▁▂▂ beats 5/40    very hard · avg 11%     10%  at its level · small run
 <a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">τ³-bench (maker)</a>             47.8%  ▁▁▂▁·▁▁·●▁▂█ beats 9/26    medium · avg 36%       3.0%  at its level · small run
 </pre>
@@ -40,20 +40,20 @@ Beats [Grok 4.3](grok-4-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md)
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">SWE-bench Verified (maker)</a>           64.7%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 71/149  hard · avg 26%       14%  sharp · at its level · small run
+<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">SWE-bench Verified (maker)</a>           64.7%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 71/150  hard · avg 26%       14%  sharp · at its level · small run
 <a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">LiveCodeBench v6 (window unspecif…</a>   85.4%  ▂▃▄▄▇█▇▇█●▅▅ beats 59/76   medium · avg 48%     10%  small run
 </pre>
 
 </details>
 
-<details><summary>math · #113 of 460 · 41% of its score</summary>
+<details><summary>math · #114 of 460 · 41% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4-5.md), [MiniMax-M3](minimax-m3.md) here, though they rank higher overall. Trails [Gemini 2.5 Flash](gemini-2-5-flash.md), [Granite 4.2 30B](granite-4-2-30b.md), [Qwen3-Next 80B-A3B Instruct](qwen3-next-80b-a3b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">AIME 2025 (maker)</a>                    89.0%  ▁·▁▁▂▃▅▇█●▃▂ beats 114/143  medium · avg 49%     12%  sharp · small run
-<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">AIME 2026 (maker)</a>                    92.0%  ▁▁▁▁▂▁▅●█▂·▁ beats 32/62    medium · avg 55%     11%  sharp · small run
+<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">AIME 2026 (maker)</a>                    92.0%  ▁▁▁▁▂▁▆●█▂·▁ beats 33/63    medium · avg 55%     11%  sharp · small run
 <a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">HMMT 2025 (edition unspecified) (…</a>   83.1%  ▃█▇▅▇●▁·▁··▁ beats 26/32    hard · avg 34%      9.2%  sharp · small run
 <a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">IMO-AnswerBench (maker)</a>              73.0%  ▁▁·▁▁▁●▆█▄▄▃ beats 12/46    hard · avg 33%      8.9%  at its level · small run
 </pre>

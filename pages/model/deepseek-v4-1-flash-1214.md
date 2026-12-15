@@ -6,7 +6,7 @@
 
 DeepSeek · released 2026-12 · 552B params (16B active) · mit
 
-**score 79.7** ±3.7 · #17 of 996 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 79.5** ±3.6 · #17 of 996 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [GPT-6.2 Sol](gpt-6-2-sol.md), [Muse Wonder Full](muse-wonder-full.md) her
 
 <pre>
 test                        result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md">Terminal-Bench 4.1 (maker)</a>   61.1%  ▁▁▁▁·▃▂▃▄▄▇● beats 31/37  very hard · avg 1.9%     94%  sharp · at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md">Terminal-Bench 4.1 (maker)</a>   61.1%  ▁▁▁▁·▃▂▃▄▄▇● beats 31/37  very hard · avg 1.8%     94%  sharp · at its level · small run
 </pre>
 
 </details>
@@ -38,7 +38,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="deepseek-1214-card"></a><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md">DeepSeek V4.1 Flash 1214 model card (su…</a>        1   94% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        6% ▇
-weighted average                                   = 79.7
+weighted average                                   = 79.5
 </pre>
 
 ## How to run it

@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  ▁▁▁●▅██▆▄▃▁▁   #521 of 555     13%      2
-math    ▁▂▃▇●▆▇▄▁▁▁▁   #374 of 560     19%      3
+math    ▁▂▃▇●▆█▅▂▁▁▁   #374 of 560     19%      3
 </pre>
 
 <details><summary>coding · #521 of 555 · 13% of its score</summary>
@@ -66,7 +66,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://aclanthology.org/2023.emnlp-main.225.pdf">AQuA-RAT</a>                             20.0%  ●··▁▁▁··▁▁▁▁ beats 0/27   medium · avg 48%       1.2%  sharp · too hard for it · noisy · small…
 <a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   48.9%  ▃▅▃··▅▃·█▃●▅ beats 11/13  medium · avg 61%       0.8%  at its level
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-30B/llama-30B_common_sense_reasoning_0-shot.json">COPA</a>                                 90.0%  ▄··█▄▄···▄·● beats 6/7    very easy · avg 95%    0.8%  typical
-<a href="https://aclanthology.org/2023.findings-emnlp.750.pdf">Spider dev execution accuracy, ze…</a>    4.7%  ●·█▄··▄····▄ beats 1/6    medium · avg 55%       0.6%  sharp · noisy
+<a href="https://aclanthology.org/2023.findings-emnlp.750.pdf">Spider dev execution accuracy, ze…</a>    4.7%  ●·█▄··▄····▄ beats 1/6    medium · avg 55%       0.7%  sharp · noisy
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-30B/llama-30B_common_sense_reasoning_0-shot.json">Winograd Schema Challenge (WSC273)</a>   86.8%  ▄▄·▄·▄··█··● beats 7/7    very easy · avg 93%    0.6%  blunt
 <a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset (negation),…</a>   52.4%  █▁····●▁·▁·▁ beats 10/14  hard · avg 67%         0.5%  sharp · too hard for it · noisy
 <a href="https://aclanthology.org/2023.findings-emnlp.152.pdf">12-dataset text classification, 4…</a>   72.2%  ▂▂··▂·█···▂● beats 8/8    easy · avg 79%         0.5%  blunt · at its level

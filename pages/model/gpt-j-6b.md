@@ -6,7 +6,7 @@
 
 EleutherAI · released 2021-06 · 6.05B params · apache-2.0
 
-**score 24.5** ±0.7 · #719 of 761 · from 44 benchmark results across 12 sources
+**score 24.5** ±0.7 · #718 of 761 · from 44 benchmark results across 12 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

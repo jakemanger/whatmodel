@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄●█▅▆▄▄▂▁▁   #259 of 331*    0.4%      1
 coding          ▁▁▁▃▆●▇▆▅▃▁▁    #351 of 485     12%      5
 chat &amp; writing  ●··········█       #2 of 2*    0.4%      1
-math            ▁▂▃●▇▅█▄▂▁▁▁    #390 of 460     21%      5
+math            ▁▁▃●▇▅█▅▂▁▁▁    #391 of 460     21%      5
 </pre>
 
 <details><summary>agent tasks · #259 of 331 · 0.4% of its score</summary>
@@ -57,7 +57,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #390 of 460 · 21% of its score</summary>
+<details><summary>math · #391 of 460 · 21% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 

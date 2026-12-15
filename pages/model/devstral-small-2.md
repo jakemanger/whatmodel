@@ -6,7 +6,7 @@
 
 Mistral · released 2025-12 · 24B params · apache-2.0
 
-**score 60.1** ±1.9 · #219 of 761 · from 6 benchmark results across 4 sources
+**score 60.2** ±1.9 · #218 of 761 · from 6 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,7 +26,7 @@ Beats [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](
 
 <pre>
 test                            result  vs the others in its run   difficulty           counts  why
-<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>               59.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 77/149  hard · avg 24%          51%  sharp · at its level · small run · seve…
+<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>               59.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 77/150  hard · avg 24%          51%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512/blob/55c5b41e98c2dbd21b0c8afffc540dcfc9eb5128/README.md">Terminal-Bench 2.0 (maker)</a>       22.5%  ▁▁●▃▅█▅▆▄▁▂▂ beats 3/40    very hard · avg 12%     16%  at its level · small run
 <a href="https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512/blob/55c5b41e98c2dbd21b0c8afffc540dcfc9eb5128/README.md">SWE-bench Multilingual (maker)</a>   55.7%  ▁··▂▂▃●█▃▂▁▁ beats 17/69   hard · avg 31%          15%  at its level · small run
 </pre>
@@ -35,11 +35,11 @@ test                            result  vs the others in its run   difficulty   
 
 <details><summary>coding · #161 of 485 · 66% of its score</summary>
 
-Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
+Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Phi-4-reasoning 14B](phi-4-reasoning.md), [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank lower overall.
 
 <pre>
 test                            result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>               59.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 77/149  hard · avg 24%     51%  sharp · at its level · small run · seve…
+<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>               59.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 77/150  hard · avg 24%     51%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512/blob/55c5b41e98c2dbd21b0c8afffc540dcfc9eb5128/README.md">SWE-bench Multilingual (maker)</a>   55.7%  ▁··▂▂▃●█▃▂▁▁ beats 17/69   hard · avg 31%     15%  at its level · small run
 </pre>
 
@@ -62,11 +62,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="card-mistralai-devstral-small-2-24b-instruct-2512"></a><a href="https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512/blob/55c5b41e98c2dbd21b0c8afffc540dcfc9eb5128/README.md">mistralai/Devstral-Small-2-24B-Instruct…</a>        3   53% ▇▇▇▇▇▇
-<a name="paper-2601.20789v3-sera"></a><a href="https://arxiv.org/html/2601.20789v3">SERA: Soft-Verified Efficient Repositor…</a>        1   28% ▇▇▇
+<a name="paper-2601.20789v3-sera"></a><a href="https://arxiv.org/html/2601.20789v3">SERA: Soft-Verified Efficient Repositor…</a>        1   29% ▇▇▇
 <a name="paper-2607.21482v2-nextsteps-dataprep"></a><a href="https://arxiv.org/pdf/2607.21482v2">Agentic coding without the cloud: evalu…</a>        1   11% ▇
 <a name="paper-2608.18409v2-schedbench"></a><a href="https://arxiv.org/html/2608.18409v2">Improving Natural-Language Combinatoria…</a>        1    6% ▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 60.1
+weighted average                                   = 60.2
 </pre>
 
 <sub>Licences: mistralai/Devstral-Small-2-24B-Instruct-2512 model card ([Apache-2.0](../../licenses/cards-gap-NOTICE.txt)) · SERA: Soft-Verified Efficient Repository Agents ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Agentic coding without the cloud: evaluating open-weight LLMs on longitudinal data preparation tasks ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Improving Natural-Language Combinatorial-Optimization Accuracy in Resource-Constrained Language Models via Formal Abstractions ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

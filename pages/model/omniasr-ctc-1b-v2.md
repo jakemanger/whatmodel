@@ -6,7 +6,7 @@
 
 Meta · released 2025-12 · 0.98B params · apache-2.0
 
-**score 48.7** ±2.7 · #112 of 170 · from 4 benchmark results across 3 sources
+**score 48.6** ±2.7 · #113 of 171 · from 4 benchmark results across 3 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -25,8 +25,8 @@ Beats [Voxtral Mini Transcribe V2](voxtral-mini-transcribe-2.md), [GPT-4o Mini T
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>             8.0%  ▂··▂●▂█▃█▂▁▁ beats 6/29   avg 8.4%       83%  typical
-<a href="https://arxiv.org/html/2609.36920v1">Iberian ASR benchmark · 7-languag…</a>   21.5%  █▃▃··●▃▃··▃▃ beats 6/10   avg 36%       3.5%  noisy
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>             8.0%  ▂··▂●▂█▃█▂▁▁ beats 6/29   avg 8.3%       83%  typical
+<a href="https://arxiv.org/html/2609.36920v1">Iberian ASR benchmark · 7-languag…</a>   21.5%  █▃▃··●▃▃··▃▃ beats 6/10   avg 36%       3.6%  noisy
 </pre>
 
 </details>
@@ -49,9 +49,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR Leaderboard</a>                            1   83% ▇▇▇▇▇▇▇▇▇▇
 <a name="speech-stt-bavarian-betthupferl-mit"></a><a href="https://huggingface.co/spaces/kamaal-08/bavarian-asr-leaderboard/blob/1a8d0ac6d092ce3d5fc46d41e9cbc2cd74240bed/data/leaderboard.csv">German dialect ASR Benchmark</a>                    2   11% ▇
-<a name="speech-stt-iberian-bench-ccby"></a><a href="https://arxiv.org/html/2609.36920v1">Benchmarking Automatic Speech Recogniti…</a>        1    3% ▇
+<a name="speech-stt-iberian-bench-ccby"></a><a href="https://arxiv.org/html/2609.36920v1">Benchmarking Automatic Speech Recogniti…</a>        1    4% ▇
 prior: pull toward the middle                        3% ▇
-weighted average                                   = 48.7
+weighted average                                   = 48.6
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · German dialect ASR Benchmark ([MIT](../../licenses/speech-stt-bavarian-betthupferl-mit.txt)) · Benchmarking Automatic Speech Recognition Tools for Iberian Languages ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

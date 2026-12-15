@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-coding          ▁▁▁▃▅●█▆▄▃▁▁   #393 of 555     52%      2
+coding          ▁▁▁▃▅●█▆▄▃▁▁   #393 of 555     51%      2
 chat &amp; writing  ▁▁▁▃▅●▇█▇▇█▃   #366 of 483     29%      5
-math            ▁▂●▇█▆▇▄▁▁▁▁   #482 of 560    9.1%      3
+math            ▁▂▃●█▆█▅▂▁▁▁   #482 of 560    9.1%      3
 </pre>
 
-<details><summary>coding · #393 of 555 · 52% of its score</summary>
+<details><summary>coding · #393 of 555 · 51% of its score</summary>
 
 Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3-VL 30B-A3B Instruct](qwen3-vl-30b-a3b-instruct.md), [Qwen3 4B Instruct 2507](qwen3-4b-instruct-2507.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Phi-4-mini 3.8B](phi-4-mini.md) here, though they rank lower overall.
 
@@ -65,7 +65,7 @@ test                      result  vs the others in its run    difficulty        
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         34.7%  ▁▁▁▁●▃▅▄▅██▃ beats 27/237   hard · avg 40%         3.2%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         34.7%  ▁▁▁▁●▃▅▄▅██▃ beats 27/237   hard · avg 40%         3.3%  sharp
 <a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">ARC Challenge (maker)</a>                91.0%  ▄▁▂▂▄▇█▅▂▃●▁ beats 139/145  very easy · avg 91%    2.7%  sharp · small run
 <a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">MMLU (maker)</a>                         78.5%  ▁▁▁▁▁▂▂▅█●▆▄ beats 168/224  easy · avg 81%         2.4%  at its level · small run
 <a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">TriviaQA (maker)</a>                     87.5%  ▁▁▂▂▄▄▃▆▅█▅● beats 82/82    very easy · avg 85%    1.2%  small run

@@ -6,7 +6,7 @@
 
 Meta · released 2024-07 · 70B params · llama-3.1
 
-**score 52.8** ±0.4 · #334 of 761 · from 58 benchmark results across 28 sources
+**score 52.8** ±0.4 · #335 of 761 · from 58 benchmark results across 28 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -19,7 +19,7 @@ task            vs the others         rank  counts  tests
 agent tasks     ▁▁▄●█▅▆▄▄▂▁▁   #270 of 331    5.9%      7
 coding          ▁▁▁▃▆█●▆▅▃▁▁   #266 of 485     19%     10
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #254 of 411     10%      5
-math            ▁▂▃●▇▅█▄▂▁▁▁   #321 of 460     16%      7
+math            ▁▁▃▆●▅█▅▂▁▁▁   #320 of 460     16%      7
 </pre>
 
 <details><summary>agent tasks · #270 of 331 · 5.9% of its score</summary>
@@ -49,8 +49,8 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/aa37a9f8317713b146ff5ada8ab8b2513bb20b70/src/mocks/performances_generation.json">LiveCodeBench official (Jan 1–Nov…</a>   26.3%  ▁▁·▁▂▄●█▅▂·▂ beats 14/31  hard · avg 25%          4.5%  sharp · at its level
 <a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml">Aider code editing (133 Exercism …</a>   58.6%  ▁·▁▂▄▁▆●█▆▂▂ beats 28/62  medium · avg 52%        3.9%  sharp · at its level
 <a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">HumanEval (Vector Institute, Insp…</a>   78.7%  ▄·●·█·█·█·▄▄ beats 1/9    easy · avg 78%          1.9%  sharp
-<a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results.csv">WebApp1K-React pass@1 (onekq-ai)</a>     10.3%  ●▁▁█▁▄▅▃▄▇▁▄ beats 1/31   medium · avg 42%        1.0%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   69.0%  █▂▁▁▂▂▂▃▅▅▅● beats 47/47  hard · avg 35%          0.8%  sharp · at its level · noisy
+<a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results.csv">WebApp1K-React pass@1 (onekq-ai)</a>     10.3%  ●▁▁█▁▄▅▃▄▇▁▄ beats 1/31   medium · avg 42%        0.9%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   69.0%  █▂▁▁▂▂▂▃▅▅▅● beats 47/47  hard · avg 34%          0.8%  sharp · at its level · noisy
 <a href="https://github.com/scicode-bench/SciCode/blob/e3158ea011d4235245a547460d3688d7ccbf9900/README.md">SciCode main problems (official l…</a>    0.0%  ●···█··▂·▃·▂ beats 2/17   very hard · avg 1.1%    0.7%  sharp · too hard for it
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   76.7%  ▃··▁▂▂▃▂█▃●▂ beats 40/47  medium · avg 53%        0.6%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   50.3%  ▁▁▁▁▁▁▂▂▃█▅● beats 47/47  hard · avg 32%          0.5%  at its level
@@ -74,7 +74,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #321 of 460 · 16% of its score</summary>
+<details><summary>math · #320 of 460 · 16% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 

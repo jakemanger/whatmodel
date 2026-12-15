@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁▃●█▇▆▅▃▁▁    #409 of 485     85%      7
-math    ▁▂▃●▇▅█▄▂▁▁▁   #336 of 460*    3.2%      1
+math    ▁▁▃●▇▅█▅▂▁▁▁   #336 of 460*    3.2%      1
 </pre>
 
 <details><summary>coding · #409 of 485 · 85% of its score</summary>
@@ -52,7 +52,7 @@ test   result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test                     result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>         32.9%  ▂▂▃▄▄●▁▄▅▃▁▃ beats 19/42  medium · avg 53%    8.2%  at its level
+<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>         32.9%  ▂▂▃▄▄●▁▄▅▃▁▃ beats 19/42  medium · avg 53%    8.3%  at its level
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>   41.8%  ▂▁▁▄▂▅▇●▆▂▂▂ beats 31/58  medium · avg 49%    3.4%  at its level
 </pre>
 

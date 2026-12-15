@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▂▃●▇▅█▄▂▁▁▁   #373 of 460*    0.7%      1
+math  ▁▁▃●▇▅█▅▂▁▁▁   #374 of 460*    0.7%      1
 </pre>
 
-<details><summary>math · #373 of 460 · 0.7% of its score</summary>
+<details><summary>math · #374 of 460 · 0.7% of its score</summary>
 
 Beats [Athene-70B](athene-70b.md), [Gemma 2 9B IT](gemma-2-9b.md), [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md) here, though they rank higher overall.
 

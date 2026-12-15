@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 coding          ▁▁▁▃●█▇▆▅▃▁▁    #425 of 485     76%      3
-chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #365 of 411*    8.9%      2
+chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #365 of 411*    9.0%      2
 </pre>
 
 <details><summary>coding · #425 of 485 · 76% of its score</summary>
@@ -33,7 +33,7 @@ test        result  vs the others in its run  difficulty      counts  why
 
 </details>
 
-<details><summary>chat &amp; writing · #365 of 411 · 8.9% of its score</summary>
+<details><summary>chat &amp; writing · #365 of 411 · 9.0% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [Phi-3-mini-4k-instruct (June 2024 update)](phi-3-mini-4k-instruct-june-2024.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank lower overall.
 

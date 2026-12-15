@@ -19,7 +19,7 @@ task            vs the others         rank  counts  tests
 agent tasks     ▁▁●██▅▆▄▄▂▁▁   #292 of 331    1.5%      4
 coding          ▁▁▁▃▆●▇▆▅▃▁▁   #338 of 485     28%     13
 chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #313 of 411    5.7%      6
-math            ▁▂▃●▇▅█▄▂▁▁▁   #377 of 460     14%      8
+math            ▁▁▃●▇▅█▅▂▁▁▁   #377 of 460     14%      8
 </pre>
 
 <details><summary>agent tasks · #292 of 331 · 1.5% of its score</summary>
@@ -52,7 +52,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>    8.2%  ●▁▁▁·▁▂▃▅▃█▇ beats 0/49   hard · avg 18%      0.5%  sharp
 <a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results.csv">WebApp1K-React pass@1 (onekq-ai)</a>     25.1%  ▃▁▁●▁▄▅▃▄▇▁▄ beats 4/31   medium · avg 42%    0.4%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   54.3%  ▃··▁▂▂▃▂●▃▄▂ beats 29/47  medium · avg 53%    0.3%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   29.8%  █▂▁▁▂▂▂▃●▅▅▇ beats 25/47  hard · avg 35%      0.3%  sharp · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   29.8%  █▂▁▁▂▂▂▃●▅▅▇ beats 25/47  hard · avg 34%      0.3%  sharp · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   26.2%  ▁▁▁▁▁▁▂▂●█▅▄ beats 17/47  hard · avg 32%      0.3%  at its level
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   71.8%  ▁▁▁······▁▃● beats 21/47  easy · avg 67%      0.0%  blunt · at its level · noisy
 </pre>
@@ -81,7 +81,7 @@ Beats [Athene-70B](athene-70b.md), [Gemma 2 9B IT](gemma-2-9b.md), [GPT-3.5 Turb
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://arxiv.org/html/2501.00656v3">GSM8K</a>                                83.4%  ▂▃··▃▂▅●▆▃▂▃ beats 10/22   very easy · avg 90%     4.0%  sharp · several runs
+<a href="https://arxiv.org/html/2501.00656v3">GSM8K</a>                                83.4%  ▂▃··▃▂▅●▆▃▂▃ beats 10/22   very easy · avg 90%     3.9%  sharp · several runs
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MGSM</a>                                 56.7%  ▅▃▃●·▅···▃·▃ beats 4/10    easy · avg 73%          2.4%  sharp · at its level
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/gsm.summary.json">GSM8K (ZeroEval, zero-shot)</a>          84.0%  ▁▄·▁▄█●▅▅███ beats 16/43   very easy · avg 88%     2.1%  sharp
 <a href="https://arxiv.org/html/2501.00656v3">MATH (subset unspecified)</a>            42.5%  ▃▃●▂▂▆·····▁ beats 11/22   medium · avg 50%        1.9%  at its level · several runs
@@ -114,8 +114,8 @@ test                                result  vs the others in its run    difficul
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>   12.8%  ▁▁▃●██▁▁·▁▁▁ beats 17/57    hard · avg 17%          0.9%  sharp
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   39.7%  ▂▃●▂▆▃█▅█▅▃▆ beats 5/34     medium · avg 42%        0.9%  blunt · at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">HellaSwag</a>                            72.8%  ▃●█·▃▃▃···▃▃ beats 2/10     easy · avg 85%          0.9%  several runs
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Multilingual MMLU (Microsoft)</a>        56.2%  █▄▄█●··█···▄ beats 7/10     medium · avg 64%        0.9%  at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         27.0%  ▁▁●▁▂▃▅▄▅██▃ beats 8/237    hard · avg 40%          0.9%  sharp
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Multilingual MMLU (Microsoft)</a>        56.2%  █▄▄█●··█···▄ beats 7/10     medium · avg 64%        0.9%  at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results/evalperf/meta-llama--Llama-3.1-8B-Instruct_vllm_temp_1.0_evalperf_results.brief.json">EvalPerf correctness (118 tasks, …</a>   64.3%  ▂·▂▂●▆▅▆▆▆▃█ beats 3/29     easy · avg 75%          0.8%  at its level
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   29.0%  ▁▁▁▁▁▂▂●▄▆█▃ beats 27/97    hard · avg 32%          0.6%  blunt · at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BoolQ</a>                                82.8%  ▃··▃··██●·▃▃ beats 8/10     easy · avg 89%          0.6%  at its level · several runs
@@ -134,7 +134,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://github.com/NVIDIA/RULER/blob/c3f5e3b4f87f97e048793bb510a3a6b19a46bf3a/README.md">RULER 128k</a>                           77.0%  ▄··▂▄▂▆█●▄▄▂ beats 15/21    easy · avg 68%          0.1%  at its level · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   94.6%  ▁▁▂▃▄●█▆▃▂▂▁ beats 57/140   very easy · avg 94%     0.1%  blunt · maxed out · noisy
 <a href="https://huggingface.co/spaces/ai-forever/LIBRA-Leaderboard/blob/f5b4b2a59131f86a74af400036ff31b0aae74794/results/meta-llama_Llama-3.1-8B-Instruct.json">LIBRA Mini (Russian long context,…</a>   43.9%  ▄···▄█·█●··▄ beats 7/8      medium · avg 38%        0.1%  blunt · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 26/173   very hard · avg 5.6%    0.0%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▂▂▄▃▄▂▁▁ beats 26/174   very hard · avg 5.7%    0.0%  sharp · too hard for it · noisy
 </pre>
 
 </details>
@@ -145,7 +145,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="evalplus-published-runs"></a><a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">EvalPlus / EvalPerf published evaluatio…</a>        4   18% ▇▇
+<a name="evalplus-published-runs"></a><a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">EvalPlus / EvalPerf published evaluatio…</a>        4   17% ▇▇
 <a name="card-microsoft-phi-4-mini-instruct"></a><a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">microsoft/Phi-4-mini-instruct model card</a>       16   15% ▇▇
 <a name="granite-3-0-paper-github"></a><a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">IBM Granite 3.0 Language Models technic…</a>       15   15% ▇▇
 <a name="zeroeval-published-results"></a><a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">WildEval ZeroEval published results</a>             5   13% ▇▇

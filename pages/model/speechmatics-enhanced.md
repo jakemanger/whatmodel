@@ -6,7 +6,7 @@
 
 Speechmatics · released 2023-03 · proprietary
 
-**score 58.9** ±2.0 · #42 of 170 · from 8 benchmark results across 4 sources
+**score 58.9** ±2.0 · #43 of 171 · from 8 benchmark results across 4 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -37,7 +37,7 @@ Beats [Cohere Transcribe 2](cohere-transcribe-2-0.md), [Jais-ASR](jais-asr.md), 
 
 <pre>
 test                       result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>    4.3%  ▂··▂▃▂█▃●▂▁▁ beats 25/29  avg 8.4%       45%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>    4.3%  ▂··▂▃▂█▃●▂▁▁ beats 25/29  avg 8.3%       45%  typical
 </pre>
 
 </details>
@@ -48,10 +48,10 @@ test                       result  vs the others in its run  difficulty  counts 
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    6.9%  ▁▁▁▃··▁▁▂█●▆ beats 62/86  avg 8.0%       13%  blunt
 <a href="https://arxiv.org/html/2607.14846v1/avg_wer_bar_top10.svg">RW-Voice-EQ ASR · 4 real-world En…</a>    9.0%  █▃●▅▃···▃··▃ beats 4/9    avg 14%        10%  typical
-<a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_librispeech.json">verli STT benchmark · LibriSpeech…</a>    2.2%  ▃·····▃●█▃▅▅ beats 3/11   avg 3.3%      7.7%  typical
-<a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_spgispeech.json">verli STT benchmark · SPGISpeech …</a>    3.0%  ▂·····▄▂●▂▂▄ beats 6/11   avg 4.5%      3.6%  typical
+<a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_librispeech.json">verli STT benchmark · LibriSpeech…</a>    2.2%  ▃·····▃●█▃▅▅ beats 3/11   avg 3.3%      7.8%  typical
+<a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_spgispeech.json">verli STT benchmark · SPGISpeech …</a>    3.0%  ▂·····▄▂●▂▂▄ beats 6/11   avg 4.4%      3.6%  blunt
 <a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_earnings22.json">verli STT benchmark · Earnings-22…</a>   12.3%  ▃·▃▅··▃●▅▅█▃ beats 5/13   avg 15%       3.3%  blunt
-<a href="https://huggingface.co/spaces/Quran-Lab/quranic-asr-leaderboard/blob/47d9dd9840ed6897c2c305e4319d16f13360dea0/results.json">Quranic ASR Leaderboard · held-ou…</a>   19.5%  ▃·▅·▅▃●·▃▃▃█ beats 6/12   avg 24%       2.7%  blunt
+<a href="https://huggingface.co/spaces/Quran-Lab/quranic-asr-leaderboard/blob/47d9dd9840ed6897c2c305e4319d16f13360dea0/results.json">Quranic ASR Leaderboard · held-ou…</a>   19.5%  ▃·▅·▅▃●·▃▃▃█ beats 6/12   avg 24%       2.8%  blunt
 </pre>
 
 </details>

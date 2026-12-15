@@ -16,19 +16,19 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others            rank  counts  tests
-agent tasks  ▁▁▄██▅▆▄●▂▁▁      #54 of 331*    1.2%      2
+agent tasks  ▁▁▄██▅▆▄●▂▁▁      #54 of 331*    1.3%      2
 coding       ▁▁▁▃▆█▇▆●▃▁▁      #64 of 485*     10%      1
-math         ▁▂▃▇▇▅█●▂▁▁▁       #47 of 460     74%      3
+math         ▁▁▃▆▇▅█●▂▁▁▁       #47 of 460     73%      3
 web search                  not ranked yet       —      1
 </pre>
 
-<details><summary>agent tasks · #54 of 331 · 1.2% of its score</summary>
+<details><summary>agent tasks · #54 of 331 · 1.3% of its score</summary>
 
-Beats [Amazon Ergo 1.0](amazon-ergo-1-0.md), [GPT-5.6 Luna](gpt-5-6-luna.md), [Gemini 3.7 Flash](gemini-3-7-flash.md) here, though they rank higher overall. Trails [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [Grok 4.5](grok-4-5.md) here, though they rank lower overall.
+Beats [Amazon Ergo 1.0](amazon-ergo-1-0.md), [GPT-5.6 Luna](gpt-5-6-luna.md), [Gemini 3.7 Flash](gemini-3-7-flash.md) here, though they rank higher overall. Trails [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Grok 4.5](grok-4-5.md), [Grok 4.7](grok-4-7.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">OSWorld-Verified (maker)</a>             80.4%  █▃·▂▅▂▅▂▅▃●▆ beats 21/28  hard · avg 21%    1.2%  at its level · small run
+<a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">OSWorld-Verified (maker)</a>             80.4%  █▃·▂▅▂▅▂▅▃●▆ beats 21/28  hard · avg 21%    1.3%  at its level · small run
 <a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">Humanity's Last Exam with tools (…</a>   61.0%  ▁·▁▂▁▂▃▃█▅●▁ beats 58/68  hard · avg 15%       —  not counted yet: no other model in the …
 </pre>
 
@@ -40,20 +40,20 @@ Beats [GPT-5.5](gpt-5-5.md), [GPT-5.4](gpt-5-4.md), [GPT-5.6 Luna](gpt-5-6-luna.
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1523.5  ▁▂▄▅█▅●█▄▃▁▁ beats 82/148  avg 1011       10%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1523.5  ▁▂▄▅█▅●█▄▃▁▁ beats 82/148  avg 1006       10%  sharp
 </pre>
 
 </details>
 
-<details><summary>math · #47 of 460 · 74% of its score</summary>
+<details><summary>math · #47 of 460 · 73% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md), [Grok 4.6](grok-4-6.md) here, though they rank higher overall. Trails [Mistral Large 4 (October 29 weights)](mistral-large-4-2610.md), [Qwen3.7 Max](qwen3-7-max.md), [Qwen3.8 Max (0902)](qwen3-8-max-0902.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      31.7%  ▁▂▁▂█●▃▃▂▁▁▁ beats 40/84    very hard · avg 0.1%     40%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   69.8%  ▁··▁▁▂▄▄●▅▄▃ beats 64/102   very hard · avg 1.4%     34%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    98.1%  ▃▃▄▃▃▃▆▆█▄●█ beats 183/224  very hard · avg 7.7%    0.9%  sharp · maxed out · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      31.7%  ▁▂▁▂█●▃▃▂▁▁▁ beats 40/85    very hard · avg 0.0%     41%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   69.8%  ▁··▁▁▂▄▄●▅▄▃ beats 64/103   very hard · avg 1.4%     32%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    98.1%  ▃▃▄▃▃▃▆▆█▄●█ beats 183/224  very hard · avg 7.7%    1.0%  sharp · maxed out · noisy
 </pre>
 
 </details>
@@ -71,12 +71,12 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         88.6%  ▁▁▁▁▂▃▅▄▅●█▃ beats 173/237  hard · avg 40%          4.5%  sharp
-<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/5fca40ef224413d3a36e7e5592873fe8b67d83f8/leaderboard.json">Icelandic LLM Leaderboard average…</a>   50.5%  ▂▂▄▂▃▃▂●▇█▇▁ beats 24/47    very hard · avg 14%     2.7%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    56.6%  ▁▂▁▂▆█●▄▃··▁ beats 79/107   very hard · avg 6.7%    2.5%  at its level · noisy
-<a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">SimpleVQA with tools (search) (ma…</a>   73.6%  █·········█● beats 2/2      hard · avg 29%          1.4%  at its level · small run
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         88.6%  ▁▁▁▁▂▃▅▄▅●█▃ beats 173/237  hard · avg 40%          4.7%  sharp
+<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/5fca40ef224413d3a36e7e5592873fe8b67d83f8/leaderboard.json">Icelandic LLM Leaderboard average…</a>   50.5%  ▂▂▄▂▃▃▂●▇█▇▁ beats 24/47    very hard · avg 14%     2.8%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    56.6%  ▁▂▁▂▆█●▄▃··▁ beats 79/107   very hard · avg 6.6%    2.7%  at its level
+<a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">SimpleVQA with tools (search) (ma…</a>   73.6%  █·········█● beats 2/2      hard · avg 29%          1.5%  at its level · small run
 <a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">Video-MME v2 (with subtitles) (ma…</a>   61.5%  █·········●█ beats 1/2      hard · avg 19%          1.4%  at its level · small run
-<a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">IntPhys 2 (maker)</a>                    68.3%  █···█······● beats 2/2      hard · avg 29%          1.1%  at its level · small run
+<a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">IntPhys 2 (maker)</a>                    68.3%  █···█······● beats 2/2      hard · avg 29%          1.2%  at its level · small run
 <a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">BabyVision with tools (maker)</a>        80.2%  ▄·····●··▄█▄ beats 1/5      hard · avg 33%          0.6%  noisy · small run
 <a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">ZeroBench main with tools (pass@5…</a>   50.0%  ▄········●·▄ beats 2/3                                 —  not counted yet: no other model in the …
 <a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">WorldVQA with tools (maker)</a>          49.4%  █··········● beats 1/1                                 —  not counted yet: no other model in the …

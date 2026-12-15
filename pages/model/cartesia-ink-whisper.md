@@ -6,7 +6,7 @@
 
 Cartesia · released 2025-06 · proprietary
 
-**score 54.0** ±2.9 · #83 of 170 · from 3 benchmark results across 2 sources
+**score 54.0** ±2.9 · #84 of 171 · from 3 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 

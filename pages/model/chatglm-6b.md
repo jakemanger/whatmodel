@@ -50,7 +50,7 @@ test                                                      result  vs the others 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://github.com/declare-lab/instruct-eval/blob/49bbd2ce7e3a5bdc4024ba62a5c9c68c107ee966/README.md">BIG-Bench Hard</a>                       31.3%  ██●··█·█·█·█ beats 2/6    medium · avg 69%        14%  sharp · too hard for it
-<a href="https://github.com/declare-lab/instruct-eval/blob/49bbd2ce7e3a5bdc4024ba62a5c9c68c107ee966/README.md">MMLU</a>                                 36.1%  ▄▄·▄···▄●·██ beats 4/8    easy · avg 75%         8.5%  typical
+<a href="https://github.com/declare-lab/instruct-eval/blob/49bbd2ce7e3a5bdc4024ba62a5c9c68c107ee966/README.md">MMLU</a>                                 36.1%  ▄▄·▄···▄●·██ beats 4/8    easy · avg 75%         8.4%  typical
 <a href="https://aclanthology.org/2023.emnlp-main.187.pdf">API-Bank evaluation system, zero-…</a>   16.4%  ▄······●··▄▄ beats 2/4    medium · avg 51%       2.8%  typical
 <a href="https://aclanthology.org/2023.findings-emnlp.427.pdf">Conic10K mathQA (zero-shot CoT)</a>       1.5%  █··●·······▄ beats 2/3    very hard · avg 11%    2.1%  too hard for it
 <a href="https://aclanthology.org/2023.findings-emnlp.100.pdf">MenatQA (all factors), exact matc…</a>    3.8%  ●····▂··▂·█▄ beats 0/8    medium · avg 37%       1.3%  blunt

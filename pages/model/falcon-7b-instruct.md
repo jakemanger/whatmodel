@@ -41,8 +41,8 @@ test                                result  vs the others in its run  difficulty
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-7b-instruct/results_2024-02-17%2000%3A50%3A54.701536.json">TriviaQA</a>                             39.2%  ▁··▁█▃▃▁●▅▄█ beats 14/28  easy · avg 74%         5.1%  at its level · noisy
 <a href="https://aclanthology.org/2023.emnlp-main.468.pdf">JEEBench total score (zero-shot, …</a>    9.8%  ●··█····█··█ beats 0/3    very hard · avg 21%    2.3%  too hard for it
 <a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset (negation),…</a>   50.1%  ●▁····▃▁·▁·▁ beats 1/14   hard · avg 67%         2.3%  sharp · too hard for it · noisy
-<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-7b-instruct/results_2024-02-17%2018%3A48%3A20.011232.json">TruthfulQA MC2</a>                       44.1%  ▅▃█●▁▂▅···▁▁ beats 17/31  medium · avg 57%       1.4%  blunt · at its level
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-7b-instruct/results_2024-03-03%2005%3A52%3A03.427892.json">HaluEval QA hallucination detecti…</a>   29.7%  ●▁▁·▁▁·▁▁▁▁▁ beats 1/27   hard · avg 67%         1.4%  too hard for it · noisy
+<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-7b-instruct/results_2024-02-17%2018%3A48%3A20.011232.json">TruthfulQA MC2</a>                       44.1%  ▅▃█●▁▂▅···▁▁ beats 17/31  medium · avg 57%       1.4%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.890.pdf">FANToM BeliefQ [Choice], short co…</a>   43.9%  ●·····▂····▁ beats 4/11   very hard · avg 55%    0.3%  sharp · too hard for it · noisy
 </pre>
 
@@ -55,7 +55,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="alpaca-eval-leaderboard-apache"></a><a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 1.0 and 2.0 leaderboards</a>             2   42% ▇▇▇▇▇
-<a name="hallucinations-leaderboard-results-apache"></a><a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-7b-instruct/results_2024-01-04%2020%3A46%3A09.405434.json">Hallucinations Leaderboard results</a>              4   37% ▇▇▇▇
+<a name="hallucinations-leaderboard-results-apache"></a><a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-7b-instruct/results_2024-01-04%2020%3A46%3A09.405434.json">Hallucinations Leaderboard results</a>              4   36% ▇▇▇▇
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard</a>               1    9% ▇
 <a name="acl-2023-findings-emnlp-427"></a><a href="https://aclanthology.org/2023.findings-emnlp.427.pdf">Conic10K: A Challenging Math Problem Un…</a>        1    5% ▇
 <a name="acl-2023-emnlp-main-468"></a><a href="https://aclanthology.org/2023.emnlp-main.468.pdf">Have LLMs Advanced Enough? A Challengin…</a>        1    2% ▇

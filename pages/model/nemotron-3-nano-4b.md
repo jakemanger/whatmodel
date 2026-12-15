@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄●█▅▆▄▄▂▁▁    #276 of 331     21%      7
 coding          ▁▁▁▃▆●▇▆▅▃▁▁    #315 of 485     18%      6
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #175 of 411*    0.3%      2
-math            ▁▂▃▇▇●█▄▂▁▁▁    #218 of 460     35%      4
+math            ▁▁▃▆▇●█▅▂▁▁▁    #218 of 460     35%      4
 web search      ●·▅▅█·▃▃▃·▅▃     #15 of 15*    2.0%      1
 </pre>
 
@@ -35,7 +35,7 @@ test                               result  vs the others in its run    difficult
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">BrowseComp-ZH</a>                        3.3%  ●▄·▄▄▄·█···█ beats 0/8      very hard · avg 14%     2.0%  noisy
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SWE-bench Pro (split unspecified)</a>    0.1%  ●▂···▂···▄·▂ beats 1/8      very hard · avg 4.0%    1.8%  sharp · too hard for it · noisy
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16/blob/dfaf35de3e30f1867dd8dbc38a7fc9fb52d3914f/README.md#evaluation-results">BFCL v3 (maker)</a>                     61.1%  ▁▁▁▁▁▃▅█●▅▄▁ beats 104/175  medium · avg 58%        1.2%  blunt · at its level
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">τ³-bench Banking</a>                     1.2%  ●▂▂██▆▄██▆█▂ beats 0/31     very hard · avg 3.8%    1.2%  blunt · too hard for it
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">τ³-bench Banking</a>                     1.2%  ●▂▂▆▆▅▃▆▆▅█▂ beats 0/32     very hard · avg 3.8%    1.2%  blunt · too hard for it
 </pre>
 
 </details>
@@ -76,7 +76,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), 
 test                result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">AIME 2025</a>            56.3%  █▄▄▄●····█·▄ beats 5/8    medium · avg 43%        13%  sharp · at its level · several runs
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">HMMT February 2026</a>   51.3%  ▅··▃▃·▃··●·█ beats 5/8    hard · avg 32%          10%  sharp · at its level
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">AIME 2026</a>            62.1%  ▄·▄█·▄●···█▄ beats 5/8    medium · avg 50%       6.7%  sharp · at its level
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">AIME 2026</a>            62.1%  ▄·▄█·▄●···█▄ beats 5/8    medium · avg 50%       6.8%  sharp · at its level
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">MATH-500</a>             91.6%  ██●▄▄··▄···▄ beats 4/8    very easy · avg 89%    6.1%  maxed out · several runs
 </pre>
 

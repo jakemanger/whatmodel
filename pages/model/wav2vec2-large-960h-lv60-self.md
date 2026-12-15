@@ -6,7 +6,7 @@
 
 Meta · released 2020-10 · 0.32B params · apache-2.0
 
-**score 15.1** ±3.4 · #158 of 170 · from 6 benchmark results across 4 sources
+**score 15.0** ±3.4 · #159 of 171 · from 6 benchmark results across 4 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -22,11 +22,11 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>   21.3%  ▁▁▁●··▁▁▂██▆ beats 11/86  avg 8.0%       38%  blunt
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>   21.3%  ▁▁▁●··▁▁▂██▆ beats 11/86  avg 8.0%       37%  blunt
 <a href="https://huggingface.co/facebook/wav2vec2-large-960h-lv60-self/blob/54074b1c16f4de6a5ad59affb4caa8f2ea03a119/README.md#evaluation">LibriSpeech test-other WER (maker)</a>    3.9%  ▂·▂·▂······● beats 5/6    avg 0.1%       35%  typical
 <a href="https://arxiv.org/html/2403.07937v3">LibriSpeech test-clean WER</a>            1.8%  ▂··▂·▃▂█▂▃▃● beats 15/16  avg 0.4%       14%  blunt · several runs
 <a href="https://arxiv.org/html/2310.00274v1">AfriSpeech-200 test (108 African …</a>   61.1%  ██●····█████ beats 2/7    avg 29%       6.3%  blunt
-<a href="https://arxiv.org/html/2403.07937v3">TED-LIUM test WER (short-form)</a>       13.5%  ▂····▂▂▂●▃▃▂ beats 8/13   avg 9.1%      2.8%  blunt
+<a href="https://arxiv.org/html/2403.07937v3">TED-LIUM test WER (short-form)</a>       13.5%  ▂····▂▂▂●▃▃▂ beats 8/13   avg 9.0%      2.9%  blunt
 </pre>
 
 </details>
@@ -38,11 +38,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                             results  share of the score
 <a name="first-party-meta-asr-cards"></a><a href="https://huggingface.co/facebook/wav2vec2-large-960h-lv60-self/blob/54074b1c16f4de6a5ad59affb4caa8f2ea03a119/README.md#evaluation">Meta (submitted / maker-reported)</a>        2   47% ▇▇▇▇▇▇
-<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                     1   38% ▇▇▇▇▇
+<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                     1   37% ▇▇▇▇
 <a name="speech-stt-afrispeech200-report-ccby"></a><a href="https://arxiv.org/html/2310.00274v1">AfriSpeech-200</a>                           1    6% ▇
 <a name="speech-stt-srb-report"></a><a href="https://arxiv.org/html/2403.07937v3">Speech Robust Bench</a>                      2    5% ▇
 prior: pull toward the middle                 4% ▇
-weighted average                            = 15.1
+weighted average                            = 15.0
 </pre>
 
 <sub>Licences: Meta ([Apache-2.0](https://huggingface.co/facebook/wav2vec2-base-960h/blob/22aad52d435eb6dbaf354bdad9b0da84ce7d6156/README.md)) · Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · AfriSpeech-200 ([CC BY 4.0](../../licenses/speech-stt-afrispeech200-report-ccby.txt)) · Speech Robust Bench ([CC BY 4.0](../../licenses/speech-stt-srb-report.txt))</sub>

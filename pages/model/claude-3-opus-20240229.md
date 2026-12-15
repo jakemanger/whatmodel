@@ -19,7 +19,7 @@ task                vs the others          rank  counts  tests
 agent tasks         ▁▁▄●▇▅▅▃▄▂▁▁   #286 of 372*    0.4%      1
 coding              ▁▁▁▃▅█●▆▄▃▁▁    #291 of 555     35%      7
 chat &amp; writing      ▁▁▁▃▅▄▇●▇▇█▃    #262 of 483     15%      4
-math                ▁▂▃●█▆▇▄▁▁▁▁    #384 of 560    9.0%      4
+math                ▁▂▃▇●▆█▅▂▁▁▁    #384 of 560    9.0%      4
 vision &amp; documents  ▁▁▂▃●▃▅▃▆▇█▄    #165 of 194    8.1%      9
 </pre>
 
@@ -43,7 +43,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>                            82.9%  ▁·▁▁▃▄▆▅█●▁▁ beats 88/99  easy · avg 77%           13%  sharp · several runs
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           77.4%  ▁·▁▁▁▃▄▄▄█●▁ beats 88/99  easy · avg 72%          7.6%  sharp
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/crux.summary.json">CRUXEval (ZeroEval, 800 problems)</a>    70.4%  ▁▂▆▃▆●▆▃▂·▁▁ beats 30/47  medium · avg 59%        4.4%  sharp · at its level
-<a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/aa37a9f8317713b146ff5ada8ab8b2513bb20b70/src/mocks/performances_generation.json">LiveCodeBench official (Jan 1–Nov…</a>   31.9%  ▁▁·▁▂▄▆●▅▂·▂ beats 16/31  hard · avg 25%          4.0%  sharp · at its level
+<a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/aa37a9f8317713b146ff5ada8ab8b2513bb20b70/src/mocks/performances_generation.json">LiveCodeBench official (Jan 1–Nov…</a>   31.9%  ▁▁·▁▂▄▆●▅▂·▂ beats 16/31  hard · avg 25%          4.1%  sharp · at its level
 <a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml">Aider code editing (133 Exercism …</a>   68.4%  ▁·▁▂▄▁▆▄●▆▂▂ beats 45/62  medium · avg 52%        3.4%  sharp · at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                73.3%  ▁···▁▁▂▅▇█●▂ beats 68/75  easy · avg 67%          1.8%  at its level
 <a href="https://github.com/scicode-bench/SciCode/blob/e3158ea011d4235245a547460d3688d7ccbf9900/README.md">SciCode main problems (official l…</a>    1.5%  ▃···●··▂·▃·▂ beats 6/17   very hard · avg 1.1%    0.7%  sharp · too hard for it
@@ -58,7 +58,7 @@ Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       40.5%  ▁▂▂▃▆▆█▆●▄▁▁ beats 98/122   medium · avg 37%    8.0%  sharp · at its level
-<a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   60.4%  ▂▁▁▅█▅▄●▃▅▃▁ beats 41/60    medium · avg 49%    4.2%  sharp · at its level
+<a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   60.4%  ▂▁▁▅█▅▄●▃▅▃▁ beats 41/60    medium · avg 49%    4.3%  sharp · at its level
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1273.0  ▂▁▂▁▃▇█▆▇▄▂● beats 93/95    avg 1193            1.6%  typical
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1322.3  ▁▁▁▂▃▃▃●▆▇█▃ beats 157/394  avg 1265            1.5%  blunt
 </pre>
@@ -109,9 +109,9 @@ test                                          result  vs the others in its run  
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                                   47.2%  ▁▁▁▁▂▃●▄▅██▃ beats 56/237  hard · avg 40%          2.7%  sharp · at its level
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Instruct)</a>                        45.2%  ▃▂·▆▆██▆▅▃●▃ beats 30/33   medium · avg 40%        2.2%  at its level
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>                        56.8%  ▂▁▁▄▂▅▇█▆▂▂● beats 56/58   medium · avg 49%        2.1%  at its level
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  51.7140 WB-Score  ▁·▁▁·▃█▄▇▆●▆ beats 41/52   avg 43.995 WB-Score     1.9%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                              12.6%  ▁●▁▂▆█▄▄▃··▁ beats 8/107   very hard · avg 6.7%    0.3%  noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                           4.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 2/173   very hard · avg 5.6%    0.2%  sharp · too hard for it · noisy
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  51.7140 WB-Score  ▁·▁▁·▃█▄▇▆●▆ beats 41/52   avg 43.991 WB-Score     1.9%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                              12.6%  ▁●▁▂▆█▄▄▃··▁ beats 8/107   very hard · avg 6.6%    0.3%  typical
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                           4.0%  ●▁▁▁▂▂▄▃▄▂▁▁ beats 2/174   very hard · avg 5.7%    0.2%  sharp · too hard for it · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>             89.9%  ▁▁▂●▄▄█▆▃▂▂▁ beats 25/140  very easy · avg 94%     0.1%  blunt · maxed out · noisy
 </pre>
 

@@ -28,8 +28,8 @@ Beats [GPT-5 Pro](gpt-5-pro.md), [GPT-5](gpt-5.md), [Gemini 3 Flash (Preview)](g
 <pre>
 test                                result  vs the others in its run    difficulty             counts  why
 <a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">SWE-bench Pro (split unspecified)…</a>   59.6%  ▁·▁▁▁▁▁▄●▁▁▁ beats 45/66    very hard · avg 10.0%     14%  sharp · at its level · small run
-<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">SWE-bench Verified (maker)</a>           79.0%  ▁▁▁▁▁▁▂▄█●▁▁ beats 139/149  hard · avg 28%            11%  sharp · small run
-<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">Terminal-Bench 2.1 (maker)</a>           67.8%  ▁·▁·▁▁▄▃▆●▇█ beats 44/81    hard · avg 22%            10%  sharp · at its level · small run
+<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">SWE-bench Verified (maker)</a>           79.0%  ▁▁▁▁▁▁▂▄█●▁▁ beats 139/150  hard · avg 28%            11%  sharp · small run
+<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">Terminal-Bench 2.1 (maker)</a>           67.8%  ▁·▁·▁▁▄▃▆●▇█ beats 44/82    hard · avg 22%            10%  sharp · at its level · small run
 <a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">SWE-bench Multilingual (maker)</a>       71.4%  ▁··▂▂▃▆●▃▂▁▁ beats 41/69    hard · avg 29%           7.9%  at its level · small run
 <a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">Humanity's Last Exam with tools (…</a>   33.4%  ▁·▁▂▁▂●▃█▅▄▁ beats 17/68    very hard · avg 11%      6.1%  at its level · small run
 <a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">MCP-Atlas (public set) (maker)</a>       70.2%  ▁·▁▂▁·▂▁█●▅▃ beats 27/44    hard · avg 32%           5.9%  at its level · small run
@@ -47,7 +47,7 @@ Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Dee
 <pre>
 test                                result  vs the others in its run    difficulty             counts  why
 <a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">SWE-bench Pro (split unspecified)…</a>   59.6%  ▁·▁▁▁▁▁▄●▁▁▁ beats 45/66    very hard · avg 10.0%     14%  sharp · at its level · small run
-<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">SWE-bench Verified (maker)</a>           79.0%  ▁▁▁▁▁▁▂▄█●▁▁ beats 139/149  hard · avg 28%            11%  sharp · small run
+<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">SWE-bench Verified (maker)</a>           79.0%  ▁▁▁▁▁▁▂▄█●▁▁ beats 139/150  hard · avg 28%            11%  sharp · small run
 <a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">SWE-bench Multilingual (maker)</a>       71.4%  ▁··▂▂▃▆●▃▂▁▁ beats 41/69    hard · avg 29%           7.9%  at its level · small run
 </pre>
 

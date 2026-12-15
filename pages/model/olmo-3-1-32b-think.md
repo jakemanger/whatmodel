@@ -6,7 +6,7 @@
 
 Ai2 · released 2025-12 · 32.2B params · apache-2.0
 
-**score 57.7** ±0.9 · #243 of 761 · from 21 benchmark results across 5 sources
+**score 57.7** ±0.9 · #244 of 761 · from 21 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others         rank  counts  tests
 coding          ▁▁▁▃▆█●▆▅▃▁▁   #230 of 485    7.0%      3
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #246 of 411     11%      3
-math            ▁▂▃▇▇▅●▄▂▁▁▁   #127 of 460     21%      4
+math            ▁▁▃▆▇▅●▅▂▁▁▁   #128 of 460     21%      4
 </pre>
 
 <details><summary>coding · #230 of 485 · 7.0% of its score</summary>
@@ -40,21 +40,21 @@ Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank 
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1285.9  ▁▁▁▂▃▃●▆▆▇█▃ beats 113/394  avg 1265            6.7%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1285.9  ▁▁▁▂▃▃●▆▆▇█▃ beats 113/394  avg 1265            6.8%  blunt
 <a href="https://arxiv.org/html/2512.13961v2">AlpacaEval 2 length-controlled (m…</a>   69.1%  █···█·█·█·●█ beats 4/5      medium · avg 44%    4.2%  sharp · at its level
 <a href="https://arxiv.org/html/2512.13961v2">IFEval (aggregation unspecified) …</a>   93.8%  ▄▄·····█▄▄·● beats 6/6      easy · avg 79%      0.5%  noisy
 </pre>
 
 </details>
 
-<details><summary>math · #127 of 460 · 21% of its score</summary>
+<details><summary>math · #128 of 460 · 21% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4-5.md), [MiniMax-M3](minimax-m3.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2512.13961v2">AIME 2025 (maker)</a>                    78.1%  ▄··▄····█▄▄● beats 6/6    medium · avg 51%     10%  sharp
-<a href="https://arxiv.org/html/2512.13961v2">AIME 2024 (maker)</a>                    80.6%  ▄·····▄··▄█● beats 6/6    medium · avg 59%    7.8%  sharp
+<a href="https://arxiv.org/html/2512.13961v2">AIME 2024 (maker)</a>                    80.6%  ▄·····▄··▄█● beats 6/6    medium · avg 59%    7.9%  sharp
 <a href="https://huggingface.co/allenai/Olmo-3.1-32B-Think/blob/832c3f543499af8fe68b88359501de9cb7840544/README.md">OMEGA (math generalisation) (make…</a>   53.4%  ▅···▃▃···▃▃● beats 8/8    hard · avg 24%      2.1%  at its level
 <a href="https://huggingface.co/allenai/Olmo-3.1-32B-Think/blob/832c3f543499af8fe68b88359501de9cb7840544/README.md">MATH (subset unspecified) (maker)</a>    96.2%  ▅····▃▃··▃▃● beats 7/8    easy · avg 74%      1.0%  noisy
 </pre>

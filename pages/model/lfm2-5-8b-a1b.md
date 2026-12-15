@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●█▅▆▄▄▂▁▁    #254 of 331     16%      8
+agent tasks     ▁▁▄●█▅▆▄▄▂▁▁    #254 of 331     17%      8
 coding          ▁▁▁▃●█▇▆▅▃▁▁    #416 of 485     17%      5
 chat &amp; writing  ▁▁▁▄▆▄▆█▇●█▄   #139 of 411*    1.6%      1
-math            ▁▂▃▇●▅█▄▂▁▁▁    #252 of 460     45%      4
+math            ▁▁▃▆▇●█▅▂▁▁▁    #251 of 460     45%      4
 web search      ▅·▅●█·▃▃▃·▅▃     #11 of 15*    2.2%      1
 </pre>
 
-<details><summary>agent tasks · #254 of 331 · 16% of its score</summary>
+<details><summary>agent tasks · #254 of 331 · 17% of its score</summary>
 
 Beats [o3-mini](o3-mini.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                               result  vs the others in its run    difficult
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">BrowseComp-ZH</a>                       13.2%  ▄▄·▄▄●·█···█ beats 4/8      very hard · avg 14%     2.2%  noisy
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SWE-bench Pro (split unspecified)</a>    0.4%  ●▂···▂···▄·▂ beats 0/8      very hard · avg 4.0%    1.7%  sharp · too hard for it · noisy
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Retail (maker)</a>             39.8%  ▁····●▁▃▆█▃▁ beats 3/48     hard · avg 31%          1.7%  at its level · small run
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">τ³-bench Banking</a>                     3.4%  ▂▂●██▆▄██▆█▂ beats 2/31     very hard · avg 3.8%    1.3%  blunt · too hard for it
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">τ³-bench Banking</a>                     3.4%  ▂▂●▆▆▅▃▆▆▅█▂ beats 2/32     very hard · avg 3.8%    1.3%  blunt · too hard for it
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Telecom (maker)</a>            88.1%  ▄█▄········● beats 5/5      hard · avg 27%          1.3%  sharp · at its level · noisy
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">BFCL v3 (maker)</a>                     64.4%  ▁▁▁▁▁▃▅█●▅▄▁ beats 123/175  medium · avg 57%        0.9%  blunt · at its level · small run
 </pre>
@@ -67,9 +67,9 @@ test                              result  vs the others in its run  difficulty  
 
 </details>
 
-<details><summary>math · #252 of 460 · 45% of its score</summary>
+<details><summary>math · #251 of 460 · 45% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md) here, though they rank lower overall.
 
 <pre>
 test                result  vs the others in its run  difficulty           counts  why

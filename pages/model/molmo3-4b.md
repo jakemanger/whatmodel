@@ -4,15 +4,74 @@
 
 # Molmo3 4B
 
-Ai2 · released 2026-12
+Ai2 · released 2026-12 · 4.88B params · apache-2.0
 
-allenai/Molmo3-4B @652d8f8 (Apache-2.0, 'Model date December 2026', 'Shared by Ai2'). Molmo3: open vision-language model focused on spatial/3D understanding and grounding with pointing and segmentation heads; initialised from Qwen3-4B-Instruct-2507 and SigLIP 2 so400m. Distinct from Molmo 2 (molmo-2-8b). The card's benchmark table is spatial/3D tasks with no matching catalogue benchmark ids.
+**score 35.0** ±6.6 · #2 of 2 · from 17 benchmark results across 1 source · † no independently run results verified
 
-[Model and usage documentation](https://huggingface.co/allenai/Molmo3-4B)
+Score within the [AI2D test](https://whatmodel.sh/?set=ai2d-test%40first-party-ai2-scores&score=set) comparison set only.
 
-[Catalogue source](https://huggingface.co/allenai/Molmo3-4B/blob/652d8f8166420a34bab1cde0a841290eb1c43f4d/README.md)
+## What it's good at
 
-No reviewed benchmark results yet. This catalogue entry has no score or rank.
+<sub>● marks Molmo3 4B among every model on that task or test, worst to best.</sub>
+
+<pre>
+task                vs the others      rank  counts  tests
+math                ●··········█   #2 of 2*    2.9%      1
+vision &amp; documents  ●··········█    #2 of 2     45%     10
+</pre>
+
+<details><summary>math · #2 of 2 · 2.9% of its score</summary>
+
+<pre>
+test                          result  vs the others in its run  difficulty        counts  why
+<a href="https://allenai.org/papers/molmo3">MathVista (testmini) (maker)</a>   57.4%  ▁··▁▃▃●█▄▆▇▃ beats 10/52  medium · avg 60%    2.9%  at its level · small run
+</pre>
+
+</details>
+
+<details><summary>vision &amp; documents · #2 of 2 · 45% of its score</summary>
+
+<pre>
+test                                result  vs the others in its run  difficulty           counts  why
+<a href="https://allenai.org/papers/molmo3">InfographicVQA (maker)</a>               85.3%  ▃·▃▅█▃▃▃●▃▃▃ beats 12/15  very easy · avg 85%    6.4%  small run
+<a href="https://allenai.org/papers/molmo3">Molmo2-VideoCount accuracy (val) …</a>   37.3%  ▃··▃·▃···▃▅● beats 8/8    medium · avg 37%       6.0%  at its level · small run
+<a href="https://allenai.org/papers/molmo3">DocVQA (maker)</a>                       95.0%  ▁··▂▁▁▁▆▇●▃▅ beats 18/30  very easy · avg 95%    5.7%  maxed out · small run
+<a href="https://allenai.org/papers/molmo3">CountBench (maker)</a>                   91.4%  ▂▂▃▂▂▅▃●▃·▅█ beats 12/24  very easy · avg 92%    5.1%  small run
+<a href="https://allenai.org/papers/molmo3">RealWorldQA (maker)</a>                  73.6%  ▁▂▁▆▂█●▄▆▁▄▄ beats 22/46  easy · avg 75%         5.0%  at its level · small run
+<a href="https://allenai.org/papers/molmo3">TextVQA (maker)</a>                      84.9%  ▁▁▁▃▄▂▂▁▂▂▂● beats 23/28  very easy · avg 86%    4.8%  small run
+<a href="https://allenai.org/papers/molmo3">ChartQA (maker)</a>                      87.1%  ▁··▁▁▁▁▁▁▅▅● beats 30/46  very easy · avg 88%    4.4%  small run
+<a href="https://allenai.org/papers/molmo3">MathVista (testmini) (maker)</a>         57.4%  ▁··▁▃▃●█▄▆▇▃ beats 10/52  medium · avg 60%       2.9%  at its level · small run
+<a href="https://allenai.org/papers/molmo3">MMMU (val) (maker)</a>                   50.6%  ▁····▁▁●█▆▅▅ beats 11/56  medium · avg 53%       2.9%  at its level · small run
+<a href="https://allenai.org/papers/molmo3">AI2D test (maker)</a>                    95.9%  ▁▃█▅▃▄▃▁▇▁●▁ beats 28/30  very easy · avg 97%    1.5%  blunt · maxed out · small run
+</pre>
+
+</details>
+
+<details><summary>other tests (7)</summary>
+
+<pre>
+test                                result  vs the others in its run  difficulty           counts  why
+<a href="https://allenai.org/papers/molmo3">RefSpatial-Bench (maker)</a>             69.4%  ▂·▂····▂▂▄●▆ beats 9/12   easy · avg 69%         6.9%  at its level · small run
+<a href="https://allenai.org/papers/molmo3">LVBench (maker)</a>                      48.5%  ●·▇▅▅▃▃··▂▁▂ beats 5/31   hard · avg 48%         6.0%  small run
+<a href="https://allenai.org/papers/molmo3">MVBench (maker)</a>                      75.4%  ▁··▂▃▁▂▃▃▃●▃ beats 23/28  easy · avg 76%         5.7%  at its level · small run
+<a href="https://allenai.org/papers/molmo3">Video-MME (without subtitles) (ma…</a>   68.1%  ▁▃▁▃▁●█▄▄▅·▇ beats 7/29   medium · avg 69%       5.2%  at its level · small run
+<a href="https://allenai.org/papers/molmo3">Video-MME (with subtitles) (maker)</a>   73.1%  ▁▁▁▁▁·●▃▁▁▁█ beats 5/18   easy · avg 74%         3.9%  at its level · small run
+<a href="https://allenai.org/papers/molmo3">EmbSpatial-Bench (maker)</a>             86.4%  ▂▂··▄·▂▂█▆●▂ beats 13/14  very easy · avg 87%    3.7%  small run
+<a href="https://allenai.org/papers/molmo3">ERQA (maker)</a>                         49.0%  ▂▂·▄●·█·▂▆▄▄ beats 4/16   medium · avg 51%       3.5%  at its level · small run
+</pre>
+
+</details>
+
+## How the score was worked out
+
+Each result implies a score on its own, after adjusting for how hard that test is and who ran it. The model's score is their weighted average, with a small pull toward the middle for thinly tested models. Each test's weight is its *counts* column above; here it is added up by who ran the tests. [Method](../method.md)
+
+<pre>
+source                                    results  share of the score
+<a name="first-party-ai2-scores"></a><a href="https://allenai.org/papers/molmo3">Ai2 vendor-reported benchmark scores fo…</a>       17   80% ▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle                       20% ▇▇
+weighted average                                   = 35.0
+</pre>
 
 ## How to run it
 
@@ -26,4 +85,4 @@ No reviewed benchmark results yet. This catalogue entry has no score or rank.
 
 Model repository and documentation: [huggingface.co/allenai](https://huggingface.co/allenai/Molmo3-4B)
 
-[Sources and licences](../method.md#sources) · [raw data](../../data/results.json) · [interactive version](https://whatmodel.sh/model/molmo3-4b)
+[interactive version](https://whatmodel.sh/model/molmo3-4b) · [JSON](https://whatmodel.sh/api?format=json&all=1)

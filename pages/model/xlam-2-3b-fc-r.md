@@ -6,7 +6,7 @@
 
 Salesforce · released 2025-03 · 3.09B params · cc-by-nc-4.0
 
-**score 57.2** ±3.6 · #298 of 996 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 57.2** ±3.6 · #299 of 996 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

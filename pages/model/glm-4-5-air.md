@@ -6,7 +6,7 @@
 
 Z.ai · released 2025-07 · 106B params (12B active) · mit
 
-**score 61.4** ±0.7 · #200 of 761 · from 34 benchmark results across 10 sources
+**score 61.4** ±0.7 · #201 of 761 · from 34 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -19,17 +19,17 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄██●▆▄▄▂▁▁    #169 of 331     20%      9
 coding          ▁▁▁▃▆█▇●▅▃▁▁    #182 of 485     11%      4
 chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #148 of 411*    5.9%      2
-math            ▁▂▃▇▇▅●▄▂▁▁▁    #120 of 460     20%      3
+math            ▁▁▃▆▇▅●▅▂▁▁▁    #119 of 460     19%      3
 web search      ●▁▁▅▄█▃▃▁▁▁▁     #87 of 87*    1.6%      1
 </pre>
 
 <details><summary>agent tasks · #169 of 331 · 20% of its score</summary>
 
-Beats [o4-mini](o4-mini.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md), [o1 (2024-12-17)](o1-2024-12-17.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
+Beats [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md), [o4-mini](o4-mini.md), [o1 (2024-12-17)](o1-2024-12-17.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>                   57.4%  ▁▁▁▁▁▁▂●█▆▁▁ beats 52/149   hard · avg 24%         7.4%  sharp · at its level · small run · seve…
+<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>                   57.4%  ▁▁▁▁▁▁▂●█▆▁▁ beats 52/150   hard · avg 24%         7.4%  sharp · at its level · small run · seve…
 <a href="https://arxiv.org/html/2601.07022v1">τ²-bench Telecom</a>                     28.1%  ▁·▄●▆▄▂▃▄▂▃▁ beats 23/93    hard · avg 16%         2.5%  sharp · at its level · noisy · small run
 <a href="https://arxiv.org/html/2508.06471v1">τ-bench Retail (maker)</a>               77.9%  ▁····▃·▂▇█▂● beats 24/28    medium · avg 48%       2.3%  at its level · small run
 <a href="https://arxiv.org/html/2508.06471v1">τ-bench Airline (maker)</a>              60.8%  ▁▁▁·▅▄▁█▇▁▁● beats 28/28    hard · avg 31%         1.7%  at its level · small run
@@ -48,7 +48,7 @@ Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>                   57.4%  ▁▁▁▁▁▁▂●█▆▁▁ beats 52/149  hard · avg 24%      7.4%  sharp · at its level · small run · seve…
+<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>                   57.4%  ▁▁▁▁▁▁▂●█▆▁▁ beats 52/150  hard · avg 24%      7.4%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">LiveCodeBench v6 (Aug 2024–May 20…</a>   61.5%  ●▄·▄·····█·▄ beats 0/5     medium · avg 47%    2.0%  at its level
 <a href="https://arxiv.org/html/2508.06471v1">SciCode (level unspecified) (make…</a>   37.3%  ▁····▃▃▄▅●▇▄ beats 23/45   hard · avg 19%      1.4%  at its level · small run
 <a href="https://arxiv.org/html/2508.06471v1">LiveCodeBench 2024-07 to 2025-01 …</a>   70.7%  ●··········█ beats 0/1                            —  not counted yet: no other model in the …
@@ -68,7 +68,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #120 of 460 · 20% of its score</summary>
+<details><summary>math · #119 of 460 · 19% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4-5.md), [MiniMax-M3](minimax-m3.md) here, though they rank higher overall. Trails [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank lower overall.
 
@@ -99,12 +99,12 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">GPQA Diamond</a>                         73.3%  █··●█·██···█ beats 1/5      hard · avg 42%           12%  sharp · at its level
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.5410  ▁▄▃▃▇▄█●▅▁▁▁ beats 23/30    avg 0.424                10%  sharp
 <a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">Humanity's Last Exam</a>                 13.3%  ▄····●·█·▄·▄ beats 1/5      very hard · avg 4.1%    7.7%  several runs
-<a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">MMLU-Pro</a>                             73.9%  ▁▁·▁▁▁▃▂▄▅●▁ beats 143/202  medium · avg 51%        5.5%  at its level · several runs
+<a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">MMLU-Pro</a>                             73.9%  ▁▁·▁▁▁▃▂▄▅●▁ beats 143/203  medium · avg 51%        5.5%  at its level · several runs
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   54.1%  ▂▃▅▂▆▃█▅●▅▃▆ beats 24/34    medium · avg 42%        4.7%  blunt · at its level
 <a href="https://arxiv.org/html/2508.06471v1">GPQA (subset unspecified) (maker)</a>    75.0%  ▂▁▂▂▄▃▆▃▅●▃▃ beats 90/108   hard · avg 47%          3.6%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2508.06471v1">MMLU (maker)</a>                         87.4%  ▁▁▁▁▁▂▂▅█▇▆● beats 206/224  medium · avg 71%        2.8%  small run
 <a href="https://arxiv.org/html/2508.06471v1">SimpleQA (maker)</a>                     14.5%  ▃▃▃▅▆●▅█▅▂▂█ beats 16/34    very hard · avg 8.0%    1.6%  small run
-<a href="https://arxiv.org/html/2508.06471v1">MultiChallenge (maker)</a>               42.5%  ▁·▁·▂▅●▃▇▃█▆ beats 9/38     hard · avg 28%          1.3%  at its level · small run
+<a href="https://arxiv.org/html/2508.06471v1">MultiChallenge (maker)</a>               42.5%  ▁·▁·▂▄●▃▆▃█▅ beats 9/39     hard · avg 28%          1.3%  at its level · small run
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   80.4%  ▃·▁▁▂▁▂▅█●▄▁ beats 73/100   medium · avg 68%        0.6%  sharp · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   95.8%  ▁▁▁▁▁▁▁▂▄█▄● beats 144/146  easy · avg 82%          0.3%  noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   98.1%  ▁▁▂▃▄▄█▆▃●▂▁ beats 123/140  very easy · avg 94%     0.2%  blunt · maxed out · noisy

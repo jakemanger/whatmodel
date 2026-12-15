@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▁▁▁▃●█▇▆▅▃▁▁    #398 of 485     70%      6
 chat &amp; writing  ▁●▁▄▆▄▆█▇▇█▄   #407 of 411*    8.0%      2
-math            ▁▂▃▇●▅█▄▂▁▁▁   #242 of 460*    2.7%      1
+math            ▁▁▃▆▇●█▅▂▁▁▁   #244 of 460*    2.7%      1
 </pre>
 
 <details><summary>coding · #398 of 485 · 70% of its score</summary>
@@ -29,7 +29,7 @@ Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thin
 test        result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    49.4%  ▁·▁▁▃▄●▅█▃▁▁ beats 35/99  easy · avg 77%       43%  sharp · at its level · several runs
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   45.1%  ▁·▁▁▁▃▄●▄█▃▁ beats 37/99  easy · avg 72%       20%  sharp · at its level
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>        54.2%  ▁···▁▁▂▅●█▆▂ beats 25/75  easy · avg 67%      3.8%  at its level
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>        54.2%  ▁···▁▁▂▅●█▆▂ beats 25/75  easy · avg 67%      3.9%  at its level
 <a href="https://arxiv.org/html/2404.06395v3">MBPP</a>         55.0%  ▁▁▁▃▅█●▆▄▁▂▁ beats 47/93  easy · avg 69%      1.7%  at its level
 <a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-I</a>   31.6%  ▁··▁●▂█▇▁··▁ beats 5/22   medium · avg 53%    1.1%  at its level
 <a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-O</a>   33.5%  ▁·▂●▁█▁▂···▁ beats 4/22   medium · avg 52%    1.1%  blunt · at its level
@@ -49,7 +49,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #242 of 460 · 2.7% of its score</summary>
+<details><summary>math · #244 of 460 · 2.7% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall.
 

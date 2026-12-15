@@ -6,7 +6,7 @@
 
 Tencent · 220B params (12B active) · tencent-hy-license
 
-**score 64.0** ±5.6 · #182 of 996 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 64.4** ±5.3 · #178 of 996 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█▇▅●▃▄▂▁▁   #123 of 370*     86%      1
+agent tasks  ▁▁▄█▇▅●▃▄▂▁▁   #123 of 370*     87%      1
 </pre>
 
-<details><summary>agent tasks · #123 of 370 · 86% of its score</summary>
+<details><summary>agent tasks · #123 of 370 · 87% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md) here, though they rank lower overall.
 
 <pre>
 test                result  vs the others in its run  difficulty            counts  why
-<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-19-4-1-0-openrouter-tencent-hy4-flash-none-mini-swe-agent.json">Terminal-Bench 4.1</a>   11.8%  ▁▁▁▁·▃●▃▅▆██ beats 7/33   very hard · avg 1.4%     86%  sharp · noisy
+<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-19-4-1-0-openrouter-tencent-hy4-flash-none-mini-swe-agent.json">Terminal-Bench 4.1</a>   11.8%  ▁▁▁▁·▃●▃▅▆██ beats 7/33   very hard · avg 1.2%     87%  sharp · noisy
 </pre>
 
 </details>
@@ -36,9 +36,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-19-4-1-0-openrouter-tencent-hy4-flash-none-mini-swe-agent.json">Terminal-Bench 4.0 official leaderboard…</a>        1   86% ▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle                       14% ▇▇
-weighted average                                   = 64.0
+<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-19-4-1-0-openrouter-tencent-hy4-flash-none-mini-swe-agent.json">Terminal-Bench 4.0 official leaderboard…</a>        1   87% ▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle                       13% ▇▇
+weighted average                                   = 64.4
 </pre>
 
 <sub>Licences: Terminal-Bench 4.0 official leaderboard submissions ([Apache-2.0](../../licenses/terminal-bench-leaderboard-submissions-Apache-2.0.txt))</sub>

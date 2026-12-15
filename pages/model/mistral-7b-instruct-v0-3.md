@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ●··········█       #2 of 2*    7.8%      2
 chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #327 of 411*     28%      2
-math            ▁●▃▇▇▅█▄▂▁▁▁    #439 of 460    7.8%      3
+math            ▁▁●▆▇▅█▅▂▁▁▁    #438 of 460    7.8%      3
 </pre>
 
 <details><summary>coding · #2 of 2 · 7.8% of its score</summary>
@@ -43,7 +43,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #439 of 460 · 7.8% of its score</summary>
+<details><summary>math · #438 of 460 · 7.8% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -67,7 +67,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>    5.1%  ▁▁·▁●▂▄█▄▅▄▄ beats 3/66     hard · avg 30%          3.0%  typical
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   68.1%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 144/276  medium · avg 73%        2.4%  at its level · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   90.5%  ▁▁▂▃●▄█▆▃▂▂▁ beats 26/140   very easy · avg 94%     1.0%  blunt · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▂▂▄▂▆▂▁▁ beats 12/173   very hard · avg 5.6%    0.1%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▂▂▄▃▄▂▁▁ beats 12/174   very hard · avg 5.7%    0.1%  sharp · too hard for it · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         15.2%  ▁▁▁▁▂▃▅▆▆██▂ beats 0/366    hard · avg 40%             —  failed run: Below the 25% guess rate, w…
 </pre>
 

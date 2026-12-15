@@ -17,9 +17,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 agent tasks         ▁▁▄█●▅▆▄▄▂▁▁    #180 of 331     21%      5
-coding              ▁▁▁▃▆█●▆▅▃▁▁   #205 of 485*    3.4%      1
+coding              ▁▁▁▃▆█●▆▅▃▁▁   #205 of 485*    3.5%      1
 chat &amp; writing      ▁▁▁▄▆▄▆█●▇█▄   #167 of 411*    2.1%      1
-math                ▁▂▃▇▇▅●▄▂▁▁▁    #122 of 460    9.1%      4
+math                ▁▁▃▆▇▅●▅▂▁▁▁    #122 of 460    9.1%      4
 vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄     #93 of 158     38%     13
 </pre>
 
@@ -32,19 +32,19 @@ test                      result  vs the others in its run  difficulty          
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">τ²-bench Telecom (maker)</a>   46.9%  ▃·█········● beats 6/6    very hard · avg 11%      11%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">Terminal-Bench Hard</a>         6.9%  ▂▅▆▂●▆▂▂█▅▅▂ beats 9/27   very hard · avg 2.3%    3.5%  sharp · small run
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">τ²-bench Retail</a>            57.0%  ▁····▂▁●▆█▃▁ beats 8/48   medium · avg 38%        2.4%  at its level
-<a href="https://arxiv.org/html/2601.03286v1#S5.T5">τ²-bench Airline</a>           54.4%  ▁▁▁▁▃▂●█▄▂▁▁ beats 16/46  hard · avg 30%          1.9%  at its level
+<a href="https://arxiv.org/html/2601.03286v1#S5.T5">τ²-bench Airline</a>           54.4%  ▁▁▁▁▃▂●█▄▂▁▁ beats 16/47  hard · avg 30%          1.9%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">BFCL v3 (maker)</a>            71.7%  █▄··▄█·█▄█▄● beats 12/13  medium · avg 60%        1.8%  blunt · at its level
 </pre>
 
 </details>
 
-<details><summary>coding · #205 of 485 · 3.4% of its score</summary>
+<details><summary>coding · #205 of 485 · 3.5% of its score</summary>
 
 Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [OpenThinker 32B](openthinker-32b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=23">LiveCodeBench v6 (window unspecif…</a>   65.6%  ▃▅█▅▅▃●···▃█ beats 12/16  medium · avg 36%    3.4%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=23">LiveCodeBench v6 (window unspecif…</a>   65.6%  ▃▅█▅▅▃●···▃█ beats 12/16  medium · avg 36%    3.5%  at its level
 </pre>
 
 </details>

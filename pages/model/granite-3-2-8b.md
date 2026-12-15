@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 agent tasks     ▁▁●██▅▆▄▄▂▁▁   #289 of 331*    5.5%      1
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #285 of 411*     12%      2
-math            ▁▂▃●▇▅█▄▂▁▁▁    #333 of 460     43%      3
+math            ▁▁▃▆●▅█▅▂▁▁▁    #333 of 460     43%      3
 </pre>
 
 <details><summary>agent tasks · #289 of 331 · 5.5% of its score</summary>
@@ -39,7 +39,7 @@ Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/ibm-granite/granite-3.3-8b-instruct/blob/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b/README.md">Arena-Hard (version/judge unspeci…</a>   55.3%  █·▄··▄·····● beats 4/5    medium · avg 56%    6.0%  at its level
-<a href="https://huggingface.co/ibm-granite/granite-3.3-8b-instruct/blob/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b/README.md">IFEval (aggregation unspecified) …</a>   74.3%  ▄▄·▄······▄● beats 4/5    easy · avg 79%      5.7%  at its level
+<a href="https://huggingface.co/ibm-granite/granite-3.3-8b-instruct/blob/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b/README.md">IFEval (aggregation unspecified) …</a>   74.3%  ▄▄·▄······▄● beats 4/5    easy · avg 79%      5.6%  at its level
 </pre>
 
 </details>

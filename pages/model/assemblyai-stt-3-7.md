@@ -4,13 +4,51 @@
 
 # AssemblyAI-STT-3.7
 
-AssemblyAI · released 2026-11
+AssemblyAI · released 2026-11 · proprietary
 
-AssemblyAI's AssemblyAI-STT-3.7, released 18 November 2026 ('Today we're releasing AssemblyAI-STT-3.7 ...'), API parameter speech\_models=\["assemblyai-stt-3-7"\]; 32 languages. Replaces Universal-3.5 Pro (pre-recorded) per the launch post's key-details table. One of three separately priced STT-3.7 models (pre-recorded, Realtime, Realtime-Agent).
+**score 65.0** ±25.2 · #1 of 2 · from 3 benchmark results across 1 source · † no independently run results verified
 
-[Catalogue source](https://www.assemblyai.com/blog/introducing-assemblyai-stt-3-7)
+Score within the [LibriSpeech test-clean WER](https://whatmodel.sh/stt?set=librispeech-test-clean-wer%40first-party-assemblyai-scores&score=set) comparison set only.
 
-No reviewed benchmark results yet. This catalogue entry has no score or rank.
+## What it's good at
+
+<sub>● marks AssemblyAI-STT-3.7 among every model on that task or test, worst to best.</sub>
+
+<pre>
+
+</pre>
+
+<details><summary>other tests (4)</summary>
+
+<pre>
+test                                result  vs the others in its run   difficulty  counts  why
+<a href="https://www.assemblyai.com/benchmarks">Rev16 long-form WER (maker)</a>           9.4%  █···███··●·█ beats 4/5     avg 8.5%       22%  small run
+<a href="https://www.assemblyai.com/benchmarks">LibriSpeech test-clean WER (maker)</a>    1.6%  ▁·▁·▁▁▁▂▅█●▃ beats 86/105  avg 1.7%       13%  small run
+<a href="https://www.assemblyai.com/benchmarks">LibriSpeech test-other WER (maker)</a>    2.7%  ▁···▁▁▁▆▆█▆● beats 57/59   avg 2.9%       12%  small run
+<a href="https://www.assemblyai.com/benchmarks">Earnings-22 long-form WER (maker)</a>    10.8%  ▄····▄█▄···● beats 5/5                      —  not counted yet: no other model in the …
+</pre>
+
+</details>
+
+## How the score was worked out
+
+Each result implies a score on its own, after adjusting for how hard that test is and who ran it. The model's score is their weighted average, with a small pull toward the middle for thinly tested models. Each test's weight is its *counts* column above; here it is added up by who ran the tests. [Method](../method.md)
+
+<pre>
+source                                    results  share of the score
+<a name="first-party-assemblyai-scores"></a><a href="https://www.assemblyai.com/benchmarks">AssemblyAI vendor-reported WER for its …</a>        3   47% ▇▇▇▇▇▇
+prior: pull toward the middle                       53% ▇▇▇▇▇▇
+weighted average                                   = 65.0
+</pre>
+
+<details><summary>Not counted (1)</summary>
+
+<pre>
+source                  test                       score  why
+AssemblyAI vendor-rep…  <a href="https://www.assemblyai.com/benchmarks">Earnings-22 long-form WER</a>  10.8%  too few models have it yet
+</pre>
+
+</details>
 
 ## How to run it
 
@@ -20,4 +58,4 @@ api (AssemblyAI) · $0.0035/audio min · [assemblyai.com](https://www.assemblyai
 
 <sub>[price source](https://www.assemblyai.com/pricing): USD per input audio minute: AssemblyAI pricing page, Pre-recorded Speech-to-Text API, 'AssemblyAI-STT-3.7 New ... $0.21 /hr' pay as you go (÷60); the launch post's key-details table gives the same price. Product: AssemblyAI Pre-recorded Speech-to-Text API. API model: speech\_models=\["assemblyai-stt-3-7"\]. Price basis: published list rate, per-hour to per-minute scaling only. Exclusions: add-ons (keyterms, prompting, diarization, medical/vet modes), custom/enterprise rates. Currency: USD. AssemblyAI official pricing page, observed 2026-12-09.</sub>
 
-[Sources and licences](../method.md#sources) · [raw data](../../data/results.json) · [interactive version](https://whatmodel.sh/model/assemblyai-stt-3-7)
+[interactive version](https://whatmodel.sh/model/assemblyai-stt-3-7) · [JSON](https://whatmodel.sh/api?format=json&all=1)

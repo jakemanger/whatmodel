@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ●▂▃▇█▆▇▄▁▁▁▁   #556 of 560*    4.3%      1
+math  ●▂▃▇█▆█▅▂▁▁▁   #556 of 560*    4.3%      1
 </pre>
 
 <details><summary>math · #556 of 560 · 4.3% of its score</summary>

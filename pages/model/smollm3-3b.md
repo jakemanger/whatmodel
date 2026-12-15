@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄██▅●▄▄▂▁▁   #114 of 331*    1.6%      1
 coding          ▁▁▁▃●█▇▆▅▃▁▁   #415 of 485*    2.1%      1
 chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #298 of 411*    7.2%      2
-math            ▁▂▃▇●▅█▄▂▁▁▁    #289 of 460     13%      3
+math            ▁▁▃▆●▅█▅▂▁▁▁    #289 of 460     13%      3
 </pre>
 
 <details><summary>agent tasks · #114 of 331 · 1.6% of its score</summary>
@@ -80,7 +80,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2511.23404v1">MMLU-Pro</a>                             23.9%  █●█···██···█ beats 1/5      medium · avg 44%    4.3%  typical
 <a href="https://arxiv.org/html/2511.23404v1">IFBench (aggregation unspecified)</a>    17.9%  ●··███··█··█ beats 0/5      hard · avg 32%      4.0%  typical
 <a href="https://arxiv.org/html/2511.23404v1">Multi-IF three-turn average</a>          58.9%  ▄··●▄··▄···▄ beats 2/5      easy · avg 70%      3.6%  at its level
-<a href="https://arxiv.org/html/2511.23404v1">MMMLU seven languages (Liquid)</a>       50.0%  ▄·●····█···▄ beats 1/5      medium · avg 60%    3.3%  at its level
+<a href="https://arxiv.org/html/2511.23404v1">MMMLU seven languages (Liquid)</a>       50.0%  ▄·●····█···▄ beats 1/5      medium · avg 59%    3.3%  at its level
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   16.2%  ▁▁·▁▂▂●█▄▅▄▄ beats 14/66    hard · avg 30%      3.2%  typical
 <a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md#evaluation">Global-MMLU (maker)</a>                  64.1%  ▅▅●▃···▃▃▅█▃ beats 4/13     medium · avg 70%    2.7%  at its level · small run
 <a href="https://arxiv.org/html/2511.23404v1">MGSM six languages, loose (Liquid)</a>   68.7%  ▄·●·█···▄··▄ beats 1/5      easy · avg 81%      2.4%  at its level

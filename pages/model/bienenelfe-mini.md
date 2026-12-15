@@ -27,10 +27,10 @@ web search   █··········●   #1 of 2*    4.2%      1
 <pre>
 test                        result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">τ²-bench Telecom (maker)</a>     82.5%  ▁·▄█▆▄●▃▄▂▃▁ beats 62/93   easy · avg 80%       10%  sharp · at its level · small run
-<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">τ³-bench Banking (maker)</a>     20.9%  ▂▂▂██▆▄█●▆█▂ beats 20/31   hard · avg 22%       10%  sharp · small run
-<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">Terminal-Bench 2.1 (maker)</a>   18.0%  ▁·▁·▁●▄▃▆█▇█ beats 6/81    hard · avg 23%       10%  typical
-<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">τ²-bench Airline (maker)</a>     63.3%  ▁▁▁▁▃▂▁█●▂▁▁ beats 37/46   easy · avg 68%      5.9%  at its level · small run
-<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">SWE-bench Verified (maker)</a>   57.8%  ▁▁▁▁▁▁▂●█▆▁▁ beats 54/149  medium · avg 62%    5.3%  at its level · small run
+<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">τ³-bench Banking (maker)</a>     20.9%  ▂▂▂▆▆▅▃▆●▅█▂ beats 20/32   hard · avg 22%       10%  sharp · small run
+<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">Terminal-Bench 2.1 (maker)</a>   18.0%  ▁·▁·▁●▄▃▆█▇█ beats 6/82    hard · avg 23%       10%  typical
+<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">τ²-bench Airline (maker)</a>     63.3%  ▁▁▁▁▃▂▁█●▂▁▁ beats 37/47   easy · avg 68%      5.9%  at its level · small run
+<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">SWE-bench Verified (maker)</a>   57.8%  ▁▁▁▁▁▁▂●█▆▁▁ beats 54/150  medium · avg 62%    5.3%  at its level · small run
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">τ²-bench Retail (maker)</a>      64.6%  ▁····▂▁▃●█▃▁ beats 18/48   easy · avg 67%      5.0%  at its level · small run
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">BrowseComp (maker)</a>           20.0%  ▁·▃▁●▄██▄▄▄▄ beats 8/58    hard · avg 25%      4.2%  small run
 </pre>
@@ -43,7 +43,7 @@ test                        result  vs the others in its run   difficulty       
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">LiveCodeBench v6 (window unspecif…</a>   76.5%  ▂▃▄▄▇█▇●██▅▅ beats 44/76   easy · avg 82%      7.1%  small run
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">SciCode subproblems (maker)</a>          31.6%  ▂···●▂·▂▆▄█▄ beats 1/14    medium · avg 36%    5.5%  at its level · small run
-<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">SWE-bench Verified (maker)</a>           57.8%  ▁▁▁▁▁▁▂●█▆▁▁ beats 54/149  medium · avg 62%    5.3%  at its level · small run
+<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">SWE-bench Verified (maker)</a>           57.8%  ▁▁▁▁▁▁▂●█▆▁▁ beats 54/150  medium · avg 62%    5.3%  at its level · small run
 </pre>
 
 </details>
@@ -53,7 +53,7 @@ test                                result  vs the others in its run   difficult
 <pre>
 test               result  vs the others in its run   difficulty           counts  why
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">AIME 2025 (maker)</a>   82.1%  ▁·▁▁▂▃▅▇●▆▃▂ beats 93/143  very easy · avg 89%    6.2%  small run
-<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">AIME 2026 (maker)</a>   86.9%  ▁▁▁▁▂▁●▇█▂·▁ beats 17/62   very easy · avg 90%    5.9%  small run
+<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">AIME 2026 (maker)</a>   86.9%  ▁▁▁▁▂▁●▇█▂·▁ beats 18/63   very easy · avg 90%    5.9%  small run
 </pre>
 
 </details>
@@ -71,7 +71,7 @@ test                result  vs the others in its run  difficulty      counts  wh
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">IFBench prompt-level (loose) (mak…</a>   75.3%  ▃········●▅▅ beats 5/12     easy · avg 75%     10%  sharp · at its level · small run
+<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">IFBench prompt-level (loose) (mak…</a>   75.3%  ▃·······▂●▅▅ beats 6/13     easy · avg 75%     10%  sharp · at its level · small run
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">FRAMES (maker)</a>                       71.6%  ▄···●▄··▄··█ beats 2/6      easy · avg 74%    4.7%  at its level · small run
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">BeyondAIME (maker)</a>                   62.6%  ▄▂·▂▄▂▄●▆▄▂▄ beats 9/20     easy · avg 72%    4.2%  at its level · small run
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">GPQA Diamond (maker)</a>                 73.9%  ▁▁▁▁▂▃▅▆●██▂ beats 177/366  easy · avg 81%    3.7%  blunt · at its level

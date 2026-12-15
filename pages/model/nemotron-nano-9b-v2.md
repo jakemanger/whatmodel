@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄█●▅▆▄▄▂▁▁   #203 of 331*    1.4%      1
 coding          ▁▁▁▃▆█●▆▅▃▁▁    #248 of 485     22%      7
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄    #196 of 411    3.7%      4
-math            ▁▂▃▇▇●█▄▂▁▁▁    #187 of 460     31%      5
+math            ▁▁▃▆▇▅●▅▂▁▁▁    #185 of 460     31%      5
 </pre>
 
 <details><summary>agent tasks · #203 of 331 · 1.4% of its score</summary>
@@ -39,7 +39,7 @@ Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Medium)…</a>    4.8%  ▃▃····●·█·▃▃ beats 2/7    very hard · avg 2.7%    8.3%  sharp · too hard for it
+<a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Medium)…</a>    4.8%  ▃▃····●·█·▃▃ beats 2/7    very hard · avg 2.7%    8.2%  sharp · too hard for it
 <a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Easy) (…</a>   59.3%  ▄·▄····●▄▄█▄ beats 2/7    medium · avg 47%        5.4%  at its level
 <a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench v6 (Aug 2024–May 20…</a>   65.3%  ▄▄···●·▄▄█·▄ beats 2/7    medium · avg 58%        2.3%  at its level
 <a href="https://arxiv.org/html/2512.13961v2">MBPP+</a>                                66.1%  ▄▄····▄·●··█ beats 3/5    medium · avg 61%        1.7%  at its level
@@ -64,7 +64,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #187 of 460 · 31% of its score</summary>
+<details><summary>math · #185 of 460 · 31% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md) here, though they rank lower overall.
 
@@ -88,7 +88,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2512.13607v2">GPQA Diamond (maker)</a>                 64.0%  ▁▁▁▁▂▃▅●▆██▂ beats 130/366  hard · avg 47%          5.1%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2512.13961v2">BIG-Bench Hard</a>                       86.2%  ▄·····▄·▄·●█ beats 3/6      easy · avg 77%          4.9%  sharp
 <a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified)</a>    34.6%  █·█●·██····█ beats 2/5      hard · avg 31%          2.4%  at its level · small run · several runs
-<a href="https://arxiv.org/html/2512.13607v2">MMLU-Pro (maker)</a>                     73.3%  ▁▁·▁▁▁▃▂▄●█▁ beats 102/202  medium · avg 60%        2.4%  at its level · small run
+<a href="https://arxiv.org/html/2512.13607v2">MMLU-Pro (maker)</a>                     73.3%  ▁▁·▁▁▁▃▂▄●█▁ beats 102/203  medium · avg 60%        2.4%  at its level · small run
 <a href="https://arxiv.org/html/2512.13961v2">AGIEval English</a>                      83.1%  ▄····▄·▄●··█ beats 3/5      easy · avg 77%          2.0%  typical
 <a href="https://arxiv.org/html/2512.13961v2">ZebraLogic</a>                           60.8%  █▄····●·▄·▄▄ beats 3/6      medium · avg 53%        1.8%  at its level
 <a href="https://arxiv.org/html/2512.13961v2">PopQA</a>                                17.9%  ▄··●···▄···█ beats 1/5      hard · avg 21%          1.6%  at its level

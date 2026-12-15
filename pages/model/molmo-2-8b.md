@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄   #213 of 411*     27%      1
-math                ▁▂▃●▇▅█▄▂▁▁▁   #344 of 460*    8.9%      1
+math                ▁▁▃●▇▅█▅▂▁▁▁   #344 of 460*    8.9%      1
 vision &amp; documents  ▁▁▂▃▁●▄▂▅▇█▄    #120 of 158     72%     14
 </pre>
 
@@ -38,7 +38,7 @@ Trails [StarCoder2 7B](starcoder2-7b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md), [Ge
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2601.10611v4#S4.T6">MathVista (testmini) (maker)</a>   58.9%  ▁··▁▄▄●█▄▅█▄ beats 14/49  medium · avg 60%    8.9%  at its level · small run
+<a href="https://arxiv.org/html/2601.10611v4#S4.T6">MathVista (testmini) (maker)</a>   58.9%  ▁··▁▃▃●█▄▆▇▃ beats 15/52  medium · avg 60%    8.9%  at its level · small run
 </pre>
 
 </details>
@@ -50,19 +50,19 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1112.5  ▁▁▂▂▂▂●▅▅▆██ beats 31/156  avg 1068                19%  blunt
-<a href="https://arxiv.org/html/2601.10611v4#S4.T6">MMMU (val) (maker)</a>                   53.0%  ▁····▁▁▄●▆▆▅ beats 15/54   medium · avg 54%        10%  at its level · small run
-<a href="https://arxiv.org/html/2601.10611v4#S4.T6">MathVista (testmini) (maker)</a>         58.9%  ▁··▁▄▄●█▄▅█▄ beats 14/49   medium · avg 60%       8.9%  at its level · small run
-<a href="https://arxiv.org/html/2601.10611v4#S4.T6">InfographicVQA (maker)</a>               80.1%  ▃·▃▅█▃●▃▃▃▃▃ beats 8/13    easy · avg 79%         7.0%  small run
-<a href="https://arxiv.org/html/2601.10611v4#S4.T6">CountBench (maker)</a>                   93.7%  ▂▂▃▂▂▅▃▃●·▅█ beats 13/22   very easy · avg 92%    5.5%  maxed out · small run
+<a href="https://arxiv.org/html/2601.10611v4#S4.T6">MMMU (val) (maker)</a>                   53.0%  ▁····▁▁▄●▆▅▅ beats 16/56   medium · avg 54%        10%  at its level · small run
+<a href="https://arxiv.org/html/2601.10611v4#S4.T6">MathVista (testmini) (maker)</a>         58.9%  ▁··▁▃▃●█▄▆▇▃ beats 15/52   medium · avg 60%       8.9%  at its level · small run
+<a href="https://arxiv.org/html/2601.10611v4#S4.T6">InfographicVQA (maker)</a>               80.1%  ▃·▃▅█▃●▃█▃▃▃ beats 8/15    easy · avg 79%         7.0%  small run
+<a href="https://arxiv.org/html/2601.10611v4#S4.T6">CountBench (maker)</a>                   93.7%  ▂▂▃▂▂▅▃▆●·▅█ beats 15/24   very easy · avg 92%    5.5%  maxed out · small run
 <a href="https://arxiv.org/html/2601.10611v4#S4.T6">VQAv2 (val) (maker)</a>                  87.0%  ▃▅▃█·▃▅·▃·▃● beats 13/13   easy · avg 82%         3.4%  blunt · small run
-<a href="https://arxiv.org/html/2601.10611v4#S4.T6">ChartQA (maker)</a>                      86.0%  ▁··▁▁▁▁▁▂▅●█ beats 26/44   easy · avg 83%         2.9%  blunt · small run
-<a href="https://arxiv.org/html/2601.10611v4#S4.T6">DocVQA (maker)</a>                       93.2%  ▁··▃▁▁▁●█▇▄▅ beats 8/28    very easy · avg 93%    2.9%  blunt · maxed out · small run
+<a href="https://arxiv.org/html/2601.10611v4#S4.T6">ChartQA (maker)</a>                      86.0%  ▁··▁▁▁▁▁▁▅●█ beats 26/46   easy · avg 83%         2.9%  blunt · small run
+<a href="https://arxiv.org/html/2601.10611v4#S4.T6">DocVQA (maker)</a>                       93.2%  ▁··▂▁▁▁●▇█▃▅ beats 8/30    very easy · avg 93%    2.9%  blunt · maxed out · small run
 <a href="https://arxiv.org/html/2601.10611v4#S4.T2">Molmo2-VideoCount accuracy (val) …</a>   35.5%  ▃··▃·▃····●▃ beats 3/6     hard · avg 22%         2.8%  blunt · at its level
-<a href="https://arxiv.org/html/2601.10611v4#S4.T6">RealWorldQA (maker)</a>                  77.6%  ▁▂▁▆▂█▆●▆▁▄▄ beats 28/44   easy · avg 74%         2.7%  blunt · small run
-<a href="https://arxiv.org/html/2601.10611v4#S4.T2">Ai2 Molmo2 human preference Elo (…</a>  1057.0  ▄··▄··●··▄█▄ beats 2/6     avg 972                2.5%  blunt
-<a href="https://arxiv.org/html/2601.10611v4#S4.T6">AI2D test (maker)</a>                    95.8%  ▁▁▅▇▃▇·▄·█·● beats 27/28   easy · avg 88%         1.5%  blunt · small run
+<a href="https://arxiv.org/html/2601.10611v4#S4.T6">RealWorldQA (maker)</a>                  77.6%  ▁▂▁▆▂██●▆▁▄▄ beats 30/46   easy · avg 74%         2.7%  blunt · small run
+<a href="https://arxiv.org/html/2601.10611v4#S4.T2">Ai2 Molmo2 human preference Elo (…</a>  1057.0  ▄··▄··●··▄█▄ beats 2/6     avg 971                2.5%  blunt
+<a href="https://arxiv.org/html/2601.10611v4#S4.T6">AI2D test (maker)</a>                    95.8%  ▁▃█▅▃▄▃▁▇▁●▁ beats 27/30   easy · avg 88%         1.5%  blunt · small run
 <a href="https://arxiv.org/html/2601.10611v4#S4.T2">Molmo2-CapTest dense video captio…</a>   43.2%  █···█·█●██·█ beats 3/6     hard · avg 31%         1.4%  blunt · at its level
-<a href="https://arxiv.org/html/2601.10611v4#S4.T6">TextVQA (maker)</a>                      85.7%  ▁▁▁▄▅▃▃▁▃▃▃● beats 26/26   easy · avg 79%         1.3%  blunt · small run
+<a href="https://arxiv.org/html/2601.10611v4#S4.T6">TextVQA (maker)</a>                      85.7%  ▁▁▁▃▄▂▂▁▂▂▂● beats 28/28   easy · avg 79%         1.3%  blunt · small run
 </pre>
 
 </details>

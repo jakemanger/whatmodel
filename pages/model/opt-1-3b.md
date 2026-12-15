@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▂▃●▇▅█▄▂▁▁▁   #393 of 460*    0.7%      1
+math  ▁▁▃●▇▅█▅▂▁▁▁   #392 of 460*    0.7%      1
 </pre>
 
-<details><summary>math · #393 of 460 · 0.7% of its score</summary>
+<details><summary>math · #392 of 460 · 0.7% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall.
 

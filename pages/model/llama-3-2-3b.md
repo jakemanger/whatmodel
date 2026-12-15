@@ -19,7 +19,7 @@ task            vs the others         rank  counts  tests
 agent tasks     ▁▁●██▅▆▄▄▂▁▁   #302 of 331    2.1%      3
 coding          ▁▁▁▃●█▇▆▅▃▁▁   #397 of 485     10%      7
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #350 of 411    6.1%      4
-math            ▁▂●▇▇▅█▄▂▁▁▁   #398 of 460     23%      7
+math            ▁▁▃●▇▅█▅▂▁▁▁   #398 of 460     23%      7
 </pre>
 
 <details><summary>agent tasks · #302 of 331 · 2.1% of its score</summary>
@@ -46,7 +46,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">MBPP</a>                                 40.2%  ▄···▄·▄▄●··█ beats 4/7    medium · avg 62%    1.5%  at its level
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>    7.6%  ▃··▁●▂▃▂█▃▄▂ beats 7/47   medium · avg 53%    0.5%  sharp · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   25.9%  ▁▁▁▁▁▁▂▂●█▅▄ beats 16/47  hard · avg 32%      0.4%  typical
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    0.4%  ●▂▁▁▂▂▂▃▅▅▅▇ beats 6/47   hard · avg 35%      0.4%  sharp · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    0.4%  ●▂▁▁▂▂▂▃▅▅▅▇ beats 6/47   hard · avg 34%      0.4%  sharp · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   78.8%  ▁▁▁······▁▃● beats 44/47  easy · avg 67%      0.0%  blunt · at its level · noisy
 </pre>
 
@@ -58,8 +58,8 @@ Beats [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1166.9  ▁▁▁▂●▃▃▆▆▇█▃ beats 47/394  avg 1265            2.1%  blunt
-<a href="https://arxiv.org/html/2511.23404v1">IFEval mean of four measures</a>         71.4%  ●··▄▄·▄····▄ beats 0/5     easy · avg 84%      1.7%  at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1166.9  ▁▁▁▂●▃▃▆▆▇█▃ beats 47/394  avg 1265            2.2%  blunt
+<a href="https://arxiv.org/html/2511.23404v1">IFEval mean of four measures</a>         71.4%  ●··▄▄·▄····▄ beats 0/5     easy · avg 84%      1.6%  at its level
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/ifeval_results.jsonl">Arabic IFEval prompt-level (Incep…</a>   19.1%  ▁·▁▁▂▁▄●▆▄█▄ beats 10/38   medium · avg 47%    1.3%  sharp
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">IFEval (aggregation unspecified)</a>     51.0%  ▄····█·▄··●█ beats 5/7     easy · avg 66%      1.0%  at its level
 </pre>
@@ -75,7 +75,7 @@ test                            result  vs the others in its run  difficulty    
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GSM8K</a>                            75.6%  ●·█▄▄█···█·▄ beats 0/10   very easy · avg 90%    9.0%  sharp · at its level · several runs
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MGSM</a>                             44.6%  ●▃▃█·▅···▃·▃ beats 1/10   easy · avg 73%         5.2%  sharp · at its level
 <a href="https://arxiv.org/html/2511.23404v1">MATH-500</a>                         41.2%  ●····▃·█···▃ beats 0/5    easy · avg 80%         2.6%  at its level · several runs
-<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">MATH (subset unspecified)</a>        31.4%  ▄···▄▄▄▄··●▄ beats 6/7    medium · avg 50%       2.5%  at its level
+<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">MATH (subset unspecified)</a>        31.4%  ▄···▄▄▄▄··●▄ beats 6/7    medium · avg 50%       2.6%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MATH</a>                             46.7%  █▄●█···▄▄▄·▄ beats 3/10   medium · avg 63%       1.7%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-reasoning/blob/0e3b1e2d02ee478a3743abe3f629e9c0cb722e0a/README.md">AIME 2024</a>                         6.7%  ▁▂·●▁▂▂▄█▅▆▁ beats 6/88   medium · avg 55%       1.6%  sharp · several runs
 <a href="https://arxiv.org/html/2511.23404v1">GSM8K loose substring accuracy</a>   75.2%  █·●··███···█ beats 1/5    easy · avg 84%         0.2%  blunt
@@ -105,7 +105,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2511.23404v1">IFBench (aggregation unspecified)</a>    20.8%  █··●██··█··█ beats 1/5      hard · avg 32%         1.0%  typical
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>    7.4%  ▁▁●▆██▁▁·▁▁▁ beats 4/57     hard · avg 17%         1.0%  sharp · too hard for it
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Social IQA</a>                           68.3%  ●·▃▅▅█·▃···▃ beats 0/10     medium · avg 77%       0.9%  blunt · at its level · several runs
-<a href="https://arxiv.org/html/2511.23404v1">MMMLU seven languages (Liquid)</a>       47.9%  ●·█····█···▄ beats 0/5      medium · avg 60%       0.9%  at its level
+<a href="https://arxiv.org/html/2511.23404v1">MMMLU seven languages (Liquid)</a>       47.9%  ●·█····█···▄ beats 0/5      medium · avg 59%       0.9%  at its level
 <a href="https://arxiv.org/html/2511.23404v1">MGSM six languages, loose (Liquid)</a>   61.7%  ●·▄·█···▄··▄ beats 0/5      easy · avg 81%         0.8%  at its level
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   15.0%  ▁▁·▁▂▂●█▄▅▄▄ beats 10/66    hard · avg 30%         0.7%  typical
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   64.8%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 112/276  medium · avg 73%       0.6%  at its level · noisy

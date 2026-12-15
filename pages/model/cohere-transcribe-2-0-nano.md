@@ -6,7 +6,7 @@
 
 Cohere · released 2026-12 · 0.456B params · apache-2.0
 
-**score 66.9** ±7.2 · #10 of 170 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 63.6** ±6.0 · #16 of 171 · from 3 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -18,11 +18,13 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 </pre>
 
-<details><summary>other tests (1)</summary>
+<details><summary>other tests (3)</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py">Open Universal Arabic ASR Leaderb…</a>   22.3%  ▃▁▄▅█▄▁▄▁·●▃ beats 25/27  avg 39%        80%  blunt
+<a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py">Open Universal Arabic ASR Leaderb…</a>   22.3%  ▃▁▄▅█▄▁▄▁·●▃ beats 25/27  avg 39%        55%  blunt
+<a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano/blob/d99838e261282b5198596c33d7a106ca66230ff0/README.md">FLEURS Mandarin test error rate (…</a>    8.8%  ▂·▁▂▁▂●█▁▁·▃ beats 10/25  avg 12%        20%  blunt · small run
+<a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano/blob/d99838e261282b5198596c33d7a106ca66230ff0/README.md">FLEURS English test WER (maker)</a>       4.0%  ▁··▁▁▁▁▂▄█●▁ beats 59/69  avg 5.4%       12%  blunt · small run
 </pre>
 
 </details>
@@ -32,10 +34,11 @@ test                                result  vs the others in its run  difficulty
 Each result implies a score on its own, after adjusting for how hard that test is and who ran it. The model's score is their weighted average, with a small pull toward the middle for thinly tested models. Each test's weight is its *counts* column above; here it is added up by who ran the tests. [Method](../method.md)
 
 <pre>
-source                                 results  share of the score
-<a name="speech-stt-arabic-oual-elm-apache"></a><a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py">Open Universal Arabic ASR Leaderboard</a>        1   80% ▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle                    20% ▇▇
-weighted average                                = 66.9
+source                                    results  share of the score
+<a name="speech-stt-arabic-oual-elm-apache"></a><a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py">Open Universal Arabic ASR Leaderboard</a>           1   55% ▇▇▇▇▇▇▇
+<a name="first-party-cohere-scores"></a><a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano/blob/d99838e261282b5198596c33d7a106ca66230ff0/README.md">Cohere vendor-reported benchmark scores…</a>        2   31% ▇▇▇▇
+prior: pull toward the middle                       14% ▇▇
+weighted average                                   = 63.6
 </pre>
 
 <sub>Licences: Open Universal Arabic ASR Leaderboard ([Apache-2.0](../../licenses/speech-stt-arabic-oual-elm-apache.txt))</sub>

@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ●▁▁▃▅▄▇█▇▇█▃   #478 of 483*     18%      2
-math            ▁▂▃●█▆▇▄▁▁▁▁   #450 of 560*     10%      1
+math            ▁▂▃●█▆█▅▂▁▁▁   #452 of 560*     10%      1
 </pre>
 
 <details><summary>chat &amp; writing · #478 of 483 · 18% of its score</summary>
@@ -32,7 +32,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #450 of 560 · 10% of its score</summary>
+<details><summary>math · #452 of 560 · 10% of its score</summary>
 
 Beats [Athene-70B](athene-70b.md), [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
 

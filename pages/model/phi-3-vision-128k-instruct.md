@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-math                ▁▂▃●▇▅█▄▂▁▁▁   #335 of 460*    6.1%      1
+math                ▁▁▃●▇▅█▅▂▁▁▁   #335 of 460*    6.1%      1
 vision &amp; documents  ●▁▂▃▁▃▄▂▅▇█▄    #158 of 158     99%      9
 </pre>
 
@@ -26,7 +26,7 @@ Beats [Molmo 2 8B](molmo-2-8b.md), [GPT-4 (0613)](gpt-4-0613.md), [Llama 3.1 Nem
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2404.14219v3#S7">MathVista (testmini) (maker)</a>   44.5%  ▁··▁●▄▆█▄▅█▄ beats 4/49   medium · avg 50%    6.1%  at its level · small run
+<a href="https://arxiv.org/html/2404.14219v3#S7">MathVista (testmini) (maker)</a>   44.5%  ▁··▁●▃▆█▄▆▇▃ beats 4/52   medium · avg 50%    6.1%  at its level · small run
 </pre>
 
 </details>
@@ -40,12 +40,12 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/princeton-nlp/CharXiv/blob/7ebe88f78dee387691551f071abcb2b9e1a8025b/README.md">CharXiv descriptive questions</a>        60.5%  ▄█●▄▄·██·▄·█ beats 3/12   easy · avg 70%       43%  at its level
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>      881.6  ●▁▂▂▂▂▃▅▅▆██ beats 0/156  avg 1068             19%  blunt
 <a href="https://github.com/princeton-nlp/CharXiv/blob/7ebe88f78dee387691551f071abcb2b9e1a8025b/README.md">CharXiv (reasoning questions)</a>        31.6%  ▂▂▂●▃▂·▂▂··▂ beats 4/13   medium · avg 35%     15%  typical
-<a href="https://arxiv.org/html/2404.14219v3#S7">MMMU (val) (maker)</a>                   40.4%  ▁····▁●▄█▆▆▅ beats 2/54   hard · avg 49%      9.3%  small run
-<a href="https://arxiv.org/html/2404.14219v3#S7">MathVista (testmini) (maker)</a>         44.5%  ▁··▁●▄▆█▄▅█▄ beats 4/49   medium · avg 50%    6.1%  at its level · small run
+<a href="https://arxiv.org/html/2404.14219v3#S7">MMMU (val) (maker)</a>                   40.4%  ▁····▁●▄█▆▅▅ beats 2/56   hard · avg 49%      9.3%  small run
+<a href="https://arxiv.org/html/2404.14219v3#S7">MathVista (testmini) (maker)</a>         44.5%  ▁··▁●▃▆█▄▆▇▃ beats 4/52   medium · avg 50%    6.1%  at its level · small run
 <a href="https://arxiv.org/html/2501.16411v2">PhysBench physical-world understa…</a>   38.4%  ▅●█··▅▃····▃ beats 2/9    hard · avg 42%      3.3%  blunt
-<a href="https://arxiv.org/html/2404.14219v3#S7">ChartQA (maker)</a>                      81.4%  ▁··▁▁▁▁▁▂●▅█ beats 16/44  easy · avg 78%      1.3%  blunt · at its level · noisy · small run
-<a href="https://arxiv.org/html/2404.14219v3#S7">TextVQA (maker)</a>                      70.9%  ▁▁▁▄●▃▃▁▃▃▃█ beats 9/26   easy · avg 75%      1.2%  blunt · at its level · small run
-<a href="https://arxiv.org/html/2404.14219v3#S7">AI2D test (maker)</a>                    76.7%  ▁▁▅●▃▇·▄·█·▃ beats 9/28   easy · avg 83%      0.8%  blunt · at its level · small run
+<a href="https://arxiv.org/html/2404.14219v3#S7">ChartQA (maker)</a>                      81.4%  ▁··▁▁▁▁▁▁●▅█ beats 16/46  easy · avg 78%      1.3%  blunt · at its level · noisy · small run
+<a href="https://arxiv.org/html/2404.14219v3#S7">TextVQA (maker)</a>                      70.9%  ▁▁▁▃●▂▂▁▂▂▂█ beats 9/28   easy · avg 75%      1.2%  blunt · at its level · small run
+<a href="https://arxiv.org/html/2404.14219v3#S7">AI2D test (maker)</a>                    76.7%  ▁▃█●▃▄▃▁▇▁▄▁ beats 9/30   easy · avg 83%      0.8%  blunt · at its level · small run
 </pre>
 
 </details>
@@ -57,14 +57,14 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="charxiv-readme-apache"></a><a href="https://github.com/princeton-nlp/CharXiv/blob/7ebe88f78dee387691551f071abcb2b9e1a8025b/README.md">CharXiv leaderboard</a>                             2   58% ▇▇▇▇▇▇▇
-<a name="paper-2404.14219v3-phi3"></a><a href="https://arxiv.org/html/2404.14219v3#S7">Phi-3 Technical Report (submitted / mak…</a>        5   19% ▇▇
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   19% ▇▇
+<a name="paper-2404.14219v3-phi3"></a><a href="https://arxiv.org/html/2404.14219v3#S7">Phi-3 Technical Report (submitted / mak…</a>        5   19% ▇▇
 <a name="paper-2501.16411v2-physbench"></a><a href="https://arxiv.org/html/2501.16411v2">PhysBench: Benchmarking and Enhancing V…</a>        1    3% ▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 42.9
 </pre>
 
-<sub>Licences: CharXiv leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · Phi-3 Technical Report ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · PhysBench: Benchmarking and Enhancing Vision-Language Models for Physical World Understanding ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>
+<sub>Licences: CharXiv leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Phi-3 Technical Report ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/)) · PhysBench: Benchmarking and Enhancing Vision-Language Models for Physical World Understanding ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>
 
 ## How to run it
 

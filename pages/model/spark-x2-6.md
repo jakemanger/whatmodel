@@ -16,28 +16,28 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▃█▇▅●▃▃▂▁▁   #114 of 412*     54%      1
-coding       ▁▁▁▃▅██▆●▃▁▁    #85 of 585*     45%      1
+agent tasks  ▁▁▃█▇▅●▃▃▂▁▁   #114 of 412*     55%      1
+coding       ▁▁▁▃▅██▆●▃▁▁    #85 of 585*     44%      1
 </pre>
 
-<details><summary>agent tasks · #114 of 412 · 54% of its score</summary>
+<details><summary>agent tasks · #114 of 412 · 55% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [o3-pro](o3-pro.md) here, though they rank higher overall. Trails [MiniMax-M2.7](minimax-m2-7.md), [Step 3.5 Flash (196B-A11B)](step-3-5-flash.md), [Qwen3.5 27B](qwen3-5-27b.md) here, though they rank lower overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.1566 IPS  ▁▁●▃▄█▂▂▂▁▁▁ beats 6/77   avg -0.477 IPS     54%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.1566 IPS  ▁▁●▃▄█▂▂▂▁▁▁ beats 6/77   avg -0.485 IPS     55%  sharp
 </pre>
 
 </details>
 
-<details><summary>coding · #85 of 585 · 45% of its score</summary>
+<details><summary>coding · #85 of 585 · 44% of its score</summary>
 
 Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1485.9  ▁▂▄▅█●██▄▃▁▁ beats 71/148  avg 1011       45%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1485.9  ▁▂▄▅█●██▄▃▁▁ beats 71/148  avg 1006       44%  sharp
 </pre>
 
 </details>

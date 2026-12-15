@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▁▁▁▃▆●▇▆▅▃▁▁    #283 of 485     10%      3
 chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #354 of 411*    5.2%      2
-math            ▁▂▃▇▇●█▄▂▁▁▁    #192 of 460     37%      4
+math            ▁▁▃▆▇▅●▅▂▁▁▁    #193 of 460     37%      4
 </pre>
 
 <details><summary>coding · #283 of 485 · 10% of its score</summary>
@@ -46,7 +46,7 @@ test                              result  vs the others in its run  difficulty  
 
 </details>
 
-<details><summary>math · #192 of 460 · 37% of its score</summary>
+<details><summary>math · #193 of 460 · 37% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall.
 

@@ -16,30 +16,30 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▇▅▅●▄▂▁▁   #66 of 370*     54%      2
-coding       ▁▁▁▃▆█▇▆▅●▁▁   #53 of 500*     45%      2
+agent tasks  ▁▁▄█▇▅▅●▄▂▁▁   #66 of 370*     55%      2
+coding       ▁▁▁▃▆█▇▆▅●▁▁   #53 of 500*     44%      2
 </pre>
 
-<details><summary>agent tasks · #66 of 370 · 54% of its score</summary>
+<details><summary>agent tasks · #66 of 370 · 55% of its score</summary>
 
 Trails [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md), [GLM-5.2](glm-5-2.md) here, though they rank lower overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0541 IPS  ▁▁▁▃●█▂▂▂▁▁▁ beats 22/77  avg -0.477 IPS     54%  sharp
-<a href="https://www.minimax.io/blog/minimax-m31f">DeepSWE v1.1 (resolved) (maker)</a>           73.7%  ▁····▂▁▁▆▆▆● beats 35/47                       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0541 IPS  ▁▁▁▃●█▂▂▂▁▁▁ beats 22/77  avg -0.485 IPS     55%  sharp
+<a href="https://www.minimax.io/blog/minimax-m31f">DeepSWE v1.1 (resolved) (maker)</a>           73.7%  ▁····▂▁▁▅▅▆● beats 35/48                       —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>coding · #53 of 500 · 45% of its score</summary>
+<details><summary>coding · #53 of 500 · 44% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1583.0  ▁▂▄▅█▅●█▄▃▁▁ beats 99/148  avg 1011       45%  sharp
-<a href="https://www.minimax.io/blog/minimax-m31f">DeepSWE v1.1 (resolved) (maker)</a>   73.7%  ▁····▂▁▁▆▆▆● beats 35/47                    —  not counted yet: no other model in the …
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1583.0  ▁▂▄▅█▅●█▄▃▁▁ beats 99/148  avg 1006       44%  sharp
+<a href="https://www.minimax.io/blog/minimax-m31f">DeepSWE v1.1 (resolved) (maker)</a>   73.7%  ▁····▂▁▁▅▅▆● beats 35/48                    —  not counted yet: no other model in the …
 </pre>
 
 </details>

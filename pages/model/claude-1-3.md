@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁▃●██▆▄▃▁▁   #437 of 555*     11%      1
-math    ▁▂▃▇●▆▇▄▁▁▁▁    #284 of 560     30%      1
+math    ▁▂▃▇█●█▅▂▁▁▁    #285 of 560     30%      1
 </pre>
 
 <details><summary>coding · #437 of 555 · 11% of its score</summary>
@@ -31,7 +31,7 @@ test               result  vs the others in its run    difficulty      counts  w
 
 </details>
 
-<details><summary>math · #284 of 560 · 30% of its score</summary>
+<details><summary>math · #285 of 560 · 30% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md) here, though they rank lower overall.
 

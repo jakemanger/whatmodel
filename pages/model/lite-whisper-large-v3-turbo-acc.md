@@ -6,7 +6,7 @@
 
 Efficient-Speech (LiteASR) · released 2025-02 · 0.66B params · apache-2.0
 
-**score 52.1** ±4.1 · #92 of 170 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 52.1** ±4.1 · #93 of 171 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 

@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-08 · 72.71B params · tongyi-qianwen
 
-**score 50.0** ±1.2 · #384 of 761 · from 4 benchmark results across 2 sources
+**score 50.0** ±1.2 · #385 of 761 · from 4 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▂▃▇●▅█▄▂▁▁▁   #269 of 460     37%      3
+math  ▁▁▃▆●▅█▅▂▁▁▁   #269 of 460     37%      3
 </pre>
 
 <details><summary>math · #269 of 460 · 37% of its score</summary>

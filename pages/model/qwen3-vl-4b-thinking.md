@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-10 · 4.44B params · apache-2.0
 
-**score 55.3** ±0.7 · #284 of 761 · from 27 benchmark results across 3 sources
+**score 55.3** ±0.7 · #285 of 761 · from 27 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -19,7 +19,7 @@ task                vs the others          rank  counts  tests
 agent tasks         ▁▁▄█●▅▆▄▄▂▁▁   #200 of 331*    2.1%      1
 coding              ▁▁▁▃▆●▇▆▅▃▁▁   #285 of 485*    4.0%      1
 chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄   #216 of 411*    2.8%      1
-math                ▁▂▃▇▇●█▄▂▁▁▁   #180 of 460*     10%      2
+math                ▁▁▃▆▇▅●▅▂▁▁▁   #179 of 460*     10%      2
 vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄    #113 of 158     51%     15
 </pre>
 
@@ -56,9 +56,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #180 of 460 · 10% of its score</summary>
+<details><summary>math · #179 of 460 · 10% of its score</summary>
 
-Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md), [MiniMax-M2.7](minimax-m2-7.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md) here, though they rank lower overall.
+Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md) here, though they rank lower overall.
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why

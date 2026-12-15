@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-09 · 31.1B params (3B active) · apache-2.0
 
-**score 58.5** ±0.7 · #238 of 761 · from 27 benchmark results across 2 sources
+**score 58.5** ±0.7 · #239 of 761 · from 27 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -19,7 +19,7 @@ task                vs the others          rank  counts  tests
 agent tasks         ▁▁▄█●▅▆▄▄▂▁▁   #204 of 331*     10%      2
 coding              ▁▁▁▃▆█●▆▅▃▁▁   #211 of 485*    3.8%      1
 chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄   #225 of 411*    2.5%      1
-math                ▁▂▃▇▇▅●▄▂▁▁▁   #145 of 460*    8.8%      2
+math                ▁▁▃▆▇▅●▅▂▁▁▁   #146 of 460*    8.8%      2
 vision &amp; documents  ▁▁▂▃▁▃▄●▅▇█▄    #103 of 158     43%     13
 </pre>
 
@@ -57,7 +57,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #145 of 460 · 8.8% of its score</summary>
+<details><summary>math · #146 of 460 · 8.8% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md) here, though they rank lower overall.
 
@@ -102,7 +102,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">MMLU-Redux (maker)</a>                   90.9%  ▃··▃·▃·█▃▅▃● beats 10/11  easy · avg 80%      4.3%  typical
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">SuperGPQA (maker)</a>                    56.4%  ▄··▄·▄▄▄█▄█● beats 10/11  medium · avg 38%    3.9%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">AndroidWorld (maker)</a>                 55.0%  ▃··▃▅▃▃▃●▃·█ beats 7/11   medium · avg 44%    2.9%  at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=16">LVBench (maker)</a>                      59.2%  ▅··▃·▅▃●·█·▃ beats 6/10   medium · avg 51%    2.9%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=16">LVBench (maker)</a>                      59.2%  ▅··▃·▅▃●·█·▃ beats 6/10   medium · avg 51%    2.8%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">Video-MME (without subtitles) (ma…</a>   73.3%  ▃··█··▅█●▃▅▃ beats 9/13   medium · avg 67%    2.6%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">MVBench (maker)</a>                      72.0%  ▂▂▂·▂█··●▄·▂ beats 8/13   medium · avg 67%    1.1%  blunt · at its level
 </pre>

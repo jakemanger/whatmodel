@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 coding          ▁▁▁▃▅█●▆▄▃▁▁   #284 of 555*     65%      1
-chat &amp; writing  ▁▁▁▃▅▄▇█●▇█▃   #213 of 483*     34%      1
+chat &amp; writing  ▁▁▁▃▅▄▇█●▇█▃   #213 of 483*     33%      1
 </pre>
 
 <details><summary>coding · #284 of 555 · 65% of its score</summary>
@@ -26,18 +26,18 @@ Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct
 
 <pre>
 test                       result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1169.6  ▁●▄▅█▅██▄▃▁▁ beats 3/148  avg 1011       65%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1169.6  ▁●▄▅█▅██▄▃▁▁ beats 3/148  avg 1006       65%  sharp
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #213 of 483 · 34% of its score</summary>
+<details><summary>chat &amp; writing · #213 of 483 · 33% of its score</summary>
 
 Beats [MiniCPM5 2B](minicpm5-2b.md), [Granite 4.2 30B](granite-4-2-30b.md), [Seed-OSS 36B Instruct](seed-oss-36b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1343.0  ▁▁▁▂▃▃▃▆●▇█▃ beats 181/394  avg 1265       34%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1343.0  ▁▁▁▂▃▃▃▆●▇█▃ beats 181/394  avg 1265       33%  blunt
 </pre>
 
 </details>

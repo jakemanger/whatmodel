@@ -6,7 +6,7 @@
 
 DeepSeek · released 2024-09 · 236B params (21B active) · deepseek
 
-**score 53.9** ±0.8 · #318 of 761 · from 13 benchmark results across 7 sources
+**score 53.9** ±0.8 · #319 of 761 · from 13 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▁▁▁▃▆█●▆▅▃▁▁    #206 of 485     32%      4
 chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #230 of 411*    8.2%      2
-math            ▁▂▃▇●▅█▄▂▁▁▁    #314 of 460     15%      3
+math            ▁▁▃▆●▅█▅▂▁▁▁    #314 of 460     15%      3
 </pre>
 
 <details><summary>coding · #206 of 485 · 32% of its score</summary>
