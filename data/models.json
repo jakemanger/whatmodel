@@ -98631,5 +98631,192 @@
     "model_repo": "https://aistudio.google.com/docs/models/gemini-decision-1",
     "source": "https://aistudio.google.com/docs/models/gemini-decision-1",
     "identity_note": "Google decision model on the Gemini Decisions API (v1beta), model code gemini-decision-1. Changelog 'November 11, 2026': 'Released Gemini Decision 1 (gemini-decision-1) and the Decisions API for fast, calibrated binary, categorical, and rubric decisions'. Superseded by Gemini Decision 2 (model page: 'Looking for the latest version? See Gemini Decision 2'); still listed on the pricing page. Not covered by the Decision Index datasets in the ledger."
+  },
+  {
+    "id": "gemini-titanium",
+    "name": "Gemini Titanium (limited preview)",
+    "provider": "Google",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": null,
+    "local": null,
+    "availability": "preview",
+    "availability_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "identity_note": "Google blog, Dec 16, 2026: Gemini Titanium, a cyber-defence model offered to approved partners through the Fairwind Beacon tier (approved critical infrastructure operators, allied governments, authorized red-team and security research providers); wider API access through Gemini for business as the rollout expands. The post states '$6 per million input tokens and $30 per million output tokens', but with no public API route no price is recorded. No model code, context window or parameter count stated. Evaluation methodology: https://storage.googleapis.com/deepmind-media/gemini/gemini_titanium_model_evaluation.pdf . Precedent gemini-4-argon (Fairwind limited preview) and mai-cyber-2-flash.",
+    "identity_sources": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "https://storage.googleapis.com/deepmind-media/gemini/gemini_titanium_model_evaluation.pdf"
+    ]
+  },
+  {
+    "id": "phonon-31m-en",
+    "name": "Phonon 31M (English)",
+    "provider": "Gradium",
+    "category": "tts",
+    "released": "2026-10",
+    "open_weights": true,
+    "license": "apache-2.0",
+    "params_b": 0.031,
+    "params_note": "Card: 'Parameters: 31M (excluding the audio tokenizer)'.",
+    "source": "https://huggingface.co/gradium/phonon-31m-en/blob/0a1604157a6c659480e779361a61f809451d0d49/README.md",
+    "api": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "q8",
+          "gb": 0.0645,
+          "cmd": "uvx ptts --lang en --quant q8 --voice Easton \"Hello from Phonon.\" -o speech.wav",
+          "platform": "any",
+          "source": "https://huggingface.co/gradium/phonon-31m-en/blob/0a1604157a6c659480e779361a61f809451d0d49/README.md",
+          "note": "Card 'Model details': 'Weights file: model.q8.gguf, 64.5 MB (8-bit quantized)'; command verbatim from the card's 'Command line' quickstart (the ptts runtime downloads hf://gradium/phonon-31m-en). Runs on CPU, in a browser or on a phone per the card. gb is the stated q8 weights file, not runtime memory."
+        }
+      ]
+    },
+    "model_repo": "https://huggingface.co/gradium/phonon-31m-en",
+    "identity_note": "Gradium's on-device TTS model gradium/phonon-31m-en (repo created 2026-10-19), built on Kyutai's Pocket TTS and the Mimi codec; English, 24 kHz. Weights, tokenizer and voices Apache-2.0; runtime MIT OR Apache-2.0. The card's Elo and LLM-WER figures come from Gradium's own listening test and have no matching benchmark id.",
+    "identity_sources": [
+      "https://huggingface.co/gradium/phonon-31m-en/blob/0a1604157a6c659480e779361a61f809451d0d49/README.md"
+    ]
+  },
+  {
+    "id": "phonon-40m-multilingual",
+    "name": "Phonon 40M (multilingual)",
+    "provider": "Gradium",
+    "category": "tts",
+    "released": "2026-10",
+    "open_weights": true,
+    "license": "cc-by-nc-4.0",
+    "params_b": 0.04,
+    "params_note": "Phonon family table in the phonon-31m-en card: phonon-40m-multilingual, 40m parameters, 74.6 MB q8 weights, all 5 languages (English, French, German, Spanish, Portuguese), CC BY-NC 4.0.",
+    "source": "https://huggingface.co/gradium/phonon-31m-en/blob/0a1604157a6c659480e779361a61f809451d0d49/README.md",
+    "api": null,
+    "local": null,
+    "model_repo": "https://huggingface.co/gradium/phonon-40m-multilingual",
+    "identity_note": "gradium/phonon-40m-multilingual (gated repo, created 2026-10-19, CC BY-NC 4.0, head 6cd789e). Gradium also publishes single-language 40M checkpoints (phonon-40m-en, -fr, -de, -es, -pt from 2026-10-19; -ar, -nl, -hi, -it, -ko, -no, -fi, -ja, -sv, -pl from 2026-12-09); they share this architecture and size and are recorded here as language-specific checkpoints of the same model rather than as separate entries. No local command is recorded because the repo is gated (accept terms and log in on Hugging Face).",
+    "identity_sources": [
+      "https://huggingface.co/gradium/phonon-31m-en/blob/0a1604157a6c659480e779361a61f809451d0d49/README.md",
+      "https://huggingface.co/api/models/gradium/phonon-40m-multilingual"
+    ]
+  },
+  {
+    "id": "phonon-13m-en",
+    "name": "Phonon 13M (English)",
+    "provider": "Gradium",
+    "category": "tts",
+    "released": "2026-12",
+    "released_source": "https://huggingface.co/blog/phonon-small",
+    "open_weights": true,
+    "license": "cc-by-nc-4.0",
+    "params_b": 0.013,
+    "params_note": "Hugging Face blog (Gradium, Dec 15, 2026): 13M parameters in the main network; 22.1 MB q8 / 39.3 MB full precision with codec. Hub repo gradium/phonon-13.3m-en.",
+    "source": "https://huggingface.co/blog/phonon-small",
+    "api": null,
+    "local": null,
+    "model_repo": "https://huggingface.co/gradium/phonon-13.3m-en",
+    "identity_note": "Gradium 'Phonon gets smaller' post, Dec 15, 2026: three English on-device TTS models under CC BY-NC 4.0 sharing the 2.7M-parameter codec gradium/phonon-mimi-77f27d6a. Repo gradium/phonon-13.3m-en (gated, created 2026-12-14, head 69ad221). The post's Elo and hard-set WER figures come from Gradium's own listening test and have no matching benchmark id. No local command recorded because the repo is gated.",
+    "identity_sources": [
+      "https://huggingface.co/blog/phonon-small",
+      "https://huggingface.co/api/models/gradium/phonon-13.3m-en"
+    ]
+  },
+  {
+    "id": "phonon-6-8m-en",
+    "name": "Phonon 6.8M (English)",
+    "provider": "Gradium",
+    "category": "tts",
+    "released": "2026-12",
+    "released_source": "https://huggingface.co/blog/phonon-small",
+    "open_weights": true,
+    "license": "cc-by-nc-4.0",
+    "params_b": 0.0068,
+    "params_note": "Hugging Face blog (Gradium, Dec 15, 2026): 6.8M parameters in the main network; 14.6 MB q8 / 26.2 MB full precision with codec.",
+    "source": "https://huggingface.co/blog/phonon-small",
+    "api": null,
+    "local": null,
+    "model_repo": "https://huggingface.co/gradium/phonon-6.8m-en",
+    "identity_note": "Gradium 'Phonon gets smaller' post, Dec 15, 2026. Repo gradium/phonon-6.8m-en (gated, created 2026-12-14, head eaeeb48). One built-in voice plus custom voices from Gradium Studio. No local command recorded because the repo is gated.",
+    "identity_sources": [
+      "https://huggingface.co/blog/phonon-small",
+      "https://huggingface.co/api/models/gradium/phonon-6.8m-en"
+    ]
+  },
+  {
+    "id": "phonon-4-5m-en-9voices",
+    "name": "Phonon 4.5M (English, 9 voices)",
+    "provider": "Gradium",
+    "category": "tts",
+    "released": "2026-12",
+    "released_source": "https://huggingface.co/blog/phonon-small",
+    "open_weights": true,
+    "license": "cc-by-nc-4.0",
+    "params_b": 0.0045,
+    "params_note": "Hugging Face blog (Gradium, Dec 15, 2026): 4.5M parameters in the main network (7.2M with codec); 11.5 MB q8 / 21.9 MB full precision.",
+    "source": "https://huggingface.co/blog/phonon-small",
+    "api": null,
+    "local": null,
+    "model_repo": "https://huggingface.co/gradium/phonon-4.5m-en-9voices",
+    "identity_note": "Gradium 'Phonon gets smaller' post, Dec 15, 2026. Repo gradium/phonon-4.5m-en-9voices (gated, created 2026-12-14, head 36894c6). Nine built-in voices embedded in the weights. No local command recorded because the repo is gated.",
+    "identity_sources": [
+      "https://huggingface.co/blog/phonon-small",
+      "https://huggingface.co/api/models/gradium/phonon-4.5m-en-9voices"
+    ]
+  },
+  {
+    "id": "soniox-v6-realtime",
+    "name": "Soniox v6 Real-Time",
+    "provider": "Soniox",
+    "category": "stt",
+    "released": "2026-11",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://soniox.com/docs/stt/models",
+      "provider": "Soniox",
+      "price": 0.002,
+      "unit": "audio-minute",
+      "price_source": "https://soniox.com/pricing",
+      "price_note": "USD per input audio minute: Soniox bills tokens but itself publishes Speech-to-Text at '$0.12/hour for real-time (streaming)' (pricing page FAQ; the comparison widget lists 'Soniox stt-rt-v6 ... $0.12/hr'), divided by 60. API model: stt-rt-v6. Exclusions: async ($0.10/hr), translation/custom token usage. Soniox official pricing page, observed 2026-12-16."
+    },
+    "local": null,
+    "identity_note": "Soniox real-time model stt-rt-v6. Soniox models changelog, November 3, 2026: 'New models: stt-rt-v6, stt-async-v6 / Replaces: stt-rt-v5, stt-async-v5'; 60+ languages. Distinct from soniox-v6-async. An earlier gap, found through the Pipecat STT benchmark row 'Soniox | stt-rt-v6'.",
+    "identity_sources": [
+      "https://soniox.com/docs/stt/models"
+    ],
+    "identity_evidence": [
+      {
+        "source": "https://soniox.com/docs/stt/models",
+        "reported_label": "November 3, 2026 New models: stt-rt-v6, stt-async-v6 Replaces: stt-rt-v5, stt-async-v5"
+      },
+      {
+        "source": "https://github.com/pipecat-ai/stt-benchmark/blob/730961afbf456e1c67b9c752cad77dc197548968/src/stt_benchmark/services.py",
+        "reported_label": "stt-rt-v6: supersedes the stt-rt-v5 entry above; model=\"stt-rt-v6\""
+      }
+    ]
+  },
+  {
+    "id": "soniox-v6-async",
+    "name": "Soniox v6 Async",
+    "provider": "Soniox",
+    "category": "stt",
+    "released": "2026-11",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://soniox.com/docs/stt/models",
+      "provider": "Soniox",
+      "price": 0.0016667,
+      "unit": "audio-minute",
+      "price_source": "https://soniox.com/pricing",
+      "price_note": "USD per input audio minute: Soniox publishes Speech-to-Text at '$0.10/hour for async (file uploads)' (pricing page FAQ), divided by 60. API model: stt-async-v6. Exclusions: real-time ($0.12/hr), translation/custom token usage. Soniox official pricing page, observed 2026-12-16."
+    },
+    "local": null,
+    "identity_note": "Soniox async model stt-async-v6, released with stt-rt-v6 on November 3, 2026 (Soniox models changelog), replacing stt-async-v5. An earlier gap, added alongside soniox-v6-realtime.",
+    "identity_sources": [
+      "https://soniox.com/docs/stt/models"
+    ]
   }
 ]
