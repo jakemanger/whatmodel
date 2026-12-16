@@ -6,7 +6,7 @@
 
 Nondzu · released 2023-10 · 7.24B params · apache-2.0
 
-**score 40.0** ±0.8 · #778 of 996 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 40.0** ±0.8 · #779 of 997 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃●█▇▆▅▄▁▁   #419 of 500*    100%      2
+coding  ▁▁▁▃●█▇▆▅▄▂▁   #421 of 502*    100%      2
 </pre>
 
-<details><summary>coding · #419 of 500 · 100% of its score</summary>
+<details><summary>coding · #421 of 502 · 100% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Falcon3 3B Instruct](falcon3-3b.md) here, though they rank lower overall.
 
 <pre>
 test        result  vs the others in its run  difficulty      counts  why
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    48.2%  ▁·▁▁▃▄●▅█▃▁▁ beats 34/99  easy · avg 77%     56%  sharp · at its level
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    48.2%  ▁·▁▁▃▄●▅█▃▁▁ beats 34/99  easy · avg 78%     56%  sharp · at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   42.1%  ▁·▁▁▁▃▄●▄█▃▁ beats 34/99  easy · avg 72%     43%  sharp · at its level
 </pre>
 

@@ -6,7 +6,7 @@
 
 TII · released 2025-05 · 33.64B params · other (falcon-llm-license)
 
-**score 54.3** ±2.6 · #308 of 761 · from 3 benchmark results across 2 sources
+**score 54.3** ±2.6 · #311 of 764 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   45.7%  ▁▁·▁▂▂▄█●▅▄▄ beats 39/66    hard · avg 30%       43%  at its level
+<a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   45.7%  ▁▁·▁▂▂▄█●▅▄▄ beats 39/66    hard · avg 31%       43%  at its level
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/hindigen_v1_results.json">HindiGen-v1 3C3H score (Inception…</a>   53.6%  ▁▁▁▁·▂·●▆█▇▁ beats 9/31     medium · avg 48%     39%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   78.6%  ▃▁▁▁▁▁▁▁▂█●▁ beats 245/276  medium · avg 73%     15%  at its level · noisy
 </pre>

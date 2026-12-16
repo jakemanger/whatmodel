@@ -6,7 +6,7 @@
 
 beowolx · released 2023-12 · 7.24B params · mit
 
-**score 39.8** ±0.8 · #595 of 761 · from 3 benchmark results across 1 source
+**score 39.8** ±0.8 · #597 of 764 · from 3 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃●█▇▆▅▃▁▁   #411 of 485    100%      3
+coding  ▁▁▁▃●█▇▆▅▄▂▁   #414 of 488    100%      3
 </pre>
 
-<details><summary>coding · #411 of 485 · 100% of its score</summary>
+<details><summary>coding · #414 of 488 · 100% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Falcon3 3B Instruct](falcon3-3b.md) here, though they rank lower overall.
 
 <pre>
 test        result  vs the others in its run  difficulty      counts  why
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    47.6%  ▁·▁▁▃▄●▅█▃▁▁ beats 31/99  easy · avg 77%     52%  sharp · at its level
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    47.6%  ▁·▁▁▃▄●▅█▃▁▁ beats 31/99  easy · avg 78%     52%  sharp · at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   42.1%  ▁·▁▁▁▃▄●▄█▃▁ beats 33/99  easy · avg 72%     40%  sharp · at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>        46.4%  ▁···▁▁▂●▇█▆▂ beats 14/75  easy · avg 67%    7.9%  at its level
 </pre>

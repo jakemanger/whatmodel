@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-10 · 4.44B params · apache-2.0
 
-**score 52.1** ±0.7 · #347 of 761 · from 27 benchmark results across 3 sources
+**score 52.1** ±0.7 · #349 of 764 · from 27 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄●█▅▆▄▄▂▁▁   #228 of 331*    2.1%      1
-coding              ▁▁▁▃●█▇▆▅▃▁▁   #364 of 485*    3.8%      1
-chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄   #220 of 411*    3.1%      1
+agent tasks         ▁▁▂▆●▄▅▅▃▃▃▂   #231 of 334*    2.1%      1
+coding              ▁▁▁▃●█▇▆▅▄▂▁   #367 of 488*    3.8%      1
+chat &amp; writing      ▁▁▁▄▅▄▇●▆█▇▁   #223 of 414*    3.1%      1
 math                ▁▁▃▆▇●█▅▂▁▁▁   #230 of 460*     11%      2
 vision &amp; documents  ▁▁▂▃▁●▄▂▅▇█▄    #124 of 158     51%     15
 </pre>
 
-<details><summary>agent tasks · #228 of 331 · 2.1% of its score</summary>
+<details><summary>agent tasks · #231 of 334 · 2.1% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test             result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #364 of 485 · 3.8% of its score</summary>
+<details><summary>coding · #367 of 488 · 3.8% of its score</summary>
 
 Trails [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md) here, though they rank lower overall.
 
@@ -45,7 +45,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #220 of 411 · 3.1% of its score</summary>
+<details><summary>chat &amp; writing · #223 of 414 · 3.1% of its score</summary>
 
 Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Gemma 3n E4B](gemma-3n-e4b.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
 
@@ -78,7 +78,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MMMU (val) (maker)</a>                   67.4%  ▂···▆▂▂▂●▄▄█ beats 7/16   medium · avg 62%       7.6%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">CharXiv descriptive questions (ma…</a>   76.2%  ▄··▂▂●·▂▄▄▂█ beats 4/14   easy · avg 75%         7.3%  typical
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MathVista (testmini) (maker)</a>         73.7%  ▃··▃▅·▃●▅▅▅█ beats 7/16   medium · avg 70%       5.5%  at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=18">MMStar (maker)</a>                       69.8%  ▂··▄▂▂·▄●▂▄▆ beats 7/16   medium · avg 65%       5.1%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=18">MMStar (maker)</a>                       69.8%  ▂··▄▂▂·▄●▂▄▆ beats 7/16   medium · avg 66%       5.1%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MMMU Pro (maker)</a>                     53.2%  ▃·█·▅▃▃●▅▅▃█ beats 8/16   medium · avg 47%       4.2%  at its level
 <a href="https://arxiv.org/html/2606.01348v3">ChartArena chart parsing (English…</a>   33.2%  ▁·▁·▃▃▁●▃█·▄ beats 7/22   hard · avg 27%         2.4%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">HallusionBench (maker)</a>               57.6%  ▃·▃·▅▃▅●▃▅█▅ beats 7/16   medium · avg 55%       2.0%  blunt · at its level

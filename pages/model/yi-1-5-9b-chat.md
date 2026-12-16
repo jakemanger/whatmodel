@@ -6,7 +6,7 @@
 
 01.AI · released 2024-05 · 8.83B params · apache-2.0
 
-**score 45.2** ±0.8 · #487 of 761 · from 15 benchmark results across 7 sources
+**score 45.2** ±0.8 · #490 of 764 · from 15 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃▆●▇▆▅▃▁▁    #300 of 485     22%      5
+coding  ▁▁▁▃▆●▇▆▅▄▂▁    #303 of 488     22%      5
 math    ▁▁▃●▇▅█▅▂▁▁▁   #399 of 460*     17%      2
 </pre>
 
-<details><summary>coding · #300 of 485 · 22% of its score</summary>
+<details><summary>coding · #303 of 488 · 22% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md) here, though they rank lower overall.
 
@@ -28,7 +28,7 @@ Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/crux.summary.json">CRUXEval (ZeroEval, 800 problems)</a>    44.8%  ▁▂●▃▆█▆▃▂·▁▁ beats 9/47   medium · avg 59%     17%  sharp · at its level
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   58.9%  ▃··▁▂▂▃▂●▃▄▂ beats 33/47  medium · avg 53%    1.7%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   43.2%  █▂▁▁▂▂▂▃▅●▅▇ beats 33/47  hard · avg 34%      1.6%  sharp · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   43.2%  █▂▁▁▂▂▂▃▅●▅▇ beats 33/47  hard · avg 35%      1.6%  sharp · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   30.7%  ▁▁▁▁▁▁▂▂▃●▅▄ beats 22/47  hard · avg 32%      1.3%  at its level
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   78.6%  ▁▁▁······▁▃● beats 42/47  easy · avg 67%      0.0%  blunt · at its level · noisy
 </pre>
@@ -53,8 +53,8 @@ test                                result  vs the others in its run  difficulty
 test                                          result  vs the others in its run    difficulty           counts  why
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">MMLU-Redux (ZeroEval, 2,778 quest…</a>             65.0%  ▁·▁▁●▄▄▅█▄▂▁ beats 8/53     easy · avg 76%          30%  at its level
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>                        42.2%  ▂▁▁▄▂▅▇●▆▂▂▂ beats 33/58    medium · avg 49%       6.9%  at its level
-<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Instruct)</a>                        34.3%  ▃▂·▆▆●█▆▅▃▃▃ beats 15/33    medium · avg 40%       6.8%  at its level
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  38.6654 WB-Score  ▁·▁▁·▃█▄●▆▅▆ beats 25/52    avg 43.991 WB-Score    6.4%  sharp
+<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Instruct)</a>                        34.3%  ▃▂·▆▆●█▆▅▃▃▃ beats 15/33    medium · avg 40%       6.9%  at its level
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  38.6654 WB-Score  ▁·▁▁·▃█▄●▆▅▆ beats 25/52    avg 44.038 WB-Score    6.4%  sharp
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>              2.3%  ●▁▃▆██▁▁·▁▁▁ beats 0/57     hard · avg 17%         4.7%  sharp
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>                48.8%  ▁··▁▁▂▂▆●▆█▆ beats 23/70    medium · avg 63%       3.9%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>             67.9%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 143/276  medium · avg 73%       1.5%  at its level · noisy

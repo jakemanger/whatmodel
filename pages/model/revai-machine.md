@@ -6,7 +6,7 @@
 
 Rev · proprietary
 
-**score 51.3** ±3.3 · #97 of 171 · from 3 benchmark results across 2 sources
+**score 51.1** ±3.4 · #99 of 174 · from 3 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 task                    vs the others       rank  counts  tests
-long-form transcripti…  ▁▁▄▁·▁▂█●▁▁▁   #7 of 27*     38%      1
+long-form transcripti…  ▁▁▄▁·▁▂█●▁▁▁   #7 of 27*     40%      1
 </pre>
 
-<details><summary>long-form transcription · #7 of 27 · 38% of its score</summary>
+<details><summary>long-form transcription · #7 of 27 · 40% of its score</summary>
 
 Beats [Chirp 3](google-chirp-3.md), [Parakeet TDT 0.6B v2](parakeet-tdt-0-6b-v2.md), [Parakeet TDT 1.1B](parakeet-tdt-1-1b.md) here, though they rank higher overall.
 
 <pre>
 test                            result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR English long-form WER</a>    8.8%  ▁▁▅▁·▃▅█●▁▂▂ beats 21/30  avg 12%        38%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR English long-form WER</a>    8.8%  ▁▁▅▁·▃▅█●▁▂▂ beats 21/30  avg 11%        40%  typical
 </pre>
 
 </details>
@@ -34,8 +34,8 @@ test                            result  vs the others in its run  difficulty  co
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    8.0%  ▁▁▁▃··▁▁▂●█▆ beats 36/86  avg 8.0%       36%  blunt
-<a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_librispeech.json">verli STT benchmark · LibriSpeech…</a>    4.4%  ●·····▃▅█▃▅▅ beats 0/11   avg 3.3%       22%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    8.0%  ▁▁▁▃··▁▁▂●█▆ beats 36/86  avg 8.0%       38%  blunt
+<a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_librispeech.json">verli STT benchmark · LibriSpeech…</a>    4.4%  ●·····▃▅█▃▅▅ beats 0/11   avg 3.0%       17%  typical
 </pre>
 
 </details>
@@ -46,10 +46,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR Leaderboard</a>                            2   74% ▇▇▇▇▇▇▇▇▇
-<a name="speech-stt-verli-mit"></a><a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_librispeech.json">verliapp/stt-benchmark · independent ST…</a>        1   22% ▇▇▇
+<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR Leaderboard</a>                            2   79% ▇▇▇▇▇▇▇▇▇
+<a name="speech-stt-verli-mit"></a><a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_librispeech.json">verliapp/stt-benchmark · independent ST…</a>        1   17% ▇▇
 prior: pull toward the middle                        4% ▇
-weighted average                                   = 51.3
+weighted average                                   = 51.1
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · verliapp/stt-benchmark · independent STT accuracy benchmark ([MIT](../../licenses/speech-stt-verli-mit.txt))</sub>

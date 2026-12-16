@@ -6,7 +6,7 @@
 
 ByteDance Seed · released 2026-06 · proprietary
 
-**score 73.3** ±1.7 · #50 of 761 · from 4 benchmark results across 1 source
+**score 73.2** ±1.7 · #52 of 764 · from 4 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -21,7 +21,7 @@ math  ▁▁▃▆▇▅█▅●▁▁▁   #43 of 460*    4.5%      1
 
 <details><summary>math · #43 of 460 · 4.5% of its score</summary>
 
-Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md), [Gemini 3.7 Flash](gemini-3-7-flash.md) here, though they rank higher overall. Trails [Mistral Large 4 (October 29 weights)](mistral-large-4-2610.md) here, though they rank lower overall.
+Beats [Gemini 3.8 Flash](gemini-3-8-flash.md), [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.7 Flash](gemini-3-7-flash.md) here, though they rank higher overall. Trails [Mistral Large 4 (October 29 weights)](mistral-large-4-2610.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
@@ -36,7 +36,7 @@ test                      result  vs the others in its run    difficulty        
 test                   result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>   40.0%  █▁▁▁▂▂▄▃●▂▁▁ beats 125/174  very hard · avg 5.7%     57%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>            93.1%  ▁▁▁▁▂▃▅▄▅█●▃ beats 209/237  hard · avg 40%           23%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>       41.9%  ▁▂▁▂▆●▄▄▃··▁ beats 51/107   very hard · avg 6.6%     14%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>       41.9%  ▁▂▁▂▆●▄▄▃··▁ beats 51/107   very hard · avg 6.5%     14%  at its level
 </pre>
 
 </details>
@@ -49,7 +49,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Epoch AI</a>                             4   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 73.3
+weighted average                        = 73.2
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-02 · 79.7B params (3B active) · apache-2.0
 
-**score 65.8** ±1.7 · #136 of 761 · from 5 benchmark results across 2 sources
+**score 65.8** ±1.7 · #139 of 764 · from 5 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others            rank  counts  tests
 agent tasks                 not ranked yet       —      4
-coding       ▁▁▁▃▆█▇●▅▃▁▁     #183 of 485*    9.0%      4
+coding       ▁▁▁▃▆█▇●▅▄▂▁     #185 of 488*    9.0%      4
 math         ▁▁▃▆▇▅█●▂▁▁▁      #74 of 460*     16%      1
 </pre>
 
@@ -33,7 +33,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #183 of 485 · 9.0% of its score</summary>
+<details><summary>coding · #185 of 488 · 9.0% of its score</summary>
 
 Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Open Thoughts · released 2025-01 · 7.62B params · apache-2.0
 
-**score 45.2** ±1.5 · #489 of 761 · from 9 benchmark results across 2 sources · † no independently run results verified
+**score 45.2** ±1.5 · #491 of 764 · from 9 benchmark results across 2 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁●▆█▇▆▅▃▁▁   #451 of 485*     11%      1
+coding  ▁▁▁●▆█▇▆▅▄▂▁   #454 of 488*     11%      1
 math    ▁▁▃▆●▅█▅▂▁▁▁    #266 of 460     57%      3
 </pre>
 
-<details><summary>coding · #451 of 485 · 11% of its score</summary>
+<details><summary>coding · #454 of 488 · 11% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md), [Mistral 7B Instruct v0.1](mistral-7b-instruct-v0-1.md) here, though they rank lower overall.
 

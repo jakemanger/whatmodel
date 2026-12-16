@@ -6,7 +6,7 @@
 
 Liquid AI · released 2025-07 · 1.17B params · lfm1.0
 
-**score 40.5** ±1.3 · #580 of 761 · from 10 benchmark results across 3 sources
+**score 40.5** ±1.3 · #583 of 764 · from 10 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #282 of 411*    5.8%      1
+chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁   #285 of 414*    5.8%      1
 math            ▁▁▃▆●▅█▅▂▁▁▁   #325 of 460*     38%      2
 </pre>
 
-<details><summary>chat &amp; writing · #282 of 411 · 5.8% of its score</summary>
+<details><summary>chat &amp; writing · #285 of 414 · 5.8% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 14B](ministral-3-14b.md), [Phi-4 14B](phi-4.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md) here, though they rank lower overall.
 
@@ -33,12 +33,12 @@ test                                result  vs the others in its run  difficulty
 
 <details><summary>math · #325 of 460 · 38% of its score</summary>
 
-Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
+Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Llama 3.1 Nemotron 70B Instruct](llama-3-1-nemotron-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run  difficulty      counts  why
 <a href="https://huggingface.co/LiquidAI/LFM2-1.2B/blob/40f3da0d0164913923aee9462c23077868b816a3/README.md">MGSM (maker)</a>    55.0%  █···█▄··●··▄ beats 5/6    easy · avg 83%     28%  sharp · at its level
-<a href="https://huggingface.co/LiquidAI/LFM2-1.2B/blob/40f3da0d0164913923aee9462c23077868b816a3/README.md">GSM8K (maker)</a>   58.3%  ▄·█···▄·▄··● beats 5/6    easy · avg 83%     10%  sharp · at its level
+<a href="https://huggingface.co/LiquidAI/LFM2-1.2B/blob/40f3da0d0164913923aee9462c23077868b816a3/README.md">GSM8K (maker)</a>   58.3%  ▄·█···▄·▄··● beats 5/6    easy · avg 84%     10%  sharp · at its level
 </pre>
 
 </details>

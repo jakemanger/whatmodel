@@ -4,13 +4,41 @@
 
 # Gemini Transcribe Live 1
 
-Google · released 2026-12
+Google · released 2026-12 · proprietary
 
-Google's Gemini Transcribe Live 1 (API id gemini-transcribe-live-1, listed as Stable), low-latency streaming speech-to-text released December 10, 2026 on the Gemini Live API 'as a drop-in upgrade from gemini-3.5-transcribe-live' (changelog), 88 languages, sessions up to 10 minutes. Separate from gemini-transcribe-1. Closed weights; no published scores.
+**score 73.2** ±3.3 · #1 of 174 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
-[Catalogue source](https://aistudio.google.com/docs/models/gemini-transcribe-live-1)
+Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
-No reviewed benchmark results yet. This catalogue entry has no score or rank.
+## What it's good at
+
+<sub>● marks Gemini Transcribe Live 1 among every model on that task or test, worst to best.</sub>
+
+<pre>
+
+</pre>
+
+<details><summary>other tests (1)</summary>
+
+<pre>
+test                                result  vs the others in its run  difficulty  counts  why
+<a href="https://github.com/pipecat-ai/stt-benchmark/blob/730961afbf456e1c67b9c752cad77dc197548968/README.md">Pipecat STT Benchmark · pooled se…</a>    0.4%  ▂▂▂▂·▂▅▅▂█▃● beats 19/19  avg 3.1%       96%  typical
+</pre>
+
+</details>
+
+## How the score was worked out
+
+Each result implies a score on its own, after adjusting for how hard that test is and who ran it. The model's score is their weighted average, with a small pull toward the middle for thinly tested models. Each test's weight is its *counts* column above; here it is added up by who ran the tests. [Method](../method.md)
+
+<pre>
+source                                    results  share of the score
+<a name="speech-stt-pipecat-bsd2"></a><a href="https://github.com/pipecat-ai/stt-benchmark/blob/730961afbf456e1c67b9c752cad77dc197548968/README.md">Pipecat STT Benchmark · semantic WER re…</a>        1   96% ▇▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle                        4% ▇
+weighted average                                   = 73.2
+</pre>
+
+<sub>Licences: Pipecat STT Benchmark · semantic WER results table ([BSD-2-Clause](https://github.com/pipecat-ai/stt-benchmark/blob/94f567299a21f8d617039bc69f137a131f5dedd5/LICENSE))</sub>
 
 ## How to run it
 
@@ -20,4 +48,4 @@ api (Google) · $0.0064/audio min · [aistudio.google.com](https://aistudio.goog
 
 <sub>[price source](https://aistudio.google.com/docs/pricing): Provider-published estimated cost per audio minute: Google lists gemini-transcribe-live-1 (paid tier) at $2.50/1M audio input tokens or $0.0038/min and $15.00/1M text output tokens or $0.0026/min, 'for an effective blended rate of approximately $0.0064 per min ($0.38 per hour) for Gemini Transcribe Live 1'; underlying billing is per token. Product: Gemini Live API. API model: gemini-transcribe-live-1. Settings: Standard paid tier. Price basis: vendor-published per-minute estimate (25 audio tokens/s, 175 text tokens/min). Exclusions: free tier. Currency: USD. Google Gemini API pricing page, observed 2026-12-10.</sub>
 
-[Sources and licences](../method.md#sources) · [raw data](../../data/results.json) · [interactive version](https://whatmodel.sh/model/gemini-transcribe-live-1)
+[interactive version](https://whatmodel.sh/model/gemini-transcribe-live-1) · [JSON](https://whatmodel.sh/api?format=json&all=1)

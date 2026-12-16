@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-08 · 2.21B params · apache-2.0
 
-**score 37.8** ±1.1 · #623 of 761 · from 16 benchmark results across 2 sources
+**score 37.7** ±1.1 · #627 of 764 · from 16 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -40,7 +40,7 @@ Beats [Phi-3-vision-128k-instruct](phi-3-vision-128k-instruct.md) here, though t
 test                          result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2409.12191v2">MMMU (val) (maker)</a>             41.1%  ●···▆▂▂▂▄▄▄█ beats 0/16   medium · avg 62%        16%  at its level
 <a href="https://arxiv.org/html/2409.12191v2">MathVista (testmini) (maker)</a>   43.0%  ●··▃▅·▃█▅▅▅█ beats 0/16   medium · avg 70%        15%  at its level
-<a href="https://arxiv.org/html/2409.12191v2">MMStar (maker)</a>                 48.0%  ●··▄▂▂·▄█▂▄▆ beats 0/16   medium · avg 65%        12%  at its level
+<a href="https://arxiv.org/html/2409.12191v2">MMStar (maker)</a>                 48.0%  ●··▄▂▂·▄█▂▄▆ beats 0/16   medium · avg 66%        12%  at its level
 <a href="https://arxiv.org/html/2409.12191v2">MMMU Pro (maker)</a>               37.6%  ▃·●·▅▃▃▃▅▅▃█ beats 2/16   medium · avg 47%       7.1%  typical
 <a href="https://arxiv.org/html/2409.12191v2">DocVQA (maker)</a>                 90.1%  ●··▅▃▅▃█▃█▅▅ beats 0/17   very easy · avg 94%    6.5%  blunt
 <a href="https://arxiv.org/html/2409.12191v2">ChartQA (maker)</a>                73.5%  ●··▂·▂▃·▅▂▆█ beats 0/17   easy · avg 85%         6.2%  blunt
@@ -75,7 +75,7 @@ source                             results  share of the score
 <a name="first-party-qwen-scores"></a><a href="https://arxiv.org/html/2409.12191v2">Qwen (submitted / maker-reported)</a>       15   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard</a>        1    1% ▇
 prior: pull toward the middle                 1% ▇
-weighted average                            = 37.8
+weighted average                            = 37.7
 </pre>
 
 <sub>Licences: Vectara hallucination leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

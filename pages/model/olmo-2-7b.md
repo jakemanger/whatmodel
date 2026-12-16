@@ -6,7 +6,7 @@
 
 Allen Institute for AI · released 2024-12 · 7.3B params · apache-2.0
 
-**score 42.7** ±1.2 · #545 of 761 · from 14 benchmark results across 5 sources
+**score 42.7** ±1.2 · #548 of 764 · from 14 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #302 of 411*     11%      2
+chat &amp; writing  ▁▁▁▄▅●▇█▆█▇▁   #305 of 414*     11%      2
 math            ▁▁▃●▇▅█▅▂▁▁▁    #395 of 460     26%      3
 </pre>
 
-<details><summary>chat &amp; writing · #302 of 411 · 11% of its score</summary>
+<details><summary>chat &amp; writing · #305 of 414 · 11% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank higher overall. Trails [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [LFM2 700M](lfm2-700m.md), [Flan-T5 XXL](flan-t5-xxl.md) here, though they rank lower overall.
 
@@ -50,7 +50,7 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://arxiv.org/html/2501.00656v3">MMLU (maker)</a>                         61.3%  ▁▂·▁·▁●█·▃▃▅ beats 5/22     easy · avg 76%          26%  at its level
-<a href="https://arxiv.org/html/2501.00656v3">BIG-Bench Hard (maker)</a>               51.4%  ▁▄·▁●·▅█·▄▄▁ beats 5/22     medium · avg 73%        21%  sharp · at its level
+<a href="https://arxiv.org/html/2501.00656v3">BIG-Bench Hard (maker)</a>               51.4%  ▁▄·▁●·▅█·▄▄▁ beats 5/22     medium · avg 74%        21%  sharp · at its level
 <a href="https://arxiv.org/html/2501.00656v3">PopQA (maker)</a>                        23.2%  ▁▁▁▃▃●▁█▁▃·▄ beats 8/21     hard · avg 32%         3.8%  typical
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   63.7%  ▃▁▁▁▁▁▁▁●█▅▁ beats 105/276  medium · avg 73%       3.7%  at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   64.1%  ▃·▁▁▂▁▂●█▇▄▁ beats 38/100   medium · avg 68%       2.8%  sharp · at its level · noisy

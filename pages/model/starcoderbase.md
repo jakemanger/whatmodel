@@ -6,7 +6,7 @@
 
 BigCode · released 2023-05 · 15.5B params · bigcode-openrail-m
 
-**score 34.8** ±0.9 · #656 of 761 · from 14 benchmark results across 5 sources
+**score 34.8** ±0.9 · #659 of 764 · from 14 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁●▆█▇▆▅▃▁▁    #444 of 485     91%      8
+coding  ▁▁▁●▆█▇▆▅▄▂▁    #447 of 488     91%      8
 math    ▁▁▃●▇▅█▅▂▁▁▁   #401 of 460*    7.0%      1
 </pre>
 
-<details><summary>coding · #444 of 485 · 91% of its score</summary>
+<details><summary>coding · #447 of 488 · 91% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md) here, though they rank lower overall.
 
@@ -44,7 +44,7 @@ Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instru
 
 <pre>
 test           result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2402.19173v1">GSM8K (maker)</a>   21.5%  ▄▄▄·●█·██·█▄ beats 3/12   easy · avg 76%    7.0%  sharp · at its level
+<a href="https://arxiv.org/html/2402.19173v1">GSM8K (maker)</a>   21.5%  ▄▄▄·●█·██·█▄ beats 3/12   easy · avg 77%    7.0%  sharp · at its level
 </pre>
 
 </details>

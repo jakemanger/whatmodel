@@ -6,7 +6,7 @@
 
 MadeAgents · released 2024-12 · 7.61B params · cc-by-nc-4.0
 
-**score 52.9** ±3.6 · #415 of 996 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 52.8** ±3.6 · #417 of 997 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄●▇▅▅▃▄▂▁▁   #253 of 370*     94%      2
+agent tasks  ▁▁▂▆●▅▅▅▃▃▂▂   #253 of 370*     94%      2
 </pre>
 
 <details><summary>agent tasks · #253 of 370 · 94% of its score</summary>
@@ -39,7 +39,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="bfcl-result-archive-v4"></a><a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">Berkeley Function Calling Leaderboard r…</a>        2   94% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        6% ▇
-weighted average                                   = 52.9
+weighted average                                   = 52.8
 </pre>
 
 <sub>Licences: Berkeley Function Calling Leaderboard result archive ([Apache-2.0](../../licenses/bfcl-result-archive-v4-Apache-2.0.txt))</sub>

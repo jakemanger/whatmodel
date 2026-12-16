@@ -6,7 +6,7 @@
 
 NVIDIA · released 2025-03 · 0.182B params · cc-by-4.0
 
-**score 52.9** ±3.2 · #89 of 171 · from 3 benchmark results across 2 sources
+**score 52.6** ±3.2 · #91 of 174 · from 3 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -24,7 +24,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/canary-180m-flash.json">LibriSpeech test-clean WER</a>            1.9%  ▁···▁▁▂·▄▄●█ beats 28/56  avg 2.2%       45%  blunt
 <a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    7.1%  ▁▁▁▃··▁▁▂█●▆ beats 58/86  avg 8.0%       34%  blunt
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/canary-180m-flash.json">FLEURS English test WER</a>               6.0%  ▁··▁▁▁▁▁▁●█▁ beats 18/56  avg 5.7%       18%  blunt
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/canary-180m-flash.json">FLEURS English test WER</a>               6.0%  ▁··▁▁▁▁▁▁●█▁ beats 18/56  avg 5.6%       18%  blunt
 </pre>
 
 </details>
@@ -38,7 +38,7 @@ source                                    results  share of the score
 <a name="speech-stt-transcribecpp-mit"></a><a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/canary-180m-flash.json">transcribe.cpp model catalog · LibriSpe…</a>        2   62% ▇▇▇▇▇▇▇
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                            1   34% ▇▇▇▇
 prior: pull toward the middle                        4% ▇
-weighted average                                   = 52.9
+weighted average                                   = 52.6
 </pre>
 
 <sub>Licences: transcribe.cpp model catalog · LibriSpeech test-clean WER of validated full-precision ports ([MIT](../../licenses/speech-stt-transcribecpp-mit.txt)) · Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt))</sub>

@@ -6,7 +6,7 @@
 
 Anthropic · released 2023-08 · proprietary
 
-**score 43.7** ±0.7 · comparison only: no current run option verified · from 5 benchmark results across 3 sources
+**score 43.6** ±0.7 · comparison only: no current run option verified · from 5 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,24 +16,24 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●██▆▄▃▁▁    #436 of 555     78%      2
-chat &amp; writing  ▁▁▁▃▅●▇█▇▇█▃   #365 of 483*     16%      1
+coding          ▁▁▁▃●██▆▅▃▁▁    #439 of 558     78%      2
+chat &amp; writing  ▁▁▁▃▅●▇█▆█▆▁   #368 of 486*     16%      1
 math            ▁▂▃▇●▆█▅▂▁▁▁   #369 of 560*    5.6%      1
 </pre>
 
-<details><summary>coding · #436 of 555 · 78% of its score</summary>
+<details><summary>coding · #439 of 558 · 78% of its score</summary>
 
 Beats [LFM2.5 2.6B](lfm2-5-2-6b.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md) here, though they rank higher overall. Trails [Code Tulu 2 13B](code-tulu-2-13b.md), [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md) here, though they rank lower overall.
 
 <pre>
 test        result  vs the others in its run  difficulty      counts  why
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    57.3%  ▁·▁▁▃▄●▅█▃▁▁ beats 45/99  easy · avg 77%     45%  sharp · at its level · several runs
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    57.3%  ▁·▁▁▃▄●▅█▃▁▁ beats 45/99  easy · avg 78%     45%  sharp · at its level · several runs
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   50.6%  ▁·▁▁▁▃▄●▄█▃▁ beats 41/99  easy · avg 72%     33%  sharp · at its level
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #365 of 483 · 16% of its score</summary>
+<details><summary>chat &amp; writing · #368 of 486 · 16% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank higher overall. Trails [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [LFM2 700M](lfm2-700m.md), [Flan-T5 XXL](flan-t5-xxl.md) here, though they rank lower overall.
 
@@ -65,7 +65,7 @@ source                                    results  share of the score
 <a name="alpaca-eval-leaderboard-apache"></a><a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 1.0 and 2.0 leaderboards</a>             1   16% ▇▇
 <a name="first-party-anthropic-scores"></a><a href="https://www.anthropic.com/news/releasing-claude-instant-1-2">Anthropic system cards and model announ…</a>        2   10% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 43.7
+weighted average                                   = 43.6
 </pre>
 
 <sub>Licences: EvalPlus / EvalPerf published evaluation runs ([Apache-2.0](../../licenses/evalplus-published-runs-Apache-2.0.txt)) · AlpacaEval 1.0 and 2.0 leaderboards ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

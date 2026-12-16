@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ●▁▁▃▅▄▇█▇▇█▃   #478 of 483*     18%      2
+chat &amp; writing  ●▁▁▃▅▄▇█▆█▆▁   #481 of 486*     18%      2
 math            ▁▂▃●█▆█▅▂▁▁▁   #452 of 560*     10%      1
 </pre>
 
-<details><summary>chat &amp; writing · #478 of 483 · 18% of its score</summary>
+<details><summary>chat &amp; writing · #481 of 486 · 18% of its score</summary>
 
 Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [OpenAssistant SFT-4 Pythia 12B](oasst-sft-4-pythia-12b.md) here, though they rank lower overall.
 
@@ -47,7 +47,7 @@ test   result  vs the others in its run   difficulty      counts  why
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://aclanthology.org/2023.acl-long.41.pdf">New Yorker Caption Contest matchi…</a>   35.6%  █·····●··▅·▃ beats 3/6      easy · avg 72%          15%  sharp
+<a href="https://aclanthology.org/2023.acl-long.41.pdf">New Yorker Caption Contest matchi…</a>   35.6%  █·····●··▅·▃ beats 3/6      easy · avg 73%          15%  sharp
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">ARC Challenge</a>                        46.2%  ▄▁▂▂▄▇●▅▂▃▁▁ beats 74/145   easy · avg 79%          14%  sharp · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">BoolQ</a>                                64.2%  ▁····▁▂●▆▅▆▄ beats 34/103   medium · avg 78%       4.9%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">OpenBookQA</a>                           52.8%  ▅▁▁▁▃▃▆●▁▃▁▁ beats 77/108   easy · avg 77%         4.8%  at its level

@@ -6,7 +6,7 @@
 
 DeepSeek · released 2026-12 · 552B params (16B active) · mit
 
-**score 79.5** ±3.6 · #17 of 996 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 79.0** ±1.6 · #16 of 764 · from 4 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,37 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▇▅▅▃▄●▁▁   #15 of 370*     94%      1
+agent tasks  ▁▁▂▆█▄▅▅▃▃▃●   #11 of 334*     44%      1
+coding       ▁▁▁▃▆█▇▆▅▄●▁   #15 of 488*     45%      1
 </pre>
 
-<details><summary>agent tasks · #15 of 370 · 94% of its score</summary>
+<details><summary>agent tasks · #11 of 334 · 44% of its score</summary>
 
-Beats [GPT-6.2 Sol](gpt-6-2-sol.md), [Muse Wonder Full](muse-wonder-full.md) here, though they rank higher overall.
+Beats [GPT-6 Astra](gpt-6-astra.md), [GPT-6.1 Sol](gpt-6-1-sol.md), [GPT-6.1 Terra](gpt-6-1-terra.md) here, though they rank higher overall. Trails [Kimi K3.1 Pro](kimi-k3-1-pro.md) here, though they rank lower overall.
 
 <pre>
-test                        result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md">Terminal-Bench 4.1 (maker)</a>   61.1%  ▁▁▁▁·▃▂▃▄▄▇● beats 31/37  very hard · avg 1.8%     94%  sharp · at its level · small run
+test                result  vs the others in its run  difficulty            counts  why
+<a href="https://github.com/harbor-framework/terminal-bench/blob/0257a887b46975cebd7bdd607c45436c430d6472/leaderboard/submissions/2026-12-16-4-1-0-openrouter-deepseek-deepseek-v4-1-flash-1214-max-claude-code.json">Terminal-Bench 4.1</a>   57.0%  ▁▁▁▁·▃▁▃▄▅▇● beats 27/34  very hard · avg 1.0%     44%  sharp · at its level · several runs
+</pre>
+
+</details>
+
+<details><summary>coding · #15 of 488 · 45% of its score</summary>
+
+Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Gemini 4 Hydrogen](gemini-4-hydrogen.md), [Gemini 4 Argon](gemini-4-argon.md) here, though they rank higher overall. Trails [Qwen4-Max](qwen4-max.md), [MiniMax-M4](minimax-m4.md) here, though they rank lower overall.
+
+<pre>
+test                       result  vs the others in its run    difficulty  counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1709.6  ▁▂▄▅▇▆██●▃▁▁ beats 136/150  avg 1003       45%  sharp
+</pre>
+
+</details>
+
+<details><summary>other tests (1)</summary>
+
+<pre>
+test                                result  vs the others in its run  difficulty           counts  why
+<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/002f21ef8a80ca9d15f6ae0a3e761d09b94847b1/leaderboard.json">Icelandic LLM Leaderboard average…</a>   51.0%  ▂▂▄▂▃▃▂●▇█▇▁ beats 25/48  very hard · avg 14%     10%  at its level
 </pre>
 
 </details>
@@ -36,10 +57,15 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="deepseek-1214-card"></a><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md">DeepSeek V4.1 Flash 1214 model card (su…</a>        1   94% ▇▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle                        6% ▇
-weighted average                                   = 79.5
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   45% ▇▇▇▇▇
+<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/0257a887b46975cebd7bdd607c45436c430d6472/leaderboard/submissions/2026-12-16-4-1-0-openrouter-deepseek-deepseek-v4-1-flash-1214-max-claude-code.json">Terminal-Bench 4.0 official leaderboard…</a>        1   24% ▇▇▇
+<a name="deepseek-1214-card"></a><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md">DeepSeek V4.1 Flash 1214 model card (su…</a>        1   20% ▇▇
+<a name="mideind-icelandic-llm-leaderboard"></a><a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/002f21ef8a80ca9d15f6ae0a3e761d09b94847b1/leaderboard.json">Miðeind Icelandic LLM Leaderboard</a>               1   10% ▇
+prior: pull toward the middle                        1% ▇
+weighted average                                   = 79.0
 </pre>
+
+<sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Terminal-Bench 4.0 official leaderboard submissions ([Apache-2.0](../../licenses/terminal-bench-leaderboard-submissions-Apache-2.0.txt)) · Miðeind Icelandic LLM Leaderboard ([CC BY 4.0](../../licenses/mideind-icelandic-llm-leaderboard-CC-BY-4.0.txt))</sub>
 
 ## How to run it
 

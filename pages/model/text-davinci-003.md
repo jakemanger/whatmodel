@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁●▃▅▄▇█▇▇█▃   #469 of 483*    0.3%      1
+chat &amp; writing  ▁▁●▃▅▄▇█▆█▆▁   #472 of 486*    0.3%      1
 math            ▁▂▃▇●▆█▅▂▁▁▁    #309 of 560     29%      2
 </pre>
 
-<details><summary>chat &amp; writing · #469 of 483 · 0.3% of its score</summary>
+<details><summary>chat &amp; writing · #472 of 486 · 0.3% of its score</summary>
 
 Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 350M](granite-4-0-350m.md) here, though they rank lower overall.
 
@@ -52,7 +52,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://aclanthology.org/2023.ijcnlp-main.20.pdf">SVAMP</a>                                79.5%  █▆▆▅▂▅▂▅▂▂▅● beats 29/30    easy · avg 85%         6.4%  sharp · several runs
 <a href="https://arxiv.org/html/2210.11416v5">MMLU</a>                                 64.8%  ▁···▁··▃▁▅●█ beats 12/18    easy · avg 75%         6.2%  at its level · several runs
 <a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard</a>                       50.9%  ▂▂▂▂·▅·▃▂●▃▃ beats 14/18    medium · avg 61%       4.1%  sharp · at its level
-<a href="https://aclanthology.org/2023.emnlp-main.392.pdf">OpenBookQA</a>                           81.6%  ▅▁▁▁▃▃▆█▁●▁▁ beats 103/108  easy · avg 78%         3.6%  at its level · small run · several runs
+<a href="https://aclanthology.org/2023.emnlp-main.392.pdf">OpenBookQA</a>                           81.6%  ▅▁▁▁▃▃▆█▁●▁▁ beats 103/108  easy · avg 79%         3.6%  at its level · small run · several runs
 <a href="https://aclanthology.org/2023.findings-emnlp.508.pdf">StrategyQA</a>                           71.5%  █····▂▂▁▂▂▂● beats 23/25    medium · avg 73%       2.2%  at its level · small run · several runs
 <a href="https://aclanthology.org/2023.emnlp-main.392.pdf">BoolQ</a>                                67.7%  ▁····▁▂█▆▅●▄ beats 89/103   medium · avg 76%       1.7%  at its level · small run · several runs
 <a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   43.7%  ▂··▂·▂▄▄·●██ beats 9/18     medium · avg 62%       1.7%  at its level

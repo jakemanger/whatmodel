@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-09 · 31.1B params (3B active) · apache-2.0
 
-**score 56.8** ±0.7 · #260 of 761 · from 26 benchmark results across 2 sources
+**score 56.8** ±0.7 · #263 of 764 · from 26 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█●▅▆▄▄▂▁▁   #209 of 331*    2.1%      1
-coding              ▁▁▁▃▆●▇▆▅▃▁▁   #336 of 485*    4.1%      1
-chat &amp; writing      ▁▁▁▄▆▄▆█●▇█▄   #187 of 411*    2.7%      1
+agent tasks         ▁▁▂▆●▄▅▅▃▃▃▂   #214 of 334*    2.1%      1
+coding              ▁▁▁▃▆●▇▆▅▄▂▁   #341 of 488*    4.1%      1
+chat &amp; writing      ▁▁▁▄▅▄▇●▆█▇▁   #190 of 414*    2.8%      1
 math                ▁▁▃▆▇▅●▅▂▁▁▁   #191 of 460*     10%      2
 vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄    #109 of 158     47%     13
 </pre>
 
-<details><summary>agent tasks · #209 of 331 · 2.1% of its score</summary>
+<details><summary>agent tasks · #214 of 334 · 2.1% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -34,9 +34,9 @@ test             result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #336 of 485 · 4.1% of its score</summary>
+<details><summary>coding · #341 of 488 · 4.1% of its score</summary>
 
-Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Phi-4-mini 3.8B](phi-4-mini.md) here, though they rank lower overall.
+Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Llama 3.2 11B Vision Instruct](llama-3-2-11b-vision.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
@@ -45,13 +45,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #187 of 411 · 2.7% of its score</summary>
+<details><summary>chat &amp; writing · #190 of 414 · 2.8% of its score</summary>
 
 Beats [MiniCPM5 2B](minicpm5-2b.md), [Seed-OSS 36B Instruct](seed-oss-36b.md), [GPT-5 nano](gpt-5-nano.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [Gemma 3 12B](gemma-3-12b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=22">IFEval (aggregation unspecified) …</a>   85.8%  ▃··▃···██▅●▃ beats 10/11  easy · avg 78%    2.7%  typical
+<a href="https://arxiv.org/pdf/2511.21631v2#page=22">IFEval (aggregation unspecified) …</a>   85.8%  ▃··▃···██▅●▃ beats 10/11  easy · avg 78%    2.8%  typical
 </pre>
 
 </details>
@@ -62,8 +62,8 @@ Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [M
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=16">MathVista (testmini) (maker)</a>   80.1%  ▃··▃▅·▃█▅●▅█ beats 11/16  medium · avg 70%    5.0%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=22">AIME 2025 (maker)</a>              69.3%  ▃·▃▃█··▃●▃·█ beats 8/12   medium · avg 46%    5.0%  sharp · at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=16">MathVista (testmini) (maker)</a>   80.1%  ▃··▃▅·▃█▅●▅█ beats 11/16  medium · avg 70%    5.0%  at its level
 </pre>
 
 </details>
@@ -77,7 +77,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">CharXiv (reasoning questions) (ma…</a>   48.9%  ▄▂▄●▄▄▆··▄█▂ beats 6/21   medium · avg 40%        10%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">MMMU (val) (maker)</a>                   74.2%  ▂···▆▂▂▂▄▄●█ beats 12/16  medium · avg 62%       7.5%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">CharXiv descriptive questions (ma…</a>   85.5%  ▄··▂▂▂·▂●▄▂█ beats 7/14   easy · avg 75%         6.0%  typical
-<a href="https://arxiv.org/pdf/2511.21631v2#page=16">MMStar (maker)</a>                       72.1%  ▂··▄▂▂·▄●▂▄▆ beats 10/16  medium · avg 65%       5.0%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=16">MMStar (maker)</a>                       72.1%  ▂··▄▂▂·▄●▂▄▆ beats 10/16  medium · avg 66%       5.0%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">MathVista (testmini) (maker)</a>         80.1%  ▃··▃▅·▃█▅●▅█ beats 11/16  medium · avg 70%       5.0%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">MMMU Pro (maker)</a>                     60.4%  ▃·█·▅▃▃▃▅●▃█ beats 12/16  medium · avg 47%       4.5%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">HallusionBench (maker)</a>               61.5%  ▃·▃·▅▃▅▅▃●█▅ beats 10/16  medium · avg 55%       2.1%  blunt · at its level

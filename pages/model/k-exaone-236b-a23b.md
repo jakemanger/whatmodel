@@ -6,7 +6,7 @@
 
 LG AI Research · released 2025-12 · 236B params (23B active) · k-exaone
 
-**score 63.4** ±0.9 · #175 of 761 · from 25 benchmark results across 3 sources
+**score 63.3** ±0.9 · #179 of 764 · from 25 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄██●▆▄▄▂▁▁    #146 of 331     23%      7
-coding          ▁▁▁▃▆█▇●▅▃▁▁    #148 of 485     13%      3
-chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄   #146 of 411*    4.0%      1
+agent tasks     ▁▁▂▆█▄●▅▃▃▃▂    #149 of 334     23%      7
+coding          ▁▁▁▃▆█▇●▅▄▂▁    #151 of 488     13%      3
+chat &amp; writing  ▁▁▁▄▅▄▇█●█▇▁   #149 of 414*    4.0%      1
 math            ▁▁▃▆▇▅●▅▂▁▁▁    #130 of 460     31%      5
 web search      ▁●▁▅▄█▃▃▁▁▁▁     #83 of 87*    3.3%      1
 </pre>
 
-<details><summary>agent tasks · #146 of 331 · 23% of its score</summary>
+<details><summary>agent tasks · #149 of 334 · 23% of its score</summary>
 
-Beats [o3-pro](o3-pro.md), [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
+Beats [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
@@ -35,14 +35,14 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2606.02404v1">K-BrowseComp-Verified (Korean web…</a>   10.3%  ▃····●··▃█·▃ beats 1/8     very hard · avg 4.1%    3.3%  typical
 <a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-236B-A23B/blob/61e6d578eb102b578e5704e2916ac841df9eca0a/README.md#evaluation-results">τ²-bench Retail (maker)</a>              78.6%  ▁····▂▁▃▆█●▁ beats 44/48   medium · avg 47%        2.6%  at its level · small run
 <a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-236B-A23B/blob/61e6d578eb102b578e5704e2916ac841df9eca0a/README.md#evaluation-results">τ²-bench Airline (maker)</a>             60.4%  ▁▁▁▁▃▂▁█●▂▁▁ beats 33/47   hard · avg 33%          2.2%  at its level · small run
-<a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">τ³-bench Banking (maker)</a>             14.2%  ▂▂▂▆▆▅●▆▆▅█▂ beats 14/32   very hard · avg 6.3%    1.1%  blunt · small run
+<a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">τ³-bench Banking (maker)</a>             14.2%  ▂▂▂▆▆▅●▆▆▅█▂ beats 14/32   very hard · avg 6.4%    1.1%  blunt · small run
 </pre>
 
 </details>
 
-<details><summary>coding · #148 of 485 · 13% of its score</summary>
+<details><summary>coding · #151 of 488 · 13% of its score</summary>
 
-Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Seed-OSS 36B Instruct](seed-oss-36b.md), [Claude Haiku 4.5](claude-haiku-4-5.md) here, though they rank lower overall.
+Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Seed-OSS 36B Instruct](seed-oss-36b.md), [Solar Pro 4](solar-pro-4.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
@@ -53,7 +53,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #146 of 411 · 4.0% of its score</summary>
+<details><summary>chat &amp; writing · #149 of 414 · 4.0% of its score</summary>
 
 Beats [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md), [INTELLECT-3](intellect-3.md) here, though they rank higher overall. Trails [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md) here, though they rank lower overall.
 
@@ -96,7 +96,7 @@ test                                result  vs the others in its run  difficulty
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-236B-A23B/blob/61e6d578eb102b578e5704e2916ac841df9eca0a/README.md#evaluation-results">GPQA Diamond (maker)</a>                 79.1%  █···▄▄···▄·● beats 5/6      medium · avg 53%         15%  sharp · several runs
 <a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-236B-A23B/blob/61e6d578eb102b578e5704e2916ac841df9eca0a/README.md#evaluation-results">MMLU-Pro (maker)</a>                     83.8%  ▁▁·▁▁▁▃▂▄▅●▁ beats 170/203  medium · avg 57%        8.2%  small run · several runs
-<a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-236B-A23B/blob/61e6d578eb102b578e5704e2916ac841df9eca0a/README.md#evaluation-results">Humanity's Last Exam (maker)</a>         13.6%  ▁▁▁▄●▆▅█▆▂▂▁ beats 33/120   very hard · avg 4.3%    7.2%  small run · several runs
+<a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-236B-A23B/blob/61e6d578eb102b578e5704e2916ac841df9eca0a/README.md#evaluation-results">Humanity's Last Exam (maker)</a>         13.6%  ▁▁▁▄●▆▅█▆▂▂▁ beats 33/120   very hard · avg 4.3%    7.3%  small run · several runs
 <a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-236B-A23B/blob/61e6d578eb102b578e5704e2916ac841df9eca0a/README.md#evaluation-results">IFBench (aggregation unspecified)…</a>   67.3%  ▅▃▁▄▅▁▃●█▇▁▁ beats 54/92    medium · avg 43%        3.5%  at its level · small run · several runs
 </pre>
 
@@ -112,7 +112,7 @@ source                                    results  share of the score
 <a name="first-party-lgai-scores"></a><a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-236B-A23B/blob/61e6d578eb102b578e5704e2916ac841df9eca0a/README.md#evaluation-results">LG AI Research vendor-reported benchmar…</a>       13   47% ▇▇▇▇▇▇
 <a name="paper-2606.02404v1-k-browsecomp"></a><a href="https://arxiv.org/html/2606.02404v1">K-BrowseComp: A Web Browsing Agent Benc…</a>        1    3% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 63.4
+weighted average                                   = 63.3
 </pre>
 
 <sub>Licences: LGAI-EXAONE/K-EXAONE-2.0-750B-A37B model card ([Apache-2.0](https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/LICENSE)) · K-BrowseComp: A Web Browsing Agent Benchmark Grounded in Korean Contexts ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

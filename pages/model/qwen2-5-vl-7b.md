@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-01 · 8.29B params · apache-2.0
 
-**score 49.4** ±1.0 · #399 of 761 · from 14 benchmark results across 2 sources
+**score 49.4** ±1.0 · #402 of 764 · from 14 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -41,7 +41,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2502.13923v1">CharXiv descriptive questions (ma…</a>   73.9%  ▄··▂●▂·▂▄▄▂█ beats 3/14   easy · avg 75%          16%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">MMMU (val) (maker)</a>                   58.6%  ▂···▆●▂▂▄▄▄█ beats 4/16   medium · avg 62%        15%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">MathVista (testmini) (maker)</a>         68.2%  ▃··▃▅·●█▅▅▅█ beats 4/16   medium · avg 70%        11%  at its level
-<a href="https://arxiv.org/html/2502.13923v1">MMStar (maker)</a>                       63.9%  ▂··▄▂●·▄█▂▄▆ beats 4/16   medium · avg 65%        10%  at its level
+<a href="https://arxiv.org/html/2502.13923v1">MMStar (maker)</a>                       63.9%  ▂··▄▂●·▄█▂▄▆ beats 4/16   medium · avg 66%        10%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">MMMU Pro (maker)</a>                     38.3%  ▃·●·▅▃▃▃▅▅▃█ beats 3/16   medium · avg 47%       7.9%  at its level
 <a href="https://arxiv.org/html/2606.01348v3">ChartArena chart parsing (English…</a>   23.3%  ▁·▁·●▃▁▇▃█·▄ beats 3/22   hard · avg 27%         4.4%  blunt · at its level
 <a href="https://arxiv.org/html/2502.13923v1">HallusionBench (maker)</a>               52.9%  ▃·▃·▅●▅▅▃▅█▅ beats 4/16   medium · avg 55%       4.0%  blunt · at its level

@@ -6,7 +6,7 @@
 
 MBZUAI IFM · released 2026-10 · 5.72B params · apache-2.0
 
-**score 65.1** ±4.6 · #14 of 171 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 64.8** ±4.6 · #16 of 174 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Trails [SeamlessM4T v2 Large](seamless-m4t-v2-large.md), [Omnilingual ASR LLM 1B
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/spaces/QCRI/AURA-Arabic-English-ASR-leaderboard/blob/54835f10214702653ac6e0f8e6c56148a5ff4aeb/leaderboard.tsv">QCRI Arabic-English ASR leaderboa…</a>   20.7%  █··█····█●·█ beats 3/4    avg 50%        59%  typical
+<a href="https://huggingface.co/spaces/QCRI/AURA-Arabic-English-ASR-leaderboard/blob/54835f10214702653ac6e0f8e6c56148a5ff4aeb/leaderboard.tsv">QCRI Arabic-English ASR leaderboa…</a>   20.7%  █··█····█●·█ beats 3/4    avg 49%        59%  typical
 </pre>
 
 </details>
@@ -34,7 +34,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py">Open Universal Arabic ASR Leaderb…</a>   22.8%  ▃▁▄▅█▄▁▄▁·●▃ beats 24/27  avg 39%        33%  blunt
+<a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py">Open Universal Arabic ASR Leaderb…</a>   22.8%  ▃▁▄▅█▄▁▄▁·●▃ beats 24/27  avg 38%        33%  blunt
 </pre>
 
 </details>
@@ -48,7 +48,7 @@ source                                 results  share of the score
 <a name="speech-stt-qcri-aura-ccby"></a><a href="https://huggingface.co/spaces/QCRI/AURA-Arabic-English-ASR-leaderboard/blob/54835f10214702653ac6e0f8e6c56148a5ff4aeb/leaderboard.tsv">QCRI Arabic + English ASR leaderboard</a>        1   59% ▇▇▇▇▇▇▇
 <a name="speech-stt-arabic-oual-elm-apache"></a><a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py">Open Universal Arabic ASR Leaderboard</a>        1   33% ▇▇▇▇
 prior: pull toward the middle                     8% ▇
-weighted average                                = 65.1
+weighted average                                = 64.8
 </pre>
 
 <sub>Licences: QCRI Arabic + English ASR leaderboard ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Open Universal Arabic ASR Leaderboard ([Apache-2.0](../../licenses/speech-stt-arabic-oual-elm-apache.txt))</sub>

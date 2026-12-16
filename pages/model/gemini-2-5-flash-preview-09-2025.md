@@ -6,7 +6,7 @@
 
 Google · released 2025-09 · closed weights
 
-**score 62.0** ±1.3 · comparison only: no current run option verified · from 7 benchmark results across 2 sources
+**score 61.9** ±1.3 · comparison only: no current run option verified · from 7 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█●▅▅▃▄▂▁▁    #208 of 372     27%      3
-coding              ▁▁▁▃▅█●▆▄▃▁▁   #228 of 555*     52%      2
-chat &amp; writing      ▁▁▁▃▅▄▇█▇●█▃   #138 of 483*     14%      1
+agent tasks         ▁▁▂▅█●▅▅▃▃▂▂    #211 of 375     27%      3
+coding              ▁▁▁▃▅█●▆▅▃▁▁   #231 of 558*     52%      2
+chat &amp; writing      ▁▁▁▃▅▄▇█▆●▆▁   #141 of 486*     14%      1
 vision &amp; documents  ▁▁▂▃▂▃▅▃▆●█▄    #79 of 194*     10%      1
 </pre>
 
-<details><summary>agent tasks · #208 of 372 · 27% of its score</summary>
+<details><summary>agent tasks · #211 of 375 · 27% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -30,30 +30,30 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0
 test                result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">τ²-bench Retail</a>      61.7%  █●··▄··▄·▄·▄ beats 2/6    medium · avg 38%        11%  at its level
 <a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">SWE-bench Verified</a>   34.2%  █·█●·······█ beats 4/6    very hard · avg 11%    8.6%  sharp · at its level
-<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">τ²-bench Airline</a>     56.7%  ▄▄······●█▄▄ beats 2/6    hard · avg 29%         8.0%  at its level
+<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">τ²-bench Airline</a>     56.7%  ▄▄······●█▄▄ beats 2/6    hard · avg 30%         8.1%  at its level
 </pre>
 
 </details>
 
-<details><summary>coding · #228 of 555 · 52% of its score</summary>
+<details><summary>coding · #231 of 558 · 52% of its score</summary>
 
 Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [OpenThinker 32B](openthinker-32b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">Aider polyglot (225 exercises, tw…</a>   40.0%  ●▄····▄··█·▄ beats 1/6    very hard · avg 8.3%     43%  sharp · at its level
+<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">Aider polyglot (225 exercises, tw…</a>   40.0%  ●▄····▄··█·▄ beats 1/6    very hard · avg 8.4%     43%  sharp · at its level
 <a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">SWE-bench Verified</a>                   34.2%  █·█●·······█ beats 4/6    very hard · avg 11%     8.6%  sharp · at its level
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #138 of 483 · 14% of its score</summary>
+<details><summary>chat &amp; writing · #141 of 486 · 14% of its score</summary>
 
 Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GPT-5.4 nano](gpt-5-4-nano.md) here, though they rank higher overall. Trails [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1403.0  ▁▁▁▂▃▃▃▆▆●█▃ beats 250/394  avg 1265       14%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1403.2  ▁▁▁▃▃▂▄▇▆●▇▁ beats 250/397  avg 1266       14%  blunt
 </pre>
 
 </details>
@@ -85,9 +85,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="card-final-apriel-1-6-15b-thinker"></a><a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">ServiceNow-AI/Apriel-1.6-15b-Thinker mo…</a>        5   75% ▇▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   24% ▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   24% ▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 62.0
+weighted average                                   = 61.9
 </pre>
 
 <sub>Licences: ServiceNow-AI/Apriel-1.6-15b-Thinker model card ([MIT](../../licenses/cards-final-NOTICE.txt)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

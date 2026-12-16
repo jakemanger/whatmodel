@@ -6,7 +6,7 @@
 
 Allen Institute for AI · released 2024-12 · 13.72B params · apache-2.0
 
-**score 46.9** ±1.3 · #444 of 761 · from 11 benchmark results across 3 sources
+**score 46.9** ±1.3 · #447 of 764 · from 11 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #263 of 411*     15%      2
+chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁   #266 of 414*     15%      2
 math            ▁▁▃●▇▅█▅▂▁▁▁   #375 of 460*     19%      2
 </pre>
 
-<details><summary>chat &amp; writing · #263 of 411 · 15% of its score</summary>
+<details><summary>chat &amp; writing · #266 of 414 · 15% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Instruct](qwen2-5-coder-32b.md), [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md), [Granite 4.0 1B](granite-4-0-1b.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ test                               result  vs the others in its run  difficulty 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://arxiv.org/html/2501.00656v3">MMLU (maker)</a>                         68.5%  ▁▂·▁·▁▁●·▃▃▅ beats 7/22    easy · avg 76%          28%  at its level
-<a href="https://arxiv.org/html/2501.00656v3">BIG-Bench Hard (maker)</a>               63.0%  ▁▄·▁▁·●█·▄▄▁ beats 6/22    medium · avg 73%        25%  sharp · at its level
+<a href="https://arxiv.org/html/2501.00656v3">BIG-Bench Hard (maker)</a>               63.0%  ▁▄·▁▁·●█·▄▄▁ beats 6/22    medium · avg 74%        25%  sharp · at its level
 <a href="https://arxiv.org/html/2501.00656v3">PopQA (maker)</a>                        28.8%  ▁▁▁▃▃▃▁●▁▃·▄ beats 12/21   hard · avg 32%         5.0%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   68.5%  ▃·▁▁▂▁▂▅●▇▄▁ beats 45/100  medium · avg 68%       3.5%  sharp · at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   83.0%  ▁▁▁▁▁▁▁▂▄●▄▃ beats 84/146  easy · avg 82%         2.4%  at its level · noisy

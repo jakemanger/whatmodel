@@ -6,7 +6,7 @@
 
 Cohere · released 2026-08 · 218B params (25B active) · cc-by-nc-4.0
 
-**score 69.6** ±5.3 · #89 of 761 · from 3 benchmark results across 1 source · † no independently run results verified
+**score 69.5** ±5.3 · #92 of 764 · from 3 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -37,7 +37,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                               results  share of the score
 <a name="paper-2609.13916v1-north-small-translate"></a><a href="https://arxiv.org/html/2609.13916v1">Cohere (submitted / maker-reported)</a>        3   87% ▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                  13% ▇▇
-weighted average                              = 69.6
+weighted average                              = 69.5
 </pre>
 
 <sub>Licences: Cohere ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

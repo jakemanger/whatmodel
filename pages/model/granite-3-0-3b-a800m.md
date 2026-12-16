@@ -6,7 +6,7 @@
 
 IBM · released 2024-10 · 3.3B params (0.8B active) · apache-2.0
 
-**score 36.5** ±0.9 · #642 of 761 · from 16 benchmark results across 2 sources
+**score 36.5** ±0.9 · #645 of 764 · from 16 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁●▆█▇▆▅▃▁▁   #433 of 485*     17%      2
-chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #364 of 411*    3.6%      1
+coding          ▁▁▁●▆█▇▆▅▄▂▁   #437 of 488*     17%      2
+chat &amp; writing  ▁▁▁▄●▄▇█▆█▇▁   #367 of 414*    3.6%      1
 math            ▁▁●▆▇▅█▅▂▁▁▁   #411 of 460*     18%      2
 </pre>
 
-<details><summary>coding · #433 of 485 · 17% of its score</summary>
+<details><summary>coding · #437 of 488 · 17% of its score</summary>
 
-Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [SmolLM2 1.7B Instruct](smollm2-1-7b.md), [DeepSeek LLM 7B Chat](deepseek-llm-7b-chat.md) here, though they rank lower overall.
+Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md), [DeepSeek LLM 7B Chat](deepseek-llm-7b-chat.md) here, though they rank lower overall.
 
 <pre>
 test               result  vs the others in its run  difficulty        counts  why
@@ -33,7 +33,7 @@ test               result  vs the others in its run  difficulty        counts  w
 
 </details>
 
-<details><summary>chat &amp; writing · #364 of 411 · 3.6% of its score</summary>
+<details><summary>chat &amp; writing · #367 of 414 · 3.6% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [Phi-3-mini-4k-instruct (June 2024 update)](phi-3-mini-4k-instruct-june-2024.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank lower overall.
 

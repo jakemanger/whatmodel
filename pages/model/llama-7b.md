@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁●▃▅██▆▄▃▁▁   #540 of 555    6.4%      2
+coding  ▁▁●▃▅██▆▅▃▁▁   #543 of 558    6.4%      2
 math    ▁▂●▇█▆█▅▂▁▁▁   #496 of 560     11%      3
 </pre>
 
-<details><summary>coding · #540 of 555 · 6.4% of its score</summary>
+<details><summary>coding · #543 of 558 · 6.4% of its score</summary>
 
 Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank higher overall. Trails [Falcon3 1B Instruct](falcon3-1b.md), [Gemma 2B IT](gemma-2b.md), [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md) here, though they rank lower overall.
 
@@ -38,7 +38,7 @@ Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Comm
 
 <pre>
 test          result  vs the others in its run  difficulty      counts  why
-<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-7B/llama-7B_gsm8k_8-shot.json">GSM8K</a>           8.0%  ▄▄█▄···●·▄·▄ beats 5/7    easy · avg 66%     10%  sharp · several runs
+<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-7B/llama-7B_gsm8k_8-shot.json">GSM8K</a>           8.0%  ▄▄█▄···●·▄·▄ beats 5/7    easy · avg 66%    9.5%  sharp · several runs
 <a href="https://arxiv.org/html/2302.13971v1">MATH (maker)</a>    2.9%  ●▅▂▆▅▃▅▅█▅▃▂ beats 1/31   hard · avg 24%    1.0%  too hard for it
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-7B/llama-7B_mathematical_reasoning_0-shot.json">MathQA</a>         26.8%  ▃·▃▃█▅··●·▃▃ beats 8/10   hard · avg 34%    0.2%  blunt · small run
 </pre>
@@ -56,7 +56,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/huggyllama-llama-7b.json">OpenBookQA</a>                           34.4%  █·▁▁▃·▁▃▅▇●▄ beats 23/26  easy · avg 82%          5.1%  at its level · several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/huggyllama-llama-7b.json">ARC Easy</a>                             72.9%  ▁▁·▁▁▄▅▄█●▁▃ beats 22/26  easy · avg 85%          4.5%  blunt · at its level · several runs
 <a href="https://github.com/declare-lab/instruct-eval/blob/49bbd2ce7e3a5bdc4024ba62a5c9c68c107ee966/README.md">BIG-Bench Hard</a>                       30.9%  █●█··█·█·█·█ beats 1/6    medium · avg 69%        4.1%  sharp · several runs
-<a href="https://github.com/declare-lab/instruct-eval/blob/49bbd2ce7e3a5bdc4024ba62a5c9c68c107ee966/README.md">MMLU</a>                                 35.2%  ▄▄·▄···●▄·██ beats 3/8    easy · avg 75%          3.9%  several runs
+<a href="https://github.com/declare-lab/instruct-eval/blob/49bbd2ce7e3a5bdc4024ba62a5c9c68c107ee966/README.md">MMLU</a>                                 35.2%  ▄▄·▄···●▄·██ beats 3/8    easy · avg 75%          3.8%  several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/huggyllama-llama-7b.json">PIQA</a>                                 78.7%  ▁·▁··▁▁▃█▅●▂ beats 19/26  easy · avg 87%          3.5%  blunt · at its level · several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/huggyllama-llama-7b.json">SciQ</a>                                 94.6%  ▁·▁·▁·▃▅▃█●▁ beats 23/26  very easy · avg 98%     1.6%  blunt · several runs
 <a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   55.7%  ▂·▄·▂█▄▄█●▂▆ beats 16/21  easy · avg 74%          1.6%  blunt · at its level

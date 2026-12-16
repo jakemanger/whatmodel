@@ -6,7 +6,7 @@
 
 SK Telecom · released 2026-07 · 691.69B params (33B active) · apache-2.0
 
-**score 66.9** ±1.3 · #120 of 761 · from 7 benchmark results across 1 source · † no independently run results verified
+**score 66.9** ±1.3 · #123 of 764 · from 7 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃▆█▇▆●▃▁▁   #91 of 485*     17%      2
-math    ▁▁▃▆▇▅█●▂▁▁▁   #60 of 460*    7.8%      1
+coding  ▁▁▁▃▆█▇▆●▄▂▁   #94 of 488*     17%      2
+math    ▁▁▃▆▇▅█●▂▁▁▁   #60 of 460*    7.9%      1
 </pre>
 
-<details><summary>coding · #91 of 485 · 17% of its score</summary>
+<details><summary>coding · #94 of 488 · 17% of its score</summary>
 
 Beats [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank lower overall.
 
@@ -32,13 +32,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #60 of 460 · 7.8% of its score</summary>
+<details><summary>math · #60 of 460 · 7.9% of its score</summary>
 
 Beats [Grok 4.7](grok-4-7.md), [Gemini 3.5 Flash](gemini-3-5-flash.md), [DeepSeek V4 Flash (0731)](deepseek-v4-flash.md) here, though they rank higher overall.
 
 <pre>
 test               result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2608.30181v1">AIME 2026 (maker)</a>   97.1%  ▄·▄·▄▄··█··● beats 6/6    medium · avg 59%    7.8%  sharp · maxed out · noisy
+<a href="https://arxiv.org/html/2608.30181v1">AIME 2026 (maker)</a>   97.1%  ▄·▄·▄▄··█··● beats 6/6    medium · avg 60%    7.9%  sharp · maxed out · noisy
 </pre>
 
 </details>
@@ -49,8 +49,8 @@ test               result  vs the others in its run  difficulty        counts  w
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/html/2608.30181v1">GPQA Diamond (maker)</a>                 85.6%  ▄·····●█▄▄·▄ beats 1/6    hard · avg 46%           35%  sharp
 <a href="https://arxiv.org/html/2608.30181v1">Humanity's Last Exam (maker)</a>         27.8%  ▂········●·▂ beats 3/6    very hard · avg 5.5%     16%  at its level
-<a href="https://arxiv.org/html/2608.30181v1">Global-MMLU-Lite (maker)</a>             87.6%  ▃······●··█▃ beats 2/6    medium · avg 63%         15%  typical
-<a href="https://arxiv.org/html/2608.30181v1">IFBench (aggregation unspecified)…</a>   75.9%  ▃······●▃▃·▃ beats 2/6    medium · avg 46%        8.9%  typical
+<a href="https://arxiv.org/html/2608.30181v1">Global-MMLU-Lite (maker)</a>             87.6%  ▃······●··█▃ beats 2/6    medium · avg 64%         14%  typical
+<a href="https://arxiv.org/html/2608.30181v1">IFBench (aggregation unspecified)…</a>   75.9%  ▃······●▃▃·▃ beats 2/6    medium · avg 46%        8.8%  typical
 </pre>
 
 </details>

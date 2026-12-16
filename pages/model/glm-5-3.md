@@ -6,7 +6,7 @@
 
 Z.ai · released 2026-08 · 753B params (40B active) · glm-5.3-license
 
-**score 73.1** ±0.6 · #51 of 761 · from 13 benchmark results across 4 sources
+**score 73.0** ±0.6 · #53 of 764 · from 13 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,54 +16,54 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▄██▅▆▄●▂▁▁   #45 of 331*     13%      2
-coding          ▁▁▁▃▆█▇▆▅●▁▁   #39 of 485*     10%      2
-chat &amp; writing  ▁▁▁▄▆▄▆█▇▇█●   #25 of 411*    3.6%      1
+agent tasks     ▁▁▂▆█▄▅▅▃▃●▂   #25 of 334*     13%      2
+coding          ▁▁▁▃▆█▇▆▅●▂▁   #41 of 488*     10%      2
+chat &amp; writing  ▁▁▁▄▅▄▇█▆█●▁   #26 of 414*    3.5%      1
 math            ▁▁▃▆▇▅█●▂▁▁▁    #51 of 460     51%      3
 </pre>
 
-<details><summary>agent tasks · #45 of 331 · 13% of its score</summary>
+<details><summary>agent tasks · #25 of 334 · 13% of its score</summary>
 
-Beats [GPT-5.6 Terra](gpt-5-6-terra.md), [Qwen3.8 Max (2.4T-A95B)](qwen3-8-2-4t-a95b.md), [GPT-5.4](gpt-5-4.md) here, though they rank higher overall. Trails [Grok 4.5](grok-4-5.md), [Grok 4.7](grok-4-7.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank lower overall.
+Beats [GPT-5.5 Pro](gpt-5-5-pro.md), [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Mythos Preview (limited preview)](claude-mythos-preview.md) here, though they rank higher overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0076 IPS  ▁▁▁▃▄●▂▂▂▁▁▁ beats 35/77  avg -0.485 IPS          9.0%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/leaderboard/submissions/2026-08-26-anthropic-glm-5-3-max-claude-code.json">Terminal-Bench 4.0</a>                        41.8%  ▁··▁·▁▄█▇▇●█ beats 22/33  very hard · avg 0.5%    4.2%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0006 IPS  ▁▁▁▃▃●▂▂▂▁▁▁ beats 40/78  avg -0.489 IPS          8.9%  sharp
+<a href="https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/leaderboard/submissions/2026-08-26-anthropic-glm-5-3-max-claude-code.json">Terminal-Bench 4.0</a>                        41.8%  ▁··▁·▁▄█▇▇●█ beats 22/33  very hard · avg 0.5%    4.1%  sharp
 </pre>
 
 </details>
 
-<details><summary>coding · #39 of 485 · 10% of its score</summary>
+<details><summary>coding · #41 of 488 · 10% of its score</summary>
 
 Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank higher overall. Trails [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Grok 4.7](grok-4-7.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1621.9  ▁▂▄▅█▅█●▄▃▁▁ beats 112/148  avg 1006          7.1%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1621.7  ▁▂▄▅▇▆█●▄▃▁▁ beats 113/150  avg 1003          7.2%  sharp
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   69.7%  ▁▁▁▁·▁▂▃▅●█▇ beats 23/49    hard · avg 18%    3.1%  sharp
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #25 of 411 · 3.6% of its score</summary>
+<details><summary>chat &amp; writing · #26 of 414 · 3.5% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md) here, though they rank higher overall. Trails [Gemini 3.6 Flash](gemini-3-6-flash.md), [Muse Spark 1.2](muse-spark-1-2.md), [Muse Spark 1.1](muse-spark-1-1.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1481.1  ▁▁▁▂▃▃▃▆▆▇█● beats 365/394  avg 1265      3.6%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1481.5  ▁▁▁▃▃▂▄▇▆█●▁ beats 369/397  avg 1266      3.5%  blunt
 </pre>
 
 </details>
 
 <details><summary>math · #51 of 460 · 51% of its score</summary>
 
-Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md) here, though they rank higher overall. Trails [Mistral Large 4 (October 29 weights)](mistral-large-4-2610.md), [GPT-5.2](gpt-5-2.md), [Qwen3.7 Max](qwen3-7-max.md) here, though they rank lower overall.
+Beats [Gemini 3.8 Flash](gemini-3-8-flash.md), [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md) here, though they rank higher overall. Trails [Mistral Large 4 (October 29 weights)](mistral-large-4-2610.md), [Qwen3.7 Max](qwen3-7-max.md), [GPT-5.2](gpt-5-2.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      29.3%  ▁▂▁▂●▆▃▃▂▁▁▁ beats 38/85    very hard · avg 0.0%     29%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      29.3%  ▁▂▁▂●▆▃▃▂▁▁▁ beats 38/85    very hard · avg 0.0%     28%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   68.8%  ▁··▁▁▂▄▄●▅▄▃ beats 62/103   very hard · avg 1.4%     22%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    91.1%  ▃▃▄▃▃▃▆▆●▄▃█ beats 152/224  very hard · avg 7.7%    0.6%  sharp · maxed out · noisy
 </pre>
@@ -74,10 +74,10 @@ test                       result  vs the others in its run    difficulty       
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         33.0%  ▇·▂▂█●▆▄▁▁▁▁ beats 59/97    very hard · avg 9.3%    8.2%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                37.0%  █▁▁▁▂▂▄●▄▂▁▁ beats 123/174  very hard · avg 5.7%    7.5%  sharp · at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         90.9%  ▁▁▁▁▂▃▅▄▅█●▃ beats 194/237  hard · avg 40%          3.2%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    41.0%  ▁▂▁▂▆●▄▄▃··▁ beats 48/107   very hard · avg 6.6%    1.8%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         33.0%  ▇·▂▂█●▆▄▁▁▁▁ beats 59/97    very hard · avg 9.3%    8.1%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                37.0%  █▁▁▁▂▂▄●▄▂▁▁ beats 123/174  very hard · avg 5.7%    7.6%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         90.9%  ▁▁▁▁▂▃▅▄▅█●▃ beats 194/237  hard · avg 40%          3.1%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    41.0%  ▁▂▁▂▆●▄▄▃··▁ beats 48/107   very hard · avg 6.5%    1.9%  at its level
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">RobloxQA v2.0 multiple choice (To…</a>   93.9%  ▁▁▃▁█▄●▃▆▂▂▂ beats 25/49    easy · avg 78%          1.1%  maxed out
 </pre>
 
@@ -90,11 +90,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        7   72% ▇▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   20% ▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   20% ▇▇
 <a name="roblox-llm-leaderboard"></a><a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Roblox LLM Leaderboard</a>                          2    4% ▇
 <a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/leaderboard/submissions/2026-08-26-anthropic-glm-5-3-max-claude-code.json">Terminal-Bench 4.0 official leaderboard…</a>        1    4% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 73.1
+weighted average                                   = 73.0
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Roblox LLM Leaderboard ([MIT](../../licenses/roblox-llm-leaderboard-MIT.txt)) · Terminal-Bench 4.0 official leaderboard submissions ([Apache-2.0](../../licenses/terminal-bench-leaderboard-submissions-Apache-2.0.txt))</sub>

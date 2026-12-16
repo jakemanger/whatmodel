@@ -6,7 +6,7 @@
 
 Ai2 · released 2025-12 · 32.2B params · apache-2.0
 
-**score 57.7** ±0.9 · #244 of 761 · from 21 benchmark results across 5 sources
+**score 57.7** ±0.9 · #245 of 764 · from 21 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-coding          ▁▁▁▃▆█●▆▅▃▁▁   #230 of 485    7.0%      3
-chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #246 of 411     11%      3
+coding          ▁▁▁▃▆█●▆▅▄▂▁   #233 of 488    7.0%      3
+chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁   #249 of 414     11%      3
 math            ▁▁▃▆▇▅●▅▂▁▁▁   #128 of 460     21%      4
 </pre>
 
-<details><summary>coding · #230 of 485 · 7.0% of its score</summary>
+<details><summary>coding · #233 of 488 · 7.0% of its score</summary>
 
 Beats [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md), [Qwen3.5 4B](qwen3-5-4b.md), [Falcon-H1R 7B](falcon-h1r-7b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
 
@@ -34,13 +34,13 @@ test                      result  vs the others in its run  difficulty        co
 
 </details>
 
-<details><summary>chat &amp; writing · #246 of 411 · 11% of its score</summary>
+<details><summary>chat &amp; writing · #249 of 414 · 11% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Gemma 3 4B](gemma-3-4b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1285.9  ▁▁▁▂▃▃●▆▆▇█▃ beats 113/394  avg 1265            6.8%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1285.7  ▁▁▁▃▃▂●▇▆█▇▁ beats 113/397  avg 1266            6.7%  blunt
 <a href="https://arxiv.org/html/2512.13961v2">AlpacaEval 2 length-controlled (m…</a>   69.1%  █···█·█·█·●█ beats 4/5      medium · avg 44%    4.2%  sharp · at its level
 <a href="https://arxiv.org/html/2512.13961v2">IFEval (aggregation unspecified) …</a>   93.8%  ▄▄·····█▄▄·● beats 6/6      easy · avg 79%      0.5%  noisy
 </pre>
@@ -68,7 +68,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.5067  ▁▄▃▃▇▄●▃▅▁▁▁ beats 18/30    avg 0.424            15%  sharp
 <a href="https://arxiv.org/html/2512.13961v2">GPQA (subset unspecified) (maker)</a>    56.7%  ▃······▃·▅·● beats 5/6      hard · avg 44%       13%  sharp · at its level
 <a href="https://arxiv.org/html/2512.13961v2">BIG-Bench Hard (maker)</a>               88.6%  ▄·····▄·▄·█● beats 5/6      easy · avg 77%      7.2%  sharp
-<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   50.7%  ▂▃▅▂▆▃█●█▅▃▆ beats 18/34    medium · avg 42%    6.6%  blunt · at its level
+<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   50.7%  ▂▃▅▂▆▃█●█▅▃▆ beats 18/34    medium · avg 42%    6.7%  blunt · at its level
 <a href="https://arxiv.org/html/2512.13961v2">MMLU (maker)</a>                         86.4%  ▄···▄··█··▄● beats 6/6      easy · avg 77%      5.6%  typical
 <a href="https://arxiv.org/html/2512.13961v2">AGIEval English (maker)</a>              88.8%  ▄····▄·▄▄··● beats 5/5      easy · avg 77%      3.2%  typical
 <a href="https://arxiv.org/html/2512.13961v2">PopQA (maker)</a>                        30.9%  ▄··█···▄···● beats 4/5      hard · avg 21%      3.0%  at its level
@@ -88,7 +88,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="report-2512.13961v2"></a><a href="https://arxiv.org/html/2512.13961v2">Olmo 3 (submitted / maker-reported)</a>            14   67% ▇▇▇▇▇▇▇▇
 <a name="paper-2605.01417v1"></a><a href="https://arxiv.org/html/2605.01417v1">Medmarks: A Comprehensive Open-Source L…</a>        2   21% ▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    7% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    7% ▇
 <a name="card2-allenai-olmo-3-1-32b-think"></a><a href="https://huggingface.co/allenai/Olmo-3.1-32B-Think/blob/832c3f543499af8fe68b88359501de9cb7840544/README.md">allenai/Olmo-3.1-32B-Think model card (…</a>        2    3% ▇
 <a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                           2    2% ▇
 prior: pull toward the middle                        0% ▇

@@ -6,7 +6,7 @@
 
 SILMA AI · released 2024-08 · 9.24B params · gemma
 
-**score 42.9** ±3.0 · #717 of 996 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 42.9** ±3.0 · #718 of 997 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆▅●█▇▆▇▃   #327 of 482*     62%      1
+chat &amp; writing  ▁▁▁▄▆●▇█▆▇▆▁   #331 of 485*     62%      1
 </pre>
 
-<details><summary>chat &amp; writing · #327 of 482 · 62% of its score</summary>
+<details><summary>chat &amp; writing · #331 of 485 · 62% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 8B](ministral-3-8b.md), [Gemma 4 E4B](gemma-4-e4b.md) here, though they rank higher overall. Trails [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [LFM2 700M](lfm2-700m.md), [Flan-T5 XXL](flan-t5-xxl.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>    6.7%  ▁▁·▁●▂▄█▄▅▄▄ beats 5/66   hard · avg 30%     34%  typical
+<a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>    6.7%  ▁▁·▁●▂▄█▄▅▄▄ beats 5/66   hard · avg 31%     34%  typical
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 TII · released 2023-05 · 41.8B params · apache-2.0
 
-**score 36.1** ±1.1 · #644 of 761 · from 16 benchmark results across 8 sources
+**score 36.1** ±1.1 · #647 of 764 · from 16 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁●▆█▇▆▅▃▁▁   #459 of 485*     17%      2
+coding  ▁▁▁●▆█▇▆▅▄▂▁   #462 of 488*     17%      2
 math    ▁▁▃●▇▅█▅▂▁▁▁   #355 of 460*     10%      1
 </pre>
 
-<details><summary>coding · #459 of 485 · 17% of its score</summary>
+<details><summary>coding · #462 of 488 · 17% of its score</summary>
 
 Beats [Qwen3.5 2B](qwen3-5-2b.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7B](tulu-2-7b.md) here, though they rank higher overall. Trails [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md), [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md) here, though they rank lower overall.
 

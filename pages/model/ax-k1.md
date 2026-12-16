@@ -6,7 +6,7 @@
 
 SK Telecom · released 2025-12 · 518.98B params (33B active) · apache-2.0
 
-**score 60.4** ±1.2 · #217 of 761 · from 7 benchmark results across 1 source · † no independently run results verified
+**score 60.3** ±1.2 · #220 of 764 · from 7 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃▆█▇●▅▃▁▁   #177 of 485*     15%      2
+coding  ▁▁▁▃▆█▇●▅▄▂▁   #182 of 488*     15%      2
 math    ▁▁▃▆▇▅●▅▂▁▁▁   #155 of 460*     11%      1
 </pre>
 
-<details><summary>coding · #177 of 485 · 15% of its score</summary>
+<details><summary>coding · #182 of 488 · 15% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
@@ -38,7 +38,7 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [M
 
 <pre>
 test               result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2608.30181v1">AIME 2026 (maker)</a>   91.3%  ▄·▄·●▄··█··▄ beats 2/6    medium · avg 59%     11%  sharp · noisy
+<a href="https://arxiv.org/html/2608.30181v1">AIME 2026 (maker)</a>   91.3%  ▄·▄·●▄··█··▄ beats 2/6    medium · avg 60%     11%  sharp · noisy
 </pre>
 
 </details>
@@ -48,9 +48,9 @@ test               result  vs the others in its run  difficulty        counts  w
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/html/2608.30181v1">GPQA Diamond (maker)</a>                 76.4%  ●·····▄█▄▄·▄ beats 0/6    hard · avg 46%           41%  sharp · at its level
-<a href="https://arxiv.org/html/2608.30181v1">Global-MMLU-Lite (maker)</a>             77.8%  ●······▅··█▃ beats 0/6    medium · avg 63%         16%  at its level
+<a href="https://arxiv.org/html/2608.30181v1">Global-MMLU-Lite (maker)</a>             77.8%  ●······▅··█▃ beats 0/6    medium · avg 64%         16%  at its level
 <a href="https://arxiv.org/html/2608.30181v1">Humanity's Last Exam (maker)</a>          8.3%  ●········█·▂ beats 0/6    very hard · avg 5.5%    9.0%  typical
-<a href="https://arxiv.org/html/2608.30181v1">IFBench (aggregation unspecified)…</a>   63.2%  ●······█▃▃·▃ beats 0/6    medium · avg 46%        8.4%  at its level
+<a href="https://arxiv.org/html/2608.30181v1">IFBench (aggregation unspecified)…</a>   63.2%  ●······█▃▃·▃ beats 0/6    medium · avg 46%        8.3%  at its level
 </pre>
 
 </details>
@@ -63,7 +63,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="paper-2608.30181v1-ax-k2"></a><a href="https://arxiv.org/html/2608.30181v1">A.X K2 Technical Report (submitted / ma…</a>        7   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 60.4
+weighted average                                   = 60.3
 </pre>
 
 <sub>Licences: A.X K2 Technical Report ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/))</sub>

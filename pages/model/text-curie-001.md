@@ -39,7 +39,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2201.11903v6">SVAMP</a>                                 3.1%  ▃▅●···▅·▃▃▃▅ beats 4/12    easy · avg 83%          14%  sharp · too hard for it
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Date Understanding</a>          8.9%  ▃·▅·●▃▅·▃▃·█ beats 4/12    medium · avg 53%       6.3%  too hard for it
 <a href="https://aclanthology.org/2023.acl-long.550.pdf">CSK-PN boolean commonsense QA (10…</a>   67.9%  ●·▃·····▃▃▃█ beats 0/7     easy · avg 87%         3.9%  blunt · at its level
-<a href="https://aclanthology.org/2023.acl-long.41.pdf">New Yorker Caption Contest matchi…</a>   20.4%  ●·····▃··▅·▃ beats 0/6     easy · avg 72%         3.7%  sharp · too hard for it
+<a href="https://aclanthology.org/2023.acl-long.41.pdf">New Yorker Caption Contest matchi…</a>   20.4%  ●·····▃··▅·▃ beats 0/6     easy · avg 73%         3.7%  sharp · too hard for it
 <a href="https://arxiv.org/html/2201.11903v6">CommonsenseQA</a>                        19.0%  ●······▁·▁▁▃ beats 3/12    very easy · avg 88%    3.5%  sharp · too hard for it
 <a href="https://aclanthology.org/2023.findings-emnlp.81.pdf">OpenBookQA</a>                           30.6%  ▅▁▁▁●▃▆█▁▃▁▁ beats 30/108  medium · avg 71%       3.0%  too hard for it · small run
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Sports Understanding</a>        0.0%  ●·····▃·▁·▄▁ beats 3/12    medium · avg 82%       2.5%  sharp · too hard for it

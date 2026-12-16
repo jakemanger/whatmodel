@@ -16,18 +16,18 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-coding          ▁▁▁▃▅●█▆▄▃▁▁   #366 of 555     33%      5
-chat &amp; writing  ▁▁▁▃●▄▇█▇▇█▃   #400 of 483     14%      3
+coding          ▁▁▁▃▅●█▆▅▃▁▁   #369 of 558     33%      5
+chat &amp; writing  ▁▁▁▃●▄▇█▆█▆▁   #403 of 486     14%      3
 math            ▁▂▃▇█●█▅▂▁▁▁   #262 of 560    7.9%      3
 </pre>
 
-<details><summary>coding · #366 of 555 · 33% of its score</summary>
+<details><summary>coding · #369 of 558 · 33% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3-VL 30B-A3B Instruct](qwen3-vl-30b-a3b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Yi 1.5 9B Chat](yi-1-5-9b-chat.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>                            73.2%  ▁·▁▁▃▄▆▅●▃▁▁ beats 65/99  easy · avg 77%       15%  sharp · at its level
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>                            73.2%  ▁·▁▁▃▄▆▅●▃▁▁ beats 65/99  easy · avg 78%       15%  sharp · at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           66.5%  ▁·▁▁▁▃▄▄▄●▃▁ beats 63/99  easy · avg 72%       13%  sharp · at its level
 <a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml">Aider code editing (133 Exercism …</a>   57.9%  ▁·▁▂▄▁▆●█▆▂▂ beats 27/62  medium · avg 52%    4.4%  sharp · at its level
 <a href="https://arxiv.org/html/2311.10702v2">Tulu 2: CodexEval pass@10</a>            88.4%  ▃▃▃·▆▃▃█▃▂▂● beats 25/25  easy · avg 84%      1.0%  sharp
@@ -36,7 +36,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #400 of 483 · 14% of its score</summary>
+<details><summary>chat &amp; writing · #403 of 486 · 14% of its score</summary>
 
 Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 
@@ -69,12 +69,12 @@ test                                result  vs the others in its run    difficul
 <a href="https://aclanthology.org/2023.emnlp-main.550.pdf">AQuA-RAT</a>                             52.8%  █··▁▁▁··▁▁●▁ beats 26/27    medium · avg 60%       7.1%  sharp · at its level · small run · seve…
 <a href="https://aclanthology.org/2023.findings-acl.651.pdf">SVAMP</a>                                79.0%  █▆▆▅▂▅▂▅▂▂●▃ beats 27/30    very easy · avg 86%    5.3%  sharp · small run · several runs
 <a href="https://aclanthology.org/2023.findings-emnlp.508.pdf">CommonsenseQA</a>                        75.4%  █·····▂▂▃▂▄● beats 33/38    easy · avg 81%         4.8%  sharp · at its level · small run · seve…
-<a href="https://aclanthology.org/2023.acl-long.41.pdf">New Yorker Caption Contest matchi…</a>   63.8%  █·····▃··●·▃ beats 5/6      easy · avg 72%         3.9%  sharp · at its level
+<a href="https://aclanthology.org/2023.acl-long.41.pdf">New Yorker Caption Contest matchi…</a>   63.8%  █·····▃··●·▃ beats 5/6      easy · avg 73%         3.9%  sharp · at its level
 <a href="https://arxiv.org/html/2311.10702v2">BIG-Bench Hard</a>                       66.1%  ▁·····▂█▂●·▁ beats 22/25    easy · avg 75%         3.2%  sharp · at its level
 <a href="https://aclanthology.org/2023.emnlp-industry.17.pdf">F2WTQ free-form table QA, 2-shot …</a>   51.8%  ▄···█·▄█··●▄ beats 6/7      medium · avg 57%       2.1%  at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.508.pdf">StrategyQA</a>                           69.2%  █····▂▂▁▂▂●▂ beats 22/25    medium · avg 73%       1.6%  at its level · small run · several runs
 <a href="https://aclanthology.org/2023.emnlp-main.927.pdf">DMath (English) few-shot CoT accu…</a>   61.0%  █·▄······●·▄ beats 3/4      medium · avg 65%       1.5%  at its level
-<a href="https://aclanthology.org/2023.emnlp-main.392.pdf">OpenBookQA</a>                           80.0%  ▅▁▁▁▃▃▆█▁●▁▁ beats 101/108  easy · avg 78%         1.5%  at its level · small run · several runs
+<a href="https://aclanthology.org/2023.emnlp-main.392.pdf">OpenBookQA</a>                           80.0%  ▅▁▁▁▃▃▆█▁●▁▁ beats 101/108  easy · avg 79%         1.5%  at its level · small run · several runs
 <a href="https://arxiv.org/html/2311.10702v2">MMLU</a>                                 67.9%  ▁▁▃▃▄█▄▁●··▁ beats 24/25    medium · avg 74%       1.4%  at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.743.pdf">COPA</a>                                 96.3%  ▁·▁▁▁▅▄█▆▂▁● beats 66/68    very easy · avg 96%    1.1%  several runs
 <a href="https://arxiv.org/html/2312.06281v2">EQ-Bench v1 (60 questions, paper …</a>   47.6%  ▂··▄·▂▆▄●█·▂ beats 9/14     medium · avg 54%       1.0%  at its level

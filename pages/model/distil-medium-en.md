@@ -6,7 +6,7 @@
 
 Hugging Face (Distil-Whisper) · released 2023-10 · 0.39B params · mit
 
-**score 43.2** ±3.4 · #135 of 171 · from 3 benchmark results across 2 sources
+**score 43.0** ±3.4 · #138 of 174 · from 3 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Trails [STT En Conformer-CTC Small](stt-en-conformer-ctc-small.md), [STT En Conf
 
 <pre>
 test                            result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR English long-form WER</a>   19.0%  ●▁▅▁·▃▅█▆▁▂▂ beats 0/30   avg 12%        40%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR English long-form WER</a>   19.0%  ●▁▅▁·▃▅█▆▁▂▂ beats 0/30   avg 11%        40%  typical
 </pre>
 
 </details>
@@ -35,7 +35,7 @@ test                            result  vs the others in its run  difficulty  co
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    8.8%  ▁▁▁▃··▁▁▂●█▆ beats 24/86  avg 8.0%       38%  blunt
-<a href="https://github.com/huggingface/distil-whisper/blob/a66f5c85be1e32c504e8ed68df7802d2b96db4c0/README.md">Distil-Whisper · 4-set out-of-dis…</a>   11.1%  █·●··█·█···█ beats 1/4    avg 10.0%      18%  typical
+<a href="https://github.com/huggingface/distil-whisper/blob/a66f5c85be1e32c504e8ed68df7802d2b96db4c0/README.md">Distil-Whisper · 4-set out-of-dis…</a>   11.1%  █·●··█·█···█ beats 1/4    avg 9.8%       18%  typical
 </pre>
 
 </details>
@@ -49,7 +49,7 @@ source                                    results  share of the score
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR Leaderboard</a>                            2   77% ▇▇▇▇▇▇▇▇▇
 <a name="speech-distil-whisper-readme-mit"></a><a href="https://github.com/huggingface/distil-whisper/blob/a66f5c85be1e32c504e8ed68df7802d2b96db4c0/README.md">huggingface/distil-whisper README (subm…</a>        1   18% ▇▇
 prior: pull toward the middle                        4% ▇
-weighted average                                   = 43.2
+weighted average                                   = 43.0
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · huggingface/distil-whisper README ([MIT](https://github.com/huggingface/distil-whisper/blob/a66f5c85be1e32c504e8ed68df7802d2b96db4c0/LICENSE))</sub>

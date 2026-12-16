@@ -6,7 +6,7 @@
 
 Together · released 2023-05 · 2.8B params · apache-2.0
 
-**score 24.8** ±2.9 · #715 of 761 · from 5 benchmark results across 2 sources
+**score 24.8** ±2.9 · #718 of 764 · from 5 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

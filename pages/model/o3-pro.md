@@ -6,7 +6,7 @@
 
 OpenAI · released 2025-06 · proprietary
 
-**score 68.6** ±1.5 · #101 of 761 · from 5 benchmark results across 4 sources
+**score 68.5** ±1.5 · #104 of 764 · from 5 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄██●▆▄▄▂▁▁   #148 of 331*    9.4%      1
-coding       ▁▁▁▃▆█▇▆●▃▁▁    #84 of 485*     39%      1
+agent tasks  ▁▁▂▆█▄●▅▃▃▃▂   #148 of 334*    9.4%      1
+coding       ▁▁▁▃▆█▇▆●▄▂▁    #85 of 488*     39%      1
 math         ▁▁▃▆▇▅█●▂▁▁▁    #87 of 460*     13%      1
 </pre>
 
-<details><summary>agent tasks · #148 of 331 · 9.4% of its score</summary>
+<details><summary>agent tasks · #148 of 334 · 9.4% of its score</summary>
 
 Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
@@ -32,13 +32,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #84 of 485 · 39% of its score</summary>
+<details><summary>coding · #85 of 488 · 39% of its score</summary>
 
-Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5.2](gpt-5-2.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [MiniMax-M3](minimax-m3.md) here, though they rank lower overall.
+Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [MiniMax-M3](minimax-m3.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, tw…</a>   84.9%  ▂·▂▃▅▂▃█▆▄▂● beats 48/49  very hard · avg 8.6%     39%  sharp
+<a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, tw…</a>   84.9%  ▂·▂▃▅▂▃█▆▄▂● beats 48/49  very hard · avg 8.7%     39%  sharp
 </pre>
 
 </details>
@@ -49,7 +49,7 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), 
 
 <pre>
 test               result  vs the others in its run  difficulty        counts  why
-<a href="https://help.openai.com/en/articles/9624314-model-release-notes">AIME 2024 (maker)</a>   93.0%  ▁▂·▂▁▂▂▄█▅●▁ beats 83/88  medium · avg 51%     13%  sharp · maxed out · small run
+<a href="https://help.openai.com/en/articles/9624314-model-release-notes">AIME 2024 (maker)</a>   93.0%  ▁▂·▂▁▂▂▄█▅●▁ beats 83/88  medium · avg 52%     13%  sharp · maxed out · small run
 </pre>
 
 </details>
@@ -75,7 +75,7 @@ source                                    results  share of the score
 <a name="paper-2608.19741v4-thinkingbox"></a><a href="https://arxiv.org/html/2608.19741v4">One Success Isn't Reliability: Thinking…</a>        1    9% ▇
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard</a>               1    0% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 68.6
+weighted average                                   = 68.5
 </pre>
 
 <sub>Licences: Aider polyglot benchmark runs ([Apache-2.0](../../licenses/aider-polyglot-runs-Apache-2.0.txt)) · One Success Isn't Reliability: Thinkingbox ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Vectara hallucination leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

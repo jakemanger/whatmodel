@@ -6,7 +6,7 @@
 
 Meta · released 2024-09 · 3.21B params · llama3.2
 
-**score 40.0** ±0.5 · #586 of 761 · from 65 benchmark results across 17 sources
+**score 40.0** ±0.5 · #589 of 764 · from 65 benchmark results across 17 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁●██▅▆▄▄▂▁▁   #302 of 331    2.1%      3
-coding          ▁▁▁▃●█▇▆▅▃▁▁   #397 of 485     10%      7
-chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #350 of 411    6.1%      4
+agent tasks     ▁▁▂●█▄▅▅▃▃▃▂   #306 of 334    2.1%      3
+coding          ▁▁▁▃●█▇▆▅▄▂▁   #399 of 488     10%      7
+chat &amp; writing  ▁▁▁▄●▄▇█▆█▇▁   #352 of 414    6.1%      4
 math            ▁▁▃●▇▅█▅▂▁▁▁   #398 of 460     23%      7
 </pre>
 
-<details><summary>agent tasks · #302 of 331 · 2.1% of its score</summary>
+<details><summary>agent tasks · #306 of 334 · 2.1% of its score</summary>
 
 Beats [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Bielik 11B v2.3 Instruct](bielik-11b-v2-3-instruct.md), [Mixtral 8x22B Instruct v0.1](mixtral-8x22b-instruct-v0-1.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen3 0.6B](qwen3-0-6b.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
 
@@ -35,9 +35,9 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #397 of 485 · 10% of its score</summary>
+<details><summary>coding · #399 of 488 · 10% of its score</summary>
 
-Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Granite 3B Code Instruct (2K)](granite-3b-code-instruct-2k.md) here, though they rank lower overall.
+Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
@@ -46,19 +46,19 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">MBPP</a>                                 40.2%  ▄···▄·▄▄●··█ beats 4/7    medium · avg 62%    1.5%  at its level
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>    7.6%  ▃··▁●▂▃▂█▃▄▂ beats 7/47   medium · avg 53%    0.5%  sharp · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   25.9%  ▁▁▁▁▁▁▂▂●█▅▄ beats 16/47  hard · avg 32%      0.4%  typical
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    0.4%  ●▂▁▁▂▂▂▃▅▅▅▇ beats 6/47   hard · avg 34%      0.4%  sharp · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    0.4%  ●▂▁▁▂▂▂▃▅▅▅▇ beats 6/47   hard · avg 35%      0.4%  sharp · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   78.8%  ▁▁▁······▁▃● beats 44/47  easy · avg 67%      0.0%  blunt · at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #350 of 411 · 6.1% of its score</summary>
+<details><summary>chat &amp; writing · #352 of 414 · 6.1% of its score</summary>
 
 Beats [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1166.9  ▁▁▁▂●▃▃▆▆▇█▃ beats 47/394  avg 1265            2.2%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1167.0  ▁▁▁▃●▂▄▇▆█▇▁ beats 47/397  avg 1266            2.1%  blunt
 <a href="https://arxiv.org/html/2511.23404v1">IFEval mean of four measures</a>         71.4%  ●··▄▄·▄····▄ beats 0/5     easy · avg 84%      1.6%  at its level
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/ifeval_results.jsonl">Arabic IFEval prompt-level (Incep…</a>   19.1%  ▁·▁▁▂▁▄●▆▄█▄ beats 10/38   medium · avg 47%    1.3%  sharp
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">IFEval (aggregation unspecified)</a>     51.0%  ▄····█·▄··●█ beats 5/7     easy · avg 66%      1.0%  at its level
@@ -105,9 +105,9 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2511.23404v1">IFBench (aggregation unspecified)</a>    20.8%  █··●██··█··█ beats 1/5      hard · avg 32%         1.0%  typical
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>    7.4%  ▁▁●▆██▁▁·▁▁▁ beats 4/57     hard · avg 17%         1.0%  sharp · too hard for it
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Social IQA</a>                           68.3%  ●·▃▅▅█·▃···▃ beats 0/10     medium · avg 77%       0.9%  blunt · at its level · several runs
-<a href="https://arxiv.org/html/2511.23404v1">MMMLU seven languages (Liquid)</a>       47.9%  ●·█····█···▄ beats 0/5      medium · avg 59%       0.9%  at its level
+<a href="https://arxiv.org/html/2511.23404v1">MMMLU seven languages (Liquid)</a>       47.9%  ●·█····█···▄ beats 0/5      medium · avg 60%       0.9%  at its level
 <a href="https://arxiv.org/html/2511.23404v1">MGSM six languages, loose (Liquid)</a>   61.7%  ●·▄·█···▄··▄ beats 0/5      easy · avg 81%         0.8%  at its level
-<a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   15.0%  ▁▁·▁▂▂●█▄▅▄▄ beats 10/66    hard · avg 30%         0.7%  typical
+<a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   15.0%  ▁▁·▁▂▂●█▄▅▄▄ beats 10/66    hard · avg 31%         0.7%  typical
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   64.8%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 112/276  medium · avg 73%       0.6%  at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   77.0%  ▁▁▁▁▁▁▁▂●█▄▃ beats 56/146   easy · avg 82%         0.4%  at its level · noisy
 <a href="https://arxiv.org/html/2511.23404v1">GSM-Plus</a>                             38.7%  ●·····███·██ beats 0/5      easy · avg 72%         0.3%  blunt · at its level
@@ -129,7 +129,7 @@ source                                    results  share of the score
 <a name="aider-code-editing-runs"></a><a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml">Aider code editing benchmark runs</a>               1    4% ▇
 <a name="card-microsoft-phi-4-mini-reasoning"></a><a href="https://huggingface.co/microsoft/Phi-4-mini-reasoning/blob/0e3b1e2d02ee478a3743abe3f629e9c0cb722e0a/README.md">microsoft/Phi-4-mini-reasoning model ca…</a>        3    3% ▇
 <a name="report-2503.01743v2"></a><a href="https://arxiv.org/html/2503.01743v2">Microsoft</a>                                       3    2% ▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    2% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    2% ▇
 <a name="speakleash-cptub"></a><a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">SpeakLeash CPTUB</a>                                1    2% ▇
 <a name="inception-leaderboards-space"></a><a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/ifeval_results.jsonl">Inception Arabic/Hindi leaderboards</a>             2    2% ▇
 <a name="speakleash-polish-eq-bench"></a><a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">SpeakLeash Polish EQ-Bench leaderboard</a>          1    2% ▇

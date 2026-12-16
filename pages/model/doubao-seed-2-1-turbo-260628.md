@@ -6,7 +6,7 @@
 
 ByteDance Seed · released 2026-06 · proprietary
 
-**score 69.8** ±1.7 · #87 of 761 · from 4 benchmark results across 1 source
+**score 69.7** ±1.7 · #91 of 764 · from 4 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -35,8 +35,8 @@ test                      result  vs the others in its run    difficulty        
 <pre>
 test                   result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>   26.0%  █▁▁▁▂▂●▃▄▂▁▁ beats 102/174  very hard · avg 5.7%     43%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>            89.6%  ▁▁▁▁▂▃▅▄▅█●▃ beats 179/237  hard · avg 40%           34%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>       29.7%  ▁▂▁▂●█▄▄▃··▁ beats 26/107   very hard · avg 6.6%     13%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>            89.6%  ▁▁▁▁▂▃▅▄▅█●▃ beats 179/237  hard · avg 40%           33%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>       29.7%  ▁▂▁▂●█▄▄▃··▁ beats 26/107   very hard · avg 6.5%     13%  at its level
 </pre>
 
 </details>
@@ -49,7 +49,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Epoch AI</a>                             4   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 69.8
+weighted average                        = 69.7
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

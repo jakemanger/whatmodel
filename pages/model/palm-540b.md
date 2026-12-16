@@ -58,7 +58,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://aclanthology.org/2023.eacl-main.7.pdf">WinoGrande (maker)</a>                   80.1%  ▄····▄··▄·█● beats 6/6      easy · avg 85%          2.4%  at its level · several runs
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Sports Understanding (m…</a>   80.5%  █·····▃·▁·▄● beats 12/12    medium · avg 82%        2.4%  sharp · at its level
 <a href="https://arxiv.org/html/2204.02311v5">Natural Questions (closed book) (…</a>   21.2%  ▂▁▁▁▂▄▄▃▅●▅▁ beats 43/68    hard · avg 33%          2.0%  at its level · several runs
-<a href="https://arxiv.org/html/2204.02311v5">TriviaQA (maker)</a>                     76.9%  ▁▁▂▂▄▄▃▆▅█●▃ beats 75/82    easy · avg 80%          1.8%  several runs
+<a href="https://arxiv.org/html/2204.02311v5">TriviaQA (maker)</a>                     76.9%  ▁▁▂▂▄▄▃▆▅█●▃ beats 75/82    easy · avg 81%          1.8%  several runs
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Date Understanding (mak…</a>   49.0%  ▃·▅·▅▃▅·▃▃·● beats 11/12    medium · avg 53%        1.7%  at its level
 <a href="https://arxiv.org/html/2204.02311v5">BoolQ (maker)</a>                        88.0%  ▁····▁▂█▆▅▆● beats 97/103   easy · avg 90%          1.4%  several runs
 <a href="https://arxiv.org/html/2201.11903v6">StrategyQA (maker)</a>                   68.6%  █·····▅▃▃▅▃● beats 12/12    medium · avg 70%        1.4%  at its level · several runs
@@ -78,7 +78,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2204.02311v5">PIQA (maker)</a>                         82.3%  ▁▁▂▂▄▆█●▂▁·▁ beats 109/127  easy · avg 86%          0.5%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2204.02311v5">RTE (prompted) (maker)</a>               72.9%  ▅▃·▃··▅·▅▅▃● beats 13/13    medium · avg 76%        0.5%  at its level · small run
 <a href="https://arxiv.org/html/2203.11171v4">AddSub (maker)</a>                       91.9%  █·········█● beats 2/2      very easy · avg 90%     0.5%  small run
-<a href="https://arxiv.org/html/2204.02311v5">LAMBADA (OpenAI version), last-wo…</a>   77.9%  ▁·····▁▁▃▃█● beats 84/86    easy · avg 84%          0.4%  blunt · several runs
+<a href="https://arxiv.org/html/2204.02311v5">LAMBADA (OpenAI version), last-wo…</a>   77.9%  ▁·····▁▁▃▃█● beats 84/86    easy · avg 85%          0.4%  blunt · several runs
 <a href="https://arxiv.org/html/2204.02311v5">MultiRC (SuperGLUE, prompted, F1a…</a>   83.5%  ▃·▃██···▅··● beats 10/10    very easy · avg 86%     0.4%  small run
 <a href="https://arxiv.org/html/2212.13138v1">PubMedQA (few-shot prompted) (mak…</a>   55.0%  ▄·······●▄▄█ beats 1/5      medium · avg 75%        0.3%  at its level · noisy
 <a href="https://arxiv.org/html/2203.11171v4">MultiArith (maker)</a>                   94.7%  █·········●█ beats 1/2      very easy · avg 93%     0.3%  noisy · small run

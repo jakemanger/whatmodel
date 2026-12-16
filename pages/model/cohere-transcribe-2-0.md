@@ -6,7 +6,7 @@
 
 Cohere · released 2026-12 · 2.15B params · apache-2.0
 
-**score 67.5** ±3.5 · #8 of 171 · from 5 benchmark results across 4 sources
+**score 67.1** ±3.5 · #10 of 174 · from 5 benchmark results across 4 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -21,11 +21,11 @@ multilingual transcri…  ▂··▅▂▆█●▄▂▂▁   #13 of 38*     34
 
 <details><summary>multilingual transcription · #13 of 38 · 34% of its score</summary>
 
-Trails [SeamlessM4T v2 Large](seamless-m4t-v2-large.md), [Whisper large-v3](whisper-large-v3.md), [Omnilingual ASR LLM 7B](omniasr-llm-7b.md) here, though they rank lower overall.
+Trails [SeamlessM4T v2 Large](seamless-m4t-v2-large.md), [Whisper large-v3](whisper-large-v3.md), [Omnilingual ASR LLM 7B v2](omniasr-llm-7b-v2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/spaces/QCRI/AURA-Arabic-English-ASR-leaderboard/blob/54835f10214702653ac6e0f8e6c56148a5ff4aeb/leaderboard.tsv">QCRI Arabic-English ASR leaderboa…</a>   17.2%  █··█····██·● beats 4/4    avg 50%        34%  typical
+<a href="https://huggingface.co/spaces/QCRI/AURA-Arabic-English-ASR-leaderboard/blob/54835f10214702653ac6e0f8e6c56148a5ff4aeb/leaderboard.tsv">QCRI Arabic-English ASR leaderboa…</a>   17.2%  █··█····██·● beats 4/4    avg 49%        34%  typical
 </pre>
 
 </details>
@@ -34,10 +34,10 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/CohereLabs__cohere-transcribe-2.0.json">Dutch ASR Leaderboard · average W…</a>    6.1%  ▃·▃·▅··█···● beats 8/8    avg 14%        31%  typical
-<a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py">Open Universal Arabic ASR Leaderb…</a>   20.0%  ▃▁▄▅█▄▁▄▁·▃● beats 26/27  avg 39%        19%  blunt
-<a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0/blob/e7a14c47621a0b2f905fe22e42f601ac0e218201/README.md">FLEURS Mandarin test error rate (…</a>    6.8%  ▂·▁▂▁▂▅●▁▁·▃ beats 18/25  avg 12%       6.8%  blunt · small run
-<a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0/blob/e7a14c47621a0b2f905fe22e42f601ac0e218201/README.md">FLEURS English test WER (maker)</a>       3.0%  ▁··▁▁▁▁▂▄█▂● beats 66/69  avg 5.4%      4.0%  blunt · small run
+<a href="https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/CohereLabs__cohere-transcribe-2.0.json">Dutch ASR Leaderboard · average W…</a>    6.1%  ▃·▃·▅··█···● beats 8/8    avg 14%        33%  typical
+<a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py">Open Universal Arabic ASR Leaderb…</a>   20.0%  ▃▁▄▅█▄▁▄▁·▃● beats 26/27  avg 38%        19%  blunt
+<a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0/blob/e7a14c47621a0b2f905fe22e42f601ac0e218201/README.md">FLEURS Mandarin test error rate (…</a>    6.8%  ▂·▁▂▁▂▅●▁▁·▃ beats 18/25  avg 12%       6.7%  blunt · small run
+<a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0/blob/e7a14c47621a0b2f905fe22e42f601ac0e218201/README.md">FLEURS English test WER (maker)</a>       3.0%  ▁··▁▁▁▁▂▄█▂● beats 66/69  avg 5.4%      3.9%  blunt · small run
 </pre>
 
 </details>
@@ -49,11 +49,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="speech-stt-qcri-aura-ccby"></a><a href="https://huggingface.co/spaces/QCRI/AURA-Arabic-English-ASR-leaderboard/blob/54835f10214702653ac6e0f8e6c56148a5ff4aeb/leaderboard.tsv">QCRI Arabic + English ASR leaderboard</a>           1   34% ▇▇▇▇
-<a name="speech-stt-dutch-asr-tvosch-apache"></a><a href="https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/CohereLabs__cohere-transcribe-2.0.json">Dutch ASR Leaderboard</a>                           1   31% ▇▇▇▇
+<a name="speech-stt-dutch-asr-tvosch-apache"></a><a href="https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/CohereLabs__cohere-transcribe-2.0.json">Dutch ASR Leaderboard</a>                           1   33% ▇▇▇▇
 <a name="speech-stt-arabic-oual-elm-apache"></a><a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py">Open Universal Arabic ASR Leaderboard</a>           1   19% ▇▇
 <a name="first-party-cohere-scores"></a><a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0/blob/e7a14c47621a0b2f905fe22e42f601ac0e218201/README.md">Cohere vendor-reported benchmark scores…</a>        2   11% ▇
 prior: pull toward the middle                        5% ▇
-weighted average                                   = 67.5
+weighted average                                   = 67.1
 </pre>
 
 <sub>Licences: QCRI Arabic + English ASR leaderboard ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Dutch ASR Leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · Open Universal Arabic ASR Leaderboard ([Apache-2.0](../../licenses/speech-stt-arabic-oual-elm-apache.txt))</sub>

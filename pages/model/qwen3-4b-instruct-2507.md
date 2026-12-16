@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-08 · 4.02B params · apache-2.0
 
-**score 54.6** ±0.5 · #298 of 761 · from 55 benchmark results across 10 sources
+**score 54.6** ±0.5 · #299 of 764 · from 55 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▄●█▅▆▄▄▂▁▁   #250 of 331     13%      7
-coding          ▁▁▁▃▆●▇▆▅▃▁▁   #354 of 485     12%      5
-chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #195 of 411    3.8%      2
+agent tasks     ▁▁▂▆●▄▅▅▃▃▃▂   #255 of 334     13%      7
+coding          ▁▁▁▃▆●▇▆▅▄▂▁   #357 of 488     12%      5
+chat &amp; writing  ▁▁▁▄▅▄▇●▆█▇▁   #198 of 414    3.8%      2
 math            ▁▁▃▆▇●█▅▂▁▁▁   #206 of 460     16%      8
 </pre>
 
-<details><summary>agent tasks · #250 of 331 · 13% of its score</summary>
+<details><summary>agent tasks · #255 of 334 · 13% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
 
@@ -39,14 +39,14 @@ test                             result  vs the others in its run  difficulty   
 
 </details>
 
-<details><summary>coding · #354 of 485 · 12% of its score</summary>
+<details><summary>coding · #357 of 488 · 12% of its score</summary>
 
 Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md">Aider polyglot (225 exercises, tw…</a>   12.9%  ▂▁▁▃●▃▄▆█▃▄▂ beats 10/71  very hard · avg 9.2%    4.6%  sharp · small run
-<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/676755cd82ed2886048e282f1a6106ddf6e5fea5/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   15.4%  ▁●▁▁·▁▂▃▅▃█▇ beats 2/49   hard · avg 18%          2.4%  sharp · at its level
+<a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md">Aider polyglot (225 exercises, tw…</a>   12.9%  ▂▁▁▃●▃▄▆█▃▄▂ beats 10/71  very hard · avg 9.3%    4.6%  sharp · small run
+<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/676755cd82ed2886048e282f1a6106ddf6e5fea5/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   15.4%  ▁●▁▁·▁▂▃▅▃█▇ beats 2/49   hard · avg 18%          2.5%  sharp · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">LiveCodeBench v6 (window unspecif…</a>   35.1%  ▃▅●▅▅▃▅···▃█ beats 3/16   medium · avg 36%        2.4%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md">LiveCodeBench v6 (Feb–May 2025) (…</a>   35.1%  ▁●▃▁█▅▄▇▅▅▃█ beats 1/38   hard · avg 28%          1.2%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md">MultiPL-E (maker)</a>                    76.8%  ▃··▄·▅▅▇▄●▃▄ beats 23/31  easy · avg 66%          0.9%  at its level · small run
@@ -54,7 +54,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #195 of 411 · 3.8% of its score</summary>
+<details><summary>chat &amp; writing · #198 of 414 · 3.8% of its score</summary>
 
 Beats [Seed-OSS 36B Instruct](seed-oss-36b.md), [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Nemotron-Cascade-14B-Thinking](nemotron-cascade-14b-thinking.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [Gemma 3 12B](gemma-3-12b.md) here, though they rank lower overall.
 
@@ -73,11 +73,11 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [Mistral Medium 3.5 (128B)](mistral-mediu
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">AIME 2025 (maker)</a>                    47.4%  ▃·▃▃●··▃▅▃·█ beats 5/12    medium · avg 46%        5.0%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2604.25578v1">GSM8K</a>                                88.6%  █····█··▄·●█ beats 5/7     very easy · avg 86%     2.3%  sharp · maxed out
+<a href="https://arxiv.org/html/2604.25578v1">GSM8K</a>                                88.6%  █····█··▄·●█ beats 5/7     very easy · avg 87%     2.3%  sharp · maxed out
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             52.2%  ▃▃▄▃▃▃●▆█▄▃█ beats 79/224  very hard · avg 7.7%    2.1%  sharp · noisy
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md">HMMT 2025 (edition unspecified) (…</a>   31.0%  ●█▇▅▇▅▁·▁··▁ beats 1/32    very hard · avg 15%     1.7%  sharp · small run
-<a href="https://arxiv.org/html/2604.25578v1">MATH (subset unspecified)</a>            93.4%  █▄··▄█▄····● beats 7/7     easy · avg 81%          1.5%  typical
-<a href="https://arxiv.org/html/2604.25578v1">PolyMath (Marco evaluation)</a>          47.2%  ▄··▄██··▄··● beats 7/7     hard · avg 29%          1.4%  at its level
+<a href="https://arxiv.org/html/2604.25578v1">MATH (subset unspecified)</a>            93.4%  █▄··▄█▄····● beats 7/7     easy · avg 81%          1.4%  typical
+<a href="https://arxiv.org/html/2604.25578v1">PolyMath (Marco evaluation)</a>          47.2%  ▄··▄██··▄··● beats 7/7     hard · avg 30%          1.4%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">MGSM (Marco evaluation)</a>              84.4%  ▄·▄·▄▄▄·▄··● beats 7/7     easy · avg 70%          1.0%  typical
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md">PolyMATH (maker)</a>                     31.1%  ▁···▃●·▇█▄▄▄ beats 3/23    hard · avg 22%          0.9%  at its level · small run
 </pre>
@@ -104,7 +104,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md">MMLU-ProX (maker)</a>                    61.6%  ▁·▁▁▁●▁▃▃█▅▄ beats 5/36     medium · avg 55%        0.8%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md">LiveBench 2024-11-25 (maker)</a>         63.0%  ●··▂·▂·▂█▆▂▂ beats 0/13     medium · avg 54%        0.7%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md">Multi-IF (aggregation unspecified…</a>   69.0%  ▁▁▁▁▁▁●▄█▅▁▂ beats 11/42    medium · avg 63%        0.7%  at its level · small run
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   74.7%  ▃▁▁▁▁▁▁▁▂█●▁ beats 221/276  medium · avg 73%        0.7%  at its level · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   74.7%  ▃▁▁▁▁▁▁▁▂█●▁ beats 221/276  medium · avg 73%        0.6%  at its level · noisy
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md">WritingBench (maker)</a>                 83.4%  ▁▁▁▂▁··●█▂▂▁ beats 7/21     easy · avg 70%          0.6%  small run
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md">Creative Writing v3 (maker)</a>          83.5%  ▂····▂▆··●█▆ beats 5/14     easy · avg 65%          0.5%  at its level · small run
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   77.3%  ▃·▁▁▂▁▂▅█●▄▁ beats 65/100   medium · avg 68%        0.5%  sharp · at its level · noisy

@@ -6,7 +6,7 @@
 
 LM Provers · released 2026-02 · 4.02B params · apache-2.0
 
-**score 55.5** ±2.2 · #282 of 761 · from 3 benchmark results across 1 source
+**score 55.5** ±2.2 · #285 of 764 · from 3 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

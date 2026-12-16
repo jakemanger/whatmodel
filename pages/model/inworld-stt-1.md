@@ -6,7 +6,7 @@
 
 Inworld · proprietary
 
-**score 61.4** ±5.5 · #28 of 171 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 60.9** ±6.2 · #32 of 174 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -22,8 +22,8 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_librispeech.json">verli STT benchmark · LibriSpeech…</a>    1.7%  ▃·····▃▅█▃●▅ beats 9/11   avg 3.3%       62%  typical
-<a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_earnings22.json">verli STT benchmark · Earnings-22…</a>   10.3%  ▃·▃▅··▃▃▅▅●▃ beats 11/13  avg 15%        26%  blunt
+<a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_librispeech.json">verli STT benchmark · LibriSpeech…</a>    1.7%  ▃·····▃▅█▃●▅ beats 9/11   avg 3.0%       57%  typical
+<a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_earnings22.json">verli STT benchmark · Earnings-22…</a>   10.3%  ▃·▃▅··▃▃▅▅●▃ beats 11/13  avg 15%        28%  blunt
 </pre>
 
 </details>
@@ -34,9 +34,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="speech-stt-verli-mit"></a><a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_librispeech.json">verliapp/stt-benchmark · independent ST…</a>        2   88% ▇▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle                       12% ▇
-weighted average                                   = 61.4
+<a name="speech-stt-verli-mit"></a><a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_librispeech.json">verliapp/stt-benchmark · independent ST…</a>        2   85% ▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle                       15% ▇▇
+weighted average                                   = 60.9
 </pre>
 
 <sub>Licences: verliapp/stt-benchmark · independent STT accuracy benchmark ([MIT](../../licenses/speech-stt-verli-mit.txt))</sub>

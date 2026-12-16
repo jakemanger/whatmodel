@@ -6,7 +6,7 @@
 
 IBM · released 2025-06 · 3.01B params · apache-2.0
 
-**score 59.1** ±2.6 · #42 of 171 · from 3 benchmark results across 2 sources
+**score 58.8** ±2.6 · #47 of 174 · from 3 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -22,8 +22,8 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · 7-region …</a>   25.5%  ▂····▂···▂●█ beats 4/11   avg 43%        41%  typical
-<a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · Parliamen…</a>   20.7%  ▂▂····▂·▅·●█ beats 7/12   avg 48%        35%  sharp
+<a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · 7-region …</a>   25.5%  ▂····▂···▂●█ beats 4/11   avg 42%        41%  typical
+<a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · Parliamen…</a>   20.7%  ▂▂····▂·▅·●█ beats 7/12   avg 47%        35%  sharp
 <a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    6.0%  ▁▁▁▃··▁▁▂██● beats 79/86  avg 8.0%       21%  blunt
 </pre>
 
@@ -37,8 +37,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="speech-stt-afrispeech-multibench-report"></a><a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench</a>                2   76% ▇▇▇▇▇▇▇▇▇
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                 1   21% ▇▇▇
-prior: pull toward the middle             3% ▇
-weighted average                        = 59.1
+prior: pull toward the middle             2% ▇
+weighted average                        = 58.8
 </pre>
 
 <sub>Licences: AfriSpeech-MultiBench ([CC BY 4.0](../../licenses/speech-stt-afrispeech-multibench-report.txt)) · Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt))</sub>

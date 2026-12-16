@@ -6,7 +6,7 @@
 
 Ai2 · released 2024-11 · 70.55B params · llama3.1
 
-**score 53.5** ±1.1 · #324 of 761 · from 12 benchmark results across 2 sources
+**score 53.4** ±1.1 · #330 of 764 · from 12 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄   #245 of 411*    8.5%      2
+chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁   #248 of 414*    8.5%      2
 math            ▁▁▃▆●▅█▅▂▁▁▁    #313 of 460     50%      4
 </pre>
 
-<details><summary>chat &amp; writing · #245 of 411 · 8.5% of its score</summary>
+<details><summary>chat &amp; writing · #248 of 414 · 8.5% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen2.5 Coder 32B Instruct](qwen2-5-coder-32b.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Gemma 3 4B](gemma-3-4b.md) here, though they rank lower overall.
 
@@ -40,7 +40,7 @@ Beats [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md), [
 test                               result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                        42.7%  ▂▂▅▆▄●▆▃▅▂▃▄ beats 35/92    hard · avg 31%           28%  sharp · at its level
 <a href="https://arxiv.org/html/2411.15124v5">GSM8K (maker)</a>                       93.5%  ▂▂▂▁▃▄▅▆██▇● beats 198/216  very easy · avg 85%     8.1%  sharp · small run
-<a href="https://arxiv.org/html/2411.15124v5">MATH (subset unspecified) (maker)</a>   62.3%  ▂▄▃▃█●▅▅▃▃▄▁ beats 37/82    medium · avg 55%        7.1%  at its level · small run
+<a href="https://arxiv.org/html/2411.15124v5">MATH (subset unspecified) (maker)</a>   62.3%  ▂▄▃▃█●▅▅▃▃▄▁ beats 37/82    medium · avg 55%        7.0%  at its level · small run
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             4.4%  ▃▃●▃▃▃▆▆█▄▃█ beats 29/224   very hard · avg 7.7%    6.9%  sharp · noisy
 </pre>
 
@@ -66,10 +66,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">Epoch AI</a>                                        3   54% ▇▇▇▇▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">Epoch AI</a>                                        3   54% ▇▇▇▇▇▇▇
 <a name="paper-2411.15124v5"></a><a href="https://arxiv.org/html/2411.15124v5">Tülu 3: Pushing Frontiers in Open Langu…</a>        9   45% ▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 53.5
+weighted average                                   = 53.4
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Tülu 3: Pushing Frontiers in Open Language Model Post-Training ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

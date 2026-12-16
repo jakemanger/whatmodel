@@ -6,7 +6,7 @@
 
 IBM · released 2024-12 · 1.3B params (0.4B active) · apache-2.0
 
-**score 30.9** ±1.7 · #683 of 761 · from 6 benchmark results across 1 source · † no independently run results verified
+**score 30.9** ±1.7 · #686 of 764 · from 6 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄   #363 of 411*    9.2%      1
+chat &amp; writing  ▁▁▁▄●▄▇█▆█▇▁   #366 of 414*    9.2%      1
 math            ▁▁●▆▇▅█▅▂▁▁▁   #418 of 460*     36%      1
 </pre>
 
-<details><summary>chat &amp; writing · #363 of 411 · 9.2% of its score</summary>
+<details><summary>chat &amp; writing · #366 of 414 · 9.2% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [Phi-3-mini-4k-instruct (June 2024 update)](phi-3-mini-4k-instruct-june-2024.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank lower overall.
 

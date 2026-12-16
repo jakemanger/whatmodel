@@ -55,7 +55,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         55.1%  ▁···▁··▃▁●▅█ beats 7/18     easy · avg 75%          4.5%  at its level · several runs
 <a href="https://aclanthology.org/2023.eacl-main.7.pdf">WinoGrande (maker)</a>                   76.6%  ▄····▄··▄·█● beats 5/6      easy · avg 85%          3.3%  at its level · several runs
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Sports Understanding (m…</a>   72.1%  █·····▃·▁·●▁ beats 11/12    medium · avg 82%        2.8%  sharp · at its level
-<a href="https://arxiv.org/html/2204.02311v5">TriviaQA (maker)</a>                     67.3%  ▁▁▂▂▄▄▃▆▅●▅▃ beats 64/82    easy · avg 80%          2.6%  at its level · several runs
+<a href="https://arxiv.org/html/2204.02311v5">TriviaQA (maker)</a>                     67.3%  ▁▁▂▂▄▄▃▆▅●▅▃ beats 64/82    easy · avg 81%          2.6%  at its level · several runs
 <a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               37.4%  ▂▂▂▂·●·▃▂█▃▃ beats 5/18     medium · avg 61%        2.1%  sharp
 <a href="https://arxiv.org/html/2204.02311v5">BoolQ (maker)</a>                        84.8%  ▁····▁▂█▆▅●▄ beats 90/103   easy · avg 90%          2.0%  at its level · several runs
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Date Understanding (mak…</a>   29.8%  ▃·▅·▅▃▅·▃●·█ beats 9/12     medium · avg 53%        2.0%  at its level
@@ -65,14 +65,14 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2206.14858v2">MMLU-STEM (Minerva subset) (maker)</a>   39.1%  ▄······▄●·▄█ beats 2/5      medium · avg 63%        1.4%  typical
 <a href="https://arxiv.org/html/2212.13138v1">MedQA USMLE 4-option (few-shot pr…</a>   40.9%  ▄······▄●▄·█ beats 2/5      medium · avg 59%        1.2%  typical
 <a href="https://arxiv.org/html/2204.02311v5">ANLI Round 1 (prompted) (maker)</a>      36.4%  █▁▃·▃·●·▃··▁ beats 13/16    hard · avg 51%          1.2%  sharp · small run
-<a href="https://arxiv.org/html/2212.13138v1">MedMCQA (few-shot prompted) (make…</a>   43.4%  ▄·····▄··●·█ beats 2/5      medium · avg 56%        1.1%  typical
 <a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   40.5%  ▂··▂·▂▄▄·●██ beats 7/18     medium · avg 62%        1.1%  at its level
+<a href="https://arxiv.org/html/2212.13138v1">MedMCQA (few-shot prompted) (make…</a>   43.4%  ▄·····▄··●·█ beats 2/5      medium · avg 56%        1.1%  typical
 <a href="https://arxiv.org/html/2201.11903v6">StrategyQA (maker)</a>                   58.4%  █·····▅▃▃●▃█ beats 7/12     medium · avg 70%        1.0%  several runs
 <a href="https://arxiv.org/html/2204.02311v5">COPA (maker)</a>                         93.0%  ▁·▁▁▁▅▄█▆●▁▁ beats 62/68    very easy · avg 96%     0.9%  small run · several runs
 <a href="https://arxiv.org/html/2204.02311v5">PIQA (maker)</a>                         80.5%  ▁▁▂▂▄▆●▄▂▁·▁ beats 98/127   easy · avg 86%          0.7%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2204.02311v5">WiC (prompted) (maker)</a>               49.4%  ●·▂▁······▁▁ beats 5/13     hard · avg 61%          0.7%  sharp · too hard for it · noisy · small…
 <a href="https://arxiv.org/html/2204.02311v5">ANLI Round 2 (prompted) (maker)</a>      37.2%  █▅▃▅▃▃▅▃●··▃ beats 13/16    hard · avg 45%          0.7%  small run
-<a href="https://arxiv.org/html/2204.02311v5">LAMBADA (OpenAI version), last-wo…</a>   75.4%  ▁·····▁▁▃▃█● beats 77/86    easy · avg 84%          0.7%  blunt · several runs
+<a href="https://arxiv.org/html/2204.02311v5">LAMBADA (OpenAI version), last-wo…</a>   75.4%  ▁·····▁▁▃▃█● beats 77/86    easy · avg 85%          0.7%  blunt · several runs
 <a href="https://arxiv.org/html/2204.02311v5">MultiRC (SuperGLUE, prompted, F1a…</a>   72.1%  ▃·▃██···●··▃ beats 8/10     very easy · avg 86%     0.6%  at its level · small run
 <a href="https://arxiv.org/html/2204.02311v5">ARC Easy (maker)</a>                     75.2%  ▁▃▄█▆●▁·▁▁·▁ beats 84/101   easy · avg 85%          0.6%  blunt · at its level · small run · seve…
 <a href="https://arxiv.org/html/2204.02311v5">Story Cloze Test (maker)</a>             83.5%  ▃▃▃▂▅█●▂▁··▂ beats 42/50    easy · avg 89%          0.6%  blunt · at its level · small run · seve…

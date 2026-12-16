@@ -6,7 +6,7 @@
 
 ByteDance Seed · released 2026-06 · proprietary
 
-**score 69.7** ±1.7 · #88 of 761 · from 4 benchmark results across 1 source
+**score 69.7** ±1.7 · #90 of 764 · from 4 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -21,7 +21,7 @@ math  ▁▁▃▆▇▅█●▂▁▁▁   #71 of 460*     10%      1
 
 <details><summary>math · #71 of 460 · 10% of its score</summary>
 
-Beats [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md) here, though they rank lower overall.
+Beats [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md), [Doubao Seed 2.1 Turbo (260628)](doubao-seed-2-1-turbo-260628.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
@@ -34,9 +34,9 @@ test                      result  vs the others in its run    difficulty        
 
 <pre>
 test                   result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>   21.0%  █▁▁▁▂▂●▃▄▂▁▁ beats 90/174   very hard · avg 5.7%     42%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>   21.0%  █▁▁▁▂▂●▃▄▂▁▁ beats 90/174   very hard · avg 5.7%     43%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>            89.3%  ▁▁▁▁▂▃▅▄▅█●▃ beats 176/237  hard · avg 40%           34%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>       44.7%  ▁▂▁▂▆●▄▄▃··▁ beats 56/107   very hard · avg 6.6%     13%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>       44.7%  ▁▂▁▂▆●▄▄▃··▁ beats 56/107   very hard · avg 6.5%     13%  at its level
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 inclusionAI (Ant Group) · released 2026-05 · 1025B params (63B active) · mit
 
-**score 67.3** ±1.5 · comparison only: no current run option verified · from 13 benchmark results across 1 source · † no independently run results verified
+**score 67.2** ±1.5 · comparison only: no current run option verified · from 13 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others     rank  counts  tests
-agent tasks  ●··········█   #2 of 2     28%      3
+agent tasks  ●··········█   #2 of 2     29%      3
 coding       ●··········█   #2 of 2     29%      3
 math         ●··········█   #2 of 2     32%      3
 </pre>
 
-<details><summary>agent tasks · #2 of 2 · 28% of its score</summary>
+<details><summary>agent tasks · #2 of 2 · 29% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
@@ -38,7 +38,7 @@ test                                result  vs the others in its run   difficult
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">SWE-bench Pro (split unspecified)…</a>   53.9%  ▁·▁▁▁▁▁▄●▁▁▁ beats 33/66  very hard · avg 8.8%     16%  sharp · at its level · small run
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">SWE-bench Multilingual (maker)</a>       56.7%  ▁··▂▂▃●█▃▂▁▁ beats 18/69  hard · avg 24%          8.0%  at its level · small run
-<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">LiveCodeBench 2024-08–2025-05 (ve…</a>   87.0%  ▃···█··▅··▃● beats 7/7    medium · avg 53%        5.2%  small run
+<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">LiveCodeBench 2024-08–2025-05 (ve…</a>   87.0%  ▃···█··▅··▃● beats 7/7    medium · avg 53%        5.1%  small run
 </pre>
 
 </details>
@@ -60,7 +60,7 @@ test                        result  vs the others in its run  difficulty        
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">Humanity's Last Exam (maker)</a>         18.3%  ▁▁▁▄▆●▅█▆▂▂▁ beats 50/120  very hard · avg 4.0%     10%  small run
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">SkillsBench 87-task subset (maker)</a>   11.9%  ●··▄▄▄···█·█ beats 0/7     very hard · avg 10%     6.3%  at its level
-<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">WideSearch corrected dataset (mak…</a>   62.2%  ▃······▃●▃█▃ beats 2/7     hard · avg 24%          6.0%  at its level · noisy
+<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">WideSearch corrected dataset (mak…</a>   62.2%  ▃······▃●▃█▃ beats 2/7     hard · avg 24%          5.9%  at its level · noisy
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">SysBench (aggregation unspecified…</a>   86.5%  ▄··█····●··▄ beats 3/4     easy · avg 65%          4.1%  small run
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">Multi-IF (aggregation unspecified…</a>   89.3%  ▁▁▁▁▁▁▃▄█▅▁● beats 42/42   easy · avg 67%          3.9%  small run
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">IFBench (aggregation unspecified)…</a>   44.6%  ▅▃▁▄●▁▃▅█▇▁▁ beats 32/92   hard · avg 35%          3.2%  at its level · noisy · small run
@@ -77,7 +77,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="card-final-ling-3-0-flash"></a><a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">inclusionAI/Ling-3.0-flash model card (…</a>       13   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 67.3
+weighted average                                   = 67.2
 </pre>
 
 <sub>Licences: inclusionAI/Ling-3.0-flash model card ([MIT](../../licenses/cards-final-NOTICE.txt))</sub>

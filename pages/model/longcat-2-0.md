@@ -6,7 +6,7 @@
 
 Meituan · released 2026-06 · 1600B params (48B active) · mit
 
-**score 70.5** ±1.8 · #79 of 761 · from 7 benchmark results across 2 sources
+**score 70.4** ±1.8 · #82 of 764 · from 7 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others            rank  counts  tests
-agent tasks     ▁▁▄██▅●▄▄▂▁▁      #90 of 331*     24%      6
+agent tasks     ▁▁▂▆█▄▅●▃▃▃▂      #95 of 334*     24%      6
 coding                         not ranked yet       —      2
-chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄     #145 of 411*    5.2%      1
+chat &amp; writing  ▁▁▁▄▅▄▇█●█▇▁     #147 of 414*    5.2%      1
 math            ▁▁▃▆▇▅█●▂▁▁▁      #69 of 460*     15%      1
 web search      ▁▁▁▅▄●▃▃▁▁▁▁       #44 of 87*     12%      2
 </pre>
 
-<details><summary>agent tasks · #90 of 331 · 24% of its score</summary>
+<details><summary>agent tasks · #95 of 334 · 24% of its score</summary>
 
-Beats [GPT-5 Pro](gpt-5-pro.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Beam 1.0 501B A23B](beam-1-0-501b-a23b.md), [Qwen3.5 397B-A17B](qwen3-5-397b-a17b.md) here, though they rank lower overall.
+Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Beam 1.0 501B A23B](beam-1-0-501b-a23b.md), [MiniMax-M3](minimax-m3.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
@@ -49,7 +49,7 @@ test                            result  vs the others in its run  difficulty    
 
 </details>
 
-<details><summary>chat &amp; writing · #145 of 411 · 5.2% of its score</summary>
+<details><summary>chat &amp; writing · #147 of 414 · 5.2% of its score</summary>
 
 Trails [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md) here, though they rank lower overall.
 
@@ -62,7 +62,7 @@ test                                result  vs the others in its run  difficulty
 
 <details><summary>math · #69 of 460 · 15% of its score</summary>
 
-Beats [GLM-5.3-Flash](glm-5-3-flash.md), [GPT-5 Pro](gpt-5-pro.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md), [Doubao Seed 2.1 Turbo (260628)](doubao-seed-2-1-turbo-260628.md), [GPT-5](gpt-5.md) here, though they rank lower overall.
+Beats [GLM-5.3-Flash](glm-5-3-flash.md), [GPT-5 Pro](gpt-5-pro.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md), [Doubao Seed 2.1 Turbo (260628)](doubao-seed-2-1-turbo-260628.md), [Kimi K2.6](kimi-k2-6.md) here, though they rank lower overall.
 
 <pre>
 test                     result  vs the others in its run  difficulty      counts  why
@@ -73,7 +73,7 @@ test                     result  vs the others in its run  difficulty      count
 
 <details><summary>web search · #44 of 87 · 12% of its score</summary>
 
-Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Qwen3.7 Max](qwen3-7-max.md), [GPT-5.2](gpt-5-2.md) here, though they rank higher overall. Trails [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md), [Mistral Small 3.1 24B (2503)](mistral-small-3-1.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank lower overall.
+Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [GPT-5.2](gpt-5-2.md), [Qwen3.7 Max](qwen3-7-max.md) here, though they rank higher overall. Trails [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md), [Mistral Small 3.1 24B (2503)](mistral-small-3-1.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank lower overall.
 
 <pre>
 test                result  vs the others in its run  difficulty           counts  why
@@ -103,7 +103,7 @@ source                                    results  share of the score
 <a name="card-meituan-longcat--longcat-2.0"></a><a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">meituan-longcat/LongCat-2.0 model card …</a>        6   87% ▇▇▇▇▇▇▇▇▇▇
 <a name="paper-2609.31632v1-eegagentbench"></a><a href="https://arxiv.org/html/2609.31632v1">EEGAgentBench: Benchmarking LLM Agents …</a>        1   11% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 70.5
+weighted average                                   = 70.4
 </pre>
 
 <sub>Licences: meituan-longcat/LongCat-2.0 model card ([mit](../../licenses/meituan-longcat--LongCat-2.0.txt)) · EEGAgentBench: Benchmarking LLM Agents on Short- and Long-Horizon EEG Analysis ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

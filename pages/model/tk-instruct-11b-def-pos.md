@@ -6,7 +6,7 @@
 
 AllenAI / UW · released 2022-05 · 11B params · apache-2.0
 
-**score 42.7** ±5.7 · comparison only: no current run option verified · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 42.8** ±5.7 · comparison only: no current run option verified · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -23,7 +23,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://aclanthology.org/2022.emnlp-main.340.pdf">Super-NaturalInstructions English…</a>   62.0%  █····█··█··● beats 3/3    easy · avg 71%       64%  at its level
-<a href="https://aclanthology.org/2023.findings-acl.666.pdf">LMentry accuracy (zero-shot)</a>         49.9%  ▂▆·▄▄●▂·▂··▂ beats 10/14  medium · avg 65%     21%  blunt · at its level
+<a href="https://aclanthology.org/2023.findings-acl.666.pdf">LMentry accuracy (zero-shot)</a>         49.9%  ▂▆·▄▄●▂·▂··▂ beats 10/14  medium · avg 65%     22%  blunt · at its level
 </pre>
 
 </details>
@@ -35,9 +35,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="acl-2022-emnlp-main-340"></a><a href="https://aclanthology.org/2022.emnlp-main.340.pdf">Super-NaturalInstructions: Generalizati…</a>        1   64% ▇▇▇▇▇▇▇▇
-<a name="acl-2023-findings-acl-666"></a><a href="https://aclanthology.org/2023.findings-acl.666.pdf">LMentry: A Language Model Benchmark of …</a>        1   21% ▇▇▇
+<a name="acl-2023-findings-acl-666"></a><a href="https://aclanthology.org/2023.findings-acl.666.pdf">LMentry: A Language Model Benchmark of …</a>        1   22% ▇▇▇
 prior: pull toward the middle                       15% ▇▇
-weighted average                                   = 42.7
+weighted average                                   = 42.8
 </pre>
 
 <sub>Licences: Super-NaturalInstructions: Generalization via Declarative Instructions on 1600+ NLP Tasks ([CC BY 4.0](../../licenses/acl-2022-emnlp-main-340-CC-BY-4-0.txt)) · LMentry: A Language Model Benchmark of Elementary Language Tasks ([CC BY 4.0](../../licenses/acl-2023-findings-acl-666-CC-BY-4-0.txt))</sub>

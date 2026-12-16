@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▃●······▃·▃▃       #5 of 7*    9.0%      1
+coding  ▃●······▃·▃▃       #5 of 7*    8.9%      1
 math    ▁▂▃▇█●█▅▂▁▁▁   #279 of 560*     58%      2
 </pre>
 
-<details><summary>coding · #5 of 7 · 9.0% of its score</summary>
+<details><summary>coding · #5 of 7 · 8.9% of its score</summary>
 
 Beats [Magistral Small 1.0 (2506)](magistral-small-2506.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">LiveCodeBench v5 (window unspecif…</a>   59.4%  ▄●▄······▄·▄ beats 2/5    medium · avg 51%    9.0%  at its level
+<a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">LiveCodeBench v5 (window unspecif…</a>   59.4%  ▄●▄······▄·▄ beats 2/5    medium · avg 51%    8.9%  at its level
 </pre>
 
 </details>
@@ -38,7 +38,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), 
 <pre>
 test               result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">AIME 2025 (maker)</a>   61.0%  ●▃·····▃···▃ beats 0/5    medium · avg 49%     35%  sharp · at its level
-<a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">AIME 2024 (maker)</a>   72.0%  ●▃·····▃···▃ beats 2/5    medium · avg 61%     23%  sharp · at its level
+<a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">AIME 2024 (maker)</a>   72.0%  ●▃·····▃···▃ beats 2/5    medium · avg 62%     23%  sharp · at its level
 </pre>
 
 </details>

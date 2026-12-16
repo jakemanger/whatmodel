@@ -6,7 +6,7 @@
 
 OpenMOSS · released 2026-07 · 0.909B params · apache-2.0
 
-**score 52.9** ±3.5 · #90 of 171 · from 3 benchmark results across 1 source
+**score 52.6** ±3.5 · #92 of 174 · from 3 benchmark results across 1 source
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -23,7 +23,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 <pre>
 test                             result  vs the others in its run  difficulty  counts  why
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/moss-transcribe-diarize.json">LibriSpeech test-clean WER</a>         2.1%  ▁···▁▁▂·▄▄●█ beats 24/56  avg 2.2%       54%  blunt
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/moss-transcribe-diarize.json">FLEURS English test WER</a>            5.1%  ▁··▁▁▁▁▁▁●█▁ beats 23/56  avg 5.7%       21%  blunt
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/moss-transcribe-diarize.json">FLEURS English test WER</a>            5.1%  ▁··▁▁▁▁▁▁●█▁ beats 23/56  avg 5.6%       21%  blunt
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/moss-transcribe-diarize.json">FLEURS Mandarin test error rate</a>    9.2%  ▂▂··▂▄▂▂·▆●█ beats 10/17  avg 11%        20%  blunt
 </pre>
 
@@ -37,7 +37,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="speech-stt-transcribecpp-mit"></a><a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/moss-transcribe-diarize.json">transcribe.cpp model catalog · LibriSpe…</a>        3   95% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        5% ▇
-weighted average                                   = 52.9
+weighted average                                   = 52.6
 </pre>
 
 <sub>Licences: transcribe.cpp model catalog · LibriSpeech test-clean WER of validated full-precision ports ([MIT](../../licenses/speech-stt-transcribecpp-mit.txt))</sub>

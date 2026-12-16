@@ -4,13 +4,41 @@
 
 # AssemblyAI-STT-3.7-Realtime-Agent
 
-AssemblyAI · released 2026-11
+AssemblyAI · released 2026-11 · proprietary
 
-AssemblyAI's AssemblyAI-STT-3.7-Realtime-Agent, released 18 November 2026 ('Today we're releasing AssemblyAI-STT-3.7 ...'), API parameter speech\_model="assemblyai-stt-3-7-realtime-agent"; 32 languages. Replaces Universal-3.6 Pro Realtime per the launch post's key-details table. One of three separately priced STT-3.7 models (pre-recorded, Realtime, Realtime-Agent).
+**score 69.0** ±3.3 · #4 of 174 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
-[Catalogue source](https://www.assemblyai.com/blog/introducing-assemblyai-stt-3-7)
+Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
-No reviewed benchmark results yet. This catalogue entry has no score or rank.
+## What it's good at
+
+<sub>● marks AssemblyAI-STT-3.7-Realtime-Agent among every model on that task or test, worst to best.</sub>
+
+<pre>
+
+</pre>
+
+<details><summary>other tests (1)</summary>
+
+<pre>
+test                                result  vs the others in its run  difficulty  counts  why
+<a href="https://github.com/pipecat-ai/stt-benchmark/blob/730961afbf456e1c67b9c752cad77dc197548968/README.md">Pipecat STT Benchmark · pooled se…</a>    0.6%  ▂▂▂▂·▂▅▅▂█●▂ beats 17/19  avg 3.1%       96%  typical
+</pre>
+
+</details>
+
+## How the score was worked out
+
+Each result implies a score on its own, after adjusting for how hard that test is and who ran it. The model's score is their weighted average, with a small pull toward the middle for thinly tested models. Each test's weight is its *counts* column above; here it is added up by who ran the tests. [Method](../method.md)
+
+<pre>
+source                                    results  share of the score
+<a name="speech-stt-pipecat-bsd2"></a><a href="https://github.com/pipecat-ai/stt-benchmark/blob/730961afbf456e1c67b9c752cad77dc197548968/README.md">Pipecat STT Benchmark · semantic WER re…</a>        1   96% ▇▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle                        4% ▇
+weighted average                                   = 69.0
+</pre>
+
+<sub>Licences: Pipecat STT Benchmark · semantic WER results table ([BSD-2-Clause](https://github.com/pipecat-ai/stt-benchmark/blob/94f567299a21f8d617039bc69f137a131f5dedd5/LICENSE))</sub>
 
 ## How to run it
 
@@ -20,4 +48,4 @@ api (AssemblyAI) · $0.0075/audio min · [assemblyai.com](https://www.assemblyai
 
 <sub>[price source](https://www.assemblyai.com/pricing): USD per input audio minute: AssemblyAI pricing page, Realtime Speech-to-Text API (voice agents), 'AssemblyAI-STT-3.7-Realtime-Agent New ... $0.45 /hr' pay as you go (÷60); the launch post's key-details table gives the same price. Product: AssemblyAI Realtime Speech-to-Text API (voice agents). API model: speech\_model="assemblyai-stt-3-7-realtime-agent". Price basis: published list rate, per-hour to per-minute scaling only. Exclusions: add-ons (keyterms, prompting, diarization, medical/vet modes), custom/enterprise rates. Currency: USD. AssemblyAI official pricing page, observed 2026-12-09.</sub>
 
-[Sources and licences](../method.md#sources) · [raw data](../../data/results.json) · [interactive version](https://whatmodel.sh/model/assemblyai-stt-3-7-realtime-agent)
+[interactive version](https://whatmodel.sh/model/assemblyai-stt-3-7-realtime-agent) · [JSON](https://whatmodel.sh/api?format=json&all=1)

@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-08 · 72.71B params · tongyi-qianwen
 
-**score 50.0** ±1.2 · #385 of 761 · from 4 benchmark results across 2 sources
+**score 50.0** ±1.2 · #386 of 764 · from 4 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -27,7 +27,7 @@ Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command
 test                               result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2409.12122v1">Minerva MATH (maker)</a>                40.1%  ▃·····▃··█▅● beats 7/8    medium · avg 35%        16%  at its level
 <a href="https://arxiv.org/html/2409.12122v1">GSM8K (maker)</a>                       96.7%  ▄···█▄▄·▄·▄● beats 8/8    very easy · avg 92%     13%  sharp · maxed out
-<a href="https://arxiv.org/html/2409.12122v1">MATH (subset unspecified) (maker)</a>   84.0%  ▃····▃·▅·▅·● beats 7/8    easy · avg 75%         8.5%  at its level
+<a href="https://arxiv.org/html/2409.12122v1">MATH (subset unspecified) (maker)</a>   84.0%  ▃····▃·▅·▅·● beats 7/8    easy · avg 75%         8.6%  at its level
 </pre>
 
 </details>

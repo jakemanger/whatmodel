@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 coding          ▄··········●       #2 of 3*    4.5%      2
-chat &amp; writing  ▁▁▁▃▅▄●█▇▇█▃   #303 of 483*    1.8%      1
+chat &amp; writing  ▁▁▁▃▅▄●█▆█▆▁   #306 of 486*    1.8%      1
 math            ▁▂▃●█▆█▅▂▁▁▁    #469 of 560     36%      5
 </pre>
 
@@ -31,7 +31,7 @@ test               result  vs the others in its run    difficulty      counts  w
 
 </details>
 
-<details><summary>chat &amp; writing · #303 of 483 · 1.8% of its score</summary>
+<details><summary>chat &amp; writing · #306 of 486 · 1.8% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Instruct](qwen2-5-coder-32b.md), [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Google · released 2024-03 · 2.51B params · gemma
 
-**score 33.3** ±0.7 · #667 of 761 · from 12 benchmark results across 4 sources
+**score 33.3** ±0.7 · #670 of 764 · from 12 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁●▆█▇▆▅▃▁▁   #456 of 485     95%      9
+coding  ▁▁▁●▆█▇▆▅▄▂▁   #459 of 488     95%      9
 </pre>
 
-<details><summary>coding · #456 of 485 · 95% of its score</summary>
+<details><summary>coding · #459 of 488 · 95% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md), [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>                            26.8%  ▁·▁▁●▄▆▅█▃▁▁ beats 10/99  easy · avg 77%       39%  sharp · at its level · several runs
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>                            26.8%  ▁·▁▁●▄▆▅█▃▁▁ beats 10/99  easy · avg 78%       39%  sharp · at its level · several runs
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           20.7%  ▁·▁▁▁●▄▄▄█▃▁ beats 9/99   easy · avg 72%       24%  sharp
 <a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   30.4%  ▁·▂▁▂●▅█▄▄▁▂ beats 6/35   medium · avg 63%    7.1%  at its level
 <a href="https://arxiv.org/html/2405.04324v1">MBPP</a>                                 30.4%  ●·▅▃▃▃▅▃▃▅·▅ beats 1/15   easy · avg 68%      7.1%  at its level · several runs

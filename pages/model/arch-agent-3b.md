@@ -6,7 +6,7 @@
 
 Katanemo · released 2025-06 · 3.09B params · other (katanemo-research)
 
-**score 52.2** ±4.4 · #430 of 996 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 52.2** ±4.4 · #431 of 997 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄●▇▅▅▃▄▂▁▁   #261 of 370*     91%      1
+agent tasks  ▁▁▂▆●▅▅▅▃▃▂▂   #261 of 370*     91%      1
 </pre>
 
 <details><summary>agent tasks · #261 of 370 · 91% of its score</summary>

@@ -6,7 +6,7 @@
 
 LG AI Research · released 2024-12 · 2.41B params · exaone
 
-**score 37.1** ±2.1 · #632 of 761 · from 7 benchmark results across 3 sources
+**score 37.1** ±2.1 · #635 of 764 · from 7 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●█▇▆▅▃▁▁    #423 of 485     20%      4
-chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #287 of 411*     39%      2
+coding          ▁▁▁▃●█▇▆▅▄▂▁    #427 of 488     20%      4
+chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁   #290 of 414*     39%      2
 </pre>
 
-<details><summary>coding · #423 of 485 · 20% of its score</summary>
+<details><summary>coding · #427 of 488 · 20% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall.
 
@@ -28,13 +28,13 @@ Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   26.7%  ▃··▁▂▂●▂█▃▄▂ beats 17/47  medium · avg 53%    7.6%  sharp · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>    3.8%  ▁●▁▁▁▁▂▂▃█▅▄ beats 2/47   hard · avg 32%      7.2%  typical
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    0.8%  ●▂▁▁▂▂▂▃▅▅▅▇ beats 8/47   hard · avg 34%      5.0%  sharp · too hard for it · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    0.8%  ●▂▁▁▂▂▂▃▅▅▅▇ beats 8/47   hard · avg 35%      5.0%  sharp · too hard for it · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   65.3%  ▁▁▁······▁●█ beats 13/47  easy · avg 67%      0.4%  blunt · at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #287 of 411 · 39% of its score</summary>
+<details><summary>chat &amp; writing · #290 of 414 · 39% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 14B](ministral-3-14b.md), [Ministral 3 8B](ministral-3-8b.md) here, though they rank higher overall.
 

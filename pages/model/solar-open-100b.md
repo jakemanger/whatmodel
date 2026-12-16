@@ -6,7 +6,7 @@
 
 Upstage · released 2025-12 · 102.6B params (12B active) · upstage-solar-license
 
-**score 58.5** ±1.0 · #238 of 761 · from 14 benchmark results across 2 sources · † no independently run results verified
+**score 58.4** ±1.0 · #241 of 764 · from 14 benchmark results across 2 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█●▅▆▄▄▂▁▁    #206 of 331     19%      6
-coding       ▁▁▁▃▆●▇▆▅▃▁▁   #355 of 485*    9.3%      2
+agent tasks  ▁▁▂▆●▄▅▅▃▃▃▂    #202 of 334     19%      6
+coding       ▁▁▁▃▆●▇▆▅▄▂▁   #359 of 488*    9.3%      2
 math         ▁▁▃▆▇●█▅▂▁▁▁   #209 of 460*     19%      2
 </pre>
 
-<details><summary>agent tasks · #206 of 331 · 19% of its score</summary>
+<details><summary>agent tasks · #202 of 334 · 19% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -37,13 +37,13 @@ test                            result  vs the others in its run  difficulty    
 
 </details>
 
-<details><summary>coding · #355 of 485 · 9.3% of its score</summary>
+<details><summary>coding · #359 of 488 · 9.3% of its score</summary>
 
 Trails [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">LiveCodeBench v6 (window unspecif…</a>   56.5%  ●······▄▄▄·█ beats 0/5    medium · avg 51%    6.3%  at its level
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">LiveCodeBench v6 (window unspecif…</a>   56.5%  ●······▄▄▄·█ beats 0/5    medium · avg 52%    6.3%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">SWE-bench Verified (maker)</a>           15.4%  ●··········█ beats 1/5    hard · avg 16%      3.0%  sharp · at its level · noisy
 </pre>
 
@@ -67,7 +67,7 @@ test                        result  vs the others in its run  difficulty      co
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">GPQA Diamond (maker)</a>                 66.2%  ●···██·█··██ beats 0/5    hard · avg 42%           29%  sharp · at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MMLU-Pro (maker)</a>                     80.4%  ▄·●▄····▄··█ beats 1/5    medium · avg 56%         10%  at its level
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Humanity's Last Exam (maker)</a>         11.5%  ●▄······▄·▄▄ beats 1/5    very hard · avg 4.7%    6.1%  typical
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Humanity's Last Exam (maker)</a>         11.5%  ●▄······▄·▄▄ beats 1/5    very hard · avg 4.7%    6.2%  typical
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">IFBench (aggregation unspecified)…</a>   57.7%  ●···▄▄··▄··█ beats 0/5    medium · avg 45%        5.4%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MultiChallenge (maker)</a>               40.5%  ●··▄·▄·····█ beats 1/5    hard · avg 26%          3.9%  at its level
 </pre>
@@ -83,7 +83,7 @@ source                                    results  share of the score
 <a name="paper-2607.20062v2-solar-open-2"></a><a href="https://arxiv.org/html/2607.20062v2#S5.T3">Solar Open 2 Technical Report (submitte…</a>       13   94% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="report-2601.07022v1"></a><a href="https://arxiv.org/html/2601.07022v1">Solar Open Technical Report (submitted …</a>        1    5% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 58.5
+weighted average                                   = 58.4
 </pre>
 
 <sub>Licences: Solar Open 2 Technical Report ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Solar Open Technical Report ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

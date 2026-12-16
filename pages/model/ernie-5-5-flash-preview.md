@@ -6,7 +6,7 @@
 
 Baidu · released 2026-11 · 280B params (14B active) · proprietary
 
-**score 74.8** ±2.3 · #36 of 996 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 74.6** ±2.3 · #38 of 997 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others            rank  counts  tests
 agent tasks                 not ranked yet       —      6
-coding       ▁▁▁▃▆█▇▆▅●▁▁      #42 of 500*     98%      2
+coding       ▁▁▁▃▆█▇▆▅●▂▁      #43 of 502*     98%      2
 web search                  not ranked yet       —      1
 </pre>
 
@@ -35,13 +35,13 @@ test                             result  vs the others in its run  difficulty   
 
 </details>
 
-<details><summary>coding · #42 of 500 · 98% of its score</summary>
+<details><summary>coding · #43 of 502 · 98% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Grok 4.7](grok-4-7.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1616.0  ▁▂▄▅█▅█●▄▃▁▁ beats 109/148  avg 1006       98%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1617.0  ▁▂▄▅▇▆█●▄▃▁▁ beats 110/150  avg 1003       98%  sharp
 <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">DeepSWE v1.1 (resolved) (maker)</a>   71.2%  ▁····▂▁▁▅▅●█ beats 30/48                     —  not counted yet: no other model in the …
 </pre>
 
@@ -73,9 +73,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             2% ▇
-weighted average                        = 74.8
+weighted average                        = 74.6
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

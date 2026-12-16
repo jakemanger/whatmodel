@@ -6,7 +6,7 @@
 
 Microsoft · released 2023-09 · 1.42B params · mit
 
-**score 22.2** ±4.1 · #725 of 761 · from 3 benchmark results across 2 sources
+**score 22.2** ±4.0 · #728 of 764 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁●▃▆█▇▆▅▃▁▁   #473 of 485*     75%      4
+coding  ▁▁●▃▆█▇▆▅▄▂▁   #476 of 488*     75%      4
 </pre>
 
-<details><summary>coding · #473 of 485 · 75% of its score</summary>
+<details><summary>coding · #476 of 488 · 75% of its score</summary>
 
 Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank higher overall.
 
@@ -27,7 +27,7 @@ Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepse
 test               result  vs the others in its run   difficulty        counts  why
 <a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-O</a>          21.7%  ●·▂▃▁█▁▂···▁ beats 0/22    medium · avg 52%     39%  blunt
 <a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-I</a>          13.1%  ●··▁▅▂█▇▁··▁ beats 0/22    medium · avg 53%     36%  typical
-<a href="https://arxiv.org/html/2306.11644v2">HumanEval (maker)</a>   50.6%  ▁▁▁▁▂▂▆●█▅▂▁ beats 94/210  easy · avg 77%         —  not counted yet: no other model in the …
+<a href="https://arxiv.org/html/2306.11644v2">HumanEval (maker)</a>   50.6%  ▁▁▁▁▂▂▆●█▅▂▁ beats 94/210  easy · avg 78%         —  not counted yet: no other model in the …
 <a href="https://arxiv.org/html/2306.11644v2">MBPP (maker)</a>        55.5%  ▁▁▁▃▅█●▆▄▁▂▁ beats 49/93   easy · avg 68%         —  not counted yet: no other model in the …
 </pre>
 

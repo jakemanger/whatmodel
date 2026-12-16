@@ -6,7 +6,7 @@
 
 Efficient-Speech (LiteASR) · released 2025-02 · 1.35B params · apache-2.0
 
-**score 54.7** ±3.1 · #74 of 171 · from 4 benchmark results across 2 sources
+**score 54.4** ±3.1 · #77 of 174 · from 4 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -23,9 +23,9 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    7.4%  ▁▁▁▃··▁▁▂█●▆ beats 50/86  avg 8.0%       31%  blunt
-<a href="https://arxiv.org/html/2502.20583v2">Multilingual LibriSpeech French t…</a>    6.8%  █·······██·● beats 3/3    avg 10%        25%  typical
+<a href="https://arxiv.org/html/2502.20583v2">Multilingual LibriSpeech French t…</a>    6.8%  █·······██·● beats 3/3    avg 9.8%       25%  typical
 <a href="https://arxiv.org/html/2502.20583v2">LiteASR paper · ESB 8-set average…</a>   10.2%  ▂·······▂··● beats 3/6    avg 12%        22%  typical
-<a href="https://arxiv.org/html/2502.20583v2">Multilingual LibriSpeech German t…</a>    7.7%  █····█···█·● beats 3/3    avg 13%        17%  typical
+<a href="https://arxiv.org/html/2502.20583v2">Multilingual LibriSpeech German t…</a>    7.7%  █····█···█·● beats 3/3    avg 12%        17%  typical
 </pre>
 
 </details>
@@ -39,7 +39,7 @@ source                                results  share of the score
 <a name="speech-stt-liteasr-report-ccby"></a><a href="https://arxiv.org/html/2502.20583v2">LiteASR (submitted / maker-reported)</a>        3   65% ▇▇▇▇▇▇▇▇
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                        1   31% ▇▇▇▇
 prior: pull toward the middle                    4% ▇
-weighted average                               = 54.7
+weighted average                               = 54.4
 </pre>
 
 <sub>Licences: LiteASR ([CC BY 4.0](../../licenses/speech-stt-liteasr-report-ccby.txt)) · Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt))</sub>

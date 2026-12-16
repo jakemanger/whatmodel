@@ -6,7 +6,7 @@
 
 TII · released 2026-01 · 7.59B params · falcon-llm
 
-**score 59.0** ±1.0 · #231 of 761 · from 12 benchmark results across 1 source · † no independently run results verified
+**score 59.0** ±1.0 · #234 of 764 · from 12 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,24 +16,24 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█●▅▆▄▄▂▁▁   #212 of 331*     19%      2
-coding       ▁▁▁▃▆█●▆▅▃▁▁   #238 of 485*    8.9%      2
+agent tasks  ▁▁▂▆●▄▅▅▃▃▃▂   #220 of 334*     19%      2
+coding       ▁▁▁▃▆█●▆▅▄▂▁   #242 of 488*    8.9%      2
 math         ▁▁▃▆▇▅●▅▂▁▁▁    #152 of 460     39%      4
 </pre>
 
-<details><summary>agent tasks · #212 of 331 · 19% of its score</summary>
+<details><summary>agent tasks · #220 of 334 · 19% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                         result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/html/2601.02346v1">τ²-bench Telecom (maker)</a>      25.4%  ▁·▄●▆▄▂▃▄▂▃▁ beats 16/93  very hard · avg 12%      10%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2601.02346v1#S4.T5">Terminal-Bench Hard (maker)</a>    4.9%  ▂▅▆●▂▆▂▂█▅▅▂ beats 8/27   very hard · avg 1.4%    9.3%  sharp · too hard for it
+<a href="https://arxiv.org/html/2601.02346v1#S4.T5">Terminal-Bench Hard (maker)</a>    4.9%  ▂▅▆●▂▆▂▂█▅▅▂ beats 8/27   very hard · avg 1.4%    9.2%  sharp · too hard for it
 </pre>
 
 </details>
 
-<details><summary>coding · #238 of 485 · 8.9% of its score</summary>
+<details><summary>coding · #242 of 488 · 8.9% of its score</summary>
 
 Beats [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md), [Qwen3.5 4B](qwen3-5-4b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
 
@@ -53,7 +53,7 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [M
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2601.02346v1">AIME 2025 (maker)</a>                    83.1%  ▄·█··▄····●▄ beats 4/5    medium · avg 52%        12%  sharp
 <a href="https://arxiv.org/html/2601.02346v1">HMMT 2025 (edition unspecified) (…</a>   64.9%  ▄··▄▄·▄····● beats 5/5    hard · avg 31%          11%  sharp · at its level
-<a href="https://arxiv.org/html/2601.02346v1">AIME 2024 (maker)</a>                    88.1%  █▄···█·····● beats 5/5    medium · avg 63%        11%  sharp
+<a href="https://arxiv.org/html/2601.02346v1">AIME 2024 (maker)</a>                    88.1%  █▄···█·····● beats 5/5    medium · avg 64%        11%  sharp
 <a href="https://arxiv.org/html/2601.02346v1">MATH-500 (maker)</a>                     97.4%  ▄·▄·····█··● beats 5/5    very easy · avg 92%    5.0%  maxed out
 </pre>
 

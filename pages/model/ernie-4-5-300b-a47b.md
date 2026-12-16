@@ -6,7 +6,7 @@
 
 Baidu · released 2025-06 · 300B params (47B active) · apache-2.0
 
-**score 59.5** ±1.2 · #221 of 761 · from 18 benchmark results across 1 source · † no independently run results verified
+**score 59.4** ±1.2 · #225 of 764 · from 18 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -27,7 +27,7 @@ math            ······●·····    #1 of 1     35%      4
 test                                result  vs the others in its run    difficulty      counts  why
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">HumanEval+ (maker)</a>                   92.1%  ▁·▁▁▂▃▄▄█▅▄● beats 142/149  easy · avg 83%    6.4%  sharp · maxed out · small run
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">LiveCodeBench (version unspecifie…</a>   38.8%  ▁···▁▁▁●▇▃▄▁ beats 7/39     hard · avg 27%    5.4%  at its level · small run
-<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">MBPP+ (maker)</a>                        81.0%  ▁··▁▁▂▄█▆▅●▁ beats 123/128  easy · avg 70%    3.1%  small run
+<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">MBPP+ (maker)</a>                        81.0%  ▁··▁▁▂▄█▆▅●▁ beats 123/128  easy · avg 71%    3.1%  small run
 </pre>
 
 </details>
@@ -79,7 +79,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="card-ernie-45-posttrained-final"></a><a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">ERNIE 4.5 post-trained 300B-A47B benchm…</a>       18   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 59.5
+weighted average                                   = 59.4
 </pre>
 
 <sub>Licences: ERNIE 4.5 post-trained 300B-A47B benchmark chart ([Apache-2.0](../../licenses/cards-final-NOTICE.txt))</sub>

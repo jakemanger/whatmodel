@@ -6,7 +6,7 @@
 
 Open Thoughts · released 2025-04 · 32.76B params · apache-2.0
 
-**score 54.2** ±1.3 · #310 of 761 · from 6 benchmark results across 2 sources
+**score 54.2** ±1.3 · #313 of 764 · from 6 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆▄●█▇▇█▄   #279 of 411*     20%      2
+chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁   #282 of 414*     20%      2
 math            ▁▁▃▆▇▅●▅▂▁▁▁    #196 of 460     51%      3
 </pre>
 
-<details><summary>chat &amp; writing · #279 of 411 · 20% of its score</summary>
+<details><summary>chat &amp; writing · #282 of 414 · 20% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 14B](ministral-3-14b.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [North Micro Vision Instruct (2.4B)](north-micro-vision-instruct.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md) here, though they rank lower overall.
 

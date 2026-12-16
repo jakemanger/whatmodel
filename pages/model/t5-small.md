@@ -6,7 +6,7 @@
 
 Google · released 2019-10 · 0.061B params · apache-2.0
 
-**score 11.8** ±2.9 · #745 of 761 · from 8 benchmark results across 2 sources
+**score 11.8** ±2.9 · #748 of 764 · from 8 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [Flan-T5 Large](flan-t5-large.md), [OPT-66B](opt-66b.md), [Flan-T5 Base](f
 
 <pre>
 test   result  vs the others in its run  difficulty        counts  why
-<a href="https://aclanthology.org/2023.acl-long.830.pdf">GSM8K</a>    2.0%  ▅·▂●·······▂ beats 6/9    medium · avg 63%     14%  sharp · too hard for it · noisy
+<a href="https://aclanthology.org/2023.acl-long.830.pdf">GSM8K</a>    2.0%  ▅·▂●·······▂ beats 6/9    medium · avg 63%     14%  sharp · too hard for it
 </pre>
 
 </details>

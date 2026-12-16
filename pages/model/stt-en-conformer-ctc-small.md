@@ -6,7 +6,7 @@
 
 NVIDIA · released 2023-06 · 0.013B params · cc-by-4.0
 
-**score 38.1** ±3.2 · #148 of 171 · from 4 benchmark results across 2 sources
+**score 37.9** ±3.2 · #151 of 174 · from 4 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [STT En Conformer-Transducer Large](stt-en-conformer-transducer-large.md),
 
 <pre>
 test                            result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR English long-form WER</a>   15.3%  ▁▁●▁·▃▅█▆▁▂▂ beats 4/30   avg 12%        35%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR English long-form WER</a>   15.3%  ▁▁●▁·▃▅█▆▁▂▂ beats 4/30   avg 11%        35%  typical
 </pre>
 
 </details>
@@ -35,7 +35,7 @@ test                            result  vs the others in its run  difficulty  co
 <pre>
 test                                result  vs the others in its run   difficulty  counts  why
 <a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>   11.2%  ▁▁▁▃··▁●▂██▆ beats 16/86   avg 8.0%       34%  blunt
-<a href="https://github.com/NVIDIA/NeMo/blob/6f20e61e4d11ce4dafc0f037c3bad535e1ac3ea9/docs/source/asr/data/scores/en/conformer_en.csv">LibriSpeech test-other WER (maker)</a>    8.1%  ▁···▁▁●▆▆█▆▂ beats 5/59    avg 3.3%       21%  typical
+<a href="https://github.com/NVIDIA/NeMo/blob/6f20e61e4d11ce4dafc0f037c3bad535e1ac3ea9/docs/source/asr/data/scores/en/conformer_en.csv">LibriSpeech test-other WER (maker)</a>    8.1%  ▁···▁▁●▆▆█▆▂ beats 5/59    avg 3.2%       21%  typical
 <a href="https://github.com/NVIDIA/NeMo/blob/6f20e61e4d11ce4dafc0f037c3bad535e1ac3ea9/docs/source/asr/data/scores/en/conformer_en.csv">LibriSpeech test-clean WER (maker)</a>    3.7%  ▁·▁·▁▁▁●▅██▃ beats 12/105  avg 1.8%      6.0%  blunt
 </pre>
 
@@ -50,7 +50,7 @@ source                                    results  share of the score
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR Leaderboard</a>                            2   69% ▇▇▇▇▇▇▇▇
 <a name="speech-nemo-asr-scores-apache"></a><a href="https://github.com/NVIDIA/NeMo/blob/6f20e61e4d11ce4dafc0f037c3bad535e1ac3ea9/docs/source/asr/data/scores/en/conformer_en.csv">NVIDIA NeMo docs: ASR scores tables (su…</a>        2   27% ▇▇▇
 prior: pull toward the middle                        4% ▇
-weighted average                                   = 38.1
+weighted average                                   = 37.9
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · NVIDIA NeMo docs: ASR scores tables ([Apache-2.0](https://github.com/NVIDIA/NeMo/blob/6f20e61e4d11ce4dafc0f037c3bad535e1ac3ea9/LICENSE))</sub>

@@ -6,7 +6,7 @@
 
 Meta · released 2023-08 · 6.74B params · llama2
 
-**score 37.5** ±0.7 · #626 of 761 · from 14 benchmark results across 5 sources
+**score 37.5** ±0.7 · #629 of 764 · from 14 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃●█▇▆▅▃▁▁    #421 of 485     64%      6
+coding  ▁▁▁▃●█▇▆▅▄▂▁    #424 of 488     64%      6
 math    ▁▁▃●▇▅█▅▂▁▁▁   #389 of 460*    3.7%      1
 </pre>
 
-<details><summary>coding · #421 of 485 · 64% of its score</summary>
+<details><summary>coding · #424 of 488 · 64% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall.
 

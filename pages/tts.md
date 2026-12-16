@@ -4,7 +4,7 @@
 
 [llm](../README.md) · [image](image.md) · [video](video.md) · **tts** · [stt](stt.md) · [decision](decision.md)
 
-updated 2026-12-15 22:20 UTC · 189 models · scores combine 102 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/tts)
+updated 2026-12-16 22:20 UTC · 190 models · scores combine 102 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/tts)
 
 <details><summary>Extra: filter models and choose a score scale</summary>
 
@@ -269,6 +269,7 @@ curl.exe "whatmodel.sh/tts?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory
   —  <a href="model/coqui-en-ljspeech-neural-hmm.md">Neural HMM TTS (Coqui LJ …</a>  no reviewed results  local                 ~4GB         <a href="model/coqui-en-ljspeech-neural-hmm.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/hume-octave-2.md">Octave 2</a>                    no reviewed results  api $25.00/M chars                 <a href="https://www.hume.ai/pricing">hume.ai ↗</a>
   —  <a href="model/coqui-en-ljspeech-overflow.md">OverFlow (Coqui LJ Speech)</a>  no reviewed results  local                 ~4GB         <a href="model/coqui-en-ljspeech-overflow.md#run-it-on-your-own-machine">how to run ›</a>
+  —  <a href="model/phonon-31m-en.md">Phonon 31M (English)</a>        no reviewed results  local               ~0.1GB         <a href="model/phonon-31m-en.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/pocket-tts.md">Pocket TTS (English)</a>        no reviewed results  local               ~0.2GB         <a href="model/pocket-tts.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/amazon-polly-generative.md">Polly Generative</a>            no reviewed results  api $30.00/M chars                 <a href="https://aws.amazon.com/polly/pricing/">aws.amazon.com ↗</a>
   —  <a href="model/priorgrad-acoustic.md">PriorGrad acoustic + HiFi…</a>  no reviewed results  local               ~0.3GB         <a href="model/priorgrad-acoustic.md#run-it-on-your-own-machine">how to run ›</a>
@@ -285,10 +286,12 @@ curl.exe "whatmodel.sh/tts?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory
   —  <a href="model/voxtral-mini-tts-3.md">Voxtral Mini TTS 3</a>          no reviewed results  api $13.00/M chars                 <a href="https://mistral.ai/news/voxtral-3">mistral.ai ↗</a>
 </pre>
 
-\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 189 of 197 catalogue models listed here · [sources and licences](method.md#sources)
+\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 190 of 202 catalogue models listed here · [sources and licences](method.md#sources)
 
-<details><summary>Models without a score (1)</summary>
+<details><summary>Models without a score (5)</summary>
 
 Raw results, insufficient overlap for an overall score: [FastPitch 1.0 + WaveGlow](model/fastpitch-1-0-waveglow.md)
+
+No reviewed benchmark results yet: Phonon 40M (multilingual) · Phonon 13M (English) · Phonon 6.8M (English) · Phonon 4.5M (English, 9 voices)
 
 </details>

@@ -6,7 +6,7 @@
 
 Microsoft · released 2023-12 · 2.78B params · mit
 
-**score 40.0** ±0.5 · #587 of 761 · from 19 benchmark results across 8 sources
+**score 40.0** ±0.5 · #590 of 764 · from 19 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,18 +16,18 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●█▇▆▅▃▁▁    #398 of 485     70%      6
-chat &amp; writing  ▁●▁▄▆▄▆█▇▇█▄   #407 of 411*    8.0%      2
+coding          ▁▁▁▃●█▇▆▅▄▂▁    #401 of 488     70%      6
+chat &amp; writing  ▁●▁▄▅▄▇█▆█▇▁   #410 of 414*    8.0%      2
 math            ▁▁▃▆▇●█▅▂▁▁▁   #244 of 460*    2.7%      1
 </pre>
 
-<details><summary>coding · #398 of 485 · 70% of its score</summary>
+<details><summary>coding · #401 of 488 · 70% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Granite 3B Code Instruct (2K)](granite-3b-code-instruct-2k.md) here, though they rank lower overall.
 
 <pre>
 test        result  vs the others in its run  difficulty        counts  why
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    49.4%  ▁·▁▁▃▄●▅█▃▁▁ beats 35/99  easy · avg 77%       43%  sharp · at its level · several runs
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    49.4%  ▁·▁▁▃▄●▅█▃▁▁ beats 35/99  easy · avg 78%       43%  sharp · at its level · several runs
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   45.1%  ▁·▁▁▁▃▄●▄█▃▁ beats 37/99  easy · avg 72%       20%  sharp · at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>        54.2%  ▁···▁▁▂▅●█▆▂ beats 25/75  easy · avg 67%      3.9%  at its level
 <a href="https://arxiv.org/html/2404.06395v3">MBPP</a>         55.0%  ▁▁▁▃▅█●▆▄▁▂▁ beats 47/93  easy · avg 69%      1.7%  at its level
@@ -37,7 +37,7 @@ test        result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>chat &amp; writing · #407 of 411 · 8.0% of its score</summary>
+<details><summary>chat &amp; writing · #410 of 414 · 8.0% of its score</summary>
 
 Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Falcon 7B Instruct](falcon-7b-instruct.md) here, though they rank lower overall.
 

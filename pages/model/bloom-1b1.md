@@ -6,7 +6,7 @@
 
 BigScience · released 2022-07 · 1.07B params · bigscience-bloom-rail-1.0
 
-**score 7.0** ±1.0 · #750 of 761 · from 36 benchmark results across 6 sources
+**score 7.0** ±1.0 · #753 of 764 · from 36 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

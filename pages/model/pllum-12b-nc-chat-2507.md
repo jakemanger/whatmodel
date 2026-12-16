@@ -6,7 +6,7 @@
 
 PLLuM consortium (CYFRAGOVPL) · released 2025-07 · 12.25B params · other (pllum-1.1)
 
-**score 54.7** ±3.6 · #359 of 996 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 54.7** ±3.6 · #358 of 997 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

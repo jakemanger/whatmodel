@@ -6,7 +6,7 @@
 
 Arcee AI · released 2026-04 · 398B params (13B active) · openmdw-1.1
 
-**score 61.2** ±1.6 · #206 of 761 · from 5 benchmark results across 2 sources
+**score 61.2** ±1.5 · #208 of 764 · from 5 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others            rank  counts  tests
 agent tasks                    not ranked yet       —      1
-coding          ▁▁▁▃▆█●▆▅▃▁▁     #201 of 485*     44%      1
-chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄     #155 of 411*     22%      1
+coding          ▁▁▁▃▆█●▆▅▄▂▁     #204 of 488*     44%      1
+chat &amp; writing  ▁▁▁▄▅▄▇█●█▇▁     #158 of 414*     22%      1
 math            █··········●         #1 of 2*    3.7%      1
 </pre>
 
@@ -26,29 +26,29 @@ math            █··········●         #1 of 2*    3.7%      1
 
 <pre>
 test                      result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">τ²-bench Telecom (maker)</a>   94.7%  ▁·▄█▆▄▂▃●▂▃▁ beats 78/93  very hard · avg 9.6%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">τ²-bench Telecom (maker)</a>   94.7%  ▁·▄█▆▄▂▃●▂▃▁ beats 78/93  very hard · avg 9.7%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>coding · #201 of 485 · 44% of its score</summary>
+<details><summary>coding · #204 of 488 · 44% of its score</summary>
 
 Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [OpenThinker 32B](openthinker-32b.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1237.0  ▁▂●▅█▅██▄▃▁▁ beats 9/148  avg 1006       44%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1237.7  ▁▂●▅▇▆██▄▃▁▁ beats 9/150  avg 1003       44%  sharp
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #155 of 411 · 22% of its score</summary>
+<details><summary>chat &amp; writing · #158 of 414 · 22% of its score</summary>
 
-Beats [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [INTELLECT-3](intellect-3.md), [Nemotron 3 Super 120B-A12B](nemotron-3-super-120b-a12b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
+Beats [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [INTELLECT-3](intellect-3.md), [MiniMax-M2](minimax-m2.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1367.3  ▁▁▁▂▃▃▃▆●▇█▃ beats 212/394  avg 1265       22%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1367.3  ▁▁▁▃▃▂▄▇●█▇▁ beats 212/397  avg 1266       22%  blunt
 </pre>
 
 </details>
@@ -78,7 +78,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   66% ▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   66% ▇▇▇▇▇▇▇▇
 <a name="first-party-arcee-scores"></a><a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">Arcee AI vendor-reported benchmark scor…</a>        3   33% ▇▇▇▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 61.2

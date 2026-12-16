@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-09 · 73.4B params · tongyi-qianwen
 
-**score 52.9** ±0.9 · #333 of 761 · from 29 benchmark results across 6 sources
+**score 52.8** ±0.9 · #338 of 764 · from 29 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -40,18 +40,18 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4o
 test                                                         result  vs the others in its run   difficulty                counts  why
 <a href="https://arxiv.org/html/2502.13923v1">MMMU (val) (maker)</a>                                            64.5%  ▂···▆▂▂●▄▄▄█ beats 6/16    medium · avg 62%             16%  at its level · several runs
 <a href="https://arxiv.org/html/2502.13923v1">MathVista (testmini) (maker)</a>                                  70.5%  ▃··▃▅·▃●▅▅▅█ beats 5/16    medium · avg 70%             12%  at its level · several runs
-<a href="https://arxiv.org/html/2502.13923v1">MMStar (maker)</a>                                                68.3%  ▂··▄▂▂·●█▂▄▆ beats 6/16    medium · avg 65%             12%  at its level · several runs
+<a href="https://arxiv.org/html/2502.13923v1">MMStar (maker)</a>                                                68.3%  ▂··▄▂▂·●█▂▄▆ beats 6/16    medium · avg 66%             12%  at its level · several runs
 <a href="https://arxiv.org/html/2502.13923v1">MMMU Pro (maker)</a>                                              46.2%  ▃·█·▅●▃▃▅▅▃█ beats 6/16    medium · avg 47%             11%  at its level · several runs
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>                              1085.3  ▁▁▂▂▂●▃▅▅▆██ beats 27/156  avg 1068                    5.5%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>                              1085.3  ▁▁▂▂▂●▃▅▅▆██ beats 27/156  avg 1068                    5.6%  blunt
 <a href="https://arxiv.org/html/2409.12191v2">MATH-Vision (maker)</a>                                           25.9%  ▁▁▁●··▄▁▃▇▇█ beats 3/25    hard · avg 26%              4.7%  small run
-<a href="https://arxiv.org/html/2503.12329v1">CapArena-Auto detailed image capt…</a>                          -9.0000  ▃▃▃·▃●·▅▃▃▃▃ beats 5/12    avg -2.031                  3.9%  typical
+<a href="https://arxiv.org/html/2503.12329v1">CapArena-Auto detailed image capt…</a>                          -9.0000  ▃▃▃·▃●·▅▃▃▃▃ beats 5/12    avg -1.879                  3.9%  typical
 <a href="https://arxiv.org/html/2409.12191v2">DocVQA (maker)</a>                                                96.5%  ▃··▅▃▅▃█▃█●▅ beats 14/17   very easy · avg 94%         3.7%  blunt · maxed out · several runs
 <a href="https://arxiv.org/html/2502.13923v1">HallusionBench (maker)</a>                                        58.1%  ▃·▃·▅▃▅●▃▅█▅ beats 8/16    medium · avg 55%            3.7%  blunt · at its level
 <a href="https://arxiv.org/html/2409.12191v2">ChartQA (maker)</a>                                               88.3%  ▂··▂·▂▃·▅●▆█ beats 8/17    easy · avg 85%              3.1%  blunt · several runs
-<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MM-MT-Bench (Mistral, GPT-4o judg…</a>  6.5900 MM-MT-Bench score (1-10)  ▅··▃·█·▃●··▅ beats 7/9     avg 5.690 MM-MT-Bench s…    2.7%  sharp · noisy
+<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MM-MT-Bench (Mistral, GPT-4o judg…</a>  6.5900 MM-MT-Bench score (1-10)  ▅··▃·█·▃●··▅ beats 7/9     avg 5.694 MM-MT-Bench s…    2.7%  sharp · noisy
 <a href="https://arxiv.org/html/2502.13923v1">RealWorldQA (maker)</a>                                           77.8%  ▅▃·▃▅▅·█·▃●█ beats 13/16   easy · avg 71%              2.7%  blunt · at its level
 <a href="https://arxiv.org/html/2409.12191v2">InfographicVQA (maker)</a>                                        84.5%  ▃·▃▅█▃▃▃●▃▃▃ beats 11/15   easy · avg 81%              2.5%  small run
-<a href="https://arxiv.org/html/2410.07073v2#S3.T2">VQAv2 (val)</a>                                                   81.6%  ▃···█▃··▅▃▃● beats 9/9     easy · avg 73%              1.5%  blunt
+<a href="https://arxiv.org/html/2410.07073v2#S3.T2">VQAv2 (val)</a>                                                   81.6%  ▃···█▃··▅▃▃● beats 9/9     easy · avg 73%              1.4%  blunt
 <a href="https://arxiv.org/html/2409.12191v2">OCRBench (maker)</a>                                              87.7%  ▅█·▃▃█●▅▅▃·▃ beats 10/16   easy · avg 84%              0.9%  blunt
 <a href="https://huggingface.co/allenai/Molmo-72B-0924/blob/ab586dd9640de059566975b8e5bcd0c6fdc73956/README.md#evaluations">Ai2 Molmo human preference Elo (S…</a>                           1037.0  ▄▄·▄·▄▄●·▄·█ beats 5/8     avg 1035                    0.9%  blunt
 <a href="https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct/blob/7cfb30d71a1f4f49a57592323337a4a4727301da/README.md#evaluation">CC-OCR (maker)</a>                                                68.7%  ▁·●··▂▂▃▃▂▆█ beats 2/26    easy · avg 73%              0.7%  blunt · at its level · small run
@@ -84,7 +84,7 @@ source                                    results  share of the score
 <a name="paper-2503.12329v1-caparena"></a><a href="https://arxiv.org/html/2503.12329v1">CapArena: Benchmarking and Analyzing De…</a>        1    4% ▇
 <a name="molmo-card-human-elo"></a><a href="https://huggingface.co/allenai/Molmo-72B-0924/blob/ab586dd9640de059566975b8e5bcd0c6fdc73956/README.md#evaluations">Ai2 Molmo-72B-0924 model card: Human Pr…</a>        1    1% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 52.9
+weighted average                                   = 52.8
 </pre>
 
 <sub>Licences: Qwen2.5-VL-32B-Instruct model card ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · Pixtral 12B ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · CapArena: Benchmarking and Analyzing Detailed Image Captioning in the LLM Era ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Ai2 Molmo-72B-0924 model card: Human Preference Elo Rating column ([Apache-2.0](https://huggingface.co/allenai/Molmo-72B-0924/blob/ab586dd9640de059566975b8e5bcd0c6fdc73956/README.md))</sub>

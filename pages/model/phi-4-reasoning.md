@@ -6,7 +6,7 @@
 
 Microsoft · released 2025-04 · 14.7B params · mit
 
-**score 57.0** ±0.9 · #257 of 761 · from 24 benchmark results across 5 sources
+**score 57.0** ±0.9 · #259 of 764 · from 24 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▆█▇●▅▃▁▁   #154 of 485*     12%      3
-chat &amp; writing  ▁▁▁▄▆▄▆█●▇█▄    #190 of 411     10%      3
+coding          ▁▁▁▃▆█▇●▅▄▂▁   #157 of 488*     12%      3
+chat &amp; writing  ▁▁▁▄▅▄▇●▆█▇▁    #193 of 414     10%      3
 math            ▁▁▃▆▇●█▅▂▁▁▁    #202 of 460     20%      3
 </pre>
 
-<details><summary>coding · #154 of 485 · 12% of its score</summary>
+<details><summary>coding · #157 of 488 · 12% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall.
 
@@ -34,7 +34,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #190 of 411 · 10% of its score</summary>
+<details><summary>chat &amp; writing · #193 of 414 · 10% of its score</summary>
 
 Beats [Seed-OSS 36B Instruct](seed-oss-36b.md), [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Nemotron-Cascade-14B-Thinking](nemotron-cascade-14b-thinking.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [Gemma 3 12B](gemma-3-12b.md) here, though they rank lower overall.
 

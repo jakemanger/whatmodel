@@ -6,7 +6,7 @@
 
 BigCode · released 2024-02 · 3.03B params · bigcode-openrail-m
 
-**score 34.9** ±0.6 · #654 of 761 · from 17 benchmark results across 5 sources
+**score 34.9** ±0.6 · #656 of 764 · from 17 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁●▆█▇▆▅▃▁▁    #443 of 485     88%      9
+coding  ▁▁▁●▆█▇▆▅▄▂▁    #446 of 488     88%      9
 math    ▁▁▃●▇▅█▅▂▁▁▁   #383 of 460*    2.8%      1
 </pre>
 
-<details><summary>coding · #443 of 485 · 88% of its score</summary>
+<details><summary>coding · #446 of 488 · 88% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md), [Granite 3B Code Base (2K)](granite-3b-code-base-2k.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>                            31.7%  ▁·▁▁▃●▆▅█▃▁▁ beats 16/99  easy · avg 77%       46%  sharp · at its level · several runs
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>                            31.7%  ▁·▁▁▃●▆▅█▃▁▁ beats 16/99  easy · avg 78%       46%  sharp · at its level · several runs
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           27.4%  ▁·▁▁▁●▄▄▄█▃▁ beats 16/99  easy · avg 72%       17%  sharp · at its level
 <a href="https://arxiv.org/html/2405.04324v1">MBPP</a>                                 42.4%  █·▅▃▃▃●▃▃▅·▅ beats 9/15   easy · avg 82%      7.1%  at its level · several runs
 <a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   31.7%  ▁·▂▁▂●▅█▄▄▁▂ beats 9/35   medium · avg 63%    4.9%  at its level
@@ -45,7 +45,7 @@ Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instru
 
 <pre>
 test           result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2402.19173v1">GSM8K (maker)</a>   27.7%  ▄▄▄·▄●·██·█▄ beats 5/12   easy · avg 76%    2.8%  sharp · at its level
+<a href="https://arxiv.org/html/2402.19173v1">GSM8K (maker)</a>   27.7%  ▄▄▄·▄●·██·█▄ beats 5/12   easy · avg 77%    2.8%  sharp · at its level
 </pre>
 
 </details>

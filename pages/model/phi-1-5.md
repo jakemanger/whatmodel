@@ -6,7 +6,7 @@
 
 Microsoft · released 2023-09 · 1.42B params · mit
 
-**score 32.4** ±0.8 · #675 of 761 · from 22 benchmark results across 4 sources
+**score 32.4** ±0.8 · #678 of 764 · from 22 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

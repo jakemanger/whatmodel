@@ -6,7 +6,7 @@
 
 NVIDIA · released 2025-08 · 8.89B params · nvidia-open-model
 
-**score 55.1** ±0.6 · #291 of 761 · from 34 benchmark results across 5 sources
+**score 55.1** ±0.6 · #292 of 764 · from 34 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,32 +16,32 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█●▅▆▄▄▂▁▁   #203 of 331*    1.4%      1
-coding          ▁▁▁▃▆█●▆▅▃▁▁    #248 of 485     22%      7
-chat &amp; writing  ▁▁▁▄▆▄▆●▇▇█▄    #196 of 411    3.7%      4
+agent tasks     ▁▁▂▆●▄▅▅▃▃▃▂   #206 of 334*    1.4%      1
+coding          ▁▁▁▃▆█●▆▅▄▂▁    #251 of 488     22%      7
+chat &amp; writing  ▁▁▁▄▅▄▇●▆█▇▁    #199 of 414    3.7%      4
 math            ▁▁▃▆▇▅●▅▂▁▁▁    #185 of 460     31%      5
 </pre>
 
-<details><summary>agent tasks · #203 of 331 · 1.4% of its score</summary>
+<details><summary>agent tasks · #206 of 334 · 1.4% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
 <pre>
 test             result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md#evaluation-results">BFCL v3 (maker)</a>   66.9%  ▁▁▁▁▁▃▅█▇●▄▁ beats 135/175  medium · avg 58%    1.4%  blunt · at its level · several runs
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md#evaluation-results">BFCL v3 (maker)</a>   66.9%  ▁▁▁▁▁▃▅█▇●▄▁ beats 135/175  medium · avg 59%    1.4%  blunt · at its level · several runs
 </pre>
 
 </details>
 
-<details><summary>coding · #248 of 485 · 22% of its score</summary>
+<details><summary>coding · #251 of 488 · 22% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Medium)…</a>    4.8%  ▃▃····●·█·▃▃ beats 2/7    very hard · avg 2.7%    8.2%  sharp · too hard for it
-<a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Easy) (…</a>   59.3%  ▄·▄····●▄▄█▄ beats 2/7    medium · avg 47%        5.4%  at its level
-<a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench v6 (Aug 2024–May 20…</a>   65.3%  ▄▄···●·▄▄█·▄ beats 2/7    medium · avg 58%        2.3%  at its level
+<a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Easy) (…</a>   59.3%  ▄·▄····●▄▄█▄ beats 2/7    medium · avg 47%        5.3%  at its level
+<a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench v6 (Aug 2024–May 20…</a>   65.3%  ▄▄···●·▄▄█·▄ beats 2/7    medium · avg 59%        2.3%  at its level
 <a href="https://arxiv.org/html/2512.13961v2">MBPP+</a>                                66.1%  ▄▄····▄·●··█ beats 3/5    medium · avg 61%        1.7%  at its level
 <a href="https://arxiv.org/html/2512.13961v2">LiveCodeBench v3</a>                     83.4%  ▃▃·····▃·▃·● beats 5/6    easy · avg 65%          1.4%  typical
 <a href="https://arxiv.org/html/2512.13961v2">HumanEval+</a>                           89.7%  ▂·······▂·▂● beats 3/6    easy · avg 79%          1.4%  sharp · noisy
@@ -50,7 +50,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #196 of 411 · 3.7% of its score</summary>
+<details><summary>chat &amp; writing · #199 of 414 · 3.7% of its score</summary>
 
 Beats [Seed-OSS 36B Instruct](seed-oss-36b.md), [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Nemotron-Cascade-14B-Thinking](nemotron-cascade-14b-thinking.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [Gemma 3 12B](gemma-3-12b.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-10 · 8.77B params · apache-2.0
 
-**score 56.8** ±0.7 · #261 of 761 · from 28 benchmark results across 3 sources
+**score 56.8** ±0.7 · #264 of 764 · from 28 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄●█▅▆▄▄▂▁▁   #229 of 331*    2.0%      1
-coding              ▁▁▁▃▆█●▆▅▃▁▁   #247 of 485*    3.9%      1
-chat &amp; writing      ▁▁▁▄▆▄▆●▇▇█▄   #211 of 411*    2.6%      1
+agent tasks         ▁▁▂▆●▄▅▅▃▃▃▂   #232 of 334*    2.0%      1
+coding              ▁▁▁▃▆█●▆▅▄▂▁   #250 of 488*    3.9%      1
+chat &amp; writing      ▁▁▁▄▅▄▇●▆█▇▁   #214 of 414*    2.6%      1
 math                ▁▁▃▆▇▅●▅▂▁▁▁    #172 of 460     16%      4
 vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄    #105 of 158     47%     14
 </pre>
 
-<details><summary>agent tasks · #229 of 331 · 2.0% of its score</summary>
+<details><summary>agent tasks · #232 of 334 · 2.0% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test             result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #247 of 485 · 3.9% of its score</summary>
+<details><summary>coding · #250 of 488 · 3.9% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank lower overall.
 
@@ -45,7 +45,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #211 of 411 · 2.6% of its score</summary>
+<details><summary>chat &amp; writing · #214 of 414 · 2.6% of its score</summary>
 
 Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [Gemma 3 12B](gemma-3-12b.md) here, though they rank lower overall.
 
@@ -79,7 +79,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">CharXiv (reasoning questions) (ma…</a>   53.0%  ▄▂▄▆●▄▆··▄█▂ beats 9/21   medium · avg 40%       9.2%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MMMU (val) (maker)</a>                   74.1%  ▂···▆▂▂▂▄▄●█ beats 11/16  medium · avg 62%       7.1%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">CharXiv descriptive questions (ma…</a>   85.9%  ▄··▂▂▂·▂▄●▂█ beats 8/14   easy · avg 75%         5.7%  typical
-<a href="https://arxiv.org/pdf/2511.21631v2#page=18">MMStar (maker)</a>                       75.3%  ▂··▄▂▂·▄█▂●▆ beats 12/16  medium · avg 65%       4.7%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=18">MMStar (maker)</a>                       75.3%  ▂··▄▂▂·▄█▂●▆ beats 12/16  medium · avg 66%       4.7%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MathVista (testmini) (maker)</a>         81.4%  ▃··▃▅·▃█▅▅●█ beats 12/16  medium · avg 70%       4.7%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MMMU Pro (maker)</a>                     60.4%  ▃·█·▅▃▃▃▅●▃█ beats 11/16  medium · avg 47%       4.3%  at its level
 <a href="https://arxiv.org/html/2606.01348v3">ChartArena chart parsing (English…</a>   39.6%  ▁·▁·▃▃▁▇●█·▄ beats 12/22  hard · avg 27%         2.6%  blunt · at its level

@@ -6,7 +6,7 @@
 
 Poolside · released 2026-04 · 33B params (3B active) · apache-2.0
 
-**score 62.5** ±1.4 · #186 of 761 · from 8 benchmark results across 3 sources
+**score 62.4** ±1.4 · #190 of 764 · from 8 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ●···█······█       #3 of 3     65%      4
-coding       ▁▁▁▃▆█▇●▅▃▁▁   #155 of 485     81%      4
+agent tasks  ●···█······█       #3 of 3     64%      4
+coding       ▁▁▁▃▆█▇●▅▄▂▁   #158 of 488     81%      4
 </pre>
 
-<details><summary>agent tasks · #3 of 3 · 65% of its score</summary>
+<details><summary>agent tasks · #3 of 3 · 64% of its score</summary>
 
 <pre>
 test                            result  vs the others in its run   difficulty           counts  why
@@ -32,13 +32,13 @@ test                            result  vs the others in its run   difficulty   
 
 </details>
 
-<details><summary>coding · #155 of 485 · 81% of its score</summary>
+<details><summary>coding · #158 of 488 · 81% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Phi-4-reasoning 14B](phi-4-reasoning.md), [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Gemma 4 12B](gemma-4-12b.md) here, though they rank lower overall.
 
 <pre>
 test                            result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>       1303.7  ▁▂▄●█▅██▄▃▁▁ beats 21/148  avg 1006           34%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>       1303.1  ▁▂▄●▇▆██▄▃▁▁ beats 21/150  avg 1003           35%  sharp
 <a href="https://arxiv.org/html/2605.27605v1">SWE-bench Verified (maker)</a>       69.9%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 84/150  hard · avg 30%     24%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/poolside/Laguna-XS-2.1/blob/c5f36269bbdbd3f27fddc9a9f9dbae0cf2cf57db/README.md#benchmark-results">SWE-bench Multilingual (maker)</a>   57.7%  ▁··▂▂▃●█▃▂▁▁ beats 20/69   hard · avg 29%     20%  at its level · small run · several runs
 <a href="https://huggingface.co/poolside/Laguna-XS-2.1/blob/c5f36269bbdbd3f27fddc9a9f9dbae0cf2cf57db/README.md#benchmark-results">SWE-bench Pro (maker)</a>            46.3%  ●▂▂▂▆▂▆█·▂·▂ beats 1/17    hard · avg 31%    3.4%  blunt · at its level · small run
@@ -53,10 +53,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="first-party-poolside-scores"></a><a href="https://huggingface.co/poolside/Laguna-XS-2.1/blob/c5f36269bbdbd3f27fddc9a9f9dbae0cf2cf57db/README.md#benchmark-results">Poolside vendor-reported benchmark scor…</a>        4   36% ▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f6bfae69b6574261bc12ef1d80622d4cdfbde3bd/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   34% ▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   35% ▇▇▇▇
 <a name="report-2605.27605v1"></a><a href="https://arxiv.org/html/2605.27605v1">Poolside (submitted / maker-reported)</a>           3   29% ▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 62.5
+weighted average                                   = 62.4
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Poolside ([CC BY-SA 4.0](../../licenses/report-2605.27605v1.txt))</sub>

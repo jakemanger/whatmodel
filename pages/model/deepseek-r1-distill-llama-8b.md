@@ -6,7 +6,7 @@
 
 DeepSeek · released 2025-01 · 8.03B params · mit
 
-**score 46.4** ±1.1 · #466 of 761 · from 19 benchmark results across 8 sources
+**score 46.4** ±1.1 · #469 of 764 · from 19 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁●▆█▇▆▅▃▁▁   #458 of 485     21%      5
+coding  ▁▁▁●▆█▇▆▅▄▂▁   #461 of 488     21%      5
 math    ▁▁▃▆▇●█▅▂▁▁▁   #240 of 460     35%      3
 </pre>
 
-<details><summary>coding · #458 of 485 · 21% of its score</summary>
+<details><summary>coding · #461 of 488 · 21% of its score</summary>
 
 Beats [Qwen3.5 2B](qwen3-5-2b.md) here, though they rank higher overall. Trails [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md), [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md) here, though they rank lower overall.
 
@@ -28,7 +28,7 @@ Beats [Qwen3.5 2B](qwen3-5-2b.md) here, though they rank higher overall. Trails 
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">LiveCodeBench (version unspecifie…</a>   39.6%  ▄····▄●··▄█▄ beats 2/6    medium · avg 42%     10%  at its level
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>    6.8%  ▃··▁●▂▃▂█▃▄▂ beats 6/47   medium · avg 53%    4.0%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    0.6%  ●▂▁▁▂▂▂▃▅▅▅▇ beats 7/47   hard · avg 34%      3.8%  sharp · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    0.6%  ●▂▁▁▂▂▂▃▅▅▅▇ beats 7/47   hard · avg 35%      3.8%  sharp · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>    4.9%  ▁▁●▁▁▁▂▂▃█▅▄ beats 3/47   hard · avg 32%      3.1%  at its level
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>    0.4%  ●▁▁······▁▃█ beats 0/47   easy · avg 67%      0.1%  blunt · at its level · noisy
 </pre>
@@ -43,7 +43,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), 
 test               result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">AIME 2024 (maker)</a>   50.4%  ▃·▃·●▃···█·▃ beats 2/7    medium · avg 55%        15%  sharp · at its level · several runs
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MATH-500 (maker)</a>    89.1%  ▄·●▄·▄▄█···▄ beats 1/7    very easy · avg 91%     11%  several runs
-<a href="https://arxiv.org/html/2604.19444v1">GSM8K</a>               87.2%  ▃··●··▃▃·▃·█ beats 1/7    very easy · avg 93%    8.1%  sharp · noisy
+<a href="https://arxiv.org/html/2604.19444v1">GSM8K</a>               87.2%  ▃··●··▃▃·▃·█ beats 1/7    very easy · avg 93%    8.0%  sharp · noisy
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 Google · released 2025-05 · 4.3B params · health-ai-developer-foundations
 
-**score 46.8** ±2.4 · #450 of 761 · from 4 benchmark results across 4 sources
+**score 46.8** ±2.4 · #453 of 764 · from 4 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://arxiv.org/html/2606.12250v1">Polish medical board exams, bias-…</a>   43.4%  ▄·▂▂●··█▂▄·▄ beats 4/13     hard · avg 47%       36%  at its level
+<a href="https://arxiv.org/html/2606.12250v1">Polish medical board exams, bias-…</a>   43.4%  ▄·▂▂●··█▂▄·▄ beats 4/13     hard · avg 48%       36%  at its level
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   29.4%  ▁▁▁▁▁▂▂●▄▆█▃ beats 29/97    hard · avg 32%       34%  blunt · at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   68.2%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 149/276  medium · avg 73%     15%  at its level · noisy
 <a href="https://arxiv.org/html/2606.08071v1">SurgiQ surgical MCQ (zero-shot, l…</a>   44.1%  ▂···▂▂·●▂▃██ beats 4/17     medium · avg 53%     13%  at its level

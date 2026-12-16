@@ -6,7 +6,7 @@
 
 Allen Institute for AI · released 2024-02 · 6.89B params · apache-2.0
 
-**score 29.5** ±1.2 · #691 of 761 · from 13 benchmark results across 1 source · † no independently run results verified
+**score 29.5** ±1.2 · #694 of 764 · from 13 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -50,9 +50,9 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2402.00838v4">ARC Easy (maker)</a>                     65.4%  ▃···▃·▃··●▅█ beats 3/8     easy · avg 85%         5.5%  blunt · at its level
 <a href="https://arxiv.org/html/2402.00838v4">BoolQ (maker)</a>                        73.4%  █····▃··●▃·▃ beats 4/8     easy · avg 89%         5.5%  at its level
 <a href="https://arxiv.org/html/2402.00838v4">SciQ (maker)</a>                         93.8%  ▂·▂···▂·▂·●▂ beats 5/8     very easy · avg 98%    5.1%  blunt
-<a href="https://arxiv.org/html/2402.00838v4#A5.T8">MMLU (maker)</a>                         28.3%  ▁▁▁●▁▂▂▅█▇▆▄ beats 11/224  medium · avg 72%       4.4%  noisy · small run
+<a href="https://arxiv.org/html/2402.00838v4#A5.T8">MMLU (maker)</a>                         28.3%  ▁▁▁●▁▂▂▅█▇▆▄ beats 11/224  medium · avg 73%       4.4%  noisy · small run
 <a href="https://arxiv.org/html/2402.00838v4">PIQA (maker)</a>                         78.4%  ▄····▄·▄▄▄█● beats 7/8     easy · avg 87%         3.4%  blunt · at its level
-<a href="https://arxiv.org/html/2402.00838v4#A5.T8">Tulu 2: TyDiQA gold passage, 1-sh…</a>   32.3%  ▃··●▂▃▂▂█▅▁▂ beats 4/27    medium · avg 54%       1.5%  blunt · at its level · small run
+<a href="https://arxiv.org/html/2402.00838v4#A5.T8">Tulu 2: TyDiQA gold passage, 1-sh…</a>   32.3%  ▃··●▂▃▂▂█▅▁▂ beats 4/27    medium · avg 55%       1.5%  blunt · at its level · small run
 </pre>
 
 </details>

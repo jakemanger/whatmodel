@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●█▇▅▅▃▄▂▁▁   #343 of 372*    3.7%      1
+agent tasks     ▁▁●▅█▄▅▅▃▃▂▂   #347 of 375*    3.7%      1
 coding          ●··········█        #2 of 2     14%      3
 chat &amp; writing  ●··········█       #2 of 2*    2.8%      1
 math            ●··········█        #2 of 2     32%      4
 </pre>
 
-<details><summary>agent tasks · #343 of 372 · 3.7% of its score</summary>
+<details><summary>agent tasks · #347 of 375 · 3.7% of its score</summary>
 
 Beats [Magistral Small 1.0 (2506)](magistral-small-2506.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen3 0.6B](qwen3-0-6b.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
 
@@ -39,7 +39,7 @@ test                                result  vs the others in its run  difficulty
 test                                result  vs the others in its run    difficulty      counts  why
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">HumanEval+ (maker)</a>                   89.6%  ▁·▁▁▂▃▄▄█▅●▃ beats 135/149  easy · avg 83%    6.9%  sharp · small run
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">LiveCodeBench (version unspecifie…</a>   26.4%  ▁···▁●▁█▇▃▄▁ beats 4/39     hard · avg 27%    4.2%  at its level · small run
-<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">MBPP+ (maker)</a>                        77.5%  ▁··▁▁▂▄█▆●▁▁ beats 110/128  easy · avg 70%    3.0%  at its level · small run
+<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">MBPP+ (maker)</a>                        77.5%  ▁··▁▁▂▄█▆●▁▁ beats 110/128  easy · avg 71%    3.0%  at its level · small run
 </pre>
 
 </details>

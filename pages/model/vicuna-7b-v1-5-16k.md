@@ -6,7 +6,7 @@
 
 LMSYS · released 2023-07 · 7B params · llama2
 
-**score 35.8** ±2.0 · #860 of 996 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 35.8** ±2.0 · #860 of 997 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

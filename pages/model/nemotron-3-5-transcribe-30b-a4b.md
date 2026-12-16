@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-10 · 34B params (4.3B active) · openmdw-1.1
 
-**score 56.4** ±4.0 · comparison only: no current run option verified · from 3 benchmark results across 3 sources
+**score 56.3** ±3.9 · comparison only: no current run option verified · from 3 benchmark results across 3 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -22,15 +22,15 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 test                                result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/nvidia__NVIDIA-Nemotron-3.5-Transcribe-30B-A4B.json">Dutch ASR Leaderboard · average W…</a>    7.9%  ▃·▃·▅··●···▅ beats 5/8      avg 14%        40%  typical
-<a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/074f06e14ee80db2951f265df9555bc5c83c295d/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   25.5%  ▁▁···▂▁▃●▂▃▂ beats 11/21    avg 31%        30%  blunt
-<a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py">Open Universal Arabic ASR Leaderb…</a>   37.5%  ▃▁▄▅●▄▁▄▁·▃▃ beats 13/27    avg 39%        24%  blunt
+<a href="https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/nvidia__NVIDIA-Nemotron-3.5-Transcribe-30B-A4B.json">Dutch ASR Leaderboard · average W…</a>    7.9%  ▃·▃·▅··●···▅ beats 5/8      avg 14%        41%  typical
+<a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/074f06e14ee80db2951f265df9555bc5c83c295d/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   25.5%  ▁▁···▂▁▃●▂▃▂ beats 11/21    avg 31%        29%  blunt
+<a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py">Open Universal Arabic ASR Leaderb…</a>   37.5%  ▃▁▄▅●▄▁▄▁·▃▃ beats 13/27    avg 38%        24%  blunt
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c889ab03f31f12d73b74227bc56f3d3b22ac1fa6/README.md#english-single-speaker-asr">LibriSpeech test-clean WER (maker)</a>    1.1%  ▁·▁·▁▁▁▂▅██● beats 105/105  avg 2.2%         —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c889ab03f31f12d73b74227bc56f3d3b22ac1fa6/README.md#english-single-speaker-asr">LibriSpeech test-other WER (maker)</a>    2.6%  ▁···▁▁▁▆▆█▆● beats 58/59    avg 3.5%         —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c889ab03f31f12d73b74227bc56f3d3b22ac1fa6/README.md#english-single-speaker-asr">GigaSpeech test WER (maker)</a>           7.2%  ▁····▁·▁█▅▂● beats 18/18    avg 14%          —  not counted yet: no other model in the …
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c889ab03f31f12d73b74227bc56f3d3b22ac1fa6/README.md#english-single-speaker-asr">VoxPopuli English test WER (maker)</a>    1.8%  ▅▂▅█▅▃·····● beats 17/17    avg 7.2%         —  not counted yet: no other model in the …
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c889ab03f31f12d73b74227bc56f3d3b22ac1fa6/README.md#english-single-speaker-asr">SPGISpeech test WER (maker)</a>           1.9%  ▃···▃▃·▅█·█● beats 11/13    avg 4.9%         —  not counted yet: no other model in the …
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c889ab03f31f12d73b74227bc56f3d3b22ac1fa6/README.md#english-single-speaker-asr">AMI WER (Open ASR / ESB test spli…</a>    7.8%  ▂···█▄··▄▂·● beats 10/10    avg 23%          —  not counted yet: no other model in the …
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c889ab03f31f12d73b74227bc56f3d3b22ac1fa6/README.md#english-single-speaker-asr">VoxPopuli English test WER (maker)</a>    1.8%  ▅▂▅█▅▃·····● beats 17/17    avg 7.1%         —  not counted yet: no other model in the …
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c889ab03f31f12d73b74227bc56f3d3b22ac1fa6/README.md#english-single-speaker-asr">SPGISpeech test WER (maker)</a>           1.9%  ▃···▃▃·▅█·█● beats 11/13    avg 4.8%         —  not counted yet: no other model in the …
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c889ab03f31f12d73b74227bc56f3d3b22ac1fa6/README.md#english-single-speaker-asr">AMI WER (Open ASR / ESB test spli…</a>    7.8%  ▂···█▄··▄▂·● beats 10/10    avg 22%          —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c889ab03f31f12d73b74227bc56f3d3b22ac1fa6/README.md#english-single-speaker-asr">Earnings-22 WER (short-form, Open…</a>    5.3%  ▁·▁·█▃·····● beats 10/10    avg 17%          —  not counted yet: no other model in the …
 </pre>
 
@@ -42,11 +42,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                 results  share of the score
-<a name="speech-stt-dutch-asr-tvosch-apache"></a><a href="https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/nvidia__NVIDIA-Nemotron-3.5-Transcribe-30B-A4B.json">Dutch ASR Leaderboard</a>                        1   40% ▇▇▇▇▇
-<a name="speech-stt-danish-asr-ryeai-mit"></a><a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/074f06e14ee80db2951f265df9555bc5c83c295d/data/results.parquet">Danish Speech-to-Text Leaderboard</a>            1   30% ▇▇▇▇
+<a name="speech-stt-dutch-asr-tvosch-apache"></a><a href="https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/nvidia__NVIDIA-Nemotron-3.5-Transcribe-30B-A4B.json">Dutch ASR Leaderboard</a>                        1   41% ▇▇▇▇▇
+<a name="speech-stt-danish-asr-ryeai-mit"></a><a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/074f06e14ee80db2951f265df9555bc5c83c295d/data/results.parquet">Danish Speech-to-Text Leaderboard</a>            1   29% ▇▇▇
 <a name="speech-stt-arabic-oual-elm-apache"></a><a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py">Open Universal Arabic ASR Leaderboard</a>        1   24% ▇▇▇
 prior: pull toward the middle                     6% ▇
-weighted average                                = 56.4
+weighted average                                = 56.3
 </pre>
 
 <sub>Licences: Dutch ASR Leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · Danish Speech-to-Text Leaderboard ([MIT](https://github.com/Rye-A1/danish-asr-leaderboard/blob/f4a0ddc2d6703c43130788507a89231a44f32d1d/LICENSE)) · Open Universal Arabic ASR Leaderboard ([Apache-2.0](../../licenses/speech-stt-arabic-oual-elm-apache.txt))</sub>

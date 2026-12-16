@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-03 · 10.7B params · apache-2.0
 
-**score 56.0** ±2.3 · #275 of 761 · from 10 benchmark results across 1 source
+**score 56.0** ±2.3 · #278 of 764 · from 10 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

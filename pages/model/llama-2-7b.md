@@ -6,7 +6,7 @@
 
 Meta · released 2023-07 · 6.74B params · llama2
 
-**score 31.6** ±0.5 · #680 of 761 · from 73 benchmark results across 12 sources
+**score 31.6** ±0.5 · #683 of 764 · from 73 benchmark results across 12 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁●▃▆█▇▆▅▃▁▁   #475 of 485     12%      3
+coding  ▁▁●▃▆█▇▆▅▄▂▁   #478 of 488     12%      3
 math    ▁▁●▆▇▅█▅▂▁▁▁   #408 of 460    8.4%      2
 </pre>
 
-<details><summary>coding · #475 of 485 · 12% of its score</summary>
+<details><summary>coding · #478 of 488 · 12% of its score</summary>
 
 Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank higher overall. Trails [Phi-1 (1.3B)](phi-1.md), [GPT-J 6B](gpt-j-6b.md), [OpenAssistant SFT-4 Pythia 12B](oasst-sft-4-pythia-12b.md) here, though they rank lower overall.
 

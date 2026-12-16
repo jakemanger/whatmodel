@@ -6,7 +6,7 @@
 
 Meta · released 2025-12 · 3.08B params · apache-2.0
 
-**score 54.1** ±2.9 · #81 of 171 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 53.9** ±2.8 · #83 of 174 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [Voxtral Mini Transcribe V2](voxtral-mini-transcribe-2.md), [Omnilingual A
 
 <pre>
 test                       result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>    6.2%  ▂··▂▃▂●▃█▂▁▁ beats 12/29  avg 8.3%       97%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>    6.2%  ▂··▂▃▂●▃█▂▁▁ beats 12/29  avg 8.2%       97%  typical
 </pre>
 
 </details>
@@ -38,7 +38,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR Leaderboard</a>                 1   97% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             3% ▇
-weighted average                        = 54.1
+weighted average                        = 53.9
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt))</sub>

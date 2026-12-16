@@ -6,7 +6,7 @@
 
 Meta · released 2023-07 · 13B params · llama2
 
-**score 35.3** ±0.5 · #650 of 761 · from 55 benchmark results across 10 sources
+**score 35.3** ±0.5 · #653 of 764 · from 55 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁●▃▆█▇▆▅▃▁▁   #468 of 485     15%      3
+coding  ▁▁●▃▆█▇▆▅▄▂▁   #471 of 488     15%      3
 math    ▁▁▃●▇▅█▅▂▁▁▁   #363 of 460     12%      2
 </pre>
 
-<details><summary>coding · #468 of 485 · 15% of its score</summary>
+<details><summary>coding · #471 of 488 · 15% of its score</summary>
 
 Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7B](tulu-2-7b.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank higher overall. Trails [Falcon3 1B Instruct](falcon3-1b.md), [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md), [StarCoderBase 3B](starcoderbase-3b.md) here, though they rank lower overall.
 

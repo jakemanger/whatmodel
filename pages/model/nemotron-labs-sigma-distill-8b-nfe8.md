@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-11 · 9.03B params · nvidia-open-model
 
-**score 42.2** ±2.0 · #554 of 761 · from 3 benchmark results across 1 source · † no independently run results verified
+**score 42.2** ±2.0 · #556 of 764 · from 3 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

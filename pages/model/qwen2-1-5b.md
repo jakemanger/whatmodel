@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-06 · 1.54B params · apache-2.0
 
-**score 33.1** ±0.8 · #668 of 761 · from 14 benchmark results across 7 sources
+**score 33.1** ±0.8 · #671 of 764 · from 14 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁●▄██▅▆▄▄▂▁▁   #326 of 331*    1.3%      1
+agent tasks     ▁●▂▆█▄▅▅▃▃▃▂   #329 of 334*    1.3%      1
 coding          █··········●       #1 of 2*    3.9%      1
 chat &amp; writing  █··········●       #1 of 2*    1.3%      1
 math            ▁●▃▆▇▅█▅▂▁▁▁    #440 of 460     45%      4
 </pre>
 
-<details><summary>agent tasks · #326 of 331 · 1.3% of its score</summary>
+<details><summary>agent tasks · #329 of 334 · 1.3% of its score</summary>
 
 Beats [QwQ-32B-Preview](qwq-32b-preview.md), [DeepSeek-Coder-V2 Lite Instruct (16B-A2.4B)](deepseek-coder-v2-lite-instruct.md) here, though they rank higher overall. Trails [Granite 4.0 350M](granite-4-0-350m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen2.5 0.5B Instruct](qwen2-5-0-5b.md) here, though they rank lower overall.
 

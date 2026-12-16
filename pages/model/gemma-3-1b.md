@@ -6,7 +6,7 @@
 
 Google · released 2025-03 · 1B params · gemma
 
-**score 32.9** ±0.6 · #671 of 761 · from 51 benchmark results across 13 sources
+**score 32.9** ±0.6 · #674 of 764 · from 51 benchmark results across 13 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ●▁▄██▅▆▄▄▂▁▁   #331 of 331    2.3%      2
-coding          ▁▁●▃▆█▇▆▅▃▁▁   #463 of 485     10%      4
-chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #316 of 411    7.5%      4
+agent tasks     ●▁▂▆█▄▅▅▃▃▃▂   #334 of 334    2.3%      2
+coding          ▁▁▁●▆█▇▆▅▄▂▁   #466 of 488     10%      4
+chat &amp; writing  ▁▁▁▄▅●▇█▆█▇▁   #319 of 414    7.5%      4
 math            ▁▁▃●▇▅█▅▂▁▁▁   #397 of 460     34%      6
 </pre>
 
-<details><summary>agent tasks · #331 of 331 · 2.3% of its score</summary>
+<details><summary>agent tasks · #334 of 334 · 2.3% of its score</summary>
 
 Trails [Falcon3 1B Instruct](falcon3-1b.md), [Granite 4.0 350M](granite-4-0-350m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                             result  vs the others in its run  difficulty   
 
 </details>
 
-<details><summary>coding · #463 of 485 · 10% of its score</summary>
+<details><summary>coding · #466 of 488 · 10% of its score</summary>
 
 Beats [Qwen3.5 2B](qwen3-5-2b.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7B](tulu-2-7b.md) here, though they rank higher overall. Trails [Falcon3 1B Instruct](falcon3-1b.md), [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
 
@@ -48,7 +48,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #316 of 411 · 7.5% of its score</summary>
+<details><summary>chat &amp; writing · #319 of 414 · 7.5% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md) here, though they rank lower overall.
 

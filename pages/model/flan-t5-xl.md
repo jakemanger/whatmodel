@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 2.85B params · apache-2.0
 
-**score 36.9** ±0.9 · #637 of 761 · from 22 benchmark results across 14 sources
+**score 36.9** ±0.9 · #640 of 764 · from 22 benchmark results across 14 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

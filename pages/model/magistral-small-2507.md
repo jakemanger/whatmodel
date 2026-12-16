@@ -6,7 +6,7 @@
 
 Mistral · released 2025-07 · 23.57B params · apache-2.0
 
-**score 53.8** ±1.4 · #321 of 761 · from 4 benchmark results across 1 source · † no independently run results verified
+**score 53.8** ±1.4 · #324 of 764 · from 4 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  █●········██       #3 of 4*    8.9%      1
+coding  █●········██       #3 of 4*    8.8%      1
 math    ▁▁▃▆▇●█▅▂▁▁▁   #245 of 460*     59%      2
 </pre>
 
-<details><summary>coding · #3 of 4 · 8.9% of its score</summary>
+<details><summary>coding · #3 of 4 · 8.8% of its score</summary>
 
 Beats [Magistral Small 1.0 (2506)](magistral-small-2506.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">LiveCodeBench v5 (window unspecif…</a>   59.2%  ▄●▄······▄·▄ beats 1/5    medium · avg 51%    8.9%  at its level
+<a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">LiveCodeBench v5 (window unspecif…</a>   59.2%  ▄●▄······▄·▄ beats 1/5    medium · avg 51%    8.8%  at its level
 </pre>
 
 </details>
@@ -38,7 +38,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), 
 <pre>
 test               result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">AIME 2025 (maker)</a>   62.0%  ●▃·····▃···▃ beats 1/5    medium · avg 49%     35%  sharp · at its level
-<a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">AIME 2024 (maker)</a>   70.5%  ●▃·····▃···▃ beats 0/5    medium · avg 61%     24%  sharp · at its level
+<a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">AIME 2024 (maker)</a>   70.5%  ●▃·····▃···▃ beats 0/5    medium · avg 62%     24%  sharp · at its level
 </pre>
 
 </details>

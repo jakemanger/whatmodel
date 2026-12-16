@@ -6,7 +6,7 @@
 
 Microsoft · released 2023-07 · 13B params · llama2
 
-**score 37.7** ±1.1 · #624 of 761 · from 14 benchmark results across 5 sources
+**score 37.7** ±1.1 · #626 of 764 · from 14 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●█▇▆▅▃▁▁    #388 of 485    5.7%      4
-chat &amp; writing  ▁▁▁▄●▄▆█▇▇█▄    #360 of 411     50%      4
+coding          ▁▁▁▃●█▇▆▅▄▂▁    #390 of 488    5.7%      4
+chat &amp; writing  ▁▁▁▄●▄▇█▆█▇▁    #365 of 414     50%      4
 math            ▁▁●▆▇▅█▅▂▁▁▁   #416 of 460*     11%      1
 </pre>
 
-<details><summary>coding · #388 of 485 · 5.7% of its score</summary>
+<details><summary>coding · #390 of 488 · 5.7% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
 
@@ -29,13 +29,13 @@ Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thin
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>    4.6%  ▃··●▂▂▃▂█▃▄▂ beats 5/47   medium · avg 53%    2.1%  sharp · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   22.9%  ▁▁▁▁▁▁▂▂●█▅▄ beats 15/47  hard · avg 32%      2.0%  typical
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    0.1%  ●▂▁▁▂▂▂▃▅▅▅▇ beats 0/47   hard · avg 34%      1.4%  sharp · too hard for it · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    0.1%  ●▂▁▁▂▂▂▃▅▅▅▇ beats 0/47   hard · avg 35%      1.4%  sharp · too hard for it · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   65.1%  ▁▁▁······▁●█ beats 12/47  easy · avg 67%      0.1%  blunt · at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #360 of 411 · 50% of its score</summary>
+<details><summary>chat &amp; writing · #365 of 414 · 50% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [Phi-3-mini-4k-instruct (June 2024 update)](phi-3-mini-4k-instruct-june-2024.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank lower overall.
 
@@ -43,7 +43,7 @@ Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       14.5%  ▁▂▂▃●▆█▆▄▄▁▁ beats 35/122  medium · avg 37%        24%  sharp
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1083.0  ▂▁▂▁▃▇●▆▇▄▂▂ beats 39/95   avg 1193                12%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1149.7  ▁▁▁▂●▃▃▆▆▇█▃ beats 39/394  avg 1265                11%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1149.7  ▁▁▁●▃▂▄▇▆█▇▁ beats 39/397  avg 1266                11%  blunt
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval/alpaca_eval_gpt4_leaderboard.csv">AlpacaEval 1.0 win rate (vs text-…</a>   89.2%  ▂▂·▆·▇▃▆●▆▄▂ beats 29/45   very easy · avg 94%    2.6%  sharp · noisy
 </pre>
 
@@ -64,9 +64,9 @@ test   result  vs the others in its run   difficulty      counts  why
 
 <pre>
 test             result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2311.11045v2">BIG-Bench Hard</a>    38.5%  ▁▁▁▁▂●▅▆█▃▃▁ beats 33/156  medium · avg 64%     11%  sharp
-<a href="https://arxiv.org/html/2311.11045v2">ARC Challenge</a>     50.4%  ▄▁▂▂▄▇●▅▂▃▁▁ beats 88/145  easy · avg 83%      7.8%  sharp · at its level
-<a href="https://arxiv.org/html/2311.11045v2">MMLU</a>              42.8%  ▁▁▁▁▁▂●▅█▇▆▄ beats 34/224  medium · avg 73%    7.1%  at its level
+<a href="https://arxiv.org/html/2311.11045v2">BIG-Bench Hard</a>    38.5%  ▁▁▁▁▂●▅▆█▃▃▁ beats 33/156  medium · avg 65%     11%  sharp
+<a href="https://arxiv.org/html/2311.11045v2">ARC Challenge</a>     50.4%  ▄▁▂▂▄▇●▅▂▃▁▁ beats 88/145  easy · avg 83%      7.9%  sharp · at its level
+<a href="https://arxiv.org/html/2311.11045v2">MMLU</a>              42.8%  ▁▁▁▁▁▂●▅█▇▆▄ beats 34/224  medium · avg 74%    7.1%  at its level
 <a href="https://arxiv.org/html/2311.11045v2">AGIEval English</a>   38.3%  ●▄▄··▄··▄█·█ beats 0/9     easy · avg 66%      5.4%  at its level
 <a href="https://arxiv.org/html/2311.11045v2">ARC Easy</a>          69.0%  ▁▃▄█●▄▁·▁▁·▁ beats 60/101  easy · avg 86%      1.9%  blunt · at its level
 </pre>
@@ -82,7 +82,7 @@ source                                    results  share of the score
 <a name="paper-2311.11045v2"></a><a href="https://arxiv.org/html/2311.11045v2">Orca 2: Teaching Small Language Models …</a>        6   44% ▇▇▇▇▇
 <a name="alpaca-eval-leaderboard-apache"></a><a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 1.0 and 2.0 leaderboards</a>             2   27% ▇▇▇
 <a name="paper-2409.00696v3-polyrating"></a><a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating: A Cost-Effective and Bias-A…</a>        1   12% ▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   11% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   11% ▇
 <a name="paper-2503.16167v2-codereviewqa"></a><a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: The Code Review Comprehen…</a>        4    6% ▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 37.7

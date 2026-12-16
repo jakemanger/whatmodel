@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█●▅▅▃▄▂▁▁   #243 of 372*    8.0%      1
-coding              ▁▁▁▃▅█●▆▄▃▁▁   #247 of 555*     10%      1
+agent tasks         ▁▁▂▅●▄▅▅▃▃▂▂   #242 of 375*    8.0%      1
+coding              ▁▁▁▃▅█●▆▅▃▁▁   #252 of 558*     10%      1
 math                ▁▂▃▇█●█▅▂▁▁▁   #245 of 560*     19%      2
 vision &amp; documents  ▁▁▂▃▂▃●▃▆▇█▄    #128 of 194     15%      3
 </pre>
 
-<details><summary>agent tasks · #243 of 372 · 8.0% of its score</summary>
+<details><summary>agent tasks · #242 of 375 · 8.0% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test                        result  vs the others in its run  difficulty        
 
 </details>
 
-<details><summary>coding · #247 of 555 · 10% of its score</summary>
+<details><summary>coding · #252 of 558 · 10% of its score</summary>
 
 Beats [Gemini 2.5 Flash](gemini-2-5-flash.md), [Devstral 2 (2512)](devstral-2.md), [Qwen3 30B-A3B Thinking 2507](qwen3-30b-a3b-thinking-2507.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md) here, though they rank lower overall.
 
@@ -64,7 +64,7 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, th
 test                        result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/google/diffusiongemma-26B-A4B-it/blob/f7f5b7f5fa82ffc52addd066915886d497f5517b/README.md">MATH-Vision (maker)</a>          70.5%  ▁▁▁▁··▄▁●▇▇█ beats 9/25   medium · avg 55%    6.9%  at its level · small run
 <a href="https://huggingface.co/google/diffusiongemma-26B-A4B-it/blob/f7f5b7f5fa82ffc52addd066915886d497f5517b/README.md">MMMU Pro (maker)</a>             54.3%  ▃▁▂▄▅●▄▇▆██▅ beats 19/59  medium · avg 47%    5.2%  at its level · small run
-<a href="https://huggingface.co/google/diffusiongemma-26B-A4B-it/blob/f7f5b7f5fa82ffc52addd066915886d497f5517b/README.md">OmniDocBench 1.5 ↓ (maker)</a>   31.9%  █●█·····████ beats 1/6    avg 34%             2.5%  blunt · small run
+<a href="https://huggingface.co/google/diffusiongemma-26B-A4B-it/blob/f7f5b7f5fa82ffc52addd066915886d497f5517b/README.md">OmniDocBench 1.5 ↓ (maker)</a>   31.9%  █●█·····████ beats 1/6    avg 34%             2.4%  blunt · small run
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 Stability AI · released 2023-04 · 7.9B params · cc-by-sa-4.0
 
-**score 8.4** ±1.4 · #748 of 761 · from 16 benchmark results across 4 sources
+**score 8.4** ±1.4 · #751 of 764 · from 16 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ●▁▁▃▆█▇▆▅▃▁▁   #484 of 485     18%      2
+coding  ●▁▁▃▆█▇▆▅▄▂▁   #487 of 488     18%      2
 </pre>
 
-<details><summary>coding · #484 of 485 · 18% of its score</summary>
+<details><summary>coding · #487 of 488 · 18% of its score</summary>
 
 Beats [Zyte-1B](zyte-1b.md) here, though they rank higher overall.
 
 <pre>
 test        result  vs the others in its run  difficulty      counts  why
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>     2.4%  ●·▁▁▃▄▆▅█▃▁▁ beats 1/99   easy · avg 77%     11%  sharp · too hard for it · several runs
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>     2.4%  ●·▁▁▃▄▆▅█▃▁▁ beats 1/99   easy · avg 78%     11%  sharp · too hard for it · several runs
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>    2.4%  ●·▁▁▁▃▄▄▄█▃▁ beats 1/99   easy · avg 72%    7.1%  sharp · too hard for it
 </pre>
 

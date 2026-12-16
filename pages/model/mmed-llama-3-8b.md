@@ -6,7 +6,7 @@
 
 SJTU MedLLM (Henrychur) · released 2024-05 · 8.03B params · llama3
 
-**score 38.3** ±4.4 · #817 of 996 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 38.3** ±4.4 · #818 of 997 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

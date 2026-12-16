@@ -6,7 +6,7 @@
 
 Microsoft · released 2024-08 · 3.82B params · mit
 
-**score 44.2** ±0.5 · #511 of 761 · from 38 benchmark results across 10 sources
+**score 44.2** ±0.5 · #513 of 764 · from 38 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●█▅▆▄▄▂▁▁   #259 of 331*    0.4%      1
-coding          ▁▁▁▃▆●▇▆▅▃▁▁    #351 of 485     12%      5
+agent tasks     ▁▁▂▆●▄▅▅▃▃▃▂   #259 of 334*    0.4%      1
+coding          ▁▁▁▃▆●▇▆▅▄▂▁    #352 of 488     12%      5
 chat &amp; writing  ●··········█       #2 of 2*    0.4%      1
 math            ▁▁▃●▇▅█▅▂▁▁▁    #391 of 460     21%      5
 </pre>
 
-<details><summary>agent tasks · #259 of 331 · 0.4% of its score</summary>
+<details><summary>agent tasks · #259 of 334 · 0.4% of its score</summary>
 
-Beats [o3-mini](o3-mini.md), [Llama 4 Maverick (402B-A17B)](llama-4-maverick.md), [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
+Beats [o3-mini](o3-mini.md), [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Nova 2 Lite](nova-2-lite.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty      counts  why
@@ -33,7 +33,7 @@ test                               result  vs the others in its run  difficulty 
 
 </details>
 
-<details><summary>coding · #351 of 485 · 12% of its score</summary>
+<details><summary>coding · #352 of 488 · 12% of its score</summary>
 
 Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507](qwen3-4b-instruct-2507.md), [Qwen3-VL 8B Instruct](qwen3-vl-8b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Llama 3.2 11B Vision Instruct](llama-3-2-11b-vision.md) here, though they rank lower overall.
 

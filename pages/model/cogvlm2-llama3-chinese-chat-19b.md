@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-vision &amp; documents  ▁▁▂▃●▃▅▃▆▇█▄   #158 of 194     81%      3
+vision &amp; documents  ▁▁▂▃●▃▅▃▆▇█▄   #158 of 194     82%      3
 </pre>
 
-<details><summary>vision &amp; documents · #158 of 194 · 81% of its score</summary>
+<details><summary>vision &amp; documents · #158 of 194 · 82% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Gemma 3 12B](gemma-3-12b.md), [Llama 3.2 90B Vision Instruct](llama-3-2-90b-vision.md) here, though they rank higher overall. Trails [Qwen3.5 2B](qwen3-5-2b.md) here, though they rank lower overall.
 
@@ -38,8 +38,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                 results  share of the score
-<a name="first-party-zai-cogvlm2-scores"></a><a href="https://huggingface.co/zai-org/cogvlm2-llama3-chat-19B/blob/f592f291cf528389b2e4776b1e84ecdf6d71fbe3/README.md#benchmark">Zhipu AI (submitted / maker-reported)</a>        3   81% ▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle                    19% ▇▇
+<a name="first-party-zai-cogvlm2-scores"></a><a href="https://huggingface.co/zai-org/cogvlm2-llama3-chat-19B/blob/f592f291cf528389b2e4776b1e84ecdf6d71fbe3/README.md#benchmark">Zhipu AI (submitted / maker-reported)</a>        3   82% ▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle                    18% ▇▇
 weighted average                                = 46.9
 </pre>
 

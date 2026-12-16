@@ -6,7 +6,7 @@
 
 Google · released 2022-04 · 8.63B params · proprietary
 
-**score 25.5** ±0.7 · comparison only: no current run option verified · from 51 benchmark results across 6 sources · † no independently run results verified
+**score 25.6** ±0.7 · comparison only: no current run option verified · from 51 benchmark results across 6 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -46,7 +46,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Sports Understanding (m…</a>   55.1%  █·····●·▁·▄▁ beats 6/12    medium · avg 82%        2.2%  sharp
 <a href="https://arxiv.org/html/2204.02311v5">TriviaQA (maker)</a>                     39.5%  ▁▁▂▂▄▄▃●▅█▅▃ beats 36/82   easy · avg 81%          2.0%  at its level
 <a href="https://arxiv.org/html/2204.02311v5">HellaSwag (maker)</a>                    68.7%  ▁▁▁▂▂▂▄▆●█▄▂ beats 65/137  easy · avg 88%          1.5%  at its level
-<a href="https://arxiv.org/html/2204.02311v5">BoolQ (maker)</a>                        68.3%  ▁····▁▂█●▅▆▄ beats 48/103  easy · avg 89%          1.4%  at its level
+<a href="https://arxiv.org/html/2204.02311v5">BoolQ (maker)</a>                        68.3%  ▁····▁▂█●▅▆▄ beats 48/103  easy · avg 89%          1.5%  at its level
 <a href="https://arxiv.org/html/2204.02311v5">MultiRC (SuperGLUE, prompted, F1a…</a>   47.5%  ▃·●██···▅··▃ beats 1/10    very easy · avg 86%     1.3%  at its level · small run
 <a href="https://arxiv.org/html/2204.02311v5">COPA (maker)</a>                         86.0%  ▁·▁▁▁▅▄█●▂▁▁ beats 50/68   very easy · avg 96%     1.3%  at its level · small run
 <a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               30.8%  ▂●▂▂·▅·▃▂█▃▃ beats 1/18    medium · avg 61%        1.1%  sharp · too hard for it
@@ -98,7 +98,7 @@ source                                    results  share of the score
 <a name="paper-2212.13138v1"></a><a href="https://arxiv.org/html/2212.13138v1">Large Language Models Encode Clinical K…</a>        3    2% ▇
 <a name="acl-2023-eacl-main-7"></a><a href="https://aclanthology.org/2023.eacl-main.7.pdf">WinoDict: Probing language models for i…</a>        1    1% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 25.5
+weighted average                                   = 25.6
 </pre>
 
 <sub>Licences: Chain-of-Thought Prompting Elicits Reasoning in Large Language Models ([CC BY 4.0](../../licenses/paper-2201.11903v6-CC-BY-4-0.txt)) · PaLM: Scaling Language Modeling with Pathways ([CC BY 4.0](../../licenses/paper-2204.02311v5-CC-BY-4-0.txt)) · Scaling Instruction-Finetuned Language Models ([CC BY 4.0](../../licenses/paper-2210.11416v5-CC-BY-4.0.txt)) · Solving Quantitative Reasoning Problems with Language Models ([CC BY 4.0](../../licenses/paper-2206.14858v2-CC-BY-4-0.txt)) · Large Language Models Encode Clinical Knowledge ([CC BY 4.0](../../licenses/paper-2212.13138v1-CC-BY-4-0.txt)) · WinoDict: Probing language models for in-context word acquisition ([CC BY 4.0](../../licenses/acl-2023-eacl-main-7-CC-BY-4-0.txt))</sub>

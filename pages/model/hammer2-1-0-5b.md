@@ -6,7 +6,7 @@
 
 MadeAgents · released 2024-12 · 0.49B params · cc-by-nc-4.0
 
-**score 43.7** ±3.9 · #695 of 996 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 43.7** ±3.9 · #694 of 997 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁●█▇▅▅▃▄▂▁▁   #338 of 370*     93%      2
+agent tasks  ▁▁▂●█▅▅▅▃▃▂▂   #338 of 370*     93%      2
 </pre>
 
 <details><summary>agent tasks · #338 of 370 · 93% of its score</summary>

@@ -6,7 +6,7 @@
 
 EleutherAI · released 2021-06 · 6.05B params · apache-2.0
 
-**score 24.5** ±0.7 · #718 of 761 · from 44 benchmark results across 12 sources
+**score 24.5** ±0.7 · #722 of 764 · from 44 benchmark results across 12 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others            rank  counts  tests
-coding  ▁▁●▃▆█▇▆▅▃▁▁     #474 of 485*     25%      3
+coding  ▁▁●▃▆█▇▆▅▄▂▁     #477 of 488*     25%      3
 math                   not ranked yet       —      1
 </pre>
 
-<details><summary>coding · #474 of 485 · 25% of its score</summary>
+<details><summary>coding · #477 of 488 · 25% of its score</summary>
 
 Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank higher overall. Trails [Phi-1 (1.3B)](phi-1.md) here, though they rank lower overall.
 
 <pre>
 test        result  vs the others in its run  difficulty      counts  why
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    12.2%  ▁·●▁▃▄▆▅█▃▁▁ beats 3/99   easy · avg 77%     15%  sharp
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    12.2%  ▁·●▁▃▄▆▅█▃▁▁ beats 3/99   easy · avg 78%     15%  sharp
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   11.0%  ▁·▁●▁▃▄▄▄█▃▁ beats 3/99   easy · avg 72%     10%  sharp
 <a href="https://aclanthology.org/2023.acl-long.773.pdf">MBPP</a>         13.3%  ●▁▁▃▅█▆▆▄▁▂▁ beats 0/93   easy · avg 68%       —  not counted yet: no other model in the …
 </pre>
@@ -58,7 +58,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_gpt-j-6B.json">OpenBookQA</a>                           29.0%  █·▁▁▃·▁●▅▇▃▄ beats 12/26   hard · avg 50%         2.7%  too hard for it · several runs
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/EleutherAI/gpt-j-6b/results_2023-12-18%2022%3A11%3A14.689150.json">TriviaQA</a>                             39.3%  ▁··▁█▃▃▁●▅▄█ beats 15/28   easy · avg 68%         2.5%  several runs
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/EleutherAI/gpt-j-6b/results_2024-01-03%2010%3A52%3A57.129715.json">Natural Questions (closed book)</a>       9.2%  ▁·▁·▁▂▁●·▅▂█ beats 8/28    medium · avg 49%       2.5%  typical
-<a href="https://arxiv.org/html/2204.06745v1">LogiQA (harness) (maker)</a>             20.9%  ······●····· beats 5/5     very hard · avg 25%    2.1%  too hard for it
+<a href="https://arxiv.org/html/2204.06745v1">LogiQA (harness) (maker)</a>             20.9%  ······●····· beats 5/5     very hard · avg 25%    2.0%  too hard for it
 <a href="https://aclanthology.org/2023.acl-long.367.pdf">CoNLL-2003 English NER, few-shot …</a>   53.0%  ▃···▅·●▅··▃█ beats 3/9     very easy · avg 86%    1.7%  at its level
 <a href="https://arxiv.org/html/2204.06745v1">ANLI Round 1 (prompted) (maker)</a>      32.4%  ●··▂·······▂ beats 3/5     hard · avg 47%         1.0%  sharp · too hard for it · noisy
 <a href="https://aclanthology.org/2023.findings-emnlp.152.pdf">12-dataset text classification, 4…</a>   57.7%  ▂▂··▂·●···▂▂ beats 6/8     easy · avg 79%         0.9%  blunt · at its level

@@ -6,7 +6,7 @@
 
 Mistral · released 2025-12 · 13.9B params · apache-2.0
 
-**score 55.9** ±0.9 · #276 of 761 · from 20 benchmark results across 6 sources
+**score 55.9** ±0.9 · #279 of 764 · from 20 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●█▅▆▄▄▂▁▁   #274 of 331*    3.0%      2
-coding          ▁▁▁▃▆█●▆▅▃▁▁    #263 of 485     10%      2
-chat &amp; writing  ▁▁▁▄▆●▆█▇▇█▄   #318 of 411*    0.8%      1
+agent tasks     ▁▁▂●█▄▅▅▃▃▃▂   #275 of 334*    3.0%      2
+coding          ▁▁▁▃▆█●▆▅▄▂▁    #266 of 488     10%      2
+chat &amp; writing  ▁▁▁▄▅●▇█▆█▇▁   #321 of 414*    0.8%      1
 math            █·····█····●        #1 of 3     27%      2
 </pre>
 
-<details><summary>agent tasks · #274 of 331 · 3.0% of its score</summary>
+<details><summary>agent tasks · #275 of 334 · 3.0% of its score</summary>
 
-Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3-VL 2B Instruct](qwen3-vl-2b-instruct.md) here, though they rank lower overall.
+Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Sky-T1 32B Preview](sky-t1-32b-preview.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3-VL 2B Instruct](qwen3-vl-2b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty        counts  why
@@ -34,7 +34,7 @@ test                             result  vs the others in its run   difficulty  
 
 </details>
 
-<details><summary>coding · #263 of 485 · 10% of its score</summary>
+<details><summary>coding · #266 of 488 · 10% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [InternLM2.5 20B Chat](internlm2-5-20b-chat.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md) here, though they rank lower overall.
 
@@ -46,7 +46,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #318 of 411 · 0.8% of its score</summary>
+<details><summary>chat &amp; writing · #321 of 414 · 0.8% of its score</summary>
 
 Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 
@@ -61,7 +61,7 @@ test                              result  vs the others in its run   difficulty 
 
 <pre>
 test               result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/mistralai/Ministral-3-8B-Reasoning-2512/blob/81eaece1948f3875421d9a45bc55487d10e2d894/README.md">AIME 2025 (maker)</a>   85.0%  ▁·▁▁▂▃▅▇█●▃▂ beats 103/143  easy · avg 68%     15%  sharp · small run · several runs
+<a href="https://huggingface.co/mistralai/Ministral-3-8B-Reasoning-2512/blob/81eaece1948f3875421d9a45bc55487d10e2d894/README.md">AIME 2025 (maker)</a>   85.0%  ▁·▁▁▂▃▅▇█●▃▂ beats 103/143  easy · avg 69%     15%  sharp · small run · several runs
 <a href="https://huggingface.co/mistralai/Ministral-3-8B-Reasoning-2512/blob/81eaece1948f3875421d9a45bc55487d10e2d894/README.md">AIME 2024 (maker)</a>   89.8%  ▁▂·▂▁▂▂▄█▅●▁ beats 74/88    easy · avg 76%     12%  sharp · small run · several runs
 </pre>
 

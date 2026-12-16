@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-12 · 5B params (2B active) · open-mdw-1.1
 
-**score 51.8** ±3.7 · #356 of 761 · from 3 benchmark results across 1 source · † no independently run results verified
+**score 51.8** ±3.7 · #359 of 764 · from 3 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄●█▅▆▄▄▂▁▁   #233 of 331*     26%      1
+agent tasks  ▁▁▂▆●▄▅▅▃▃▃▂   #235 of 334*     26%      1
 </pre>
 
-<details><summary>agent tasks · #233 of 331 · 26% of its score</summary>
+<details><summary>agent tasks · #235 of 334 · 26% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test             result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/blob/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/README.md#benchmarks">BFCL v3 (maker)</a>   62.3%  ▁▁▁▁▁▃▅█●▅▄▁ beats 109/175  medium · avg 58%     26%  blunt · at its level
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/blob/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/README.md#benchmarks">BFCL v3 (maker)</a>   62.3%  ▁▁▁▁▁▃▅█●▅▄▁ beats 109/175  medium · avg 59%     26%  blunt · at its level
 </pre>
 
 </details>
@@ -35,7 +35,7 @@ test             result  vs the others in its run    difficulty        counts  w
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/blob/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/README.md#benchmarks">RULER 64k (maker)</a>                    79.2%  ▁▁·▂·▃●▄█▂▁▁ beats 9/28   easy · avg 76%     36%  small run
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/blob/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/README.md#benchmarks">MultiChallenge (maker)</a>               33.7%  ▁·▁·●▄▇▃▆▃█▅ beats 2/39   hard · avg 32%     32%  at its level · small run
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/blob/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/README.md#benchmarks">MultiChallenge (maker)</a>               33.7%  ▁·▁·●▄▇▃▆▃█▅ beats 2/39   hard · avg 33%     32%  at its level · small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/blob/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/README.md#benchmarks">SysBench (aggregation unspecified…</a>   65.3%  ▄··●····▄··▄ beats 1/4                         —  not counted yet: no other model in the …
 </pre>
 

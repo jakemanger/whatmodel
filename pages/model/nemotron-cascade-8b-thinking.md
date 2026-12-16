@@ -6,7 +6,7 @@
 
 NVIDIA · released 2025-12 · 8.19B params · nvidia-open-model-license
 
-**score 56.3** ±1.5 · #272 of 761 · from 4 benchmark results across 2 sources
+**score 56.3** ±1.5 · #275 of 764 · from 4 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃▆█●▆▅▃▁▁    #223 of 485     94%      3
+coding  ▁▁▁▃▆█●▆▅▄▂▁    #226 of 488     94%      3
 math    ▁▁▃▆▇●█▅▂▁▁▁   #225 of 460*    5.0%      1
 </pre>
 
-<details><summary>coding · #223 of 485 · 94% of its score</summary>
+<details><summary>coding · #226 of 488 · 94% of its score</summary>
 
 Beats [Gemini 2.5 Flash](gemini-2-5-flash.md), [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md), [Qwen3.5 4B](qwen3-5-4b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
 
@@ -28,7 +28,7 @@ Beats [Gemini 2.5 Flash](gemini-2-5-flash.md), [Qwen3 30B-A3B Instruct 2507](qwe
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Medium)…</a>    6.1%  ▃▃····▃·●·▃▃ beats 3/7    very hard · avg 2.7%     52%  sharp · too hard for it
 <a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Easy) (…</a>   64.8%  ▄·▄····▄▄●█▄ beats 4/7    medium · avg 47%         29%  at its level
-<a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench v6 (Aug 2024–May 20…</a>   71.4%  ▄▄···▄·▄▄●·▄ beats 6/7    medium · avg 58%         13%  at its level
+<a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench v6 (Aug 2024–May 20…</a>   71.4%  ▄▄···▄·▄▄●·▄ beats 6/7    medium · avg 59%         13%  at its level
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-11 · 3.83B params · nvidia-open-model
 
-**score 43.1** ±1.3 · #535 of 761 · from 8 benchmark results across 1 source · † no independently run results verified
+**score 43.0** ±1.3 · #539 of 764 · from 8 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -62,7 +62,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="first-party-nvidia-scores"></a><a href="https://arxiv.org/html/2610.02665v2#S7.T4">NVIDIA vendor-reported benchmark scores…</a>        8   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 43.1
+weighted average                                   = 43.0
 </pre>
 
 ## How to run it
