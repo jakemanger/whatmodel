@@ -6,7 +6,7 @@
 
 Heman10x
 
-**score 30.5** ±2.0 · #462 of 535 · from 8 benchmark results across 2 sources
+**score 30.5** ±2.0 · #466 of 539 · from 8 benchmark results across 2 sources
 
 ## What it's good at
 
@@ -14,18 +14,18 @@ Heman10x
 
 <pre>
 task                vs the others          rank  counts  tests
-tools &amp; automation  ▁▁▁●▁▁▂▄▄█▁▁   #383 of 412*     13%      2
+tools &amp; automation  ▁▁▁●▁▁▂▄▄█▂▁   #387 of 416*     14%      2
 consistency         ▃·●▂·▅▃·▃▅▃█      #19 of 21     38%      5
 </pre>
 
-<details><summary>tools &amp; automation · #383 of 412 · 13% of its score</summary>
+<details><summary>tools &amp; automation · #387 of 416 · 14% of its score</summary>
 
 Trails [Prumo (rule-based engine)](decision-prumo.md), [JevK5 Lite](decision-jevk5-lite.md), [ClassOne Gemma 4 E2B](decision-classone-gemma4-e2b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/datasets/JevAgentHarness/AgentDecisionBench/blob/f188132349fe95d96990cfb7d5b34f473374efde/leaderboard/headline_numbers.jsonl.gz">AgentDecisionBench: L1 BFCL v4 + …</a>   47.2%  ●·····▄·▄▄·▄ beats 1/5    easy · avg 78%      8.3%  at its level
-<a href="https://huggingface.co/datasets/JevAgentHarness/AgentDecisionBench/blob/f188132349fe95d96990cfb7d5b34f473374efde/leaderboard/headline_numbers.jsonl.gz">AgentDecisionBench: L2 DecisionGy…</a>   19.0%  █●···█·██··█ beats 1/5    medium · avg 63%    5.2%  sharp · at its level · noisy
+<a href="https://huggingface.co/datasets/JevAgentHarness/AgentDecisionBench/blob/f188132349fe95d96990cfb7d5b34f473374efde/leaderboard/headline_numbers.jsonl.gz">AgentDecisionBench: L1 BFCL v4 + …</a>   47.2%  ●·····▄·▄▄·▄ beats 1/5    easy · avg 78%      8.4%  at its level
+<a href="https://huggingface.co/datasets/JevAgentHarness/AgentDecisionBench/blob/f188132349fe95d96990cfb7d5b34f473374efde/leaderboard/headline_numbers.jsonl.gz">AgentDecisionBench: L2 DecisionGy…</a>   19.0%  █●···█·██··█ beats 1/5    medium · avg 64%    5.3%  sharp · at its level · noisy
 </pre>
 
 </details>
@@ -61,7 +61,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                  results  share of the score
 <a name="jevbench-mini-010"></a><a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench 0.1.0 mini evaluation reports</a>        6   85% ▇▇▇▇▇▇▇▇▇▇
-<a name="agent-decision-bench-20261031"></a><a href="https://huggingface.co/datasets/JevAgentHarness/AgentDecisionBench/blob/f188132349fe95d96990cfb7d5b34f473374efde/leaderboard/headline_numbers.jsonl.gz">AgentDecisionBench</a>                            2   13% ▇▇
+<a name="agent-decision-bench-20261031"></a><a href="https://huggingface.co/datasets/JevAgentHarness/AgentDecisionBench/blob/f188132349fe95d96990cfb7d5b34f473374efde/leaderboard/headline_numbers.jsonl.gz">AgentDecisionBench</a>                            2   14% ▇▇
 prior: pull toward the middle                      2% ▇
 weighted average                                 = 30.5
 </pre>

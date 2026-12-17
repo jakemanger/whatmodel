@@ -2,11 +2,11 @@
 
 <h1 align="center"><a href="https://whatmodel.sh"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.svg"><img alt="whatmodel.sh: find the best AI models you can run" src="docs/images/banner-light.svg" width="600"></picture></a></h1>
 
-<p align="center"><b>The open AI model leaderboard.</b> Every model is ranked by one score built from 46,339 published benchmark results, with its price, the memory it needs and the command to run it.<br>Filter by your computer or budget at <a href="https://whatmodel.sh">whatmodel.sh</a>, or read the same leaderboard below. <a href="#about-this-repo">About this repo</a></p>
+<p align="center"><b>The open AI model leaderboard.</b> Every model is ranked by one score built from 46,407 published benchmark results, with its price, the memory it needs and the command to run it.<br>Filter by your computer or budget at <a href="https://whatmodel.sh">whatmodel.sh</a>, or read the same leaderboard below. <a href="#about-this-repo">About this repo</a></p>
 
 **llm** · [image](pages/image.md) · [video](pages/video.md) · [tts](pages/tts.md) · [stt](pages/stt.md) · [decision](pages/decision.md)
 
-updated 2026-12-16 22:20 UTC · 973 models · scores combine 576 benchmarks · [how it works](pages/method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/)
+updated 2026-12-17 22:17 UTC · 975 models · scores combine 576 benchmarks · [how it works](pages/method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/)
 
 <details><summary>Extra: filter models and choose a score scale</summary>
 
@@ -1045,6 +1045,8 @@ curl.exe "whatmodel.sh/?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory)&v
   —  <a href="pages/model/medgemma-2-26b-a4b-it.md">MedGemma 2 26B-A4B IT</a>       no reviewed results  local                 ~19GB                 256k  <a href="pages/model/medgemma-2-26b-a4b-it.md#run-it-on-your-own-machine">llama.cpp ›</a>
   —  <a href="pages/model/medgemma-2-e4b-it.md">MedGemma 2 E4B IT</a>           no reviewed results  local                ~7.4GB                 128k  <a href="pages/model/medgemma-2-e4b-it.md#run-it-on-your-own-machine">llama.cpp ›</a>
   —  <a href="pages/model/minicpm5-15b-a2-5b.md">MiniCPM5 15B-A2.5B</a>               not scored yet  api price unknown…    ~11GB                 524k  <a href="https://platform.modelbest.cn/">modelbest.cn ↗</a>
+  —  <a href="pages/model/mistral-5-flash.md">Mistral 5 Flash (Preview)</a>   no reviewed results  api $0.31/M                                   1M  <a href="https://docs.mistral.ai/models/mistral-5-flash">mistral.ai ↗</a>
+  —  <a href="pages/model/mistral-5-nano.md">Mistral 5 Nano (Preview)</a>    no reviewed results  api $0.15/M                                   1M  <a href="https://docs.mistral.ai/models/mistral-5-nano">mistral.ai ↗</a>
   —  <a href="pages/model/molmo3-4b.md">Molmo3 4B</a>                    not yet calibrated  local                 ~22GB                       <a href="pages/model/molmo3-4b.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="pages/model/molmo3-8b.md">Molmo3 8B</a>                    not yet calibrated  local                 ~38GB                       <a href="pages/model/molmo3-8b.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="pages/model/moss-fastlane-1.md">Moss fastlane-1</a>             no reviewed results  api $0.63/M                                 262k  <a href="https://docs.moss.dev/docs/inference/models">moss.dev ↗</a>
@@ -1073,7 +1075,7 @@ curl.exe "whatmodel.sh/?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory)&v
 
 \+ 313 models with fewer than 3 results aren't ranked here · [show them](https://whatmodel.sh/?thin=1)
 
-\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 973 of 1318 catalogue models listed here · [sources and licences](pages/method.md#sources)
+\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 975 of 1320 catalogue models listed here · [sources and licences](pages/method.md#sources)
 
 <details><summary>Models without a score (2)</summary>
 

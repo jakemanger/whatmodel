@@ -6,7 +6,7 @@
 
 Leonardo.Ai · released 2025-08 · closed weights
 
-**score 47.6** ±2.2 · #93 of 150 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 47.5** ±2.2 · #94 of 151 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others         rank  counts  tests
-text to image  ▂▅▅▃●▄█▃▂▁▁▁   #79 of 131*     98%      1
+text to image  ▂▅▅▃●▄█▃▂▁▁▁   #80 of 132*     98%      1
 </pre>
 
-<details><summary>text to image · #79 of 131 · 98% of its score</summary>
+<details><summary>text to image · #80 of 132 · 98% of its score</summary>
 
 Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md) here, though they rank higher overall. Trails [Ovis-Image-7B](ovis-image-7b.md) here, though they rank lower overall.
 
 <pre>
 test                   result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>  1012.9  ▁▁●▃▇█▄▂▃▂▂▁ beats 7/82   avg 1037       98%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/bfc59149697da72db1ca806929cdcbb0ba1a60f5/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>  1013.0  ▁▁●▃▇█▄▂▃▂▂▁ beats 7/83   avg 1038       98%  typical
 </pre>
 
 </details>
@@ -36,9 +36,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/bfc59149697da72db1ca806929cdcbb0ba1a60f5/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             2% ▇
-weighted average                        = 47.6
+weighted average                        = 47.5
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

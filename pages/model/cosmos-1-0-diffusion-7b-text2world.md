@@ -6,7 +6,7 @@
 
 NVIDIA · released 2025-01 · 7B params · nvidia-open-model
 
-**score 45.6** ±3.1 · #63 of 95 · from 3 benchmark results across 2 sources
+**score 45.6** ±3.1 · #63 of 96 · from 3 benchmark results across 2 sources
 
 ## What it's good at
 
@@ -14,16 +14,16 @@ NVIDIA · released 2025-01 · 7B params · nvidia-open-model
 
 <pre>
 task           vs the others       rank  counts  tests
-text to video  ▆▄▃▆●█▇▂▄·▅▅   #41 of 71     96%      3
+text to video  ▅▃▅▃●█▅▂▂▃▅▁   #42 of 72     96%      3
 </pre>
 
-<details><summary>text to video · #41 of 71 · 96% of its score</summary>
+<details><summary>text to video · #42 of 72 · 96% of its score</summary>
 
 Beats [Wan 2.2 TI2V 5B](wan-2-2-5b.md), [Kandinsky 5.0 T2V Lite](kandinsky-5-0-t2v-lite.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/VIDEOPHY2/README.md#human-leaderboard-">VideoPhy-2 (human, joint SA &amp; PC)</a>    24.1%  ▄···▄·▄·●··▄ beats 3/5    hard · avg 33%     52%  at its level
+<a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/VIDEOPHY2/README.md#human-leaderboard-">VideoPhy-2 (human, joint SA &amp; PC)</a>    24.1%  ▄···▄·▄·●··▄ beats 3/5    hard · avg 34%     52%  at its level
 <a href="https://arxiv.org/html/2501.03575v3">Cosmos 3D consistency: camera-pos…</a>   62.6%  █·█·······●█ beats 2/3    easy · avg 69%     42%  sharp · at its level
 <a href="https://arxiv.org/html/2501.03575v3">Cosmos 3D consistency: Sampson ep…</a>  0.3550  █···█···█··● beats 3/3    avg 0.385         2.0%  blunt · noisy
 </pre>

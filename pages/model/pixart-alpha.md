@@ -6,7 +6,7 @@
 
 PixArt (Huawei Noah's Ark Lab et al.) · released 2023-11 · 0.6B params · openrail++
 
-**score 35.7** ±2.1 · #125 of 150 · from 4 benchmark results across 4 sources
+**score 35.7** ±2.1 · #125 of 151 · from 4 benchmark results across 4 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others         rank  counts  tests
-text to image  ▂▅●▃▄▄█▃▂▁▁▁   #102 of 131     69%      3
+text to image  ▂▅●▃▄▄█▃▂▁▁▁   #103 of 132     69%      3
 </pre>
 
-<details><summary>text to image · #102 of 131 · 69% of its score</summary>
+<details><summary>text to image · #103 of 132 · 69% of its score</summary>
 
 Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md), [Stable Diffusion XL 0.9 (base)](sdxl-0-9.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2406.04485v3#S3.T5">GenAI-Arena text-to-image (Elo, 4…</a>  1052.0  ▃▃··▃·▃·●·▃▃ beats 4/8    avg 1238             33%  sharp
-<a href="https://arxiv.org/html/2408.14339v1#S4.T4">ConceptMix (k=2 full-mark score)</a>     37.0%  ▄·▄·●▄▄▄···▄ beats 3/7    easy · avg 67%       26%  at its level
+<a href="https://arxiv.org/html/2408.14339v1#S4.T4">ConceptMix (k=2 full-mark score)</a>     37.0%  ▄·▄·●▄▄▄···▄ beats 3/7    easy · avg 67%       27%  at its level
 <a href="https://arxiv.org/html/2503.07265v4#S4.T1">WISE (WiScore overall, GPT-4o jud…</a>   47.0%  ▄·▆▂▆●▄▆▂▄·▄ beats 12/22  medium · avg 61%    9.1%  at its level
 </pre>
 
@@ -36,7 +36,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                                           result  vs the others in its run  difficulty                counts  why
-<a href="https://arxiv.org/html/2406.16562v3#S5.T3">EvalAlign human text-image alignm…</a>  5.1100 mean human alignment score  █▄▄·█·▄●▄▄·▄ beats 8/11   avg 6.288 mean human al…     29%  typical
+<a href="https://arxiv.org/html/2406.16562v3#S5.T3">EvalAlign human text-image alignm…</a>  5.1100 mean human alignment score  █▄▄·█·▄●▄▄·▄ beats 8/11   avg 6.287 mean human al…     29%  typical
 </pre>
 
 </details>
@@ -49,7 +49,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="visual-genai-arena"></a><a href="https://arxiv.org/html/2406.04485v3#S3.T5">GenAI Arena: An Open Evaluation Platfor…</a>        1   33% ▇▇▇▇
 <a name="visual-evalalign"></a><a href="https://arxiv.org/html/2406.16562v3#S5.T3">EvalAlign: Supervised Fine-Tuning Multi…</a>        1   29% ▇▇▇▇
-<a name="visual-conceptmix"></a><a href="https://arxiv.org/html/2408.14339v1#S4.T4">ConceptMix: A Compositional Image Gener…</a>        1   26% ▇▇▇
+<a name="visual-conceptmix"></a><a href="https://arxiv.org/html/2408.14339v1#S4.T4">ConceptMix: A Compositional Image Gener…</a>        1   27% ▇▇▇
 <a name="visual-wise"></a><a href="https://arxiv.org/html/2503.07265v4#S4.T1">WISE: A World Knowledge-Informed Semant…</a>        1    9% ▇
 prior: pull toward the middle                        2% ▇
 weighted average                                   = 35.7

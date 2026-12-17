@@ -6,7 +6,7 @@
 
 Reve · released 2026-02 · closed weights
 
-**score 61.3** ±2.2 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 61.1** ±2.2 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others         rank  counts  tests
-text to image  ▁▂█▇▆▅█●▃▃▁▂   #37 of 164*     98%      1
+text to image  ▁▂█▇▅▆█●▃▃▁▂   #38 of 165*     98%      1
 </pre>
 
-<details><summary>text to image · #37 of 164 · 98% of its score</summary>
+<details><summary>text to image · #38 of 165 · 98% of its score</summary>
 
 Beats [Seedream 4.5](seedream-4-5.md) here, though they rank higher overall. Trails [FLUX.2 \[flex\]](flux-2-flex.md) here, though they rank lower overall.
 
 <pre>
 test                   result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>  1153.9  ▁▁▃▃▇●▄▂▃▂▂▁ beats 49/82  avg 1037       98%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/bfc59149697da72db1ca806929cdcbb0ba1a60f5/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>  1153.8  ▁▁▃▃▇●▄▂▃▂▂▁ beats 49/83  avg 1038       98%  typical
 </pre>
 
 </details>
@@ -36,9 +36,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/bfc59149697da72db1ca806929cdcbb0ba1a60f5/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             2% ▇
-weighted average                        = 61.3
+weighted average                        = 61.1
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

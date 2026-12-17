@@ -14,17 +14,17 @@ ShengShu (Vidu) · released 2024-11 · proprietary
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▆▅▃●▆▇▆▂▅▁▅▃   #73 of 98*     96%      2
+text to video  ▆▅●▅▇█▄▃▃▃▄▁   #73 of 99*     96%      2
 </pre>
 
-<details><summary>text to video · #73 of 98 · 96% of its score</summary>
+<details><summary>text to video · #73 of 99 · 96% of its score</summary>
 
-Trails [Pika 2.2](pika-2-2.md), [LTX-2.3](ltx-2-3.md), [T2V-Turbo (VC2)](t2v-turbo-vc2.md) here, though they rank lower overall.
+Trails [LTX-2.3](ltx-2-3.md), [T2V-Turbo-v2](t2v-turbo-v2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
 <a href="https://arxiv.org/html/2505.12098v1#A6.T8">AIGVE-60K human perception MOS (L…</a>   54.6%  ▄▄·█··█▄●▄▄▄ beats 7/10   easy · avg 74%     61%  at its level
-<a href="https://arxiv.org/html/2505.12098v1#A6.T9">AIGVE-60K human text-video corres…</a>   58.3%  ▄▄·█▄█▄··▄●▄ beats 9/10   easy · avg 70%     35%  at its level
+<a href="https://arxiv.org/html/2505.12098v1#A6.T9">AIGVE-60K human text-video corres…</a>   58.3%  ▄▄·█▄█▄··▄●▄ beats 9/10   easy · avg 71%     35%  at its level
 </pre>
 
 </details>
@@ -35,7 +35,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="video-love-aigve60k"></a><a href="https://arxiv.org/html/2505.12098v1#A6.T8">LOVE: Benchmarking and Evaluating Text-…</a>        2   96% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="video-love-aigve60k"></a><a href="https://arxiv.org/html/2505.12098v1#A6.T8">LOVE: Benchmarking and Evaluating Text-…</a>        2   96% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        4% ▇
 weighted average                                   = 37.7
 </pre>

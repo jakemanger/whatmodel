@@ -6,7 +6,7 @@
 
 DALL·E Mini / minDALL-E · released 2022-07
 
-**score 29.0** ±3.7 · #140 of 150 · from 3 benchmark results across 3 sources
+**score 29.1** ±3.7 · #141 of 151 · from 3 benchmark results across 3 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others          rank  counts  tests
-text to image  ▂●▅▃▄▄█▃▂▁▁▁   #124 of 131*     64%      2
+text to image  ▂●▅▃▄▄█▃▂▁▁▁   #124 of 132*     63%      2
 </pre>
 
-<details><summary>text to image · #124 of 131 · 64% of its score</summary>
+<details><summary>text to image · #124 of 132 · 63% of its score</summary>
 
-Trails [CogView2](cogview2.md) here, though they rank lower overall.
+Beats [Janus-1.3B](janus-1-3b.md) here, though they rank higher overall. Trails [CogView2](cogview2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
@@ -35,7 +35,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2311.04287v1#S7.T5">HEIM text-image alignment (aspect…</a>   58.9%  ▁····●▁·▁··▁ beats 5/9    very easy · avg 92%     30%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2311.04287v1#S7.T5">HEIM text-image alignment (aspect…</a>   58.9%  ▁····●▁·▁··▁ beats 5/9    very easy · avg 92%     31%  sharp · at its level · noisy
 </pre>
 
 </details>
@@ -47,10 +47,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="visual-tifa"></a><a href="https://arxiv.org/html/2303.11897v3">TIFA: Accurate and Interpretable Text-t…</a>        1   63% ▇▇▇▇▇▇▇▇
-<a name="visual-heim"></a><a href="https://arxiv.org/html/2311.04287v1#S7.T5">HEIM: Holistic Evaluation of Text-to-Im…</a>        1   30% ▇▇▇▇
+<a name="visual-heim"></a><a href="https://arxiv.org/html/2311.04287v1#S7.T5">HEIM: Holistic Evaluation of Text-to-Im…</a>        1   31% ▇▇▇▇
 <a name="visual-hpsv2-readme"></a><a href="https://github.com/tgxs002/HPSv2/blob/866735ecaae999fa714bd9edfa05aa2672669ee3/README.md">tgxs002/HPSv2 repository README</a>                 1    0% ▇
 prior: pull toward the middle                        6% ▇
-weighted average                                   = 29.0
+weighted average                                   = 29.1
 </pre>
 
 <sub>Licences: TIFA: Accurate and Interpretable Text-to-Image Faithfulness Evaluation with Question Answering ([CC-BY-4.0](../../licenses/visual-tifa.txt)) · HEIM: Holistic Evaluation of Text-to-Image Models ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · tgxs002/HPSv2 repository README ([Apache-2.0](../../licenses/visual-hpsv2-readme.txt))</sub>

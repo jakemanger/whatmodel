@@ -6,7 +6,7 @@
 
 Runway · released 2025-12 · proprietary
 
-**score 57.0** ±2.0 · #33 of 95 · from 3 benchmark results across 3 sources
+**score 56.5** ±2.0 · #34 of 96 · from 3 benchmark results across 3 sources
 
 ## What it's good at
 
@@ -14,28 +14,28 @@ Runway · released 2025-12 · proprietary
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▆▄▃▆▆█●▂▄·▅▅   #22 of 71*     83%      1
-image to video  ▁▂·▂▅█▅▃●▅▃▆   #20 of 52*    7.9%      1
+text to video   ▅▃▅▃▅█●▂▂▃▅▁   #24 of 72*     84%      1
+image to video  ▁▂·▄█▇▄●▅▄▆▁   #21 of 53*    7.6%      1
 </pre>
 
-<details><summary>text to video · #22 of 71 · 83% of its score</summary>
+<details><summary>text to video · #24 of 72 · 84% of its score</summary>
 
-Beats [Kling 2.6 Pro](kling-2-6-pro.md), [Cosmos3-Super](cosmos3-super.md) here, though they rank higher overall. Trails [Seedance 1.5 Pro](seedance-1-5-pro.md) here, though they rank lower overall.
+Beats [Kling 2.6 Pro](kling-2-6-pro.md) here, though they rank higher overall. Trails [Seedance 1.5 Pro](seedance-1-5-pro.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1223.5  ▂▂▃▆●▃·▇▂▁█▄ beats 20/45  avg 1158       83%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1223.6  ▂▂▃█●▁▆▃▁█▄▁ beats 20/46  avg 1163       84%  typical
 </pre>
 
 </details>
 
-<details><summary>image to video · #20 of 52 · 7.9% of its score</summary>
+<details><summary>image to video · #21 of 53 · 7.6% of its score</summary>
 
 Beats [HappyHorse 1.1](happyhorse-1-1.md), [Vidu Q3 Pro](vidu-q3-pro.md), [Wan 2.6](wan-2-6.md) here, though they rank higher overall.
 
 <pre>
 test                              result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2608.19583v3#S3.T2">VGI-Bench visual reasoning (I2V)</a>   36.6%  ▄▄···▄▄●·█·▄ beats 4/8    hard · avg 20%    7.9%  at its level
+<a href="https://arxiv.org/html/2608.19583v3#S3.T2">VGI-Bench visual reasoning (I2V)</a>   36.6%  ▄▄···▄▄●·█·▄ beats 4/8    hard · avg 21%    7.6%  at its level
 </pre>
 
 </details>
@@ -44,7 +44,7 @@ test                              result  vs the others in its run  difficulty  
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2511.17649v5#S4.T3">SWITCH interactive-interface I2V …</a>   36.0%  █●█··█·····█ beats 1/4    very hard · avg 28%    7.2%  typical
+<a href="https://arxiv.org/html/2511.17649v5#S4.T3">SWITCH interactive-interface I2V …</a>   36.0%  █●█··█·····█ beats 1/4    very hard · avg 29%    6.9%  typical
 </pre>
 
 </details>
@@ -55,11 +55,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   83% ▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   84% ▇▇▇▇▇▇▇▇▇▇
 <a name="visual-vgi"></a><a href="https://arxiv.org/html/2608.19583v3#S3.T2">VGI-Bench: Probing Visual Intelligence …</a>        1    8% ▇
 <a name="visual-switch-bench"></a><a href="https://arxiv.org/html/2511.17649v5#S4.T3">SWITCH: Benchmarking Modeling and Handl…</a>        1    7% ▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 57.0
+weighted average                                   = 56.5
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · VGI-Bench: Probing Visual Intelligence in Video Generation Models ([CC-BY-4.0](../../licenses/visual-vgi.txt)) · SWITCH: Benchmarking Modeling and Handling of Tangible Interfaces in Long-horizon Embodied Scenarios ([CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/))</sub>

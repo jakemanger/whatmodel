@@ -14,16 +14,16 @@ Pika · released 2023-11 · proprietary
 
 <pre>
 task           vs the others       rank  counts  tests
-text to video  ▆●▃█▆▇▆▂▅▁▅▃   #82 of 98     96%      3
+text to video  ▆●▇▅▇█▄▃▃▃▄▁   #83 of 99     96%      3
 </pre>
 
-<details><summary>text to video · #82 of 98 · 96% of its score</summary>
+<details><summary>text to video · #83 of 99 · 96% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md#human-leaderboard-">VideoPhy (human, SA=1 &amp; PC=1)</a>        19.7%  ▄▄▄·▄▄●····▄ beats 6/7    medium · avg 49%     57%  sharp
+<a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md#human-leaderboard-">VideoPhy (human, SA=1 &amp; PC=1)</a>        19.7%  ▄▄▄·▄▄●····▄ beats 6/7    medium · avg 48%     55%  sharp
 <a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md#automatic-leaderboard-">VideoPhy (auto-evaluator average)</a>    29.0%  ●·▃▅··▃█···▃ beats 1/9    medium · avg 57%     22%  at its level
-<a href="https://arxiv.org/html/2406.18522v2#S5.T4">ChronoMagic-Bench-150 GPT4o-MTSco…</a>   49.6%  ▄·●█▄▄▄·▄·▄█ beats 1/10   medium · avg 72%     18%  at its level
+<a href="https://arxiv.org/html/2406.18522v2#S5.T4">ChronoMagic-Bench-150 GPT4o-MTSco…</a>   49.6%  ▄·●█▄▄▄·▄·▄█ beats 1/10   medium · avg 72%     19%  at its level
 </pre>
 
 </details>
@@ -34,8 +34,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="visual-videophy-readme"></a><a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md#human-leaderboard-">VideoPhy / VideoPhy-2 official reposito…</a>        2   78% ▇▇▇▇▇▇▇▇▇
-<a name="video-chronomagic-bench"></a><a href="https://arxiv.org/html/2406.18522v2#S5.T4">ChronoMagic-Bench: A Benchmark for Meta…</a>        1   18% ▇▇
+<a name="visual-videophy-readme"></a><a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md#human-leaderboard-">VideoPhy / VideoPhy-2 official reposito…</a>        2   77% ▇▇▇▇▇▇▇▇▇
+<a name="video-chronomagic-bench"></a><a href="https://arxiv.org/html/2406.18522v2#S5.T4">ChronoMagic-Bench: A Benchmark for Meta…</a>        1   19% ▇▇
 prior: pull toward the middle                        4% ▇
 weighted average                                   = 31.9
 </pre>

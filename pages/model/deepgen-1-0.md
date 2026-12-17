@@ -6,7 +6,7 @@
 
 DeepGen Team · released 2026-02 · apache-2.0
 
-**score 43.7** ±2.4 · comparison only: no current run option verified · from 3 benchmark results across 3 sources
+**score 43.5** ±2.4 · comparison only: no current run option verified · from 3 benchmark results across 3 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others         rank  counts  tests
-text to image           ▁▂█▇▆▅█●▃▃▁▂   #47 of 164*     13%      1
-image to image / edit…  ▁▁▁▄●▃█▄▃▄▂▂    #73 of 88*     56%      1
+text to image           ▁▂█▇▅▆█●▃▃▁▂   #47 of 165*     13%      1
+image to image / edit…  ▁▁▁▄●▃█▄▃▄▃▂    #74 of 89*     56%      1
 </pre>
 
-<details><summary>text to image · #47 of 164 · 13% of its score</summary>
+<details><summary>text to image · #47 of 165 · 13% of its score</summary>
 
-Beats [Wan 2.7 Image Pro](wan-2-7-image-pro.md), [Wan 2.7 Image](wan-2-7-image.md), [Seedream 4.0](seedream-4-0.md) here, though they rank higher overall.
+Beats [Wan 2.7 Image Pro](wan-2-7-image-pro.md), [Wan 2.7 Image](wan-2-7-image.md), [GPT Image 1](gpt-image-1.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
@@ -31,13 +31,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>image to image / editing · #73 of 88 · 56% of its score</summary>
+<details><summary>image to image / editing · #74 of 89 · 56% of its score</summary>
 
 Beats [FLUX1.1 \[pro\]](flux-1-1-pro.md) here, though they rank higher overall. Trails [FLUX.1 Kontext \[dev\]](flux-1-kontext-dev.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2605.13062v1#S4.T3">Edit-Compass (EN, overall)</a>   38.2%  ▃▃▂·▃●▂█·▃·▃ beats 8/20   hard · avg 46%     56%  typical
+<a href="https://arxiv.org/html/2605.13062v1#S4.T3">Edit-Compass (EN, overall)</a>   38.2%  ▃▃▂·▃●▂█·▃·▃ beats 8/20   hard · avg 47%     56%  typical
 </pre>
 
 </details>
@@ -46,7 +46,7 @@ test                        result  vs the others in its run  difficulty      co
 
 <pre>
 test                               result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2607.10301v1#S4.T2">ChartSync chart editing (Overall)</a>   23.6%  ●··▂█▂▄▂▂·▂▂ beats 0/12   medium · avg 43%     29%  at its level
+<a href="https://arxiv.org/html/2607.10301v1#S4.T2">ChartSync chart editing (Overall)</a>   23.6%  ●··▂█▂▄▂▂·▂▂ beats 0/12   medium · avg 44%     29%  at its level
 </pre>
 
 </details>
@@ -61,7 +61,7 @@ source                                    results  share of the score
 <a name="visual-chartsync"></a><a href="https://arxiv.org/html/2607.10301v1#S4.T2">ChartSync: A Benchmark for Visuo-Logica…</a>        1   29% ▇▇▇
 <a name="visual-wise"></a><a href="https://arxiv.org/html/2503.07265v4#A10.T11">WISE: A World Knowledge-Informed Semant…</a>        1   13% ▇▇
 prior: pull toward the middle                        3% ▇
-weighted average                                   = 43.7
+weighted average                                   = 43.5
 </pre>
 
 <sub>Licences: Edit-Compass & EditReward-Compass: A Unified Benchmark for Image Editing and Reward Modeling ([CC-BY-4.0](../../licenses/visual-edit-compass.txt)) · ChartSync: A Benchmark for Visuo-Logical Cascading Chart Editing ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · WISE: A World Knowledge-Informed Semantic Evaluation for Text-to-Image Generation ([CC-BY-SA-4.0](../../licenses/visual-wise.txt))</sub>

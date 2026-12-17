@@ -6,7 +6,7 @@
 
 Black Forest Labs · released 2024-10 · closed weights
 
-**score 45.1** ±1.5 · #99 of 150 · from 6 benchmark results across 5 sources
+**score 45.0** ±1.5 · #100 of 151 · from 6 benchmark results across 5 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,32 +16,32 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others        rank  counts  tests
-text to image           ▂▅▅●▄▄█▃▂▁▁▁   #83 of 131     90%      5
-image to image / edit…  ▁▁·●▂▂█▅▃▅▃▂   #60 of 68*    8.7%      1
+text to image           ▂▅▅●▄▄█▃▂▁▁▁   #84 of 132     90%      5
+image to image / edit…  ▁▁·●▂▂█▅▃▅▃▂   #60 of 69*    8.6%      1
 </pre>
 
-<details><summary>text to image · #83 of 131 · 90% of its score</summary>
+<details><summary>text to image · #84 of 132 · 90% of its score</summary>
 
 Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md) here, though they rank higher overall.
 
 <pre>
 test                                  result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>                 1015.6  ▁▁●▃▇█▄▂▃▂▂▁ beats 9/82   avg 1037                46%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/bfc59149697da72db1ca806929cdcbb0ba1a60f5/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>                 1015.6  ▁▁●▃▇█▄▂▃▂▂▁ beats 9/83   avg 1038                47%  typical
 <a href="https://arxiv.org/html/2412.18150v2#S9.T10">EvalMuse-40K model ranking (FGA-B…</a>  3.47 / 5  █▄·▄██▄▄█▄●▄ beats 13/14  easy · avg 3.86 / 5     16%  at its level
-<a href="https://arxiv.org/html/2505.17613v2">GenEval</a>                                58.8%  ●█·▄·▄·█···▄ beats 0/8    easy · avg 73%          13%  at its level
-<a href="https://arxiv.org/html/2604.24023v2">ServImage task acceptance (human …</a>     10.0%  ▂●··▂··▃█··▂ beats 2/11   hard · avg 19%         8.7%  sharp
-<a href="https://arxiv.org/html/2505.17613v2">MMMG image generation (average ov…</a>     43.1%  █··●▄▄·▄▄·▄▄ beats 2/9    medium · avg 53%       6.7%  at its level
+<a href="https://arxiv.org/html/2505.17613v2">GenEval</a>                                58.8%  ●█·▄·▄·█···▄ beats 0/8    easy · avg 73%          12%  at its level
+<a href="https://arxiv.org/html/2604.24023v2">ServImage task acceptance (human …</a>     10.0%  ▂●··▂··▃█··▂ beats 2/11   hard · avg 19%         8.6%  sharp
+<a href="https://arxiv.org/html/2505.17613v2">MMMG image generation (average ov…</a>     43.1%  █··●▄▄·▄▄·▄▄ beats 2/9    medium · avg 53%       6.6%  at its level
 </pre>
 
 </details>
 
-<details><summary>image to image / editing · #60 of 68 · 8.7% of its score</summary>
+<details><summary>image to image / editing · #60 of 69 · 8.6% of its score</summary>
 
-Trails [ChronoEdit-14B](chronoedit-14b.md), [FLUX.1 Kontext \[dev\]](flux-1-kontext-dev.md) here, though they rank lower overall.
+Trails [FLUX.1 Kontext \[dev\]](flux-1-kontext-dev.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2604.24023v2">ServImage task acceptance (human …</a>   10.0%  ▂●··▂··▃█··▂ beats 2/11   hard · avg 19%    8.7%  sharp
+<a href="https://arxiv.org/html/2604.24023v2">ServImage task acceptance (human …</a>   10.0%  ▂●··▂··▃█··▂ beats 2/11   hard · avg 19%    8.6%  sharp
 </pre>
 
 </details>
@@ -50,7 +50,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/Rapidata/Face_Generation_Benchmark/blob/c6ed7eab14620db5daa77aec0feda5992091f5b3/README.md#the-resulting-leaderboard">Rapidata human-face generation al…</a>   969.6  ▃··▅●··▃▃··█ beats 3/8    avg 1025      9.0%  typical
+<a href="https://huggingface.co/datasets/Rapidata/Face_Generation_Benchmark/blob/c6ed7eab14620db5daa77aec0feda5992091f5b3/README.md#the-resulting-leaderboard">Rapidata human-face generation al…</a>   969.6  ▃··▅●··▃▃··█ beats 3/8    avg 1026      8.8%  typical
 </pre>
 
 </details>
@@ -61,13 +61,13 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   46% ▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/bfc59149697da72db1ca806929cdcbb0ba1a60f5/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   47% ▇▇▇▇▇▇
 <a name="paper-2505.17613v2-mmmg"></a><a href="https://arxiv.org/html/2505.17613v2">MMMG: a Comprehensive and Reliable Benc…</a>        2   19% ▇▇
 <a name="visual-evalmuse"></a><a href="https://arxiv.org/html/2412.18150v2#S9.T10">EvalMuse-40K: A Reliable and Fine-Grain…</a>        1   16% ▇▇
 <a name="visual-rapid-face"></a><a href="https://huggingface.co/datasets/Rapidata/Face_Generation_Benchmark/blob/c6ed7eab14620db5daa77aec0feda5992091f5b3/README.md#the-resulting-leaderboard">Rapidata/Face_Generation_Benchmark</a>              1    9% ▇
 <a name="paper-2604.24023v2-servimage"></a><a href="https://arxiv.org/html/2604.24023v2">ServImage: An Image Generation and Edit…</a>        1    9% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 45.1
+weighted average                                   = 45.0
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · MMMG: a Comprehensive and Reliable Benchmark for Multitask Multimodal Generation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · EvalMuse-40K: A Reliable and Fine-Grained Benchmark with Comprehensive Human Annotations for Text-to-Image Generation Model Evaluation ([CC-BY-4.0](../../licenses/visual-evalmuse.txt)) · Rapidata/Face\_Generation\_Benchmark ([CDLA-Permissive-2.0](../../licenses/visual-rapid-face-CDLA-Permissive-2.0.txt)) · ServImage: An Image Generation and Editing Benchmark from Real-world Commercial Imaging Services ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

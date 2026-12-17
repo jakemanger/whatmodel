@@ -6,7 +6,7 @@
 
 Google · released 2026-11 · proprietary
 
-**score 80.8** ±1.6 · #1 of 95 · from 3 benchmark results across 1 source
+**score 79.9** ±1.6 · #2 of 96 · from 3 benchmark results across 1 source
 
 ## What it's good at
 
@@ -14,38 +14,38 @@ Google · released 2026-11 · proprietary
 
 <pre>
 task            vs the others       rank  counts  tests
-text to video   ▆▄▃▆▆█▇▂▄·▅●   #1 of 71*     55%      1
-image to video  ▁▂·▂▅█▅▃▆▅▃●   #3 of 52*     33%      1
-video editing   ▃··▅·▃···█●▅   #3 of 10*     11%      1
+text to video   ▅▃▅▃▅█▅▂▂▃▅●   #2 of 72*     55%      1
+image to video  ▁▂·▄█▇▄▅▅▄●▁   #4 of 53*     33%      1
+video editing   ▄·▄▄·▄·▄▄●█▄   #4 of 11*     11%      1
 </pre>
 
-<details><summary>text to video · #1 of 71 · 55% of its score</summary>
+<details><summary>text to video · #2 of 72 · 55% of its score</summary>
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1540.6  ▂▂▃▆█▃·▇▂▁█● beats 45/45  avg 1158       55%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1539.4  ▂▂▃██▁▆▃▁█●▁ beats 45/46  avg 1163       55%  typical
 </pre>
 
 </details>
 
-<details><summary>image to video · #3 of 52 · 33% of its score</summary>
+<details><summary>image to video · #4 of 53 · 33% of its score</summary>
 
 Trails [MiniMax H3](minimax-h3.md), [Gemini Omni 1.1 Flash](gemini-omni-1-1-flash.md) here, though they rank lower overall.
 
 <pre>
 test                  result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1510.3  ▁▁▁▂▃▇▄▆▂▃▆● beats 43/43  avg 1201       33%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1507.7  ▁▁▁▄▇▄▇▃▃█●▁ beats 43/44  avg 1205       33%  typical
 </pre>
 
 </details>
 
-<details><summary>video editing · #3 of 10 · 11% of its score</summary>
+<details><summary>video editing · #4 of 11 · 11% of its score</summary>
 
 Trails [Dreamina Seedance 2.5](seedance-2-5.md), [Wan 3.0](wan-3-0.md) here, though they rank lower overall.
 
 <pre>
 test              result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1395.6  ▄··▂▂·▂··█●▄ beats 9/11   avg 1123       11%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9c49d29675fecb931b3b50f51d2730fe62fd5dc0/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1390.7  ▅·▃▃·▃··▅●▅▃ beats 9/12   avg 1130       11%  typical
 </pre>
 
 </details>
@@ -56,9 +56,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          3   99% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          3   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 80.8
+weighted average                        = 79.9
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

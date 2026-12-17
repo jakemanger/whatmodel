@@ -6,7 +6,7 @@
 
 iApp Technology
 
-**score 44.7** ±2.3 · #367 of 535 · from 6 benchmark results across 1 source
+**score 44.7** ±2.3 · #371 of 539 · from 6 benchmark results across 1 source
 
 ## What it's good at
 

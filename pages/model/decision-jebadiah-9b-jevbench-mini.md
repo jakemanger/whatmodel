@@ -6,7 +6,7 @@
 
 Frontier Infra
 
-**score 51.0** ±2.4 · #300 of 535 · from 6 benchmark results across 1 source
+**score 51.0** ±2.4 · #300 of 539 · from 6 benchmark results across 1 source
 
 ## What it's good at
 
@@ -21,7 +21,7 @@ consistency  ▃·▂▂·▅▃·▃▅●█   #7 of 21     67%      5
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Probability…</a>   48.0%  ▄·▁·▃▃▁·▃▄●█ beats 14/20  medium · avg 46%        51%  sharp · at its level
+<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Probability…</a>   48.0%  ▄·▁·▃▃▁·▃▄●█ beats 14/20  medium · avg 46%        50%  sharp · at its level
 <a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Representat…</a>   79.2%  ▃·▂·▂▂▂▃▅●▃█ beats 13/20  easy · avg 80%          13%  typical
 <a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Logical coh…</a>   83.8%  ▃·▃·█▅▅██▃●▅ beats 16/20  easy · avg 79%         2.3%  blunt
 <a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Choice-set …</a>   73.6%  ▁▃▄●▄▄·····▄ beats 8/20   easy · avg 80%         1.2%  noisy

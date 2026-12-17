@@ -6,7 +6,7 @@
 
 Kuaishou (Kling AI) · released 2024-06 · proprietary
 
-**score 34.8** ±6.3 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 34.7** ±6.1 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -14,14 +14,16 @@ Kuaishou (Kling AI) · released 2024-06 · proprietary
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▆▅●█▆▇▆▂▅▁▅▃   #77 of 98*     83%      1
+text to video  ▆▅●▅▇█▄▃▃▃▄▁   #79 of 99*     84%      1
 </pre>
 
-<details><summary>text to video · #77 of 98 · 83% of its score</summary>
+<details><summary>text to video · #79 of 99 · 84% of its score</summary>
+
+Trails [VideoCrafter2](videocrafter2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2406.18522v2#S5.T4">ChronoMagic-Bench-150 GPT4o-MTSco…</a>   54.8%  ▄·▄█▄▄●·▄·▄█ beats 6/10   medium · avg 72%     83%  at its level
+<a href="https://arxiv.org/html/2406.18522v2#S5.T4">ChronoMagic-Bench-150 GPT4o-MTSco…</a>   54.8%  ▄·▄█▄▄●·▄·▄█ beats 6/10   medium · avg 72%     84%  at its level
 </pre>
 
 </details>
@@ -32,9 +34,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="video-chronomagic-bench"></a><a href="https://arxiv.org/html/2406.18522v2#S5.T4">ChronoMagic-Bench: A Benchmark for Meta…</a>        1   83% ▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle                       17% ▇▇
-weighted average                                   = 34.8
+<a name="video-chronomagic-bench"></a><a href="https://arxiv.org/html/2406.18522v2#S5.T4">ChronoMagic-Bench: A Benchmark for Meta…</a>        1   84% ▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle                       16% ▇▇
+weighted average                                   = 34.7
 </pre>
 
 <sub>Licences: ChronoMagic-Bench: A Benchmark for Metamorphic Evaluation of Text-to-Time-lapse Video Generation ([CC-BY-4.0](../../licenses/video-chronomagic-bench.txt))</sub>

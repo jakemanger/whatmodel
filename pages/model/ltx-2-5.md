@@ -6,7 +6,7 @@
 
 Lightricks · released 2026-08 · 22B params · ltx-2.x-community
 
-**score 50.9** ±6.0 · #50 of 95 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 50.7** ±6.0 · #51 of 96 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -32,7 +32,7 @@ test                          result  vs the others in its run  difficulty      
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/datapointai/text-to-video-human-preferences-326k/blob/49295b5d625c04480c92c33a2b4c502bf571110b/README.md#leaderboard">Datapoint Video Bench (overall El…</a>   978.4  ▃▃·●·▃·▃··▃█ beats 2/9    avg 903        30%  blunt
+<a href="https://huggingface.co/datasets/datapointai/text-to-video-human-preferences-326k/blob/49295b5d625c04480c92c33a2b4c502bf571110b/README.md#leaderboard">Datapoint Video Bench (overall El…</a>   978.4  ▃▃·●·▃·▃··▃█ beats 2/9    avg 904        31%  blunt
 </pre>
 
 </details>
@@ -43,10 +43,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="visual-kandinsky6-report"></a><a href="https://arxiv.org/html/2610.05608v1#S7.T11">Kandinsky 6.0 Video: Foundation Models …</a>        1   54% ▇▇▇▇▇▇▇
-<a name="visual-datapoint-video-bench"></a><a href="https://huggingface.co/datasets/datapointai/text-to-video-human-preferences-326k/blob/49295b5d625c04480c92c33a2b4c502bf571110b/README.md#leaderboard">Datapoint Video Bench leaderboard</a>               1   30% ▇▇▇▇
-prior: pull toward the middle                       16% ▇▇
-weighted average                                   = 50.9
+<a name="visual-kandinsky6-report"></a><a href="https://arxiv.org/html/2610.05608v1#S7.T11">Kandinsky 6.0 Video: Foundation Models …</a>        1   54% ▇▇▇▇▇▇
+<a name="visual-datapoint-video-bench"></a><a href="https://huggingface.co/datasets/datapointai/text-to-video-human-preferences-326k/blob/49295b5d625c04480c92c33a2b4c502bf571110b/README.md#leaderboard">Datapoint Video Bench leaderboard</a>               1   31% ▇▇▇▇
+prior: pull toward the middle                       15% ▇▇
+weighted average                                   = 50.7
 </pre>
 
 <sub>Licences: Kandinsky 6.0 Video: Foundation Models for Synchronized Video and Audio Generation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Datapoint Video Bench leaderboard ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

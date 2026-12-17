@@ -6,7 +6,7 @@
 
 Kuaishou (Kling AI) · released 2025-05 · closed weights
 
-**score 51.4** ±1.7 · #46 of 95 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 51.0** ±1.7 · #47 of 96 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -14,28 +14,28 @@ Kuaishou (Kling AI) · released 2025-05 · closed weights
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▆▄▃▆▆●▇▂▄·▅▅   #36 of 71*     62%      1
-image to video  ▁▂·▂▅●▅▃▆▅▃▆   #39 of 52*     37%      1
+text to video   ▅▃▅▃▅●▅▂▂▃▅▁   #37 of 72*     62%      1
+image to video  ▁▂·▄●▇▄▅▅▄▆▁   #40 of 53*     37%      1
 </pre>
 
-<details><summary>text to video · #36 of 71 · 62% of its score</summary>
+<details><summary>text to video · #37 of 72 · 62% of its score</summary>
 
-Trails [LongCat-Video](longcat-video.md), [HunyuanVideo 1.5](hunyuanvideo-1-5.md), [PixVerse 5.5](pixverse-v5-5.md) here, though they rank lower overall.
+Trails [LongCat-Video](longcat-video.md), [HunyuanVideo 1.5](hunyuanvideo-1-5.md), [Cosmos3-Nano](cosmos3-nano.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1163.0  ▂▂▃●█▃·▇▂▁█▄ beats 8/45   avg 1158       62%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1163.2  ▂▂▃●█▁▆▃▁█▄▁ beats 8/46   avg 1163       62%  typical
 </pre>
 
 </details>
 
-<details><summary>image to video · #39 of 52 · 37% of its score</summary>
+<details><summary>image to video · #40 of 53 · 37% of its score</summary>
 
 Beats [Kling 2.1 Standard](kling-2-1-standard.md), [HunyuanVideo 1.5 (I2V)](hunyuanvideo-1-5-i2v.md) here, though they rank higher overall. Trails [Cosmos3-Nano](cosmos3-nano.md) here, though they rank lower overall.
 
 <pre>
 test                  result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1236.1  ▁▁▁▂▃●▄▆▂▃▆█ beats 12/43  avg 1201       37%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1236.3  ▁▁▁▄●▄▇▃▃█▅▁ beats 12/44  avg 1205       37%  typical
 </pre>
 
 </details>
@@ -46,9 +46,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   99% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 51.4
+weighted average                        = 51.0
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

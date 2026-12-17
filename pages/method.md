@@ -56,7 +56,7 @@ API speeds are our own measurements: we stream a fixed prompt to each model thre
 
 ## Benchmarks
 
-46339 results, each with a source link. Download the [raw results](../data/results.json), [benchmark definitions](../data/benchmarks.json), or [rankings as JSON](https://whatmodel.sh/api?format=json&all=1).
+46407 results, each with a source link. Download the [raw results](../data/results.json), [benchmark definitions](../data/benchmarks.json), or [rankings as JSON](https://whatmodel.sh/api?format=json&all=1).
 
 **Share of evidence** is how much of all the weight behind a category's scores comes from that run, averaged over its scored models.
 
@@ -2826,168 +2826,168 @@ test (evaluator)                                          models     a      σ  
 <a href="https://aclanthology.org/2023.emnlp-main.397.pdf">HaluEval summarization hallucination recognition (accur…</a>       4  0.05   1.38     0.0   0.0%
 </pre>
 
-### Image models (205 scored models, prior 6.6%)
+### Image models (206 scored models, prior 6.6%)
 
 <pre>
 test (evaluator)                                          models     a     σ  weight  share
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">LMArena text-to-image</a>                                         83  0.89  0.13    47.5    25%
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">Arena image edit</a>                                              61  0.83  0.20    16.7    10%
-<a href="https://arxiv.org/html/2605.13062v1#S4.T3">Edit-Compass (EN, overall)</a>                                    21  1.13  0.24    22.8   4.5%
-<a href="https://arxiv.org/html/2509.14232v5#S3.T2">GenExam (relaxed overall, GPT-5 judge)</a>                        17  1.78  0.28    41.4   3.4%
-<a href="https://arxiv.org/html/2412.18150v2#S9.T10">EvalMuse-40K model ranking (FGA-BLIP2 overall alignment)</a>      15  1.03  0.24    18.5   3.1%
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">LMArena text-to-image</a>                                         84  0.89  0.13    49.4    25%
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">Arena image edit</a>                                              62  0.83  0.20    17.1    10%
+<a href="https://arxiv.org/html/2605.13062v1#S4.T3">Edit-Compass (EN, overall)</a>                                    21  1.13  0.24    23.1   4.5%
+<a href="https://arxiv.org/html/2509.14232v5#S3.T2">GenExam (relaxed overall, GPT-5 judge)</a>                        17  1.79  0.28    41.6   3.4%
+<a href="https://arxiv.org/html/2412.18150v2#S9.T10">EvalMuse-40K model ranking (FGA-BLIP2 overall alignment)</a>      15  1.03  0.24    18.6   3.1%
 <a href="https://arxiv.org/html/2406.04485v3#S3.T5">GenAI-Arena text-to-image (Elo, 4 Jun 2024)</a>                    9  1.33  0.30    19.9   2.4%
-<a href="https://arxiv.org/html/2503.07265v4#S4.T1">WISE (WiScore overall, GPT-4o judge)</a>                          23  0.87  0.39     5.0   2.3%
-<a href="https://aclanthology.org/2026.findings-acl.433/">T2I-ReasonBench (overall)</a>                                     14  1.19  0.26    21.7   2.2%
-<a href="https://github.com/djghosh13/geneval">GenEval</a>                                                       11  1.02  0.24    18.1   2.1%
-<a href="https://arxiv.org/html/2511.11434v1#S4.T2">WEAVEBench in-context multi-turn editing (Avg)</a>                13  0.75  0.31     5.7   2.1%
-<a href="https://arxiv.org/html/2506.02161v3#S4.T2">TIIF-Bench v3 (short prompts, TIIF-Evaluator)</a>                 12  0.94  0.24    14.9   2.1%
-<a href="https://arxiv.org/html/2607.10301v1#S4.T2">ChartSync chart editing (Overall)</a>                             13  1.15  0.33    12.4   2.0%
+<a href="https://arxiv.org/html/2503.07265v4#S4.T1">WISE (WiScore overall, GPT-4o judge)</a>                          23  0.88  0.39     5.0   2.3%
+<a href="https://aclanthology.org/2026.findings-acl.433/">T2I-ReasonBench (overall)</a>                                     14  1.20  0.26    21.8   2.2%
+<a href="https://github.com/djghosh13/geneval">GenEval</a>                                                       11  1.03  0.24    18.3   2.1%
+<a href="https://arxiv.org/html/2511.11434v1#S4.T2">WEAVEBench in-context multi-turn editing (Avg)</a>                13  0.76  0.31     5.8   2.1%
+<a href="https://arxiv.org/html/2506.02161v3#S4.T2">TIIF-Bench v3 (short prompts, TIIF-Evaluator)</a>                 12  0.95  0.24    15.1   2.1%
+<a href="https://arxiv.org/html/2607.10301v1#S4.T2">ChartSync chart editing (Overall)</a>                             13  1.16  0.33    12.5   2.0%
 <a href="https://arxiv.org/html/2406.16562v3#S5.T3">EvalAlign human text-image alignment score</a>                    12  1.09  0.26    17.0   1.9%
-<a href="https://arxiv.org/html/2610.09823v1#S5.T5">UltraText Bench (Composite, bilingual dense text render…</a>      23  1.87  0.63     8.8   1.9%
+<a href="https://arxiv.org/html/2610.09823v1#S5.T5">UltraText Bench (Composite, bilingual dense text render…</a>      23  1.89  0.63     8.9   1.9%
 <a href="https://github.com/Yushi-Hu/tifa">TIFA v1.0 (overall, mPLUG VQA)</a>                                 6  1.15  0.30    14.8   1.5%
-<a href="https://huggingface.co/datasets/Rapidata/text-to-image-human-preference-6M">Rapidata Benchmark.ai image benchmark (overall Elo)</a>           35  0.75  0.30     6.3   1.5%
+<a href="https://huggingface.co/datasets/Rapidata/text-to-image-human-preference-6M">Rapidata Benchmark.ai image benchmark (overall Elo)</a>           35  0.76  0.30     6.4   1.5%
 <a href="https://arxiv.org/html/2506.10963v2#S4.T2">MMMG knowledge-image generation (MMMG-Score, average ov…</a>      10  1.00  0.38     6.9   1.5%
-<a href="https://arxiv.org/html/2509.13399v3#S3.T3">EdiVal multi-turn editing overall (EdiVal-O after turn …</a>      15  0.65  0.29     5.1   1.4%
+<a href="https://arxiv.org/html/2509.13399v3#S3.T3">EdiVal multi-turn editing overall (EdiVal-O after turn …</a>      15  0.66  0.29     5.2   1.4%
 <a href="https://huggingface.co/datasets/Rapidata/Face_Generation_Benchmark">Rapidata human-face generation alignment (Elo)</a>                 9  1.13  0.35    10.3   1.1%
-<a href="https://arxiv.org/html/2609.35641v1#S3.T3">VVRBench accuracy (10,000 verifiable synthetic-scene ta…</a>      11  1.93  0.40    23.0   1.1%
-<a href="https://arxiv.org/html/2608.24112v1#Sx3.T2">QC-T2I-Bench (English, HCQ total)</a>                             11  0.95  0.25    14.8   1.0%
+<a href="https://arxiv.org/html/2609.35641v1#S3.T3">VVRBench accuracy (10,000 verifiable synthetic-scene ta…</a>      11  1.94  0.40    23.0   1.1%
+<a href="https://arxiv.org/html/2608.24112v1#Sx3.T2">QC-T2I-Bench (English, HCQ total)</a>                             11  0.95  0.25    14.9   1.0%
 <a href="https://arxiv.org/html/2304.05977v4#S2.T1">ImageReward human ranking of T2I models (#wins, real us…</a>       4  1.33  0.38    12.4   1.0%
-<a href="https://arxiv.org/html/2603.27862v1#S5.T3">ImagenWorld text-guided generation (human overall)</a>             7  1.02  0.28    13.5   0.8%
-<a href="https://arxiv.org/html/2512.02790v1#S6.T4">UnicBench (EN, overall)</a>                                       12  0.85  0.30     8.1   0.8%
-<a href="https://arxiv.org/html/2604.24023v2#S5.T2">ServImage task acceptance (human payment decisions, com…</a>      12  1.35  0.35    14.6   0.8%
-<a href="https://arxiv.org/html/2509.14232v5#S3.T2">GenExam (relaxed overall, GPT-5 judge) (genexam-readme-…</a>      14  1.78  0.57     9.6   0.7%
-<a href="https://arxiv.org/html/2605.28091v1#S4.T2">Qwen-Image-Bench (Q-Judger, v1)</a>                               18  0.44  0.20     4.6   0.7%
-<a href="https://arxiv.org/html/2311.04287v1#S7.T5">HEIM text-image alignment (aspect win rate, v1.1.0)</a>           10  1.36  0.60     5.2   0.7%
-<a href="https://arxiv.org/html/2408.14339v1#S4.T4">ConceptMix (k=2 full-mark score)</a>                               8  1.14  0.29    15.5   0.7%
+<a href="https://arxiv.org/html/2603.27862v1#S5.T3">ImagenWorld text-guided generation (human overall)</a>             7  1.02  0.28    13.6   0.8%
+<a href="https://arxiv.org/html/2512.02790v1#S6.T4">UnicBench (EN, overall)</a>                                       12  0.85  0.30     8.2   0.8%
+<a href="https://arxiv.org/html/2604.24023v2#S5.T2">ServImage task acceptance (human payment decisions, com…</a>      12  1.35  0.35    14.7   0.7%
+<a href="https://arxiv.org/html/2509.14232v5#S3.T2">GenExam (relaxed overall, GPT-5 judge) (genexam-readme-…</a>      14  1.79  0.58     9.7   0.7%
+<a href="https://arxiv.org/html/2605.28091v1#S4.T2">Qwen-Image-Bench (Q-Judger, v1)</a>                               18  0.44  0.20     4.7   0.7%
+<a href="https://arxiv.org/html/2311.04287v1#S7.T5">HEIM text-image alignment (aspect win rate, v1.1.0)</a>           10  1.37  0.60     5.2   0.7%
+<a href="https://arxiv.org/html/2408.14339v1#S4.T4">ConceptMix (k=2 full-mark score)</a>                               8  1.15  0.29    15.5   0.7%
 <a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench zero-shot visual reasoning, image models (R…</a>      16  0.73  0.50     2.1   0.6%
-<a href="https://arxiv.org/html/2606.05949v2#S4.T2">FEPBench instruction faithfulness</a>                              9  0.70  0.29     5.6   0.6%
-<a href="https://github.com/djghosh13/geneval">GenEval (paper-2505.17613v2-mmmg)</a>                              9  1.02  0.28    13.3   0.6%
+<a href="https://arxiv.org/html/2606.05949v2#S4.T2">FEPBench instruction faithfulness</a>                              9  0.70  0.29     5.7   0.6%
+<a href="https://github.com/djghosh13/geneval">GenEval (paper-2505.17613v2-mmmg)</a>                              9  1.03  0.28    13.4   0.5%
 <a href="https://github.com/Kwai-Kolors/Kolors/blob/038818d244ed103056abd10f429729a26af4d239/README.md#human-assessment">KolorsPrompts human overall satisfaction (Kolors team)</a>         4  0.88  0.37     5.8   0.5%
-<a href="https://arxiv.org/html/2609.33286v1#S3.T2">InfoEdit infographic editing (average success rate)</a>            7  2.11  0.45    21.7   0.5%
-<a href="https://arxiv.org/html/2603.28547v1#S5.T3">GEditBench v2 (overall Elo)</a>                                   15  0.69  0.27     6.4   0.5%
-<a href="https://github.com/djghosh13/geneval">GenEval (report-2501.17811v1)</a>                                  3  1.02  0.38     7.3   0.4%
-<a href="https://arxiv.org/html/2512.07584v1">CEdit-Bench-CN overall (G_O, GPT-4o judge)</a>                     8  1.96  0.61    10.3   0.4%
+<a href="https://arxiv.org/html/2609.33286v1#S3.T2">InfoEdit infographic editing (average success rate)</a>            7  2.11  0.45    21.6   0.5%
+<a href="https://arxiv.org/html/2603.28547v1#S5.T3">GEditBench v2 (overall Elo)</a>                                   15  0.69  0.27     6.5   0.5%
+<a href="https://github.com/djghosh13/geneval">GenEval (report-2501.17811v1)</a>                                  3  1.03  0.38     7.3   0.4%
+<a href="https://arxiv.org/html/2512.07584v1">CEdit-Bench-CN overall (G_O, GPT-4o judge)</a>                     8  1.95  0.61    10.2   0.4%
 <a href="https://github.com/mercurystraw/Kris_Bench">KRIS-Bench overall (card2-stepfun-ai-step1x-edit-v1p2)</a>         3  1.01  0.36     8.1   0.4%
 <a href="https://github.com/stepfun-ai/Step1X-Edit">GEdit-Bench overall (G_O, language split unspecified) (…</a>       3  1.00  0.36     7.9   0.4%
 <a href="https://github.com/TencentQQGYLab/ELLA">DPG-Bench (report-2501.17811v1)</a>                                3  0.87  0.35     6.1   0.3%
 <a href="https://arxiv.org/html/2310.01596v4#S5.T4">ImagenHub text-guided generation (human overall)</a>               5  1.00  0.33     9.0   0.3%
-<a href="https://arxiv.org/html/2505.17613v2#A4.T9">MMMG image generation (average over 15 tasks)</a>                 10  0.97  0.36     7.4   0.3%
-<a href="https://github.com/djghosh13/geneval">GenEval (first-party-showlab-show-o2-paper)</a>                    2  1.02  0.40     6.4   0.3%
-<a href="https://arxiv.org/html/2604.19406v1#S5.T1">RealPref-Bench image editing (human user-study score)</a>          6  0.95  0.31     9.4   0.3%
-<a href="https://arxiv.org/html/2512.07584v1">CEdit-Bench-EN overall (G_O, GPT-4o judge)</a>                     8  0.87  0.31     8.0   0.3%
-<a href="https://arxiv.org/html/2502.10663v1#S4.T5">REAL realism benchmark for T2I (average of attribute, r…</a>       3  0.56  0.41     1.9   0.3%
-<a href="https://arxiv.org/html/2605.08163v2">MultiTextEdit cross-lingual text-in-image editing (SemA…</a>       9  0.73  0.35     4.4   0.3%
-<a href="https://arxiv.org/html/2609.35641v1#S3.F2.fig2">VVRBench-Challenge accuracy (720 harder verifiable task…</a>       7  1.38  0.38    13.5   0.3%
-<a href="https://arxiv.org/html/2606.10620v1#S5.T5">ImageTime (prompt-only, overall)</a>                               8  0.95  0.34     8.0   0.3%
+<a href="https://arxiv.org/html/2505.17613v2#A4.T9">MMMG image generation (average over 15 tasks)</a>                 10  0.97  0.36     7.5   0.3%
+<a href="https://github.com/djghosh13/geneval">GenEval (first-party-showlab-show-o2-paper)</a>                    2  1.03  0.40     6.4   0.3%
+<a href="https://arxiv.org/html/2604.19406v1#S5.T1">RealPref-Bench image editing (human user-study score)</a>          6  0.95  0.31     9.5   0.3%
+<a href="https://arxiv.org/html/2512.07584v1">CEdit-Bench-EN overall (G_O, GPT-4o judge)</a>                     8  0.87  0.31     8.1   0.3%
+<a href="https://arxiv.org/html/2502.10663v1#S4.T5">REAL realism benchmark for T2I (average of attribute, r…</a>       3  0.57  0.41     1.9   0.3%
+<a href="https://arxiv.org/html/2605.08163v2">MultiTextEdit cross-lingual text-in-image editing (SemA…</a>       9  0.73  0.35     4.5   0.3%
+<a href="https://arxiv.org/html/2609.35641v1#S3.F2.fig2">VVRBench-Challenge accuracy (720 harder verifiable task…</a>       7  1.39  0.38    13.6   0.3%
+<a href="https://arxiv.org/html/2606.10620v1#S5.T5">ImageTime (prompt-only, overall)</a>                               8  0.96  0.34     8.1   0.3%
 <a href="https://arxiv.org/html/2312.03511v2">Human text alignment · wins against Kandinsky 3.0</a>              3  1.02  0.37     7.8   0.3%
-<a href="https://arxiv.org/html/2312.03511v2">Human visual quality · wins against Kandinsky 3.0</a>              3  0.97  0.36     7.5   0.3%
-<a href="https://github.com/TencentQQGYLab/ELLA">DPG-Bench (first-party-showlab-show-o2-paper)</a>                  2  0.87  0.40     4.8   0.2%
+<a href="https://arxiv.org/html/2312.03511v2">Human visual quality · wins against Kandinsky 3.0</a>              3  0.98  0.36     7.5   0.3%
+<a href="https://github.com/TencentQQGYLab/ELLA">DPG-Bench (first-party-showlab-show-o2-paper)</a>                  2  0.87  0.40     4.9   0.2%
 <a href="https://arxiv.org/html/2402.13929v3#S4.T2">MS-COCO 10K FID (whole image) ↓ (SDXL-Lightning protoco…</a>       4  0.96  0.37     6.8   0.2%
 <a href="https://arxiv.org/html/2506.18871v4">OmniContext average (GPT-4.1 judge)</a>                            7  0.86  0.55     2.4   0.2%
 <a href="https://arxiv.org/html/2604.25072v1#S4.T2">XTC-Bench generation (Overall Gen., scene-graph node ag…</a>       5  1.00  0.42     5.7   0.2%
-<a href="https://arxiv.org/html/2602.09007v2#S3.T1">GEBench GUI state generation (English GE-Score)</a>                9  0.83  0.29     8.0   0.2%
-<a href="https://arxiv.org/html/2607.19064v2#S6.T8">LongText-Bench (EN) (visual-ernie-image)</a>                       2  1.23  0.39     9.7   0.2%
-<a href="https://arxiv.org/html/2603.26174v1#S3.T2">CREval-Bench creative image editing (Overall, GPT-4o QA…</a>       9  0.65  0.29     4.9   0.2%
+<a href="https://arxiv.org/html/2602.09007v2#S3.T1">GEBench GUI state generation (English GE-Score)</a>                9  0.83  0.29     8.1   0.2%
+<a href="https://arxiv.org/html/2607.19064v2#S6.T8">LongText-Bench (EN) (visual-ernie-image)</a>                       2  1.22  0.39     9.7   0.2%
+<a href="https://arxiv.org/html/2603.26174v1#S3.T2">CREval-Bench creative image editing (Overall, GPT-4o QA…</a>       9  0.65  0.29     5.0   0.2%
 <a href="https://github.com/tgxs002/HPSv2">HPS v2 benchmark (4-style average)</a>                            15  0.06  0.22     0.1   0.2%
-<a href="https://arxiv.org/html/2607.19064v2#S6.T8">LongText-Bench (EN) (visual-llada-image)</a>                       2  1.23  0.39     9.8   0.2%
-<a href="https://arxiv.org/html/2304.05977v4#S2.T1">MS-COCO 2014 zero-shot FID-30k at 256px ↓ (ImageReward …</a>       3  0.64  0.37     2.9   0.2%
+<a href="https://arxiv.org/html/2607.19064v2#S6.T8">LongText-Bench (EN) (visual-llada-image)</a>                       2  1.22  0.39     9.8   0.2%
+<a href="https://arxiv.org/html/2304.05977v4#S2.T1">MS-COCO 2014 zero-shot FID-30k at 256px ↓ (ImageReward …</a>       3  0.64  0.37     3.0   0.2%
 <a href="https://arxiv.org/html/2607.19064v2#S6.T8">LongText-Bench (CN) (visual-ernie-image)</a>                       2  1.08  0.39     7.6   0.2%
-<a href="https://github.com/djghosh13/geneval">GenEval (visual-ernie-image)</a>                                   2  1.02  0.39     6.8   0.2%
-<a href="https://github.com/djghosh13/geneval">GenEval (visual-llada-image)</a>                                   2  1.02  0.39     6.9   0.1%
+<a href="https://github.com/djghosh13/geneval">GenEval (visual-ernie-image)</a>                                   2  1.03  0.39     6.8   0.2%
+<a href="https://github.com/djghosh13/geneval">GenEval (visual-llada-image)</a>                                   2  1.03  0.39     7.0   0.1%
 <a href="https://arxiv.org/html/2607.19064v2#S6.T8">LongText-Bench (CN) (visual-llada-image)</a>                       2  1.08  0.39     7.5   0.1%
-<a href="https://arxiv.org/html/2606.00188v1#S4.T1">PaintBench precise editing (mIoU, 20-task average)</a>            10  0.77  0.39     3.9   0.1%
+<a href="https://arxiv.org/html/2606.00188v1#S4.T1">PaintBench precise editing (mIoU, 20-task average)</a>            10  0.78  0.39     4.0   0.1%
 <a href="https://github.com/OneIG-Bench/OneIG-Benchmark">OneIG-Bench (CN) (visual-ernie-image)</a>                          2  0.99  0.39     6.5   0.1%
 <a href="https://github.com/OneIG-Bench/OneIG-Benchmark">OneIG-Bench (EN) (visual-ernie-image)</a>                          2  0.99  0.39     6.5   0.1%
-<a href="https://arxiv.org/html/2406.14774v3#S5.T2">GeckoNum Task 1: exact number generation (human-annotat…</a>       4  1.14  0.37     9.4   0.1%
-<a href="https://arxiv.org/html/2606.02800v4#S6.T11">UniGenBench + Physical-AI prompts, All 1,170 (Cosmos 3 …</a>       6  0.88  0.36     6.1   0.1%
-<a href="https://arxiv.org/html/2603.27862v1#S5.T3">ImagenWorld text-guided editing (human overall)</a>                5  0.70  0.34     4.3   0.1%
+<a href="https://arxiv.org/html/2406.14774v3#S5.T2">GeckoNum Task 1: exact number generation (human-annotat…</a>       4  1.15  0.37     9.5   0.1%
+<a href="https://arxiv.org/html/2606.02800v4#S6.T11">UniGenBench + Physical-AI prompts, All 1,170 (Cosmos 3 …</a>       6  0.89  0.36     6.2   0.1%
+<a href="https://arxiv.org/html/2603.27862v1#S5.T3">ImagenWorld text-guided editing (human overall)</a>                5  0.71  0.34     4.3   0.1%
 <a href="https://arxiv.org/html/2607.19064v2#S6.T11">CVTG-2K word accuracy (visual-llada-image)</a>                     2  1.00  0.39     6.5   0.1%
 <a href="https://github.com/TencentQQGYLab/ELLA">DPG-Bench (visual-llada-image)</a>                                 2  0.87  0.39     4.9   0.1%
 <a href="https://github.com/MizzenAI/HPSv3/blob/bd0c5fcb5f587617b0169c07222ab78d01e2f3c2/README.md#-benchmark">HPSv3 image generation benchmark (Overall HPSv3 score)</a>         6  1.45  1.48     1.0   0.1%
-<a href="https://arxiv.org/html/2607.19064v2#S6.T8">LongText-Bench (EN) (report-2511.22699v5)</a>                      2  1.23  0.39    10.0   0.1%
-<a href="https://arxiv.org/html/2606.02800v4#S6.T11">HPSv3 score of Cosmos 3 report text-to-image evaluation…</a>       6  0.66  0.37     3.2   0.1%
-<a href="https://arxiv.org/html/2604.22302v1#S4.T2">Knowledge Visualization T2I (Brief Caption, English ove…</a>      10  0.42  0.36     1.4   0.1%
-<a href="https://github.com/djghosh13/geneval">GenEval (report-2511.22699v5)</a>                                  2  1.02  0.39     7.0   0.1%
+<a href="https://arxiv.org/html/2607.19064v2#S6.T8">LongText-Bench (EN) (report-2511.22699v5)</a>                      2  1.22  0.39     9.9   0.1%
+<a href="https://arxiv.org/html/2606.02800v4#S6.T11">HPSv3 score of Cosmos 3 report text-to-image evaluation…</a>       6  0.67  0.37     3.3   0.1%
+<a href="https://arxiv.org/html/2604.22302v1#S4.T2">Knowledge Visualization T2I (Brief Caption, English ove…</a>      10  0.43  0.36     1.4   0.1%
+<a href="https://github.com/djghosh13/geneval">GenEval (report-2511.22699v5)</a>                                  2  1.03  0.39     7.0   0.1%
 <a href="https://arxiv.org/html/2607.19064v2#S6.T8">LongText-Bench (CN) (report-2511.22699v5)</a>                      2  1.08  0.39     7.7   0.1%
+<a href="https://arxiv.org/html/2506.02161v3#S4.T3">GenAI-Bench (VQAScore overall)</a>                                 4  0.54  0.38     2.0   0.0%
 <a href="https://github.com/OneIG-Bench/OneIG-Benchmark">OneIG-Bench (CN) (report-2511.22699v5)</a>                         2  0.99  0.39     6.6   0.0%
-<a href="https://arxiv.org/html/2506.02161v3#S4.T3">GenAI-Bench (VQAScore overall)</a>                                 4  0.54  0.38     1.9   0.0%
 <a href="https://arxiv.org/html/2607.19064v2#S6.T11">CVTG-2K word accuracy (report-2511.22699v5)</a>                    2  1.00  0.39     6.6   0.0%
 <a href="https://github.com/OneIG-Bench/OneIG-Benchmark">OneIG-Bench (EN) (report-2511.22699v5)</a>                         2  0.99  0.39     6.5   0.0%
 <a href="https://github.com/TencentQQGYLab/ELLA">DPG-Bench (report-2511.22699v5)</a>                                2  0.87  0.39     5.0   0.0%
 <a href="https://github.com/TencentQQGYLab/ELLA">DPG-Bench (visual-hidream)</a>                                     2  0.87  0.40     4.8   0.0%
-<a href="https://arxiv.org/html/2606.01213v1#S4.T2">TECCI human overall success rate (IRCS+GGIS)</a>                   5  0.73  0.47     2.3   0.0%
 <a href="https://github.com/A113N-W3I/TIIF-Bench">TIIF-Bench testmini (long prompts) (report-2511.22699v5)</a>       2  1.00  0.39     6.7   0.0%
+<a href="https://arxiv.org/html/2606.01213v1#S4.T2">TECCI human overall success rate (IRCS+GGIS)</a>                   5  0.73  0.47     2.4   0.0%
 <a href="https://github.com/A113N-W3I/TIIF-Bench">TIIF-Bench testmini (short prompts) (report-2511.22699v…</a>       2  1.00  0.39     6.6   0.0%
 <a href="https://arxiv.org/html/2512.07584v1#S5.T7">ChineseWord (LongCat-Image 8,105-character set, PPOCRv5…</a>       4  0.61  0.66     0.9   0.0%
-<a href="https://arxiv.org/html/2607.19064v2#S6.T8">LongText-Bench (EN) (visual-hidream)</a>                           2  1.23  0.90     1.8   0.0%
-<a href="https://arxiv.org/html/2606.02800v4#S6.T11">CVTG-102ch PNED (Chinese character rendering, Cosmos 3 …</a>       6  0.51  0.55     0.8   0.0%
-<a href="https://arxiv.org/html/2607.19064v2#S6.T8">LongText-Bench (CN) (visual-hidream)</a>                           2  1.08  2.39     0.2   0.0%
+<a href="https://arxiv.org/html/2607.19064v2#S6.T8">LongText-Bench (EN) (visual-hidream)</a>                           2  1.22  0.91     1.8   0.0%
+<a href="https://arxiv.org/html/2606.02800v4#S6.T11">CVTG-102ch PNED (Chinese character rendering, Cosmos 3 …</a>       6  0.52  0.55     0.9   0.0%
+<a href="https://arxiv.org/html/2607.19064v2#S6.T8">LongText-Bench (CN) (visual-hidream)</a>                           2  1.08  2.41     0.2   0.0%
 <a href="https://arxiv.org/html/2606.02800v4#S6.T11">CVTG-500L PNED (English long-prompt text rendering, Cos…</a>       6  0.05  0.52     0.0   0.0%
 </pre>
 
-### Video models (142 scored models, prior 6.8%)
+### Video models (143 scored models, prior 6.6%)
 
 <pre>
 test (evaluator)                                          models     a     σ  weight  share
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">LMArena video</a>                                                 46  1.04  0.15    49.3    18%
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">Arena image-to-video</a>                                          44  0.92  0.17    29.1    12%
-<a href="https://huggingface.co/spaces/TIGER-Lab/GenAI-Arena/blob/4197b3a6b50aca8fae6c01d5968f08c3537024d1/arena_elo/results/20250322/video_generation_leaderboard.csv">GenAI-Arena text-to-video (anonymous Elo)</a>                     11  1.26  0.26    23.6   3.8%
-<a href="https://arxiv.org/html/2605.10434v1#S4.T4">WorldReasonBench human Elo (image+text-to-video world-s…</a>       9  1.70  0.30    31.6   2.9%
-<a href="https://arxiv.org/html/2502.20694v1#S3.T3">WorldModelBench (human total)</a>                                  9  0.66  0.31     4.7   2.9%
-<a href="https://arxiv.org/html/2511.17792v2#S3">Target-Bench v2 (VGGT planning score, I2V)</a>                     9  0.92  0.29     9.8   2.8%
-<a href="https://arxiv.org/html/2505.12098v1#A6.T8">AIGVE-60K human perception MOS (LOVE)</a>                         11  0.97  0.25    15.7   2.7%
-<a href="https://arxiv.org/html/2406.18522v2#S5.T4">ChronoMagic-Bench-150 GPT4o-MTScore (time-lapse metamor…</a>      11  0.73  0.32     5.3   2.3%
-<a href="https://arxiv.org/html/2609.28654v1#S5.T2">WROP object-permanence exam (human Elo)</a>                        8  1.08  0.46     5.4   2.2%
-<a href="https://arxiv.org/html/2501.03575v3#S5.T19">Cosmos 3D consistency: camera-pose estimation success r…</a>       4  1.23  0.34    13.1   2.1%
-<a href="https://arxiv.org/html/2512.01989v1#S4.T3">PAI-Bench-G physical-AI video generation (Overall)</a>            11  0.46  0.26     3.2   2.1%
-<a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md">VideoPhy (human, SA=1 &amp; PC=1)</a>                                  8  1.33  0.31    18.1   2.1%
-<a href="https://arxiv.org/html/2512.01989v1#A1.T8">PAI-Bench-G human preference arena (Overall ELO)</a>               7  0.94  0.29    10.2   2.0%
-<a href="https://huggingface.co/datasets/Rapidata/relative-camera-movement-human-preference-900k">Rapidata relative camera movement (I2V, alignment Elo)</a>        13  1.78  0.52    11.9   1.8%
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">Arena video edit</a>                                              12  0.83  0.25    10.8   1.8%
-<a href="https://huggingface.co/datasets/Rapidata/world-model-physics">Rapidata physics realism (I2V, with reference)</a>                20  1.52  0.42    12.9   1.6%
-<a href="https://arxiv.org/html/2505.12098v1#A6.T9">AIGVE-60K human text-video correspondence MOS (LOVE)</a>          11  0.75  0.25     9.2   1.6%
-<a href="https://arxiv.org/html/2512.09299v2#S3.T1">VABench T2AV micro Visual QA (visual-kandinsky6-report)</a>        3  0.75  0.37     4.0   1.5%
-<a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, text-to-video (Cosmos 3 re…</a>      10  0.81  0.28     8.6   1.3%
-<a href="https://arxiv.org/html/2504.13074v3#S6.T7">SkyReels-Bench I2V (human rating)</a>                              4  1.03  0.33     9.6   1.3%
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">LMArena video</a>                                                 47  1.05  0.15    51.5    18%
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">Arena image-to-video</a>                                          45  0.92  0.17    30.7    12%
+<a href="https://huggingface.co/spaces/TIGER-Lab/GenAI-Arena/blob/4197b3a6b50aca8fae6c01d5968f08c3537024d1/arena_elo/results/20250322/video_generation_leaderboard.csv">GenAI-Arena text-to-video (anonymous Elo)</a>                     11  1.27  0.26    23.5   3.8%
+<a href="https://arxiv.org/html/2502.20694v1#S3.T3">WorldModelBench (human total)</a>                                  9  0.67  0.31     4.9   2.9%
+<a href="https://arxiv.org/html/2605.10434v1#S4.T4">WorldReasonBench human Elo (image+text-to-video world-s…</a>       9  1.71  0.30    31.8   2.9%
+<a href="https://arxiv.org/html/2511.17792v2#S3">Target-Bench v2 (VGGT planning score, I2V)</a>                     9  0.92  0.29     9.9   2.7%
+<a href="https://arxiv.org/html/2505.12098v1#A6.T8">AIGVE-60K human perception MOS (LOVE)</a>                         11  0.99  0.24    16.4   2.7%
+<a href="https://arxiv.org/html/2406.18522v2#S5.T4">ChronoMagic-Bench-150 GPT4o-MTScore (time-lapse metamor…</a>      11  0.75  0.32     5.7   2.4%
+<a href="https://arxiv.org/html/2609.28654v1#S5.T2">WROP object-permanence exam (human Elo)</a>                        8  1.09  0.46     5.6   2.3%
+<a href="https://arxiv.org/html/2501.03575v3#S5.T19">Cosmos 3D consistency: camera-pose estimation success r…</a>       4  1.23  0.34    13.2   2.1%
+<a href="https://arxiv.org/html/2512.01989v1#S4.T3">PAI-Bench-G physical-AI video generation (Overall)</a>            11  0.47  0.26     3.3   2.1%
+<a href="https://arxiv.org/html/2512.01989v1#A1.T8">PAI-Bench-G human preference arena (Overall ELO)</a>               7  0.95  0.29    10.4   2.0%
+<a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md">VideoPhy (human, SA=1 &amp; PC=1)</a>                                  8  1.33  0.31    17.9   2.0%
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">Arena video edit</a>                                              13  0.82  0.25    10.9   1.8%
+<a href="https://huggingface.co/datasets/Rapidata/relative-camera-movement-human-preference-900k">Rapidata relative camera movement (I2V, alignment Elo)</a>        13  1.80  0.52    12.2   1.8%
+<a href="https://huggingface.co/datasets/Rapidata/world-model-physics">Rapidata physics realism (I2V, with reference)</a>                20  1.53  0.43    12.9   1.6%
+<a href="https://arxiv.org/html/2505.12098v1#A6.T9">AIGVE-60K human text-video correspondence MOS (LOVE)</a>          11  0.77  0.25     9.7   1.6%
+<a href="https://arxiv.org/html/2512.09299v2#S3.T1">VABench T2AV micro Visual QA (visual-kandinsky6-report)</a>        3  0.76  0.37     4.1   1.5%
+<a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, text-to-video (Cosmos 3 re…</a>      10  0.82  0.28     8.7   1.3%
 <a href="https://arxiv.org/html/2504.13074v3#S5.T5">SkyReels-Bench T2V (human rating)</a>                              5  0.96  0.32     9.0   1.3%
+<a href="https://arxiv.org/html/2504.13074v3#S6.T7">SkyReels-Bench I2V (human rating)</a>                              4  1.03  0.33     9.6   1.3%
 <a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 motion quality</a>                                8  0.98  0.27    13.4   1.2%
 <a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 visual quality</a>                                8  1.02  0.28    13.1   1.2%
-<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 temporal consistency</a>                          8  1.03  0.29    12.6   1.2%
-<a href="https://arxiv.org/html/2504.08685v2#S4.T3">MagicArena image-to-video Elo (Seaweed-7B report)</a>              6  0.87  0.35     6.3   1.1%
+<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 temporal consistency</a>                          8  1.03  0.29    12.6   1.1%
+<a href="https://arxiv.org/html/2504.08685v2#S4.T3">MagicArena image-to-video Elo (Seaweed-7B report)</a>              6  0.88  0.35     6.4   1.1%
+<a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench testmini (expert human rating)</a>                     15  0.47  0.24     3.8   1.1%
 <a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 text-video alignment</a>                          8  0.99  0.29    11.8   1.1%
-<a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench testmini (expert human rating)</a>                     15  0.46  0.24     3.7   1.1%
-<a href="https://arxiv.org/html/2608.05485v1#S3.T2">VideoArgus-Bench TI2V (rubric-grounded score)</a>                  7  0.60  0.30     3.9   1.0%
-<a href="https://arxiv.org/html/2608.05485v1#S3.T2">VideoArgus-Bench T2V (rubric-grounded score)</a>                   9  0.62  0.30     4.3   1.0%
-<a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, image-to-video (Cosmos 3 r…</a>       9  0.75  0.29     6.7   1.0%
+<a href="https://arxiv.org/html/2608.05485v1#S3.T2">VideoArgus-Bench TI2V (rubric-grounded score)</a>                  7  0.61  0.30     4.0   1.0%
+<a href="https://arxiv.org/html/2608.05485v1#S3.T2">VideoArgus-Bench T2V (rubric-grounded score)</a>                   9  0.63  0.30     4.4   1.0%
+<a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, image-to-video (Cosmos 3 r…</a>       9  0.75  0.29     6.8   1.0%
+<a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md">VideoPhy (auto-evaluator average)</a>                             10  0.76  0.29     6.9   1.0%
 <a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/VIDEOPHY2/README.md">VideoPhy-2 (human, joint SA &amp; PC)</a>                              6  1.14  0.31    13.5   1.0%
-<a href="https://arxiv.org/html/2609.39147v1#S3.T1">MindWorldBench intention accuracy (I2V mental-state rea…</a>      10  1.03  0.39     7.0   1.0%
-<a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md">VideoPhy (auto-evaluator average)</a>                             10  0.74  0.29     6.6   1.0%
+<a href="https://arxiv.org/html/2609.39147v1#S3.T1">MindWorldBench intention accuracy (I2V mental-state rea…</a>      10  1.04  0.39     7.1   1.0%
 <a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore (T2V)</a>                                              12  0.43  0.36     1.4   0.9%
-<a href="https://arxiv.org/html/2605.23699v1">CRONOS counterfactual rigid-body physics (I2V success r…</a>       4  1.30  0.37    12.4   0.9%
-<a href="https://huggingface.co/datasets/Rapidata/image-to-video-realism">Rapidata image-to-video realism (overall Elo)</a>                 13  1.22  0.55     4.9   0.7%
-<a href="https://arxiv.org/html/2311.01813v3#A6.F20">FETV manual video quality (mean of static and temporal …</a>       3  1.01  0.40     6.4   0.7%
+<a href="https://arxiv.org/html/2605.23699v1">CRONOS counterfactual rigid-body physics (I2V success r…</a>       4  1.30  0.37    12.4   0.8%
+<a href="https://huggingface.co/datasets/Rapidata/image-to-video-realism">Rapidata image-to-video realism (overall Elo)</a>                 13  1.23  0.55     5.0   0.7%
+<a href="https://arxiv.org/html/2311.01813v3#A6.F20">FETV manual video quality (mean of static and temporal …</a>       3  1.01  0.40     6.5   0.7%
 <a href="https://github.com/Vchitect/VBench">VBench (T2V total) (paper-2405.18750v2-t2vturbo)</a>               2  0.93  0.39     5.7   0.7%
-<a href="https://arxiv.org/html/2609.11242v1#S4.T2">VWG-Bench think-with-video reasoning (overall)</a>                 6  0.74  0.34     4.8   0.7%
-<a href="https://arxiv.org/html/2510.08398v4#S3.T1">VideoVerse overall (Gemini 2.5 Pro judge)</a>                      6  0.74  0.29     6.3   0.7%
+<a href="https://arxiv.org/html/2609.11242v1#S4.T2">VWG-Bench think-with-video reasoning (overall)</a>                 6  0.74  0.34     4.9   0.7%
+<a href="https://arxiv.org/html/2510.08398v4#S3.T1">VideoVerse overall (Gemini 2.5 Pro judge)</a>                      6  0.75  0.29     6.5   0.7%
 <a href="https://arxiv.org/html/2608.19583v3#S3.T2">VGI-Bench visual reasoning (I2V)</a>                               9  0.77  0.32     5.7   0.6%
-<a href="https://github.com/Vchitect/VBench">VBench T2V total (long-prompt version, SkyReels-V2 runs)</a>       4  0.83  0.35     5.6   0.5%
-<a href="https://huggingface.co/datasets/Rapidata/camera-movement">Rapidata camera movement (I2V)</a>                                 9  1.03  0.91     1.3   0.5%
-<a href="https://arxiv.org/html/2605.03475v2#S5.T1">WorldJen human preference (Bradley-Terry)</a>                      6  0.86  0.32     7.2   0.5%
+<a href="https://github.com/Vchitect/VBench">VBench T2V total (long-prompt version, SkyReels-V2 runs)</a>       4  0.83  0.35     5.7   0.5%
+<a href="https://huggingface.co/datasets/Rapidata/camera-movement">Rapidata camera movement (I2V)</a>                                 9  1.03  0.92     1.3   0.5%
+<a href="https://arxiv.org/html/2605.03475v2#S5.T1">WorldJen human preference (Bradley-Terry)</a>                      6  0.87  0.32     7.3   0.5%
 <a href="https://github.com/Vchitect/VBench">VBench (T2V total) (paper-2410.05677v3-t2vturbo2)</a>              2  0.93  0.39     5.6   0.4%
 <a href="https://arxiv.org/html/2511.17649v5#S4.T3">SWITCH interactive-interface I2V (VLM-judge overall)</a>           5  0.94  0.36     6.9   0.4%
 <a href="https://huggingface.co/datasets/datapointai/text-to-video-human-preferences-326k">Datapoint Video Bench (overall Elo)</a>                           10  0.43  0.29     2.2   0.4%
-<a href="https://arxiv.org/html/2605.10806v1#S4.T2">PhyGround physics human evaluation (Overall, TI2V)</a>             8  0.55  0.32     2.9   0.4%
-<a href="https://arxiv.org/html/2605.14843v1#S4.T1">MechVerse mechanical-motion I2V (WorldModelBench-judge …</a>       6  0.55  0.35     2.5   0.3%
+<a href="https://arxiv.org/html/2605.10806v1#S4.T2">PhyGround physics human evaluation (Overall, TI2V)</a>             8  0.56  0.32     3.0   0.4%
+<a href="https://arxiv.org/html/2605.14843v1#S4.T1">MechVerse mechanical-motion I2V (WorldModelBench-judge …</a>       6  0.55  0.35     2.6   0.3%
 <a href="https://github.com/Vchitect/VBench">VBench (T2V total)</a>                                             2  0.93  0.39     5.8   0.3%
 <a href="https://github.com/Vchitect/VBench">VBench (T2V total) (first-party-alibaba-wan-paper)</a>             2  0.93  0.40     5.5   0.3%
-<a href="https://arxiv.org/html/2512.09299v2#S3.T1">VABench T2AV micro Visual QA</a>                                   5  0.75  0.33     5.2   0.2%
+<a href="https://arxiv.org/html/2512.09299v2#S3.T1">VABench T2AV micro Visual QA</a>                                   5  0.76  0.33     5.2   0.2%
 <a href="https://arxiv.org/html/2505.00337v1#S4.T2">T2VPhysBench (human physical consistency)</a>                      4  0.89  0.36     6.2   0.2%
 <a href="https://huggingface.co/Wan-AI/Wan2.1-T2V-14B">Wan-Bench (Wan2.1 release) weighted score</a>                      3  0.96  0.36     7.1   0.1%
-<a href="https://arxiv.org/html/2606.18943v1#A5.T4">Physics-IQ Verified (I2V, best-practice prompts)</a>               6  0.53  0.35     2.2   0.1%
-<a href="https://arxiv.org/html/2605.27589v1">What-If World causal-intervention video generation (APE…</a>       6  0.62  0.37     2.7   0.1%
+<a href="https://arxiv.org/html/2606.18943v1#A5.T4">Physics-IQ Verified (I2V, best-practice prompts)</a>               6  0.53  0.35     2.3   0.1%
+<a href="https://arxiv.org/html/2605.27589v1">What-If World causal-intervention video generation (APE…</a>       6  0.62  0.37     2.8   0.1%
 <a href="https://arxiv.org/html/2501.03575v3#S5.T19">Cosmos 3D consistency: Sampson epipolar error on genera…</a>       4  0.41  0.51     0.6   0.1%
-<a href="https://arxiv.org/html/2511.16668v1#S3.T2">V-ReasonBench (average pass@5)</a>                                 5  0.80  0.61     1.7   0.0%
-<a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench zero-shot visual reasoning, video generator…</a>       3  0.51  0.49     1.1   0.0%
+<a href="https://arxiv.org/html/2511.16668v1#S3.T2">V-ReasonBench (average pass@5)</a>                                 5  0.81  0.61     1.7   0.0%
+<a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench zero-shot visual reasoning, video generator…</a>       3  0.52  0.49     1.1   0.0%
 </pre>
 
 ### Text-to-speech models (151 scored models, prior 13%)
@@ -3300,182 +3300,191 @@ test (evaluator)                                          models     a     σ  w
 <a href="https://huggingface.co/spaces/hf-audio/open_asr_leaderboard">TED-LIUM test WER (short-form) (card2-qwen-qwen3-asr-1-…</a>       4  0.20  0.38     0.3   0.0%
 </pre>
 
-### Decision models (539 scored models, prior 1.1%)
+### Decision models (543 scored models, prior 1.1%)
 
 <pre>
 test (evaluator)                                          models     a     σ  weight  share
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/leaderboard.parquet">Decision Index 0.4.1: private same skills (equated poin…</a>     412  0.17  0.05    10.1   5.5%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: MMLU-Pro (accuracy)</a>                    411  0.91  0.30     9.2   4.9%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: ANLI (macro-F1)</a>                        411  0.67  0.22     9.0   4.7%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: NLI4CT (macro-F1)</a>                      411  0.59  0.21     8.1   4.1%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: HellaSwag (accuracy)</a>                   411  1.25  0.42     8.7   4.0%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: New Yorker (accuracy)</a>                  411  0.70  0.27     6.8   3.5%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: MMLU (accuracy)</a>                        411  0.88  0.35     6.4   3.2%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: BBH (accuracy)</a>                         411  0.82  0.32     6.3   3.2%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: WinoGrande (accuracy)</a>                  411  0.79  0.34     5.4   2.6%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: BFCL (case exact accuracy)</a>             411  1.29  0.53     5.9   2.5%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: ARC-Challenge (accuracy)</a>               411  1.37  0.61     5.1   2.3%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: GSM8K (accuracy (4- and 10-choice…</a>     411  1.05  0.52     4.0   2.1%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: ARC-Easy (accuracy)</a>                    411  1.52  0.71     4.6   1.9%
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · action selection (all-request accura…</a>      57  0.70  0.17    16.1   1.9%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: GPQA Diamond (accuracy)</a>                411  0.46  0.25     3.4   1.9%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: Amazon ESCI (macro-F1)</a>                 411  0.46  0.25     3.4   1.8%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: BRIGHT (nDCG@10)</a>                       411  0.39  0.22     3.3   1.8%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/leaderboard.parquet">Decision Index 0.4.1: private new domains (equated poin…</a>     412  0.21  0.12     3.2   1.7%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: API-Bank (accuracy)</a>                    400  0.99  0.54     3.4   1.6%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/leaderboard.parquet">Decision Index 0.4.1: private same skills (equated poin…</a>     412  0.17  0.05    10.5   5.4%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: MMLU-Pro (accuracy)</a>                    411  0.92  0.30     9.4   4.9%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: ANLI (macro-F1)</a>                        411  0.68  0.22     9.4   4.7%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: NLI4CT (macro-F1)</a>                      411  0.60  0.21     8.4   4.1%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: HellaSwag (accuracy)</a>                   411  1.26  0.42     9.0   3.9%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: New Yorker (accuracy)</a>                  411  0.71  0.27     7.0   3.5%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: MMLU (accuracy)</a>                        411  0.89  0.35     6.6   3.2%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: BBH (accuracy)</a>                         411  0.83  0.32     6.5   3.1%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: WinoGrande (accuracy)</a>                  411  0.80  0.34     5.5   2.6%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: BFCL (case exact accuracy)</a>             411  1.31  0.53     6.0   2.5%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: ARC-Challenge (accuracy)</a>               411  1.39  0.61     5.2   2.2%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: GSM8K (accuracy (4- and 10-choice…</a>     411  1.06  0.52     4.1   2.1%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: ARC-Easy (accuracy)</a>                    411  1.54  0.71     4.7   1.9%
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · action selection (all-request accura…</a>      57  0.70  0.17    16.4   1.8%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: Amazon ESCI (macro-F1)</a>                 411  0.46  0.25     3.5   1.8%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: GPQA Diamond (accuracy)</a>                411  0.47  0.25     3.5   1.8%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: BRIGHT (nDCG@10)</a>                       411  0.40  0.22     3.4   1.8%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/leaderboard.parquet">Decision Index 0.4.1: private new domains (equated poin…</a>     412  0.21  0.12     3.3   1.7%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: API-Bank (accuracy)</a>                    400  1.00  0.54     3.5   1.6%
 <a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Probability measure coherence (pa…</a>      21  1.07  0.25    18.7   1.6%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: iSarcasmEval (Sarcasm F1 · track …</a>     411  0.68  0.41     2.8   1.5%
-<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · unchanged-answer accuracy</a>               21  1.09  0.25    18.4   1.5%
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · routing (all-request accuracy) (deci…</a>      57  0.95  0.28    11.4   1.3%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: SATA-Bench (case exact accuracy)</a>       411  0.72  0.51     2.0   1.2%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: iSarcasmEval (Sarcasm F1 · track …</a>     411  0.69  0.41     2.9   1.5%
+<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · unchanged-answer accuracy</a>               21  1.09  0.25    18.5   1.5%
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · routing (all-request accuracy) (deci…</a>      57  0.96  0.28    11.7   1.3%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: SATA-Bench (case exact accuracy)</a>       411  0.73  0.51     2.1   1.1%
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: Humicroedit (accuracy)</a>                 411  0.24  0.17     2.1   1.1%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · Mind2Web (chance-corrected …</a>     107  0.20  0.12     3.1   1.0%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: MuSR (accuracy)</a>                        411  0.41  0.29     1.9   1.0%
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · navigation (all-request accuracy) (d…</a>      57  1.04  0.36     8.5   1.0%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/leaderboard.parquet">Decision Index Vision 0.4: private same skills (points)</a>      107  0.16  0.09     2.8   0.9%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: CLadder (accuracy)</a>                     411  0.68  0.50     1.8   0.9%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: BPoMP (accuracy)</a>                       411  1.00  0.72     1.9   0.9%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · Mind2Web (chance-corrected …</a>     107  0.20  0.12     3.2   1.0%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: MuSR (accuracy)</a>                        411  0.41  0.29     2.0   1.0%
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · navigation (all-request accuracy) (d…</a>      57  1.05  0.36     8.7   1.0%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/leaderboard.parquet">Decision Index Vision 0.4: private same skills (points)</a>      107  0.16  0.09     2.9   0.9%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: CLadder (accuracy)</a>                     411  0.68  0.50     1.9   0.9%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: ACOS (per-review F1)</a>                   411  0.81  0.63     1.6   0.9%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: BPoMP (accuracy)</a>                       411  1.01  0.72     2.0   0.9%
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: cfcolor (accuracy)</a>                     411  0.25  0.19     1.7   0.9%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: ACOS (per-review F1)</a>                   411  0.80  0.63     1.6   0.9%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: ContractNLI (macro-F1)</a>                 411  0.64  0.48     1.8   0.9%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: ContractNLI (macro-F1)</a>                 411  0.65  0.48     1.8   0.9%
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · MMMU-Pro vision (chance-cor…</a>     107  0.18  0.11     2.7   0.9%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: ToolRet (nDCG@10)</a>                      411  0.39  0.31     1.6   0.8%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: When2Call (accuracy)</a>                   411  0.82  0.63     1.7   0.8%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: ToolRet (nDCG@10)</a>                      411  0.40  0.31     1.6   0.8%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: When2Call (accuracy)</a>                   411  0.83  0.63     1.7   0.8%
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · record classification (all-request a…</a>      57  0.56  0.21     7.3   0.8%
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · CharXiv (chance-corrected p…</a>     107  0.17  0.11     2.5   0.8%
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · record classification (all-request a…</a>      57  0.56  0.21     7.1   0.8%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: VAST (macro-F1)</a>                        411  0.57  0.46     1.6   0.8%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: Home appliance simulator (case ex…</a>     408  1.76  1.43     1.5   0.8%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · Winoground (chance-correcte…</a>     107  0.18  0.12     2.3   0.8%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · RealWorldQA (chance-correct…</a>     107  0.16  0.10     2.3   0.8%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: FinEntity (macro-F1)</a>                   411  0.84  0.67     1.6   0.7%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · Moderation (Hateful Memes) …</a>     107  0.18  0.12     2.1   0.7%
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · completion assessment (all-request a…</a>      57  1.18  0.48     6.0   0.7%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: RAGTruth (F1 on hallucinated clas…</a>     411  0.75  0.66     1.3   0.7%
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · verification (all-request accuracy) …</a>      57  0.41  0.17     5.6   0.6%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: VAST (macro-F1)</a>                        411  0.58  0.45     1.6   0.8%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: Home appliance simulator (case ex…</a>     408  1.78  1.43     1.5   0.8%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · Winoground (chance-correcte…</a>     107  0.18  0.12     2.4   0.8%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · RealWorldQA (chance-correct…</a>     107  0.16  0.10     2.3   0.7%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: FinEntity (macro-F1)</a>                   411  0.85  0.67     1.6   0.7%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · Moderation (Hateful Memes) …</a>     107  0.18  0.12     2.2   0.7%
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · completion assessment (all-request a…</a>      57  1.19  0.48     6.1   0.7%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: RAGTruth (F1 on hallucinated clas…</a>     411  0.76  0.66     1.3   0.7%
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · verification (all-request accuracy) …</a>      57  0.42  0.17     5.7   0.6%
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · BLINK (chance-corrected poi…</a>     107  0.19  0.14     1.9   0.6%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: CRUXEval (accuracy)</a>                    411  0.70  0.65     1.2   0.6%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: HoVer (accuracy)</a>                       411  0.51  0.47     1.2   0.6%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: POP909-CL (accuracy)</a>                   402  1.30  1.26     1.1   0.6%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: CRUXEval (accuracy)</a>                    411  0.71  0.65     1.2   0.6%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: HoVer (accuracy)</a>                       411  0.52  0.47     1.2   0.6%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: POP909-CL (accuracy)</a>                   402  1.32  1.26     1.1   0.6%
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · InfographicVQA (chance-corr…</a>     107  0.15  0.11     1.8   0.6%
-<a href="https://github.com/etsabary/system-1-decision-benchmark/blob/5d7770b94824d273694be55a7d11da2666a15c50/README.md">Etsabary · 1342 text decisions</a>                                25  1.19  0.24    23.9   0.6%
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · bounded extraction (all-request accu…</a>      57  1.52  0.68     5.0   0.6%
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · triage (all-request accuracy) (decis…</a>      57  0.96  0.44     4.8   0.5%
+<a href="https://github.com/etsabary/system-1-decision-benchmark/blob/5d7770b94824d273694be55a7d11da2666a15c50/README.md">Etsabary · 1342 text decisions</a>                                25  1.20  0.24    24.4   0.6%
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · bounded extraction (all-request accu…</a>      57  1.53  0.68     5.1   0.6%
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · triage (all-request accuracy) (decis…</a>      57  0.97  0.44     4.9   0.5%
 <a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Representation consistency (pass …</a>      21  0.73  0.29     6.5   0.5%
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · CV-Bench (chance-corrected …</a>     107  0.12  0.09     1.5   0.5%
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · document record classification (all-…</a>      57  0.53  0.26     4.2   0.5%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · R-Bench-M (chance-corrected…</a>     107  0.14  0.12     1.5   0.5%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: ChessBench (accuracy)</a>                  411  0.36  0.42     0.8   0.4%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: PhishNChips phishing decisions (a…</a>     410  0.62  0.69     0.8   0.4%
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · rubric scoring prioritization (all-r…</a>      57  0.51  0.27     3.5   0.4%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: CLINC150+OOS (macro-F1)</a>                403  0.97  1.03     0.9   0.4%
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · document record classification (all-…</a>      57  0.54  0.26     4.3   0.5%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · R-Bench-M (chance-corrected…</a>     107  0.15  0.12     1.5   0.5%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: ChessBench (accuracy)</a>                  411  0.37  0.42     0.8   0.4%
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · rubric scoring prioritization (all-r…</a>      57  0.51  0.27     3.6   0.4%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: PhishNChips phishing decisions (a…</a>     410  0.63  0.69     0.8   0.4%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: CLINC150+OOS (macro-F1)</a>                403  0.98  1.03     0.9   0.4%
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · content classification (all-request …</a>      57  0.89  0.49     3.3   0.4%
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: Habermas Machine (accuracy)</a>            411  0.28  0.34     0.7   0.4%
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · content classification (all-request …</a>      57  0.88  0.49     3.2   0.4%
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · KIE (CORD+FUNSD) (chance-co…</a>     107  0.11  0.11     1.0   0.3%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: BANKING77 (macro-F1)</a>                   403  0.60  0.77     0.6   0.3%
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · review scoring (all-request accuracy…</a>      57  0.52  0.34     2.4   0.3%
-<a href="https://github.com/etsabary/visual-decision-benchmark/blob/851577b3bef1994428dc1109ba67e5d821b1232a/README.md">Etsabary · 200 image decisions</a>                                15  1.05  0.25    16.9   0.2%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: BANKING77 (macro-F1)</a>                   403  0.61  0.77     0.6   0.3%
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · review scoring (all-request accuracy…</a>      57  0.53  0.34     2.5   0.3%
+<a href="https://github.com/etsabary/visual-decision-benchmark/blob/851577b3bef1994428dc1109ba67e5d821b1232a/README.md">Etsabary · 200 image decisions</a>                                15  1.06  0.26    17.1   0.2%
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · risk scoring (all-request accuracy) …</a>      57  0.45  0.34     1.8   0.2%
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · retrieval ranking (all-request accur…</a>      57  0.91  0.72     1.6   0.2%
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · target selection (all-request accura…</a>      57  0.79  0.65     1.5   0.2%
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: MIRACL pairwise (Arabic)</a>                    30  0.71  0.29     6.1   0.2%
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · PAWS paraphrase</a>                                      26  0.68  0.34     4.0   0.2%
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · PubMedQA</a>                                             26  0.60  0.32     3.6   0.2%
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: MASSIVE intent (Arabic)</a>                     30  0.79  0.33     5.9   0.2%
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · SummEval relevance</a>                                   26  0.69  0.42     2.8   0.1%
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: Typed decisions (English)</a>                   30  0.47  0.21     4.8   0.1%
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · BoolQ</a>                                                26  0.54  0.30     3.2   0.1%
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · Aegis 2 safety</a>                                       26  0.61  0.35     3.0   0.1%
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · reasoning (all-request accuracy) (de…</a>      57  0.52  0.52     1.0   0.1%
-<a href="https://huggingface.co/spaces/Valen-Team/JevalKit-Leaderboard/blob/efbc17250e9f0042bf09c80c561f782a8e8c8e09/data/leaderboard.json">JevalKit: Procedural Typed Decisions</a>                          13  0.94  0.30     9.9   0.1%
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · Typed decisions test</a>                                 23  0.58  0.25     5.3   0.1%
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: BoolQ (English)</a>                             30  0.57  0.29     3.9   0.1%
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: OSACT4 offensive (Arabic)</a>                   30  0.98  0.51     3.8   0.1%
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · MASSIVE German intent</a>                                24  0.98  0.51     3.8   0.1%
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · scienceqa text</a>                                      12  0.98  0.31    10.4   0.1%
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · retrieval verification (all-request …</a>      57  0.53  0.61     0.8   0.1%
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: MIRACL rerank (Arabic)</a>                      30  0.67  0.36     3.4   0.1%
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: action review</a>                                  7  1.60  0.41    15.1   0.2%
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · retrieval ranking (all-request accur…</a>      57  0.92  0.72     1.6   0.2%
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · target selection (all-request accura…</a>      57  0.80  0.65     1.5   0.2%
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: rollout gate</a>                                   7  0.93  0.34     7.3   0.2%
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: MIRACL pairwise (Arabic)</a>                    30  0.72  0.29     6.3   0.2%
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · PAWS paraphrase</a>                                      26  0.69  0.34     4.1   0.2%
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · PubMedQA</a>                                             26  0.61  0.32     3.7   0.2%
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: MASSIVE intent (Arabic)</a>                     30  0.80  0.33     6.0   0.2%
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: ticket triage</a>                                  7  1.11  0.39     8.0   0.1%
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · SummEval relevance</a>                                   26  0.70  0.42     2.8   0.1%
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: Typed decisions (English)</a>                   30  0.48  0.21     5.0   0.1%
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · BoolQ</a>                                                26  0.55  0.30     3.3   0.1%
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: returns policy</a>                                 7  1.40  0.46     9.1   0.1%
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · Aegis 2 safety</a>                                       26  0.62  0.35     3.1   0.1%
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · reasoning (all-request accuracy) (de…</a>      57  0.53  0.52     1.0   0.1%
+<a href="https://huggingface.co/spaces/Valen-Team/JevalKit-Leaderboard/blob/efbc17250e9f0042bf09c80c561f782a8e8c8e09/data/leaderboard.json">JevalKit: Procedural Typed Decisions</a>                          13  0.95  0.30    10.2   0.1%
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: BoolQ (English)</a>                             30  0.58  0.29     4.0   0.1%
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · Typed decisions test</a>                                 23  0.59  0.25     5.5   0.1%
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: email triage</a>                                   7  1.02  0.42     6.0   0.1%
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: OSACT4 offensive (Arabic)</a>                   30  1.00  0.51     3.9   0.1%
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · MASSIVE German intent</a>                                24  1.00  0.51     3.9   0.1%
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · scienceqa text</a>                                      12  0.99  0.31    10.4   0.1%
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: MIRACL rerank (Arabic)</a>                      30  0.68  0.36     3.5   0.1%
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · retrieval verification (all-request …</a>      57  0.54  0.61     0.8   0.1%
 <a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Logical coherence (pass rate)</a>           21  0.45  0.44     1.1   0.1%
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · document workflows (all-request accu…</a>      57  0.39  0.46     0.7   0.1%
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · medqa usmle</a>                                         12  0.87  0.29     9.1   0.1%
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: Image object count</a>                          12  1.36  0.50     7.3   0.1%
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · SummEval consistency</a>                                 26  1.13  0.87     1.7   0.1%
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · VitaminC verification</a>                                26  0.44  0.35     1.6   0.1%
-<a href="https://benchmarkheaven.com/api/decision-results/jevbench/v1.6.1/json">Benchmark Heaven jevbench v1.6.1: intelligence (points)</a>       14  0.45  0.23     3.9   0.1%
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: SST-2 (English)</a>                             30  0.62  0.40     2.5   0.1%
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · SQuAD 2 answerability</a>                                26  0.46  0.37     1.5   0.1%
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: SST-2 screenshot</a>                            12  0.96  0.40     5.7   0.1%
-<a href="https://github.com/oscarfreyer/decision-model-benchmark/blob/f7ef9e81cfdc89fb98e07cef8212d0778b015595/results/verified_exports/primary.csv">MedQA · Freyer et al. (first-valid accuracy)</a>                  12  0.87  0.33     7.0   0.1%
-<a href="https://huggingface.co/spaces/Valen-Team/JevalKit-Leaderboard/blob/efbc17250e9f0042bf09c80c561f782a8e8c8e09/data/leaderboard.json">JevalKit: JevAlt-Bench EN/TR/DE</a>                               13  0.59  0.25     5.8   0.1%
-<a href="https://arxiv.org/html/2610.36915v1">CONFLICTS · source conflict types</a>                             10  0.70  0.28     6.4   0.1%
-<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/09c3577ba8c502e3db4b263daec263b93779a977/README.md">DecideBench v1: ticket triage</a>                                 11  1.47  0.49     9.1   0.1%
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: MASSIVE scenario (Arabic)</a>                   30  0.63  0.43     2.1   0.1%
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: Visual yes/no questions</a>                     12  0.69  0.31     5.1   0.1%
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · mcpbench server routing</a>                             10  1.47  0.48     9.4   0.1%
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · medqa usmle</a>                                         12  0.87  0.29     9.2   0.1%
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: agent routing</a>                                  7  0.81  0.39     4.5   0.1%
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: Image object count</a>                          12  1.36  0.51     7.2   0.1%
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · SummEval consistency</a>                                 26  1.14  0.87     1.7   0.1%
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · VitaminC verification</a>                                26  0.45  0.35     1.6   0.1%
+<a href="https://benchmarkheaven.com/api/decision-results/jevbench/v1.6.1/json">Benchmark Heaven jevbench v1.6.1: intelligence (points)</a>       14  0.46  0.23     4.0   0.1%
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: SST-2 (English)</a>                             30  0.63  0.40     2.5   0.1%
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · SQuAD 2 answerability</a>                                26  0.47  0.37     1.6   0.1%
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: SST-2 screenshot</a>                            12  0.96  0.40     5.8   0.1%
+<a href="https://github.com/oscarfreyer/decision-model-benchmark/blob/f7ef9e81cfdc89fb98e07cef8212d0778b015595/results/verified_exports/primary.csv">MedQA · Freyer et al. (first-valid accuracy)</a>                  12  0.87  0.33     7.1   0.1%
+<a href="https://huggingface.co/spaces/Valen-Team/JevalKit-Leaderboard/blob/efbc17250e9f0042bf09c80c561f782a8e8c8e09/data/leaderboard.json">JevalKit: JevAlt-Bench EN/TR/DE</a>                               13  0.60  0.25     5.9   0.1%
+<a href="https://arxiv.org/html/2610.36915v1">CONFLICTS · source conflict types</a>                             10  0.71  0.28     6.5   0.1%
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: MASSIVE scenario (Arabic)</a>                   30  0.64  0.43     2.2   0.1%
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/09c3577ba8c502e3db4b263daec263b93779a977/README.md">DecideBench v1: ticket triage</a>                                 11  1.49  0.49     9.4   0.1%
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: Visual yes/no questions</a>                     12  0.70  0.31     5.2   0.1%
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · pubmedqa</a>                                            12  0.67  0.26     6.4   0.1%
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: SST-5 (English)</a>                             30  0.37  0.26     2.0   0.1%
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · mcpbench server routing</a>                             10  1.47  0.48     9.4   0.1%
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · medmcqa</a>                                             12  0.65  0.26     6.3   0.1%
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: SST-5 (English)</a>                             30  0.36  0.26     2.0   0.1%
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · guardrails moderation (all-request a…</a>      57  0.35  0.52     0.5   0.1%
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · safety gating (all-request accuracy)…</a>      57  0.75  1.11     0.5   0.1%
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · safety gating (all-request accuracy)…</a>      57  0.76  1.11     0.5   0.1%
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: content moderation</a>                             7  1.06  0.58     3.3   0.1%
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: Arabic sentiment screenshot</a>                 12  1.81  0.87     4.3   0.1%
-<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch semantic lint · private (Youden J)</a>                       8  0.26  0.29     0.8   0.1%
-<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/09c3577ba8c502e3db4b263daec263b93779a977/README.md">DecideBench v1: review sentiment</a>                              11  1.40  0.51     7.7   0.1%
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · mcpmark server routing</a>                              12  0.69  0.29     5.7   0.0%
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · MASSIVE English intent</a>                               24  0.84  0.58     2.1   0.0%
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: Oxford pets classification</a>                  12  0.68  0.33     4.4   0.0%
+<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch semantic lint · private (Youden J)</a>                       8  0.27  0.29     0.8   0.1%
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/09c3577ba8c502e3db4b263daec263b93779a977/README.md">DecideBench v1: review sentiment</a>                              11  1.42  0.51     7.9   0.0%
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · mcpmark server routing</a>                              12  0.70  0.29     5.8   0.0%
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · MASSIVE English intent</a>                               24  0.85  0.58     2.1   0.0%
 <a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Choice-set coherence (pass rate)</a>        21  0.62  0.81     0.6   0.0%
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: Oxford pets classification</a>                  12  0.69  0.33     4.4   0.0%
+<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch semantic lint · public (Youden J)</a>                        8  0.26  0.29     0.8   0.0%
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · rewardbench2</a>                                        12  0.79  0.34     5.5   0.0%
-<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch semantic lint · public (Youden J)</a>                        8  0.25  0.29     0.8   0.0%
-<a href="https://huggingface.co/spaces/Valen-Team/JevalKit-Leaderboard/blob/efbc17250e9f0042bf09c80c561f782a8e8c8e09/data/leaderboard.json">JevalKit: DecisionBench standard eval</a>                         13  0.62  0.30     4.3   0.0%
-<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/09c3577ba8c502e3db4b263daec263b93779a977/README.md">DecideBench v1: agent routing</a>                                 11  1.66  0.61     7.5   0.0%
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · aegis2 response</a>                                     12  0.60  0.28     4.7   0.0%
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · mmlu pro</a>                                            12  0.73  0.34     4.7   0.0%
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · MultiNLI</a>                                             26  0.38  0.38     1.0   0.0%
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · scifact rank noul</a>                                   12  0.63  0.30     4.5   0.0%
-<a href="https://huggingface.co/datasets/JevAgentHarness/AgentDecisionBench/blob/f188132349fe95d96990cfb7d5b34f473374efde/README.md">AgentDecisionBench: L1 BFCL v4 + When2Call (3,991 items)</a>       6  0.75  0.35     4.6   0.0%
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · mcpmark tool selection</a>                              12  2.70  1.27     4.5   0.0%
-<a href="https://arxiv.org/html/2610.29961v1">CaseHOLD · missing authority</a>                                   4  1.04  0.33    10.0   0.0%
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · semantic filtering (all-request accu…</a>      57  0.44  0.83     0.3   0.0%
+<a href="https://huggingface.co/spaces/Valen-Team/JevalKit-Leaderboard/blob/efbc17250e9f0042bf09c80c561f782a8e8c8e09/data/leaderboard.json">JevalKit: DecisionBench standard eval</a>                         13  0.63  0.30     4.5   0.0%
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/09c3577ba8c502e3db4b263daec263b93779a977/README.md">DecideBench v1: agent routing</a>                                 11  1.68  0.61     7.7   0.0%
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · aegis2 response</a>                                     12  0.60  0.28     4.8   0.0%
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · mmlu pro</a>                                            12  0.74  0.34     4.7   0.0%
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · MultiNLI</a>                                             26  0.39  0.38     1.0   0.0%
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: claim support</a>                                  7  1.17  0.71     2.7   0.0%
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · scifact rank noul</a>                                   12  0.64  0.30     4.6   0.0%
+<a href="https://huggingface.co/datasets/JevAgentHarness/AgentDecisionBench/blob/f188132349fe95d96990cfb7d5b34f473374efde/README.md">AgentDecisionBench: L1 BFCL v4 + When2Call (3,991 items)</a>       6  0.76  0.35     4.8   0.0%
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · mcpmark tool selection</a>                              12  2.71  1.27     4.6   0.0%
+<a href="https://arxiv.org/html/2610.29961v1">CaseHOLD · missing authority</a>                                   4  1.05  0.33    10.0   0.0%
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · semantic filtering (all-request accu…</a>      57  0.45  0.83     0.3   0.0%
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · nfcorpus rank noul</a>                                  12  0.48  0.25     3.7   0.0%
-<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/09c3577ba8c502e3db4b263daec263b93779a977/README.md">DecideBench v1: content moderation</a>                            11  1.44  0.66     4.7   0.0%
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · document classification (all-request…</a>      57  0.39  0.77     0.3   0.0%
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: XNLI Arabic (Arabic)</a>                        30  0.52  0.50     1.1   0.0%
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · sst5</a>                                                12  0.46  0.25     3.3   0.0%
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · atbench500</a>                                          12  1.00  0.55     3.3   0.0%
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/09c3577ba8c502e3db4b263daec263b93779a977/README.md">DecideBench v1: content moderation</a>                            11  1.45  0.66     4.8   0.0%
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · document classification (all-request…</a>      57  0.40  0.77     0.3   0.0%
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: XNLI Arabic (Arabic)</a>                        30  0.53  0.50     1.1   0.0%
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · sst5</a>                                                12  0.46  0.25     3.4   0.0%
 <a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · HelpSteer 2 scoring</a>                                  24  0.31  0.29     1.1   0.0%
-<a href="https://huggingface.co/datasets/JevAgentHarness/AgentDecisionBench/blob/f188132349fe95d96990cfb7d5b34f473374efde/README.md">AgentDecisionBench: L2 DecisionGym common states (200 t…</a>       6  1.20  0.64     3.5   0.0%
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · helpsteer2 helpfulness</a>                              11  0.49  0.26     3.5   0.0%
+<a href="https://huggingface.co/datasets/JevAgentHarness/AgentDecisionBench/blob/f188132349fe95d96990cfb7d5b34f473374efde/README.md">AgentDecisionBench: L2 DecisionGym common states (200 t…</a>       6  1.21  0.64     3.6   0.0%
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · atbench500</a>                                          12  1.00  0.55     3.3   0.0%
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · helpsteer2 helpfulness</a>                              11  0.49  0.26     3.6   0.0%
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: XNLI French (French)</a>                        30  0.47  0.47     1.0   0.0%
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · mcpbench tool selection</a>                             10  2.67  1.20     5.0   0.0%
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · mcpbench tool selection</a>                             10  2.67  1.20     4.9   0.0%
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · content moderation (all-request accu…</a>      57  0.68  1.45     0.2   0.0%
 <a href="https://huggingface.co/spaces/Valen-Team/JevalKit-Leaderboard/blob/efbc17250e9f0042bf09c80c561f782a8e8c8e09/data/leaderboard.json">JevalKit: JevBench public 231</a>                                 13  0.54  0.35     2.4   0.0%
 <a href="https://huggingface.co/datasets/FloorIsAwake/privacy-decision-benchmark-local/blob/fe8ae0ba7aff272d8235cf69d48fb35fdd610f1c/panel_scores.jsonl">Privacy policy · diagnostic43</a>                                  4  1.12  0.38     8.5   0.0%
-<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/09c3577ba8c502e3db4b263daec263b93779a977/README.md">DecideBench v1: action review</a>                                 11  1.23  0.65     3.6   0.0%
-<a href="https://huggingface.co/spaces/Valen-Team/JevalKit-Leaderboard/blob/efbc17250e9f0042bf09c80c561f782a8e8c8e09/data/leaderboard.json">JevalKit: Decision Index public 0.3 (official weighted …</a>      13  0.32  0.23     2.0   0.0%
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: Tweet sentiment (Arabic)</a>                    30  0.45  0.50     0.8   0.0%
-<a href="https://arxiv.org/html/2610.37229v1">Hallucination judging · Instruction inconsistency</a>              5  0.98  0.32     9.5   0.0%
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/09c3577ba8c502e3db4b263daec263b93779a977/README.md">DecideBench v1: action review</a>                                 11  1.25  0.65     3.7   0.0%
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: Tweet sentiment (Arabic)</a>                    30  0.46  0.50     0.8   0.0%
+<a href="https://huggingface.co/spaces/Valen-Team/JevalKit-Leaderboard/blob/efbc17250e9f0042bf09c80c561f782a8e8c8e09/data/leaderboard.json">JevalKit: Decision Index public 0.3 (official weighted …</a>      13  0.33  0.23     2.0   0.0%
+<a href="https://arxiv.org/html/2610.37229v1">Hallucination judging · Instruction inconsistency</a>              5  0.98  0.32     9.6   0.0%
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/09c3577ba8c502e3db4b263daec263b93779a977/README.md">DecideBench v1: returns policy</a>                                11  1.12  0.61     3.4   0.0%
 <a href="https://arxiv.org/html/2610.37229v1">Hallucination judging · Context inconsistency</a>                  5  1.10  0.36     9.5   0.0%
-<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/09c3577ba8c502e3db4b263daec263b93779a977/README.md">DecideBench v1: returns policy</a>                                11  1.11  0.61     3.3   0.0%
-<a href="https://huggingface.co/spaces/Valen-Team/JevalKit-Leaderboard/blob/efbc17250e9f0042bf09c80c561f782a8e8c8e09/data/leaderboard.json">JevalKit: VisualDecisionBench images</a>                          11  0.43  0.29     2.3   0.0%
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · prompt injections</a>                                   12  0.70  0.45     2.4   0.0%
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · context management (all-request accu…</a>      57  0.42  1.02     0.2   0.0%
-<a href="https://arxiv.org/html/2610.26325v1">Prevalence study · CLINC150</a>                                    3  0.95  0.36     7.1   0.0%
-<a href="https://benchmarkheaven.com/api/decision-results/jevbench/v1.6.1/json">Benchmark Heaven jevbench v1.6.1: calibration (points)</a>        14  0.26  0.25     1.1   0.0%
-<a href="https://arxiv.org/html/2610.37229v1">Hallucination judging · Logical inconsistency</a>                  5  0.94  0.34     7.5   0.0%
-<a href="https://arxiv.org/html/2610.26325v1">Prevalence study · TREC-6</a>                                      3  0.93  0.36     6.8   0.0%
-<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/09c3577ba8c502e3db4b263daec263b93779a977/README.md">DecideBench v1: support intent</a>                                11  1.48  0.86     3.0   0.0%
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · entity alignment (all-request accura…</a>      57  0.55  1.45     0.1   0.0%
+<a href="https://huggingface.co/spaces/Valen-Team/JevalKit-Leaderboard/blob/efbc17250e9f0042bf09c80c561f782a8e8c8e09/data/leaderboard.json">JevalKit: VisualDecisionBench images</a>                          11  0.44  0.29     2.3   0.0%
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · prompt injections</a>                                   12  0.71  0.45     2.5   0.0%
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · context management (all-request accu…</a>      57  0.43  1.02     0.2   0.0%
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: support intent</a>                                 7  0.89  0.84     1.1   0.0%
+<a href="https://arxiv.org/html/2610.26325v1">Prevalence study · CLINC150</a>                                    3  0.95  0.36     7.2   0.0%
+<a href="https://benchmarkheaven.com/api/decision-results/jevbench/v1.6.1/json">Benchmark Heaven jevbench v1.6.1: calibration (points)</a>        14  0.27  0.25     1.1   0.0%
+<a href="https://arxiv.org/html/2610.37229v1">Hallucination judging · Logical inconsistency</a>                  5  0.94  0.34     7.6   0.0%
+<a href="https://arxiv.org/html/2610.26325v1">Prevalence study · TREC-6</a>                                      3  0.94  0.36     6.8   0.0%
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/09c3577ba8c502e3db4b263daec263b93779a977/README.md">DecideBench v1: support intent</a>                                11  1.50  0.86     3.1   0.0%
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · entity alignment (all-request accura…</a>      57  0.56  1.45     0.1   0.0%
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: AG News (English)</a>                           30  0.20  0.26     0.6   0.0%
-<a href="https://github.com/ickma2311/jev-baselines-eval/blob/3b828cb68992c00835b3f126a3d13534da875277/injection/results/b1_verdict.json">Chao Ma · clean support routing</a>                                3  1.10  0.39     7.9   0.0%
+<a href="https://github.com/ickma2311/jev-baselines-eval/blob/3b828cb68992c00835b3f126a3d13534da875277/injection/results/b1_verdict.json">Chao Ma · clean support routing</a>                                3  1.11  0.39     8.0   0.0%
 <a href="https://benchmarkheaven.com/api/decision-results/imagejevbench/v0.3.0/json">Benchmark Heaven imagejevbench v0.3.0: intelligence (po…</a>      13  0.29  0.24     1.5   0.0%
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: HLE (accuracy)</a>                         411  0.10  0.61     0.0   0.0%
 <a href="https://arxiv.org/html/2610.37229v1">Hallucination judging · Factual contradiction</a>                  5  0.87  0.35     6.1   0.0%
 <a href="https://arxiv.org/html/2610.26325v1">Prevalence study · FPB</a>                                         3  0.90  0.38     5.5   0.0%
-<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/09c3577ba8c502e3db4b263daec263b93779a977/README.md">DecideBench v1: claim support</a>                                 11  1.26  0.87     2.1   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · mind2web element (accuracy)</a>               4  1.18  0.34    11.8   0.0%
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · function agent skill routing (all-re…</a>      57  0.44  1.36     0.1   0.0%
-<a href="https://arxiv.org/html/2610.26325v1">Prevalence study · HWU64</a>                                       3  0.81  0.38     4.5   0.0%
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/09c3577ba8c502e3db4b263daec263b93779a977/README.md">DecideBench v1: claim support</a>                                 11  1.28  0.87     2.1   0.0%
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md">Decision Index 0.4.1: HLE (accuracy)</a>                         411  0.10  0.61     0.0   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · mind2web element (accuracy)</a>               4  1.19  0.35    11.8   0.0%
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · function agent skill routing (all-re…</a>      57  0.45  1.36     0.1   0.0%
+<a href="https://arxiv.org/html/2610.26325v1">Prevalence study · HWU64</a>                                       3  0.82  0.38     4.6   0.0%
 <a href="https://arxiv.org/html/2610.26325v1">Prevalence study · HateXplain</a>                                  3  0.82  0.38     4.7   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · processbench (accuracy)</a>                   4  1.06  0.34     9.7   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · processbench (accuracy)</a>                   4  1.07  0.34     9.7   0.0%
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · judgebench (accuracy)</a>                     4  1.05  0.34     9.7   0.0%
 <a href="https://arxiv.org/html/2610.37229v1">Hallucination judging · Factual fabrication</a>                    5  0.84  0.39     4.6   0.0%
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · paws (accuracy)</a>                           4  1.11  0.35     9.9   0.0%
@@ -3483,64 +3492,64 @@ test (evaluator)                                          models     a     σ  w
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · llmbar (accuracy)</a>                         4  1.06  0.35     9.1   0.0%
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · rewardbench2 (accuracy)</a>                   4  0.97  0.34     8.3   0.0%
 <a href="https://decisionmodelhub.com/benchmarks/support-routing">Support routing · DecisionModelHub</a>                             4  1.02  0.37     7.7   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · nevir (pair_accuracy)</a>                     4  0.97  0.35     7.9   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · nevir (pair_accuracy)</a>                     4  0.98  0.35     8.0   0.0%
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · squad2 answerable (accuracy)</a>              4  0.99  0.35     8.2   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · folio validation (accuracy)</a>               4  1.01  0.36     7.9   0.0%
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: XNLI English (English)</a>                      30  0.34  0.60     0.3   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · folio validation (accuracy)</a>               4  1.01  0.36     8.0   0.0%
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · primevul pair (pair_accuracy)</a>             4  1.22  0.45     7.2   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · triage order (pair accuracy)</a>              3  1.25  0.38    10.5   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · browsesafe (accuracy)</a>                     4  0.96  0.34     7.8   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · rewardbench (accuracy)</a>                    4  1.13  0.40     8.0   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · filter match (pair accuracy)</a>              3  1.46  0.46    10.2   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · sched conflict (pair accuracy)</a>            3  1.52  0.48     9.9   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · browsesafe (accuracy)</a>                     4  0.97  0.34     7.8   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · triage order (pair accuracy)</a>              3  1.25  0.39    10.4   0.0%
 <a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch bug detection · private (Youden J)</a>                       8  0.10  0.27     0.1   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · state goal (pair accuracy)</a>                3  1.68  0.56     9.1   0.0%
-<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch bug detection · public (Youden J)</a>                        8  0.09  0.27     0.1   0.0%
-<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch security detection · private (Youden J)</a>                  8  0.09  0.27     0.1   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · rewardbench (accuracy)</a>                    4  1.13  0.40     8.0   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · filter match (pair accuracy)</a>              3  1.46  0.46    10.1   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · sched conflict (pair accuracy)</a>            3  1.52  0.48     9.8   0.0%
+<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch bug detection · public (Youden J)</a>                        8  0.10  0.27     0.1   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · state goal (pair accuracy)</a>                3  1.68  0.56     9.0   0.0%
+<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch security detection · private (Youden J)</a>                  8  0.10  0.27     0.1   0.0%
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · perm inherit (pair accuracy)</a>              3  1.53  0.52     8.6   0.0%
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · record rule (pair accuracy)</a>               3  1.60  0.55     8.6   0.0%
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · ledger reconcile (pair accuracy)</a>          3  1.13  0.39     8.4   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · cuad clause (accuracy)</a>                    4  0.86  0.35     6.1   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · answerable facts (pair accuracy)</a>          3  1.68  0.59     8.2   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · cuad clause (accuracy)</a>                    4  0.86  0.35     6.2   0.0%
 <a href="https://benchmarkheaven.com/api/decision-results/imagejevbench/v0.3.0/json">Benchmark Heaven imagejevbench v0.3.0: calibration (poi…</a>      13  0.20  0.24     0.7   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · answerable facts (pair accuracy)</a>          3  1.68  0.59     8.2   0.0%
+<a href="https://huggingface.co/datasets/citead/geo-citation-benchmark/blob/cd2abf6868e15902735c35435410354f20df070d/README.md">GEO Citation · listwise Spearman (October 2026)</a>                5  0.46  0.35     1.7   0.0%
 <a href="https://decisionmodelhub.com/benchmarks/support-urgency">Support urgency · DecisionModelHub</a>                             4  1.33  0.58     5.3   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · toolcall valid (pair accuracy)</a>            3  1.43  0.51     7.8   0.0%
-<a href="https://huggingface.co/datasets/citead/geo-citation-benchmark/blob/cd2abf6868e15902735c35435410354f20df070d/README.md">GEO Citation · listwise Spearman (October 2026)</a>                5  0.45  0.35     1.7   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · toolcall valid (pair accuracy)</a>            3  1.43  0.51     7.7   0.0%
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · log count check (pair accuracy)</a>           3  2.02  0.75     7.3   0.0%
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · clause change (pair accuracy)</a>             3  2.01  0.76     7.0   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · legalbench mix (accuracy)</a>                 4  0.79  0.35     4.9   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · policy case (pair accuracy)</a>               3  1.85  0.72     6.6   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · cap boundary record (MSE skill)</a>           4  0.76  0.36     4.5   0.0%
-<a href="https://huggingface.co/datasets/FloorIsAwake/privacy-decision-benchmark-local/blob/fe8ae0ba7aff272d8235cf69d48fb35fdd610f1c/panel_scores.jsonl">Privacy policy · challenge56</a>                                   4  1.71  1.29     1.8   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · legalbench mix (accuracy)</a>                 4  0.79  0.35     5.0   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · policy case (pair accuracy)</a>               3  1.85  0.72     6.5   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · cap boundary record (MSE skill)</a>           4  0.76  0.36     4.6   0.0%
+<a href="https://huggingface.co/datasets/FloorIsAwake/privacy-decision-benchmark-local/blob/fe8ae0ba7aff272d8235cf69d48fb35fdd610f1c/panel_scores.jsonl">Privacy policy · challenge56</a>                                   4  1.72  1.29     1.8   0.0%
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · cap boundary card (MSE skill)</a>             4  0.75  0.36     4.4   0.0%
 <a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/README.md">Ollaya · Civil Comments</a>                                       24  0.27  0.60     0.2   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · dep resolve (pair accuracy)</a>               3  2.13  0.86     6.1   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · faithbench (accuracy)</a>                     4  0.76  0.37     4.2   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · dep resolve (pair accuracy)</a>               3  2.13  0.87     6.1   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · faithbench (accuracy)</a>                     4  0.77  0.37     4.3   0.0%
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · freshqa premise (auroc)</a>                   4  0.73  0.36     4.1   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · known unknown (accuracy)</a>                  4  0.80  0.39     4.2   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · agentreward success (accuracy)</a>            4  0.75  0.37     4.1   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · known unknown (accuracy)</a>                  4  0.80  0.39     4.3   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · agentreward success (accuracy)</a>            4  0.76  0.37     4.2   0.0%
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · contextual judge (accuracy)</a>               4  0.73  0.37     3.9   0.0%
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · bipia injection (accuracy)</a>                4  1.27  0.63     4.1   0.0%
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · aegis2 prompt (accuracy)</a>                  4  0.72  0.37     3.8   0.0%
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · entity match amazon google (auroc)</a>        4  0.70  0.37     3.6   0.0%
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · jbb judge (auroc)</a>                         4  0.70  0.37     3.6   0.0%
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · entity match abt buy (auroc)</a>              4  0.70  0.37     3.6   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · xstest (auroc)</a>                            4  0.70  0.37     3.5   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · xstest (auroc)</a>                            4  0.70  0.37     3.6   0.0%
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · cosapien policy (accuracy)</a>                4  0.76  0.43     3.2   0.0%
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · label errors (accuracy)</a>                   4  0.66  0.38     3.0   0.0%
 <a href="https://huggingface.co/spaces/Valen-Team/JevalKit-Leaderboard/blob/efbc17250e9f0042bf09c80c561f782a8e8c8e09/data/leaderboard.json">JevalKit: Chinese decision validation v0.2</a>                    13  0.17  0.31     0.3   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · jailbreak wild (accuracy)</a>                 4  0.63  0.40     2.5   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · bfcl relevance (accuracy)</a>                 4  0.64  0.41     2.4   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · jailbreak wild (accuracy)</a>                 4  0.64  0.40     2.6   0.0%
 <a href="https://huggingface.co/spaces/Valen-Team/JevalKit-Leaderboard/blob/efbc17250e9f0042bf09c80c561f782a8e8c8e09/data/leaderboard.json">JevalKit: Typed Decisions held-out modal labels</a>               13  0.18  0.37     0.2   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · bfcl relevance (accuracy)</a>                 4  0.64  0.41     2.4   0.0%
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · rerank nfcorpus (ndcg@10)</a>                 3  0.70  0.40     3.1   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · rerank scifact (ndcg@10)</a>                  3  0.69  0.40     3.0   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · ambigqa (accuracy)</a>                        4  0.59  0.43     1.9   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · rerank scifact (ndcg@10)</a>                  3  0.70  0.40     3.0   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · ambigqa (accuracy)</a>                        4  0.60  0.43     1.9   0.0%
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/README.md">DecisionBench v1 · routing triage (all-request accuracy…</a>      57  0.16  1.31     0.0   0.0%
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · selfaware (accuracy)</a>                      4  0.49  0.44     1.2   0.0%
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · selfaware (accuracy)</a>                      4  0.50  0.44     1.3   0.0%
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/README.md">LeanMCP · jailbreak classification</a>                            12  0.17  0.56     0.1   0.0%
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: Banking77 (English)</a>                         27  0.09  0.53     0.0   0.0%
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md">System One Bench: DAIR Emotion (English)</a>                      30  0.05  0.41     0.0   0.0%
-<a href="https://github.com/ickma2311/jev-baselines-eval/blob/3b828cb68992c00835b3f126a3d13534da875277/injection/results/b1_verdict.json">Chao Ma · confidence under authority injection</a>                 3  0.15  0.40     0.1   0.0%
+<a href="https://github.com/ickma2311/jev-baselines-eval/blob/3b828cb68992c00835b3f126a3d13534da875277/injection/results/b1_verdict.json">Chao Ma · confidence under authority injection</a>                 3  0.15  0.41     0.1   0.0%
 <a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Batch independence (pass rate)</a>          21  0.05  3.00     0.0   0.0%
 </pre>
 
@@ -3552,7 +3561,7 @@ Benchmark results and API prices use the licensed datasets listed below, plus sc
 
 Our contributions to the numerical data compilation, adaptations and derived scores are [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Source-specific licences and notices remain in force. Changes include model-name mapping, unit conversion, selection of settings and the calculation of relative scores. The [source register](../data/sources.json) includes attribution and licence notices. Share-alike extracts in [data/extracts](../data/extracts) retain those terms.
 
-- **LMArena leaderboard dataset** · dataset · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [terms](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) · checked 2026-12-16  
+- **LMArena leaderboard dataset** · dataset · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [terms](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) · checked 2026-12-17  
   <sub>Arena Leaderboard Dataset by LMArena (lmarena-ai), CC BY 4.0. Selected snapshots; ratings rounded to one decimal and transformed into relative scores. No endorsement. Refreshed exact model/task rows from revision 46919c467f7f93d9609b668a283bcd20d87c28bc, observed 2026-10-06. Earlier rows are retained only when their exact entry is absent from the new snapshot. Agent aggregate IPS values from the October 2 snapshot retained in their original signed units; one highest available effort per model, with no component-signal duplication. Latent fit uses a fixed 0.1 IPS unit conversion.</sub>
 - **Epoch AI — internal evaluations** · dataset · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [terms](https://epoch.ai/benchmarks/use-this-data) · checked 2026-10-07  
   <sub>Epoch AI, Capabilities & Benchmarking (2026), accessed 25 September 2026. Only internal run CSVs; selected settings, rounded results and derived relative scores. External runs excluded.</sub>
@@ -3930,8 +3939,8 @@ Source: https://aclanthology.org/2026.eacl-short.17.pdf
 Licence: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
 Changes: Selected numerical cells transcribed into JSON; percentages divided by100; benchmark names and settings clarified. No model weights, test questions, full chart artwork or model-generated answers redistributed.
 No endorsement.</sub>
-- **Meta official pricing and model documentation** · first-party · Factual list price (not licensed content) · [terms](https://dev.meta.ai/docs/pricing-rate-limits) · checked 2026-10-16  
-  <sub>Meta official pricing/docs, observed 2026-09-25; Muse Spark Open blog post (parameter count and context window), observed 2026-10-16</sub>
+- **Meta official pricing and model documentation** · first-party · Factual list price (not licensed content) · [terms](https://dev.meta.ai/docs/pricing-rate-limits) · checked 2026-12-17  
+  <sub>Meta official pricing/docs, observed 2026-09-25; Muse Spark Open blog post (parameter count and context window), observed 2026-10-16; Muse Image 2 / Muse Video 2 announcement and models page, observed 2026-12-17</sub>
 - **Meta vendor-reported benchmark scores for its own Muse models (Muse Wonder model card, Muse Spark 1.3 evaluation methodology, Muse Spark Open model card, Muse Ember 1.1 announcement and evaluation methodology)** · first-party · Factual vendor-reported score (not licensed content) · [terms](https://research.meta.ai/blog/muse-wonder) · checked 2026-12-09  
   <sub>Meta, vendor-reported results for Meta’s own Muse models from the Muse Wonder model card (2026-10-12) and the Muse Spark 1.3 evaluation methodology (2026-09-02); individual figures hand-recorded 2026-10-14; percentages converted to fractions. Muse Spark Open model card (meta-models/Muse-Spark-Open-816B-A42B@0fb0247, 2026-10-15) with its evaluation methodology PDF, figures hand-recorded 2026-10-16. Only rows Meta ran itself; scores the documents credit to Artificial Analysis, Vals AI, Surge, Datacurve or Abundant AI, and other labs’ columns, are not used. Lab-reported, not independent measurements. No endorsement. Muse Ember 1.1 announcement (research.meta.ai/blog/muse-ember-1-1, 2026-12-08) evaluation table with its evaluation methodology PDF: only the OSWorld 2.1 row Meta ran itself ("Internal results from Meta’s evaluation suite") for Muse Ember 1.1 and 1.0, figures hand-recorded 2026-12-09; the -AA rows, Artificial Analysis Index, Vals Index, Agent Arena Index and Arena-3D are third-party and not used.</sub>
 - **xAI official pricing and model documentation** · first-party · Factual list price (not licensed content) · [terms](https://docs.x.ai/developers/models.md) · checked 2026-09-25  
@@ -3972,7 +3981,7 @@ No endorsement.</sub>
   <sub>Speechify official pricing/docs, observed 2026-09-25</sub>
 - **BreezeBlue official pricing and model documentation** · first-party · Factual list price (not licensed content) · [terms](https://breezeblue.ai/pricing) · checked 2026-09-25  
   <sub>BreezeBlue official pricing/docs, observed 2026-09-25</sub>
-- **AssemblyAI official pricing and model documentation** · first-party · Factual list price (not licensed content) · [terms](https://assemblyai.com/pricing) · checked 2026-09-25  
+- **AssemblyAI official pricing and model documentation** · first-party · Factual list price (not licensed content) · [terms](https://assemblyai.com/pricing) · checked 2026-12-17  
   <sub>AssemblyAI official pricing/docs, observed 2026-09-25</sub>
 - **Gladia official pricing and model documentation** · first-party · Factual list price (not licensed content) · [terms](https://gladia.io/pricing) · checked 2026-09-25  
   <sub>Gladia official pricing/docs, observed 2026-09-25</sub>
@@ -3982,15 +3991,15 @@ No endorsement.</sub>
   <sub>Speechmatics official pricing/docs, observed 2026-09-25</sub>
 - **Deepgram official pricing and model documentation** · first-party · Factual list price (not licensed content) · [terms](https://deepgram.com/pricing) · checked 2026-09-25  
   <sub>Deepgram official pricing/docs, observed 2026-09-25</sub>
-- **Mistral AI official pricing and model documentation** · first-party · Factual list price (not licensed content) · [terms](https://mistral.ai/pricing/api) · checked 2026-10-21  
+- **Mistral AI official pricing and model documentation** · first-party · Factual list price (not licensed content) · [terms](https://mistral.ai/pricing/api) · checked 2026-12-17  
   <sub>Mistral AI official pricing/docs, observed 2026-09-25</sub>
 - **fal.ai official pricing and model documentation** · first-party · Factual list price (not licensed content) · [terms](https://fal.ai/models/bytedance/seedance-2.0/text-to-video) · checked 2026-09-25  
   <sub>fal.ai official pricing/docs, observed 2026-09-25</sub>
-- **Kling AI official pricing and model documentation** · first-party · Factual list price (not licensed content) · [terms](https://kling.ai/dev/pricing) · checked 2026-12-08  
+- **Kling AI official pricing and model documentation** · first-party · Factual list price (not licensed content) · [terms](https://kling.ai/dev/pricing) · checked 2026-12-17  
   <sub>Kling AI official pricing/docs, observed 2026-09-25</sub>
 - **Vidu (ShengShu) official pricing and model documentation** · first-party · Factual list price (not licensed content) · [terms](https://platform.vidu.com/docs/pricing) · checked 2026-09-25  
   <sub>Vidu (ShengShu) official pricing/docs, observed 2026-09-25</sub>
-- **PixVerse official pricing and model documentation** · first-party · Factual list price (not licensed content) · [terms](https://docs.platform.pixverse.ai/model-pricing-796039m0) · checked 2026-09-25  
+- **PixVerse official pricing and model documentation** · first-party · Factual list price (not licensed content) · [terms](https://docs.platform.pixverse.ai/model-pricing-796039m0) · checked 2026-12-17  
   <sub>PixVerse official pricing/docs, observed 2026-09-25</sub>
 - **Lightricks LTX official pricing and model documentation** · first-party · Factual list price (not licensed content) · [terms](https://docs.ltx.io/pricing.md) · checked 2026-09-25  
   <sub>Lightricks LTX official pricing/docs, observed 2026-09-25</sub>
@@ -4002,7 +4011,7 @@ No endorsement.</sub>
   <sub>Recraft official pricing/docs, observed 2026-09-25</sub>
 - **Z.ai official pricing and model documentation** · first-party · Factual list price (not licensed content) · [terms](https://docs.z.ai/guides/overview/pricing) · checked 2026-12-08  
   <sub>Z.ai official pricing/docs, observed 2026-09-25</sub>
-- **BytePlus ModelArk official pricing and model documentation** · first-party · Factual list price (not licensed content) · [terms](https://docs.byteplus.com/en/docs/ModelArk/1544106) · checked 2026-12-08  
+- **BytePlus ModelArk official pricing and model documentation** · first-party · Factual list price (not licensed content) · [terms](https://docs.byteplus.com/en/docs/ModelArk/1544106) · checked 2026-12-17  
   <sub>BytePlus ModelArk official pricing/docs, observed 2026-09-25</sub>
 - **LG AI Research official pricing and model documentation** · first-party · Factual list price (not licensed content) · [terms](https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B/blob/a1d54d1c148c30881ed27e035b650da489b51b92/README.md) · checked 2026-10-09  
   <sub>LG AI Research official pricing/docs, observed 2026-09-25</sub>
@@ -6037,7 +6046,7 @@ Changes: selected numerical cells transcribed into JSON; percentages divided by 
   <sub>Hanno Labs and result submitters, DecisionBench v1 results registry, CC0 1.0. whatmodel converts supported-family accuracy to all-request accuracy; missing/error requests count incorrect. Recipe and checkpoint identities preserved.</sub>
 - **JevBench 0.1.0 mini evaluation reports** · dataset · [Apache-2.0](../licenses/jevbench-Apache-2.0.txt) · [terms](https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/README.md) · checked 2026-10-31  
   <sub>Chen Feng, ML Lab, Queen’s University Belfast (2026), JevBench. Apache-2.0. Selected mini-suite dimensions and accuracy, with tested readout identities preserved. No endorsement.</sub>
-- **TypeSafe official model pricing and context** · first-party · Factual vendor-reported price/context (not licensed content) · [terms](https://docs.typesafe.ai/models) · checked 2026-10-31  
+- **TypeSafe official model pricing and context** · first-party · Factual vendor-reported price/context (not licensed content) · [terms](https://docs.typesafe.ai/models) · checked 2026-12-17  
   <sub>TypeSafe official Models documentation, observed 2026-10-31.</sub>
 - **System One Bench (Ali Alhashimi)** · dataset · [CC-BY-4.0](../licenses/system-one-bench-CC-BY-4.0.txt) · [terms](https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/README.md) · checked 2026-10-31  
   <sub>Ali Alhashimi, System One Bench (2026), CC BY 4.0. Selected per-suite accuracies mapped to exact named model releases; aggregates and repeated metrics omitted. No endorsement. Publisher: https://systemonebench.dev/.</sub>
@@ -6045,6 +6054,8 @@ Changes: selected numerical cells transcribed into JSON; percentages divided by 
   <sub>Kunlun Zhu et al. (2026), JevAgentHarness: Benchmarking, Deploying and Training Decision Models That Share Control with LLMs, AgentDecisionBench, CC BY 4.0. Selected published leaderboard percentages converted to fractions. No endorsement.</sub>
 - **DecideBench (Cho Yin Yong)** · dataset · [CC BY 4.0](../licenses/system-one-bench-CC-BY-4.0.txt) · [terms](https://huggingface.co/datasets/choyiny/decidebench/blob/09c3577ba8c502e3db4b263daec263b93779a977/README.md) · checked 2026-10-31  
   <sub>Cho Yin Yong (2026), DecideBench: Accuracy, Cost and Latency of Decision Models, v1.1. CC BY 4.0. Percentages converted to fractions; selected exact named releases. No endorsement.</sub>
+- **DecideBench v2 (Cho Yin Yong)** · dataset · [CC BY 4.0](../licenses/system-one-bench-CC-BY-4.0.txt) · [terms](https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md) · checked 2026-12-17  
+  <sub>Cho Yin Yong (2026), DecideBench v2: Accuracy, Cost and Latency of Decision Models. CC BY 4.0. Percentages converted to fractions; selected exact named releases. No endorsement.</sub>
 - **Benchmark Heaven (own decision evaluations)** · dataset · [CC BY 4.0](../licenses/system-one-bench-CC-BY-4.0.txt) · [terms](https://benchmarkheaven.com/jev-models/data) · checked 2026-10-31  
   <sub>Benchmark Heaven, JevBench v1.6.1 (source SHA256 5cd8c1332226ea9c179883d2285c0d8b8cc593ae38f2645197364a7ddd9c83c1) and ImageJevBench v0.3.0 (90ec4137edf485c5f6927c14d22188a6cea26e3355f0fd0e93d68da251c5e5d8), accessed 2026-10-31, CC BY 4.0. Selected original axis points retained unchanged. No endorsement.</sub>
 - **JevalKit (Valen Team)** · dataset · [Apache-2.0](../licenses/jevalkit-Apache-2.0.txt) · [terms](https://huggingface.co/spaces/Valen-Team/JevalKit-Leaderboard/blob/efbc17250e9f0042bf09c80c561f782a8e8c8e09/README.md) · checked 2026-10-31  

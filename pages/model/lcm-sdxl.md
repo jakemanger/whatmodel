@@ -6,7 +6,7 @@
 
 latent-consistency · released 2023-11 · 2.57B params · openrail++
 
-**score 34.0** ±2.4 · #129 of 150 · from 3 benchmark results across 3 sources
+**score 34.0** ±2.4 · #130 of 151 · from 3 benchmark results across 3 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others          rank  counts  tests
-text to image  ▂●▅▃▄▄█▃▂▁▁▁   #115 of 131*     45%      1
+text to image  ▂●▅▃▄▄█▃▂▁▁▁   #116 of 132*     45%      1
 </pre>
 
-<details><summary>text to image · #115 of 131 · 45% of its score</summary>
+<details><summary>text to image · #116 of 132 · 45% of its score</summary>
 
 Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md) here, though they rank higher overall. Trails [Dreamlike Photoreal 2.0](dreamlike-photoreal-2-0.md), [IF-L](deepfloyd-if-l.md), [SDXL-Turbo](sdxl-turbo.md) here, though they rank lower overall.
 
@@ -34,8 +34,8 @@ test                                  result  vs the others in its run  difficul
 
 <pre>
 test                                                           result  vs the others in its run  difficulty                counts  why
-<a href="https://arxiv.org/html/2406.16562v3#S5.T3">EvalAlign human text-image alignm…</a>  5.1800 mean human alignment score  █▄▄·█·▄█●▄·▄ beats 9/11   avg 6.288 mean human al…     40%  typical
-<a href="https://arxiv.org/html/2402.13929v3#S4.T2">MS-COCO 10K FID (whole image) ↓ (…</a>                        21.8500 FID  █··█●······█ beats 2/3    avg 11.759 FID               13%  typical
+<a href="https://arxiv.org/html/2406.16562v3#S5.T3">EvalAlign human text-image alignm…</a>  5.1800 mean human alignment score  █▄▄·█·▄█●▄·▄ beats 9/11   avg 6.287 mean human al…     39%  typical
+<a href="https://arxiv.org/html/2402.13929v3#S4.T2">MS-COCO 10K FID (whole image) ↓ (…</a>                        21.8500 FID  █··█●······█ beats 2/3    avg 11.777 FID               13%  typical
 </pre>
 
 </details>
@@ -47,7 +47,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="visual-evalmuse"></a><a href="https://arxiv.org/html/2412.18150v2#S9.T10">EvalMuse-40K: A Reliable and Fine-Grain…</a>        1   45% ▇▇▇▇▇
-<a name="visual-evalalign"></a><a href="https://arxiv.org/html/2406.16562v3#S5.T3">EvalAlign: Supervised Fine-Tuning Multi…</a>        1   40% ▇▇▇▇▇
+<a name="visual-evalalign"></a><a href="https://arxiv.org/html/2406.16562v3#S5.T3">EvalAlign: Supervised Fine-Tuning Multi…</a>        1   39% ▇▇▇▇▇
 <a name="visual-sdxl-lightning"></a><a href="https://arxiv.org/html/2402.13929v3#S4.T2">SDXL-Lightning: Progressive Adversarial…</a>        1   13% ▇▇
 prior: pull toward the middle                        3% ▇
 weighted average                                   = 34.0

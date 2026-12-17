@@ -6,7 +6,7 @@
 
 Stability AI · released 2023-06 · 3.5B params · sdxl-0.9-research
 
-**score 39.4** ±6.2 · #113 of 150 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 39.3** ±6.2 · #114 of 151 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others          rank  counts  tests
-text to image  ▂●▅▃▄▄█▃▂▁▁▁   #108 of 131*     83%      2
+text to image  ▂●▅▃▄▄█▃▂▁▁▁   #109 of 132*     84%      2
 </pre>
 
-<details><summary>text to image · #108 of 131 · 83% of its score</summary>
+<details><summary>text to image · #109 of 132 · 84% of its score</summary>
 
-Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md) here, though they rank higher overall. Trails [PixArt-α (PixArt-XL-2-1024-MS)](pixart-alpha.md), [Show-o (show-o-demo-512)](show-o-demo-512.md), [Janus-Pro-1B](janus-pro-1b.md) here, though they rank lower overall.
+Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md) here, though they rank higher overall. Trails [Show-o (show-o-demo-512)](show-o-demo-512.md), [PixArt-α (PixArt-XL-2-1024-MS)](pixart-alpha.md), [Janus-Pro-1B](janus-pro-1b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
@@ -39,8 +39,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="visual-wise"></a><a href="https://arxiv.org/html/2503.07265v4#S4.T1">WISE: A World Knowledge-Informed Semant…</a>        1   82% ▇▇▇▇▇▇▇▇▇▇
 <a name="visual-hpsv2-readme"></a><a href="https://github.com/tgxs002/HPSv2/blob/866735ecaae999fa714bd9edfa05aa2672669ee3/README.md#the-hps-benchmark">tgxs002/HPSv2 repository README</a>                 1    1% ▇
-prior: pull toward the middle                       17% ▇▇
-weighted average                                   = 39.4
+prior: pull toward the middle                       16% ▇▇
+weighted average                                   = 39.3
 </pre>
 
 <sub>Licences: WISE: A World Knowledge-Informed Semantic Evaluation for Text-to-Image Generation ([CC-BY-SA-4.0](../../licenses/visual-wise.txt)) · tgxs002/HPSv2 repository README ([Apache-2.0](../../licenses/visual-hpsv2-readme.txt))</sub>

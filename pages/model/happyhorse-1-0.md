@@ -6,7 +6,7 @@
 
 Alibaba-ATH · released 2026-04 · proprietary
 
-**score 71.6** ±1.5 · #15 of 95 · from 5 benchmark results across 3 sources
+**score 71.1** ±1.5 · #16 of 96 · from 5 benchmark results across 3 sources
 
 ## What it's good at
 
@@ -14,37 +14,37 @@ Alibaba-ATH · released 2026-04 · proprietary
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▆▄▃▆▆█▇▂▄·●▅   #12 of 71*     47%      1
-image to video  ▁▂·▂▅█▅▃▆●▃▆   #15 of 52*     40%      2
-video editing   ▃··▅·●···█▃▅    #7 of 10*     10%      1
+text to video   ▅▃▅▃▅█▅▂▂●▅▁   #13 of 72*     48%      1
+image to video  ▁▂·▄█▇▄▅●▄▆▁   #15 of 53*     40%      2
+video editing   ▄·▄▄·●·▄▄██▄    #8 of 11*     10%      1
 </pre>
 
-<details><summary>text to video · #12 of 71 · 47% of its score</summary>
+<details><summary>text to video · #13 of 72 · 48% of its score</summary>
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1428.4  ▂▂▃▆█▃·▇▂●█▄ beats 33/45  avg 1158       47%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1429.3  ▂▂▃██▁▆▃●█▄▁ beats 33/46  avg 1163       48%  typical
 </pre>
 
 </details>
 
-<details><summary>image to video · #15 of 52 · 40% of its score</summary>
+<details><summary>image to video · #15 of 53 · 40% of its score</summary>
 
-Beats [HappyHorse 1.1](happyhorse-1-1.md) here, though they rank higher overall. Trails [Kling 3.0](kling-3-0.md), [Grok Imagine Video](grok-imagine-video.md), [Wan 2.2 I2V Plus](wan-2-2-i2v-plus.md) here, though they rank lower overall.
+Beats [HappyHorse 1.1](happyhorse-1-1.md) here, though they rank higher overall. Trails [Kling 3.0](kling-3-0.md), [Wan 2.2 I2V Plus](wan-2-2-i2v-plus.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1443.5  ▁▁▁▂▃▇▄▆▂▃●█ beats 31/43  avg 1201       28%  typical
-<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>  1085.0  ▂··▂▂▆●▆▂▂▆▄ beats 9/19   avg 773        12%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1443.9  ▁▁▁▄▇▄▇▃▃●▅▁ beats 31/44  avg 1205       28%  typical
+<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>  1085.0  ▂··▂▂▆●▆▂▂▆▄ beats 9/19   avg 780        12%  sharp
 </pre>
 
 </details>
 
-<details><summary>video editing · #7 of 10 · 10% of its score</summary>
+<details><summary>video editing · #8 of 11 · 10% of its score</summary>
 
 <pre>
 test              result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1305.7  ▄··▂▂·●··█▂▄ beats 4/11   avg 1123       10%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9c49d29675fecb931b3b50f51d2730fe62fd5dc0/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1305.3  ▅·▃▃·●··▅█▅▃ beats 4/12   avg 1130       10%  typical
 </pre>
 
 </details>
@@ -53,7 +53,7 @@ test              result  vs the others in its run  difficulty  counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2605.14843v1#S4.T1">MechVerse mechanical-motion I2V (…</a>   75.6%  ▂···▂······● beats 3/5    easy · avg 65%    1.7%  blunt
+<a href="https://arxiv.org/html/2605.14843v1#S4.T1">MechVerse mechanical-motion I2V (…</a>   75.6%  ▂···▂······● beats 3/5    easy · avg 66%    1.7%  blunt
 </pre>
 
 </details>
@@ -64,11 +64,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   85% ▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   86% ▇▇▇▇▇▇▇▇▇▇
 <a name="visual-rapid-physics"></a><a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata/world-model-physics published …</a>        1   12% ▇
 <a name="visual-mechverse"></a><a href="https://arxiv.org/html/2605.14843v1#S4.T1">MechVerse: Evaluating Physical Motion C…</a>        1    2% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 71.6
+weighted average                                   = 71.1
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Rapidata/world-model-physics published dataset-card rankings ([CC-BY-4.0](../../licenses/visual-rapid-physics.txt)) · MechVerse: Evaluating Physical Motion Consistency in Video Generation Models ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

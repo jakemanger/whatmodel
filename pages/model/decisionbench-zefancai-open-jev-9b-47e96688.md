@@ -6,7 +6,7 @@
 
 ZefanCai · released 2026-09-20 · apache-2.0
 
-**score 51.6** ±1.6 · #289 of 535 · from 27 benchmark results across 1 source · † no independently run results verified
+**score 51.4** ±1.6 · #293 of 539 · from 27 benchmark results across 1 source · † no independently run results verified
 
 ## What it's good at
 
@@ -23,12 +23,12 @@ Beats [Clef-omni](clef-omni.md), [Bespoke Nimble 9B v3](decision-nimble-v3.md), 
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · action selecti…</a>   54.1%  ▂▁▂▃▄▃▁▁▂●▇▄ beats 29/56  medium · avg 55%        20%  at its level
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · action selecti…</a>   54.1%  ▂▁▂▃▄▃▁▁▂●▇▄ beats 29/56  medium · avg 56%        20%  at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · routing (all-r…</a>   72.0%  ▁▁▁▁▂▂▁▁▁▁●█ beats 34/56  easy · avg 69%          13%  sharp · at its level
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · navigation (al…</a>   71.0%  ▁▁·▃▁▁▁▁▁▁▃● beats 40/56  medium · avg 65%        11%  sharp · at its level
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · navigation (al…</a>   71.0%  ▁▁·▃▁▁▁▁▁▁▃● beats 40/56  easy · avg 65%          11%  sharp · at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · record classif…</a>   42.0%  ▃▂▁▂▂▂▄▁▃●██ beats 31/56  medium · avg 42%       9.2%  at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · verification (…</a>   63.5%  ▁▁▅▁▃▂▂▁▁▇▇● beats 52/56  medium · avg 58%       6.4%  blunt · at its level
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · document recor…</a>   46.8%  ▂▂·▁▂▄▃▆●█▁▁ beats 36/56  medium · avg 49%       5.2%  at its level
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · document recor…</a>   46.8%  ▂▂·▁▂▄▃▆●█▁▁ beats 36/56  medium · avg 50%       5.2%  at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · rubric scoring…</a>   48.4%  ▁▁▅▅▃▃▅●▃▃·▁ beats 38/56  medium · avg 48%       4.4%  at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · triage (all-re…</a>   78.0%  ▁·▁·▂▃▄▃●█▄▂ beats 26/56  easy · avg 82%         4.3%  sharp
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · completion ass…</a>   91.0%  ▁▁▂▃▄·▂▁▁●█▂ beats 34/56  very easy · avg 90%    4.0%  sharp
@@ -41,11 +41,11 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · reasoning (all…</a>   57.6%  ▂·▁▁▆█▅●▃▂▁▁ beats 40/56  medium · avg 56%       1.2%  at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · document workf…</a>   54.3%  █●▃▁▁▃▂▂▁·▁▁ beats 26/56  easy · avg 68%         0.8%  blunt · at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · retrieval veri…</a>   69.8%  █▁▂▁●▁▁▁▂▅▁▁ beats 30/56  easy · avg 76%         0.8%  noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · guardrails mod…</a>   38.6%  ▁▁▁▂●▃▃█···▁ beats 15/56  medium · avg 54%       0.5%  blunt · at its level · noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · guardrails mod…</a>   38.6%  ▁▁▁▂●▃▃█···▁ beats 15/56  medium · avg 54%       0.5%  blunt · at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · safety gating …</a>   86.0%  ▂·····▆█▂●▄▇ beats 33/56  easy · avg 81%         0.4%  noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · document class…</a>   34.0%  ▂▁·▂▁▁▁▄▁▂▂● beats 46/56  hard · avg 23%         0.3%  blunt · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · semantic filte…</a>   77.0%  ▁·▁▁·▁▁█▂●█▂ beats 29/56  easy · avg 73%         0.3%  blunt · at its level · noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · content modera…</a>   86.0%  ▁····▃▅▃●▂·█ beats 29/56  easy · avg 84%         0.2%  noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · content modera…</a>   86.0%  ▁····▃▅▃●▂·█ beats 29/56  easy · avg 85%         0.2%  noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · context manage…</a>   72.0%  ▁·····▁▇●▁█▃ beats 28/56  easy · avg 75%         0.2%  blunt · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · entity alignme…</a>  100.0%  ▁·▁▄▇▄▅▄▂▁▄● beats 50/56  easy · avg 70%         0.2%  at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">DecisionBench v1 · function agent…</a>   96.8%  ▃▃▄▅▆▂▅▄▃▄●▃ beats 46/56  easy · avg 71%         0.1%  blunt · at its level · noisy
@@ -62,7 +62,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="decisionbench-results-20261031"></a><a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/ZefanCai__Open-Jev-9B/47e966881e489511c0c7f5633a9e1960a676a551/DecisionBench.json">Hanno Labs DecisionBench v1 reviewed re…</a>       27   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 51.6
+weighted average                                   = 51.4
 </pre>
 
 <sub>Licences: Hanno Labs DecisionBench v1 reviewed results ([CC0 1.0](../../licenses/decisionbench-results-CC0.txt))</sub>

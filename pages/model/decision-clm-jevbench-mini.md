@@ -6,7 +6,7 @@
 
 Contrastive-LM
 
-**score 31.9** ±2.2 · #453 of 535 · from 6 benchmark results across 1 source
+**score 31.9** ±2.2 · #457 of 539 · from 6 benchmark results across 1 source
 
 ## What it's good at
 

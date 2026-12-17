@@ -6,7 +6,7 @@
 
 Black Forest Labs · released 2025-06 · 12B params · flux-1-dev-non-commercial-license
 
-**score 43.3** ±1.2 · #101 of 150 · from 15 benchmark results across 13 sources
+**score 43.2** ±1.2 · #102 of 151 · from 15 benchmark results across 13 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,33 +16,33 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others         rank  counts  tests
-text to image           ▂▅●▃▄▄█▃▂▁▁▁   #94 of 131*     31%      1
-image to image / edit…  ▁▁·▄●▂█▅▃▅▃▂     #58 of 68     54%      9
+text to image           ▂▅●▃▄▄█▃▂▁▁▁   #95 of 132*     31%      1
+image to image / edit…  ▁▁·▄●▂█▅▃▅▃▂     #59 of 69     53%      9
 </pre>
 
-<details><summary>text to image · #94 of 131 · 31% of its score</summary>
+<details><summary>text to image · #95 of 132 · 31% of its score</summary>
 
 Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md) here, though they rank higher overall. Trails [Stable Cascade](stable-cascade.md), [Stable Diffusion 3.5 Medium](sd-3-5-medium.md), [Playground v2.5](playground-v2-5.md) here, though they rank lower overall.
 
 <pre>
 test                   result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>   941.4  ●▁▃▃▇█▄▂▃▂▂▁ beats 2/82   avg 1037       31%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/bfc59149697da72db1ca806929cdcbb0ba1a60f5/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>   941.4  ●▁▃▃▇█▄▂▃▂▂▁ beats 2/83   avg 1038       31%  typical
 </pre>
 
 </details>
 
-<details><summary>image to image / editing · #58 of 68 · 54% of its score</summary>
+<details><summary>image to image / editing · #59 of 69 · 53% of its score</summary>
 
 Beats [FLUX1.1 \[pro\]](flux-1-1-pro.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2605.13062v1#S4.T3">Edit-Compass (EN, overall)</a>           38.6%  ▃▃▂·▃●▂█·▃·▃ beats 9/20   hard · avg 46%       14%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>                    1150.3  ▂▁▁●▆▇▄█▆▆▃▃ beats 6/60   avg 1166             11%  typical
-<a href="https://arxiv.org/html/2512.07584v1">CEdit-Bench-EN overall (G_O, GPT-…</a>   59.3%  ●·▄···▄██··▄ beats 0/7    easy · avg 67%      5.6%  at its level
-<a href="https://arxiv.org/html/2512.07584v1">CEdit-Bench-CN overall (G_O, GPT-…</a>   15.1%  ●·········█▂ beats 1/7    medium · avg 46%    5.5%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2512.02790v1#S6.T4">UnicBench (EN, overall)</a>              68.0%  ▂····▂▄●▄·█▂ beats 4/11   easy · avg 75%      5.4%  at its level
-<a href="https://arxiv.org/html/2603.28547v1#S5.T3">GEditBench v2 (overall Elo)</a>          869.0  ●▂····▂█▂▃▂▃ beats 1/14   avg 966             3.9%  blunt
+<a href="https://arxiv.org/html/2605.13062v1#S4.T3">Edit-Compass (EN, overall)</a>           38.6%  ▃▃▂·▃●▂█·▃·▃ beats 9/20   hard · avg 47%       14%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/6642e3cbbd67b9e4eee7c9752edd3a936b7c1042/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>                    1150.2  ▂▁▁●▆▇▄█▆▆▄▃ beats 6/61   avg 1167             11%  typical
+<a href="https://arxiv.org/html/2512.07584v1">CEdit-Bench-EN overall (G_O, GPT-…</a>   59.3%  ●·▄···▄██··▄ beats 0/7    easy · avg 68%      5.5%  at its level
+<a href="https://arxiv.org/html/2512.07584v1">CEdit-Bench-CN overall (G_O, GPT-…</a>   15.1%  ●·········█▂ beats 1/7    medium · avg 47%    5.4%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2512.02790v1#S6.T4">UnicBench (EN, overall)</a>              68.0%  ▂····▂▄●▄·█▂ beats 4/11   easy · avg 75%      5.3%  at its level
+<a href="https://arxiv.org/html/2603.28547v1#S5.T3">GEditBench v2 (overall Elo)</a>          869.0  ●▂····▂█▂▃▂▃ beats 1/14   avg 968             3.9%  blunt
 <a href="https://arxiv.org/html/2603.26174v1">CREval-Bench creative image editi…</a>   74.8%  ▄█▄··●··▄·▄▄ beats 4/8    easy · avg 75%      3.2%  blunt · at its level
 <a href="https://arxiv.org/html/2605.08163v2#S5.T3">MultiTextEdit cross-lingual text-…</a>   48.0%  ▄·▄▄▄●··█▄·▄ beats 4/8    medium · avg 52%    2.8%  at its level
 <a href="https://arxiv.org/html/2603.27862v1#S5.T3">ImagenWorld text-guided editing (…</a>   70.0%  █··█··█●···█ beats 3/4    easy · avg 75%      2.3%  at its level
@@ -54,11 +54,11 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2604.19406v1#S5.T1">RealPref-Bench image editing (hum…</a>   66.9%  ●▄▄····▄···▄ beats 1/5    easy · avg 79%          5.5%  at its level
+<a href="https://arxiv.org/html/2604.19406v1#S5.T1">RealPref-Bench image editing (hum…</a>   66.9%  ●▄▄····▄···▄ beats 1/5    easy · avg 79%          5.4%  at its level
 <a href="https://arxiv.org/html/2511.11434v1#S4.T2">WEAVEBench in-context multi-turn …</a>   68.9%  █▄▄·▄▄▄▄█·▄● beats 12/12  easy · avg 66%          3.5%  at its level
-<a href="https://arxiv.org/html/2509.13399v3#S3.T3">EdiVal multi-turn editing overall…</a>   38.7%  ▂·▂▃·▂·●▂·▃█ beats 5/14   medium · avg 43%        3.3%  blunt · at its level
+<a href="https://arxiv.org/html/2509.13399v3#S3.T3">EdiVal multi-turn editing overall…</a>   38.7%  ▂·▂▃·▂·●▂·▃█ beats 5/14   medium · avg 44%        3.3%  blunt · at its level
 <a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench zero-shot visual reas…</a>   38.9%  ▂···▂·▂█●▅·▂ beats 11/15  hard · avg 32%          1.2%  at its level
-<a href="https://arxiv.org/html/2606.00188v1#S4.T1">PaintBench precise editing (mIoU,…</a>    3.9%  ▃·····●▅▃·▃▅ beats 3/9    very hard · avg 4.6%    1.2%  too hard for it
+<a href="https://arxiv.org/html/2606.00188v1#S4.T1">PaintBench precise editing (mIoU,…</a>    3.9%  ▃·····●▅▃·▃▅ beats 3/9    very hard · avg 4.7%    1.2%  too hard for it
 </pre>
 
 </details>
@@ -69,7 +69,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   42% ▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/bfc59149697da72db1ca806929cdcbb0ba1a60f5/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   42% ▇▇▇▇▇
 <a name="visual-edit-compass"></a><a href="https://arxiv.org/html/2605.13062v1#S4.T3">Edit-Compass &amp; EditReward-Compass: A Un…</a>        1   14% ▇▇
 <a name="report-2512.07584v1"></a><a href="https://arxiv.org/html/2512.07584v1">Meituan LongCat</a>                                 2   11% ▇
 <a name="visual-hp-edit"></a><a href="https://arxiv.org/html/2604.19406v1#S5.T1">HP-Edit: A Human-Preference Post-Traini…</a>        1    5% ▇
@@ -83,7 +83,7 @@ source                                    results  share of the score
 <a name="visual-vigor-bench"></a><a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench: How Far Are Visual Generat…</a>        1    1% ▇
 <a name="visual-paintbench"></a><a href="https://arxiv.org/html/2606.00188v1#S4.T1">PaintBench: Deterministic Evaluation of…</a>        1    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 43.3
+weighted average                                   = 43.2
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Edit-Compass & EditReward-Compass: A Unified Benchmark for Image Editing and Reward Modeling ([CC-BY-4.0](../../licenses/visual-edit-compass.txt)) · Meituan LongCat ([CC BY 4.0](../../licenses/report-2512.07584v1.txt)) · HP-Edit: A Human-Preference Post-Training Framework for Image Editing ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · UnicEdit-10M: A Dataset and Benchmark Breaking the Scale-Quality Barrier via Unified Verification for Reasoning-Enriched Edits ([CC-BY-4.0](../../licenses/visual-unicbench.txt)) · GEditBench v2: A Human-Aligned Benchmark for General Image Editing ([CC-BY-4.0](../../licenses/visual-geditbench-v2.txt)) · WEAVE: Unleashing and Benchmarking the In-context Interleaved Comprehension and Generation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · EdiVal-Agent: An Object-Centric Framework for Automated ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · CREval: An Automated Interpretable Evaluation for Creative Image Manipulation under Complex Instructions ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · MultiTextEdit: Benchmarking Cross-Lingual Degradation in Text-in-Image Editing ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · ImagenWorld: Stress-Testing Image Generation Models with Explainable Human Evaluation on Open-ended Real-World Tasks ([CC-BY-4.0](../../licenses/visual-imagenworld.txt)) · ViGoR-Bench: How Far Are Visual Generative Models From Zero-Shot Visual Reasoners? ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · PaintBench: Deterministic Evaluation of Precise Visual Editing ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

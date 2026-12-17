@@ -6,7 +6,7 @@
 
 Stability AI · released 2024-02 · 5.1B params · stable-cascade-nc-community
 
-**score 38.5** ±3.5 · #116 of 150 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 38.5** ±3.5 · #117 of 151 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others         rank  counts  tests
-text to image  ▂▅●▃▄▄█▃▂▁▁▁   #92 of 131*     95%      1
+text to image  ▂▅●▃▄▄█▃▂▁▁▁   #93 of 132*     95%      1
 </pre>
 
-<details><summary>text to image · #92 of 131 · 95% of its score</summary>
+<details><summary>text to image · #93 of 132 · 95% of its score</summary>
 
 Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md), [FLUX.1 Kontext \[dev\]](flux-1-kontext-dev.md) here, though they rank higher overall.
 

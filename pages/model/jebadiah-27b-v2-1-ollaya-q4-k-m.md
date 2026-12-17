@@ -6,7 +6,7 @@
 
 frontier-infra · released 2026-10 · apache-2.0
 
-**score 54.9** ±3.5 · #238 of 535 · from 9 benchmark results across 1 source
+**score 54.7** ±3.5 · #239 of 539 · from 9 benchmark results across 1 source
 
 ## What it's good at
 
@@ -15,7 +15,7 @@ frontier-infra · released 2026-10 · apache-2.0
 <pre>
 task                   vs the others         rank  counts  tests
 knowledge &amp; reasoning  ▁▂▃▃▃▅●█▃▁·▁   #163 of 425     45%      5
-workflows              ▁▁▁▂▁▂▂▆●▄▁▁    #44 of 114     49%      4
+workflows              ▁▁▁▂▁▂▂▆●▄▁▁    #44 of 114     50%      4
 </pre>
 
 <details><summary>knowledge &amp; reasoning · #163 of 425 · 45% of its score</summary>
@@ -24,18 +24,18 @@ Beats [Valen-Decision 1.5 9B](decision-valen-1-5-9b.md), [mentat-Spice-4B](decis
 
 <pre>
 test                            result  vs the others in its run  difficulty           counts  why
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · PubMedQA</a>                80.8%  ▃▂▃▃·▂▃▃▆█▆● beats 25/25  easy · avg 72%          16%  typical
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · PubMedQA</a>                80.8%  ▃▂▃▃·▂▃▃▆█▆● beats 25/25  easy · avg 73%          16%  typical
 <a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · BoolQ</a>                   89.7%  ▁··▃▃▁▄▁▃█▇● beats 25/25  very easy · avg 86%     12%  typical
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · VitaminC verification</a>   80.3%  ▁···▃·▄█●··▁ beats 21/25  easy · avg 79%         6.7%  blunt
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · SQuAD 2 answerability</a>   86.6%  ▁▁▃▁▇█▃▃●▃·▁ beats 22/25  easy · avg 81%         6.4%  blunt
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · VitaminC verification</a>   80.3%  ▁···▃·▄█●··▁ beats 21/25  easy · avg 80%         6.7%  blunt
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · SQuAD 2 answerability</a>   86.6%  ▁▁▃▁▇█▃▃●▃·▁ beats 22/25  easy · avg 82%         6.4%  blunt
 <a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · MultiNLI</a>                87.0%  ▂··▄██▂●▆█▆▂ beats 12/25  very easy · avg 88%    4.1%  blunt
 </pre>
 
 </details>
 
-<details><summary>workflows · #44 of 114 · 49% of its score</summary>
+<details><summary>workflows · #44 of 114 · 50% of its score</summary>
 
-Trails [Solar Decide](solar-decide.md), [StartLux-Decision v1.1 2B](decision-startlux-decision-v1-1-2b-instant.md), [openjev (DecisionBench ec4ff3df)](decisionbench-razorback16-openjev-ec4ff3df.md) here, though they rank lower overall.
+Trails [Solar Decide](solar-decide.md), [openjev (DecisionBench ec4ff3df)](decisionbench-razorback16-openjev-ec4ff3df.md), [StartLux-Decision v1.1 2B](decision-startlux-decision-v1-1-2b-instant.md) here, though they rank lower overall.
 
 <pre>
 test                           result  vs the others in its run  difficulty        counts  why
@@ -55,7 +55,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="ollaya-oct2026-original-runs"></a><a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · original runs</a>               9   95% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             5% ▇
-weighted average                        = 54.9
+weighted average                        = 54.7
 </pre>
 
 <sub>Licences: Ollaya · original runs ([Apache-2.0](../../licenses/ollaya-Apache-2.0.txt))</sub>

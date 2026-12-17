@@ -6,7 +6,7 @@
 
 Microsoft · released 2022-11 · 1.27B params · mit
 
-**score 47.7** ±14.8 · #92 of 150 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 47.7** ±14.8 · #93 of 151 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others          rank  counts  tests
-text to image  ▂●▅▃▄▄█▃▂▁▁▁   #122 of 131*    6.6%      1
+text to image  ▂●▅▃▄▄█▃▂▁▁▁   #122 of 132*    6.7%      1
 </pre>
 
-<details><summary>text to image · #122 of 131 · 6.6% of its score</summary>
+<details><summary>text to image · #122 of 132 · 6.7% of its score</summary>
 
 Trails [CogView2](cogview2.md), [Versatile Diffusion v1.0](versatile-diffusion.md), [Dreamlike Photoreal 2.0](dreamlike-photoreal-2-0.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://github.com/tgxs002/HPSv2/blob/866735ecaae999fa714bd9edfa05aa2672669ee3/README.md#the-hps-benchmark">HPS v2 benchmark (4-style average)</a>   25.1%  ▃··▃●·▅·▅▅█▅ beats 2/14   hard · avg 28%    6.6%  blunt · at its level
+<a href="https://github.com/tgxs002/HPSv2/blob/866735ecaae999fa714bd9edfa05aa2672669ee3/README.md#the-hps-benchmark">HPS v2 benchmark (4-style average)</a>   25.1%  ▃··▃●·▅·▅▅█▅ beats 2/14   hard · avg 28%    6.7%  blunt · at its level
 </pre>
 
 </details>

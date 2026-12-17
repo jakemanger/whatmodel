@@ -6,7 +6,7 @@
 
 HiDream · released 2025-04 · 17B params · mit
 
-**score 45.8** ±1.6 · #97 of 150 · from 7 benchmark results across 5 sources
+**score 45.6** ±1.6 · #99 of 151 · from 7 benchmark results across 5 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others        rank  counts  tests
-text to image  ▂▅▅▃●▄█▃▂▁▁▁   #81 of 131     83%      6
+text to image  ▂▅▅▃●▄█▃▂▁▁▁   #82 of 132     83%      6
 </pre>
 
-<details><summary>text to image · #81 of 131 · 83% of its score</summary>
+<details><summary>text to image · #82 of 132 · 83% of its score</summary>
 
-Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md) here, though they rank higher overall.
+Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md), [Ideogram 2.0](ideogram-2.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
@@ -29,7 +29,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://aclanthology.org/2026.findings-acl.433.pdf#page=6">T2I-ReasonBench (overall)</a>            64.2%  ▅▂█▂●▂····▂▂ beats 10/13  easy · avg 71%          24%  at its level
 <a href="https://arxiv.org/html/2506.10963v2">MMMG knowledge-image generation (…</a>   28.0%  ▃··▃·█▃▃▅··● beats 9/9    hard · avg 25%         8.7%  typical
 <a href="https://github.com/HiDream-ai/HiDream-O1-Image/blob/2c2d29ff729e48f33e41f49edfdbd81d5ac103b4/README.md">DPG-Bench (maker)</a>                    85.9%  ▄·▂·▂▆●▄▂▄▂▂ beats 8/17   very easy · avg 88%    4.9%  small run
-<a href="https://github.com/HiDream-ai/HiDream-O1-Image/blob/2c2d29ff729e48f33e41f49edfdbd81d5ac103b4/README.md">LongText-Bench (EN) (maker)</a>          54.3%  ●·····▅██▅▃▃ beats 0/12   very easy · avg 87%    2.4%  noisy · small run
+<a href="https://github.com/HiDream-ai/HiDream-O1-Image/blob/2c2d29ff729e48f33e41f49edfdbd81d5ac103b4/README.md">LongText-Bench (EN) (maker)</a>          54.3%  ●·····▅██▅▃▃ beats 0/12   very easy · avg 87%    2.3%  noisy · small run
 <a href="https://github.com/HiDream-ai/HiDream-O1-Image/blob/2c2d29ff729e48f33e41f49edfdbd81d5ac103b4/README.md">LongText-Bench (CN) (maker)</a>           2.4%  ●·······████ beats 0/12   very easy · avg 90%    0.3%  noisy · small run
 </pre>
 
@@ -39,7 +39,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2609.35641v1#S3.T3">VVRBench accuracy (10,000 verifia…</a>    4.2%  ▃·█●▃·▅▃···▃ beats 5/10   very hard · avg 8.8%     16%  sharp · too hard for it
+<a href="https://arxiv.org/html/2609.35641v1#S3.T3">VVRBench accuracy (10,000 verifia…</a>    4.2%  ▃·█●▃·▅▃···▃ beats 5/10   very hard · avg 8.9%     16%  sharp · too hard for it
 </pre>
 
 </details>
@@ -54,9 +54,9 @@ source                                    results  share of the score
 <a name="visual-t2i-reasonbench"></a><a href="https://aclanthology.org/2026.findings-acl.433.pdf#page=6">T2I-ReasonBench: Benchmarking Reasoning…</a>        1   24% ▇▇▇
 <a name="visual-vvrbench"></a><a href="https://arxiv.org/html/2609.35641v1#S3.T3">Verifiable Visual Rewards Transfer from…</a>        1   16% ▇▇
 <a name="paper-2506.10963v2-mmmg-kg"></a><a href="https://arxiv.org/html/2506.10963v2">MMMG: A Massive</a>                                 1    9% ▇
-<a name="visual-hidream"></a><a href="https://github.com/HiDream-ai/HiDream-O1-Image/blob/2c2d29ff729e48f33e41f49edfdbd81d5ac103b4/README.md">HiDream-ai/HiDream-O1-Image repository …</a>        3    8% ▇
+<a name="visual-hidream"></a><a href="https://github.com/HiDream-ai/HiDream-O1-Image/blob/2c2d29ff729e48f33e41f49edfdbd81d5ac103b4/README.md">HiDream-ai/HiDream-O1-Image repository …</a>        3    7% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 45.8
+weighted average                                   = 45.6
 </pre>
 
 <sub>Licences: GenExam: A Multidisciplinary Text-to-Image Exam ([CC-BY-4.0](../../licenses/visual-genexam.txt)) · T2I-ReasonBench: Benchmarking Reasoning-Informed Text-to-Image Generation ([CC-BY-4.0](../../licenses/visual-t2i-reasonbench.txt)) · Verifiable Visual Rewards Transfer from Synthetic Scenes to Natural Prompts ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · MMMG: A Massive ([CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/)) · HiDream-ai/HiDream-O1-Image repository README results ([MIT](../../licenses/visual-hidream.txt))</sub>

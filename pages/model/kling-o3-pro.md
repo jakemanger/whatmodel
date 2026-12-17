@@ -6,7 +6,7 @@
 
 Kuaishou (Kling AI) · closed weights
 
-**score 63.8** ±3.9 · #25 of 95 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 63.6** ±3.8 · #26 of 96 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -14,16 +14,16 @@ Kuaishou (Kling AI) · closed weights
 
 <pre>
 task           vs the others       rank  counts  tests
-video editing  ▃··●·▃···█▃▅   #8 of 10*     63%      1
+video editing  ▄·▄●·▄·▄▄██▄   #9 of 11*     63%      1
 </pre>
 
-<details><summary>video editing · #8 of 10 · 63% of its score</summary>
+<details><summary>video editing · #9 of 11 · 63% of its score</summary>
 
 Beats [Grok Imagine Video](grok-imagine-video.md) here, though they rank higher overall.
 
 <pre>
 test              result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1265.7  ▄··▂●·▂··█▂▄ beats 3/11   avg 1123       63%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9c49d29675fecb931b3b50f51d2730fe62fd5dc0/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1269.4  ▅·▃●·▃··▅█▅▃ beats 3/12   avg 1130       63%  typical
 </pre>
 
 </details>
@@ -32,7 +32,7 @@ test              result  vs the others in its run  difficulty  counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2609.28654v1#S5.T2">WROP object-permanence exam (huma…</a>  1471.3  ▄····●█···▄█ beats 1/7    avg 1300       30%  noisy
+<a href="https://arxiv.org/html/2609.28654v1#S5.T2">WROP object-permanence exam (huma…</a>  1471.3  ▄····●█···▄█ beats 1/7    avg 1302       31%  noisy
 </pre>
 
 </details>
@@ -43,10 +43,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/video_edit/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   63% ▇▇▇▇▇▇▇▇
-<a name="visual-wrop-object-permanence"></a><a href="https://arxiv.org/html/2609.28654v1#S5.T2">Training Object Permanence in World Mod…</a>        1   30% ▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9c49d29675fecb931b3b50f51d2730fe62fd5dc0/video_edit/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   63% ▇▇▇▇▇▇▇▇
+<a name="visual-wrop-object-permanence"></a><a href="https://arxiv.org/html/2609.28654v1#S5.T2">Training Object Permanence in World Mod…</a>        1   31% ▇▇▇▇
 prior: pull toward the middle                        6% ▇
-weighted average                                   = 63.8
+weighted average                                   = 63.6
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Training Object Permanence in World Models ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

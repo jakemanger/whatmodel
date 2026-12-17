@@ -4,15 +4,81 @@
 
 # Gemini Decision 2
 
-Google · released 2026-12-15
+Google · released 2026-12-15 · proprietary
 
-Google DeepMind decision model on the Gemini Decisions API (v1beta), model code gemini-decision-2; successor to Gemini Decision 1 (gemini-decision-1, released 2026-11-11, also absent from data/models.json). Returns calibrated noul/choice/score probabilities with zero output tokens; inputs text, image, video, audio, PDF. The only benchmark figure Google publishes (79 on the Artificial Analysis Decision Index) is a third-party index and is not recorded.
+**score 92.0** ±4.0 · #1 of 539 · from 9 benchmark results across 1 source
 
-[Model and usage documentation](https://aistudio.google.com/docs/models/gemini-decision-2)
+## What it's good at
 
-[Catalogue source](https://aistudio.google.com/docs/models/gemini-decision-2)
+<sub>● marks Gemini Decision 2 among every model on that task or test, worst to best.</sub>
 
-No reviewed benchmark results yet. This catalogue entry has no score or rank.
+<pre>
+task                    vs the others          rank  counts  tests
+tools &amp; automation      ▁▁▁▁▁▁▂▄▄█▂●     #2 of 416*     20%      2
+retrieval &amp; classific…  ▁▁▁▁▁▁▁▁▃●▆▁   #269 of 424*    2.2%      1
+language understanding  ▁▁▂▂▃▅▄██▅·●     #2 of 422*    8.9%      2
+workflows               ▄·▄·█▄·····●        #1 of 7     62%      4
+</pre>
+
+<details><summary>tools &amp; automation · #2 of 416 · 20% of its score</summary>
+
+Trails [Clef-2](clef-2.md) here, though they rank lower overall.
+
+<pre>
+test                           result  vs the others in its run  difficulty           counts  why
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: action review</a>  100.0%  ▄▄··█·▄····● beats 6/6    easy · avg 72%          10%  sharp · maxed out
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: agent routing</a>   98.0%  ▅·····▅····● beats 6/6    very easy · avg 88%     10%  maxed out
+</pre>
+
+</details>
+
+<details><summary>retrieval &amp; classification · #269 of 424 · 2.2% of its score</summary>
+
+Trails [Bosun v3.1 1.7B LoRA](decision-bosun-v3-1-1-7b.md), [DM-JEPA 1.1](decision-dm-jepa-1-1.md), [PICK-150M v5](decision-pick-150m-v5.md) here, though they rank lower overall.
+
+<pre>
+test                            result  vs the others in its run  difficulty           counts  why
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: support intent</a>  100.0%  ▃▅···▃·····● beats 6/6    very easy · avg 93%    2.2%  maxed out · noisy
+</pre>
+
+</details>
+
+<details><summary>language understanding · #2 of 422 · 8.9% of its score</summary>
+
+Trails [lg-decision-4B](decision-lg-decision-4b.md) here, though they rank lower overall.
+
+<pre>
+test                                result  vs the others in its run  difficulty      counts  why
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: content moderation</a>  100.0%  █·▄▄··▄····● beats 6/6    easy · avg 84%    5.2%  sharp · maxed out · noisy
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: claim support</a>       100.0%  █·▄···█····● beats 6/6    easy · avg 83%    3.6%  sharp · maxed out · noisy
+</pre>
+
+</details>
+
+<details><summary>workflows · #1 of 7 · 62% of its score</summary>
+
+<pre>
+test                            result  vs the others in its run  difficulty        counts  why
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: rollout gate</a>     88.0%  ▄▄▄·█······● beats 6/6    hard · avg 39%       26%  typical
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: ticket triage</a>    96.0%  █··█·█·███·● beats 6/6    medium · avg 59%     15%  sharp · maxed out
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: email triage</a>     98.0%  ▄▄··▄▄··▄··● beats 6/6    easy · avg 77%       11%  sharp · maxed out
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: returns policy</a>  100.0%  ▃·█·▃······● beats 6/6    medium · avg 62%     10%  sharp · maxed out
+</pre>
+
+</details>
+
+## How the score was worked out
+
+Each result implies a score on its own, after adjusting for how hard that test is and who ran it. The model's score is their weighted average, with a small pull toward the middle for thinly tested models. Each test's weight is its *counts* column above; here it is added up by who ran the tests. [Method](../method.md)
+
+<pre>
+source                         results  share of the score
+<a name="decidebench-v2-20261217"></a><a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2</a>                       9   93% ▇▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle             7% ▇
+weighted average                        = 92.0
+</pre>
+
+<sub>Licences: DecideBench v2 ([CC BY 4.0](../../licenses/system-one-bench-CC-BY-4.0.txt))</sub>
 
 ## How to run it
 
@@ -24,4 +90,4 @@ api (Google) · $0.10/M input tokens · [aistudio.google.com](https://aistudio.g
 
 Model repository and documentation: [aistudio.google.com/docs](https://aistudio.google.com/docs/models/gemini-decision-2)
 
-[Sources and licences](../method.md#sources) · [raw data](../../data/results.json) · [interactive version](https://whatmodel.sh/model/gemini-decision-2)
+[interactive version](https://whatmodel.sh/model/gemini-decision-2) · [JSON](https://whatmodel.sh/api?format=json&all=1)

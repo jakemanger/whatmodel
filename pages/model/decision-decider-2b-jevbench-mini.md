@@ -6,7 +6,7 @@
 
 Mapika
 
-**score 45.7** ±2.3 · #356 of 535 · from 6 benchmark results across 1 source
+**score 45.7** ±2.3 · #359 of 539 · from 6 benchmark results across 1 source
 
 ## What it's good at
 
@@ -34,7 +34,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · unchanged-a…</a>   84.9%  ▁·▂·▂···▂●▁█ beats 8/20   very easy · avg 88%     36%  sharp
+<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · unchanged-a…</a>   84.9%  ▁·▂·▂···▂●▁█ beats 8/20   very easy · avg 88%     37%  sharp
 </pre>
 
 </details>

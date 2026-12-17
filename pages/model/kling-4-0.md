@@ -6,7 +6,7 @@
 
 Kuaishou (Kling AI) · released 2026-10 · proprietary
 
-**score 78.7** ±1.7 · #4 of 95 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 78.1** ±1.7 · #5 of 96 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -14,28 +14,28 @@ Kuaishou (Kling AI) · released 2026-10 · proprietary
 
 <pre>
 task            vs the others       rank  counts  tests
-text to video   ▆▄▃▆▆█▇▂▄·▅●   #4 of 71*     62%      1
-image to video  ▁▂·▂▅█▅▃▆▅▃●   #4 of 52*     37%      1
+text to video   ▅▃▅▃▅█▅▂▂▃●▁   #5 of 72*     62%      1
+image to video  ▁▂·▄█▇▄▅▅▄●▁   #5 of 53*     37%      1
 </pre>
 
-<details><summary>text to video · #4 of 71 · 62% of its score</summary>
+<details><summary>text to video · #5 of 72 · 62% of its score</summary>
 
 Trails [Gemini Omni Flash](gemini-omni-flash.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1505.4  ▂▂▃▆█▃·▇▂▁█● beats 42/45  avg 1158       62%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1507.2  ▂▂▃██▁▆▃▁█●▁ beats 42/46  avg 1163       62%  typical
 </pre>
 
 </details>
 
-<details><summary>image to video · #4 of 52 · 37% of its score</summary>
+<details><summary>image to video · #5 of 53 · 37% of its score</summary>
 
 Trails [MiniMax H3](minimax-h3.md) here, though they rank lower overall.
 
 <pre>
 test                  result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1497.8  ▁▁▁▂▃▇▄▆▂▃▆● beats 42/43  avg 1201       37%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1496.6  ▁▁▁▄▇▄▇▃▃█●▁ beats 42/44  avg 1205       37%  typical
 </pre>
 
 </details>
@@ -46,9 +46,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   99% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 78.7
+weighted average                        = 78.1
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

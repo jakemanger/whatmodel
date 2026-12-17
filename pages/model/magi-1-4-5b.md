@@ -6,7 +6,7 @@
 
 Sand AI · released 2025-04 · 4.5B params · apache-2.0
 
-**score 36.1** ±5.1 · comparison only: no current run option verified · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 35.9** ±5.0 · comparison only: no current run option verified · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -14,10 +14,10 @@ Sand AI · released 2025-04 · 4.5B params · apache-2.0
 
 <pre>
 task            vs the others        rank  counts  tests
-image to video  ▁▁●▂█▇▅▃▄▃▃▄   #71 of 77*     89%      2
+image to video  ▁▁●▃█▄▃▃▃▃▃▁   #72 of 78*     89%      2
 </pre>
 
-<details><summary>image to video · #71 of 77 · 89% of its score</summary>
+<details><summary>image to video · #72 of 78 · 89% of its score</summary>
 
 Beats [Runway Gen-4 Turbo](runway-gen-4-turbo.md) here, though they rank higher overall.
 
@@ -38,7 +38,7 @@ source                                    results  share of the score
 <a name="visual-cronos-ccby"></a><a href="https://arxiv.org/html/2605.23699v1#S4.T1">CRONOS: Benchmarking Counterfactual Phy…</a>        1   52% ▇▇▇▇▇▇
 <a name="paper-2512.01989v1-paibench"></a><a href="https://arxiv.org/html/2512.01989v1">PAI-Bench: A Comprehensive Benchmark Fo…</a>        1   37% ▇▇▇▇
 prior: pull toward the middle                       11% ▇
-weighted average                                   = 36.1
+weighted average                                   = 35.9
 </pre>
 
 <sub>Licences: CRONOS: Benchmarking Counterfactual Physical Consistency in Video Models ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · PAI-Bench: A Comprehensive Benchmark For Physical AI ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

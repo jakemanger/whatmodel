@@ -4,15 +4,81 @@
 
 # Gemini Decision 1
 
-Google · released 2026-11-11
+Google · released 2026-11-11 · proprietary
 
-Google decision model on the Gemini Decisions API (v1beta), model code gemini-decision-1. Changelog 'November 11, 2026': 'Released Gemini Decision 1 (gemini-decision-1) and the Decisions API for fast, calibrated binary, categorical, and rubric decisions'. Superseded by Gemini Decision 2 (model page: 'Looking for the latest version? See Gemini Decision 2'); still listed on the pricing page. Not covered by the Decision Index datasets in the ledger.
+**score 71.6** ±2.2 · #13 of 539 · from 9 benchmark results across 1 source
 
-[Model and usage documentation](https://aistudio.google.com/docs/models/gemini-decision-1)
+## What it's good at
 
-[Catalogue source](https://aistudio.google.com/docs/models/gemini-decision-1)
+<sub>● marks Gemini Decision 1 among every model on that task or test, worst to best.</sub>
 
-No reviewed benchmark results yet. This catalogue entry has no score or rank.
+<pre>
+task                    vs the others          rank  counts  tests
+tools &amp; automation      ▁▁▁▁▁▁▂▄▄█●▁    #29 of 416*     31%      2
+retrieval &amp; classific…  ▁▁▁▁▁▁▁▁▃●▆▁   #293 of 424*    2.0%      1
+language understanding  ▁▁▂▂▃▅▄█●▅·▁   #108 of 422*     10%      2
+workflows               ▄·▄·█●·····█        #3 of 7     55%      4
+</pre>
+
+<details><summary>tools &amp; automation · #29 of 416 · 31% of its score</summary>
+
+Beats [Duumvir Decider (31B)](decision-duumvir-decider.md), [Copernicus-57B](decision-copernicus-57b-fla.md), [karpo-decision-31B](decision-karpo-decision-31b.md) here, though they rank higher overall. Trails [Clef-flash](clef-flash.md), [Clef-omni](clef-omni.md), [Clef](clef.md) here, though they rank lower overall.
+
+<pre>
+test                           result  vs the others in its run  difficulty           counts  why
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: action review</a>   96.0%  ▄▄··●·▄····█ beats 3/6    easy · avg 72%          23%  sharp · maxed out
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: agent routing</a>   96.0%  ▅·····●····█ beats 3/6    very easy · avg 88%    7.9%  maxed out
+</pre>
+
+</details>
+
+<details><summary>retrieval &amp; classification · #293 of 424 · 2.0% of its score</summary>
+
+Trails [Connais 1 (68M)](decision-connais-1.md), [Bosun v3.1 1.7B LoRA](decision-bosun-v3-1-1-7b.md), [DM-JEPA 1.1](decision-dm-jepa-1-1.md) here, though they rank lower overall.
+
+<pre>
+test                            result  vs the others in its run  difficulty           counts  why
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: support intent</a>   96.0%  ▃●···▃·····█ beats 2/6    very easy · avg 93%    2.0%  maxed out · noisy
+</pre>
+
+</details>
+
+<details><summary>language understanding · #108 of 422 · 10% of its score</summary>
+
+Trails [Jeffan-4B-2010](decision-jeffan-4b-2010.md), [Jebadiah 27B v2.1 (T1e)](jebadiah-27b-v2-1-t1e.md), [NTele-Hybrid-27B-v1](decision-ntele-hybrid-27b-v1.md) here, though they rank lower overall.
+
+<pre>
+test                                result  vs the others in its run  difficulty      counts  why
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: content moderation</a>   96.0%  █·▄●··▄····█ beats 3/6    easy · avg 84%    5.7%  sharp · maxed out · noisy
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: claim support</a>        94.0%  █·●···█····█ beats 2/6    easy · avg 83%    4.5%  sharp · maxed out · noisy
+</pre>
+
+</details>
+
+<details><summary>workflows · #3 of 7 · 55% of its score</summary>
+
+<pre>
+test                            result  vs the others in its run  difficulty        counts  why
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: returns policy</a>   90.0%  ▃·●·▃······▅ beats 3/6    medium · avg 62%     15%  sharp
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: ticket triage</a>    90.0%  █··█·█·●██·█ beats 3/6    medium · avg 59%     15%  sharp
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: rollout gate</a>     68.0%  ▄▄▄·●······█ beats 4/6    hard · avg 39%       14%  at its level
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: email triage</a>     96.0%  ▄▄··▄▄··●··█ beats 4/6    easy · avg 77%       11%  sharp · maxed out
+</pre>
+
+</details>
+
+## How the score was worked out
+
+Each result implies a score on its own, after adjusting for how hard that test is and who ran it. The model's score is their weighted average, with a small pull toward the middle for thinly tested models. Each test's weight is its *counts* column above; here it is added up by who ran the tests. [Method](../method.md)
+
+<pre>
+source                         results  share of the score
+<a name="decidebench-v2-20261217"></a><a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2</a>                       9   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle             2% ▇
+weighted average                        = 71.6
+</pre>
+
+<sub>Licences: DecideBench v2 ([CC BY 4.0](../../licenses/system-one-bench-CC-BY-4.0.txt))</sub>
 
 ## How to run it
 
@@ -24,4 +90,4 @@ api (Google) · $0.10/M input tokens · [aistudio.google.com](https://aistudio.g
 
 Model repository and documentation: [aistudio.google.com/docs](https://aistudio.google.com/docs/models/gemini-decision-1)
 
-[Sources and licences](../method.md#sources) · [raw data](../../data/results.json) · [interactive version](https://whatmodel.sh/model/gemini-decision-1)
+[interactive version](https://whatmodel.sh/model/gemini-decision-1) · [JSON](https://whatmodel.sh/api?format=json&all=1)

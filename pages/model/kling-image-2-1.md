@@ -6,7 +6,7 @@
 
 Kuaishou · closed weights
 
-**score 52.1** ±6.6 · #78 of 150 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 51.9** ±6.5 · #79 of 151 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others         rank  counts  tests
-text to image  ▂▅▅▃▄●█▃▂▁▁▁   #68 of 131*     82%      1
+text to image  ▂▅▅▃▄●█▃▂▁▁▁   #69 of 132*     82%      1
 </pre>
 
-<details><summary>text to image · #68 of 131 · 82% of its score</summary>
+<details><summary>text to image · #69 of 132 · 82% of its score</summary>
 
 <pre>
 test                             result  vs the others in its run  difficulty        counts  why
@@ -36,7 +36,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="visual-qwenbench"></a><a href="https://arxiv.org/html/2605.28091v1#S4.T2">Qwen-Image-Bench: From Generation to Cr…</a>        1   82% ▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                       18% ▇▇
-weighted average                                   = 52.1
+weighted average                                   = 51.9
 </pre>
 
 <sub>Licences: Qwen-Image-Bench: From Generation to Creation in Text-to-Image Evaluation ([CC-BY-4.0](../../licenses/visual-qwenbench.txt))</sub>

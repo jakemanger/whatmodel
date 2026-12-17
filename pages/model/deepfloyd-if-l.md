@@ -6,7 +6,7 @@
 
 DeepFloyd · released 2023-04 · 0.9B params · deepfloyd-if-license
 
-**score 32.6** ±2.5 · #132 of 150 · from 3 benchmark results across 3 sources
+**score 32.6** ±2.5 · #133 of 151 · from 3 benchmark results across 3 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others          rank  counts  tests
-text to image  ▂●▅▃▄▄█▃▂▁▁▁   #113 of 131*     44%      1
+text to image  ▂●▅▃▄▄█▃▂▁▁▁   #114 of 132*     44%      1
 </pre>
 
-<details><summary>text to image · #113 of 131 · 44% of its score</summary>
+<details><summary>text to image · #114 of 132 · 44% of its score</summary>
 
 Beats [Latent Diffusion text2img-large (LDM-KL-8-G, LAION-400M)](ldm-text2im-large.md), [VQ-Diffusion (ITHQ)](vq-diffusion-ithq.md), [LCM-SDXL](lcm-sdxl.md) here, though they rank higher overall.
 
@@ -34,7 +34,7 @@ test     result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test                                                           result  vs the others in its run  difficulty                counts  why
-<a href="https://arxiv.org/html/2406.16562v3#S5.T3">EvalAlign human text-image alignm…</a>  5.2300 mean human alignment score  █▄▄·█·▄█▄●·▄ beats 10/11  avg 6.288 mean human al…     41%  typical
+<a href="https://arxiv.org/html/2406.16562v3#S5.T3">EvalAlign human text-image alignm…</a>  5.2300 mean human alignment score  █▄▄·█·▄█▄●·▄ beats 10/11  avg 6.287 mean human al…     41%  typical
 <a href="https://arxiv.org/html/2311.04287v1#S7.T5">HEIM text-image alignment (aspect…</a>                              51.4%  ▁····●▁·▁··▁ beats 1/9    very easy · avg 92%          12%  sharp · at its level · noisy
 </pre>
 

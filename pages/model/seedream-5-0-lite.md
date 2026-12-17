@@ -6,7 +6,7 @@
 
 ByteDance Seed · released 2026-02 · closed weights
 
-**score 62.6** ±1.4 · #30 of 150 · from 9 benchmark results across 8 sources
+**score 62.4** ±1.4 · #30 of 151 · from 9 benchmark results across 8 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,32 +16,32 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others        rank  counts  tests
-text to image           ▂▅▅▃▄▄●▃▂▁▁▁   #30 of 131     56%      4
-image to image / edit…  ▁▁·▄▂▂█●▃▅▃▂   #29 of 68*     16%      2
+text to image           ▂▅▅▃▄▄●▃▂▁▁▁   #31 of 132     57%      4
+image to image / edit…  ▁▁·▄▂▂█●▃▅▃▂   #30 of 69*     16%      2
 </pre>
 
-<details><summary>text to image · #30 of 131 · 56% of its score</summary>
+<details><summary>text to image · #31 of 132 · 57% of its score</summary>
 
-Trails [FLUX.2 \[max\]](flux-2-max.md), [Recraft V4.1 Utility Pro](recraft-v4-1-utility-pro.md) here, though they rank lower overall.
+Trails [FLUX.2 \[max\]](flux-2-max.md), [Recraft V4.1 Utility Pro](recraft-v4-1-utility-pro.md), [Grok Imagine Image Pro](grok-imagine-image-pro.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>              1142.1  ▁▁▃▃▇●▄▂▃▂▂▁ beats 41/82  avg 1037             41%  typical
-<a href="https://arxiv.org/html/2606.10620v1#S5.T5">ImageTime (prompt-only, overall)</a>    71.6%  ▄·····▄█▄·●█ beats 5/7    medium · avg 43%    6.7%  at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/bfc59149697da72db1ca806929cdcbb0ba1a60f5/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>              1142.1  ▁▁▃▃▇●▄▂▃▂▂▁ beats 41/83  avg 1038             42%  typical
+<a href="https://arxiv.org/html/2606.10620v1#S5.T5">ImageTime (prompt-only, overall)</a>    71.6%  ▄·····▄█▄·●█ beats 5/7    medium · avg 43%    6.6%  at its level
 <a href="https://arxiv.org/html/2606.05949v2#S4.T2">FEPBench instruction faithfulness</a>   57.5%  ▄·█···▄▄●▄▄▄ beats 5/8    medium · avg 37%    4.6%  at its level
-<a href="https://arxiv.org/html/2605.28091v1#S4.T2">Qwen-Image-Bench (Q-Judger, v1)</a>     57.2%  █▅▅·▅▅●·█··▃ beats 12/17  medium · avg 46%    3.9%  blunt · at its level
+<a href="https://arxiv.org/html/2605.28091v1#S4.T2">Qwen-Image-Bench (Q-Judger, v1)</a>     57.2%  █▅▅·▅▅●·█··▃ beats 12/17  medium · avg 46%    3.8%  blunt · at its level
 </pre>
 
 </details>
 
-<details><summary>image to image / editing · #29 of 68 · 16% of its score</summary>
+<details><summary>image to image / editing · #30 of 69 · 16% of its score</summary>
 
-Trails [HunyuanImage 3.0-Instruct](hunyuanimage-3-0-instruct.md), [Wan 2.7 Image Pro](wan-2-7-image-pro.md) here, though they rank lower overall.
+Trails [HunyuanImage 3.0-Instruct](hunyuanimage-3-0-instruct.md), [Wan 2.7 Image Pro](wan-2-7-image-pro.md), [Grok Imagine Image Pro](grok-imagine-image-pro.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>                    1293.8  ▂▁▁▂▆▇●█▆▆▃▃ beats 27/60  avg 1166                 14%  typical
-<a href="https://arxiv.org/html/2606.01213v1#S4.T2">TECCI human overall success rate …</a>   16.7%  ▄········●█▄ beats 1/4    very hard · avg 7.7%    1.4%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/6642e3cbbd67b9e4eee7c9752edd3a936b7c1042/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>                    1293.9  ▂▁▁▂▆▇●█▆▆▄▃ beats 27/61  avg 1167                 14%  typical
+<a href="https://arxiv.org/html/2606.01213v1#S4.T2">TECCI human overall success rate …</a>   16.7%  ▄········●█▄ beats 1/4    very hard · avg 7.8%    1.4%  typical
 </pre>
 
 </details>
@@ -50,9 +50,9 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2609.33286v1#S3.T2">InfoEdit infographic editing (ave…</a>    5.0%  ▄··▄●····▄▄▄ beats 3/6    very hard · avg 1.8%     11%  sharp
-<a href="https://arxiv.org/html/2607.10301v1#S4.T2">ChartSync chart editing (Overall)</a>    71.1%  ▂··▂█▂▄●▂·▂▂ beats 9/12   medium · avg 43%         10%  at its level
-<a href="https://huggingface.co/datasets/Rapidata/text-to-image-human-preference-6M/blob/2f602f465ad418ac886f2fde92ba42b85e1369db/README.md#overall-ranking-elo-aggregated-across-all-four-leaderboards">Rapidata Benchmark.ai image bench…</a>  1013.7  ▁▁▁▄▂●▂▁▁▂▁▁ beats 22/34  avg 884                 5.3%  typical
+<a href="https://arxiv.org/html/2609.33286v1#S3.T2">InfoEdit infographic editing (ave…</a>    5.0%  ▄··▄●····▄▄▄ beats 3/6    very hard · avg 1.9%     11%  sharp
+<a href="https://arxiv.org/html/2607.10301v1#S4.T2">ChartSync chart editing (Overall)</a>    71.1%  ▂··▂█▂▄●▂·▂▂ beats 9/12   medium · avg 44%         10%  at its level
+<a href="https://huggingface.co/datasets/Rapidata/text-to-image-human-preference-6M/blob/2f602f465ad418ac886f2fde92ba42b85e1369db/README.md#overall-ranking-elo-aggregated-across-all-four-leaderboards">Rapidata Benchmark.ai image bench…</a>  1013.7  ▁▁▁▄▂●▂▁▁▂▁▁ beats 22/34  avg 885                 5.3%  typical
 </pre>
 
 </details>
@@ -63,7 +63,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   56% ▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/bfc59149697da72db1ca806929cdcbb0ba1a60f5/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   56% ▇▇▇▇▇▇▇
 <a name="visual-infoedit"></a><a href="https://arxiv.org/html/2609.33286v1#S3.T2">InfoEdit: Probing Global Layout Reasoni…</a>        1   11% ▇
 <a name="visual-chartsync"></a><a href="https://arxiv.org/html/2607.10301v1#S4.T2">ChartSync: A Benchmark for Visuo-Logica…</a>        1   10% ▇
 <a name="visual-imagetime"></a><a href="https://arxiv.org/html/2606.10620v1#S5.T5">Can Image Models Imagine Time? ImageTim…</a>        1    7% ▇
@@ -72,7 +72,7 @@ source                                    results  share of the score
 <a name="visual-qwenbench"></a><a href="https://arxiv.org/html/2605.28091v1#S4.T2">Qwen-Image-Bench: From Generation to Cr…</a>        1    4% ▇
 <a name="visual-tecci"></a><a href="https://arxiv.org/html/2606.01213v1#S4.T2">TECCI: Tricky Edits of Collected and Cu…</a>        1    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 62.6
+weighted average                                   = 62.4
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · InfoEdit: Probing Global Layout Reasoning in Infographic Editing ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · ChartSync: A Benchmark for Visuo-Logical Cascading Chart Editing ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Can Image Models Imagine Time? ImageTime: A Novel Benchmark for Probing Visual World Modeling Through Spatiotemporal Consistency ([CC-BY-4.0](../../licenses/visual-imagetime.txt)) · Rapidata/text-to-image-human-preference-6M ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Faithful ([CC0-1.0](../../licenses/visual-fepbench.txt)) · Qwen-Image-Bench: From Generation to Creation in Text-to-Image Evaluation ([CC-BY-4.0](../../licenses/visual-qwenbench.txt)) · TECCI: Tricky Edits of Collected and Curated Images ([CC-BY-4.0](../../licenses/visual-tecci.txt))</sub>

@@ -6,7 +6,7 @@
 
 Alpha-VLLM (Shanghai AI Lab) · released 2025-09 · 8B params · apache-2.0
 
-**score 31.9** ±4.0 · #135 of 150 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 31.8** ±4.0 · #136 of 151 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others        rank  counts  tests
-image to image / edit…  ▁●·▄▂▂█▅▃▅▃▂   #66 of 68*     84%      1
+image to image / edit…  ▁●·▄▂▂█▅▃▅▃▂   #67 of 69*     84%      1
 </pre>
 
-<details><summary>image to image / editing · #66 of 68 · 84% of its score</summary>
+<details><summary>image to image / editing · #67 of 69 · 84% of its score</summary>
 
 <pre>
 test                        result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2605.13062v1#S4.T3">Edit-Compass (EN, overall)</a>   26.6%  ▃●▂·▃▆▂█·▃·▃ beats 3/20   hard · avg 46%     84%  typical
+<a href="https://arxiv.org/html/2605.13062v1#S4.T3">Edit-Compass (EN, overall)</a>   26.6%  ▃●▂·▃▆▂█·▃·▃ beats 3/20   hard · avg 47%     84%  typical
 </pre>
 
 </details>
@@ -46,7 +46,7 @@ source                                    results  share of the score
 <a name="visual-edit-compass"></a><a href="https://arxiv.org/html/2605.13062v1#S4.T3">Edit-Compass &amp; EditReward-Compass: A Un…</a>        1   84% ▇▇▇▇▇▇▇▇▇▇
 <a name="visual-vigor-bench"></a><a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench: How Far Are Visual Generat…</a>        1    9% ▇
 prior: pull toward the middle                        7% ▇
-weighted average                                   = 31.9
+weighted average                                   = 31.8
 </pre>
 
 <sub>Licences: Edit-Compass & EditReward-Compass: A Unified Benchmark for Image Editing and Reward Modeling ([CC-BY-4.0](../../licenses/visual-edit-compass.txt)) · ViGoR-Bench: How Far Are Visual Generative Models From Zero-Shot Visual Reasoners? ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

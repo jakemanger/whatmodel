@@ -6,7 +6,7 @@
 
 PromptHero · released 2022-11 · 0.86B params · creativeml-openrail-m
 
-**score 27.8** ±2.2 · #141 of 150 · from 5 benchmark results across 5 sources
+**score 27.8** ±2.2 · #142 of 151 · from 5 benchmark results across 5 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others         rank  counts  tests
-text to image  ●▅▅▃▄▄█▃▂▁▁▁   #125 of 131     54%      3
+text to image  ●▅▅▃▄▄█▃▂▁▁▁   #126 of 132     54%      3
 </pre>
 
-<details><summary>text to image · #125 of 131 · 54% of its score</summary>
+<details><summary>text to image · #126 of 132 · 54% of its score</summary>
 
 Trails [CogView2](cogview2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2406.04485v3#S3.T5">GenAI-Arena text-to-image (Elo, 4…</a>   853.0  ▃●··▃·▃·█·▃▃ beats 1/8    avg 1238           38%  sharp
+<a href="https://arxiv.org/html/2406.04485v3#S3.T5">GenAI-Arena text-to-image (Elo, 4…</a>   853.0  ▃●··▃·▃·█·▃▃ beats 1/8    avg 1238           37%  sharp
 <a href="https://arxiv.org/html/2310.01596v4#S5.T4">ImagenHub text-guided generation …</a>   50.0%  ●▄·█·······▄ beats 0/4    easy · avg 80%     16%  at its level
 <a href="https://github.com/tgxs002/HPSv2/blob/866735ecaae999fa714bd9edfa05aa2672669ee3/README.md#the-hps-benchmark">HPS v2 benchmark (4-style average)</a>   27.5%  ▃··▃▅·▅·▅▅●▅ beats 12/14  hard · avg 28%    0.1%  blunt · at its level
 </pre>
@@ -36,7 +36,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                                           result  vs the others in its run  difficulty                counts  why
-<a href="https://arxiv.org/html/2406.16562v3#S5.T3">EvalAlign human text-image alignm…</a>  4.8300 mean human alignment score  █▄▄·●·▄█▄▄·▄ beats 5/11   avg 6.288 mean human al…     33%  typical
+<a href="https://arxiv.org/html/2406.16562v3#S5.T3">EvalAlign human text-image alignm…</a>  4.8300 mean human alignment score  █▄▄·●·▄█▄▄·▄ beats 5/11   avg 6.287 mean human al…     33%  typical
 <a href="https://arxiv.org/html/2311.04287v1#S7.T5">HEIM text-image alignment (aspect…</a>                              61.7%  ▁····●▁·▁··▁ beats 6/9    very easy · avg 92%          11%  sharp · at its level · noisy
 </pre>
 
@@ -48,7 +48,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="visual-genai-arena"></a><a href="https://arxiv.org/html/2406.04485v3#S3.T5">GenAI Arena: An Open Evaluation Platfor…</a>        1   38% ▇▇▇▇▇
+<a name="visual-genai-arena"></a><a href="https://arxiv.org/html/2406.04485v3#S3.T5">GenAI Arena: An Open Evaluation Platfor…</a>        1   37% ▇▇▇▇
 <a name="visual-evalalign"></a><a href="https://arxiv.org/html/2406.16562v3#S5.T3">EvalAlign: Supervised Fine-Tuning Multi…</a>        1   33% ▇▇▇▇
 <a name="visual-imagenhub"></a><a href="https://arxiv.org/html/2310.01596v4#S5.T4">ImagenHub: Standardizing the evaluation…</a>        1   16% ▇▇
 <a name="visual-heim"></a><a href="https://arxiv.org/html/2311.04287v1#S7.T5">HEIM: Holistic Evaluation of Text-to-Im…</a>        1   11% ▇

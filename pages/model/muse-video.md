@@ -6,24 +6,24 @@
 
 Meta · proprietary
 
-**score 74.9** ±2.2 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 74.2** ±2.1 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
 <sub>● marks Muse Video among every model on that task or test, worst to best.</sub>
 
 <pre>
-task           vs the others       rank  counts  tests
-text to video  ▆▅▃█▆▇▆▂▅▁●▃   #9 of 98*     98%      1
+task           vs the others        rank  counts  tests
+text to video  ▆▅▇▅▇█▄▃▃●▄▁   #11 of 99*     98%      1
 </pre>
 
-<details><summary>text to video · #9 of 98 · 98% of its score</summary>
+<details><summary>text to video · #11 of 99 · 98% of its score</summary>
 
-Beats [MiniMax H3](minimax-h3.md), [HappyHorse 1.1](happyhorse-1-1.md) here, though they rank higher overall.
+Beats [MiniMax H3](minimax-h3.md), [HappyHorse 1.1](happyhorse-1-1.md) here, though they rank higher overall. Trails [FLUX 3 Video](flux-3-video.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1458.3  ▂▂▃▆█▃·▇▂▁●▄ beats 37/45  avg 1158       98%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1457.1  ▂▂▃██▁▆▃▁●▄▁ beats 35/46  avg 1163       98%  typical
 </pre>
 
 </details>
@@ -34,9 +34,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             2% ▇
-weighted average                        = 74.9
+weighted average                        = 74.2
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

@@ -6,7 +6,7 @@
 
 cerspense · released 2023-06 · cc-by-nc-4.0
 
-**score 24.2** ±2.3 · #94 of 95 · from 4 benchmark results across 1 source
+**score 24.7** ±2.3 · #95 of 96 · from 4 benchmark results across 1 source
 
 ## What it's good at
 
@@ -14,17 +14,17 @@ cerspense · released 2023-06 · cc-by-nc-4.0
 
 <pre>
 task           vs the others       rank  counts  tests
-text to video  ●▄▃▆▆█▇▂▄·▅▅   #70 of 71     98%      4
+text to video  ●▃▅▃▅█▅▂▂▃▅▁   #71 of 72     98%      4
 </pre>
 
-<details><summary>text to video · #70 of 71 · 98% of its score</summary>
+<details><summary>text to video · #71 of 72 · 98% of its score</summary>
 
 <pre>
 test                                     result  vs the others in its run  difficulty                counts  why
-<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 motion quality</a>     53.61 / 100  ▄····▄█●··▄▄ beats 4/7    easy · avg 84.56 / 100       25%  at its level
-<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 visual quality</a>     53.41 / 100  ▄●·····▄·█▄▄ beats 2/7    very easy · avg 87.36 /…     25%  at its level
-<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 temporal consist…</a>  58.91 / 100  ▄···▄▄●▄▄··█ beats 3/7    very easy · avg 88.17 /…     24%  at its level
-<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 text-video align…</a>  51.21 / 100  ●··▂▂·····▂█ beats 0/7    very easy · avg 87.38 /…     23%  at its level
+<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 motion quality</a>     53.61 / 100  ▄····▄█●··▄▄ beats 4/7    easy · avg 84.21 / 100       26%  at its level
+<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 visual quality</a>     53.41 / 100  ▄●·····▄·█▄▄ beats 2/7    very easy · avg 87.05 /…     25%  at its level
+<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 temporal consist…</a>  58.91 / 100  ▄···▄▄●▄▄··█ beats 3/7    very easy · avg 87.87 /…     24%  at its level
+<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 text-video align…</a>  51.21 / 100  ●··▂▂·····▂█ beats 0/7    very easy · avg 87.08 /…     23%  at its level
 </pre>
 
 </details>
@@ -37,7 +37,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="visual-evalcrafter-2023"></a><a href="https://arxiv.org/html/2310.11440v3">EvalCrafter: original 2023 text-to-vide…</a>        4   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 24.2
+weighted average                                   = 24.7
 </pre>
 
 <sub>Licences: EvalCrafter: original 2023 text-to-video evaluations ([CC-BY-4.0](../../licenses/visual-evalcrafter-2023.txt))</sub>

@@ -6,7 +6,7 @@
 
 BAAI · released 2024-10 · 3.88B params · mit
 
-**score 33.4** ±4.2 · #131 of 150 · from 3 benchmark results across 3 sources
+**score 33.3** ±4.2 · #132 of 151 · from 3 benchmark results across 3 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others        rank  counts  tests
-image to image / edit…  ▁▁·●▂▂█▅▃▅▃▂   #65 of 68*     17%      1
+image to image / edit…  ▁▁·●▂▂█▅▃▅▃▂   #66 of 69*     17%      1
 </pre>
 
-<details><summary>image to image / editing · #65 of 68 · 17% of its score</summary>
+<details><summary>image to image / editing · #66 of 69 · 17% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2506.18871v4">OmniContext average (GPT-4.1 judg…</a>   43.4%  ▃●▃··▃·····█ beats 1/6    easy · avg 66%     17%  at its level · noisy
+<a href="https://arxiv.org/html/2506.18871v4">OmniContext average (GPT-4.1 judg…</a>   43.4%  ▃●▃··▃·····█ beats 1/6    easy · avg 67%     17%  at its level · noisy
 </pre>
 
 </details>
@@ -33,7 +33,7 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2511.11434v1#S4.T2">WEAVEBench in-context multi-turn …</a>   40.4%  ●▄▄·▄▄▄▄█·▄█ beats 0/12   easy · avg 66%       42%  at its level
-<a href="https://arxiv.org/html/2509.13399v3#S3.T3">EdiVal multi-turn editing overall…</a>   29.9%  ▂·▂▃·●·▃▂·▃█ beats 4/14   medium · avg 43%     34%  blunt · at its level
+<a href="https://arxiv.org/html/2509.13399v3#S3.T3">EdiVal multi-turn editing overall…</a>   29.9%  ▂·▂▃·●·▃▂·▃█ beats 4/14   medium · avg 44%     34%  blunt · at its level
 </pre>
 
 </details>
@@ -48,7 +48,7 @@ source                                    results  share of the score
 <a name="visual-edival"></a><a href="https://arxiv.org/html/2509.13399v3#S3.T3">EdiVal-Agent: An Object-Centric Framewo…</a>        1   34% ▇▇▇▇
 <a name="report-2506.18871v4"></a><a href="https://arxiv.org/html/2506.18871v4">BAAI (submitted / maker-reported)</a>               1   17% ▇▇
 prior: pull toward the middle                        8% ▇
-weighted average                                   = 33.4
+weighted average                                   = 33.3
 </pre>
 
 <sub>Licences: WEAVE: Unleashing and Benchmarking the In-context Interleaved Comprehension and Generation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · EdiVal-Agent: An Object-Centric Framework for Automated ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · BAAI ([CC BY 4.0](../../licenses/report-2506.18871v4.txt))</sub>

@@ -16,16 +16,16 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others          rank  counts  tests
-text to image  ▁▂●▇▆▅█▇▃▃▁▂   #154 of 164*    6.6%      1
+text to image  ▁▂●▇▅▆█▇▃▃▁▂   #155 of 165*    6.7%      1
 </pre>
 
-<details><summary>text to image · #154 of 164 · 6.6% of its score</summary>
+<details><summary>text to image · #155 of 165 · 6.7% of its score</summary>
 
 Trails [CogView2](cogview2.md), [DALL·E Mega (minDALL-E)](dall-e-mega-min-dalle.md), [Versatile Diffusion v1.0](versatile-diffusion.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://github.com/tgxs002/HPSv2/blob/866735ecaae999fa714bd9edfa05aa2672669ee3/README.md#the-hps-benchmark">HPS v2 benchmark (4-style average)</a>   23.5%  ●··▃▅·▅·▅▅█▅ beats 0/14   hard · avg 28%    6.6%  blunt · at its level
+<a href="https://github.com/tgxs002/HPSv2/blob/866735ecaae999fa714bd9edfa05aa2672669ee3/README.md#the-hps-benchmark">HPS v2 benchmark (4-style average)</a>   23.5%  ●··▃▅·▅·▅▅█▅ beats 0/14   hard · avg 28%    6.7%  blunt · at its level
 </pre>
 
 </details>

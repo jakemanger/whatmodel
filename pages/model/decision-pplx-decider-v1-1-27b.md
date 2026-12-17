@@ -6,7 +6,7 @@
 
 Perplexity · released 2026-10-05 · apache-2.0
 
-**score 67.3** ±0.9 · #47 of 535 · from 73 benchmark results across 5 sources
+**score 66.9** ±0.9 · #52 of 539 · from 73 benchmark results across 5 sources
 
 ## What it's good at
 
@@ -14,51 +14,51 @@ Perplexity · released 2026-10-05 · apache-2.0
 
 <pre>
 task                    vs the others         rank  counts  tests
-retrieval &amp; classific…  ▁▁▁▁▁▁▁▁▃●▆▁   #169 of 420     10%      9
+retrieval &amp; classific…  ▁▁▁▁▁▁▁▁▃●▆▁   #169 of 424     10%      9
 knowledge &amp; reasoning   ▁▂▃▃▃▅▆█▃●·▁     #5 of 425     25%     15
 workflows               ▁▁▁▂▁▂▂▆█▄▁●     #1 of 114     65%     49
 </pre>
 
-<details><summary>retrieval &amp; classification · #169 of 420 · 10% of its score</summary>
+<details><summary>retrieval &amp; classification · #169 of 424 · 10% of its score</summary>
 
-Trails [MoDe-S](decision-mode-s.md), [vLLM-SR d3-lite (0.8B)](decision-vllm-sr-d3-lite.md), [MoDe-M](decision-mode-m.md) here, though they rank lower overall.
+Beats [Gemini Decision 2](gemini-decision-2.md), [Jev 1.16](jev-1-16.md), [Gemini Decision 1](gemini-decision-1.md) here, though they rank higher overall. Trails [MoDe-S](decision-mode-s.md), [vLLM-SR d3-lite (0.8B)](decision-vllm-sr-d3-lite.md), [MoDe-M](decision-mode-m.md) here, though they rank lower overall.
 
 <pre>
 test                                             result  vs the others in its run  difficulty              counts  why
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · paws (accura…</a>                94.2%  █·██·······● beats 3/3    easy · avg 75%            1.9%  sharp
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · nevir (pair_…</a>                80.2%  █··█··█····● beats 3/3    medium · avg 56%          1.8%  sharp
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · nfcorpus rank noul</a>                      38.1%  ▃▃·····▃▃▅█● beats 10/11  hard · avg 32%            1.2%  blunt · at its level
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · nevir (pair_…</a>                80.2%  █··█··█····● beats 3/3    medium · avg 57%          1.8%  sharp
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · nfcorpus rank noul</a>                      38.1%  ▃▃·····▃▃▅█● beats 10/11  hard · avg 32%            1.3%  blunt · at its level
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · scifact rank noul</a>                       75.6%  ▂····▂···▃▅● beats 11/11  easy · avg 66%            1.2%  typical
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · entity match…</a>         0.9700 auroc  █···█·█····● beats 3/3    avg 0.488 auroc           0.9%  typical
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · entity match…</a>         0.9970 auroc  █······█··█● beats 3/3    avg 0.518 auroc           0.9%  typical
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · rerank nfcor…</a>       0.4410 ndcg@10  █··········● beats 2/2    avg -0.027 ndcg@10        0.7%  small run
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · rerank scifa…</a>       0.8140 ndcg@10  █·········●█ beats 1/2    avg 0.358 ndcg@10         0.7%  small run
-<a href="https://huggingface.co/datasets/citead/geo-citation-benchmark/blob/cd2abf6868e15902735c35435410354f20df070d/benchmark/predictions/open_decision_models/pplx27b_listwise.json">GEO Citation · listwise Spearman …</a>  0.5748 spearman-rho  ▃···▃······● beats 2/4    avg 0.376 spearman-rho    0.5%  blunt
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · entity match…</a>         0.9700 auroc  █···█·█····● beats 3/3    avg 0.502 auroc           0.9%  typical
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · entity match…</a>         0.9970 auroc  █······█··█● beats 3/3    avg 0.533 auroc           0.9%  typical
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · rerank nfcor…</a>       0.4410 ndcg@10  █··········● beats 2/2    avg -0.012 ndcg@10        0.7%  small run
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · rerank scifa…</a>       0.8140 ndcg@10  █·········●█ beats 1/2    avg 0.372 ndcg@10         0.7%  small run
+<a href="https://huggingface.co/datasets/citead/geo-citation-benchmark/blob/cd2abf6868e15902735c35435410354f20df070d/benchmark/predictions/open_decision_models/pplx27b_listwise.json">GEO Citation · listwise Spearman …</a>  0.5748 spearman-rho  ▃···▃······● beats 2/4    avg 0.382 spearman-rho    0.5%  blunt
 </pre>
 
 </details>
 
 <details><summary>knowledge &amp; reasoning · #5 of 425 · 25% of its score</summary>
 
-Beats [REAX 1.4](decision-reax-1-4.md), [Copernicus-57B](decision-copernicus-57b-fla.md), [Duumvir Decider (31B)](decision-duumvir-decider.md) here, though they rank higher overall.
+Beats [Duumvir Decider (31B)](decision-duumvir-decider.md), [REAX 1.4](decision-reax-1-4.md), [Copernicus-57B](decision-copernicus-57b-fla.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · primevul pai…</a>    6.6%  ▄·········█● beats 3/3    very hard · avg 1.7%    2.4%  sharp · too hard for it
-<a href="https://arxiv.org/html/2610.37229v1">Hallucination judging · Instructi…</a>   71.1%  ▄····█·▄···● beats 4/4    medium · avg 45%        2.4%  sharp · at its level
-<a href="https://arxiv.org/html/2610.37229v1">Hallucination judging · Context i…</a>   82.7%  ▄·▄···▄····● beats 4/4    medium · avg 57%        2.1%  sharp
+<a href="https://arxiv.org/html/2610.37229v1">Hallucination judging · Instructi…</a>   71.1%  ▄····█·▄···● beats 4/4    medium · avg 46%        2.4%  sharp · at its level
+<a href="https://arxiv.org/html/2610.37229v1">Hallucination judging · Context i…</a>   82.7%  ▄·▄···▄····● beats 4/4    medium · avg 58%        2.1%  sharp
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · medqa usmle</a>                88.9%  ▄▄▄·▄▄▄▄▄·█● beats 11/11  easy · avg 77%          1.9%  typical
-<a href="https://arxiv.org/html/2610.37229v1">Hallucination judging · Logical i…</a>   73.3%  █·█···█·█··● beats 4/4    medium · avg 49%        1.9%  sharp · at its level
+<a href="https://arxiv.org/html/2610.37229v1">Hallucination judging · Logical i…</a>   73.3%  █·█···█·█··● beats 4/4    medium · avg 50%        1.9%  sharp · at its level
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · scienceqa text</a>             97.0%  ▄··▄█▄█▄·█▄● beats 11/11  very easy · avg 91%     1.8%  sharp · maxed out
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · pubmedqa</a>                   69.6%  ▂···▂·▂·▄▄▂● beats 8/11   medium · avg 59%        1.7%  typical
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · folio valida…</a>   84.3%  █·········▄● beats 3/3    medium · avg 63%        1.7%  sharp
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · folio valida…</a>   84.3%  █·········▄● beats 3/3    medium · avg 64%        1.7%  sharp
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · medmcqa</a>                    75.7%  ▃·▃··▃█▃·●▅▃ beats 7/11   easy · avg 67%          1.6%  typical
 <a href="https://github.com/oscarfreyer/decision-model-benchmark/blob/f7ef9e81cfdc89fb98e07cef8212d0778b015595/results/verified_exports/primary.csv">MedQA · Freyer et al. (first-vali…</a>   87.8%  █··▃▃·▃▃▃·●█ beats 8/11   easy · avg 76%          1.5%  typical
 <a href="https://arxiv.org/html/2610.37229v1">Hallucination judging · Factual c…</a>   78.9%  █···█··█··█● beats 4/4    medium · avg 61%        1.4%  typical
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · cuad clause …</a>   82.8%  ▄·········█● beats 3/3    easy · avg 70%          1.3%  typical
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · mmlu pro</a>                   70.8%  ▄··▄▄██●█··▄ beats 8/11   medium · avg 59%        1.2%  typical
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · legalbench m…</a>   78.5%  █····█···●·█ beats 2/3    easy · avg 67%          1.1%  typical
-<a href="https://arxiv.org/html/2610.37229v1">Hallucination judging · Factual f…</a>   79.8%  █·······●▄·▄ beats 2/4    medium · avg 65%        1.1%  typical
+<a href="https://arxiv.org/html/2610.37229v1">Hallucination judging · Factual f…</a>   79.8%  █·······●▄·▄ beats 2/4    easy · avg 65%          1.1%  typical
 </pre>
 
 </details>
@@ -69,52 +69,52 @@ Beats [baselabs mammoth-1 (27B)](decision-mammoth-1.md), [StartLux-Decision v1.1
 
 <pre>
 test                                               result  vs the others in its run  difficulty                counts  why
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · triage order…</a>                  33.8%  █···█······● beats 2/2    very hard · avg 9.0%        2.7%  sharp · at its level · small run
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · filter match…</a>                  37.3%  █·····█····● beats 2/2    very hard · avg 7.3%        2.6%  sharp · at its level · small run
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · triage order…</a>                  33.8%  █···█······● beats 2/2    very hard · avg 9.2%        2.7%  sharp · at its level · small run
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · filter match…</a>                  37.3%  █·····█····● beats 2/2    very hard · avg 7.6%        2.6%  sharp · at its level · small run
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · sched confli…</a>                  51.3%  █·····█····● beats 2/2    very hard · avg 11%         2.5%  sharp · at its level · small run
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · mind2web ele…</a>                  89.7%  █···█·█····● beats 3/3    medium · avg 63%            2.3%  sharp
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · record rule …</a>                  50.0%  █········█·● beats 2/2    very hard · avg 9.4%        2.2%  sharp · at its level · noisy · small run
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · record rule …</a>                  50.0%  █········█·● beats 2/2    very hard · avg 9.7%        2.2%  sharp · at its level · noisy · small run
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · state goal (…</a>                  76.7%  █···█······● beats 2/2    hard · avg 17%              2.2%  sharp · at its level · noisy · small run
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · processbench…</a>                  75.3%  █·····█··█·● beats 3/3    medium · avg 49%            2.2%  sharp
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · processbench…</a>                  75.3%  █·····█··█·● beats 3/3    medium · avg 50%            2.2%  sharp
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · ledger recon…</a>                  41.3%  █·······█··● beats 2/2    hard · avg 16%              2.1%  sharp · at its level · small run
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · judgebench (…</a>                  82.4%  █······██··● beats 3/3    medium · avg 60%            2.1%  sharp
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · perm inherit…</a>                  78.7%  ██·········● beats 2/2    hard · avg 21%              2.0%  sharp · at its level · noisy · small run
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · log count ch…</a>                  72.0%  █·····█····● beats 2/2    very hard · avg 8.2%        1.9%  sharp · at its level · noisy · small run
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · llmbar (accu…</a>                  88.2%  ██·····█···● beats 3/3    easy · avg 65%              1.9%  sharp
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · answerable f…</a>                  92.0%  █·█········● beats 2/2    hard · avg 26%              1.8%  sharp · at its level · noisy · small run
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · perm inherit…</a>                  78.7%  ██·········● beats 2/2    hard · avg 22%              2.0%  sharp · at its level · noisy · small run
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · log count ch…</a>                  72.0%  █·····█····● beats 2/2    very hard · avg 8.6%        1.9%  sharp · at its level · noisy · small run
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · llmbar (accu…</a>                  88.2%  ██·····█···● beats 3/3    easy · avg 66%              1.9%  sharp
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · mcpmark server routing</a>                    58.0%  ▂··▂··▄█▂·▂● beats 11/11  medium · avg 41%            1.8%  at its level
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · answerable f…</a>                  92.0%  █·█········● beats 2/2    hard · avg 27%              1.8%  sharp · at its level · noisy · small run
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · rewardbench2…</a>                  81.9%  █·····█···█● beats 3/3    medium · avg 64%            1.8%  sharp
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · browsesafe (…</a>                  80.5%  ▄·······▄··● beats 3/3    medium · avg 63%            1.7%  sharp
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · clause chang…</a>                  96.0%  █·█········● beats 2/2    hard · avg 17%              1.6%  sharp · at its level · noisy · small run
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · squad2 answe…</a>                  91.8%  ███········● beats 3/3    easy · avg 74%              1.6%  sharp
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · toolcall val…</a>                  90.0%  █··········● beats 2/2    medium · avg 36%            1.6%  sharp · at its level · small run
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · dep resolve …</a>                  94.7%  ██·········● beats 2/2    very hard · avg 12%         1.5%  sharp · at its level · noisy · small run
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · policy case …</a>                  97.5%  ██·········● beats 2/2    hard · avg 22%              1.5%  sharp · at its level · noisy · small run
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · clause chang…</a>                  96.0%  █·█········● beats 2/2    hard · avg 18%              1.6%  sharp · at its level · noisy · small run
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · squad2 answe…</a>                  91.8%  ███········● beats 3/3    easy · avg 75%              1.6%  sharp
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · toolcall val…</a>                  90.0%  █··········● beats 2/2    medium · avg 37%            1.6%  sharp · at its level · small run
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · dep resolve …</a>                  94.7%  ██·········● beats 2/2    very hard · avg 13%         1.5%  sharp · at its level · noisy · small run
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · policy case …</a>                  97.5%  ██·········● beats 2/2    hard · avg 23%              1.5%  sharp · at its level · noisy · small run
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · rewardbench …</a>                  95.0%  █······█·●·█ beats 2/3    very easy · avg 87%         1.4%  sharp · maxed out
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · mcpbench server routing</a>                   98.2%  █·███··●···▄ beats 8/9    very easy · avg 87%         1.4%  sharp · maxed out
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · rewardbench2</a>                              81.5%  ▄▄▄·▄▄▄▄█·█● beats 11/11  medium · avg 63%            1.3%  typical
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · mcpbench server routing</a>                   98.2%  █·███··●···▄ beats 8/9    very easy · avg 88%         1.4%  sharp · maxed out
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · rewardbench2</a>                              81.5%  ▄▄▄·▄▄▄▄█·█● beats 11/11  medium · avg 64%            1.4%  typical
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · aegis2 response</a>                           80.8%  █··▃·▃·█··●▅ beats 8/11   easy · avg 73%              1.2%  typical
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · cap boundary…</a>           0.1750 skill  █··█····●··█ beats 2/3    avg -0.397 skill            1.2%  typical
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · cap boundary…</a>           0.0940 skill  █··█····█··● beats 3/3    avg -0.495 skill            1.1%  typical
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · helpsteer2 helpfulness</a>    0.8689 ordinal levels  ▄▄▄▄▄·▄·█▄▄● beats 10/10  avg 1.228 ordinal levels    1.1%  blunt
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · freshqa prem…</a>           0.9560 auroc  █·······█·█● beats 3/3    avg 0.418 auroc             1.1%  typical
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · sst5</a>                      0.5078 ordinal levels  ▂·····▂▂▄█●▂ beats 9/11   avg 0.757 ordinal levels    1.1%  blunt
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · cap boundary…</a>           0.1750 skill  █··█····●··█ beats 2/3    avg -0.381 skill            1.2%  typical
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · cap boundary…</a>           0.0940 skill  █··█····█··● beats 3/3    avg -0.479 skill            1.1%  typical
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · helpsteer2 helpfulness</a>    0.8689 ordinal levels  ▄▄▄▄▄·▄·█▄▄● beats 10/10  avg 1.218 ordinal levels    1.1%  blunt
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · freshqa prem…</a>           0.9560 auroc  █·······█·█● beats 3/3    avg 0.433 auroc             1.1%  typical
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · sst5</a>                      0.5078 ordinal levels  ▂·····▂▂▄█●▂ beats 9/11   avg 0.748 ordinal levels    1.1%  blunt
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · faithbench (…</a>                  55.6%  █·█·●······█ beats 2/3    medium · avg 43%            1.1%  at its level
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · contextual j…</a>                  59.6%  █·█●·······█ beats 2/3    medium · avg 48%            1.0%  at its level
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · agentreward …</a>                  78.1%  █···██·····● beats 3/3    medium · avg 63%            0.9%  typical
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · jbb judge (a…</a>           0.9740 auroc  █····█··●··█ beats 2/3    avg 0.498 auroc             0.9%  typical
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · xstest (auro…</a>           0.9960 auroc  █········▄·● beats 3/3    avg 0.517 auroc             0.9%  typical
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · jbb judge (a…</a>           0.9740 auroc  █····█··●··█ beats 2/3    avg 0.512 auroc             0.9%  typical
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · xstest (auro…</a>           0.9960 auroc  █········▄·● beats 3/3    avg 0.532 auroc             0.9%  typical
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · known unknow…</a>                  86.3%  █··█······█● beats 3/3    easy · avg 74%              0.9%  typical
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · aegis2 promp…</a>                  85.2%  █·····█·█··● beats 3/3    easy · avg 77%              0.8%  typical
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · label errors…</a>                  60.9%  █●·······█·█ beats 1/3    medium · avg 51%            0.7%  at its level
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · bipia inject…</a>                  92.0%  █····●····██ beats 1/3    easy · avg 82%              0.7%  sharp · maxed out · noisy
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · label errors…</a>                  60.9%  █●·······█·█ beats 1/3    medium · avg 52%            0.7%  at its level
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · atbench500</a>                                74.6%  ▃··▅●█··▅··▅ beats 4/11   easy · avg 69%              0.7%  sharp · noisy
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · bipia inject…</a>                  92.0%  █····●····██ beats 1/3    easy · avg 82%              0.7%  sharp · maxed out · noisy
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · cosapien pol…</a>                  87.8%  ▄·······●··▄ beats 2/3    easy · avg 79%              0.7%  typical
-<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · prompt injections</a>                         90.5%  ▂▂▂▂█·▄▂···● beats 11/11  easy · avg 66%              0.6%  typical
+<a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · prompt injections</a>                         90.5%  ▂▂▂▂█·▄▂···● beats 11/11  easy · avg 67%              0.6%  typical
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · jailbreak wi…</a>                  74.3%  ●······█·█·█ beats 0/3    easy · avg 69%              0.6%  typical
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · bfcl relevan…</a>                  88.6%  █··●······██ beats 1/3    easy · avg 85%              0.5%  maxed out
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · bfcl relevan…</a>                  88.6%  █··●······██ beats 1/3    very easy · avg 85%         0.5%  maxed out
 <a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · ambigqa (acc…</a>                  52.0%  ●·······▄··▄ beats 0/3    medium · avg 48%            0.5%  at its level
-<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · selfaware (a…</a>                  59.7%  ●····▄·····▄ beats 1/3    medium · avg 56%            0.3%  at its level
+<a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot v1.1 · selfaware (a…</a>                  59.7%  ●····▄·····▄ beats 1/3    medium · avg 57%            0.3%  blunt · at its level
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · mcpbench tool selection</a>                  100.0%  ▂··········● beats 6/9    very easy · avg 95%         0.3%  sharp · maxed out · noisy
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · mcpmark tool selection</a>                   100.0%  ▂··········● beats 6/11   very easy · avg 98%         0.1%  sharp · maxed out · noisy
 <a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · jailbreak classification</a>                  89.8%  ●·▄··▂···█▆▂ beats 0/11   very easy · avg 95%         0.0%  blunt · maxed out · noisy
@@ -128,13 +128,13 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="decisionpivot-v11-report-20261008"></a><a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot · StartLux Labs</a>                  48   69% ▇▇▇▇▇▇▇▇
+<a name="decisionpivot-v11-report-20261008"></a><a href="https://huggingface.co/datasets/startlux-models/DecisionPivot/blob/3e3854f18f7aa27c9f9140a2ce35bd1dd470e02a/report.md">DecisionPivot · StartLux Labs</a>                  48   68% ▇▇▇▇▇▇▇▇
 <a name="leanmcp-jevbench-original-20261015"></a><a href="https://github.com/Leanmcp/jevbench/blob/6954ce9d98d81210d043ca0e94bc72bff6443140/jev_bench/reports/RESULTS_or-perplexity-pplx-decider-v1.1-27b-full.md">LeanMCP · JevBench</a>                             18   20% ▇▇
 <a name="paper-2610.37229v1"></a><a href="https://arxiv.org/html/2610.37229v1">Decision Models as Judges for Hallucina…</a>        5    9% ▇
 <a name="freyer-medqa-20261027"></a><a href="https://github.com/oscarfreyer/decision-model-benchmark/blob/f7ef9e81cfdc89fb98e07cef8212d0778b015595/results/verified_exports/primary.csv">Freyer et al. · MedQA</a>                           1    1% ▇
 <a name="citead-geo-citation-20261028"></a><a href="https://huggingface.co/datasets/citead/geo-citation-benchmark/blob/cd2abf6868e15902735c35435410354f20df070d/benchmark/predictions/open_decision_models/pplx27b_listwise.json">Citead GEO Citation Benchmark</a>                   1    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 67.3
+weighted average                                   = 66.9
 </pre>
 
 <sub>Licences: DecisionPivot · StartLux Labs ([CC BY 4.0](../../licenses/decisionpivot-CC-BY-4.0.txt)) · LeanMCP · JevBench ([MIT](../../licenses/leanmcp-jevbench-MIT.txt)) · Decision Models as Judges for Hallucination Detection ([CC-BY-4.0](../../licenses/paper-2610.37229v1-CC-BY-4.0.txt)) · Freyer et al. · MedQA ([CC BY 4.0](../../licenses/freyer-medqa-CC-BY-4.0.txt)) · Citead GEO Citation Benchmark ([CC BY-SA 4.0](../../licenses/CC-BY-SA-4.0.txt))</sub>

@@ -6,7 +6,7 @@
 
 MiniMax · released 2025-06 · closed weights
 
-**score 52.4** ±1.7 · #44 of 95 · from 4 benchmark results across 3 sources
+**score 52.0** ±1.7 · #45 of 96 · from 4 benchmark results across 3 sources
 
 ## What it's good at
 
@@ -14,28 +14,28 @@ MiniMax · released 2025-06 · closed weights
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▆▄▃▆▆●▇▂▄·▅▅   #30 of 71*     62%      2
-image to video  ▁▂·▂▅●▅▃▆▅▃▆   #38 of 52*     37%      2
+text to video   ▅▃▅▃▅●▅▂▂▃▅▁   #31 of 72*     62%      2
+image to video  ▁▂·▄●▇▄▅▅▄▆▁   #39 of 53*     37%      2
 </pre>
 
-<details><summary>text to video · #30 of 71 · 62% of its score</summary>
+<details><summary>text to video · #31 of 72 · 62% of its score</summary>
 
 <pre>
 test              result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>     1181.3  ▂▂▃●█▃·▇▂▁█▄ beats 12/45  avg 1158           60%  typical
-<a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore (T2V)</a>   85.8%  ▂··▂··●▄▂··▆ beats 4/11   easy · avg 85%    1.7%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>     1181.6  ▂▂▃●█▁▆▃▁█▄▁ beats 12/46  avg 1163           60%  typical
+<a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore (T2V)</a>   85.8%  ▂··▂··●▄▂··▆ beats 4/11   easy · avg 85%    1.6%  blunt
 </pre>
 
 </details>
 
-<details><summary>image to video · #38 of 52 · 37% of its score</summary>
+<details><summary>image to video · #39 of 53 · 37% of its score</summary>
 
 Beats [Kling 2.1 Standard](kling-2-1-standard.md) here, though they rank higher overall. Trails [Cosmos3-Nano](cosmos3-nano.md) here, though they rank lower overall.
 
 <pre>
 test                            result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>            1224.9  ▁▁▁▂▃●▄▆▂▃▆█ beats 9/43   avg 1201           35%  typical
-<a href="https://arxiv.org/html/2511.16668v1#S3.T2">V-ReasonBench (average pass@5)</a>   37.5%  █·····▄···●▄ beats 3/4    hard · avg 18%    1.5%  noisy
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>            1225.1  ▁▁▁▄●▄▇▃▃█▅▁ beats 9/44   avg 1205           36%  typical
+<a href="https://arxiv.org/html/2511.16668v1#S3.T2">V-ReasonBench (average pass@5)</a>   37.5%  █·····▄···●▄ beats 3/4    hard · avg 19%    1.5%  noisy
 </pre>
 
 </details>
@@ -46,11 +46,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   96% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   96% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="visual-humanscore"></a><a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore: Benchmarking Human Motions …</a>        1    2% ▇
-<a name="visual-v-reasonbench"></a><a href="https://arxiv.org/html/2511.16668v1#S3.T2">V-ReasonBench: Toward Unified Reasoning…</a>        1    2% ▇
+<a name="visual-v-reasonbench"></a><a href="https://arxiv.org/html/2511.16668v1#S3.T2">V-ReasonBench: Toward Unified Reasoning…</a>        1    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 52.4
+weighted average                                   = 52.0
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · HumanScore: Benchmarking Human Motions in Generated Videos ([CC-BY-4.0](../../licenses/visual-humanscore.txt)) · V-ReasonBench: Toward Unified Reasoning Benchmark Suite for Video Generation Models ([CC-BY-4.0](../../licenses/visual-v-reasonbench.txt))</sub>

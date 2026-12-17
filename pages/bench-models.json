@@ -1316,5 +1316,7 @@
 {"id":"ember-1","name":"Ember-1","provider":"Fireworks AI","score":71.3,"n":2,"params_b":2780,"variants":[]},
 {"id":"apriel-agent-26b-a4b-preview","name":"Apriel Agent Preview (26B-A4B)","provider":"ServiceNow","score":null,"n":0,"params_b":25.81,"variants":[]},
 {"id":"youtu-vl-2-0-32b-a4b-base","name":"Youtu-VL 2.0 32B-A4B Base","provider":"Tencent","score":null,"n":0,"params_b":32,"variants":[]},
-{"id":"gemini-titanium","name":"Gemini Titanium (limited preview)","provider":"Google","score":85.8,"n":1,"params_b":null,"variants":[]}
+{"id":"gemini-titanium","name":"Gemini Titanium (limited preview)","provider":"Google","score":85.8,"n":1,"params_b":null,"variants":[]},
+{"id":"mistral-5-flash","name":"Mistral 5 Flash (Preview)","provider":"Mistral","score":null,"n":0,"params_b":422.1,"variants":[]},
+{"id":"mistral-5-nano","name":"Mistral 5 Nano (Preview)","provider":"Mistral","score":null,"n":0,"params_b":95.2,"variants":[]}
 ]

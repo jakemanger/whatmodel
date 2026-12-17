@@ -6,7 +6,7 @@
 
 Reve · released 2026-07 · proprietary
 
-**score 75.3** ±1.8 · #10 of 150 · from 3 benchmark results across 2 sources
+**score 74.9** ±1.8 · #11 of 151 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -15,29 +15,29 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 <sub>● marks Reve 2.1 among every model on that task or test, worst to best.</sub>
 
 <pre>
-task                    vs the others        rank  counts  tests
-text to image           ▂▅▅▃▄▄█▃▂●▁▁   #9 of 131*     67%      1
-image to image / edit…  ▁▁·▄▂▂█▅▃●▃▂   #16 of 68*     23%      1
+task                    vs the others         rank  counts  tests
+text to image           ▂▅▅▃▄▄█▃▂●▁▁   #10 of 132*     67%      1
+image to image / edit…  ▁▁·▄▂▂█▅▃●▃▂    #18 of 69*     23%      1
 </pre>
 
-<details><summary>text to image · #9 of 131 · 67% of its score</summary>
+<details><summary>text to image · #10 of 132 · 67% of its score</summary>
 
 Beats [Seedream 5.5](seedream-5-5.md) here, though they rank higher overall.
 
 <pre>
 test                   result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>  1301.8  ▁▁▃▃▇█▄▂▃●▂▁ beats 72/82  avg 1037       67%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/bfc59149697da72db1ca806929cdcbb0ba1a60f5/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>  1301.5  ▁▁▃▃▇█▄▂▃●▂▁ beats 72/83  avg 1038       67%  typical
 </pre>
 
 </details>
 
-<details><summary>image to image / editing · #16 of 68 · 23% of its score</summary>
+<details><summary>image to image / editing · #18 of 69 · 23% of its score</summary>
 
-Trails [Seedream 5.0 Pro](seedream-5-0-pro.md), [ChatGPT Image Latest (chatgpt-image-latest)](chatgpt-image-latest.md), [Nano Banana Pro (Gemini 3 Pro Image)](nano-banana-pro.md) here, though they rank lower overall.
+Trails [Grok Imagine Image Pro](grok-imagine-image-pro.md), [Seedream 5.0 Pro](seedream-5-0-pro.md), [ChatGPT Image Latest (chatgpt-image-latest)](chatgpt-image-latest.md) here, though they rank lower overall.
 
 <pre>
 test              result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>  1372.8  ▂▁▁▂▆▇▄█●▆▃▃ beats 42/60  avg 1166       23%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/6642e3cbbd67b9e4eee7c9752edd3a936b7c1042/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>  1372.8  ▂▁▁▂▆▇▄█●▆▄▃ beats 42/61  avg 1167       23%  typical
 </pre>
 
 </details>
@@ -46,7 +46,7 @@ test              result  vs the others in its run  difficulty  counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/Rapidata/text-to-image-human-preference-6M/blob/2f602f465ad418ac886f2fde92ba42b85e1369db/README.md#overall-ranking-elo-aggregated-across-all-four-leaderboards">Rapidata Benchmark.ai image bench…</a>  1147.5  ▁▁▁▄▂█▂▁▁●▁▁ beats 31/34  avg 884       8.6%  typical
+<a href="https://huggingface.co/datasets/Rapidata/text-to-image-human-preference-6M/blob/2f602f465ad418ac886f2fde92ba42b85e1369db/README.md#overall-ranking-elo-aggregated-across-all-four-leaderboards">Rapidata Benchmark.ai image bench…</a>  1147.5  ▁▁▁▄▂█▂▁▁●▁▁ beats 31/34  avg 885       8.5%  typical
 </pre>
 
 </details>
@@ -57,10 +57,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   90% ▇▇▇▇▇▇▇▇▇▇▇
-<a name="visual-rapid-benchai-image"></a><a href="https://huggingface.co/datasets/Rapidata/text-to-image-human-preference-6M/blob/2f602f465ad418ac886f2fde92ba42b85e1369db/README.md#overall-ranking-elo-aggregated-across-all-four-leaderboards">Rapidata/text-to-image-human-preference…</a>        1    9% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/bfc59149697da72db1ca806929cdcbb0ba1a60f5/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   90% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="visual-rapid-benchai-image"></a><a href="https://huggingface.co/datasets/Rapidata/text-to-image-human-preference-6M/blob/2f602f465ad418ac886f2fde92ba42b85e1369db/README.md#overall-ranking-elo-aggregated-across-all-four-leaderboards">Rapidata/text-to-image-human-preference…</a>        1    8% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 75.3
+weighted average                                   = 74.9
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Rapidata/text-to-image-human-preference-6M ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

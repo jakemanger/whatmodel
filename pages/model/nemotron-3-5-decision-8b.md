@@ -4,15 +4,83 @@
 
 # NVIDIA Nemotron 3.5 Decision 8B
 
-NVIDIA · released 2026-12
+NVIDIA · released 2026-12 · 8.49B params · openmdw-1.1
 
-NVIDIA's first decision model (blog, Dec 15, 2026): returns probabilities for supplied choices / yes-no / rubric scores in one forward pass. BF16 and NVFP4 checkpoints (HF repos created Nov 2026 privately; single 'Initial release' commit 2026-12-15T13:10Z). Card 'Release Date': Hugging Face and NVIDIA API Catalog December 15, 2026. All card benchmark figures are third-party (Artificial Analysis; Decision Index 0.4.1 leaderboard maintainers) and are not recorded as lab results; the Decision Index 0.4.1 leaderboard rows may be importable separately as independent results if that source is ledgered.
+**score 65.4** ±1.9 · #72 of 539 · from 9 benchmark results across 1 source
 
-[Model and usage documentation](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16)
+## What it's good at
 
-[Catalogue source](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16/blob/23d5cfcfa6df559b92b1d4be81c7d980055f829e/README.md)
+<sub>● marks NVIDIA Nemotron 3.5 Decision 8B among every model on that task or test, worst to best.</sub>
 
-No reviewed benchmark results yet. This catalogue entry has no score or rank.
+<pre>
+task                    vs the others          rank  counts  tests
+tools &amp; automation      ▁▁▁▁▁▁▂▄●█▂▁   #217 of 416*     35%      2
+retrieval &amp; classific…  ▁▁▁▁▁▁▁▁▃●▆▁   #292 of 424*    1.9%      1
+language understanding  ▁▁▂▂▃▅▄●█▅·▁   #176 of 422*     10%      2
+workflows               ▄·▄·●▄·····█        #4 of 7     51%      4
+</pre>
+
+<details><summary>tools &amp; automation · #217 of 416 · 35% of its score</summary>
+
+Trails [TokenRhythm NeoHorse-Jev-4B](decision-neohorse-jev-4b.md), [OneJev1.6-0.8B](decision-onejev1-6-0-8b.md), [mmastrac diffgemma (decision readout)](decision-vllm-pr57250.md) here, though they rank lower overall.
+
+<pre>
+test                           result  vs the others in its run  difficulty           counts  why
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: action review</a>   90.0%  ▄●··█·▄····█ beats 1/6    easy · avg 72%          27%  sharp · maxed out
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: agent routing</a>   92.0%  ●·····▅····█ beats 0/6    very easy · avg 88%    7.4%  maxed out
+</pre>
+
+</details>
+
+<details><summary>retrieval &amp; classification · #292 of 424 · 1.9% of its score</summary>
+
+Beats [Gemini Decision 1](gemini-decision-1.md) here, though they rank higher overall. Trails [Connais 1 (68M)](decision-connais-1.md), [Bosun v3.1 1.7B LoRA](decision-bosun-v3-1-1-7b.md), [DM-JEPA 1.1](decision-dm-jepa-1-1.md) here, though they rank lower overall.
+
+<pre>
+test                            result  vs the others in its run  difficulty           counts  why
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: support intent</a>   96.0%  ▃●···▃·····█ beats 1/6    very easy · avg 93%    1.9%  maxed out · noisy
+</pre>
+
+</details>
+
+<details><summary>language understanding · #176 of 422 · 10% of its score</summary>
+
+Trails [Piccolo 4B](decision-piccolo-4b.md), [Decision 4B Preview (EpochEcho)](decision-epochecho-decision-4b-preview.md), [Jegue 0.2 (9B)](decision-jegue-0-2.md) here, though they rank lower overall.
+
+<pre>
+test                                result  vs the others in its run  difficulty      counts  why
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: content moderation</a>   90.0%  ●·▄▄··▄····█ beats 0/6    easy · avg 84%    5.8%  sharp · maxed out · noisy
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: claim support</a>        98.0%  █·▄···●····█ beats 3/6    easy · avg 83%    4.7%  sharp · maxed out · noisy
+</pre>
+
+</details>
+
+<details><summary>workflows · #4 of 7 · 51% of its score</summary>
+
+Beats [Clef-2](clef-2.md), [Perplexity Decider v1.3 (27B)](decision-pplx-decider-v1-3.md) here, though they rank higher overall.
+
+<pre>
+test                            result  vs the others in its run  difficulty        counts  why
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: returns policy</a>   94.0%  ▃·█·●······▅ beats 4/6    medium · avg 62%     16%  sharp
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: ticket triage</a>    80.0%  █··●·█·███·█ beats 1/6    medium · avg 59%     14%  sharp
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: rollout gate</a>     68.0%  ▄▄▄·●······█ beats 3/6    hard · avg 39%       11%  at its level
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2: email triage</a>     92.0%  ▄▄··●▄··▄··█ beats 2/6    easy · avg 77%       10%  sharp
+</pre>
+
+</details>
+
+## How the score was worked out
+
+Each result implies a score on its own, after adjusting for how hard that test is and who ran it. The model's score is their weighted average, with a small pull toward the middle for thinly tested models. Each test's weight is its *counts* column above; here it is added up by who ran the tests. [Method](../method.md)
+
+<pre>
+source                         results  share of the score
+<a name="decidebench-v2-20261217"></a><a href="https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md">DecideBench v2</a>                       9   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle             2% ▇
+weighted average                        = 65.4
+</pre>
+
+<sub>Licences: DecideBench v2 ([CC BY 4.0](../../licenses/system-one-bench-CC-BY-4.0.txt))</sub>
 
 ## How to run it
 
@@ -34,4 +102,4 @@ Other versions: nvfp4 (~4.2 GB, NVIDIA only) `docker run --rm --gpus all --shm-s
 
 Model repository and documentation: [huggingface.co/nvidia](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16)
 
-[Sources and licences](../method.md#sources) · [raw data](../../data/results.json) · [interactive version](https://whatmodel.sh/model/nemotron-3-5-decision-8b)
+[interactive version](https://whatmodel.sh/model/nemotron-3-5-decision-8b) · [JSON](https://whatmodel.sh/api?format=json&all=1)

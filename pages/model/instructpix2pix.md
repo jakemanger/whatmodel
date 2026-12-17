@@ -6,7 +6,7 @@
 
 UC Berkeley (Brooks, Holynski, Efros) · released 2023-01 · 0.86B params · mit
 
-**score 18.7** ±3.1 · #149 of 150 · from 6 benchmark results across 6 sources
+**score 18.7** ±3.0 · #150 of 151 · from 6 benchmark results across 6 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others       rank  counts  tests
-image to image / edit…  ●▁·▄▂▂█▅▃▅▃▂   #68 of 68     81%      4
+image to image / edit…  ●▁·▄▂▂█▅▃▅▃▂   #69 of 69     81%      4
 </pre>
 
-<details><summary>image to image / editing · #68 of 68 · 81% of its score</summary>
+<details><summary>image to image / editing · #69 of 69 · 81% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2512.02790v1#S6.T4">UnicBench (EN, overall)</a>              29.2%  ●····▂▄▂▄·█▂ beats 0/11   easy · avg 75%       33%  at its level
-<a href="https://arxiv.org/html/2605.13062v1#S4.T3">Edit-Compass (EN, overall)</a>           23.8%  ●▃▂·▃▆▂█·▃·▃ beats 0/20   hard · avg 46%       22%  too hard for it
+<a href="https://arxiv.org/html/2605.13062v1#S4.T3">Edit-Compass (EN, overall)</a>           23.8%  ●▃▂·▃▆▂█·▃·▃ beats 0/20   hard · avg 47%       22%  too hard for it
 <a href="https://arxiv.org/html/2603.27862v1#S5.T3">ImagenWorld text-guided editing (…</a>   45.0%  ●··█··██···█ beats 0/4    easy · avg 75%       15%  at its level
 <a href="https://arxiv.org/html/2605.08163v2#S5.T3">MultiTextEdit cross-lingual text-…</a>   23.8%  ●·▄▄▄▄··█▄·▄ beats 0/8    medium · avg 52%     11%  typical
 </pre>
@@ -35,8 +35,8 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2509.13399v3#S3.T3">EdiVal multi-turn editing overall…</a>   13.0%  ●·▂▃·▂·▃▂·▃█ beats 0/14   medium · avg 43%         12%  blunt
-<a href="https://arxiv.org/html/2606.00188v1#S4.T1">PaintBench precise editing (mIoU,…</a>    0.3%  ●·····█▅▃·▃▅ beats 0/9    very hard · avg 4.6%    2.3%  too hard for it
+<a href="https://arxiv.org/html/2509.13399v3#S3.T3">EdiVal multi-turn editing overall…</a>   13.0%  ●·▂▃·▂·▃▂·▃█ beats 0/14   medium · avg 44%         12%  blunt
+<a href="https://arxiv.org/html/2606.00188v1#S4.T1">PaintBench precise editing (mIoU,…</a>    0.3%  ●·····█▅▃·▃▅ beats 0/9    very hard · avg 4.7%    2.3%  too hard for it
 </pre>
 
 </details>

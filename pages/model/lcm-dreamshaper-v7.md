@@ -6,7 +6,7 @@
 
 SimianLuo (LCM authors) · released 2023-10 · 0.86B params · mit
 
-**score 23.3** ±3.5 · #148 of 150 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 23.4** ±3.5 · #149 of 151 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others          rank  counts  tests
-text to image  ●▅▅▃▄▄█▃▂▁▁▁   #131 of 131*     95%      1
+text to image  ●▅▅▃▄▄█▃▂▁▁▁   #132 of 132*     95%      1
 </pre>
 
-<details><summary>text to image · #131 of 131 · 95% of its score</summary>
+<details><summary>text to image · #132 of 132 · 95% of its score</summary>
 
 Trails [CogView2](cogview2.md) here, though they rank lower overall.
 
@@ -38,7 +38,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="visual-genai-arena"></a><a href="https://arxiv.org/html/2406.04485v3#S3.T5">GenAI Arena: An Open Evaluation Platfor…</a>        1   95% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        5% ▇
-weighted average                                   = 23.3
+weighted average                                   = 23.4
 </pre>
 
 <sub>Licences: GenAI Arena: An Open Evaluation Platform for Generative Models ([CC-BY-4.0](../../licenses/visual-genai-arena.txt))</sub>

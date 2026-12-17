@@ -16,10 +16,10 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task           vs the others          rank  counts  tests
-text to image  ●▂█▇▆▅█▇▃▃▁▂   #164 of 164*     94%      1
+text to image  ●▂█▇▅▆█▇▃▃▁▂   #165 of 165*     94%      1
 </pre>
 
-<details><summary>text to image · #164 of 164 · 94% of its score</summary>
+<details><summary>text to image · #165 of 165 · 94% of its score</summary>
 
 Trails [CogView2](cogview2.md) here, though they rank lower overall.
 

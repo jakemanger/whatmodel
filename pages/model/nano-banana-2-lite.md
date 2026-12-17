@@ -6,7 +6,7 @@
 
 Google · released 2026-06 · proprietary
 
-**score 70.5** ±1.8 · #19 of 150 · from 3 benchmark results across 2 sources
+**score 70.2** ±1.8 · #20 of 151 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-image&score=set) comparison set only.
 
@@ -16,26 +16,26 @@ Score within the [LMArena text-to-image](https://whatmodel.sh/image?set=lmarena-
 
 <pre>
 task                    vs the others         rank  counts  tests
-text to image           ▂▅▅▃▄▄█▃●▁▁▁   #17 of 131*     65%      1
-image to image / edit…  ▁▁·▄▂▂█▅●▅▃▂    #25 of 68*     23%      1
+text to image           ▂▅▅▃▄▄█▃●▁▁▁   #18 of 132*     65%      1
+image to image / edit…  ▁▁·▄▂▂█▅●▅▃▂    #26 of 69*     22%      1
 </pre>
 
-<details><summary>text to image · #17 of 131 · 65% of its score</summary>
+<details><summary>text to image · #18 of 132 · 65% of its score</summary>
 
 <pre>
 test                   result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>  1249.1  ▁▁▃▃▇█▄●▃▂▂▁ beats 65/82  avg 1037       65%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/bfc59149697da72db1ca806929cdcbb0ba1a60f5/text_to_image/latest-00000-of-00001.parquet">LMArena text-to-image</a>  1249.3  ▁▁▃▃▇█▄●▃▂▂▁ beats 65/83  avg 1038       65%  typical
 </pre>
 
 </details>
 
-<details><summary>image to image / editing · #25 of 68 · 23% of its score</summary>
+<details><summary>image to image / editing · #26 of 69 · 22% of its score</summary>
 
 Trails [Grok Imagine Image Pro](grok-imagine-image-pro.md), [Uni-1.1 Max](uni-1-1-max.md), [Grok Imagine Image](grok-imagine-image.md) here, though they rank lower overall.
 
 <pre>
 test              result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>  1312.8  ▂▁▁▂▆▇▄●▆▆▃▃ beats 33/60  avg 1166       23%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/6642e3cbbd67b9e4eee7c9752edd3a936b7c1042/image_edit/latest-00000-of-00001.parquet">Arena image edit</a>  1312.9  ▂▁▁▂▆▇▄●▆▆▄▃ beats 33/61  avg 1167       22%  typical
 </pre>
 
 </details>
@@ -55,10 +55,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   87% ▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/bfc59149697da72db1ca806929cdcbb0ba1a60f5/text_to_image/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   88% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="visual-vvrbench"></a><a href="https://arxiv.org/html/2609.35641v1#S3.F2.fig2">Verifiable Visual Rewards Transfer from…</a>        1   11% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 70.5
+weighted average                                   = 70.2
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Verifiable Visual Rewards Transfer from Synthetic Scenes to Natural Prompts ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>
