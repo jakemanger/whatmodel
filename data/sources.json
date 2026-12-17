@@ -94,14 +94,19 @@
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/8e9e86d276a5d1c4cce4e28798bf0d486053e2af/webdev/latest-00000-of-00001.parquet",
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet",
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet",
-      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/agent/latest-00000-of-00001.parquet"
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/agent/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/bfc59149697da72db1ca806929cdcbb0ba1a60f5/text_to_image/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/6642e3cbbd67b9e4eee7c9752edd3a936b7c1042/image_edit/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9c49d29675fecb931b3b50f51d2730fe62fd5dc0/video_edit/latest-00000-of-00001.parquet"
     ],
     "name": "LMArena leaderboard dataset",
     "kind": "dataset",
     "license": "CC BY 4.0",
     "terms_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
     "verdict": "allowed",
-    "checked": "2026-12-16",
+    "checked": "2026-12-17",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "Arena Leaderboard Dataset by LMArena (lmarena-ai), CC BY 4.0. Selected snapshots; ratings rounded to one decimal and transformed into relative scores. No endorsement. Refreshed exact model/task rows from revision 46919c467f7f93d9609b668a283bcd20d87c28bc, observed 2026-10-06. Earlier rows are retained only when their exact entry is absent from the new snapshot. Agent aggregate IPS values from the October 2 snapshot retained in their original signed units; one highest available effort per model, with no component-signal duplication. Latent fit uses a fixed 0.1 IPS unit conversion.",
     "icon": "arena.ai",
@@ -3111,16 +3116,18 @@
       "huggingface.co/codellama/CodeLlama-70b-Python-hf/blob/e037619532ec8449a01ecd5b253d065ac81637b6/README.md",
       "developer.meta.com/ai/models/muse-voice-transcribe",
       "research.meta.ai/blog/muse-spark-open",
-      "dev.meta.ai/docs/muse-ember"
+      "dev.meta.ai/docs/muse-ember",
+      "research.meta.ai/blog/muse-video2-and-image2",
+      "dev.meta.ai/docs/models"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://dev.meta.ai/docs/pricing-rate-limits",
     "verdict": "allowed",
-    "checked": "2026-10-16",
+    "checked": "2026-12-17",
     "exact": true,
     "icon": "meta.ai",
-    "attribution": "Meta official pricing/docs, observed 2026-09-25; Muse Spark Open blog post (parameter count and context window), observed 2026-10-16",
+    "attribution": "Meta official pricing/docs, observed 2026-09-25; Muse Spark Open blog post (parameter count and context window), observed 2026-10-16; Muse Image 2 / Muse Video 2 announcement and models page, observed 2026-12-17",
     "quote": "Owner policy 2026-09-25: the vendor's own published list price/context limit for its own service, recorded manually as a fact with link and observation date; no page text or compilation reproduced; not scraped."
   },
   {
@@ -3521,13 +3528,14 @@
     "id": "first-party-assemblyai",
     "name": "AssemblyAI official pricing and model documentation",
     "match": [
-      "assemblyai.com/pricing"
+      "assemblyai.com/pricing",
+      "assemblyai.com/blog/introducing-assemblyai-tts-1-1"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://assemblyai.com/pricing",
     "verdict": "allowed",
-    "checked": "2026-09-25",
+    "checked": "2026-12-17",
     "exact": true,
     "icon": "assemblyai.com",
     "attribution": "AssemblyAI official pricing/docs, observed 2026-09-25",
@@ -3623,13 +3631,18 @@
       "docs.mistral.ai/models/model-cards/magistral-small-1-1-25-07",
       "docs.mistral.ai/models/mistral-large-4",
       "huggingface.co/mistralai/Mixtral-8x22B-v0.1/blob/e1cd34ff1747406fb2277635ed25242803009bc2/config.json",
-      "mistral.ai/news/voxtral-3/"
+      "mistral.ai/news/voxtral-3/",
+      "mistral.ai/news/mistral-5",
+      "docs.mistral.ai/models/mistral-5-flash",
+      "docs.mistral.ai/models/mistral-5-nano",
+      "huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/blob/418b84aa0a1f4c912fe220f544f515a44b259389/README.md",
+      "huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/734979ee6f2e51b194a223139ce58b00f7a6dde2/README.md"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://mistral.ai/pricing/api",
     "verdict": "allowed",
-    "checked": "2026-10-21",
+    "checked": "2026-12-17",
     "exact": true,
     "icon": "mistral.ai",
     "attribution": "Mistral AI official pricing/docs, observed 2026-09-25",
@@ -3695,13 +3708,14 @@
     "name": "Kling AI official pricing and model documentation",
     "match": [
       "kling.ai/dev/pricing",
-      "kling.ai/document-api/pricing/base/video.md"
+      "kling.ai/document-api/pricing/base/video.md",
+      "kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://kling.ai/dev/pricing",
     "verdict": "allowed",
-    "checked": "2026-12-08",
+    "checked": "2026-12-17",
     "exact": true,
     "icon": "kling.ai",
     "attribution": "Kling AI official pricing/docs, observed 2026-09-25",
@@ -3727,13 +3741,14 @@
     "id": "first-party-pixverse",
     "name": "PixVerse official pricing and model documentation",
     "match": [
-      "docs.platform.pixverse.ai/model-pricing-796039m0"
+      "docs.platform.pixverse.ai/model-pricing-796039m0",
+      "pixverse.ai/en/blog/pixverse-unveils-v7"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://docs.platform.pixverse.ai/model-pricing-796039m0",
     "verdict": "allowed",
-    "checked": "2026-09-25",
+    "checked": "2026-12-17",
     "exact": true,
     "icon": "pixverse.ai",
     "attribution": "PixVerse official pricing/docs, observed 2026-09-25",
@@ -3832,13 +3847,15 @@
     "name": "BytePlus ModelArk official pricing and model documentation",
     "match": [
       "docs.byteplus.com/en/docs/ModelArk/1544106",
-      "docs.byteplus.com/docs/en/modelark/model-pricing.md"
+      "docs.byteplus.com/docs/en/modelark/model-pricing.md",
+      "ai.byteplus.com/ark/region:ap-southeast-1/model/detail?Id=dreamina-seedance-2-6",
+      "ai.byteplus.com/ark/region:ap-southeast-1/docs/model-pricing"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://docs.byteplus.com/en/docs/ModelArk/1544106",
     "verdict": "allowed",
-    "checked": "2026-12-08",
+    "checked": "2026-12-17",
     "exact": true,
     "icon": "byteplus.com",
     "attribution": "BytePlus ModelArk official pricing/docs, observed 2026-09-25",
@@ -19615,7 +19632,7 @@
     "quote": "Owner policy: manually recorded first-party list-price and context facts; no licensed text or benchmark scores imported.",
     "scope": "TypeSafe own Jev 1.13 and 1.14 input-token prices and default context limits, observed 2026-10-31.",
     "attribution": "TypeSafe official Models documentation, observed 2026-10-31.",
-    "checked": "2026-10-31",
+    "checked": "2026-12-17",
     "verdict": "allowed",
     "icon": "providers/typesafe"
   },
@@ -19671,6 +19688,24 @@
     "scope": "Only original eight-family percentage results published directly in this pinned CC BY dataset card. GitHub metadata used for version/run identification only. No prices, latency, random baseline, pair accuracy or overlapping total imported.",
     "attribution": "Cho Yin Yong (2026), DecideBench: Accuracy, Cost and Latency of Decision Models, v1.1. CC BY 4.0. Percentages converted to fractions; selected exact named releases. No endorsement.",
     "checked": "2026-10-31",
+    "verdict": "allowed",
+    "icon": "huggingface.co"
+  },
+  {
+    "id": "decidebench-v2-20261217",
+    "name": "DecideBench v2 (Cho Yin Yong)",
+    "kind": "dataset",
+    "match": [
+      "huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md"
+    ],
+    "exact": true,
+    "license": "CC BY 4.0",
+    "license_url": "/licenses/system-one-bench-CC-BY-4.0.txt",
+    "terms_url": "https://huggingface.co/datasets/choyiny/decidebench/blob/e29a3626969f3d729085a42e9d86fcfd2b0fae21/README.md",
+    "quote": "license: cc-by-4.0",
+    "scope": "Only the nine-family percentage results (table 'By task family') published directly in this pinned CC BY dataset card, for entries matched to exact catalogue models. GitHub results/v2/meta files (MIT repository) used for version/run identification only. No prices, latency, random baseline, pair accuracy, option-count breakdown or overlapping total imported. The Claude Opus 4.8 reference row is not imported.",
+    "attribution": "Cho Yin Yong (2026), DecideBench v2: Accuracy, Cost and Latency of Decision Models. CC BY 4.0. Percentages converted to fractions; selected exact named releases. No endorsement.",
+    "checked": "2026-12-17",
     "verdict": "allowed",
     "icon": "huggingface.co"
   },
