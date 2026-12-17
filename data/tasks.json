@@ -582,7 +582,9 @@
       "agentdecisionbench-l2-shift",
       "agentdecisionbench-l2-common",
       "decidebench-v1-agent-routing",
-      "decidebench-v1-action-review"
+      "decidebench-v1-action-review",
+      "decidebench-v2-agent-routing",
+      "decidebench-v2-action-review"
     ]
   },
   {
@@ -614,7 +616,8 @@
       "decisionpivot-v11-rerank-scifact",
       "leanmcp-202610-nfcorpus-rank-noul",
       "leanmcp-202610-scifact-rank-noul",
-      "geo-citation-202610-listwise-spearman"
+      "geo-citation-202610-listwise-spearman",
+      "decidebench-v2-support-intent"
     ]
   },
   {
@@ -644,7 +647,9 @@
       "system-one-xnli-fr",
       "decidebench-v1-claim-support",
       "decidebench-v1-review-sentiment",
-      "decidebench-v1-content-moderation"
+      "decidebench-v1-content-moderation",
+      "decidebench-v2-claim-support",
+      "decidebench-v2-content-moderation"
     ]
   },
   {
@@ -925,7 +930,11 @@
       "takbro-nsmc-20261016",
       "takbro-klue-ynat-20261016",
       "takbro-clinc-oos-20261016",
-      "chao-ma-clean-routing-20260922"
+      "chao-ma-clean-routing-20260922",
+      "decidebench-v2-returns-policy",
+      "decidebench-v2-ticket-triage",
+      "decidebench-v2-email-triage",
+      "decidebench-v2-rollout-gate"
     ]
   },
   {
