@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆█●▅▅▃▃▃▂    #176 of 334     15%      8
+agent tasks     ▁▁▄█●▆▆▃▅▂▁▁    #176 of 334     15%      8
 coding          ▁▁▁▃▆█▇●▅▄▂▁   #166 of 488*    3.0%      1
-chat &amp; writing  ▁▁▁▄▅▄▇█●█▇▁    #154 of 414    8.1%      3
+chat &amp; writing  ▁▁▁▄▅▄▇█●█▇▁    #154 of 414    8.0%      3
 math            ▁▁▃▆▇▅●▅▂▁▁▁    #157 of 460     13%      5
 </pre>
 
@@ -34,8 +34,8 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking/blob/e502dd4100cc68c0de57643fd4317ec93a128670/README.md">τ-bench Airline (maker)</a>              49.0%  ▁▁▁·▅▄▁█●▁▁▇ beats 20/28    hard · avg 23%         1.6%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking/blob/e502dd4100cc68c0de57643fd4317ec93a128670/README.md">τ²-bench Airline (maker)</a>             60.5%  ▁▁▁▁▃▂▁█●▂▁▁ beats 34/47    hard · avg 33%         1.6%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">BFCL V4 (December 2025 archive) (…</a>   49.7%  ▁▁▁▂▆▆▅▆●▂▄▃ beats 71/114   medium · avg 36%       0.9%  at its level
-<a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">τ²-bench aggregate (maker)</a>           57.4%  ▁▁▁·▁▁●▃▃▄█▁ beats 8/39     medium · avg 42%       0.7%  at its level · noisy
-<a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking/blob/e502dd4100cc68c0de57643fd4317ec93a128670/README.md">BFCL v3 (maker)</a>                      72.0%  ▁▁▁▁▁▃▅█▇▅●▁ beats 164/175  medium · avg 59%       0.7%  blunt · at its level
+<a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">τ²-bench aggregate (maker)</a>           57.4%  ▁▁▁·▁▁●▃▃▅█▁ beats 8/40     medium · avg 42%       0.7%  at its level · noisy
+<a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking/blob/e502dd4100cc68c0de57643fd4317ec93a128670/README.md">BFCL v3 (maker)</a>                      72.0%  ▁▁▁▁▁▃▅█▇▅●▁ beats 164/176  medium · avg 59%       0.7%  blunt · at its level
 </pre>
 
 </details>
@@ -51,15 +51,15 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #154 of 414 · 8.1% of its score</summary>
+<details><summary>chat &amp; writing · #154 of 414 · 8.0% of its score</summary>
 
 Beats [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md), [INTELLECT-3](intellect-3.md) here, though they rank higher overall. Trails [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md), [Spark-X2.5 1.7B](spark-x2-5-1-7b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking/blob/e502dd4100cc68c0de57643fd4317ec93a128670/README.md">Arena-Hard v2 aggregate (maker)</a>      62.3%  ▁▁··▄▃▁▃●▁▁▇ beats 11/22    hard · avg 30%    3.6%  sharp · at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1369.9  ▁▁▁▃▃▂▄▇●█▇▁ beats 213/397  avg 1266          3.5%  blunt
-<a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking/blob/e502dd4100cc68c0de57643fd4317ec93a128670/README.md">IFEval (aggregation unspecified) …</a>   88.9%  ▁▂▄▂▂▅▆█●▅▂▁ beats 107/151  easy · avg 78%    1.0%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1369.9  ▁▁▁▃▃▂▄▇●█▇▁ beats 213/397  avg 1266          3.4%  blunt
+<a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking/blob/e502dd4100cc68c0de57643fd4317ec93a128670/README.md">IFEval (aggregation unspecified) …</a>   88.9%  ▁▂▄▂▂▅▆█●▅▂▁ beats 108/153  easy · avg 78%    1.0%  typical
 </pre>
 
 </details>
@@ -100,7 +100,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">MultiChallenge (maker)</a>               51.3%  ▁·▁·▂▄▇●▆▃█▅ beats 17/39    hard · avg 32%          1.5%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">Global PIQA (maker)</a>                  83.5%  ▃·····▂▂▂·●█ beats 8/13     medium · avg 72%        1.4%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking/blob/e502dd4100cc68c0de57643fd4317ec93a128670/README.md">SuperGPQA (maker)</a>                    60.8%  ▃▁▂▂▄▅▃▆▆●█▄ beats 41/55    medium · avg 40%        1.4%  at its level
-<a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">IFBench (aggregation unspecified)…</a>   61.5%  ▅▃▁▄▅▁●▅█▇▁▁ beats 46/92    medium · avg 40%        1.4%  at its level
+<a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">IFBench (aggregation unspecified)…</a>   61.5%  ▅▃▁▄▄▁●▅█▇▁▁ beats 47/94    medium · avg 40%        1.4%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">VitaBench (maker)</a>                    29.5%  ▄··▂▄▆▆●▄▄▄▂ beats 13/21    very hard · avg 12%     1.4%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">MAXIFE (maker)</a>                       79.9%  ▂·▂·▂···●·▄█ beats 5/11     easy · avg 65%          1.3%  typical
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking/blob/e502dd4100cc68c0de57643fd4317ec93a128670/README.md">WritingBench (maker)</a>                 84.6%  ▁▁▁▂▁··▅●▂▂▁ beats 10/21    easy · avg 72%          1.2%  typical
@@ -110,7 +110,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   88.1%  ▃·▁▁▂▁▂▅█▇●▁ beats 87/100   medium · avg 68%        0.4%  sharp · noisy
 <a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">DeepPlanning (maker)</a>                  0.4%  ●···▂··▄█▆·▂ beats 0/11     very hard · avg 7.6%    0.4%  noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   95.9%  ▁▁▁▁▁▁▁▂▄█▄● beats 145/146  easy · avg 82%          0.2%  noisy
-<a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">WMT24++ (maker)</a>                      57.4%  ▁·▁▁·●·▁▂▆█▃ beats 3/27     easy · avg 66%          0.1%  blunt · at its level
+<a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">WMT24++ (maker)</a>                      57.4%  ▁·▁▁·●·▁▂▆█▃ beats 3/27     easy · avg 66%          0.2%  blunt · at its level
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   96.3%  ▁▁▂▃▄▄█●▃▂▂▁ beats 94/140   very easy · avg 94%     0.1%  blunt · maxed out · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   90.7%  ▁▂▁▂▅●▂▃▃▃▁▁ beats 54/100   very easy · avg 90%     0.0%  blunt
 </pre>

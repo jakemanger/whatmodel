@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆█▄●▅▃▃▃▂    #139 of 334     26%      7
+agent tasks     ▁▁▄█▇●▆▃▅▂▁▁    #135 of 334     26%      7
 coding          ▁▁▁▃▆█▇●▅▄▂▁    #159 of 488     31%      5
 chat &amp; writing  ▁▁▁▄▅▄▇█▆●▇▁   #104 of 414*    7.8%      2
 math            ▁▁▃▆▇▅●▅▂▁▁▁   #158 of 460*    4.7%      2
 </pre>
 
-<details><summary>agent tasks · #139 of 334 · 26% of its score</summary>
+<details><summary>agent tasks · #135 of 334 · 26% of its score</summary>
 
-Beats [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md), [Qwen3.6 Plus](qwen3-6-plus.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [Devstral 2 (2512)](devstral-2.md) here, though they rank lower overall.
+Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [Devstral 2 (2512)](devstral-2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
@@ -60,7 +60,7 @@ Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B
 
 <pre>
 test                              result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                    1418.3  ▁▁▁▃▃▂▄▇▆●▇▁ beats 273/397  avg 1266          5.4%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                    1418.3  ▁▁▁▃▃▂▄▇▆●▇▁ beats 273/397  avg 1266          5.3%  blunt
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">IFEval (aggregation unspecified)</a>   88.9%  █··█·█··██●█ beats 5/6      easy · avg 75%    2.5%  typical
 </pre>
 

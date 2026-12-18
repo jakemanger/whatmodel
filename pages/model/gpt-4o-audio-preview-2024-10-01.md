@@ -23,7 +23,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2508.21376v2#A8.T19">AHELM Speech Robust Bench (LibriS…</a>   82.2%  ●·█··▆▄·▂▂·▄ beats 0/13   avg 32%                 43%  typical
-<a href="https://arxiv.org/html/2508.21376v2#A8.T10">AHELM CoRe-Bench conversational a…</a>   34.2%  ▂·●··▂▂·▄▂█▄ beats 1/13   medium · avg 53%        23%  at its level
+<a href="https://arxiv.org/html/2508.21376v2#A8.T10">AHELM CoRe-Bench conversational a…</a>   34.2%  ▂·●··▂▂·▄▂█▄ beats 1/13   medium · avg 54%        23%  at its level
 <a href="https://arxiv.org/html/2508.21376v2#A8.T8">AHELM LibriSpeech transcription b…</a>   11.3%  ▃···▃·●▃▅▃▅█ beats 3/13   avg 11%                 11%  typical
 <a href="https://arxiv.org/html/2508.21376v2#A8.T11">AHELM MUStARD audio sarcasm detec…</a>   59.3%  ▂·······▆█●▆ beats 8/13   very hard · avg 57%    5.8%  blunt
 <a href="https://arxiv.org/html/2508.21376v2#A8.T9">AHELM AIR-Bench Foundation music …</a>   52.7%  ▃●▃▅▃·▃·▃▅▃▃ beats 3/13   medium · avg 57%       4.2%  blunt · at its level

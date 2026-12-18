@@ -38,7 +38,7 @@ Beats [Athene-70B](athene-70b.md), [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md)
 
 <pre>
 test   result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/html/2211.10435v2">GSM8K</a>   26.5%  ▂▂▂▁▃●▅▆██▇▅ beats 55/216  easy · avg 77%     10%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2211.10435v2">GSM8K</a>   26.5%  ▂▂▂▁▃●▄▆▇█▇▄ beats 55/217  easy · avg 77%     10%  sharp · at its level · small run
 </pre>
 
 </details>
@@ -47,7 +47,7 @@ test   result  vs the others in its run   difficulty      counts  why
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://aclanthology.org/2023.acl-long.41.pdf">New Yorker Caption Contest matchi…</a>   35.6%  █·····●··▅·▃ beats 3/6      easy · avg 73%          15%  sharp
+<a href="https://aclanthology.org/2023.acl-long.41.pdf">New Yorker Caption Contest matchi…</a>   35.6%  █·····●··▅·▃ beats 3/6      easy · avg 72%          15%  sharp
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">ARC Challenge</a>                        46.2%  ▄▁▂▂▄▇●▅▂▃▁▁ beats 74/145   easy · avg 79%          14%  sharp · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">BoolQ</a>                                64.2%  ▁····▁▂●▆▅▆▄ beats 34/103   medium · avg 78%       4.9%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">OpenBookQA</a>                           52.8%  ▅▁▁▁▃▃▆●▁▃▁▁ beats 77/108   easy · avg 77%         4.8%  at its level

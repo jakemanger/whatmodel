@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▅▃▃▃▂   #259 of 334*    0.4%      1
+agent tasks     ▁▁▄●▇▆▆▃▅▂▁▁   #264 of 334*    0.4%      1
 coding          ▁▁▁▃▆●▇▆▅▄▂▁    #352 of 488     12%      5
 chat &amp; writing  ●··········█       #2 of 2*    0.4%      1
 math            ▁▁▃●▇▅█▅▂▁▁▁    #391 of 460     21%      5
 </pre>
 
-<details><summary>agent tasks · #259 of 334 · 0.4% of its score</summary>
+<details><summary>agent tasks · #264 of 334 · 0.4% of its score</summary>
 
-Beats [o3-mini](o3-mini.md), [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Nova 2 Lite](nova-2-lite.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
+Beats [o3-mini](o3-mini.md), [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Llama 4 Maverick (402B-A17B)](llama-4-maverick.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty      counts  why
@@ -52,7 +52,7 @@ test                               result  vs the others in its run    difficult
 
 <pre>
 test                                result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/html/2503.01743v2">IFEval (aggregation unspecified) …</a>   50.6%  ▁▂●▂▂▅▆██▅▂▁ beats 10/151  easy · avg 74%    0.4%  at its level · small run
+<a href="https://arxiv.org/html/2503.01743v2">IFEval (aggregation unspecified) …</a>   50.6%  ▁▂●▂▂▅▆██▅▂▁ beats 10/153  easy · avg 74%    0.4%  at its level · small run
 </pre>
 
 </details>
@@ -97,7 +97,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GPQA (subset unspecified) (maker)</a>    26.6%  █··▄●··▂▂··▄ beats 6/10     very hard · avg 33%    0.6%  sharp · too hard for it · noisy
 <a href="https://arxiv.org/html/2503.01743v2">BigCodeBench (Complete) (maker)</a>      40.4%  ▂▁▁▃▂▅●█▅▂▂▂ beats 29/60    medium · avg 50%       0.5%  at its level · small run
 <a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/PREVIOUS_RESULTS.md">KMMLU-HARD (Daekeun Kim, zero-sho…</a>   24.0%  ●···▁▁▁▂▃·▆▂ beats 4/23     very hard · avg 29%    0.4%  sharp · too hard for it
-<a href="https://arxiv.org/html/2503.01743v2">BigCodeBench (Instruct) (maker)</a>      14.3%  ▁●··▁▁▂▅█▅▅▅ beats 1/49     hard · avg 34%         0.4%  at its level · small run
+<a href="https://arxiv.org/html/2503.01743v2">BigCodeBench (Instruct) (maker)</a>      14.3%  ▁●··▁▁▂▅█▅▅▅ beats 1/49     hard · avg 35%         0.4%  at its level · small run
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">PIQA (maker)</a>                         78.2%  ▃·▅·▃●·▃▅··▃ beats 5/10     medium · avg 82%       0.3%  blunt · at its level
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   95.9%  ▁▁▂▃▄▄●▆▃▂▂▁ beats 85/140   very easy · avg 94%    0.2%  blunt · noisy
 <a href="https://huggingface.co/spaces/ai-forever/LIBRA-Leaderboard/blob/f5b4b2a59131f86a74af400036ff31b0aae74794/results/microsoft_Phi-3.5-mini-instruct.json">LIBRA Mini (Russian long context,…</a>   28.3%  ●···▄█·██··▄ beats 0/8      medium · avg 38%       0.1%  blunt · at its level

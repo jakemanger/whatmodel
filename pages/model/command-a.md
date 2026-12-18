@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▅▃▃▃▂    #216 of 334     28%      6
+agent tasks     ▁▁▄█●▆▆▃▅▂▁▁    #215 of 334     28%      6
 coding          ▁▁▁▃▆█●▆▅▄▂▁    #247 of 488     38%      5
 chat &amp; writing  ▁▁▁▄▅▄▇█●█▇▁   #173 of 414*    8.2%      2
 math            ▁▁▃▆●▅█▅▂▁▁▁   #281 of 460*    8.9%      2
 web search      ▁▁▁▅▄●▃▃▁▁▁▁     #48 of 87*    4.4%      1
 </pre>
 
-<details><summary>agent tasks · #216 of 334 · 28% of its score</summary>
+<details><summary>agent tasks · #215 of 334 · 28% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -73,14 +73,14 @@ Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deep
 <pre>
 test               result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/pdf/2504.00698v2">AIME 2024 (maker)</a>   23.3%  ▁▂·▂▁●▂▄█▅▆▁ beats 14/88  very hard · avg 15%    8.9%  sharp · at its level · small run
-<a href="https://arxiv.org/pdf/2504.00698v2">MATH (maker)</a>        80.0%  ▃▅▂▆▅▃▅▅█▅▃● beats 31/31  medium · avg 63%          —  not counted yet: no other model in the …
+<a href="https://arxiv.org/pdf/2504.00698v2">MATH (maker)</a>        80.0%  ▃▄▁▅▄▃▄▄█▄▃● beats 32/32  medium · avg 63%          —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
 <details><summary>web search · #48 of 87 · 4.4% of its score</summary>
 
-Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [GPT-5.2](gpt-5-2.md), [Qwen3.7 Max](qwen3-7-max.md) here, though they rank higher overall. Trails [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md), [Mistral Small 3.1 24B (2503)](mistral-small-3-1.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank lower overall.
+Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [GPT-5.2](gpt-5-2.md), [Gemini 3.5 Flash](gemini-3-5-flash.md) here, though they rank higher overall. Trails [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md), [Mistral Small 3.1 24B (2503)](mistral-small-3-1.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why

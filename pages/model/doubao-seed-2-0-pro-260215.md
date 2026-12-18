@@ -6,7 +6,7 @@
 
 ByteDance Seed · released 2026-02 · proprietary
 
-**score 69.3** ±1.1 · #95 of 764 · from 15 benchmark results across 2 sources
+**score 69.3** ±1.1 · #96 of 764 · from 15 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -28,7 +28,7 @@ web search          █··········●      #1 of 2*    3.3%      1
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://seed.bytedance.com/en/seed2">SWE-bench Pro (split unspecified)…</a>   46.9%  ▁·▁▁▁▁▁●█▁▁▁ beats 28/66  very hard · avg 6.2%    9.1%  sharp · at its level · small run
-<a href="https://seed.bytedance.com/en/seed2">Terminal-Bench 2.0 (maker)</a>           55.8%  ▁▁▃▃▅█▅●▄▁▂▂ beats 26/40  very hard · avg 12%     5.3%  at its level · small run
+<a href="https://seed.bytedance.com/en/seed2">Terminal-Bench 2.0 (maker)</a>           55.8%  ▁▁▃▃▅█▅●▄▁▂▂ beats 26/40  very hard · avg 12%     5.4%  at its level · small run
 <a href="https://seed.bytedance.com/en/seed2">SWE-bench Multilingual (maker)</a>       71.7%  ▁··▂▂▃▆●▃▂▁▁ beats 42/69  hard · avg 25%          5.2%  at its level · small run
 <a href="https://seed.bytedance.com/en/seed2">BrowseComp (maker)</a>                   77.3%  ▁·▃▁▂▄██▄●▄▄ beats 44/58  hard · avg 28%          3.3%  at its level · small run
 </pre>
@@ -47,7 +47,7 @@ test                                result  vs the others in its run  difficulty
 
 <details><summary>math · #77 of 460 · 4.4% of its score</summary>
 
-Beats [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.6 Max Preview](qwen3-6-max-preview.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [A.X K2 (688B-A33B)](ax-k2.md) here, though they rank lower overall.
+Beats [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [A.X K2 (688B-A33B)](ax-k2.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
@@ -85,7 +85,7 @@ test                          result  vs the others in its run    difficulty    
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   88.2%  ▁▁▁▁▂▃▅▄▅●█▃ beats 168/237  hard · avg 40%           25%  sharp · several runs
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          20.0%  █▁▁▁▂▂●▃▄▂▁▁ beats 80/174   very hard · avg 5.7%     17%  sharp · noisy
 <a href="https://seed.bytedance.com/en/seed2">Humanity's Last Exam (maker)</a>   32.4%  ▁▁▁▄▆▆▅●▆▂▂▁ beats 87/120   very hard · avg 5.1%    5.6%  at its level · small run
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              39.4%  ▁▂▁▂▆●▄▄▃··▁ beats 44/107   very hard · avg 6.5%    5.5%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              39.4%  ▁▂▁▂▆●▄▄▃··▁ beats 44/107   very hard · avg 6.5%    5.4%  at its level
 <a href="https://seed.bytedance.com/en/seed2">MultiChallenge (maker)</a>         68.3%  ▁·▁·▂▄▇▃▆▃█● beats 37/39    hard · avg 33%          3.0%  at its level · small run
 <a href="https://seed.bytedance.com/en/seed2">SuperGPQA (maker)</a>              68.7%  ▃▁▂▂▄▅▃▆▆▅█● beats 53/55    medium · avg 37%        2.9%  at its level · small run
 </pre>

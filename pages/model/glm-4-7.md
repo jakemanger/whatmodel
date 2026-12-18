@@ -6,7 +6,7 @@
 
 Z.ai · released 2025-12 · 357B params (32B active) · mit
 
-**score 66.7** ±0.6 · #126 of 764 · from 48 benchmark results across 11 sources
+**score 66.7** ±0.6 · #125 of 764 · from 48 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆█▄▅●▃▃▃▂   #120 of 334     34%     11
+agent tasks     ▁▁▄█▇▆●▃▅▂▁▁   #118 of 334     34%     11
 coding          ▁▁▁▃▆█▇▆●▄▂▁    #99 of 488     18%      4
 chat &amp; writing  ▁▁▁▄▅▄▇█▆●▇▁   #76 of 414*    3.7%      1
 math            ▁▁▃▆▇▅█●▂▁▁▁    #90 of 460     15%      7
 web search      ▁▁▁●▄█▃▃▁▁▁▁     #76 of 87     10%      4
 </pre>
 
-<details><summary>agent tasks · #120 of 334 · 34% of its score</summary>
+<details><summary>agent tasks · #118 of 334 · 34% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md), [Hy3 preview (295B-A21B)](hy3-preview.md) here, though they rank lower overall.
 
@@ -31,14 +31,14 @@ Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/README.md">MCP-Atlas (public set) (maker)</a>       52.0%  ●······▄▄▄▄█ beats 0/6      hard · avg 27%          5.5%  at its level · several runs
 <a href="https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/README.md">SWE-bench Verified (maker)</a>           73.8%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 107/150  hard · avg 26%          5.0%  sharp · at its level · small run · seve…
-<a href="https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/README.md">Terminal-Bench 2.0 (maker)</a>           41.0%  ▁▁▃▃▅●▅▆▄▁▂▂ beats 14/40    very hard · avg 9.7%    3.5%  at its level · small run · several runs
+<a href="https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/README.md">Terminal-Bench 2.0 (maker)</a>           41.0%  ▁▁▃▃▅●▅▆▄▁▂▂ beats 14/40    very hard · avg 9.6%    3.5%  at its level · small run · several runs
 <a href="https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/README.md">SWE-bench Multilingual (maker)</a>       66.7%  ▁··▂▂▃●█▃▂▁▁ beats 30/69    hard · avg 28%          3.4%  at its level · small run · several runs
 <a href="https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/README.md">BrowseComp-ZH (maker)</a>                66.6%  ▃▁▁▁▁▁▁▄▇▄●▁ beats 19/25    hard · avg 27%          3.2%  at its level · small run · several runs
-<a href="https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/README.md">τ²-bench aggregate (maker)</a>           87.4%  ▁▁▁·▁▁▃▃▃▄●▁ beats 36/39    medium · avg 56%        3.0%  small run · several runs
+<a href="https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/README.md">τ²-bench aggregate (maker)</a>           87.4%  ▁▁▁·▁▁▃▃▃▅●▁ beats 37/40    medium · avg 56%        3.0%  small run · several runs
 <a href="https://huggingface.co/zai-org/GLM-4.7/blob/602d01efcdd332c5238ca4bcede555defbe83eb7/README.md">Terminal-Bench Hard (maker)</a>          33.3%  ▂▅▆▂▂▆▂▂█●▅▂ beats 22/27    very hard · avg 5.1%    2.5%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2602.15763v2">Humanity's Last Exam with tools (…</a>   42.8%  ▁·▁▂▁▂▃●█▅▄▁ beats 25/68    hard · avg 16%          2.5%  at its level · small run · several runs
 <a href="https://arxiv.org/html/2602.15763v2">BrowseComp (maker)</a>                   52.0%  ▁·▃▁▂▄●█▄▄▄▄ beats 27/58    hard · avg 21%          2.5%  at its level · small run · several runs
-<a href="https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/README.md">BrowseComp with context managemen…</a>   67.5%  ▄·●▂·█▂·▆▄·▂ beats 3/15     medium · avg 39%        1.9%  at its level · small run · several runs
+<a href="https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/README.md">BrowseComp with context managemen…</a>   67.5%  ▄·●▂·█▂·▆▄·▂ beats 3/15     medium · avg 39%        1.8%  at its level · small run · several runs
 <a href="https://arxiv.org/html/2602.15763v2">Toolathlon (Tool Decathlon) (make…</a>   23.8%  ▂●▄▂▄▄▆▂█▆██ beats 1/27     very hard · avg 12%     0.9%  at its level · small run
 </pre>
 
@@ -46,11 +46,11 @@ test                                result  vs the others in its run    difficul
 
 <details><summary>coding · #99 of 488 · 18% of its score</summary>
 
-Beats [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md) here, though they rank lower overall.
+Beats [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1435.7  ▁▂▄▅●▆██▄▃▁▁ beats 56/150   avg 1003            7.6%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1435.7  ▁▂▄▅●▆██▄▃▁▁ beats 56/150   avg 1002            7.8%  sharp
 <a href="https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/README.md">SWE-bench Verified (maker)</a>           73.8%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 107/150  hard · avg 26%      5.0%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/README.md">SWE-bench Multilingual (maker)</a>       66.7%  ▁··▂▂▃●█▃▂▁▁ beats 30/69    hard · avg 28%      3.4%  at its level · small run · several runs
 <a href="https://huggingface.co/zai-org/GLM-4.7/blob/602d01efcdd332c5238ca4bcede555defbe83eb7/README.md">LiveCodeBench v6 (window unspecif…</a>   84.9%  ▂▃▄▄▇█▇▇█●▅▅ beats 58/76    medium · avg 49%    1.9%  small run
@@ -77,7 +77,7 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), 
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://arxiv.org/html/2602.15763v2">IMO-AnswerBench (maker)</a>              82.0%  ▁▁·▁▁▁▄▆●▄▄▃ beats 29/46    medium · avg 40%        4.1%  small run · several runs
 <a href="https://huggingface.co/zai-org/GLM-4.7/blob/602d01efcdd332c5238ca4bcede555defbe83eb7/README.md">AIME 2025 (maker)</a>                    95.7%  ▁·▁▁▂▃▅▇█▆●▂ beats 135/143  medium · avg 63%        3.0%  sharp · maxed out · small run
-<a href="https://huggingface.co/zai-org/GLM-4.7/blob/602d01efcdd332c5238ca4bcede555defbe83eb7/README.md">HMMT February 2025 (maker)</a>           97.1%  ▁▁▁▂▁▅▅▂█▇●▃ beats 29/32    easy · avg 82%          3.0%  maxed out · small run · several runs
+<a href="https://huggingface.co/zai-org/GLM-4.7/blob/602d01efcdd332c5238ca4bcede555defbe83eb7/README.md">HMMT February 2025 (maker)</a>           97.1%  ▁▁▁▂▁▅▅▂█▇●▃ beats 29/32    easy · avg 82%          2.9%  maxed out · small run · several runs
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             83.3%  ▃▃▄▃▃▃▆●█▄▃█ beats 121/224  very hard · avg 7.7%    2.4%  sharp · noisy
 <a href="https://arxiv.org/html/2602.15763v2">HMMT November 2025 (maker)</a>           93.5%  ▁▁····▁▅▃█●▁ beats 18/23    easy · avg 78%          2.0%  maxed out · small run · several runs
 <a href="https://arxiv.org/abs/2603.26996v1">FormalProofBench (200 graduate-le…</a>    4.5%  ▃●·▃··▅▃█··▃ beats 2/10     very hard · avg 3.5%    0.6%  noisy
@@ -95,7 +95,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/README.md">BrowseComp-ZH (maker)</a>                66.6%  ▃▁▁▁▁▁▁▄▇▄●▁ beats 19/25  hard · avg 27%      3.2%  at its level · small run · several runs
 <a href="https://arxiv.org/html/2602.15763v2">Humanity's Last Exam with tools (…</a>   42.8%  ▁·▁▂▁▂▃●█▅▄▁ beats 25/68  hard · avg 16%      2.5%  at its level · small run · several runs
 <a href="https://arxiv.org/html/2602.15763v2">BrowseComp (maker)</a>                   52.0%  ▁·▃▁▂▄●█▄▄▄▄ beats 27/58  hard · avg 21%      2.5%  at its level · small run · several runs
-<a href="https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/README.md">BrowseComp with context managemen…</a>   67.5%  ▄·●▂·█▂·▆▄·▂ beats 3/15   medium · avg 39%    1.9%  at its level · small run · several runs
+<a href="https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/README.md">BrowseComp with context managemen…</a>   67.5%  ▄·●▂·█▂·▆▄·▂ beats 3/15   medium · avg 39%    1.8%  at its level · small run · several runs
 </pre>
 
 </details>
@@ -107,7 +107,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         83.3%  ▁▁▁▁▂▃▅▄▅●█▃ beats 139/237  hard · avg 40%           13%  sharp · several runs
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                21.0%  █▁▁▁▂▂●▃▄▂▁▁ beats 93/174   very hard · avg 5.7%    4.3%  sharp · noisy
 <a href="https://arxiv.org/html/2602.15763v2">Humanity's Last Exam (maker)</a>         24.8%  ▁▁▁▄▆▆●█▆▂▂▁ beats 63/120   very hard · avg 4.9%    3.8%  small run · several runs
-<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   62.0%  ▂▃▅▂▆▃█▅█▅▃● beats 31/34    medium · avg 42%        3.5%  blunt · at its level
+<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   62.0%  ▂▃▅▂▆▃█▅█▅▃● beats 31/34    medium · avg 42%        3.4%  blunt · at its level
 <a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1271.3  ▁·▂▁▄▅▅▃●▄▁▁ beats 39/62    avg 1042                2.8%  typical
 <a href="https://huggingface.co/spaces/zai-org/RPC-Bench/blob/e9313f371c1646c5c711581490e01fcf165ebfab/data/leaderboard.json">RPC-Bench overall, text input (Z.…</a>   28.8%  ▄··▄▄·●▄█·▄▄ beats 3/8      very hard · avg 12%     1.7%  at its level
 <a href="https://arxiv.org/html/2602.15763v2">LongBench v2 (maker)</a>                 59.1%  ▂·▁·▂▂▂▃▃▄●▅ beats 25/38    very hard · avg 36%     1.7%  at its level · small run

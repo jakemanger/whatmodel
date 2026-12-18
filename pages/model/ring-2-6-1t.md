@@ -63,7 +63,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">WideSearch corrected dataset (mak…</a>   62.2%  ▃······▃●▃█▃ beats 2/7     hard · avg 24%          5.9%  at its level · noisy
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">SysBench (aggregation unspecified…</a>   86.5%  ▄··█····●··▄ beats 3/4     easy · avg 65%          4.1%  small run
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">Multi-IF (aggregation unspecified…</a>   89.3%  ▁▁▁▁▁▁▃▄█▅▁● beats 42/42   easy · avg 67%          3.9%  small run
-<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">IFBench (aggregation unspecified)…</a>   44.6%  ▅▃▁▄●▁▃▅█▇▁▁ beats 32/92   hard · avg 35%          3.2%  at its level · noisy · small run
+<a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">IFBench (aggregation unspecified)…</a>   44.6%  ▅▃▁▄●▁▃▅█▇▁▁ beats 33/94   hard · avg 35%          3.2%  at its level · noisy · small run
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">MCP-Atlas v1 public500 (maker)</a>       61.2%  ●··········█ beats 0/1                                —  not counted yet: no other model in the …
 </pre>
 

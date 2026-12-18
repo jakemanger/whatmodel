@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▂●█▄▅▅▃▃▃▂   #297 of 334*    5.4%      1
+agent tasks  ▁▁●█▇▆▆▃▅▂▁▁   #294 of 334*    5.4%      1
 coding       ▁▁▁▃▆●▇▆▅▄▂▁    #283 of 488    8.3%      3
 math         ▁▁▃▆▇▅●▅▂▁▁▁    #188 of 460     46%      6
 </pre>
 
-<details><summary>agent tasks · #297 of 334 · 5.4% of its score</summary>
+<details><summary>agent tasks · #294 of 334 · 5.4% of its score</summary>
 
-Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md), [Granite 4.0 1B](granite-4-0-1b.md) here, though they rank lower overall.
+Trails [Granite 4.0 H 1B](granite-4-0-h-1b.md), [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
 <pre>
 test                 result  vs the others in its run  difficulty            counts  why

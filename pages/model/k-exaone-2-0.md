@@ -6,7 +6,7 @@
 
 LG AI Research · released 2026-07 · 750B params (37B active) · apache-2.0
 
-**score 65.1** ±1.3 · #150 of 764 · from 11 benchmark results across 1 source · † no independently run results verified
+**score 65.1** ±1.3 · #149 of 764 · from 11 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆█▄▅●▃▃▃▂    #126 of 334     22%      3
+agent tasks     ▁▁▄█▇▆●▃▅▂▁▁    #124 of 334     22%      3
 coding          ▁▁▁▃▆█▇▆●▄▂▁   #112 of 488*     12%      1
 chat &amp; writing  ▁▁▁▄▅▄▇█▆●▇▁   #120 of 414*    5.1%      1
 math            ▁▁▃▆▇▅●▅▂▁▁▁    #145 of 460     38%      3
 </pre>
 
-<details><summary>agent tasks · #126 of 334 · 22% of its score</summary>
+<details><summary>agent tasks · #124 of 334 · 22% of its score</summary>
 
-Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [Nova 2 Pro (Preview)](nova-2-pro.md) here, though they rank lower overall.
+Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run   difficulty            counts  why
@@ -48,11 +48,11 @@ test                        result  vs the others in its run   difficulty      c
 
 <details><summary>chat &amp; writing · #120 of 414 · 5.1% of its score</summary>
 
-Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Inkling Small (266B-A12B)](inkling-small.md) here, though they rank higher overall. Trails [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Gemma 4 12B](gemma-4-12b.md), [GPT-4.1](gpt-4-1.md) here, though they rank lower overall.
+Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GPT-5.4 nano](gpt-5-4-nano.md) here, though they rank higher overall. Trails [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Gemma 4 12B](gemma-4-12b.md), [GPT-4.1](gpt-4-1.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">IFEval (aggregation unspecified) …</a>   92.4%  ▁▂▄▂▂▅▆██●▂▁ beats 130/151  easy · avg 80%    5.1%  typical
+<a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">IFEval (aggregation unspecified) …</a>   92.4%  ▁▂▄▂▂▅▆██●▂▁ beats 132/153  easy · avg 80%    5.1%  typical
 </pre>
 
 </details>
@@ -77,7 +77,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">GPQA Diamond (maker)</a>                 82.2%  ▁▁▁▁▂▃▅▆▆●█▂ beats 222/366  hard · avg 44%           14%  sharp · small run
 <a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">MMLU-Pro (maker)</a>                     83.5%  ▁▁·▁▁▁▃▂▄▅●▁ beats 168/203  medium · avg 57%        8.6%  small run
 <a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">Humanity's Last Exam (maker)</a>         18.3%  ▁▁▁▄▆●▅█▆▂▂▁ beats 48/120   very hard · avg 4.2%    7.7%  small run
-<a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">IFBench (aggregation unspecified)…</a>   72.6%  ▅▃▁▄▅▁▃▅●▇▁▁ beats 62/92    medium · avg 43%        4.2%  at its level · small run
+<a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">IFBench (aggregation unspecified)…</a>   72.6%  ▅▃▁▄▄▁▃▅●▇▁▁ beats 63/94    medium · avg 43%        4.2%  at its level · small run
 </pre>
 
 </details>

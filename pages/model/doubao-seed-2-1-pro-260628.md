@@ -6,7 +6,7 @@
 
 ByteDance Seed · released 2026-06 · proprietary
 
-**score 69.7** ±1.7 · #90 of 764 · from 4 benchmark results across 1 source
+**score 69.6** ±1.7 · #91 of 764 · from 4 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -21,7 +21,7 @@ math  ▁▁▃▆▇▅█●▂▁▁▁   #71 of 460*     10%      1
 
 <details><summary>math · #71 of 460 · 10% of its score</summary>
 
-Beats [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md), [Doubao Seed 2.1 Turbo (260628)](doubao-seed-2-1-turbo-260628.md) here, though they rank lower overall.
+Beats [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
@@ -49,7 +49,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Epoch AI</a>                             4   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 69.7
+weighted average                        = 69.6
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

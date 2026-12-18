@@ -70,7 +70,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">OpenBookQA (maker)</a>                   40.8%  ▄▄··▄··●·█▄▄ beats 3/7     medium · avg 56%    3.5%  typical
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">BoolQ (maker)</a>                        78.6%  ▄▄····●▄·█·█ beats 2/7     easy · avg 89%      2.9%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   55.8%  ▁▁▁▁▁▁▁●▄█▄▃ beats 27/146  easy · avg 82%      1.6%  at its level · noisy
-<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">Social IQA (maker)</a>                   60.0%  ▃·····▃··●▃▅ beats 3/7     medium · avg 66%    0.7%  blunt · at its level
+<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">Social IQA (maker)</a>                   60.0%  ▃·····▃··●▃▅ beats 3/7     medium · avg 67%    0.7%  blunt · at its level
 </pre>
 
 </details>

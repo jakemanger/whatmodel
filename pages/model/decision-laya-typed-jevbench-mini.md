@@ -6,7 +6,7 @@
 
 Convai Innovations
 
-**score 31.9** ±2.2 · #458 of 539 · from 6 benchmark results across 1 source
+**score 31.9** ±2.2 · #460 of 541 · from 6 benchmark results across 1 source
 
 ## What it's good at
 

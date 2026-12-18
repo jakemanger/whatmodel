@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▅▃▃▃▂   #230 of 334*    0.8%      1
+agent tasks     ▁▁▄●▇▆▆▃▅▂▁▁   #229 of 334*    0.8%      1
 coding          ▁▁▁▃▆█●▆▅▄▂▁    #214 of 488     20%      6
 chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁    #244 of 414    5.7%      3
 math            ▁▁▃▆●▅█▅▂▁▁▁    #271 of 460     19%      6
 </pre>
 
-<details><summary>agent tasks · #230 of 334 · 0.8% of its score</summary>
+<details><summary>agent tasks · #229 of 334 · 0.8% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -88,7 +88,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         46.1%  ▁▁▁▁▂▃●▄▅██▃ beats 53/237   hard · avg 40%          6.0%  sharp · at its level
 <a href="https://arxiv.org/html/2501.00656v3">MMLU</a>                                 84.7%  ▁▂·▁·▁▁█·▃●▅ beats 18/22    easy · avg 76%          3.9%  typical
 <a href="https://arxiv.org/html/2501.00656v3">BIG-Bench Hard</a>                       82.3%  ▁▄·▁▁·▅█·●▄▁ beats 18/22    medium · avg 74%        3.6%  sharp
-<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   50.0%  ▂▃▅▂▆▃●▅█▅▃▆ beats 16/34    medium · avg 42%        2.9%  blunt · at its level
+<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   50.0%  ▂▃▅▂▆▃●▅█▅▃▆ beats 16/34    medium · avg 42%        3.0%  blunt · at its level
 <a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   75.0%  ▁▂▂▂▃█▃▆●▄▂▃ beats 70/95    easy · avg 66%          2.3%  at its level
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   39.9%  ▁▁▁▁▁▂▂▃▄▆●▃ beats 73/97    hard · avg 32%          2.2%  blunt · at its level
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>      71.2%  ▁··▁▁▂▂▆▅▆●▆ beats 56/70    medium · avg 63%        1.8%  at its level

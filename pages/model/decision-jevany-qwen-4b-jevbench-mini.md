@@ -6,7 +6,7 @@
 
 SimpleJev
 
-**score 52.5** ±2.4 · #275 of 539 · from 6 benchmark results across 1 source
+**score 52.5** ±2.4 · #275 of 541 · from 6 benchmark results across 1 source
 
 ## What it's good at
 
@@ -14,10 +14,10 @@ SimpleJev
 
 <pre>
 task         vs the others      rank  counts  tests
-consistency  ▃·▂▂·▅▃·▃▅▃●   #3 of 21     69%      5
+consistency  ▃·▂▂·▅▃·▃▅▃●   #3 of 21     68%      5
 </pre>
 
-<details><summary>consistency · #3 of 21 · 69% of its score</summary>
+<details><summary>consistency · #3 of 21 · 68% of its score</summary>
 
 Trails [JevAny-Gemma-4B (pointer) (JevBench mini)](decision-jevany-gemma-4b-jevbench-mini.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Anthropic · released 2025-10 · closed weights
 
-**score 62.2** ±0.7 · #195 of 764 · from 28 benchmark results across 15 sources
+**score 62.2** ±0.7 · #196 of 764 · from 28 benchmark results across 15 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆█▄●▅▃▃▃▂    #154 of 334     32%     10
-coding              ▁▁▁▃▆█▇●▅▄▂▁    #150 of 488     27%      4
+agent tasks         ▁▁▄█▇●▆▃▅▂▁▁    #141 of 334     32%     10
+coding              ▁▁▁▃▆█▇●▅▄▂▁    #150 of 488     28%      4
 chat &amp; writing      ▁▁▁▄▅▄▇█▆●▇▁   #110 of 414*    4.6%      1
 math                ▁▁▃▆▇▅●▅▂▁▁▁   #131 of 460*     11%      2
 vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄    #74 of 158*    2.1%      1
 web search          ●▁▁▅▄█▃▃▁▁▁▁     #86 of 87*    4.1%      1
 </pre>
 
-<details><summary>agent tasks · #154 of 334 · 32% of its score</summary>
+<details><summary>agent tasks · #141 of 334 · 32% of its score</summary>
 
-Beats [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
+Beats [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md), [o3](o3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [Devstral 2 (2512)](devstral-2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
@@ -44,14 +44,14 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #150 of 488 · 27% of its score</summary>
+<details><summary>coding · #150 of 488 · 28% of its score</summary>
 
-Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Seed-OSS 36B Instruct](seed-oss-36b.md), [Solar Pro 4](solar-pro-4.md) here, though they rank lower overall.
+Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Seed-OSS 36B Instruct](seed-oss-36b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://www-cdn.anthropic.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5/Claude%20Haiku%205.5%20System%20Card.pdf#page=111">SWE-bench Multilingual (maker)</a>       67.4%  ●·▃·▅▅█··▃·▃ beats 0/10    hard · avg 32%           11%  at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1330.2  ▁▂▄●▇▆██▄▃▁▁ beats 23/150  avg 1003                9.4%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1330.2  ▁▂▄●▇▆██▄▃▁▁ beats 23/150  avg 1002                 10%  sharp
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   59.6%  ▁▁▁▁·▁▂●▅▃█▇ beats 15/49   hard · avg 18%          5.4%  sharp · at its level
 <a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   11.4%  ▃··▃·●██▃▃▃█ beats 2/14    very hard · avg 3.2%    1.4%  sharp · noisy
 </pre>

@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●▆█▄▅▅▃▃▃▂   #316 of 334*     11%      1
+agent tasks     ▁▁●█▇▆▆▃▅▂▁▁   #321 of 334*     11%      1
 chat &amp; writing  ▁▁●▄▅▄▇█▆█▇▁   #406 of 414*     80%      2
 </pre>
 
-<details><summary>agent tasks · #316 of 334 · 11% of its score</summary>
+<details><summary>agent tasks · #321 of 334 · 11% of its score</summary>
 
-Beats [GLM-4 9B Chat](glm-4-9b-chat.md), [DBRX Instruct](dbrx-instruct.md), [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank lower overall.
+Beats [QwQ-32B-Preview](qwq-32b-preview.md), [Olmo 3 7B Instruct](olmo-3-7b-instruct.md), [DeepSeek-Coder-V2 Lite Instruct (16B-A2.4B)](deepseek-coder-v2-lite-instruct.md) here, though they rank higher overall. Trails [Granite 4.0 350M](granite-4-0-350m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty      counts  why

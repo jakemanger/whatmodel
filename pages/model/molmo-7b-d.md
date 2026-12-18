@@ -72,7 +72,7 @@ test                                                         result  vs the othe
 
 <pre>
 test  result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/html/2410.07073v2#S3.T3">MMLU</a>   61.2%  ▁▁▁▁▁▂▂▅●▇▆▄ beats 92/224  easy · avg 76%     14%  at its level
+<a href="https://arxiv.org/html/2410.07073v2#S3.T3">MMLU</a>   61.2%  ▁▁▁▁▁▂▂▅●▇▅▄ beats 93/225  easy · avg 76%     14%  at its level
 </pre>
 
 </details>

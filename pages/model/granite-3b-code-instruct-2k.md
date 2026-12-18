@@ -37,7 +37,7 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>              31.5%  ▂▁▁▄●▅▇█▆▂▂▂ beats 12/58   medium · avg 49%     21%  at its level
-<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   35.5%  ▁▁▁▁▁●▁▂▄█▄▃ beats 11/146  easy · avg 82%      3.4%  at its level · noisy
+<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   35.5%  ▁▁▁▁▁●▁▂▄█▄▃ beats 11/146  easy · avg 82%      3.5%  at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   28.5%  ▃·▁●▂▁▂▅█▇▄▁ beats 11/100  medium · avg 68%    3.3%  sharp · at its level · noisy
 </pre>
 

@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▅▃▃▃▂   #261 of 334*     14%      2
+agent tasks     ▁▁▄●▇▆▆▃▅▂▁▁   #260 of 334*     14%      2
 chat &amp; writing  ▁▁▁▄▅▄▇●▆█▇▁   #196 of 414*     17%      1
 </pre>
 
-<details><summary>agent tasks · #261 of 334 · 14% of its score</summary>
+<details><summary>agent tasks · #260 of 334 · 14% of its score</summary>
 
-Beats [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Phi-3.5-mini-instruct](phi-3-5-mini-instruct.md), [Jamba 1.5 Mini](jamba-1-5-mini.md) here, though they rank lower overall.
+Beats [o3-mini](o3-mini.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why

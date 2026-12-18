@@ -38,7 +38,7 @@ Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B I
 
 <pre>
 test   result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/html/2404.06395v3">GSM8K</a>   22.4%  ▂▂▂▁▃●▅▆██▇▅ beats 51/216  easy · avg 74%     10%  sharp · at its level
+<a href="https://arxiv.org/html/2404.06395v3">GSM8K</a>   22.4%  ▂▂▂▁▃●▄▆▇█▇▄ beats 51/217  easy · avg 74%     10%  sharp · at its level
 </pre>
 
 </details>
@@ -51,7 +51,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-40b/results_2024-01-10%2008%3A05%3A28.458205.json">Natural Questions (closed book)</a>      32.0%  ▁·▁·▁▂▁▂·▅▂● beats 27/28    medium · avg 49%     12%  typical
 <a href="https://arxiv.org/html/2404.06395v3">ARC Challenge</a>                        57.7%  ▄▁▂▂▄▇█●▂▃▁▁ beats 102/145  easy · avg 85%      9.0%  sharp · at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   61.7%  ▂·▄·▂█▄▄█▄▂● beats 20/21    easy · avg 74%      9.0%  blunt · at its level
-<a href="https://arxiv.org/html/2404.06395v3">MMLU</a>                                 53.5%  ▁▁▁▁▁▂▂●█▇▆▄ beats 62/224   easy · avg 80%      8.3%  at its level
+<a href="https://arxiv.org/html/2404.06395v3">MMLU</a>                                 53.5%  ▁▁▁▁▁▂▂●█▇▅▄ beats 62/225   easy · avg 80%      8.3%  at its level
 <a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   26.6%  ▅····▃▅·█●·█ beats 8/13     medium · avg 53%    6.6%  at its level
 <a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   42.3%  ▃▅▃··▅▃·●▃▃▅ beats 9/13     medium · avg 61%    3.9%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   60.3%  ▃▁▁▁▁▁▁▁●█▅▁ beats 91/276   medium · avg 73%    2.6%  at its level · noisy

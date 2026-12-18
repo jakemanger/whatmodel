@@ -6,7 +6,7 @@
 
 AnkitAI
 
-**score 48.1** ±2.3 · #332 of 539 · from 6 benchmark results across 1 source
+**score 48.1** ±2.3 · #334 of 541 · from 6 benchmark results across 1 source
 
 ## What it's good at
 

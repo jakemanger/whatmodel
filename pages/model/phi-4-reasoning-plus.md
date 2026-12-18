@@ -44,7 +44,7 @@ Beats [INTELLECT-3](intellect-3.md), [MiniMax-M2](minimax-m2.md), [MiniCPM5 2B](
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2504.21318v1">Arena-Hard (version/judge unspeci…</a>   79.0%  ▃▃▂▅▃▆▅█▅●▂▃ beats 27/30   medium · avg 60%    5.1%  at its level · several runs
 <a href="https://huggingface.co/microsoft/Phi-4-reasoning/blob/1de18ec97600877ce63dbf60c73b998da99f0195/README.md">IFEval strict (prompt/instruction…</a>   84.9%  █·········█● beats 2/2     easy · avg 68%      1.0%  small run
-<a href="https://arxiv.org/html/2504.21318v1">IFEval (aggregation unspecified) …</a>   84.9%  ▁▂▄▂▂▅▆●█▅▂▁ beats 77/151  easy · avg 74%      0.9%  typical
+<a href="https://arxiv.org/html/2504.21318v1">IFEval (aggregation unspecified) …</a>   84.9%  ▁▂▄▂▂▅▆●█▅▂▁ beats 78/153  easy · avg 74%      0.9%  typical
 </pre>
 
 </details>
@@ -72,8 +72,8 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2601.02346v1">MMLU-Pro</a>                             79.2%  █··█··███··● beats 5/5      medium · avg 58%         10%  at its level · several runs
 <a href="https://arxiv.org/html/2601.02346v1">Humanity's Last Exam</a>                  5.9%  █··█●···█·██ beats 2/5      very hard · avg 3.7%    4.2%  typical
 <a href="https://arxiv.org/html/2504.21318v1">FlenQA (3K-token subset) (maker)</a>     97.9%  ▄···▄····▄·● beats 4/4      easy · avg 86%          2.5%  sharp · noisy · several runs
-<a href="https://arxiv.org/html/2601.02346v1">IFBench (aggregation unspecified)</a>    51.7%  ███···●█···█ beats 3/5      medium · avg 35%        1.1%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   66.0%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 121/276  medium · avg 73%        1.1%  at its level · noisy
+<a href="https://arxiv.org/html/2601.02346v1">IFBench (aggregation unspecified)</a>    51.7%  ███···●█···█ beats 3/5      medium · avg 35%        1.1%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   25.0%  ●·▁▁▂▁▂▅█▇▄▁ beats 0/100    medium · avg 68%        0.8%  sharp · noisy
 <a href="https://arxiv.org/html/2504.21318v1">Omni-MATH (maker)</a>                    81.9%  █·█·█·██··●█ beats 5/6      easy · avg 69%          0.7%  blunt · small run · several runs
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   52.8%  ▁▁▁▁▁▁●▂▄█▄▃ beats 22/146   easy · avg 82%          0.4%  noisy

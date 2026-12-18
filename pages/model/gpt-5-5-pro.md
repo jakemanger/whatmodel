@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-04 · closed weights
 
-**score 78.4** ±0.9 · #19 of 764 · from 6 benchmark results across 2 sources
+**score 78.4** ±0.9 · #17 of 764 · from 6 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,18 +16,18 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆█▄▅▅▃▃●▂   #34 of 334*     11%      2
+agent tasks  ▁▁▄█▇▆▆▃●▂▁▁   #23 of 334*     11%      2
 math         ▁▁▃▆▇▅█▅▂●▁▁   #19 of 460*     63%      2
 web search   ▁▁▁▅▄█▃●▁▁▁▁    #16 of 87*     11%      2
 </pre>
 
-<details><summary>agent tasks · #34 of 334 · 11% of its score</summary>
+<details><summary>agent tasks · #23 of 334 · 11% of its score</summary>
 
-Trails [GLM-5.3-Flash](glm-5-3-flash.md), [GLM-5.3](glm-5-3.md), [GLM-5.4](glm-5-4.md) here, though they rank lower overall.
+Trails [Qwen4-Max](qwen4-max.md), [Kimi K3.1 Pro](kimi-k3-1-pro.md), [Claude Fable 5](claude-fable-5.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://openai.com/index/introducing-gpt-5-5">Humanity's Last Exam with tools (…</a>   57.2%  ▃·▃·▅····▅·● beats 6/8    very hard · avg 11%    5.7%  at its level
+<a href="https://openai.com/index/introducing-gpt-5-5">Humanity's Last Exam with tools (…</a>   57.2%  ▃·▃·▅····▅·● beats 6/8    very hard · avg 11%    5.8%  at its level
 <a href="https://openai.com/index/introducing-gpt-5-5">BrowseComp (maker)</a>                   90.1%  ▄··█▄··▄·▄●▄ beats 6/8    medium · avg 40%       4.9%  typical
 </pre>
 
@@ -51,7 +51,7 @@ Beats [GPT-6.2 Sol](gpt-6-2-sol.md), [Claude Opus 5.5](claude-opus-5-5.md), [Cla
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://openai.com/index/introducing-gpt-5-5">Humanity's Last Exam with tools (…</a>   57.2%  ▃·▃·▅····▅·● beats 6/8    very hard · avg 11%    5.7%  at its level
+<a href="https://openai.com/index/introducing-gpt-5-5">Humanity's Last Exam with tools (…</a>   57.2%  ▃·▃·▅····▅·● beats 6/8    very hard · avg 11%    5.8%  at its level
 <a href="https://openai.com/index/introducing-gpt-5-5">BrowseComp (maker)</a>                   90.1%  ▄··█▄··▄·▄●▄ beats 6/8    medium · avg 40%       4.9%  typical
 </pre>
 
@@ -73,7 +73,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        3   79% ▇▇▇▇▇▇▇▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        3   78% ▇▇▇▇▇▇▇▇▇
 <a name="first-party-openai-scores"></a><a href="https://openai.com/index/introducing-gpt-5-5">OpenAI vendor-reported benchmark scores…</a>        3   21% ▇▇▇
 prior: pull toward the middle                        0% ▇
 weighted average                                   = 78.4

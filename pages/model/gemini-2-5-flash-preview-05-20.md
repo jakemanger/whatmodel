@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▂▅●▄▅▅▃▃▂▂   #259 of 375*     12%      1
+agent tasks  ▁▁▄●▆▅▅▃▄▁▁▁   #260 of 375*     12%      1
 coding       ▁▁▁▃▅██●▅▃▁▁    #172 of 558     48%      3
 math         ▁▂▃▇█▆●▅▂▁▁▁   #180 of 560*     13%      1
 </pre>
 
-<details><summary>agent tasks · #259 of 375 · 12% of its score</summary>
+<details><summary>agent tasks · #260 of 375 · 12% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -62,7 +62,7 @@ test                      result  vs the others in its run    difficulty        
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2508.21376v2#A8.T19">AHELM Speech Robust Bench (LibriS…</a>    7.7%  ▂·█··▆▄·▂●·▄ beats 11/13  avg 32%                8.6%  typical
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/hindigen_v1_results.json">HindiGen-v1 3C3H score (Inception…</a>   73.7%  ▁▁▁▁·▂·█▆●▇▁ beats 24/31  medium · avg 48%       5.7%  at its level
-<a href="https://arxiv.org/html/2508.21376v2#A8.T10">AHELM CoRe-Bench conversational a…</a>   64.4%  ▂·▄··▂▂·●▂█▄ beats 5/13   medium · avg 53%       3.4%  typical
+<a href="https://arxiv.org/html/2508.21376v2#A8.T10">AHELM CoRe-Bench conversational a…</a>   64.4%  ▂·▄··▂▂·●▂█▄ beats 5/13   medium · avg 54%       3.4%  typical
 <a href="https://arxiv.org/html/2508.21376v2#A8.T8">AHELM VoxCeleb2 same-speaker dete…</a>   75.9%  ▂·▂·▂█▂▄▄··● beats 13/13  very hard · avg 54%    3.0%  sharp · noisy
 <a href="https://arxiv.org/html/2508.21376v2#A8.T8">AHELM LibriSpeech transcription b…</a>    7.7%  ▃···▃·█▃●▃▅█ beats 6/13   avg 11%                2.2%  typical
 <a href="https://arxiv.org/html/2508.21376v2#A8.T11">AHELM MUStARD audio sarcasm detec…</a>   57.4%  ▂·······▆●▆▆ beats 4/13   very hard · avg 57%    2.0%  blunt

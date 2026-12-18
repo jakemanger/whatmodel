@@ -16,20 +16,20 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▅▃▃▃▂   #275 of 334*    3.0%      2
+agent tasks     ▁▁▄●▇▆▆▃▅▂▁▁   #278 of 334*    3.0%      2
 coding          ▁▁▁▃▆█●▆▅▄▂▁    #266 of 488     10%      2
 chat &amp; writing  ▁▁▁▄▅●▇█▆█▇▁   #321 of 414*    0.8%      1
 math            █·····█····●        #1 of 3     27%      2
 </pre>
 
-<details><summary>agent tasks · #275 of 334 · 3.0% of its score</summary>
+<details><summary>agent tasks · #278 of 334 · 3.0% of its score</summary>
 
-Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Sky-T1 32B Preview](sky-t1-32b-preview.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3-VL 2B Instruct](qwen3-vl-2b-instruct.md) here, though they rank lower overall.
+Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md) here, though they rank higher overall. Trails [Granite 4.0 H 1B](granite-4-0-h-1b.md), [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">BFCL V4 (December 2025 archive)</a>   35.9%  ▁▁▁▂▆▆●▆█▂▄▃ beats 43/114  hard · avg 32%      2.1%  at its level
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">BFCL v3</a>                           52.2%  ▁▁▁▁▁▃●█▇▅▄▁ beats 50/175  medium · avg 58%    0.9%  blunt · at its level
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">BFCL v3</a>                           52.2%  ▁▁▁▁▁▃●█▇▅▄▁ beats 50/176  medium · avg 58%    0.9%  blunt · at its level
 </pre>
 
 </details>
@@ -52,7 +52,7 @@ Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen
 
 <pre>
 test                              result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">IFEval (aggregation unspecified)</a>   59.7%  ▁▂▄●▂▅▆██▅▂▁ beats 23/151  easy · avg 75%    0.8%  noisy
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">IFEval (aggregation unspecified)</a>   59.7%  ▁▂▄●▂▅▆██▅▂▁ beats 24/153  easy · avg 75%    0.8%  noisy
 </pre>
 
 </details>

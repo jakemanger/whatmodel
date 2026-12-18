@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ●▁▂▆█▄▅▅▃▃▃▂   #330 of 334    2.3%      3
+agent tasks     ●▁▄█▇▆▆▃▅▂▁▁   #330 of 334    2.3%      3
 coding          ▁▁▁●▆█▇▆▅▄▂▁   #436 of 488    8.6%      6
 chat &amp; writing  ▁▁▁●▅▄▇█▆█▇▁   #389 of 414     11%      6
 math            ▁▁●▆▇▅█▅▂▁▁▁   #423 of 460     29%      6
@@ -110,7 +110,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   79.3%  ▁●▂▃▄▄█▆▃▂▂▁ beats 4/140   very easy · avg 94%     0.5%  blunt · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         23.9%  ●▁▁▁▂▃▅▄▅██▃ beats 5/237   hard · avg 40%          0.4%  sharp · too hard for it
 <a href="https://arxiv.org/html/2502.02737v1">PIQA</a>                                 72.3%  ▁▁▂▂●▆█▄▂▁·▁ beats 28/127  easy · avg 84%          0.4%  blunt · at its level · small run
-<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">Social IQA</a>                           35.5%  ●·····▃··█▃▅ beats 0/7     medium · avg 66%        0.2%  blunt · at its level
+<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">Social IQA</a>                           35.5%  ●·····▃··█▃▅ beats 0/7     medium · avg 67%        0.2%  blunt · at its level
 <a href="https://arxiv.org/html/2501.00656v3">TruthfulQA MC2</a>                       41.5%  ●▃▂·▃▃·▅█▂▅▂ beats 0/21    medium · avg 61%        0.2%  blunt · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▂▂▄▃▄▂▁▁ beats 40/174  very hard · avg 5.7%    0.0%  sharp · too hard for it · noisy
 </pre>

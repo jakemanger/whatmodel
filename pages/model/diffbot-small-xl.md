@@ -25,7 +25,7 @@ Beats [GLM-4.5](glm-4-5.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Claude Haik
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/search_style_control/latest-00000-of-00001.parquet">Arena search systems (style contr…</a>  1061.9  ●▁·▁▁▂▂▄█▅▆▃ beats 0/41   avg 1085       88%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/search_style_control/latest-00000-of-00001.parquet">Arena search systems (style contr…</a>  1061.9  ●▁·▁▁▂▂▄█▅▆▃ beats 0/41   avg 1086       88%  blunt
 </pre>
 
 </details>

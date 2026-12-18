@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-09 · 235B params (22B active) · apache-2.0
 
-**score 62.4** ±0.7 · #191 of 764 · from 51 benchmark results across 5 sources
+**score 62.4** ±0.7 · #192 of 764 · from 51 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆█●▅▅▃▃▃▂    #181 of 334     13%      3
+agent tasks         ▁▁▄█●▆▆▃▅▂▁▁    #177 of 334     13%      3
 coding              ▁▁▁▃▆█▇●▅▄▂▁   #155 of 488*    1.6%      1
-chat &amp; writing      ▁▁▁▄▅▄▇█●█▇▁   #135 of 414*    5.5%      2
+chat &amp; writing      ▁▁▁▄▅▄▇█●█▇▁   #135 of 414*    5.4%      2
 math                ▁▁▃▆▇▅●▅▂▁▁▁    #159 of 460     14%      6
 vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄     #91 of 158     32%     18
 </pre>
 
-<details><summary>agent tasks · #181 of 334 · 13% of its score</summary>
+<details><summary>agent tasks · #177 of 334 · 13% of its score</summary>
 
-Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
+Beats [o4-mini](o4-mini.md), [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run  difficulty           counts  why
@@ -47,14 +47,14 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #135 of 414 · 5.5% of its score</summary>
+<details><summary>chat &amp; writing · #135 of 414 · 5.4% of its score</summary>
 
 Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Step 3.5 Flash (196B-A11B)](step-3-5-flash.md) here, though they rank higher overall. Trails [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [DeepSeek V3 0324](deepseek-v3-0324.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1394.4  ▁▁▁▃▃▂▄▇●█▇▁ beats 240/397  avg 1266          4.4%  blunt
-<a href="https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Thinking/blob/6664affde68449468deb7527186455c7450c13c0/README.md#model-performance">IFEval (aggregation unspecified) …</a>   88.2%  ▁▂▄▂▂▅▆█●▅▂▁ beats 100/151  easy · avg 77%    1.0%  small run
+<a href="https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Thinking/blob/6664affde68449468deb7527186455c7450c13c0/README.md#model-performance">IFEval (aggregation unspecified) …</a>   88.2%  ▁▂▄▂▂▅▆█●▅▂▁ beats 101/153  easy · avg 77%    1.0%  small run
 </pre>
 
 </details>

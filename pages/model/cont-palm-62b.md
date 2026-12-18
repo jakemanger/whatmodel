@@ -37,7 +37,7 @@ Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command
 <pre>
 test           result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    32.0%  ▆·▂·▄▂▂▂▂●▄▆ beats 11/18   medium · avg 49%     13%  sharp · at its level
-<a href="https://arxiv.org/html/2204.02311v5">GSM8K (maker)</a>   48.7%  ▂▂▂▁▃▄▅●██▇▅ beats 84/216  easy · avg 71%       10%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2204.02311v5">GSM8K (maker)</a>   48.7%  ▂▂▂▁▃▄▄●▇█▇▄ beats 84/217  easy · avg 71%       10%  sharp · at its level · small run
 </pre>
 
 </details>

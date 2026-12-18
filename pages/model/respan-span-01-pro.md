@@ -6,7 +6,7 @@
 
 Respan · released 2026-09-24 · proprietary
 
-**score 47.1** ±8.9 · #341 of 539 · from 6 benchmark results across 1 source
+**score 47.0** ±8.9 · #343 of 541 · from 6 benchmark results across 1 source
 
 ## What it's good at
 
@@ -14,21 +14,21 @@ Respan · released 2026-09-24 · proprietary
 
 <pre>
 task       vs the others        rank  counts  tests
-workflows  ▁▁▁▂▁▂▂●█▄▁▁   #70 of 114     65%      6
+workflows  ▁▁▁▂▁▂▂●█▄▁▁   #70 of 114     66%      6
 </pre>
 
-<details><summary>workflows · #70 of 114 · 65% of its score</summary>
+<details><summary>workflows · #70 of 114 · 66% of its score</summary>
 
 Beats [Clef-omni](clef-omni.md), [baselabs joey-1 (2B)](decision-joey-1.md) here, though they rank higher overall. Trails [Solar Decide Flash](solar-decide-flash.md), [Kev 4B r10](decision-kev-4b-r10.md), [InternLM Intern-Decision Qwen3.5-4B](decision-intern-decision-4b.md) here, though they rank lower overall.
 
 <pre>
 test                                   result  vs the others in its run  difficulty   counts  why
-<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch semantic lint · private (Yo…</a>   0.3662 J  █····●█▄···█ beats 2/7    avg 0.458 J     25%  blunt
-<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch semantic lint · public (You…</a>   0.3879 J  █····▄●▄···█ beats 3/7    avg 0.438 J     24%  blunt
-<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch security detection · public…</a>   0.0385 J  █···●▄···▄▄█ beats 2/7    avg 0.084 J    5.1%  blunt
-<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch bug detection · private (Yo…</a>   0.0424 J  ▅··▃●█·····▃ beats 3/7    avg 0.056 J    4.1%  blunt
-<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch bug detection · public (You…</a>   0.0270 J  █▄·●·▄▄····▄ beats 3/7    avg 0.053 J    3.7%  blunt
-<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch security detection · privat…</a>  -0.0008 J  ●▃▃··▃·▃···▃ beats 0/7    avg 0.045 J    3.6%  blunt
+<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch semantic lint · private (Yo…</a>   0.3662 J  █····●█▄···█ beats 2/7    avg 0.461 J     25%  blunt
+<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch semantic lint · public (You…</a>   0.3879 J  █····▄●▄···█ beats 3/7    avg 0.440 J     24%  blunt
+<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch security detection · public…</a>   0.0385 J  █···●▄···▄▄█ beats 2/7    avg 0.086 J    5.2%  blunt
+<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch bug detection · private (Yo…</a>   0.0424 J  ▅··▃●█·····▃ beats 3/7    avg 0.057 J    4.2%  blunt
+<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch bug detection · public (You…</a>   0.0270 J  █▄·●·▄▄····▄ beats 3/7    avg 0.054 J    3.8%  blunt
+<a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch security detection · privat…</a>  -0.0008 J  ●▃▃··▃·▃···▃ beats 0/7    avg 0.046 J    3.7%  blunt
 </pre>
 
 </details>
@@ -39,9 +39,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="perchscan-results-20261031"></a><a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch benchmark results</a>              6   65% ▇▇▇▇▇▇▇▇
-prior: pull toward the middle            35% ▇▇▇▇
-weighted average                        = 47.1
+<a name="perchscan-results-20261031"></a><a href="https://huggingface.co/datasets/perchscan/benchmark-results/blob/40285b3a4a91e3aeefd0c8f5544f5f8e94a4c3ac/results-current.jsonl">Perch benchmark results</a>              6   66% ▇▇▇▇▇▇▇▇
+prior: pull toward the middle            34% ▇▇▇▇
+weighted average                        = 47.0
 </pre>
 
 <sub>Licences: Perch benchmark results ([CC BY 4.0](../../licenses/perchscan-CC-BY-4.0.txt))</sub>

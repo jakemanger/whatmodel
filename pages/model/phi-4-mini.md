@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁●▂▆█▄▅▅▃▃▃▂   #328 of 334    2.4%      3
+agent tasks     ▁●▄█▇▆▆▃▅▂▁▁   #328 of 334    2.4%      3
 coding          ▁▁▁▃▆●▇▆▅▄▂▁   #335 of 488    7.2%      4
 chat &amp; writing  █··········●      #1 of 2*    0.6%      1
 math            ▁▁▃▆●▅█▅▂▁▁▁   #332 of 460     22%      5
@@ -53,7 +53,7 @@ test                result  vs the others in its run    difficulty      counts  
 
 <pre>
 test                                result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/html/2503.01743v2">IFEval (aggregation unspecified) …</a>   70.1%  ▁▂▄▂●▅▆██▅▂▁ beats 34/151  easy · avg 74%    0.6%  at its level · small run
+<a href="https://arxiv.org/html/2503.01743v2">IFEval (aggregation unspecified) …</a>   70.1%  ▁▂▄▂●▅▆██▅▂▁ beats 35/153  easy · avg 74%    0.6%  at its level · small run
 </pre>
 
 </details>
@@ -90,7 +90,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>      50.8%  ▁··▁▁▂▂▆●▆█▆ beats 25/70    medium · avg 63%       2.7%  at its level
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   24.5%  ▁▁▁▁▁▂●▃▄▆█▃ beats 17/97    hard · avg 32%         2.2%  blunt · at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">HellaSwag (maker)</a>                    69.1%  ●▅█·▃▃▃···▃▃ beats 0/10     easy · avg 83%         1.6%  at its level
-<a href="https://aclanthology.org/2026.eacl-short.17.pdf">KCL-Essay vanilla</a>                     6.0%  ●···▁▃▂█▂▃▃▂ beats 0/23     hard · avg 18%         1.4%  typical
+<a href="https://aclanthology.org/2026.eacl-short.17.pdf">KCL-Essay vanilla</a>                     6.0%  ●···▁▃▂█▂▃▃▂ beats 0/23     hard · avg 18%         1.5%  typical
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">WinoGrande (maker)</a>                   67.0%  ▃····▃▃█●·▅▅ beats 6/10     medium · avg 72%       1.4%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Social IQA (maker)</a>                   72.5%  ▃·▃●▅█·▃···▃ beats 2/10     medium · avg 77%       1.2%  blunt · at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BoolQ (maker)</a>                        81.2%  ▃··▃··█●▃·▃▃ beats 7/10     easy · avg 84%         1.1%  at its level
@@ -99,7 +99,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2503.01743v2">BigCodeBench (Complete) (maker)</a>      43.0%  ▂▁▁▃▂▅▇●▅▂▂▂ beats 35/60    medium · avg 50%       0.8%  at its level · small run
 <a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/PREVIOUS_RESULTS.md">KMMLU-HARD (Daekeun Kim, zero-sho…</a>   25.3%  ●···▁▁▁▂▃·▆▂ beats 5/23     very hard · avg 29%    0.6%  sharp · too hard for it
 <a href="https://aclanthology.org/2026.eacl-short.17.pdf">KCL-MCQA vanilla</a>                     22.0%  ●···█▂▆▆██▆▂ beats 0/23     very hard · avg 30%    0.6%  typical
-<a href="https://arxiv.org/html/2503.01743v2">BigCodeBench (Instruct) (maker)</a>      33.8%  ▁▁··▁▁▂▅●▅▅▅ beats 20/49    hard · avg 34%         0.5%  at its level · small run
+<a href="https://arxiv.org/html/2503.01743v2">BigCodeBench (Instruct) (maker)</a>      33.8%  ▁▁··▁▁▂▅●▅▅▅ beats 20/49    hard · avg 35%         0.5%  at its level · small run
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">PIQA (maker)</a>                         77.6%  ▃·▅·▃●·▃▅··▃ beats 4/10     medium · avg 82%       0.4%  blunt · at its level
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   96.6%  ▁▁▂▃▄▄█●▃▂▂▁ beats 96/140   very easy · avg 94%    0.3%  blunt · maxed out · noisy
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">TruthfulQA MC2 (maker)</a>               66.4%  ▂·█▂●▄····▂▂ beats 6/10     medium · avg 64%       0.2%  blunt · at its level

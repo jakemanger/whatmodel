@@ -6,7 +6,7 @@
 
 shgao · released 2026-10-07 · 4.66B params · apache-2.0
 
-**score 49.8** ±1.1 · #316 of 539 · from 54 benchmark results across 2 sources
+**score 49.6** ±1.1 · #319 of 541 · from 54 benchmark results across 2 sources
 
 ## What it's good at
 
@@ -14,23 +14,23 @@ shgao · released 2026-10-07 · 4.66B params · apache-2.0
 
 <pre>
 task                    vs the others         rank  counts  tests
-tools &amp; automation      ▁▁▁▁▁▁▂●▄█▂▁   #281 of 416    8.3%      6
-retrieval &amp; classific…  ▁▁▁▁▁▁▁▁▃●▆▁   #309 of 424    6.1%      7
-language understanding  ▁▁▂▂▃▅●██▅·▁   #235 of 422     22%      9
+tools &amp; automation      ▁▁▁▁▁▁▂●▄█▂▁   #284 of 418    8.3%      6
+retrieval &amp; classific…  ▁▁▁▁▁▁▁▁▃●▆▁   #311 of 426    6.1%      7
+language understanding  ▁▁▂▂▃▅●██▅▁▁   #237 of 424     22%      9
 arts &amp; human taste      ▁▅▂▃▅●▆▄▃▂▁▁   #219 of 409    8.8%      6
 knowledge &amp; reasoning   ▁▂▃▃▃●▆█▃▁·▁   #266 of 425     32%     14
 vision                  ▁···▁▁▂▃●▅█▅    #90 of 124     15%     12
 </pre>
 
-<details><summary>tools &amp; automation · #281 of 416 · 8.3% of its score</summary>
+<details><summary>tools &amp; automation · #284 of 418 · 8.3% of its score</summary>
 
-Beats [Cerno 4B v1.1](decision-cerno-4b-v11.md), [Trio-Spark DI (9B)](decision-trio-spark-di.md), [Decider 35B-A3B](decision-decider-35b-nvfp4.md) here, though they rank higher overall. Trails [JevK5 Lite](decision-jevk5-lite.md), [Amber 0.4B](decision-amber-0-4b.md), [Gevva E4B](decision-gevva-e4b.md) here, though they rank lower overall.
+Beats [Cerno 4B v1.1](decision-cerno-4b-v11.md), [Trio-Spark DI (9B)](decision-trio-spark-di.md), [Decider 35B-A3B](decision-decider-35b-nvfp4.md) here, though they rank higher overall. Trails [JevK5 Lite](decision-jevk5-lite.md), [Amber 150M](decision-amber-150m.md), [Amber 0.4B](decision-amber-0-4b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: BFCL (case …</a>   92.5%  ▁▁▁▁▁▁▂●▅█▁▁ beats 133/410  very easy · avg 94%    2.5%  sharp · maxed out · noisy
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: API-Bank (a…</a>   71.1%  ▁▁▁▁▁▁▁▂●█▅▁ beats 124/399  easy · avg 75%         2.3%  sharp · at its level · noisy
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: Home applia…</a>   44.3%  ▆▁▁▂▃●▅▅▃▂▁█ beats 152/407  medium · avg 56%       1.4%  sharp · at its level · noisy
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: Home applia…</a>   44.3%  ▆▁▁▂▃●▅▅▃▂▁█ beats 152/407  medium · avg 57%       1.4%  sharp · at its level · noisy
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: When2Call (…</a>   81.1%  ▁▁▁▂▂▂▄●█▂▁▁ beats 177/410  easy · avg 79%         1.1%  noisy
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: ToolRet (nD…</a>   63.6%  ▁▁▁▁▁▁▁▁▂●█▁ beats 147/410  medium · avg 63%       1.0%  blunt · at its level
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: RouterBench…</a>   79.0%  no other model yet                                    —  failed run: Publisher excludes this pro…
@@ -38,14 +38,14 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>retrieval &amp; classification · #309 of 424 · 6.1% of its score</summary>
+<details><summary>retrieval &amp; classification · #311 of 426 · 6.1% of its score</summary>
 
 Beats [JEV-27B](decision-jev-27b.md), [Xor 1.2](decision-xor-1-2.md), [Decider chat · Qwen3.6-27B (decision readout)](decision-decider-chat-qwen3-6-27b.md) here, though they rank higher overall. Trails [Connais 1 (68M)](decision-connais-1.md), [Bosun v3.1 1.7B LoRA](decision-bosun-v3-1-1-7b.md), [Mola-68M](decision-mola-68m.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: Amazon ESCI…</a>   53.0%  ▁▁▁▁▁▁▁▂▃●█▁ beats 164/410  medium · avg 51%       2.1%  blunt · at its level
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: BRIGHT (nDC…</a>   41.8%  ▁▁▁▁▁▁▂▂▄●▇▁ beats 168/410  medium · avg 40%       1.9%  blunt · at its level
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: BRIGHT (nDC…</a>   41.8%  ▁▁▁▁▁▁▂▂▄●▇▁ beats 168/410  medium · avg 40%       2.0%  blunt · at its level
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: HoVer (accu…</a>   73.4%  ▃▄▃▃●▄▄█▇▁▁▁ beats 130/410  easy · avg 78%         0.7%  typical
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: CLINC150+OO…</a>   86.6%  ▁▁▁▁▁▁▁▂●█▄▁ beats 107/402  very easy · avg 88%    0.5%  sharp · noisy
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: PhishNChips…</a>   74.1%  █▅●▆▅▃▂▂▂▁▁▁ beats 176/409  easy · avg 77%         0.5%  noisy
@@ -55,17 +55,17 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>language understanding · #235 of 422 · 22% of its score</summary>
+<details><summary>language understanding · #237 of 424 · 22% of its score</summary>
 
 Beats [Amber Hybrid 4B (decision readout)](decision-amber-hybrid-4b.md), [GLiDE 2B](decision-glide-2b.md), [Clef-flash](clef-flash.md) here, though they rank higher overall. Trails [MetaEncoder v1](decision-meta-encoder-v1.md), [Nischay-1](decision-nischay-1.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: ANLI (macro…</a>   67.8%  ▁▁▂▄●█▄▁···▁ beats 198/410  medium · avg 64%       5.8%  at its level
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: ANLI (macro…</a>   67.8%  ▁▁▂▄●█▄▁···▁ beats 198/410  medium · avg 64%       5.9%  at its level
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: NLI4CT (mac…</a>   78.3%  ▁▁▁▃▃▅●█▁··▁ beats 188/410  easy · avg 77%         5.0%  typical
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: HellaSwag (…</a>   91.0%  ▂▂▂▂▅▄●█▅▄▁▁ beats 195/410  very easy · avg 88%    4.9%  sharp
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: iSarcasmEva…</a>   39.8%  ▁·▁▁▁▁▃●█▄▁▁ beats 115/410  medium · avg 48%       1.8%  at its level
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: ContractNLI…</a>   76.5%  ▁▁▁▁▁▁▁▁●▇█▁ beats 157/410  easy · avg 75%         1.1%  typical
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: ContractNLI…</a>   76.5%  ▁▁▁▁▁▁▁▁●▇█▁ beats 157/410  easy · avg 76%         1.1%  typical
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: VAST (macro…</a>   76.5%  ▁▁▁▂▂▂▁▂▄●▂▁ beats 242/410  easy · avg 67%         1.0%  at its level
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: ACOS (per-r…</a>   17.6%  ▁··▂▂▃▃●█▇██ beats 108/410  hard · avg 30%         1.0%  at its level · noisy
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: FinEntity (…</a>   87.5%  ▁···▁▁▁▂▄●█▁ beats 156/410  very easy · avg 87%    0.9%  noisy
@@ -82,9 +82,9 @@ Beats [Logits Sigma-1](decision-logits-sigma-1.md), [Jev 1.13](jev-1-13.md), [Je
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: New Yorker …</a>   64.8%  ▁▁▂▂▆●█▆▃▁·▁ beats 171/410  easy · avg 66%         4.4%  at its level
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: Humicroedit…</a>   62.2%  ▁▂▂●▆▁▁▁·▁·▁ beats 200/410  medium · avg 62%       1.2%  blunt · at its level
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: BPoMP (accu…</a>   90.6%  ▁▆▃▃▄●█▇▅▄▂▂ beats 190/410  very easy · avg 88%    1.1%  sharp · noisy
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: BPoMP (accu…</a>   90.6%  ▁▆▃▃▄●█▇▅▄▂▂ beats 190/410  very easy · avg 89%    1.1%  sharp · noisy
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: cfcolor (ac…</a>   63.4%  ▁········▂●▂ beats 213/410  medium · avg 62%       1.0%  blunt · at its level
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: POP909-CL (…</a>   56.2%  ▂▃▂▂▃▃▂▃▂●▇█ beats 215/401  medium · avg 37%       0.8%  sharp · at its level · noisy
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: POP909-CL (…</a>   56.2%  ▂▃▂▂▃▃▂▃▂●▇█ beats 215/401  medium · avg 38%       0.8%  sharp · at its level · noisy
 <a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1: Habermas Ma…</a>   53.8%  ▁▂▄██▃●█▇▁▁▁ beats 237/410  medium · avg 50%       0.4%  blunt · at its level
 </pre>
 
@@ -120,18 +120,18 @@ Beats [H2O Lightning E4B v1.0.1](decision-h2o-lightning-e4b-v1-0-1.md), [Nirnaya
 
 <pre>
 test                                        result  vs the others in its run   difficulty         counts  why
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · Mind2…</a>  59.3000 points  ▁·▁·▁▁▁●▄▅█▆ beats 12/106  avg 70.040 points    1.8%  blunt
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/leaderboard.parquet">Decision Index Vision 0.4: privat…</a>  51.8300 points  ▁··▁·▃▄▄●█▇▆ beats 36/106  avg 50.705 points    1.6%  blunt
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · MMMU-…</a>  24.0200 points  ▁▁▃▃▁●█▄▄▅▁▁ beats 28/106  avg 26.110 points    1.5%  blunt
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · CharX…</a>  69.6700 points  ▁···▁▁▁▂▃●█▅ beats 39/106  avg 65.137 points    1.4%  blunt
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · Winog…</a>  76.5000 points  ▁▁··▁▁▁▂▁●█▆ beats 33/106  avg 70.096 points    1.3%  blunt
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · RealW…</a>  56.4400 points  ▁··▁▁▃▁▃●█▆▃ beats 30/106  avg 56.006 points    1.3%  blunt
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · Moder…</a>  35.7000 points  ▁▃▃▆▅●█▄█▃▁▁ beats 43/106  avg 33.908 points    1.2%  blunt
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · BLINK…</a>  50.0600 points  ▁▁··▁▁▂●▅▃▃▂ beats 25/106  avg 50.718 points    1.1%  blunt
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · Infog…</a>  92.3500 points  ▁······▁▁▂▂● beats 48/106  avg 85.261 points    1.0%  blunt
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · CV-Be…</a>  72.8000 points  ▁···▁▁▁▂▂●▅▁ beats 34/106  avg 70.080 points    0.9%  blunt
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · R-Ben…</a>  18.9700 points  ▁▂▅●█▆▆▅▂▁▁▁ beats 26/106  avg 24.434 points    0.8%  blunt
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · KIE (…</a>  86.0400 points  ▁······▁▁▁●█ beats 15/106  avg 86.155 points    0.6%  blunt
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · Mind2…</a>  59.3000 points  ▁·▁·▁▁▁●▄▅█▆ beats 12/106  avg 70.263 points    1.8%  blunt
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/leaderboard.parquet">Decision Index Vision 0.4: privat…</a>  51.8300 points  ▁··▁·▃▄▄●█▇▆ beats 36/106  avg 50.877 points    1.6%  blunt
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · MMMU-…</a>  24.0200 points  ▁▁▃▃▁●█▄▄▅▁▁ beats 28/106  avg 26.302 points    1.5%  blunt
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · CharX…</a>  69.6700 points  ▁···▁▁▁▂▃●█▅ beats 39/106  avg 65.320 points    1.4%  blunt
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · Winog…</a>  76.5000 points  ▁▁··▁▁▁▂▁●█▆ beats 33/106  avg 70.289 points    1.3%  blunt
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · RealW…</a>  56.4400 points  ▁··▁▁▃▁▃●█▆▃ beats 30/106  avg 56.178 points    1.3%  blunt
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · Moder…</a>  35.7000 points  ▁▃▃▆▅●█▄█▃▁▁ beats 43/106  avg 34.102 points    1.2%  blunt
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · BLINK…</a>  50.0600 points  ▁▁··▁▁▂●▅▃▃▂ beats 25/106  avg 50.926 points    1.1%  blunt
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · Infog…</a>  92.3500 points  ▁······▁▁▂▂● beats 48/106  avg 85.425 points    1.0%  blunt
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · CV-Be…</a>  72.8000 points  ▁···▁▁▁▂▂●▅▁ beats 34/106  avg 70.205 points    0.9%  blunt
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · R-Ben…</a>  18.9700 points  ▁▂▅●█▆▆▅▂▁▁▁ beats 26/106  avg 24.592 points    0.8%  blunt
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4 · KIE (…</a>  86.0400 points  ▁······▁▁▁●█ beats 15/106  avg 86.275 points    0.6%  blunt
 </pre>
 
 </details>
@@ -140,8 +140,8 @@ test                                        result  vs the others in its run   d
 
 <pre>
 test                                        result  vs the others in its run    difficulty         counts  why
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/leaderboard.parquet">Decision Index 0.4.1: private sam…</a>  47.4900 points  ▁▁▁▂▂▂▄●▅██▄ beats 176/411  avg 45.828 points    5.9%  blunt
-<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/leaderboard.parquet">Decision Index 0.4.1: private new…</a>  39.4600 points  ▃█▃▃▂●▄▅▄▃▆▅ beats 179/411  avg 41.837 points    1.9%  blunt
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/leaderboard.parquet">Decision Index 0.4.1: private sam…</a>  47.4900 points  ▁▁▁▂▂▂▄●▅██▄ beats 176/411  avg 46.025 points    5.9%  blunt
+<a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/leaderboard.parquet">Decision Index 0.4.1: private new…</a>  39.4600 points  ▃█▃▃▂●▄▅▄▃▆▅ beats 179/411  avg 42.078 points    1.9%  blunt
 </pre>
 
 </details>
@@ -155,7 +155,7 @@ source                         results  share of the score
 <a name="decision-index-public-041"></a><a href="https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/benchmarks.parquet">Decision Index 0.4.1</a>                42   85% ▇▇▇▇▇▇▇▇▇▇
 <a name="decision-index-vision-04"></a><a href="https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/benchmarks.parquet">Decision Index Vision 0.4</a>           12   15% ▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 49.8
+weighted average                        = 49.6
 </pre>
 
 <sub>Licences: Decision Index 0.4.1 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Decision Index Vision 0.4 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-07 · 480B params (35B active) · apache-2.0
 
-**score 62.3** ±1.2 · #192 of 764 · from 10 benchmark results across 4 sources
+**score 62.3** ±1.2 · #193 of 764 · from 10 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,23 +16,23 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆█▄●▅▃▃▃▂    #159 of 334     34%      7
+agent tasks     ▁▁▄█▇●▆▃▅▂▁▁    #158 of 334     34%      7
 coding          ▁▁▁▃▆█▇●▅▄▂▁    #175 of 488     67%      6
 chat &amp; writing  ▁▁▁▄▅▄▇█●█▇▁   #140 of 414*     12%      1
 </pre>
 
-<details><summary>agent tasks · #159 of 334 · 34% of its score</summary>
+<details><summary>agent tasks · #158 of 334 · 34% of its score</summary>
 
-Beats [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
+Beats [Inkling Small (266B-A12B)](inkling-small.md), [Inkling (975B-A41B)](inkling.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://arxiv.org/html/2601.11868v1">Terminal-Bench 2.0 with Terminus …</a>   23.9%  ▃··▃·▃▃●█▅▃▅ beats 4/14     very hard · avg 6.8%    8.7%  sharp
-<a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">SWE-bench Verified (maker)</a>           67.0%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 83/150   hard · avg 29%          8.2%  sharp · at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">SWE-bench Multilingual (maker)</a>       54.7%  ▁··▂▂●▆█▃▂▁▁ beats 16/69    hard · avg 24%          5.7%  at its level · small run
+<a href="https://arxiv.org/html/2601.11868v1">Terminal-Bench 2.0 with Terminus …</a>   23.9%  ▃··▃·▃▃●█▅▃▅ beats 4/14     very hard · avg 6.8%    8.6%  sharp
+<a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">SWE-bench Verified (maker)</a>           67.0%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 83/150   hard · avg 29%          8.1%  sharp · at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">SWE-bench Multilingual (maker)</a>       54.7%  ▁··▂▂●▆█▃▂▁▁ beats 16/69    hard · avg 24%          5.6%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">τ-bench Retail (maker)</a>               77.5%  ▁····▃·▂▇█▂● beats 23/28    medium · avg 48%        5.5%  small run
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">τ-bench Airline (maker)</a>              60.0%  ▁▁▁·▅▄▁█▇▁▁● beats 26/28    hard · avg 31%          4.3%  at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">BFCL v3 (maker)</a>                      68.7%  ▁▁▁▁▁▃▅█▇●▄▁ beats 147/175  medium · avg 57%        1.6%  blunt · at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">BFCL v3 (maker)</a>                      68.7%  ▁▁▁▁▁▃▅█▇●▄▁ beats 147/176  medium · avg 57%        1.6%  blunt · at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">SWE-bench Live (maker)</a>               26.3%  █··········● beats 1/1                                 —  not counted yet: no other model in the …
 </pre>
 
@@ -44,11 +44,11 @@ Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1274.7  ▁▂●▅▇▆██▄▃▁▁ beats 18/150  avg 1003                25%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1274.7  ▁▂●▅▇▆██▄▃▁▁ beats 18/150  avg 1002                25%  sharp
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">Aider polyglot (225 exercises, tw…</a>   61.8%  ▂▁▁▃▆▃▄▆●▃▄▂ beats 55/71   very hard · avg 11%     20%  sharp · at its level · small run
-<a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results_duo.csv">WebApp1K-Duo-React pass@1 (onekq-…</a>   61.2%  ▁··▁·▁▁▁▆●▇█ beats 15/45   hard · avg 31%         8.3%  at its level
-<a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">SWE-bench Verified (maker)</a>           67.0%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 83/150  hard · avg 29%         8.2%  sharp · at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">SWE-bench Multilingual (maker)</a>       54.7%  ▁··▂▂●▆█▃▂▁▁ beats 16/69   hard · avg 24%         5.7%  at its level · small run
+<a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results_duo.csv">WebApp1K-Duo-React pass@1 (onekq-…</a>   61.2%  ▁··▁·▁▁▁▆●▇█ beats 15/45   hard · avg 31%         8.2%  at its level
+<a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">SWE-bench Verified (maker)</a>           67.0%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 83/150  hard · avg 29%         8.1%  sharp · at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">SWE-bench Multilingual (maker)</a>       54.7%  ▁··▂▂●▆█▃▂▁▁ beats 16/69   hard · avg 24%         5.6%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">SWE-bench Live (maker)</a>               26.3%  █··········● beats 1/1                               —  not counted yet: no other model in the …
 </pre>
 

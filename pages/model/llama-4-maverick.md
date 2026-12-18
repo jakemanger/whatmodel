@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂●█▄▅▅▃▃▃▂   #272 of 334    9.0%      5
+agent tasks         ▁▁▄●▇▆▆▃▅▂▁▁   #271 of 334    9.0%      5
 coding              ▁▁▁▃▆█●▆▅▄▂▁   #229 of 488     16%      3
 chat &amp; writing      ▁▁▁▄▅▄▇●▆█▇▁   #210 of 414     13%      3
 math                ▁▁▃▆▇●█▅▂▁▁▁   #231 of 460     20%      3
@@ -24,7 +24,7 @@ vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄   #106 of 158     1
 web search          ▁▁▁▅●█▃▃▁▁▁▁    #59 of 87*    2.7%      1
 </pre>
 
-<details><summary>agent tasks · #272 of 334 · 9.0% of its score</summary>
+<details><summary>agent tasks · #271 of 334 · 9.0% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3-VL 2B Instruct](qwen3-vl-2b-instruct.md) here, though they rank lower overall.
 
@@ -127,7 +127,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">Epoch AI</a>                                        3   30% ▇▇▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">Epoch AI</a>                                        3   29% ▇▇▇▇
 <a name="aider-polyglot-runs"></a><a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot benchmark runs</a>                   1   13% ▇▇
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2    9% ▇
 <a name="arena-hard-auto-readme-v2"></a><a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard-Auto v2.0-Preview leaderboard</a>        2    8% ▇

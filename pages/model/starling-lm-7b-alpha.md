@@ -6,7 +6,7 @@
 
 UC Berkeley (NEST) · released 2023-11 · 7.24B params · apache-2.0
 
-**score 40.6** ±1.0 · #580 of 764 · from 11 benchmark results across 8 sources
+**score 40.6** ±1.1 · #580 of 764 · from 11 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

@@ -4,7 +4,7 @@
 
 [llm](../README.md) · [image](image.md) · [video](video.md) · **tts** · [stt](stt.md) · [decision](decision.md)
 
-updated 2026-12-17 22:17 UTC · 191 models · scores combine 102 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/tts)
+updated 2026-12-18 22:14 UTC · 192 models · scores combine 102 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/tts)
 
 <details><summary>Extra: filter models and choose a score scale</summary>
 
@@ -248,6 +248,7 @@ curl.exe "whatmodel.sh/tts?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory
   —  <a href="model/assemblyai-tts-1-1.md">AssemblyAI TTS-1.1</a>          no reviewed results  api $15.00/M chars                 <a href="https://www.assemblyai.com/blog/introducing-assemblyai-tts-1-1">assemblyai.com ↗</a>
   —  <a href="model/azure-hd-2-5.md">Azure HD 2.5</a>                no reviewed results  api $22.00/M chars                 <a href="https://azure.microsoft.com/en-us/pricing/details/cognitive-services/speech-services/">azure.microsoft…</a>
   —  <a href="model/breeze-tts-2.md">Breeze TTS 2</a>                no reviewed results  api $28.00/M char…    ~3GB         <a href="https://breezeblue.ai">breezeblue.ai ↗</a>
+  —  <a href="model/caramel-2.md">Caramel-2</a>                   no reviewed results  model files                        <a href="https://huggingface.co/naklecha/caramel-2/tree/c9d3330b16626cbbf49339387c67386326aed792">huggingface.co ↗</a>
   —  <a href="model/chatterbox-turbo.md">Chatterbox Turbo</a>            no reviewed results  local                 ~3GB         <a href="model/chatterbox-turbo.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/dia-1-6b-0626.md">Dia 1.6B (0626)</a>             no reviewed results  local               ~6.8GB         <a href="model/dia-1-6b-0626.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/elevenlabs-v3-conversational.md">Eleven v3 Conversational</a>    no reviewed results  api $40.00/M chars                 <a href="https://elevenlabs.io/pricing/api">elevenlabs.io ↗</a>
@@ -287,7 +288,7 @@ curl.exe "whatmodel.sh/tts?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory
   —  <a href="model/voxtral-mini-tts-3.md">Voxtral Mini TTS 3</a>          no reviewed results  api $13.00/M chars                 <a href="https://mistral.ai/news/voxtral-3">mistral.ai ↗</a>
 </pre>
 
-\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 191 of 203 catalogue models listed here · [sources and licences](method.md#sources)
+\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 192 of 204 catalogue models listed here · [sources and licences](method.md#sources)
 
 <details><summary>Models without a score (5)</summary>
 

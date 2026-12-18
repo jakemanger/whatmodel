@@ -18,12 +18,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task                vs the others          rank  counts  tests
 chat &amp; writing      ▁▁▁▃▅▄▇█▆█●▁    #18 of 486*     30%      1
 math                ▁▂▃▇█▆█●▂▁▁▁   #104 of 560*    5.6%      1
-vision &amp; documents  ▁▁▂▃▂▃▅▃▆▇█●    #14 of 194*     35%      2
+vision &amp; documents  ▁▁▂▃▂▃▅▃▆▇█●    #14 of 194*     36%      2
 </pre>
 
 <details><summary>chat &amp; writing · #18 of 486 · 30% of its score</summary>
 
-Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md) here, though they rank higher overall. Trails [Muse Spark 1.2](muse-spark-1-2.md), [Muse Spark 1.1](muse-spark-1-1.md), [Claude Opus 4.6](claude-opus-4-6.md) here, though they rank lower overall.
+Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md) here, though they rank higher overall. Trails [Muse Spark 1.2](muse-spark-1-2.md), [Claude Opus 4.6](claude-opus-4-6.md), [Muse Spark 1.1](muse-spark-1-1.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
@@ -43,7 +43,7 @@ test                      result  vs the others in its run    difficulty        
 
 </details>
 
-<details><summary>vision &amp; documents · #14 of 194 · 35% of its score</summary>
+<details><summary>vision &amp; documents · #14 of 194 · 36% of its score</summary>
 
 Beats [GPT-6 Astra](gpt-6-astra.md), [GPT-6.1 Sol](gpt-6-1-sol.md), [GPT-6.1 Terra](gpt-6-1-terra.md) here, though they rank higher overall. Trails [Muse Spark 1.2](muse-spark-1-2.md), [Claude Opus 4.7](claude-opus-4-7.md) here, though they rank lower overall.
 
@@ -59,7 +59,7 @@ test                               result  vs the others in its run    difficult
 
 <pre>
 test          result  vs the others in its run    difficulty      counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>   89.8%  ▁▁▁▁▂▃▅▄▅█●▃ beats 182/237  hard · avg 40%     28%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>   89.8%  ▁▁▁▁▂▃▅▄▅█●▃ beats 182/237  hard · avg 40%     27%  sharp
 </pre>
 
 </details>

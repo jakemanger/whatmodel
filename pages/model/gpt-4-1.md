@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█●▅▅▃▃▃▂   #184 of 334     26%     11
+agent tasks         ▁▁▄█●▆▆▃▅▂▁▁   #185 of 334     26%     11
 coding              ▁▁▁▃▆█▇●▅▄▂▁   #170 of 488     18%      7
 chat &amp; writing      ▁▁▁▄▅▄▇█▆●▇▁   #116 of 414    5.8%      4
 math                ▁▁▃▆▇●█▅▂▁▁▁   #212 of 460     16%      9
@@ -24,7 +24,7 @@ vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄    #82 of 158    4.
 web search          ▁▁▁▅▄█▃▃▁▁●▁     #3 of 87*    1.3%      1
 </pre>
 
-<details><summary>agent tasks · #184 of 334 · 26% of its score</summary>
+<details><summary>agent tasks · #185 of 334 · 26% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -64,7 +64,7 @@ test                                result  vs the others in its run  difficulty
 
 <details><summary>chat &amp; writing · #116 of 414 · 5.8% of its score</summary>
 
-Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Inkling Small (266B-A12B)](inkling-small.md) here, though they rank higher overall. Trails [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Gemma 4 12B](gemma-4-12b.md) here, though they rank lower overall.
+Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GPT-5.4 nano](gpt-5-4-nano.md) here, though they rank higher overall. Trails [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Gemma 4 12B](gemma-4-12b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
@@ -82,7 +82,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Tra
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>             6.0%  ▁··●▁▂▄▄█▅▄▃ beats 4/103   very hard · avg 1.4%    6.1%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>             6.0%  ▁··●▁▂▄▄█▅▄▃ beats 4/103   very hard · avg 1.4%    6.0%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                         83.0%  ▂▂▅▆▄█▆▃●▂▃▄ beats 69/92   hard · avg 31%          2.6%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             38.3%  ▃▃▄▃▃●▆▆█▄▃█ beats 71/224  very hard · avg 7.7%    2.1%  sharp · at its level · noisy
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">MATH-500 (simple-evals) (maker)</a>      82.1%  ▃··●▅▃···▃·█ beats 2/9     medium · avg 63%        1.2%  sharp
@@ -102,7 +102,7 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inklin
 <pre>
 test                                result  vs the others in its run   difficulty      counts  why
 <a href="https://openai.com/index/gpt-4-1">CharXiv (reasoning questions) (ma…</a>   56.7%  ▄··▂●··▂···▄ beats 5/9     hard · avg 33%    1.4%  at its level
-<a href="https://openai.com/index/gpt-4-1">CharXiv descriptive questions (ma…</a>   87.9%  ▄▄·····▄·●█▄ beats 3/6     easy · avg 72%    1.3%  typical
+<a href="https://openai.com/index/gpt-4-1">CharXiv descriptive questions (ma…</a>   87.9%  ▄▄·····▄·●█▄ beats 3/6     easy · avg 72%    1.4%  typical
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1214.0  ▁▁▂▂▂▂▃▅▅●██ beats 80/156  avg 1068          1.3%  blunt
 </pre>
 

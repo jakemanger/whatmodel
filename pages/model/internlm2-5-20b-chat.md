@@ -27,7 +27,7 @@ Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   70.7%  ▃··▁▂▂▃▂█●▄▂ beats 38/47  medium · avg 53%    7.0%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   55.3%  █▂▁▁▂▂▂▃▅▅●▇ beats 38/47  hard · avg 35%      6.7%  sharp · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   55.3%  █▂▁▁▂▂▂▃▅▅●▇ beats 38/47  hard · avg 35%      6.8%  sharp · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   33.4%  ▁▁▁▁▁▁▂▂▃●▅▄ beats 32/47  hard · avg 32%      5.4%  at its level
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   75.7%  ▁▁▁······▁▃● beats 30/47  easy · avg 67%      0.2%  blunt · at its level · noisy
 </pre>

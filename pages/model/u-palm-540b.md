@@ -26,7 +26,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), 
 <pre>
 test           result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    49.9%  ▆·▂·▄▂▂▂▂█▄● beats 16/18   medium · avg 49%     18%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2210.11399v2">GSM8K (maker)</a>   58.5%  ▂▂▂▁▃▄▅●██▇▅ beats 98/216  easy · avg 69%      8.1%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2210.11399v2">GSM8K (maker)</a>   58.5%  ▂▂▂▁▃▄▄●▇█▇▄ beats 98/217  easy · avg 69%      8.1%  sharp · at its level · small run
 </pre>
 
 </details>

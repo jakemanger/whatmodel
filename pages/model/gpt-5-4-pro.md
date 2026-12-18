@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆█▄▅▅▃▃●▂   #35 of 334*    8.3%      2
-math         ▁▁▃▆▇▅█▅●▁▁▁    #27 of 460     65%      3
-web search   ▁▁▁▅▄█▃●▁▁▁▁    #17 of 87*    8.3%      2
+agent tasks  ▁▁▄█▇▆▆▃●▂▁▁   #25 of 334*    8.5%      2
+math         ▁▁▃▆▇▅█▅●▁▁▁    #27 of 460     64%      3
+web search   ▁▁▁▅▄█▃●▁▁▁▁    #17 of 87*    8.5%      2
 </pre>
 
-<details><summary>agent tasks · #35 of 334 · 8.3% of its score</summary>
+<details><summary>agent tasks · #25 of 334 · 8.5% of its score</summary>
 
-Trails [GLM-5.3-Flash](glm-5-3-flash.md), [GLM-5.3](glm-5-3.md), [GLM-5.4](glm-5-4.md) here, though they rank lower overall.
+Beats [GPT-5.6 Sol](gpt-5-6-sol.md) here, though they rank higher overall. Trails [Qwen4-Max](qwen4-max.md), [Kimi K3.1 Pro](kimi-k3-1-pro.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
@@ -33,20 +33,20 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #27 of 460 · 65% of its score</summary>
+<details><summary>math · #27 of 460 · 64% of its score</summary>
 
-Trails [GPT-5.6 Terra](gpt-5-6-terra.md), [Muse Ember 1.1](muse-ember-1-1.md), [Hy4](hy4.md) here, though they rank lower overall.
+Trails [GPT-5.6 Terra](gpt-5-6-terra.md), [Hy4](hy4.md), [Muse Ember 1.1](muse-ember-1-1.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>               58.5%  ▁▂▁▂█▆●▃▂▁▁▁ beats 59/85   very hard · avg 0.0%     38%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>            82.5%  ▁··▁▁▂▄▄█●▄▃ beats 82/103  very hard · avg 1.4%     21%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>               58.5%  ▁▂▁▂█▆●▃▂▁▁▁ beats 59/85   very hard · avg 0.0%     37%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>            82.5%  ▁··▁▁▂▄▄█●▄▃ beats 82/103  very hard · avg 1.4%     20%  sharp
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0226_outputs/blob/92e08f2fb94f5fd7fdbf02b335f5ce6ff9a589a8/data/train-00000-of-00001.parquet">MathArena ArXivMath February 2026…</a>   75.8%  ▁▁▁▁█▇▄▃▁▃·● beats 24/24   very hard · avg 10%     6.3%  at its level
 </pre>
 
 </details>
 
-<details><summary>web search · #17 of 87 · 8.3% of its score</summary>
+<details><summary>web search · #17 of 87 · 8.5% of its score</summary>
 
 Beats [GPT-6.2 Sol](gpt-6-2-sol.md), [Claude Opus 5.5](claude-opus-5-5.md), [Claude Fable 5.1](claude-fable-5-1.md) here, though they rank higher overall. Trails [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md), [Mistral Small 3.1 24B (2503)](mistral-small-3-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank lower overall.
 
@@ -63,11 +63,11 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                59.0%  █▁▁▁▂▂▄▃▄●▁▁ beats 158/174  very hard · avg 5.7%     12%  sharp · at its level · noisy
-<a href="https://openai.com/index/introducing-gpt-5-4">Humanity's Last Exam (maker)</a>         42.7%  ▃··▃·▃▃···▃● beats 6/7      very hard · avg 4.4%    7.8%  at its level
+<a href="https://openai.com/index/introducing-gpt-5-4">Humanity's Last Exam (maker)</a>         42.7%  ▃··▃·▃▃···▃● beats 6/7      very hard · avg 4.4%    7.9%  at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         94.6%  ▁▁▁▁▂▃▅▄▅██● beats 225/237  hard · avg 40%          2.7%  sharp · maxed out
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    46.3%  ▁▂▁▂▆●▄▄▃··▁ beats 60/107   very hard · avg 6.5%    2.5%  at its level
 <a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/tree/3e9c9d1a8402aff82356815c106cecaea65cb7d9/gpt-5-4-pro-xhigh">ARC-AGI-1 public evaluation set (…</a>   98.3%  ▁·▇▃▁·█▇▁·▇● beats 27/27    very hard · avg 5.0%    1.1%  sharp · maxed out · noisy
-<a href="https://openai.com/index/introducing-gpt-5-4">FrontierScience-Research (maker)</a>     36.7%  ██······█·●█ beats 3/4      very hard · avg 8.8%    0.9%  at its level · small run
+<a href="https://openai.com/index/introducing-gpt-5-4">FrontierScience-Research (maker)</a>     36.7%  ██······█·●█ beats 3/4      very hard · avg 8.8%    1.0%  at its level · small run
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   91.7%  ▁▂▁▂▅█●▃▃▃▁▁ beats 62/100   very easy · avg 90%     0.0%  blunt
 </pre>
 

@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▅▃▃▃▂   #234 of 334     19%      7
+agent tasks     ▁▁▄●▇▆▆▃▅▂▁▁   #233 of 334     19%      7
 coding          ▁▁▁▃▆█●▆▅▄▂▁   #245 of 488     16%      3
 chat &amp; writing  ▁▁▁▄▅▄▇█●█▇▁   #144 of 414    7.8%      3
 math            ▁▁▃▆▇▅●▅▂▁▁▁   #163 of 460     13%      4
 </pre>
 
-<details><summary>agent tasks · #234 of 334 · 19% of its score</summary>
+<details><summary>agent tasks · #233 of 334 · 19% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                             result  vs the others in its run    difficulty 
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">τ²-bench Airline (maker)</a>          38.0%  ▁▁▁●▃▂▁█▄▂▁▁ beats 4/47     hard · avg 23%          2.4%  at its level · several runs
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">τ-bench Airline (maker)</a>           40.0%  ▁▁▁·▅▄●█▇▁▁▇ beats 10/28    hard · avg 20%          2.3%  at its level · several runs
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>   41.4%  ▁▁▁▂██●▅▆▂▂▂ beats 47/77    hard · avg 32%          1.7%  at its level
-<a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">BFCL v3 (maker)</a>                   65.1%  ▁▁▁▁▁▃▅█▇●▄▁ beats 129/175  medium · avg 56%        1.1%  blunt · at its level · several runs
+<a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">BFCL v3 (maker)</a>                   65.1%  ▁▁▁▁▁▃▅█▇●▄▁ beats 129/176  medium · avg 56%        1.1%  blunt · at its level · several runs
 </pre>
 
 </details>
@@ -60,7 +60,7 @@ Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](
 test                                result  vs the others in its run    difficulty      counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1382.1  ▁▁▁▃▃▂▄▇●█▇▁ beats 223/397  avg 1266          3.0%  blunt
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">Arena-Hard v2 aggregate (maker)</a>      69.0%  ▁▁··▄▃▁▃█●▁▇ beats 16/22    hard · avg 27%    3.0%  sharp · at its level · small run · seve…
-<a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">IFEval (aggregation unspecified) …</a>   84.7%  ▁▂▄▂▂▅▆●█▅▂▁ beats 75/151   easy · avg 77%    1.9%  several runs
+<a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/9c7f2fbe84465e40164a94cc16cd30b6999b0cc7/README.md">IFEval (aggregation unspecified) …</a>   84.7%  ▁▂▄▂▂▅▆●█▅▂▁ beats 76/153   easy · avg 77%    1.9%  several runs
 </pre>
 
 </details>

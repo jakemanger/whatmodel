@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-07 · 30.5B params (3.3B active) · apache-2.0
 
-**score 59.4** ±0.5 · #224 of 764 · from 93 benchmark results across 14 sources
+**score 59.4** ±0.5 · #225 of 764 · from 93 benchmark results across 14 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▅▃▃▃▂   #201 of 334     21%     10
+agent tasks     ▁▁▄█●▆▆▃▅▂▁▁   #200 of 334     21%     10
 coding          ▁▁▁▃▆█●▆▅▄▂▁   #219 of 488    4.4%      3
 chat &amp; writing  ▁▁▁▄▅▄▇█●█▇▁   #165 of 414    5.0%      2
 math            ▁▁▃▆▇▅●▅▂▁▁▁   #192 of 460     20%     10
 </pre>
 
-<details><summary>agent tasks · #201 of 334 · 21% of its score</summary>
+<details><summary>agent tasks · #200 of 334 · 21% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -34,10 +34,10 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking/blob/e502dd4100cc68c0de57643fd4317ec93a128670/README.md">τ²-bench Retail (maker)</a>              58.8%  ▁····▂▁●▆█▃▁ beats 11/48    medium · avg 38%        1.9%  at its level · several runs
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking/blob/e502dd4100cc68c0de57643fd4317ec93a128670/README.md">τ²-bench Airline (maker)</a>             58.0%  ▁▁▁▁▃▂▁●▄▂▁▁ beats 25/47    hard · avg 33%          1.3%  at its level · several runs
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">SWE-bench Verified</a>                   31.0%  ▁▁▁▁▁▁●▄█▆▁▁ beats 19/150   hard · avg 17%          1.2%  sharp · at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking/blob/e502dd4100cc68c0de57643fd4317ec93a128670/README.md">BFCL v3 (maker)</a>                      72.4%  ▁▁▁▁▁▃▅█▇▅●▁ beats 166/175  medium · avg 59%        0.7%  blunt · at its level · several runs
+<a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking/blob/e502dd4100cc68c0de57643fd4317ec93a128670/README.md">BFCL v3 (maker)</a>                      72.4%  ▁▁▁▁▁▃▅█▇▅●▁ beats 166/176  medium · avg 59%        0.7%  blunt · at its level · several runs
 <a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">BFCL V4 (December 2025 archive) (…</a>   42.4%  ▁▁▁▂▆▆▅●█▂▄▃ beats 55/114   medium · avg 36%        0.5%  at its level
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">Multi-SWE-bench (scaffold per not…</a>    9.5%  █··●·······█ beats 1/2      very hard · avg 6.2%    0.4%  small run
-<a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">τ²-bench aggregate (maker)</a>           41.9%  ▁▁▁·●▁▃▃▃▄█▁ beats 3/39     medium · avg 42%        0.4%  at its level · noisy
+<a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">τ²-bench aggregate (maker)</a>           41.9%  ▁▁▁·●▁▃▃▃▅█▁ beats 3/40     medium · avg 42%        0.4%  at its level · noisy
 </pre>
 
 </details>
@@ -62,7 +62,7 @@ Beats [INTELLECT-3](intellect-3.md), [MiniMax-M2](minimax-m2.md), [Nemotron 3 Su
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking/blob/e502dd4100cc68c0de57643fd4317ec93a128670/README.md">Arena-Hard v2 aggregate (maker)</a>      56.0%  ▁▁··▄▃▁●█▁▁▇ beats 8/22     hard · avg 30%    3.5%  sharp · at its level · several runs
-<a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking/blob/e502dd4100cc68c0de57643fd4317ec93a128670/README.md">IFEval (aggregation unspecified) …</a>   88.9%  ▁▂▄▂▂▅▆█●▅▂▁ beats 108/151  easy · avg 78%    1.4%  several runs
+<a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking/blob/e502dd4100cc68c0de57643fd4317ec93a128670/README.md">IFEval (aggregation unspecified) …</a>   88.9%  ▁▂▄▂▂▅▆█●▅▂▁ beats 109/153  easy · avg 78%    1.4%  several runs
 </pre>
 
 </details>
@@ -101,7 +101,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking/blob/e502dd4100cc68c0de57643fd4317ec93a128670/README.md">MMLU-Redux (maker)</a>                   91.4%  ▁▁▂▁▂▄▄▅▆●█▄ beats 49/71    easy · avg 83%          2.0%  several runs
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   55.9%  ▂▃▅▂▆▃█▅●▅▃▆ beats 25/34    medium · avg 42%        1.8%  blunt · at its level
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking/blob/e502dd4100cc68c0de57643fd4317ec93a128670/README.md">OJBench (maker)</a>                      25.1%  ▁···▁▃·▅▄●██ beats 13/26    very hard · avg 14%     1.8%  at its level · several runs
-<a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">MMLU</a>                                 86.9%  ▁▁▁▁▁▂▂▅█▇▆● beats 203/224  medium · avg 72%        1.5%  typical
+<a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">MMLU</a>                                 86.9%  ▁▁▁▁▁▂▂▅█▇▅● beats 204/225  medium · avg 72%        1.5%  typical
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   41.8%  ▁▁▁▁▁▂▂▃▄▆●▃ beats 86/97    hard · avg 32%          1.4%  blunt · at its level
 <a href="https://arxiv.org/html/2606.05104v2">KINA (Knowledge Index of Noah's A…</a>   27.0%  ▁▁▂▁▃▄●▆▄▅▂▃ beats 13/39    very hard · avg 22%     1.3%  typical
 <a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">C-Eval (maker)</a>                       87.4%  ▁···▁▁▂▁▂▂●▆ beats 20/38    easy · avg 75%          1.3%  typical
@@ -112,7 +112,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking/blob/e502dd4100cc68c0de57643fd4317ec93a128670/README.md">Multi-IF (aggregation unspecified…</a>   76.4%  ▁▁▁▁▁▁▃▄●▅▁▂ beats 22/42    medium · avg 64%        1.0%  several runs
 <a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">MultiChallenge (maker)</a>               46.5%  ▁·▁·▂▄●▃▆▃█▅ beats 14/39    hard · avg 32%          0.8%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">Global PIQA (maker)</a>                  80.2%  ▃·····▂▂▂·●█ beats 6/13     medium · avg 72%        0.8%  at its level
-<a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">IFBench (aggregation unspecified)…</a>   51.5%  ▅▃▁▄▅●▃▅█▇▁▁ beats 38/92    medium · avg 40%        0.8%  at its level
+<a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">IFBench (aggregation unspecified)…</a>   51.5%  ▅▃▁▄▄●▃▅█▇▁▁ beats 39/94    medium · avg 40%        0.8%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">MAXIFE (maker)</a>                       77.4%  ▂·▂·▂···●·▄█ beats 3/11     easy · avg 65%          0.7%  typical
 <a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">VitaBench (maker)</a>                    14.1%  ▄··●▄▆▆█▄▄▄▂ beats 2/21     very hard · avg 12%     0.7%  typical
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 8.0%  █▁▁●▂▂▄▃▄▂▁▁ beats 52/174   very hard · avg 5.7%    0.7%  sharp · too hard for it · noisy

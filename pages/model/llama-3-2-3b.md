@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▅▃▃▃▂   #306 of 334    2.1%      3
+agent tasks     ▁▁●█▇▆▆▃▅▂▁▁   #305 of 334    2.1%      3
 coding          ▁▁▁▃●█▇▆▅▄▂▁   #399 of 488     10%      7
 chat &amp; writing  ▁▁▁▄●▄▇█▆█▇▁   #352 of 414    6.1%      4
 math            ▁▁▃●▇▅█▅▂▁▁▁   #398 of 460     23%      7
 </pre>
 
-<details><summary>agent tasks · #306 of 334 · 2.1% of its score</summary>
+<details><summary>agent tasks · #305 of 334 · 2.1% of its score</summary>
 
 Beats [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Bielik 11B v2.3 Instruct](bielik-11b-v2-3-instruct.md), [Mixtral 8x22B Instruct v0.1](mixtral-8x22b-instruct-v0-1.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen3 0.6B](qwen3-0-6b.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
 
@@ -75,7 +75,7 @@ test                            result  vs the others in its run  difficulty    
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GSM8K</a>                            75.6%  ●·█▄▄█···█·▄ beats 0/10   very easy · avg 90%    9.0%  sharp · at its level · several runs
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MGSM</a>                             44.6%  ●▃▃█·▅···▃·▃ beats 1/10   easy · avg 73%         5.2%  sharp · at its level
 <a href="https://arxiv.org/html/2511.23404v1">MATH-500</a>                         41.2%  ●····▃·█···▃ beats 0/5    easy · avg 80%         2.6%  at its level · several runs
-<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">MATH (subset unspecified)</a>        31.4%  ▄···▄▄▄▄··●▄ beats 6/7    medium · avg 50%       2.6%  at its level
+<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">MATH (subset unspecified)</a>        31.4%  ▄···▄▄▄▄··●▄ beats 6/7    medium · avg 50%       2.5%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MATH</a>                             46.7%  █▄●█···▄▄▄·▄ beats 3/10   medium · avg 63%       1.7%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-reasoning/blob/0e3b1e2d02ee478a3743abe3f629e9c0cb722e0a/README.md">AIME 2024</a>                         6.7%  ▁▂·●▁▂▂▄█▅▆▁ beats 6/88   medium · avg 55%       1.6%  sharp · several runs
 <a href="https://arxiv.org/html/2511.23404v1">GSM8K loose substring accuracy</a>   75.2%  █·●··███···█ beats 1/5    easy · avg 84%         0.2%  blunt
@@ -94,7 +94,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">OpenBookQA</a>                           72.6%  ●··▄█▂·▂···▄ beats 0/10     easy · avg 86%         4.0%  at its level · several runs
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GPQA (subset unspecified)</a>            24.3%  ●··▄▂··▂▂··▄ beats 2/10     hard · avg 38%         3.1%  sharp · too hard for it · several runs
 <a href="https://arxiv.org/html/2511.23404v1">GPQA Diamond</a>                         30.6%  ██····██●··█ beats 4/5      hard · avg 50%         3.0%  sharp · several runs
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">WinoGrande</a>                           53.2%  ●····▃▃█▃·▅▅ beats 0/10     medium · avg 81%       2.5%  at its level · several runs
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">WinoGrande</a>                           53.2%  ●····▃▃█▃·▅▅ beats 0/10     medium · avg 81%       2.6%  at its level · several runs
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">HellaSwag</a>                            77.2%  ▃▅█·●▃▃···▃▃ beats 6/10     easy · avg 85%         2.2%  at its level · several runs
 <a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   40.0%  ▁▂●▂▃█▃▆▅▄▂▃ beats 8/95     easy · avg 66%         2.1%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Multilingual MMLU (Microsoft)</a>        48.1%  ●▄▄██··█···▄ beats 1/10     medium · avg 64%       1.9%  at its level

@@ -6,7 +6,7 @@
 
 Ai2 · released 2024-11 · 70.55B params · llama3.1
 
-**score 53.4** ±1.1 · #330 of 764 · from 12 benchmark results across 2 sources
+**score 53.4** ±1.1 · #329 of 764 · from 12 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -39,8 +39,8 @@ Beats [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md), [
 <pre>
 test                               result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                        42.7%  ▂▂▅▆▄●▆▃▅▂▃▄ beats 35/92    hard · avg 31%           28%  sharp · at its level
-<a href="https://arxiv.org/html/2411.15124v5">GSM8K (maker)</a>                       93.5%  ▂▂▂▁▃▄▅▆██▇● beats 198/216  very easy · avg 85%     8.1%  sharp · small run
-<a href="https://arxiv.org/html/2411.15124v5">MATH (subset unspecified) (maker)</a>   62.3%  ▂▄▃▃█●▅▅▃▃▄▁ beats 37/82    medium · avg 55%        7.0%  at its level · small run
+<a href="https://arxiv.org/html/2411.15124v5">GSM8K (maker)</a>                       93.5%  ▂▂▂▁▃▄▄▆▇█▇● beats 199/217  very easy · avg 85%     8.1%  sharp · small run
+<a href="https://arxiv.org/html/2411.15124v5">MATH (subset unspecified) (maker)</a>   62.3%  ▂▄▃▃█●▅▅▃▃▄▁ beats 37/82    medium · avg 55%        7.1%  at its level · small run
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             4.4%  ▃▃●▃▃▃▆▆█▄▃█ beats 29/224   very hard · avg 7.7%    6.9%  sharp · noisy
 </pre>
 
@@ -52,7 +52,7 @@ test                               result  vs the others in its run    difficult
 test                    result  vs the others in its run    difficulty        counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>             46.3%  ▁▁▁▁▂▃●▄▅██▃ beats 54/237   hard · avg 40%       19%  sharp · at its level
 <a href="https://arxiv.org/html/2411.15124v5">BIG-Bench Hard (maker)</a>   84.8%  ▁▁▁▁▂▄▅▆█▃●▁ beats 144/156  easy · avg 76%       10%  sharp · small run
-<a href="https://arxiv.org/html/2411.15124v5">MMLU (maker)</a>             83.3%  ▁▁▁▁▁▂▂▅█▇●▄ beats 185/224  easy · avg 78%      7.7%  small run
+<a href="https://arxiv.org/html/2411.15124v5">MMLU (maker)</a>             83.3%  ▁▁▁▁▁▂▂▅█▇●▄ beats 186/225  easy · avg 78%      7.7%  small run
 <a href="https://arxiv.org/html/2411.15124v5">PopQA (maker)</a>            46.3%  ▁▂▁▃▃█▂█▆▅▁● beats 37/40    medium · avg 35%    2.9%  at its level · small run
 <a href="https://arxiv.org/html/2411.15124v5">DROP (maker)</a>             74.1%  ▃▅█▅·▃·▆●▂▁▃ beats 37/44    medium · avg 62%    1.1%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2411.15124v5">TruthfulQA MC2 (maker)</a>   67.9%  █▇▇▄▂▄▁▆●▄▁▁ beats 70/79    medium · avg 60%    0.3%  blunt · at its level · small run

@@ -6,7 +6,7 @@
 
 DeepSeek · released 2026-04 · 1600B params (49B active) · mit
 
-**score 69.4** ±0.5 · #93 of 764 · from 45 benchmark results across 12 sources
+**score 69.5** ±0.5 · #92 of 764 · from 45 benchmark results across 12 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,20 +16,20 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆█▄▅▅●▃▃▂    #83 of 334     21%     11
+agent tasks     ▁▁▄█▇▆▆●▅▂▁▁    #82 of 334     21%     11
 coding          ▁▁▁▃▆█▇▆●▄▂▁    #84 of 488     18%      6
 chat &amp; writing  ▁▁▁▄▅▄▇█▆█●▁   #63 of 414*    2.7%      2
-math            ▁▁▃▆▇▅█●▂▁▁▁    #91 of 460     43%     12
-web search      ▁▁▁▅●█▃▃▁▁▁▁     #60 of 87    4.6%      4
+math            ▁▁▃▆▇▅█●▂▁▁▁    #91 of 460     42%     12
+web search      ▁▁▁▅●█▃▃▁▁▁▁     #60 of 87    4.7%      4
 </pre>
 
-<details><summary>agent tasks · #83 of 334 · 21% of its score</summary>
+<details><summary>agent tasks · #82 of 334 · 21% of its score</summary>
 
-Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Gemini 3.6 Flash](gemini-3-6-flash.md), [GPT-5 Pro](gpt-5-pro.md) here, though they rank higher overall. Trails [MiniMax-M3](minimax-m3.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GLM-5.1](glm-5-1.md) here, though they rank lower overall.
+Beats [Muse Spark 1.2](muse-spark-1-2.md), [Qwen3.7 Max](qwen3-7-max.md), [GPT-5 Pro](gpt-5-pro.md) here, though they rank higher overall. Trails [GLM-5.1](glm-5-1.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Claude Opus 4.5](claude-opus-4-5.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#swe_bench_verified.csv">SWE-bench Verified</a>                   77.6%  ▁··▁·▁▂▁▄█●▁ beats 25/29  hard · avg 20%          7.6%  sharp · at its level · several runs
+<a href="https://epoch.ai/data/benchmark_data.zip#swe_bench_verified.csv">SWE-bench Verified</a>                   77.6%  ▁··▁·▁▂▁▄█●▁ beats 25/29  hard · avg 20%          7.7%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2606.15007v1">SWE-bench Multilingual</a>               76.5%  ▄··▄▄···▄▄·● beats 5/6    hard · avg 30%          2.4%  typical
 <a href="https://arxiv.org/html/2606.15007v1">Terminal-Bench 2.1</a>                   49.2%  ●··▄█·▄····▄ beats 0/6    very hard · avg 14%     2.1%  sharp · at its level
 <a href="https://arxiv.org/html/2606.15007v1">Humanity's Last Exam with tools</a>      48.2%  ▄····▄·●·▄·▄ beats 2/5    hard · avg 15%          1.5%  at its level
@@ -38,7 +38,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2606.02404v1">K-BrowseComp-Verified (Korean web…</a>   30.0%  ▃····█··▃●·▃ beats 5/8    very hard · avg 4.1%    1.4%  at its level
 <a href="https://arxiv.org/html/2606.15007v1">BrowseComp</a>                           59.4%  ▄·▄▄···▄··●▄ beats 4/6    hard · avg 20%          1.1%  at its level
 <a href="https://arxiv.org/html/2606.15007v1">τ³-bench</a>                             73.2%  ▄····▄·█·▄·● beats 5/6    medium · avg 43%        1.0%  at its level
-<a href="https://arxiv.org/abs/2610.00609v1">Legal Research Bench (agentic, al…</a>   23.2%  ▄█··▄●▄██·▄█ beats 4/12   very hard · avg 6.8%    0.7%  at its level
+<a href="https://arxiv.org/abs/2610.00609v1">Legal Research Bench (agentic, al…</a>   23.2%  ▄█··▄●▄██·▄█ beats 4/12   very hard · avg 6.8%    0.8%  at its level
 <a href="https://arxiv.org/html/2606.15007v1">τ³-bench telecom (tau2-bench ≥ v1…</a>   96.3%  ▄·▄···●·▄·█▄ beats 2/6    easy · avg 81%          0.5%  maxed out
 </pre>
 
@@ -46,15 +46,15 @@ test                                result  vs the others in its run  difficulty
 
 <details><summary>coding · #84 of 488 · 18% of its score</summary>
 
-Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [MiniMax-M3](minimax-m3.md) here, though they rank lower overall.
+Beats [GPT-5.4](gpt-5-4.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [MiniMax-M3](minimax-m3.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#swe_bench_verified.csv">SWE-bench Verified</a>                   77.6%  ▁··▁·▁▂▁▄█●▁ beats 25/29   hard · avg 20%          7.6%  sharp · at its level · several runs
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1463.8  ▁▂▄▅▇●██▄▃▁▁ beats 65/150  avg 1003                4.2%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#swe_bench_verified.csv">SWE-bench Verified</a>                   77.6%  ▁··▁·▁▂▁▄█●▁ beats 25/29   hard · avg 20%          7.7%  sharp · at its level · several runs
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1463.8  ▁▂▄▅▇●██▄▃▁▁ beats 65/150  avg 1002                4.4%  sharp
 <a href="https://arxiv.org/html/2606.15007v1">SWE-bench Multilingual</a>               76.5%  ▄··▄▄···▄▄·● beats 5/6     hard · avg 30%          2.4%  typical
 <a href="https://arxiv.org/html/2609.21562v2">GameLogicBench solve rate (72 God…</a>   25.0%  █▄·●·▄·██▄·▄ beats 3/11    very hard · avg 5.8%    1.5%  at its level
-<a href="https://arxiv.org/html/2606.15007v1">SciCode subproblems</a>                  50.5%  ▃····▃··█·●▃ beats 5/6     hard · avg 20%          1.2%  at its level
+<a href="https://arxiv.org/html/2606.15007v1">SciCode subproblems</a>                  50.5%  ▃····▃··█·●▃ beats 5/6     hard · avg 20%          1.3%  at its level
 <a href="https://arxiv.org/html/2606.15007v1">LiveCodeBench v6 (window unspecif…</a>   92.5%  ██···█··███● beats 6/6     medium · avg 48%        1.2%  typical
 </pre>
 
@@ -67,18 +67,18 @@ Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-5.6 Luna](gpt-5-6-luna.md), 
 <pre>
 test                              result  vs the others in its run    difficulty      counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                    1454.9  ▁▁▁▃▃▂▄▇▆█●▁ beats 327/397  avg 1266          2.1%  blunt
-<a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">IFEval (aggregation unspecified)</a>   94.0%  ▁▂▄▂▂▅▆██▅●▁ beats 143/151  easy · avg 80%    0.6%  maxed out
+<a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">IFEval (aggregation unspecified)</a>   94.0%  ▁▂▄▂▂▅▆██▅●▁ beats 145/153  easy · avg 80%    0.6%  maxed out
 </pre>
 
 </details>
 
-<details><summary>math · #91 of 460 · 43% of its score</summary>
+<details><summary>math · #91 of 460 · 42% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [GPT-5 mini](gpt-5-mini.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>            45.3%  ▁··▁▁▂▄●█▅▄▃ beats 33/103   very hard · avg 1.4%     15%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>            45.3%  ▁··▁▁▂▄●█▅▄▃ beats 33/103   very hard · avg 1.4%     14%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>                2.4%  ▁●▁▂█▆▃▃▂▁▁▁ beats 3/85     very hard · avg 0.0%     10%  sharp
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0426_outputs/blob/31b49f173ea747a53fb613b8c8f24b6b4bdf6fcf/data/train-00000-of-00001.parquet">MathArena ArXivMath April 2026 (4…</a>   51.2%  ▁·····▅●█▄·▁ beats 7/20     very hard · avg 8.3%    5.1%  sharp · at its level
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0226_outputs/blob/92e08f2fb94f5fd7fdbf02b335f5ce6ff9a589a8/data/train-00000-of-00001.parquet">MathArena ArXivMath February 2026…</a>   51.6%  ▁▁▁▁█▇▄●▁▃·▃ beats 19/24    very hard · avg 10%     2.8%  at its level
@@ -94,7 +94,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>web search · #60 of 87 · 4.6% of its score</summary>
+<details><summary>web search · #60 of 87 · 4.7% of its score</summary>
 
 Beats [GPT-5 Pro](gpt-5-pro.md), [Kimi K2.6](kimi-k2-6.md) here, though they rank higher overall. Trails [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md), [Mistral Small 3.1 24B (2503)](mistral-small-3-1.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank lower overall.
 
@@ -103,7 +103,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2606.15007v1">Humanity's Last Exam with tools</a>      48.2%  ▄····▄·●·▄·▄ beats 2/5    hard · avg 15%          1.5%  at its level
 <a href="https://arxiv.org/html/2606.02404v1">K-BrowseComp-Verified (Korean web…</a>   30.0%  ▃····█··▃●·▃ beats 5/8    very hard · avg 4.1%    1.4%  at its level
 <a href="https://arxiv.org/html/2606.15007v1">BrowseComp</a>                           59.4%  ▄·▄▄···▄··●▄ beats 4/6    hard · avg 20%          1.1%  at its level
-<a href="https://arxiv.org/abs/2610.00609v1">Legal Research Bench (agentic, al…</a>   23.2%  ▄█··▄●▄██·▄█ beats 4/12   very hard · avg 6.8%    0.7%  at its level
+<a href="https://arxiv.org/abs/2610.00609v1">Legal Research Bench (agentic, al…</a>   23.2%  ▄█··▄●▄██·▄█ beats 4/12   very hard · avg 6.8%    0.8%  at its level
 </pre>
 
 </details>
@@ -118,13 +118,13 @@ test                                result  vs the others in its run    difficul
 <a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         17.0%  ▇·▂▂●▇▆▄▁▁▁▁ beats 28/97    very hard · avg 9.3%    2.8%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         89.6%  ▁▁▁▁▂▃▅▄▅█●▃ beats 181/237  hard · avg 40%          2.7%  sharp
 <a href="https://arxiv.org/html/2606.15007v1">MMLU-Pro</a>                             87.5%  ▄·····▄▄▄·●█ beats 4/6      medium · avg 55%        2.1%  typical
-<a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1329.7  ▁·▂▁▄▅▅▃█●▁▁ beats 58/62    avg 1042                1.5%  typical
+<a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1329.7  ▁·▂▁▄▅▅▃█●▁▁ beats 58/62    avg 1042                1.6%  typical
 <a href="https://arxiv.org/html/2606.15007v1">LongBench v2</a>                         62.1%  ▂·▁·▂▂▂▃▃▄●▅ beats 32/38    very hard · avg 35%     1.3%  at its level
-<a href="https://arxiv.org/html/2605.10912v1">WildClawBench</a>                        43.7%  ▃·▅▅█·▅●▅▃▃▃ beats 12/17    very hard · avg 12%     1.2%  at its level
+<a href="https://arxiv.org/html/2605.10912v1">WildClawBench</a>                        43.7%  ▃·▅▅█·▅●▅▃▃▃ beats 12/17    very hard · avg 12%     1.3%  at its level
 <a href="https://arxiv.org/html/2606.15007v1">MMLU-ProX</a>                            85.6%  ▄·····▄·▄▄●▄ beats 4/6      medium · avg 60%        1.1%  typical
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    47.0%  ▁▂▁▂▆●▄▄▃··▁ beats 62/107   very hard · avg 6.5%    1.0%  at its level
 <a href="https://arxiv.org/html/2606.15007v1">MultiChallenge</a>                       64.1%  ▁··········● beats 6/6      hard · avg 29%          1.0%  at its level
-<a href="https://arxiv.org/html/2606.15007v1">IFBench prompt-level (loose)</a>         79.1%  ▄▄·▄··▄●···█ beats 4/6      medium · avg 50%        0.9%  typical
+<a href="https://arxiv.org/html/2606.15007v1">IFBench prompt-level (loose)</a>         79.1%  ▄▄·▄··▄●···█ beats 4/6      medium · avg 49%        0.9%  typical
 <a href="https://arxiv.org/abs/2610.00609v1">Legal Research Bench (single-shot…</a>    4.1%  ▃▃█▃·●···█▃▃ beats 7/12     very hard · avg 0.9%    0.9%  too hard for it
 <a href="https://arxiv.org/html/2606.15007v1">CritPt</a>                               14.0%  ▄····▄█···█● beats 6/6      very hard · avg 1.3%    0.5%  too hard for it · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   91.4%  ▁▂▁▂▅█●▃▃▃▁▁ beats 61/100   very easy · avg 90%     0.0%  blunt
@@ -151,7 +151,7 @@ source                                    results  share of the score
 <a name="paper-2605.10912v1-wildclawbench"></a><a href="https://arxiv.org/html/2605.10912v1">WildClawBench: A Benchmark for Real-Wor…</a>        1    1% ▇
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard</a>               1    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 69.4
+weighted average                                   = 69.5
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · NVIDIA ([CC BY 4.0](../../licenses/report-2606.15007v1.txt)) · MathArena ArXivMath / BrokenArXiv / ArXivLean model-output datasets ([CC BY-SA 4.0](../../licenses/matharena-sharealike-NOTICE.txt)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LGAI-EXAONE/K-EXAONE-2.0-750B-A37B model card ([Apache-2.0](https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/LICENSE)) · Legal Research Bench ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · EQ-Bench 3 canonical leaderboard results ([MIT](../../licenses/eqbench3-MIT.txt)) · GameLogicBench: Evaluating Coding Agents on Runtime Game Logic with Tick-Level State Assertions ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · zai-org/GLM-5.2 model card ([mit](../../licenses/zai-org--GLM-5.2.txt)) · K-BrowseComp: A Web Browsing Agent Benchmark Grounded in Korean Contexts ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · WildClawBench: A Benchmark for Real-World ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Vectara hallucination leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

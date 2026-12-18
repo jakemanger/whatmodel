@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●▅█▄▅▅▃▃▂▂   #347 of 375*    3.7%      1
+agent tasks     ▁▁●█▆▅▅▃▄▁▁▁   #347 of 375*    3.7%      1
 coding          ●··········█        #2 of 2     14%      3
 chat &amp; writing  ●··········█       #2 of 2*    2.8%      1
 math            ●··········█        #2 of 2     32%      4
@@ -48,7 +48,7 @@ test                                result  vs the others in its run    difficul
 
 <pre>
 test                                result  vs the others in its run   difficulty      counts  why
-<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">IFEval (aggregation unspecified) …</a>   80.0%  ▁▂▄▂▂▅●██▅▂▁ beats 57/151  easy · avg 79%    2.8%  small run
+<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">IFEval (aggregation unspecified) …</a>   80.0%  ▁▂▄▂▂▅●██▅▂▁ beats 58/153  easy · avg 79%    2.8%  small run
 </pre>
 
 </details>
@@ -58,7 +58,7 @@ test                                result  vs the others in its run   difficult
 <pre>
 test               result  vs the others in its run    difficulty           counts  why
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">AIME 2025 (maker)</a>   19.7%  ▁·▁▁●▃▅▇█▆▃▂ beats 12/143   hard · avg 18%         9.0%  sharp · small run
-<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">GSM8K (maker)</a>       93.3%  ▂▂▂▁▃▄▅▆██●▅ beats 197/216  very easy · avg 89%    9.0%  sharp · small run
+<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">GSM8K (maker)</a>       93.3%  ▂▂▂▁▃▄▄▆▇█●▄ beats 198/217  very easy · avg 89%    9.0%  sharp · small run
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">AIME 2024 (maker)</a>   27.9%  ▁▂·▂▁●▂▄█▅▆▁ beats 17/88    hard · avg 30%         8.2%  sharp · at its level · small run
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">MATH-500 (maker)</a>    87.2%  ▁▃▂▃▆●▅▇█▄▂▁ beats 36/91    very easy · avg 87%    5.4%  small run
 </pre>
@@ -70,7 +70,7 @@ test               result  vs the others in its run    difficulty           coun
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">BIG-Bench Hard (maker)</a>               83.0%  ▁▁▁▁▂▄▅▆█▃●▁ beats 141/156  easy · avg 79%      8.0%  sharp · small run
-<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">MMLU (maker)</a>                         76.0%  ▁▁▁▁▁▂▂▅█●▆▄ beats 159/224  medium · avg 73%    6.9%  at its level · small run
+<a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">MMLU (maker)</a>                         76.0%  ▁▁▁▁▁▂▂▅█●▅▄ beats 160/225  medium · avg 73%    6.9%  at its level · small run
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">MMLU-Pro (maker)</a>                     66.0%  ▁▁·▁▁▁▃▂●▅█▁ beats 80/203   medium · avg 60%    5.4%  at its level · small run
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">C-Eval (maker)</a>                       85.4%  ▁···▁▁▂▁▂▂●▆ beats 17/38    easy · avg 80%      4.9%  small run
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">SimpleQA (maker)</a>                     24.2%  ▃▃▃▅▆▆▅●▅▂▂█ beats 23/34    hard · avg 18%      4.1%  small run

@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█●▅▅▃▃▃▂   #186 of 334     21%      8
+agent tasks         ▁▁▄█●▆▆▃▅▂▁▁   #186 of 334     21%      8
 coding              ▁▁▁▃▆█▇●▅▄▂▁   #153 of 488    6.8%      3
 chat &amp; writing      ▁▁▁▄▅▄▇█▆●▇▁   #83 of 414*    0.9%      2
 math                ▁▁▃▆▇▅●▅▂▁▁▁   #195 of 460     19%      4
@@ -62,7 +62,7 @@ Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [Inkling 2 Small (594B-A17B)](ink
 <pre>
 test                              result  vs the others in its run    difficulty           counts  why
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">IFEval (maker)</a>                     97.2%  ▄··▄··●···▄▄ beats 3/5      very easy · avg 94%    0.7%  maxed out
-<a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">IFEval (aggregation unspecified)</a>   94.8%  ▁▂▄▂▂▅▆██▅●▁ beats 144/151  easy · avg 74%         0.2%  noisy
+<a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">IFEval (aggregation unspecified)</a>   94.8%  ▁▂▄▂▂▅▆██▅●▁ beats 146/153  easy · avg 74%         0.2%  noisy
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 SimpleJev
 
-**score 52.2** ±2.4 · #281 of 539 · from 6 benchmark results across 1 source
+**score 52.2** ±2.4 · #281 of 541 · from 6 benchmark results across 1 source
 
 ## What it's good at
 

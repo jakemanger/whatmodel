@@ -16,18 +16,18 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others            rank  counts  tests
-agent tasks  ▁▁▂▆█▅▅▅▃●▂▂      #46 of 370*     97%      6
+agent tasks  ▁▁▄█▆▅▅●▄▁▁▁      #70 of 370*     97%      6
 coding                      not ranked yet       —      2
 </pre>
 
-<details><summary>agent tasks · #46 of 370 · 97% of its score</summary>
+<details><summary>agent tasks · #70 of 370 · 97% of its score</summary>
 
-Beats [GPT-5.4](gpt-5-4.md), [Hy4 preview (770B-A49B)](hy4-preview.md), [Muse Spark 1.3](muse-spark-1-3.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
+Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Muse Spark 1.1](muse-spark-1-1.md), [Claude Opus 4.6](claude-opus-4-6.md) here, though they rank higher overall. Trails [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md), [GLM-5.2](glm-5-2.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run    difficulty            counts  why
-<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-16-4-0-0-ember-1-mini-swe-agent.json">Terminal-Bench 4.0</a>                21.8%  ▁··▁·▁▄█●▇██ beats 13/33    very hard · avg 0.5%     55%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-15-4-1-0-ember-1-regrade.json">Terminal-Bench 4.1</a>                21.8%  ▁▁▁▁·▃▁●▄▅▇█ beats 10/34    very hard · avg 1.0%     42%  sharp
+<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-16-4-0-0-ember-1-mini-swe-agent.json">Terminal-Bench 4.0</a>                21.8%  ▁··▁·▁▄█●▇██ beats 13/33    very hard · avg 0.5%     56%  sharp
+<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-15-4-1-0-ember-1-regrade.json">Terminal-Bench 4.1</a>                21.8%  ▁▁▁▁·▃▁●▄▅▇█ beats 10/34    very hard · avg 1.0%     41%  sharp
 <a href="https://fireworks.ai/blog/ember-1">SWE-bench Verified (maker)</a>        92.2%  ▁▁▁▁▁▁▂▄█▆●▁ beats 147/150  hard · avg 20%             —  not counted yet: no other model in the …
 <a href="https://fireworks.ai/blog/ember-1">Terminal-Bench 2.1 (maker)</a>        82.0%  ▁·▁·▁▁▄▃▆█●█ beats 59/82    very hard · avg 7.9%       —  not counted yet: no other model in the …
 <a href="https://fireworks.ai/blog/ember-1">DeepSWE v1.1 (resolved) (maker)</a>   75.2%  ▁····▂▁▁▅▅▆● beats 42/48                               —  not counted yet: no other model in the …

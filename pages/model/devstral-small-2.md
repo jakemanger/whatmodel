@@ -16,18 +16,18 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆█▄●▅▃▃▃▂   #157 of 334     82%      3
+agent tasks  ▁▁▄█▇●▆▃▅▂▁▁   #155 of 334     82%      3
 coding       ▁▁▁▃▆█▇●▅▄▂▁   #164 of 488     66%      2
 </pre>
 
-<details><summary>agent tasks · #157 of 334 · 82% of its score</summary>
+<details><summary>agent tasks · #155 of 334 · 82% of its score</summary>
 
-Beats [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
+Beats [o3](o3.md), [Inkling Small (266B-A12B)](inkling-small.md), [Inkling (975B-A41B)](inkling.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
 <pre>
 test                            result  vs the others in its run   difficulty           counts  why
 <a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>               59.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 77/150  hard · avg 24%          51%  sharp · at its level · small run · seve…
-<a href="https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512/blob/55c5b41e98c2dbd21b0c8afffc540dcfc9eb5128/README.md">Terminal-Bench 2.0 (maker)</a>       22.5%  ▁▁●▃▅█▅▆▄▁▂▂ beats 3/40    very hard · avg 12%     16%  at its level · small run
+<a href="https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512/blob/55c5b41e98c2dbd21b0c8afffc540dcfc9eb5128/README.md">Terminal-Bench 2.0 (maker)</a>       22.5%  ▁▁●▃▅█▅▆▄▁▂▂ beats 3/40    very hard · avg 12%     15%  at its level · small run
 <a href="https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512/blob/55c5b41e98c2dbd21b0c8afffc540dcfc9eb5128/README.md">SWE-bench Multilingual (maker)</a>   55.7%  ▁··▂▂▃●█▃▂▁▁ beats 17/69   hard · avg 31%          15%  at its level · small run
 </pre>
 

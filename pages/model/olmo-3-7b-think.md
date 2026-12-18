@@ -68,14 +68,14 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.4130  ▁▄▃●▇▄█▃▅▁▁▁ beats 6/30     avg 0.424            12%  sharp
 <a href="https://arxiv.org/html/2512.13961v2">GPQA (subset unspecified) (maker)</a>    46.2%  ▃······▃·●·█ beats 2/6      hard · avg 44%      9.3%  sharp · at its level
 <a href="https://arxiv.org/html/2512.13961v2">BIG-Bench Hard (maker)</a>               86.6%  ▄·····▄·▄·●█ beats 4/6      easy · avg 77%      8.1%  sharp
-<a href="https://arxiv.org/html/2512.13961v2">MMLU (maker)</a>                         77.8%  ▄···▄··●··▄█ beats 3/6      easy · avg 77%      6.0%  at its level
+<a href="https://arxiv.org/html/2512.13961v2">MMLU (maker)</a>                         77.8%  ▄···▄··●··▄█ beats 3/6      easy · avg 77%      5.9%  at its level
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   41.3%  ▂▃▅●▆▃█▅█▅▃▆ beats 6/34     medium · avg 42%    5.2%  blunt · at its level
 <a href="https://arxiv.org/html/2512.13961v2">AGIEval English (maker)</a>              81.5%  ▄····▄·●▄··█ beats 2/5      easy · avg 77%      3.2%  typical
 <a href="https://arxiv.org/html/2512.13961v2">ZebraLogic (maker)</a>                   66.5%  █▄····▄·●·▄▄ beats 4/6      medium · avg 53%    2.7%  at its level
 <a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">GPQA Diamond</a>                         29.3%  ▁▁▁●▂▃▅▆▆██▂ beats 17/366   hard · avg 42%      2.6%  sharp · at its level · noisy
 <a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">MMLU-Redux</a>                           71.3%  ▁▁●▁▂▄▄▅▆▇█▄ beats 3/71     easy · avg 77%      2.6%  at its level
 <a href="https://arxiv.org/html/2512.13961v2">PopQA (maker)</a>                        23.7%  ▄··█···●···█ beats 3/5      hard · avg 21%      2.1%  typical
-<a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified)…</a>   41.6%  █·██·●█····█ beats 3/5      medium · avg 37%    1.5%  at its level
+<a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified)…</a>   41.6%  █·██·●█····█ beats 3/5      medium · avg 37%    1.4%  at its level
 <a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">GSM-Plus</a>                             88.1%  ▁··▃▁▁·▃▁▄●▁ beats 13/17    easy · avg 84%      1.2%  blunt
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   60.4%  ▃·▁▁▂▁▂●█▇▄▁ beats 35/100   medium · avg 68%    1.1%  sharp · at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   85.7%  ▁▁▁▁▁▁▁▂▄●▄▃ beats 100/146  easy · avg 82%      0.7%  noisy

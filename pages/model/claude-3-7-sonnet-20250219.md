@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▅●▄▅▅▃▃▂▂   #222 of 375     27%      9
+agent tasks         ▁▁▄█●▅▅▃▄▁▁▁   #224 of 375     27%      9
 coding              ▁▁▁▃▅██●▅▃▁▁   #158 of 558     26%      4
 chat &amp; writing      ▁▁▁▃▅▄▇█●█▆▁   #171 of 486     12%      4
 math                ▁▂▃▇█▆●▅▂▁▁▁   #204 of 560     11%      5
@@ -24,7 +24,7 @@ vision &amp; documents  ▁▁▂▃▂▃▅●▆▇█▄   #111 of 194    6.
 web search          ▂·▂▆▅█▅▅▁▂▁●     #1 of 99*    3.4%      1
 </pre>
 
-<details><summary>agent tasks · #222 of 375 · 27% of its score</summary>
+<details><summary>agent tasks · #224 of 375 · 27% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/blob/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-3.7-Sonnet/webarena.json">BrowserGym WebArena (AgentLab Gen…</a>   44.6%  █··▄·▄█·▄··● beats 7/7     hard · avg 18%          3.0%  at its level
 <a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/claude-3-7-sonnet_anthropic_2024-06-20/submission.json">τ²-bench Telecom</a>                     49.0%  ▁·▄█●▄▂▃▄▂▃▁ beats 44/93   very hard · avg 14%     2.9%  sharp · at its level
 <a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/claude-3-7-sonnet_anthropic_2024-06-20/submission.json">τ²-bench Retail</a>                      72.1%  ▁····▂▁▃▆●▃▁ beats 36/48   medium · avg 42%        2.5%  at its level
-<a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/claude-3-7-sonnet_anthropic_2024-06-20/submission.json">τ²-bench Airline</a>                     64.2%  ▁▁▁▁▃▂▁█●▂▁▁ beats 39/47   hard · avg 30%          1.8%  at its level
+<a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/claude-3-7-sonnet_anthropic_2024-06-20/submission.json">τ²-bench Airline</a>                     64.2%  ▁▁▁▁▃▂▁█●▂▁▁ beats 39/47   hard · avg 30%          1.9%  at its level
 <a href="https://github.com/multi-swe-bench/experiments/tree/6a7d5566f62fa76f4192302cf763051b98e4facc/evaluation">Multi-SWE-bench, 7 languages (Mag…</a>    5.1%  ▄···▄▄·▄●·▄█ beats 4/7     very hard · avg 2.7%    1.1%  blunt · too hard for it
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                              58.6%  ▁▁▁▁▁▃▅█●▄▁▁ beats 77/114  medium · avg 52%        0.9%  blunt · at its level
 <a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v1.csv">Galileo Agent Leaderboard v1 (too…</a>   95.3%  ▃▃▃▃▆▅▆▅█▂▅● beats 31/31   easy · avg 79%          0.5%  typical
@@ -64,7 +64,7 @@ Beats [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md) h
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard v2.0 hard prompts (sty…</a>   59.8%  ▂·▃▅▅·▃█●▂▂▂ beats 18/22    very hard · avg 13%    5.3%  sharp · at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1372.5  ▁▁▁▃▃▂▄▇●█▇▁ beats 214/397  avg 1266               3.9%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1372.5  ▁▁▁▃▃▂▄▇●█▇▁ beats 214/397  avg 1266               3.8%  blunt
 <a href="https://huggingface.co/spaces/opencompass/CompassAcademic-Leaderboard-Full-Version/blob/73af091f28193d1e3e232851b940cadbb856556e/data/hf-academic-predictions.json">IFEval prompt-level strict</a>           87.3%  ▄▄··▄·▄··█·● beats 6/6      easy · avg 73%         1.5%  typical
 <a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard v2.0 creative writing …</a>   63.9%  ▆▂▂▆▂▂▃●▂▃·▂ beats 18/22    hard · avg 20%         1.1%  sharp · at its level · noisy
 </pre>

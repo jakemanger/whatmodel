@@ -34,11 +34,11 @@ test                                result  vs the others in its run  difficulty
 
 <details><summary>coding · #47 of 502 · 98% of its score</summary>
 
-Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Qwen3.8-Omni-Flash](qwen3-8-omni-flash.md) here, though they rank lower overall.
+Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [GLM-5.3-Flash](glm-5-3-flash.md), [Qwen3.8-Omni-Flash](qwen3-8-omni-flash.md), [Qwen3.8-Flash-Next](qwen3-8-flash-next.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1605.8  ▁▂▄▅▇▆█●▄▃▁▁ beats 105/150  avg 1003                 98%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1605.8  ▁▂▄▅▇▆█●▄▃▁▁ beats 105/150  avg 1002                 98%  sharp
 <a href="https://maas.unisound.com/models/u2-flash">SWE-bench Pro (split unspecified)…</a>   61.6%  ▁·▁▁▁▁▁▄●▁▁▁ beats 49/66    very hard · avg 4.0%       —  not counted yet: no other model in the …
 <a href="https://maas.unisound.com/models/u2-flash">DeepSWE v1.1 (resolved) (maker)</a>      64.6%  ▁····▂▁▁▅●▆█ beats 17/48                               —  not counted yet: no other model in the …
 </pre>

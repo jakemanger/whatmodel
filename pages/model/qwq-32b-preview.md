@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ●▁▂▆█▄▅▅▃▃▃▂   #332 of 334*    7.0%      1
+agent tasks     ●▁▄█▇▆▆▃▅▂▁▁   #332 of 334*    7.0%      1
 coding          ▁▁▁▃▆█▇●▅▄▂▁   #161 of 488*    3.1%      1
 chat &amp; writing  ▁▁▁▄●▄▇█▆█▇▁   #361 of 414*     26%      1
 </pre>

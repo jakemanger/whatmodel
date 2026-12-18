@@ -16,23 +16,23 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▅█▄●▅▃▃▂▂    #174 of 375     21%     11
+agent tasks         ▁▁▄█▆●▅▃▄▁▁▁    #170 of 375     21%     11
 coding              ▁▁▁▃▅██●▅▃▁▁    #160 of 558     22%      6
 chat &amp; writing      ▁▁▁▃▅▄▇█●█▆▁   #154 of 486*    4.6%      2
 math                ▁▂▃▇█●█▅▂▁▁▁    #226 of 560     10%      5
 vision &amp; documents  ▁▁▂▃▂▃▅▃●▇█▄   #108 of 194*    2.3%      1
 </pre>
 
-<details><summary>agent tasks · #174 of 375 · 21% of its score</summary>
+<details><summary>agent tasks · #170 of 375 · 21% of its score</summary>
 
-Beats [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
+Beats [o3](o3.md), [Inkling Small (266B-A12B)](inkling-small.md), [Inkling (975B-A41B)](inkling.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">τ²-bench Telecom</a>                     46.2%  ██··██●···██ beats 4/6    very hard · avg 9.8%    5.5%  sharp · at its level · several runs
 <a href="https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/blob/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-4-Sonnet/workarena-l2.json">BrowserGym WorkArena-L2 (AgentLab…</a>   40.4%  ▃▅▃·▅▃▃··●·▃ beats 9/11   very hard · avg 4.1%    2.5%  sharp · at its level · noisy
-<a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/claude-sonnet-4_anthropic_2025-05-22/submission.json">τ-bench Retail (maker)</a>               80.5%  ▁····▃·▂▇█▂● beats 26/28  medium · avg 47%        2.1%  small run
 <a href="https://huggingface.co/spaces/ServiceNow/browsergym-leaderboard/blob/294ebe1dc36ba83c6916c64c64fb870af3dc8cee/results/GenericAgent-Claude-4-Sonnet/workarena-l1.json">BrowserGym WorkArena-L1 (AgentLab…</a>   63.3%  █···█▄▄·▄█·● beats 10/10  hard · avg 29%          2.1%  at its level
+<a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/claude-sonnet-4_anthropic_2025-05-22/submission.json">τ-bench Retail (maker)</a>               80.5%  ▁····▃·▂▇█▂● beats 26/28  medium · avg 47%        2.1%  small run
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">τ²-bench Retail</a>                      80.0%  ▅···█·▃····● beats 6/6    medium · avg 42%        2.1%  at its level
 <a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/claude-sonnet-4_anthropic_2025-05-22/submission.json">τ-bench Airline (maker)</a>              60.0%  ▁▁▁·▅▄▁█▇▁▁● beats 25/28  hard · avg 28%          1.5%  at its level · small run
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">τ²-bench Airline</a>                     60.0%  ▄·▄··▄···█▄● beats 6/6    hard · avg 26%          1.3%  at its level
@@ -46,7 +46,7 @@ test                                result  vs the others in its run  difficulty
 
 <details><summary>coding · #160 of 558 · 22% of its score</summary>
 
-Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Solar Pro 4](solar-pro-4.md), [Nemotron 3 Super 120B-A12B](nemotron-3-super-120b-a12b.md) here, though they rank lower overall.
+Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Nemotron 3 Super 120B-A12B](nemotron-3-super-120b-a12b.md), [Solar Pro 4](solar-pro-4.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why

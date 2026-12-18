@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▅▃▃▃▂   #255 of 334     13%      7
+agent tasks     ▁▁▄●▇▆▆▃▅▂▁▁   #251 of 334     13%      7
 coding          ▁▁▁▃▆●▇▆▅▄▂▁   #357 of 488     12%      5
 chat &amp; writing  ▁▁▁▄▅▄▇●▆█▇▁   #198 of 414    3.8%      2
 math            ▁▁▃▆▇●█▅▂▁▁▁   #206 of 460     16%      8
 </pre>
 
-<details><summary>agent tasks · #255 of 334 · 13% of its score</summary>
+<details><summary>agent tasks · #251 of 334 · 13% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
 
@@ -95,8 +95,8 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">SuperGPQA (maker)</a>                    42.8%  ▄··▄·▄●▄█▄██ beats 3/11     medium · avg 38%        3.3%  at its level · several runs
 <a href="https://arxiv.org/html/2604.25578v1">MMLU</a>                                 80.8%  ▄···▄▄·▄█··● beats 7/7      easy · avg 75%          3.2%  typical
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/676755cd82ed2886048e282f1a6106ddf6e5fea5/data/leaderboard.json">RobloxQA v2.0 multiple choice (To…</a>   82.1%  ▁●▃▁█▄▃▃▆▂▂▂ beats 2/49     easy · avg 78%          2.1%  typical
-<a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   34.1%  ▁▁▁▁▁▂▂▃●▆█▃ beats 42/97    hard · avg 32%          1.9%  blunt · at its level
 <a href="https://arxiv.org/html/2604.25578v1">MMLU-ProX-Lite (Marco)</a>               58.3%  █··▄··█··█·● beats 7/7      medium · avg 43%        1.9%  at its level
+<a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   34.1%  ▁▁▁▁▁▂▂▃●▆█▃ beats 42/97    hard · avg 32%          1.9%  blunt · at its level
 <a href="https://arxiv.org/html/2604.25578v1">GlobalMMLU (Marco evaluation)</a>        70.2%  ▃··▃▃··▅···● beats 7/7      medium · avg 57%        1.4%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md">INCLUDE (maker)</a>                      60.1%  ▂····▂▂▅●▄█▄ beats 13/37    medium · avg 56%        1.2%  at its level · small run
 <a href="https://arxiv.org/html/2604.25578v1">MMMLU (Marco evaluation)</a>             71.3%  ▄···▄·█·▄·▄● beats 7/7      medium · avg 60%        1.2%  at its level
@@ -104,7 +104,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md">MMLU-ProX (maker)</a>                    61.6%  ▁·▁▁▁●▁▃▃█▅▄ beats 5/36     medium · avg 55%        0.8%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md">LiveBench 2024-11-25 (maker)</a>         63.0%  ●··▂·▂·▂█▆▂▂ beats 0/13     medium · avg 54%        0.7%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md">Multi-IF (aggregation unspecified…</a>   69.0%  ▁▁▁▁▁▁●▄█▅▁▂ beats 11/42    medium · avg 63%        0.7%  at its level · small run
-<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   74.7%  ▃▁▁▁▁▁▁▁▂█●▁ beats 221/276  medium · avg 73%        0.6%  at its level · noisy
+<a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   74.7%  ▃▁▁▁▁▁▁▁▂█●▁ beats 221/276  medium · avg 73%        0.7%  at its level · noisy
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md">WritingBench (maker)</a>                 83.4%  ▁▁▁▂▁··●█▂▂▁ beats 7/21     easy · avg 70%          0.6%  small run
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md">Creative Writing v3 (maker)</a>          83.5%  ▂····▂▆··●█▆ beats 5/14     easy · avg 65%          0.5%  at its level · small run
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   77.3%  ▃·▁▁▂▁▂▅█●▄▁ beats 65/100   medium · avg 68%        0.5%  sharp · at its level · noisy

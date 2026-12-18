@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  ▁▁▁▃▆█▇▆●▄▂▁   #94 of 488*     17%      2
-math    ▁▁▃▆▇▅█●▂▁▁▁   #60 of 460*    7.9%      1
+math    ▁▁▃▆▇▅█●▂▁▁▁   #60 of 460*    7.8%      1
 </pre>
 
 <details><summary>coding · #94 of 488 · 17% of its score</summary>
@@ -32,13 +32,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #60 of 460 · 7.9% of its score</summary>
+<details><summary>math · #60 of 460 · 7.8% of its score</summary>
 
 Beats [Grok 4.7](grok-4-7.md), [Gemini 3.5 Flash](gemini-3-5-flash.md), [DeepSeek V4 Flash (0731)](deepseek-v4-flash.md) here, though they rank higher overall.
 
 <pre>
 test               result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2608.30181v1">AIME 2026 (maker)</a>   97.1%  ▄·▄·▄▄··█··● beats 6/6    medium · avg 60%    7.9%  sharp · maxed out · noisy
+<a href="https://arxiv.org/html/2608.30181v1">AIME 2026 (maker)</a>   97.1%  ▄·▄·▄▄··█··● beats 6/6    medium · avg 60%    7.8%  sharp · maxed out · noisy
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 Mapika
 
-**score 51.9** ±2.2 · #286 of 539 · from 8 benchmark results across 2 sources
+**score 51.9** ±2.2 · #284 of 541 · from 8 benchmark results across 2 sources
 
 ## What it's good at
 
@@ -14,18 +14,18 @@ Mapika
 
 <pre>
 task                vs the others          rank  counts  tests
-tools &amp; automation  ▁▁▁▁▁▁▂▄●█▂▁   #234 of 416*     15%      2
+tools &amp; automation  ▁▁▁▁▁▁▂▄●█▂▁   #235 of 418*     15%      2
 consistency         ▃·▂▂·▅▃·▃▅▃●       #4 of 21     58%      5
 </pre>
 
-<details><summary>tools &amp; automation · #234 of 416 · 15% of its score</summary>
+<details><summary>tools &amp; automation · #235 of 418 · 15% of its score</summary>
 
-Beats [Senova-4B v2](decision-senova-4b-v2.md), [Tern-35B-A3B](decision-tern-35b-a3b.md), [GEV-26B-Decide](decision-jev-gemma4-26b-a4b.md) here, though they rank higher overall. Trails [TokenRhythm NeoHorse-Jev-4B](decision-neohorse-jev-4b.md), [OneJev1.6-0.8B](decision-onejev1-6-0-8b.md), [razorback16 diffgemma (decision readout)](decision-razorback-one-read-3e296f08.md) here, though they rank lower overall.
+Beats [NVIDIA Nemotron 3.5 Decision 8B](nemotron-3-5-decision-8b.md), [Senova-4B v2](decision-senova-4b-v2.md), [Tern-35B-A3B](decision-tern-35b-a3b.md) here, though they rank higher overall. Trails [TokenRhythm NeoHorse-Jev-4B](decision-neohorse-jev-4b.md), [OneJev1.6-0.8B](decision-onejev1-6-0-8b.md), [razorback16 diffgemma (decision readout)](decision-razorback-one-read-3e296f08.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/datasets/JevAgentHarness/AgentDecisionBench/blob/f188132349fe95d96990cfb7d5b34f473374efde/leaderboard/headline_numbers.jsonl.gz">AgentDecisionBench: L1 BFCL v4 + …</a>   79.3%  █·····▄·●▄·▄ beats 3/5    easy · avg 78%      7.6%  typical
-<a href="https://huggingface.co/datasets/JevAgentHarness/AgentDecisionBench/blob/f188132349fe95d96990cfb7d5b34f473374efde/leaderboard/headline_numbers.jsonl.gz">AgentDecisionBench: L2 DecisionGy…</a>   63.2%  ██···█·●█··█ beats 3/5    medium · avg 64%    7.3%  sharp · at its level · noisy
+<a href="https://huggingface.co/datasets/JevAgentHarness/AgentDecisionBench/blob/f188132349fe95d96990cfb7d5b34f473374efde/leaderboard/headline_numbers.jsonl.gz">AgentDecisionBench: L1 BFCL v4 + …</a>   79.3%  █·····▄·●▄·▄ beats 3/5    easy · avg 78%      7.7%  typical
+<a href="https://huggingface.co/datasets/JevAgentHarness/AgentDecisionBench/blob/f188132349fe95d96990cfb7d5b34f473374efde/leaderboard/headline_numbers.jsonl.gz">AgentDecisionBench: L2 DecisionGy…</a>   63.2%  ██···█·●█··█ beats 3/5    medium · avg 64%    7.4%  sharp · at its level · noisy
 </pre>
 
 </details>

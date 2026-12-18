@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂●█▄▅▅▃▃▃▂    #305 of 334     11%      4
-chat &amp; writing      ▁▁▁▄▅▄▇●▆█▇▁   #215 of 414*    8.0%      1
+agent tasks         ▁▁●█▇▆▆▃▅▂▁▁    #304 of 334     11%      4
+chat &amp; writing      ▁▁▁▄▅▄▇●▆█▇▁   #215 of 414*    7.9%      1
 math                ▁▁▃▆●▅█▅▂▁▁▁   #263 of 460*     28%      2
 vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄   #111 of 158*    7.7%      2
 web search          ▁▁▁▅▄●▃▃▁▁▁▁     #35 of 87*    3.3%      1
 </pre>
 
-<details><summary>agent tasks · #305 of 334 · 11% of its score</summary>
+<details><summary>agent tasks · #304 of 334 · 11% of its score</summary>
 
 Beats [Magistral Small 1.0 (2506)](magistral-small-2506.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen3 0.6B](qwen3-0-6b.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
 
@@ -37,13 +37,13 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #215 of 414 · 8.0% of its score</summary>
+<details><summary>chat &amp; writing · #215 of 414 · 7.9% of its score</summary>
 
 Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [Gemma 3 12B](gemma-3-12b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1321.4  ▁▁▁▃▃▂▄●▆█▇▁ beats 155/397  avg 1266      8.0%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1321.4  ▁▁▁▃▃▂▄●▆█▇▁ beats 155/397  avg 1266      7.9%  blunt
 </pre>
 
 </details>
@@ -66,7 +66,7 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4o
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1127.9  ▁▁▂▂▂▂●▅▅▆██ beats 39/156  avg 1068               5.8%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1127.9  ▁▁▂▂▂▂●▅▅▆██ beats 39/156  avg 1068               5.9%  blunt
 <a href="https://arxiv.org/html/2508.13680v5">VMMU (Vietnamese multimodal under…</a>   49.1%  ▅······▃·▅·● beats 5/7     very hard · avg 37%    1.8%  noisy
 </pre>
 
@@ -87,10 +87,10 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         51.8%  ▁▁▁▁▂▃●▄▅██▃ beats 73/237   hard · avg 40%          16%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         51.8%  ▁▁▁▁▂▃●▄▅██▃ beats 73/237   hard · avg 40%          15%  sharp · at its level
 <a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   75.0%  ▁▂▂▂▃█▃▆●▄▂▃ beats 69/95    easy · avg 66%         6.4%  at its level
-<a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>   993.6  ▁·●▁▄▅▅▃█▄▁▁ beats 3/62     avg 1042               5.9%  typical
-<a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   35.1%  ▁▁▁▁▁▂▂▃▄●█▃ beats 45/97    hard · avg 32%         5.9%  blunt · at its level
+<a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>   993.6  ▁·●▁▄▅▅▃█▄▁▁ beats 3/62     avg 1042               6.0%  typical
+<a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   35.1%  ▁▁▁▁▁▂▂▃▄●█▃ beats 45/97    hard · avg 32%         5.8%  blunt · at its level
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   69.0%  ▂▄▂▃█▄▃▆▃●▂▂ beats 70/81    medium · avg 57%       4.3%  blunt · at its level
 <a href="https://arxiv.org/html/2610.04118v1">LongSocialBench (full-context, 4-…</a>   40.2%  ▆▂·●█·▂▂·▄▄▂ beats 5/16     very hard · avg 36%    2.5%  blunt
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   78.7%  ▃▁▁▁▁▁▁▁▂█●▁ beats 246/276  medium · avg 73%       2.0%  at its level · noisy

@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆█▄●▅▃▃▃▂    #164 of 334     32%      6
+agent tasks     ▁▁▄█▇●▆▃▅▂▁▁    #168 of 334     32%      6
 coding          ▁▁▁▃▆█▇●▅▄▂▁    #174 of 488     30%      5
 chat &amp; writing  ▁▁▁▄▅▄▇●▆█▇▁   #189 of 414*     16%      2
 math            ▁▁▃▆▇▅█●▂▁▁▁    #93 of 460*     14%      2
 </pre>
 
-<details><summary>agent tasks · #164 of 334 · 32% of its score</summary>
+<details><summary>agent tasks · #168 of 334 · 32% of its score</summary>
 
-Beats [Gemini 2.5 Pro](gemini-2-5-pro.md), [DeepSeek V3.2 Exp](deepseek-v3-2-exp.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
+Beats [Inkling Small (266B-A12B)](inkling-small.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md), [o4-mini](o4-mini.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
@@ -33,7 +33,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">Terminal-Bench 2.1 (maker)</a>           29.2%  ▁·▁·▁▁●▃▆█▇█ beats 12/82   very hard · avg 11%     6.0%  sharp · at its level · small run
 <a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">SWE-bench Multilingual (maker)</a>       41.9%  ▁··▂●▃▆█▃▂▁▁ beats 9/69    hard · avg 19%          4.9%  at its level · small run
 <a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">BFCL V4 (December 2025 archive) (…</a>   61.4%  ▁▁▁▂▆▆▅▆█●▄▃ beats 95/114  medium · avg 40%        3.2%  at its level · small run
-<a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">τ³-bench (maker)</a>                     62.0%  ▁▁▂▁·▁▁·▂▁●█ beats 13/26   medium · avg 39%        2.4%  at its level · small run
+<a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">τ³-bench (maker)</a>                     62.0%  ▁▁▃▁▁▁·▅▁●█▁ beats 13/27   medium · avg 39%        2.4%  at its level · small run
 </pre>
 
 </details>
@@ -67,7 +67,7 @@ test                             result  vs the others in its run    difficulty 
 
 <details><summary>math · #93 of 460 · 14% of its score</summary>
 
-Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [Qwen3.7 Plus](qwen3-7-plus.md) here, though they rank higher overall.
+Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [Claude Opus 4.5](claude-opus-4-5.md) here, though they rank higher overall.
 
 <pre>
 test                        result  vs the others in its run    difficulty        counts  why

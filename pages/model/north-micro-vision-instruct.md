@@ -56,7 +56,7 @@ test                                result  vs the others in its run  difficulty
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct/blob/fa548d9aa62c1220bfd21fc6cfc465f1bd2a1a40/README.md">MMLU (maker)</a>                         50.4%  ▄·····●▄··▄█ beats 1/5    medium · avg 70%     16%  at its level
 <a href="https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct/blob/fa548d9aa62c1220bfd21fc6cfc465f1bd2a1a40/README.md">MMLU-Pro (maker)</a>                     30.7%  █●·······▄▄▄ beats 2/5    medium · avg 51%     15%  at its level
-<a href="https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct/blob/fa548d9aa62c1220bfd21fc6cfc465f1bd2a1a40/README.md">Multi-IF (aggregation unspecified…</a>   37.3%  ▄·●··█▄····▄ beats 1/5    medium · avg 58%    5.9%  at its level
+<a href="https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct/blob/fa548d9aa62c1220bfd21fc6cfc465f1bd2a1a40/README.md">Multi-IF (aggregation unspecified…</a>   37.3%  ▄·●··█▄····▄ beats 1/5    medium · avg 58%    5.8%  at its level
 </pre>
 
 </details>

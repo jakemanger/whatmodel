@@ -6,7 +6,7 @@
 
 Mapika · released 2026-09-19 · 1.881825088B params · apache-2.0
 
-**score 48.8** ±1.5 · #327 of 539 · from 29 benchmark results across 2 sources
+**score 48.7** ±1.5 · #329 of 541 · from 29 benchmark results across 2 sources
 
 ## What it's good at
 
@@ -25,10 +25,10 @@ Beats [Clef-omni](clef-omni.md), [Bespoke Nimble 9B v3](decision-nimble-v3.md), 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · action selecti…</a>   49.6%  ▂▁▂▃▄▃▁▁●█▇▄ beats 26/56  medium · avg 56%        19%  at its level
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · routing (all-r…</a>   73.0%  ▁▁▁▁▂▂▁▁▁▁▃● beats 37/56  easy · avg 69%          13%  sharp · at its level
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · routing (all-r…</a>   73.0%  ▁▁▁▁▂▂▁▁▁▁▃● beats 37/56  easy · avg 70%          13%  sharp · at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · navigation (al…</a>   65.0%  ▁▁·▃▁▁▁▁▁▁●█ beats 27/56  easy · avg 65%          11%  sharp · at its level
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · record classif…</a>   38.0%  ▃▂▁▂▂▂▄▁●▆██ beats 26/56  medium · avg 42%       8.5%  at its level
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · verification (…</a>   57.0%  ▁▁▅▁▃▂▂▁▁●▇█ beats 27/56  medium · avg 58%       6.0%  blunt · at its level
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · record classif…</a>   38.0%  ▃▂▁▂▂▂▄▁●▆██ beats 26/56  medium · avg 43%       8.5%  at its level
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · verification (…</a>   57.0%  ▁▁▅▁▃▂▂▁▁●▇█ beats 27/56  medium · avg 59%       6.0%  blunt · at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · document recor…</a>   45.4%  ▂▂·▁▂▄▃●▄█▁▁ beats 30/56  medium · avg 50%       4.8%  at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · triage (all-re…</a>   77.0%  ▁·▁·▂▃▄▃●█▄▂ beats 25/56  easy · avg 82%         4.4%  sharp
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · completion ass…</a>   92.0%  ▁▁▂▃▄·▂▁▁▆●▂ beats 40/56  very easy · avg 90%    4.4%  sharp
@@ -38,8 +38,8 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · content classi…</a>   78.0%  ▁····▁▁▁▁▁▁● beats 31/56  easy · avg 77%         3.3%  typical
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · review scoring…</a>   51.0%  ▁······▂▃▅●█ beats 29/56  medium · avg 55%       2.7%  at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · retrieval rank…</a>   61.0%  ▁▁·▁▁▂▃▂▃▁▁● beats 55/56  medium · avg 41%       2.1%  at its level · noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · target selecti…</a>   45.0%  ▁▁·▁▁▁▃▁▂▁▁● beats 42/56  hard · avg 33%         1.9%  at its level · noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · risk scoring (…</a>   65.0%  ▁▁·▁▂▂▁▃▃●▇▃ beats 38/56  medium · avg 64%       1.8%  blunt · at its level
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · target selecti…</a>   45.0%  ▁▁·▁▁▁▃▁▂▁▁● beats 42/56  hard · avg 34%         1.9%  at its level · noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · risk scoring (…</a>   65.0%  ▁▁·▁▂▂▁▃▃●▇▃ beats 38/56  medium · avg 65%       1.8%  blunt · at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · reasoning (all…</a>   42.6%  ▂·▁▁▆●▅▃▃▂▁▁ beats 25/56  medium · avg 56%       1.1%  at its level
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · retrieval veri…</a>   85.7%  █▁▂▁▁▁▁▁●▅▁▁ beats 38/56  easy · avg 76%         0.7%  noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · document workf…</a>   76.0%  █▄▃▁▁●▂▂▁·▁▁ beats 44/56  easy · avg 68%         0.7%  blunt · at its level
@@ -48,7 +48,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · document class…</a>   21.0%  ▂▁·▂▁▁▁▄▁●▂█ beats 30/56  hard · avg 23%         0.3%  blunt · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · semantic filte…</a>   81.0%  ▁·▁▁·▁▁█▂▃●▂ beats 34/56  easy · avg 73%         0.3%  blunt · at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · content modera…</a>  100.0%  ▁····▃▅▃▂▂·● beats 55/56  easy · avg 85%         0.2%  noisy
-<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · context manage…</a>   88.0%  ▁·····▁▇▆▁●▃ beats 38/56  easy · avg 75%         0.2%  blunt · at its level · noisy
+<a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · context manage…</a>   88.0%  ▁·····▁▇▆▁●▃ beats 38/56  easy · avg 76%         0.2%  blunt · at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · entity alignme…</a>   76.4%  ▁·▁▄▇▄▅●▂▁▄█ beats 29/56  easy · avg 70%         0.1%  at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · function agent…</a>   74.2%  ▃▃▄▅▆▂●▄▃▄█▃ beats 26/56  easy · avg 71%         0.1%  blunt · at its level · noisy
 <a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">DecisionBench v1 · routing triage…</a>    0.0%  ●▁···▁·▂▆▅▂▂ beats 14/56  medium · avg 44%       0.0%  blunt · at its level · noisy
@@ -62,7 +62,7 @@ Beats [Jev 1.13](jev-1-13.md) here, though they rank higher overall. Trails [ope
 
 <pre>
 test                                      result  vs the others in its run  difficulty       counts  why
-<a href="https://github.com/ickma2311/jev-baselines-eval/blob/3b828cb68992c00835b3f126a3d13534da875277/injection/results/b1_verdict.json">Chao Ma · confidence under author…</a>  0.4120 auroc  █····●·····█ beats 1/2    avg 0.469 auroc    0.1%  blunt · small run
+<a href="https://github.com/ickma2311/jev-baselines-eval/blob/3b828cb68992c00835b3f126a3d13534da875277/injection/results/b1_verdict.json">Chao Ma · confidence under author…</a>  0.4120 auroc  █····●·····█ beats 1/2    avg 0.471 auroc    0.1%  blunt · small run
 </pre>
 
 </details>
@@ -76,7 +76,7 @@ source                                    results  share of the score
 <a name="decisionbench-results-20261031"></a><a href="https://github.com/Hanno-Labs/decision-bench-results/blob/e2d6a133cee91b9d8c6fbd076b21f32f3d75c81f/results/Mapika__decider-2b/fa996cea58e1c1d8d1ab4d7124154f303b017f95/DecisionBench.json">Hanno Labs DecisionBench v1 reviewed re…</a>       27   95% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="chao-ma-injection-20260922"></a><a href="https://github.com/ickma2311/jev-baselines-eval/blob/3b828cb68992c00835b3f126a3d13534da875277/injection/results/b1_verdict.json">Chao Ma · independent injection study</a>           2    4% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 48.8
+weighted average                                   = 48.7
 </pre>
 
 <sub>Licences: Hanno Labs DecisionBench v1 reviewed results ([CC0 1.0](../../licenses/decisionbench-results-CC0.txt)) · Chao Ma · independent injection study ([MIT](../../licenses/chao-ma-jev-eval-MIT.txt))</sub>

@@ -42,7 +42,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2201.11903v6">ASDiv</a>                                71.3%  ▅▃▃▅··▃▃·▃▃● beats 10/12    easy · avg 84%         5.2%  sharp · at its level
 <a href="https://arxiv.org/html/2210.11416v5">MMLU</a>                                 63.1%  ▁···▁··▃▁▅●█ beats 11/18    easy · avg 75%         4.5%  at its level · several runs
 <a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard</a>                       48.6%  ▂▂▂▂·▅·▃▂●▃▃ beats 11/18    medium · avg 61%       3.8%  sharp · at its level · several runs
-<a href="https://aclanthology.org/2023.acl-long.41.pdf">New Yorker Caption Contest matchi…</a>   57.2%  █·····▃··●·▃ beats 4/6      easy · avg 73%         3.4%  sharp · at its level
+<a href="https://aclanthology.org/2023.acl-long.41.pdf">New Yorker Caption Contest matchi…</a>   57.2%  █·····▃··●·▃ beats 4/6      easy · avg 72%         3.4%  sharp · at its level
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Sports Understanding</a>       69.6%  █·····▃·▁·●▁ beats 9/12     medium · avg 82%       2.6%  sharp · at its level
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Date Understanding</a>         43.8%  ▃·▅·▅▃▅·▃▃·● beats 10/12    medium · avg 53%       2.2%  at its level · several runs
 <a href="https://arxiv.org/html/2201.11903v6">StrategyQA</a>                           65.9%  █·····▅▃▃▅▃● beats 10/12    medium · avg 70%       2.0%  at its level · several runs

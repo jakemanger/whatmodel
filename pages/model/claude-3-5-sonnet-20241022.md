@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▅●▄▅▅▃▃▂▂    #271 of 375    8.1%      7
+agent tasks         ▁▁▄●▆▅▅▃▄▁▁▁    #268 of 375    8.1%      7
 coding              ▁▁▁▃▅██●▅▃▁▁    #171 of 558     26%      8
 chat &amp; writing      ▁▁▁▃▅▄▇█●█▆▁    #181 of 486     13%      5
 math                ▁▂▃▇●▆█▅▂▁▁▁    #316 of 560     17%      5
 vision &amp; documents  ▁▁▂▃▂▃▅●▆▇█▄   #121 of 194*    3.1%      2
 </pre>
 
-<details><summary>agent tasks · #271 of 375 · 8.1% of its score</summary>
+<details><summary>agent tasks · #268 of 375 · 8.1% of its score</summary>
 
-Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Granite 4.1 3B](granite-4-1-3b.md) here, though they rank lower overall.
+Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
@@ -66,7 +66,7 @@ Beats [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md), 
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   85.2%  ▂▁▁▅█▅▄▃▃▅●▁ beats 58/60    medium · avg 49%       4.1%  sharp
 <a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard v2.0 hard prompts (sty…</a>   33.0%  ▂·▃▅▅·●█▆▂▂▂ beats 9/22     very hard · avg 13%    3.7%  sharp · at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1374.3  ▁▁▁▃▃▂▄▇●█▇▁ beats 217/397  avg 1266               2.7%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1374.3  ▁▁▁▃▃▂▄▇●█▇▁ beats 217/397  avg 1266               2.6%  blunt
 <a href="https://huggingface.co/spaces/opencompass/CompassAcademic-Leaderboard-Full-Version/blob/73af091f28193d1e3e232851b940cadbb856556e/data/hf-academic-predictions.json">IFEval prompt-level strict</a>           85.6%  ▄▄··▄·▄··●·▄ beats 4/6      easy · avg 73%         1.3%  typical
 <a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard v2.0 creative writing …</a>   24.2%  ▆▂▂●▂▂▃█▂▃·▂ beats 7/22     hard · avg 20%         0.8%  sharp · at its level · noisy
 </pre>

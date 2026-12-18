@@ -6,7 +6,7 @@
 
 OmniJev
 
-**score 49.2** ±2.4 · #324 of 539 · from 6 benchmark results across 1 source
+**score 49.2** ±2.4 · #325 of 541 · from 6 benchmark results across 1 source
 
 ## What it's good at
 

@@ -6,7 +6,7 @@
 
 frontier-infra · released 2026-10 · apache-2.0
 
-**score 51.3** ±3.4 · #294 of 539 · from 9 benchmark results across 1 source
+**score 51.2** ±3.3 · #296 of 541 · from 9 benchmark results across 1 source
 
 ## What it's good at
 
@@ -39,7 +39,7 @@ Beats [Clef-omni](clef-omni.md), [Bespoke Nimble 9B v3](decision-nimble-v3.md), 
 
 <pre>
 test                           result  vs the others in its run  difficulty        counts  why
-<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · PAWS paraphrase</a>        85.2%  ▂▂▂▂·▃█●·▂·▁ beats 22/25  easy · avg 83%       15%  typical
+<a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · PAWS paraphrase</a>        85.2%  ▂▂▂▂·▃█●·▂·▁ beats 22/25  easy · avg 84%       15%  typical
 <a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · SummEval relevance</a>     49.2%  ▁··▁▂▁▅··▃█● beats 19/25  medium · avg 45%     15%  at its level
 <a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · Aegis 2 safety</a>         78.8%  ▂·▁▁▂·▃▃●█▃▁ beats 12/25  easy · avg 80%       12%  typical
 <a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · SummEval consistency</a>   85.4%  ▁·▁▁··▁▁▁▁▄● beats 24/25  easy · avg 80%      6.7%  sharp · noisy
@@ -55,7 +55,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="ollaya-oct2026-original-runs"></a><a href="https://github.com/ollaya-dev/ollaya/blob/9b8698e39f11a0f0bcd08ad686de51cd1b4f6fa8/results/runs/2026-10-24-public-benchmark-rtx5090-cuda-cob560.json">Ollaya · original runs</a>               9   95% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             5% ▇
-weighted average                        = 51.3
+weighted average                        = 51.2
 </pre>
 
 <sub>Licences: Ollaya · original runs ([Apache-2.0](../../licenses/ollaya-Apache-2.0.txt))</sub>

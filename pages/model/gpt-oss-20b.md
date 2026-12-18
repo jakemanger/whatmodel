@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▅▃▃▃▂    #239 of 334     10%     10
+agent tasks     ▁▁▄●▇▆▆▃▅▂▁▁    #241 of 334     10%     10
 coding          ▁▁▁▃▆█●▆▅▄▂▁    #190 of 488     11%      6
 chat &amp; writing  ▁▁▁▄▅▄▇●▆█▇▁   #217 of 414*    2.9%      2
 math            ▁▁▃▆▇▅●▅▂▁▁▁    #171 of 460     22%      5
 web search      ●··········█       #2 of 2*    0.8%      1
 </pre>
 
-<details><summary>agent tasks · #239 of 334 · 10% of its score</summary>
+<details><summary>agent tasks · #241 of 334 · 10% of its score</summary>
 
-Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
+Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Granite 4.1 3B](granite-4-1-3b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
@@ -66,7 +66,7 @@ Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8
 <pre>
 test                              result  vs the others in its run    difficulty      counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                    1317.5  ▁▁▁▃▃▂▄●▆█▇▁ beats 147/397  avg 1266          2.3%  blunt
-<a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">IFEval (aggregation unspecified)</a>   92.8%  ▁▂▄▂▂▅▆██●▂▁ beats 134/151  easy · avg 81%    0.6%  typical
+<a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">IFEval (aggregation unspecified)</a>   92.8%  ▁▂▄▂▂▅▆██●▂▁ beats 136/153  easy · avg 81%    0.6%  typical
 </pre>
 
 </details>
@@ -103,7 +103,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.5198  ▁▄▃▃▇▄●▃▅▁▁▁ beats 21/30    avg 0.424               5.1%  sharp
 <a href="https://arxiv.org/html/2601.02346v1">Humanity's Last Exam</a>                  9.8%  █··██···█·●█ beats 4/5      very hard · avg 3.7%    4.6%  too hard for it · several runs
 <a href="https://arxiv.org/html/2601.02346v1">MMLU-Pro</a>                             75.6%  █··█··██●··█ beats 4/5      medium · avg 58%        3.5%  at its level · several runs
-<a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">MMLU</a>                                 81.7%  ▁▁▁▁▁▂▂▅█▇●▄ beats 194/224  medium · avg 72%        3.5%  several runs
+<a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">MMLU</a>                                 81.7%  ▁▁▁▁▁▂▂▅█▇●▄ beats 195/225  medium · avg 72%        3.5%  several runs
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   53.6%  ▂▃▅▂▆▃█▅●▅▃▆ beats 21/34    medium · avg 42%        2.3%  blunt · at its level
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">MMMLU</a>                                77.4%  ▂▁▁▂▂▂▃▅●█▇▂ beats 26/48    medium · avg 65%        2.2%  at its level · several runs
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   29.0%  ▁▁▁▁▁▂▂●▄▆█▃ beats 28/97    hard · avg 32%          1.8%  blunt · at its level

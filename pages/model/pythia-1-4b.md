@@ -27,7 +27,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   42.2%  ▂·▄·▂●▄▄█▄▂▆ beats 7/21    easy · avg 74%          11%  blunt · at its level
 <a href="https://arxiv.org/html/2304.01373v2">WinoGrande (maker)</a>                   57.3%  ▄····▄▆▂●▆▆█ beats 9/19    easy · avg 88%         9.5%  typical
 <a href="https://arxiv.org/html/2304.01373v2">SciQ (maker)</a>                         86.5%  ▂··▂▃▂▂▆●▃█▂ beats 11/19   very easy · avg 98%    9.4%  blunt
-<a href="https://arxiv.org/html/2304.01373v2">PIQA (maker)</a>                         71.1%  ▂·▄▄·▄▂●▂▄█▄ beats 10/19   easy · avg 87%         8.1%  blunt · at its level
+<a href="https://arxiv.org/html/2304.01373v2">PIQA (maker)</a>                         71.1%  ▂·▄▄·▄▂●▂▄█▄ beats 10/19   easy · avg 87%         8.2%  blunt · at its level
 <a href="https://arxiv.org/html/2304.01373v2">LAMBADA (OpenAI version), last-wo…</a>   61.6%  ▃··▅▃▃▅▅▅●██ beats 11/19   very easy · avg 87%    6.7%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.530.pdf">OpenBookQA (maker)</a>                   19.8%  ●▁▁▁▃▃▆█▁▃▁▁ beats 0/108   very hard · avg 29%    6.5%  too hard for it · small run
 <a href="https://aclanthology.org/2023.emnlp-main.530.pdf">HellaSwag (maker)</a>                    40.2%  ▁▁▁●▂▂▄▆██▄▂ beats 13/137  easy · avg 83%         5.7%  small run

@@ -63,11 +63,11 @@ test                        result  vs the others in its run    difficulty      
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/5fca40ef224413d3a36e7e5592873fe8b67d83f8/leaderboard.json">Icelandic LLM Leaderboard average…</a>    7.7%  ●▂▄▂▃▃▂█▇█▇▁ beats 1/48     very hard · avg 14%     77%  typical
+<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/5fca40ef224413d3a36e7e5592873fe8b67d83f8/leaderboard.json">Icelandic LLM Leaderboard average…</a>    7.7%  ●▂▄▂▃▃▂█▇█▇▁ beats 1/48     very hard · avg 14%     78%  typical
 <a href="https://huggingface.co/ricursiveAI/Ripple-65B-Preview/blob/b172323ffd63e62de9ce1ba3830dfffe493c7671/README.md">GPQA Diamond (maker)</a>                 85.2%  ▁▁▁▁▂▃▅▆▆●█▂ beats 244/366  hard · avg 40%            —  not counted yet: no other model in the …
-<a href="https://huggingface.co/ricursiveAI/Ripple-65B-Preview/blob/b172323ffd63e62de9ce1ba3830dfffe493c7671/README.md">MMLU (maker)</a>                         89.6%  ▁▁▁▁▁▂▂▅█▇▆● beats 212/224  medium · avg 74%          —  not counted yet: no other model in the …
+<a href="https://huggingface.co/ricursiveAI/Ripple-65B-Preview/blob/b172323ffd63e62de9ce1ba3830dfffe493c7671/README.md">MMLU (maker)</a>                         89.6%  ▁▁▁▁▁▂▂▅█▇▅● beats 213/225  medium · avg 74%          —  not counted yet: no other model in the …
 <a href="https://huggingface.co/ricursiveAI/Ripple-65B-Preview/blob/b172323ffd63e62de9ce1ba3830dfffe493c7671/README.md">MMLU-Pro (maker)</a>                     84.2%  ▁▁·▁▁▁▃▂▄▅●▁ beats 174/203  medium · avg 56%          —  not counted yet: no other model in the …
-<a href="https://huggingface.co/ricursiveAI/Ripple-65B-Preview/blob/b172323ffd63e62de9ce1ba3830dfffe493c7671/README.md">IFBench (aggregation unspecified)…</a>   79.2%  ▅▃▁▄▅▁▃▅█●▁▁ beats 82/92    medium · avg 45%          —  not counted yet: no other model in the …
+<a href="https://huggingface.co/ricursiveAI/Ripple-65B-Preview/blob/b172323ffd63e62de9ce1ba3830dfffe493c7671/README.md">IFBench (aggregation unspecified)…</a>   79.2%  ▅▃▁▄▄▁▃▅█●▁▁ beats 84/94    medium · avg 45%          —  not counted yet: no other model in the …
 <a href="https://huggingface.co/ricursiveAI/Ripple-65B-Preview/blob/b172323ffd63e62de9ce1ba3830dfffe493c7671/README.md">AutomationBench (Public) (maker)</a>     36.4%  █····▄··●·█▄ beats 3/6                                —  not counted yet: no other model in the …
 </pre>
 
@@ -79,8 +79,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                             results  share of the score
-<a name="mideind-icelandic-llm-leaderboard"></a><a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/5fca40ef224413d3a36e7e5592873fe8b67d83f8/leaderboard.json">Miðeind Icelandic LLM Leaderboard</a>        1   77% ▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle                23% ▇▇▇
+<a name="mideind-icelandic-llm-leaderboard"></a><a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/5fca40ef224413d3a36e7e5592873fe8b67d83f8/leaderboard.json">Miðeind Icelandic LLM Leaderboard</a>        1   78% ▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle                22% ▇▇▇
 weighted average                            = 43.9
 </pre>
 

@@ -16,20 +16,20 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▂▆●▄▅▅▃▃▃▂    #203 of 334     21%      3
+agent tasks  ▁▁▄█●▆▆▃▅▂▁▁    #214 of 334     21%      3
 coding       ▁▁▁▃▆●▇▆▅▄▂▁   #274 of 488*     23%      2
 math         ▁▁▃▆▇●█▅▂▁▁▁    #249 of 460     46%      4
 </pre>
 
-<details><summary>agent tasks · #203 of 334 · 21% of its score</summary>
+<details><summary>agent tasks · #214 of 334 · 21% of its score</summary>
 
-Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
+Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run   difficulty           counts  why
 <a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">SWE-bench Verified (maker)</a>   42.6%  ▁▁▁▁▁▁▂●█▆▁▁ beats 31/150  hard · avg 26%          12%  sharp · at its level · small run
 <a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">Terminal-Bench 2.0 (maker)</a>   13.5%  ●▁▃▃▅█▅▆▄▁▂▂ beats 0/40    very hard · avg 11%    5.7%  small run
-<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">τ³-bench (maker)</a>             50.0%  ▁▁▂▁·▁▁·▂●▂█ beats 11/26   medium · avg 36%       2.5%  at its level · small run
+<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">τ³-bench (maker)</a>             50.0%  ▁▁▃▁▁▁·●▁██▁ beats 11/27   medium · avg 36%       2.5%  at its level · small run
 </pre>
 
 </details>
@@ -65,7 +65,7 @@ test                                result  vs the others in its run   difficult
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">GPQA Diamond (maker)</a>                 61.1%  ▁▁▁▁▂▃▅●▆██▂ beats 118/366  hard · avg 46%       18%  sharp · at its level · small run
-<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">IFBench (aggregation unspecified)…</a>   43.7%  ▅▃▁▄●▁▃▅█▇▁▁ beats 31/92    medium · avg 42%    4.4%  at its level · small run
+<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">IFBench (aggregation unspecified)…</a>   43.7%  ▅▃▁▄●▁▃▅█▇▁▁ beats 32/94    medium · avg 42%    4.4%  at its level · small run
 </pre>
 
 </details>

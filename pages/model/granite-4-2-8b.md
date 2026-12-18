@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆█●▅▅▃▃▃▂    #191 of 334     30%      6
+agent tasks     ▁▁▄█●▆▆▃▅▂▁▁    #199 of 334     30%      6
 coding          ▁▁▁▃▆█●▆▅▄▂▁    #225 of 488     29%      5
 chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁   #246 of 414*     16%      2
 math            ▁▁▃▆▇▅●▅▂▁▁▁   #147 of 460*     17%      2
 </pre>
 
-<details><summary>agent tasks · #191 of 334 · 30% of its score</summary>
+<details><summary>agent tasks · #199 of 334 · 30% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">Terminal-Bench 2.1 (maker)</a>           20.6%  ▁·▁·▁▁●▃▆█▇█ beats 7/82    very hard · avg 11%     5.5%  sharp · at its level · small run
 <a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">SWE-bench Multilingual (maker)</a>       30.8%  ▁··▂●▃▆█▃▂▁▁ beats 7/69    hard · avg 19%          4.5%  at its level · small run
 <a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">BFCL V4 (December 2025 archive) (…</a>   52.4%  ▁▁▁▂▆▆▅▆●▂▄▃ beats 75/114  medium · avg 40%        3.1%  at its level · small run
-<a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">τ³-bench (maker)</a>                     58.1%  ▁▁▂▁·▁▁·▂●▂█ beats 12/26   medium · avg 39%        2.3%  at its level · small run
+<a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">τ³-bench (maker)</a>                     58.1%  ▁▁▃▁▁▁·▅●██▁ beats 12/27   medium · avg 39%        2.3%  at its level · small run
 </pre>
 
 </details>

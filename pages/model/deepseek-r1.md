@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▅▃▃▃▂   #251 of 334    4.2%      3
+agent tasks     ▁▁▄●▇▆▆▃▅▂▁▁   #250 of 334    4.2%      3
 coding          ▁▁▁▃▆█▇●▅▄▂▁   #156 of 488     26%     10
 chat &amp; writing  ▁▁▁▄▅▄▇█▆●▇▁   #129 of 414     11%      6
 math            ▁▁▃▆▇▅●▅▂▁▁▁   #176 of 460     16%      7
 </pre>
 
-<details><summary>agent tasks · #251 of 334 · 4.2% of its score</summary>
+<details><summary>agent tasks · #250 of 334 · 4.2% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
 
@@ -63,7 +63,7 @@ Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard v2.0 hard prompts (sty…</a>   58.0%  ▂·▃▅▅·▃█●▂▂▂ beats 16/22    very hard · avg 13%    3.2%  sharp · at its level
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   92.3%  ▂▁▁▅█▅▃▃▃▅▃● beats 62/62    medium · avg 54%       2.8%  sharp · small run
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1398.1  ▁▁▁▃▃▂▄▇●█▇▁ beats 244/397  avg 1266               2.3%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1398.1  ▁▁▁▃▃▂▄▇●█▇▁ beats 244/397  avg 1266               2.2%  blunt
 <a href="https://huggingface.co/spaces/opencompass/CompassAcademic-Leaderboard-Full-Version/blob/73af091f28193d1e3e232851b940cadbb856556e/data/hf-academic-predictions.json">IFEval prompt-level strict</a>           83.4%  ▄▄··▄·●··█·▄ beats 3/6      easy · avg 73%         1.4%  several runs
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">AlpacaEval 2 length-controlled (m…</a>   87.6%  ▁▁▃▄▆██▆▃▃▁● beats 155/155  medium · avg 50%       1.1%  sharp · small run
 <a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard v2.0 creative writing …</a>   77.0%  ▆▂▂▆▂▂▃█▂●·▂ beats 21/22    hard · avg 20%         0.7%  sharp · at its level · noisy
@@ -102,7 +102,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1-0528/blob/4236a6af538feda4548eca9ab308586007567f52/README.md">MMLU-Redux (maker)</a>                   92.9%  ▁▁▂▁▂▄▄▅▆▇●▄ beats 59/71    easy · avg 81%          1.7%  small run · several runs
 <a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1224.7  ▁·▂▁▄▅▅●█▄▁▁ beats 35/62    avg 1042                1.7%  typical
 <a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   82.8%  ▁▂▂▂▃█▃▆▅▄●▃ beats 86/95    easy · avg 66%          1.3%  typical
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MMLU (maker)</a>                         90.8%  ▁▁▁▁▁▂▂▅█▇▆● beats 220/224  easy · avg 75%          1.2%  small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MMLU (maker)</a>                         90.8%  ▁▁▁▁▁▂▂▅█▇▅● beats 221/225  easy · avg 75%          1.2%  small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1-0528/blob/4236a6af538feda4548eca9ab308586007567f52/README.md">Humanity's Last Exam (maker)</a>          8.5%  ▁▁▁●▆▆▅█▆▂▂▁ beats 14/120   very hard · avg 4.0%    1.0%  small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1-0528/blob/4236a6af538feda4548eca9ab308586007567f52/README.md">FRAMES (maker)</a>                       82.5%  ▄···█▄··▄··● beats 5/6      easy · avg 66%          0.9%  small run · several runs
 <a href="https://arxiv.org/html/2610.04118v1">LongSocialBench (full-context, 4-…</a>   47.3%  ▆▂·▄█·▂●·▄▄▂ beats 11/16    very hard · avg 36%     0.9%  blunt · at its level

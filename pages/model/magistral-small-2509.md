@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-coding              ██········●█       #2 of 4*    7.7%      2
+coding              ██········●█       #2 of 4*    7.8%      2
 math                ▁▁▃▆▇●█▅▂▁▁▁    #211 of 460     36%      3
 vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄   #108 of 158*    8.4%      2
 </pre>
 
-<details><summary>coding · #2 of 4 · 7.7% of its score</summary>
+<details><summary>coding · #2 of 4 · 7.8% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why

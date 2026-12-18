@@ -6,7 +6,7 @@
 
 Recursive · released 2026-10 · 39.8B params (2.5B active) · apache-2.0
 
-**score 62.6** ±1.7 · #187 of 764 · from 4 benchmark results across 1 source
+**score 62.6** ±1.7 · #188 of 764 · from 4 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -46,7 +46,7 @@ test                                result  vs the others in its run    difficul
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">IFEval (aggregation unspecified) …</a>   95.1%  ▁▂▄▂▂▅▆██▅●▁ beats 147/151  easy · avg 77%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">IFEval (aggregation unspecified) …</a>   95.1%  ▁▂▄▂▂▅▆██▅●▁ beats 149/153  easy · avg 77%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -67,9 +67,9 @@ test                      result  vs the others in its run    difficulty        
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         74.0%  ▁▁▁▁▂▃▅▄●██▃ beats 112/237  hard · avg 40%           54%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                     6.9%  ●▂▁▂▆█▄▄▃··▁ beats 1/107    very hard · avg 6.5%    9.2%  typical
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                     6.9%  ●▂▁▂▆█▄▄▃··▁ beats 1/107    very hard · avg 6.5%    9.1%  typical
 <a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>          9.0%  ●·▂▂█▇▆▄▁▁▁▁ beats 0/97     very hard · avg 9.3%    8.3%  sharp · too hard for it · noisy
-<a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">IFBench (aggregation unspecified)…</a>   89.2%  ▅▃▁▄▅▁▃▅█▇▁● beats 92/92    medium · avg 45%           —  not counted yet: no other model in the …
+<a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">IFBench (aggregation unspecified)…</a>   89.2%  ▅▃▁▄▄▁▃▅█▇▁● beats 94/94    medium · avg 45%           —  not counted yet: no other model in the …
 </pre>
 
 </details>

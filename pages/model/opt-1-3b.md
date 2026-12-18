@@ -6,7 +6,7 @@
 
 Meta · released 2022-05 · 1.3B params · opt-175b-license-noncommercial
 
-**score 14.2** ±0.8 · #743 of 764 · from 61 benchmark results across 11 sources
+**score 14.3** ±0.8 · #743 of 764 · from 61 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -49,7 +49,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.acl-long.150.pdf">CommonsenseQA</a>                        17.9%  ●·····▂▂▃▂▄▄ beats 5/38    easy · avg 84%         1.2%  sharp · too hard for it · small run
 <a href="https://arxiv.org/html/2212.12017v3">RTE (prompted) (maker)</a>               54.2%  ▅▃·▃··●·▅▅▃█ beats 4/13    medium · avg 75%       1.1%  too hard for it · small run
 <a href="https://arxiv.org/html/2212.12017v3">Winograd Schema Challenge (WSC273…</a>   73.3%  █▃·●▃▃█▅██▅▃ beats 5/21    very easy · avg 93%    1.0%  blunt · at its level · small run
-<a href="https://arxiv.org/html/2212.12017v3">MMLU (maker)</a>                         25.9%  ▁●▁▁▁▂▂▅█▇▆▄ beats 3/224   medium · avg 60%       0.9%  too hard for it · small run
+<a href="https://arxiv.org/html/2212.12017v3">MMLU (maker)</a>                         25.9%  ▁●▁▁▁▂▂▅█▇▅▄ beats 3/225   medium · avg 60%       0.9%  too hard for it · small run
 <a href="https://aclanthology.org/2023.emnlp-main.726.pdf">VEC embodied concepts, zero-shot …</a>   51.3%  ▁····●▁·▁·▃█ beats 1/11    hard · avg 63%         0.8%  too hard for it
 <a href="https://arxiv.org/html/2212.12017v3">BIG-Bench Hard (maker)</a>               27.9%  ▁▁●▁▂▄▅▆█▃▃▁ beats 5/156   medium · avg 61%       0.6%  sharp · too hard for it · noisy · small…
 <a href="https://arxiv.org/html/2212.12017v3">WiC (prompted) (maker)</a>               50.5%  █·●▁······▁▁ beats 9/13    medium · avg 71%       0.4%  sharp · too hard for it · noisy · small…
@@ -81,7 +81,7 @@ source                                    results  share of the score
 <a name="acl-2023-emnlp-main-726"></a><a href="https://aclanthology.org/2023.emnlp-main.726.pdf">Can Language Models Understand Physical…</a>        2    1% ▇
 <a name="open-pt-llm-leaderboard"></a><a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open Portuguese LLM Leaderboard</a>                 1    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 14.2
+weighted average                                   = 14.3
 </pre>
 
 <sub>Licences: Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling ([CC BY-SA 4.0](../../licenses/paper-2304.01373v2-CC-BY-SA-4.0.txt)) · GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers ([CC BY 4.0](../../licenses/paper-2210.17323v2-gptq-CC-BY-4-0.txt)) · EleutherAI lm-evaluation-harness results folder ([MIT](../../licenses/lm-eval-harness-results-2023-05-MIT.txt)) · Preserving Privacy Through Dememorization: An Unlearning Technique For Mitigating Memorization Risks In Language Models ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-265-CC-BY-4-0.txt)) · OPT-IML: Scaling Language Model Instruction Meta Learning through the Lens of Generalization ([CC BY 4.0](../../licenses/paper-2212.12017v3-opt-iml-CC-BY-4-0.txt)) · Textbooks Are All You Need II: phi-1.5 technical report ([CC BY 4.0](../../licenses/paper-2309.05463v1-CC-BY-4.0.txt)) · Tunable Soft Prompts are Messengers in Federated Learning ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-976-CC-BY-4-0.txt)) · ImageNetVC: Zero- and Few-Shot Visual Commonsense Evaluation on 1000 ImageNet Categories ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-133-CC-BY-4-0.txt)) · Symbolic Chain-of-Thought Distillation: Small Models Can Also \`\`Think'' Step-by-Step ([CC BY 4.0](../../licenses/acl-2023-acl-long-150-CC-BY-4-0.txt)) · Can Language Models Understand Physical Concepts? ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-726-CC-BY-4-0.txt)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt))</sub>

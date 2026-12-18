@@ -16,22 +16,22 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others            rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▅▃▃▃▂     #223 of 334*     10%      3
+agent tasks     ▁▁▄●▇▆▆▃▅▂▁▁     #227 of 334*     10%      3
 coding          ▁▁▁▃▆●▇▆▅▄▂▁     #315 of 488*     21%      3
 chat &amp; writing  ▁▁▁▄▅▄▇█●█▇▁     #161 of 414*     11%      1
 math            ▁▁▃▆▇▅●▅▂▁▁▁     #194 of 460*     12%      2
 web search                     not ranked yet       —      1
 </pre>
 
-<details><summary>agent tasks · #223 of 334 · 10% of its score</summary>
+<details><summary>agent tasks · #227 of 334 · 10% of its score</summary>
 
-Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
+Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run   difficulty           counts  why
 <a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>           39.7%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 56/150  hard · avg 24%          10%  sharp · at its level · small run
 <a href="https://huggingface.co/zai-org/GLM-4.7-Flash/blob/7dd20894a642a0aa287e9827cb1a1f7f91386b67/README.md">BrowseComp (maker)</a>           42.8%  ▁·▃▁▂▄●█▄▄▄▄ beats 20/58   very hard · avg 12%       —  not counted yet: no other model in the …
-<a href="https://huggingface.co/zai-org/GLM-4.7-Flash/blob/7dd20894a642a0aa287e9827cb1a1f7f91386b67/README.md">τ²-bench aggregate (maker)</a>   79.5%  ▁▁▁·▁▁▃▃▃●█▁ beats 22/39   medium · avg 48%          —  not counted yet: no other model in the …
+<a href="https://huggingface.co/zai-org/GLM-4.7-Flash/blob/7dd20894a642a0aa287e9827cb1a1f7f91386b67/README.md">τ²-bench aggregate (maker)</a>   79.5%  ▁▁▁·▁▁▃▃▃●█▁ beats 22/40   medium · avg 48%          —  not counted yet: no other model in the …
 </pre>
 
 </details>

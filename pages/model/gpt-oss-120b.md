@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆█●▅▅▃▃▃▂    #182 of 334     17%     13
+agent tasks     ▁▁▄█●▆▆▃▅▂▁▁    #184 of 334     17%     13
 coding          ▁▁▁▃▆█▇●▅▄▂▁    #178 of 488     24%      4
 chat &amp; writing  ▁▁▁▄▅▄▇█●█▇▁   #174 of 414*    2.3%      1
 math            ▁▁▃▆▇▅●▅▂▁▁▁    #134 of 460     14%      5
 web search      █··········●       #1 of 2*    0.8%      1
 </pre>
 
-<details><summary>agent tasks · #182 of 334 · 17% of its score</summary>
+<details><summary>agent tasks · #184 of 334 · 17% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -107,9 +107,9 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   37.2%  ▁▁▁▁▁▂▂▃▄●█▃ beats 55/97    hard · avg 32%          1.8%  blunt · at its level
 <a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1167.5  ▁·▂▁▄▅●▃█▄▁▁ beats 24/62    avg 1042                1.7%  typical
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   43.2%  ▁▁·▁▂▂▄█●▅▄▄ beats 37/66    hard · avg 31%          1.7%  at its level
-<a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">MMLU-Pro</a>                             67.1%  ▁▁·▁▁▁▃▂●▅█▁ beats 84/203   medium · avg 51%        1.7%  at its level
+<a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">MMLU-Pro</a>                             67.1%  ▁▁·▁▁▁▃▂●▅█▁ beats 84/203   medium · avg 52%        1.7%  at its level
 <a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   76.4%  ▁▂▂▂▃█▃▆●▄▂▃ beats 73/95    easy · avg 66%          1.5%  typical
-<a href="https://arxiv.org/html/2508.10925v1">MMLU (maker)</a>                         90.0%  ▁▁▁▁▁▂▂▅█▇▆● beats 217/224  easy · avg 74%          1.2%  small run
+<a href="https://arxiv.org/html/2508.10925v1">MMLU (maker)</a>                         90.0%  ▁▁▁▁▁▂▂▅█▇▅● beats 218/225  easy · avg 74%          1.2%  small run
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                20.0%  █▁▁▁▂▂●▃▄▂▁▁ beats 87/174   very hard · avg 5.7%    1.1%  sharp · too hard for it · noisy
 <a href="https://aclanthology.org/2026.eacl-short.17.pdf">KCL-MCQA vanilla</a>                     29.2%  ▂···●▂▆▆██▆▂ beats 3/23     very hard · avg 30%     1.0%  at its level
 <a href="https://arxiv.org/html/2610.04118v1">LongSocialBench (full-context, 4-…</a>   39.5%  ▆▂·●█·▂▂·▄▄▂ beats 4/16     very hard · avg 36%     0.9%  blunt

@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆█▄▅●▃▃▃▂    #102 of 334     14%      6
+agent tasks     ▁▁▄█▇▆●▃▅▂▁▁    #102 of 334     14%      6
 coding          ▁▁▁▃▆█▇●▅▄▂▁   #120 of 488*    3.4%      2
 chat &amp; writing  ▁▁▁▄▅▄▇█●█▇▁   #136 of 414*    6.8%      1
 math            ▁▁▃▆▇▅●▅▂▁▁▁    #117 of 460     61%     13
@@ -103,7 +103,7 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2606.05104v2">KINA (Knowledge Index of Noah's A…</a>   29.1%  ▁▁▂▁▃▄●▆▄▅▂▃ beats 17/39  very hard · avg 22%    6.0%  at its level
-<a href="https://arxiv.org/html/2605.10912v1">WildClawBench</a>                        26.7%  ▃·●▅█·▅█▅▃▃▃ beats 1/17   very hard · avg 12%    3.8%  at its level
+<a href="https://arxiv.org/html/2605.10912v1">WildClawBench</a>                        26.7%  ▃·●▅█·▅█▅▃▃▃ beats 1/17   very hard · avg 12%    3.9%  at its level
 <a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">ResearchRubrics (maker)</a>              65.3%  ███··██·█··● beats 6/6    hard · avg 34%         3.1%  at its level
 <a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">GAIA (no-file subset) (maker)</a>        84.5%  ▃▃····█▃···● beats 6/6    medium · avg 51%       1.5%  at its level
 <a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">BrowseComp-ZH with context manage…</a>   73.7%  no other model yet                                  —  not counted yet: no other model in the …

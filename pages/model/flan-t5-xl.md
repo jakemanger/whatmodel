@@ -25,7 +25,7 @@ Beats [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher 
 
 <pre>
 test          result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2305.17306v1">GSM8K</a>          13.5%  ▂▂▂▁●▄▅▆██▇▅ beats 40/216  medium · avg 51%     17%  sharp · several runs
+<a href="https://arxiv.org/html/2305.17306v1">GSM8K</a>          13.5%  ▂▂▂▁●▄▄▆▇█▇▄ beats 40/217  medium · avg 51%     17%  sharp · several runs
 <a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    1.9%  ▆·●·▄▂▂▂▂█▄▆ beats 3/18    medium · avg 49%    6.9%  sharp
 </pre>
 

@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆●▄▅▅▃▃▃▂   #207 of 334*    2.1%      1
+agent tasks         ▁▁▄█●▆▆▃▅▂▁▁   #202 of 334*    2.1%      1
 coding              ▁▁▁▃▆●▇▆▅▄▂▁   #289 of 488*    4.0%      1
 chat &amp; writing      ▁▁▁▄▅▄▇●▆█▇▁   #219 of 414*    2.8%      1
 math                ▁▁▃▆▇▅●▅▂▁▁▁   #179 of 460*     10%      2
 vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄    #113 of 158     51%     15
 </pre>
 
-<details><summary>agent tasks · #207 of 334 · 2.1% of its score</summary>
+<details><summary>agent tasks · #202 of 334 · 2.1% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -104,7 +104,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">AndroidWorld (maker)</a>                 52.0%  ▃··▃▅▃●▃▃▃·█ beats 5/11   medium · avg 44%    3.0%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">LVBench (maker)</a>                      53.5%  ▅··●·▅▃▃·█·▃ beats 2/10   medium · avg 51%    2.8%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">Video-MME (without subtitles) (ma…</a>   68.9%  ▃··█··●█▃▃▅▃ beats 4/13   medium · avg 67%    2.7%  blunt · at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=18">MVBench (maker)</a>                      69.3%  ▂▂▂·▂●··▆▄·▂ beats 7/13   medium · avg 67%    1.2%  blunt · at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=18">MVBench (maker)</a>                      69.3%  ▂▂▂·▂●··▆▄·▂ beats 7/13   medium · avg 67%    1.1%  blunt · at its level
 </pre>
 
 </details>

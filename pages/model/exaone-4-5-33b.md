@@ -6,7 +6,7 @@
 
 LG AI Research · released 2026-04 · 34.4B params · exaone
 
-**score 62.6** ±1.6 · #186 of 764 · from 7 benchmark results across 2 sources · † no independently run results verified
+**score 62.6** ±1.6 · #187 of 764 · from 7 benchmark results across 2 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others            rank  counts  tests
-agent tasks         ▁▁▂▆█▄●▅▃▃▃▂     #141 of 334*     14%      1
+agent tasks         ▁▁▄█▇●▆▃▅▂▁▁     #138 of 334*     14%      1
 chat &amp; writing      ▁▁▁▄▅▄▇█●█▇▁     #156 of 414*    4.5%      1
 math                ▁▁▃▆▇▅█●▂▁▁▁     #106 of 460*     21%      1
 vision &amp; documents                 not ranked yet       —      3
 </pre>
 
-<details><summary>agent tasks · #141 of 334 · 14% of its score</summary>
+<details><summary>agent tasks · #138 of 334 · 14% of its score</summary>
 
 Beats [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md), [Qwen3.6 Plus](qwen3-6-plus.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [Devstral 2 (2512)](devstral-2.md) here, though they rank lower overall.
 

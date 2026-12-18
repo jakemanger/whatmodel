@@ -6,7 +6,7 @@
 
 Frontier Infra
 
-**score 51.0** ±2.4 · #300 of 539 · from 6 benchmark results across 1 source
+**score 51.0** ±2.4 · #300 of 541 · from 6 benchmark results across 1 source
 
 ## What it's good at
 

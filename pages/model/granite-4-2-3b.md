@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▅▃▃▃▂   #215 of 334     13%      6
+agent tasks     ▁▁▄●▇▆▆▃▅▂▁▁   #226 of 334     13%      6
 coding          ▁▁▁▃▆█●▆▅▄▂▁   #265 of 488     21%      6
 chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁   #247 of 414    8.3%      3
 math            ▁▁▃▆▇▅●▅▂▁▁▁   #184 of 460     33%      5
 web search      ▅·▅▅●·▃▃▃·▅▃     #7 of 15*    2.0%      1
 </pre>
 
-<details><summary>agent tasks · #215 of 334 · 13% of its score</summary>
+<details><summary>agent tasks · #226 of 334 · 13% of its score</summary>
 
-Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
+Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty            counts  why
@@ -34,7 +34,7 @@ test                               result  vs the others in its run  difficulty 
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SWE-bench Pro (split unspecified)</a>   12.3%  █▂···▂···●·▂ beats 6/8    very hard · avg 4.0%    2.1%  sharp · noisy
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">BrowseComp-ZH</a>                       21.1%  ▄▄·▄▄▄·●···█ beats 6/8    very hard · avg 14%     2.0%  noisy
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">τ²-bench Telecom</a>                    40.9%  ▁·▄█●▄▂▃▄▂▃▁ beats 35/93  medium · avg 37%        1.3%  sharp · at its level · noisy · small run
-<a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">τ³-bench (maker)</a>                    45.8%  ▁▁▂▁·▁▁·●▁▂█ beats 8/26   medium · avg 39%        1.2%  at its level · small run
+<a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">τ³-bench (maker)</a>                    45.8%  ▁▁▃▁▁▁·●▁██▁ beats 8/27   medium · avg 39%        1.2%  at its level · small run
 </pre>
 
 </details>

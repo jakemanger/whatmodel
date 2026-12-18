@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆●▄▅▅▃▃▃▂    #213 of 334     23%     10
+agent tasks         ▁▁▄█●▆▆▃▅▂▁▁    #208 of 334     23%     10
 coding              ▁▁▁▃▆█●▆▅▄▂▁    #227 of 488     14%      4
-chat &amp; writing      ▁▁▁▄▅▄▇█▆●▇▁   #121 of 414*    6.4%      2
+chat &amp; writing      ▁▁▁▄▅▄▇█▆●▇▁   #121 of 414*    6.3%      2
 math                ▁▁▃▆▇▅█●▂▁▁▁    #103 of 460    7.1%      4
 vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄     #85 of 158     18%      7
 </pre>
 
-<details><summary>agent tasks · #213 of 334 · 23% of its score</summary>
+<details><summary>agent tasks · #208 of 334 · 23% of its score</summary>
 
-Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
+Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
@@ -57,9 +57,9 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #121 of 414 · 6.4% of its score</summary>
+<details><summary>chat &amp; writing · #121 of 414 · 6.3% of its score</summary>
 
-Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Inkling Small (266B-A12B)](inkling-small.md) here, though they rank higher overall. Trails [Mistral Large 3 (675B-A41B)](mistral-large-3.md) here, though they rank lower overall.
+Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GPT-5.4 nano](gpt-5-4-nano.md) here, though they rank higher overall. Trails [Mistral Large 3 (675B-A41B)](mistral-large-3.md) here, though they rank lower overall.
 
 <pre>
 test                              result  vs the others in its run    difficulty      counts  why
@@ -71,12 +71,12 @@ test                              result  vs the others in its run    difficulty
 
 <details><summary>math · #103 of 460 · 7.1% of its score</summary>
 
-Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.7 Plus](qwen3-7-plus.md), [Claude Opus 4.5](claude-opus-4-5.md) here, though they rank higher overall.
+Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4-5.md), [Qwen3.7 Plus](qwen3-7-plus.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">AIME 2025</a>                            67.3%  ▄▄···▄▄··▄·● beats 5/6    hard · avg 16%         2.7%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2604.18584v2">MathNet-Solve-Test micro-average …</a>   41.1%  ▃▃···●▃·▃·▃▃ beats 3/8    hard · avg 16%         1.6%  at its level
+<a href="https://arxiv.org/html/2604.18584v2">MathNet-Solve-Test micro-average …</a>   41.1%  ▃▃···●▃·▃·▃▃ beats 3/8    hard · avg 16%         1.5%  at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">AIME 2024</a>                            79.7%  ▁▂·▂▁▂▂▄●▅▆▁ beats 54/88  hard · avg 31%         1.5%  sharp · at its level · noisy
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">MATH-500</a>                             98.4%  ▄·▄··█··▄·●▄ beats 5/6    very easy · avg 86%    1.4%  maxed out · noisy
 </pre>

@@ -6,7 +6,7 @@
 
 Anthropic · released 2026-04 · proprietary
 
-**score 77.7** ±1.0 · #21 of 764 · from 12 benchmark results across 1 source · † no independently run results verified
+**score 77.6** ±1.0 · #22 of 764 · from 12 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█▄▅▅▃▃●▂    #30 of 334     67%      7
+agent tasks         ▁▁▄█▇▆▆▃▅●▁▁    #19 of 334     67%      7
 coding              ▁▁▁▃▆█▇▆▅●▂▁    #25 of 488     44%      3
 math                ▁▁▃▆▇▅█▅▂●▁▁   #15 of 460*    1.8%      1
 vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●    #1 of 158*    5.6%      1
 web search          ▁▁▁▅▄█●▃▁▁▁▁    #26 of 87*     13%      2
 </pre>
 
-<details><summary>agent tasks · #30 of 334 · 67% of its score</summary>
+<details><summary>agent tasks · #19 of 334 · 67% of its score</summary>
 
-Beats [GPT-5.5 Pro](gpt-5-5-pro.md), [GPT-5.6 Sol](gpt-5-6-sol.md) here, though they rank higher overall. Trails [GLM-5.3](glm-5-3.md), [GLM-5.4](glm-5-4.md), [Claude Haiku 5.5](claude-haiku-5-5.md) here, though they rank lower overall.
+Beats [GPT-5.5 Pro](gpt-5-5-pro.md), [GPT-6 Sol](gpt-6-sol.md), [DeepSeek V4.1 Flash 1214](deepseek-v4-1-flash-1214.md) here, though they rank higher overall. Trails [Claude Fable 5](claude-fable-5.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
@@ -106,7 +106,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="first-party-anthropic-scores"></a><a href="https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&amp;%20Claude%20Mythos%205%20System%20Card.pdf#page=251">Anthropic system cards and model announ…</a>       12  100% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 77.7
+weighted average                                   = 77.6
 </pre>
 
 ## How to run it

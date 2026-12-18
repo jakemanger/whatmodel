@@ -43,8 +43,8 @@ Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B I
 
 <pre>
 test           result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2403.08295v4#S3.T6">GSM8K (maker)</a>   17.7%  ▂▂▂▁▃●▅▆██▇▅ beats 48/216  easy · avg 79%      2.6%  sharp · small run
-<a href="https://arxiv.org/html/2403.08295v4#S3.T6">MATH (maker)</a>    11.8%  ▃▅▂●▅▃▅▅█▅▃▂ beats 9/31    medium · avg 49%    1.3%  small run
+<a href="https://arxiv.org/html/2403.08295v4#S3.T6">GSM8K (maker)</a>   17.7%  ▂▂▂▁▃●▄▆▇█▇▄ beats 48/217  easy · avg 79%      2.6%  sharp · small run
+<a href="https://arxiv.org/html/2403.08295v4#S3.T6">MATH (maker)</a>    11.8%  ▃▄▁●▄▃▄▄█▄▃▁ beats 9/32    medium · avg 49%    1.3%  small run
 </pre>
 
 </details>
@@ -60,7 +60,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/google/gemma-2b/results_2024-05-18%2022%3A12%3A37.308839.json">MedQA (USMLE, 4 options)</a>             29.2%  ▁▁··▄●▁··▄▃█ beats 5/17    medium · avg 72%       1.8%  sharp
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">ARC Challenge (maker)</a>                42.1%  ▄▁▂▂▄●█▅▂▃▁▁ beats 59/145  easy · avg 79%         1.8%  sharp · small run
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/google/gemma-2b/results_2024-03-17%2019%3A52%3A39.397717.json">TriviaQA</a>                             47.8%  ▁··▁█▃▃▁▄●▄█ beats 19/28   easy · avg 81%         1.4%  at its level · small run · several runs
-<a href="https://arxiv.org/html/2403.08295v4#S3.T6">MMLU (maker)</a>                         42.3%  ▁▁▁▁▁▂●▅█▇▆▄ beats 33/224  easy · avg 82%         1.4%  at its level · small run
+<a href="https://arxiv.org/html/2403.08295v4#S3.T6">MMLU (maker)</a>                         42.3%  ▁▁▁▁▁▂●▅█▇▅▄ beats 33/225  easy · avg 82%         1.4%  at its level · small run
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">OpenBookQA (maker)</a>                   47.8%  ▅▁▁▁▃▃●█▁▃▁▁ beats 62/108  medium · avg 69%       1.1%  small run
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">WinoGrande (maker)</a>                   65.4%  ▁▁▁▁▂▁▁▄●█▃▁ beats 62/133  easy · avg 85%         1.0%  at its level · small run
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/google/gemma-2b/results_2024-05-18%2022%3A12%3A37.308839.json">MedMCQA</a>                              30.2%  ▂▂··●▄▂▂·▄██ beats 2/17    medium · avg 64%       1.0%  typical

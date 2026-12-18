@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▅▃▃▃▂   #246 of 334     16%      8
+agent tasks     ▁▁▄●▇▆▆▃▅▂▁▁   #242 of 334     16%      8
 coding          ▁▁▁▃▆●▇▆▅▄▂▁   #337 of 488    7.4%      4
 chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁   #264 of 414    8.8%      5
 math            ▁▁▃▆▇●█▅▂▁▁▁   #250 of 460     15%      5
 </pre>
 
-<details><summary>agent tasks · #246 of 334 · 16% of its score</summary>
+<details><summary>agent tasks · #242 of 334 · 16% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Granite 4.1 3B](granite-4-1-3b.md) here, though they rank lower overall.
 
@@ -61,7 +61,7 @@ Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Ins
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">Arena-Hard v2 aggregate (maker)</a>      13.7%  ●▁··▄▃▁▃█▁▁▇ beats 0/22    hard · avg 21%         2.8%  sharp · small run · several runs
-<a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">IFEval (aggregation unspecified) …</a>   81.9%  ▁▂▄▂▂▅▆●█▅▂▁ beats 80/151  easy · avg 81%         2.2%  small run · several runs
+<a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">IFEval (aggregation unspecified) …</a>   81.9%  ▁▂▄▂▂▅▆●█▅▂▁ beats 81/153  easy · avg 81%         2.2%  small run · several runs
 <a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard v2.0 hard prompts (sty…</a>   15.0%  ▂·▃●▅·▃█▆▂▂▂ beats 4/22    very hard · avg 13%    1.9%  sharp
 <a href="https://arxiv.org/html/2511.23404v1">IFEval mean of four measures</a>         85.6%  █··▄▄·▄····● beats 5/5     easy · avg 84%         1.3%  typical
 <a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard v2.0 creative writing …</a>   13.2%  ▆●▂▆▂▂▃█▂▃·▂ beats 4/22    hard · avg 20%         0.5%  sharp · noisy
@@ -107,7 +107,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2511.23404v1">MMMLU seven languages (Liquid)</a>       60.7%  ▄·█····█···● beats 5/5      medium · avg 60%        1.2%  at its level
 <a href="https://arxiv.org/html/2511.23404v1">Multi-IF three-turn average</a>          75.5%  ▄··█▄··▄···● beats 5/5      easy · avg 70%          1.1%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">OJBench (maker)</a>                      16.1%  ▁···▁▃·●▄▅██ beats 4/26     very hard · avg 14%     1.0%  small run
-<a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md#evaluation">Global-MMLU</a>                          73.3%  ▅▅▃●···▃▃▅█▃ beats 5/13     medium · avg 70%        0.9%  at its level · small run
+<a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md#evaluation">Global-MMLU</a>                          73.3%  ▅▅▃●···▃▃▅█▃ beats 5/13     medium · avg 71%        0.9%  at its level · small run
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   76.2%  ▃▁▁▁▁▁▁▁▂█●▁ beats 231/276  medium · avg 73%        0.7%  at its level · noisy
 <a href="https://arxiv.org/html/2511.23404v1">MGSM six languages, loose (Liquid)</a>   81.8%  ▄·▄·█···●··▄ beats 4/5      easy · avg 81%          0.7%  typical
 <a href="https://arxiv.org/html/2511.23404v1">GSM-Plus</a>                             56.2%  █·····●██·██ beats 1/5      easy · avg 84%          0.6%  blunt · small run · several runs

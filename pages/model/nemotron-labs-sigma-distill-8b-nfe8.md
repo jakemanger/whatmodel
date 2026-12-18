@@ -38,7 +38,7 @@ Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B I
 
 <pre>
 test                  result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">GSM8K (maker)</a>          88.4%  ▂▂▂▁▃▄▅▆██●▅ beats 176/216  very easy · avg 94%     46%  sharp · small run
+<a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">GSM8K (maker)</a>          88.4%  ▂▂▂▁▃▄▄▆▇█●▄ beats 177/217  very easy · avg 94%     46%  sharp · small run
 <a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">Minerva MATH (maker)</a>   64.4%  ▁·▃▁▁▂▁█▄▁●▃ beats 22/28                              —  not counted yet: no other model in the …
 </pre>
 

@@ -55,7 +55,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), 
 
 <pre>
 test   result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/html/2404.06395v3">GSM8K</a>   57.2%  ▂▂▂▁▃▄▅●██▇▅ beats 96/216  easy · avg 74%    2.7%  sharp · at its level
+<a href="https://arxiv.org/html/2404.06395v3">GSM8K</a>   57.2%  ▂▂▂▁▃▄▄●▇█▇▄ beats 96/217  easy · avg 74%    2.7%  sharp · at its level
 </pre>
 
 </details>
@@ -67,7 +67,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>                    31.8%  ▂▂▃▄▄●▁▄▅▃▁▃ beats 16/42    medium · avg 53%       7.8%  at its level
 <a href="https://arxiv.org/html/2404.06395v3">BIG-Bench Hard</a>                       43.4%  ▁▁▁▁▂▄●▆█▃▃▁ beats 44/156   medium · avg 66%       4.6%  sharp
 <a href="https://arxiv.org/html/2404.06395v3">ARC Challenge</a>                        71.3%  ▄▁▂▂▄▇█▅●▃▁▁ beats 121/145  easy · avg 85%         2.3%  sharp · at its level
-<a href="https://arxiv.org/html/2404.06395v3">MMLU</a>                                 52.7%  ▁▁▁▁▁▂▂●█▇▆▄ beats 60/224   easy · avg 80%         2.2%  at its level
+<a href="https://arxiv.org/html/2404.06395v3">MMLU</a>                                 52.7%  ▁▁▁▁▁▂▂●█▇▅▄ beats 60/225   easy · avg 80%         2.2%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   36.5%  ▃▁▁▁●▁▁▁▂█▅▁ beats 45/276   medium · avg 73%       0.7%  at its level · noisy
 <a href="https://arxiv.org/html/2404.06395v3">C-Eval</a>                               23.4%  ●···▁▁▂▁▂▂█▆ beats 0/38     medium · avg 60%       0.7%  at its level · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   93.3%  ▁▁▂▃▄●█▆▃▂▂▁ beats 45/140   very easy · avg 94%    0.3%  blunt · noisy

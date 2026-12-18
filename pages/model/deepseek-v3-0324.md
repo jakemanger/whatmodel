@@ -6,7 +6,7 @@
 
 DeepSeek · released 2025-03 · 671B params (37B active) · mit
 
-**score 59.4** ±0.7 · #223 of 764 · from 30 benchmark results across 17 sources
+**score 59.4** ±0.7 · #224 of 764 · from 30 benchmark results across 17 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▅▃▃▃▂    #199 of 334     22%      7
+agent tasks     ▁▁▄█●▆▆▃▅▂▁▁    #198 of 334     22%      7
 coding          ▁▁▁▃▆█▇●▅▄▂▁    #179 of 488     32%      6
 chat &amp; writing  ▁▁▁▄▅▄▇█●█▇▁   #133 of 414*    5.8%      2
 math            ▁▁▃▆▇●█▅▂▁▁▁    #221 of 460     17%      6
 </pre>
 
-<details><summary>agent tasks · #199 of 334 · 22% of its score</summary>
+<details><summary>agent tasks · #198 of 334 · 22% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 

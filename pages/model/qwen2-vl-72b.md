@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-09 · 73.4B params · tongyi-qianwen
 
-**score 52.8** ±0.9 · #338 of 764 · from 29 benchmark results across 6 sources
+**score 52.8** ±0.9 · #337 of 764 · from 29 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -44,7 +44,7 @@ test                                                         result  vs the othe
 <a href="https://arxiv.org/html/2502.13923v1">MMMU Pro (maker)</a>                                              46.2%  ▃·█·▅●▃▃▅▅▃█ beats 6/16    medium · avg 47%             11%  at its level · several runs
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>                              1085.3  ▁▁▂▂▂●▃▅▅▆██ beats 27/156  avg 1068                    5.6%  blunt
 <a href="https://arxiv.org/html/2409.12191v2">MATH-Vision (maker)</a>                                           25.9%  ▁▁▁●··▄▁▃▇▇█ beats 3/25    hard · avg 26%              4.7%  small run
-<a href="https://arxiv.org/html/2503.12329v1">CapArena-Auto detailed image capt…</a>                          -9.0000  ▃▃▃·▃●·▅▃▃▃▃ beats 5/12    avg -1.879                  3.9%  typical
+<a href="https://arxiv.org/html/2503.12329v1">CapArena-Auto detailed image capt…</a>                          -9.0000  ▃▃▃·▃●·▅▃▃▃▃ beats 5/12    avg -1.869                  3.9%  typical
 <a href="https://arxiv.org/html/2409.12191v2">DocVQA (maker)</a>                                                96.5%  ▃··▅▃▅▃█▃█●▅ beats 14/17   very easy · avg 94%         3.7%  blunt · maxed out · several runs
 <a href="https://arxiv.org/html/2502.13923v1">HallusionBench (maker)</a>                                        58.1%  ▃·▃·▅▃▅●▃▅█▅ beats 8/16    medium · avg 55%            3.7%  blunt · at its level
 <a href="https://arxiv.org/html/2409.12191v2">ChartQA (maker)</a>                                               88.3%  ▂··▂·▂▃·▅●▆█ beats 8/17    easy · avg 85%              3.1%  blunt · several runs

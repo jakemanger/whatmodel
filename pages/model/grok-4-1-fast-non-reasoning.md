@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▂▆█▅●▅▃▃▂▂   #157 of 370*     92%      1
+agent tasks  ▁▁▄█▆●▅▃▄▁▁▁   #152 of 370*     92%      1
 </pre>
 
-<details><summary>agent tasks · #157 of 370 · 92% of its score</summary>
+<details><summary>agent tasks · #152 of 370 · 92% of its score</summary>
 
-Beats [o3](o3.md), [watt-tool-70B](watt-tool-70b.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
+Beats [o3-pro](o3-pro.md), [o3](o3.md), [Inkling Small (266B-A12B)](inkling-small.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run  difficulty      counts  why

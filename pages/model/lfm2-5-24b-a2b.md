@@ -48,7 +48,7 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">IFEval (aggregation unspecified) …</a>   96.8%  ▁▂▄▂▂▅▆██▅▂● beats 151/151  very easy · avg 97%    8.9%  maxed out · small run
+<a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">IFEval (aggregation unspecified) …</a>   96.8%  ▁▂▄▂▂▅▆██▅▂● beats 153/153  very easy · avg 97%    8.9%  maxed out · small run
 </pre>
 
 </details>
@@ -67,7 +67,7 @@ test              result  vs the others in its run  counts  why
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">Humanity's Last Exam (maker)</a>          7.4%  ▁▁▁●▆▆▅█▆▂▂▁ beats 10/120   very hard · avg 7.0%    8.9%  small run
-<a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">IFBench (aggregation unspecified)…</a>   74.7%  ▅▃▁▄▅▁▃▅●▇▁▁ beats 67/92    easy · avg 74%          8.0%  small run
+<a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">IFBench (aggregation unspecified)…</a>   74.7%  ▅▃▁▄▄▁▃▅●▇▁▁ beats 68/94    easy · avg 74%          8.0%  small run
 <a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">GPQA Diamond (maker)</a>                 74.4%  ▁▁▁▁▂▃▅▆●██▂ beats 180/366  medium · avg 69%        0.8%  blunt · at its level · small run
 </pre>
 

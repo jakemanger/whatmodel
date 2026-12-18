@@ -6,7 +6,7 @@
 
 Liquid AI · released 2026-10-15 · proprietary
 
-**score 64.7** ±1.5 · #87 of 539 · from 25 benchmark results across 4 sources
+**score 64.4** ±1.5 · #88 of 541 · from 25 benchmark results across 4 sources
 
 ## What it's good at
 
@@ -14,16 +14,16 @@ Liquid AI · released 2026-10-15 · proprietary
 
 <pre>
 task                    vs the others         rank  counts  tests
-retrieval &amp; classific…  ▁▁▁▁▁▁▁▁▃█●▁    #65 of 424     13%      6
-language understanding  ▁▁▂▂▃▅▄█●▅·▁    #99 of 422     12%      9
+retrieval &amp; classific…  ▁▁▁▁▁▁▁▁▃█●▁    #63 of 426     13%      6
+language understanding  ▁▁▂▂▃▅▄█●▅▁▁   #100 of 424     12%      9
 knowledge &amp; reasoning   ▁▂▃▃▃▅▆█●▁·▁    #18 of 425     33%      3
 vision                  ▁···▁▁▂▃▅▅█●     #4 of 124     36%      6
 workflows               ▁▁▁▂▁▂▂▆█●▁▁   #17 of 114*    4.3%      1
 </pre>
 
-<details><summary>retrieval &amp; classification · #65 of 424 · 13% of its score</summary>
+<details><summary>retrieval &amp; classification · #63 of 426 · 13% of its score</summary>
 
-Beats [Gemini Decision 2](gemini-decision-2.md), [Jev 1.16](jev-1-16.md), [Starlord 4B v2.1 Preview](decision-starlord-4b-v2-1-preview.md) here, though they rank higher overall. Trails [baselabs joey-1 (2B)](decision-joey-1.md), [Clef-omni](clef-omni.md), [vLLM-SR d3-mini (4B)](decision-vllm-sr-d3-mini.md) here, though they rank lower overall.
+Beats [Gemini Decision 2](gemini-decision-2.md), [Jev 1.16](jev-1-16.md), [Nace.AI Drex Max v1.2](decision-drex-max-v1-2.md) here, though they rank higher overall. Trails [Clef-omni](clef-omni.md), [vLLM-SR d3-mini (4B)](decision-vllm-sr-d3-mini.md), [vLLM-SR d3.1-nano (2B)](decision-vllm-sr-d3-1-nano.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
@@ -37,15 +37,15 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>language understanding · #99 of 422 · 12% of its score</summary>
+<details><summary>language understanding · #100 of 424 · 12% of its score</summary>
 
-Beats [Gemini Decision 1](gemini-decision-1.md), [Clef-2](clef-2.md), [NVIDIA Nemotron 3.5 Decision 8B](nemotron-3-5-decision-8b.md) here, though they rank higher overall. Trails [NTele-Hybrid-27B-v1](decision-ntele-hybrid-27b-v1.md), [DawDun-4B v1](decision-dawdun-4b-v1.md), [Darwin-27B-ZTC](decision-darwin-27b-ztc.md) here, though they rank lower overall.
+Beats [Gemini Decision 1](gemini-decision-1.md), [Clef-2](clef-2.md), [mentat-Spice-4B](decision-mentat-spice-4b.md) here, though they rank higher overall. Trails [NTele-Hybrid-27B-v1](decision-ntele-hybrid-27b-v1.md), [DawDun-4B v1](decision-dawdun-4b-v1.md), [Darwin-27B-ZTC](decision-darwin-27b-ztc.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: BoolQ (English)</a>    91.5%  ▁▁▁▃·▁▃▃▇▇●▅ beats 23/29  easy · avg 87%         3.1%  typical
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: OSACT4 offensiv…</a>   94.5%  ▁······▁▃█▇● beats 25/29  easy · avg 86%         2.5%  sharp
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: SST-5 (English)</a>    61.5%  ▃·▁▁▃·▇▄▄▄█● beats 26/29  medium · avg 52%       2.0%  blunt · at its level
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: SST-5 (English)</a>    61.5%  ▃·▁▁▃·▇▄▄▄█● beats 26/29  medium · avg 53%       2.1%  blunt · at its level
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: SST-2 (English)</a>    95.5%  ▁·▃▁▂▂▃▅●·▂▁ beats 20/29  very easy · avg 93%    1.7%  typical
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: XNLI Arabic (Ar…</a>   76.0%  ▄▁▃▁▄▇●▅▃▁·▃ beats 18/29  medium · avg 70%       1.0%  at its level
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json">System One Bench: XNLI French (Fr…</a>   83.3%  ▂▅·▁▁▅▅●▃▁·▃ beats 22/29  easy · avg 78%         0.9%  blunt
@@ -58,12 +58,12 @@ test                                result  vs the others in its run  difficulty
 
 <details><summary>knowledge &amp; reasoning · #18 of 425 · 33% of its score</summary>
 
-Beats [lg-decision-4B](decision-lg-decision-4b.md), [Solon 1.0 (31B)](decision-sciforium-solon-1-0.md), [Jeffan-31b-1710](decision-jeffan-31b-1710.md) here, though they rank higher overall. Trails [Clef-omni](clef-omni.md), [Jev 1.13](jev-1-13.md) here, though they rank lower overall.
+Beats [lg-decision-4B](decision-lg-decision-4b.md), [Solon 1.0 (31B)](decision-sciforium-solon-1-0.md), [APUS Reflex 2.2 (27B)](decision-apus-reflex2-2-jd400.md) here, though they rank higher overall. Trails [Clef-omni](clef-omni.md), [Jev 1.13](jev-1-13.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/etsabary/system-1-decision-benchmark/blob/5d7770b94824d273694be55a7d11da2666a15c50/README.md">Etsabary · 1342 text decisions</a>      80.8%  ▁··▂·▃▅▁▃▂●█ beats 17/24  medium · avg 56%     20%  sharp
-<a href="https://arxiv.org/html/2610.29961v1">CaseHOLD · missing authority</a>        73.6%  ▄···▄······● beats 3/3    medium · avg 48%    7.3%  sharp · at its level
+<a href="https://arxiv.org/html/2610.29961v1">CaseHOLD · missing authority</a>        73.6%  ▄···▄······● beats 3/3    medium · avg 48%    7.2%  sharp · at its level
 <a href="https://arxiv.org/html/2610.36915v1">CONFLICTS · source conflict types</a>   67.0%  ▃▃··▅▃···▃▃● beats 9/9    medium · avg 50%    5.8%  at its level
 </pre>
 
@@ -77,8 +77,8 @@ Beats [Valen-Decision 1.5 27B](decision-valen-1-5-27b.md), [Perplexity Decider v
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://github.com/etsabary/visual-decision-benchmark/blob/851577b3bef1994428dc1109ba67e5d821b1232a/README.md">Etsabary · 200 image decisions</a>       74.5%  ▂▂··▂▃▂·█●▂▂ beats 12/14  medium · avg 52%        14%  sharp
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results_vision.json">System One Bench: Arabic sentimen…</a>   62.5%  ▄··▄··▂···▆● beats 8/11   very hard · avg 40%    4.9%  sharp · at its level · noisy
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results_vision.json">System One Bench: Image object co…</a>   91.5%  ▃····▃█▃●·█▃ beats 7/11   easy · avg 78%         4.7%  sharp · maxed out
-<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results_vision.json">System One Bench: Visual yes/no q…</a>   89.5%  ▂······▃█▃·● beats 11/11  medium · avg 82%       4.3%  typical
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results_vision.json">System One Bench: Image object co…</a>   91.5%  ▃····▃█▃●·█▃ beats 7/11   easy · avg 79%         4.6%  sharp · maxed out
+<a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results_vision.json">System One Bench: Visual yes/no q…</a>   89.5%  ▂······▃█▃·● beats 11/11  easy · avg 83%         4.3%  typical
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results_vision.json">System One Bench: SST-2 screenshot</a>   97.0%  █···███·█·▄● beats 11/11  easy · avg 90%         4.2%  sharp
 <a href="https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results_vision.json">System One Bench: Oxford pets cla…</a>   87.5%  ███·●▄▄·▄··▄ beats 7/11   easy · avg 81%         3.5%  typical
 </pre>
@@ -107,7 +107,7 @@ source                                    results  share of the score
 <a name="paper-2610.29961v1"></a><a href="https://arxiv.org/html/2610.29961v1">Commit or Abstain? System One Decision …</a>        1    7% ▇
 <a name="paper-2610.36915v1"></a><a href="https://arxiv.org/html/2610.36915v1">Do We Need an LLM to Know Why Sources C…</a>        1    6% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 64.7
+weighted average                                   = 64.4
 </pre>
 
 <sub>Licences: System One Bench ([CC-BY-4.0](../../licenses/system-one-bench-CC-BY-4.0.txt)) · Etsabary · decision benchmarks ([MIT](../../licenses/etsabary-decision-MIT.txt)) · Commit or Abstain? System One Decision Models ([CC-BY-4.0](../../licenses/paper-2610.29961v1-CC-BY-4.0.txt)) · Do We Need an LLM to Know Why Sources Conflict? Decision Models for Knowledge-Conflict Typing in RAG ([CC-BY-4.0](../../licenses/paper-2610.36915v1-CC-BY-4.0.txt))</sub>

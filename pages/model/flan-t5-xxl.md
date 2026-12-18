@@ -37,7 +37,7 @@ Beats [Command R (03-2024)](command-r-03-2024.md), [Molmo 7B-D (0924)](molmo-7b-
 
 <pre>
 test          result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2305.17306v1">GSM8K</a>          16.1%  ▂▂▂▁▃●▅▆██▇▅ beats 44/216  medium · avg 51%     16%  sharp · several runs
+<a href="https://arxiv.org/html/2305.17306v1">GSM8K</a>          16.1%  ▂▂▂▁▃●▄▆▇█▇▄ beats 44/217  medium · avg 51%     16%  sharp · several runs
 <a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    4.9%  ▆·▂·●▂▂▂▂█▄▆ beats 5/18    medium · avg 49%    7.1%  sharp
 </pre>
 

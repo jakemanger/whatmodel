@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁●▆█▄▅▅▃▃▃▂   #322 of 334    3.5%      3
+agent tasks     ▁▁●█▇▆▆▃▅▂▁▁   #322 of 334    3.5%      3
 coding          ▁▁▁▃●█▇▆▅▄▂▁   #377 of 488     13%      5
 chat &amp; writing  ▁▁▁▄▅▄▇●▆█▇▁   #235 of 414    4.5%      2
 math            ▁▁▃▆▇●█▅▂▁▁▁   #224 of 460     20%      4
@@ -30,7 +30,7 @@ Beats [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank higher overal
 test                               result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">BFCL V4 (December 2025 archive)</a>     19.8%  ▁▁▁●▆▆▅▆█▂▄▃ beats 6/114   medium · avg 37%    1.3%  at its level
 <a href="https://huggingface.co/allenai/Olmo-3-7B-Instruct/blob/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/README.md">BFCL (version not stated) (maker)</a>   49.8%  ●▆▄▂·█▆·▄··▂ beats 0/17    medium · avg 64%    1.3%  blunt · at its level
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">BFCL v3</a>                             41.9%  ▁▁▁▁▁●▅█▇▅▄▁ beats 21/175  medium · avg 56%    0.8%  blunt · at its level
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">BFCL v3</a>                             41.9%  ▁▁▁▁▁●▅█▇▅▄▁ beats 21/176  medium · avg 56%    0.8%  blunt · at its level
 </pre>
 
 </details>

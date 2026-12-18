@@ -16,32 +16,32 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂●█▄▅▅▃▃▃▂    #263 of 334     34%      4
-chat &amp; writing      ▁▁▁▄▅▄●█▆█▇▁   #284 of 414*     36%      1
+agent tasks         ▁▁▄●▇▆▆▃▅▂▁▁    #263 of 334     34%      4
+chat &amp; writing      ▁▁▁▄▅▄●█▆█▇▁   #284 of 414*     35%      1
 vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄   #140 of 158*     26%      1
 </pre>
 
 <details><summary>agent tasks · #263 of 334 · 34% of its score</summary>
 
-Beats [o3-mini](o3-mini.md), [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Llama 4 Maverick (402B-A17B)](llama-4-maverick.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Phi-3.5-mini-instruct](phi-3-5-mini-instruct.md), [Jamba 1.5 Mini](jamba-1-5-mini.md) here, though they rank lower overall.
+Beats [o3-mini](o3-mini.md), [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Llama 4 Maverick (402B-A17B)](llama-4-maverick.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                              55.9%  ▁▁▁▁▁▃▅●▅▄▁▁ beats 60/114  medium · avg 52%     10%  blunt · at its level
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-11-03/score/data_overall.csv">BFCL V4 (2025-11-03 archive, mode…</a>   33.2%  ▃··●▃▃·▅·▃·█ beats 1/10    hard · avg 34%      8.7%  at its level
 <a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v1.csv">Galileo Agent Leaderboard v1 (too…</a>   86.8%  ▃▃▃▃▆▅●▅█▂▅▂ beats 16/31   easy · avg 79%      8.6%  typical
-<a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v2.csv">Galileo Agent Leaderboard v2 (act…</a>   16.0%  ●▃·▃▃▅▅█▃█▅▅ beats 0/19    hard · avg 27%      6.8%  at its level
+<a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v2.csv">Galileo Agent Leaderboard v2 (act…</a>   16.0%  ●▃·▃▃▅▅█▃█▅▅ beats 0/19    hard · avg 27%      6.9%  at its level
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #284 of 414 · 36% of its score</summary>
+<details><summary>chat &amp; writing · #284 of 414 · 35% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 14B](ministral-3-14b.md), [Phi-4 14B](phi-4.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [North Micro Vision Instruct (2.4B)](north-micro-vision-instruct.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1260.5  ▁▁▁▃▃▂●▇▆█▇▁ beats 96/397  avg 1266       36%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1260.5  ▁▁▁▃▃▂●▇▆█▇▁ beats 96/397  avg 1266       35%  blunt
 </pre>
 
 </details>

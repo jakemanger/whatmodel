@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▅▃▃▃▂    #267 of 334    4.4%      4
+agent tasks     ▁▁▄●▇▆▆▃▅▂▁▁    #267 of 334    4.4%      4
 coding          ▁▁▁▃●█▇▆▅▄▂▁   #397 of 488*    2.3%      2
 chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁    #293 of 414    3.0%      2
 math            ▁▁▃▆●▅█▅▂▁▁▁    #282 of 460     30%     11
@@ -75,7 +75,7 @@ test                         result  vs the others in its run   difficulty      
 <a href="https://arxiv.org/html/2604.25578v1">PolyMath (Marco evaluation)</a>   23.4%  ▄··●██··▄··▄ beats 1/7     hard · avg 30%          0.9%  typical
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">MATH-500</a>                      81.9%  ▄··█▄·▄···●▄ beats 5/6     easy · avg 79%          0.9%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">PolyMATH (maker)</a>              25.2%  ▁···●▁·▇█▄▄▄ beats 1/23    hard · avg 30%          0.8%  small run
-<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">HMMT November 2025 (maker)</a>     8.9%  ●▁····▁▅▃█▇▁ beats 0/23    medium · avg 39%        0.7%  at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">HMMT November 2025 (maker)</a>     8.9%  ●▁····▁▅▃█▇▁ beats 0/23    medium · avg 40%        0.7%  at its level · small run
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>       8.1%  ▃▃▄●▃▃▆▆█▄▃█ beats 47/224  very hard · avg 7.7%    0.2%  sharp · too hard for it · noisy
 </pre>
 
@@ -102,7 +102,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MultiChallenge (maker)</a>               27.2%  ▁·●·▂▄▇▃▆▃█▅ beats 1/39     medium · avg 36%        0.9%  at its level · small run
 <a href="https://arxiv.org/html/2606.05104v2">KINA (Knowledge Index of Noah's A…</a>   18.3%  ▁▁●▁▃▄█▆▄▅▂▃ beats 3/39     very hard · avg 22%     0.9%  typical
 <a href="https://arxiv.org/html/2604.25578v1">AGIEval (Marco suite unspecified)</a>    39.6%  ●··▄█▄··▄··█ beats 0/7      medium · avg 47%        0.9%  blunt · at its level
-<a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md#evaluation">Global-MMLU</a>                          62.3%  ▅●▃▃···▃▃▅█▃ beats 3/13     medium · avg 70%        0.9%  at its level · small run
+<a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md#evaluation">Global-MMLU</a>                          62.3%  ▅●▃▃···▃▃▅█▃ beats 3/13     medium · avg 71%        0.9%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">SuperGPQA (maker)</a>                    31.2%  ▃▁●▂▄▅▃▆▆▅█▄ beats 5/55     medium · avg 41%        0.8%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">Global PIQA (maker)</a>                  63.1%  ▃·····▂●▂·▆█ beats 3/13     medium · avg 70%        0.8%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">MMLU-ProX (maker)</a>                    49.4%  ▁·●▁▁▂▁▃▃█▅▄ beats 1/36     medium · avg 58%        0.8%  at its level · small run

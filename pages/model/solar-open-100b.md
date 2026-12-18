@@ -16,22 +16,22 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▂▆●▄▅▅▃▃▃▂    #202 of 334     19%      6
+agent tasks  ▁▁▄█●▆▆▃▅▂▁▁    #209 of 334     19%      6
 coding       ▁▁▁▃▆●▇▆▅▄▂▁   #359 of 488*    9.3%      2
 math         ▁▁▃▆▇●█▅▂▁▁▁   #209 of 460*     19%      2
 </pre>
 
-<details><summary>agent tasks · #202 of 334 · 19% of its score</summary>
+<details><summary>agent tasks · #209 of 334 · 19% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
 <pre>
 test                            result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/html/2601.07022v1">τ²-bench Telecom (maker)</a>         55.6%  ▁·▄█▆●▂▃▄▂▃▁ beats 47/93  hard · avg 16%          5.1%  sharp · at its level · noisy · small run
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Terminal-Bench Hard (maker)</a>       2.3%  ●········██▄ beats 0/5    very hard · avg 5.1%    3.8%  sharp
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Terminal-Bench Hard (maker)</a>       2.3%  ●········██▄ beats 0/5    very hard · avg 5.2%    3.8%  sharp
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MCP-Atlas (public set) (maker)</a>   34.4%  ▄▄●·······█▄ beats 2/5    hard · avg 21%          3.5%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">SWE-bench Verified (maker)</a>       15.4%  ●··········█ beats 1/5    hard · avg 16%          3.0%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">APEX-Agents (pass@1) (maker)</a>      2.4%  ▄●····▄···█▄ beats 1/5    very hard · avg 2.1%    3.0%  too hard for it
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">APEX-Agents (pass@1) (maker)</a>      2.4%  ▄●····▄···█▄ beats 1/5    very hard · avg 2.2%    3.0%  too hard for it
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">τ³-bench Banking (maker)</a>          7.4%  █·●▄······▄▄ beats 2/5    very hard · avg 5.6%    1.0%  blunt
 </pre>
 
@@ -56,7 +56,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [Mistral Medium 3.5 (128B)](mistral-mediu
 <pre>
 test                        result  vs the others in its run  difficulty      counts  why
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">AIME 2026 (maker)</a>            87.7%  ●▄··▄····█·▄ beats 0/5    easy · avg 67%     14%  sharp
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">HMMT February 2026 (maker)</a>   68.9%  █●▄········█ beats 2/5    hard · avg 33%    5.3%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">HMMT February 2026 (maker)</a>   68.9%  █●▄········█ beats 2/5    hard · avg 34%    5.3%  sharp · at its level · noisy
 </pre>
 
 </details>
@@ -65,9 +65,9 @@ test                        result  vs the others in its run  difficulty      co
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">GPQA Diamond (maker)</a>                 66.2%  ●···██·█··██ beats 0/5    hard · avg 42%           29%  sharp · at its level
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">MMLU-Pro (maker)</a>                     80.4%  ▄·●▄····▄··█ beats 1/5    medium · avg 56%         10%  at its level
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Humanity's Last Exam (maker)</a>         11.5%  ●▄······▄·▄▄ beats 1/5    very hard · avg 4.7%    6.2%  typical
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">GPQA Diamond (maker)</a>                 66.2%  ●···██·█··██ beats 0/5    hard · avg 43%           29%  sharp · at its level
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">MMLU-Pro (maker)</a>                     80.4%  ▄·●▄····▄··█ beats 1/5    medium · avg 57%         10%  at its level
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Humanity's Last Exam (maker)</a>         11.5%  ●▄······▄·▄▄ beats 1/5    very hard · avg 4.8%    6.2%  typical
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">IFBench (aggregation unspecified)…</a>   57.7%  ●···▄▄··▄··█ beats 0/5    medium · avg 45%        5.4%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MultiChallenge (maker)</a>               40.5%  ●··▄·▄·····█ beats 1/5    hard · avg 26%          3.9%  at its level
 </pre>

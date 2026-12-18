@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█●▅▅▃▃▃▂   #175 of 334     16%     15
+agent tasks         ▁▁▄█●▆▆▃▅▂▁▁   #175 of 334     16%     15
 coding              ▁▁▁▃▆█●▆▅▄▂▁   #213 of 488     14%      9
 chat &amp; writing      ▁▁▁▄▅▄▇█●█▇▁   #162 of 414    1.0%      1
 math                ▁▁▃▆▇▅●▅▂▁▁▁   #174 of 460     18%     15
@@ -40,10 +40,10 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">MCPMark</a>                              13.4%  ▃·····●··▃█▃ beats 2/8      very hard · avg 5.9%    0.6%  typical
 <a href="https://arxiv.org/html/2608.19741v4">Thinkingbox-bench pass@1 (507 sta…</a>    5.7%  ●··▃·▃·█▃▅██ beats 1/15     very hard · avg 5.6%    0.5%  sharp
 <a href="https://huggingface.co/LiquidAI/LFM2.5-2.6B/blob/654f9463ce32b05d0429d76fe1f580b27d4c1ac0/README.md#benchmarks">τ³-bench Banking</a>                      5.1%  ▂▂▂●▆▅▃▆▆▅█▂ beats 6/32     very hard · avg 4.2%    0.5%  blunt · too hard for it
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">BFCL v3</a>                              70.5%  ▁▁▁▁▁▃▅█▇▅●▁ beats 156/175  medium · avg 56%        0.4%  blunt · at its level · several runs
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">BFCL v3</a>                              70.5%  ▁▁▁▁▁▃▅█▇▅●▁ beats 156/176  medium · avg 56%        0.4%  blunt · at its level · several runs
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">τ³-bench</a>                              9.3%  ▃·▃·●·▃··▃·▃ beats 3/7      very hard · avg 14%     0.4%  typical
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">BrowseComp</a>                            8.3%  ▅···●·▃···▃▃ beats 3/7      very hard · avg 12%     0.4%  at its level · noisy
-<a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">τ²-bench aggregate (maker)</a>           79.1%  ▁▁▁·▁▁▃▃▃●█▁ beats 21/39    medium · avg 42%        0.3%  at its level · noisy
+<a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">τ²-bench aggregate (maker)</a>           79.1%  ▁▁▁·▁▁▃▃▃●█▁ beats 21/40    medium · avg 42%        0.4%  at its level · noisy
 <a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">Toolathlon-Verified</a>                  25.9%  ●·▁▁▄▃··▁▃█▇ beats 0/21     hard · avg 24%          0.3%  at its level · small run
 </pre>
 
@@ -74,7 +74,7 @@ Beats [INTELLECT-3](intellect-3.md), [MiniMax-M2](minimax-m2.md), [Nemotron 3 Su
 
 <pre>
 test                              result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">IFEval (aggregation unspecified)</a>   83.9%  ▁▂▄▂▂▅▆██●▂▁ beats 131/151  easy · avg 81%    1.0%  small run · several runs
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">IFEval (aggregation unspecified)</a>   83.9%  ▁▂▄▂▂▅▆██●▂▁ beats 133/153  easy · avg 81%    1.0%  small run · several runs
 </pre>
 
 </details>
@@ -106,7 +106,7 @@ test                                result  vs the others in its run   difficult
 
 <details><summary>vision &amp; documents · #77 of 158 · 8.4% of its score</summary>
 
-Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Inkling Small (266B-A12B)](inkling-small.md) here, though they rank higher overall.
+Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GPT-5.4 nano](gpt-5-4-nano.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
@@ -155,7 +155,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">Humanity's Last Exam</a>                 14.3%  ▄▄·▄··▄·▄·▄● beats 7/7      very hard · avg 3.9%    2.7%  typical
 <a href="https://huggingface.co/Qwen/Qwen3.5-4B/blob/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/README.md">MMLU-Pro (maker)</a>                     82.5%  ▁▁·▁▁▁▃▂▄▅●▁ beats 156/203  medium · avg 62%        1.9%  several runs
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">GPQA (subset unspecified)</a>            77.2%  █···▃···▅·▃● beats 7/7      hard · avg 46%          1.7%  sharp · at its level
-<a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">IFBench (aggregation unspecified)</a>    64.5%  ▅▃▁▄▅▁▃●█▇▁▁ beats 49/92    medium · avg 40%        1.6%  at its level · several runs
+<a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">IFBench (aggregation unspecified)</a>    64.5%  ▅▃▁▄▄▁▃●█▇▁▁ beats 50/94    medium · avg 40%        1.6%  at its level · several runs
 <a href="https://arxiv.org/html/2606.12250v1">Polish medical board exams, bias-…</a>   63.1%  ▄·▂▂▂··█▂●·▄ beats 10/13    hard · avg 48%          1.4%  at its level
 <a href="https://arxiv.org/html/2606.05104v2">KINA (Knowledge Index of Noah's A…</a>   30.1%  ▁▁▂▁▃▄█●▄▅▂▃ beats 22/39    very hard · avg 22%     1.3%  typical
 <a href="https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/README.md">LongBench v2 (maker)</a>                 55.2%  ▂·▁·▂▂▂▃▃●█▅ beats 22/38    very hard · avg 36%     1.1%  at its level

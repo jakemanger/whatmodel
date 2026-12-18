@@ -25,7 +25,7 @@ Beats [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gp
 
 <pre>
 test   result  vs the others in its run    difficulty      counts  why
-<a href="https://arxiv.org/html/2305.17306v1">GSM8K</a>   70.8%  ▂▂▂▁▃▄▅▆●█▇▅ beats 120/216  easy · avg 70%     40%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2305.17306v1">GSM8K</a>   70.8%  ▂▂▂▁▃▄▄▆●█▇▄ beats 120/217  easy · avg 70%     40%  sharp · at its level · noisy
 </pre>
 
 </details>

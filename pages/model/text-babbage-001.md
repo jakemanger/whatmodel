@@ -38,7 +38,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2201.11903v6">ASDiv</a>                                 1.4%  ▅●▃▅··▃▃·▃▃█ beats 2/12   easy · avg 84%          20%  sharp · too hard for it
 <a href="https://arxiv.org/html/2201.11903v6">SVAMP</a>                                 1.7%  ▃●█···▅·▃▃▃▅ beats 2/12   easy · avg 83%          14%  sharp · too hard for it
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Date Understanding</a>          4.0%  ▃·●·▅▃▅·▃▃·█ beats 1/12   medium · avg 53%        11%  too hard for it
-<a href="https://aclanthology.org/2023.acl-long.41.pdf">New Yorker Caption Contest matchi…</a>   19.0%  ●·····▃··▅·▃ beats 1/6    easy · avg 73%         4.0%  sharp · too hard for it
+<a href="https://aclanthology.org/2023.acl-long.41.pdf">New Yorker Caption Contest matchi…</a>   19.0%  ●·····▃··▅·▃ beats 1/6    easy · avg 72%         4.0%  sharp · too hard for it
 <a href="https://arxiv.org/html/2201.11903v6">StrategyQA</a>                           45.8%  ●·····▅▃▃▅▃█ beats 1/12   medium · avg 70%       4.0%  too hard for it
 <a href="https://arxiv.org/html/2201.11903v6">CommonsenseQA</a>                        12.0%  ●······▁·▁▁▃ beats 4/12   very easy · avg 88%    3.0%  sharp · too hard for it
 <a href="https://aclanthology.org/2023.findings-acl.666.pdf">LMentry accuracy (zero-shot)</a>         34.2%  ▂▆·●▄█▂·▂··▂ beats 4/14   medium · avg 65%       2.9%  blunt · at its level

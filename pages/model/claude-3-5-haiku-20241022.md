@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂●█▄▅▅▃▃▂▂    #310 of 375    4.1%      4
+agent tasks         ▁▁▄●▆▅▅▃▄▁▁▁    #309 of 375    4.1%      4
 coding              ▁▁▁▃▅█●▆▅▃▁▁    #238 of 558     23%      3
 chat &amp; writing      ▁▁▁▃▅▄▇●▆█▆▁   #241 of 486*    6.6%      2
 math                ▁▂▃▇●▆█▅▂▁▁▁    #361 of 560     20%      4
@@ -24,7 +24,7 @@ vision &amp; documents  ▁▁▂▃▂▃●▃▆▇█▄   #141 of 194*    3
 web search          ▂·▂▆▅█▅●▁▂▁▁     #13 of 99*    1.3%      1
 </pre>
 
-<details><summary>agent tasks · #310 of 375 · 4.1% of its score</summary>
+<details><summary>agent tasks · #309 of 375 · 4.1% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Sky-T1 32B Preview](sky-t1-32b-preview.md), [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3-VL 2B Instruct](qwen3-vl-2b-instruct.md) here, though they rank lower overall.
 

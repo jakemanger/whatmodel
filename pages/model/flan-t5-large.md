@@ -25,7 +25,7 @@ Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B
 
 <pre>
 test          result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2301.12726v1">GSM8K</a>           6.9%  ▂▂▂●▃▄▅▆██▇▅ beats 28/216  medium · avg 51%     13%  sharp · too hard for it
+<a href="https://arxiv.org/html/2301.12726v1">GSM8K</a>           6.9%  ▂▂▂●▃▄▄▆▇█▇▄ beats 28/217  medium · avg 51%     13%  sharp · too hard for it
 <a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    0.7%  ●·▂·▄▂▂▂▂█▄▆ beats 2/18    medium · avg 49%    5.4%  sharp · too hard for it
 </pre>
 

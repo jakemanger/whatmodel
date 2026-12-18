@@ -16,19 +16,19 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▅●▄▅▅▃▃▂▂   #242 of 375*    8.0%      1
+agent tasks         ▁▁▄█●▅▅▃▄▁▁▁   #247 of 375*    8.0%      1
 coding              ▁▁▁▃▅█●▆▅▃▁▁   #252 of 558*     10%      1
 math                ▁▂▃▇█●█▅▂▁▁▁   #245 of 560*     19%      2
 vision &amp; documents  ▁▁▂▃▂▃●▃▆▇█▄    #128 of 194     15%      3
 </pre>
 
-<details><summary>agent tasks · #242 of 375 · 8.0% of its score</summary>
+<details><summary>agent tasks · #247 of 375 · 8.0% of its score</summary>
 
-Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
+Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/google/diffusiongemma-26B-A4B-it/blob/f7f5b7f5fa82ffc52addd066915886d497f5517b/README.md">τ²-bench aggregate (maker)</a>   56.2%  ▁▁▁·▁▁●▃▃▄█▁ beats 7/39   medium · avg 41%    8.0%  at its level · small run
+<a href="https://huggingface.co/google/diffusiongemma-26B-A4B-it/blob/f7f5b7f5fa82ffc52addd066915886d497f5517b/README.md">τ²-bench aggregate (maker)</a>   56.2%  ▁▁▁·▁▁●▃▃▅█▁ beats 7/40   medium · avg 41%    8.0%  at its level · small run
 </pre>
 
 </details>
@@ -76,7 +76,7 @@ test                            result  vs the others in its run    difficulty  
 <a href="https://huggingface.co/google/diffusiongemma-26B-A4B-it/blob/f7f5b7f5fa82ffc52addd066915886d497f5517b/README.md">GPQA Diamond (maker)</a>             73.2%  ▁▁▁▁▂▃▅▆●██▂ beats 171/366  hard · avg 50%           17%  sharp · at its level · small run
 <a href="https://huggingface.co/google/diffusiongemma-26B-A4B-it/blob/f7f5b7f5fa82ffc52addd066915886d497f5517b/README.md">MedXPertQA MM (maker)</a>            49.0%  ▂···▃·▅··●▂█ beats 8/15     hard · avg 34%           10%  sharp · at its level · small run
 <a href="https://huggingface.co/google/diffusiongemma-26B-A4B-it/blob/f7f5b7f5fa82ffc52addd066915886d497f5517b/README.md">MMLU-Pro (maker)</a>                 77.6%  ▁▁·▁▁▁▃▂▄●█▁ beats 119/203  medium · avg 61%        8.2%  at its level · small run
-<a href="https://huggingface.co/google/diffusiongemma-26B-A4B-it/blob/f7f5b7f5fa82ffc52addd066915886d497f5517b/README.md">MRCR v2 8-needle, 128k (maker)</a>   32.0%  █▄●█·▄···▄·▄ beats 3/8      hard · avg 23%          6.9%  at its level · small run
+<a href="https://huggingface.co/google/diffusiongemma-26B-A4B-it/blob/f7f5b7f5fa82ffc52addd066915886d497f5517b/README.md">MRCR v2 8-needle, 128k (maker)</a>   32.0%  █▄●█·▄···▄·▄ beats 3/8      hard · avg 23%          6.8%  at its level · small run
 <a href="https://huggingface.co/google/diffusiongemma-26B-A4B-it/blob/f7f5b7f5fa82ffc52addd066915886d497f5517b/README.md">MMMLU (maker)</a>                    81.5%  ▂▁▁▂▂▂▃▅▅●▇▂ beats 35/48    medium · avg 68%        6.8%  at its level · small run
 <a href="https://huggingface.co/google/diffusiongemma-26B-A4B-it/blob/f7f5b7f5fa82ffc52addd066915886d497f5517b/README.md">Humanity's Last Exam (maker)</a>     11.0%  ▁▁▁▄●▆▅█▆▂▂▁ beats 23/120   very hard · avg 4.0%    6.2%  small run
 </pre>

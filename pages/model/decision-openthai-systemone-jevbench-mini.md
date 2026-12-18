@@ -6,7 +6,7 @@
 
 iApp Technology
 
-**score 44.7** ±2.3 · #371 of 539 · from 6 benchmark results across 1 source
+**score 44.7** ±2.3 · #372 of 541 · from 6 benchmark results across 1 source
 
 ## What it's good at
 
@@ -21,7 +21,7 @@ consistency  ▃·▂▂·▅▃·●▅▃█   #12 of 21     60%      5
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Probability…</a>   39.7%  ▄·▁·▃▃▁·●▄▁█ beats 10/20  medium · avg 46%        43%  sharp · at its level
+<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Probability…</a>   39.7%  ▄·▁·▃▃▁·●▄▁█ beats 10/20  medium · avg 46%        42%  sharp · at its level
 <a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Representat…</a>   76.9%  ▃·▂·▂▂▂▃●▅▃█ beats 10/20  easy · avg 80%          14%  typical
 <a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Logical coh…</a>   61.3%  ▃·●·█▅▅██▃█▅ beats 1/20   easy · avg 79%         2.2%  blunt
 <a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · Choice-set …</a>   72.2%  ▁▃▄●▄▄·····▄ beats 7/20   easy · avg 80%         1.3%  noisy

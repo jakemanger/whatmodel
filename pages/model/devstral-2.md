@@ -6,7 +6,7 @@
 
 Mistral · released 2025-12 · 123B params · modified-mit
 
-**score 60.5** ±1.6 · #217 of 764 · from 5 benchmark results across 3 sources
+**score 60.5** ±1.5 · #217 of 764 · from 5 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▆█▄●▅▃▃▃▂   #131 of 334     35%      3
+agent tasks  ▁▁▄█▇●▆▃▅▂▁▁   #130 of 334     35%      3
 coding       ▁▁▁▃▆█●▆▅▄▂▁   #221 of 488     70%      3
 </pre>
 
-<details><summary>agent tasks · #131 of 334 · 35% of its score</summary>
+<details><summary>agent tasks · #130 of 334 · 35% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -39,7 +39,7 @@ Beats [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank higher over
 
 <pre>
 test                            result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>       1195.6  ▁●▄▅▇▆██▄▃▁▁ beats 5/150   avg 1003           45%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>       1195.6  ▁●▄▅▇▆██▄▃▁▁ beats 5/150   avg 1002           45%  sharp
 <a href="https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512/blob/55c5b41e98c2dbd21b0c8afffc540dcfc9eb5128/README.md">SWE-bench Verified (maker)</a>       72.2%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 96/150  hard · avg 35%     15%  sharp · at its level · small run
 <a href="https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512/blob/55c5b41e98c2dbd21b0c8afffc540dcfc9eb5128/README.md">SWE-bench Multilingual (maker)</a>   61.3%  ▁··▂▂▃●█▃▂▁▁ beats 23/69   hard · avg 31%     10%  at its level · small run
 </pre>

@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂●█▄▅▅▃▃▃▂   #270 of 334     18%     15
+agent tasks         ▁▁▄●▇▆▆▃▅▂▁▁   #274 of 334     18%     15
 coding              ▁▁▁▃▆●▇▆▅▄▂▁   #301 of 488     16%     10
 chat &amp; writing      ▁▁▁▄●▄▇█▆█▇▁   #342 of 414    1.3%      2
 math                ▁▁▃▆●▅█▅▂▁▁▁   #295 of 460     24%      6
@@ -24,9 +24,9 @@ vision &amp; documents  ▁▁▂▃▁●▄▂▅▇█▄   #122 of 158    5.
 web search          ▅·●▅█·▃▃▃·▅▃    #13 of 15*    1.1%      2
 </pre>
 
-<details><summary>agent tasks · #270 of 334 · 18% of its score</summary>
+<details><summary>agent tasks · #274 of 334 · 18% of its score</summary>
 
-Beats [o3-mini](o3-mini.md), [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Llama 4 Maverick (402B-A17B)](llama-4-maverick.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3-VL 2B Instruct](qwen3-vl-2b-instruct.md) here, though they rank lower overall.
+Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Sky-T1 32B Preview](sky-t1-32b-preview.md), [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3-VL 2B Instruct](qwen3-vl-2b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
@@ -92,7 +92,7 @@ test                 result  vs the others in its run  difficulty           coun
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">AIME 2026</a>             45.0%  ▄·▄●·▄▄···█▄ beats 2/8    medium · avg 50%       4.3%  sharp · at its level · several runs
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">IMO-AnswerBench</a>       26.9%  ▄●···▄·▄··█▄ beats 1/6    hard · avg 34%         2.2%  at its level
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">MATH-500</a>              88.2%  █●▄▄▄··▄···▄ beats 2/8    very easy · avg 89%    1.9%  typical
-<a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>   59.5%  ██·●·····███ beats 2/5    medium · avg 55%       1.3%  at its level
+<a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>   59.5%  ██·●·····███ beats 2/5    medium · avg 55%       1.4%  at its level
 </pre>
 
 </details>
@@ -105,7 +105,7 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4 
 test                        result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">MMMU Pro (maker)</a>             52.6%  ██·●····█·██ beats 2/5    medium · avg 49%    1.8%  at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">InfographicVQA (maker)</a>       70.0%  ▄●·······█·▄ beats 1/5    easy · avg 71%      1.5%  at its level
-<a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>          59.5%  ██·●·····███ beats 2/5    medium · avg 55%    1.3%  at its level
+<a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>          59.5%  ██·●·····███ beats 2/5    medium · avg 55%    1.4%  at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">OmniDocBench 1.5 ↓ (maker)</a>   18.1%  █·█·····●███ beats 2/5    avg 30%             0.6%  blunt
 </pre>
 

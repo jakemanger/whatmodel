@@ -25,7 +25,7 @@ vision &amp; documents  ●··········█    #2 of 2     20%      7
 
 <pre>
 test             result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2611.27365v2#S4.T1">BFCL v3 (maker)</a>   59.1%  ▁▁▁▁▁▃▅█●▅▄▁ beats 96/175  medium · avg 60%    1.9%  at its level · small run
+<a href="https://arxiv.org/html/2611.27365v2#S4.T1">BFCL v3 (maker)</a>   59.1%  ▁▁▁▁▁▃▅█●▅▄▁ beats 96/176  medium · avg 60%    1.9%  at its level · small run
 </pre>
 
 </details>
@@ -34,7 +34,7 @@ test             result  vs the others in its run   difficulty        counts  wh
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2611.27365v2#S4.T1">IFEval (aggregation unspecified) …</a>   39.5%  ●▂▄▂▂▅▆██▅▂▁ beats 2/151  medium · avg 45%    4.1%  at its level · small run
+<a href="https://arxiv.org/html/2611.27365v2#S4.T1">IFEval (aggregation unspecified) …</a>   39.5%  ●▂▄▂▂▅▆██▅▂▁ beats 2/153  medium · avg 45%    4.1%  at its level · small run
 </pre>
 
 </details>

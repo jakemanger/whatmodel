@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▅▃▃▃▂    #293 of 334     24%      5
+agent tasks     ▁▁●█▇▆▆▃▅▂▁▁    #293 of 334     24%      5
 coding          ▁▁▁▃▆█●▆▅▄▂▁    #264 of 488     36%      5
 chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁   #268 of 414*    4.3%      1
 </pre>
@@ -31,7 +31,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">Terminal-Bench 2.1 (maker)</a>            0.6%  ●·▁·▁▁▄▃▆█▇█ beats 0/82     very hard · avg 6.8%    5.0%  sharp
 <a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">SWE-bench Verified (maker)</a>            2.0%  ▁●▁▁▁▁▂▄█▆▁▁ beats 1/150    hard · avg 17%          5.0%  sharp · noisy
 <a href="https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/blob/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4/README.md">SWE-bench Pro (split unspecified)…</a>    0.0%  ●·▁▁▁▁▁▄█▁▁▁ beats 0/66     very hard · avg 7.4%    4.6%  sharp · noisy
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">BFCL v3 (maker)</a>                      69.4%  ▁▁▁▁▁▃▅█▇●▄▁ beats 151/175  medium · avg 58%        1.7%  blunt · at its level
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">BFCL v3 (maker)</a>                      69.4%  ▁▁▁▁▁▃▅█▇●▄▁ beats 151/176  medium · avg 58%        1.7%  blunt · at its level
 </pre>
 
 </details>
@@ -57,7 +57,7 @@ Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Ins
 
 <pre>
 test                                result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">IFEval (aggregation unspecified) …</a>   76.5%  ▁▂▄▂▂▅●██▅▂▁ beats 55/151  easy · avg 82%    4.3%  several runs
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">IFEval (aggregation unspecified) …</a>   76.5%  ▁▂▄▂▂▅●██▅▂▁ beats 56/153  easy · avg 82%    4.3%  several runs
 </pre>
 
 </details>

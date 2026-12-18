@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆●▄▅▅▃▃▃▂   #211 of 334*     10%      2
+agent tasks         ▁▁▄█●▆▆▃▅▂▁▁   #207 of 334*     10%      2
 coding              ▁▁▁▃▆█●▆▅▄▂▁   #216 of 488*    3.8%      1
 chat &amp; writing      ▁▁▁▄▅▄▇●▆█▇▁   #228 of 414*    2.5%      1
 math                ▁▁▃▆▇▅●▅▂▁▁▁   #146 of 460*    8.8%      2
 vision &amp; documents  ▁▁▂▃▁▃▄●▅▇█▄    #103 of 158     43%     13
 </pre>
 
-<details><summary>agent tasks · #211 of 334 · 10% of its score</summary>
+<details><summary>agent tasks · #207 of 334 · 10% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -102,7 +102,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">MMLU-Redux (maker)</a>                   90.9%  ▃··▃·▃·█▃▅▃● beats 10/11  easy · avg 80%      4.3%  typical
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">SuperGPQA (maker)</a>                    56.4%  ▄··▄·▄▄▄█▄█● beats 10/11  medium · avg 38%    3.9%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">AndroidWorld (maker)</a>                 55.0%  ▃··▃▅▃▃▃●▃·█ beats 7/11   medium · avg 44%    2.9%  at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=16">LVBench (maker)</a>                      59.2%  ▅··▃·▅▃●·█·▃ beats 6/10   medium · avg 51%    2.9%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=16">LVBench (maker)</a>                      59.2%  ▅··▃·▅▃●·█·▃ beats 6/10   medium · avg 51%    2.8%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">Video-MME (without subtitles) (ma…</a>   73.3%  ▃··█··▅█●▃▅▃ beats 9/13   medium · avg 67%    2.6%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">MVBench (maker)</a>                      72.0%  ▂▂▂·▂█··●▄·▂ beats 8/13   medium · avg 67%    1.1%  blunt · at its level
 </pre>

@@ -16,9 +16,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂●█▄▅▅▃▃▃▂   #283 of 334*    2.3%      2
+agent tasks         ▁▁▄●▇▆▆▃▅▂▁▁   #283 of 334*    2.3%      2
 coding              ▁▁▁▃▆●▇▆▅▄▂▁    #319 of 488    8.8%      5
-chat &amp; writing      ▁▁▁▄▅▄▇●▆█▇▁   #187 of 414*    3.6%      2
+chat &amp; writing      ▁▁▁▄▅▄▇●▆█▇▁   #187 of 414*    3.5%      2
 math                ▁▁▃▆▇●█▅▂▁▁▁    #236 of 460     15%      6
 vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #134 of 158    6.9%      9
 </pre>
@@ -50,14 +50,14 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #187 of 414 · 3.6% of its score</summary>
+<details><summary>chat &amp; writing · #187 of 414 · 3.5% of its score</summary>
 
 Beats [MiniCPM5 2B](minicpm5-2b.md), [Granite 4.2 30B](granite-4-2-30b.md), [Seed-OSS 36B Instruct](seed-oss-36b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1341.8  ▁▁▁▃▃▂▄●▆█▇▁ beats 179/397  avg 1266               3.0%  blunt
-<a href="https://ai.google.dev/gemma/docs/core/model_card_3">IFEval (aggregation unspecified) …</a>   88.9%  ▁▂▄▂▂▅▆█●▅▂▁ beats 109/151  very easy · avg 88%    0.6%  typical
+<a href="https://ai.google.dev/gemma/docs/core/model_card_3">IFEval (aggregation unspecified) …</a>   88.9%  ▁▂▄▂▂▅▆█●▅▂▁ beats 110/153  very easy · avg 88%    0.6%  typical
 </pre>
 
 </details>
@@ -87,7 +87,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2608.10408v1">VisEditBench strict pass rate (1,…</a>   35.0%  ▄··●·▄··▄█·▄ beats 1/7    hard · avg 34%         1.8%  at its level
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">MMMU (val) (maker)</a>                   59.6%  ▁····▁▁▄●▆▅▅ beats 26/56  medium · avg 58%       1.3%  at its level · small run
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">MathVista (testmini) (maker)</a>         62.9%  ▁··▁▃▃▆●▄▆▇▃ beats 21/52  medium · avg 61%       1.3%  at its level · small run
-<a href="https://ai.google.dev/gemma/docs/core/model_card_3">InfographicVQA (maker)</a>               64.9%  ▃·▃●█▃▃▃█▃▃▃ beats 2/15   easy · avg 66%         0.9%  at its level · small run
+<a href="https://ai.google.dev/gemma/docs/core/model_card_3">InfographicVQA (maker)</a>               64.9%  ▃·▃●█▃▃▃█▃▃▃ beats 2/15   easy · avg 67%         0.9%  at its level · small run
 <a href="https://arxiv.org/html/2503.19786v1">VQAv2 (val) (maker)</a>                  71.6%  ▃▅▃●·▃▅·▃·▃▅ beats 6/13   easy · avg 72%         0.5%  blunt · at its level · small run
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">ChartQA (maker)</a>                      75.7%  ▁··▁▁▁▁▁●▅▅█ beats 9/46   easy · avg 78%         0.4%  blunt · small run
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">DocVQA (maker)</a>                       87.1%  ▁··●▁▁▁▆▇█▃▅ beats 2/30   very easy · avg 89%    0.3%  blunt · small run

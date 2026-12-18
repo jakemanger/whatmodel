@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆●▄▅▅▃▃▃▂   #214 of 334*    2.1%      1
+agent tasks         ▁▁▄█●▆▆▃▅▂▁▁   #210 of 334*    2.1%      1
 coding              ▁▁▁▃▆●▇▆▅▄▂▁   #341 of 488*    4.1%      1
-chat &amp; writing      ▁▁▁▄▅▄▇●▆█▇▁   #190 of 414*    2.8%      1
+chat &amp; writing      ▁▁▁▄▅▄▇●▆█▇▁   #190 of 414*    2.7%      1
 math                ▁▁▃▆▇▅●▅▂▁▁▁   #191 of 460*     10%      2
 vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄    #109 of 158     47%     13
 </pre>
 
-<details><summary>agent tasks · #214 of 334 · 2.1% of its score</summary>
+<details><summary>agent tasks · #210 of 334 · 2.1% of its score</summary>
 
-Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
+Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
 <pre>
 test             result  vs the others in its run  difficulty        counts  why
@@ -45,13 +45,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #190 of 414 · 2.8% of its score</summary>
+<details><summary>chat &amp; writing · #190 of 414 · 2.7% of its score</summary>
 
 Beats [MiniCPM5 2B](minicpm5-2b.md), [Seed-OSS 36B Instruct](seed-oss-36b.md), [GPT-5 nano](gpt-5-nano.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [Gemma 3 12B](gemma-3-12b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=22">IFEval (aggregation unspecified) …</a>   85.8%  ▃··▃···██▅●▃ beats 10/11  easy · avg 78%    2.8%  typical
+<a href="https://arxiv.org/pdf/2511.21631v2#page=22">IFEval (aggregation unspecified) …</a>   85.8%  ▃··▃···██▅●▃ beats 10/11  easy · avg 78%    2.7%  typical
 </pre>
 
 </details>

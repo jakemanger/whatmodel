@@ -6,7 +6,7 @@
 
 Cohere · released 2026-08 · 218B params (25B active) · cc-by-nc-4.0
 
-**score 69.5** ±5.3 · #92 of 764 · from 3 benchmark results across 1 source · † no independently run results verified
+**score 69.5** ±5.3 · #93 of 764 · from 3 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -23,7 +23,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2609.13916v1">WMT25 Terminology Translation (te…</a>   89.7%  ▂·▂··▂·▄▂·●▆ beats 7/12   medium · avg 64%     41%  typical
-<a href="https://arxiv.org/html/2609.13916v1">WMT24++ (maker)</a>                      80.6%  █·▃·▅▅▃···●▃ beats 9/10   easy · avg 71%       25%  blunt
+<a href="https://arxiv.org/html/2609.13916v1">WMT24++ (maker)</a>                      80.6%  █·▃·▅▅▃···●▃ beats 9/10   easy · avg 71%       26%  blunt
 <a href="https://arxiv.org/html/2609.13916v1">WMT26 General MT (GEMBA-ESA, LLM …</a>   83.6%  ▄·▄▄▄·▄██▄█● beats 12/12  easy · avg 65%       21%  blunt
 </pre>
 

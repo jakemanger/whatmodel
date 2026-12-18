@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▅▃▃▃▂   #296 of 334*    1.8%      1
+agent tasks     ▁▁●█▇▆▆▃▅▂▁▁   #297 of 334*    1.8%      1
 coding          ▁▁▁▃●█▇▆▅▄▂▁    #383 of 488    9.1%      5
 chat &amp; writing  ▁▁▁●▅▄▇█▆█▇▁    #395 of 414    6.5%      3
 math            ▁▁▃●▇▅█▅▂▁▁▁    #390 of 460     24%      2
 </pre>
 
-<details><summary>agent tasks · #296 of 334 · 1.8% of its score</summary>
+<details><summary>agent tasks · #297 of 334 · 1.8% of its score</summary>
 
-Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank higher overall.
+Beats [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md), [Phi-4 14B](phi-4.md) here, though they rank higher overall.
 
 <pre>
 test     result  vs the others in its run   difficulty        counts  why
@@ -56,7 +56,7 @@ Beats [Phi-2 (2.7B)](phi-2.md) here, though they rank higher overall. Trails [Ge
 test                              result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2501.00656v3">AlpacaEval 2 length-controlled</a>      7.4%  ●▃·▁▁█▇▅·▁·▁ beats 1/22   medium · avg 41%    2.8%  sharp
 <a href="https://arxiv.org/html/2501.00656v3">IFEval prompt-level loose</a>          44.2%  ●▃▁▃▁▄▁▁█▃▃▁ beats 0/22   easy · avg 79%      2.2%  at its level
-<a href="https://arxiv.org/html/2502.02737v1">IFEval (aggregation unspecified)</a>   47.4%  ▁●▄▂▂▅▆██▅▂▁ beats 8/151  easy · avg 77%      1.5%  at its level · small run
+<a href="https://arxiv.org/html/2502.02737v1">IFEval (aggregation unspecified)</a>   47.4%  ▁●▄▂▂▅▆██▅▂▁ beats 8/153  easy · avg 77%      1.5%  at its level · small run
 </pre>
 
 </details>

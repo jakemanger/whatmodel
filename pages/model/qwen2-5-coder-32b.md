@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▆█●▆▅▄▂▁    #200 of 488     87%     17
-chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁   #273 of 414*    3.9%      1
+coding          ▁▁▁▃▆█●▆▅▄▂▁    #200 of 488     88%     17
+chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁   #273 of 414*    3.8%      1
 </pre>
 
-<details><summary>coding · #200 of 488 · 87% of its score</summary>
+<details><summary>coding · #200 of 488 · 88% of its score</summary>
 
 Beats [Gemini 2.5 Pro](gemini-2-5-pro.md), [Qwen3.5 Flash](qwen3-5-flash.md), [Trinity-Large-Thinking](trinity-large-thinking.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [OpenThinker 32B](openthinker-32b.md) here, though they rank lower overall.
 
@@ -47,13 +47,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #273 of 414 · 3.9% of its score</summary>
+<details><summary>chat &amp; writing · #273 of 414 · 3.8% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [North Micro Vision Instruct (2.4B)](north-micro-vision-instruct.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1270.7  ▁▁▁▃▃▂●▇▆█▇▁ beats 103/397  avg 1266      3.9%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1270.7  ▁▁▁▃▃▂●▇▆█▇▁ beats 103/397  avg 1266      3.8%  blunt
 </pre>
 
 </details>

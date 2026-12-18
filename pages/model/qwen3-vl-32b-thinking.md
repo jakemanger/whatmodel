@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆█●▅▅▃▃▃▂    #185 of 334     21%      5
-coding              ▁▁▁▃▆█●▆▅▄▂▁   #208 of 488*    3.4%      1
+agent tasks         ▁▁▄█●▆▆▃▅▂▁▁    #182 of 334     21%      5
+coding              ▁▁▁▃▆█●▆▅▄▂▁   #208 of 488*    3.5%      1
 chat &amp; writing      ▁▁▁▄▅▄▇█●█▇▁   #170 of 414*    2.1%      1
 math                ▁▁▃▆▇▅●▅▂▁▁▁    #122 of 460    9.1%      4
 vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄     #93 of 158     38%     13
 </pre>
 
-<details><summary>agent tasks · #185 of 334 · 21% of its score</summary>
+<details><summary>agent tasks · #182 of 334 · 21% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -38,13 +38,13 @@ test                      result  vs the others in its run  difficulty          
 
 </details>
 
-<details><summary>coding · #208 of 488 · 3.4% of its score</summary>
+<details><summary>coding · #208 of 488 · 3.5% of its score</summary>
 
 Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [OpenThinker 32B](openthinker-32b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=23">LiveCodeBench v6 (window unspecif…</a>   65.6%  ▃▅█▅▅▃●···▃█ beats 12/16  medium · avg 36%    3.4%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=23">LiveCodeBench v6 (window unspecif…</a>   65.6%  ▃▅█▅▅▃●···▃█ beats 12/16  medium · avg 36%    3.5%  at its level
 </pre>
 
 </details>
@@ -110,7 +110,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">Video-MME (without subtitles) (ma…</a>   77.3%  ▃··█··▅█▃▃●▃ beats 12/13    medium · avg 67%    2.3%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">MVBench (maker)</a>                      73.2%  ▂▂▂·▂█··▆●·▂ beats 11/13    medium · avg 67%    1.0%  blunt · at its level
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">HellaSwag</a>                            62.1%  ▁▁▁▂▂▂▄●██▄▂ beats 44/137   medium · avg 64%    0.9%  at its level · small run
-<a href="https://arxiv.org/html/2601.03286v1#S5.T5">MMLU</a>                                 71.5%  ▁▁▁▁▁▂▂▅█●▆▄ beats 149/224  medium · avg 69%    0.9%  noisy · small run
+<a href="https://arxiv.org/html/2601.03286v1#S5.T5">MMLU</a>                                 71.5%  ▁▁▁▁▁▂▂▅█●▅▄ beats 150/225  medium · avg 69%    0.9%  noisy · small run
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">PIQA</a>                                 88.0%  ▁▁▂▂▄▆█▄▂●·▁ beats 125/127  easy · avg 83%      0.2%  blunt · small run
 </pre>
 

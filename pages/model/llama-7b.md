@@ -39,7 +39,7 @@ Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Comm
 <pre>
 test          result  vs the others in its run  difficulty      counts  why
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-7B/llama-7B_gsm8k_8-shot.json">GSM8K</a>           8.0%  ▄▄█▄···●·▄·▄ beats 5/7    easy · avg 66%    9.5%  sharp · several runs
-<a href="https://arxiv.org/html/2302.13971v1">MATH (maker)</a>    2.9%  ●▅▂▆▅▃▅▅█▅▃▂ beats 1/31   hard · avg 24%    1.0%  too hard for it
+<a href="https://arxiv.org/html/2302.13971v1">MATH (maker)</a>    2.9%  ●▄▁▅▄▃▄▄█▄▃▁ beats 1/32   hard · avg 24%    1.0%  too hard for it
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-7B/llama-7B_mathematical_reasoning_0-shot.json">MathQA</a>         26.8%  ▃·▃▃█▅··●·▃▃ beats 8/10   hard · avg 34%    0.2%  blunt · small run
 </pre>
 

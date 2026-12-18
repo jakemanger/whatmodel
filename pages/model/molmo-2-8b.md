@@ -16,18 +16,18 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-chat &amp; writing      ▁▁▁▄▅▄▇●▆█▇▁   #216 of 414*     27%      1
+chat &amp; writing      ▁▁▁▄▅▄▇●▆█▇▁   #216 of 414*     26%      1
 math                ▁▁▃●▇▅█▅▂▁▁▁   #344 of 460*    8.9%      1
 vision &amp; documents  ▁▁▂▃▁●▄▂▅▇█▄    #120 of 158     72%     14
 </pre>
 
-<details><summary>chat &amp; writing · #216 of 414 · 27% of its score</summary>
+<details><summary>chat &amp; writing · #216 of 414 · 26% of its score</summary>
 
 Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [Gemma 3 12B](gemma-3-12b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1321.0  ▁▁▁▃▃▂▄●▆█▇▁ beats 154/397  avg 1266       27%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1321.0  ▁▁▁▃▃▂▄●▆█▇▁ beats 154/397  avg 1266       26%  blunt
 </pre>
 
 </details>

@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▂▆●▄▅▅▃▃▃▂   #235 of 334*     26%      1
+agent tasks  ▁▁▄●▇▆▆▃▅▂▁▁   #238 of 334*     26%      1
 </pre>
 
-<details><summary>agent tasks · #235 of 334 · 26% of its score</summary>
+<details><summary>agent tasks · #238 of 334 · 26% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test             result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/blob/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/README.md#benchmarks">BFCL v3 (maker)</a>   62.3%  ▁▁▁▁▁▃▅█●▅▄▁ beats 109/175  medium · avg 59%     26%  blunt · at its level
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/blob/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/README.md#benchmarks">BFCL v3 (maker)</a>   62.3%  ▁▁▁▁▁▃▅█●▅▄▁ beats 109/176  medium · avg 59%     26%  blunt · at its level
 </pre>
 
 </details>

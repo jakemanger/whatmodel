@@ -36,7 +36,7 @@ Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B I
 
 <pre>
 test               result  vs the others in its run    difficulty           counts  why
-<a href="https://arxiv.org/html/2610.02665v2#S7.T5">GSM8K (maker)</a>       92.0%  ▂▂▂▁▃▄▅▆██●▅ beats 192/216  very easy · avg 94%     16%  sharp · small run
+<a href="https://arxiv.org/html/2610.02665v2#S7.T5">GSM8K (maker)</a>       92.0%  ▂▂▂▁▃▄▄▆▇█●▄ beats 193/217  very easy · avg 94%     16%  sharp · small run
 <a href="https://arxiv.org/html/2610.02665v2#S7.T5">AIME 2024 (maker)</a>   23.3%  ▁▂·▂▁●▂▄█▅▆▁ beats 15/88    medium · avg 35%        12%  sharp · small run
 <a href="https://arxiv.org/html/2610.02665v2#S7.T5">AIME 2025 (maker)</a>   17.0%  ▄●·····▄▄··█ beats 1/5      medium · avg 48%        10%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2610.02665v2#S7.T5">MATH-500 (maker)</a>    78.4%  ▁▃▂▃●▇▅▇█▄▂▁ beats 24/91    very easy · avg 88%    8.3%  typical
@@ -49,7 +49,7 @@ test               result  vs the others in its run    difficulty           coun
 <pre>
 test                               result  vs the others in its run    difficulty      counts  why
 <a href="https://arxiv.org/html/2610.02665v2#S7.T5">GPQA (subset unspecified) (maker)</a>   42.4%  ▄·●··▄·▄···█ beats 1/5      hard · avg 49%     24%  sharp
-<a href="https://arxiv.org/html/2610.02665v2#S7.T5">MMLU (maker)</a>                        76.6%  ▁▁▁▁▁▂▂▅█●▆▄ beats 161/224  easy · avg 81%    9.1%  at its level · small run
+<a href="https://arxiv.org/html/2610.02665v2#S7.T5">MMLU (maker)</a>                        76.6%  ▁▁▁▁▁▂▂▅█●▅▄ beats 162/225  easy · avg 81%    9.1%  at its level · small run
 </pre>
 
 </details>

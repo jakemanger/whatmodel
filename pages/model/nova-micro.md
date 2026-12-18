@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▅▃▃▃▂    #285 of 334     59%      4
+agent tasks     ▁▁▄●▇▆▆▃▅▂▁▁    #285 of 334     59%      4
 chat &amp; writing  ▁▁▁▄▅●▇█▆█▇▁   #299 of 414*     36%      1
 </pre>
 
@@ -27,7 +27,7 @@ Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Magistral Smal
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://aclanthology.org/2025.findings-emnlp.1099.pdf">MASSIVE-Agents AST (10k, zero-sho…</a>    5.5%  █····█●█·███ beats 2/6     hard · avg 16%       23%  sharp
-<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>      22.3%  ▁▁▁▂●█▅▅▆▂▂▂ beats 10/77   hard · avg 32%       16%  at its level
+<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>      22.3%  ▁▁▁▂●█▅▅▆▂▂▂ beats 10/77   hard · avg 32%       17%  at its level
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                              51.8%  ▁▁▁▁▁▃▅●▅▄▁▁ beats 43/114  medium · avg 52%     10%  blunt · at its level
 <a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v1.csv">Galileo Agent Leaderboard v1 (too…</a>   82.9%  ▃▃▃▃▆●▆▅█▂▅▂ beats 12/31   easy · avg 79%       10%  at its level
 </pre>

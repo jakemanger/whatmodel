@@ -39,7 +39,7 @@ Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command
 <pre>
 test          result  vs the others in its run  difficulty      counts  why
 <a href="https://arxiv.org/html/2306.04751v2">GSM8K</a>          50.0%  █···▄▄····▄● beats 5/5    easy · avg 73%     11%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2302.13971v1">MATH (maker)</a>   10.6%  ▃▅▂●▅▃▅▅█▅▃▂ beats 8/31   hard · avg 24%    3.9%  typical
+<a href="https://arxiv.org/html/2302.13971v1">MATH (maker)</a>   10.6%  ▃▄▁●▄▃▄▄█▄▃▁ beats 8/32   hard · avg 24%    3.9%  typical
 </pre>
 
 </details>
@@ -50,7 +50,7 @@ test          result  vs the others in its run  difficulty      counts  why
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://arxiv.org/html/2306.04751v2">MMLU</a>                                 63.3%  ▄·▄····▄·▄·● beats 5/5     easy · avg 80%          14%  at its level · several runs
 <a href="https://aclanthology.org/2023.emnlp-main.102.pdf">ARC Challenge</a>                        46.3%  ▄····▄·▄▄·▄● beats 6/6     easy · avg 75%          14%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2306.04751v2">BIG-Bench Hard</a>                       58.1%  █···▄··▄··▄● beats 5/5     easy · avg 75%         6.0%  sharp · at its level
+<a href="https://arxiv.org/html/2306.04751v2">BIG-Bench Hard</a>                       58.1%  █···▄··▄··▄● beats 5/5     easy · avg 75%         5.9%  sharp · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.102.pdf">WinoGrande</a>                           77.1%  ▃·▃▃▃▅·█···● beats 9/9     easy · avg 87%         5.8%  at its level · several runs
 <a href="https://aclanthology.org/2023.emnlp-industry.17.pdf">F2WTQ free-form table QA, 2-shot …</a>   36.2%  ▄···█·▄●··▄▄ beats 4/7     medium · avg 57%       4.2%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.102.pdf">HellaSwag</a>                            80.7%  ▅█······▃▃·● beats 8/8     very easy · avg 92%    4.1%  several runs

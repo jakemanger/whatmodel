@@ -23,7 +23,7 @@ chat &amp; writing  █········●·█   #2 of 3*    2.0%      1
 
 <pre>
 test                                result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/pdf/2408.11857v1">IFEval (aggregation unspecified) …</a>   81.2%  ▁▂▄▂▂▅●██▅▂▁ beats 59/151  easy · avg 78%    2.0%  small run
+<a href="https://arxiv.org/pdf/2408.11857v1">IFEval (aggregation unspecified) …</a>   81.2%  ▁▂▄▂▂▅●██▅▂▁ beats 60/153  easy · avg 78%    2.0%  small run
 </pre>
 
 </details>
@@ -35,7 +35,7 @@ test                               result  vs the others in its run    difficult
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                40.1%  ▁▁▁▂▂▃▂█▆●▅▃ beats 44/61    medium · avg 39%     44%  at its level
 <a href="https://arxiv.org/pdf/2408.11857v1">BIG-Bench Hard (maker)</a>              67.8%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 107/156  medium · avg 69%    9.1%  sharp · at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">GPQA (subset unspecified) (maker)</a>   37.7%  ▂▁▂▂▄▃●▃▅█▃▃ beats 34/108   hard · avg 39%      9.1%  sharp · small run
-<a href="https://arxiv.org/pdf/2408.11857v1">MMLU (maker)</a>                        79.1%  ▁▁▁▁▁▂▂▅█▇●▄ beats 169/224  easy · avg 79%      6.9%  at its level · small run
+<a href="https://arxiv.org/pdf/2408.11857v1">MMLU (maker)</a>                        79.1%  ▁▁▁▁▁▂▂▅█▇●▄ beats 170/225  easy · avg 79%      6.9%  at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">ARC Challenge (maker)</a>               65.5%  ▄▁▂▂▄▇█●▂▃▁▁ beats 114/145  medium · avg 69%    6.7%  sharp · at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">MMLU-Pro (maker)</a>                    47.2%  ▁▁·▁▁▁●▂▄▅█▁ beats 43/203   medium · avg 49%    5.6%  at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">WinoGrande (maker)</a>                  83.2%  ▁▁▁▁▂▁▁▄▇█▃● beats 130/133  easy · avg 84%      3.9%  at its level · small run

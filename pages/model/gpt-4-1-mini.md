@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂▆█●▅▅▃▃▃▂    #193 of 334     15%     10
+agent tasks         ▁▁▄█●▆▆▃▅▂▁▁    #195 of 334     15%     10
 coding              ▁▁▁▃▆█●▆▅▄▂▁   #196 of 488*     10%      2
 chat &amp; writing      ▁▁▁▄▅▄▇█●█▇▁    #145 of 414    7.8%      3
 math                ▁▁▃▆▇●█▅▂▁▁▁    #205 of 460     20%      5
@@ -24,7 +24,7 @@ vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄     #87 of 158    6
 web search          ▁▁▁▅▄█▃▃▁●▁▁      #5 of 87*    1.9%      1
 </pre>
 
-<details><summary>agent tasks · #193 of 334 · 15% of its score</summary>
+<details><summary>agent tasks · #195 of 334 · 15% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -75,7 +75,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [Mistral Medium 3.5 (128B)](mistral-mediu
 
 <pre>
 test                             result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>          6.7%  ▁··●▁▂▄▄█▅▄▃ beats 5/103   very hard · avg 1.4%    7.2%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>          6.7%  ▁··●▁▂▄▄█▅▄▃ beats 5/103   very hard · avg 1.4%    7.0%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                      87.3%  ▂▂▅▆▄█▆▃●▂▃▄ beats 74/92   hard · avg 31%          5.6%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>          44.7%  ▃▃▄▃▃●▆▆█▄▃█ beats 74/224  very hard · avg 7.7%    3.5%  sharp · at its level · noisy
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">MATH-500 (simple-evals) (maker)</a>   81.4%  ▃··●▅▃···▃·█ beats 1/9     medium · avg 63%        2.3%  sharp
@@ -143,7 +143,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">Epoch AI</a>                                        7   25% ▇▇▇
 <a name="openai-simple-evals-readme"></a><a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">OpenAI simple-evals README benchmark re…</a>        7   13% ▇▇
-<a name="korean-personal-benchmark-runs"></a><a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/PREVIOUS_RESULTS.md">Daekeun Kim Korean LLM benchmark runs</a>           3   11% ▇
+<a name="korean-personal-benchmark-runs"></a><a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/PREVIOUS_RESULTS.md">Daekeun Kim Korean LLM benchmark runs</a>           3   12% ▇
 <a name="aider-polyglot-runs"></a><a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot benchmark runs</a>                   1    9% ▇
 <a name="first-party-openai-scores"></a><a href="https://openai.com/index/gpt-4-1">OpenAI vendor-reported benchmark scores…</a>        3    6% ▇
 <a name="tau2-bench-leaderboard-sierra"></a><a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/gpt-4-1-mini_openai_2024-06-20/submission.json">τ²/τ³-bench leaderboard: Sierra's own e…</a>        3    6% ▇

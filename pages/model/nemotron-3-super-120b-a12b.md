@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-03 · 120.6B params (12.7B active) · nvidia-open-model
 
-**score 62.8** ±0.8 · #183 of 764 · from 26 benchmark results across 5 sources
+**score 62.8** ±0.8 · #184 of 764 · from 26 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others            rank  counts  tests
-agent tasks     ▁▁▂▆█▄●▅▃▃▃▂      #162 of 334     25%     10
+agent tasks     ▁▁▄█▇●▆▃▅▂▁▁      #162 of 334     25%     10
 coding          ▁▁▁▃▆█▇●▅▄▂▁      #145 of 488     17%      7
 chat &amp; writing  ▁▁▁▄▅▄▇█●█▇▁     #166 of 414*    5.7%      1
 math            ▁▁▃▆▇▅●▅▂▁▁▁      #161 of 460     34%      7
@@ -25,27 +25,27 @@ web search                     not ranked yet       —      2
 
 <details><summary>agent tasks · #162 of 334 · 25% of its score</summary>
 
-Beats [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md), [DeepSeek V3.2 Exp](deepseek-v3-2-exp.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
+Beats [Inkling Small (266B-A12B)](inkling-small.md), [Inkling (975B-A41B)](inkling.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16/blob/2dc98e2afe4face0e4ce40972a915c45368bd34a/README.md#benchmarks">τ²-bench Telecom (maker)</a>             64.4%  ▁·▄█▆●▂▃▄▂▃▁ beats 52/93   hard · avg 21%           10%  sharp · at its level
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">SWE-bench Verified (maker)</a>           59.5%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 57/150  hard · avg 23%          5.5%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2604.12374v1#S3.T5">Terminal-Bench Hard (maker)</a>          25.8%  ▂▅▆▂▂▆▂▂●▅▅▂ beats 20/27   very hard · avg 5.5%    5.4%  sharp · small run
+<a href="https://arxiv.org/html/2604.12374v1#S3.T5">Terminal-Bench Hard (maker)</a>          25.8%  ▂▅▆▂▂▆▂▂●▅▅▂ beats 20/27   very hard · avg 5.6%    5.4%  sharp · small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">τ²-bench Retail (maker)</a>              64.3%  ▁····▂▁▃●█▃▁ beats 17/48   medium · avg 36%        2.2%  at its level · small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">τ²-bench Airline (maker)</a>             56.9%  ▁▁▁▁▃▂▁●▄▂▁▁ beats 21/47   hard · avg 30%          1.8%  at its level · small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16/blob/2dc98e2afe4face0e4ce40972a915c45368bd34a/README.md">SWE-bench Multilingual (maker)</a>       45.8%  ▁··▂▂●▆█▃▂▁▁ beats 11/69   hard · avg 18%             —  not counted yet: no other model in the …
 <a href="https://arxiv.org/html/2604.12374v1">Humanity's Last Exam with tools (…</a>   22.8%  ▁·▁▂●▂▃▃█▅▄▁ beats 9/68    hard · avg 15%             —  not counted yet: no other model in the …
 <a href="https://arxiv.org/html/2604.12374v1">BrowseComp (maker)</a>                   31.3%  ▁·▃▁▂●██▄▄▄▄ beats 13/58   very hard · avg 12%        —  not counted yet: no other model in the …
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16/blob/2dc98e2afe4face0e4ce40972a915c45368bd34a/README.md">τ²-bench aggregate (maker)</a>           61.2%  ▁▁▁·▁▁●▃▃▅█▁ beats 11/40   medium · avg 48%           —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16/blob/2dc98e2afe4face0e4ce40972a915c45368bd34a/README.md">Terminal-Bench 2.0 (maker)</a>           31.0%  ▁▁▃●▅█▅▆▄▁▂▂ beats 6/40    very hard · avg 11%        —  not counted yet: no other model in the …
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16/blob/2dc98e2afe4face0e4ce40972a915c45368bd34a/README.md">τ²-bench aggregate (maker)</a>           61.2%  ▁▁▁·▁▁●▃▃▄█▁ beats 11/39   medium · avg 48%           —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
 <details><summary>coding · #145 of 488 · 17% of its score</summary>
 
-Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Solar Pro 4](solar-pro-4.md) here, though they rank lower overall.
+Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why

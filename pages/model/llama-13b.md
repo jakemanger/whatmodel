@@ -53,7 +53,7 @@ Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instru
 <pre>
 test          result  vs the others in its run  difficulty      counts  why
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-13B/llama-13B_gsm8k_8-shot.json">GSM8K</a>          13.6%  ▄▄█▄···▄·●·▄ beats 6/7    easy · avg 66%     13%  sharp · several runs
-<a href="https://arxiv.org/html/2302.13971v1">MATH (maker)</a>    3.9%  ▃●▂▆▅▃▅▅█▅▃▂ beats 3/31   hard · avg 24%    1.4%  too hard for it
+<a href="https://arxiv.org/html/2302.13971v1">MATH (maker)</a>    3.9%  ▃●▁▅▄▃▄▄█▄▃▁ beats 3/32   hard · avg 24%    1.4%  too hard for it
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-13B/llama-13B_mathematical_reasoning_0-shot.json">MathQA</a>         28.4%  ▃·▃▃█▅··▃·●▃ beats 9/10   hard · avg 34%    0.2%  blunt · small run
 </pre>
 
@@ -65,7 +65,7 @@ test          result  vs the others in its run  difficulty      counts  why
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-13B/llama-13B_common_sense_reasoning_0-shot.json">ARC Challenge</a>                        43.9%  █···▁▁·▃▁▃▁● beats 14/15  easy · avg 74%           15%  sharp · several runs
 <a href="https://github.com/declare-lab/instruct-eval/blob/49bbd2ce7e3a5bdc4024ba62a5c9c68c107ee966/README.md">MMLU</a>                                 46.2%  ▄▄·▄···▄▄·●█ beats 6/8    easy · avg 80%          8.5%  at its level · several runs
-<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-13B/llama-13B_common_sense_reasoning_0-shot.json">WinoGrande</a>                           70.2%  ▂····▄·▂▄▄█● beats 14/15  easy · avg 88%          6.7%  at its level · several runs
+<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-13B/llama-13B_common_sense_reasoning_0-shot.json">WinoGrande</a>                           70.2%  ▂····▄·▂▄▄█● beats 14/15  easy · avg 88%          6.8%  at its level · several runs
 <a href="https://aclanthology.org/2023.emnlp-main.102.pdf">HellaSwag</a>                            76.2%  ▅█······▃●·▅ beats 6/8    easy · avg 82%          6.1%  at its level · several runs
 <a href="https://github.com/declare-lab/instruct-eval/blob/49bbd2ce7e3a5bdc4024ba62a5c9c68c107ee966/README.md">BIG-Bench Hard</a>                       37.1%  ███··█·●·█·█ beats 4/6    medium · avg 69%        5.8%  sharp · several runs
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-13B/llama-13B_common_sense_reasoning_0-shot.json">OpenBookQA</a>                           30.6%  █········▂▂● beats 7/7    hard · avg 40%          3.1%  too hard for it · several runs

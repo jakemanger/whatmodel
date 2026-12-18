@@ -6,7 +6,7 @@
 
 Google · released 2026-04 · 25.2B params (3.8B active) · apache-2.0
 
-**score 62.4** ±0.5 · #189 of 764 · from 64 benchmark results across 19 sources
+**score 62.4** ±0.5 · #191 of 764 · from 64 benchmark results across 19 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂▆█●▅▅▃▃▃▂   #188 of 334     25%     13
+agent tasks         ▁▁▄█●▆▆▃▅▂▁▁   #189 of 334     25%     13
 coding              ▁▁▁▃▆█▇●▅▄▂▁   #147 of 488     22%     10
-chat &amp; writing      ▁▁▁▄▅▄▇█▆●▇▁   #79 of 414*    2.9%      2
+chat &amp; writing      ▁▁▁▄▅▄▇█▆●▇▁   #79 of 414*    2.8%      2
 math                ▁▁▃▆▇▅●▅▂▁▁▁   #123 of 460    7.5%      3
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄    #62 of 158    8.4%      5
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄    #62 of 158    8.3%      5
 web search          ●▁▁▅▄█▃▃▁▁▁▁    #84 of 87*    0.8%      1
 </pre>
 
-<details><summary>agent tasks · #188 of 334 · 25% of its score</summary>
+<details><summary>agent tasks · #189 of 334 · 25% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -49,11 +49,11 @@ test                                result  vs the others in its run  difficulty
 
 <details><summary>coding · #147 of 488 · 22% of its score</summary>
 
-Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Solar Pro 4](solar-pro-4.md) here, though they rank lower overall.
+Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1358.0  ▁▂▄●▇▆██▄▃▁▁ beats 31/150  avg 1003                5.3%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1358.0  ▁▂▄●▇▆██▄▃▁▁ beats 31/150  avg 1002                5.4%  sharp
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SWE-bench Verified</a>                   35.8%  ▄●·····▄▄▄▄█ beats 1/7     hard · avg 18%          3.7%  sharp · at its level
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   38.9%  ▁▁▁▁·●▂▃▅▃█▇ beats 7/49    hard · avg 18%          3.1%  sharp · at its level
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SWE-bench Pro (split unspecified)</a>     9.6%  ●···▄···▄▄██ beats 0/7     very hard · avg 6.1%    3.0%  sharp · at its level
@@ -67,7 +67,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #79 of 414 · 2.9% of its score</summary>
+<details><summary>chat &amp; writing · #79 of 414 · 2.8% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [GPT-5.2](gpt-5-2.md) here, though they rank higher overall.
 
@@ -92,9 +92,9 @@ test                      result  vs the others in its run    difficulty        
 
 </details>
 
-<details><summary>vision &amp; documents · #62 of 158 · 8.4% of its score</summary>
+<details><summary>vision &amp; documents · #62 of 158 · 8.3% of its score</summary>
 
-Beats [GPT-6 Luna](gpt-6-luna.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank higher overall.
+Beats [GPT-6 Luna](gpt-6-luna.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty        counts  why

@@ -57,7 +57,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen
 test   result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2311.10702v2">GSM8K</a>   76.0%  ▆▂▅█▅▅▃●···▂ beats 23/25  easy · avg 73%      7.9%  sharp · at its level · several runs
 <a href="https://aclanthology.org/2023.findings-acl.29.pdf">MGSM</a>    57.2%  ▁·▁▁▁·▁▃●▃▂▁ beats 33/45  medium · avg 49%       —  not counted yet: no other model in the …
-<a href="https://aclanthology.org/2023.findings-acl.29.pdf">MATH</a>    34.1%  ▃▅▂▆▅▃▅●█▅▃▂ beats 18/31  medium · avg 63%       —  not counted yet: no other model in the …
+<a href="https://aclanthology.org/2023.findings-acl.29.pdf">MATH</a>    34.1%  ▃▄▁▅▄▃▄●█▄▃▁ beats 18/32  medium · avg 63%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -66,10 +66,10 @@ test   result  vs the others in its run  difficulty        counts  why
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://aclanthology.org/2023.emnlp-main.550.pdf">AQuA-RAT</a>                             52.8%  █··▁▁▁··▁▁●▁ beats 26/27    medium · avg 60%       7.1%  sharp · at its level · small run · seve…
+<a href="https://aclanthology.org/2023.emnlp-main.550.pdf">AQuA-RAT</a>                             52.8%  █··▁▁▁··▁▁●▁ beats 26/27    medium · avg 60%       7.0%  sharp · at its level · small run · seve…
 <a href="https://aclanthology.org/2023.findings-acl.651.pdf">SVAMP</a>                                79.0%  █▆▆▅▂▅▂▅▂▂●▃ beats 27/30    very easy · avg 86%    5.3%  sharp · small run · several runs
 <a href="https://aclanthology.org/2023.findings-emnlp.508.pdf">CommonsenseQA</a>                        75.4%  █·····▂▂▃▂▄● beats 33/38    easy · avg 81%         4.8%  sharp · at its level · small run · seve…
-<a href="https://aclanthology.org/2023.acl-long.41.pdf">New Yorker Caption Contest matchi…</a>   63.8%  █·····▃··●·▃ beats 5/6      easy · avg 73%         3.9%  sharp · at its level
+<a href="https://aclanthology.org/2023.acl-long.41.pdf">New Yorker Caption Contest matchi…</a>   63.8%  █·····▃··●·▃ beats 5/6      easy · avg 72%         3.9%  sharp · at its level
 <a href="https://arxiv.org/html/2311.10702v2">BIG-Bench Hard</a>                       66.1%  ▁·····▂█▂●·▁ beats 22/25    easy · avg 75%         3.2%  sharp · at its level
 <a href="https://aclanthology.org/2023.emnlp-industry.17.pdf">F2WTQ free-form table QA, 2-shot …</a>   51.8%  ▄···█·▄█··●▄ beats 6/7      medium · avg 57%       2.1%  at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.508.pdf">StrategyQA</a>                           69.2%  █····▂▂▁▂▂●▂ beats 22/25    medium · avg 73%       1.6%  at its level · small run · several runs

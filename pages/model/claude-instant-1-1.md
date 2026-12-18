@@ -37,7 +37,7 @@ Beats [Molmo 2 8B](molmo-2-8b.md), [Llama 3.1 Nemotron 70B Instruct](llama-3-1-n
 
 <pre>
 test           result  vs the others in its run    difficulty           counts  why
-<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">GSM8K (maker)</a>   80.9%  ▂▂▂▁▃▄▅▆█●▇▅ beats 142/216  very easy · avg 91%     28%  sharp
+<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">GSM8K (maker)</a>   80.9%  ▂▂▂▁▃▄▄▆▇●▇▄ beats 143/217  very easy · avg 91%     28%  sharp
 </pre>
 
 </details>
@@ -47,7 +47,7 @@ test           result  vs the others in its run    difficulty           counts  
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">ARC Challenge (maker)</a>                85.7%  ▄▁▂▂▄▇█▅▂●▁▁ beats 134/145  very easy · avg 91%     21%  sharp · small run
-<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">MMLU (maker)</a>                         73.4%  ▁▁▁▁▁▂▂▅█●▆▄ beats 154/224  easy · avg 81%          18%  at its level · small run
+<a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">MMLU (maker)</a>                         73.4%  ▁▁▁▁▁▂▂▅█●▅▄ beats 155/225  easy · avg 81%          18%  at its level · small run
 <a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">TriviaQA (maker)</a>                     78.9%  ▁▁▂▂▄▄▃▆▅█●▃ beats 76/82    very easy · avg 85%    9.1%  small run
 <a href="https://aclanthology.org/2023.emnlp-main.429.pdf">ConvRe Re2Text, normal relation, …</a>   65.7%  ▂▂▄··●▂█▄··▂ beats 4/12     easy · avg 90%         2.6%  at its level · noisy
 </pre>

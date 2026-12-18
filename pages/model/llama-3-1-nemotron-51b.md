@@ -37,7 +37,7 @@ Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-
 
 <pre>
 test           result  vs the others in its run    difficulty           counts  why
-<a href="https://arxiv.org/html/2411.19146v5">GSM8K (maker)</a>   91.4%  ▂▂▂▁▃▄▅▆██●▅ beats 190/216  very easy · avg 88%     22%  sharp · small run
+<a href="https://arxiv.org/html/2411.19146v5">GSM8K (maker)</a>   91.4%  ▂▂▂▁▃▄▄▆▇█●▄ beats 191/217  very easy · avg 88%     22%  sharp · small run
 </pre>
 
 </details>
@@ -47,7 +47,7 @@ test           result  vs the others in its run    difficulty           counts  
 <pre>
 test                   result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2411.19146v5">ARC Challenge (maker)</a>   69.2%  ▄▁▂▂▄▇█▅●▃▁▁ beats 117/145  medium · avg 67%     17%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2411.19146v5">MMLU (maker)</a>            80.2%  ▁▁▁▁▁▂▂▅█▇●▄ beats 173/224  easy · avg 77%       16%  at its level · small run
+<a href="https://arxiv.org/html/2411.19146v5">MMLU (maker)</a>            80.2%  ▁▁▁▁▁▂▂▅█▇●▄ beats 174/225  easy · avg 77%       16%  at its level · small run
 <a href="https://arxiv.org/html/2411.19146v5">WinoGrande (maker)</a>      84.5%  ▁▁▁▁▂▁▁▄▇█▃● beats 131/133  easy · avg 83%      9.1%  at its level · small run
 <a href="https://arxiv.org/html/2411.19146v5">HellaSwag (maker)</a>       85.6%  ▁▁▁▂▂▂▄▆██●▂ beats 129/137  easy · avg 85%      7.3%  small run
 </pre>

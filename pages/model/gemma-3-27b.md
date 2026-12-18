@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▂●█▄▅▅▃▃▃▂   #269 of 334    6.4%      7
+agent tasks         ▁▁▄●▇▆▆▃▅▂▁▁   #269 of 334    6.4%      7
 coding              ▁▁▁▃▆●▇▆▅▄▂▁   #317 of 488     14%     11
 chat &amp; writing      ▁▁▁▄▅▄▇█●█▇▁   #164 of 414    6.6%      6
 math                ▁▁▃▆▇●█▅▂▁▁▁   #228 of 460     15%      8
@@ -50,7 +50,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">HumanEval (maker)</a>                    87.8%  ▁▁▁▁▂▂▆▆█▅●▁ beats 199/210  easy · avg 84%          1.7%  sharp
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   16.3%  ▁▁●▁·▁▂▃▅▃█▇ beats 3/49     hard · avg 18%          1.7%  sharp
 <a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results_duo.csv">WebApp1K-Duo-React pass@1 (onekq-…</a>   19.8%  ▁··●·▁▁▁▆█▇█ beats 1/45     hard · avg 31%          1.4%  at its level
-<a href="https://arxiv.org/html/2608.10408v1">VisEditBench strict pass rate (1,…</a>   43.0%  ▄··█·●··▄█·▄ beats 3/7      hard · avg 34%          1.2%  at its level
+<a href="https://arxiv.org/html/2608.10408v1">VisEditBench strict pass rate (1,…</a>   43.0%  ▄··█·●··▄█·▄ beats 3/7      hard · avg 34%          1.3%  at its level
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">LiveCodeBench (version unspecifie…</a>   29.7%  ▁···▁▁●█▇▃▄▁ beats 5/39     hard · avg 24%          1.2%  at its level
 <a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results.csv">WebApp1K-React pass@1 (onekq-ai)</a>     65.5%  ▃▁▁█▁▄●▃▄▇▁▄ beats 15/31    medium · avg 43%        1.1%  sharp · at its level · noisy
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">MBPP (maker)</a>                         74.4%  ▁▁▁▃▅█▆▆●▁▂▁ beats 83/93    easy · avg 71%          1.1%  typical
@@ -103,7 +103,7 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4o
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1160.2  ▁▁▂▂▂▂▃●▅▆██ beats 54/156  avg 1068               1.5%  blunt
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">MMMU Pro (maker)</a>                     49.7%  █●·█····█·██ beats 1/5     medium · avg 49%       1.4%  at its level
-<a href="https://arxiv.org/html/2608.10408v1">VisEditBench strict pass rate (1,…</a>   43.0%  ▄··█·●··▄█·▄ beats 3/7     hard · avg 34%         1.2%  at its level
+<a href="https://arxiv.org/html/2608.10408v1">VisEditBench strict pass rate (1,…</a>   43.0%  ▄··█·●··▄█·▄ beats 3/7     hard · avg 34%         1.3%  at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">InfographicVQA (maker)</a>               70.6%  ▄●·······█·▄ beats 2/5     easy · avg 71%         1.2%  typical
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>                  46.0%  ●█·█·····███ beats 0/5     medium · avg 55%       1.1%  at its level
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">MMMU (val) (maker)</a>                   64.9%  ▁····▁▁▄█●▅▅ beats 33/56   medium · avg 58%       0.9%  at its level · small run
@@ -141,8 +141,8 @@ test                                result  vs the others in its run    difficul
 <a href="https://aclanthology.org/2026.eacl-short.17.pdf">KCL-Essay vanilla</a>                    23.6%  ▁···▁●▂█▂▃▃▂ beats 4/23     hard · avg 18%          1.3%  typical
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   64.6%  ▂▄▂▃█▄▃▆●▅▂▂ beats 62/81    medium · avg 57%        1.1%  blunt · at its level
 <a href="https://huggingface.co/spaces/MIMIC-CDM/leaderboard/blob/43e1ef313f61a726cfa30655284333ce7cfa641c/data/leaderboards.json">MIMIC-CDM full information (4 pat…</a>   75.5%  ▄·······▄●·▄ beats 3/4      easy · avg 72%          1.0%  typical
-<a href="https://huggingface.co/spaces/MIMIC-CDM/leaderboard/blob/43e1ef313f61a726cfa30655284333ce7cfa641c/data/leaderboards.json">MIMIC-CDM clinical decision makin…</a>   70.5%  █······█··█● beats 3/3      medium · avg 62%        1.0%  at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">IFBench (maker)</a>                      32.0%  ●▄·▄······▄█ beats 0/5      medium · avg 42%        1.0%  at its level
+<a href="https://huggingface.co/spaces/MIMIC-CDM/leaderboard/blob/43e1ef313f61a726cfa30655284333ce7cfa641c/data/leaderboards.json">MIMIC-CDM clinical decision makin…</a>   70.5%  █······█··█● beats 3/3      medium · avg 62%        1.0%  at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">MRCR v2 8-needle, 128k (maker)</a>       13.5%  ●▄·▄···█···▄ beats 0/5      hard · avg 23%          0.9%  at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">Big Bench Extra Hard micro avg (m…</a>   19.3%  ●··▄···▄·▄·▄ beats 0/5      hard · avg 29%          0.8%  at its level
 <a href="https://arxiv.org/html/2501.00656v3">PopQA</a>                                30.9%  ▁▁▁▃▃▃▁●▁▃·▄ beats 15/21    hard · avg 32%          0.8%  at its level

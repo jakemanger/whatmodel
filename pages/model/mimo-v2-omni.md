@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-chat &amp; writing      ▁▁▁▃▅▄▇█▆●▆▁   #100 of 486*     28%      1
+chat &amp; writing      ▁▁▁▃▅▄▇█▆●▆▁   #100 of 486*     27%      1
 vision &amp; documents  ▁▁▂▃▂▃▅▃▆●█▄     #83 of 194     71%      4
 </pre>
 
-<details><summary>chat &amp; writing · #100 of 486 · 28% of its score</summary>
+<details><summary>chat &amp; writing · #100 of 486 · 27% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Nemotron Cascade 2 30B-A3B](nemotron-cascade-2-30b-a3b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1430.4  ▁▁▁▃▃▂▄▇▆●▇▁ beats 289/397  avg 1266       28%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1430.4  ▁▁▁▃▃▂▄▇▆●▇▁ beats 289/397  avg 1266       27%  blunt
 </pre>
 
 </details>

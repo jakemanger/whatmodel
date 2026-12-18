@@ -25,7 +25,7 @@ Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B
 
 <pre>
 test   result  vs the others in its run  difficulty      counts  why
-<a href="https://aclanthology.org/2023.resourceful-1.13.pdf">GSM8K</a>    0.0%  ●▂▂▁▃▄▅▆██▇▅ beats 0/216  easy · avg 65%    1.4%  sharp · noisy
+<a href="https://aclanthology.org/2023.resourceful-1.13.pdf">GSM8K</a>    0.0%  ●▂▂▁▃▄▄▆▇█▇▄ beats 0/217  easy · avg 65%    1.4%  sharp · noisy
 </pre>
 
 </details>

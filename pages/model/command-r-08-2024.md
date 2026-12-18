@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●▆█▄▅▅▃▃▃▂   #315 of 334*    6.0%      1
+agent tasks     ▁▁●█▇▆▆▃▅▂▁▁   #314 of 334*    6.0%      1
 coding          ▁▁▁▃●█▇▆▅▄▂▁    #366 of 488     37%      6
-chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁   #294 of 414*    7.4%      1
+chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁   #294 of 414*    7.3%      1
 </pre>
 
-<details><summary>agent tasks · #315 of 334 · 6.0% of its score</summary>
+<details><summary>agent tasks · #314 of 334 · 6.0% of its score</summary>
 
 Beats [GLM-4 9B Chat](glm-4-9b-chat.md), [DBRX Instruct](dbrx-instruct.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen3 0.6B](qwen3-0-6b.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
 
@@ -48,13 +48,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #294 of 414 · 7.4% of its score</summary>
+<details><summary>chat &amp; writing · #294 of 414 · 7.3% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 14B](ministral-3-14b.md), [Ministral 3 8B](ministral-3-8b.md) here, though they rank higher overall. Trails [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [Flan-T5 XXL](flan-t5-xxl.md), [LFM2 1.2B](lfm2-1-2b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1250.6  ▁▁▁▃▃●▄▇▆█▇▁ beats 92/397  avg 1266      7.4%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1250.6  ▁▁▁▃▃●▄▇▆█▇▁ beats 92/397  avg 1266      7.3%  blunt
 </pre>
 
 </details>

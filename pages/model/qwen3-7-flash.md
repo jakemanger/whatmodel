@@ -26,7 +26,7 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [M
 <pre>
 test                       result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   19.3%  ▁··▁▁●▄▄█▅▄▃ beats 13/103   very hard · avg 1.4%     56%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    86.7%  ▃▃▄▃▃▃▆▆●▄▃█ beats 132/224  very hard · avg 7.7%    8.7%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    86.7%  ▃▃▄▃▃▃▆▆●▄▃█ beats 132/224  very hard · avg 7.7%    8.8%  sharp · noisy
 </pre>
 
 </details>
@@ -35,9 +35,9 @@ test                       result  vs the others in its run    difficulty       
 
 <pre>
 test                          result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   82.3%  ▁▁▁▁▂▃▅▄▅●█▃ beats 135/237  hard · avg 40%           19%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          23.0%  █▁▁▁▂▂●▃▄▂▁▁ beats 99/174   very hard · avg 5.7%    9.3%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   15.0%  ▇·▂●█▇▆▄▁▁▁▁ beats 22/97    very hard · avg 9.3%    5.7%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   82.3%  ▁▁▁▁▂▃▅▄▅●█▃ beats 135/237  hard · avg 40%           20%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          23.0%  █▁▁▁▂▂●▃▄▂▁▁ beats 99/174   very hard · avg 5.7%    9.5%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   15.0%  ▇·▂●█▇▆▄▁▁▁▁ beats 22/97    very hard · avg 9.3%    5.8%  sharp · too hard for it · noisy
 </pre>
 
 </details>

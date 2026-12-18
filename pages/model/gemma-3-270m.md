@@ -25,7 +25,7 @@ Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://ai.google.dev/gemma/docs/core/model_card_3">IFEval (aggregation unspecified) …</a>   51.2%  ▁▂●▂▂▅▆██▅▂▁ beats 12/151  very easy · avg 88%     44%  at its level
+<a href="https://ai.google.dev/gemma/docs/core/model_card_3">IFEval (aggregation unspecified) …</a>   51.2%  ▁▂●▂▂▅▆██▅▂▁ beats 12/153  very easy · avg 88%     44%  at its level
 </pre>
 
 </details>

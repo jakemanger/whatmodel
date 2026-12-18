@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▂▅█▄●▅▃▃▂▂   #171 of 375     85%      5
+agent tasks  ▁▁▄█▆●▅▃▄▁▁▁   #162 of 375     85%      5
 web search   ●·▂▆▅█▅▅▁▂▁▁    #99 of 99*     11%      1
 </pre>
 
-<details><summary>agent tasks · #171 of 375 · 85% of its score</summary>
+<details><summary>agent tasks · #162 of 375 · 85% of its score</summary>
 
-Beats [o3](o3.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
+Beats [o3](o3.md), [Inkling Small (266B-A12B)](inkling-small.md), [Inkling (975B-A41B)](inkling.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
@@ -51,7 +51,7 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test               result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">HellaSwag (maker)</a>   57.2%  ▁▁▁▂▂▂●▆██▄▂ beats 36/137   medium · avg 64%    6.3%  at its level · small run
-<a href="https://arxiv.org/html/2601.03286v1#S5.T5">MMLU (maker)</a>        87.7%  ▁▁▁▁▁▂▂▅█▇▆● beats 208/224  medium · avg 69%    5.9%  noisy · small run
+<a href="https://arxiv.org/html/2601.03286v1#S5.T5">MMLU (maker)</a>        87.7%  ▁▁▁▁▁▂▂▅█▇▅● beats 209/225  medium · avg 69%    5.9%  noisy · small run
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">PIQA (maker)</a>        76.7%  ▁▁▂▂▄●█▄▂▁·▁ beats 59/127   easy · avg 83%      1.5%  blunt · small run
 </pre>
 

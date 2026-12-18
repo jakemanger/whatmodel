@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▂▅●▄▅▅▃▃▂▂   #253 of 375*     10%      1
+agent tasks  ▁▁▄●▆▅▅▃▄▁▁▁   #249 of 375*     10%      1
 coding       ▁▁▁▃▅██▆▅●▁▁    #64 of 558*    4.4%      1
 </pre>
 
-<details><summary>agent tasks · #253 of 375 · 10% of its score</summary>
+<details><summary>agent tasks · #249 of 375 · 10% of its score</summary>
 
 Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 

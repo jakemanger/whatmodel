@@ -6,7 +6,7 @@
 
 Jibril Frej
 
-**score 31.5** ±2.2 · #462 of 539 · from 6 benchmark results across 1 source
+**score 31.5** ±2.1 · #464 of 541 · from 6 benchmark results across 1 source
 
 ## What it's good at
 

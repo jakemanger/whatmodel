@@ -37,7 +37,7 @@ test        result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test   result  vs the others in its run   difficulty      counts  why
-<a href="https://aclanthology.org/2023.emnlp-main.120.pdf">GSM8K</a>    2.7%  ▂▂●▁▃▄▅▆██▇▅ beats 21/216  easy · avg 73%       —  not counted yet: no other model in the …
+<a href="https://aclanthology.org/2023.emnlp-main.120.pdf">GSM8K</a>    2.7%  ▂▂●▁▃▄▄▆▇█▇▄ beats 21/217  easy · avg 73%       —  not counted yet: no other model in the …
 </pre>
 
 </details>

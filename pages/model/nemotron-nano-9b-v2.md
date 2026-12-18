@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▅▃▃▃▂   #206 of 334*    1.4%      1
+agent tasks     ▁▁▄█●▆▆▃▅▂▁▁   #206 of 334*    1.4%      1
 coding          ▁▁▁▃▆█●▆▅▄▂▁    #251 of 488     22%      7
 chat &amp; writing  ▁▁▁▄▅▄▇●▆█▇▁    #199 of 414    3.7%      4
 math            ▁▁▃▆▇▅●▅▂▁▁▁    #185 of 460     31%      5
@@ -28,7 +28,7 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0
 
 <pre>
 test             result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md#evaluation-results">BFCL v3 (maker)</a>   66.9%  ▁▁▁▁▁▃▅█▇●▄▁ beats 135/175  medium · avg 59%    1.4%  blunt · at its level · several runs
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md#evaluation-results">BFCL v3 (maker)</a>   66.9%  ▁▁▁▁▁▃▅█▇●▄▁ beats 135/176  medium · avg 59%    1.4%  blunt · at its level · several runs
 </pre>
 
 </details>

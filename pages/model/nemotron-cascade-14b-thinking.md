@@ -16,20 +16,20 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▂▆█●▅▅▃▃▃▂   #198 of 334*    7.7%      2
+agent tasks     ▁▁▄█●▆▆▃▅▂▁▁   #197 of 334*    7.7%      2
 coding          ▁▁▁▃▆█▇●▅▄▂▁    #188 of 488     52%      4
 chat &amp; writing  ▁▁▁▄▅▄▇●▆█▇▁   #206 of 414*    1.8%      1
 math            ▁▁▃▆▇▅●▅▂▁▁▁   #141 of 460*     18%      2
 </pre>
 
-<details><summary>agent tasks · #198 of 334 · 7.7% of its score</summary>
+<details><summary>agent tasks · #197 of 334 · 7.7% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2512.13607v2">SWE-bench Verified (maker)</a>   43.1%  ▁▁▁▁▁▁▂●█▆▁▁ beats 32/150   hard · avg 20%      6.2%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2512.13607v2">BFCL v3 (maker)</a>              67.5%  ▁▁▁▁▁▃▅█▇●▄▁ beats 139/175  medium · avg 58%    1.5%  blunt · at its level · small run
+<a href="https://arxiv.org/html/2512.13607v2">BFCL v3 (maker)</a>              67.5%  ▁▁▁▁▁▃▅█▇●▄▁ beats 139/176  medium · avg 58%    1.5%  blunt · at its level · small run
 </pre>
 
 </details>
@@ -76,9 +76,9 @@ test               result  vs the others in its run   difficulty        counts  
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2512.13607v2">GPQA Diamond (maker)</a>                 69.6%  ▁▁▁▁▂▃▅▆●██▂ beats 158/366  hard · avg 47%       12%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2512.13607v2">MMLU (maker)</a>                         85.1%  ▁▁▁▁▁▂▂▅█▇●▄ beats 192/224  medium · avg 72%    6.2%  small run
+<a href="https://arxiv.org/html/2512.13607v2">MMLU (maker)</a>                         85.1%  ▁▁▁▁▁▂▂▅█▇●▄ beats 193/225  medium · avg 72%    6.2%  small run
 <a href="https://arxiv.org/html/2512.13607v2">MMLU-Pro (maker)</a>                     77.0%  ▁▁·▁▁▁▃▂▄●█▁ beats 116/203  medium · avg 60%    5.0%  small run
-<a href="https://arxiv.org/html/2512.13607v2">IFBench (aggregation unspecified)…</a>   41.7%  ▅▃▁▄●▁▃▅█▇▁▁ beats 30/92    hard · avg 31%      3.4%  at its level · small run
+<a href="https://arxiv.org/html/2512.13607v2">IFBench (aggregation unspecified)…</a>   41.7%  ▅▃▁▄●▁▃▅█▇▁▁ beats 31/94    hard · avg 31%      3.4%  at its level · small run
 </pre>
 
 </details>

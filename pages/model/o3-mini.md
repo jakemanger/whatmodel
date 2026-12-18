@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▅▃▃▃▂   #271 of 334    8.1%      7
+agent tasks     ▁▁▄●▇▆▆▃▅▂▁▁   #270 of 334    8.1%      7
 coding          ▁▁▁▃▆█▇●▅▄▂▁   #139 of 488     26%     10
-chat &amp; writing  ▁▁▁▄▅▄▇█●█▇▁   #157 of 414    7.6%      5
+chat &amp; writing  ▁▁▁▄▅▄▇█●█▇▁   #157 of 414    7.7%      5
 math            ▁▁▃▆▇▅●▅▂▁▁▁   #149 of 460     24%      9
 web search      ▁▁▁▅▄█▃●▁▁▁▁     #9 of 87*    2.1%      1
 </pre>
 
-<details><summary>agent tasks · #271 of 334 · 8.1% of its score</summary>
+<details><summary>agent tasks · #270 of 334 · 8.1% of its score</summary>
 
 Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3-VL 2B Instruct](qwen3-vl-2b-instruct.md) here, though they rank lower overall.
 
@@ -60,7 +60,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #157 of 414 · 7.6% of its score</summary>
+<details><summary>chat &amp; writing · #157 of 414 · 7.7% of its score</summary>
 
 Beats [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
@@ -70,7 +70,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1363.7  ▁▁▁▃▃▂▄▇●█▇▁ beats 206/397  avg 1266               2.3%  blunt
 <a href="https://arxiv.org/html/2504.21318v1">Arena-Hard (version/judge unspeci…</a>   81.9%  ▃▃▂▅▃▆▅█▅▅●▃ beats 28/30    medium · avg 60%       1.1%  typical
 <a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard v2.0 creative writing …</a>   43.0%  ▆▂▂▆▂●▃█▂▃·▂ beats 11/22    hard · avg 20%         0.7%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2504.21318v1">IFEval (aggregation unspecified)</a>     91.5%  ▁▂▄▂▂▅▆██●▂▁ beats 125/151  easy · avg 74%         0.3%  typical
+<a href="https://arxiv.org/html/2504.21318v1">IFEval (aggregation unspecified)</a>     91.5%  ▁▂▄▂▂▅▆██●▂▁ beats 126/153  easy · avg 74%         0.3%  typical
 </pre>
 
 </details>
@@ -81,7 +81,7 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [M
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>            18.6%  ▁··▁▁●▄▄█▅▄▃ beats 11/103   very hard · avg 1.4%     12%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>            18.6%  ▁··▁▁●▄▄█▅▄▃ beats 11/103   very hard · avg 1.4%     11%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>                0.0%  ●▂▁▂█▆▃▃▂▁▁▁ beats 0/85     very hard · avg 0.0%    2.8%  sharp · too hard for it
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             76.9%  ▃▃▄▃▃▃▆●█▄▃█ beats 110/224  very hard · avg 7.7%    2.2%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                         96.5%  ▂▂▅▆▄█▆▃▅▂●▄ beats 85/92    hard · avg 31%          2.2%  sharp
@@ -119,7 +119,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">MMLU (simple-evals, zero-shot CoT…</a>   86.9%  ▂▂·█●▄▂·█▂·▂ beats 7/16     easy · avg 80%          1.4%  typical
 <a href="https://arxiv.org/html/2504.21318v1">MMLU-Pro</a>                             79.4%  ▁▁·▁▁▁▃▂▄●█▁ beats 132/203  medium · avg 60%        1.3%  typical
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/hindigen_v1_results.json">HindiGen-v1 3C3H score (Inception…</a>   55.1%  ▁▁▁▁·▂·●▆█▇▁ beats 10/31    medium · avg 48%        1.1%  typical
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>          7.0%  ●·▂▂█▇▆▄▁▁▁▁ beats 3/97     very hard · avg 9.3%    1.0%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>          7.0%  ●·▂▂█▇▆▄▁▁▁▁ beats 3/97     very hard · avg 9.3%    1.1%  sharp · too hard for it · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    15.3%  ▁▂●▂▆█▄▄▃··▁ beats 12/107   very hard · avg 6.5%    0.9%  typical
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), val…</a>   75.8%  ▂··▂▂·▂▆●█·▄ beats 8/15     medium · avg 64%        0.8%  typical
 <a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">Multi-IF (aggregation unspecified)</a>   87.3%  ▄·····▄█▄▄·● beats 6/6      easy · avg 67%          0.6%  typical

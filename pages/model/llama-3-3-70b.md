@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂●█▄▅▅▃▃▃▂   #280 of 334     11%     10
+agent tasks     ▁▁▄●▇▆▆▃▅▂▁▁   #280 of 334     11%     10
 coding          ▁▁▁▃▆█●▆▅▄▂▁   #256 of 488     29%     14
 chat &amp; writing  ▁▁▁▄▅▄▇●▆█▇▁   #225 of 414    8.6%      6
 math            ▁▁▃▆●▅█▅▂▁▁▁   #316 of 460     14%      7
@@ -78,7 +78,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2501.00656v3">AlpacaEval 2 length-controlled</a>       36.5%  ▃▃·▁▁█●▅·▁·▁ beats 12/22    medium · avg 41%    1.9%  sharp · at its level
 <a href="https://arxiv.org/html/2412.08905v1">Arena-Hard (version/judge unspeci…</a>   65.5%  ▃▃▂▅▃▆●█▅▅▂▃ beats 16/30    easy · avg 66%      1.2%  at its level
 <a href="https://arxiv.org/html/2501.00656v3">IFEval prompt-level loose</a>            90.8%  ▁▃▁▃▁▄▁▁█▃▃● beats 22/22    easy · avg 79%      0.5%  typical
-<a href="https://arxiv.org/html/2412.08905v1">IFEval (aggregation unspecified)</a>     89.3%  ▁▂▄▂▂▅▆█●▅▂▁ beats 113/151  easy · avg 77%      0.4%  typical
+<a href="https://arxiv.org/html/2412.08905v1">IFEval (aggregation unspecified)</a>     89.3%  ▁▂▄▂▂▅▆█●▅▂▁ beats 114/153  easy · avg 77%      0.4%  typical
 </pre>
 
 </details>

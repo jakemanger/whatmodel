@@ -16,19 +16,19 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▂▆●▄▅▅▃▃▃▂   #218 of 334     25%      6
+agent tasks     ▁▁▄█●▆▆▃▅▂▁▁   #219 of 334     25%      6
 coding          ▁▁▁▃▆█●▆▅▄▂▁   #195 of 488     14%      5
 chat &amp; writing  ▁▁▁▄▅▄▇█●█▇▁   #150 of 414     10%      5
 math            ▁▁▃▆▇●█▅▂▁▁▁   #237 of 460     15%      5
 </pre>
 
-<details><summary>agent tasks · #218 of 334 · 25% of its score</summary>
+<details><summary>agent tasks · #219 of 334 · 25% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                     result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/moonshotai/Kimi-K2-Instruct/blob/fd1984e2b7a3350dbf7305fe73a4ede25c14de50/README.md">τ²-bench Telecom</a>          22.1%  █●··█·██··██ beats 1/6      very hard · avg 8.5%     11%  sharp · at its level · several runs
+<a href="https://huggingface.co/moonshotai/Kimi-K2-Instruct/blob/fd1984e2b7a3350dbf7305fe73a4ede25c14de50/README.md">τ²-bench Telecom</a>          22.1%  █●··█·██··██ beats 1/6      very hard · avg 8.5%     10%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2601.03286v1">τ²-bench Retail</a>           51.4%  ▁····▂▁▃●█▃▁ beats 20/48    medium · avg 39%        4.0%  at its level · several runs
 <a href="https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507/blob/0d7cf23991f47feeb3a57ecb4c9cee8ea4a17bfe/README.md">τ-bench Retail (maker)</a>    65.2%  ▁····▃·▂▇●▂▆ beats 14/28    medium · avg 41%        3.9%  at its level · small run · several runs
 <a href="https://arxiv.org/html/2601.03286v1">τ²-bench Airline</a>          36.8%  ▁▁▁●▃▂▁█▄▂▁▁ beats 3/47     hard · avg 30%          3.1%  at its level · several runs
@@ -62,7 +62,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">Arena-Hard v2 aggregate (maker)</a>      61.5%  ▁▁··▄▃▁▃●▁▁▇ beats 10/22    hard · avg 29%         3.6%  sharp · at its level · small run · seve…
 <a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard v2.0 hard prompts (sty…</a>   58.4%  ▂·▃▅▅·▃█●▂▂▂ beats 17/22    very hard · avg 13%    2.4%  sharp · at its level
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1374.9  ▁▁▁▃▃▂▄▇●█▇▁ beats 218/397  avg 1266               1.7%  blunt
-<a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">IFEval (aggregation unspecified) …</a>   83.4%  ▁▂▄▂▂▅●██▅▂▁ beats 70/151   easy · avg 77%         1.4%  several runs
+<a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">IFEval (aggregation unspecified) …</a>   83.4%  ▁▂▄▂▂▅●██▅▂▁ beats 71/153   easy · avg 77%         1.4%  several runs
 <a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard v2.0 creative writing …</a>   73.5%  ▆▂▂▆▂▂▃█▂●·▂ beats 20/22    hard · avg 20%         0.5%  sharp · at its level · noisy
 </pre>
 

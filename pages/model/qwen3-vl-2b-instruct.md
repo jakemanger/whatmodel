@@ -16,8 +16,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▂●█▄▅▅▃▃▃▂   #268 of 334*    1.9%      1
-coding              ▁▁▁●▆█▇▆▅▄▂▁   #445 of 488*    2.4%      1
+agent tasks         ▁▁▄●▇▆▆▃▅▂▁▁   #268 of 334*    1.9%      1
+coding              ▁▁▁●▆█▇▆▅▄▂▁   #445 of 488*    2.5%      1
 chat &amp; writing      ▁▁▁▄▅●▇█▆█▇▁   #298 of 414*    4.2%      1
 math                ▁▁▃▆●▅█▅▂▁▁▁   #324 of 460*    9.1%      2
 vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #142 of 158     53%     19
@@ -34,13 +34,13 @@ test             result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #445 of 488 · 2.4% of its score</summary>
+<details><summary>coding · #445 of 488 · 2.5% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md), [Granite 3B Code Base (2K)](granite-3b-code-base-2k.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=23">LiveCodeBench v6 (window unspecif…</a>   20.3%  ●▅█▅▅▃▅···▃█ beats 0/16   medium · avg 36%    2.4%  typical
+<a href="https://arxiv.org/pdf/2511.21631v2#page=23">LiveCodeBench v6 (window unspecif…</a>   20.3%  ●▅█▅▅▃▅···▃█ beats 0/16   medium · avg 36%    2.5%  typical
 </pre>
 
 </details>
