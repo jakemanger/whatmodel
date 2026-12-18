@@ -99075,5 +99075,261 @@
     "identity_sources": [
       "https://www.assemblyai.com/blog/introducing-assemblyai-tts-1-1"
     ]
+  },
+  {
+    "id": "gemini-helium",
+    "name": "Gemini Helium",
+    "provider": "Google",
+    "category": "llm",
+    "released": "2026-12-18",
+    "released_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+    "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://aistudio.google.com/docs/models/gemini-helium",
+      "provider": "Google",
+      "price_in": 1.5,
+      "price_out": 7.5,
+      "price_source": "https://aistudio.google.com/docs/pricing",
+      "price_note": "USD per 1M tokens, Gemini API Standard paid tier for gemini-helium (output includes thinking tokens), one rate with no prompt-size tiers. Cached input $0.075 (implicit caching only), Batch/Flex $0.75/$3.75 and Priority $2.70/$13.50 excluded. A free tier exists. Google official pricing page, observed 2026-12-18."
+    },
+    "local": null,
+    "context_k": 1048.576,
+    "context_source": "https://aistudio.google.com/docs/models/gemini-helium",
+    "context_note": "Google's model page: context window 1,048,576 tokens, a unified limit for input and output; max output 65,536 tokens per request by default. Observed 2026-12-18.",
+    "identity_note": "Google blog, December 18, 2026: Gemini Helium, a fast lower-cost model that replaces Gemini 4 Hydrogen as Google's high-volume tier. Stable model code gemini-helium; thinking levels minimal, low, medium, high and xhigh. Distinct from gemini-4-hydrogen. Model card: https://deepmind.google/models/model-cards/gemini-helium/ (18 December 2026).",
+    "identity_sources": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+      "https://deepmind.google/models/model-cards/gemini-helium/",
+      "https://aistudio.google.com/docs/models/gemini-helium"
+    ]
+  },
+  {
+    "id": "decision-drex-max-v2",
+    "name": "Nace.AI Drex Max v2",
+    "provider": "Nace.AI",
+    "category": "decision",
+    "open_weights": false,
+    "license": "proprietary",
+    "source": "https://console.nace.ai/docs/drex/reference/models",
+    "model_repo": "https://console.nace.ai/docs/drex/reference/models",
+    "released": "2026-12-11",
+    "released_source": "https://console.nace.ai/docs/drex/reference/models",
+    "api": {
+      "url": "https://console.nace.ai/docs/drex/reference/models",
+      "provider": "Nace.AI",
+      "price": 0.04,
+      "unit": "1M-input-tokens",
+      "price_source": "https://console.nace.ai/docs/drex/reference/pricing",
+      "price_note": "Observed 2026-12-18: drex-max-v2 $0.04 per 1M input tokens (40 nUSD per input token); output tokens are not billed."
+    },
+    "context_k": 262.144,
+    "context_source": "https://console.nace.ai/docs/drex/reference/models",
+    "context_note": "Nace.AI Models reference: input limit 262,144 tokens for the whole request (shared state, images, all questions and options, and formatting). Output tokens are not billed. Observed 2026-12-18.",
+    "local": null,
+    "identity_note": "Nace.AI API model id drex-max-v2, released 2026-12-11 per the Drex Models reference; reads text and images. The drex-latest alias (and requests that omit model) select drex-max-v2. Distinct from the open-weights Drex Max v1 27B (decision-drex-max-v1) and from Drex Max v1.2. DecideBench v2 entry 'Drex Max 2 (Nace.AI)', model_requested/served drex-max-v2.",
+    "identity_sources": [
+      "https://console.nace.ai/docs/drex/reference/models",
+      "https://console.nace.ai/docs/drex/reference/pricing"
+    ]
+  },
+  {
+    "id": "decision-drex-max-v1-2",
+    "name": "Nace.AI Drex Max v1.2",
+    "provider": "Nace.AI",
+    "category": "decision",
+    "open_weights": false,
+    "license": "proprietary",
+    "source": "https://console.nace.ai/docs/drex/reference/models",
+    "model_repo": "https://console.nace.ai/docs/drex/reference/models",
+    "released": "2026-11-25",
+    "released_source": "https://console.nace.ai/docs/drex/reference/models",
+    "api": {
+      "url": "https://console.nace.ai/docs/drex/reference/models",
+      "provider": "Nace.AI",
+      "price": 0.04,
+      "unit": "1M-input-tokens",
+      "price_source": "https://console.nace.ai/docs/drex/reference/pricing",
+      "price_note": "Observed 2026-12-18: drex-max-v1.2 $0.04 per 1M input tokens (40 nUSD per input token); output tokens are not billed."
+    },
+    "context_k": 262.144,
+    "context_source": "https://console.nace.ai/docs/drex/reference/models",
+    "context_note": "Nace.AI Models reference: input limit 262,144 tokens for the whole request (shared state, images, all questions and options, and formatting). Output tokens are not billed. Observed 2026-12-18.",
+    "local": null,
+    "identity_note": "Nace.AI API model id drex-max-v1.2, released 2026-11-25 per the Drex Models reference; reads text and images. Retired ids (drex-max, drex-max-v1.1, drex-max-finance, drex-v1.x, drex-v2.0) are now served by it. DecideBench v2 entry 'Drex Max 1.2 (Nace.AI)', model_requested/served drex-max-v1.2.",
+    "identity_sources": [
+      "https://console.nace.ai/docs/drex/reference/models",
+      "https://console.nace.ai/docs/drex/reference/pricing"
+    ]
+  },
+  {
+    "id": "decision-drex-max-v1-1",
+    "name": "Nace.AI Drex Max v1.1",
+    "provider": "Nace.AI",
+    "category": "decision",
+    "open_weights": false,
+    "license": "proprietary",
+    "source": "https://console.nace.ai/docs/drex/reference/models",
+    "model_repo": "https://console.nace.ai/docs/drex/reference/models",
+    "api": null,
+    "local": null,
+    "identity_note": "Nace.AI API model id drex-max-v1.1, listed as retired on 2026-11-25 in the Drex Models reference (requests now served by Drex Max v1.2), so no current run route. Release date not stated by Nace.AI. DecideBench v2 entry 'Drex Max 1.1 (Nace.AI)' (earlier labelled 'Drex Max'), model_requested drex-max, served drex-max-v1.1, run 2026-11-09.",
+    "identity_sources": [
+      "https://console.nace.ai/docs/drex/reference/models",
+      "https://console.nace.ai/docs/drex/reference/pricing"
+    ]
+  },
+  {
+    "id": "loyal-6gb",
+    "name": "Loyal 6GB",
+    "provider": "Loyal AI",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://huggingface.co/api/models/LoyalAI/loyal-6gb/revision/5a1e0aadca6e25468146e0ef18e1f191102de693",
+    "source": "https://huggingface.co/LoyalAI/loyal-6gb/blob/5a1e0aadca6e25468146e0ef18e1f191102de693/README.md",
+    "open_weights": true,
+    "license": "apache-2.0",
+    "params_b": 26.9,
+    "active_b": 26.9,
+    "params_b_source": "https://huggingface.co/LoyalAI/loyal-6gb/blob/5a1e0aadca6e25468146e0ef18e1f191102de693/README.md",
+    "context_k": 262.144,
+    "context_source": "https://huggingface.co/LoyalAI/loyal-6gb/blob/5a1e0aadca6e25468146e0ef18e1f191102de693/README.md",
+    "context_note": "Card: '262K context'; its llama-server example sets --ctx-size 262144. Observed 2026-12-18.",
+    "api": null,
+    "local": null,
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb/tree/5a1e0aadca6e25468146e0ef18e1f191102de693",
+      "source": "https://huggingface.co/api/models/LoyalAI/loyal-6gb/revision/5a1e0aadca6e25468146e0ef18e1f191102de693",
+      "checked": "2026-12-18",
+      "revision": "5a1e0aadca6e25468146e0ef18e1f191102de693",
+      "note": "One 6.16 GB ternary GGUF (loyal-6gb.gguf). It needs llama.cpp built at the commit in runtime/llama-cpp-base-commit.txt with the bundled patch, so no one-line run command is listed."
+    },
+    "model_repo": "https://huggingface.co/LoyalAI/loyal-6gb",
+    "identity_note": "Loyal AI's Loyal 6GB, a 26.90B-parameter ternary model built on Qwen/Qwen3.8-27B (card base_model), 'First checkpoint' (still training). Hugging Face repository created 2026-12-16.",
+    "identity_sources": [
+      "https://huggingface.co/LoyalAI/loyal-6gb/blob/5a1e0aadca6e25468146e0ef18e1f191102de693/README.md"
+    ]
+  },
+  {
+    "id": "relic-y2k-20b-chat",
+    "name": "Relic-Y2K-20B-Chat",
+    "provider": "General Reasoning",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://huggingface.co/api/models/GeneralReasoning/Relic-Y2K-20B-Chat/revision/cbaa70b4916569483293b65ea74b383b87b7364f",
+    "source": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat/blob/cbaa70b4916569483293b65ea74b383b87b7364f/README.md",
+    "open_weights": true,
+    "license": "apache-2.0",
+    "params_b": 20.36,
+    "active_b": 20.36,
+    "params_b_source": "https://huggingface.co/api/models/GeneralReasoning/Relic-Y2K-20B-Chat/revision/cbaa70b4916569483293b65ea74b383b87b7364f",
+    "params_note": "Hugging Face safetensors total 20,356,438,400 parameters; card: '20B, dense decoder-only transformer'.",
+    "context_k": 131.072,
+    "context_source": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat/blob/cbaa70b4916569483293b65ea74b383b87b7364f/README.md",
+    "context_note": "Card 'Model details': context length 131,072 tokens. Observed 2026-12-18.",
+    "api": null,
+    "local": null,
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat/tree/cbaa70b4916569483293b65ea74b383b87b7364f",
+      "source": "https://huggingface.co/api/models/GeneralReasoning/Relic-Y2K-20B-Chat/revision/cbaa70b4916569483293b65ea74b383b87b7364f",
+      "checked": "2026-12-18",
+      "revision": "cbaa70b4916569483293b65ea74b383b87b7364f",
+      "note": "BF16 safetensors (8 shards, 40.7 GB). Needs the bundled modeling_relic.py (trust_remote_code) or the bundled SGLang/vLLM packages; stock Qwen3 code gives wrong outputs, so no one-line command is listed."
+    },
+    "model_repo": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+    "identity_note": "General Reasoning's Relic-Y2K-20B-Chat, a 20B dense model pre-trained only on text written before 2000 (knowledge cutoff 31 December 1999), the first open model in its Relic series. Hugging Face repository created 2026-12-17.",
+    "identity_sources": [
+      "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat/blob/cbaa70b4916569483293b65ea74b383b87b7364f/README.md"
+    ]
+  },
+  {
+    "id": "smolswarm-9b",
+    "name": "SmolSwarm-9B",
+    "provider": "Hugging Face",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://huggingface.co/api/models/HuggingFaceSwarms/SmolSwarm-9B/revision/55ca9d12254c77e106da4db89efb69212258b451",
+    "source": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B/blob/55ca9d12254c77e106da4db89efb69212258b451/README.md",
+    "open_weights": true,
+    "license": "apache-2.0",
+    "params_b": 9.41,
+    "active_b": 9.41,
+    "params_b_source": "https://huggingface.co/api/models/HuggingFaceSwarms/SmolSwarm-9B/revision/55ca9d12254c77e106da4db89efb69212258b451",
+    "params_note": "Hugging Face safetensors total 9,409,813,744 parameters (Qwen3.5-9B architecture).",
+    "api": null,
+    "local": null,
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B/tree/55ca9d12254c77e106da4db89efb69212258b451",
+      "source": "https://huggingface.co/api/models/HuggingFaceSwarms/SmolSwarm-9B/revision/55ca9d12254c77e106da4db89efb69212258b451",
+      "checked": "2026-12-18",
+      "revision": "55ca9d12254c77e106da4db89efb69212258b451",
+      "note": "BF16 safetensors (18.8 GB), loaded with Transformers v5 as in the card; no GGUF or Ollama build verified."
+    },
+    "model_repo": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
+    "identity_note": "Hugging Face's SmolSwarm-9B, fine-tuned from Qwen/Qwen3.5-9B by self-distillation to work as a teammate in multi-agent swarms (SmolSwarm recipe). Hugging Face repository created 2026-12-15.",
+    "identity_sources": [
+      "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B/blob/55ca9d12254c77e106da4db89efb69212258b451/README.md"
+    ]
+  },
+  {
+    "id": "caramel-2",
+    "name": "Caramel-2",
+    "provider": "naklecha",
+    "category": "tts",
+    "released": "2026-12",
+    "released_source": "https://huggingface.co/api/models/naklecha/caramel-2/revision/c9d3330b16626cbbf49339387c67386326aed792",
+    "source": "https://huggingface.co/naklecha/caramel-2/blob/c9d3330b16626cbbf49339387c67386326aed792/README.md",
+    "open_weights": true,
+    "license": "apache-2.0",
+    "params_b": 1.1,
+    "params_b_source": "https://huggingface.co/naklecha/caramel-2/blob/c9d3330b16626cbbf49339387c67386326aed792/README.md",
+    "api": null,
+    "local": null,
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/naklecha/caramel-2/tree/c9d3330b16626cbbf49339387c67386326aed792",
+      "source": "https://huggingface.co/api/models/naklecha/caramel-2/revision/c9d3330b16626cbbf49339387c67386326aed792",
+      "checked": "2026-12-18",
+      "revision": "c9d3330b16626cbbf49339387c67386326aed792",
+      "note": "model.safetensors, vocoder.safetensors and voices.safetensors (about 2.4 GB) plus the GitHub runner (MLX, Apple Silicon); setup is several steps, so no one-line command is listed."
+    },
+    "model_repo": "https://huggingface.co/naklecha/caramel-2",
+    "identity_note": "Caramel-2, a 1.1B-parameter English text-to-speech model with two voices (female, male) that runs offline on Apple Silicon Macs; built on Cloudy. Hugging Face repository created 2026-12-16.",
+    "identity_sources": [
+      "https://huggingface.co/naklecha/caramel-2/blob/c9d3330b16626cbbf49339387c67386326aed792/README.md"
+    ]
+  },
+  {
+    "id": "perplexity-hydra-1-flash",
+    "name": "Perplexity Hydra 1 Flash",
+    "provider": "Perplexity",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://huggingface.co/api/models/perplexity-ai/hydra-1-flash/revision/0932da0b01300e77c6e7fdbe536d16ab147b2a9f",
+    "source": "https://huggingface.co/perplexity-ai/hydra-1-flash/blob/0932da0b01300e77c6e7fdbe536d16ab147b2a9f/README.md",
+    "open_weights": true,
+    "license": "mit",
+    "params_b": 321,
+    "params_b_source": "https://huggingface.co/perplexity-ai/hydra-1-flash/blob/0932da0b01300e77c6e7fdbe536d16ab147b2a9f/README.md",
+    "params_note": "Card: '321B-parameter MoE model (8 of 288 experts active per token)'; active parameters not stated.",
+    "api": null,
+    "local": null,
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/perplexity-ai/hydra-1-flash/tree/0932da0b01300e77c6e7fdbe536d16ab147b2a9f",
+      "source": "https://huggingface.co/api/models/perplexity-ai/hydra-1-flash/revision/0932da0b01300e77c6e7fdbe536d16ab147b2a9f",
+      "checked": "2026-12-18",
+      "revision": "0932da0b01300e77c6e7fdbe536d16ab147b2a9f",
+      "note": "Merged FP8-GPTQ safetensors (62 shards, about 328 GB); designed to run with Perplexity's Hydra harness against a vLLM or SGLang endpoint."
+    },
+    "model_repo": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+    "identity_note": "Perplexity Hydra 1 Flash, post-trained from zai-org/GLM-5.3-Flash with asynchronous RL for single- and multi-agent web research. Hugging Face repository created 2026-12-15. Technical report: https://r2cdn.perplexity.ai/research/perplexity-hydra-1.pdf.",
+    "identity_sources": [
+      "https://huggingface.co/perplexity-ai/hydra-1-flash/blob/0932da0b01300e77c6e7fdbe536d16ab147b2a9f/README.md"
+    ]
   }
 ]
