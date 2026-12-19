@@ -99331,5 +99331,177 @@
     "identity_sources": [
       "https://huggingface.co/perplexity-ai/hydra-1-flash/blob/0932da0b01300e77c6e7fdbe536d16ab147b2a9f/README.md"
     ]
+  },
+  {
+    "id": "muse-glimmer-1-5-30b",
+    "name": "Muse Glimmer 1.5 30B",
+    "provider": "Meta",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md",
+    "open_weights": true,
+    "license": "apache-2.0",
+    "license_source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md",
+    "params_b": 29.6,
+    "active_b": 29.6,
+    "params_b_source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md",
+    "params_note": "Card overview table: 'Number of Parameters | 29.6B (including vision encoder)', dense causal transformer with a ~1.8B perception encoder. Hugging Face safetensors total 29,776,626,688.",
+    "context_k": 1048.576,
+    "context_source": "https://dev.meta.ai/docs/muse-glimmer",
+    "context_note": "Meta docs (Muse Glimmer overview): Muse Glimmer 1.5 'adds video input, a 1,048,576-token context window'; card: 'Context length | 1M+'. Observed 2026-12-19.",
+    "api": null,
+    "local": {
+      "variants": [
+        {
+          "quant": "Q4_K_M",
+          "cmd": "llama-server -hf ggml-org/Muse-Glimmer-1.5-30B-GGUF:Q4_K_M",
+          "platform": "any",
+          "source": "https://huggingface.co/ggml-org/Muse-Glimmer-1.5-30B-GGUF/tree/4d7120d7c9272fb8b6a99856c30d1a551dcbc2aa",
+          "gb": 21.3,
+          "size_source": "https://huggingface.co/api/models/ggml-org/Muse-Glimmer-1.5-30B-GGUF/revision/4d7120d7c9272fb8b6a99856c30d1a551dcbc2aa?blobs=true"
+        }
+      ]
+    },
+    "model_repo": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+    "identity_note": "Meta Superintelligence Labs' Muse Glimmer 1.5, a 30B dense multimodal (text, image, video in; text out) open-weights model built on the Muse Glimmer 1.0 architecture; announced 2026-12-18 ('Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models'). Reasoning effort low/medium/high/xhigh (default xhigh). Distinct from Muse Glimmer 1.0 (muse-glimmer-30b). The ggml-org GGUF card gives the command and needs llama.cpp with PR #35153 (merged 2026-12-18).",
+    "identity_sources": [
+      "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md",
+      "https://dev.meta.ai/docs/muse-glimmer"
+    ]
+  },
+  {
+    "id": "doubao-seed-2-2-turbo-261215",
+    "name": "Doubao Seed 2.2 Turbo (261215)",
+    "provider": "ByteDance Seed",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://docs.volcengine.com/docs/ark/model-release-announcement",
+    "source": "https://docs.volcengine.com/docs/ark/coze-seed-2-2-turbo",
+    "open_weights": false,
+    "license": "proprietary",
+    "context_k": 1024,
+    "context_source": "https://docs.volcengine.com/docs/ark/coze-seed-2-2-turbo",
+    "context_note": "Volcengine Ark doc 'Coze-2.2-Turbo 和 Seed-2.2-Turbo', row doubao-seed-2-2-turbo-261215: '上下文窗口：1024K / 最大输入长度：1024K / 最大思维链长度：256K / 最大输出长度：256K'. Observed 2026-12-19.",
+    "api": {
+      "url": "https://docs.volcengine.com/docs/ark/coze-seed-2-2-turbo",
+      "provider": "Volcengine Ark"
+    },
+    "local": null,
+    "identity_note": "Exact Volcengine Ark model id 'doubao-seed-2-2-turbo-261215', listed as 新发布 (new release) under 202612 in the Ark model release notes; doc first published 2026-12-16. Text, image, video and audio input; deep thinking with reasoning_effort none/low/high/max (default high). Arena webdev lists it as 'Seed-2.2-turbo' (organization bytedance). Distinct from Coze 2.2 Turbo, a separate model id on the same page. Volcengine prices it at CNY 3.00 input / 15.00 output per 1M tokens (online, input up to 1024K); no USD price, so no price is recorded.",
+    "identity_sources": [
+      "https://docs.volcengine.com/docs/ark/coze-seed-2-2-turbo",
+      "https://docs.volcengine.com/docs/ark/model-release-announcement",
+      "https://docs.volcengine.com/docs/ark/model-pricing"
+    ]
+  },
+  {
+    "id": "coze-2-2-turbo-261215",
+    "name": "Coze 2.2 Turbo (261215)",
+    "provider": "ByteDance Seed",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://docs.volcengine.com/docs/ark/model-release-announcement",
+    "source": "https://docs.volcengine.com/docs/ark/coze-seed-2-2-turbo",
+    "open_weights": false,
+    "license": "proprietary",
+    "context_k": 1024,
+    "context_source": "https://docs.volcengine.com/docs/ark/coze-seed-2-2-turbo",
+    "context_note": "Volcengine Ark doc 'Coze-2.2-Turbo 和 Seed-2.2-Turbo', row coze-2-2-turbo-261215: '上下文窗口：1024K / 最大输入长度：1024K / 最大思维链长度：256K / 最大输出长度：256K'. Observed 2026-12-19.",
+    "api": {
+      "url": "https://docs.volcengine.com/docs/ark/coze-seed-2-2-turbo",
+      "provider": "Volcengine Ark"
+    },
+    "local": null,
+    "identity_note": "Exact Volcengine Ark model id 'coze-2-2-turbo-261215', listed as 新发布 (new release) under 202612 in the Ark model release notes; doc first published 2026-12-16. Text, image, video and audio input; deep thinking with reasoning_effort none/low/high/max (default high). First model of ByteDance's Coze series, aimed at enterprise coding and agent work; separate model id from Doubao Seed 2.2 Turbo on the same page. Volcengine prices it at CNY 3.00 input / 15.00 output per 1M tokens (online, input up to 1024K); no USD price, so no price is recorded.",
+    "identity_sources": [
+      "https://docs.volcengine.com/docs/ark/coze-seed-2-2-turbo",
+      "https://docs.volcengine.com/docs/ark/model-release-announcement",
+      "https://docs.volcengine.com/docs/ark/model-pricing"
+    ]
+  },
+  {
+    "id": "nemotron-labs-cascade-3-30b-a3b",
+    "name": "Nemotron-Labs Cascade-3 30B-A3B",
+    "provider": "NVIDIA",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+    "source": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/blob/69f8b672dd1512d2c3025183798d2276ef400c52/README.md",
+    "open_weights": true,
+    "license": "openmdw-1.1",
+    "license_source": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/blob/69f8b672dd1512d2c3025183798d2276ef400c52/README.md",
+    "params_b": 31.6,
+    "active_b": 3,
+    "params_b_source": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/blob/69f8b672dd1512d2c3025183798d2276ef400c52/README.md",
+    "params_note": "Card architecture table: 'Total parameters | 31,577,937,344 (approximately 30B; checkpoint index metadata)', 'Activated parameters | Approximately 3B (model designation)'.",
+    "context_k": 1048.576,
+    "context_source": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/blob/69f8b672dd1512d2c3025183798d2276ef400c52/README.md",
+    "context_note": "Card architecture table: 'Model configuration context limit | 1,048,576 tokens' (a configuration limit, not a stated tested context). Observed 2026-12-19.",
+    "api": null,
+    "local": null,
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/tree/69f8b672dd1512d2c3025183798d2276ef400c52",
+      "source": "https://huggingface.co/api/models/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/revision/69f8b672dd1512d2c3025183798d2276ef400c52",
+      "checked": "2026-12-19",
+      "revision": "69f8b672dd1512d2c3025183798d2276ef400c52",
+      "note": "BF16 safetensors (NemotronHForCausalLM, transformers). No GGUF, MLX or Ollama build from NVIDIA or a reviewed converter yet, so no one-line command is listed."
+    },
+    "model_repo": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "identity_note": "NVIDIA's Nemotron-Labs Cascade-3, a 30B MoE (3B active; 23 Mamba, 23 MoE, 6 attention layers) agentic-coding model post-trained from NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16, the same base as Nemotron-Cascade 2 (nemotron-cascade-2-30b-a3b). Project page published 2026-12-18; Hugging Face repository created 2026-12-18.",
+    "identity_sources": [
+      "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/blob/69f8b672dd1512d2c3025183798d2276ef400c52/README.md",
+      "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/"
+    ]
+  },
+  {
+    "id": "deepgram-flux-general-en-v1-5",
+    "name": "Flux STT English v1.5",
+    "provider": "Deepgram",
+    "category": "stt",
+    "released": "2026-12",
+    "released_source": "https://developers.deepgram.com/changelog",
+    "source": "https://developers.deepgram.com/changelog",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://developers.deepgram.com/docs/flux/model-versions",
+      "provider": "Deepgram",
+      "price": 0.0065,
+      "unit": "audio-minute",
+      "price_source": "https://deepgram.com/pricing",
+      "price_note": "Deepgram pricing page, Speech-to-text API, Pay as you go streaming row 'Flux STT English': $0.0065 / min (Growth tier lower). The row names Flux STT, not a version; v1.5 is served under the same Flux product. USD per audio minute, observed 2026-12-19."
+    },
+    "local": null,
+    "identity_note": "Deepgram changelog 2026-12-17 ('Flux STT v1.5: cross-turn context, 55 languages, and versioned model names'): versioned streaming model 'flux-general-en-v1.5' on api.deepgram.com (/v2/listen). The alias without a version still serves v1.0 until Deepgram announces the switch. Flux v1.0 is not catalogued.",
+    "identity_sources": [
+      "https://developers.deepgram.com/changelog"
+    ]
+  },
+  {
+    "id": "deepgram-flux-general-multi-v1-5",
+    "name": "Flux STT Multilingual v1.5",
+    "provider": "Deepgram",
+    "category": "stt",
+    "released": "2026-12",
+    "released_source": "https://developers.deepgram.com/changelog",
+    "source": "https://developers.deepgram.com/changelog",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://developers.deepgram.com/docs/flux/model-versions",
+      "provider": "Deepgram",
+      "price": 0.0078,
+      "unit": "audio-minute",
+      "price_source": "https://deepgram.com/pricing",
+      "price_note": "Deepgram pricing page, Speech-to-text API, Pay as you go streaming row 'Flux STT Multilingual': $0.0078 / min (Growth tier lower). The row names Flux STT, not a version; v1.5 is served under the same Flux product. USD per audio minute, observed 2026-12-19."
+    },
+    "local": null,
+    "identity_note": "Deepgram changelog 2026-12-17 ('Flux STT v1.5: cross-turn context, 55 languages, and versioned model names'): versioned streaming model 'flux-general-multi-v1.5' on api.deepgram.com (/v2/listen). The alias without a version still serves v1.0 until Deepgram announces the switch. Flux v1.0 is not catalogued. Supports 55 languages, up from 10 in v1.0.",
+    "identity_sources": [
+      "https://developers.deepgram.com/changelog"
+    ]
   }
 ]

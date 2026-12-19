@@ -100,14 +100,17 @@
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet",
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet",
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9c49d29675fecb931b3b50f51d2730fe62fd5dc0/video_edit/latest-00000-of-00001.parquet",
-      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/51bab2b7d9d50563bb779ff55d51389ae8cf1b4d/agent/latest-00000-of-00001.parquet"
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/51bab2b7d9d50563bb779ff55d51389ae8cf1b4d/agent/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet"
     ],
     "name": "LMArena leaderboard dataset",
     "kind": "dataset",
     "license": "CC BY 4.0",
     "terms_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
     "verdict": "allowed",
-    "checked": "2026-12-18",
+    "checked": "2026-12-19",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "Arena Leaderboard Dataset by LMArena (lmarena-ai), CC BY 4.0. Selected snapshots; ratings rounded to one decimal and transformed into relative scores. No endorsement. Refreshed exact model/task rows from revision 46919c467f7f93d9609b668a283bcd20d87c28bc, observed 2026-10-06. Earlier rows are retained only when their exact entry is absent from the new snapshot. Agent aggregate IPS values from the October 2 snapshot retained in their original signed units; one highest available effort per model, with no component-signal duplication. Latent fit uses a fixed 0.1 IPS unit conversion.",
     "icon": "arena.ai",
@@ -1529,6 +1532,23 @@
     "icon": "huggingface.co",
     "quote": "The Work/Model definition explicitly includes documentation. The licence permits commercial reproduction, display, derivatives and redistribution subject to its conditions; full terms and required notice retained. No model weights are redistributed.",
     "license_url": "/licenses/card-nvidia-nemotron-cascade-2-30b-a3b.txt"
+  },
+  {
+    "id": "first-party-nvidia-cascade-3",
+    "name": "NVIDIA Nemotron-Labs Cascade-3 model card and project page (vendor-reported scores and model facts)",
+    "kind": "first-party",
+    "license": "Factual vendor-reported score (not licensed content)",
+    "terms_url": "https://openmdw.ai/license/1-1/",
+    "verdict": "allowed",
+    "checked": "2026-12-19",
+    "exact": true,
+    "icon": "huggingface.co",
+    "match": [
+      "huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/blob/69f8b672dd1512d2c3025183798d2276ef400c52/README.md",
+      "research.nvidia.com/labs/nemotron/nemotron-cascade-3/"
+    ],
+    "attribution": "NVIDIA, nvidia/Nemotron-Labs-Cascade-3-30B-A3B model card (revision 69f8b67, 2026-12-18) and project page (published 2026-12-18). Only NVIDIA's own Cascade-3 column, hand-recorded one figure at a time on 2026-12-19; percentages converted to fractions; other models' columns not used. Lab-reported, not independent measurements. No endorsement.",
+    "quote": "Owner policy 2026-10-07: a vendor's published scores for its own models may be hand-recorded one figure at a time with link, date and printed settings, labelled lab-reported; cells the source credits to a third party are not used."
   },
   {
     "id": "card-nvidia-nvidia-nemotron-3-nano-30b-a3b-bf16",
@@ -3119,36 +3139,39 @@
       "research.meta.ai/blog/muse-spark-open",
       "dev.meta.ai/docs/muse-ember",
       "research.meta.ai/blog/muse-video2-and-image2",
-      "dev.meta.ai/docs/models"
+      "dev.meta.ai/docs/models",
+      "dev.meta.ai/docs/muse-glimmer"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://dev.meta.ai/docs/pricing-rate-limits",
     "verdict": "allowed",
-    "checked": "2026-12-17",
+    "checked": "2026-12-19",
     "exact": true,
     "icon": "meta.ai",
-    "attribution": "Meta official pricing/docs, observed 2026-09-25; Muse Spark Open blog post (parameter count and context window), observed 2026-10-16; Muse Image 2 / Muse Video 2 announcement and models page, observed 2026-12-17",
+    "attribution": "Meta official pricing/docs, observed 2026-09-25; Muse Spark Open blog post (parameter count and context window), observed 2026-10-16; Muse Image 2 / Muse Video 2 announcement and models page, observed 2026-12-17; Muse Glimmer docs overview (Muse Glimmer 1.5 context window), observed 2026-12-19",
     "quote": "Owner policy 2026-09-25: the vendor's own published list price/context limit for its own service, recorded manually as a fact with link and observation date; no page text or compilation reproduced; not scraped."
   },
   {
     "id": "first-party-meta-scores",
-    "name": "Meta vendor-reported benchmark scores for its own Muse models (Muse Wonder model card, Muse Spark 1.3 evaluation methodology, Muse Spark Open model card, Muse Ember 1.1 announcement and evaluation methodology)",
+    "name": "Meta vendor-reported benchmark scores for its own Muse models (Muse Wonder model card, Muse Spark 1.3 evaluation methodology, Muse Spark Open model card, Muse Ember 1.1 announcement and evaluation methodology, Muse Glimmer 1.5 model card and evaluation methodology)",
     "match": [
       "research.meta.ai/static/muse-wonder-model-card",
       "research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology",
       "huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md",
       "research.meta.ai/blog/muse-ember-1-1",
-      "research.meta.ai/static/muse-ember-1-1-evaluation-methodology"
+      "research.meta.ai/static/muse-ember-1-1-evaluation-methodology",
+      "huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md",
+      "research.meta.ai/static/muse-glimmer-1-5-evaluation-methodology"
     ],
     "kind": "first-party",
     "license": "Factual vendor-reported score (not licensed content)",
     "terms_url": "https://research.meta.ai/blog/muse-wonder",
     "verdict": "allowed",
-    "checked": "2026-12-09",
+    "checked": "2026-12-19",
     "exact": true,
     "icon": "research.meta.ai",
-    "attribution": "Meta, vendor-reported results for Meta’s own Muse models from the Muse Wonder model card (2026-10-12) and the Muse Spark 1.3 evaluation methodology (2026-09-02); individual figures hand-recorded 2026-10-14; percentages converted to fractions. Muse Spark Open model card (meta-models/Muse-Spark-Open-816B-A42B@0fb0247, 2026-10-15) with its evaluation methodology PDF, figures hand-recorded 2026-10-16. Only rows Meta ran itself; scores the documents credit to Artificial Analysis, Vals AI, Surge, Datacurve or Abundant AI, and other labs’ columns, are not used. Lab-reported, not independent measurements. No endorsement. Muse Ember 1.1 announcement (research.meta.ai/blog/muse-ember-1-1, 2026-12-08) evaluation table with its evaluation methodology PDF: only the OSWorld 2.1 row Meta ran itself (\"Internal results from Meta’s evaluation suite\") for Muse Ember 1.1 and 1.0, figures hand-recorded 2026-12-09; the -AA rows, Artificial Analysis Index, Vals Index, Agent Arena Index and Arena-3D are third-party and not used.",
+    "attribution": "Meta, vendor-reported results for Meta’s own Muse models from the Muse Wonder model card (2026-10-12) and the Muse Spark 1.3 evaluation methodology (2026-09-02); individual figures hand-recorded 2026-10-14; percentages converted to fractions. Muse Spark Open model card (meta-models/Muse-Spark-Open-816B-A42B@0fb0247, 2026-10-15) with its evaluation methodology PDF, figures hand-recorded 2026-10-16. Only rows Meta ran itself; scores the documents credit to Artificial Analysis, Vals AI, Surge, Datacurve or Abundant AI, and other labs’ columns, are not used. Lab-reported, not independent measurements. No endorsement. Muse Ember 1.1 announcement (research.meta.ai/blog/muse-ember-1-1, 2026-12-08) evaluation table with its evaluation methodology PDF: only the OSWorld 2.1 row Meta ran itself (\"Internal results from Meta’s evaluation suite\") for Muse Ember 1.1 and 1.0, figures hand-recorded 2026-12-09; the -AA rows, Artificial Analysis Index, Vals Index, Agent Arena Index and Arena-3D are third-party and not used. Muse Glimmer 1.5 model card (meta-models/Muse-Glimmer-1.5-30B@4bc2b40, 2026-12-18) with its evaluation methodology PDF: only rows Meta ran internally (DeepSWE v1.1, DeepSearchQA, ScreenSpot-Pro Original, Chartography with Python) for Muse Glimmer 1.5 and 1.0, figures hand-recorded 2026-12-19; the (AA) rows and MMMU-Pro (sourced from Artificial Analysis) and the Inkling and Qwen columns are not used.",
     "quote": "Owner policy 2026-10-07: a vendor’s published scores for its own models may be hand-recorded one figure at a time with link, date and printed settings, labelled lab-reported; cells the source credits to a third party are not used."
   },
   {
@@ -3594,16 +3617,18 @@
     "id": "first-party-deepgram",
     "name": "Deepgram official pricing and model documentation",
     "match": [
-      "deepgram.com/pricing"
+      "deepgram.com/pricing",
+      "developers.deepgram.com/changelog",
+      "developers.deepgram.com/docs/flux/model-versions"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://deepgram.com/pricing",
     "verdict": "allowed",
-    "checked": "2026-09-25",
+    "checked": "2026-12-19",
     "exact": true,
     "icon": "deepgram.com",
-    "attribution": "Deepgram official pricing/docs, observed 2026-09-25",
+    "attribution": "Deepgram official pricing/docs, observed 2026-09-25; Flux STT v1.5 changelog and pricing, observed 2026-12-19",
     "quote": "Owner policy 2026-09-25: the vendor's own published list price/context limit for its own service, recorded manually as a fact with link and observation date; no page text or compilation reproduced; not scraped."
   },
   {
@@ -20517,16 +20542,18 @@
     "name": "Volcengine Ark official model documentation",
     "match": [
       "www.volcengine.com/docs/82379/2549861",
-      "www.volcengine.com/docs/82379/1330310"
+      "www.volcengine.com/docs/82379/1330310",
+      "docs.volcengine.com/docs/ark/coze-seed-2-2-turbo",
+      "docs.volcengine.com/docs/ark/model-release-announcement"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://www.volcengine.com/docs/82379/2549861",
     "verdict": "allowed",
-    "checked": "2026-12-08",
+    "checked": "2026-12-19",
     "exact": true,
     "icon": "volcengine.com",
-    "attribution": "Volcengine Ark official model documentation, observed 2026-12-08",
+    "attribution": "Volcengine Ark official model documentation, observed 2026-12-08; Coze-2.2-Turbo / Seed-2.2-Turbo model page and model release notes (context window, release month), observed 2026-12-19",
     "quote": "Owner policy 2026-09-25: the vendor's own published list price/context limit for its own service, recorded manually as a fact with link and observation date; no page text or compilation reproduced; not scraped."
   },
   {
