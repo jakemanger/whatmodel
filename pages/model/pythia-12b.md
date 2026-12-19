@@ -6,7 +6,7 @@
 
 EleutherAI · released 2023-02 · 11.8B params · apache-2.0
 
-**score 24.7** ±0.9 · #719 of 764 · from 22 benchmark results across 7 sources
+**score 24.7** ±0.9 · #722 of 767 · from 22 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -28,8 +28,8 @@ test                                result  vs the others in its run   difficult
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_pythia-12b.json">SciQ</a>                                 90.2%  ▁·▁·▁·▃●▃█▄▁ beats 8/26    very easy · avg 98%    6.6%  blunt · several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_pythia-12b.json">PIQA</a>                                 76.3%  ▁·▁··▁▁▃●▅█▂ beats 11/26   easy · avg 87%         6.4%  blunt · at its level · several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_pythia-12b.json">BoolQ</a>                                67.3%  ▂▃▂▅▆●▅▆█▂▂▂ beats 11/26   easy · avg 88%         5.5%  at its level
-<a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   50.0%  ▂·▄·▂█▄▄●▄▂▆ beats 13/21   easy · avg 74%         5.2%  blunt · at its level
-<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_pythia-12b.json">HellaSwag</a>                            67.4%  ▃···▁▇●█▇▃▁▁ beats 10/26   very easy · avg 91%    4.6%  at its level
+<a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   50.0%  ▂·▄·▂█▄▄●▄▂▆ beats 13/21   easy · avg 75%         5.2%  blunt · at its level
+<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_pythia-12b.json">HellaSwag</a>                            67.4%  ▃···▁▇●█▇▃▁▁ beats 10/26   very easy · avg 92%    4.6%  at its level
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_pythia-12b.json">LAMBADA (OpenAI version), last-wo…</a>   70.6%  ▁··▂▁▁▁▂▆●▅▃ beats 15/26   very easy · avg 87%    4.4%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2023.emnlp-industry.17.pdf">F2WTQ free-form table QA, 2-shot …</a>    7.8%  ●···█·▄█··▄▄ beats 0/7     medium · avg 57%       3.6%  typical
 <a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   15.3%  ▅····▃●·██·█ beats 4/13    medium · avg 53%       2.2%  typical

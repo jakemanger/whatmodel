@@ -6,7 +6,7 @@
 
 Nexusflow · released 2024-07 · 70.6B params · nexusflow-research
 
-**score 51.1** ±0.8 · #366 of 764 · from 8 benchmark results across 4 sources
+**score 51.0** ±0.8 · #369 of 767 · from 8 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,41 +16,41 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▆●▇▆▅▄▂▁   #324 of 488*     18%      1
-chat &amp; writing  ▁▁▁▄▅▄▇●▆█▇▁   #229 of 414*     22%      2
-math            ▁▁▃●▇▅█▅▂▁▁▁   #381 of 460*     15%      2
+coding          ▁▁▁▃▆●▇▆▅▄▂▁   #328 of 490*     18%      1
+chat &amp; writing  ▁▁▁▄▆▄▇●▆█▇▁   #230 of 415*     22%      2
+math            ▁▁▃●▇▅█▅▂▁▁▁   #382 of 461*     15%      2
 </pre>
 
-<details><summary>coding · #324 of 488 · 18% of its score</summary>
+<details><summary>coding · #328 of 490 · 18% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3-VL 30B-A3B Instruct](qwen3-vl-30b-a3b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Yi 1.5 9B Chat](yi-1-5-9b-chat.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty        counts  why
-<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/crux.summary.json">CRUXEval (ZeroEval, 800 problems)</a>   50.6%  ▁▂▆●▆█▆▃▂·▁▁ beats 13/47  medium · avg 59%     18%  sharp · at its level
+<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/crux.summary.json">CRUXEval (ZeroEval, 800 problems)</a>   50.6%  ▁▂▆●▆█▆▃▂·▁▁ beats 13/47  medium · avg 60%     18%  sharp · at its level
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #229 of 414 · 22% of its score</summary>
+<details><summary>chat &amp; writing · #230 of 415 · 22% of its score</summary>
 
 Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Granite 4.0 H Micro 3B](granite-4-0-h-micro.md), [Gemma 3n E4B](gemma-3n-e4b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   77.6%  ▂▁▁▅█▅▄▃▃●▃▁ beats 48/60    medium · avg 49%     17%  sharp · at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1306.8  ▁▁▁▃▃▂▄●▆█▇▁ beats 136/397  avg 1266            5.6%  blunt
+<a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   77.6%  ▂▁▁▅█▅▄▃▃●▃▁ beats 48/60    medium · avg 50%     17%  sharp · at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1306.7  ▁▁▁▃▃▂▄●▆█▇▁ beats 136/398  avg 1267            5.6%  blunt
 </pre>
 
 </details>
 
-<details><summary>math · #381 of 460 · 15% of its score</summary>
+<details><summary>math · #382 of 461 · 15% of its score</summary>
 
 Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/math-l5.summary.json">MATH Level 5 (ZeroEval, 721 probl…</a>   20.7%  ▁▁▁▆●▂▇▇▄··▂ beats 9/38   hard · avg 32%         8.4%  sharp · at its level
+<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/math-l5.summary.json">MATH Level 5 (ZeroEval, 721 probl…</a>   20.7%  ▁▁▁▆●▂▇▇▄··▂ beats 9/38   hard · avg 33%         8.4%  sharp · at its level
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/gsm.summary.json">GSM8K (ZeroEval, zero-shot)</a>          86.7%  ▁▄·▁▄█▅●▅███ beats 18/43  very easy · avg 88%    7.0%  sharp
 </pre>
 
@@ -62,7 +62,7 @@ test                                result  vs the others in its run  difficulty
 test                                          result  vs the others in its run  difficulty           counts  why
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">MMLU-Redux (ZeroEval, 2,778 quest…</a>             76.6%  ▁·▁▁▄▄▄●█▄▂▁ beats 23/53  easy · avg 76%          28%  at its level
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>             16.7%  ▁▁▃▆●█▁▁·▁▁▁ beats 22/57  hard · avg 17%          10%  sharp
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  59.5374 WB-Score  ▁·▁▁·▃█▄▇▆▅● beats 52/52  avg 44.039 WB-Score    6.9%  sharp
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  59.5374 WB-Score  ▁·▁▁·▃█▄▇▆▅● beats 52/52  avg 44.207 WB-Score    6.9%  sharp
 </pre>
 
 </details>
@@ -76,9 +76,9 @@ source                               results  share of the score
 <a name="zeroeval-published-results"></a><a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">WildEval ZeroEval published results</a>        5   71% ▇▇▇▇▇▇▇▇
 <a name="arena-hard-auto-readme-v0-1"></a><a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard-Auto v0.1 leaderboard</a>           1   17% ▇▇
 <a name="wildbench-leaderboard-data"></a><a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 leaderboard data</a>              1    7% ▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                1    6% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                1    6% ▇
 prior: pull toward the middle                   0% ▇
-weighted average                              = 51.1
+weighted average                              = 51.0
 </pre>
 
 <sub>Licences: WildEval ZeroEval published results ([Apache-2.0](../../licenses/zeroeval-published-results-Apache-2.0.txt)) · Arena-Hard-Auto v0.1 leaderboard ([Apache-2.0](../../licenses/arena-hard-auto-v0-1-Apache-2.0.txt)) · WildBench v2 leaderboard data ([Apache-2.0](https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/LICENSE)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

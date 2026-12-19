@@ -6,7 +6,7 @@
 
 Arcee AI · released 2026-01 · 398B params (13B active) · openmdw-1.1
 
-**score 57.7** ±2.0 · #247 of 764 · from 5 benchmark results across 3 sources
+**score 57.6** ±2.0 · #248 of 767 · from 5 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▅▄▇█●█▇▁   #146 of 414*     37%      1
+chat &amp; writing  ▁▁▁▄▆▄▇█●█▇▁   #147 of 415*     37%      1
 math            ●··········█       #2 of 2*    7.2%      1
 </pre>
 
-<details><summary>chat &amp; writing · #146 of 414 · 37% of its score</summary>
+<details><summary>chat &amp; writing · #147 of 415 · 37% of its score</summary>
 
 Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1379.0  ▁▁▁▃▃▂▄▇●█▇▁ beats 221/397  avg 1266       37%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1379.1  ▁▁▁▃▃▂▄▇●█▇▁ beats 221/398  avg 1267       37%  blunt
 </pre>
 
 </details>
@@ -35,7 +35,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 <pre>
 test               result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/arcee-ai/Trinity-Large-Preview/blob/d8e126719c8bf2b3ac5a3551bd1f07fcee767a90/README.md#benchmarks">AIME 2025 (maker)</a>   24.0%  ▁·▁▁▂●▅▇█▆▃▂ beats 16/143  medium · avg 36%    7.2%  sharp · at its level · noisy · small run
+<a href="https://huggingface.co/arcee-ai/Trinity-Large-Preview/blob/d8e126719c8bf2b3ac5a3551bd1f07fcee767a90/README.md#benchmarks">AIME 2025 (maker)</a>   24.0%  ▁·▁▁▂●▅▇█▆▃▂ beats 16/143  medium · avg 37%    7.2%  sharp · at its level · noisy · small run
 </pre>
 
 </details>
@@ -44,8 +44,8 @@ test               result  vs the others in its run   difficulty        counts  
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/arcee-ai/Trinity-Large-Preview/blob/d8e126719c8bf2b3ac5a3551bd1f07fcee767a90/README.md#benchmarks">GPQA Diamond (maker)</a>                 63.3%  ▁▁▁▁▂▃▅●▆██▂ beats 126/366  hard · avg 45%          36%  sharp · at its level · small run
-<a href="https://huggingface.co/arcee-ai/Trinity-Large-Preview/blob/d8e126719c8bf2b3ac5a3551bd1f07fcee767a90/README.md#benchmarks">MMLU-Pro (maker)</a>                     75.2%  ▁▁·▁▁▁▃▂▄●█▁ beats 111/203  medium · avg 60%        17%  at its level · small run
+<a href="https://huggingface.co/arcee-ai/Trinity-Large-Preview/blob/d8e126719c8bf2b3ac5a3551bd1f07fcee767a90/README.md#benchmarks">GPQA Diamond (maker)</a>                 63.3%  ▁▁▁▁▁▃▄●▆██▂ beats 126/368  hard · avg 45%          37%  sharp · at its level · small run
+<a href="https://huggingface.co/arcee-ai/Trinity-Large-Preview/blob/d8e126719c8bf2b3ac5a3551bd1f07fcee767a90/README.md#benchmarks">MMLU-Pro (maker)</a>                     75.2%  ▁▁·▁▁▁▃▂▄●█▁ beats 111/203  medium · avg 61%        17%  at its level · small run
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   93.1%  ▁▂▁▂▅█▂●▃▃▁▁ beats 73/100   very easy · avg 90%    0.0%  blunt
 </pre>
 
@@ -58,10 +58,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="first-party-arcee-scores"></a><a href="https://huggingface.co/arcee-ai/Trinity-Large-Preview/blob/d8e126719c8bf2b3ac5a3551bd1f07fcee767a90/README.md#benchmarks">Arcee AI vendor-reported benchmark scor…</a>        3   61% ▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   37% ▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   37% ▇▇▇▇
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard</a>               1    0% ▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 57.7
+weighted average                                   = 57.6
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Vectara hallucination leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

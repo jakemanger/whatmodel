@@ -6,7 +6,7 @@
 
 Meta · released 2022-05 · 6.7B params · opt-175b-license-noncommercial
 
-**score 23.7** ±0.7 · #725 of 764 · from 40 benchmark results across 11 sources
+**score 23.7** ±0.7 · #728 of 767 · from 40 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ●▁▁▃▆█▇▆▅▄▂▁   #486 of 488*    1.8%      1
-math    ▁●▃▆▇▅█▅▂▁▁▁   #442 of 460*    5.2%      1
+coding  ●▁▁▃▆█▇▆▅▄▂▁   #488 of 490*    1.8%      1
+math    ▁●▃▆▇▅█▅▂▁▁▁   #443 of 461*    5.2%      1
 </pre>
 
-<details><summary>coding · #486 of 488 · 1.8% of its score</summary>
+<details><summary>coding · #488 of 490 · 1.8% of its score</summary>
 
 Trails [GPT-Neo 2.7B](gpt-neo-2-7b.md), [Phi-1 (1.3B)](phi-1.md), [Pythia 6.9B](pythia-6-9b.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test       result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>math · #442 of 460 · 5.2% of its score</summary>
+<details><summary>math · #443 of 461 · 5.2% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md), [Llama 2 13B Chat](llama-2-13b-chat.md), [Flan-T5 Large](flan-t5-large.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -53,8 +53,8 @@ test                                result  vs the others in its run   difficult
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/facebook-opt-6.7b.json">SciQ</a>                                 90.1%  ▁·▁·▁·▃●▃█▄▁ beats 6/26    very easy · avg 98%    5.5%  blunt · several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/facebook-opt-6.7b.json">LAMBADA (OpenAI version), last-wo…</a>   67.6%  ▁··▂▁▁▁▂●█▅▃ beats 10/26   very easy · avg 87%    4.3%  blunt · at its level · several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/facebook-opt-6.7b.json">BoolQ</a>                                66.0%  ▂▃▂▅●▂▅▆█▂▂▂ beats 10/26   easy · avg 88%         3.4%  at its level
-<a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   48.5%  ▂·▄·▂█▄●█▄▂▆ beats 11/21   easy · avg 74%         3.2%  blunt · at its level
-<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/facebook-opt-6.7b.json">HellaSwag</a>                            67.2%  ▃···▁▇●█▇▃▁▁ beats 9/26    very easy · avg 91%    2.9%  at its level
+<a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   48.5%  ▂·▄·▂█▄●█▄▂▆ beats 11/21   easy · avg 75%         3.2%  blunt · at its level
+<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/facebook-opt-6.7b.json">HellaSwag</a>                            67.2%  ▃···▁▇●█▇▃▁▁ beats 9/26    very easy · avg 92%    2.9%  at its level
 <a href="https://arxiv.org/html/2210.17323v2">Story Cloze Test</a>                     74.6%  ▂▂▄▂·▂·▆·●█▂ beats 9/14    easy · avg 89%         2.4%  blunt · at its level
 <a href="https://arxiv.org/html/2306.04751v2">BIG-Bench Hard</a>                       28.5%  ●···▄··▄··▄▄ beats 1/5     easy · avg 75%         2.1%  sharp · too hard for it
 <a href="https://aclanthology.org/2023.nlrse-1.7.pdf">WebQSP closed-book zero-shot (ans…</a>   29.8%  ██···█●····█ beats 3/4     easy · avg 66%         1.5%  at its level

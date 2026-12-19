@@ -6,7 +6,7 @@
 
 Meta · released 2023-08 · 6.74B params · llama2
 
-**score 37.5** ±0.7 · #629 of 764 · from 14 benchmark results across 5 sources
+**score 37.4** ±0.7 · #634 of 767 · from 14 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃●█▇▆▅▄▂▁    #424 of 488     64%      6
-math    ▁▁▃●▇▅█▅▂▁▁▁   #389 of 460*    3.7%      1
+coding  ▁▁▁▃●█▇▆▅▄▂▁    #426 of 490     64%      6
+math    ▁▁▃●▇▅█▅▂▁▁▁   #388 of 461*    3.7%      1
 </pre>
 
-<details><summary>coding · #424 of 488 · 64% of its score</summary>
+<details><summary>coding · #426 of 490 · 64% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall.
 
@@ -36,13 +36,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #389 of 460 · 3.7% of its score</summary>
+<details><summary>math · #388 of 461 · 3.7% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2311.10702v2">GSM8K</a>   17.0%  ▆●▅█▅▅▃▆···▂ beats 4/25   easy · avg 73%    3.7%  sharp · at its level
+<a href="https://arxiv.org/html/2311.10702v2">GSM8K</a>   17.0%  ▆●▅█▅▅▃▆···▂ beats 4/25   easy · avg 74%    3.7%  sharp · at its level
 </pre>
 
 </details>
@@ -51,12 +51,12 @@ test   result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>                    27.9%  ▂▂▃▄●█▁▄▅▃▁▃ beats 12/42  medium · avg 53%     12%  at its level
+<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>                    27.9%  ▂▂▃▄●█▁▄▅▃▁▃ beats 12/42  medium · avg 54%     12%  at its level
 <a href="https://arxiv.org/html/2311.10702v2">BIG-Bench Hard</a>                       38.4%  ▁·····●█▂▅·▁ beats 1/25   easy · avg 75%      6.7%  sharp · at its level
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>              25.4%  ▂●▁▄▂▅▇█▆▂▂▂ beats 4/58   medium · avg 49%    5.2%  at its level
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Instruct)</a>              21.8%  ●▂·▆▆██▆▅▃▃▃ beats 0/33   medium · avg 40%    4.8%  typical
-<a href="https://arxiv.org/html/2311.10702v2">MMLU</a>                                 41.5%  ▁▁●▃▄█▄▁█··▁ beats 2/25   medium · avg 74%    3.0%  at its level
-<a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>   41.6%  ▂··▁▃●▂▂█▅▁▂ beats 7/25   medium · avg 59%    0.8%  blunt · at its level
+<a href="https://arxiv.org/html/2311.10702v2">MMLU</a>                                 41.5%  ▁▁●▃▄█▄▁█··▁ beats 2/25   easy · avg 74%      3.0%  at its level
+<a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>   41.6%  ▂··▁▃●▂▂█▅▁▂ beats 7/25   medium · avg 60%    0.8%  blunt · at its level
 </pre>
 
 </details>
@@ -73,7 +73,7 @@ source                                    results  share of the score
 <a name="paper-2405.04324v1"></a><a href="https://arxiv.org/html/2405.04324v1">Granite Code Models: A Family of Open F…</a>        3   17% ▇▇
 <a name="paper-2406.15877v4-bigcodebench"></a><a href="https://arxiv.org/html/2406.15877v4">BigCodeBench paper</a>                              2   10% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 37.5
+weighted average                                   = 37.4
 </pre>
 
 <sub>Licences: Top Leaderboard Ranking = Top Coding Proficiency ([CC BY 4.0](../../licenses/paper-2403.19114v1-CC-BY-4.0.txt)) · Code Llama: Open Foundation Models for Code ([CC BY 4.0](../../licenses/paper-2308.12950v3-CC-BY-4.0.txt)) · Tulu 2 ([CC BY 4.0](../../licenses/CC-BY-4.0.txt)) · Granite Code Models: A Family of Open Foundation Models for Code Intelligence ([CC BY 4.0](../../licenses/paper-2405.04324v1-CC-BY-4.0.txt)) · BigCodeBench paper ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/))</sub>

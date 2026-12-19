@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-11 · 8.49B params · nvidia-open-model
 
-**score 46.1** ±1.3 · #476 of 764 · from 8 benchmark results across 1 source · † no independently run results verified
+**score 46.0** ±1.3 · #479 of 767 · from 8 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  █······█···●      #1 of 3*     20%      2
-math    ▁▁▃●▇▅█▅▂▁▁▁   #350 of 460     46%      4
+math    ▁▁▃●▇▅█▅▂▁▁▁   #351 of 461     46%      4
 </pre>
 
 <details><summary>coding · #1 of 3 · 20% of its score</summary>
@@ -30,15 +30,15 @@ test               result  vs the others in its run    difficulty           coun
 
 </details>
 
-<details><summary>math · #350 of 460 · 46% of its score</summary>
+<details><summary>math · #351 of 461 · 46% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [Qwen3 0.6B](qwen3-0-6b.md), [StarCoder2 7B](starcoder2-7b.md) here, though they rank lower overall.
 
 <pre>
 test               result  vs the others in its run    difficulty           counts  why
 <a href="https://arxiv.org/html/2610.02665v2#S7.T5">GSM8K (maker)</a>       92.0%  ▂▂▂▁▃▄▄▆▇█●▄ beats 193/217  very easy · avg 94%     16%  sharp · small run
-<a href="https://arxiv.org/html/2610.02665v2#S7.T5">AIME 2024 (maker)</a>   23.3%  ▁▂·▂▁●▂▄█▅▆▁ beats 15/88    medium · avg 35%        12%  sharp · small run
-<a href="https://arxiv.org/html/2610.02665v2#S7.T5">AIME 2025 (maker)</a>   17.0%  ▄●·····▄▄··█ beats 1/5      medium · avg 48%        10%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2610.02665v2#S7.T5">AIME 2024 (maker)</a>   23.3%  ▁▂·▂▁●▂▄█▅▆▁ beats 15/88    medium · avg 36%        12%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2610.02665v2#S7.T5">AIME 2025 (maker)</a>   17.0%  ▄●·····▄▄··█ beats 1/5      medium · avg 49%        10%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2610.02665v2#S7.T5">MATH-500 (maker)</a>    78.4%  ▁▃▂▃●▇▅▇█▄▂▁ beats 24/91    very easy · avg 88%    8.3%  typical
 </pre>
 
@@ -62,7 +62,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="first-party-nvidia-scores"></a><a href="https://arxiv.org/html/2610.02665v2#S7.T5">NVIDIA vendor-reported benchmark scores…</a>        8   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 46.1
+weighted average                                   = 46.0
 </pre>
 
 ## How to run it

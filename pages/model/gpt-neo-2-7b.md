@@ -6,7 +6,7 @@
 
 EleutherAI · released 2021-03 · 2.7B params · mit
 
-**score 17.9** ±0.8 · #737 of 764 · from 47 benchmark results across 14 sources
+**score 17.9** ±0.8 · #740 of 767 · from 47 benchmark results across 14 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁●▁▃▆█▇▆▅▄▂▁   #482 of 488*     20%      2
-math    ▁▁●▆▇▅█▅▂▁▁▁    #432 of 460    4.0%      2
+coding  ▁●▁▃▆█▇▆▅▄▂▁   #484 of 490*     20%      2
+math    ▁▁●▆▇▅█▅▂▁▁▁    #432 of 461    4.0%      2
 </pre>
 
-<details><summary>coding · #482 of 488 · 20% of its score</summary>
+<details><summary>coding · #484 of 490 · 20% of its score</summary>
 
 Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [ChatGLM-6B](chatglm-6b.md) here, though they rank higher overall.
 
@@ -32,7 +32,7 @@ test        result  vs the others in its run  difficulty      counts  why
 
 </details>
 
-<details><summary>math · #432 of 460 · 4.0% of its score</summary>
+<details><summary>math · #432 of 461 · 4.0% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md), [Mistral 7B Instruct v0.3](mistral-7b-instruct-v0-3.md), [Llama-3-Instruct-8B-SimPO-v0.2](llama-3-instruct-8b-simpo-v0-2.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -53,16 +53,16 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2309.05463v1">WinoGrande</a>                           57.7%  ●··█···█▄▄·▄ beats 0/8     easy · avg 86%         9.0%  small run · several runs
 <a href="https://arxiv.org/html/2309.05463v1">ARC Easy</a>                             61.1%  ▅·●▃··▃··▃·█ beats 2/8     easy · avg 87%         5.7%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2023.emnlp-main.265.pdf">COPA</a>                                 79.0%  ▁·▁▁▁▅▄●▆▂▁▁ beats 28/68   very easy · avg 96%    4.7%  at its level · several runs
-<a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   41.6%  ▂·▄·▂●▄▄█▄▂▆ beats 6/21    easy · avg 74%         4.6%  blunt · at its level
+<a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   41.6%  ▂·▄·▂●▄▄█▄▂▆ beats 6/21    easy · avg 75%         4.6%  blunt · at its level
 <a href="https://arxiv.org/html/2309.05463v1">PIQA</a>                                 72.9%  ▄▄··●·▄·▄·██ beats 2/8     easy · avg 88%         4.4%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2309.05463v1">BoolQ</a>                                61.8%  ▄●▄···▄··█▄▄ beats 2/8     easy · avg 89%         4.3%  at its level · several runs
 <a href="https://huggingface.co/EleutherAI/gpt-j-6b/blob/47e169305d2e8376be1d31e765533382721b2cc1/README.md">LAMBADA (OpenAI version), last-wo…</a>   62.2%  █·▄··●··█··▄ beats 3/7     very easy · avg 88%    4.3%  blunt · at its level · several runs
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/EleutherAI/gpt-neo-2.7B/results_2024-03-06%2021%3A19%3A57.134182.json">Natural Questions (closed book)</a>       5.7%  ▁·▁·▁▂●▂·▅▂█ beats 6/28    medium · avg 49%       3.4%  too hard for it · several runs
 <a href="https://aclanthology.org/2023.acl-long.367.pdf">CoNLL-2003 English NER, few-shot …</a>   40.2%  ▃···●·▃▅··▃█ beats 2/9     very easy · avg 86%    2.6%  at its level
-<a href="https://arxiv.org/html/2309.05463v1">OpenBookQA</a>                           23.2%  ●······▂·▆·▂ beats 1/8     easy · avg 77%         2.4%  several runs
-<a href="https://aclanthology.org/2023.findings-emnlp.152.pdf">12-dataset text classification, 4…</a>   51.5%  ▂▂··●·█···▂▂ beats 2/8     easy · avg 79%         1.5%  blunt · at its level
+<a href="https://arxiv.org/html/2309.05463v1">OpenBookQA</a>                           23.2%  ●······▂·▆·▂ beats 1/8     easy · avg 78%         2.4%  several runs
+<a href="https://aclanthology.org/2023.findings-emnlp.152.pdf">12-dataset text classification, 4…</a>   51.5%  ▂▂··●·█···▂▂ beats 2/8     easy · avg 80%         1.5%  blunt · at its level
 <a href="https://arxiv.org/html/2309.05463v1">Social IQA</a>                           40.0%  ●▄····█▄▄··▄ beats 1/7     medium · avg 61%       1.2%  blunt
-<a href="https://aclanthology.org/2023.acl-long.367.pdf">UD English-GUM UPOS tagging, few-…</a>   70.4%  ▄·▄●·······█ beats 2/4     very easy · avg 92%    0.8%  blunt
+<a href="https://aclanthology.org/2023.acl-long.367.pdf">UD English-GUM UPOS tagging, few-…</a>   70.4%  ▄·▄●·······█ beats 2/4     very easy · avg 93%    0.8%  blunt
 <a href="https://aclanthology.org/2023.emnlp-main.265.pdf">PubMedQA</a>                             58.3%  ▂·····▅●▅▆▆█ beats 7/24    medium · avg 74%       0.6%  blunt · at its level · several runs
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/EleutherAI/gpt-neo-2.7B/results_2024-02-26%2021%3A09%3A06.217241.json">TriviaQA</a>                             20.1%  ▁··▁█▃●▁▄▅▄█ beats 11/28   easy · avg 74%         0.6%  noisy
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   28.0%  ●▁▁▁▁▁▁▁▂█▅▁ beats 20/276  medium · avg 73%       0.6%  noisy

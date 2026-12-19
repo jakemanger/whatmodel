@@ -6,7 +6,7 @@
 
 Stability AI · released 2023-11 · 2.8B params · other
 
-**score 39.2** ±5.9 · #801 of 997 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 39.2** ±5.9 · #805 of 1002 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

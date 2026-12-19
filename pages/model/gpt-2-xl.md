@@ -6,7 +6,7 @@
 
 OpenAI · released 2019-11 · 1.558B params · mit
 
-**score 6.6** ±0.9 · #754 of 764 · from 52 benchmark results across 15 sources
+**score 6.7** ±0.9 · #757 of 767 · from 52 benchmark results across 15 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▁●▆▇▅█▅▂▁▁▁   #412 of 460*    0.7%      1
+math  ▁▁●▆▇▅█▅▂▁▁▁   #413 of 461*    0.7%      1
 </pre>
 
-<details><summary>math · #412 of 460 · 0.7% of its score</summary>
+<details><summary>math · #413 of 461 · 0.7% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md) here, though they rank lower overall.
 
@@ -39,8 +39,8 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2309.05463v1">OpenBookQA</a>                           22.4%  ●······▂·▆·▂ beats 0/8     very hard · avg 26%     14%  too hard for it · several runs
 <a href="https://arxiv.org/html/2309.05463v1">ARC Easy</a>                             58.3%  ●·▃▃··▃··▃·█ beats 1/8     easy · avg 88%         8.6%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2021.emnlp-main.564.pdf">Story Cloze Test</a>                     67.6%  ▃▃▃●▅█▅▂▁··▂ beats 15/50   easy · avg 91%         6.2%  blunt · at its level · several runs
-<a href="https://aclanthology.org/2021.findings-acl.404.pdf">PROST physical reasoning (zero-sh…</a>   30.1%  █···██·█···● beats 4/4     easy · avg 86%         4.8%  too hard for it
 <a href="https://aclanthology.org/2021.emnlp-main.564.pdf">COPA</a>                                 69.0%  ▁·▁▁▁▅●█▆▂▁▁ beats 23/68   very easy · avg 97%    4.8%  at its level · several runs
+<a href="https://aclanthology.org/2021.findings-acl.404.pdf">PROST physical reasoning (zero-sh…</a>   30.1%  █···██·█···● beats 4/4     easy · avg 86%         4.8%  too hard for it
 <a href="https://arxiv.org/html/2309.05463v1">PIQA</a>                                 70.5%  ▄●··▄·▄·▄·██ beats 1/8     easy · avg 88%         4.6%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2022.emnlp-main.335.pdf">COPEN concept identification in c…</a>   37.0%  ▃···▃▃·▃·●·█ beats 4/7     easy · avg 81%         3.2%  typical
 <a href="https://arxiv.org/html/2309.05463v1">BoolQ</a>                                61.8%  ▄●▄···▄··█▄▄ beats 1/8     easy · avg 89%         3.1%  several runs
@@ -48,7 +48,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2309.05463v1">Social IQA</a>                           39.4%  ●▄····█▄▄··▄ beats 0/7     medium · avg 72%       2.5%  blunt · several runs
 <a href="https://huggingface.co/EleutherAI/gpt-j-6b/blob/47e169305d2e8376be1d31e765533382721b2cc1/README.md">LAMBADA (OpenAI version), last-wo…</a>   51.2%  ●·▄··█··█··▄ beats 0/7     very easy · avg 88%    2.5%  blunt · at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.345.pdf">TriviaQA</a>                             11.8%  ▁▁▂▂●▄▃▆▅█▅▃ beats 14/82   easy · avg 78%         1.8%  small run
-<a href="https://aclanthology.org/2023.findings-emnlp.152.pdf">12-dataset text classification, 4…</a>   41.8%  ▂●··▂·█···▂▂ beats 1/8     easy · avg 79%         1.6%  blunt · at its level
+<a href="https://aclanthology.org/2023.findings-emnlp.152.pdf">12-dataset text classification, 4…</a>   41.8%  ▂●··▂·█···▂▂ beats 1/8     easy · avg 80%         1.6%  blunt · at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.976.pdf">SciQ</a>                                 83.2%  ▂·▁▂▂●▆▃▇▆█▂ beats 9/51    very easy · avg 98%    1.2%  blunt · at its level · small run
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/openai-community/gpt2-xl/results_2024-04-29%2013%3A09%3A52.222616.json">PubMedQA</a>                             60.4%  ▂·▂●·▄▂▄▄▂█▂ beats 4/17    medium · avg 74%       0.8%  blunt · at its level · several runs
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/openai-community/gpt2-xl/results_2024-04-29%2013%3A09%3A52.222616.json">MedMCQA</a>                              30.9%  ▂▂··●▄▂▂·▄██ beats 3/17    medium · avg 64%       0.5%  too hard for it
@@ -84,7 +84,7 @@ source                                    results  share of the score
 <a name="open-pt-llm-leaderboard"></a><a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open Portuguese LLM Leaderboard</a>                 1    0% ▇
 <a name="acl-2022-acl-long-229"></a><a href="https://aclanthology.org/2022.acl-long.229.pdf">TruthfulQA: Measuring How Models Mimic …</a>        1    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 6.6
+weighted average                                   = 6.7
 </pre>
 
 <sub>Licences: Coherence boosting: When your pretrained language model is not paying enough attention ([CC BY 4.0](../../licenses/acl-2022-acl-long-565-CC-BY-4-0.txt)) · Surface Form Competition ([CC BY 4.0](../../licenses/acl-2021-emnlp-main-564-CC-BY-4.0.txt)) · Textbooks Are All You Need II: phi-1.5 technical report ([CC BY 4.0](../../licenses/paper-2309.05463v1-CC-BY-4.0.txt)) · CASE: Commonsense-Augmented Score with an Expanded Answer Space ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-180-CC-BY-4-0.txt)) · EleutherAI GPT-J-6B model card ([Apache-2.0](../../licenses/eleutherai-gpt-j-6b-card-Apache-2.0.txt)) · Tunable Soft Prompts are Messengers in Federated Learning ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-976-CC-BY-4-0.txt)) · PROST ([CC BY 4.0](../../licenses/_cc-by-4.0-legalcode.txt)) · COPEN ([CC BY 4.0](../../licenses/copen-emnlp2022-zero-shot-CC-BY-4.0.txt)) · RankGen: Improving Text Generation with Large Ranking Models ([CC BY 4.0](../../licenses/acl-2022-emnlp-main-15-CC-BY-4-0.txt)) · Adaptation with Self-Evaluation to Improve Selective Prediction in LLMs ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-345-CC-BY-4-0.txt)) · Generative Calibration for In-context Learning ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-152-CC-BY-4-0.txt)) · Open Medical-LLM Leaderboard results ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · EleutherAI GPT-Neo 2.7B model card ([MIT](../../licenses/eleutherai-gpt-neo-2-7b-card-MIT.txt)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · TruthfulQA: Measuring How Models Mimic Human Falsehoods ([CC BY 4.0](../../licenses/acl-2022-acl-long-229-CC-BY-4-0.txt))</sub>

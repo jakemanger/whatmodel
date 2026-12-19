@@ -6,7 +6,7 @@
 
 Meta · released 2023-08 · 13.02B params · llama2
 
-**score 38.0** ±0.5 · #621 of 764 · from 23 benchmark results across 7 sources
+**score 38.0** ±0.5 · #623 of 767 · from 23 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃●█▇▆▅▄▂▁    #426 of 488     87%     11
-math    ▁▁▃●▇▅█▅▂▁▁▁   #353 of 460*    4.7%      1
+coding  ▁▁▁▃●█▇▆▅▄▂▁    #428 of 490     87%     11
+math    ▁▁▃●▇▅█▅▂▁▁▁   #354 of 461*    4.7%      1
 </pre>
 
-<details><summary>coding · #426 of 488 · 87% of its score</summary>
+<details><summary>coding · #428 of 490 · 87% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Code Llama 7B Instruct](codellama-7b-instruct.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md) here, though they rank lower overall.
 
@@ -28,7 +28,7 @@ Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>                            42.7%  ▁·▁▁▃●▆▅█▃▁▁ beats 25/99  easy · avg 78%       37%  sharp · at its level · several runs
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           38.4%  ▁·▁▁▁▃●▄▄█▃▁ beats 28/99  easy · avg 72%       17%  sharp · at its level
-<a href="https://arxiv.org/html/2405.04324v1">MBPP</a>                                 30.6%  ●·▅▃▃▃▅▃▃▅·▅ beats 2/15   easy · avg 72%       10%  at its level · several runs
+<a href="https://arxiv.org/html/2405.04324v1">MBPP</a>                                 30.6%  ●·▅▃▃▃▅▃▃▅·▅ beats 2/15   easy · avg 72%      9.5%  at its level · several runs
 <a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   37.8%  ▁·▂▁▂▆●█▄▄▁▂ beats 15/35  medium · avg 63%    4.6%  at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                52.6%  ▁···▁▁▂▅●█▆▂ beats 23/75  easy · avg 67%      3.5%  at its level
 <a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-I (maker)</a>                   42.5%  ▁··▁▅▂●▇▁··▁ beats 14/22  medium · avg 57%    3.0%  at its level · several runs
@@ -41,7 +41,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #353 of 460 · 4.7% of its score</summary>
+<details><summary>math · #354 of 461 · 4.7% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [Qwen3 0.6B](qwen3-0-6b.md), [StarCoder2 7B](starcoder2-7b.md) here, though they rank lower overall.
 
@@ -58,8 +58,8 @@ test   result  vs the others in its run  difficulty      counts  why
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2311.10702v2">BIG-Bench Hard</a>                       49.5%  ▁·····▂●▂▅·▁ beats 13/25  easy · avg 75%      3.7%  sharp · at its level
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>              32.0%  ▂▁▁▄●▅▇█▆▂▂▂ beats 13/58  medium · avg 49%    2.8%  at its level
-<a href="https://arxiv.org/html/2311.10702v2">MMLU</a>                                 37.5%  ▁●▃▃▄█▄▁█··▁ beats 1/25   medium · avg 74%    1.6%  at its level
-<a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>   52.1%  ▂··▁▃▂▂▂●▅▁▂ beats 15/25  medium · avg 59%    0.4%  blunt · at its level
+<a href="https://arxiv.org/html/2311.10702v2">MMLU</a>                                 37.5%  ▁●▃▃▄█▄▁█··▁ beats 1/25   easy · avg 74%      1.6%  at its level
+<a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>   52.1%  ▂··▁▃▂▂▂●▅▁▂ beats 15/25  medium · avg 60%    0.4%  blunt · at its level
 </pre>
 
 </details>

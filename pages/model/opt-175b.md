@@ -23,17 +23,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://arxiv.org/html/2210.17323v2">ARC Challenge</a>                        43.9%  █▃··▃··▅▃█▅● beats 13/14   easy · avg 82%          39%  sharp · at its level · several runs
-<a href="https://aclanthology.org/2023.emnlp-main.102.pdf">WinoGrande</a>                           72.5%  ▃·▃▃▃▅·●···▃ beats 7/9     easy · avg 87%          12%  at its level · several runs
+<a href="https://aclanthology.org/2023.emnlp-main.102.pdf">WinoGrande</a>                           72.5%  ▃·▃▃▃▅·●···▃ beats 7/9     easy · avg 88%          12%  at its level · several runs
 <a href="https://arxiv.org/html/2210.17323v2">ARC Easy</a>                             71.0%  ▅▃▃▃▃▃▃▃▅·█● beats 14/14   easy · avg 84%         8.0%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2210.17323v2">Story Cloze Test</a>                     79.8%  ▂▂▄▂·▂·▆·▂█● beats 14/14   easy · avg 89%         7.8%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2212.12017v3">MMLU (maker)</a>                         34.2%  ▁▁▁▁▁●▂▅█▇▅▄ beats 18/225  medium · avg 60%       4.9%  small run
 <a href="https://arxiv.org/html/2212.12017v3">BIG-Bench Hard (maker)</a>               30.2%  ▁▁▁●▂▄▅▆█▃▃▁ beats 11/156  medium · avg 61%       4.6%  sharp · noisy · small run
 <a href="https://arxiv.org/html/2210.17323v2">PIQA</a>                                 81.1%  ▄·█▄·█▄▄▄██● beats 14/14   easy · avg 88%         4.0%  blunt · at its level · several runs
-<a href="https://aclanthology.org/2023.emnlp-main.726.pdf">VEC embodied concepts, zero-shot …</a>   55.8%  ▁····▁▁·▁·▃● beats 8/11    hard · avg 63%         3.7%  typical
+<a href="https://aclanthology.org/2023.emnlp-main.726.pdf">VEC embodied concepts, zero-shot …</a>   55.8%  ▁····▁▁·▁·▃● beats 8/11    hard · avg 63%         3.6%  typical
 <a href="https://arxiv.org/html/2212.12017v3">RTE (prompted) (maker)</a>               60.3%  ▅▃·▃··▅·▅●▃█ beats 8/13    medium · avg 75%       3.2%  small run
 <a href="https://arxiv.org/html/2212.12017v3">WiC (prompted) (maker)</a>               56.6%  █·▂▁······●▁ beats 12/13   medium · avg 71%       2.9%  sharp · too hard for it · noisy · small…
 <a href="https://arxiv.org/html/2210.17323v2">LAMBADA (OpenAI version), last-wo…</a>   75.6%  ▄▄▄█▄·█·▄██● beats 14/14   very easy · avg 87%    2.4%  blunt · at its level
-<a href="https://arxiv.org/html/2212.12017v3">COPA (maker)</a>                         87.0%  ▁·▁▁▁▅▄█●▂▁▁ beats 51/68   very easy · avg 95%    2.0%  small run
+<a href="https://arxiv.org/html/2212.12017v3">COPA (maker)</a>                         87.0%  ▁·▁▁▁▅▄█●▂▁▁ beats 51/68   very easy · avg 96%    2.0%  small run
 <a href="https://arxiv.org/html/2212.12017v3">BoolQ (maker)</a>                        60.1%  ▁····▁▂●▆▅▆▄ beats 12/103  easy · avg 84%         1.8%  at its level · small run
 <a href="https://arxiv.org/html/2212.12017v3">OpenBookQA (maker)</a>                   58.4%  ▅▁▁▁▃▃▆●▁▃▁▁ beats 90/108  easy · avg 75%         1.6%  at its level · noisy · small run
 <a href="https://arxiv.org/html/2212.12017v3">Winograd Schema Challenge (WSC273…</a>   85.3%  █▃·▅▃▃█▅█●▅▃ beats 16/21   very easy · avg 93%    1.4%  blunt · at its level · small run

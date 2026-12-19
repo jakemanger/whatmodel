@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-09 · 235B params (22B active) · apache-2.0
 
-**score 62.3** ±0.7 · #194 of 764 · from 40 benchmark results across 5 sources
+**score 62.1** ±0.7 · #199 of 767 · from 40 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█●▆▆▃▅▂▁▁   #194 of 334*    0.6%      1
-coding              ▁▁▁▃▆█●▆▅▄▂▁   #199 of 488*    2.8%      2
-chat &amp; writing      ▁▁▁▄▅▄▇█▆●▇▁    #114 of 414    8.3%      3
-math                ▁▁▃▆▇▅●▅▂▁▁▁    #118 of 460     10%      3
-vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄     #84 of 158     45%     15
+agent tasks         ▁▁▄█●▅▆▃▅▂▁▁   #196 of 337*    0.6%      1
+coding              ▁▁▁▃▆█●▆▅▄▂▁   #201 of 490*    2.8%      2
+chat &amp; writing      ▁▁▁▄▆▄▇█▆●▇▁    #115 of 415    8.3%      3
+math                ▁▁▃▆▇▅●▅▂▁▁▁    #118 of 461     10%      3
+vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄     #85 of 159     45%     15
 </pre>
 
-<details><summary>agent tasks · #194 of 334 · 0.6% of its score</summary>
+<details><summary>agent tasks · #196 of 337 · 0.6% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -34,63 +34,63 @@ test             result  vs the others in its run    difficulty        counts  w
 
 </details>
 
-<details><summary>coding · #199 of 488 · 2.8% of its score</summary>
+<details><summary>coding · #201 of 490 · 2.8% of its score</summary>
 
 Beats [Gemini 2.5 Pro](gemini-2-5-pro.md), [Qwen3.5 Flash](qwen3-5-flash.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [OpenThinker 32B](openthinker-32b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct/blob/710c13861be6c466e66de3f484069440b8f31389/README.md#model-performance">LiveCodeBench v6 (Feb–May 2025) (…</a>   54.3%  ▁▁▃▁●▅▄▇▅▅▃█ beats 7/38   hard · avg 31%    1.5%  at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct/blob/710c13861be6c466e66de3f484069440b8f31389/README.md#model-performance">LiveCodeBench v6 (Feb–May 2025) (…</a>   54.3%  ▁▁▃▁●▅▄▇▅▅▃█ beats 7/38   hard · avg 32%    1.5%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct/blob/710c13861be6c466e66de3f484069440b8f31389/README.md#model-performance">MultiPL-E (maker)</a>                    86.1%  ▃··▄·▅▅▇▄█▃● beats 29/31  easy · avg 68%    1.3%  small run
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #114 of 414 · 8.3% of its score</summary>
+<details><summary>chat &amp; writing · #115 of 415 · 8.3% of its score</summary>
 
 Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank higher overall. Trails [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Gemma 4 12B](gemma-4-12b.md), [Claude Haiku 4.5](claude-haiku-4-5.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1413.3  ▁▁▁▃▃▂▄▇▆●▇▁ beats 262/397  avg 1266            4.3%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1413.2  ▁▁▁▃▃▂▄▇▆●▇▁ beats 262/398  avg 1267            4.3%  blunt
 <a href="https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct/blob/710c13861be6c466e66de3f484069440b8f31389/README.md#model-performance">Arena-Hard v2 aggregate (maker)</a>      77.4%  ▁▁··▄▃▁▃█▁●▇ beats 17/22    medium · avg 40%    2.9%  sharp · at its level · small run
-<a href="https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct/blob/710c13861be6c466e66de3f484069440b8f31389/README.md#model-performance">IFEval (aggregation unspecified) …</a>   87.8%  ▁▂▄▂▂▅▆●█▅▂▁ beats 97/153   easy · avg 77%      1.0%  small run
+<a href="https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct/blob/710c13861be6c466e66de3f484069440b8f31389/README.md#model-performance">IFEval (aggregation unspecified) …</a>   87.8%  ▁▂▄▂▂▅▆●█▅▂▁ beats 97/153   easy · avg 78%      1.0%  small run
 </pre>
 
 </details>
 
-<details><summary>math · #118 of 460 · 10% of its score</summary>
+<details><summary>math · #118 of 461 · 10% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4-5.md), [MiniMax-M3](minimax-m3.md) here, though they rank higher overall. Trails [Gemini 2.5 Flash](gemini-2-5-flash.md), [Granite 4.2 30B](granite-4-2-30b.md), [Qwen3-Next 80B-A3B Instruct](qwen3-next-80b-a3b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/pdf/2511.21631v2#page=15">MathVista (testmini) (maker)</a>         84.9%  ▃··▃▅·▃█▅▅▅● beats 15/16   medium · avg 70%    3.8%  typical
-<a href="https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct/blob/710c13861be6c466e66de3f484069440b8f31389/README.md#model-performance">AIME 2025 (maker)</a>                    74.7%  ▁·▁▁▂▃▅▇●▆▃▂ beats 78/143  hard · avg 32%      3.5%  sharp · at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct/blob/710c13861be6c466e66de3f484069440b8f31389/README.md#model-performance">AIME 2025 (maker)</a>                    74.7%  ▁·▁▁▂▃▅▇●▆▃▂ beats 78/143  hard · avg 33%      3.5%  sharp · at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct/blob/710c13861be6c466e66de3f484069440b8f31389/README.md#model-performance">HMMT 2025 (edition unspecified) (…</a>   57.4%  ▃█●▅▇▅▁·▁··▁ beats 14/32   hard · avg 21%      3.2%  sharp · at its level · small run
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #84 of 158 · 45% of its score</summary>
+<details><summary>vision &amp; documents · #85 of 159 · 45% of its score</summary>
 
-Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GPT-5.4 nano](gpt-5-4-nano.md) here, though they rank higher overall. Trails [Qwen3.5 9B](qwen3-5-9b.md), [Gemma 4 12B](gemma-4-12b.md), [GPT-4.1](gpt-4-1.md) here, though they rank lower overall.
+Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GPT-5.4 nano](gpt-5-4-nano.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Qwen3.5 9B](qwen3-5-9b.md), [GPT-4.1](gpt-4-1.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://arxiv.org/pdf/2511.21631v2#page=15">CharXiv (reasoning questions) (ma…</a>   62.1%  ▄▂▄▆▄●▆··▄█▂ beats 11/21   medium · avg 40%       8.5%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=15">MMMU (val) (maker)</a>                   78.7%  ▂···▆▂▂▂▄▄▄● beats 16/16   medium · avg 62%       6.2%  at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=15">MMStar (maker)</a>                       78.4%  ▂··▄▂▂·▄█▂▄● beats 15/16   medium · avg 66%       4.2%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=15">MMStar (maker)</a>                       78.4%  ▂··▄▂▂·▄█▂▄● beats 15/16   medium · avg 66%       4.3%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=15">MMMU Pro (maker)</a>                     68.1%  ▃·█·▅▃▃▃▅▅▃● beats 16/16   medium · avg 47%       4.1%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=15">CharXiv descriptive questions (ma…</a>   89.4%  ▄··▂▂▂·▂▄▄▂● beats 11/14   easy · avg 75%         4.1%  typical
 <a href="https://arxiv.org/pdf/2511.21631v2#page=15">MathVista (testmini) (maker)</a>         84.9%  ▃··▃▅·▃█▅▅▅● beats 15/16   medium · avg 70%       3.8%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1214.2  ▁▁▂▂▂▂▃▅▅●██ beats 81/156  avg 1068               3.2%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1214.2  ▁▁▂▂▂▂▃▅▅●██ beats 81/156  avg 1069               3.2%  blunt
 <a href="https://arxiv.org/html/2606.01348v3">ChartArena chart parsing (English…</a>   46.0%  ▁·▁·▃▃▁▇▃●·▄ beats 17/22   hard · avg 27%         2.9%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=15">HallusionBench (maker)</a>               63.2%  ▃·▃·▅▃▅▅▃●█▅ beats 11/16   medium · avg 55%       1.9%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=15">RealWorldQA (maker)</a>                  79.2%  ▅▃·▃▅▅·█·▃▅● beats 16/16   easy · avg 71%         1.3%  blunt
-<a href="https://arxiv.org/pdf/2511.21631v2#page=15">ChartQA (maker)</a>                      90.3%  ▂··▂·▂▃·▅▂▆● beats 16/17   easy · avg 85%         1.2%  blunt
+<a href="https://arxiv.org/pdf/2511.21631v2#page=15">ChartQA (maker)</a>                      90.3%  ▂··▂·▂▃·▅▂▆● beats 16/17   very easy · avg 85%    1.2%  blunt
 <a href="https://arxiv.org/pdf/2511.21631v2#page=15">ScreenSpot-Pro (maker)</a>               62.0%  ▂····▂▄··▂█● beats 11/11   medium · avg 47%       1.1%  blunt · at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=15">DocVQA (maker)</a>                       97.1%  ▃··▅▃▅▃█▃█▅● beats 17/17   very easy · avg 94%    1.0%  blunt · maxed out
+<a href="https://arxiv.org/pdf/2511.21631v2#page=15">DocVQA (maker)</a>                       97.1%  ▃··▅▃▅▃█▃█▅● beats 17/17   very easy · avg 95%    1.0%  blunt · maxed out
 <a href="https://arxiv.org/pdf/2511.21631v2#page=15">CC-OCR (maker)</a>                       82.2%  ▃··▃▅·▅▅·█▅● beats 13/13   easy · avg 74%         0.8%  blunt
 <a href="https://arxiv.org/pdf/2511.21631v2#page=15">OCRBench (maker)</a>                     92.0%  ▅█·▃▃█▃▅▅▃·● beats 16/16   easy · avg 84%         0.4%  blunt
 </pre>
@@ -101,9 +101,9 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=21">GPQA (subset unspecified) (maker)</a>    74.3%  ▂····▂·▂▂█▆● beats 12/14    hard · avg 50%      7.2%  sharp · at its level
-<a href="https://arxiv.org/html/2604.18224v1">WebCompass (overall)</a>                 41.1%  ▅·▃▃●···▃·▃█ beats 4/9      hard · avg 19%      4.9%  at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=15">LVBench (maker)</a>                      67.7%  ▅··▃·▅▃▃·█·● beats 10/10    medium · avg 51%    2.9%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=21">GPQA (subset unspecified) (maker)</a>    74.3%  ▂····▂·▂▂█▆● beats 12/14    hard · avg 50%      7.3%  sharp · at its level
+<a href="https://arxiv.org/html/2604.18224v1">WebCompass (overall)</a>                 41.1%  ▅·▃▃●···▃·▃█ beats 4/9      hard · avg 20%      4.9%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=15">LVBench (maker)</a>                      67.7%  ▅··▃·▅▃▃·█·● beats 10/10    medium · avg 52%    2.9%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=15">AndroidWorld (maker)</a>                 63.7%  ▃··▃▅▃▃▃▃▃·● beats 11/11    medium · avg 44%    2.9%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=15">Video-MME (without subtitles) (ma…</a>   79.2%  ▃··█··▅█▃▃▅● beats 13/13    medium · avg 67%    2.4%  blunt · at its level
 <a href="https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct/blob/710c13861be6c466e66de3f484069440b8f31389/README.md#model-performance">MMLU-Pro (maker)</a>                     81.8%  ▁▁·▁▁▁▃▂▄▅●▁ beats 146/203  medium · avg 59%    2.0%  small run
@@ -111,7 +111,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct/blob/710c13861be6c466e66de3f484069440b8f31389/README.md#model-performance">MMLU-Redux (maker)</a>                   92.2%  ▁▁▂▁▂▄▄▅▆●█▄ beats 52/71    easy · avg 81%      1.7%  small run
 <a href="https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct/blob/710c13861be6c466e66de3f484069440b8f31389/README.md#model-performance">INCLUDE (maker)</a>                      80.0%  ▂····▂▂▅▄▄●▄ beats 30/37    medium · avg 59%    1.7%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct/blob/710c13861be6c466e66de3f484069440b8f31389/README.md#model-performance">ChineseSimpleQA (maker)</a>              83.4%  ▃··▃▃▃·▃▃··● beats 6/8      medium · avg 61%    1.3%  small run
-<a href="https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct/blob/710c13861be6c466e66de3f484069440b8f31389/README.md#model-performance">Creative Writing v3 (maker)</a>          86.5%  ▂····▂▆··▆█● beats 12/14    easy · avg 70%      1.3%  small run
+<a href="https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct/blob/710c13861be6c466e66de3f484069440b8f31389/README.md#model-performance">Creative Writing v3 (maker)</a>          86.5%  ▂····▂▆··▆█● beats 12/14    easy · avg 71%      1.3%  small run
 <a href="https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct/blob/710c13861be6c466e66de3f484069440b8f31389/README.md#model-performance">SuperGPQA (maker)</a>                    60.4%  ▃▁▂▂▄▅▃▆▆●█▄ beats 39/55    medium · avg 39%    1.2%  at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct/blob/710c13861be6c466e66de3f484069440b8f31389/README.md#model-performance">MMLU-ProX (maker)</a>                    77.8%  ▁·▁▁▁▂▁▃▃●▅▄ beats 17/36    medium · avg 60%    1.1%  small run
 <a href="https://arxiv.org/pdf/2511.21631v2#page=15">MVBench (maker)</a>                      76.5%  ▂▂▂·▂█··▆▄·● beats 13/13    medium · avg 67%    1.1%  blunt · at its level
@@ -130,11 +130,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="first-party-qwen-scores"></a><a href="https://arxiv.org/pdf/2511.21631v2#page=15">Qwen (submitted / maker-reported)</a>              18   55% ▇▇▇▇▇▇▇
 <a name="card2-qwen-qwen3-vl-235b-a22b-instruct"></a><a href="https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct/blob/710c13861be6c466e66de3f484069440b8f31389/README.md#model-performance">Qwen3-VL-235B-A22B-Instruct model card …</a>       18   29% ▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2    8% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2    8% ▇
 <a name="paper-2604.18224v1-webcompass"></a><a href="https://arxiv.org/html/2604.18224v1">WebCompass: Towards Multimodal Web Codi…</a>        1    5% ▇
 <a name="paper-2606.01348v3-chartarena"></a><a href="https://arxiv.org/html/2606.01348v3">ChartArena: Benchmarking Chart Parsing …</a>        1    3% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 62.3
+weighted average                                   = 62.1
 </pre>
 
 <sub>Licences: Qwen3-VL-235B-A22B-Instruct model card ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · WebCompass: Towards Multimodal Web Coding Evaluation for Code Language Models ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) · ChartArena: Benchmarking Chart Parsing across Languages ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

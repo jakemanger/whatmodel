@@ -6,7 +6,7 @@
 
 Google · released 2024-03 · 8.54B params · gemma
 
-**score 43.6** ±0.6 · #528 of 764 · from 10 benchmark results across 4 sources
+**score 43.6** ±0.6 · #529 of 767 · from 10 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃●█▇▆▅▄▂▁   #374 of 488     90%      7
+coding  ▁▁▁▃●█▇▆▅▄▂▁   #376 of 490     90%      7
 </pre>
 
-<details><summary>coding · #374 of 488 · 90% of its score</summary>
+<details><summary>coding · #376 of 490 · 90% of its score</summary>
 
 Beats [LFM2.5 2.6B](lfm2-5-2-6b.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md) here, though they rank higher overall. Trails [Code Tulu 2 13B](code-tulu-2-13b.md), [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                56.9%  ▁···▁▁▂▅●█▆▂ beats 33/75  easy · avg 67%      5.2%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   38.4%  ▄▇█▃▄▇▄▁●▃·▁ beats 30/35  medium · avg 47%    4.9%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   45.8%  ▁·▁▁▄██▄█▁●▅ beats 31/35  medium · avg 53%    4.7%  sharp · at its level
-<a href="https://arxiv.org/html/2406.11409v2">MBPP (maker)</a>                         54.2%  ▁▁▁▃▅●▆▆▄▁▂▁ beats 45/93  easy · avg 72%      2.2%  at its level
+<a href="https://arxiv.org/html/2406.11409v2">MBPP (maker)</a>                         54.2%  ▁▁▁▃▅●▆▆▄▁▂▁ beats 45/93  easy · avg 73%      2.2%  at its level
 </pre>
 
 </details>

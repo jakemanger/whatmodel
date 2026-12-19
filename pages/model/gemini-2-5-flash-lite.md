@@ -6,7 +6,7 @@
 
 Google · released 2025-07 · closed weights
 
-**score 56.5** ±1.6 · #269 of 764 · from 8 benchmark results across 7 sources
+**score 56.4** ±1.6 · #271 of 767 · from 8 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█●▆▆▃▅▂▁▁   #221 of 334*     19%      2
-math                ▁▁▃▆●▅█▅▂▁▁▁   #273 of 460*    9.3%      1
-vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄   #110 of 158*     64%      2
+agent tasks         ▁▁▄█●▅▆▃▅▂▁▁   #223 of 337*     19%      2
+math                ▁▁▃▆●▅█▅▂▁▁▁   #274 of 461*    9.2%      1
+vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄   #111 of 159*     64%      2
 </pre>
 
-<details><summary>agent tasks · #221 of 334 · 19% of its score</summary>
+<details><summary>agent tasks · #223 of 337 · 19% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -33,25 +33,25 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #273 of 460 · 9.3% of its score</summary>
+<details><summary>math · #274 of 461 · 9.2% of its score</summary>
 
 Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
 <pre>
 test         result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/Qwen/Qwen3.5-4B/blob/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/README.md">MATH-Vision</a>   52.1%  ▁▁▁▁··●▁▃▇▇█ beats 5/25   medium · avg 48%    9.3%  at its level
+<a href="https://huggingface.co/Qwen/Qwen3.5-4B/blob/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/README.md">MATH-Vision</a>   52.1%  ▁▁▁▁··●▁▃▇▇█ beats 5/25   medium · avg 48%    9.2%  at its level
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #110 of 158 · 64% of its score</summary>
+<details><summary>vision &amp; documents · #111 of 159 · 64% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Llama 4 Maverick (402B-A17B)](llama-4-maverick.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://deepmind.google/models/model-cards/gemini-3-1-flash-lite/#evaluation">CharXiv (reasoning questions) (ma…</a>   55.5%  ●·▃·▃▃▃·▃▃█▅ beats 0/11   medium · avg 40%     54%  at its level
-<a href="https://huggingface.co/Qwen/Qwen3.5-4B/blob/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/README.md">MATH-Vision</a>                          52.1%  ▁▁▁▁··●▁▃▇▇█ beats 5/25   medium · avg 48%    9.3%  at its level
+<a href="https://huggingface.co/Qwen/Qwen3.5-4B/blob/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/README.md">MATH-Vision</a>                          52.1%  ▁▁▁▁··●▁▃▇▇█ beats 5/25   medium · avg 48%    9.2%  at its level
 </pre>
 
 </details>
@@ -82,7 +82,7 @@ source                                    results  share of the score
 <a name="galileo-agent-leaderboard"></a><a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v2.csv">Galileo Agent Leaderboard</a>                       1    6% ▇
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard</a>               2    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 56.5
+weighted average                                   = 56.4
 </pre>
 
 <sub>Licences: Berkeley Function Calling Leaderboard result archive ([Apache-2.0](../../licenses/bfcl-result-archive-v4-Apache-2.0.txt)) · Qwen/Qwen3.5-4B model card ([apache-2.0](../../licenses/Qwen--Qwen3.5-4B.txt)) · Miðeind Icelandic LLM Leaderboard ([CC BY 4.0](../../licenses/mideind-icelandic-llm-leaderboard-CC-BY-4.0.txt)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · Galileo Agent Leaderboard ([Apache-2.0](../../licenses/galileo-agent-leaderboard-Apache-2.0.txt)) · Vectara hallucination leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

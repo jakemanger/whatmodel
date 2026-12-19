@@ -6,7 +6,7 @@
 
 MiniMax · released 2026-12 · 2740B params (66B active) · proprietary
 
-**score 77.8** ±1.4 · #21 of 764 · from 3 benchmark results across 1 source
+**score 77.6** ±1.4 · #23 of 767 · from 3 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,42 +16,42 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▄█▇▆▆▃▅●▁▁   #15 of 334*     45%      3
-coding          ▁▁▁▃▆█▇▆▅▄●▁   #13 of 488*     37%      1
-chat &amp; writing  ▁▁▁▄▅▄▇█▆█●▁   #55 of 414*     17%      1
+agent tasks     ▁▁▄█▇▅▆▃▅●▁▁   #16 of 337*     46%      3
+coding          ▁▁▁▃▆█▇▆▅▄●▁   #14 of 490*     37%      1
+chat &amp; writing  ▁▁▁▄▆▄▇█▆█●▁   #57 of 415*     17%      1
 </pre>
 
-<details><summary>agent tasks · #15 of 334 · 45% of its score</summary>
+<details><summary>agent tasks · #16 of 337 · 46% of its score</summary>
 
-Beats [Muse Wonder Full](muse-wonder-full.md), [Claude Opus 5](claude-opus-5.md), [GPT-5.5 Pro](gpt-5-5-pro.md) here, though they rank higher overall.
+Beats [Muse Wonder Full](muse-wonder-full.md), [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [Claude Opus 5](claude-opus-5.md) here, though they rank higher overall.
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/51bab2b7d9d50563bb779ff55d51389ae8cf1b4d/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.1075 IPS  ▁▁▁▃▃█▃●▂▁▁▁ beats 65/79  avg -0.534 IPS           45%  sharp
-<a href="https://minimax.io/blog/m4">Terminal-Bench 4.1 (maker)</a>               56.6%  ▁▁▁▁·▂▂▂▃▄▆● beats 29/38  very hard · avg 1.0%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.1095 IPS  ▁▁▁▃▃█▃●▂▁▁▁ beats 67/82  avg -0.534 IPS           46%  sharp
+<a href="https://minimax.io/blog/m4">Terminal-Bench 4.1 (maker)</a>               56.6%  ▁▁▁▁·▂▂▃▃▄▆● beats 30/39  very hard · avg 1.1%       —  not counted yet: no other model in the …
 <a href="https://minimax.io/blog/m4">OSWorld 2.1 (partial score) (make…</a>       80.0%  █·██·█··█●██ beats 5/7                               —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>coding · #13 of 488 · 37% of its score</summary>
+<details><summary>coding · #14 of 490 · 37% of its score</summary>
 
 Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Gemini 4 Hydrogen](gemini-4-hydrogen.md), [Gemini 4 Argon](gemini-4-argon.md) here, though they rank higher overall. Trails [Qwen4-Max](qwen4-max.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1731.6  ▁▂▄▅▇▆██▄●▁▁ beats 138/150  avg 1002       37%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1732.4  ▁▂▃▄▅▅▆█▄●▁▁ beats 139/152  avg 1004       37%  sharp
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #55 of 414 · 17% of its score</summary>
+<details><summary>chat &amp; writing · #57 of 415 · 17% of its score</summary>
 
-Trails [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [GLM-5.1](glm-5-1.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank lower overall.
+Trails [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [GLM-5](glm-5.md), [GLM-5.1](glm-5-1.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1458.0  ▁▁▁▃▃▂▄▇▆█●▁ beats 335/397  avg 1266       17%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1458.0  ▁▁▁▃▃▂▄▇▆█●▁ beats 335/398  avg 1267       17%  blunt
 </pre>
 
 </details>
@@ -71,9 +71,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/51bab2b7d9d50563bb779ff55d51389ae8cf1b4d/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          3   99% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          3   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 77.8
+weighted average                        = 77.6
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

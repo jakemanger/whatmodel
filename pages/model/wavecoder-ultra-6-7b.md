@@ -6,7 +6,7 @@
 
 Microsoft · released 2024-04 · 6.7B params · mit
 
-**score 48.9** ±0.9 · #414 of 764 · from 3 benchmark results across 1 source
+**score 48.9** ±0.9 · #417 of 767 · from 3 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃▆●▇▆▅▄▂▁   #308 of 488    100%      3
+coding  ▁▁▁▃▆●▇▆▅▄▂▁   #310 of 490    100%      3
 </pre>
 
-<details><summary>coding · #308 of 488 · 100% of its score</summary>
+<details><summary>coding · #310 of 490 · 100% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [Yi 1.5 9B Chat](yi-1-5-9b-chat.md), [Mistral NeMo Instruct (2407)](mistral-nemo-instruct-2407.md) here, though they rank lower overall.
 

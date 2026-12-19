@@ -6,7 +6,7 @@
 
 NVIDIA · released 2025-04 · 253B params · nvidia-open-model
 
-**score 60.0** ±1.4 · #222 of 764 · from 10 benchmark results across 5 sources
+**score 59.9** ±1.4 · #224 of 767 · from 10 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●▇▆▆▃▅▂▁▁   #257 of 334*    4.5%      3
-coding          ▁▁▁▃▆█▇▆●▄▂▁    #80 of 488*    2.0%      2
-chat &amp; writing  ▁▁▁▄▅▄▇●▆█▇▁    #177 of 414     28%      3
+agent tasks     ▁▁▄●▇▅▆▃▅▂▁▁   #260 of 337*    4.5%      3
+coding          ▁▁▁▃▆█▇▆●▄▂▁    #81 of 490*    2.0%      2
+chat &amp; writing  ▁▁▁▄▆▄▇●▆█▇▁    #179 of 415     28%      3
 math            ●··········█        #2 of 2     35%      3
 </pre>
 
-<details><summary>agent tasks · #257 of 334 · 4.5% of its score</summary>
+<details><summary>agent tasks · #260 of 337 · 4.5% of its score</summary>
 
 Beats [o3-mini](o3-mini.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
 
@@ -35,9 +35,9 @@ test                             result  vs the others in its run   difficulty  
 
 </details>
 
-<details><summary>coding · #80 of 488 · 2.0% of its score</summary>
+<details><summary>coding · #81 of 490 · 2.0% of its score</summary>
 
-Beats [GPT-5.4](gpt-5-4.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md) here, though they rank higher overall.
+Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.4](gpt-5-4.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
@@ -47,14 +47,14 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #177 of 414 · 28% of its score</summary>
+<details><summary>chat &amp; writing · #179 of 415 · 28% of its score</summary>
 
 Beats [MiniMax-M2](minimax-m2.md), [MiniCPM5 2B](minicpm5-2b.md), [Granite 4.2 30B](granite-4-2-30b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1347.6  ▁▁▁▃▃▂▄●▆█▇▁ beats 190/397  avg 1266           18%  blunt
-<a href="https://arxiv.org/html/2505.00949v5">Arena-Hard (version/judge unspeci…</a>   87.0%  ▃▃▂▅▃▆▅█▅▅▂● beats 29/30    easy · avg 71%    6.0%  small run
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1347.6  ▁▁▁▃▃▂▄●▆█▇▁ beats 190/398  avg 1267           18%  blunt
+<a href="https://arxiv.org/html/2505.00949v5">Arena-Hard (version/judge unspeci…</a>   87.0%  ▃▃▂▅▃▆▅█▅▅▂● beats 29/30    easy · avg 72%    6.0%  small run
 <a href="https://arxiv.org/html/2505.00949v5">IFEval (aggregation unspecified) …</a>   88.9%  ▁▂▄▂▂▅▆█●▅▂▁ beats 107/153  easy · avg 80%    3.8%  small run
 </pre>
 
@@ -77,8 +77,8 @@ test               result  vs the others in its run   difficulty           count
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://arxiv.org/html/2505.00949v5">GPQA Diamond (maker)</a>                 76.0%  ▁▁▁▁▂▃▅▆●██▂ beats 187/366  hard · avg 47%     17%  sharp · at its level · small run
-<a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1139.8  ▁·▂▁▄●▅▃█▄▁▁ beats 17/62    avg 1042           13%  typical
+<a href="https://arxiv.org/html/2505.00949v5">GPQA Diamond (maker)</a>                 76.0%  ▁▁▁▁▁▃▄▆●██▂ beats 187/368  hard · avg 47%     17%  sharp · at its level · small run
+<a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1139.8  ▁·▂▁▄●▅▃█▄▁▁ beats 17/62    avg 1043           13%  typical
 </pre>
 
 </details>
@@ -90,12 +90,12 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="report-2505.00949v5"></a><a href="https://arxiv.org/html/2505.00949v5">NVIDIA (submitted / maker-reported)</a>             6   62% ▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   18% ▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   18% ▇▇
 <a name="eqbench3-canonical-results"></a><a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 canonical leaderboard results</a>        1   13% ▇▇
-<a name="bfcl-result-archive-v4"></a><a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">Berkeley Function Calling Leaderboard r…</a>        1    4% ▇
+<a name="bfcl-result-archive-v4"></a><a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">Berkeley Function Calling Leaderboard r…</a>        1    5% ▇
 <a name="livecodebench-website-20250801"></a><a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/f186ab5041d6b768733b8ae8145151c867942134/build/v5.json">LiveCodeBench official website results</a>          1    2% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 60.0
+weighted average                                   = 59.9
 </pre>
 
 <sub>Licences: NVIDIA ([CC BY 4.0](../../licenses/report-2505.00949v5.txt)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · EQ-Bench 3 canonical leaderboard results ([MIT](../../licenses/eqbench3-MIT.txt)) · Berkeley Function Calling Leaderboard result archive ([Apache-2.0](../../licenses/bfcl-result-archive-v4-Apache-2.0.txt)) · LiveCodeBench official website results ([CC-BY-SA-4.0](../../licenses/lcb-sharealike-NOTICE.txt))</sub>

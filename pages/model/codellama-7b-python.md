@@ -6,7 +6,7 @@
 
 Meta · released 2023-08 · 6.74B params · llama2
 
-**score 38.2** ±0.9 · #618 of 764 · from 6 benchmark results across 3 sources
+**score 38.2** ±0.9 · #620 of 767 · from 6 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃●█▇▆▅▄▂▁   #425 of 488     79%      4
+coding  ▁▁▁▃●█▇▆▅▄▂▁   #427 of 490     79%      4
 </pre>
 
-<details><summary>coding · #425 of 488 · 79% of its score</summary>
+<details><summary>coding · #427 of 490 · 79% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Code Llama 7B Instruct](codellama-7b-instruct.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md) here, though they rank lower overall.
 
@@ -37,7 +37,7 @@ test                result  vs the others in its run  difficulty        counts  
 
 <pre>
 test               result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>   25.6%  ▂▂▃●▄█▁▄▅▃▁▃ beats 11/42  medium · avg 53%     21%  at its level
+<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>   25.6%  ▂▂▃●▄█▁▄▅▃▁▃ beats 11/42  medium · avg 54%     21%  at its level
 </pre>
 
 </details>

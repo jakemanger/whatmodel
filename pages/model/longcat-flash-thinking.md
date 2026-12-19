@@ -6,7 +6,7 @@
 
 Meituan · released 2025-09 · 560B params (27B active) · mit
 
-**score 66.7** ±1.0 · comparison only: no current run option verified · from 18 benchmark results across 1 source · † no independently run results verified
+**score 66.5** ±1.0 · comparison only: no current run option verified · from 18 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█▆▅●▃▄▁▁▁    #125 of 375     16%      4
-coding          ▁▁▁▃▅██▆●▃▁▁    #76 of 558*    5.5%      1
-chat &amp; writing  ▁▁▁▃▅▄▇█●█▆▁   #164 of 486*    3.0%      1
-math            ▁▂▃▇█▆█●▂▁▁▁    #107 of 560     31%      4
+agent tasks     ▁▁▃█▆▅●▃▄▁▁▁    #129 of 378     16%      4
+coding          ▁▁▁▃▅██▆●▃▂▁    #75 of 560*    5.5%      1
+chat &amp; writing  ▁▁▁▄▅▄▇█●█▆▁   #165 of 487*    3.0%      1
+math            ▁▂▃▇█▆█●▂▁▁▁    #106 of 561     31%      4
 </pre>
 
-<details><summary>agent tasks · #125 of 375 · 16% of its score</summary>
+<details><summary>agent tasks · #129 of 378 · 16% of its score</summary>
 
-Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md), [Hy3 preview (295B-A21B)](hy3-preview.md) here, though they rank lower overall.
+Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run    difficulty           counts  why
@@ -36,18 +36,18 @@ test                      result  vs the others in its run    difficulty        
 
 </details>
 
-<details><summary>coding · #76 of 558 · 5.5% of its score</summary>
+<details><summary>coding · #75 of 560 · 5.5% of its score</summary>
 
-Beats [GPT-5.4](gpt-5-4.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md) here, though they rank higher overall.
+Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.4](gpt-5-4.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">LiveCodeBench (version unspecifie…</a>   79.4%  ▄······▄█▄·● beats 5/5    medium · avg 41%    5.5%  typical
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">LiveCodeBench (version unspecifie…</a>   79.4%  ▄······▄█▄·● beats 5/5    medium · avg 42%    5.5%  typical
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #164 of 486 · 3.0% of its score</summary>
+<details><summary>chat &amp; writing · #165 of 487 · 3.0% of its score</summary>
 
 Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank higher overall. Trails [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md) here, though they rank lower overall.
 
@@ -58,15 +58,15 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #107 of 560 · 31% of its score</summary>
+<details><summary>math · #106 of 561 · 31% of its score</summary>
 
-Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [Claude Opus 4.5](claude-opus-4-5.md) here, though they rank higher overall. Trails [Granite 4.2 30B](granite-4-2-30b.md), [Qwen3-Next 80B-A3B Instruct](qwen3-next-80b-a3b-instruct.md), [Qwen3 235B-A22B Instruct 2507](qwen3-235b-a22b-instruct-2507.md) here, though they rank lower overall.
+Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [Qwen3.7 Plus](qwen3-7-plus.md) here, though they rank higher overall. Trails [Granite 4.2 30B](granite-4-2-30b.md), [Qwen3-Next 80B-A3B Instruct](qwen3-next-80b-a3b-instruct.md), [Qwen3 235B-A22B Instruct 2507](qwen3-235b-a22b-instruct-2507.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">AIME 2025 (maker)</a>                    90.6%  ▁·▁▁▂▃▅▇█●▃▂ beats 121/143  medium · avg 50%        12%  sharp
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">AIME 2024 (maker)</a>                    93.3%  ▁▂·▂▁▂▂▄█▅●▁ beats 84/88    medium · avg 63%       8.9%  sharp · maxed out
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">HMMT 2025 (edition unspecified) (…</a>   83.7%  ▄··▄··▄·▄··● beats 4/5      hard · avg 33%         7.7%  sharp
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">HMMT 2025 (edition unspecified) (…</a>   83.7%  ▄··▄··▄·▄··● beats 4/5      hard · avg 34%         7.7%  sharp
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">MATH-500 (maker)</a>                     99.2%  █···██·█·●·█ beats 4/5      very easy · avg 91%    2.5%  maxed out · noisy
 </pre>
 
@@ -81,9 +81,9 @@ test                      result  vs the others in its run  difficulty          
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">MMLU-Redux (maker)</a>         89.3%  ●███··█····█ beats 0/5    easy · avg 74%          5.9%  typical
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">ZebraLogic (maker)</a>         95.5%  ██··█·●█···█ beats 3/5    easy · avg 76%          4.6%  maxed out
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">OJBench (maker)</a>            40.7%  ▄······▄▄·▄● beats 4/5    very hard · avg 13%     4.4%  at its level
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">VitaBench (maker)</a>          29.5%  █····██·█●·█ beats 4/5    very hard · avg 9.0%    4.2%  at its level
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">VitaBench (maker)</a>          29.5%  █····██·█●·█ beats 4/5    very hard · avg 9.1%    4.1%  at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">BeyondAIME (maker)</a>         69.5%  █··▄····●··█ beats 3/5    medium · avg 43%        2.7%  at its level
-<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">miniF2F (pass@1) (maker)</a>   67.6%  ██······▄··● beats 5/5    very hard · avg 14%     0.3%  blunt · at its level · noisy
+<a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">miniF2F (pass@1) (maker)</a>   67.6%  ██······▄··● beats 5/5    very hard · avg 15%     0.3%  blunt · at its level · noisy
 </pre>
 
 </details>
@@ -96,7 +96,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="card-meituan-longcat-flash-thinking"></a><a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">Meituan LongCat-Flash-Thinking model ca…</a>       18  100% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 66.7
+weighted average                                   = 66.5
 </pre>
 
 <sub>Licences: Meituan LongCat-Flash-Thinking model card ([MIT](https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/LICENSE))</sub>

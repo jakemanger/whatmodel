@@ -6,7 +6,7 @@
 
 Nous Research · released 2024-07 · 70.55B params · llama3
 
-**score 49.8** ±1.0 · #394 of 764 · from 14 benchmark results across 2 sources
+**score 49.7** ±1.0 · #397 of 767 · from 14 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -32,7 +32,7 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                               result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                40.1%  ▁▁▁▂▂▃▂█▆●▅▃ beats 44/61    medium · avg 39%     44%  at its level
+<a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                40.1%  ▁▁▁▂▂▃▂█▆●▅▃ beats 44/61    medium · avg 40%     44%  at its level
 <a href="https://arxiv.org/pdf/2408.11857v1">BIG-Bench Hard (maker)</a>              67.8%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 107/156  medium · avg 69%    9.1%  sharp · at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">GPQA (subset unspecified) (maker)</a>   37.7%  ▂▁▂▂▄▃●▃▅█▃▃ beats 34/108   hard · avg 39%      9.1%  sharp · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">MMLU (maker)</a>                        79.1%  ▁▁▁▁▁▂▂▅█▇●▄ beats 170/225  easy · avg 79%      6.9%  at its level · small run
@@ -44,7 +44,7 @@ test                               result  vs the others in its run    difficult
 <a href="https://arxiv.org/pdf/2408.11857v1">BoolQ (maker)</a>                       88.0%  ▁····▁▂█▆▅▆● beats 98/103   easy · avg 88%      2.8%  small run
 <a href="https://arxiv.org/pdf/2408.11857v1">MuSR (maker)</a>                        50.7%  █······█···● beats 2/2      medium · avg 52%    1.6%  blunt · at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">PIQA (maker)</a>                        84.4%  ▁▁▂▂▄▆█▄●▁·▁ beats 121/127  easy · avg 85%      1.1%  blunt · at its level · small run
-<a href="https://arxiv.org/pdf/2408.11857v1">TruthfulQA MC2 (maker)</a>              63.3%  █▇▇▄▂▄▁●▅▄▁▁ beats 57/79    medium · avg 59%    0.3%  blunt · at its level · small run
+<a href="https://arxiv.org/pdf/2408.11857v1">TruthfulQA MC2 (maker)</a>              63.3%  █▇▇▄▂▄▁●▅▄▁▁ beats 57/79    medium · avg 60%    0.3%  blunt · at its level · small run
 </pre>
 
 </details>
@@ -58,7 +58,7 @@ source                                    results  share of the score
 <a name="first-party-nous-research-scores"></a><a href="https://arxiv.org/pdf/2408.11857v1">Nous Research vendor-reported scores fo…</a>       13   55% ▇▇▇▇▇▇▇
 <a name="livebench-model-judgment-apache"></a><a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench model judgments</a>                       1   44% ▇▇▇▇▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 49.8
+weighted average                                   = 49.7
 </pre>
 
 <sub>Licences: LiveBench model judgments ([Apache-2.0 (stated in the LiveBench datasheet)](https://www.apache.org/licenses/LICENSE-2.0))</sub>

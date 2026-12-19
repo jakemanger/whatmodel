@@ -6,7 +6,7 @@
 
 Allen Institute for AI · released 2023-11 · 7B params · AI2 ImpACT Low-risk; Llama 2 base terms
 
-**score 38.9** ±1.6 · #606 of 764 · from 5 benchmark results across 1 source · † no independently run results verified
+**score 38.8** ±1.6 · #611 of 767 · from 5 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃●█▇▆▅▄▂▁   #406 of 488*     19%      1
-math    ▁▁▃●▇▅█▅▂▁▁▁   #346 of 460*     21%      1
+coding  ▁▁▁▃●█▇▆▅▄▂▁   #406 of 490*     19%      1
+math    ▁▁▃●▇▅█▅▂▁▁▁   #346 of 461*     21%      1
 </pre>
 
-<details><summary>coding · #406 of 488 · 19% of its score</summary>
+<details><summary>coding · #406 of 490 · 19% of its score</summary>
 
-Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Falcon3 3B Instruct](falcon3-3b.md) here, though they rank lower overall.
+Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty      counts  why
@@ -31,13 +31,13 @@ test                               result  vs the others in its run  difficulty 
 
 </details>
 
-<details><summary>math · #346 of 460 · 21% of its score</summary>
+<details><summary>math · #346 of 461 · 21% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [StarCoder2 7B](starcoder2-7b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md), [Gemma 7B (base)](gemma-7b-base.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2311.10702v2">GSM8K (maker)</a>   33.0%  ▆▂▅●▅▅▃▆···▂ beats 9/25   easy · avg 73%     21%  sharp · at its level
+<a href="https://arxiv.org/html/2311.10702v2">GSM8K (maker)</a>   33.0%  ▆▂▅●▅▅▃▆···▂ beats 9/25   easy · avg 74%     21%  sharp · at its level
 </pre>
 
 </details>
@@ -47,8 +47,8 @@ test           result  vs the others in its run  difficulty      counts  why
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2311.10702v2">BIG-Bench Hard (maker)</a>               49.1%  ▁·····▂●▂▅·▁ beats 11/25  easy · avg 75%       38%  sharp · at its level
-<a href="https://arxiv.org/html/2311.10702v2">MMLU (maker)</a>                         43.7%  ▁▁▃●▄█▄▁█··▁ beats 5/25   medium · avg 74%     17%  at its level
-<a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>   52.6%  ▂··▁▃▂▂▂●▅▁▂ beats 16/25  medium · avg 59%    4.3%  blunt · at its level
+<a href="https://arxiv.org/html/2311.10702v2">MMLU (maker)</a>                         43.7%  ▁▁▃●▄█▄▁█··▁ beats 5/25   easy · avg 74%       17%  at its level
+<a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>   52.6%  ▂··▁▃▂▂▂●▅▁▂ beats 16/25  medium · avg 60%    4.3%  blunt · at its level
 </pre>
 
 </details>
@@ -61,7 +61,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                               results  share of the score
 <a name="paper-tulu2-2311.10702v2"></a><a href="https://arxiv.org/html/2311.10702v2">Tulu 2 (submitted / maker-reported)</a>        5   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                   1% ▇
-weighted average                              = 38.9
+weighted average                              = 38.8
 </pre>
 
 <sub>Licences: Tulu 2 ([CC BY 4.0](../../licenses/CC-BY-4.0.txt))</sub>

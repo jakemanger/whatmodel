@@ -6,7 +6,7 @@
 
 Meta · released 2024-01 · 68.98B params · llama2
 
-**score 44.7** ±0.9 · #506 of 764 · from 4 benchmark results across 2 sources
+**score 44.7** ±0.9 · #503 of 767 · from 4 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃▆●▇▆▅▄▂▁   #361 of 488     74%      2
+coding  ▁▁▁▃▆●▇▆▅▄▂▁   #363 of 490     74%      2
 </pre>
 
-<details><summary>coding · #361 of 488 · 74% of its score</summary>
+<details><summary>coding · #363 of 490 · 74% of its score</summary>
 
 Beats [Qwen3-VL 8B Instruct](qwen3-vl-8b-instruct.md), [Qwen3-VL 4B Instruct](qwen3-vl-4b-instruct.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank higher overall. Trails [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test          result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test               result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>   40.1%  ▂▂▃▄▄█▁●▅▃▁▃ beats 26/42  medium · avg 53%     26%  at its level
+<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>   40.1%  ▂▂▃▄▄█▁●▅▃▁▃ beats 26/42  medium · avg 54%     26%  at its level
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 ByteDance Seed · released 2026-02 · proprietary
 
-**score 69.3** ±1.1 · #96 of 764 · from 15 benchmark results across 2 sources
+**score 69.1** ±1.1 · #98 of 767 · from 15 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task                vs the others         rank  counts  tests
 agent tasks         █··········●       #1 of 2     23%      4
 coding              █··········●      #1 of 2*     14%      2
-math                ▁▁▃▆▇▅█●▂▁▁▁   #77 of 460*    4.4%      1
+math                ▁▁▃▆▇▅█●▂▁▁▁   #79 of 461*    4.4%      1
 vision &amp; documents  ●··········█       #2 of 2     12%      3
 web search          █··········●      #1 of 2*    3.3%      1
 </pre>
@@ -27,10 +27,10 @@ web search          █··········●      #1 of 2*    3.3%      1
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://seed.bytedance.com/en/seed2">SWE-bench Pro (split unspecified)…</a>   46.9%  ▁·▁▁▁▁▁●█▁▁▁ beats 28/66  very hard · avg 6.2%    9.1%  sharp · at its level · small run
-<a href="https://seed.bytedance.com/en/seed2">Terminal-Bench 2.0 (maker)</a>           55.8%  ▁▁▃▃▅█▅●▄▁▂▂ beats 26/40  very hard · avg 12%     5.4%  at its level · small run
-<a href="https://seed.bytedance.com/en/seed2">SWE-bench Multilingual (maker)</a>       71.7%  ▁··▂▂▃▆●▃▂▁▁ beats 42/69  hard · avg 25%          5.2%  at its level · small run
-<a href="https://seed.bytedance.com/en/seed2">BrowseComp (maker)</a>                   77.3%  ▁·▃▁▂▄██▄●▄▄ beats 44/58  hard · avg 28%          3.3%  at its level · small run
+<a href="https://seed.bytedance.com/en/seed2">SWE-bench Pro (split unspecified)…</a>   46.9%  ▁·▁▁▁▁▁●█▁▁▁ beats 28/66  very hard · avg 6.3%    9.1%  sharp · at its level · small run
+<a href="https://seed.bytedance.com/en/seed2">Terminal-Bench 2.0 (maker)</a>           55.8%  ▁▁▃▃▅█▅●▄▁▂▂ beats 26/40  very hard · avg 12%     5.3%  at its level · small run
+<a href="https://seed.bytedance.com/en/seed2">SWE-bench Multilingual (maker)</a>       71.7%  ▁··▂▁▃▆●▃▂▁▁ beats 42/70  hard · avg 25%          5.2%  at its level · small run
+<a href="https://seed.bytedance.com/en/seed2">BrowseComp (maker)</a>                   77.3%  ▁·▃▁▂▄██▄●▄▄ beats 45/59  hard · avg 29%          3.3%  at its level · small run
 </pre>
 
 </details>
@@ -39,19 +39,19 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://seed.bytedance.com/en/seed2">SWE-bench Pro (split unspecified)…</a>   46.9%  ▁·▁▁▁▁▁●█▁▁▁ beats 28/66  very hard · avg 6.2%    9.1%  sharp · at its level · small run
-<a href="https://seed.bytedance.com/en/seed2">SWE-bench Multilingual (maker)</a>       71.7%  ▁··▂▂▃▆●▃▂▁▁ beats 42/69  hard · avg 25%          5.2%  at its level · small run
+<a href="https://seed.bytedance.com/en/seed2">SWE-bench Pro (split unspecified)…</a>   46.9%  ▁·▁▁▁▁▁●█▁▁▁ beats 28/66  very hard · avg 6.3%    9.1%  sharp · at its level · small run
+<a href="https://seed.bytedance.com/en/seed2">SWE-bench Multilingual (maker)</a>       71.7%  ▁··▂▁▃▆●▃▂▁▁ beats 42/70  hard · avg 25%          5.2%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>math · #77 of 460 · 4.4% of its score</summary>
+<details><summary>math · #79 of 461 · 4.4% of its score</summary>
 
 Beats [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [A.X K2 (688B-A33B)](ax-k2.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   93.9%  ▃▃▄▃▃▃▆▆█●▃█ beats 162/224  very hard · avg 7.7%    4.4%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   93.9%  ▂▃▄▃▂▃▆▆▇●▃█ beats 162/225  very hard · avg 7.9%    4.4%  sharp · noisy
 </pre>
 
 </details>
@@ -73,7 +73,7 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                result  vs the others in its run  difficulty      counts  why
-<a href="https://seed.bytedance.com/en/seed2">BrowseComp (maker)</a>   77.3%  ▁·▃▁▂▄██▄●▄▄ beats 44/58  hard · avg 28%    3.3%  at its level · small run
+<a href="https://seed.bytedance.com/en/seed2">BrowseComp (maker)</a>   77.3%  ▁·▃▁▂▄██▄●▄▄ beats 45/59  hard · avg 29%    3.3%  at its level · small run
 </pre>
 
 </details>
@@ -82,12 +82,12 @@ test                result  vs the others in its run  difficulty      counts  wh
 
 <pre>
 test                          result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   88.2%  ▁▁▁▁▂▃▅▄▅●█▃ beats 168/237  hard · avg 40%           25%  sharp · several runs
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          20.0%  █▁▁▁▂▂●▃▄▂▁▁ beats 80/174   very hard · avg 5.7%     17%  sharp · noisy
-<a href="https://seed.bytedance.com/en/seed2">Humanity's Last Exam (maker)</a>   32.4%  ▁▁▁▄▆▆▅●▆▂▂▁ beats 87/120   very hard · avg 5.1%    5.6%  at its level · small run
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              39.4%  ▁▂▁▂▆●▄▄▃··▁ beats 44/107   very hard · avg 6.5%    5.4%  at its level
-<a href="https://seed.bytedance.com/en/seed2">MultiChallenge (maker)</a>         68.3%  ▁·▁·▂▄▇▃▆▃█● beats 37/39    hard · avg 33%          3.0%  at its level · small run
-<a href="https://seed.bytedance.com/en/seed2">SuperGPQA (maker)</a>              68.7%  ▃▁▂▂▄▅▃▆▆▅█● beats 53/55    medium · avg 37%        2.9%  at its level · small run
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   88.2%  ▁▁▁▁▂▃▅▄▅●█▃ beats 168/238  hard · avg 40%           26%  sharp · several runs
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          20.0%  █▁▁▁▂▂●▃▄▂▁▁ beats 80/174   very hard · avg 5.7%     18%  sharp · noisy
+<a href="https://seed.bytedance.com/en/seed2">Humanity's Last Exam (maker)</a>   32.4%  ▁▁▁▄▆▇▅●▆▂▂▁ beats 88/121   very hard · avg 5.2%    5.6%  at its level · small run
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              39.4%  ▁▂▁▂▆●▄▄▃··▁ beats 45/108   very hard · avg 6.7%    5.2%  at its level · noisy
+<a href="https://seed.bytedance.com/en/seed2">MultiChallenge (maker)</a>         68.3%  ▁·▁·▂▄▇▃▆▃█● beats 37/39    hard · avg 34%          3.0%  at its level · small run
+<a href="https://seed.bytedance.com/en/seed2">SuperGPQA (maker)</a>              68.7%  ▃▁▂▂▄▅▃▆▆▅█● beats 53/55    medium · avg 38%        2.9%  at its level · small run
 </pre>
 
 </details>
@@ -101,7 +101,7 @@ source                                    results  share of the score
 <a name="first-party-bytedance-seed-scores"></a><a href="https://seed.bytedance.com/en/seed2">ByteDance Seed model page (submitted / …</a>       11   57% ▇▇▇▇▇▇▇
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Epoch AI</a>                                        4   42% ▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 69.3
+weighted average                                   = 69.1
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

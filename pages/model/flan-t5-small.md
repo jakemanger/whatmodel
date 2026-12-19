@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 0.077B params · apache-2.0
 
-**score 16.2** ±2.6 · #741 of 764 · from 11 benchmark results across 5 sources
+**score 16.2** ±2.5 · #744 of 767 · from 11 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ●▁▃▆▇▅█▅▂▁▁▁   #456 of 460*    3.9%      1
+math  ●▁▃▆▇▅█▅▂▁▁▁   #457 of 461*    3.9%      1
 </pre>
 
-<details><summary>math · #456 of 460 · 3.9% of its score</summary>
+<details><summary>math · #457 of 461 · 3.9% of its score</summary>
 
 Beats [Flan-T5 Base](flan-t5-base.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [BLOOM 560M](bloom-560m.md) here, though they rank lower overall.
 
 <pre>
 test          result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    0.2%  ●·▂·▄▂▂▂▂█▄▆ beats 1/18   medium · avg 49%    3.9%  sharp · too hard for it
+<a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    0.2%  ●·▂·▄▂▂▂▂█▄▆ beats 1/18   medium · avg 50%    3.9%  sharp · too hard for it
 </pre>
 
 </details>
@@ -43,7 +43,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               29.1%  ●▂▂▂·▅·▃▂█▃▃ beats 0/18   medium · avg 61%    5.6%  sharp · too hard for it
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS NarrativeQA (zero-sho…</a>   11.6%  ●··▃·█▃·█▃·▃ beats 0/10   hard · avg 29%      5.5%  blunt
 <a href="https://aclanthology.org/2023.emnlp-main.429.pdf">ConvRe Re2Text, normal relation, …</a>   51.8%  ▂●▄··▂▂█▄··▂ beats 1/12   easy · avg 90%      4.8%  noisy
-<a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS MuSiQue (zero-shot F1)</a>   21.0%  ●·█··██·▄▄▄▄ beats 0/10   medium · avg 43%    2.1%  blunt
+<a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS MuSiQue (zero-shot F1)</a>   21.0%  ●·█··██·▄▄▄▄ beats 0/10   medium · avg 43%    2.2%  blunt
 </pre>
 
 </details>

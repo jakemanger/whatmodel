@@ -24,8 +24,8 @@ coding       ●··········█   #2 of 2*     38%      1
 
 <pre>
 test                             result  vs the others in its run  difficulty        counts  why
-<a href="https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf">DeepSWE v1.1 (resolved) (maker)</a>   59.9%  ▁····▂▁▁●▅▆█ beats 13/48  medium · avg 52%     38%  at its level · small run
-<a href="https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf">Terminal-Bench 2.1 (maker)</a>        78.3%  ▁·▁·▁▁▄▃▆█●█ beats 52/82  easy · avg 71%       32%  small run
+<a href="https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf">DeepSWE v1.1 (resolved) (maker)</a>   59.9%  ▁···▁··▁▁●▆█ beats 15/51  medium · avg 52%     38%  at its level · small run
+<a href="https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf">Terminal-Bench 2.1 (maker)</a>        78.3%  ▁·▁·▁▁▄▃▅█●█ beats 52/83  easy · avg 71%       32%  small run
 </pre>
 
 </details>
@@ -34,7 +34,7 @@ test                             result  vs the others in its run  difficulty   
 
 <pre>
 test                             result  vs the others in its run  difficulty        counts  why
-<a href="https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf">DeepSWE v1.1 (resolved) (maker)</a>   59.9%  ▁····▂▁▁●▅▆█ beats 13/48  medium · avg 52%     38%  at its level · small run
+<a href="https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf">DeepSWE v1.1 (resolved) (maker)</a>   59.9%  ▁···▁··▁▁●▆█ beats 15/51  medium · avg 52%     38%  at its level · small run
 </pre>
 
 </details>
@@ -43,7 +43,7 @@ test                             result  vs the others in its run  difficulty   
 
 <pre>
 test                  result  vs the others in its run    difficulty           counts  why
-<a href="https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf">GPQA Diamond (maker)</a>   90.3%  ▁▁▁▁▂▃▅▆▆█●▂ beats 303/366  very easy · avg 90%     17%  blunt · small run
+<a href="https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf">GPQA Diamond (maker)</a>   90.3%  ▁▁▁▁▁▃▄▆▆█●▂ beats 304/368  very easy · avg 90%     17%  blunt · small run
 </pre>
 
 </details>

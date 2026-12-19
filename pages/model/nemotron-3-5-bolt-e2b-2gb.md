@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-12 · 5B params (2B active) · open-mdw-1.1
 
-**score 51.8** ±3.7 · #359 of 764 · from 3 benchmark results across 1 source · † no independently run results verified
+**score 51.7** ±3.7 · #362 of 767 · from 3 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄●▇▆▆▃▅▂▁▁   #238 of 334*     26%      1
+agent tasks  ▁▁▄●▇▅▆▃▅▂▁▁   #240 of 337*     26%      1
 </pre>
 
-<details><summary>agent tasks · #238 of 334 · 26% of its score</summary>
+<details><summary>agent tasks · #240 of 337 · 26% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="first-party-nvidia-scores"></a><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/blob/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/README.md#benchmarks">NVIDIA vendor-reported benchmark scores…</a>        3   94% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        6% ▇
-weighted average                                   = 51.8
+weighted average                                   = 51.7
 </pre>
 
 <details><summary>Not counted (1)</summary>

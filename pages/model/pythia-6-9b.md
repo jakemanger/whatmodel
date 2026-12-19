@@ -6,7 +6,7 @@
 
 EleutherAI · released 2023-02 · 6.86B params · apache-2.0
 
-**score 22.8** ±0.7 · #727 of 764 · from 37 benchmark results across 8 sources
+**score 22.8** ±0.7 · #730 of 767 · from 37 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁●▃▆█▇▆▅▄▂▁   #479 of 488*    1.8%      1
-math    ▁▁●▆▇▅█▅▂▁▁▁   #435 of 460*    2.0%      1
+coding  ▁▁●▃▆█▇▆▅▄▂▁   #481 of 490*    1.8%      1
+math    ▁▁●▆▇▅█▅▂▁▁▁   #436 of 461*    2.0%      1
 </pre>
 
-<details><summary>coding · #479 of 488 · 1.8% of its score</summary>
+<details><summary>coding · #481 of 490 · 1.8% of its score</summary>
 
 Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank higher overall. Trails [Phi-1 (1.3B)](phi-1.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test       result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>math · #435 of 460 · 2.0% of its score</summary>
+<details><summary>math · #436 of 461 · 2.0% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md), [Mistral 7B Instruct v0.3](mistral-7b-instruct-v0-3.md), [Gemma 2 2B IT](gemma-2-2b.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -49,12 +49,12 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_pythia-6.9b.json">ARC Challenge</a>                        35.3%  ▁·▁··▁▁●▂█▆▃ beats 9/26   easy · avg 83%          26%  sharp · several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_pythia-6.9b.json">WinoGrande</a>                           60.6%  ▁····▁··▁●█▄ beats 4/26   easy · avg 87%          12%  several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_pythia-6.9b.json">ARC Easy</a>                             61.1%  ▁▁·▁▁▄●▄█▅▁▃ beats 7/26   easy · avg 88%         9.4%  blunt · at its level · several runs
-<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_pythia-6.9b.json">HellaSwag</a>                            63.9%  ▃···▁●▅█▇▃▁▁ beats 7/26   very easy · avg 91%    8.1%  at its level · several runs
+<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_pythia-6.9b.json">HellaSwag</a>                            63.9%  ▃···▁●▅█▇▃▁▁ beats 7/26   very easy · avg 92%    8.1%  at its level · several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_pythia-6.9b.json">SciQ</a>                                 89.8%  ▁·▁·▁·●▅▃█▄▁ beats 5/26   very easy · avg 98%    7.1%  blunt · several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_pythia-6.9b.json">OpenBookQA</a>                           25.8%  █·●▁▃·▁▃▅▇▃▄ beats 6/26   very hard · avg 29%    6.2%  too hard for it · small run · several r…
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_pythia-6.9b.json">PIQA</a>                                 75.1%  ▁·▁··▁▁▃●▅█▂ beats 7/26   easy · avg 87%         5.6%  blunt · at its level · several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_pythia-6.9b.json">BoolQ</a>                                64.0%  ▂▃▂●▆▂▅▆█▂▂▂ beats 5/26   easy · avg 88%         5.3%  at its level · several runs
-<a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   46.8%  ▂·▄·▂█▄●█▄▂▆ beats 10/21  easy · avg 74%         3.5%  blunt · at its level
+<a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   46.8%  ▂·▄·▂█▄●█▄▂▆ beats 10/21  easy · avg 75%         3.5%  blunt · at its level
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/EleutherAI_pythia-6.9b.json">LAMBADA (OpenAI version), last-wo…</a>   67.0%  ▁··▂▁▁▁▂●█▅▃ beats 9/26   very easy · avg 87%    3.1%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2306.04751v2">BIG-Bench Hard</a>                       28.1%  ●···▄··▄··▄▄ beats 0/5    easy · avg 75%         2.2%  sharp · too hard for it
 <a href="https://aclanthology.org/2023.emnlp-main.530.pdf">TriviaQA (maker)</a>                     15.1%  ▁▁▂▂▄●▃▆▅█▅▃ beats 18/82  medium · avg 62%       2.1%  small run

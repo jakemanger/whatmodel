@@ -6,7 +6,7 @@
 
 DeepSeek · released 2026-12 · 552B params (16B active) · mit
 
-**score 78.1** ±1.2 · #19 of 764 · from 5 benchmark results across 4 sources
+**score 77.8** ±1.2 · #21 of 767 · from 5 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,29 +16,29 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▇▆▆▃●▂▁▁    #24 of 334     63%      2
-coding       ▁▁▁▃▆█▇▆▅▄●▁   #15 of 488*     29%      1
+agent tasks  ▁▁▄█▇▅▆▃●▂▁▁    #26 of 337     63%      2
+coding       ▁▁▁▃▆█▇▆▅▄●▁   #16 of 490*     30%      1
 </pre>
 
-<details><summary>agent tasks · #24 of 334 · 63% of its score</summary>
+<details><summary>agent tasks · #26 of 337 · 63% of its score</summary>
 
-Trails [Qwen4-Max](qwen4-max.md), [Kimi K3.1 Pro](kimi-k3-1-pro.md), [Claude Fable 5](claude-fable-5.md) here, though they rank lower overall.
+Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md) here, though they rank higher overall. Trails [Mistral 5 Flash (Preview)](mistral-5-flash.md), [Qwen4-Max](qwen4-max.md), [Kimi K3.1 Pro](kimi-k3-1-pro.md) here, though they rank lower overall.
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/51bab2b7d9d50563bb779ff55d51389ae8cf1b4d/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0521 IPS  ▁▁▁▃▃█●▂▂▁▁▁ beats 57/79  avg -0.534 IPS           36%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/0257a887b46975cebd7bdd607c45436c430d6472/leaderboard/submissions/2026-12-16-4-1-0-openrouter-deepseek-deepseek-v4-1-flash-1214-max-claude-code.json">Terminal-Bench 4.1</a>                       57.0%  ▁▁▁▁·▃▁▃▄▅▇● beats 27/34  very hard · avg 1.0%     27%  sharp · at its level · several runs
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0535 IPS  ▁▁▁▃▃█●▂▂▁▁▁ beats 58/82  avg -0.534 IPS           37%  sharp
+<a href="https://github.com/harbor-framework/terminal-bench/blob/0257a887b46975cebd7bdd607c45436c430d6472/leaderboard/submissions/2026-12-16-4-1-0-openrouter-deepseek-deepseek-v4-1-flash-1214-max-claude-code.json">Terminal-Bench 4.1</a>                       57.0%  ▁▁▁▁·▃▁▃▄▅▇● beats 27/34  very hard · avg 1.1%     26%  sharp · at its level · several runs
 </pre>
 
 </details>
 
-<details><summary>coding · #15 of 488 · 29% of its score</summary>
+<details><summary>coding · #16 of 490 · 30% of its score</summary>
 
 Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Gemini 4 Hydrogen](gemini-4-hydrogen.md), [Gemini 4 Argon](gemini-4-argon.md) here, though they rank higher overall. Trails [Qwen4-Max](qwen4-max.md), [MiniMax-M4](minimax-m4.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1709.6  ▁▂▄▅▇▆██●▃▁▁ beats 136/150  avg 1002       29%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1709.6  ▁▂▃▄▅▅▆█●▃▁▁ beats 137/152  avg 1004       30%  sharp
 </pre>
 
 </details>
@@ -47,7 +47,7 @@ test                       result  vs the others in its run    difficulty  count
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/002f21ef8a80ca9d15f6ae0a3e761d09b94847b1/leaderboard.json">Icelandic LLM Leaderboard average…</a>   51.0%  ▂▂▄▂▃▃▂●▇█▇▁ beats 25/48  very hard · avg 14%    6.8%  at its level
+<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/002f21ef8a80ca9d15f6ae0a3e761d09b94847b1/leaderboard.json">Icelandic LLM Leaderboard average…</a>   51.0%  ▂▂▄▂▃▃▂●▇█▇▁ beats 25/48  very hard · avg 14%    6.7%  at its level
 </pre>
 
 </details>
@@ -58,12 +58,12 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/51bab2b7d9d50563bb779ff55d51389ae8cf1b4d/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   66% ▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   66% ▇▇▇▇▇▇▇▇
 <a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/0257a887b46975cebd7bdd607c45436c430d6472/leaderboard/submissions/2026-12-16-4-1-0-openrouter-deepseek-deepseek-v4-1-flash-1214-max-claude-code.json">Terminal-Bench 4.0 official leaderboard…</a>        1   15% ▇▇
 <a name="deepseek-1214-card"></a><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md">DeepSeek V4.1 Flash 1214 model card (su…</a>        1   12% ▇
 <a name="mideind-icelandic-llm-leaderboard"></a><a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/002f21ef8a80ca9d15f6ae0a3e761d09b94847b1/leaderboard.json">Miðeind Icelandic LLM Leaderboard</a>               1    7% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 78.1
+weighted average                                   = 77.8
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Terminal-Bench 4.0 official leaderboard submissions ([Apache-2.0](../../licenses/terminal-bench-leaderboard-submissions-Apache-2.0.txt)) · Miðeind Icelandic LLM Leaderboard ([CC BY 4.0](../../licenses/mideind-icelandic-llm-leaderboard-CC-BY-4.0.txt))</sub>

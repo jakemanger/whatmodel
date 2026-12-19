@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-11 · 2400B params (71B active) · proprietary
 
-**score 75.5** ±0.6 · #31 of 764 · from 15 benchmark results across 4 sources
+**score 75.3** ±0.6 · #32 of 767 · from 15 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,46 +16,46 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▇▆▆▃▅●▁▁    #21 of 334     11%      4
-coding       ▁▁▁▃▆█▇▆▅▄●▁   #12 of 488*    6.7%      2
-math         ▁▁▃▆▇▅█▅●▁▁▁    #31 of 460     39%      3
+agent tasks  ▁▁▄█▇▅▆▃▅●▁▁    #22 of 337     11%      4
+coding       ▁▁▁▃▆█▇▆▅▄●▁   #13 of 490*    6.9%      2
+math         ▁▁▃▆▇▅█▅●▁▁▁    #32 of 461     39%      3
 </pre>
 
-<details><summary>agent tasks · #21 of 334 · 11% of its score</summary>
+<details><summary>agent tasks · #22 of 337 · 11% of its score</summary>
 
-Beats [GPT-5.5 Pro](gpt-5-5-pro.md), [DeepSeek V4.1 Flash 1214](deepseek-v4-1-flash-1214.md), [GPT-5.6 Sol](gpt-5-6-sol.md) here, though they rank higher overall.
+Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.5 Pro](gpt-5-5-pro.md), [DeepSeek V4.1 Flash 1214](deepseek-v4-1-flash-1214.md) here, though they rank higher overall.
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/51bab2b7d9d50563bb779ff55d51389ae8cf1b4d/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0627 IPS  ▁▁▁▃▃█●▂▂▁▁▁ beats 59/79  avg -0.534 IPS          7.7%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-12-01-4-1-0-dashscope-qwen4-max-xhigh-mini-swe-agent.json">Terminal-Bench 4.1</a>                       45.1%  ▁▁▁▁·▃▁▃▄▅●█ beats 21/34  very hard · avg 1.0%    2.9%  sharp · at its level
-<a href="https://qwen.ai/blog?id=qwen4-max">DeepSWE v1.1 (resolved) (maker)</a>          75.7%  ▄····▄··█▄·● beats 5/5    hard · avg 20%          0.4%  at its level · noisy
-<a href="https://qwen.ai/blog?id=qwen4-max">Terminal-Bench 4.0 (maker)</a>               48.5%  ▁·▁▁·▁▄▅▅█●▃ beats 38/49  very hard · avg 0.5%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0639 IPS  ▁▁▁▃▃█●▂▂▁▁▁ beats 61/82  avg -0.534 IPS          7.9%  sharp
+<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-12-01-4-1-0-dashscope-qwen4-max-xhigh-mini-swe-agent.json">Terminal-Bench 4.1</a>                       45.1%  ▁▁▁▁·▃▁▃▄▅●█ beats 21/34  very hard · avg 1.1%    2.9%  sharp · at its level
+<a href="https://qwen.ai/blog?id=qwen4-max">DeepSWE v1.1 (resolved) (maker)</a>          75.7%  ▄····▄··█▄·● beats 5/5    hard · avg 17%          0.5%  at its level · noisy
+<a href="https://qwen.ai/blog?id=qwen4-max">Terminal-Bench 4.0 (maker)</a>               48.5%  ▁·▁▁·▁▄▆▅█●▃ beats 39/50  very hard · avg 0.6%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>coding · #12 of 488 · 6.7% of its score</summary>
+<details><summary>coding · #13 of 490 · 6.9% of its score</summary>
 
 Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Gemini 4 Hydrogen](gemini-4-hydrogen.md), [Gemini 4 Argon](gemini-4-argon.md) here, though they rank higher overall.
 
 <pre>
 test                             result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1739.2  ▁▂▄▅▇▆██▄●▁▁ beats 139/150  avg 1002          6.2%  sharp
-<a href="https://qwen.ai/blog?id=qwen4-max">DeepSWE v1.1 (resolved) (maker)</a>   75.7%  ▄····▄··█▄·● beats 5/5      hard · avg 20%    0.4%  at its level · noisy
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1738.1  ▁▂▃▄▅▅▆█▄●▁▁ beats 140/152  avg 1004          6.3%  sharp
+<a href="https://qwen.ai/blog?id=qwen4-max">DeepSWE v1.1 (resolved) (maker)</a>   75.7%  ▄····▄··█▄·● beats 5/5      hard · avg 17%    0.5%  at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>math · #31 of 460 · 39% of its score</summary>
+<details><summary>math · #32 of 461 · 39% of its score</summary>
 
-Trails [GPT-6 Luna](gpt-6-luna.md), [GPT-5.6 Luna](gpt-5-6-luna.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank lower overall.
+Trails [GPT-5.6 Luna](gpt-5-6-luna.md), [GPT-6 Luna](gpt-6-luna.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      53.7%  ▁▂▁▂█▆●▃▂▁▁▁ beats 56/85    very hard · avg 0.0%     25%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   78.6%  ▁··▁▁▂▄▄█●▄▃ beats 75/103   very hard · avg 1.4%     14%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   100.0%  ▃▃▄▃▃▃▆▆█▄▃● beats 208/224  very hard · avg 7.7%    0.3%  sharp · maxed out · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      53.7%  ▁▂▁▂█▆●▃▂▁▁▁ beats 56/86    very hard · avg 0.1%     24%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   78.6%  ▁··▁▁▂▄▄█●▄▃ beats 75/104   very hard · avg 1.5%     15%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   100.0%  ▂▃▄▃▂▃▆▆▇▄▃● beats 209/225  very hard · avg 7.9%    0.3%  sharp · maxed out · noisy
 </pre>
 
 </details>
@@ -65,13 +65,13 @@ test                       result  vs the others in its run    difficulty       
 <pre>
 test                          result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>     34.2%  ▂▆▆●▅▄▂▁▂▃·▄ beats 17/52    very hard · avg 0.7%     10%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>              40.0%  ▃▃▆▆●▅▄▂▁·▁▁ beats 21/39    very hard · avg 0.2%    9.5%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   36.0%  ▇·▂▂█▇●▄▁▁▁▁ beats 65/97    very hard · avg 9.3%    8.6%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>              40.0%  ▃▃▆▆●▅▄▂▁·▁▁ beats 21/39    very hard · avg 0.2%    9.4%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   36.0%  ▇·▂▂█▇●▄▁▁▁▁ beats 65/98    very hard · avg 9.3%    8.6%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          36.0%  █▁▁▁▂▂▄●▄▂▁▁ beats 115/174  very hard · avg 5.7%    7.0%  sharp · at its level · noisy
-<a href="https://qwen.ai/blog?id=qwen4-max">Humanity's Last Exam (maker)</a>   51.7%  ▁▁▁▄▆▆▅█▆●▂▁ beats 113/120  very hard · avg 5.6%    3.1%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   94.0%  ▁▁▁▁▂▃▅▄▅██● beats 219/237  hard · avg 40%          1.9%  sharp · maxed out
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              54.1%  ▁▂▁▂▆█●▄▃··▁ beats 76/107   very hard · avg 6.5%    1.5%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv">MirrorCode (Epoch)</a>             47.8%  ▁▁▃▃●▇▃·▁▁▁▁ beats 23/46    very hard · avg 2.4%    1.3%  sharp · at its level · noisy
+<a href="https://qwen.ai/blog?id=qwen4-max">Humanity's Last Exam (maker)</a>   51.7%  ▁▁▁▄▆▇▅█▆●▂▁ beats 114/121  very hard · avg 5.7%    3.1%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   94.0%  ▁▁▁▁▂▃▅▄▅██● beats 220/238  hard · avg 40%          1.9%  sharp · maxed out
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              54.1%  ▁▂▁▂▆█●▄▃··▁ beats 77/108   very hard · avg 6.7%    1.5%  at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv">MirrorCode (Epoch)</a>             47.8%  ▁▁▃▃●▇▃·▁▁▁▁ beats 23/46    very hard · avg 2.5%    1.3%  sharp · at its level · noisy
 </pre>
 
 </details>
@@ -82,12 +82,12 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                       10   79% ▇▇▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/51bab2b7d9d50563bb779ff55d51389ae8cf1b4d/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   14% ▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                       10   79% ▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   14% ▇▇
 <a name="first-party-qwen-scores"></a><a href="https://qwen.ai/blog?id=qwen4-max">Qwen (submitted / maker-reported)</a>               2    4% ▇
 <a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-12-01-4-1-0-dashscope-qwen4-max-xhigh-mini-swe-agent.json">Terminal-Bench 4.0 official leaderboard…</a>        1    3% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 75.5
+weighted average                                   = 75.3
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Terminal-Bench 4.0 official leaderboard submissions ([Apache-2.0](../../licenses/terminal-bench-leaderboard-submissions-Apache-2.0.txt))</sub>

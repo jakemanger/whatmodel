@@ -6,7 +6,7 @@
 
 LMSYS · released 2023-07 · 7B params · llama2
 
-**score 35.8** ±2.0 · #860 of 997 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 35.8** ±2.0 · #865 of 1002 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 test                  result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>   14.5%  ▁▁▁▂●▃▂█▆▃▅▃ beats 8/61   medium · avg 39%     98%  typical
+<a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>   14.5%  ▁▁▁▂●▃▂█▆▃▅▃ beats 8/61   medium · avg 40%     98%  typical
 </pre>
 
 </details>

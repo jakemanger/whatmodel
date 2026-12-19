@@ -6,7 +6,7 @@
 
 BigScience · released 2022-07 · 3B params · bigscience-bloom-rail-1.0
 
-**score 16.1** ±0.7 · #742 of 764 · from 47 benchmark results across 8 sources
+**score 16.1** ±0.7 · #745 of 767 · from 47 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  █··█·█·●█··█       #3 of 6*    4.1%      1
-math    ▁●▃▆▇▅█▅▂▁▁▁   #451 of 460*    2.3%      1
+math    ▁●▃▆▇▅█▅▂▁▁▁   #452 of 461*    2.3%      1
 </pre>
 
 <details><summary>coding · #3 of 6 · 4.1% of its score</summary>
@@ -29,7 +29,7 @@ test               result  vs the others in its run  difficulty      counts  why
 
 </details>
 
-<details><summary>math · #451 of 460 · 2.3% of its score</summary>
+<details><summary>math · #452 of 461 · 2.3% of its score</summary>
 
 Beats [Flan-T5 Large](flan-t5-large.md), [OPT-66B](opt-66b.md), [Flan-T5 Base](flan-t5-base.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -49,10 +49,10 @@ test                                result  vs the others in its run   difficult
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/bigscience-bloom-3b.json">WinoGrande</a>                           58.5%  ▁····▁··●▂█▄ beats 3/26    easy · avg 88%           11%  several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/bigscience-bloom-3b.json">PIQA</a>                                 70.6%  ▁·▁··●▁▃█▅█▂ beats 2/26    easy · avg 87%          8.6%  blunt · at its level · several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/bigscience-bloom-3b.json">SciQ</a>                                 89.1%  ▁·▁·▁·●▅▃█▄▁ beats 4/26    very easy · avg 98%     6.8%  blunt · several runs
-<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/bigscience-bloom-3b.json">HellaSwag</a>                            54.5%  ▃···●▇▅█▇▃▁▁ beats 2/26    very easy · avg 91%     6.5%  at its level · several runs
+<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/bigscience-bloom-3b.json">HellaSwag</a>                            54.5%  ▃···●▇▅█▇▃▁▁ beats 2/26    very easy · avg 92%     6.5%  at its level · several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/bigscience-bloom-3b.json">LAMBADA (OpenAI version), last-wo…</a>   51.7%  ▁··●▁▁▁▂▆█▅▃ beats 1/26    very easy · avg 87%     5.4%  blunt · at its level · several runs
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/bigscience-bloom-3b.json">BoolQ</a>                                61.7%  ▂▃●▅▆▂▅▆█▂▂▂ beats 3/26    easy · avg 88%          4.4%  several runs
-<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/bigscience/bloom-3b/results_2023-12-21%2003%3A43%3A18.750581.json">TriviaQA</a>                             17.9%  ▁··▁█▃●▁▄▅▄█ beats 10/28   medium · avg 45%        3.8%  too hard for it · several runs
+<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/bigscience/bloom-3b/results_2023-12-21%2003%3A43%3A18.750581.json">TriviaQA</a>                             17.9%  ▁··▁█▃●▁▄▅▄█ beats 10/28   medium · avg 46%        3.8%  too hard for it · several runs
 <a href="https://arxiv.org/html/2210.17323v2">Story Cloze Test</a>                     67.8%  ▂▂▄▂·●·▆·▂█▂ beats 5/14    easy · avg 89%          2.9%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2023.acl-long.891.pdf">COPA (maker)</a>                         62.0%  ▃··█▅●▃▅·▃▃▃ beats 6/12    very easy · avg 95%     2.8%  at its level · several runs
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-3b/bloom-3b_reading_comprehension_0-shot.json">CoQA</a>                                 61.5%  ▄····▄▄·●▄·█ beats 3/6     very easy · avg 92%     1.9%  at its level

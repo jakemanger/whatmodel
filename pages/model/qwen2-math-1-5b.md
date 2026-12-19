@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-08 · 1.54B params · apache-2.0
 
-**score 45.8** ±1.8 · #481 of 764 · from 3 benchmark results across 1 source · † no independently run results verified
+**score 45.7** ±1.8 · #484 of 767 · from 3 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▁▃●▇▅█▅▂▁▁▁   #347 of 460     99%      3
+math  ▁▁▃●▇▅█▅▂▁▁▁   #348 of 461     99%      3
 </pre>
 
-<details><summary>math · #347 of 460 · 99% of its score</summary>
+<details><summary>math · #348 of 461 · 99% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [StarCoder2 7B](starcoder2-7b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md), [Gemma 7B (base)](gemma-7b-base.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2409.12122v1">GSM8K (maker)</a>                       84.2%  ▄···●▄▄·▄·▄█ beats 1/8    very easy · avg 92%     45%  sharp
+<a href="https://arxiv.org/html/2409.12122v1">GSM8K (maker)</a>                       84.2%  ▄···●▄▄·▄·▄█ beats 1/8    very easy · avg 93%     45%  sharp
 <a href="https://arxiv.org/html/2409.12122v1">Minerva MATH (maker)</a>                29.4%  ▃·····▃··●▅▅ beats 3/8    medium · avg 35%        31%  at its level
 <a href="https://arxiv.org/html/2409.12122v1">MATH (subset unspecified) (maker)</a>   69.4%  ▃····▃·●·▅·█ beats 3/8    easy · avg 75%          23%  at its level
 </pre>
@@ -40,7 +40,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                             results  share of the score
 <a name="first-party-qwen-scores"></a><a href="https://arxiv.org/html/2409.12122v1">Qwen (submitted / maker-reported)</a>        3   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                 1% ▇
-weighted average                            = 45.8
+weighted average                            = 45.7
 </pre>
 
 ## How to run it

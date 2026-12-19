@@ -6,7 +6,7 @@
 
 Argilla · released 2023-11 · 7.24B params · mit
 
-**score 45.4** ±5.7 · #641 of 997 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 45.4** ±5.7 · #643 of 1002 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-06 · 0.49B params · apache-2.0
 
-**score 27.6** ±1.6 · #710 of 764 · from 8 benchmark results across 4 sources
+**score 27.6** ±1.6 · #713 of 767 · from 8 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ●··········█       #2 of 2*     14%      1
 chat &amp; writing  ●··········█       #2 of 2*    4.8%      1
-math            ▁●▃▆▇▅█▅▂▁▁▁   #441 of 460*     17%      1
+math            ▁●▃▆▇▅█▅▂▁▁▁   #442 of 461*     17%      1
 </pre>
 
 <details><summary>coding · #2 of 2 · 14% of its score</summary>
@@ -34,12 +34,12 @@ test               result  vs the others in its run   difficulty      counts  wh
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/Qwen/Qwen2-0.5B-Instruct/blob/c540970f9e29518b1d8f06ab8b24cba66ad77b6d/README.md#evaluation">IFEval prompt-level strict (maker)</a>   20.0%  ●▁··▂··▃▆█▃▃ beats 0/28   easy · avg 65%    4.8%  at its level · small run
+<a href="https://huggingface.co/Qwen/Qwen2-0.5B-Instruct/blob/c540970f9e29518b1d8f06ab8b24cba66ad77b6d/README.md#evaluation">IFEval prompt-level strict (maker)</a>   20.0%  ●▁··▂··▃▆█▃▃ beats 0/28   easy · avg 66%    4.8%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>math · #441 of 460 · 17% of its score</summary>
+<details><summary>math · #442 of 461 · 17% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md), [Llama 2 13B Chat](llama-2-13b-chat.md), [Flan-T5 Large](flan-t5-large.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -54,9 +54,9 @@ test           result  vs the others in its run   difficulty           counts  w
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                  7.7%  ▁●▁▂▂▃▂█▆▃▅▃ beats 2/61    medium · avg 39%     32%  too hard for it
+<a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                  7.7%  ▁●▁▂▂▃▂█▆▃▅▃ beats 2/61    medium · avg 40%     32%  too hard for it
 <a href="https://huggingface.co/Qwen/Qwen2-0.5B-Instruct/blob/c540970f9e29518b1d8f06ab8b24cba66ad77b6d/README.md#evaluation">MMLU (maker)</a>                         37.9%  ▁▁▁▁▁●▂▅█▇▅▄ beats 28/225  easy · avg 81%       10%  small run
-<a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   30.6%  ●▄▂▃█▄▃▆▃▅▂▂ beats 1/81    medium · avg 57%     10%  blunt · at its level
+<a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   30.6%  ●▄▂▃█▄▃▆▃▅▂▂ beats 1/81    medium · avg 58%     10%  blunt · at its level
 <a href="https://huggingface.co/Qwen/Qwen2-0.5B-Instruct/blob/c540970f9e29518b1d8f06ab8b24cba66ad77b6d/README.md#evaluation">C-Eval (maker)</a>                       45.2%  ▁···▁▁●▁▂▂█▆ beats 5/38    easy · avg 81%      7.0%  at its level · small run
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   44.4%  ▃▁▁▁▁▁●▁▂█▅▁ beats 57/276  medium · avg 73%    3.6%  noisy
 </pre>

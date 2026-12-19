@@ -6,7 +6,7 @@
 
 Shanghai AI Laboratory (InternLM) · released 2024-01 · 19.86B params · other
 
-**score 42.0** ±1.3 · #560 of 764 · from 5 benchmark results across 5 sources
+**score 42.0** ±1.2 · #561 of 767 · from 5 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄●▄▇█▆█▇▁   #329 of 414*     71%      2
+chat &amp; writing  ▁▁▁▄●▄▇█▆█▇▁   #330 of 415*     71%      2
 </pre>
 
-<details><summary>chat &amp; writing · #329 of 414 · 71% of its score</summary>
+<details><summary>chat &amp; writing · #330 of 415 · 71% of its score</summary>
 
 Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       18.8%  ▁▂▂▃▆●█▆▄▄▁▁ beats 49/122  medium · avg 37%     46%  sharp
-<a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   24.4%  ▂▁▁▅●▅▄▃▃▅▃▁ beats 23/60   medium · avg 49%     25%  sharp
+<a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   24.4%  ▂▁▁▅●▅▄▃▃▅▃▁ beats 23/60   medium · avg 50%     25%  sharp
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 Anthropic · released 2024-06 · proprietary
 
-**score 56.9** ±0.4 · comparison only: no current run option verified · from 44 benchmark results across 22 sources
+**score 56.8** ±0.4 · comparison only: no current run option verified · from 44 benchmark results across 22 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,23 +16,23 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-coding              ▁▁▁▃▅█●▆▅▃▁▁   #237 of 558     30%      9
-chat &amp; writing      ▁▁▁▃▅▄▇●▆█▆▁   #224 of 486     16%      4
-math                ▁▂▃▇●▆█▅▂▁▁▁   #335 of 560     11%      5
-vision &amp; documents  ▁▁▂▃▂▃●▃▆▇█▄   #138 of 194     11%     14
+coding              ▁▁▁▃▅█●▆▅▃▂▁   #238 of 560     30%      9
+chat &amp; writing      ▁▁▁▄▅▄▇●▇█▆▁   #225 of 487     16%      4
+math                ▁▂▃▇●▆█▅▂▁▁▁   #334 of 561     11%      5
+vision &amp; documents  ▁▁▂▃▂▃●▃▆▇█▄   #139 of 195     11%     14
 </pre>
 
-<details><summary>coding · #237 of 558 · 30% of its score</summary>
+<details><summary>coding · #238 of 560 · 30% of its score</summary>
 
-Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md), [Apriel 1.6 15B Thinker](apriel-1-6-15b-thinker.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [OpenThinker 32B](openthinker-32b.md) here, though they rank lower overall.
+Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md), [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [OpenThinker 32B](openthinker-32b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           81.7%  ▁·▁▁▁▃▄▄▄█●▁ beats 93/99  easy · avg 72%          6.4%  sharp
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>                            87.2%  ▁·▁▁▃▄▆▅█●▁▁ beats 92/99  easy · avg 78%          6.2%  sharp
 <a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/aa37a9f8317713b146ff5ada8ab8b2513bb20b70/src/mocks/performances_generation.json">LiveCodeBench official (Jan 1–Nov…</a>   42.6%  ▁▁·▁▂▄▆█●▂·▂ beats 27/31  hard · avg 25%          5.2%  sharp · at its level
-<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/crux.summary.json">CRUXEval (ZeroEval, 800 problems)</a>    80.8%  ▁▂▆▃▆█▆●▂·▁▁ beats 42/47  medium · avg 59%        4.0%  sharp
-<a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml">Aider code editing (133 Exercism …</a>   77.4%  ▁·▁▂▄▁▆▄█▆●▂ beats 58/62  medium · avg 52%        3.4%  sharp · at its level
+<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/crux.summary.json">CRUXEval (ZeroEval, 800 problems)</a>    80.8%  ▁▂▆▃▆█▆●▂·▁▁ beats 42/47  medium · avg 60%        4.0%  sharp
+<a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml">Aider code editing (133 Exercism …</a>   77.4%  ▁·▁▂▄▁▆▄█▆●▂ beats 58/62  medium · avg 53%        3.4%  sharp · at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                74.3%  ▁···▁▁▂▅▇█●▂ beats 70/75  easy · avg 67%          1.8%  typical
 <a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results_duo.csv">WebApp1K-Duo-React pass@1 (onekq-…</a>   68.0%  ▁··▁·▁▁▁▆█●█ beats 26/45  hard · avg 31%          1.3%  at its level
 <a href="https://github.com/scicode-bench/SciCode/blob/e3158ea011d4235245a547460d3688d7ccbf9900/README.md">SciCode main problems (official l…</a>    4.6%  ▃···█··▂·●·▂ beats 14/17  very hard · avg 1.1%    1.2%  sharp · too hard for it
@@ -41,54 +41,54 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #224 of 486 · 16% of its score</summary>
+<details><summary>chat &amp; writing · #225 of 487 · 16% of its score</summary>
 
 Beats [Seed-OSS 36B Instruct](seed-oss-36b.md), [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Nemotron-Cascade-14B-Thinking](nemotron-cascade-14b-thinking.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [Gemma 3 12B](gemma-3-12b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       52.4%  ▁▂▂▃▆▆█▆▄●▁▁ beats 110/122  medium · avg 37%    9.1%  sharp · at its level
-<a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   79.3%  ▂▁▁▅█▅▄▃▃●▃▁ beats 53/60    medium · avg 49%    3.6%  sharp
-<a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1286.0  ▂▁▂▁▃▇█▆▇▄▂● beats 94/95    avg 1193            1.9%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1343.4  ▁▁▁▃▃▂▄●▆█▇▁ beats 185/397  avg 1266            1.7%  blunt
+<a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   79.3%  ▂▁▁▅█▅▄▃▃●▃▁ beats 53/60    medium · avg 50%    3.6%  sharp
+<a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1286.0  ▂▁▂▁▃▇█▆▇▄▂● beats 94/95    avg 1195            1.9%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1343.4  ▁▁▁▃▃▂▄●▆█▇▁ beats 184/398  avg 1267            1.7%  blunt
 </pre>
 
 </details>
 
-<details><summary>math · #335 of 560 · 11% of its score</summary>
+<details><summary>math · #334 of 561 · 11% of its score</summary>
 
-Beats [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
+Beats [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                         51.7%  ▂▂▅▆▄●▆▃▅▂▃▄ beats 45/92   hard · avg 31%          4.2%  sharp · at its level
-<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/math-l5.summary.json">MATH Level 5 (ZeroEval, 721 probl…</a>   51.9%  ▁▁▁▆█▂▇●▄··▂ beats 27/38   hard · avg 32%          2.8%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>              6.5%  ▃▃●▃▃▃▆▆█▄▃█ beats 37/224  very hard · avg 7.7%    1.9%  sharp · at its level · noisy
+<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/math-l5.summary.json">MATH Level 5 (ZeroEval, 721 probl…</a>   51.9%  ▁▁▁▆█▂▇●▄··▂ beats 27/38   hard · avg 33%          2.8%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>              6.5%  ▂▃●▃▂▃▆▆▇▄▃█ beats 37/225  very hard · avg 7.9%    1.9%  sharp · at its level · noisy
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/gsm.summary.json">GSM8K (ZeroEval, zero-shot)</a>          95.6%  ▁▄·▁▄█▅▅▅██● beats 39/43   very easy · avg 88%     1.1%  sharp · maxed out
-<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MathVista (testmini)</a>                 64.4%  ▂····▂···▂█● beats 7/9     medium · avg 52%        0.8%  at its level · noisy · several runs
+<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MathVista (testmini)</a>                 64.4%  ▂····▂···▂█● beats 7/9     medium · avg 53%        0.8%  at its level · noisy · several runs
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #138 of 194 · 11% of its score</summary>
+<details><summary>vision &amp; documents · #139 of 195 · 11% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Llama 4 Scout (109B-A17B)](llama-4-scout.md), [Mistral Small 3.2 24B](mistral-small-3-2.md), [Llama 4 Maverick (402B-A17B)](llama-4-maverick.md) here, though they rank lower overall.
 
 <pre>
 test                                                         result  vs the others in its run   difficulty                counts  why
-<a href="https://github.com/princeton-nlp/CharXiv/blob/7ebe88f78dee387691551f071abcb2b9e1a8025b/README.md">CharXiv descriptive questions</a>                                 84.3%  ▄█▄▄▄·██·▄·● beats 11/12   easy · avg 70%              1.8%  typical
-<a href="https://github.com/princeton-nlp/CharXiv/blob/7ebe88f78dee387691551f071abcb2b9e1a8025b/README.md">CharXiv (reasoning questions)</a>                                 60.2%  ▂▂▂█▃▂·▂▂··● beats 13/13   medium · avg 35%            1.5%  at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>                              1146.3  ▁▁▂▂▂▂▃●▅▆██ beats 46/156  avg 1068                    1.3%  blunt
+<a href="https://github.com/princeton-nlp/CharXiv/blob/7ebe88f78dee387691551f071abcb2b9e1a8025b/README.md">CharXiv descriptive questions</a>                                 84.3%  ▄█▄▄▄·██·▄·● beats 11/12   easy · avg 71%              1.8%  typical
+<a href="https://github.com/princeton-nlp/CharXiv/blob/7ebe88f78dee387691551f071abcb2b9e1a8025b/README.md">CharXiv (reasoning questions)</a>                                 60.2%  ▂▂▂█▃▂·▂▂··● beats 13/13   medium · avg 36%            1.5%  at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>                              1146.3  ▁▁▂▂▂▂▃●▅▆██ beats 46/156  avg 1069                    1.3%  blunt
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">MMMU (val)</a>                                                    68.0%  ▂·▂······█▄● beats 8/9     medium · avg 52%            1.3%  at its level · several runs
 <a href="https://arxiv.org/html/2410.07112v2">MMMU val (VHELM, zero-shot exact …</a>                            65.5%  ▄▄··▄▄█··▄▄● beats 9/9     medium · avg 51%            1.1%  at its level
 <a href="https://arxiv.org/html/2410.07112v2">MathVista testmini (VHELM, zero-s…</a>                            57.5%  ▃·▅···▃▃▃·▃● beats 8/9     medium · avg 43%            1.0%  at its level
-<a href="https://arxiv.org/html/2503.12329v1">CapArena-Auto detailed image capt…</a>                          21.5000  ▃▃▃·▃█·▅●▃▃▃ beats 9/12    avg -1.869                  0.9%  typical
-<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MathVista (testmini)</a>                                          64.4%  ▂····▂···▂█● beats 7/9     medium · avg 52%            0.8%  at its level · noisy · several runs
-<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MM-MT-Bench (Mistral, GPT-4o judg…</a>  7.5000 MM-MT-Bench score (1-10)  ▅··▃·█·▃▃··● beats 8/9     avg 5.694 MM-MT-Bench s…    0.6%  sharp · noisy
+<a href="https://arxiv.org/html/2503.12329v1">CapArena-Auto detailed image capt…</a>                          21.5000  ▃▃▃·▃█·▅●▃▃▃ beats 9/12    avg -1.385                  0.9%  typical
+<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MathVista (testmini)</a>                                          64.4%  ▂····▂···▂█● beats 7/9     medium · avg 53%            0.8%  at its level · noisy · several runs
+<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MM-MT-Bench (Mistral, GPT-4o judg…</a>  7.5000 MM-MT-Bench score (1-10)  ▅··▃·█·▃▃··● beats 8/9     avg 5.709 MM-MT-Bench s…    0.6%  sharp · noisy
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">VQAv2 (val)</a>                                                   70.7%  ▃···█●··▅▃▃▃ beats 4/9     easy · avg 73%              0.3%  blunt
-<a href="https://huggingface.co/allenai/Molmo-72B-0924/blob/ab586dd9640de059566975b8e5bcd0c6fdc73956/README.md#evaluations">Ai2 Molmo human preference Elo (S…</a>                           1069.0  ▄▄·▄·▄▄▄·▄·● beats 7/8     avg 1035                    0.2%  blunt
+<a href="https://huggingface.co/allenai/Molmo-72B-0924/blob/ab586dd9640de059566975b8e5bcd0c6fdc73956/README.md#evaluations">Ai2 Molmo human preference Elo (S…</a>                           1069.0  ▄▄·▄·▄▄▄·▄·● beats 7/8     avg 1036                    0.2%  blunt
 <a href="https://huggingface.co/microsoft/Phi-3.5-vision-instruct/blob/12b77fb40b63a2c73c68243d3f767aab688a1b2a/README.md#benchmarks">TextVQA</a>                                                       70.5%  ▁▁▁▃●▂▂▁▂▂▂█ beats 7/28    easy · avg 75%              0.1%  blunt
-<a href="https://arxiv.org/html/2410.07073v2#S3.T2">ChartQA</a>                                                       87.6%  ▄·▄▄▄··▄▄▄▄● beats 9/9     easy · avg 78%              0.1%  blunt · noisy · several runs
+<a href="https://arxiv.org/html/2410.07073v2#S3.T2">ChartQA</a>                                                       87.6%  ▄·▄▄▄··▄▄▄▄● beats 9/9     easy · avg 79%              0.1%  blunt · noisy · several runs
 <a href="https://huggingface.co/microsoft/Phi-3.5-vision-instruct/blob/12b77fb40b63a2c73c68243d3f767aab688a1b2a/README.md#benchmarks">AI2D test</a>                                                     68.9%  ▁●█▅▃▄▃▁▇▁▄▁ beats 1/30    easy · avg 83%              0.1%  blunt
 </pre>
 
@@ -98,12 +98,12 @@ test                                                         result  vs the othe
 
 <pre>
 test                                          result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                           59.9%  ▁▁▁▂▂▃▂█▆▃▅● beats 61/61   medium · avg 39%       8.9%  at its level
+<a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                           59.9%  ▁▁▁▂▂▃▂█▆▃▅● beats 61/61   medium · avg 40%       8.9%  at its level
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">MMLU-Redux (ZeroEval, 2,778 quest…</a>             86.0%  ▁·▁▁▄▄▄▅█●▂▁ beats 46/53   easy · avg 76%         6.2%  typical
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>             33.4%  ▁▁▃▆█●▁▁·▁▁▁ beats 50/57   hard · avg 17%         4.6%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                                   54.0%  ▁▁▁▁▂▃●▄▅██▃ beats 76/237  hard · avg 40%         3.8%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                                   54.0%  ▁▁▁▁▂▃●▄▅██▃ beats 76/238  hard · avg 40%         3.9%  sharp · at its level
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro/blob/f418b116db00b065c2aea046518d8fcf74d39872/eval_results/model_outputs_claude-3.5-sonnet_5shots.zip">MMLU-Pro</a>                                       76.1%  ▃▂▅█▃·█▃●··▂ beats 21/23   medium · avg 56%       3.3%  at its level
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  54.6951 WB-Score  ▁·▁▁·▃█▄▇▆▅● beats 46/52   avg 44.039 WB-Score    2.2%  sharp
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  54.6951 WB-Score  ▁·▁▁·▃█▄▇▆▅● beats 46/52   avg 44.207 WB-Score    2.2%  sharp
 <a href="https://aclanthology.org/2026.eacl-short.17.pdf">KCL-Essay vanilla</a>                              33.7%  ▁···▁▃▂●▂▃▃▂ beats 12/23   hard · avg 18%         1.4%  at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results/evalperf/claude-3-5-sonnet-20240620_bedrock_temp_1.0_evalperf_results.brief.json">EvalPerf correctness (118 tasks, …</a>             88.0%  ▂·▂▂▂▆▅▆▆▆▃● beats 26/29   easy · avg 75%         0.8%  typical
 <a href="https://github.com/EQ-bench/Judgemark-v2/blob/2388448a0401c4d6ed5502ff18953adba944a255/results/scores.csv">Judgemark v2 (LLM-as-judge for cr…</a>             78.8%  ▃▃··▃▅▅···●▃ beats 9/10    medium · avg 55%       0.6%  at its level
@@ -128,7 +128,7 @@ source                                    results  share of the score
 <a name="aider-code-editing-runs"></a><a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml">Aider code editing benchmark runs</a>               1    3% ▇
 <a name="charxiv-readme-apache"></a><a href="https://github.com/princeton-nlp/CharXiv/blob/7ebe88f78dee387691551f071abcb2b9e1a8025b/README.md">CharXiv leaderboard</a>                             2    3% ▇
 <a name="mmlu-pro-author-runs"></a><a href="https://github.com/TIGER-AI-Lab/MMLU-Pro/blob/f418b116db00b065c2aea046518d8fcf74d39872/eval_results/model_outputs_claude-3.5-sonnet_5shots.zip">MMLU-Pro author-released evaluation runs</a>        1    3% ▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2    3% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2    3% ▇
 <a name="wildbench-leaderboard-data"></a><a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 leaderboard data</a>                   1    2% ▇
 <a name="paper-2410.07112v2-vhelm"></a><a href="https://arxiv.org/html/2410.07112v2">VHELM: A Holistic Evaluation of Vision …</a>        2    2% ▇
 <a name="webapp1k-leaderboard"></a><a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results_duo.csv">WebApp1K models leaderboard</a>                     2    2% ▇
@@ -141,7 +141,7 @@ source                                    results  share of the score
 <a name="judgemark-v2-results"></a><a href="https://github.com/EQ-bench/Judgemark-v2/blob/2388448a0401c4d6ed5502ff18953adba944a255/results/scores.csv">Judgemark v2 results</a>                            1    1% ▇
 <a name="molmo-card-human-elo"></a><a href="https://huggingface.co/allenai/Molmo-72B-0924/blob/ab586dd9640de059566975b8e5bcd0c6fdc73956/README.md#evaluations">Ai2 Molmo-72B-0924 model card: Human Pr…</a>        1    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 56.9
+weighted average                                   = 56.8
 </pre>
 
 <sub>Licences: WildEval ZeroEval published results ([Apache-2.0](../../licenses/zeroeval-published-results-Apache-2.0.txt)) · EvalPlus / EvalPerf published evaluation runs ([Apache-2.0](../../licenses/evalplus-published-runs-Apache-2.0.txt)) · Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · AlpacaEval 1.0 and 2.0 leaderboards ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · LiveBench model judgments ([Apache-2.0 (stated in the LiveBench datasheet)](https://www.apache.org/licenses/LICENSE-2.0)) · LiveCodeBench official website results ([CC-BY-SA-4.0](../../licenses/lcb-sharealike-NOTICE.txt)) · Arena-Hard-Auto v0.1 leaderboard ([Apache-2.0](../../licenses/arena-hard-auto-v0-1-Apache-2.0.txt)) · Aider code editing benchmark runs ([Apache-2.0](../../licenses/aider-polyglot-runs-Apache-2.0.txt)) · CharXiv leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · MMLU-Pro author-released evaluation runs ([Apache-2.0](../../licenses/mmlu-pro-author-runs-Apache-2.0.txt)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · WildBench v2 leaderboard data ([Apache-2.0](https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/LICENSE)) · VHELM: A Holistic Evaluation of Vision Language Models ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/)) · WebApp1K models leaderboard ([MIT](../../licenses/webapp1k-leaderboard-MIT.txt)) · Korean Canonical Legal Benchmark: Toward Knowledge-Independent Evaluation of LLMs’ Legal Reasoning Capabilities ([CC BY 4.0](../../licenses/cards-final-NOTICE.txt)) · Pixtral 12B ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/)) · Polyrating: A Cost-Effective and Bias-Aware Rating System for LLM Evaluation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Microsoft Phi-3.5-vision-instruct model card: Benchmarks table ([MIT](https://huggingface.co/microsoft/Phi-3.5-vision-instruct/blob/12b77fb40b63a2c73c68243d3f767aab688a1b2a/LICENSE)) · SciCode leaderboard ([Apache-2.0](../../licenses/scicode-Apache-2.0.txt)) · CapArena: Benchmarking and Analyzing Detailed Image Captioning in the LLM Era ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Judgemark v2 results ([MIT](../../licenses/judgemark-v2-MIT.txt)) · Ai2 Molmo-72B-0924 model card: Human Preference Elo Rating column ([Apache-2.0](https://huggingface.co/allenai/Molmo-72B-0924/blob/ab586dd9640de059566975b8e5bcd0c6fdc73956/README.md))</sub>

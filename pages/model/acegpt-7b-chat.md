@@ -6,7 +6,7 @@
 
 FreedomIntelligence (CUHK-SZ) · released 2023-09 · apache-2.0
 
-**score 41.0** ±3.2 · #759 of 997 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 41.0** ±3.2 · #764 of 1002 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆●▇█▆▇▆▁   #369 of 485*     62%      1
+chat &amp; writing  ▁▁▁▄▆●▇█▆▇▆▁   #370 of 486*     62%      1
 </pre>
 
-<details><summary>chat &amp; writing · #369 of 485 · 62% of its score</summary>
+<details><summary>chat &amp; writing · #370 of 486 · 62% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/ifeval_results.jsonl">Arabic IFEval prompt-level (Incep…</a>   22.0%  ▁·▁▁▂▁▄●▆▄█▄ beats 11/38  medium · avg 47%     62%  sharp
+<a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/ifeval_results.jsonl">Arabic IFEval prompt-level (Incep…</a>   22.0%  ▁·▁▁▂▁▄●▆▄█▄ beats 11/38  medium · avg 48%     62%  sharp
 </pre>
 
 </details>
@@ -45,8 +45,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                               results  share of the score
-<a name="inception-leaderboards-space"></a><a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/ifeval_results.jsonl">Inception Arabic/Hindi leaderboards</a>        2   95% ▇▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle                   5% ▇
+<a name="inception-leaderboards-space"></a><a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/ifeval_results.jsonl">Inception Arabic/Hindi leaderboards</a>        2   96% ▇▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle                   4% ▇
 weighted average                              = 41.0
 </pre>
 

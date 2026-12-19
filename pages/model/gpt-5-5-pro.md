@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-04 · closed weights
 
-**score 78.4** ±0.9 · #17 of 764 · from 6 benchmark results across 2 sources
+**score 78.1** ±0.9 · #20 of 767 · from 6 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▇▆▆▃●▂▁▁   #23 of 334*     11%      2
-math         ▁▁▃▆▇▅█▅▂●▁▁   #19 of 460*     63%      2
-web search   ▁▁▁▅▄█▃●▁▁▁▁    #16 of 87*     11%      2
+agent tasks  ▁▁▄█▇▅▆▃●▂▁▁   #25 of 337*     11%      2
+math         ▁▁▃▆▇▅█▅▂●▁▁   #19 of 461*     63%      2
+web search   ▁▁▂▅▃█●▃▁▁▁▁    #17 of 90*     11%      2
 </pre>
 
-<details><summary>agent tasks · #23 of 334 · 11% of its score</summary>
+<details><summary>agent tasks · #25 of 337 · 11% of its score</summary>
 
-Trails [Qwen4-Max](qwen4-max.md), [Kimi K3.1 Pro](kimi-k3-1-pro.md), [Claude Fable 5](claude-fable-5.md) here, though they rank lower overall.
+Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md) here, though they rank higher overall. Trails [Mistral 5 Flash (Preview)](mistral-5-flash.md), [Qwen4-Max](qwen4-max.md), [Kimi K3.1 Pro](kimi-k3-1-pro.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
@@ -33,19 +33,19 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #19 of 460 · 63% of its score</summary>
+<details><summary>math · #19 of 461 · 63% of its score</summary>
 
 Beats [Claude Opus 5](claude-opus-5.md) here, though they rank higher overall. Trails [Claude Fable 5](claude-fable-5.md), [Claude Mythos Preview (limited preview)](claude-mythos-preview.md), [GPT-5.6 Sol](gpt-5-6-sol.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      78.0%  ▁▂▁▂█▆▃●▂▁▁▁ beats 69/85   very hard · avg 0.0%     41%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   87.7%  ▁··▁▁▂▄▄█▅●▃ beats 88/103  very hard · avg 1.4%     22%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      78.0%  ▁▂▁▂█▆▃●▂▁▁▁ beats 70/86   very hard · avg 0.1%     41%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   87.7%  ▁··▁▁▂▄▄█▆●▃ beats 89/104  very hard · avg 1.5%     22%  sharp
 </pre>
 
 </details>
 
-<details><summary>web search · #16 of 87 · 11% of its score</summary>
+<details><summary>web search · #17 of 90 · 11% of its score</summary>
 
 Beats [GPT-6.2 Sol](gpt-6-2-sol.md), [Claude Opus 5.5](claude-opus-5-5.md), [Claude Fable 5.1](claude-fable-5-1.md) here, though they rank higher overall. Trails [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md), [Mistral Small 3.1 24B (2503)](mistral-small-3-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank lower overall.
 
@@ -76,7 +76,7 @@ source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        3   78% ▇▇▇▇▇▇▇▇▇
 <a name="first-party-openai-scores"></a><a href="https://openai.com/index/introducing-gpt-5-5">OpenAI vendor-reported benchmark scores…</a>        3   21% ▇▇▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 78.4
+weighted average                                   = 78.1
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

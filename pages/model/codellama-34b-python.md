@@ -6,7 +6,7 @@
 
 Meta · released 2023-08 · 33.74B params · llama2
 
-**score 42.2** ±0.9 · #554 of 764 · from 6 benchmark results across 3 sources
+**score 42.2** ±0.9 · #557 of 767 · from 6 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃●█▇▆▅▄▂▁   #380 of 488     77%      4
+coding  ▁▁▁▃●█▇▆▅▄▂▁   #382 of 490     77%      4
 </pre>
 
-<details><summary>coding · #380 of 488 · 77% of its score</summary>
+<details><summary>coding · #382 of 490 · 77% of its score</summary>
 
 Beats [LFM2.5 2.6B](lfm2-5-2-6b.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md) here, though they rank higher overall. Trails [Code Tulu 2 13B](code-tulu-2-13b.md), [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md) here, though they rank lower overall.
 
@@ -37,7 +37,7 @@ test                result  vs the others in its run  difficulty        counts  
 
 <pre>
 test               result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>   32.2%  ▂▂▃▄▄●▁▄▅▃▁▃ beats 18/42  medium · avg 53%     22%  at its level
+<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>   32.2%  ▂▂▃▄▄●▁▄▅▃▁▃ beats 18/42  medium · avg 54%     22%  at its level
 </pre>
 
 </details>

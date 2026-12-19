@@ -6,7 +6,7 @@
 
 Meituan · released 2026-06 · 1600B params (48B active) · mit
 
-**score 70.3** ±1.8 · #82 of 764 · from 7 benchmark results across 2 sources
+**score 70.1** ±1.8 · #85 of 767 · from 7 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others            rank  counts  tests
-agent tasks     ▁▁▄█▇▆●▃▅▂▁▁      #93 of 334*     24%      6
+agent tasks     ▁▁▄█▇▅●▃▅▂▁▁      #96 of 337*     24%      6
 coding                         not ranked yet       —      2
-chat &amp; writing  ▁▁▁▄▅▄▇█●█▇▁     #147 of 414*    5.2%      1
-math            ▁▁▃▆▇▅█●▂▁▁▁      #69 of 460*     15%      1
-web search      ▁▁▁▅▄●▃▃▁▁▁▁       #44 of 87*     12%      2
+chat &amp; writing  ▁▁▁▄▆▄▇█●█▇▁     #148 of 415*    5.2%      1
+math            ▁▁▃▆▇▅█●▂▁▁▁      #70 of 461*     15%      1
+web search      ▁▁▂▅▃●▄▃▁▁▁▁       #47 of 90*     12%      2
 </pre>
 
-<details><summary>agent tasks · #93 of 334 · 24% of its score</summary>
+<details><summary>agent tasks · #96 of 337 · 24% of its score</summary>
 
 Beats [GPT-5 Pro](gpt-5-pro.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Beam 1.0 501B A23B](beam-1-0-501b-a23b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md) here, though they rank lower overall.
 
@@ -31,9 +31,9 @@ Beats [GPT-5 Pro](gpt-5-pro.md) here, though they rank higher overall. Trails [M
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">RWSearch (maker)</a>                     78.8%  ██●█··█····█ beats 2/5    medium · avg 47%         12%  typical
 <a href="https://arxiv.org/html/2609.31632v1">EEGAgentBench overall (tool-based…</a>   44.5%  ▂·▁▁··●▇█▂·▁ beats 9/25   hard · avg 29%           11%  blunt · at its level
-<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">Terminal-Bench 2.1 (maker)</a>           70.8%  ▁·▁·▁▁▄▃▆●▇█ beats 48/82  very hard · avg 7.9%       —  not counted yet: no other model in the …
-<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">SWE-bench Multilingual (maker)</a>       77.3%  ▁··▂▂▃▆●▃▂▁▁ beats 53/69  hard · avg 18%             —  not counted yet: no other model in the …
-<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">BrowseComp (maker)</a>                   79.9%  ▁·▃▁▂▄██▄●▄▄ beats 47/58  very hard · avg 12%        —  not counted yet: no other model in the …
+<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">Terminal-Bench 2.1 (maker)</a>           70.8%  ▁·▁·▁▁▄▃▅●▇█ beats 48/83  very hard · avg 8.1%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">SWE-bench Multilingual (maker)</a>       77.3%  ▁··▂▁▃▆●▃▂▁▁ beats 54/70  hard · avg 18%             —  not counted yet: no other model in the …
+<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">BrowseComp (maker)</a>                   79.9%  ▁·▃▁▂▄██▄●▄▄ beats 48/59  very hard · avg 12%        —  not counted yet: no other model in the …
 <a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">SWE-bench Pro (maker)</a>                59.5%  ▄▂▂▂▆▂▆●·▂·▂ beats 15/17                             —  not counted yet: no other model in the …
 </pre>
 
@@ -43,42 +43,42 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                            result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">SWE-bench Multilingual (maker)</a>   77.3%  ▁··▂▂▃▆●▃▂▁▁ beats 53/69  hard · avg 18%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">SWE-bench Multilingual (maker)</a>   77.3%  ▁··▂▁▃▆●▃▂▁▁ beats 54/70  hard · avg 18%       —  not counted yet: no other model in the …
 <a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">SWE-bench Pro (maker)</a>            59.5%  ▄▂▂▂▆▂▆●·▂·▂ beats 15/17                       —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #147 of 414 · 5.2% of its score</summary>
+<details><summary>chat &amp; writing · #148 of 415 · 5.2% of its score</summary>
 
 Trails [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">IFEval (aggregation unspecified) …</a>   90.0%  █·█●·█···█·█ beats 2/5    easy · avg 73%    5.2%  typical
+<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">IFEval (aggregation unspecified) …</a>   90.0%  █·█●·█···█·█ beats 2/5    easy · avg 74%    5.2%  typical
 </pre>
 
 </details>
 
-<details><summary>math · #69 of 460 · 15% of its score</summary>
+<details><summary>math · #70 of 461 · 15% of its score</summary>
 
 Beats [GLM-5.3-Flash](glm-5-3-flash.md), [GPT-5 Pro](gpt-5-pro.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md), [Doubao Seed 2.1 Turbo (260628)](doubao-seed-2-1-turbo-260628.md), [GPT-5](gpt-5.md) here, though they rank lower overall.
 
 <pre>
 test                     result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">IMO-AnswerBench (maker)</a>   81.8%  ▁▁·▁▁▁▄▆●▄▄▃ beats 28/46  hard · avg 27%     15%  typical
+<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">IMO-AnswerBench (maker)</a>   81.8%  ▁▁·▁▁▁▄▆●▄▄▃ beats 28/46  hard · avg 28%     15%  typical
 </pre>
 
 </details>
 
-<details><summary>web search · #44 of 87 · 12% of its score</summary>
+<details><summary>web search · #47 of 90 · 12% of its score</summary>
 
 Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [GPT-5.2](gpt-5-2.md), [Gemini 3.5 Flash](gemini-3-5-flash.md) here, though they rank higher overall. Trails [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md), [Mistral Small 3.1 24B (2503)](mistral-small-3-1.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank lower overall.
 
 <pre>
 test                result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">RWSearch (maker)</a>     78.8%  ██●█··█····█ beats 2/5    medium · avg 47%        12%  typical
-<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">BrowseComp (maker)</a>   79.9%  ▁·▃▁▂▄██▄●▄▄ beats 47/58  very hard · avg 12%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">BrowseComp (maker)</a>   79.9%  ▁·▃▁▂▄██▄●▄▄ beats 48/59  very hard · avg 12%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -87,7 +87,7 @@ test                result  vs the others in its run  difficulty           count
 
 <pre>
 test                      result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">GPQA Diamond (maker)</a>       88.9%  ▁▁▁▁▂▃▅▆▆█●▂ beats 283/366  hard · avg 40%       28%  sharp · small run
+<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">GPQA Diamond (maker)</a>       88.9%  ▁▁▁▁▁▃▄▆▆█●▂ beats 284/368  hard · avg 40%       28%  sharp · small run
 <a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">FORTE (AGI-Eval) (maker)</a>   73.2%  ▄···●·····▄█ beats 2/5      medium · avg 40%     14%  at its level
 <a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">WritingBench (maker)</a>       83.8%  ▁▁▁▂▁··●█▂▂▁ beats 9/21     medium · avg 56%     13%  typical
 </pre>
@@ -103,7 +103,7 @@ source                                    results  share of the score
 <a name="card-meituan-longcat--longcat-2.0"></a><a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">meituan-longcat/LongCat-2.0 model card …</a>        6   87% ▇▇▇▇▇▇▇▇▇▇
 <a name="paper-2609.31632v1-eegagentbench"></a><a href="https://arxiv.org/html/2609.31632v1">EEGAgentBench: Benchmarking LLM Agents …</a>        1   11% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 70.3
+weighted average                                   = 70.1
 </pre>
 
 <sub>Licences: meituan-longcat/LongCat-2.0 model card ([mit](../../licenses/meituan-longcat--LongCat-2.0.txt)) · EEGAgentBench: Benchmarking LLM Agents on Short- and Long-Horizon EEG Analysis ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

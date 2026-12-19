@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁●▃▇█▆█▅▂▁▁▁   #543 of 560*    5.6%      1
+math  ▁●▃▇█▆█▅▂▁▁▁   #544 of 561*    5.6%      1
 </pre>
 
-<details><summary>math · #543 of 560 · 5.6% of its score</summary>
+<details><summary>math · #544 of 561 · 5.6% of its score</summary>
 
 Beats [Flan-T5 Large](flan-t5-large.md), [OPT-66B](opt-66b.md), [Flan-T5 Base](flan-t5-base.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -39,7 +39,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2201.11903v6">SVAMP</a>                                 3.1%  ▃▅●···▅·▃▃▃▅ beats 4/12    easy · avg 83%          14%  sharp · too hard for it
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Date Understanding</a>          8.9%  ▃·▅·●▃▅·▃▃·█ beats 4/12    medium · avg 53%       6.3%  too hard for it
 <a href="https://aclanthology.org/2023.acl-long.550.pdf">CSK-PN boolean commonsense QA (10…</a>   67.9%  ●·▃·····▃▃▃█ beats 0/7     easy · avg 87%         3.9%  blunt · at its level
-<a href="https://aclanthology.org/2023.acl-long.41.pdf">New Yorker Caption Contest matchi…</a>   20.4%  ●·····▃··▅·▃ beats 0/6     easy · avg 72%         3.7%  sharp · too hard for it
+<a href="https://aclanthology.org/2023.acl-long.41.pdf">New Yorker Caption Contest matchi…</a>   20.4%  ●·····▃··▅·▃ beats 0/6     easy · avg 73%         3.7%  sharp · too hard for it
 <a href="https://arxiv.org/html/2201.11903v6">CommonsenseQA</a>                        19.0%  ●······▁·▁▁▃ beats 3/12    very easy · avg 88%    3.5%  sharp · too hard for it
 <a href="https://aclanthology.org/2023.findings-emnlp.81.pdf">OpenBookQA</a>                           30.6%  ▅▁▁▁●▃▆█▁▃▁▁ beats 30/108  medium · avg 71%       3.0%  too hard for it · small run
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Sports Understanding</a>        0.0%  ●·····▃·▁·▄▁ beats 3/12    medium · avg 82%       2.5%  sharp · too hard for it

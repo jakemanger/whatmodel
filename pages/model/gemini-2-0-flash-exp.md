@@ -6,7 +6,7 @@
 
 Google · released 2024-12 · proprietary
 
-**score 56.0** ±1.3 · comparison only: no current run option verified · from 13 benchmark results across 4 sources
+**score 55.9** ±1.3 · comparison only: no current run option verified · from 13 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃▅█●▆▅▃▁▁   #258 of 558     69%      3
+coding  ▁▁▁▃▅█●▆▅▃▂▁   #258 of 560     69%      3
 </pre>
 
-<details><summary>coding · #258 of 558 · 69% of its score</summary>
+<details><summary>coding · #258 of 560 · 69% of its score</summary>
 
-Beats [Gemini 2.5 Flash](gemini-2-5-flash.md), [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md), [Qwen3.5 4B](qwen3-5-4b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
+Beats [Gemini 2.5 Flash](gemini-2-5-flash.md), [Devstral 2 (2512)](devstral-2.md), [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [s1.1 32B](s1-1-32b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, tw…</a>   22.2%  ▂·▂▃●▂▃█▆▄▂▂ beats 13/49  very hard · avg 8.7%     36%  sharp
-<a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml">Aider code editing (133 Exercism …</a>   69.9%  ▁·▁▂▄▁▆▄█●▂▂ beats 47/62  medium · avg 52%         31%  sharp · at its level
+<a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, tw…</a>   22.2%  ▂·▂▃●▂▃█▆▄▂▂ beats 13/49  very hard · avg 8.9%     36%  sharp
+<a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml">Aider code editing (133 Exercism …</a>   69.9%  ▁·▁▂▄▁▆▄█●▂▂ beats 47/62  medium · avg 53%         31%  sharp · at its level
 <a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/f186ab5041d6b768733b8ae8145151c867942134/build/v5.json">LiveCodeBench official release_v5…</a>   37.9%  ●···█····█·█ beats 0/3    medium · avg 52%        1.8%  at its level · noisy
 </pre>
 
@@ -36,14 +36,14 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2508.21376v2#A8.T19">AHELM Speech Robust Bench (LibriS…</a>   17.1%  ▂·█··▆●·▂▂·▄ beats 9/13   avg 32%                 13%  typical
+<a href="https://arxiv.org/html/2508.21376v2#A8.T19">AHELM Speech Robust Bench (LibriS…</a>   17.1%  ▂·█··▆●·▂▂·▄ beats 9/13   avg 31%                 13%  typical
 <a href="https://arxiv.org/html/2508.21376v2#A8.T10">AHELM CoRe-Bench conversational a…</a>   75.4%  ▂·▄··▂▂·▄▂●▄ beats 9/13   medium · avg 54%       6.1%  at its level
-<a href="https://arxiv.org/html/2508.21376v2#A8.T8">AHELM LibriSpeech transcription b…</a>    4.4%  ▃···▃·█▃▅▃▅● beats 11/13  avg 11%                3.2%  typical
+<a href="https://arxiv.org/html/2508.21376v2#A8.T8">AHELM LibriSpeech transcription b…</a>    4.4%  ▃···▃·█▃▅▃▅● beats 11/13  avg 10%                3.2%  typical
 <a href="https://arxiv.org/html/2508.21376v2#A8.T8">AHELM VoxCeleb2 same-speaker dete…</a>   53.0%  ▂·▂·▂●▂▄▄··▄ beats 6/13   very hard · avg 54%    3.2%  sharp · noisy
 <a href="https://arxiv.org/html/2508.21376v2#A8.T11">AHELM MUStARD audio sarcasm detec…</a>   60.4%  ▂·······▆█●▆ beats 10/13  very hard · avg 57%    2.6%  blunt
 <a href="https://arxiv.org/html/2508.21376v2#A8.T9">AHELM AIR-Bench Foundation music …</a>   69.8%  ▃█▃▅▃·▃·▃●▃▃ beats 11/13  medium · avg 57%       1.2%  blunt · at its level
 <a href="https://arxiv.org/html/2508.21376v2#A8.T11">AHELM MELD audio emotion classifi…</a>   44.3%  ▃··▃▃▃·▃●▅█▅ beats 6/13   medium · avg 40%       1.0%  blunt · at its level
-<a href="https://arxiv.org/html/2508.21376v2#A8.T15">AHELM FLEURS 7-language transcrip…</a>   64.6%  ▄▂···▂●▂█▂·▂ beats 6/13   avg 81%                0.6%  blunt · noisy
+<a href="https://arxiv.org/html/2508.21376v2#A8.T15">AHELM FLEURS 7-language transcrip…</a>   64.6%  ▄▂···▂●▂█▂·▂ beats 6/13   avg 80%                0.6%  blunt · noisy
 <a href="https://arxiv.org/html/2508.21376v2#A8.T15">AHELM Multilingual LibriSpeech 7-…</a>    6.0%  ▂▂▂··▂▂·▂▂█● beats 11/13  avg 13%                0.1%  blunt · noisy
 <a href="https://arxiv.org/html/2508.21376v2#A8.T8">AHELM VocalSound human-sound reco…</a>   71.8%  ██▄▄·●·█·█▄▄ beats 6/13   easy · avg 67%         0.0%  blunt · at its level · noisy
 </pre>
@@ -61,7 +61,7 @@ source                                    results  share of the score
 <a name="paper-2508.21376v2-ahelm"></a><a href="https://arxiv.org/html/2508.21376v2#A8.T19">AHELM: A Holistic Evaluation of Audio-L…</a>       10   31% ▇▇▇▇
 <a name="livecodebench-website-20250801"></a><a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/f186ab5041d6b768733b8ae8145151c867942134/build/v5.json">LiveCodeBench official website results</a>          1    2% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 56.0
+weighted average                                   = 55.9
 </pre>
 
 <sub>Licences: Aider polyglot benchmark runs ([Apache-2.0](../../licenses/aider-polyglot-runs-Apache-2.0.txt)) · Aider code editing benchmark runs ([Apache-2.0](../../licenses/aider-polyglot-runs-Apache-2.0.txt)) · AHELM: A Holistic Evaluation of Audio-Language Models ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LiveCodeBench official website results ([CC-BY-SA-4.0](../../licenses/lcb-sharealike-NOTICE.txt))</sub>

@@ -6,7 +6,7 @@
 
 AI21 Labs · released 2025-07 · 398B params (94B active) · jamba-open-model-license
 
-**score 50.3** ±14.9 · #485 of 997 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 50.2** ±14.9 · #490 of 1002 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -35,7 +35,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                             results  share of the score
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard</a>        1    1% ▇
 prior: pull toward the middle                99% ▇▇▇▇▇▇▇▇▇▇▇▇
-weighted average                            = 50.3
+weighted average                            = 50.2
 </pre>
 
 <sub>Licences: Vectara hallucination leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

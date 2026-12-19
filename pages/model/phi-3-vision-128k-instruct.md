@@ -6,7 +6,7 @@
 
 Microsoft · released 2024-05 · 4.15B params · mit
 
-**score 42.9** ±1.7 · #541 of 764 · from 9 benchmark results across 4 sources
+**score 42.8** ±1.7 · #545 of 767 · from 9 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,32 +16,32 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-math                ▁▁▃●▇▅█▅▂▁▁▁   #335 of 460*    6.1%      1
-vision &amp; documents  ●▁▂▃▁▃▄▂▅▇█▄    #158 of 158     99%      9
+math                ▁▁▃●▇▅█▅▂▁▁▁   #335 of 461*    6.0%      1
+vision &amp; documents  ●▁▂▃▁▃▄▂▅▇█▄    #159 of 159     99%      9
 </pre>
 
-<details><summary>math · #335 of 460 · 6.1% of its score</summary>
+<details><summary>math · #335 of 461 · 6.0% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [Llama 3.1 Nemotron 70B Instruct](llama-3-1-nemotron-70b.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2404.14219v3#S7">MathVista (testmini) (maker)</a>   44.5%  ▁··▁●▃▆█▄▆▇▃ beats 4/52   medium · avg 50%    6.1%  at its level · small run
+<a href="https://arxiv.org/html/2404.14219v3#S7">MathVista (testmini) (maker)</a>   44.5%  ▁··▁●▃▆█▄▆▇▃ beats 4/52   medium · avg 50%    6.0%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #158 of 158 · 99% of its score</summary>
+<details><summary>vision &amp; documents · #159 of 159 · 99% of its score</summary>
 
 Trails [Qwen3.5 0.8B](qwen3-5-0-8b.md), [Qwen2-VL 2B Instruct](qwen2-vl-2b.md), [Phi-3.5-vision-instruct](phi-3-5-vision-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://github.com/princeton-nlp/CharXiv/blob/7ebe88f78dee387691551f071abcb2b9e1a8025b/README.md">CharXiv descriptive questions</a>        60.5%  ▄█●▄▄·██·▄·█ beats 3/12   easy · avg 70%       43%  at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>      881.6  ●▁▂▂▂▂▃▅▅▆██ beats 0/156  avg 1068             19%  blunt
-<a href="https://github.com/princeton-nlp/CharXiv/blob/7ebe88f78dee387691551f071abcb2b9e1a8025b/README.md">CharXiv (reasoning questions)</a>        31.6%  ▂▂▂●▃▂·▂▂··▂ beats 4/13   medium · avg 35%     15%  typical
-<a href="https://arxiv.org/html/2404.14219v3#S7">MMMU (val) (maker)</a>                   40.4%  ▁····▁●▄█▆▅▅ beats 2/56   hard · avg 49%      9.3%  small run
-<a href="https://arxiv.org/html/2404.14219v3#S7">MathVista (testmini) (maker)</a>         44.5%  ▁··▁●▃▆█▄▆▇▃ beats 4/52   medium · avg 50%    6.1%  at its level · small run
+<a href="https://github.com/princeton-nlp/CharXiv/blob/7ebe88f78dee387691551f071abcb2b9e1a8025b/README.md">CharXiv descriptive questions</a>        60.5%  ▄█●▄▄·██·▄·█ beats 3/12   easy · avg 71%       43%  at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>      881.6  ●▁▂▂▂▂▃▅▅▆██ beats 0/156  avg 1069             19%  blunt
+<a href="https://github.com/princeton-nlp/CharXiv/blob/7ebe88f78dee387691551f071abcb2b9e1a8025b/README.md">CharXiv (reasoning questions)</a>        31.6%  ▂▂▂●▃▂·▂▂··▂ beats 4/13   medium · avg 36%     15%  typical
+<a href="https://arxiv.org/html/2404.14219v3#S7">MMMU (val) (maker)</a>                   40.4%  ▁····▁●▄█▆▅▅ beats 2/56   hard · avg 49%      9.2%  small run
+<a href="https://arxiv.org/html/2404.14219v3#S7">MathVista (testmini) (maker)</a>         44.5%  ▁··▁●▃▆█▄▆▇▃ beats 4/52   medium · avg 50%    6.0%  at its level · small run
 <a href="https://arxiv.org/html/2501.16411v2">PhysBench physical-world understa…</a>   38.4%  ▅●█··▅▃····▃ beats 2/9    hard · avg 42%      3.3%  blunt
 <a href="https://arxiv.org/html/2404.14219v3#S7">ChartQA (maker)</a>                      81.4%  ▁··▁▁▁▁▁▁●▅█ beats 16/46  easy · avg 78%      1.3%  blunt · at its level · noisy · small run
 <a href="https://arxiv.org/html/2404.14219v3#S7">TextVQA (maker)</a>                      70.9%  ▁▁▁▃●▂▂▁▂▂▂█ beats 9/28   easy · avg 75%      1.2%  blunt · at its level · small run
@@ -61,7 +61,7 @@ source                                    results  share of the score
 <a name="paper-2404.14219v3-phi3"></a><a href="https://arxiv.org/html/2404.14219v3#S7">Phi-3 Technical Report (submitted / mak…</a>        5   19% ▇▇
 <a name="paper-2501.16411v2-physbench"></a><a href="https://arxiv.org/html/2501.16411v2">PhysBench: Benchmarking and Enhancing V…</a>        1    3% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 42.9
+weighted average                                   = 42.8
 </pre>
 
 <sub>Licences: CharXiv leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Phi-3 Technical Report ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/)) · PhysBench: Benchmarking and Enhancing Vision-Language Models for Physical World Understanding ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

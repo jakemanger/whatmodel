@@ -4,7 +4,7 @@
 
 [llm](../README.md) · [image](image.md) · [video](video.md) · [tts](tts.md) · **stt** · [decision](decision.md)
 
-updated 2026-12-18 22:14 UTC · 210 models · scores combine 87 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/stt)
+updated 2026-12-19 22:15 UTC · 212 models · scores combine 87 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/stt)
 
 <details><summary>Extra: filter models and choose a score scale</summary>
 
@@ -289,6 +289,8 @@ curl.exe "whatmodel.sh/stt?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory
   —  <a href="model/cactus-whistle.md">Cactus Whistle</a>                   not scored yet  local                 ~0GB         <a href="model/cactus-whistle.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/fish-audio-transcribe-2-pro.md">Fish Audio Transcribe 2 P…</a>       not scored yet  api $0.0027/audio…                 <a href="https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text">fish.audio ↗</a>
   —  <a href="model/fish-audio-transcribe-stream-2.md">Fish Audio Transcribe Str…</a>  no reviewed results  api $0.0043/audio…                 <a href="https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits">fish.audio ↗</a>
+  —  <a href="model/deepgram-flux-general-en-v1-5.md">Flux STT English v1.5</a>       no reviewed results  api $0.0065/audio…                 <a href="https://developers.deepgram.com/docs/flux/model-versions">deepgram.com ↗</a>
+  —  <a href="model/deepgram-flux-general-multi-v1-5.md">Flux STT Multilingual v1.5</a>  no reviewed results  api $0.0078/audio…                 <a href="https://developers.deepgram.com/docs/flux/model-versions">deepgram.com ↗</a>
   —  <a href="model/gemini-transcribe-1.md">Gemini Transcribe 1</a>         no reviewed results  api $0.0032/audio…                 <a href="https://aistudio.google.com/docs/models/gemini-transcribe-1">aistudio.google…</a>
   —  <a href="model/mai-transcribe-2-streaming.md">MAI Transcribe 2 Streaming</a>  no reviewed results  api $0.0090/audio…                 <a href="https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe-2-streaming">learn.microsoft…</a>
   —  <a href="model/mai-transcribe-2-5.md">MAI-Transcribe-2.5</a>          no reviewed results  api $0.0017/audio…                 <a href="https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe">learn.microsoft…</a>
@@ -306,7 +308,7 @@ curl.exe "whatmodel.sh/stt?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory
   —  <a href="model/voxtral-mini-transcribe-realtime-3.md">Voxtral Mini Transcribe R…</a>  no reviewed results  api $0.0080/audio…                 <a href="https://mistral.ai/news/voxtral-3">mistral.ai ↗</a>
 </pre>
 
-\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 210 of 213 catalogue models listed here · [sources and licences](method.md#sources)
+\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 212 of 215 catalogue models listed here · [sources and licences](method.md#sources)
 
 <details><summary>Models without a score (1)</summary>
 

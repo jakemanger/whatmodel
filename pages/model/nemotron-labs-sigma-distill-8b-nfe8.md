@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-11 · 9.03B params · nvidia-open-model
 
-**score 42.2** ±2.0 · #556 of 764 · from 3 benchmark results across 1 source · † no independently run results verified
+**score 42.1** ±2.0 · #560 of 767 · from 3 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ●······█···█       #3 of 3*     52%      4
-math    ▁▁▃●▇▅█▅▂▁▁▁   #360 of 460*     46%      2
+math    ▁▁▃●▇▅█▅▂▁▁▁   #361 of 461*     46%      2
 </pre>
 
 <details><summary>coding · #3 of 3 · 52% of its score</summary>
@@ -25,14 +25,14 @@ math    ▁▁▃●▇▅█▅▂▁▁▁   #360 of 460*     46%      2
 <pre>
 test                result  vs the others in its run    difficulty           counts  why
 <a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">HumanEval (maker)</a>    65.2%  ▁▁▁▁▂▂▆▆●▅▂▁ beats 125/210  very easy · avg 86%     36%  sharp · at its level · small run
-<a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">MBPP (maker)</a>         62.6%  ▁▁▁▃▅█▆●▄▁▂▁ beats 61/93    easy · avg 80%          16%  at its level · small run
+<a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">MBPP (maker)</a>         62.6%  ▁▁▁▃▅█▆●▄▁▂▁ beats 61/93    easy · avg 80%          15%  at its level · small run
 <a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">HumanEval+ (maker)</a>   62.1%  ▁·▁▁▂▃▄●█▅▄▃ beats 59/149   easy · avg 72%            —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">MBPP+ (maker)</a>        79.4%  ▁··▁▁▂▄█▆●▁▁ beats 114/128  easy · avg 67%            —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>math · #360 of 460 · 46% of its score</summary>
+<details><summary>math · #361 of 461 · 46% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 
@@ -52,7 +52,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="first-party-nvidia-scores"></a><a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">NVIDIA vendor-reported benchmark scores…</a>        3   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 42.2
+weighted average                                   = 42.1
 </pre>
 
 <details><summary>Not counted (3)</summary>

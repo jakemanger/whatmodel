@@ -6,7 +6,7 @@
 
 Hugging Face · released 2024-10 · 0.135B params · apache-2.0
 
-**score 21.5** ±8.2 · #959 of 997 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 21.5** ±8.2 · #964 of 1002 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   24.8%  ●▁▁▁▁▁▁▂▄█▄▃ beats 1/146  easy · avg 82%     70%  noisy
+<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   24.8%  ●▁▁▁▁▁▁▂▄█▄▃ beats 1/146  easy · avg 83%     70%  noisy
 </pre>
 
 </details>

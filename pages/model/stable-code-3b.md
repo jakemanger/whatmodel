@@ -6,7 +6,7 @@
 
 Stability AI · released 2024-01 · 2.8B params · stability-ai-community
 
-**score 34.3** ±0.6 · #663 of 764 · from 15 benchmark results across 4 sources
+**score 34.3** ±0.6 · #666 of 767 · from 15 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁●▆█▇▆▅▄▂▁    #451 of 488     91%     10
-math    ▁▁▃●▇▅█▅▂▁▁▁   #349 of 460*    2.8%      1
+coding  ▁▁▁●▆█▇▆▅▄▂▁    #453 of 490     91%     10
+math    ▁▁▃●▇▅█▅▂▁▁▁   #350 of 461*    2.8%      1
 </pre>
 
-<details><summary>coding · #451 of 488 · 91% of its score</summary>
+<details><summary>coding · #453 of 490 · 91% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md), [Mistral 7B Instruct v0.1](mistral-7b-instruct-v0-1.md) here, though they rank lower overall.
 
@@ -29,8 +29,8 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>                            29.3%  ▁·▁▁●▄▆▅█▃▁▁ beats 14/99  easy · avg 78%       46%  sharp · at its level · several runs
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           25.6%  ▁·▁▁▁●▄▄▄█▃▁ beats 14/99  easy · avg 72%       17%  sharp · at its level
 <a href="https://arxiv.org/html/2405.04324v1">MBPP</a>                                 34.8%  █·●▃▃▃▅▃▃▅·▅ beats 4/15   easy · avg 82%      7.3%  at its level · several runs
-<a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   27.8%  ▁·▂▁●▆▅█▄▄▁▂ beats 5/35   medium · avg 63%    5.0%  at its level
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                45.8%  ▁···▁▁▂●▇█▆▂ beats 12/75  easy · avg 67%      4.0%  at its level
+<a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   27.8%  ▁·▂▁●▆▅█▄▄▁▂ beats 5/35   medium · avg 63%    4.9%  at its level
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                45.8%  ▁···▁▁▂●▇█▆▂ beats 12/75  easy · avg 67%      4.1%  at its level
 <a href="https://arxiv.org/html/2402.19173v1">DS-1000</a>                              22.7%  ▄▄·▄●█▄█·█·▄ beats 4/12   medium · avg 50%    2.8%  typical
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   12.3%  ▄●█▃▄▇▄▁▇▃·▁ beats 3/35   medium · avg 47%    2.4%  typical
 <a href="https://arxiv.org/html/2405.04324v1">CRUXEval-I</a>                           33.5%  ▃▅█●▃▅·▃▃▅·▅ beats 6/15   medium · avg 57%    2.3%  at its level
@@ -40,7 +40,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #349 of 460 · 2.8% of its score</summary>
+<details><summary>math · #350 of 461 · 2.8% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall.
 
@@ -55,7 +55,7 @@ test   result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test               result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>   20.7%  ▂▂●▄▄█▁▄▅▃▁▃ beats 6/42   medium · avg 53%    6.5%  typical
+<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>   20.7%  ▂▂●▄▄█▁▄▅▃▁▃ beats 6/42   medium · avg 54%    6.5%  typical
 </pre>
 
 </details>

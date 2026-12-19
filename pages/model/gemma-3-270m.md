@@ -6,7 +6,7 @@
 
 Google · released 2025-08 · 0.27B params · gemma
 
-**score 16.3** ±3.5 · #740 of 764 · from 5 benchmark results across 3 sources
+**score 16.3** ±3.5 · #743 of 767 · from 5 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄●▄▇█▆█▇▁   #359 of 414*     44%      1
+chat &amp; writing  ▁▁▁▄●▄▇█▆█▇▁   #360 of 415*     44%      1
 </pre>
 
-<details><summary>chat &amp; writing · #359 of 414 · 44% of its score</summary>
+<details><summary>chat &amp; writing · #360 of 415 · 44% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank higher overall.
 
@@ -35,11 +35,11 @@ test                                result  vs the others in its run   difficult
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">BIG-Bench Hard (maker)</a>               26.7%  ▁●▁▁▂▄▅▆█▃▃▁ beats 3/156   easy · avg 80%          30%  sharp · too hard for it
-<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   26.7%  ▁▁●▁▁▁▁▂▄█▄▃ beats 4/146   easy · avg 82%         8.8%  noisy
+<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   26.7%  ▁▁●▁▁▁▁▂▄█▄▃ beats 4/146   easy · avg 83%         8.8%  noisy
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   28.2%  ●▁▁▁▁▁▁▁▂█▅▁ beats 37/276  medium · avg 73%       8.7%  too hard for it · noisy
-<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   25.2%  ●·▁▁▂▁▂▅█▇▄▁ beats 1/100   medium · avg 68%       2.7%  sharp · too hard for it · noisy
+<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   25.2%  ●·▁▁▂▁▂▅█▇▄▁ beats 1/100   medium · avg 68%       2.6%  sharp · too hard for it · noisy
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">ARC Challenge (maker)</a>                28.2%  ▄▁▂●▄▇█▅▂▃▁▁ beats 23/145  easy · avg 83%            —  not counted yet: no other model in the …
-<a href="https://ai.google.dev/gemma/docs/core/model_card_3">HellaSwag (maker)</a>                    37.7%  ▁▁▁●▂▂▄▆██▄▂ beats 11/137  very easy · avg 91%       —  not counted yet: no other model in the …
+<a href="https://ai.google.dev/gemma/docs/core/model_card_3">HellaSwag (maker)</a>                    37.7%  ▁▁▁●▂▂▄▆██▄▂ beats 11/137  very easy · avg 92%       —  not counted yet: no other model in the …
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">WinoGrande (maker)</a>                   52.3%  ▁▁▁▁●▁▁▄▇█▃▁ beats 11/133  easy · avg 87%            —  not counted yet: no other model in the …
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">PIQA (maker)</a>                         66.2%  ▁▁●▂▄▆█▄▂▁·▁ beats 10/127  easy · avg 87%            —  not counted yet: no other model in the …
 </pre>
@@ -55,7 +55,7 @@ source                                    results  share of the score
 <a name="gap-google-gemma3"></a><a href="https://ai.google.dev/gemma/docs/core/model_card_3">Google DeepMind Gemma 3 270M IT model c…</a>        2   74% ▇▇▇▇▇▇▇▇▇
 <a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                           2   11% ▇
 <a name="open-pt-llm-leaderboard"></a><a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open Portuguese LLM Leaderboard</a>                 1    9% ▇
-prior: pull toward the middle                        6% ▇
+prior: pull toward the middle                        5% ▇
 weighted average                                   = 16.3
 </pre>
 

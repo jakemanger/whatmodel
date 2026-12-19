@@ -6,7 +6,7 @@
 
 Z.ai · released 2025-07 · 106B params (12B active) · mit
 
-**score 61.4** ±0.7 · #203 of 764 · from 34 benchmark results across 10 sources
+**score 61.2** ±0.7 · #206 of 767 · from 34 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,24 +16,24 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█▇●▆▃▅▂▁▁    #172 of 334     20%      9
-coding          ▁▁▁▃▆█▇●▅▄▂▁    #186 of 488     11%      4
-chat &amp; writing  ▁▁▁▄▅▄▇█●█▇▁   #151 of 414*    5.8%      2
-math            ▁▁▃▆▇▅●▅▂▁▁▁    #119 of 460     20%      3
-web search      ●▁▁▅▄█▃▃▁▁▁▁     #87 of 87*    1.6%      1
+agent tasks     ▁▁▄█▇●▆▃▅▂▁▁    #174 of 337     20%      9
+coding          ▁▁▁▃▆█▇●▅▄▂▁    #189 of 490     11%      4
+chat &amp; writing  ▁▁▁▄▆▄▇█●█▇▁   #153 of 415*    5.8%      2
+math            ▁▁▃▆▇▅●▅▂▁▁▁    #121 of 461     19%      3
+web search      ●▁▂▅▃█▄▃▁▁▁▁     #90 of 90*    1.6%      1
 </pre>
 
-<details><summary>agent tasks · #172 of 334 · 20% of its score</summary>
+<details><summary>agent tasks · #174 of 337 · 20% of its score</summary>
 
-Beats [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md), [o4-mini](o4-mini.md), [o1 (2024-12-17)](o1-2024-12-17.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
+Beats [Inkling Small (266B-A12B)](inkling-small.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md), [o4-mini](o4-mini.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>                   57.4%  ▁▁▁▁▁▁▂●█▆▁▁ beats 52/150   hard · avg 24%         7.4%  sharp · at its level · small run · seve…
+<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>                   57.4%  ▁▁▁▁▁▁▂●█▆▁▁ beats 52/151   hard · avg 25%         7.4%  sharp · at its level · small run · seve…
 <a href="https://arxiv.org/html/2601.07022v1">τ²-bench Telecom</a>                     28.1%  ▁·▄●▆▄▂▃▄▂▃▁ beats 23/93    hard · avg 16%         2.5%  sharp · at its level · noisy · small run
 <a href="https://arxiv.org/html/2508.06471v1">τ-bench Retail (maker)</a>               77.9%  ▁····▃·▂▇█▂● beats 24/28    medium · avg 48%       2.3%  at its level · small run
 <a href="https://arxiv.org/html/2508.06471v1">τ-bench Airline (maker)</a>              60.8%  ▁▁▁·▅▄▁█▇▁▁● beats 28/28    hard · avg 31%         1.7%  at its level · small run
-<a href="https://arxiv.org/html/2508.06471v1">BrowseComp (maker)</a>                   21.3%  ▁·▃▁●▄██▄▄▄▄ beats 9/58     very hard · avg 14%    1.6%  at its level · small run
+<a href="https://arxiv.org/html/2508.06471v1">BrowseComp (maker)</a>                   21.3%  ▁·▃▁●▄██▄▄▄▄ beats 9/59     very hard · avg 14%    1.6%  at its level · small run
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-11-03/score/data_overall.csv">BFCL V4 (2025-11-03 archive, mode…</a>   68.9%  ▃··▅▃▃·▅·▃·● beats 8/10     hard · avg 34%         1.3%  at its level
 <a href="https://arxiv.org/html/2508.06471v1">Terminal-Bench (pre-2.0 release) …</a>   30.0%  ▃·▃···▃▃●·▅█ beats 4/10     hard · avg 16%         1.2%  at its level · small run
 <a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v2.csv">Galileo Agent Leaderboard v2 (act…</a>   44.0%  ▅▃·▃▃▅▅●▃█▅▅ beats 11/19    hard · avg 27%         1.2%  at its level
@@ -42,13 +42,13 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>coding · #186 of 488 · 11% of its score</summary>
+<details><summary>coding · #189 of 490 · 11% of its score</summary>
 
 Beats [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md), [Grok 4.1 Fast (Reasoning)](grok-4-1-fast-reasoning.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>                   57.4%  ▁▁▁▁▁▁▂●█▆▁▁ beats 52/150  hard · avg 24%      7.4%  sharp · at its level · small run · seve…
+<a href="https://arxiv.org/html/2601.20789v3">SWE-bench Verified</a>                   57.4%  ▁▁▁▁▁▁▂●█▆▁▁ beats 52/151  hard · avg 25%      7.4%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">LiveCodeBench v6 (Aug 2024–May 20…</a>   61.5%  ●▄·▄·····█·▄ beats 0/5     medium · avg 47%    2.0%  at its level
 <a href="https://arxiv.org/html/2508.06471v1">SciCode (level unspecified) (make…</a>   37.3%  ▁····▃▃▄▅●▇▄ beats 23/45   hard · avg 19%      1.4%  at its level · small run
 <a href="https://arxiv.org/html/2508.06471v1">LiveCodeBench 2024-07 to 2025-01 …</a>   70.7%  ●··········█ beats 0/1                            —  not counted yet: no other model in the …
@@ -56,19 +56,19 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #151 of 414 · 5.8% of its score</summary>
+<details><summary>chat &amp; writing · #153 of 415 · 5.8% of its score</summary>
 
-Beats [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md), [INTELLECT-3](intellect-3.md) here, though they rank higher overall. Trails [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md) here, though they rank lower overall.
+Beats [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md), [INTELLECT-3](intellect-3.md) here, though they rank higher overall. Trails [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md), [Spark-X2.5 1.7B](spark-x2-5-1-7b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1372.9  ▁▁▁▃▃▂▄▇●█▇▁ beats 215/397  avg 1266          4.7%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1372.9  ▁▁▁▃▃▂▄▇●█▇▁ beats 215/398  avg 1267          4.7%  blunt
 <a href="https://arxiv.org/html/2508.06471v1">IFEval prompt-level strict (maker)</a>   86.3%  ▁▁··▂··▃▆●▃▃ beats 22/28    easy · avg 75%    1.1%  small run
 </pre>
 
 </details>
 
-<details><summary>math · #119 of 460 · 20% of its score</summary>
+<details><summary>math · #121 of 461 · 19% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4-5.md), [MiniMax-M3](minimax-m3.md) here, though they rank higher overall. Trails [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank lower overall.
 
@@ -81,13 +81,13 @@ test       result  vs the others in its run  difficulty           counts  why
 
 </details>
 
-<details><summary>web search · #87 of 87 · 1.6% of its score</summary>
+<details><summary>web search · #90 of 90 · 1.6% of its score</summary>
 
 Trails [GPT-4.1 nano](gpt-4-1-nano-2025-04-14.md), [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md), [Mistral Small 3.1 24B (2503)](mistral-small-3-1.md) here, though they rank lower overall.
 
 <pre>
 test                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2508.06471v1">BrowseComp (maker)</a>   21.3%  ▁·▃▁●▄██▄▄▄▄ beats 9/58   very hard · avg 14%    1.6%  at its level · small run
+<a href="https://arxiv.org/html/2508.06471v1">BrowseComp (maker)</a>   21.3%  ▁·▃▁●▄██▄▄▄▄ beats 9/59   very hard · avg 14%    1.6%  at its level · small run
 </pre>
 
 </details>
@@ -96,17 +96,17 @@ test                result  vs the others in its run  difficulty           count
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">GPQA Diamond</a>                         73.3%  █··●█·██···█ beats 1/5      hard · avg 42%           12%  sharp · at its level
-<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.5410  ▁▄▃▃▇▄█●▅▁▁▁ beats 23/30    avg 0.424                10%  sharp
-<a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">Humanity's Last Exam</a>                 13.3%  ▄····●·█·▄·▄ beats 1/5      very hard · avg 4.1%    7.7%  several runs
+<a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">GPQA Diamond</a>                         73.3%  █··●█·██···█ beats 1/5      hard · avg 42%           13%  sharp · at its level
+<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.5410  ▁▄▃▃▇▄█●▅▁▁▁ beats 23/30    avg 0.425                10%  sharp
+<a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">Humanity's Last Exam</a>                 13.3%  ▄····●·█·▄·▄ beats 1/5      very hard · avg 4.2%    7.7%  several runs
 <a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">MMLU-Pro</a>                             73.9%  ▁▁·▁▁▁▃▂▄▅●▁ beats 143/203  medium · avg 52%        5.5%  at its level · several runs
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   54.1%  ▂▃▅▂▆▃█▅●▅▃▆ beats 24/34    medium · avg 42%        4.7%  blunt · at its level
-<a href="https://arxiv.org/html/2508.06471v1">GPQA (subset unspecified) (maker)</a>    75.0%  ▂▁▂▂▄▃▆▃▅●▃▃ beats 90/108   hard · avg 47%          3.6%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2508.06471v1">GPQA (subset unspecified) (maker)</a>    75.0%  ▂▁▂▂▄▃▆▃▅●▃▃ beats 90/108   hard · avg 48%          3.6%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2508.06471v1">MMLU (maker)</a>                         87.4%  ▁▁▁▁▁▂▂▅█▇▅● beats 207/225  medium · avg 71%        2.8%  small run
-<a href="https://arxiv.org/html/2508.06471v1">SimpleQA (maker)</a>                     14.5%  ▃▃▃▅▆●▅█▅▂▂█ beats 16/34    very hard · avg 8.0%    1.6%  small run
-<a href="https://arxiv.org/html/2508.06471v1">MultiChallenge (maker)</a>               42.5%  ▁·▁·▂▄●▃▆▃█▅ beats 9/39     hard · avg 28%          1.3%  at its level · small run
+<a href="https://arxiv.org/html/2508.06471v1">SimpleQA (maker)</a>                     14.5%  ▃▃▃▅▆●▅█▅▂▂█ beats 16/34    very hard · avg 8.1%    1.6%  small run
+<a href="https://arxiv.org/html/2508.06471v1">MultiChallenge (maker)</a>               42.5%  ▁·▁·▂▄●▃▆▃█▅ beats 9/39     hard · avg 29%          1.3%  at its level · small run
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   80.4%  ▃·▁▁▂▁▂▅█●▄▁ beats 73/100   medium · avg 68%        0.6%  sharp · noisy
-<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   95.8%  ▁▁▁▁▁▁▁▂▄█▄● beats 144/146  easy · avg 82%          0.3%  noisy
+<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   95.8%  ▁▁▁▁▁▁▁▂▄█▄● beats 144/146  easy · avg 83%          0.3%  noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   98.1%  ▁▁▂▃▄▄█▆▃●▂▁ beats 123/140  very easy · avg 94%     0.2%  blunt · maxed out · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   90.7%  ▁▂▁▂▅●▂▃▃▃▁▁ beats 56/100   very easy · avg 90%     0.0%  blunt
 <a href="https://arxiv.org/html/2508.06471v1">SysBench (ISR) (maker)</a>               77.4%  ●··········█ beats 0/1                                 —  not counted yet: no other model in the …
@@ -123,15 +123,15 @@ source                                    results  share of the score
 <a name="primeintellect-intellect3-card-eval"></a><a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">Prime Intellect INTELLECT-3 model card:…</a>        7   37% ▇▇▇▇
 <a name="report-2508.06471v1"></a><a href="https://arxiv.org/html/2508.06471v1">GLM-4.5 Team (submitted / maker-reporte…</a>       16   33% ▇▇▇▇
 <a name="paper-2605.01417v1"></a><a href="https://arxiv.org/html/2605.01417v1">Medmarks: A Comprehensive Open-Source L…</a>        2   15% ▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    5% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    5% ▇
 <a name="paper-2601.20789v3-sera"></a><a href="https://arxiv.org/html/2601.20789v3">SERA: Soft-Verified Efficient Repositor…</a>        1    4% ▇
-<a name="report-2601.07022v1"></a><a href="https://arxiv.org/html/2601.07022v1">Solar Open Technical Report</a>                     1    3% ▇
+<a name="report-2601.07022v1"></a><a href="https://arxiv.org/html/2601.07022v1">Solar Open Technical Report</a>                     1    2% ▇
 <a name="bfcl-result-archive-v4"></a><a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-11-03/score/data_overall.csv">Berkeley Function Calling Leaderboard r…</a>        1    1% ▇
 <a name="galileo-agent-leaderboard"></a><a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v2.csv">Galileo Agent Leaderboard</a>                       1    1% ▇
 <a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                           2    1% ▇
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard</a>               2    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 61.4
+weighted average                                   = 61.2
 </pre>
 
 <sub>Licences: Prime Intellect INTELLECT-3 model card: Evaluation table ([MIT](https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md)) · GLM-4.5 Team ([CC BY 4.0](../../licenses/report-2508.06471v1.txt)) · Medmarks: A Comprehensive Open-Source LLM Benchmark Suite for Medical Tasks ([CC BY 4.0](../../licenses/paper-2605.01417v1-CC-BY-4.0.txt)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · SERA: Soft-Verified Efficient Repository Agents ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Solar Open Technical Report ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Berkeley Function Calling Leaderboard result archive ([Apache-2.0](../../licenses/bfcl-result-archive-v4-Apache-2.0.txt)) · Galileo Agent Leaderboard ([Apache-2.0](../../licenses/galileo-agent-leaderboard-Apache-2.0.txt)) · EuroEval leaderboards ([MIT](https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/LICENSE)) · Vectara hallucination leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

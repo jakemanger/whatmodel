@@ -4,15 +4,44 @@
 
 # Mistral 5 Nano (Preview)
 
-Mistral · released 2026-12
+Mistral · released 2026-12 · 95.2B params (6.7B active) · Mistral 5 Ecosystem Open-Weight License
 
-Announced 2026-12-17 by Mistral ('Mistral 5. Nano and Flash'), Public Preview; jointly pretrained with NVIDIA through the Nemotron Coalition. Weights: mistralai/NemoChonk-Nano-95B-A7B-Preview (MXFP4; card 'Required hardware 1x H100 or 1x H200'). Local serving needs Mistral's vLLM fork (github.com/mistral/Mistral5-NemoChonk-Preview) built from source, so no copy-paste local command is recorded yet. Benchmark figures published are Artificial Analysis indices/components or Mistral-internal; none recorded.
+**score 71.9** ±2.0 · #70 of 1002 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
-[Model and usage documentation](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)
+Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
-[Catalogue source](https://mistral.ai/news/mistral-5)
+## What it's good at
 
-No reviewed benchmark results yet. This catalogue entry has no score or rank.
+<sub>● marks Mistral 5 Nano (Preview) among every model on that task or test, worst to best.</sub>
+
+<pre>
+task         vs the others         rank  counts  tests
+agent tasks  ▁▁▄█▆▅▅●▄▁▁▁   #64 of 374*     98%      1
+</pre>
+
+<details><summary>agent tasks · #64 of 374 · 98% of its score</summary>
+
+Beats [GPT-5.6 Luna](gpt-5-6-luna.md), [Gemini 3.7 Flash](gemini-3-7-flash.md), [Muse Spark Open](muse-spark-open.md) here, though they rank higher overall. Trails [Qwen4-35B-A3B](qwen4-35b-a3b.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
+
+<pre>
+test                                     result  vs the others in its run  difficulty      counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0380 IPS  ▁▁▁▃▃●▃▂▂▁▁▁ beats 27/82  avg -0.534 IPS     98%  sharp
+</pre>
+
+</details>
+
+## How the score was worked out
+
+Each result implies a score on its own, after adjusting for how hard that test is and who ran it. The model's score is their weighted average, with a small pull toward the middle for thinly tested models. Each test's weight is its *counts* column above; here it is added up by who ran the tests. [Method](../method.md)
+
+<pre>
+source                         results  share of the score
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle             2% ▇
+weighted average                        = 71.9
+</pre>
+
+<sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>
 
 ## How to run it
 
@@ -24,4 +53,4 @@ api (Mistral AI) · $0.15/M blended · $0.105 in / $0.3 out per 1M tokens · [do
 
 Model repository and documentation: [huggingface.co/mistralai](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)
 
-[Sources and licences](../method.md#sources) · [raw data](../../data/results.json) · [interactive version](https://whatmodel.sh/model/mistral-5-nano)
+[interactive version](https://whatmodel.sh/model/mistral-5-nano) · [JSON](https://whatmodel.sh/api?format=json&all=1)

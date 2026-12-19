@@ -6,7 +6,7 @@
 
 Baichuan · released 2023-07 · 13B params
 
-**score 22.5** ±3.7 · #956 of 997 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 22.5** ±3.7 · #961 of 1002 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ●▁▁▄▆▆▇█▆▇▆▁   #483 of 485*     94%      2
+chat &amp; writing  ●▁▁▄▆▆▇█▆▇▆▁   #484 of 486*     94%      2
 </pre>
 
-<details><summary>chat &amp; writing · #483 of 485 · 94% of its score</summary>
+<details><summary>chat &amp; writing · #484 of 486 · 94% of its score</summary>
 
 Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md) here, though they rank lower overall.
 

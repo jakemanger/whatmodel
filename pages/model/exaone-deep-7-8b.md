@@ -6,7 +6,7 @@
 
 LG AI Research · released 2025-03 · 7.82B params · exaone
 
-**score 53.1** ±1.4 · #335 of 764 · from 5 benchmark results across 1 source · † no independently run results verified
+**score 53.0** ±1.4 · #338 of 767 · from 5 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  █●·········█      #2 of 3*    8.8%      1
-math    ▁▁▃▆▇●█▅▂▁▁▁   #247 of 460     59%      3
+math    ▁▁▃▆▇●█▅▂▁▁▁   #248 of 461     59%      3
 </pre>
 
 <details><summary>coding · #2 of 3 · 8.8% of its score</summary>
@@ -29,14 +29,14 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #247 of 460 · 59% of its score</summary>
+<details><summary>math · #248 of 461 · 59% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md) here, though they rank lower overall.
 
 <pre>
 test               result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/LGAI-EXAONE/EXAONE-Deep-32B/blob/4e9a4c20b6c3f9093777bfe6a98b2be508abb919/README.md#evaluation">AIME 2025 (maker)</a>   59.6%  █·●▄····▄··█ beats 2/6    medium · avg 55%        31%  sharp · at its level
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-Deep-32B/blob/4e9a4c20b6c3f9093777bfe6a98b2be508abb919/README.md#evaluation">AIME 2024 (maker)</a>   70.0%  ▁▂·▂▁▂▂▄●▅▆▁ beats 38/88  medium · avg 57%        17%  sharp · at its level · small run
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-Deep-32B/blob/4e9a4c20b6c3f9093777bfe6a98b2be508abb919/README.md#evaluation">AIME 2024 (maker)</a>   70.0%  ▁▂·▂▁▂▂▄●▅▆▁ beats 38/88  medium · avg 58%        17%  sharp · at its level · small run
 <a href="https://huggingface.co/LGAI-EXAONE/EXAONE-Deep-32B/blob/4e9a4c20b6c3f9093777bfe6a98b2be508abb919/README.md#evaluation">MATH-500 (maker)</a>    94.8%  ▁▃▂▃▆▇▅●█▄▂▁ beats 58/91  very easy · avg 92%     11%  maxed out · small run
 </pre>
 
@@ -59,7 +59,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="first-party-lgai-scores"></a><a href="https://huggingface.co/LGAI-EXAONE/EXAONE-Deep-32B/blob/4e9a4c20b6c3f9093777bfe6a98b2be508abb919/README.md#evaluation">LG AI Research vendor-reported benchmar…</a>        5   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 53.1
+weighted average                                   = 53.0
 </pre>
 
 ## How to run it

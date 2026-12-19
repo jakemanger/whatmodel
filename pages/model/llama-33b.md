@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁●▅██▆▅▃▁▁   #525 of 558     13%      2
-math    ▁▂▃▇●▆█▅▂▁▁▁   #374 of 560     19%      3
+coding  ▁▁▁●▅██▆▅▃▂▁   #526 of 560     13%      2
+math    ▁▂▃▇●▆█▅▂▁▁▁   #375 of 561     19%      3
 </pre>
 
-<details><summary>coding · #525 of 558 · 13% of its score</summary>
+<details><summary>coding · #526 of 560 · 13% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md), [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test       result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>math · #374 of 560 · 19% of its score</summary>
+<details><summary>math · #375 of 561 · 19% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Llama 3.1 70B Instruct](llama-3-1-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ test    result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-30B/llama-30B_common_sense_reasoning_0-shot.json">ARC Challenge</a>                        46.8%  █···▁▁·▃▁▃▁● beats 15/15  easy · avg 74%          17%  sharp · at its level · several runs
+<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-30B/llama-30B_common_sense_reasoning_0-shot.json">ARC Challenge</a>                        46.8%  █···▁▁·▃▁▃▁● beats 15/15  easy · avg 75%          17%  sharp · at its level · several runs
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-30B/llama-30B_common_sense_reasoning_0-shot.json">WinoGrande</a>                           72.8%  ▂····▄·▂▄▄█● beats 15/15  easy · avg 88%         8.0%  at its level · several runs
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">MMLU</a>                                 56.8%  ▄····▄●·▄··█ beats 2/5    easy · avg 83%         7.7%  at its level · several runs
 <a href="https://aclanthology.org/2023.emnlp-main.102.pdf">HellaSwag</a>                            79.2%  ▅█······▃▃·● beats 7/8    easy · avg 82%         5.6%  at its level · several runs
@@ -57,19 +57,19 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2306.04751v2">BIG-Bench Hard</a>                       49.5%  █···▄··▄··●▄ beats 4/5    easy · avg 75%         3.2%  sharp · at its level
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">TriviaQA</a>                             68.5%  █···██··●·██ beats 3/5    easy · avg 83%         2.6%  at its level · several runs
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-30B/llama-30B_common_sense_reasoning_0-shot.json">ARC Easy</a>                             75.3%  ▅▃·▃·▅▅·█▅▃● beats 15/15  easy · avg 87%         2.6%  blunt · at its level · several runs
-<a href="https://arxiv.org/html/2401.04088v1#S3.T2">Natural Questions (closed book)</a>      24.1%  █·····▄●▄··▄ beats 3/5    medium · avg 42%       2.5%  several runs
+<a href="https://arxiv.org/html/2401.04088v1#S3.T2">Natural Questions (closed book)</a>      24.1%  █·····▄●▄··▄ beats 3/5    medium · avg 43%       2.5%  several runs
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-30B/llama-30B_common_sense_reasoning_0-shot.json">PIQA</a>                                 81.0%  ▅▃·▃▃▃▅▃▅▃█● beats 15/15  easy · avg 87%         2.4%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2023.emnlp-industry.17.pdf">F2WTQ free-form table QA, 2-shot …</a>   31.8%  ▄···█·●█··▄▄ beats 3/7    medium · avg 57%       2.3%  at its level
-<a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   61.3%  ▂·▄·▂█▄▄█▄▂● beats 19/21  easy · avg 74%         1.9%  blunt · at its level
+<a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   61.3%  ▂·▄·▂█▄▄█▄▂● beats 19/21  easy · avg 75%         1.9%  blunt · at its level
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-30B/llama-30B_common_sense_reasoning_0-shot.json">BoolQ</a>                                68.4%  ▄··▄·█▄··●·▄ beats 5/7    easy · avg 90%         1.7%  at its level · several runs
 <a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   27.3%  ▅····▃▅·█●·█ beats 9/13   medium · avg 53%       1.5%  at its level
-<a href="https://aclanthology.org/2023.emnlp-main.225.pdf">AQuA-RAT</a>                             20.0%  ●··▁▁▁··▁▁▁▁ beats 0/27   medium · avg 48%       1.2%  sharp · too hard for it · noisy · small…
+<a href="https://aclanthology.org/2023.emnlp-main.225.pdf">AQuA-RAT</a>                             20.0%  ●··▁▁▁··▁▁▁▁ beats 0/27   medium · avg 49%       1.2%  sharp · too hard for it · noisy · small…
 <a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   48.9%  ▃▅▃··▅▃·█▃●▅ beats 11/13  medium · avg 61%       0.8%  at its level
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-30B/llama-30B_common_sense_reasoning_0-shot.json">COPA</a>                                 90.0%  ▄··█▄▄···▄·● beats 6/7    very easy · avg 95%    0.8%  typical
 <a href="https://aclanthology.org/2023.findings-emnlp.750.pdf">Spider dev execution accuracy, ze…</a>    4.7%  ●·█▄··▄····▄ beats 1/6    medium · avg 55%       0.6%  sharp · noisy
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-30B/llama-30B_common_sense_reasoning_0-shot.json">Winograd Schema Challenge (WSC273)</a>   86.8%  ▄▄·▄·▄··█··● beats 7/7    very easy · avg 93%    0.6%  blunt
 <a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset (negation),…</a>   52.4%  █▁····●▁·▁·▁ beats 10/14  hard · avg 67%         0.5%  sharp · too hard for it · noisy
-<a href="https://aclanthology.org/2023.findings-emnlp.152.pdf">12-dataset text classification, 4…</a>   72.2%  ▂▂··▂·█···▂● beats 8/8    easy · avg 79%         0.5%  blunt · at its level
+<a href="https://aclanthology.org/2023.findings-emnlp.152.pdf">12-dataset text classification, 4…</a>   72.2%  ▂▂··▂·█···▂● beats 8/8    easy · avg 80%         0.5%  blunt · at its level
 <a href="https://arxiv.org/html/2302.13971v1">Social IQA (maker)</a>                   50.4%  ▁·▁██▄●▁▂▃▇▂ beats 35/61  medium · avg 63%       0.5%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.760.pdf">IndoMMLU (zero-shot)</a>                 26.5%  ▅▃▅··●···▃▃█ beats 5/10   hard · avg 37%         0.1%  blunt · noisy
 </pre>

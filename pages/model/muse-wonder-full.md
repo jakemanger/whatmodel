@@ -6,7 +6,7 @@
 
 Meta · released 2026-10 · closed weights
 
-**score 79.3** ±1.4 · #15 of 764 · from 6 benchmark results across 2 sources
+**score 79.0** ±1.4 · #16 of 767 · from 6 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,30 +16,30 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▇▆▆▃▅●▁▁    #17 of 334     56%      3
-coding       ▁▁▁▃▆█▇▆▅▄●▁   #14 of 488*     36%      1
+agent tasks  ▁▁▄█▇▅▆▃▅●▁▁    #18 of 337     56%      3
+coding       ▁▁▁▃▆█▇▆▅▄●▁   #15 of 490*     36%      1
 </pre>
 
-<details><summary>agent tasks · #17 of 334 · 56% of its score</summary>
+<details><summary>agent tasks · #18 of 337 · 56% of its score</summary>
 
 Trails [MiniMax-M4](minimax-m4.md), [Claude Opus 5](claude-opus-5.md) here, though they rank lower overall.
 
 <pre>
 test                                    result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0981 IPS  ▁▁▁▃▃█▃●▂▁▁▁ beats 64/79  avg -0.534 IPS     45%  sharp
-<a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">OSWorld 2.1 (partial score) (make…</a>       78.4%  █·██·█··●███ beats 4/7    hard · avg 32%    5.9%  typical
-<a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">JobBench (maker)</a>                         75.3%  ▃······▃·█▅● beats 7/7    hard · avg 27%    5.8%  at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0981 IPS  ▁▁▁▃▃█▃●▂▁▁▁ beats 65/82  avg -0.534 IPS     45%  sharp
+<a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">OSWorld 2.1 (partial score) (make…</a>       78.4%  █·██·█··●███ beats 4/7    hard · avg 32%    5.7%  typical
+<a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">JobBench (maker)</a>                         75.3%  ▃······▃·█▅● beats 7/7    hard · avg 28%    5.6%  at its level
 </pre>
 
 </details>
 
-<details><summary>coding · #14 of 488 · 36% of its score</summary>
+<details><summary>coding · #15 of 490 · 36% of its score</summary>
 
 Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Gemini 4 Hydrogen](gemini-4-hydrogen.md), [Gemini 4 Argon](gemini-4-argon.md) here, though they rank higher overall. Trails [Qwen4-Max](qwen4-max.md), [MiniMax-M4](minimax-m4.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1721.7  ▁▂▄▅▇▆██●▃▁▁ beats 137/150  avg 1002       36%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1722.2  ▁▂▃▄▅▅▆█●▃▁▁ beats 138/152  avg 1004       36%  sharp
 </pre>
 
 </details>
@@ -48,8 +48,8 @@ test                       result  vs the others in its run    difficulty  count
 
 <pre>
 test                              result  vs the others in its run  difficulty           counts  why
-<a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">ProgramBench (Almost@1) (maker)</a>    59.0%  ▄▄·█▄▄·▄·▄·● beats 8/8    very hard · avg 12%    3.6%  at its level · small run
-<a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">HealthBench Professional (maker)</a>   62.3%  ▂·▂··▂▂▂█●▂▄ beats 10/13  hard · avg 22%         3.2%  blunt · at its level · small run
+<a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">ProgramBench (Almost@1) (maker)</a>    59.0%  ▄▄·█▄▄·▄·▄·● beats 8/8    very hard · avg 12%    3.4%  at its level · small run
+<a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">HealthBench Professional (maker)</a>   62.3%  ▂·▂··▂▂▂█●▂▄ beats 10/13  hard · avg 22%         3.1%  blunt · at its level · small run
 </pre>
 
 </details>
@@ -63,7 +63,7 @@ source                                    results  share of the score
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   81% ▇▇▇▇▇▇▇▇▇▇
 <a name="first-party-meta-scores"></a><a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">Meta vendor-reported benchmark scores f…</a>        4   18% ▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 79.3
+weighted average                                   = 79.0
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

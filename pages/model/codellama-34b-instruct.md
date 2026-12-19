@@ -6,7 +6,7 @@
 
 Meta · released 2023-08 · 33.7B params · llama2
 
-**score 41.2** ±0.7 · #570 of 764 · from 16 benchmark results across 7 sources
+**score 41.2** ±0.7 · #572 of 767 · from 16 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,20 +16,20 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●█▇▆▅▄▂▁    #388 of 488     57%      6
-chat &amp; writing  ▁▁▁●▅▄▇█▆█▇▁   #378 of 414*    8.0%      2
-math            ▁▁▃▆●▅█▅▂▁▁▁   #329 of 460*    3.4%      1
+coding          ▁▁▁▃●█▇▆▅▄▂▁    #390 of 490     57%      6
+chat &amp; writing  ▁▁▁●▆▄▇█▆█▇▁   #380 of 415*    8.0%      2
+math            ▁▁▃▆●▅█▅▂▁▁▁   #329 of 461*    3.4%      1
 </pre>
 
-<details><summary>coding · #388 of 488 · 57% of its score</summary>
+<details><summary>coding · #390 of 490 · 57% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [Code Tulu 2 13B](code-tulu-2-13b.md), [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2403.19114v1">HumanEval</a>                            51.8%  ▁█▄▅▇●·▄▇▅▄▄ beats 23/42  easy · avg 76%       32%  sharp · at its level · several runs
+<a href="https://arxiv.org/html/2403.19114v1">HumanEval</a>                            51.8%  ▁█▄▅▇●·▄▇▅▄▄ beats 23/42  easy · avg 76%       33%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   41.3%  ▁·▂▁▂▆▅●▄▄▁▂ beats 19/35  medium · avg 63%    7.6%  at its level
-<a href="https://arxiv.org/html/2308.12950v3">MBPP (maker)</a>                         57.0%  ▃▃▃█··▃●··▅▃ beats 8/11   easy · avg 72%      5.5%  at its level
+<a href="https://arxiv.org/html/2308.12950v3">MBPP (maker)</a>                         57.0%  ▃▃▃█··▃●··▅▃ beats 8/11   easy · avg 72%      5.4%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   30.3%  ▄▇█▃▄▇●▁▇▃·▁ beats 26/35  medium · avg 47%    4.7%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   28.2%  ▁·▁▁▄██▄●▁▅▅ beats 23/35  medium · avg 53%    4.4%  sharp · at its level
 <a href="https://arxiv.org/html/2311.10702v2">Tulu 2: CodexEval pass@10</a>            76.5%  ▃▃▃·▆▃▃█●▂▂▅ beats 20/25  easy · avg 84%      2.8%  sharp · at its level
@@ -37,25 +37,25 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #378 of 414 · 8.0% of its score</summary>
+<details><summary>chat &amp; writing · #380 of 415 · 8.0% of its score</summary>
 
-Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank lower overall.
+Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 350M](granite-4-0-350m.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty  counts  why
-<a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1070.0  ▂▁▂▁▃●█▆▇▄▂▂ beats 33/95   avg 1193      4.1%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1137.1  ▁▁▁●▃▂▄▇▆█▇▁ beats 29/397  avg 1266      3.8%  blunt
+<a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1070.0  ▂▁▂▁▃●█▆▇▄▂▂ beats 33/95   avg 1195      4.1%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1137.1  ▁▁▁●▃▂▄▇▆█▇▁ beats 29/398  avg 1267      3.8%  blunt
 </pre>
 
 </details>
 
-<details><summary>math · #329 of 460 · 3.4% of its score</summary>
+<details><summary>math · #329 of 461 · 3.4% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Llama 3.1 Nemotron 70B Instruct](llama-3-1-nemotron-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2311.10702v2">GSM8K</a>   38.0%  ▆▂▅█●▅▃▆···▂ beats 13/25  easy · avg 73%    3.4%  sharp · at its level
+<a href="https://arxiv.org/html/2311.10702v2">GSM8K</a>   38.0%  ▆▂▅█●▅▃▆···▂ beats 13/25  easy · avg 74%    3.4%  sharp · at its level
 </pre>
 
 </details>
@@ -64,12 +64,12 @@ test   result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>                    33.3%  ▂▂▃▄▄●▁▄▅▃▁▃ beats 21/42  medium · avg 53%     12%  at its level
+<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>                    33.3%  ▂▂▃▄▄●▁▄▅▃▁▃ beats 21/42  medium · avg 54%     12%  at its level
 <a href="https://arxiv.org/html/2311.10702v2">BIG-Bench Hard</a>                       59.2%  ▁·····▂█●▅·▁ beats 17/25  easy · avg 75%      6.5%  sharp · at its level
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>              35.1%  ▂▁▁▄▂●▇█▆▂▂▂ beats 15/58  medium · avg 49%    4.8%  at its level
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Instruct)</a>              28.9%  ▃▂·●▆██▆▅▃▃▃ beats 5/33   medium · avg 40%    4.6%  at its level
-<a href="https://arxiv.org/html/2311.10702v2">MMLU</a>                                 50.9%  ▁▁▃▃▄●▄▁█··▁ beats 11/25  medium · avg 74%    2.8%  at its level
-<a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>   55.1%  ▂··▁▃▂▂▂█●▁▂ beats 19/25  medium · avg 59%    0.7%  blunt · at its level
+<a href="https://arxiv.org/html/2311.10702v2">MMLU</a>                                 50.9%  ▁▁▃▃▄●▄▁█··▁ beats 11/25  easy · avg 74%      2.8%  at its level
+<a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>   55.1%  ▂··▁▃▂▂▂█●▁▂ beats 19/25  medium · avg 60%    0.7%  blunt · at its level
 </pre>
 
 </details>
@@ -86,7 +86,7 @@ source                                    results  share of the score
 <a name="paper-tulu2-2311.10702v2"></a><a href="https://arxiv.org/html/2311.10702v2">Tulu 2</a>                                          5   16% ▇▇
 <a name="paper-2406.15877v4-bigcodebench"></a><a href="https://arxiv.org/html/2406.15877v4">BigCodeBench paper</a>                              2    9% ▇
 <a name="paper-2409.00696v3-polyrating"></a><a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating: A Cost-Effective and Bias-A…</a>        1    4% ▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/7b3d1fc8b7225480bddccebb75193ce17df5c61c/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    4% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    4% ▇
 prior: pull toward the middle                        0% ▇
 weighted average                                   = 41.2
 </pre>

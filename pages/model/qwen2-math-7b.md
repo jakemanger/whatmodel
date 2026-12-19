@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-08 · 7.62B params · apache-2.0
 
-**score 49.1** ±1.9 · #412 of 764 · from 3 benchmark results across 1 source · † no independently run results verified
+**score 49.0** ±1.9 · #415 of 767 · from 3 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▁▃▆●▅█▅▂▁▁▁   #317 of 460     98%      3
+math  ▁▁▃▆●▅█▅▂▁▁▁   #318 of 461     98%      3
 </pre>
 
-<details><summary>math · #317 of 460 · 98% of its score</summary>
+<details><summary>math · #318 of 461 · 98% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Llama 3.1 70B Instruct](llama-3-1-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2409.12122v1">Minerva MATH (maker)</a>                34.6%  ▃·····▃··█●▅ beats 5/8    medium · avg 35%        39%  at its level
-<a href="https://arxiv.org/html/2409.12122v1">GSM8K (maker)</a>                       89.9%  ▄···█▄●·▄·▄█ beats 4/8    very easy · avg 92%     37%  sharp
+<a href="https://arxiv.org/html/2409.12122v1">GSM8K (maker)</a>                       89.9%  ▄···█▄●·▄·▄█ beats 4/8    very easy · avg 93%     37%  sharp
 <a href="https://arxiv.org/html/2409.12122v1">MATH (subset unspecified) (maker)</a>   75.1%  ▃····▃·▅·●·█ beats 4/8    easy · avg 75%          23%  at its level
 </pre>
 
@@ -40,7 +40,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                             results  share of the score
 <a name="first-party-qwen-scores"></a><a href="https://arxiv.org/html/2409.12122v1">Qwen (submitted / maker-reported)</a>        3   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                 2% ▇
-weighted average                            = 49.1
+weighted average                            = 49.0
 </pre>
 
 ## How to run it

@@ -37,7 +37,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="acl-2023-acl-long-806"></a><a href="https://aclanthology.org/2023.acl-long.806.pdf">Unnatural Instructions: Tuning Language…</a>        2   81% ▇▇▇▇▇▇▇▇▇▇
 <a name="acl-2023-findings-acl-666"></a><a href="https://aclanthology.org/2023.findings-acl.666.pdf">LMentry: A Language Model Benchmark of …</a>        1   11% ▇
-prior: pull toward the middle                        8% ▇
+prior: pull toward the middle                        7% ▇
 weighted average                                   = 26.2
 </pre>
 

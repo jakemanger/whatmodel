@@ -6,7 +6,7 @@
 
 EleutherAI · released 2023-02 · 2.78B params · apache-2.0
 
-**score 20.1** ±1.3 · #733 of 764 · from 15 benchmark results across 5 sources
+**score 20.1** ±1.3 · #736 of 767 · from 15 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2304.01373v2">WinoGrande (maker)</a>                   59.4%  ▄····▄▆▂▄●▆█ beats 11/19   easy · avg 88%          19%  several runs
 <a href="https://arxiv.org/html/2304.01373v2">ARC Challenge (maker)</a>                29.5%  █··▁·▁▁·●▂▁▂ beats 13/19   medium · avg 72%        14%  sharp · too hard for it
 <a href="https://arxiv.org/html/2304.01373v2">ARC Easy (maker)</a>                     64.4%  ▃·▅▃▃▅·██●██ beats 13/19   easy · avg 88%          13%  blunt · at its level
-<a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   44.1%  ▂·▄·▂█●▄█▄▂▆ beats 8/21    easy · avg 74%          12%  blunt · at its level
+<a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   44.1%  ▂·▄·▂█●▄█▄▂▆ beats 8/21    easy · avg 75%          12%  blunt · at its level
 <a href="https://arxiv.org/html/2304.01373v2">PIQA (maker)</a>                         73.9%  ▂·▄▄·▄▂▆▂●█▄ beats 13/19   easy · avg 87%          10%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2304.01373v2">LAMBADA (OpenAI version), last-wo…</a>   64.7%  ▃··▅▃▃▅▅▅●██ beats 13/19   very easy · avg 87%    8.9%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2304.01373v2">SciQ (maker)</a>                         88.2%  ▂··▂▃▂▂▆▃●█▂ beats 12/19   very easy · avg 98%    7.5%  blunt

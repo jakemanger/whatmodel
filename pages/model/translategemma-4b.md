@@ -6,7 +6,7 @@
 
 Google · released 2026-01 · 4.97B params · gemma
 
-**score 57.9** ±9.4 · #282 of 997 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 57.8** ±9.3 · #287 of 1002 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 test             result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/pdf/2601.09012v2">WMT24++ (maker)</a>   80.1%  █···●·█··███ beats 1/5    easy · avg 73%     60%  blunt
+<a href="https://arxiv.org/pdf/2601.09012v2">WMT24++ (maker)</a>   80.1%  █···●·█··███ beats 1/5    easy · avg 73%     61%  blunt
 </pre>
 
 </details>
@@ -33,9 +33,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="paper-2601.09012v2-translategemma"></a><a href="https://arxiv.org/pdf/2601.09012v2">TranslateGemma Technical Report (submit…</a>        1   60% ▇▇▇▇▇▇▇
-prior: pull toward the middle                       40% ▇▇▇▇▇
-weighted average                                   = 57.9
+<a name="paper-2601.09012v2-translategemma"></a><a href="https://arxiv.org/pdf/2601.09012v2">TranslateGemma Technical Report (submit…</a>        1   61% ▇▇▇▇▇▇▇
+prior: pull toward the middle                       39% ▇▇▇▇▇
+weighted average                                   = 57.8
 </pre>
 
 <sub>Licences: TranslateGemma Technical Report ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/))</sub>

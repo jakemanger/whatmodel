@@ -4,15 +4,70 @@
 
 # Mistral 5 Flash (Preview)
 
-Mistral · released 2026-12
+Mistral · released 2026-12 · 422.1B params (24.1B active) · Mistral 5 Ecosystem Open-Weight License
 
-Announced 2026-12-17 by Mistral ('Mistral 5. Nano and Flash'), Public Preview; jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral. Weights: mistralai/NemoChonk-Flash-422B-A24B-Preview (HF repo created 2026-12-16). Text and image input, text output; reasoning effort Low / High / Max (default High). Local serving needs Mistral's vLLM fork (github.com/mistral/Mistral5-NemoChonk-Preview) on multiple GPUs, so no local command is recorded. The card's and post's benchmark figures are Artificial Analysis indices and components, or Mistral-internal benchmarks; none is recorded.
+**score 75.2** ±0.7 · #34 of 767 · from 7 benchmark results across 2 sources
 
-[Model and usage documentation](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview)
+Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
-[Catalogue source](https://mistral.ai/news/mistral-5)
+## What it's good at
 
-No reviewed benchmark results yet. This catalogue entry has no score or rank.
+<sub>● marks Mistral 5 Flash (Preview) among every model on that task or test, worst to best.</sub>
+
+<pre>
+task         vs the others         rank  counts  tests
+agent tasks  ▁▁▄█▇▅▆▃●▂▁▁   #24 of 337*     13%      1
+math         ▁▁▃▆▇▅█▅●▁▁▁    #29 of 461     66%      3
+</pre>
+
+<details><summary>agent tasks · #24 of 337 · 13% of its score</summary>
+
+Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.5 Pro](gpt-5-5-pro.md), [DeepSeek V4.1 Flash 1214](deepseek-v4-1-flash-1214.md) here, though they rank higher overall.
+
+<pre>
+test                                    result  vs the others in its run  difficulty      counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0599 IPS  ▁▁▁▃▃█●▂▂▁▁▁ beats 60/82  avg -0.534 IPS     13%  sharp
+</pre>
+
+</details>
+
+<details><summary>math · #29 of 461 · 66% of its score</summary>
+
+Beats [Qwen4-Max](qwen4-max.md) here, though they rank higher overall. Trails [GPT-5.6 Luna](gpt-5-6-luna.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank lower overall.
+
+<pre>
+test                       result  vs the others in its run    difficulty            counts  why
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      56.1%  ▁▂▁▂█▆●▃▂▁▁▁ beats 59/86    very hard · avg 0.1%     41%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   82.1%  ▁··▁▁▂▄▄█●▄▃ beats 82/104   very hard · avg 1.5%     25%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   100.0%  ▂▃▄▃▂▃▆▆▇▄▃● beats 202/225  very hard · avg 7.9%    0.5%  sharp · maxed out · noisy
+</pre>
+
+</details>
+
+<details><summary>other tests (3)</summary>
+
+<pre>
+test                          result  vs the others in its run    difficulty            counts  why
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   37.0%  ▇·▂▂█▇●▄▁▁▁▁ beats 67/98    very hard · avg 9.3%     14%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   93.6%  ▁▁▁▁▂▃▅▄▅█●▃ beats 217/238  hard · avg 40%          3.3%  sharp · maxed out
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              29.6%  ▁▂▁▂●█▄▄▃··▁ beats 25/108   very hard · avg 6.7%    2.5%  at its level · noisy
+</pre>
+
+</details>
+
+## How the score was worked out
+
+Each result implies a score on its own, after adjusting for how hard that test is and who ran it. The model's score is their weighted average, with a small pull toward the middle for thinly tested models. Each test's weight is its *counts* column above; here it is added up by who ran the tests. [Method](../method.md)
+
+<pre>
+source                         results  share of the score
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                             6   86% ▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   13% ▇▇
+prior: pull toward the middle             0% ▇
+weighted average                        = 75.2
+</pre>
+
+<sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>
 
 ## How to run it
 
@@ -24,4 +79,4 @@ api (Mistral AI) · $0.31/M blended · $0.21 in / $0.6 out per 1M tokens · [doc
 
 Model repository and documentation: [huggingface.co/mistralai](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview)
 
-[Sources and licences](../method.md#sources) · [raw data](../../data/results.json) · [interactive version](https://whatmodel.sh/model/mistral-5-flash)
+[interactive version](https://whatmodel.sh/model/mistral-5-flash) · [JSON](https://whatmodel.sh/api?format=json&all=1)

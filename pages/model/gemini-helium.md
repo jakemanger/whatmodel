@@ -4,21 +4,92 @@
 
 # Gemini Helium
 
-Google · released 2026-12-18
+Google · released 2026-12-18 · proprietary
 
-Google blog, December 18, 2026: Gemini Helium, a fast lower-cost model that replaces Gemini 4 Hydrogen as Google's high-volume tier. Stable model code gemini-helium; thinking levels minimal, low, medium, high and xhigh. Distinct from gemini-4-hydrogen. Model card: https://deepmind.google/models/model-cards/gemini-helium/ (18 December 2026).
+**score 80.1** ±1.4 · #11 of 767 · from 3 benchmark results across 1 source
 
-[Catalogue source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium)
+Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
-Published measurements are available, but there is not enough shared evaluation data to calculate a comparable overall score yet.
+## What it's good at
+
+<sub>● marks Gemini Helium among every model on that task or test, worst to best.</sub>
 
 <pre>
-test                                result  reported by  source
-Terminal-Bench 4.1                   60.0%  maker        <a href="https://deepmind.google/models/model-cards/gemini-helium/">Google DeepMind Gemini model …</a>
-GraphWalks BFS, 256K–1M tokens (F…   86.8%  maker        <a href="https://deepmind.google/models/model-cards/gemini-helium/">Google DeepMind Gemini model …</a>
-Video-MME v2 (video and audio, gr…   64.6%  maker        <a href="https://deepmind.google/models/model-cards/gemini-helium/">Google DeepMind Gemini model …</a>
-Terminal-Bench Science 0.1 (avera…   61.0%  maker        <a href="https://deepmind.google/models/model-cards/gemini-helium/">Google DeepMind Gemini model …</a>
+task            vs the others         rank  counts  tests
+agent tasks     ▁▁▄█▇▅▆▃▅▂●▁    #7 of 337*     46%      2
+coding          ▁▁▁▃▆█▇▆▅▄●▁   #10 of 490*     37%      1
+chat &amp; writing  ▁▁▁▄▆▄▇█▆█●▁   #14 of 415*     17%      1
 </pre>
+
+<details><summary>agent tasks · #7 of 337 · 46% of its score</summary>
+
+Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md) here, though they rank higher overall. Trails [Claude Sonnet 5.5](claude-sonnet-5-5.md) here, though they rank lower overall.
+
+<pre>
+test                                    result  vs the others in its run  difficulty            counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.1828 IPS  ▁▁▁▃▃█▃▂▂●▁▁ beats 76/82  avg -0.534 IPS           46%  sharp
+<a href="https://deepmind.google/models/model-cards/gemini-helium/">Terminal-Bench 4.1 (maker)</a>               60.0%  ▁▁▁▁·▂▂▃▃▄▆● beats 32/39  very hard · avg 1.1%       —  not counted yet: no other model in the …
+</pre>
+
+</details>
+
+<details><summary>coding · #10 of 490 · 37% of its score</summary>
+
+Beats [GPT-6.1 Sol](gpt-6-1-sol.md), [GPT-6.1 Terra](gpt-6-1-terra.md) here, though they rank higher overall. Trails [Claude Sonnet 5.5](claude-sonnet-5-5.md) here, though they rank lower overall.
+
+<pre>
+test                       result  vs the others in its run    difficulty  counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1755.2  ▁▂▃▄▅▅▆█▄●▁▁ beats 144/152  avg 1004       37%  sharp
+</pre>
+
+</details>
+
+<details><summary>chat &amp; writing · #14 of 415 · 17% of its score</summary>
+
+Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md) here, though they rank higher overall. Trails [Claude Opus 4.6](claude-opus-4-6.md), [Claude Opus 4.7](claude-opus-4-7.md), [Gemini 3.8 Flash](gemini-3-8-flash.md) here, though they rank lower overall.
+
+<pre>
+test            result  vs the others in its run    difficulty  counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1495.5  ▁▁▁▃▃▂▄▇▆█●▁ beats 385/398  avg 1267       17%  blunt
+</pre>
+
+</details>
+
+<details><summary>other tests (3)</summary>
+
+<pre>
+test                                result  vs the others in its run  counts  why
+<a href="https://deepmind.google/models/model-cards/gemini-helium/">GraphWalks BFS, 256K–1M tokens (F…</a>   86.8%  █··········● beats 1/1         —  not counted yet: no other model in the …
+<a href="https://deepmind.google/models/model-cards/gemini-helium/">Video-MME v2 (video and audio, gr…</a>   64.6%  █··········● beats 1/1         —  not counted yet: no other model in the …
+<a href="https://deepmind.google/models/model-cards/gemini-helium/">Terminal-Bench Science 0.1 (avera…</a>   61.0%  █··········● beats 1/1         —  not counted yet: no other model in the …
+</pre>
+
+</details>
+
+## How the score was worked out
+
+Each result implies a score on its own, after adjusting for how hard that test is and who ran it. The model's score is their weighted average, with a small pull toward the middle for thinly tested models. Each test's weight is its *counts* column above; here it is added up by who ran the tests. [Method](../method.md)
+
+<pre>
+source                         results  share of the score
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          3   99% ▇▇▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle             1% ▇
+weighted average                        = 80.1
+</pre>
+
+<sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>
+
+<details><summary>Not counted (4)</summary>
+
+<pre>
+source                  test                            score  why
+Google DeepMind Gemin…  <a href="https://deepmind.google/models/model-cards/gemini-helium/">Terminal-Bench 4.1</a>              60.0%  too few models have it yet
+Google DeepMind Gemin…  <a href="https://deepmind.google/models/model-cards/gemini-helium/">GraphWalks BFS, 256K–1M token…</a>  86.8%  too few models have it yet
+Google DeepMind Gemin…  <a href="https://deepmind.google/models/model-cards/gemini-helium/">Video-MME v2 (video and audio…</a>  64.6%  too few models have it yet
+Google DeepMind Gemin…  <a href="https://deepmind.google/models/model-cards/gemini-helium/">Terminal-Bench Science 0.1 (a…</a>  61.0%  too few models have it yet
+</pre>
+
+</details>
 
 ## How to run it
 
@@ -28,4 +99,4 @@ api (Google) · $3.00/M blended · $1.5 in / $7.5 out per 1M tokens · [aistudio
 
 <sub>[price source](https://aistudio.google.com/docs/pricing): USD per 1M tokens, Gemini API Standard paid tier for gemini-helium (output includes thinking tokens), one rate with no prompt-size tiers. Cached input $0.075 (implicit caching only), Batch/Flex $0.75/$3.75 and Priority $2.70/$13.50 excluded. A free tier exists. Google official pricing page, observed 2026-12-18. · [context source](https://aistudio.google.com/docs/models/gemini-helium): Google's model page: context window 1,048,576 tokens, a unified limit for input and output; max output 65,536 tokens per request by default. Observed 2026-12-18.</sub>
 
-[Sources and licences](../method.md#sources) · [raw data](../../data/results.json) · [interactive version](https://whatmodel.sh/model/gemini-helium)
+[interactive version](https://whatmodel.sh/model/gemini-helium) · [JSON](https://whatmodel.sh/api?format=json&all=1)

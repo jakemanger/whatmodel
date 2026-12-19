@@ -6,7 +6,7 @@
 
 Sarvam AI · released 2025-05 · 23.57B params · apache-2.0
 
-**score 38.8** ±4.5 · #808 of 997 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 38.8** ±4.5 · #813 of 1002 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

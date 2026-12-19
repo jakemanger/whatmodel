@@ -16,23 +16,23 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ●▁▁▃▅▄▇█▆█▆▁   #481 of 486*     18%      2
-math            ▁▂▃●█▆█▅▂▁▁▁   #452 of 560*     10%      1
+chat &amp; writing  ●▁▁▄▅▄▇█▇█▆▁   #482 of 487*     18%      2
+math            ▁▂▃●█▆█▅▂▁▁▁   #453 of 561*     10%      1
 </pre>
 
-<details><summary>chat &amp; writing · #481 of 486 · 18% of its score</summary>
+<details><summary>chat &amp; writing · #482 of 487 · 18% of its score</summary>
 
 Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [OpenAssistant SFT-4 Pythia 12B](oasst-sft-4-pythia-12b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>        9.0%  ▁▂▂●▆▆█▆▄▄▁▁ beats 19/122  medium · avg 37%        15%  sharp · too hard for it
-<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval/alpaca_eval_gpt4_leaderboard.csv">AlpacaEval 1.0 win rate (vs text-…</a>   15.2%  ●▂·▆·▇▃▆█▆▄▂ beats 0/45    very easy · avg 94%    3.0%  sharp · at its level · noisy
+<a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval/alpaca_eval_gpt4_leaderboard.csv">AlpacaEval 1.0 win rate (vs text-…</a>   15.2%  ●▂·▆·▇▃▆█▆▄▂ beats 0/45    very easy · avg 94%    2.9%  sharp · at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>math · #452 of 560 · 10% of its score</summary>
+<details><summary>math · #453 of 561 · 10% of its score</summary>
 
 Beats [Athene-70B](athene-70b.md), [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
 
@@ -47,12 +47,12 @@ test   result  vs the others in its run   difficulty      counts  why
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://aclanthology.org/2023.acl-long.41.pdf">New Yorker Caption Contest matchi…</a>   35.6%  █·····●··▅·▃ beats 3/6      easy · avg 72%          15%  sharp
+<a href="https://aclanthology.org/2023.acl-long.41.pdf">New Yorker Caption Contest matchi…</a>   35.6%  █·····●··▅·▃ beats 3/6      easy · avg 73%          15%  sharp
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">ARC Challenge</a>                        46.2%  ▄▁▂▂▄▇●▅▂▃▁▁ beats 74/145   easy · avg 79%          14%  sharp · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">BoolQ</a>                                64.2%  ▁····▁▂●▆▅▆▄ beats 34/103   medium · avg 78%       4.9%  at its level
-<a href="https://aclanthology.org/2023.emnlp-main.758.pdf">OpenBookQA</a>                           52.8%  ▅▁▁▁▃▃▆●▁▃▁▁ beats 77/108   easy · avg 77%         4.8%  at its level
+<a href="https://aclanthology.org/2023.emnlp-main.758.pdf">OpenBookQA</a>                           52.8%  ▅▁▁▁▃▃▆●▁▃▁▁ beats 77/108   easy · avg 78%         4.8%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">HellaSwag</a>                            77.6%  ▁▁▁▂▂▂▄▆█●▄▂ beats 103/137  very easy · avg 90%    4.3%  at its level
-<a href="https://arxiv.org/html/2312.06281v2">EQ-Bench v1 (60 questions, paper …</a>   15.2%  ●··▄·▂▆▄▂█·▂ beats 0/14     medium · avg 54%       4.2%  at its level
+<a href="https://arxiv.org/html/2312.06281v2">EQ-Bench v1 (60 questions, paper …</a>   15.2%  ●··▄·▂▆▄▂█·▂ beats 0/14     medium · avg 54%       4.1%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">WinoGrande</a>                           66.3%  ▁▁▁▁▂▁▁▄●█▃▁ beats 69/133   easy · avg 87%         4.1%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">COPA</a>                                 83.0%  ▁·▁▁▁▅▄●▆▂▁▁ beats 35/68    easy · avg 92%         3.4%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">Natural Questions (closed book)</a>       4.8%  ▂▁▁▁▂●▄▃▅█▅▁ beats 14/68    very hard · avg 13%    2.9%  too hard for it

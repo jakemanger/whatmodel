@@ -32,7 +32,7 @@ test               result  vs the others in its run  difficulty        counts  w
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://aclanthology.org/2023.acl-long.891.pdf">WinoGrande (maker)</a>                   58.4%  █··▁▃·▁··▁·● beats 11/12  easy · avg 87%          25%  at its level · several runs
+<a href="https://aclanthology.org/2023.acl-long.891.pdf">WinoGrande (maker)</a>                   58.4%  █··▁▃·▁··▁·● beats 11/12  easy · avg 88%          25%  at its level · several runs
 <a href="https://aclanthology.org/2023.wmt-1.44.pdf">DiBiMT lexical-ambiguity translat…</a>   55.2%  ██···██···●█ beats 4/5    easy · avg 74%         5.9%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.102.pdf">HellaSwag</a>                            57.1%  ▅●······▃▃·▅ beats 4/8    easy · avg 86%         5.9%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.102.pdf">LAMBADA (OpenAI version), last-wo…</a>   67.8%  ▁·····▁▁▃▃●█ beats 46/86  very easy · avg 86%    2.5%  blunt · at its level · small run

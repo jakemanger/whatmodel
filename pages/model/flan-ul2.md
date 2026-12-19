@@ -6,7 +6,7 @@
 
 Google · released 2023-03 · 20B params · apache-2.0
 
-**score 47.3** ±3.5 · comparison only: no current run option verified · from 5 benchmark results across 2 sources
+**score 47.3** ±3.4 · comparison only: no current run option verified · from 5 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

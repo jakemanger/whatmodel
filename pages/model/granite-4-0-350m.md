@@ -6,7 +6,7 @@
 
 IBM · released 2025-10 · 0.352B params · apache-2.0
 
-**score 27.8** ±1.0 · #708 of 764 · from 24 benchmark results across 3 sources
+**score 27.7** ±1.0 · #711 of 767 · from 24 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●█▇▆▆▃▅▂▁▁   #318 of 334*    3.6%      2
+agent tasks     ▁▁●█▇▅▆▃▅▂▁▁   #321 of 337*    3.6%      2
 coding          ●··········█        #3 of 4     39%      7
-chat &amp; writing  ▁▁▁●▅▄▇█▆█▇▁   #379 of 414*    7.3%      2
-math            ▁●▃▆▇▅█▅▂▁▁▁    #444 of 460     25%      6
+chat &amp; writing  ▁▁▁●▆▄▇█▆█▇▁   #379 of 415*    7.3%      2
+math            ▁●▃▆▇▅█▅▂▁▁▁    #445 of 461     25%      6
 </pre>
 
-<details><summary>agent tasks · #318 of 334 · 3.6% of its score</summary>
+<details><summary>agent tasks · #321 of 337 · 3.6% of its score</summary>
 
 Beats [Qwen3.5 2B](qwen3-5-2b.md), [QwQ-32B-Preview](qwq-32b-preview.md), [Olmo 3 7B Instruct](olmo-3-7b-instruct.md) here, though they rank higher overall.
 
@@ -51,9 +51,9 @@ test                  result  vs the others in its run   difficulty           co
 
 </details>
 
-<details><summary>chat &amp; writing · #379 of 414 · 7.3% of its score</summary>
+<details><summary>chat &amp; writing · #379 of 415 · 7.3% of its score</summary>
 
-Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md) here, though they rank lower overall.
+Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [Code Llama 34B Instruct](codellama-34b-instruct.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
@@ -63,7 +63,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #444 of 460 · 25% of its score</summary>
+<details><summary>math · #445 of 461 · 25% of its score</summary>
 
 Beats [Llama 2 13B Chat](llama-2-13b-chat.md), [Flan-T5 Large](flan-t5-large.md), [OPT-66B](opt-66b.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -72,9 +72,9 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">GSM8K (maker)</a>                        30.7%  ▂▂▂▁▃▄●▆▇█▇▄ beats 61/217  very easy · avg 90%      12%  sharp · at its level
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">GSM-Symbolic (maker)</a>                 26.8%  ●▃····▃·▅▅█▃ beats 0/10    easy · avg 79%          4.3%  at its level
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">DeepMind Mathematics (maker)</a>          8.5%  ●····▅·█▃▃·▅ beats 1/10    medium · avg 52%        3.6%  typical
-<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">Minerva MATH (maker)</a>                 13.0%  ▁·▃▁●▂▁█▄▁▄▃ beats 5/28    medium · avg 60%        3.0%  typical
+<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">Minerva MATH (maker)</a>                 13.0%  ▁·▃▁●▂▁█▄▁▄▃ beats 5/28    medium · avg 61%        3.0%  typical
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MGSM, 5 languages (en, es, fr, ja…</a>   14.7%  ●·▄▄██···█·▄ beats 0/10    medium · avg 47%        2.4%  typical
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>              0.3%  ●▃▄▃▃▃▆▆█▄▃█ beats 2/224   very hard · avg 7.7%    0.0%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>              0.3%  ●▃▄▃▂▃▆▆▇▄▃█ beats 2/225   very hard · avg 7.9%    0.0%  sharp · too hard for it · noisy
 </pre>
 
 </details>
@@ -83,14 +83,14 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                               result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">BIG-Bench Hard (maker)</a>              33.1%  ▁▁▁▁●▄▅▆█▃▃▁ beats 19/156  easy · avg 76%          6.9%  sharp
+<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">BIG-Bench Hard (maker)</a>              33.1%  ▁▁▁▁●▄▅▆█▃▃▁ beats 19/156  easy · avg 77%          6.9%  sharp
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MMLU (maker)</a>                        35.0%  ▁▁▁▁▁●▂▅█▇▅▄ beats 20/225  easy · avg 76%          6.7%  typical
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">GPQA (subset unspecified) (maker)</a>   24.1%  ●▁▂▂▄▃▆▃▅█▃▃ beats 1/108   hard · avg 38%          3.4%  sharp · too hard for it
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MMLU-Pro (maker)</a>                    12.1%  ●▁·▁▁▁▃▂▄▅█▁ beats 0/203   medium · avg 48%        2.9%  too hard for it
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">INCLUDE (maker)</a>                     27.7%  ●····▂▂▅▄▄█▄ beats 1/37    medium · avg 53%        2.4%  too hard for it
-<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MMMLU (maker)</a>                       28.2%  ●▁▁▂▂▂▃▅▅█▇▂ beats 1/48    medium · avg 57%        2.2%  typical
+<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MMMLU (maker)</a>                       28.2%  ●▁▁▂▂▂▃▅▅█▇▂ beats 1/48    medium · avg 58%        2.2%  typical
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                0.0%  ●▁▁▁▂▂▄▃▄▂▁▁ beats 16/174  very hard · avg 5.7%    0.0%  sharp · too hard for it · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                        11.2%  ▁▁▁▁▂▃▅▆▆██▂ beats 0/366   hard · avg 40%             —  failed run: Far below guessing. At 350M…
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                        11.2%  ▁▁▁▁▁▃▄▆▆██▂ beats 0/368   hard · avg 40%             —  failed run: Far below guessing. At 350M…
 </pre>
 
 </details>
@@ -105,7 +105,7 @@ source                                    results  share of the score
 <a name="bfcl-result-archive-v4"></a><a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">Berkeley Function Calling Leaderboard r…</a>        1    2% ▇
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">Epoch AI</a>                                        2    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 27.8
+weighted average                                   = 27.7
 </pre>
 
 <sub>Licences: ibm-granite/granite-4.0-h-1b model card ([Apache-2.0](https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md)) · Berkeley Function Calling Leaderboard result archive ([Apache-2.0](../../licenses/bfcl-result-archive-v4-Apache-2.0.txt)) · Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

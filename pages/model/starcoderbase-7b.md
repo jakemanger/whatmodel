@@ -6,7 +6,7 @@
 
 BigCode · released 2023-07 · 7.53B params · bigcode-openrail-m
 
-**score 32.4** ±0.7 · #679 of 764 · from 16 benchmark results across 4 sources
+**score 32.4** ±0.7 · #682 of 767 · from 16 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁●▆█▇▆▅▄▂▁   #463 of 488     94%      9
-math    ▁▁●▆▇▅█▅▂▁▁▁   #424 of 460    5.8%      2
+coding  ▁▁▁●▆█▇▆▅▄▂▁   #465 of 490     94%      9
+math    ▁▁●▆▇▅█▅▂▁▁▁   #423 of 461    5.8%      2
 </pre>
 
-<details><summary>coding · #463 of 488 · 94% of its score</summary>
+<details><summary>coding · #465 of 490 · 94% of its score</summary>
 
 Beats [Qwen3.5 2B](qwen3-5-2b.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7B](tulu-2-7b.md) here, though they rank higher overall. Trails [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md), [Llama 3.2 1B Instruct](llama-3-2-1b.md) here, though they rank lower overall.
 
@@ -39,14 +39,14 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #424 of 460 · 5.8% of its score</summary>
+<details><summary>math · #423 of 461 · 5.8% of its score</summary>
 
-Beats [Yi 34B Chat](yi-34b-chat.md), [Command R (03-2024)](command-r-03-2024.md), [Molmo 7B-D (0924)](molmo-7b-d.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
+Beats [Yi 34B Chat](yi-34b-chat.md), [Command R (03-2024)](command-r-03-2024.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2402.19173v1">GSM8K (maker)</a>   14.9%  ▄▄●·▄█·██·█▄ beats 2/12   easy · avg 77%      4.8%  sharp · several runs
-<a href="https://arxiv.org/html/2405.04324v1">MATH</a>             2.4%  ●·▃····▃···█ beats 0/5    medium · avg 38%    1.0%  noisy
+<a href="https://arxiv.org/html/2405.04324v1">MATH</a>             2.4%  ●·▃····▃···█ beats 0/5    medium · avg 39%    1.0%  noisy
 </pre>
 
 </details>

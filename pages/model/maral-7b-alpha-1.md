@@ -6,7 +6,7 @@
 
 MaralGPT · released 2023-12 · 7.24B params · mit
 
-**score 33.4** ±4.4 · #884 of 997 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 33.4** ±4.4 · #889 of 1002 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   33.4%  ▂●▂▃█▄▃▆▃▅▂▂ beats 5/81   medium · avg 57%     91%  blunt · at its level
+<a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   33.4%  ▂●▂▃█▄▃▆▃▅▂▂ beats 5/81   medium · avg 58%     91%  blunt · at its level
 </pre>
 
 </details>

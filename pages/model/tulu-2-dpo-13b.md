@@ -6,7 +6,7 @@
 
 Allen Institute for AI · released 2023-11 · 13B params · AI2 ImpACT Low-risk; Llama 2 base terms
 
-**score 39.0** ±1.2 · #605 of 764 · from 8 benchmark results across 3 sources
+**score 39.0** ±1.2 · #608 of 767 · from 8 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁●▆█▇▆▅▄▂▁   #457 of 488*     11%      1
-chat &amp; writing  ▁▁▁▄●▄▇█▆█▇▁   #363 of 414*     39%      2
-math            ▁▁▃▆●▅█▅▂▁▁▁   #304 of 460*     12%      1
+coding          ▁▁▁●▆█▇▆▅▄▂▁   #459 of 490*     11%      1
+chat &amp; writing  ▁▁▁▄●▄▇█▆█▇▁   #362 of 415*     39%      2
+math            ▁▁▃▆●▅█▅▂▁▁▁   #304 of 461*     12%      1
 </pre>
 
-<details><summary>coding · #457 of 488 · 11% of its score</summary>
+<details><summary>coding · #459 of 490 · 11% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md), [Mistral 7B Instruct v0.1](mistral-7b-instruct-v0-1.md) here, though they rank lower overall.
 
@@ -32,9 +32,9 @@ test                               result  vs the others in its run  difficulty 
 
 </details>
 
-<details><summary>chat &amp; writing · #363 of 414 · 39% of its score</summary>
+<details><summary>chat &amp; writing · #362 of 415 · 39% of its score</summary>
 
-Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [Phi-3-mini-4k-instruct (June 2024 update)](phi-3-mini-4k-instruct-june-2024.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md), [LFM2 350M](lfm2-350m.md) here, though they rank lower overall.
+Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md), [LFM2 350M](lfm2-350m.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
@@ -44,13 +44,13 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #304 of 460 · 12% of its score</summary>
+<details><summary>math · #304 of 461 · 12% of its score</summary>
 
 Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2311.10702v2">GSM8K (maker)</a>   49.5%  ▆▂▅█▅●▃▆···▂ beats 16/25  easy · avg 73%     12%  sharp · at its level
+<a href="https://arxiv.org/html/2311.10702v2">GSM8K (maker)</a>   49.5%  ▆▂▅█▅●▃▆···▂ beats 16/25  easy · avg 74%     12%  sharp · at its level
 </pre>
 
 </details>
@@ -60,9 +60,9 @@ test           result  vs the others in its run  difficulty      counts  why
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2311.10702v2">BIG-Bench Hard (maker)</a>               49.4%  ▁·····▂●▂▅·▁ beats 12/25    easy · avg 75%       22%  sharp · at its level
-<a href="https://arxiv.org/html/2311.10702v2">MMLU (maker)</a>                         55.3%  ▁▁▃▃▄█●▁█··▁ beats 15/25    medium · avg 74%     10%  at its level
+<a href="https://arxiv.org/html/2311.10702v2">MMLU (maker)</a>                         55.3%  ▁▁▃▃▄█●▁█··▁ beats 15/25    easy · avg 74%       10%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   65.8%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 120/276  medium · avg 73%    3.7%  at its level · noisy
-<a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>   39.7%  ▂··▁▃●▂▂█▅▁▂ beats 6/25     medium · avg 59%    2.5%  blunt · at its level
+<a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>   39.7%  ▂··▁▃●▂▂█▅▁▂ beats 6/25     medium · avg 60%    2.5%  blunt · at its level
 </pre>
 
 </details>

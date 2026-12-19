@@ -6,7 +6,7 @@
 
 Yhyu13 · released 2023-12 · 10.73B params · llama2
 
-**score 42.6** ±1.8 · #728 of 997 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 42.6** ±1.8 · #733 of 1002 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄●▆▇█▆▇▆▁   #386 of 485*     99%      2
+chat &amp; writing  ▁▁▁▄●▆▇█▆▇▆▁   #387 of 486*     99%      2
 </pre>
 
-<details><summary>chat &amp; writing · #386 of 485 · 99% of its score</summary>
+<details><summary>chat &amp; writing · #387 of 486 · 99% of its score</summary>
 
 Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 

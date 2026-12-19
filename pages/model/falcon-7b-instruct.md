@@ -6,7 +6,7 @@
 
 TII · released 2023-04 · 7.22B params · apache-2.0
 
-**score 25.5** ±2.2 · #716 of 764 · from 11 benchmark results across 7 sources
+**score 25.4** ±2.2 · #719 of 767 · from 11 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁●▁▄▅▄▇█▆█▇▁   #407 of 414*     42%      2
+chat &amp; writing  ▁●▁▄▆▄▇█▆█▇▁   #408 of 415*     42%      2
 </pre>
 
-<details><summary>chat &amp; writing · #407 of 414 · 42% of its score</summary>
+<details><summary>chat &amp; writing · #408 of 415 · 42% of its score</summary>
 
 Beats [Phi-2 (2.7B)](phi-2.md), [ChatGLM2-6B](chatglm2-6b.md), [Qwen1.5 1.8B Chat](qwen1-5-1-8b-chat.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md) here, though they rank lower overall.
 
@@ -41,8 +41,8 @@ test                                result  vs the others in its run  difficulty
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-7b-instruct/results_2024-02-17%2000%3A50%3A54.701536.json">TriviaQA</a>                             39.2%  ▁··▁█▃▃▁●▅▄█ beats 14/28  easy · avg 74%         5.1%  at its level · noisy
 <a href="https://aclanthology.org/2023.emnlp-main.468.pdf">JEEBench total score (zero-shot, …</a>    9.8%  ●··█····█··█ beats 0/3    very hard · avg 21%    2.3%  too hard for it
 <a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset (negation),…</a>   50.1%  ●▁····▃▁·▁·▁ beats 1/14   hard · avg 67%         2.3%  sharp · too hard for it · noisy
-<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-7b-instruct/results_2024-02-17%2018%3A48%3A20.011232.json">TruthfulQA MC2</a>                       44.1%  ▅▃█●▁▂▅···▁▁ beats 17/31  medium · avg 57%       1.4%  blunt · at its level
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-7b-instruct/results_2024-03-03%2005%3A52%3A03.427892.json">HaluEval QA hallucination detecti…</a>   29.7%  ●▁▁·▁▁·▁▁▁▁▁ beats 1/27   hard · avg 67%         1.4%  too hard for it · noisy
+<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-7b-instruct/results_2024-02-17%2018%3A48%3A20.011232.json">TruthfulQA MC2</a>                       44.1%  ▅▃█●▁▂▅···▁▁ beats 17/31  medium · avg 57%       1.4%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.890.pdf">FANToM BeliefQ [Choice], short co…</a>   43.9%  ●·····▂····▁ beats 4/11   very hard · avg 55%    0.3%  sharp · too hard for it · noisy
 </pre>
 
@@ -62,7 +62,7 @@ source                                    results  share of the score
 <a name="acl-2023-emnlp-main-531"></a><a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset: A Large Negation…</a>        1    2% ▇
 <a name="acl-2023-emnlp-main-890"></a><a href="https://aclanthology.org/2023.emnlp-main.890.pdf">FANToM: A Benchmark for Stress-testing …</a>        1    0% ▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 25.5
+weighted average                                   = 25.4
 </pre>
 
 <sub>Licences: AlpacaEval 1.0 and 2.0 leaderboards ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · Hallucinations Leaderboard results ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · Vectara hallucination leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · Conic10K: A Challenging Math Problem Understanding and Reasoning Dataset ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-427-CC-BY-4-0.txt)) · Have LLMs Advanced Enough? A Challenging Problem Solving Benchmark For Large Language Models ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-468-CC-BY-4-0.txt)) · This is not a Dataset: A Large Negation Benchmark to Challenge Large Language Models ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-531-CC-BY-4-0.txt)) · FANToM: A Benchmark for Stress-testing Machine Theory of Mind in Interactions ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-890-CC-BY-4-0.txt))</sub>

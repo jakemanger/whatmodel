@@ -6,7 +6,7 @@
 
 Meta · released 2023-08 · 13.02B params · llama2
 
-**score 39.8** ±0.7 · #595 of 764 · from 14 benchmark results across 5 sources
+**score 39.7** ±0.7 · #601 of 767 · from 14 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃●█▇▆▅▄▂▁    #404 of 488     63%      6
-math    ▁▁▃●▇▅█▅▂▁▁▁   #378 of 460*    3.7%      1
+coding  ▁▁▁▃●█▇▆▅▄▂▁    #407 of 490     63%      6
+math    ▁▁▃●▇▅█▅▂▁▁▁   #379 of 461*    3.7%      1
 </pre>
 
-<details><summary>coding · #404 of 488 · 63% of its score</summary>
+<details><summary>coding · #407 of 490 · 63% of its score</summary>
 
-Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Granite 3B Code Instruct (2K)](granite-3b-code-instruct-2k.md) here, though they rank lower overall.
+Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Code Tulu 2 7B](code-tulu-2-7b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
@@ -30,19 +30,19 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   39.4%  ▁·▂▁▂▆▅●▄▄▁▂ beats 17/35  medium · avg 63%    8.3%  at its level
 <a href="https://arxiv.org/html/2308.12950v3">MBPP (maker)</a>                         49.4%  ▃▃▃●··▃▅··▅▃ beats 5/11   easy · avg 72%      6.1%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   27.7%  ▄▇█▃▄●▄▁▇▃·▁ beats 23/35  medium · avg 47%    4.9%  typical
-<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   15.8%  ▁·▁▁▄█●▄█▁▅▅ beats 15/35  medium · avg 53%    4.5%  sharp
+<a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   15.8%  ▁·▁▁▄█●▄█▁▅▅ beats 15/35  medium · avg 53%    4.4%  sharp
 <a href="https://arxiv.org/html/2311.10702v2">Tulu 2: CodexEval pass@10</a>            69.2%  ▃▃▃·▆▃▃●▃▂▂▅ beats 17/25  easy · avg 84%      3.3%  sharp · at its level
 </pre>
 
 </details>
 
-<details><summary>math · #378 of 460 · 3.7% of its score</summary>
+<details><summary>math · #379 of 461 · 3.7% of its score</summary>
 
 Beats [Athene-70B](athene-70b.md), [Gemma 2 9B IT](gemma-2-9b.md), [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2311.10702v2">GSM8K</a>   23.0%  ▆▂●█▅▅▃▆···▂ beats 6/25   easy · avg 73%    3.7%  sharp · at its level
+<a href="https://arxiv.org/html/2311.10702v2">GSM8K</a>   23.0%  ▆▂●█▅▅▃▆···▂ beats 6/25   easy · avg 74%    3.7%  sharp · at its level
 </pre>
 
 </details>
@@ -51,12 +51,12 @@ test   result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>                    33.8%  ▂▂▃▄▄●▁▄▅▃▁▃ beats 23/42  medium · avg 53%     12%  at its level
+<a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>                    33.8%  ▂▂▃▄▄●▁▄▅▃▁▃ beats 23/42  medium · avg 54%     12%  at its level
 <a href="https://arxiv.org/html/2311.10702v2">BIG-Bench Hard</a>                       48.0%  ▁·····▂●▂▅·▁ beats 7/25   easy · avg 75%      6.9%  sharp · at its level
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>              29.7%  ▂▁▁●▂▅▇█▆▂▂▂ beats 11/58  medium · avg 49%    5.2%  at its level
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Instruct)</a>              28.2%  ▃▂·●▆██▆▅▃▃▃ beats 4/33   medium · avg 40%    4.9%  at its level
-<a href="https://arxiv.org/html/2311.10702v2">MMLU</a>                                 43.3%  ▁▁▃●▄█▄▁█··▁ beats 4/25   medium · avg 74%    3.1%  at its level
-<a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>   37.8%  ▂··▁●▂▂▂█▅▁▂ beats 4/25   medium · avg 59%    0.8%  blunt · at its level
+<a href="https://arxiv.org/html/2311.10702v2">MMLU</a>                                 43.3%  ▁▁▃●▄█▄▁█··▁ beats 4/25   easy · avg 74%      3.1%  at its level
+<a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>   37.8%  ▂··▁●▂▂▂█▅▁▂ beats 4/25   medium · avg 60%    0.8%  blunt · at its level
 </pre>
 
 </details>
@@ -73,7 +73,7 @@ source                                    results  share of the score
 <a name="paper-2405.04324v1"></a><a href="https://arxiv.org/html/2405.04324v1">Granite Code Models: A Family of Open F…</a>        3   18% ▇▇
 <a name="paper-2406.15877v4-bigcodebench"></a><a href="https://arxiv.org/html/2406.15877v4">BigCodeBench paper</a>                              2   10% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 39.8
+weighted average                                   = 39.7
 </pre>
 
 <sub>Licences: Top Leaderboard Ranking = Top Coding Proficiency ([CC BY 4.0](../../licenses/paper-2403.19114v1-CC-BY-4.0.txt)) · Code Llama: Open Foundation Models for Code ([CC BY 4.0](../../licenses/paper-2308.12950v3-CC-BY-4.0.txt)) · Tulu 2 ([CC BY 4.0](../../licenses/CC-BY-4.0.txt)) · Granite Code Models: A Family of Open Foundation Models for Code Intelligence ([CC BY 4.0](../../licenses/paper-2405.04324v1-CC-BY-4.0.txt)) · BigCodeBench paper ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/))</sub>

@@ -6,7 +6,7 @@
 
 Meta · released 2022-05 · 1.3B params · opt-175b-license-noncommercial
 
-**score 14.3** ±0.8 · #743 of 764 · from 61 benchmark results across 11 sources
+**score 14.3** ±0.8 · #746 of 767 · from 61 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▁▃●▇▅█▅▂▁▁▁   #392 of 460*    0.7%      1
+math  ▁▁▃●▇▅█▅▂▁▁▁   #393 of 461*    0.7%      1
 </pre>
 
-<details><summary>math · #392 of 460 · 0.7% of its score</summary>
+<details><summary>math · #393 of 461 · 0.7% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall.
 
@@ -44,7 +44,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2210.17323v2">Story Cloze Test</a>                     70.8%  ▂▂▄▂·▂·●·▂█▂ beats 6/14    easy · avg 89%         4.1%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2023.emnlp-main.265.pdf">COPA</a>                                 79.0%  ▁·▁▁▁▅▄●▆▂▁▁ beats 29/68   very easy · avg 96%    3.9%  at its level · several runs
 <a href="https://arxiv.org/html/2309.05463v1">OpenBookQA</a>                           24.0%  ●······▂·▆·▂ beats 2/8     very hard · avg 29%    3.8%  too hard for it · small run · several r…
-<a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   40.7%  ▂·▄·▂●▄▄█▄▂▆ beats 4/21    easy · avg 74%         3.7%  blunt · at its level
+<a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   40.7%  ▂·▄·▂●▄▄█▄▂▆ beats 4/21    easy · avg 75%         3.7%  blunt · at its level
 <a href="https://arxiv.org/html/2309.05463v1">BoolQ</a>                                59.6%  ●█▄···▄··█▄▄ beats 0/8     easy · avg 89%         2.6%  several runs
 <a href="https://aclanthology.org/2023.acl-long.150.pdf">CommonsenseQA</a>                        17.9%  ●·····▂▂▃▂▄▄ beats 5/38    easy · avg 84%         1.2%  sharp · too hard for it · small run
 <a href="https://arxiv.org/html/2212.12017v3">RTE (prompted) (maker)</a>               54.2%  ▅▃·▃··●·▅▅▃█ beats 4/13    medium · avg 75%       1.1%  too hard for it · small run
