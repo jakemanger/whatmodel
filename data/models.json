@@ -99503,5 +99503,127 @@
     "identity_sources": [
       "https://developers.deepgram.com/changelog"
     ]
+  },
+  {
+    "id": "intellect-4",
+    "name": "INTELLECT-4",
+    "provider": "Prime Intellect",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://www.primeintellect.ai/blog/intellect-4",
+    "source": "https://huggingface.co/PrimeIntellect/INTELLECT-4/blob/443d0b7be99c37a3fd7a7bbdce1fb29ccb8c3a57/README.md",
+    "open_weights": true,
+    "license": "mit",
+    "license_source": "https://huggingface.co/PrimeIntellect/INTELLECT-4/blob/443d0b7be99c37a3fd7a7bbdce1fb29ccb8c3a57/README.md",
+    "params_b": 284,
+    "active_b": 13,
+    "params_b_source": "https://huggingface.co/PrimeIntellect/INTELLECT-4/blob/443d0b7be99c37a3fd7a7bbdce1fb29ccb8c3a57/README.md",
+    "params_note": "Card model summary: 'Parameters | 284B total, 13B active' (Mixture-of-Experts, DeepSeek-V4-Flash architecture).",
+    "context_k": 1000,
+    "context_source": "https://huggingface.co/PrimeIntellect/INTELLECT-4/blob/443d0b7be99c37a3fd7a7bbdce1fb29ccb8c3a57/README.md",
+    "context_note": "Card model summary: 'Context length | 1M tokens' (stated rounded); the launch blog also says 'a 1M-token context window'. Observed 2026-12-20.",
+    "api": {
+      "url": "https://docs.primeintellect.ai/inference/overview",
+      "provider": "Prime Intellect (Prime Inference)"
+    },
+    "local": null,
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4/tree/443d0b7be99c37a3fd7a7bbdce1fb29ccb8c3a57",
+      "source": "https://huggingface.co/api/models/PrimeIntellect/INTELLECT-4/revision/443d0b7be99c37a3fd7a7bbdce1fb29ccb8c3a57",
+      "checked": "2026-12-20",
+      "revision": "443d0b7be99c37a3fd7a7bbdce1fb29ccb8c3a57",
+      "note": "MXFP8 safetensors (a BF16 copy is PrimeIntellect/INTELLECT-4-BF16). Served with vLLM nightly and --tensor-parallel-size 4; no GGUF, MLX or Ollama build from Prime Intellect or a reviewed converter yet, so no one-line command is listed."
+    },
+    "model_repo": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+    "identity_note": "Prime Intellect's INTELLECT-4, a 284B-A13B MoE post-trained from DeepSeek-V4-Flash-Base as a native recursive language model (acts by writing Python in a persistent kernel; Prime Agent harness). Text only; reasoning efforts low, high and max (default max). Launch blog dated Dec 18th, 2026; Hugging Face repository created 2026-12-18. Prime Inference model id 'PrimeIntellect/INTELLECT-4'; the card gives no per-token price. Successor of intellect-3 (a different base model).",
+    "identity_sources": [
+      "https://huggingface.co/PrimeIntellect/INTELLECT-4/blob/443d0b7be99c37a3fd7a7bbdce1fb29ccb8c3a57/README.md",
+      "https://www.primeintellect.ai/blog/intellect-4"
+    ]
+  },
+  {
+    "id": "noetra-226b-a20b",
+    "name": "Noetra-226B-A20B",
+    "provider": "Noetra",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://www.noetra.co.jp/news/press/20261218_01/",
+    "source": "https://www.noetra.co.jp/models/noetra-226b-a20b/",
+    "open_weights": false,
+    "license": "noetra-noncommercial",
+    "license_source": "https://www.noetra.co.jp/models/noetra-226b-a20b/",
+    "params_b": 227.86,
+    "active_b": 19.94,
+    "params_b_source": "https://zenn.dev/noetra_techblog/articles/090c0938ed32b7",
+    "params_note": "Noetra Tech Blog: total about 226B excluding the embedding layer and LM head, 227.86B including them; about 20B (19.94B) active. MoE pretrained from scratch.",
+    "context_k": 32.768,
+    "context_source": "https://zenn.dev/noetra_techblog/articles/090c0938ed32b7",
+    "context_note": "Noetra Tech Blog (Noetra development strategy office, 2026-12-18): context length 32,768 tokens. Observed 2026-12-20.",
+    "api": null,
+    "local": null,
+    "model_repo": "https://www.noetra.co.jp/models/noetra-226b-a20b/",
+    "identity_note": "Noetra Inc. (Japan; FRONTia project) Noetra-226B-A20B. Weights provided from 2026-12-18 free of charge for non-commercial use only, after application and review, to corporations and organisations based in Japan (not individuals), under Noetra's model usage contract and AUP; no public download or API, so open_weights is false. The page and press release give no scores; the tech blog reports eight benchmarks only as min-max-normalised charts, so none are recorded.",
+    "identity_sources": [
+      "https://www.noetra.co.jp/models/noetra-226b-a20b/",
+      "https://www.noetra.co.jp/news/press/20261218_01/",
+      "https://zenn.dev/noetra_techblog/articles/090c0938ed32b7"
+    ]
+  },
+  {
+    "id": "noetra-110b",
+    "name": "Noetra-110B",
+    "provider": "Noetra",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://www.noetra.co.jp/news/press/20261218_01/",
+    "source": "https://www.noetra.co.jp/models/noetra-110b/",
+    "open_weights": false,
+    "license": "noetra-noncommercial",
+    "license_source": "https://www.noetra.co.jp/models/noetra-110b/",
+    "params_b": 110,
+    "active_b": 110,
+    "params_b_source": "https://www.noetra.co.jp/news/press/20261218_01/",
+    "params_note": "Press release: a 110-billion-parameter dense model that generally uses all parameters for each input.",
+    "context_k": 256,
+    "context_source": "https://www.noetra.co.jp/models/noetra-110b/",
+    "context_note": "Noetra model page: handles inputs of up to 256K tokens (stated rounded). Observed 2026-12-20.",
+    "api": null,
+    "local": null,
+    "model_repo": "https://www.noetra.co.jp/models/noetra-110b/",
+    "identity_note": "Noetra Inc. (Japan; FRONTia project) Noetra-110B, dense. Weights provided from 2026-12-18 free of charge for non-commercial use only, after application and review, to corporations and organisations based in Japan, under Noetra's model usage contract and AUP; no public download or API, so open_weights is false. No numeric scores published.",
+    "identity_sources": [
+      "https://www.noetra.co.jp/models/noetra-110b/",
+      "https://www.noetra.co.jp/news/press/20261218_01/"
+    ]
+  },
+  {
+    "id": "imago-8b",
+    "name": "Imago-8B",
+    "provider": "SHI Labs",
+    "category": "image",
+    "released": "2026-12",
+    "released_source": "https://arxiv.org/abs/2612.16496",
+    "source": "https://huggingface.co/shi-labs/Imago-8B/blob/b171fafccba64ea51e20c1644264b48faaf1e580/README.md",
+    "open_weights": true,
+    "params_b": 8.03,
+    "params_b_source": "https://huggingface.co/api/models/shi-labs/Imago-8B/revision/b171fafccba64ea51e20c1644264b48faaf1e580",
+    "params_note": "Hugging Face safetensors metadata for the DiT transformer: 8,033,490,048 parameters (the card itself states no count).",
+    "api": null,
+    "local": null,
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/shi-labs/Imago-8B/tree/b171fafccba64ea51e20c1644264b48faaf1e580",
+      "source": "https://huggingface.co/api/models/shi-labs/Imago-8B/revision/b171fafccba64ea51e20c1644264b48faaf1e580",
+      "checked": "2026-12-20",
+      "revision": "b171fafccba64ea51e20c1644264b48faaf1e580",
+      "note": "Fine-tuned DiT transformer weights only (diffusers); loaded into the base baidu/ERNIE-Image pipeline (diffusers>=0.41.0). The card states no licence. No one-line command is listed."
+    },
+    "model_repo": "https://huggingface.co/shi-labs/Imago-8B",
+    "identity_note": "SHI Labs (Georgia Tech) Imago-8B: full-parameter RL post-training of baidu/ERNIE-Image (ernie-image) for compositional text-to-image generation, from 'Unlocking Compositional Visual Generation via Reinforcement Learning' (arXiv:2612.16496, CC BY 4.0). Weights uploaded 2026-12-11. Its reported benchmarks are judged by Kimi-K2.6 on suites not in the catalogue (T2I-CompBench, TIIF-Bench, SpatialGenEval, T2I-CoReBench, LPD-Bench, Arena-T2I-Hard, LongBench-T2I); no GenEval or DPG-Bench figures, so no results are recorded. The card states no licence, so none is recorded.",
+    "identity_sources": [
+      "https://huggingface.co/shi-labs/Imago-8B/blob/b171fafccba64ea51e20c1644264b48faaf1e580/README.md",
+      "https://arxiv.org/abs/2612.16496"
+    ]
   }
 ]

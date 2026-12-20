@@ -11811,13 +11811,14 @@
       "github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions",
       "github.com/harbor-framework/terminal-bench/blob/9e0eb83d84c68ae926184f8922112411b15c7692/leaderboard/submissions",
       "github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions",
-      "github.com/harbor-framework/terminal-bench/blob/0257a887b46975cebd7bdd607c45436c430d6472/leaderboard/submissions"
+      "github.com/harbor-framework/terminal-bench/blob/0257a887b46975cebd7bdd607c45436c430d6472/leaderboard/submissions",
+      "github.com/harbor-framework/terminal-bench/blob/3bfa2d17161485ac92f5c40abc1a585e2b8460a7/leaderboard/submissions"
     ],
     "license": "Apache-2.0",
     "terms_url": "https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/LICENSE",
     "license_url": "/licenses/terminal-bench-leaderboard-submissions-Apache-2.0.txt",
     "verdict": "allowed",
-    "checked": "2026-12-16",
+    "checked": "2026-12-20",
     "attribution": "Terminal-Bench maintainers (harbor-framework/terminal-bench), official Terminal-Bench 4.0 leaderboard submission files, Apache-2.0. Selected published accuracy per submission; model IDs mapped; percentages converted to fractions. No endorsement.",
     "quote": "Root LICENSE at the pinned commit is the Apache License, Version 2.0; the leaderboard/submissions files are in the same repository with no nested licence override.",
     "icon": "github.com"
@@ -21757,5 +21758,41 @@
     "quote": "Owner rule (b), 2026-10-07 (docs/research/vendor-terms-2026-10-07.md): the maker's own published scores for its own model, recorded by hand one figure at a time from the pinned card. The card front matter declares 'license: mit'. Only the maker's own column for its own model is used; comparison columns for other models are not imported.",
     "scope": "Identity and size facts for Perplexity Hydra 1 Flash.",
     "attribution": "perplexity-ai/hydra-1-flash model card, pinned revision 0932da0, observed 2026-12-18. Lab-reported, not independent. No endorsement."
+  },
+  {
+    "id": "first-party-primeintellect-intellect-4",
+    "name": "Prime Intellect INTELLECT-4 model card and launch blog (vendor-reported scores and model facts)",
+    "kind": "first-party",
+    "license": "Factual vendor-reported score (not licensed content)",
+    "terms_url": "https://huggingface.co/PrimeIntellect/INTELLECT-4/blob/443d0b7be99c37a3fd7a7bbdce1fb29ccb8c3a57/README.md",
+    "verdict": "allowed",
+    "checked": "2026-12-20",
+    "exact": true,
+    "icon": "huggingface.co",
+    "match": [
+      "huggingface.co/PrimeIntellect/INTELLECT-4/blob/443d0b7be99c37a3fd7a7bbdce1fb29ccb8c3a57/README.md",
+      "www.primeintellect.ai/blog/intellect-4"
+    ],
+    "attribution": "Prime Intellect, PrimeIntellect/INTELLECT-4 model card (revision 443d0b7, MIT) and launch blog (Dec 18th, 2026). Only Prime Intellect's own INTELLECT-4 column, hand-recorded one figure at a time on 2026-12-20; percentages converted to fractions. Other models' columns not used: the blog says they report 'the higher of the score published by the model or benchmark authors' and their own evaluation, without saying which. Lab-reported, not independent measurements. No endorsement.",
+    "quote": "Owner policy 2026-10-07: a vendor's published scores for its own models may be hand-recorded one figure at a time with link, date and printed settings, labelled lab-reported; cells the source credits to a third party are not used. Card front matter at the pinned revision: 'license: mit'."
+  },
+  {
+    "id": "first-party-noetra",
+    "name": "Noetra official model pages, press release and tech blog (model facts)",
+    "kind": "first-party",
+    "license": "Factual vendor-published model facts (not licensed content)",
+    "terms_url": "https://www.noetra.co.jp/news/press/20261218_01/",
+    "verdict": "allowed",
+    "checked": "2026-12-20",
+    "exact": false,
+    "icon": "noetra.co.jp",
+    "match": [
+      "www.noetra.co.jp/models/noetra-110b/",
+      "www.noetra.co.jp/models/noetra-226b-a20b/",
+      "www.noetra.co.jp/news/press/20261218_01/",
+      "zenn.dev/noetra_techblog/articles/090c0938ed32b7"
+    ],
+    "attribution": "Noetra Inc., official model pages for Noetra-110B and Noetra-226B-A20B, press release of 2026-12-18 and the Noetra Tech Blog article on Noetra-226B-A20 (Zenn, 2026-12-18), observed 2026-12-20. Context windows, parameter counts and release date only; no scores (the blog's results are normalised charts).",
+    "quote": "Owner policy 2026-09-25: the vendor's own published facts (context limit, release) for its own model, recorded manually with link and observation date; no page text or compilation reproduced; not scraped."
   }
 ]

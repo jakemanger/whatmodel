@@ -558817,5 +558817,65 @@
     "date": "2026-12-18",
     "note": "NVIDIA's own evaluation in the pinned Nemotron-Labs-Cascade-3-30B-A3B model card (2026-12-18), Benchmark Results table, own 'Nemotron-Labs-Cascade-3-30B-A3B' column only; other models' columns not used. Row 'HLE (no tool)' = 15.4, no tools. Card does not state reasoning settings for this row. Percent converted to fraction. Not used: SWE Pro V1, SWE Pro V2 and SWE Pro V2 (Hard) (split/version not mapped to a catalogue id).",
     "source_id": "first-party-nvidia-cascade-3"
+  },
+  {
+    "model": "gemini-helium",
+    "bench": "terminal-bench-4-1",
+    "score": 0.6061,
+    "source": "https://github.com/harbor-framework/terminal-bench/blob/3bfa2d17161485ac92f5c40abc1a585e2b8460a7/leaderboard/submissions/2026-12-19-4-1-0-gemini-gemini-helium-xhigh-antigravity-cli.json",
+    "source_id": "terminal-bench-leaderboard-submissions",
+    "by": "independent",
+    "date": "2026-12-19",
+    "note": "Official Terminal-Bench 4.1 leaderboard submission file (leaderboard '4-1-0'), added in commit ffa7fd9 (2026-12-20 00:53 UTC, PR #3077) and unchanged at repo commit 3bfa2d1. source_filter model_name 'gemini/gemini-helium' (display 'Gemini Helium', org Google), agent Antigravity CLI (antigravity-cli 1.6.0), reasoning_effort xhigh. metrics.accuracy 60.61% ± 3.39 (95% CI half-width); 200/330 trials, 0 disqualified. metadata.date 2026-12-18. Harness differs by vendor (agent per note). Date = submission file date. file sha256 02e6bb915b342a074f7c020a9790f0f44ba49c6f9a93e2bc95929d8dd6699f27."
+  },
+  {
+    "model": "intellect-4",
+    "bench": "deepswe-v1-1",
+    "score": 0.58,
+    "source": "https://huggingface.co/PrimeIntellect/INTELLECT-4/blob/443d0b7be99c37a3fd7a7bbdce1fb29ccb8c3a57/README.md",
+    "source_id": "first-party-primeintellect-intellect-4",
+    "by": "lab",
+    "date": "2026-12-18",
+    "note": "Prime Intellect's own evaluation in the pinned INTELLECT-4 card, Evaluation table, INTELLECT-4 column, row 'DeepSWE 1.1', printed '58.0'. INTELLECT-4 evaluated in its native RLM harness (Prime Agent) at its highest reasoning setting (max) with recommended sampling (temperature 1.0, top-p 0.95). Other columns not used."
+  },
+  {
+    "model": "intellect-4",
+    "bench": "terminal-bench-2.1",
+    "score": 0.81,
+    "source": "https://huggingface.co/PrimeIntellect/INTELLECT-4/blob/443d0b7be99c37a3fd7a7bbdce1fb29ccb8c3a57/README.md",
+    "source_id": "first-party-primeintellect-intellect-4",
+    "by": "lab",
+    "date": "2026-12-18",
+    "note": "Prime Intellect's own evaluation in the pinned INTELLECT-4 card, Evaluation table, INTELLECT-4 column, row 'Terminal-Bench 2.1', printed '81.0'. Native RLM harness (Prime Agent), highest reasoning setting (max), temperature 1.0, top-p 0.95. Other columns not used."
+  },
+  {
+    "model": "intellect-4",
+    "bench": "automationbench-v1-0-6",
+    "score": 0.745,
+    "source": "https://huggingface.co/PrimeIntellect/INTELLECT-4/blob/443d0b7be99c37a3fd7a7bbdce1fb29ccb8c3a57/README.md",
+    "source_id": "first-party-primeintellect-intellect-4",
+    "by": "lab",
+    "date": "2026-12-18",
+    "note": "Prime Intellect's own evaluation in the pinned INTELLECT-4 card, Evaluation table, INTELLECT-4 column, row 'AutomationBench v1.0.6', printed '74.5' (the separate 'PI-AutomationBench' row is Prime Intellect's audited variant and is not used). Native RLM harness (Prime Agent), highest reasoning setting (max). Other columns not used."
+  },
+  {
+    "model": "intellect-4",
+    "bench": "apex-agents",
+    "score": 0.643,
+    "source": "https://huggingface.co/PrimeIntellect/INTELLECT-4/blob/443d0b7be99c37a3fd7a7bbdce1fb29ccb8c3a57/README.md",
+    "source_id": "first-party-primeintellect-intellect-4",
+    "by": "lab",
+    "date": "2026-12-18",
+    "note": "Prime Intellect's own evaluation in the pinned INTELLECT-4 card, Evaluation table, INTELLECT-4 column, row 'APEX-Agents 1.1 (pass@1)', printed '64.3' (benchmark version 1.1). Native RLM harness (Prime Agent), highest reasoning setting (max). Other columns not used."
+  },
+  {
+    "model": "intellect-4",
+    "bench": "programbench-almost1",
+    "score": 0.165,
+    "source": "https://huggingface.co/PrimeIntellect/INTELLECT-4/blob/443d0b7be99c37a3fd7a7bbdce1fb29ccb8c3a57/README.md",
+    "source_id": "first-party-primeintellect-intellect-4",
+    "by": "lab",
+    "date": "2026-12-18",
+    "note": "Prime Intellect's own evaluation in the pinned INTELLECT-4 card, Evaluation table, INTELLECT-4 column, row 'ProgramBench (alm. res.)' (almost-resolved rate, the Almost@1 metric), printed '16.5'. Native RLM harness (Prime Agent), highest reasoning setting (max). Other columns not used."
   }
 ]
