@@ -26,7 +26,7 @@ Trails [QwQ-32B-Preview](qwq-32b-preview.md), [DeepSeek-Coder-V2 Instruct (0724)
 
 <pre>
 test                       result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1216.1  ▁●▃▄▅▅▆█▄▃▁▁ beats 6/152  avg 1004       68%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1216.1  ▁●▃▄▅▅▆█▄▃▁▁ beats 6/152  avg 1005       68%  sharp
 </pre>
 
 </details>

@@ -44,7 +44,7 @@ Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1274.5  ▁▂●▄▅▅▆█▄▃▁▁ beats 18/152  avg 1004                26%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1274.5  ▁▂●▄▅▅▆█▄▃▁▁ beats 18/152  avg 1005                26%  sharp
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">Aider polyglot (225 exercises, tw…</a>   61.8%  ▂▁▁▃▆▃▄▆●▃▄▂ beats 55/71   very hard · avg 12%     20%  sharp · at its level · small run
 <a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results_duo.csv">WebApp1K-Duo-React pass@1 (onekq-…</a>   61.2%  ▁··▁·▁▁▁▆●▇█ beats 15/45   hard · avg 31%         8.2%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">SWE-bench Verified (maker)</a>           67.0%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 83/151  hard · avg 30%         8.1%  sharp · at its level · small run

@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-07 · closed weights
 
-**score 73.5** ±0.4 · #48 of 767 · from 39 benchmark results across 10 sources
+**score 73.5** ±0.4 · #49 of 767 · from 39 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -33,7 +33,7 @@ test                                     result  vs the others in its run  diffi
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9faa61cd8757352f366a117a306b858884726d07/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0507 IPS  ▁▁▁▃●█▃▂▂▁▁▁ beats 24/82  avg -0.534 IPS          4.9%  sharp
 <a href="https://openai.com/index/gpt-5-6">SWE-bench Pro (split unspecified)…</a>        62.7%  ▁·▁▁▁▁▁▄●▁▁▁ beats 51/66  very hard · avg 4.7%    2.3%  sharp · at its level
 <a href="https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/leaderboard/submissions/2026-08-26-openai-gpt-5-6-luna-max-codex.json">Terminal-Bench 4.0</a>                        17.3%  ▁··▁·▁▄●▇▇██ beats 8/33   very hard · avg 0.6%    2.3%  sharp · at its level
-<a href="https://openai.com/index/gpt-5-6">Terminal-Bench 2.1 (maker)</a>                84.7%  ▁·▁·▁▁▄▃▅█▇● beats 70/83  hard · avg 26%          1.9%  sharp
+<a href="https://openai.com/index/gpt-5-6">Terminal-Bench 2.1 (maker)</a>                84.7%  ▁·▁·▁▁▄▃▅█▇● beats 71/84  hard · avg 26%          1.9%  sharp
 <a href="https://openai.com/index/gpt-5-6">BrowseComp (maker)</a>                        83.3%  ▄··●▄··▄·▄█▄ beats 2/8    medium · avg 40%        1.7%  typical
 <a href="https://openai.com/index/gpt-5-6">Toolathlon (Tool Decathlon) (make…</a>        53.4%  ▃··▃··▃··▃●▅ beats 5/8    very hard · avg 14%     1.4%  at its level
 <a href="https://openai.com/index/gpt-5-6">DeepSWE v1.1 (resolved) (maker)</a>           67.2%  ●··▃▃····▃·▃ beats 2/6    hard · avg 21%          1.4%  at its level
@@ -49,7 +49,7 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.5](gpt-5-5.md), [G
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1519.6  ▁▂▃▄▅▅●█▄▃▁▁ beats 79/152  avg 1004                3.9%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1519.6  ▁▂▃▄▅▅●█▄▃▁▁ beats 79/152  avg 1005                3.9%  sharp
 <a href="https://openai.com/index/gpt-5-6">SWE-bench Pro (split unspecified)…</a>   62.7%  ▁·▁▁▁▁▁▄●▁▁▁ beats 51/66   very hard · avg 4.7%    2.3%  sharp · at its level
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   72.6%  ▁▁▁▁·▁▂▃▅●█▇ beats 24/49   hard · avg 18%          1.5%  sharp
 <a href="https://openai.com/index/gpt-5-6">DeepSWE v1.1 (resolved) (maker)</a>      67.2%  ●··▃▃····▃·▃ beats 2/6     hard · avg 21%          1.4%  at its level
@@ -89,7 +89,7 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-6 Sol](gpt-6-sol.md)
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://openai.com/index/gpt-5-6">MMMU Pro (maker)</a>                     78.4%  ▅·····▃·●·█▃ beats 3/7      hard · avg 41%         1.4%  typical
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1255.6  ▁▁▂▂▂▂▃▅▅▆●█ beats 114/156  avg 1069               1.3%  blunt
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>   1460.4  ▁▁▁▃▃▄▆●█▃▄▄ beats 21/42    avg 1329               0.8%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>   1460.4  ▁▁▁▃▃▄▆●█▃▄▄ beats 21/42    avg 1330               0.8%  blunt
 <a href="https://arxiv.org/html/2609.05141v2">SciDocBench scientific-document w…</a>   50.6%  ▃▃···●▃▅▃·▃▅ beats 4/11     hard · avg 26%         0.7%  blunt · at its level
 <a href="https://arxiv.org/html/2610.12402v1">SpaceCast-Bench predictive spatia…</a>   46.6%  ▃·▅▃▅▃··●··█ beats 7/11     very hard · avg 33%    0.2%  blunt · at its level · noisy
 </pre>

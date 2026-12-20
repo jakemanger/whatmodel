@@ -33,7 +33,7 @@ test                                     result  vs the others in its run  diffi
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0050 IPS  ▁▁▁▃▃●▃▂▂▁▁▁ beats 38/82  avg -0.534 IPS          4.0%  sharp
 <a href="https://openai.com/index/gpt-5-6">SWE-bench Pro (split unspecified)…</a>        59.4%  ▁·▁▁▁▁▁▄●▁▁▁ beats 44/66  very hard · avg 4.7%    1.8%  sharp · at its level
 <a href="https://arxiv.org/html/2606.05405v2">Agents' Last Exam overall full-pa…</a>        21.1%  ▄···█▄▄▄█▄·● beats 10/10  very hard · avg 2.1%    1.7%  typical
-<a href="https://openai.com/index/gpt-5-6">Terminal-Bench 2.1 (maker)</a>                85.6%  ▁·▁·▁▁▄▃▅█▇● beats 73/83  hard · avg 26%          1.3%  sharp
+<a href="https://openai.com/index/gpt-5-6">Terminal-Bench 2.1 (maker)</a>                85.6%  ▁·▁·▁▁▄▃▅█▇● beats 74/84  hard · avg 26%          1.3%  sharp
 <a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/gpt-5-5_sierra_2026-05-05/submission.json">τ³-bench banking_knowledge (v1.0.…</a>        44.6%  ▃▃▂▃·▆▃▂█●▅▂ beats 21/25  very hard · avg 4.8%    1.3%  at its level
 <a href="https://openai.com/index/introducing-gpt-5-5">Humanity's Last Exam with tools (…</a>        52.2%  ▃·▃·▅····●·█ beats 5/8    very hard · avg 11%     1.3%  at its level
 <a href="https://openai.com/index/introducing-gpt-5-5">BrowseComp (maker)</a>                        84.4%  ▄··█●··▄·▄█▄ beats 3/8    medium · avg 40%        1.2%  typical
@@ -62,7 +62,7 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md) here, though they rank hig
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1512.6  ▁▂▃▄▅▅●█▄▃▁▁ beats 76/152  avg 1004                3.2%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1512.6  ▁▂▃▄▅▅●█▄▃▁▁ beats 76/152  avg 1005                3.2%  sharp
 <a href="https://openai.com/index/gpt-5-6">SWE-bench Pro (split unspecified)…</a>   59.4%  ▁·▁▁▁▁▁▄●▁▁▁ beats 44/66   very hard · avg 4.7%    1.8%  sharp · at its level
 <a href="https://openai.com/index/gpt-5-6">DeepSWE v1.1 (resolved) (maker)</a>      67.0%  ●··▃▃····▃·▃ beats 1/6     hard · avg 21%          1.1%  at its level
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   85.1%  ▁▁▁▁·▁▂▃▅▃█● beats 45/49   hard · avg 18%          1.0%  sharp
@@ -78,7 +78,7 @@ Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.2
 
 <pre>
 test                              result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                    1481.3  ▁▁▁▃▃▂▄▇▆█●▁ beats 368/398  avg 1267          1.5%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                    1481.3  ▁▁▁▃▃▂▄▇▆█●▁ beats 368/398  avg 1267          1.4%  blunt
 <a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">IFEval (aggregation unspecified)</a>   95.0%  █·██·█···●·█ beats 4/5      easy · avg 74%    0.2%  maxed out
 </pre>
 
@@ -120,7 +120,7 @@ Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.m
 test                               result  vs the others in its run    difficulty      counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>    1283.7  ▁▁▂▂▂▂▃▅▅▆█● beats 139/156  avg 1069          1.1%  blunt
 <a href="https://openai.com/index/introducing-gpt-5-5">MMMU Pro (maker)</a>                    81.2%  ▅·····▃·▃·●▃ beats 6/7      hard · avg 41%    1.0%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>  1482.3  ▁▁▁▃▃▄▆▃█▃●▄ beats 35/42    avg 1329          0.7%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>  1482.3  ▁▁▁▃▃▄▆▃█▃●▄ beats 35/42    avg 1330          0.7%  blunt
 </pre>
 
 </details>
@@ -146,7 +146,7 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>           44.2%  ▂▆▆█●▄▂▁▂▃·▄ beats 29/52    very hard · avg 0.7%    5.1%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>                    34.3%  ▃▃▆▆●▅▄▂▁·▁▁ beats 18/39    very hard · avg 0.2%    5.0%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>                    34.3%  ▃▃▆▆●▅▄▂▁·▁▁ beats 18/39    very hard · avg 0.2%    4.9%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         56.0%  ▇·▂▂█▇▆●▁▁▁▁ beats 82/98    very hard · avg 9.3%    4.5%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                63.0%  █▁▁▁▂▂▄▃▄●▁▁ beats 162/174  very hard · avg 5.7%    3.5%  sharp · at its level · noisy
 <a href="https://openai.com/index/introducing-gpt-5-5">Humanity's Last Exam (maker)</a>         41.4%  ▃··▃·▃▃···▃● beats 5/7      very hard · avg 4.4%    2.3%  at its level

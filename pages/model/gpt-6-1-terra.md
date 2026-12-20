@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-10 · closed weights
 
-**score 80.1** ±0.6 · #10 of 767 · from 19 benchmark results across 5 sources
+**score 80.1** ±0.6 · #11 of 767 · from 19 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -31,7 +31,7 @@ Beats [GPT-6.2 Sol](gpt-6-2-sol.md) here, though they rank higher overall. Trail
 test                                    result  vs the others in its run  difficulty            counts  why
 <a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-10-28-openai-gpt-6-1-terra-max-codex.json">Terminal-Bench 4.0</a>                       51.8%  ▁··▁·▁▄█▇▇●█ beats 26/33  very hard · avg 0.5%     11%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.1321 IPS  ▁▁▁▃▃█▃▂●▁▁▁ beats 71/82  avg -0.534 IPS          8.5%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-gpt-6-1-terra-max-codex-regrade.json">Terminal-Bench 4.1</a>                       53.3%  ▁▁▁▁·▃▁▃▄▅●█ beats 24/34  very hard · avg 1.1%    3.4%  sharp · at its level
+<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-gpt-6-1-terra-max-codex-regrade.json">Terminal-Bench 4.1</a>                       53.3%  ▁▁▁▁·▃▁▃▄▄●█ beats 24/35  very hard · avg 1.0%    3.6%  sharp · at its level
 </pre>
 
 </details>
@@ -42,7 +42,7 @@ Trails [Qwen4-Max](qwen4-max.md), [MiniMax-M4](minimax-m4.md), [DeepSeek V4.1 Fl
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1691.7  ▁▂▃▄▅▅▆█●▃▁▁ beats 134/152  avg 1004      6.8%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1691.7  ▁▂▃▄▅▅▆█●▃▁▁ beats 134/152  avg 1005      6.8%  sharp
 </pre>
 
 </details>
@@ -64,7 +64,7 @@ test            result  vs the others in its run    difficulty  counts  why
 test                          result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>         92.7%  ▁▂▁▂█▆▃▃●▁▁▁ beats 77/86    very hard · avg 0.1%     13%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>      90.9%  ▁··▁▁▂▄▄█▆▄● beats 96/104   very hard · avg 1.5%    7.5%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_erdos.csv">FrontierMath: Erdős problems</a>    1.5%  █·●·▆▁·▁▂··▁ beats 8/21     very hard · avg 0.0%    2.9%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_erdos.csv">FrontierMath: Erdős problems</a>    1.5%  █·●·▆▁·▁▂··▁ beats 8/21     very hard · avg 0.0%    2.8%  sharp · too hard for it · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>      100.0%  ▂▃▄▃▂▃▆▆▇▄▃● beats 215/225  very hard · avg 7.9%    0.1%  sharp · maxed out · noisy
 </pre>
 
@@ -105,7 +105,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                       11   63% ▇▇▇▇▇▇▇▇
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     4   21% ▇▇
-<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-10-28-openai-gpt-6-1-terra-max-codex.json">Terminal-Bench 4.0 official leaderboard…</a>        2    8% ▇
+<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-10-28-openai-gpt-6-1-terra-max-codex.json">Terminal-Bench 4.0 official leaderboard…</a>        2    9% ▇
 <a name="first-party-openai-scores"></a><a href="https://openai.com/index/introducing-gpt-6-1-terra#a-significant-step-up-on-factuality-and-coding">OpenAI vendor-reported benchmark scores…</a>        1    6% ▇
 <a name="mideind-icelandic-llm-leaderboard"></a><a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/5fca40ef224413d3a36e7e5592873fe8b67d83f8/leaderboard.json">Miðeind Icelandic LLM Leaderboard</a>               1    1% ▇
 prior: pull toward the middle                        0% ▇

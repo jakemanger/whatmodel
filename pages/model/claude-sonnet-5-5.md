@@ -31,12 +31,12 @@ Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.2
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
 <a href="https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/leaderboard/submissions/2026-09-30-anthropic-claude-sonnet-5-5-max-claude-code.json">Terminal-Bench 4.0</a>                       61.8%  ▁··▁·▁▄█▇▇█● beats 32/33  very hard · avg 0.6%    9.2%  sharp · at its level · several runs
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.1865 IPS  ▁▁▁▃▃█▃▂▂●▁▁ beats 77/82  avg -0.534 IPS          7.0%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.1865 IPS  ▁▁▁▃▃█▃▂▂●▁▁ beats 77/82  avg -0.534 IPS          7.1%  sharp
 <a href="https://www-cdn.anthropic.com/870c8f525702625d2c62fc6dd04c857e3250bec1/Claude%20Sonnet%205.5%20System%20Card.pdf#page=109">SWE-bench Pro (split unspecified)…</a>       81.3%  ▄█▄·▄█●··▄·▄ beats 8/10   very hard · avg 7.2%    6.2%  sharp
 <a href="https://www-cdn.anthropic.com/870c8f525702625d2c62fc6dd04c857e3250bec1/Claude%20Sonnet%205.5%20System%20Card.pdf#page=109">SWE-bench Multilingual (maker)</a>           90.3%  ▃·▃·▅▅●··▃·▃ beats 8/10   hard · avg 32%          2.6%  typical
 <a href="https://www-cdn.anthropic.com/870c8f525702625d2c62fc6dd04c857e3250bec1/Claude%20Sonnet%205.5%20System%20Card.pdf#page=109">Humanity's Last Exam with tools (…</a>       64.5%  ▂·····▂·▅●▂▂ beats 7/11   very hard · avg 14%     2.5%  at its level
 <a href="https://www-cdn.anthropic.com/870c8f525702625d2c62fc6dd04c857e3250bec1/Claude%20Sonnet%205.5%20System%20Card.pdf#page=125">Chartography with tools (maker)</a>          90.2%  ▃·······▃▃█● beats 7/8    very hard · avg 5.2%    2.4%  sharp
-<a href="https://www-cdn.anthropic.com/870c8f525702625d2c62fc6dd04c857e3250bec1/Claude%20Sonnet%205.5%20System%20Card.pdf#page=110">DeepSWE v1.1 (resolved) (maker)</a>          71.0%  ▄·····▄▄▄●·█ beats 4/6    hard · avg 17%          2.0%  at its level
+<a href="https://www-cdn.anthropic.com/870c8f525702625d2c62fc6dd04c857e3250bec1/Claude%20Sonnet%205.5%20System%20Card.pdf#page=110">DeepSWE v1.1 (resolved) (maker)</a>          71.0%  ▄·····▄▄▄●·█ beats 4/6    hard · avg 18%          2.0%  at its level
 <a href="https://www-cdn.anthropic.com/870c8f525702625d2c62fc6dd04c857e3250bec1/Claude%20Sonnet%205.5%20System%20Card.pdf#page=135">Toolathlon-Verified (maker)</a>              77.8%  ▃·····●···▃▃ beats 1/5    medium · avg 38%        0.8%  typical
 </pre>
 
@@ -49,9 +49,9 @@ Beats [Gemini 4 Neon](gemini-4-neon.md), [Gemini 4 Carbon](gemini-4-carbon.md), 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://www-cdn.anthropic.com/870c8f525702625d2c62fc6dd04c857e3250bec1/Claude%20Sonnet%205.5%20System%20Card.pdf#page=109">SWE-bench Pro (split unspecified)…</a>   81.3%  ▄█▄·▄█●··▄·▄ beats 8/10     very hard · avg 7.2%    6.2%  sharp
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1771.1  ▁▂▃▄▅▅▆█▄●▁▁ beats 148/152  avg 1004                5.6%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1771.1  ▁▂▃▄▅▅▆█▄●▁▁ beats 148/152  avg 1005                5.6%  sharp
 <a href="https://www-cdn.anthropic.com/870c8f525702625d2c62fc6dd04c857e3250bec1/Claude%20Sonnet%205.5%20System%20Card.pdf#page=109">SWE-bench Multilingual (maker)</a>       90.3%  ▃·▃·▅▅●··▃·▃ beats 8/10     hard · avg 32%          2.6%  typical
-<a href="https://www-cdn.anthropic.com/870c8f525702625d2c62fc6dd04c857e3250bec1/Claude%20Sonnet%205.5%20System%20Card.pdf#page=110">DeepSWE v1.1 (resolved) (maker)</a>      71.0%  ▄·····▄▄▄●·█ beats 4/6      hard · avg 17%          2.0%  at its level
+<a href="https://www-cdn.anthropic.com/870c8f525702625d2c62fc6dd04c857e3250bec1/Claude%20Sonnet%205.5%20System%20Card.pdf#page=110">DeepSWE v1.1 (resolved) (maker)</a>      71.0%  ▄·····▄▄▄●·█ beats 4/6      hard · avg 18%          2.0%  at its level
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/676755cd82ed2886048e282f1a6106ddf6e5fea5/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   80.8%  ▁▁▁▁·▁▂▃▅▃●▇ beats 35/49    hard · avg 18%          1.4%  sharp
 </pre>
 

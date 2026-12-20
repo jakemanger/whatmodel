@@ -37,7 +37,7 @@ Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](mi
 
 <pre>
 test                       result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1237.1  ▁▂●▄▅▅▆█▄▃▁▁ beats 9/152  avg 1004       46%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1237.1  ▁▂●▄▅▅▆█▄▃▁▁ beats 9/152  avg 1005       46%  sharp
 </pre>
 
 </details>
@@ -67,7 +67,7 @@ test               result  vs the others in its run    difficulty        counts 
 <pre>
 test                  result  vs the others in its run    difficulty        counts  why
 <a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">GPQA Diamond (maker)</a>   76.3%  ▁▁▁▁▁▃▄▆●██▂ beats 191/368  hard · avg 45%       20%  sharp · at its level · small run
-<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">MMLU-Pro (maker)</a>       83.4%  ▁▁·▁▁▁▃▂▄▅●▁ beats 166/203  medium · avg 61%    8.8%  small run
+<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">MMLU-Pro (maker)</a>       83.4%  ▁▁·▁▁▁▃▂▄▅●▁ beats 166/203  medium · avg 61%    8.9%  small run
 </pre>
 
 </details>

@@ -51,7 +51,7 @@ Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [GPT
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#swe_bench_verified.csv">SWE-bench Verified</a>                   77.6%  ▁··▁·▁▂▁▄█●▁ beats 25/29   hard · avg 20%          7.7%  sharp · at its level · several runs
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1463.8  ▁▂▃▄▅●▆█▄▃▁▁ beats 65/152  avg 1004                4.5%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1463.8  ▁▂▃▄▅●▆█▄▃▁▁ beats 65/152  avg 1005                4.5%  sharp
 <a href="https://arxiv.org/html/2606.15007v1">SWE-bench Multilingual</a>               76.5%  ▄··▄▄···▄▄·● beats 5/6     hard · avg 31%          2.4%  typical
 <a href="https://arxiv.org/html/2609.21562v2">GameLogicBench solve rate (72 God…</a>   25.0%  █▄·●·▄·██▄·▄ beats 3/11    very hard · avg 5.9%    1.5%  at its level
 <a href="https://arxiv.org/html/2606.15007v1">SciCode subproblems</a>                  50.5%  ▃····▃··█·●▃ beats 5/6     hard · avg 20%          1.2%  at its level

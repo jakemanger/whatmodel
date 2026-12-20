@@ -29,7 +29,7 @@ Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3
 <pre>
 test                        result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">SWE-bench Verified (maker)</a>   68.2%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 78/151  hard · avg 21%           12%  sharp · at its level · small run
-<a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">Terminal-Bench 2.1 (maker)</a>   43.8%  ▁·▁·▁▁▄●▅█▇█ beats 21/83   very hard · avg 13%     7.9%  sharp · at its level · small run
+<a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">Terminal-Bench 2.1 (maker)</a>   43.8%  ▁·▁·▁▁▄●▅█▇█ beats 21/84   very hard · avg 13%     7.9%  sharp · at its level · small run
 <a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">τ³-bench Banking (maker)</a>     14.2%  ▂▂▂▆▆▅●▆▆▅█▂ beats 15/32   very hard · avg 6.4%    2.4%  blunt · small run
 </pre>
 

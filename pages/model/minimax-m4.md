@@ -28,7 +28,7 @@ Beats [Muse Wonder Full](muse-wonder-full.md), [Muse Glimmer 1.5 30B](muse-glimm
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.1095 IPS  ▁▁▁▃▃█▃●▂▁▁▁ beats 67/82  avg -0.534 IPS           46%  sharp
-<a href="https://minimax.io/blog/m4">Terminal-Bench 4.1 (maker)</a>               56.6%  ▁▁▁▁·▂▂▃▃▄▆● beats 30/39  very hard · avg 1.1%       —  not counted yet: no other model in the …
+<a href="https://minimax.io/blog/m4">Terminal-Bench 4.1 (maker)</a>               56.6%  ▁▁▁▁·▂▂▃▃▄▆● beats 30/39  very hard · avg 1.0%       —  not counted yet: no other model in the …
 <a href="https://minimax.io/blog/m4">OSWorld 2.1 (partial score) (make…</a>       80.0%  █·██·█··█●██ beats 5/7                               —  not counted yet: no other model in the …
 </pre>
 
@@ -40,7 +40,7 @@ Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Gemini 4 Hydrogen](gemini-4-hydrogen.m
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1732.4  ▁▂▃▄▅▅▆█▄●▁▁ beats 139/152  avg 1004       37%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1732.4  ▁▂▃▄▅▅▆█▄●▁▁ beats 139/152  avg 1005       37%  sharp
 </pre>
 
 </details>
@@ -60,7 +60,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 <pre>
 test                             result  vs the others in its run  counts  why
-<a href="https://minimax.io/blog/m4">ProgramBench (Almost@1) (maker)</a>   40.0%  ▄▄·█▄▄·●·▄·▄ beats 6/8         —  not counted yet: no other model in the …
+<a href="https://minimax.io/blog/m4">ProgramBench (Almost@1) (maker)</a>   40.0%  █▄·█▄▄·●·▄·▄ beats 7/9         —  not counted yet: no other model in the …
 </pre>
 
 </details>

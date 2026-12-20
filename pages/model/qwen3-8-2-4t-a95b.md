@@ -26,7 +26,7 @@ web search          ▁▁▂▅▃█●▃▁▁▁▁    #25 of 90*    0.9%  
 
 <details><summary>agent tasks · #42 of 337 · 11% of its score</summary>
 
-Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank higher overall. Trails [Grok 4.5](grok-4-5.md), [GLM-5.4](glm-5-4.md), [Gemini 3.8 Flash](gemini-3-8-flash.md) here, though they rank lower overall.
+Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank higher overall. Trails [Grok 4.5](grok-4-5.md), [Gemini 3.8 Flash](gemini-3-8-flash.md), [GLM-5.4](glm-5-4.md) here, though they rank lower overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty            counts  why
@@ -43,7 +43,7 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.6 Sol](gpt-5-6-sol
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1671.2  ▁▂▃▄▅▅▆█●▃▁▁ beats 128/152  avg 1004                5.5%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1671.2  ▁▂▃▄▅▅▆█●▃▁▁ beats 128/152  avg 1005                5.5%  sharp
 <a href="https://arxiv.org/html/2609.21562v2">GameLogicBench solve rate (72 God…</a>   44.4%  █▄·█·▄·██●·▄ beats 10/11    very hard · avg 5.9%    2.1%  at its level
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   77.4%  ▁▁▁▁·▁▂▃▅▃●▇ beats 27/49    hard · avg 18%          1.9%  sharp
 </pre>

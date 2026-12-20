@@ -42,7 +42,7 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.6 Sol](gpt-5-6-sol
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1618.7  ▁▂▃▄▅▅▆●▄▃▁▁ beats 111/152  avg 1004          5.9%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1618.7  ▁▂▃▄▅▅▆●▄▃▁▁ beats 111/152  avg 1005          5.9%  sharp
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   83.7%  ▁▁▁▁·▁▂▃▅▃█● beats 42/49    hard · avg 18%    2.4%  sharp
 </pre>
 
@@ -79,7 +79,7 @@ Beats [Claude Sonnet 5.5](claude-sonnet-5-5.md), [Muse Glimmer 1.5 30B](muse-gli
 <pre>
 test                               result  vs the others in its run    difficulty  counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>    1263.9  ▁▁▂▂▂▂▃▅▅▆●█ beats 121/156  avg 1069      2.0%  blunt
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>  1448.7  ▁▁▁▃▃▄●▃█▃▄▄ beats 14/42    avg 1329      1.2%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>  1448.7  ▁▁▁▃▃▄●▃█▃▄▄ beats 14/42    avg 1330      1.2%  blunt
 </pre>
 
 </details>

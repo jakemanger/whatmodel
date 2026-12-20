@@ -37,7 +37,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/Qwen/Qwen3.8-27B/blob/1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0/README.md">SWE-bench Pro public set, Qwen-re…</a>   51.2%  ▂·····▂·▂●▃▅ beats 5/12     hard · avg 23%          4.1%  at its level
 <a href="https://huggingface.co/meta-models/Muse-Glimmer-30B/blob/a4e59da52a7bc87ae7251dd5545c0dd437c44b68/README.md">OSWorld-Verified (maker)</a>             65.9%  █▃·▂▅▂●▂▅▃▆▆ beats 13/28    hard · avg 28%          4.0%  at its level · small run
 <a href="https://huggingface.co/meta-models/Muse-Glimmer-30B/blob/a4e59da52a7bc87ae7251dd5545c0dd437c44b68/README.md">MCP-Atlas (public set) (maker)</a>       75.5%  ▁·▁▂▁·▂▁█▄●▃ beats 33/44    hard · avg 31%          2.7%  at its level · small run
-<a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">DeepSWE v1.1 (resolved) (maker)</a>       4.4%  ●···▁··▁▁▄▆█ beats 0/51     hard · avg 18%          0.8%  at its level · noisy · small run
+<a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">DeepSWE v1.1 (resolved) (maker)</a>       4.4%  ●···▁··▁▁▅▆█ beats 0/52     hard · avg 18%          0.8%  at its level · noisy · small run
 </pre>
 
 </details>
@@ -48,12 +48,12 @@ Beats [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [Lla
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1352.1  ▁▂▃●▅▅▆█▄▃▁▁ beats 28/152   avg 1004                 18%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1352.1  ▁▂▃●▅▅▆█▄▃▁▁ beats 28/152   avg 1005                 18%  sharp
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/676755cd82ed2886048e282f1a6106ddf6e5fea5/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   68.3%  ▁▁▁▁·▁▂▃●▃█▇ beats 19/49    hard · avg 18%          9.2%  sharp · at its level
 <a href="https://huggingface.co/meta-models/Muse-Glimmer-30B/blob/a4e59da52a7bc87ae7251dd5545c0dd437c44b68/README.md">SWE-bench Pro (split unspecified)…</a>   51.2%  ▁·▁▁▁▁▁▄●▁▁▁ beats 31/66    very hard · avg 8.3%    9.0%  sharp · at its level · small run
 <a href="https://huggingface.co/meta-models/Muse-Glimmer-30B/blob/a4e59da52a7bc87ae7251dd5545c0dd437c44b68/README.md">SWE-bench Verified (maker)</a>           76.0%  ▁▁▁▁▁▁▂▄█●▁▁ beats 120/151  hard · avg 25%          5.3%  sharp · at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.8-27B/blob/1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0/README.md">SWE-bench Pro public set, Qwen-re…</a>   51.2%  ▂·····▂·▂●▃▅ beats 5/12     hard · avg 23%          4.1%  at its level
-<a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">DeepSWE v1.1 (resolved) (maker)</a>       4.4%  ●···▁··▁▁▄▆█ beats 0/51     hard · avg 18%          0.8%  at its level · noisy · small run
+<a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">DeepSWE v1.1 (resolved) (maker)</a>       4.4%  ●···▁··▁▁▅▆█ beats 0/52     hard · avg 18%          0.8%  at its level · noisy · small run
 </pre>
 
 </details>

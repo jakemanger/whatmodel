@@ -30,7 +30,7 @@ Trails [Mistral 5 Flash (Preview)](mistral-5-flash.md), [Qwen4-Max](qwen4-max.md
 test                             result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">Chartography with tools (maker)</a>   78.0%  ▂▂······▂●▆█ beats 3/13   very hard · avg 2.7%     55%  sharp · at its level · small run
 <a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">DeepSearchQA (maker)</a>              90.7%  ▄··▂···▂▄··● beats 7/9    medium · avg 62%         21%  typical
-<a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">DeepSWE v1.1 (resolved) (maker)</a>   74.1%  ▁···▁··▁▁▄▆● beats 39/51  hard · avg 18%          7.8%  at its level · noisy · small run
+<a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">DeepSWE v1.1 (resolved) (maker)</a>   74.1%  ▁···▁··▁▁▅▆● beats 40/52  hard · avg 18%          7.8%  at its level · noisy · small run
 </pre>
 
 </details>
@@ -41,7 +41,7 @@ Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Mi
 
 <pre>
 test                             result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">DeepSWE v1.1 (resolved) (maker)</a>   74.1%  ▁···▁··▁▁▄▆● beats 39/51  hard · avg 18%    7.8%  at its level · noisy · small run
+<a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">DeepSWE v1.1 (resolved) (maker)</a>   74.1%  ▁···▁··▁▁▅▆● beats 40/52  hard · avg 18%    7.8%  at its level · noisy · small run
 </pre>
 
 </details>

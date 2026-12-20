@@ -26,7 +26,7 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.4](gpt-5-4.md), [G
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1474.7  ▁▂▃▄▅●▆█▄▃▁▁ beats 67/152  avg 1004       12%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1474.7  ▁▂▃▄▅●▆█▄▃▁▁ beats 67/152  avg 1005       12%  sharp
 </pre>
 
 </details>
@@ -48,7 +48,7 @@ test                       result  vs the others in its run    difficulty       
 
 <pre>
 test                   result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>   14.0%  █▁▁▁▂●▄▃▄▂▁▁ beats 68/174   very hard · avg 5.7%    8.9%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>   14.0%  █▁▁▁▂●▄▃▄▂▁▁ beats 68/174   very hard · avg 5.7%    9.0%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>            87.9%  ▁▁▁▁▂▃▅▄▅●█▃ beats 163/238  hard · avg 40%          7.7%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>       36.5%  ▁▂▁▂●█▄▄▃··▁ beats 41/108   very hard · avg 6.7%    2.7%  at its level · noisy
 </pre>

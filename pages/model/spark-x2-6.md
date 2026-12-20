@@ -37,7 +37,7 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.4](gpt-5-4.md), [D
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1486.6  ▁▂▃▄▅●▆█▄▃▁▁ beats 71/152  avg 1004       44%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1486.6  ▁▂▃▄▅●▆█▄▃▁▁ beats 71/152  avg 1005       44%  sharp
 </pre>
 
 </details>

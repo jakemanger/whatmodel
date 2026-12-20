@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-02 · 27.8B params · apache-2.0
 
-**score 66.3** ±0.4 · #133 of 767 · from 141 benchmark results across 15 sources
+**score 66.3** ±0.4 · #132 of 767 · from 141 benchmark results across 15 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -59,7 +59,7 @@ Beats [Grok 4.3](grok-4-3.md), [Qwen3.5 122B-A10B](qwen3-5-122b-a10b.md), [Muse 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SWE-bench Verified</a>                   68.6%  ▄▄·····▄▄▄▄● beats 6/7     hard · avg 18%          7.6%  sharp · at its level · several runs
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1357.4  ▁▂▃●▅▅▆█▄▃▁▁ beats 29/152  avg 1004                3.0%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1357.4  ▁▂▃●▅▅▆█▄▃▁▁ beats 29/152  avg 1005                3.0%  sharp
 <a href="https://huggingface.co/Qwen/Qwen3.5-27B/blob/fc05daec18b0a78c049392ed2e771dde82bdf654/README.md">LiveCodeBench v6 (Feb–May 2025) (…</a>   80.7%  ▁▁▃▁█▅▄▇▅▅●█ beats 32/38   medium · avg 51%        2.9%  several runs
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SWE-bench Multilingual</a>               57.7%  ▄·▄·····█▄●▄ beats 6/7     hard · avg 18%          2.9%  at its level · several runs
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SWE-bench Pro (split unspecified)</a>    42.1%  ▄···▄···▄▄█● beats 6/7     very hard · avg 6.2%    1.9%  sharp · at its level
@@ -87,7 +87,7 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/README.md">HMMT February 2026 (maker)</a>           84.3%  ▂▂▁▃▆▆▇●▆▂▂▂ beats 28/41  medium · avg 39%       3.3%  sharp · several runs
+<a href="https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/README.md">HMMT February 2026 (maker)</a>           84.3%  ▂▂▁▃▆▆▇●▆▂▂▂ beats 28/41  medium · avg 40%       3.3%  sharp · several runs
 <a href="https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/README.md">AIME 2026 (maker)</a>                    92.6%  ▁▁▁▁▂▁▆●█▂·▁ beats 38/64  medium · avg 62%       2.8%  sharp · maxed out · small run · several…
 <a href="https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/README.md">IMO-AnswerBench (maker)</a>              79.9%  ▁▁·▁▁▁▄▆●▄▄▃ beats 24/46  medium · avg 39%       2.2%  small run · several runs
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0226_outputs/blob/92e08f2fb94f5fd7fdbf02b335f5ce6ff9a589a8/data/train-00000-of-00001.parquet">MathArena ArXivMath February 2026…</a>   31.3%  ▁▁▁▁●▇▄▃▁▃·▃ beats 6/24   very hard · avg 10%    1.8%  at its level

@@ -48,7 +48,7 @@ Beats [Gemini 4 Neon](gemini-4-neon.md) here, though they rank higher overall. T
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1766.1  ▁▂▃▄▅▅▆█▄●▁▁ beats 147/152  avg 1004          5.6%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1766.1  ▁▂▃▄▅▅▆█▄●▁▁ beats 147/152  avg 1005          5.6%  sharp
 <a href="https://openai.com/index/gpt-6-astra">DeepSWE v1.1 (resolved) (maker)</a>      74.1%  █··▃▃····▃·● beats 6/6      hard · avg 21%    1.5%  typical
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/676755cd82ed2886048e282f1a6106ddf6e5fea5/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   87.0%  ▁▁▁▁·▁▂▃▅▃█● beats 48/49    hard · avg 18%    1.1%  sharp
 </pre>
@@ -76,7 +76,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>            93.7%  ▁··▁▁▂▄▄█▆▄● beats 102/104  very hard · avg 1.5%    4.2%  sharp · maxed out
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0426_outputs/blob/31b49f173ea747a53fb613b8c8f24b6b4bdf6fcf/data/train-00000-of-00001.parquet">MathArena ArXivMath April 2026 (4…</a>   90.8%  ▁·····▅██▄·● beats 20/20    very hard · avg 8.5%    3.9%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_erdos.csv">FrontierMath: Erdős problems</a>          2.9%  █·▃·●▁·▁▂··▁ beats 16/21    very hard · avg 0.0%    3.7%  sharp · too hard for it · noisy
-<a href="https://huggingface.co/datasets/MathArena/arxivmath-0626_outputs/blob/f782eef32107837304e2ecd4e78b4cb60ee1e122/data/train-00000-of-00001.parquet">MathArena ArXivMath June 2026 (48…</a>   94.4%  ▂···▃·▆█▆▅▃● beats 22/22    very hard · avg 6.0%    2.6%  sharp
+<a href="https://huggingface.co/datasets/MathArena/arxivmath-0626_outputs/blob/f782eef32107837304e2ecd4e78b4cb60ee1e122/data/train-00000-of-00001.parquet">MathArena ArXivMath June 2026 (48…</a>   94.4%  ▂···▃·▆█▆▅▃● beats 22/22    very hard · avg 6.0%    2.7%  sharp
 <a href="https://huggingface.co/datasets/MathArena/arxivlean-0626_outputs/blob/4221f7241f21cf4d39a80b934b7ea76d53ba29ed/data/train-00000-of-00001.parquet">MathArena ArXivLean June 2026 (46…</a>   65.2%  ▄····▄▄███·● beats 9/9      very hard · avg 1.1%    2.5%  sharp · at its level
 <a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0526_outputs/blob/e44f57daa8e61956e58f19005138c218f00ef800/data/train-00000-of-00001.parquet">MathArena BrokenArXiv May 2026 (5…</a>   91.0%  █·▆··▄▂····● beats 11/11    very hard · avg 0.9%    2.3%  sharp · at its level · noisy
 <a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0426_outputs/blob/34779f2c3c287fda88ea06b4c7885a1d10ae8b36/data/train-00000-of-00001.parquet">MathArena BrokenArXiv April 2026 …</a>   97.5%  ▂▂▆█▃▃▂▂▂··● beats 18/18    very hard · avg 1.1%    1.9%  sharp · at its level · noisy
@@ -96,7 +96,7 @@ Trails [Muse Spark 1.2](muse-spark-1-2.md), [Qwen3.8-Flash-Next](qwen3-8-flash-n
 <pre>
 test                               result  vs the others in its run    difficulty        counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>    1280.2  ▁▁▂▂▂▂▃▅▅▆█● beats 134/156  avg 1069            1.9%  blunt
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>  1472.7  ▁▁▁▃▃▄▆▃●▃▄▄ beats 31/42    avg 1329            1.2%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>  1472.7  ▁▁▁▃▃▄▆▃●▃▄▄ beats 31/42    avg 1330            1.2%  blunt
 <a href="https://github.com/meridianlabs-ai/inspect_charxiv/blob/317e4ff4335d7d4242d8e3c803898b7345973bd2/README.md">CharXiv (reasoning questions)</a>       89.3%  ▂▄▃▅▅▆▅▅▅█▆● beats 107/107  hard · avg 33%      0.9%  small run
 <a href="https://github.com/meridianlabs-ai/inspect_charxiv/blob/317e4ff4335d7d4242d8e3c803898b7345973bd2/README.md">CharXiv descriptive questions</a>       96.2%  ▂▄▄▅█▄██▇▃▂● beats 62/62    easy · avg 66%      0.5%  maxed out · small run
 <a href="https://openai.com/index/gpt-6-astra">ScreenSpot-Pro (maker)</a>              92.7%  ▂▃▅▆██▆▂▂··● beats 26/26    medium · avg 50%    0.3%  blunt · small run

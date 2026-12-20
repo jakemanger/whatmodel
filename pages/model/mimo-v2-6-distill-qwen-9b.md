@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█▇●▆▃▅▂▁▁    #159 of 337     90%      4
+agent tasks  ▁▁▄█▇●▆▃▅▂▁▁    #157 of 337     90%      4
 coding       ▁▁▁▃▆█▇●▅▄▂▁   #151 of 490*     59%      2
 </pre>
 
-<details><summary>agent tasks · #159 of 337 · 90% of its score</summary>
+<details><summary>agent tasks · #157 of 337 · 90% of its score</summary>
 
 Beats [o3](o3.md), [Inkling Small (266B-A12B)](inkling-small.md), [Inkling (975B-A41B)](inkling.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
@@ -28,7 +28,7 @@ Beats [o3](o3.md), [Inkling Small (266B-A12B)](inkling-small.md), [Inkling (975B
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">SWE-bench Pro (split unspecified)…</a>   44.6%  ▁·▁▁▁▁▁●█▁▁▁ beats 24/66   very hard · avg 9.8%     33%  sharp · at its level · small run
 <a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">SWE-bench Verified (maker)</a>           61.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 64/151  hard · avg 25%           27%  sharp · at its level · small run
-<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">Terminal-Bench 2.1 (maker)</a>           37.1%  ▁·▁·▁▁▄●▅█▇█ beats 18/83   very hard · avg 13%      23%  sharp · at its level · small run
+<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">Terminal-Bench 2.1 (maker)</a>           37.1%  ▁·▁·▁▁▄●▅█▇█ beats 18/84   very hard · avg 13%      23%  sharp · at its level · small run
 <a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">Toolathlon-Verified (maker)</a>          35.2%  ▁·●▁▄▃··▁▃█▇ beats 1/21    hard · avg 24%          7.9%  at its level · small run
 </pre>
 
@@ -50,7 +50,7 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                            result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">AutomationBench v1.0.6 (maker)</a>   30.3%  ▁···▁·▁●··█▂ beats 3/12   very hard · avg 7.9%    7.8%  noisy · small run
+<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">AutomationBench v1.0.6 (maker)</a>   30.3%  ▁··▁·▁●·▁█▃▁ beats 3/13   very hard · avg 7.9%    7.8%  noisy · small run
 </pre>
 
 </details>

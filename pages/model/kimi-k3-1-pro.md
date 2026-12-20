@@ -19,7 +19,7 @@ task                vs the others            rank  counts  tests
 agent tasks         ▁▁▄█▇▅▆▃▅●▁▁       #23 of 337     15%      7
 coding              ▁▁▁▃▆█▇▆▅▄●▁      #22 of 490*    6.2%      2
 chat &amp; writing      ▁▁▁▄▆▄▇█▆█●▁      #24 of 415*    2.8%      1
-math                ▁▁▃▆▇▅█▅●▁▁▁       #25 of 461     35%      3
+math                ▁▁▃▆▇▅█▅●▁▁▁       #25 of 461     34%      3
 vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●       #3 of 159*    1.6%      2
 web search                         not ranked yet       —      1
 </pre>
@@ -32,9 +32,9 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.5 Pro](gpt-5-5-pro
 test                                    result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0547 IPS  ▁▁▁▃▃█●▂▂▁▁▁ beats 59/82  avg -0.534 IPS          7.7%  sharp
 <a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-10-30-moonshotai-kimi-k3-1-pro-max-claude-code.json">Terminal-Bench 4.0</a>                       60.9%  ▁··▁·▁▄█▇▇█● beats 31/33  very hard · avg 0.6%    4.3%  sharp · at its level
-<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-kimi-k3-1-pro-max-claude-code-regrade.json">Terminal-Bench 4.1</a>                       59.7%  ▁▁▁▁·▃▁▃▄▅▇● beats 28/34  very hard · avg 1.1%    3.0%  sharp · at its level
+<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-kimi-k3-1-pro-max-claude-code-regrade.json">Terminal-Bench 4.1</a>                       59.7%  ▁▁▁▁·▃▁▃▄▄▆● beats 28/35  very hard · avg 1.0%    3.1%  sharp · at its level
 <a href="https://www.kimi.ai/blog/kimi-k3-1-pro">Humanity's Last Exam with tools (…</a>       70.0%  ▁·▁▂▁▂▃▃█▅▄● beats 67/68  hard · avg 16%             —  not counted yet: no other model in the …
-<a href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/d9e99b0792a5e93b78ea9bea62a68167e36ddd9e/README.md">DeepSWE v1.1 (resolved) (maker)</a>          75.5%  ▁···▁··▁▁▄▆● beats 47/51                             —  not counted yet: no other model in the …
+<a href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/d9e99b0792a5e93b78ea9bea62a68167e36ddd9e/README.md">DeepSWE v1.1 (resolved) (maker)</a>          75.5%  ▁···▁··▁▁▅▆● beats 48/52                             —  not counted yet: no other model in the …
 <a href="https://www.kimi.ai/blog/kimi-k3-1-pro">Agents' Last Exam (metric/harness…</a>       43.2%  ▃·▃▃█▅▅●█·▅▃ beats 10/16                             —  not counted yet: no other model in the …
 <a href="https://www.kimi.ai/blog/kimi-k3-1-pro">Chartography with tools (maker)</a>          90.2%  ▂▂······▂█▆● beats 11/13                             —  not counted yet: no other model in the …
 </pre>
@@ -47,8 +47,8 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-6 Sol](gpt-6-sol.md)
 
 <pre>
 test                             result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1681.7  ▁▂▃▄▅▅▆█●▃▁▁ beats 131/152  avg 1004      6.2%  sharp
-<a href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/d9e99b0792a5e93b78ea9bea62a68167e36ddd9e/README.md">DeepSWE v1.1 (resolved) (maker)</a>   75.5%  ▁···▁··▁▁▄▆● beats 47/51                     —  not counted yet: no other model in the …
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1681.7  ▁▂▃▄▅▅▆█●▃▁▁ beats 131/152  avg 1005      6.2%  sharp
+<a href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/d9e99b0792a5e93b78ea9bea62a68167e36ddd9e/README.md">DeepSWE v1.1 (resolved) (maker)</a>   75.5%  ▁···▁··▁▁▅▆● beats 48/52                     —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -64,7 +64,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #25 of 461 · 35% of its score</summary>
+<details><summary>math · #25 of 461 · 34% of its score</summary>
 
 Beats [GPT-5.4 Pro](gpt-5-4-pro.md) here, though they rank higher overall. Trails [GPT-5.6 Terra](gpt-5-6-terra.md), [Muse Ember 1.1](muse-ember-1-1.md), [GPT-5.5](gpt-5-5.md) here, though they rank lower overall.
 
@@ -110,7 +110,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    62.2%  ▁▂▁▂▆█▄●▃··▁ beats 87/108   very hard · avg 6.7%    1.4%  at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv">MirrorCode (Epoch)</a>                   43.3%  ▁▁▃▃●▇▃·▁▁▁▁ beats 20/46    very hard · avg 2.5%    1.3%  sharp · at its level · noisy
 <a href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/d9e99b0792a5e93b78ea9bea62a68167e36ddd9e/README.md">Humanity's Last Exam (maker)</a>         51.1%  ▁▁▁▄▆▇▅█▆●▂▁ beats 113/121  very hard · avg 3.9%       —  not counted yet: no other model in the …
-<a href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/d9e99b0792a5e93b78ea9bea62a68167e36ddd9e/README.md">ProgramBench (Almost@1) (maker)</a>      31.5%  ▄▄·█▄●·▄·▄·▄ beats 5/8                                 —  not counted yet: no other model in the …
+<a href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/d9e99b0792a5e93b78ea9bea62a68167e36ddd9e/README.md">ProgramBench (Almost@1) (maker)</a>      31.5%  █▄·█▄●·▄·▄·▄ beats 6/9                                 —  not counted yet: no other model in the …
 <a href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/d9e99b0792a5e93b78ea9bea62a68167e36ddd9e/README.md">BabyVision with tools (maker)</a>        95.4%  ▄·····▄··▄█● beats 5/5      hard · avg 34%             —  not counted yet: no other model in the …
 <a href="https://www.kimi.ai/blog/kimi-k3-1-pro">ZeroBench main with tools (pass@5…</a>   63.0%  ▄········█·● beats 3/3                                 —  not counted yet: no other model in the …
 </pre>

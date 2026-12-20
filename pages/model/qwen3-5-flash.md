@@ -27,7 +27,7 @@ Beats [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1242.3  ▁▂●▄▅▅▆█▄▃▁▁ beats 11/152  avg 1004       18%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1242.3  ▁▂●▄▅▅▆█▄▃▁▁ beats 11/152  avg 1005       18%  sharp
 </pre>
 
 </details>

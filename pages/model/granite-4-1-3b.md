@@ -67,7 +67,7 @@ test                                result  vs the others in its run   difficult
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">GSM8K (maker)</a>                        86.9%  ▂▂▂▁▃▄▄▆▇●▇▄ beats 163/217  very easy · avg 87%     11%  sharp · small run
 <a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">Minerva MATH (maker)</a>                 67.9%  ▁·▃▁▁▂▁█▄▁●▃ beats 24/28    easy · avg 67%         5.6%  at its level · small run
-<a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">DeepMind Mathematics (maker)</a>         64.6%  ▅····▅·█▃●·▅ beats 8/10     easy · avg 67%         4.9%  at its level · small run
+<a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">DeepMind Mathematics (maker)</a>         64.6%  ▅····▅·█▃●·▅ beats 8/10     easy · avg 67%         4.8%  at its level · small run
 <a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">GSM-Symbolic (maker)</a>                 81.3%  ▃▃····▃·▅▅●▃ beats 8/10     easy · avg 77%         2.7%  small run
 <a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">MGSM, 5 languages (en, es, fr, ja…</a>   70.0%  █·▄▄██···●·▄ beats 8/10     medium · avg 63%       2.0%  at its level · small run
 </pre>

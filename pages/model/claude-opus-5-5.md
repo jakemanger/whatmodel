@@ -36,7 +36,7 @@ test                                    result  vs the others in its run  diffic
 <a href="https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf#page=174">Humanity's Last Exam with tools (…</a>       67.7%  ▂·····▂·▅█●▂ beats 10/11  very hard · avg 14%     2.3%  at its level
 <a href="https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf#page=174">SWE-bench Multilingual (maker)</a>           93.9%  ▃·▃·▅▅█··●·▃ beats 9/10   hard · avg 32%          2.2%  maxed out
 <a href="https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf#page=200">Chartography with tools (maker)</a>          89.0%  ▃·······▃▃█● beats 6/8    very hard · avg 5.2%    1.9%  sharp
-<a href="https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf#page=175">DeepSWE v1.1 (resolved) (maker)</a>          74.2%  ▄·····▄▄▄▄·● beats 5/6    hard · avg 17%          1.8%  at its level
+<a href="https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf#page=175">DeepSWE v1.1 (resolved) (maker)</a>          74.2%  ▄·····▄▄▄▄·● beats 5/6    hard · avg 18%          1.8%  at its level
 <a href="https://arxiv.org/html/2609.38480v2">KlinikeBench strict pass@1 (333 i…</a>       28.8%  ▁▁·▁▁▁▁▅▃█▅● beats 26/27  very hard · avg 2.5%    1.5%  at its level
 <a href="https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf#page=211">Toolathlon-Verified (maker)</a>              77.8%  ▃·····●···▃▃ beats 3/5    medium · avg 38%        0.8%  typical
 <a href="https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf#page=206">OSWorld 2.1 (partial score) (make…</a>       81.8%  █·██·█··███● beats 7/7    hard · avg 32%          0.7%  small run
@@ -50,10 +50,10 @@ Beats [Gemini 4 Neon](gemini-4-neon.md), [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1818.7  ▁▂▃▄▅▅▆█▄▃●▁ beats 151/152  avg 1004                5.7%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1818.7  ▁▂▃▄▅▅▆█▄▃●▁ beats 151/152  avg 1005                5.7%  sharp
 <a href="https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf#page=174">SWE-bench Pro (split unspecified)…</a>   89.9%  ▄█▄·▄██··●·▄ beats 9/10     very hard · avg 7.2%    5.0%  sharp
 <a href="https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf#page=174">SWE-bench Multilingual (maker)</a>       93.9%  ▃·▃·▅▅█··●·▃ beats 9/10     hard · avg 32%          2.2%  maxed out
-<a href="https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf#page=175">DeepSWE v1.1 (resolved) (maker)</a>      74.2%  ▄·····▄▄▄▄·● beats 5/6      hard · avg 17%          1.8%  at its level
+<a href="https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf#page=175">DeepSWE v1.1 (resolved) (maker)</a>      74.2%  ▄·····▄▄▄▄·● beats 5/6      hard · avg 18%          1.8%  at its level
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/676755cd82ed2886048e282f1a6106ddf6e5fea5/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   87.0%  ▁▁▁▁·▁▂▃▅▃█● beats 49/49    hard · avg 18%          1.1%  sharp
 </pre>
 
@@ -76,7 +76,7 @@ Beats [Gemini 4 Carbon](gemini-4-carbon.md) here, though they rank higher overal
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>               95.0%  ▁▂▁▂█▆▃▃▂●▁▁ beats 78/86    very hard · avg 0.1%    7.5%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>               95.0%  ▁▂▁▂█▆▃▃▂●▁▁ beats 78/86    very hard · avg 0.1%    7.4%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>            91.2%  ▁··▁▁▂▄▄█▆▄● beats 98/104   very hard · avg 1.5%    4.7%  sharp · maxed out
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_erdos.csv">FrontierMath: Erdős problems</a>          2.9%  █·▃·●▁·▁▂··▁ beats 13/21    very hard · avg 0.0%    3.3%  sharp · too hard for it · noisy
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0826_outputs/blob/abee8f419908493ffff061bebfe8e9c34c151440/data/train-00000-of-00001.parquet">MathArena ArXivMath August 2026, …</a>   86.0%  ▃▅█▃···●▅·▃▃ beats 8/12     very hard · avg 2.4%    1.7%  sharp · noisy

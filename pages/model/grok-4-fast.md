@@ -40,7 +40,7 @@ Beats [Qwen3.5 4B](qwen3-5-4b.md) here, though they rank higher overall. Trails 
 
 <pre>
 test                       result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1158.9  ▁●▃▄▅▅▆█▄▃▁▁ beats 1/152  avg 1004       39%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1158.9  ▁●▃▄▅▅▆█▄▃▁▁ beats 1/152  avg 1005       39%  sharp
 </pre>
 
 </details>

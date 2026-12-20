@@ -33,7 +33,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://www-cdn.anthropic.com/283ef97c476cf442c91d9a37d5b214242a55bb92/Claude%20Sonnet%205%20System%20Card.pdf#page=115">SWE-bench Pro (split unspecified)…</a>   58.1%  ●█▄·▄██··▄·▄ beats 0/10   very hard · avg 7.2%     11%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#swe_bench_verified.csv">SWE-bench Verified</a>                   75.2%  ▁··▁·▁▂▁▄●▄▁ beats 18/29  hard · avg 20%          6.5%  sharp · at its level
 <a href="https://www-cdn.anthropic.com/283ef97c476cf442c91d9a37d5b214242a55bb92/Claude%20Sonnet%205%20System%20Card.pdf#page=115">Humanity's Last Exam with tools (…</a>   46.8%  ▂·····●·▅█▂▂ beats 1/11   very hard · avg 14%     3.0%  at its level
-<a href="https://www-cdn.anthropic.com/283ef97c476cf442c91d9a37d5b214242a55bb92/Claude%20Sonnet%205%20System%20Card.pdf#page=115">Terminal-Bench 2.1 (maker)</a>           67.0%  ▁·▁·▁▁▄▃▅●▇█ beats 42/83  hard · avg 21%          3.0%  sharp · at its level
+<a href="https://www-cdn.anthropic.com/283ef97c476cf442c91d9a37d5b214242a55bb92/Claude%20Sonnet%205%20System%20Card.pdf#page=115">Terminal-Bench 2.1 (maker)</a>           67.0%  ▁·▁·▁▁▄▃▅●▇█ beats 42/84  hard · avg 21%          3.0%  sharp · at its level
 <a href="https://www-cdn.anthropic.com/283ef97c476cf442c91d9a37d5b214242a55bb92/Claude%20Sonnet%205%20System%20Card.pdf#page=115">OSWorld-Verified (maker)</a>             78.5%  █▃·▂▅▂▅▂▅●▆▆ beats 19/28  hard · avg 31%          3.0%  typical
 <a href="https://arxiv.org/html/2606.05405v2">Agents' Last Exam overall full-pa…</a>    9.9%  ▄···█▄●▄█▄·█ beats 4/10   very hard · avg 2.1%    2.3%  typical
 <a href="https://www-cdn.anthropic.com/283ef97c476cf442c91d9a37d5b214242a55bb92/Claude%20Sonnet%205%20System%20Card.pdf#page=135">Toolathlon (Tool Decathlon) (make…</a>   49.4%  ●···█··█·███ beats 0/5    hard · avg 17%          2.0%  at its level
@@ -54,7 +54,7 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.5](gpt-5-5.md), [G
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://www-cdn.anthropic.com/283ef97c476cf442c91d9a37d5b214242a55bb92/Claude%20Sonnet%205%20System%20Card.pdf#page=115">SWE-bench Pro (split unspecified)…</a>   58.1%  ●█▄·▄██··▄·▄ beats 0/10    very hard · avg 7.2%     11%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#swe_bench_verified.csv">SWE-bench Verified</a>                   75.2%  ▁··▁·▁▂▁▄●▄▁ beats 18/29   hard · avg 20%          6.5%  sharp · at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1522.1  ▁▂▃▄▅▅●█▄▃▁▁ beats 81/152  avg 1004                6.4%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1522.1  ▁▂▃▄▅▅●█▄▃▁▁ beats 81/152  avg 1005                6.4%  sharp
 <a href="https://arxiv.org/html/2608.10408v1">VisEditBench strict pass rate (1,…</a>   74.5%  ▄··█·▄··▄█·● beats 7/7     hard · avg 34%          1.7%  at its level
 <a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   51.5%  ▃··▃·▃██▃▃●█ beats 11/14   very hard · avg 3.3%    1.5%  sharp · at its level · noisy
 </pre>
@@ -94,7 +94,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://www-cdn.anthropic.com/283ef97c476cf442c91d9a37d5b214242a55bb92/Claude%20Sonnet%205%20System%20Card.pdf#page=129">CharXiv (reasoning questions) (ma…</a>   71.6%  ██●··█·██··█ beats 2/6      hard · avg 29%         2.6%  at its level
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1274.7  ▁▁▂▂▂▂▃▅▅▆█● beats 129/156  avg 1069               2.2%  blunt
 <a href="https://arxiv.org/html/2608.10408v1">VisEditBench strict pass rate (1,…</a>   74.5%  ▄··█·▄··▄█·● beats 7/7      hard · avg 34%         1.7%  at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>   1478.5  ▁▁▁▃▃▄▆▃█●▄▄ beats 33/42    avg 1329               1.3%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>   1478.5  ▁▁▁▃▃▄▆▃█●▄▄ beats 33/42    avg 1330               1.3%  blunt
 <a href="https://arxiv.org/html/2609.05141v2">SciDocBench scientific-document w…</a>   49.6%  ▃▃···●▃▅▃·▃▅ beats 2/11     hard · avg 26%         1.2%  blunt · at its level
 <a href="https://arxiv.org/html/2608.17895v1">BEAR-Bench (bilingual RU/EN enter…</a>   62.7%  ▃▃·▅·▃·█·●▅▅ beats 10/14    hard · avg 25%         1.1%  at its level
 <a href="https://arxiv.org/html/2610.12402v1">SpaceCast-Bench predictive spatia…</a>   36.0%  ▃·▅●▅▃··▅··█ beats 3/11     very hard · avg 33%    0.4%  blunt · at its level · noisy

@@ -54,7 +54,7 @@ Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [o4
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1418.9  ▁▂▃▄●▅▆█▄▃▁▁ beats 51/152  avg 1004                4.1%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1418.9  ▁▂▃▄●▅▆█▄▃▁▁ beats 51/152  avg 1005                4.1%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#swe_bench_verified.csv">SWE-bench Verified</a>                   73.8%  ▁··▁·▁▂▁▄●▄▁ beats 14/29   hard · avg 20%          3.8%  sharp
 <a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   53.5%  ▃··▃·▃██▃▃▃● beats 13/14   very hard · avg 3.3%    1.0%  sharp · at its level · noisy
 </pre>
@@ -99,7 +99,7 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [MiMo-V2.6-Pro](mimo-v2-6
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1242.8  ▁▁▂▂▂▂▃▅▅▆●█ beats 101/156  avg 1069            1.4%  blunt
 <a href="https://openai.com/index/introducing-gpt-5-2">CharXiv (reasoning questions) (ma…</a>   82.1%  ▄··▂█··▂···● beats 9/9      hard · avg 34%      1.0%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>   1421.8  ▁▁▁●▃▄▆▃█▃▄▄ beats 4/42     avg 1329            0.8%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>   1421.8  ▁▁▁●▃▄▆▃█▃▄▄ beats 4/42     avg 1330            0.8%  blunt
 <a href="https://huggingface.co/Qwen/Qwen3.5-397B-A17B/blob/8472618112abcbd45acbcdc58436aff4233c23f7/README.md">MATH-Vision</a>                          83.0%  █·····●▄·▄·▄ beats 2/5      medium · avg 50%    0.7%  typical
 <a href="https://arxiv.org/html/2608.12262v1">Diagram-MMU diagram question answ…</a>   81.7%  ▄·····▄●·█·█ beats 2/6      medium · avg 58%    0.3%  blunt
 </pre>

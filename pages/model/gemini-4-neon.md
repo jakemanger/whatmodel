@@ -29,7 +29,7 @@ Trails [Claude Opus 5.5](claude-opus-5-5.md) here, though they rank lower overal
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.2400 IPS  ▁▁▁▃▃█▃▂▂▁●▁ beats 79/82  avg -0.534 IPS           13%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-20-4-1-0-gemini-gemini-4-neon-xhigh-antigravity-cli.json">Terminal-Bench 4.1</a>                       61.2%  ▁▁▁▁·▃▁▃▄▅▇● beats 29/34  very hard · avg 1.1%    4.8%  sharp · at its level
+<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-20-4-1-0-gemini-gemini-4-neon-xhigh-antigravity-cli.json">Terminal-Bench 4.1</a>                       61.2%  ▁▁▁▁·▃▁▃▄▄▆● beats 30/35  very hard · avg 1.0%    5.0%  sharp · at its level
 </pre>
 
 </details>
@@ -40,7 +40,7 @@ Trails [Claude Sonnet 5.5](claude-sonnet-5-5.md), [Claude Opus 5.5](claude-opus-
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1759.1  ▁▂▃▄▅▅▆█▄●▁▁ beats 146/152  avg 1004       10%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1759.1  ▁▂▃▄▅▅▆█▄●▁▁ beats 146/152  avg 1005       10%  sharp
 </pre>
 
 </details>
@@ -91,7 +91,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">Epoch AI</a>                                       11   67% ▇▇▇▇▇▇▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">Epoch AI</a>                                       11   66% ▇▇▇▇▇▇▇▇
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   28% ▇▇▇
 <a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-20-4-1-0-gemini-gemini-4-neon-xhigh-antigravity-cli.json">Terminal-Bench 4.0 official leaderboard…</a>        1    5% ▇
 prior: pull toward the middle                        0% ▇

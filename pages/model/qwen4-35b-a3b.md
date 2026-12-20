@@ -39,7 +39,7 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.5](gpt-5-5.md), [G
 
 <pre>
 test                             result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1564.2  ▁▂▃▄▅▅●█▄▃▁▁ beats 92/152  avg 1004          7.9%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1564.2  ▁▂▃▄▅▅●█▄▃▁▁ beats 92/152  avg 1005          7.9%  sharp
 <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/c93e56b88723044caa5fb44d752795e41f7a0cc8/README.md">DeepSWE v1.1 (resolved) (maker)</a>   61.8%  ▄····▄··█●·▄ beats 4/5     hard · avg 17%    0.7%  at its level · noisy
 </pre>
 

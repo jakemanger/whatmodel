@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-10 · 74B params (9B active) · open-mdw-1.1
 
-**score 66.4** ±2.0 · #132 of 767 · from 5 benchmark results across 1 source · † no independently run results verified
+**score 66.3** ±2.0 · #133 of 767 · from 5 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -27,7 +27,7 @@ Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [o3-pro
 
 <pre>
 test                        result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16/blob/567021037ff88364143e24ea05e6abd0f72086ff/README.md#benchmarks">Terminal-Bench 2.1 (maker)</a>   53.9%  ▁·▁·▁▁▄▃●█▇█ beats 26/83  hard · avg 18%           19%  sharp · at its level · small run
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16/blob/567021037ff88364143e24ea05e6abd0f72086ff/README.md#benchmarks">Terminal-Bench 2.1 (maker)</a>   53.9%  ▁·▁·▁▁▄▃●█▇█ beats 26/84  hard · avg 18%           19%  sharp · at its level · small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16/blob/567021037ff88364143e24ea05e6abd0f72086ff/README.md#benchmarks">BrowseComp (maker)</a>           70.0%  ▁·▃▁▂▄██●▄▄▄ beats 43/59  hard · avg 33%           11%  at its level · small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16/blob/567021037ff88364143e24ea05e6abd0f72086ff/README.md#benchmarks">τ³-bench Banking (maker)</a>     17.0%  ▂▂▂▆▆▅▃●▆▅█▂ beats 17/32  very hard · avg 6.9%    5.9%  blunt · small run
 </pre>
@@ -73,7 +73,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="first-party-nvidia-scores"></a><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16/blob/567021037ff88364143e24ea05e6abd0f72086ff/README.md#benchmarks">NVIDIA vendor-reported benchmark scores…</a>        5   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 66.4
+weighted average                                   = 66.3
 </pre>
 
 <details><summary>Not counted (2)</summary>

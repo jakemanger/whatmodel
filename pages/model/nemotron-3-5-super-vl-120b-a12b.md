@@ -16,24 +16,24 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█▇●▆▃▅▂▁▁    #132 of 337     51%      9
-coding              ▁▁▁▃▆█▇▆●▄▂▁    #115 of 490     32%      6
+agent tasks         ▁▁▄█▇●▆▃▅▂▁▁    #132 of 337     52%      9
+coding              ▁▁▁▃▆█▇▆●▄▂▁    #115 of 490     31%      6
 chat &amp; writing      ▁▁▁▄▆▄▇█▆●▇▁   #108 of 415*    9.2%      1
 vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄    #81 of 159*    6.8%      1
 web search          █··········●       #1 of 2*    2.9%      1
 </pre>
 
-<details><summary>agent tasks · #132 of 337 · 51% of its score</summary>
+<details><summary>agent tasks · #132 of 337 · 52% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [Nova 2 Pro (Preview)](nova-2-pro.md) here, though they rank lower overall.
 
 <pre>
 test                                     result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.2216 IPS  ▁●▁▃▃█▃▂▂▁▁▁ beats 4/82    avg -0.534 IPS           25%  sharp
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">SWE-bench Verified (maker)</a>                71.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 93/151  hard · avg 24%          8.5%  sharp · at its level · small run
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">Terminal-Bench 2.1 (maker)</a>                60.7%  ▁·▁·▁▁▄▃●█▇█ beats 33/83   hard · avg 18%          5.0%  sharp · at its level · small run
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">SWE-bench Verified (maker)</a>                71.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 93/151  hard · avg 24%          8.4%  sharp · at its level · small run
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">Terminal-Bench 2.1 (maker)</a>                60.7%  ▁·▁·▁▁▄▃●█▇█ beats 33/84   hard · avg 18%          5.0%  sharp · at its level · small run
 <a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-09-nemotron-default-mini-swe-agent.json">Terminal-Bench 4.0</a>                         0.3%  ●··▁·▁▄█▇▇██ beats 0/33    very hard · avg 0.6%    4.6%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-nemotron-3-5-super-vl-none-mini-swe-agent-regrade.json">Terminal-Bench 4.1</a>                         0.3%  ●▁▁▁·▃▁▃▄▅▇█ beats 0/34    very hard · avg 1.1%    3.9%  sharp
+<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-nemotron-3-5-super-vl-none-mini-swe-agent-regrade.json">Terminal-Bench 4.1</a>                         0.3%  ●▁▁▁·▃▁▃▄▄▆█ beats 0/35    very hard · avg 1.0%    4.0%  sharp
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">BrowseComp (maker)</a>                        78.0%  ▁·▃▁▂▄██▄●▄▄ beats 47/59   hard · avg 33%          2.9%  at its level · small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">τ³-bench Banking (maker)</a>                  18.9%  ▂▂▂▆▆▅▃●▆▅█▂ beats 18/32   very hard · avg 6.9%    1.5%  blunt · small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">SWE-bench Multilingual (maker)</a>            67.7%  ▁··▂▁▃▆●▃▂▁▁ beats 35/70   hard · avg 18%             —  not counted yet: no other model in the …
@@ -42,14 +42,14 @@ test                                     result  vs the others in its run   diff
 
 </details>
 
-<details><summary>coding · #115 of 490 · 32% of its score</summary>
+<details><summary>coding · #115 of 490 · 31% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [GPT-5.4 mini](gpt-5-4-mini.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [o4-mini](o4-mini.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1405.4  ▁▂▃▄●▅▆█▄▃▁▁ beats 47/152  avg 1004                 20%  sharp
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">SWE-bench Verified (maker)</a>           71.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 93/151  hard · avg 24%          8.5%  sharp · at its level · small run
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1405.4  ▁▂▃▄●▅▆█▄▃▁▁ beats 47/152  avg 1005                 20%  sharp
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">SWE-bench Verified (maker)</a>           71.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 93/151  hard · avg 24%          8.4%  sharp · at its level · small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">SciCode subproblems (maker)</a>          47.1%  ▂···▂▂·▂▆▄●▄ beats 9/14    hard · avg 22%          2.9%  at its level · small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">LiveCodeBench v6 (window unspecif…</a>   88.2%  ▂▂▄▃▆▇▆▆▇█●▅ beats 66/77   medium · avg 40%           —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">SWE-bench Multilingual (maker)</a>       67.7%  ▁··▂▁▃▆●▃▂▁▁ beats 35/70   hard · avg 18%             —  not counted yet: no other model in the …
@@ -111,7 +111,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     4   61% ▇▇▇▇▇▇▇
 <a name="first-party-nvidia-scores"></a><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/1f8953f7f0935358e3605150d22bc15df062061c/README.md#benchmarks">NVIDIA vendor-reported benchmark scores…</a>        6   30% ▇▇▇▇
-<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-09-nemotron-default-mini-swe-agent.json">Terminal-Bench 4.0 official leaderboard…</a>        2    8% ▇
+<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-09-nemotron-default-mini-swe-agent.json">Terminal-Bench 4.0 official leaderboard…</a>        2    9% ▇
 prior: pull toward the middle                        0% ▇
 weighted average                                   = 65.6
 </pre>

@@ -28,8 +28,8 @@ Beats [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank higher overall. T
 <pre>
 test                                     result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0188 IPS  ▁▁▁▃▃●▃▂▂▁▁▁ beats 31/82  avg -0.534 IPS           10%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/9e0eb83d84c68ae926184f8922112411b15c7692/leaderboard/submissions/2026-12-03-4-1-0-bedrock-global-amazon-ergo-1-0-max-mini-swe-agent.json">Terminal-Bench 4.1</a>                        33.9%  ▁▁▁▁·▃▁▃▄●▇█ beats 15/34  very hard · avg 1.1%    3.5%  sharp · at its level
-<a href="https://huggingface.co/Amazon-FMR/Ergo/blob/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/README.md">DeepSWE v1.1 (resolved) (maker)</a>           74.2%  ▁···▁··▁▁▄▆● beats 41/51                             —  not counted yet: no other model in the …
+<a href="https://github.com/harbor-framework/terminal-bench/blob/9e0eb83d84c68ae926184f8922112411b15c7692/leaderboard/submissions/2026-12-03-4-1-0-bedrock-global-amazon-ergo-1-0-max-mini-swe-agent.json">Terminal-Bench 4.1</a>                        33.9%  ▁▁▁▁·▃▁▃▄●▆█ beats 15/35  very hard · avg 1.0%    3.6%  sharp · at its level
+<a href="https://huggingface.co/Amazon-FMR/Ergo/blob/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/README.md">DeepSWE v1.1 (resolved) (maker)</a>           74.2%  ▁···▁··▁▁▅▆● beats 42/52                             —  not counted yet: no other model in the …
 <a href="https://huggingface.co/Amazon-FMR/Ergo/blob/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/README.md">Terminal-Bench 4.0 (maker)</a>                46.2%  ▁·▁▁·▁▄▆▅●▇▃ beats 36/50  very hard · avg 0.6%       —  not counted yet: no other model in the …
 </pre>
 
@@ -41,8 +41,8 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.5](gpt-5-5.md), [G
 
 <pre>
 test                             result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1613.9  ▁▂▃▄▅▅▆●▄▃▁▁ beats 108/152  avg 1004      8.2%  sharp
-<a href="https://huggingface.co/Amazon-FMR/Ergo/blob/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/README.md">DeepSWE v1.1 (resolved) (maker)</a>   74.2%  ▁···▁··▁▁▄▆● beats 41/51                     —  not counted yet: no other model in the …
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1613.9  ▁▂▃▄▅▅▆●▄▃▁▁ beats 108/152  avg 1005      8.2%  sharp
+<a href="https://huggingface.co/Amazon-FMR/Ergo/blob/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/README.md">DeepSWE v1.1 (resolved) (maker)</a>   74.2%  ▁···▁··▁▁▅▆● beats 42/52                     —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -68,7 +68,7 @@ test                             result  vs the others in its run    difficulty 
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>             40.0%  █▁▁▁▂▂▄▃●▂▁▁ beats 126/174  very hard · avg 5.7%    8.7%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                      91.5%  ▁▁▁▁▂▃▅▄▅█●▃ beats 199/238  hard · avg 40%          3.0%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                 39.3%  ▁▂▁▂▆●▄▄▃··▁ beats 44/108   very hard · avg 6.7%    1.9%  at its level · noisy
-<a href="https://huggingface.co/Amazon-FMR/Ergo/blob/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/README.md">ProgramBench (Almost@1) (maker)</a>   23.5%  ▄▄·●▄▄·▄·▄·▄ beats 2/8                                 —  not counted yet: no other model in the …
+<a href="https://huggingface.co/Amazon-FMR/Ergo/blob/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/README.md">ProgramBench (Almost@1) (maker)</a>   23.5%  █▄·●▄▄·▄·▄·▄ beats 3/9                                 —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -80,8 +80,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        7   78% ▇▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   18% ▇▇
-<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/9e0eb83d84c68ae926184f8922112411b15c7692/leaderboard/submissions/2026-12-03-4-1-0-bedrock-global-amazon-ergo-1-0-max-mini-swe-agent.json">Terminal-Bench 4.0 official leaderboard…</a>        1    3% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   19% ▇▇
+<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/9e0eb83d84c68ae926184f8922112411b15c7692/leaderboard/submissions/2026-12-03-4-1-0-bedrock-global-amazon-ergo-1-0-max-mini-swe-agent.json">Terminal-Bench 4.0 official leaderboard…</a>        1    4% ▇
 prior: pull toward the middle                        0% ▇
 weighted average                                   = 73.9
 </pre>

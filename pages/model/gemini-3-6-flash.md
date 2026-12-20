@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others         rank  counts  tests
 agent tasks         ▁▁▄█▇▅▆●▅▂▁▁    #76 of 337     12%      4
-coding              ▁▁▁▃▆█▇▆▅●▂▁   #65 of 490*    6.8%      2
+coding              ▁▁▁▃▆█▇▆▅●▂▁   #65 of 490*    6.7%      2
 chat &amp; writing      ▁▁▁▄▆▄▇█▆█●▁   #26 of 415*    2.4%      1
 math                ▁▁▃▆▇▅█●▂▁▁▁    #68 of 461     51%      8
 vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄    #24 of 159    7.3%      5
@@ -29,21 +29,21 @@ Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Muse Spark 1.1](muse-spark
 
 <pre>
 test                                     result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/46919c467f7f93d9609b668a283bcd20d87c28bc/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0768 IPS  ▁▁▁▃●█▃▂▂▁▁▁ beats 18/82  avg -0.534 IPS          6.5%  sharp
-<a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/guides/gemini-3-7-flash#whats-new">Terminal-Bench 2.1 (maker)</a>                73.0%  ▁·▁·▁▁▄▃▅█●█ beats 51/83  hard · avg 28%          3.2%  sharp · small run · several runs
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/46919c467f7f93d9609b668a283bcd20d87c28bc/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0768 IPS  ▁▁▁▃●█▃▂▂▁▁▁ beats 18/82  avg -0.534 IPS          6.6%  sharp
+<a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/guides/gemini-3-7-flash#whats-new">Terminal-Bench 2.1 (maker)</a>                73.0%  ▁·▁·▁▁▄▃▅█●█ beats 51/84  hard · avg 28%          3.2%  sharp · small run · several runs
 <a href="https://arxiv.org/html/2609.38335v1">E2E-SWE (build a working codebase…</a>        11.7%  ●··▅··▃█▃▅▃▅ beats 0/12   very hard · avg 4.6%    1.5%  sharp · at its level
 <a href="https://deepmind.google/models/model-cards/gemini-3-7-flash/#evaluation">Terminal-Bench 3.0 (maker)</a>                 5.4%  ●·█··██···██ beats 0/5    very hard · avg 2.2%    0.5%  small run
 </pre>
 
 </details>
 
-<details><summary>coding · #65 of 490 · 6.8% of its score</summary>
+<details><summary>coding · #65 of 490 · 6.7% of its score</summary>
 
 Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank higher overall. Trails [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Qwen3.8 27B](qwen3-8-27b.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1537.9  ▁▂▃▄▅▅●█▄▃▁▁ beats 84/152  avg 1004                5.2%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1537.9  ▁▂▃▄▅▅●█▄▃▁▁ beats 84/152  avg 1005                5.2%  sharp
 <a href="https://arxiv.org/html/2609.38335v1">E2E-SWE (build a working codebase…</a>   11.7%  ●··▅··▃█▃▅▃▅ beats 0/12    very hard · avg 4.6%    1.5%  sharp · at its level
 </pre>
 
@@ -86,7 +86,7 @@ Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.m
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://deepmind.google/models/model-cards/gemini-3-7-flash/#evaluation">CharXiv (reasoning questions) (ma…</a>   85.2%  ▃·▃·▃▃▃·▃▃█● beats 10/11    medium · avg 40%    3.3%  typical
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1279.9  ▁▁▂▂▂▂▃▅▅▆█● beats 133/156  avg 1069            1.8%  blunt
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>   1453.3  ▁▁▁▃▃▄●▃█▃▄▄ beats 18/42    avg 1329            1.1%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>   1453.3  ▁▁▁▃▃▄●▃█▃▄▄ beats 18/42    avg 1330            1.1%  blunt
 <a href="https://arxiv.org/html/2609.05141v2">SciDocBench scientific-document w…</a>   59.9%  ▃▃···█▃▅▃·●▅ beats 9/11     hard · avg 26%      1.0%  blunt · at its level
 <a href="https://arxiv.org/html/2605.07492v2">PureDocBench document parsing (Av…</a>   78.3%  ▂·▁·▂▂▅█·▁▂● beats 21/22    medium · avg 62%    0.1%  blunt · at its level
 </pre>

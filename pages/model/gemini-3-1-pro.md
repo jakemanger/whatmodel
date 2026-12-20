@@ -33,9 +33,9 @@ test                                     result  vs the others in its run  diffi
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0917 IPS  ▁▁▁▃●█▃▂▂▁▁▁ beats 16/82  avg -0.534 IPS          4.1%  sharp
 <a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-14-4-0-0-gemini-3-1-pro-high-antigravity-cli-1-5-2.json">Terminal-Bench 4.0</a>                         2.7%  ▁··●·▁▄█▇▇██ beats 1/33   very hard · avg 0.6%    1.7%  sharp
 <a href="https://arxiv.org/html/2606.05405v2">Agents' Last Exam overall full-pa…</a>        14.1%  ▄···█▄▄▄●▄·█ beats 7/10   very hard · avg 2.1%    1.4%  typical
+<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-15-4-1-0-gemini-3-1-pro-regrade.json">Terminal-Bench 4.1</a>                         2.7%  ▁▁▁●·▃▁▃▄▄▆█ beats 3/35   very hard · avg 1.0%    1.3%  sharp
 <a href="https://deepmind.google/models/model-cards/gemini-3-1-pro">τ²-bench Telecom (maker)</a>                  99.3%  ▁·▄█▆▄▂▃▄▂▃● beats 92/93  medium · avg 65%        1.3%  sharp · maxed out · small run
 <a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/gemini-3-1-pro-preview_sierra_2026-05-05/submission.json">τ³-bench banking_knowledge (v1.0.…</a>        26.0%  ▃▃▂▃·●▃▂█▅▅▂ beats 10/25  very hard · avg 4.8%    1.2%  at its level
-<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-15-4-1-0-gemini-3-1-pro-regrade.json">Terminal-Bench 4.1</a>                         2.7%  ▁▁▁●·▃▁▃▄▅▇█ beats 3/34   very hard · avg 1.1%    1.2%  sharp
 <a href="https://huggingface.co/zai-org/GLM-5.2/blob/cf457fa734ab149ffef225f80893eb38c6ff5cdc/README.md">MCP-Atlas (public set)</a>                    69.2%  ●··█·██·████ beats 0/7    hard · avg 33%          0.9%  typical
 <a href="https://arxiv.org/html/2605.08366v1">SWE Atlas (Codebase Q&amp;A, Test Wri…</a>        23.7%  ▄·▄··●···▄·█ beats 2/6    very hard · avg 7.2%    0.8%  at its level
 <a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>        32.0%  ▃··▃·▃██●▃▃█ beats 9/14   very hard · avg 3.3%    0.8%  sharp · at its level · noisy
@@ -52,7 +52,7 @@ Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Mi
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1446.7  ▁▂▃▄▅●▆█▄▃▁▁ beats 62/152  avg 1004                3.3%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1446.7  ▁▂▃▄▅●▆█▄▃▁▁ beats 62/152  avg 1005                3.3%  sharp
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   82.7%  ▁▁▁▁·▁▂▃▅▃█● beats 40/49   hard · avg 18%          1.4%  sharp · at its level
 <a href="https://arxiv.org/html/2605.08366v1">SWE Atlas (Codebase Q&amp;A, Test Wri…</a>   23.7%  ▄·▄··●···▄·█ beats 2/6     very hard · avg 7.2%    0.8%  at its level
 <a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   32.0%  ▃··▃·▃██●▃▃█ beats 9/14    very hard · avg 3.3%    0.8%  sharp · at its level · noisy
@@ -111,7 +111,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://deepmind.google/models/model-cards/gemini-3-5-flash/#evaluation">CharXiv (reasoning questions) (ma…</a>   83.3%  ▃·▃·▃▃▃·▃▃●▅ beats 7/11     medium · avg 40%    2.0%  typical
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1280.3  ▁▁▂▂▂▂▃▅▅▆█● beats 136/156  avg 1069            1.1%  blunt
 <a href="https://arxiv.org/html/2606.01348v3">ChartArena chart parsing (English…</a>   59.2%  ▁·▁·▃▃▁▇▃█·● beats 22/22    hard · avg 27%      1.0%  blunt · at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>   1458.7  ▁▁▁▃▃▄▆●█▃▄▄ beats 20/42    avg 1329            0.7%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>   1458.7  ▁▁▁▃▃▄▆●█▃▄▄ beats 20/42    avg 1330            0.7%  blunt
 <a href="https://arxiv.org/html/2608.17895v1">BEAR-Bench (bilingual RU/EN enter…</a>   75.1%  ▃▃·▅·▃·█·█▅● beats 13/14    hard · avg 25%      0.6%  at its level
 <a href="https://arxiv.org/html/2608.12262v1">Diagram-MMU diagram question answ…</a>   86.3%  ▄·····▄▄·█·● beats 5/6      medium · avg 58%    0.2%  blunt
 <a href="https://arxiv.org/html/2605.07492v2">PureDocBench document parsing (Av…</a>   70.4%  ▂·▁·▂▂▅●·▁▂▂ beats 16/22    medium · avg 62%    0.0%  blunt · at its level

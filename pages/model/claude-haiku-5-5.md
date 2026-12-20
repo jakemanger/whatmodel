@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█▇▅▆▃●▂▁▁     #38 of 337     29%      7
+agent tasks     ▁▁▄█▇▅▆▃●▂▁▁     #38 of 337     30%      7
 coding          ▁▁▁▃▆█▇▆▅●▂▁     #48 of 490     15%      3
 chat &amp; writing  ▁▁▁▄▆▄▇█▆●▇▁   #101 of 415*    2.1%      1
 math            ▁▁▃▆▇▅█▅●▁▁▁     #36 of 461     30%      3
 web search      ▁▁▂▅▃●▄▃▁▁▁▁     #39 of 90*    2.2%      1
 </pre>
 
-<details><summary>agent tasks · #38 of 337 · 29% of its score</summary>
+<details><summary>agent tasks · #38 of 337 · 30% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank higher overall. Trails [Grok 4.5](grok-4-5.md), [GLM-5.4](glm-5-4.md), [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test                                     result  vs the others in its run  diffi
 <a href="https://www-cdn.anthropic.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5/Claude%20Haiku%205.5%20System%20Card.pdf#page=111">SWE-bench Multilingual (maker)</a>            83.7%  ▃·▃·●▅█··▃·▃ beats 2/10   hard · avg 32%          3.1%  typical
 <a href="https://www-cdn.anthropic.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5/Claude%20Haiku%205.5%20System%20Card.pdf#page=124">Chartography with tools (maker)</a>           86.2%  ▃·······▃▃●█ beats 4/8    very hard · avg 5.2%    3.0%  sharp · at its level
 <a href="https://www-cdn.anthropic.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5/Claude%20Haiku%205.5%20System%20Card.pdf#page=111">Humanity's Last Exam with tools (…</a>        57.4%  ▂·····▂·●█▂▂ beats 3/11   very hard · avg 14%     2.2%  at its level
-<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-haiku-5-5-max-claude-code-regrade.json">Terminal-Bench 4.1</a>                        40.0%  ▁▁▁▁·▃▁▃▄●▇█ beats 19/34  very hard · avg 1.1%    2.0%  sharp · at its level
+<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-haiku-5-5-max-claude-code-regrade.json">Terminal-Bench 4.1</a>                        40.0%  ▁▁▁▁·▃▁▃▄●▆█ beats 19/35  very hard · avg 1.0%    2.1%  sharp · at its level
 </pre>
 
 </details>
@@ -47,7 +47,7 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.5](gpt-5-5.md), [G
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://www-cdn.anthropic.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5/Claude%20Haiku%205.5%20System%20Card.pdf#page=111">SWE-bench Pro (split unspecified)…</a>   64.8%  ▄●▄·▄██··▄·▄ beats 2/10     very hard · avg 7.2%    7.1%  sharp · at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1595.0  ▁▂▃▄▅▅▆●▄▃▁▁ beats 104/152  avg 1004                4.6%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1595.0  ▁▂▃▄▅▅▆●▄▃▁▁ beats 104/152  avg 1005                4.6%  sharp
 <a href="https://www-cdn.anthropic.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5/Claude%20Haiku%205.5%20System%20Card.pdf#page=111">SWE-bench Multilingual (maker)</a>       83.7%  ▃·▃·●▅█··▃·▃ beats 2/10     hard · avg 32%          3.1%  typical
 </pre>
 

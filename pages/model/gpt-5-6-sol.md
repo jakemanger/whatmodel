@@ -35,7 +35,7 @@ test                                    result  vs the others in its run  diffic
 <a href="https://openai.com/index/gpt-5-6">SWE-bench Pro (split unspecified)…</a>       64.6%  ▁·▁▁▁▁▁▄●▁▁▁ beats 54/66  very hard · avg 4.7%    1.9%  sharp · at its level
 <a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/gpt-5-6-sol_sierra_2026-08-04/submission.json">τ³-bench banking_knowledge (v1.0.…</a>       46.9%  ▃▃▂▃·▆▃▂█▅●▂ beats 22/25  very hard · avg 4.8%    1.5%  at its level
 <a href="https://arxiv.org/html/2609.21562v2">GameLogicBench solve rate (72 God…</a>       41.7%  █▄·█·▄·█●▄·▄ beats 9/11   very hard · avg 5.9%    1.4%  at its level
-<a href="https://openai.com/index/gpt-5-6">Terminal-Bench 2.1 (maker)</a>               88.8%  ▁·▁·▁▁▄▃▅█▇● beats 80/83  hard · avg 26%          1.4%  sharp
+<a href="https://openai.com/index/gpt-5-6">Terminal-Bench 2.1 (maker)</a>               88.8%  ▁·▁·▁▁▄▃▅█▇● beats 81/84  hard · avg 26%          1.4%  sharp
 <a href="https://openai.com/index/gpt-5-6">Toolathlon (Tool Decathlon) (make…</a>       58.0%  ▃··▃··▃··▃█● beats 8/8    very hard · avg 14%     1.2%  at its level
 <a href="https://openai.com/index/gpt-5-6">BrowseComp (maker)</a>                       90.4%  ▄··█▄··▄·▄●▄ beats 7/8    medium · avg 40%        1.2%  typical
 <a href="https://openai.com/index/gpt-5-6">DeepSWE v1.1 (resolved) (maker)</a>          72.7%  █··▃▃····●·▃ beats 5/6    hard · avg 21%          1.1%  at its level
@@ -54,7 +54,7 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md) here, though they rank hig
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1615.5  ▁▂▃▄▅▅▆●▄▃▁▁ beats 109/152  avg 1004                3.5%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1615.5  ▁▂▃▄▅▅▆●▄▃▁▁ beats 109/152  avg 1005                3.5%  sharp
 <a href="https://openai.com/index/gpt-5-6">SWE-bench Pro (split unspecified)…</a>   64.6%  ▁·▁▁▁▁▁▄●▁▁▁ beats 54/66    very hard · avg 4.7%    1.9%  sharp · at its level
 <a href="https://arxiv.org/html/2609.21562v2">GameLogicBench solve rate (72 God…</a>   41.7%  █▄·█·▄·█●▄·▄ beats 9/11     very hard · avg 5.9%    1.4%  at its level
 <a href="https://openai.com/index/gpt-5-6">DeepSWE v1.1 (resolved) (maker)</a>      72.7%  █··▃▃····●·▃ beats 5/6      hard · avg 21%          1.1%  at its level
@@ -83,7 +83,7 @@ Beats [Claude Sonnet 5.5](claude-sonnet-5-5.md), [Gemini 4 Argon](gemini-4-argon
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>               80.5%  ▁▂▁▂█▆▃●▂▁▁▁ beats 72/86    very hard · avg 0.1%     18%  sharp · at its level · several runs
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>            89.1%  ▁··▁▁▂▄▄█▆●▃ beats 92/104   very hard · avg 1.5%    9.4%  sharp · several runs
-<a href="https://huggingface.co/datasets/MathArena/arxivmath-0626_outputs/blob/f782eef32107837304e2ecd4e78b4cb60ee1e122/data/train-00000-of-00001.parquet">MathArena ArXivMath June 2026 (48…</a>   88.5%  ▂···▃·▆█▆▅●▃ beats 19/22    very hard · avg 6.0%    2.7%  sharp
+<a href="https://huggingface.co/datasets/MathArena/arxivmath-0626_outputs/blob/f782eef32107837304e2ecd4e78b4cb60ee1e122/data/train-00000-of-00001.parquet">MathArena ArXivMath June 2026 (48…</a>   88.5%  ▂···▃·▆█▆▅●▃ beats 19/22    very hard · avg 6.0%    2.8%  sharp
 <a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0626_outputs/blob/c4fac0ea2939a252ea72e9712fa49c639becb252/data/train-00000-of-00001.parquet">MathArena BrokenArXiv June 2026 (…</a>   67.3%  ▃·█▃█●·▂···▃ beats 14/18    very hard · avg 0.8%    1.5%  sharp · at its level · noisy
 <a href="https://huggingface.co/datasets/MathArena/arxivlean-0626_outputs/blob/4221f7241f21cf4d39a80b934b7ea76d53ba29ed/data/train-00000-of-00001.parquet">MathArena ArXivLean June 2026 (46…</a>   39.1%  ▄····▄▄██●·▄ beats 8/9      very hard · avg 1.1%    1.4%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_erdos.csv">FrontierMath: Erdős problems</a>          0.0%  ●·▃·▆▁·▁▂··▁ beats 5/21     very hard · avg 0.0%    0.8%  sharp · too hard for it · noisy
@@ -100,7 +100,7 @@ Beats [GPT-6 Astra](gpt-6-astra.md), [Claude Opus 5.5](claude-opus-5-5.md), [GPT
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1287.6  ▁▁▂▂▂▂▃▅▅▆█● beats 143/156  avg 1069            1.2%  blunt
 <a href="https://openai.com/index/gpt-5-6">MMMU Pro (maker)</a>                     83.0%  ▅·····▃·▃·█● beats 7/7      hard · avg 41%      1.1%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>   1486.7  ▁▁▁▃▃▄▆▃█▃●▄ beats 38/42    avg 1329            0.7%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>   1486.7  ▁▁▁▃▃▄▆▃█▃●▄ beats 38/42    avg 1330            0.7%  blunt
 <a href="https://arxiv.org/html/2609.05141v2">SciDocBench scientific-document w…</a>   61.0%  ▃▃···█▃▅▃·▃● beats 10/11    hard · avg 26%      0.6%  blunt · at its level
 <a href="https://openai.com/index/gpt-6-astra">ScreenSpot-Pro (maker)</a>               76.9%  ▂▃▅▆██▆●▂··▂ beats 24/26    medium · avg 50%    0.2%  blunt · small run
 <a href="https://arxiv.org/html/2605.07492v2">PureDocBench document parsing (Av…</a>   69.2%  ▂·▁·▂▂▅●·▁▂▂ beats 12/22    medium · avg 62%    0.0%  blunt · at its level

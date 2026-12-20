@@ -31,7 +31,7 @@ Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Muse Spark 1.1](muse-spark
 test                                     result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0857 IPS  ▁▁▁▃●█▃▂▂▁▁▁ beats 17/82  avg -0.534 IPS          7.7%  sharp
 <a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-04-mistral-large-4-max-claude-code.json">Terminal-Bench 4.0</a>                        27.9%  ▁··▁·▁▄█●▇██ beats 16/33  very hard · avg 0.6%    2.7%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-mistral-large-4-max-claude-code-regrade.json">Terminal-Bench 4.1</a>                        27.6%  ▁▁▁▁·▃▁▃●▅▇█ beats 13/34  very hard · avg 1.1%    2.0%  sharp
+<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-mistral-large-4-max-claude-code-regrade.json">Terminal-Bench 4.1</a>                        27.6%  ▁▁▁▁·▃▁▃●▄▆█ beats 13/35  very hard · avg 1.0%    2.1%  sharp
 </pre>
 
 </details>
@@ -42,7 +42,7 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.5](gpt-5-5.md), [G
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1571.4  ▁▂▃▄▅▅●█▄▃▁▁ beats 93/152  avg 1004      6.2%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1571.4  ▁▂▃▄▅▅●█▄▃▁▁ beats 93/152  avg 1005      6.2%  sharp
 </pre>
 
 </details>

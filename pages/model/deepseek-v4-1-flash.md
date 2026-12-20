@@ -33,8 +33,8 @@ test                                    result  vs the others in its run  diffic
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4491b06c6382aebe3224461fc7209b57f7beb1ae/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0191 IPS  ▁▁▁▃▃█●▂▂▁▁▁ beats 54/82  avg -0.534 IPS          6.1%  sharp
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">Terminal-Bench 4.0 (maker)</a>               31.2%  ▁·▁▁·▁▄▆●█▇▃ beats 25/50  very hard · avg 0.8%    4.9%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/1bae0e1088993b9b82de08f59de5be5a34e42170/README.md">Chartography with tools (maker)</a>          78.9%  ▂▂······▂●▆█ beats 4/13   very hard · avg 7.7%    2.3%  sharp · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">Terminal-Bench 2.1 (maker)</a>               90.6%  ▁·▁·▁▁▄▃▅█▇● beats 82/83  hard · avg 32%          1.6%  sharp · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">DeepSWE v1.1 (resolved) (maker)</a>          74.2%  ▁···▁··▁▁▄▆● beats 43/51  hard · avg 22%          1.5%  at its level · small run · several runs
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">Terminal-Bench 2.1 (maker)</a>               90.6%  ▁·▁·▁▁▄▃▅█▇● beats 83/84  hard · avg 32%          1.6%  sharp · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">DeepSWE v1.1 (resolved) (maker)</a>          74.2%  ▁···▁··▁▁▅▆● beats 44/52  hard · avg 22%          1.5%  at its level · small run · several runs
 <a href="https://arxiv.org/html/2610.04432v2">Video2World V2WScore (coding agen…</a>       30.5%  █··▄●·▄····▄ beats 3/6    very hard · avg 8.1%    1.1%  at its level
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">Humanity's Last Exam with tools (…</a>       63.9%  ▁·▁▂▁▂▃▃█▅●▁ beats 61/68  hard · avg 17%          1.0%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">Agents' Last Exam (pass@1, offici…</a>       31.8%  █··········● beats 2/2    very hard · avg 7.8%    0.6%  at its level · small run
@@ -50,8 +50,8 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.6 Sol](gpt-5-6-sol
 
 <pre>
 test                             result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1620.6  ▁▂▃▄▅▅▆●▄▃▁▁ beats 112/152  avg 1004          4.9%  sharp
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">DeepSWE v1.1 (resolved) (maker)</a>   74.2%  ▁···▁··▁▁▄▆● beats 43/51    hard · avg 22%    1.5%  at its level · small run · several runs
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1620.6  ▁▂▃▄▅▅▆●▄▃▁▁ beats 112/152  avg 1005          4.9%  sharp
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">DeepSWE v1.1 (resolved) (maker)</a>   74.2%  ▁···▁··▁▁▅▆● beats 44/52    hard · avg 22%    1.5%  at its level · small run · several runs
 </pre>
 
 </details>
@@ -115,13 +115,13 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">NL2Repo (maker)</a>                      64.0%  ▂▂▂·▅▃▆█▃█▆● beats 29/30    hard · avg 17%          1.9%  at its level · small run · several runs
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    42.9%  ▁▂▁▂▆●▄▄▃··▁ beats 54/108   very hard · avg 6.7%    1.1%  at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv">MirrorCode (Epoch)</a>                   64.4%  ▁▁▃▃█●▃·▁▁▁▁ beats 35/46    very hard · avg 2.5%    1.0%  sharp · at its level · noisy
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/1bae0e1088993b9b82de08f59de5be5a34e42170/README.md">AutomationBench v1.0.6 (maker)</a>       54.8%  ▁···▁·▁▁··●▂ beats 10/12    very hard · avg 12%     0.8%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/1bae0e1088993b9b82de08f59de5be5a34e42170/README.md">AutomationBench v1.0.6 (maker)</a>       54.8%  ▁··▁·▁▁·▁●▃▁ beats 10/13    very hard · avg 12%     0.8%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">SEC-Bench Pro (pass@1) (maker)</a>       62.8%  ▄·▄▄▄▄●···▄▄ beats 5/8      very hard · avg 12%     0.7%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">CyberGym (maker)</a>                     88.1%  ▂··▂··▂██·●▂ beats 11/13    medium · avg 44%        0.6%  small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/1bae0e1088993b9b82de08f59de5be5a34e42170/README.md">BabyVision with tools (maker)</a>        89.6%  ▄·····▄··●█▄ beats 2/5      medium · avg 53%        0.6%  small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">AutomationBench (DeepSeek V4.1 ca…</a>   54.8%  █··█·······● beats 2/2      very hard · avg 15%     0.6%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">ExploitGym (pass@1) (maker)</a>          15.3%  ▄·▄··█·●▄··▄ beats 4/6      very hard · avg 0.8%    0.5%  noisy · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">ProgramBench (Almost@1) (maker)</a>      20.3%  ▄●·█▄▄·▄·▄·▄ beats 1/8      very hard · avg 5.9%    0.5%  small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">ProgramBench (Almost@1) (maker)</a>      20.3%  █●·█▄▄·▄·▄·▄ beats 2/9      very hard · avg 5.9%    0.5%  small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">ZeroBench main with tools (pass@5…</a>   49.0%  ▄········●·▄ beats 1/3                                 —  not counted yet: no other model in the …
 </pre>
 

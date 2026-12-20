@@ -38,7 +38,7 @@ Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-
 
 <pre>
 test                            result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>       1350.1  ▁▂▃●▅▅▆█▄▃▁▁ beats 27/152   avg 1004           56%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>       1350.1  ▁▂▃●▅▅▆█▄▃▁▁ beats 27/152   avg 1005           56%  sharp
 <a href="https://arxiv.org/html/2605.27605v1">SWE-bench Verified (maker)</a>       74.6%  ▁▁▁▁▁▁▂▄█●▁▁ beats 111/151  hard · avg 31%     17%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2605.27605v1">SWE-bench Multilingual (maker)</a>   63.1%  ▁··▂▁▃●█▃▂▁▁ beats 27/70    hard · avg 28%     12%  at its level · small run
 <a href="https://huggingface.co/poolside/Laguna-M.1/blob/2bf8a4ab6d2e8e1e0d92a41318532a0fee1640d6/README.md#benchmark-results">SWE-bench Pro (maker)</a>            49.2%  ▄▂●▂▆▂▆█·▂·▂ beats 3/17                          —  not counted yet: no other model in the …

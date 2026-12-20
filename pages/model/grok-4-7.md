@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█▇▅▆▃●▂▁▁   #45 of 337*    8.1%      2
+agent tasks         ▁▁▄█▇▅▆▃●▂▁▁   #45 of 337*    8.2%      2
 coding              ▁▁▁▃▆█▇▆▅●▂▁   #33 of 490*    5.8%      1
 chat &amp; writing      ▁▁▁▄▆▄▇█▆●▇▁   #74 of 415*    2.6%      1
 math                ▁▁▃▆▇▅█●▂▁▁▁    #63 of 461     56%     10
 vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄   #51 of 159*    2.0%      1
 </pre>
 
-<details><summary>agent tasks · #45 of 337 · 8.1% of its score</summary>
+<details><summary>agent tasks · #45 of 337 · 8.2% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [GPT-5.4](gpt-5-4.md) here, though they rank higher overall. Trails [Grok 4.5](grok-4-5.md) here, though they rank lower overall.
 
@@ -41,7 +41,7 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.6 Sol](gpt-5-6-sol
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1640.5  ▁▂▃▄▅▅▆●▄▃▁▁ beats 120/152  avg 1004      5.8%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1640.5  ▁▂▃▄▅▅▆●▄▃▁▁ beats 120/152  avg 1005      5.8%  sharp
 </pre>
 
 </details>

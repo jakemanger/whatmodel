@@ -40,7 +40,7 @@ Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md) here, though they rank h
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1339.1  ▁▂▃●▅▅▆█▄▃▁▁ beats 25/152  avg 1004                 53%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1339.1  ▁▂▃●▅▅▆█▄▃▁▁ beats 25/152  avg 1005                 53%  sharp
 <a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   37.9%  ▃··▃·▃██▃●▃█ beats 10/14   very hard · avg 3.3%     10%  sharp · noisy
 <a href="https://openai.com/index/introducing-gpt-5-3-codex">SWE-bench Pro (maker)</a>                56.4%  ▄·····▄·▄●▄█ beats 3/6     hard · avg 30%          7.7%  blunt · at its level
 </pre>

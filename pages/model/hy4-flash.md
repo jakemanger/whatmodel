@@ -27,7 +27,7 @@ Beats [Gemini 3.7 Flash](gemini-3-7-flash.md), [Gemini 3.1 Pro (Preview)](gemini
 <pre>
 test                                     result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0451 IPS  ▁▁▁▃●█▃▂▂▁▁▁ beats 25/82  avg -0.534 IPS           47%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-19-4-1-0-openrouter-tencent-hy4-flash-none-mini-swe-agent.json">Terminal-Bench 4.1</a>                        11.8%  ▁▁▁▁·▃●▃▄▅▇█ beats 7/34   very hard · avg 1.1%     14%  sharp
+<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-19-4-1-0-openrouter-tencent-hy4-flash-none-mini-swe-agent.json">Terminal-Bench 4.1</a>                        11.8%  ▁▁▁▁·▃●▃▄▄▆█ beats 7/35   very hard · avg 1.0%     14%  sharp
 </pre>
 
 </details>
@@ -38,7 +38,7 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.5](gpt-5-5.md), [G
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1575.6  ▁▂▃▄▅▅●█▄▃▁▁ beats 94/152  avg 1004       38%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1575.6  ▁▂▃▄▅▅●█▄▃▁▁ beats 94/152  avg 1005       38%  sharp
 </pre>
 
 </details>

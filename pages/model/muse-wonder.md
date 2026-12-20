@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others         rank  counts  tests
 agent tasks     ▁▁▄█▇▅▆▃●▂▁▁    #34 of 337     19%      5
-coding          ▁▁▁▃▆█▇▆▅●▂▁   #32 of 490*    6.8%      1
+coding          ▁▁▁▃▆█▇▆▅●▂▁   #32 of 490*    6.7%      1
 chat &amp; writing  ▁▁▁▄▆▄▇█▆█▇●    #5 of 415*    3.1%      1
 math            ▁▁▃▆▇▅█▅●▁▁▁    #23 of 461     37%      3
 </pre>
@@ -30,20 +30,20 @@ Trails [GLM-5.4](glm-5-4.md), [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Cl
 test                                    result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0158 IPS  ▁▁▁▃▃█●▂▂▁▁▁ beats 53/82  avg -0.534 IPS          8.4%  sharp
 <a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-05-meta-muse-wonder-xhigh-muse-code.json">Terminal-Bench 4.0</a>                       47.0%  ▁··▁·▁▄█▇▇●█ beats 24/33  very hard · avg 0.6%    4.8%  sharp · at its level
-<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-13-4-1-0-muse-wonder-xhigh-muse-code-regrade.json">Terminal-Bench 4.1</a>                       47.0%  ▁▁▁▁·▃▁▃▄▅●█ beats 22/34  very hard · avg 1.1%    3.2%  sharp · at its level
+<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-13-4-1-0-muse-wonder-xhigh-muse-code-regrade.json">Terminal-Bench 4.1</a>                       47.0%  ▁▁▁▁·▃▁▃▄▄●█ beats 22/35  very hard · avg 1.0%    3.4%  sharp · at its level
 <a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">OSWorld 2.1 (partial score) (make…</a>       72.6%  █·●█·█··████ beats 1/7    hard · avg 32%          1.1%  at its level
 <a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">JobBench (maker)</a>                         70.5%  ▃······▃·█●▃ beats 6/7    hard · avg 28%          1.1%  at its level
 </pre>
 
 </details>
 
-<details><summary>coding · #32 of 490 · 6.8% of its score</summary>
+<details><summary>coding · #32 of 490 · 6.7% of its score</summary>
 
 Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Fable 5](claude-fable-5.md) here, though they rank higher overall. Trails [Qwen3.8 Max (0902)](qwen3-8-max-0902.md), [Kimi K3](kimi-k3.md), [GLM-5.4](glm-5-4.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1642.5  ▁▂▃▄▅▅▆●▄▃▁▁ beats 121/152  avg 1004      6.8%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1642.5  ▁▂▃▄▅▅▆●▄▃▁▁ beats 121/152  avg 1005      6.7%  sharp
 </pre>
 
 </details>
@@ -80,7 +80,7 @@ test                              result  vs the others in its run  difficulty  
 <a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>                  31.4%  ▃▃▆●█▅▄▂▁·▁▁ beats 17/39  very hard · avg 0.2%     11%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>       51.0%  ▇·▂▂█▇▆●▁▁▁▁ beats 79/98  very hard · avg 9.3%     10%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv">MirrorCode (Epoch)</a>                 45.6%  ▁▁▃▃●▇▃·▁▁▁▁ beats 22/46  very hard · avg 2.5%    1.4%  sharp · at its level · noisy
-<a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">ProgramBench (Almost@1) (maker)</a>    50.0%  ▄▄·█▄▄·▄·●·▄ beats 7/8    very hard · avg 12%     0.6%  at its level · small run
+<a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">ProgramBench (Almost@1) (maker)</a>    50.0%  █▄·█▄▄·▄·●·▄ beats 8/9    very hard · avg 12%     0.6%  at its level · small run
 <a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">HealthBench Professional (maker)</a>   60.5%  ▂·▂··▂▂▂●▄▂▄ beats 6/13   hard · avg 22%          0.6%  blunt · at its level · small run
 </pre>
 

@@ -30,10 +30,10 @@ Beats [Inkling Small (266B-A12B)](inkling-small.md) here, though they rank highe
 
 <pre>
 test                                     result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.3033 IPS  ●▁▁▃▃█▃▂▂▁▁▁ beats 1/82     avg -0.534 IPS          9.4%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.3033 IPS  ●▁▁▃▃█▃▂▂▁▁▁ beats 1/82     avg -0.534 IPS          9.5%  sharp
 <a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">SWE-bench Verified (maker)</a>                77.6%  ▁▁▁▁▁▁▂▄█●▁▁ beats 131/151  hard · avg 30%          2.4%  sharp · small run
 <a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/inkling_sierra_2026-08-04/submission.json">τ³-bench banking_knowledge (v1.0.…</a>        25.0%  ▃▃▂▃·●▃▂█▅▅▂ beats 8/25     very hard · avg 4.8%    2.2%  typical
-<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">Terminal-Bench 2.1 (maker)</a>                63.8%  ▁·▁·▁▁▄▃▅●▇█ beats 36/83    hard · avg 21%          2.0%  sharp · at its level · small run
+<a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">Terminal-Bench 2.1 (maker)</a>                63.8%  ▁·▁·▁▁▄▃▅●▇█ beats 36/84    hard · avg 21%          2.0%  sharp · at its level · small run
 <a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">Humanity's Last Exam with tools (…</a>        46.0%  ▁·▁▂▁▂▃▃●▅▄▁ beats 28/68    hard · avg 16%          1.2%  at its level · small run
 <a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">MCP-Atlas (public set) (maker)</a>            78.8%  ▁·▁▂▁·▂▁█▄●▃ beats 37/44    medium · avg 42%        1.2%  at its level · small run
 <a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">OSWorld-Verified</a>                          40.1%  ●▃·▂▅▂▅▂▅▃▆▆ beats 4/28     hard · avg 21%          1.0%  at its level · small run
@@ -41,7 +41,7 @@ test                                     result  vs the others in its run    dif
 <a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">Toolathlon-Verified (maker)</a>               45.5%  ▁·▁▁●▃··▁▃█▇ beats 3/21     hard · avg 29%          0.7%  at its level · small run
 <a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">SWE-bench Pro (maker)</a>                     54.3%  ▄▂▂▂●▂▆█·▂·▂ beats 6/17     hard · avg 32%          0.6%  blunt · at its level · small run
 <a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">τ³-bench Banking (maker)</a>                  23.7%  ▂▂▂▆▆▅▃▆●▅█▂ beats 22/32    very hard · avg 7.0%    0.5%  blunt · small run
-<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-12-4-1-0-inkling-none-mini-swe-agent-regrade.json">Terminal-Bench 4.1</a>                         0.0%  ▁▁▁▁·▂▂▃▃▄▆█ beats 0/39     very hard · avg 1.1%       —  failed run: 0 of 330 trials succeeded (…
+<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-12-4-1-0-inkling-none-mini-swe-agent-regrade.json">Terminal-Bench 4.1</a>                         0.0%  ▁▁▁▁·▂▂▃▃▄▆█ beats 0/39     very hard · avg 1.0%       —  failed run: 0 of 330 trials succeeded (…
 </pre>
 
 </details>
@@ -52,7 +52,7 @@ Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [GPT-5.
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1414.4  ▁▂▃▄●▅▆█▄▃▁▁ beats 49/152   avg 1004          7.6%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1414.4  ▁▂▃▄●▅▆█▄▃▁▁ beats 49/152   avg 1005          7.6%  sharp
 <a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">SWE-bench Verified (maker)</a>           77.6%  ▁▁▁▁▁▁▂▄█●▁▁ beats 131/151  hard · avg 30%    2.4%  sharp · small run
 <a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">SciCode (level unspecified) (make…</a>   46.1%  ▁····▃▃▄▅█●▄ beats 39/45    hard · avg 19%    1.0%  at its level · small run
 <a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">SWE-bench Pro (maker)</a>                54.3%  ▄▂▂▂●▂▆█·▂·▂ beats 6/17     hard · avg 32%    0.6%  blunt · at its level · small run
@@ -112,7 +112,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         88.3%  ▁▁▁▁▂▃▅▄▅●█▃ beats 169/238  hard · avg 40%          9.5%  sharp · at its level · several runs
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         88.3%  ▁▁▁▁▂▃▅▄▅●█▃ beats 169/238  hard · avg 40%          9.4%  sharp · at its level · several runs
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                21.0%  █▁▁▁▂▂●▃▄▂▁▁ beats 94/174   very hard · avg 5.7%    3.9%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    40.3%  ▁▂▁▂▆●▄▄▃··▁ beats 46/108   very hard · avg 6.7%    2.5%  at its level · noisy · several runs
 <a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44d343f88b92086aa1fb72897950f06a/README.md">Humanity's Last Exam (maker)</a>         29.7%  ▁▁▁▄▆▇▅●▆▂▂▁ beats 77/121   very hard · avg 6.5%    1.8%  at its level · small run

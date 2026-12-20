@@ -4,7 +4,7 @@
 
 [llm](../README.md) · **image** · [video](video.md) · [tts](tts.md) · [stt](stt.md) · [decision](decision.md)
 
-updated 2026-12-19 22:15 UTC · 218 models · scores combine 73 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/image)
+updated 2026-12-20 22:14 UTC · 219 models · scores combine 73 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/image)
 
 <details><summary>Extra: filter models and choose a score scale</summary>
 
@@ -304,6 +304,7 @@ curl.exe "whatmodel.sh/image?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemo
   —  <a href="model/flux-3-1-image.md">FLUX 3.1 Image</a>              no reviewed results  api $0.030/image                         <a href="https://docs.bfl.ml/flux_3_1/flux31_image_overview.md">bfl.ml ↗</a>
   —  <a href="model/flux-3-image-klein.md">FLUX.3 Image Klein</a>          no reviewed results  api price unknown…  ~6.4GB               <a href="https://bfl.ai">bfl.ai ↗</a>
   —  <a href="model/ideogram-4-6.md">Ideogram 4.6</a>                no reviewed results  api $0.060/image …   ~38GB               <a href="https://ideogram.ai/models/4.6">ideogram.ai ↗</a>
+  —  <a href="model/imago-8b.md">Imago-8B</a>                    no reviewed results  model files                              <a href="https://huggingface.co/shi-labs/Imago-8B/tree/b171fafccba64ea51e20c1644264b48faaf1e580">huggingface.co ↗</a>
   —  <a href="model/kandinsky-2-1.md">Kandinsky 2.1</a>                    not scored yet  local                ~12GB               <a href="model/kandinsky-2-1.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/mage-flow.md">Mage-Flow</a>                    not yet calibrated  local               ~8.9GB               <a href="model/mage-flow.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/mage-flow-base.md">Mage-Flow-Base</a>               not yet calibrated  local                ~14GB               <a href="model/mage-flow-base.md#run-it-on-your-own-machine">how to run ›</a>
@@ -314,7 +315,7 @@ curl.exe "whatmodel.sh/image?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemo
   —  <a href="model/qwen-image-3-0.md">Qwen-Image-3.0</a>              no reviewed results  api $0.030/image                         <a href="https://www.alibabacloud.com/help/en/model-studio/model-pricing">alibabacloud.co…</a>
 </pre>
 
-\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 218 of 219 catalogue models listed here · [sources and licences](method.md#sources)
+\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 219 of 220 catalogue models listed here · [sources and licences](method.md#sources)
 
 <details><summary>Models without a score (1)</summary>
 

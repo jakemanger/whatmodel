@@ -27,7 +27,7 @@ Trails [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen4-35B-A3B](qwen4-35b-a3b.
 <pre>
 test                                     result  vs the others in its run  difficulty      counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0563 IPS  ▁▁▁▃●█▃▂▂▁▁▁ beats 21/82  avg -0.534 IPS     55%  sharp
-<a href="https://www.minimax.io/blog/minimax-m31f">DeepSWE v1.1 (resolved) (maker)</a>           73.7%  ▁···▁··▁▁▄▆● beats 37/51                       —  not counted yet: no other model in the …
+<a href="https://www.minimax.io/blog/minimax-m31f">DeepSWE v1.1 (resolved) (maker)</a>           73.7%  ▁···▁··▁▁▅▆● beats 38/52                       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -38,8 +38,8 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.5](gpt-5-5.md), [G
 
 <pre>
 test                             result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1581.4  ▁▂▃▄▅▅▆●▄▃▁▁ beats 97/152  avg 1004       44%  sharp
-<a href="https://www.minimax.io/blog/minimax-m31f">DeepSWE v1.1 (resolved) (maker)</a>   73.7%  ▁···▁··▁▁▄▆● beats 37/51                    —  not counted yet: no other model in the …
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1581.4  ▁▂▃▄▅▅▆●▄▃▁▁ beats 97/152  avg 1005       44%  sharp
+<a href="https://www.minimax.io/blog/minimax-m31f">DeepSWE v1.1 (resolved) (maker)</a>   73.7%  ▁···▁··▁▁▅▆● beats 38/52                    —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -48,8 +48,8 @@ test                             result  vs the others in its run   difficulty  
 
 <pre>
 test                            result  vs the others in its run  difficulty            counts  why
+<a href="https://www.minimax.io/blog/minimax-m31f">AutomationBench v1.0.6 (maker)</a>   62.8%  ▁··▁·▁▁·▁█●▁ beats 12/13  very hard · avg 7.9%       —  not counted yet: no other model in the …
 <a href="https://www.minimax.io/blog/minimax-m31f">CyberGym (maker)</a>                 82.0%  ▂··▂··▂█●·▄▂ beats 9/13                              —  not counted yet: no other model in the …
-<a href="https://www.minimax.io/blog/minimax-m31f">AutomationBench v1.0.6 (maker)</a>   62.8%  ▁···▁·▁▁··█● beats 12/12  very hard · avg 7.9%       —  not counted yet: no other model in the …
 </pre>
 
 </details>

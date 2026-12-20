@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█▇▅▆●▅▂▁▁   #83 of 337*     25%      2
+agent tasks         ▁▁▄█▇▅▆●▅▂▁▁   #83 of 337*     26%      2
 coding              ▁▁▁▃▆█▇▆▅●▂▁   #63 of 490*     16%      1
 chat &amp; writing      ▁▁▁▄▆▄▇█▆█●▁   #17 of 415*    7.2%      1
 math                ▁▁▃▆▇▅█●▂▁▁▁   #58 of 461*     24%      2
 vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄   #25 of 159*    8.6%      2
 </pre>
 
-<details><summary>agent tasks · #83 of 337 · 25% of its score</summary>
+<details><summary>agent tasks · #83 of 337 · 26% of its score</summary>
 
 Trails [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Claude Opus 4.5](claude-opus-4-5.md), [Qwen3.8 27B](qwen3-8-27b.md) here, though they rank lower overall.
 
@@ -41,7 +41,7 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.5](gpt-5-5.md), [G
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1541.2  ▁▂▃▄▅▅●█▄▃▁▁ beats 86/152  avg 1004       16%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1541.2  ▁▂▃▄▅▅●█▄▃▁▁ beats 86/152  avg 1005       16%  sharp
 </pre>
 
 </details>
@@ -76,7 +76,7 @@ Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.m
 <pre>
 test                               result  vs the others in its run    difficulty  counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>    1278.7  ▁▁▂▂▂▂▃▅▅▆█● beats 132/156  avg 1069      5.3%  blunt
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>  1479.9  ▁▁▁▃▃▄▆▃█●▄▄ beats 34/42    avg 1329      3.3%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>  1479.9  ▁▁▁▃▃▄▆▃█●▄▄ beats 34/42    avg 1330      3.3%  blunt
 </pre>
 
 </details>

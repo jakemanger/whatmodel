@@ -54,7 +54,7 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.4](gpt-5-4.md), [D
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#swe_bench_verified.csv">SWE-bench Verified</a>                   76.7%  ▁··▁·▁▂▁▄●▄▁ beats 22/29   hard · avg 20%      6.3%  sharp · several runs
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1509.0  ▁▂▃▄▅▅●█▄▃▁▁ beats 75/152  avg 1004            3.8%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1509.0  ▁▂▃▄▅▅●█▄▃▁▁ beats 75/152  avg 1005            3.8%  sharp
 <a href="https://arxiv.org/html/2606.15007v1">SWE-bench Multilingual</a>               77.1%  ▄··▄▄···▄▄·● beats 6/6     hard · avg 31%      1.9%  typical
 <a href="https://arxiv.org/html/2606.15007v1">SciCode subproblems</a>                  52.0%  ▃····▃··█·▃● beats 6/6     hard · avg 20%      1.1%  at its level
 <a href="https://arxiv.org/html/2608.30181v1">SciCode (level unspecified)</a>          53.5%  ▄·····▄█▄▄·● beats 6/6     hard · avg 17%      1.0%  at its level
@@ -104,7 +104,7 @@ Beats [Claude Sonnet 5.5](claude-sonnet-5-5.md), [Muse Glimmer 1.5 30B](muse-gli
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://huggingface.co/moonshotai/Kimi-K2.6/blob/7eb5002f6aadc958aed6a9177b7ed26bb94011bb/README.md">CharXiv (reasoning questions) (ma…</a>   80.4%  ▂▄▃▅▅▆▅▅▅●▆▂ beats 81/107   medium · avg 40%    1.3%  typical
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1264.5  ▁▁▂▂▂▂▃▅▅▆●█ beats 122/156  avg 1069            1.3%  blunt
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>   1450.4  ▁▁▁▃▃▄●▃█▃▄▄ beats 15/42    avg 1329            0.8%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>   1450.4  ▁▁▁▃▃▄●▃█▃▄▄ beats 15/42    avg 1330            0.8%  blunt
 <a href="https://arxiv.org/html/2605.07492v2">PureDocBench document parsing (Av…</a>   70.1%  ▂·▁·▂▂▅●·▁▂▂ beats 15/22    medium · avg 62%    0.0%  blunt · at its level
 </pre>
 

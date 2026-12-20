@@ -21,7 +21,7 @@ math  ▁▂▃▇█▆█▅●▁▁▁   #42 of 561*     67%      2
 
 <details><summary>math · #42 of 561 · 67% of its score</summary>
 
-Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md), [GLM-5.4](glm-5-4.md) here, though they rank higher overall.
+Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [GLM-5.4](glm-5-4.md), [Gemini 3.8 Flash](gemini-3-8-flash.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why

@@ -2,11 +2,11 @@
 
 <h1 align="center"><a href="https://whatmodel.sh"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.svg"><img alt="whatmodel.sh: find the best AI models you can run" src="docs/images/banner-light.svg" width="600"></picture></a></h1>
 
-<p align="center"><b>The open AI model leaderboard.</b> Every model is ranked by one score built from 46,486 published benchmark results, with its price, the memory it needs and the command to run it.<br>Filter by your computer or budget at <a href="https://whatmodel.sh">whatmodel.sh</a>, or read the same leaderboard below. <a href="#about-this-repo">About this repo</a></p>
+<p align="center"><b>The open AI model leaderboard.</b> Every model is ranked by one score built from 46,492 published benchmark results, with its price, the memory it needs and the command to run it.<br>Filter by your computer or budget at <a href="https://whatmodel.sh">whatmodel.sh</a>, or read the same leaderboard below. <a href="#about-this-repo">About this repo</a></p>
 
 **llm** · [image](pages/image.md) · [video](pages/video.md) · [tts](pages/tts.md) · [stt](pages/stt.md) · [decision](pages/decision.md)
 
-updated 2026-12-19 22:15 UTC · 982 models · scores combine 576 benchmarks · [how it works](pages/method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/)
+updated 2026-12-20 22:14 UTC · 983 models · scores combine 576 benchmarks · [how it works](pages/method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/)
 
 <details><summary>Extra: filter models and choose a score scale</summary>
 
@@ -32,7 +32,7 @@ curl.exe "whatmodel.sh/?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory)&v
 ```text
   score vs API price
        │    DeepSeek V4.1 Flash 1214                  Gemini 4 Neon         ◆ GPT-6.3 Astra
-    75 ┤ · · · · · · · · ··●─∘◆─∘◇─∘●∘───◇─∘─◇──◇◇◇∘∘◇∘◇◆∘──◇◇◇◆◇◇◇◆──◇─◇◇──◇· ◇ · · ·◇· ◇ ◇ ·
+    75 ┤ · · · · · · · · ··●─∘◆─∘◇─∘●∘───◇─∘─◇──◇◇◇∘∘◇∘◇◆∘──◆◇◇◆◇◇◇◆──◇─◇◇──◇· ◇ · · ·◇· ◇ ◇ ·
        │            ◆─∘──●─∘∘∘∘ ◇∘∘ ∘∘∘∘∘∘∘◇◇∘∘∘◇∘∘∘∘∘∘◇◇∘∘ ∘◇◇∘◇◇ ◇ ◇  ◇   ◇    ◇  ◇
     50 ┤ · · · · · ●┘◇∘∘ ∘∘◇∘∘∘·◇·∘·∘∘ · · · ·◇· · ·◇· · · · · ·∘· · · ··· · · · · · ◇ · · · ·
        │  ●────────┘
@@ -48,7 +48,7 @@ curl.exe "whatmodel.sh/?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory)&v
        │
        │                  ·                      ·                      ·   ◆ GPT-6.3 Astra
        │                                             Gemini 4 Neon ◆────────◇
-    80 ┤ · · · · · · · · ··· · · · · · · ·GPT-6.1 Terra·◆───◇──◆───┘ ·◇··· · · ◇ · · · · · · ·
+    80 ┤ · · · · · · · · ··· · · · · · · ·GPT-6.1 Terra·◆───◆──◆───┘ ·◇··· · · ◇ · · · · · · ·
        │   DeepSeek V4.1 Flash 1214 ●───────────────◇───┘   ◇  ◇      ◇ ◇◇     ◇           ◇
        │       Muse Ember 1.1 ◆─∘◇──┘∘   ◇ ∘     · ∘ ◇∘ ∘∘  ◇   ◇ ◇∘    ◇                ◇
        │                   ●─∘┘    ∘         ◇  ◇◇◇ ∘◇∘◇◇∘  ◇◇◇◇◇◇ ◇    ◇             ◇
@@ -105,8 +105,8 @@ curl.exe "whatmodel.sh/?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory)&v
   7  <a href="pages/model/gpt-6-2-sol.md">GPT-6.2 Sol</a>                               82±1   api $4.00/M                                 1.1M  <a href="https://developers.openai.com/api/docs/models/gpt-6.2-sol">openai.com ↗</a>
   8  <a href="pages/model/claude-opus-5-5.md">Claude Opus 5.5</a>                           82±1   api $8.00/M                                   1M  <a href="https://docs.anthropic.com/en/docs/about-claude/models">anthropic.com ↗</a>
   9  <a href="pages/model/gpt-6-1-sol.md">GPT-6.1 Sol</a>                               82±1   api $4.00/M                                 1.1M  <a href="https://developers.openai.com/api/docs/models/gpt-6.1-sol">openai.com ↗</a>
- 10  <a href="pages/model/gpt-6-1-terra.md">GPT-6.1 Terra</a>                             80±1   api $2.00/M                                       <a href="https://openai.com/index/introducing-gpt-6-1-terra/">openai.com ↗</a>
- 11  <a href="pages/model/gemini-helium.md">Gemini Helium</a>                             80±1   api $3.00/M                                   1M  <a href="https://aistudio.google.com/docs/models/gemini-helium">aistudio.google…</a>
+ 10  <a href="pages/model/gemini-helium.md">Gemini Helium</a>                             81±1   api $3.00/M                                   1M  <a href="https://aistudio.google.com/docs/models/gemini-helium">aistudio.google…</a>
+ 11  <a href="pages/model/gpt-6-1-terra.md">GPT-6.1 Terra</a>                             80±1   api $2.00/M                                       <a href="https://openai.com/index/introducing-gpt-6-1-terra/">openai.com ↗</a>
  12  <a href="pages/model/claude-fable-5-1.md">Claude Fable 5.1</a>                          80±1   api $20.00/M                                  1M  <a href="https://docs.anthropic.com/en/docs/about-claude/models">anthropic.com ↗</a>
  13  <a href="pages/model/claude-sonnet-5-5.md">Claude Sonnet 5.5</a>                         80±1   api $4.00/M                                   1M  <a href="https://platform.claude.com/docs/en/models/sonnet-5-5/overview">claude.com ↗</a>
  14  <a href="pages/model/gemini-4-hydrogen.md">Gemini 4 Hydrogen</a>                         79±1   api $3.00/M                                   1M  <a href="https://ai.google.dev/gemini-api/docs/models/gemini-4-hydrogen">google.dev ↗</a>
@@ -141,12 +141,12 @@ curl.exe "whatmodel.sh/?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory)&v
  43  <a href="pages/model/amazon-ergo-1-0.md">Amazon Ergo 1.0</a>                           74±1   api $1.50/M +local   ~655GB                   1M  <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.md">aws.amazon.com ↗</a>
  44  <a href="pages/model/muse-spark-1-3.md">Muse Spark 1.3</a>                            74±1   api $2.00/M                                   1M  <a href="https://dev.meta.ai/docs/pricing-rate-limits">dev.meta.ai ↗</a>
  45  <a href="pages/model/deepseek-v4-1-flash.md">DeepSeek V4.1 Flash</a>                       74±1   local                ~512GB   ~12 tok/s       1M  <a href="pages/model/deepseek-v4-1-flash.md#run-it-on-your-own-machine">how to run ›</a>
- 46  <a href="pages/model/gpt-6-luna.md">GPT-6 Luna</a>                                74±1   api $0.20/M                                 1.1M  <a href="https://platform.openai.com/docs/models">openai.com ↗</a>
- 47  <a href="pages/model/gemini-3-8-flash.md">Gemini 3.8 Flash</a>                          74±1   api $1.50/M                                   1M  <a href="https://ai.google.dev/gemini-api/docs/models">google.dev ↗</a>
- 48  <a href="pages/model/gpt-5-6-luna.md">GPT-5.6 Luna</a>                              74±0   api $0.45/M                                 1.1M  <a href="https://platform.openai.com/docs/models">openai.com ↗</a>
- 49  <a href="pages/model/mimo-v2-6-flash.md">MiMo-V2.6-Flash (309B-A15…</a>                74±1   api $0.17/M +local   ~136GB                   1M  <a href="https://mimo.mi.com/docs/en-US/quick-start/summary/model">mimo.mi.com ↗</a>
- 50  <a href="pages/model/muse-ember.md">Muse Ember</a>                                74±1   api $0.20/M                                   1M  <a href="https://dev.meta.ai/docs/muse-ember">dev.meta.ai ↗</a>
- 51  <a href="pages/model/glm-5-4.md">GLM-5.4</a>                                   74±1   api $2.15/M                                   1M  <a href="https://docs.z.ai/guides/llm/glm-5.4">z.ai ↗</a>
+ 46  <a href="pages/model/glm-5-4.md">GLM-5.4</a>                                   74±1   api $2.15/M                                   1M  <a href="https://docs.z.ai/guides/llm/glm-5.4">z.ai ↗</a>
+ 47  <a href="pages/model/gpt-6-luna.md">GPT-6 Luna</a>                                74±1   api $0.20/M                                 1.1M  <a href="https://platform.openai.com/docs/models">openai.com ↗</a>
+ 48  <a href="pages/model/gemini-3-8-flash.md">Gemini 3.8 Flash</a>                          74±1   api $1.50/M                                   1M  <a href="https://ai.google.dev/gemini-api/docs/models">google.dev ↗</a>
+ 49  <a href="pages/model/gpt-5-6-luna.md">GPT-5.6 Luna</a>                              74±0   api $0.45/M                                 1.1M  <a href="https://platform.openai.com/docs/models">openai.com ↗</a>
+ 50  <a href="pages/model/mimo-v2-6-flash.md">MiMo-V2.6-Flash (309B-A15…</a>                74±1   api $0.17/M +local   ~136GB                   1M  <a href="https://mimo.mi.com/docs/en-US/quick-start/summary/model">mimo.mi.com ↗</a>
+ 51  <a href="pages/model/muse-ember.md">Muse Ember</a>                                74±1   api $0.20/M                                   1M  <a href="https://dev.meta.ai/docs/muse-ember">dev.meta.ai ↗</a>
  52  <a href="pages/model/kimi-k3.md">Kimi K3</a>                                   73±1   api $6.00/M +local   ~626GB                   1M  <a href="https://platform.moonshot.ai/docs/api/chat">moonshot.ai ↗</a>
  53  <a href="pages/model/gemini-3-7-flash.md">Gemini 3.7 Flash</a>                          73±1   api $1.50/M                                   1M  <a href="https://ai.google.dev/gemini-api/docs/models">google.dev ↗</a>
  54  <a href="pages/model/doubao-seed-evolving.md">Doubao Seed Evolving</a>                      73±2   api price unknown                             1M  <a href="https://www.volcengine.com/docs/82379/2549861">volcengine.com ↗</a>
@@ -239,9 +239,9 @@ curl.exe "whatmodel.sh/?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory)&v
 141  <a href="pages/model/longcat-flash-thinking.md">LongCat-Flash-Thinking (5…</a>                67±1†  comparison only                             128k
 142  <a href="pages/model/muse-glimmer-30b.md">Muse Glimmer 30B</a>                          66±1   api $0.64/M +local    ~19GB   ~27 tok/s     131k  <a href="https://fireworks.ai/docs/">fireworks.ai ↗</a>
 143  <a href="pages/model/glm-5v-turbo.md">GLM-5V-Turbo</a>                              66±2   api $1.90/M                                 200k  <a href="https://www.siliconflow.com/models/glm-5v-turbo">siliconflow.com…</a>
-144  <a href="pages/model/nemotron-3-5-bolt-74b-a9b.md">Nemotron 3.5 Bolt 74B A9B</a>                 66±2†  local                 ~27GB                 262k  <a href="pages/model/nemotron-3-5-bolt-74b-a9b.md#run-it-on-your-own-machine">llama.cpp ›</a>
-145  <a href="pages/model/qwen3-5-27b.md">Qwen3.5 27B</a>                               66±0   api $0.84/M +local    ~18GB   ~29 tok/s     262k  <a href="https://deepinfra.com/models">deepinfra.com ↗</a>
-146  <a href="pages/model/gemini-2-5-pro-exp-03-25.md">Gemini 2.5 Pro Experiment…</a>                66±2   comparison only
+144  <a href="pages/model/qwen3-5-27b.md">Qwen3.5 27B</a>                               66±0   api $0.84/M +local    ~18GB   ~29 tok/s     262k  <a href="https://deepinfra.com/models">deepinfra.com ↗</a>
+145  <a href="pages/model/gemini-2-5-pro-exp-03-25.md">Gemini 2.5 Pro Experiment…</a>                66±2   comparison only
+146  <a href="pages/model/nemotron-3-5-bolt-74b-a9b.md">Nemotron 3.5 Bolt 74B A9B</a>                 66±2†  local                 ~27GB                 262k  <a href="pages/model/nemotron-3-5-bolt-74b-a9b.md#run-it-on-your-own-machine">llama.cpp ›</a>
 147  <a href="pages/model/claude-sonnet-4-5.md">Claude Sonnet 4.5</a>                         66±1   api $6.00/M                                 200k  <a href="https://docs.anthropic.com/en/docs/about-claude/models">anthropic.com ↗</a>
 148  <a href="pages/model/inkling.md">Inkling (975B-A41B)</a>                       66±1   api $1.73/M +local   ~285GB                   1M  <a href="https://deepinfra.com/models">deepinfra.com ↗</a>
 149  <a href="pages/model/gpt-5-5-instant.md">GPT-5.5 Instant</a>                           66±1   comparison only
@@ -1033,6 +1033,7 @@ curl.exe "whatmodel.sh/?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory)&v
   —  <a href="pages/model/hy4-flash-base.md">Hy4 flash base</a>               not yet calibrated  model files                                       <a href="https://huggingface.co/tencent/Hy4-flash-base/tree/03e6bd9b999947851848f0b6ee9657919c7f88d3">huggingface.co ↗</a>
   —  <a href="pages/model/infix-v1-base.md">InfiX-V1-base</a>                    not scored yet  local                ~444GB                 262k  <a href="pages/model/infix-v1-base.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="pages/model/inkling-2-mini-base.md">Inkling 2 Mini Base (26.4…</a>  no reviewed results  model files                                       <a href="https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base/tree/b733a3f3232b24bf3f8015d80ca16705d972d40a">huggingface.co ↗</a>
+  —  <a href="pages/model/intellect-4.md">INTELLECT-4</a>                      not scored yet  api price unknown                             1M  <a href="https://docs.primeintellect.ai/inference/overview">primeintellect.…</a>
   —  <a href="pages/model/k2-horizon-7b.md">K2 Horizon 7B</a>                    not scored yet  local                ~7.6GB                 524k  <a href="pages/model/k2-horizon-7b.md#run-it-on-your-own-machine">llama.cpp ›</a>
   —  <a href="pages/model/kanana-2-o-1-3b.md">kanana-2-o-1.3b</a>                  not scored yet  local                ~4.7GB                       <a href="pages/model/kanana-2-o-1-3b.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="pages/model/lara-mini-base.md">Lara Mini Base</a>                   not scored yet  local                 ~17GB                 128k  <a href="pages/model/lara-mini-base.md#run-it-on-your-own-machine">how to run ›</a>
@@ -1082,13 +1083,13 @@ curl.exe "whatmodel.sh/?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory)&v
 
 \+ 315 models with fewer than 3 results aren't ranked here · [show them](https://whatmodel.sh/?thin=1)
 
-\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 982 of 1329 catalogue models listed here · [sources and licences](pages/method.md#sources)
+\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 983 of 1332 catalogue models listed here · [sources and licences](pages/method.md#sources)
 
-<details><summary>Models without a score (2)</summary>
+<details><summary>Models without a score (4)</summary>
 
 Raw results, insufficient overlap for an overall score: [Apriel Agent Preview (26B-A4B)](pages/model/apriel-agent-26b-a4b-preview.md)
 
-No reviewed benchmark results yet: Youtu-VL 2.0 32B-A4B Base
+No reviewed benchmark results yet: Youtu-VL 2.0 32B-A4B Base · Noetra-226B-A20B · Noetra-110B
 
 </details>
 

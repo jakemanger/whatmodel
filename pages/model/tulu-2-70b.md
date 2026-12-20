@@ -48,7 +48,7 @@ test           result  vs the others in its run  difficulty      counts  why
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2311.10702v2">BIG-Bench Hard (maker)</a>               68.4%  ▁·····▂█▂●·▁ beats 23/25  easy · avg 75%       42%  sharp · at its level
 <a href="https://arxiv.org/html/2311.10702v2">MMLU (maker)</a>                         67.3%  ▁▁▃▃▄█▄▁●··▁ beats 22/25  easy · avg 74%       18%  at its level
-<a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>   53.6%  ▂··▁▃▂▂▂●▅▁▂ beats 18/25  medium · avg 60%    4.3%  blunt · at its level
+<a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>   53.6%  ▂··▁▃▂▂▂●▅▁▂ beats 18/25  medium · avg 60%    4.4%  blunt · at its level
 </pre>
 
 </details>

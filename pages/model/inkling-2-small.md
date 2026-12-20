@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others            rank  counts  tests
 agent tasks         ▁▁▄█▇▅▆▃●▂▁▁      #44 of 337*     38%      5
-coding              ▁▁▁▃▆█▇▆▅●▂▁      #34 of 490*     31%      3
+coding              ▁▁▁▃▆█▇▆▅●▂▁      #34 of 490*     30%      3
 chat &amp; writing      ▁▁▁▄▆▄▇█▆●▇▁     #116 of 415*     14%      1
 math                               not ranked yet       —      1
 vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄      #74 of 159*     17%      4
@@ -39,13 +39,13 @@ test                                    result  vs the others in its run    diff
 
 </details>
 
-<details><summary>coding · #34 of 490 · 31% of its score</summary>
+<details><summary>coding · #34 of 490 · 30% of its score</summary>
 
 Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Fable 5](claude-fable-5.md) here, though they rank higher overall. Trails [Grok 4.7](grok-4-7.md) here, though they rank lower overall.
 
 <pre>
 test                            result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>       1638.6  ▁▂▃▄▅▅▆●▄▃▁▁ beats 119/152  avg 1004           31%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>       1638.6  ▁▂▃▄▅▅▆●▄▃▁▁ beats 119/152  avg 1005           30%  sharp
 <a href="https://thinkingmachines.ai/model-card/inkling-2-small/">SWE-bench Verified (maker)</a>       82.2%  ▁▁▁▁▁▁▂▄█●▁▁ beats 144/151  hard · avg 20%       —  not counted yet: no other model in the …
 <a href="https://thinkingmachines.ai/model-card/inkling-2-small/">SWE-bench Multilingual (maker)</a>   81.2%  ▁··▂▁▃▆█●▂▁▁ beats 60/70    hard · avg 18%       —  not counted yet: no other model in the …
 </pre>
@@ -79,7 +79,7 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, th
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1222.4  ▁▁▂▂▂▂▃▅▅●██ beats 87/156   avg 1069             10%  blunt
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>   1426.1  ▁▁▁●▃▄▆▃█▃▄▄ beats 5/42     avg 1329            6.4%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>   1426.1  ▁▁▁●▃▄▆▃█▃▄▄ beats 5/42     avg 1330            6.4%  blunt
 <a href="https://thinkingmachines.ai/model-card/inkling-2-small/">CharXiv (reasoning questions) (ma…</a>   85.6%  ▂▄▃▅▅▆▅▅▅█●▂ beats 100/107  medium · avg 36%       —  not counted yet: no other model in the …
 <a href="https://thinkingmachines.ai/model-card/inkling-2-small/">ScreenSpot-Pro (maker)</a>               83.8%  ▂▃▅▆██▆▂●··▂ beats 25/26    medium · avg 53%       —  not counted yet: no other model in the …
 </pre>

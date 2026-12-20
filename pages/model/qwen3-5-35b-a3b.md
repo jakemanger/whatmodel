@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task                vs the others         rank  counts  tests
 agent tasks         ▁▁▄█▇▅●▃▅▂▁▁   #123 of 337     22%     18
 coding              ▁▁▁▃▆█▇●▅▄▂▁   #181 of 490     19%      9
-chat &amp; writing      ▁▁▁▄▆▄▇█●█▇▁   #134 of 415    2.5%      3
+chat &amp; writing      ▁▁▁▄▆▄▇█●█▇▁   #134 of 415    2.4%      3
 math                ▁▁▃▆▇▅●▅▂▁▁▁   #168 of 461     17%     14
 vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄    #59 of 159    9.4%     19
 web search          ▁▁▂●▃█▄▃▁▁▁▁     #75 of 90    3.5%      5
@@ -59,7 +59,7 @@ Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SWE-bench Verified</a>                   58.6%  ▄▄·····▄●▄▄█ beats 3/7     hard · avg 18%          6.4%  sharp · at its level · several runs
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1252.6  ▁▂●▄▅▅▆█▄▃▁▁ beats 13/152  avg 1004                3.2%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1252.6  ▁▂●▄▅▅▆█▄▃▁▁ beats 13/152  avg 1005                3.2%  sharp
 <a href="https://huggingface.co/Qwen/Qwen3.5-27B/blob/fc05daec18b0a78c049392ed2e771dde82bdf654/README.md">LiveCodeBench v6 (Feb–May 2025) (…</a>   74.6%  ▁▁▃▁█▅▄▇●▅▃█ beats 24/38   medium · avg 46%        2.3%  at its level · several runs
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SWE-bench Multilingual</a>               47.7%  ▄·▄·····●▄█▄ beats 2/7     hard · avg 18%          2.1%  at its level · several runs
 <a href="https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev/blob/7be56fe773e72b6f5ca93c1ae45d828ddb893922/README.md">SWE-bench Pro (split unspecified)</a>    38.0%  ▄···▄···▄▄●█ beats 4/7     very hard · avg 6.2%    1.9%  sharp · at its level
@@ -71,7 +71,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #134 of 415 · 2.5% of its score</summary>
+<details><summary>chat &amp; writing · #134 of 415 · 2.4% of its score</summary>
 
 Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Step 3.5 Flash (196B-A11B)](step-3-5-flash.md) here, though they rank higher overall. Trails [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [DeepSeek V3 0324](deepseek-v3-0324.md) here, though they rank lower overall.
 

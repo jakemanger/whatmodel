@@ -30,7 +30,7 @@ Beats [Inkling Small (266B-A12B)](inkling-small.md), [Inkling (975B-A41B)](inkli
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16/blob/2dc98e2afe4face0e4ce40972a915c45368bd34a/README.md#benchmarks">τ²-bench Telecom (maker)</a>             64.4%  ▁·▄█▆●▂▃▄▂▃▁ beats 52/93   hard · avg 21%           10%  sharp · at its level
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">SWE-bench Verified (maker)</a>           59.5%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 57/151  hard · avg 24%          5.6%  sharp · at its level · small run
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">SWE-bench Verified (maker)</a>           59.5%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 57/151  hard · avg 24%          5.5%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2604.12374v1#S3.T5">Terminal-Bench Hard (maker)</a>          25.8%  ▂▅▆▂▂▆▂▂●▅▅▂ beats 20/27   very hard · avg 5.6%    5.3%  sharp · small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">τ²-bench Retail (maker)</a>              64.3%  ▁····▂▁▃●█▃▁ beats 17/48   medium · avg 37%        2.2%  at its level · small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">τ²-bench Airline (maker)</a>             56.9%  ▁▁▁▁▃▂▁●▄▂▁▁ beats 21/47   hard · avg 31%          1.8%  at its level · small run
@@ -49,7 +49,7 @@ Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">SWE-bench Verified (maker)</a>           59.5%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 57/151  hard · avg 24%          5.6%  sharp · at its level · small run
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">SWE-bench Verified (maker)</a>           59.5%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 57/151  hard · avg 24%          5.5%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2603.19220v2">LiveCodeBench Pro 2025Q2 (Medium)…</a>   23.2%  ▆··▅▂▆█▂▃●▃▂ beats 20/23   very hard · avg 3.9%    4.7%  sharp
 <a href="https://arxiv.org/html/2603.19220v2">LiveCodeBench Pro 2025Q2 (Easy) (…</a>   81.7%  ▁··▄·▄▇█·●▁▁ beats 19/21   medium · avg 49%        2.6%  typical
 <a href="https://arxiv.org/html/2603.19220v2">SciCode (level unspecified) (make…</a>   42.1%  ▁····▃▃▄▅█●▄ beats 33/45   hard · avg 20%          2.0%  at its level · small run

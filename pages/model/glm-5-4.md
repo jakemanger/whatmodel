@@ -6,7 +6,7 @@
 
 Z.ai · released 2026-11 · proprietary
 
-**score 73.5** ±0.6 · #51 of 767 · from 11 benchmark results across 3 sources
+**score 73.6** ±0.6 · #46 of 767 · from 11 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task         vs the others         rank  counts  tests
 agent tasks  ▁▁▄█▇▅▆▃●▂▁▁   #32 of 337*     12%      2
 coding       ▁▁▁▃▆█▇▆▅▄●▁   #20 of 490*    7.3%      1
-math         ▁▁▃▆▇▅█▅●▁▁▁    #42 of 461     49%      3
+math         ▁▁▃▆▇▅█▅●▁▁▁    #42 of 461     48%      3
 </pre>
 
 <details><summary>agent tasks · #32 of 337 · 12% of its score</summary>
@@ -28,7 +28,7 @@ Beats [Muse Wonder](muse-wonder.md), [GPT-5.5](gpt-5-5.md), [Muse Ember 1.1](mus
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0336 IPS  ▁▁▁▃▃█●▂▂▁▁▁ beats 55/82  avg -0.534 IPS          9.1%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/9e0eb83d84c68ae926184f8922112411b15c7692/leaderboard/submissions/2026-12-03-4-1-0-openrouter-z-ai-glm-5-4-max-claude-code.json">Terminal-Bench 4.1</a>                       44.2%  ▁▁▁▁·▃▁▃▄▅●█ beats 20/34  very hard · avg 1.1%    3.0%  sharp · at its level
+<a href="https://github.com/harbor-framework/terminal-bench/blob/9e0eb83d84c68ae926184f8922112411b15c7692/leaderboard/submissions/2026-12-03-4-1-0-openrouter-z-ai-glm-5-4-max-claude-code.json">Terminal-Bench 4.1</a>                       44.2%  ▁▁▁▁·▃▁▃▄▄●█ beats 20/35  very hard · avg 1.0%    3.2%  sharp · at its level
 </pre>
 
 </details>
@@ -39,14 +39,14 @@ Beats [Gemini 4 Argon](gemini-4-argon.md), [Muse Glimmer 1.5 30B](muse-glimmer-1
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1690.9  ▁▂▃▄▅▅▆█●▃▁▁ beats 133/152  avg 1004      7.3%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1690.9  ▁▂▃▄▅▅▆█●▃▁▁ beats 133/152  avg 1005      7.3%  sharp
 </pre>
 
 </details>
 
-<details><summary>math · #42 of 461 · 49% of its score</summary>
+<details><summary>math · #42 of 461 · 48% of its score</summary>
 
-Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md) here, though they rank higher overall. Trails [Kimi K3](kimi-k3.md) here, though they rank lower overall.
+Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md) here, though they rank higher overall. Trails [Kimi K3](kimi-k3.md), [Muse Ember](muse-ember.md), [GPT-5.6 Luna](gpt-5-6-luna.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty            counts  why
@@ -80,7 +80,7 @@ source                                    results  share of the score
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   16% ▇▇
 <a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/9e0eb83d84c68ae926184f8922112411b15c7692/leaderboard/submissions/2026-12-03-4-1-0-openrouter-z-ai-glm-5-4-max-claude-code.json">Terminal-Bench 4.0 official leaderboard…</a>        1    3% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 73.5
+weighted average                                   = 73.6
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Terminal-Bench 4.0 official leaderboard submissions ([Apache-2.0](../../licenses/terminal-bench-leaderboard-submissions-Apache-2.0.txt))</sub>

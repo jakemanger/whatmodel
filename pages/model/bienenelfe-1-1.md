@@ -26,7 +26,7 @@ web search   █··········●   #1 of 2*    3.9%      1
 
 <pre>
 test                        result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">Terminal-Bench 2.1 (maker)</a>   51.3%  ▁·▁·▁▁▄▃●█▇█ beats 25/83   hard · avg 23%       19%  at its level · several runs
+<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">Terminal-Bench 2.1 (maker)</a>   51.3%  ▁·▁·▁▁▄▃●█▇█ beats 25/84   hard · avg 23%       19%  at its level · several runs
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md">τ²-bench Telecom (maker)</a>     93.0%  ▁·▄█▆▄▂▃●▂▃▁ beats 74/93   easy · avg 81%       10%  sharp · maxed out · small run
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md">τ³-bench Banking (maker)</a>     28.6%  ▂▂▂▆▆▅▃▆▆●█▂ beats 24/32   hard · avg 18%      7.0%  sharp · at its level · small run
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md">τ²-bench Airline (maker)</a>     76.0%  ▁▁▁▁▃▂▁█▄▂▁● beats 46/47   medium · avg 64%    4.9%  small run

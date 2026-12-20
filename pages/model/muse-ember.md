@@ -6,7 +6,7 @@
 
 Meta · released 2026-11 · proprietary
 
-**score 73.5** ±0.6 · #50 of 767 · from 13 benchmark results across 4 sources
+**score 73.5** ±0.6 · #51 of 767 · from 13 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -29,7 +29,7 @@ Beats [GPT-5.6 Terra](gpt-5-6-terra.md), [GPT-5.4](gpt-5-4.md), [Amazon Ergo 1.0
 <pre>
 test                                     result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0040 IPS  ▁▁▁▃▃●▃▂▂▁▁▁ beats 40/82  avg -0.534 IPS          8.2%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-10-meta-muse-ember-1-0-xhigh-muse-code.json">Terminal-Bench 4.1</a>                        30.6%  ▁▁▁▁·▃▁▃●▅▇█ beats 14/34  very hard · avg 1.1%    2.7%  sharp · at its level
+<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-10-meta-muse-ember-1-0-xhigh-muse-code.json">Terminal-Bench 4.1</a>                        30.6%  ▁▁▁▁·▃▁▃●▄▆█ beats 14/35  very hard · avg 1.0%    2.8%  sharp · at its level
 <a href="https://research.meta.ai/blog/muse-ember-1-1">OSWorld 2.1 (partial score) (make…</a>        69.5%  ●·██·█··████ beats 0/7    hard · avg 32%          1.2%  at its level
 </pre>
 
@@ -41,7 +41,7 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.5](gpt-5-5.md), [G
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1582.5  ▁▂▃▄▅▅▆●▄▃▁▁ beats 100/152  avg 1004      6.6%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1582.5  ▁▂▃▄▅▅▆●▄▃▁▁ beats 100/152  avg 1005      6.6%  sharp
 </pre>
 
 </details>
@@ -59,7 +59,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 <details><summary>math · #40 of 461 · 44% of its score</summary>
 
-Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md) here, though they rank higher overall.
+Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [GLM-5.4](glm-5-4.md), [Gemini 3.8 Flash](gemini-3-8-flash.md) here, though they rank higher overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty            counts  why

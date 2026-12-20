@@ -33,10 +33,10 @@ test                                    result  vs the others in its run  diffic
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0133 IPS  ▁▁▁▃▃█●▂▂▁▁▁ beats 52/82  avg -0.534 IPS          8.5%  sharp
 <a href="https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/leaderboard/submissions/2026-09-30-meta-muse-spark-1-3-xhigh-muse-code.json">Terminal-Bench 4.0</a>                       14.5%  ▁··▁·▁▄●▇▇██ beats 6/33   very hard · avg 0.6%    4.1%  sharp · at its level
 <a href="https://arxiv.org/html/2609.38335v1">E2E-SWE (build a working codebase…</a>       45.2%  ▃··▅··▃●▃▅▃▅ beats 6/12   very hard · avg 4.6%    2.1%  sharp · at its level
-<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=3">Terminal-Bench 2.1 (maker)</a>               88.8%  ▁·▁·▁▁▄▃▅█▇● beats 79/83  hard · avg 29%          1.7%  sharp · small run
+<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=3">Terminal-Bench 2.1 (maker)</a>               88.8%  ▁·▁·▁▁▄▃▅█▇● beats 80/84  hard · avg 29%          1.7%  sharp · small run
 <a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">JobBench (maker)</a>                         64.9%  ▃······▃·●▅▃ beats 3/7    hard · avg 28%          1.2%  at its level
 <a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">DeepSearchQA (maker)</a>                     90.3%  ▄··▂···▂▄··● beats 6/9    medium · avg 62%        1.0%  typical
-<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">DeepSWE v1.1 (resolved) (maker)</a>          75.4%  ▁···▁··▁▁▄▆● beats 46/51  hard · avg 18%          0.3%  at its level · noisy · small run
+<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">DeepSWE v1.1 (resolved) (maker)</a>          75.4%  ▁···▁··▁▁▅▆● beats 47/52  hard · avg 18%          0.3%  at its level · noisy · small run
 <a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">OSWorld 2.0, 2026.08.08 release (…</a>       66.9%  ●·····█·█··█ beats 0/3                               —  not counted yet: no other model in the …
 </pre>
 
@@ -48,9 +48,9 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.6 Sol](gpt-5-6-sol
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1651.4  ▁▂▃▄▅▅▆●▄▃▁▁ beats 122/152  avg 1004                6.8%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1651.4  ▁▂▃▄▅▅▆●▄▃▁▁ beats 122/152  avg 1005                6.8%  sharp
 <a href="https://arxiv.org/html/2609.38335v1">E2E-SWE (build a working codebase…</a>   45.2%  ▃··▅··▃●▃▅▃▅ beats 6/12     very hard · avg 4.6%    2.1%  sharp · at its level
-<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">DeepSWE v1.1 (resolved) (maker)</a>      75.4%  ▁···▁··▁▁▄▆● beats 46/51    hard · avg 18%          0.3%  at its level · noisy · small run
+<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">DeepSWE v1.1 (resolved) (maker)</a>      75.4%  ▁···▁··▁▁▅▆● beats 47/52    hard · avg 18%          0.3%  at its level · noisy · small run
 </pre>
 
 </details>
@@ -88,7 +88,7 @@ Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.m
 <pre>
 test                               result  vs the others in its run    difficulty  counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>    1287.0  ▁▁▂▂▂▂▃▅▅▆█● beats 142/156  avg 1069      2.3%  blunt
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>  1472.0  ▁▁▁▃▃▄▆▃●▃▄▄ beats 30/42    avg 1329      1.4%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>  1472.0  ▁▁▁▃▃▄▆▃●▃▄▄ beats 30/42    avg 1330      1.4%  blunt
 </pre>
 
 </details>

@@ -29,7 +29,7 @@ Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.2
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.1630 IPS  ▁▁▁▃▃█▃▂●▁▁▁ beats 75/82  avg -0.534 IPS           10%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-13-4-1-0-gemini-gemini-4-hydrogen-high-antigravity-cli.json">Terminal-Bench 4.1</a>                       56.4%  ▁▁▁▁·▃▁▃▄▅●█ beats 26/34  very hard · avg 1.1%    3.9%  sharp · at its level
+<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-13-4-1-0-gemini-gemini-4-hydrogen-high-antigravity-cli.json">Terminal-Bench 4.1</a>                       56.4%  ▁▁▁▁·▃▁▃▄▄●█ beats 26/35  very hard · avg 1.0%    4.1%  sharp · at its level
 </pre>
 
 </details>
@@ -40,7 +40,7 @@ Beats [GPT-6.1 Terra](gpt-6-1-terra.md) here, though they rank higher overall. T
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1698.5  ▁▂▃▄▅▅▆█●▃▁▁ beats 136/152  avg 1004      7.7%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1698.5  ▁▂▃▄▅▅▆█●▃▁▁ beats 136/152  avg 1005      7.7%  sharp
 </pre>
 
 </details>

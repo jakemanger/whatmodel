@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task         vs the others         rank  counts  tests
 agent tasks  ▁▁▄█▇▅▆▃●▂▁▁    #35 of 337     14%      3
 coding       ▁▁▁▃▆█▇▆▅●▂▁   #31 of 490*    7.4%      1
-math         ▁▁▃▆▇▅█▅●▁▁▁    #24 of 461     45%      3
+math         ▁▁▃▆▇▅█▅●▁▁▁    #24 of 461     44%      3
 </pre>
 
 <details><summary>agent tasks · #35 of 337 · 14% of its score</summary>
@@ -28,7 +28,7 @@ Beats [GPT-5.5](gpt-5-5.md) here, though they rank higher overall. Trails [GLM-5
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0106 IPS  ▁▁▁▃▃●▃▂▂▁▁▁ beats 50/82  avg -0.534 IPS          9.2%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-12-09-4-1-0-meta-muse-ember-1-1-xhigh-muse-code.json">Terminal-Bench 4.1</a>                       47.3%  ▁▁▁▁·▃▁▃▄▅●█ beats 23/34  very hard · avg 1.1%    3.4%  sharp · at its level
+<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-12-09-4-1-0-meta-muse-ember-1-1-xhigh-muse-code.json">Terminal-Bench 4.1</a>                       47.3%  ▁▁▁▁·▃▁▃▄▄●█ beats 23/35  very hard · avg 1.0%    3.6%  sharp · at its level
 <a href="https://research.meta.ai/blog/muse-ember-1-1">OSWorld 2.1 (partial score) (make…</a>       75.7%  █·██·●··████ beats 3/7    hard · avg 32%          1.3%  at its level
 </pre>
 
@@ -40,12 +40,12 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.6 Sol](gpt-5-6-sol
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1651.6  ▁▂▃▄▅▅▆●▄▃▁▁ beats 123/152  avg 1004      7.4%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1651.6  ▁▂▃▄▅▅▆●▄▃▁▁ beats 123/152  avg 1005      7.4%  sharp
 </pre>
 
 </details>
 
-<details><summary>math · #24 of 461 · 45% of its score</summary>
+<details><summary>math · #24 of 461 · 44% of its score</summary>
 
 Beats [GPT-5.4 Pro](gpt-5-4-pro.md), [Kimi K3.1 Pro](kimi-k3-1-pro.md) here, though they rank higher overall. Trails [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank lower overall.
 
@@ -77,9 +77,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        8   79% ▇▇▇▇▇▇▇▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        8   78% ▇▇▇▇▇▇▇▇▇
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   17% ▇▇
-<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-12-09-4-1-0-meta-muse-ember-1-1-xhigh-muse-code.json">Terminal-Bench 4.0 official leaderboard…</a>        1    3% ▇
+<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-12-09-4-1-0-meta-muse-ember-1-1-xhigh-muse-code.json">Terminal-Bench 4.0 official leaderboard…</a>        1    4% ▇
 <a name="first-party-meta-scores"></a><a href="https://research.meta.ai/blog/muse-ember-1-1">Meta vendor-reported benchmark scores f…</a>        1    1% ▇
 prior: pull toward the middle                        0% ▇
 weighted average                                   = 75.6

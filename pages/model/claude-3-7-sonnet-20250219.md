@@ -20,7 +20,7 @@ agent tasks         ▁▁▃█●▅▅▃▄▁▁▁   #226 of 378     27%  
 coding              ▁▁▁▃▅██●▅▃▂▁   #160 of 560     26%      4
 chat &amp; writing      ▁▁▁▄▅▄▇█●█▆▁   #172 of 487     12%      4
 math                ▁▂▃▇█▆●▅▂▁▁▁   #205 of 561     11%      5
-vision &amp; documents  ▁▁▂▃▂▃▅●▆▇█▄   #112 of 195    6.3%      4
+vision &amp; documents  ▁▁▂▃▂▃▅●▆▇█▄   #112 of 195    6.4%      4
 web search          ▂▁▂▆▄█▅▄▁▂▁●    #1 of 102*    3.4%      1
 </pre>
 
@@ -86,7 +86,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>vision &amp; documents · #112 of 195 · 6.3% of its score</summary>
+<details><summary>vision &amp; documents · #112 of 195 · 6.4% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank higher overall. Trails [Qwen3.5 4B](qwen3-5-4b.md), [GPT-4.1 mini](gpt-4-1-mini.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md) here, though they rank lower overall.
 

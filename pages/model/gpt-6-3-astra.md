@@ -29,7 +29,7 @@ Trails [Claude Fable 5.2](claude-fable-5-2.md) here, though they rank lower over
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.2937 IPS  ▁▁▁▃▃█▃▂▂▁▁● beats 81/82  avg -0.534 IPS           17%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-12-12-4-1-0-openai-gpt-6-3-astra-max-codex.json">Terminal-Bench 4.1</a>                       68.2%  ▁▁▁▁·▃▁▃▄▅▇● beats 34/34  very hard · avg 1.1%    4.7%  sharp
+<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-12-12-4-1-0-openai-gpt-6-3-astra-max-codex.json">Terminal-Bench 4.1</a>                       68.2%  ▁▁▁▁·▃▁▃▄▄▆● beats 35/35  very hard · avg 1.0%    4.8%  sharp
 </pre>
 
 </details>
@@ -38,7 +38,7 @@ test                                    result  vs the others in its run  diffic
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1942.4  ▁▂▃▄▅▅▆█▄▃▁● beats 152/152  avg 1004       14%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1942.4  ▁▂▃▄▅▅▆█▄▃▁● beats 152/152  avg 1005       14%  sharp
 </pre>
 
 </details>
@@ -57,7 +57,7 @@ test            result  vs the others in its run    difficulty  counts  why
 <pre>
 test                          result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_erdos.csv">FrontierMath: Erdős problems</a>   30.9%  █·▃·▆▁·▁▂··● beats 21/21    very hard · avg 0.0%     23%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>      94.4%  ▁··▁▁▂▄▄█▆▄● beats 103/104  very hard · avg 1.5%    3.2%  sharp · maxed out
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>      94.4%  ▁··▁▁▂▄▄█▆▄● beats 103/104  very hard · avg 1.5%    3.3%  sharp · maxed out
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>        100.0%  ▁▂▁▂█▆▃▃▂▁▁● beats 83/86    very hard · avg 0.1%    3.1%  sharp · maxed out
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>      100.0%  ▂▃▄▃▂▃▆▆▇▄▃● beats 203/225  very hard · avg 7.9%    0.0%  sharp · maxed out · noisy
 </pre>

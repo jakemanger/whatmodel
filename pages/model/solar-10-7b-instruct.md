@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 coding          ▁▁▁▃●█▇▆▅▄▂▁    #430 of 490     76%      3
-chat &amp; writing  ▁▁▁▄●▄▇█▆█▇▁   #369 of 415*    8.9%      2
+chat &amp; writing  ▁▁▁▄●▄▇█▆█▇▁   #369 of 415*    8.8%      2
 </pre>
 
 <details><summary>coding · #430 of 490 · 76% of its score</summary>
@@ -33,14 +33,14 @@ test        result  vs the others in its run  difficulty      counts  why
 
 </details>
 
-<details><summary>chat &amp; writing · #369 of 415 · 8.9% of its score</summary>
+<details><summary>chat &amp; writing · #369 of 415 · 8.8% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [Phi-3-mini-4k-instruct (June 2024 update)](phi-3-mini-4k-instruct-june-2024.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty  counts  why
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1064.0  ▂▁▂▁▃●█▆▇▄▂▂ beats 31/95   avg 1195      4.6%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1152.6  ▁▁▁▃●▂▄▇▆█▇▁ beats 42/398  avg 1267      4.3%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1152.6  ▁▁▁▃●▂▄▇▆█▇▁ beats 42/398  avg 1267      4.2%  blunt
 </pre>
 
 </details>

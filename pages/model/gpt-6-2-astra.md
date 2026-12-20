@@ -30,7 +30,7 @@ Trails [Gemini 4 Hydrogen](gemini-4-hydrogen.md), [Claude Sonnet 5.5](claude-son
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.1446 IPS  ▁▁▁▃▃█▃▂●▁▁▁ beats 72/82  avg -0.534 IPS           13%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-17-4-1-0-gpt-6-2-astra-max-codex.json">Terminal-Bench 4.1</a>                       62.1%  ▁▁▁▁·▃▁▃▄▅▇● beats 31/34  very hard · avg 1.1%    4.7%  sharp · at its level
+<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-17-4-1-0-gpt-6-2-astra-max-codex.json">Terminal-Bench 4.1</a>                       62.1%  ▁▁▁▁·▃▁▃▄▄▆● beats 32/35  very hard · avg 1.0%    4.8%  sharp · at its level
 </pre>
 
 </details>
@@ -41,7 +41,7 @@ Beats [Gemini 4 Neon](gemini-4-neon.md) here, though they rank higher overall. T
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1776.9  ▁▂▃▄▅▅▆█▄●▁▁ beats 149/152  avg 1004       10%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1776.9  ▁▂▃▄▅▅▆█▄●▁▁ beats 149/152  avg 1005       10%  sharp
 </pre>
 
 </details>

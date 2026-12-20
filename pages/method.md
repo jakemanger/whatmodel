@@ -56,7 +56,7 @@ API speeds are our own measurements: we stream a fixed prompt to each model thre
 
 ## Benchmarks
 
-46486 results, each with a source link. Download the [raw results](../data/results.json), [benchmark definitions](../data/benchmarks.json), or [rankings as JSON](https://whatmodel.sh/api?format=json&all=1).
+46492 results, each with a source link. Download the [raw results](../data/results.json), [benchmark definitions](../data/benchmarks.json), or [rankings as JSON](https://whatmodel.sh/api?format=json&all=1).
 
 **Share of evidence** is how much of all the weight behind a category's scores comes from that run, averaged over its scored models.
 
@@ -64,7 +64,7 @@ API speeds are our own measurements: we stream a fixed prompt to each model thre
 
 <pre>
 test (evaluator)                                          models     a      σ  weight  share
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">LMArena (text)</a>                                               399  0.79   0.18    20.1   5.6%
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">LMArena (text)</a>                                               399  0.79   0.18    20.1   5.5%
 <a href="https://arxiv.org/html/2512.13961v2">AlpacaEval 2 length-controlled</a>                               123  1.76   0.21    72.2   5.5%
 <a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">HumanEval</a>                                                    100  1.96   0.16   148.1   2.5%
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">Arena WebDev (Code Arena)</a>                                    153  2.11   0.32    44.2   2.3%
@@ -79,7 +79,7 @@ test (evaluator)                                          models     a      σ  
 <a href="https://epoch.ai/benchmarks/use-this-data">FrontierMath tiers 1–3 v2</a>                                    105  3.23   0.32   104.2   1.4%
 <a href="https://github.com/LiveBench/LiveBench/blob/24364d65076429adfcba7be18af4d44fddc43dce/changelog.md">LiveBench 2024-07-26</a>                                          62  1.39   0.15    84.5   1.3%
 <a href="https://epoch.ai/benchmarks/use-this-data">FrontierMath tier 4 v2</a>                                        87  4.65   0.43   117.3   1.2%
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/46919c467f7f93d9609b668a283bcd20d87c28bc/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggregate IPS)</a>                      83  3.33   0.45    55.4   1.0%
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/46919c467f7f93d9609b668a283bcd20d87c28bc/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggregate IPS)</a>                      83  3.32   0.45    55.6   1.0%
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, Claude Sonnet 4 judge)</a>       67  1.64   0.48    11.8   1.0%
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-fit of Chatbot Arena v…</a>      96  0.96   0.21    21.9   1.0%
 <a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, two attempts)</a>                  50  3.04   0.42    53.7   0.9%
@@ -133,6 +133,7 @@ test (evaluator)                                          models     a      σ  
 <a href="https://epoch.ai/benchmarks/use-this-data">SimpleQA Verified</a>                                            109  1.65   0.55     9.1   0.2%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GSM8K (first-party-qwen-scores)</a>                                9  2.04   0.36    31.5   0.2%
 <a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-language average)</a>              36  1.96   0.44    20.3   0.2%
+<a href="https://github.com/harbor-framework/terminal-bench/releases/tag/v4.1.0">Terminal-Bench 4.1</a>                                            36  2.33   0.53    19.2   0.2%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GSM8K</a>                                                         26  2.04   0.50    16.8   0.2%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">CharXiv (reasoning questions) (first-party-qwen-scores)</a>       22  1.40   0.22    39.1   0.2%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU (paper-2501.00656v3)</a>                                     23  1.67   0.29    34.1   0.2%
@@ -142,7 +143,6 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BIG-Bench Hard (paper-2210.11416v5)</a>                           19  1.89   0.38    24.5   0.2%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MGSM</a>                                                          19  2.09   0.42    24.8   0.2%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">WinoGrande</a>                                                    27  1.22   0.26    22.0   0.2%
-<a href="https://github.com/harbor-framework/terminal-bench/releases/tag/v4.1.0">Terminal-Bench 4.1</a>                                            35  2.31   0.54    18.2   0.2%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">Terminal-Bench 4.0</a>                                            34  2.67   0.51    27.4   0.1%
 <a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">HumanEval (paper-2308.12950v3)</a>                                12  1.96   0.25    63.7   0.1%
 <a href="https://github.com/chaochun/nlu-asdiv-dataset">ASDiv</a>                                                         13  1.77   0.26    45.6   0.1%
@@ -216,7 +216,7 @@ test (evaluator)                                          models     a      σ  
 <a href="https://arxiv.org/html/2606.05104v2">KINA (Knowledge Index of Noah's Ark) accuracy, 899 ten-…</a>      40  0.95   0.24    15.1   0.1%
 <a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MBPP</a>                                                          16  1.31   0.27    22.9   0.1%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">ARC Challenge (paper-2304.01373v2)</a>                            20  1.76   0.46    14.9   0.1%
-<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/v0.0.1/lm_eval/tasks/lambada.py">LAMBADA (OpenAI version), last-word accuracy (paper-230…</a>      20  0.70   0.24     8.3   0.1%
+<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/v0.0.1/lm_eval/tasks/lambada.py">LAMBADA (OpenAI version), last-word accuracy (paper-230…</a>      20  0.70   0.24     8.4   0.1%
 <a href="https://arxiv.org/html/2605.17281v2">ContractBench success rate (33 observation-contract too…</a>      24  1.91   0.46    17.3   0.1%
 <a href="https://medmcqa.github.io/">MedMCQA</a>                                                       18  1.21   0.45     7.2   0.1%
 <a href="https://arxiv.org/html/2608.30248v1">DSEffi-Bench Pass (1,000 data-science tasks, greedy)</a>          16  1.15   0.27    17.8   0.1%
@@ -230,7 +230,7 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">SEC-Bench Pro (pass@1) (first-party-google-scores)</a>             2  1.39   0.39    12.7   0.1%
 <a href="https://www.tau-nlp.sites.tau.ac.il/commonsenseqa">CommonsenseQA (acl-2023-acl-long-830)</a>                         10  2.26   0.46    23.7   0.1%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BIG-Bench Hard (card2-ibm-granite-granite-3-3-8b-instru…</a>       6  1.89   0.34    31.3   0.1%
-<a href="https://epoch.ai/benchmarks/use-this-data">FrontierMath: Erdős problems</a>                                  22  3.49   0.72    23.2   0.1%
+<a href="https://epoch.ai/benchmarks/use-this-data">FrontierMath: Erdős problems</a>                                  22  3.49   0.73    23.1   0.1%
 <a href="https://arxiv.org/html/2607.02770v1">MMMU Pro (first-party-qwen-scores)</a>                            17  1.22   0.27    20.3   0.1%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">PIQA</a>                                                          27  0.60   0.20     9.2   0.1%
 <a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MBPP (paper-2308.12950v3)</a>                                     12  1.31   0.24    30.7   0.1%
@@ -373,7 +373,7 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">MATH (subset unspecified)</a>                                     23  1.57   0.54     8.4   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU (instruct-eval-readme)</a>                                    9  1.67   0.45    14.1   0.0%
 <a href="https://github.com/idavidrein/gpqa">GPQA Diamond (report-2601.02346v1)</a>                             6  2.29   0.35    43.8   0.0%
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GSM8K (granite-3-0-paper-github)</a>                               8  2.04   0.39    27.4   0.0%
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GSM8K (granite-3-0-paper-github)</a>                               8  2.04   0.39    27.5   0.0%
 <a href="https://aclanthology.org/2023.acl-long.9.pdf">ARCADE New Tasks pass@1 (notebook-context prompting)</a>           3  1.17   0.41     8.1   0.0%
 <a href="https://github.com/idavidrein/gpqa">GPQA Diamond (card-microsoft-phi-4-mini-reasoning)</a>             4  2.29   0.51    20.2   0.0%
 <a href="https://aclanthology.org/2023.acl-long.754.pdf">Super-NaturalInstructions English test (definition only…</a>       2  1.08   0.39     7.7   0.0%
@@ -403,13 +403,13 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">ARC Challenge (paper-2204.06745v1)</a>                             6  1.76   0.34    27.7   0.0%
 <a href="https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506">ChartQA (first-party-zai-cogvlm2-scores)</a>                       2  0.66   0.42     2.5   0.0%
 <a href="https://arxiv.org/html/2402.19173v1">DS-1000</a>                                                       13  1.20   0.26    22.1   0.0%
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16/blob/2dc98e2afe4face0e4ce40972a915c45368bd34a/README.md">SWE-bench Multilingual (first-party-anthropic-scores)</a>         11  1.52   0.28    28.8   0.0%
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16/blob/2dc98e2afe4face0e4ce40972a915c45368bd34a/README.md">SWE-bench Multilingual (first-party-anthropic-scores)</a>         11  1.52   0.28    28.7   0.0%
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">SuperGPQA (first-party-qwen-scores)</a>                           12  1.07   0.24    19.7   0.0%
 <a href="https://artofproblemsolving.com/wiki/index.php/2025_AIME_I">AIME 2025 (card2-deepseek-ai-deepseek-v3-2)</a>                    2  2.13   0.40    28.3   0.0%
 <a href="https://arxiv.org/abs/2406.18521">CharXiv descriptive questions (card2-coherelabs-north-m…</a>       6  1.40   0.35    15.7   0.0%
 <a href="https://lastexam.ai">Humanity's Last Exam (paper-2607.20062v2-solar-open-2)</a>         6  1.60   0.33    22.8   0.0%
-<a href="https://huggingface.co/datasets/MathArena/arxivmath-0326">MathArena ArXivMath March 2026 (30 problems)</a>                  15  1.33   0.28    22.0   0.0%
 <a href="https://www.swebench.com">SWE-bench Verified (paper-2601.20789v3-sera)</a>                   3  1.88   0.38    24.8   0.0%
+<a href="https://huggingface.co/datasets/MathArena/arxivmath-0326">MathArena ArXivMath March 2026 (30 problems)</a>                  15  1.33   0.28    22.0   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">OpenBookQA (paper-2402.00838v4)</a>                                9  1.37   0.37    13.9   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Social IQA</a>                                                    27  0.72   0.33     4.8   0.0%
 <a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">HMMT February 2026 (card3-xhtoken-spark-x2-5-4b)</a>               8  1.95   0.32    37.7   0.0%
@@ -465,11 +465,11 @@ test (evaluator)                                          models     a      σ  
 <a href="https://arxiv.org/abs/2212.13138v1">MedQA USMLE 4-option (few-shot prompted) (paper-2212.13…</a>       6  1.56   0.38    16.4   0.0%
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Telecom (card-moonshotai-kimi-k2-instruct)</a>            7  2.27   0.45    26.0   0.0%
 <a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">MATH (subset unspecified) (card2-allenai-olmo-3-7b-inst…</a>       7  1.57   0.68     5.3   0.0%
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">AIME 2024 (report-2601.02346v1)</a>                                6  1.94   0.33    34.1   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU (card-meituan-longcat-flash-chat)</a>                         7  1.67   0.30    32.1   0.0%
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">AIME 2024 (report-2601.02346v1)</a>                                6  1.94   0.33    34.1   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU (card2-coherelabs-north-micro-vision-instruct)</a>            6  1.67   0.44    14.7   0.0%
 <a href="https://arxiv.org/html/2601.02346v1">LiveCodeBench v6 (window unspecified) (card3-jetbrains-…</a>       5  1.60   0.34    22.7   0.0%
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16/blob/2dc98e2afe4face0e4ce40972a915c45368bd34a/README.md">SWE-bench Multilingual</a>                                         8  1.52   0.36    17.6   0.0%
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16/blob/2dc98e2afe4face0e4ce40972a915c45368bd34a/README.md">SWE-bench Multilingual</a>                                         8  1.52   0.36    17.5   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">AIME 2024 (primeintellect-intellect3-card-eval)</a>                6  1.94   0.36    29.5   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MATH-500 (first-party-lgai-scores)</a>                             3  1.56   0.35    19.3   0.0%
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (paper-2607.20062v2-solar-open-2)</a>                     6  1.46   0.34    18.3   0.0%
@@ -500,11 +500,11 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MATH-500 (card-deepseek-ai--deepseek-r1)</a>                       8  1.56   0.53     8.7   0.0%
 <a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, two attempts) (report-25…</a>       8  3.04   0.63    23.3   0.0%
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">Terminal-Bench 2.0 (first-party-poolside-scores)</a>               2  1.61   0.39    17.4   0.0%
-<a href="https://github.com/idavidrein/gpqa">GPQA Diamond (card-mistralai-ministral-3-8b-reasoning-2…</a>       3  2.29   0.36    41.6   0.0%
 <a href="https://github.com/idavidrein/gpqa">GPQA Diamond (card-mistralai-ministral-3-3b-reasoning-2…</a>       3  2.29   0.36    41.6   0.0%
+<a href="https://github.com/idavidrein/gpqa">GPQA Diamond (card-mistralai-ministral-3-8b-reasoning-2…</a>       3  2.29   0.36    41.6   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BIG-Bench Hard (paper-2411.15124v5)</a>                            3  1.89   0.36    26.9   0.0%
-<a href="https://arxiv.org/html/2404.16164v1#S4.T1">Factual knowledge recall, Premium2k exact match (10-sho…</a>      14  0.95   0.35     7.3   0.0%
 <a href="https://arxiv.org/abs/2406.18521">CharXiv descriptive questions (report-2602.04705v1)</a>            4  1.40   0.43    10.5   0.0%
+<a href="https://arxiv.org/html/2404.16164v1#S4.T1">Factual knowledge recall, Premium2k exact match (10-sho…</a>      14  0.95   0.35     7.3   0.0%
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (granite-3-0-paper-github)</a>                            8  1.46   0.32    20.7   0.0%
 <a href="https://arxiv.org/abs/2212.13138v1">MedMCQA (few-shot prompted) (paper-2212.13138v1)</a>               6  1.40   0.36    14.9   0.0%
 <a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified) (card3-liquidai-lfm2-…</a>       7  1.13   0.33    11.9   0.0%
@@ -517,7 +517,7 @@ test (evaluator)                                          models     a      σ  
 <a href="https://github.com/NVIDIA-NeMo/Evaluator/blob/e77dfb31fd1538080cbfb5a50f0ba0e4cb8f253f/src/nemo_evaluator/benchmarks/terminal_bench_hard.py">Terminal-Bench Hard (paper-2601.03286v1-hyperclova-x-32…</a>       3  1.88   0.39    23.6   0.0%
 <a href="https://arxiv.org/html/2607.02770v1">MMMLU</a>                                                          7  1.30   0.38    11.7   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">OpenBookQA (acl-2023-findings-emnlp-242)</a>                       2  1.37   0.41    11.1   0.0%
-<a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Telecom (paper-2601.03286v1-hyperclova-x-32b-t…</a>       5  2.27   0.54    17.5   0.0%
+<a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Telecom (paper-2601.03286v1-hyperclova-x-32b-t…</a>       5  2.27   0.54    17.6   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">SWE-bench Pro (split unspecified) (card-final-ling-3-0-…</a>       2  2.10   0.39    29.0   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">WinoGrande (granite-3-0-paper-github)</a>                          8  1.22   0.28    18.6   0.0%
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Retail</a>                                                7  1.36   0.33    17.0   0.0%
@@ -533,14 +533,14 @@ test (evaluator)                                          models     a      σ  
 <a href="https://artofproblemsolving.com/wiki/index.php/2025_AIME_I">AIME 2025 (first-party-cohere-scores)</a>                          2  2.13   0.42    25.2   0.0%
 <a href="https://artofproblemsolving.com/wiki/index.php/2025_AIME_I">AIME 2025 (first-party-nvidia-scores)</a>                          6  2.13   0.60    12.6   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">SWE-bench Pro (split unspecified) (spark-x26-cards)</a>            4  2.10   0.36    34.1   0.0%
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GSM8K (internlm-github-model-cards)</a>                            4  2.04   0.35    33.1   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">ARC Challenge (acl-2023-emnlp-main-758)</a>                        5  1.76   0.34    26.5   0.0%
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GSM8K (internlm-github-model-cards)</a>                            4  2.04   0.35    33.1   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">AIME 2024 (card-microsoft-phi-4-mini-reasoning)</a>                4  1.94   0.53    13.5   0.0%
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Telecom (first-party-cohere-scores)</a>                   2  2.27   0.46    24.4   0.0%
 <a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md">IFEval (aggregation unspecified) (card2-ibm-granite-gra…</a>       6  0.97   0.29    10.9   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">CharXiv (reasoning questions) (card-final-apriel-1-6-15…</a>       6  1.40   0.42    11.1   0.0%
 <a href="https://allenai.org/data/arc">ARC Easy (paper-2402.00838v4)</a>                                  9  0.78   0.26     8.9   0.0%
-<a href="https://lastexam.ai">Humanity's Last Exam</a>                                           8  1.60   0.30    27.6   0.0%
+<a href="https://lastexam.ai">Humanity's Last Exam</a>                                           8  1.60   0.30    27.5   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MATH-500 (card3-open-thoughts-openthinker2-7b)</a>                 3  1.56   0.36    18.4   0.0%
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (card-liquidai-lfm2-5-1-2b-thinking)</a>                  7  1.46   0.47     9.6   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GPQA (subset unspecified) (report-2606.15007v1)</a>                7  1.96   0.30    43.0   0.0%
@@ -605,9 +605,9 @@ test (evaluator)                                          models     a      σ  
 <a href="https://arxiv.org/html/2604.25578v1">MMLU-ProX-Lite (Marco)</a>                                         8  1.25   0.31    16.3   0.0%
 <a href="https://arxiv.org/html/2511.23404v1#A3">IFEval mean of four measures</a>                                   7  1.22   0.37    10.9   0.0%
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">Minerva MATH (paper-2206.14858v2)</a>                              6  1.50   0.54     7.8   0.0%
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">Terminal-Bench 4.0 (first-party-xiaomi)</a>                        3  2.67   0.47    32.7   0.0%
 <a href="https://www.tau-nlp.sites.tau.ac.il/commonsenseqa">CommonsenseQA (paper-2210.11399v2)</a>                             3  2.26   0.38    35.1   0.0%
 <a href="https://artofproblemsolving.com/wiki/index.php/2025_AIME_I">AIME 2025 (card3-ai-sage-gigachat3-5-432b-a28b-reasonin…</a>       3  2.13   0.42    25.3   0.0%
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">Terminal-Bench 4.0 (first-party-xiaomi)</a>                        3  2.67   0.47    32.7   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BoolQ (paper-2309.05463v1)</a>                                     9  1.05   0.34     9.3   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">AIME 2024 (card3-open-thoughts-openthinker-32b)</a>                3  1.94   0.37    27.5   0.0%
 <a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md">IFEval (aggregation unspecified) (card3-liquidai-lfm2-1…</a>       7  0.97   0.31     9.6   0.0%
@@ -618,7 +618,7 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">ARC Challenge (paper-mixtral-2401.04088v1)</a>                     6  1.76   0.33    28.6   0.0%
 <a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, two attempts) (card-deep…</a>       2  3.04   0.39    61.1   0.0%
 <a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">HumanEval (card2-openchat-openchat-3-5)</a>                        3  1.96   0.38    26.9   0.0%
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MGSM (gap-google-gemma3n)</a>                                      2  2.09   0.40    27.8   0.0%
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MGSM (gap-google-gemma3n)</a>                                      2  2.09   0.40    27.9   0.0%
 <a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, two attempts) (card-qwen…</a>       4  3.04   0.40    58.2   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">HellaSwag (paper-2204.06745v1)</a>                                 6  1.07   0.29    13.2   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU (paper-mixtral-2401.04088v1)</a>                              6  1.67   0.31    29.1   0.0%
@@ -661,12 +661,12 @@ test (evaluator)                                          models     a      σ  
 <a href="https://www.swebench.com">SWE-bench Verified (report-2606.15007v1)</a>                       7  1.88   0.31    35.7   0.0%
 <a href="https://arxiv.org/html/2606.05405v2">Agents' Last Exam overall full-pass rate (fixed OpenCla…</a>      11  1.34   0.31    18.9   0.0%
 <a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified) (card-liquidai-lfm2-5…</a>       7  1.13   0.40     8.0   0.0%
-<a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">Terminal-Bench 2.0 (card-mistralai-devstral-small-2-24b…</a>       2  1.61   0.41    15.3   0.0%
+<a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">Terminal-Bench 2.0 (card-mistralai-devstral-small-2-24b…</a>       2  1.61   0.41    15.2   0.0%
 <a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">HumanEval (first-party-deepseek-scores)</a>                        2  1.96   0.39    25.5   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GPQA (subset unspecified) (card2-ibm-granite-granite-4-…</a>       3  1.96   0.36    29.1   0.0%
-<a href="https://www.swebench.com">SWE-bench Verified (first-party-nvidia-scores)</a>                 3  1.88   0.36    27.4   0.0%
-<a href="https://arxiv.org/html/2606.02404v1">K-BrowseComp-Verified (Korean web-browsing agent questi…</a>       9  1.61   0.44    13.2   0.0%
+<a href="https://arxiv.org/html/2606.02404v1">K-BrowseComp-Verified (Korean web-browsing agent questi…</a>       9  1.61   0.44    13.1   0.0%
 <a href="https://arxiv.org/abs/2206.14858v2">OCWCourses (Minerva) (paper-2206.14858v2)</a>                      6  1.14   0.42     7.4   0.0%
+<a href="https://www.swebench.com">SWE-bench Verified (first-party-nvidia-scores)</a>                 3  1.88   0.36    27.4   0.0%
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16/blob/2dc98e2afe4face0e4ce40972a915c45368bd34a/README.md">SWE-bench Multilingual (card-mistralai-devstral-small-2…</a>       2  1.52   0.39    15.0   0.0%
 <a href="https://arxiv.org/html/2511.23404v1#A3">IFEval mean of four measures (report-2511.23404v1)</a>             6  1.22   0.31    16.0   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU (card3-ibm-granite-granite-3-1-3b-a800m-instruct)</a>         4  1.67   0.52    10.5   0.0%
@@ -702,7 +702,7 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MATH-500 (card-liquidai-lfm2-5-1-2b-thinking)</a>                  7  1.56   0.52     8.8   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BIG-Bench Hard (card2-ibm-granite-granite-4-0-h-small)</a>         4  1.89   0.36    26.9   0.0%
 <a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified) (paper-2608.30181v1-a…</a>       7  1.13   0.31    13.6   0.0%
-<a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">HumanEval (Vector Institute, Inspect Evals)</a>                   10  1.71   0.40    18.0   0.0%
+<a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">HumanEval (Vector Institute, Inspect Evals)</a>                   10  1.71   0.40    18.1   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">HellaSwag (granite-3-0-paper-github)</a>                           8  1.07   0.30    12.9   0.0%
 <a href="https://arxiv.org/html/2605.08614v1">DiagnosticIQ industrial maintenance MCQ (macro accuracy…</a>      25  0.75   0.32     5.4   0.0%
 <a href="https://nlp.cs.washington.edu/triviaqa/">TriviaQA (paper-2210.11399v2)</a>                                  4  1.17   0.33    12.3   0.0%
@@ -751,8 +751,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://allenai.org/data/arc">ARC Easy (paper-2309.05463v1)</a>                                  9  0.78   0.29     7.0   0.0%
 <a href="https://arxiv.org/html/2505.22113v1#S4.T2">THINK-Bench final-answer accuracy (reasoning models)</a>           8  1.10   0.49     5.1   0.0%
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">IMO-AnswerBench (report-2603.19220v2)</a>                          4  1.68   0.38    19.4   0.0%
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GPQA (subset unspecified) (card2-ibm-granite-granite-4-…</a>       3  1.96   0.38    27.0   0.0%
 <a href="https://huggingface.co/tencent/Hy3">APEX-Agents (pass@1)</a>                                           6  1.51   0.44    12.0   0.0%
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GPQA (subset unspecified) (card2-ibm-granite-granite-4-…</a>       3  1.96   0.38    27.0   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BIG-Bench Hard (card2-ibm-granite-granite-4-1-8b)</a>              3  1.89   0.36    26.7   0.0%
 <a href="https://arxiv.org/html/2311.10702v2">Tulu 2: CodexEval pass@10 (paper-2402.00838v4)</a>                 2  1.86   0.39    23.0   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MATH-500 (report-2511.23404v1)</a>                                 6  1.56   0.42    13.7   0.0%
@@ -763,8 +763,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md">IFEval (aggregation unspecified) (card3-ibm-granite-gra…</a>       4  0.97   0.34     8.2   0.0%
 <a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">SciCode (level unspecified) (paper-2608.30181v1-ax-k2)</a>         7  1.15   0.31    13.2   0.0%
 <a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified) (paper-2607.20062v2-s…</a>       6  1.13   0.34    11.3   0.0%
-<a href="https://arxiv.org/html/2601.02346v1">LiveCodeBench v6 (window unspecified) (card3-ai-sage-gi…</a>       3  1.60   0.37    18.8   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">ARC Challenge (paper-2311.11045v2)</a>                             4  1.76   0.41    18.5   0.0%
+<a href="https://arxiv.org/html/2601.02346v1">LiveCodeBench v6 (window unspecified) (card3-ai-sage-gi…</a>       3  1.60   0.37    18.8   0.0%
 <a href="https://arxiv.org/html/2601.02346v1">LiveCodeBench v6 (window unspecified) (paper-2607.20062…</a>       6  1.60   0.48    11.2   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU (paper-2402.00838v4)</a>                                      3  1.67   0.57     8.7   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GSM8K (card2-qwen-qwen2-0-5b-instruct)</a>                         2  2.04   0.39    27.6   0.0%
@@ -776,7 +776,7 @@ test (evaluator)                                          models     a      σ  
 <a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified) (report-2511.23404v1)</a>        6  1.13   0.31    13.7   0.0%
 <a href="https://lastexam.ai">Humanity's Last Exam (report-2606.15007v1)</a>                     7  1.60   0.29    30.9   0.0%
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">SkillsBench 87-task subset</a>                                     8  1.38   0.51     7.4   0.0%
-<a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (report-2601.02346v1)</a>                                 6  1.46   0.33    19.4   0.0%
+<a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (report-2601.02346v1)</a>                                 6  1.46   0.33    19.5   0.0%
 <a href="https://github.com/idavidrein/gpqa">GPQA Diamond (card3-lgai-exaone-k-exaone-2-0-750b-a37b)</a>        2  2.29   0.39    35.1   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">LiveCodeBench (version unspecified)</a>                            6  1.32   0.29    20.6   0.0%
 <a href="https://aclanthology.org/2023.wmt-1.44.pdf">DiBiMT lexical-ambiguity translation accuracy (5-direct…</a>       6  0.81   0.31     6.9   0.0%
@@ -824,8 +824,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">MVBench (first-party-qwen-scores)</a>                             14  0.57   0.24     5.8   0.0%
 <a href="https://github.com/EQ-bench/Judgemark-v2/blob/2388448a0401c4d6ed5502ff18953adba944a255/results/scores.csv">Judgemark v2 (LLM-as-judge for creative writing)</a>              11  1.31   0.45     8.5   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MATH-500 (report-2505.00949v5)</a>                                 2  1.56   0.39    16.0   0.0%
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU (first-party-deepseek-scores)</a>                             2  1.67   0.39    18.7   0.0%
 <a href="https://www.swebench.com">SWE-bench Verified (card-minimaxai--minimax-m1-80k)</a>            2  1.88   0.39    23.3   0.0%
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU (first-party-deepseek-scores)</a>                             2  1.67   0.39    18.7   0.0%
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (first-party-nous-research-scores)</a>                    3  1.46   0.36    16.7   0.0%
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">LongBench v2 (spark-x26-cards)</a>                                 4  1.54   0.34    20.6   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">PIQA (paper-2402.00838v4)</a>                                      9  0.60   0.26     5.5   0.0%
@@ -855,8 +855,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">CharXiv (reasoning questions) (glm-v-github-bench-image)</a>       2  1.40   0.39    12.9   0.0%
 <a href="https://nlp.cs.washington.edu/triviaqa/">TriviaQA (lm-eval-harness-results-2023-05)</a>                     5  1.17   0.31    13.9   0.0%
 <a href="https://github.com/idavidrein/gpqa">GPQA Diamond (card-bytedance-seed--seed-oss-36b-instruc…</a>       4  2.29   0.37    38.2   0.0%
-<a href="https://huggingface.co/MiniMaxAI/MiniMax-M1-80k/blob/8d1494b1a260e22040d5b9b2eb332eb44500b34d/README.md">MultiChallenge (paper-2607.20062v2-solar-open-2)</a>               6  1.11   0.36     9.5   0.0%
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">IMO-AnswerBench (card3-ai-sage-gigachat3-5-432b-a28b-re…</a>       3  1.68   0.43    15.6   0.0%
+<a href="https://huggingface.co/MiniMaxAI/MiniMax-M1-80k/blob/8d1494b1a260e22040d5b9b2eb332eb44500b34d/README.md">MultiChallenge (paper-2607.20062v2-solar-open-2)</a>               6  1.11   0.36     9.5   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">AIME 2024 (card-ernie-45-posttrained-final)</a>                    2  1.94   0.39    24.5   0.0%
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">Minerva MATH (card2-ibm-granite-granite-4-0-h-small)</a>           4  1.50   0.33    20.5   0.0%
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (report-2606.15007v1)</a>                                 7  1.46   0.29    25.5   0.0%
@@ -906,8 +906,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BIG-Bench Hard (card2-openchat-openchat-3-5)</a>                   2  1.89   0.39    23.7   0.0%
 <a href="https://arxiv.org/html/2601.02346v1">LiveCodeBench v6 (window unspecified) (card2-ibm-granit…</a>       3  1.60   0.36    19.6   0.0%
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">LongBench v2</a>                                                   9  1.54   0.53     8.3   0.0%
-<a href="https://huggingface.co/ibm-granite/granite-4.1-8b">DeepMind Mathematics (card2-ibm-granite-granite-4-0-h-s…</a>       4  1.45   0.33    19.3   0.0%
 <a href="https://huggingface.co/meituan-longcat/LongCat-2.0">FORTE (AGI-Eval)</a>                                               6  0.98   0.30    10.4   0.0%
+<a href="https://huggingface.co/ibm-granite/granite-4.1-8b">DeepMind Mathematics (card2-ibm-granite-granite-4-0-h-s…</a>       4  1.45   0.33    19.3   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/README.md">NL2Repo (card3-deepseek-ai-deepseek-v4-flash-vision-exp)</a>       2  1.29   0.39    11.1   0.0%
 <a href="https://arxiv.org/html/2604.25578v1">MGSM (Marco evaluation)</a>                                        8  1.29   0.41    10.1   0.0%
 <a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">Terminal-Bench 2.1 (card3-jetbrains-mellum2-1-12b-a2-5b…</a>       4  1.70   0.47    12.9   0.0%
@@ -974,8 +974,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://pubmedqa.github.io/">PubMedQA</a>                                                      18  0.42   0.38     1.2   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">DeepSWE v1.1 (resolved) (card3-deepseek-ai-deepseek-v4-…</a>       2  1.22   0.39     9.8   0.0%
 <a href="https://www.swebench.com">SWE-bench Verified (card3-jetbrains-mellum2-1-12b-a2-5b…</a>       4  1.88   0.56    11.3   0.0%
-<a href="https://arxiv.org/html/2607.02770v1">MMMU Pro (first-party-openai-scores)</a>                           8  1.22   0.28    18.6   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">TruthfulQA MC2</a>                                                32  0.29   0.36     0.7   0.0%
+<a href="https://arxiv.org/html/2607.02770v1">MMMU Pro (first-party-openai-scores)</a>                           8  1.22   0.28    18.6   0.0%
 <a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MBPP (card3-ibm-granite-granite-4-0-h-1b)</a>                      4  1.31   0.36    13.0   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">OpenBookQA (paper-2204.06745v1)</a>                                6  1.37   0.45     9.2   0.0%
 <a href="https://huggingface.co/datasets/MathArena/arxivlean-0626">MathArena ArXivLean June 2026 (46 problems)</a>                   10  2.00   0.50    16.1   0.0%
@@ -984,21 +984,21 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">BrowseComp-ZH</a>                                                  9  1.51   0.55     7.5   0.0%
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/v0.0.1/lm_eval/tasks/lambada.py">LAMBADA (OpenAI version), last-word accuracy (redpajama…</a>       3  0.70   0.36     3.8   0.0%
 <a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">HumanEval (paper-2204.02311v5)</a>                                 4  1.96   0.39    25.2   0.0%
-<a href="https://arxiv.org/abs/2610.00609v1">Legal Research Bench (single-shot, no tools, all-pass)</a>        13  1.21   0.38    10.2   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">SWE-bench Pro (split unspecified) (card2-xiaomimimo-mim…</a>       2  2.10   0.39    28.9   0.0%
+<a href="https://arxiv.org/abs/2610.00609v1">Legal Research Bench (single-shot, no tools, all-pass)</a>        13  1.21   0.38    10.2   0.0%
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (gap-google-gemma3n)</a>                                  2  1.46   0.39    14.1   0.0%
 <a href="https://nlp.cs.washington.edu/triviaqa/">TriviaQA (first-party-anthropic-scores)</a>                        3  1.17   0.37    10.0   0.0%
 <a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">HumanEval (gap-google-gemma3)</a>                                  4  1.96   0.34    32.4   0.0%
-<a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">Terminal-Bench 2.1 (first-party-xiaomi)</a>                        3  1.70   0.41    17.3   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">WinoGrande (paper-mixtral-2401.04088v1)</a>                        6  1.22   0.30    16.4   0.0%
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">Arena-Hard v2 aggregate (card2-ibm-granite-granite-4-2-…</a>       3  1.85   0.45    16.9   0.0%
+<a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">Terminal-Bench 2.1 (first-party-xiaomi)</a>                        3  1.70   0.41    17.3   0.0%
 <a href="https://arxiv.org/html/2512.13961v2">AGIEval English (paper-2311.11045v2)</a>                           4  1.21   0.34    13.0   0.0%
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">MMLU-Redux (card-meituan-longcat-flash-thinking)</a>               6  1.34   0.32    17.8   0.0%
 <a href="https://arxiv.org/html/2512.13961v2">HumanEval+ (report-2412.08905v1)</a>                               5  1.86   0.36    26.5   0.0%
 <a href="https://github.com/idavidrein/gpqa">GPQA Diamond (card-deepseek-ai-deepseek-r1-0528-qwen3-8…</a>       3  2.29   0.37    38.3   0.0%
 <a href="https://arxiv.org/html/2602.17831v2">The Token Games Elo (10-model puzzle-duel tournament)</a>          8  1.03   0.28    13.9   0.0%
-<a href="https://github.com/idavidrein/gpqa">GPQA Diamond (card3-jetbrains-mellum2-12b-a2-5b-thinkin…</a>       5  2.29   0.63    13.1   0.0%
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (card2-ibm-granite-granite-4-2-30b)</a>                   3  1.46   0.35    16.8   0.0%
+<a href="https://github.com/idavidrein/gpqa">GPQA Diamond (card3-jetbrains-mellum2-12b-a2-5b-thinkin…</a>       5  2.29   0.63    13.1   0.0%
 <a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md">IFEval (aggregation unspecified) (card2-coherelabs-nort…</a>       6  0.97   0.42     5.4   0.0%
 <a href="https://huggingface.co/ibm-granite/granite-4.1-8b">DeepMind Mathematics (card3-ibm-granite-granite-4-0-h-1…</a>       4  1.45   0.38    14.5   0.0%
 <a href="https://github.com/NVIDIA-NeMo/Evaluator/blob/e77dfb31fd1538080cbfb5a50f0ba0e4cb8f253f/src/nemo_evaluator/benchmarks/terminal_bench_hard.py">Terminal-Bench Hard (gemma4-report)</a>                            6  1.88   0.42    20.0   0.0%
@@ -1010,8 +1010,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">Terminal-Bench 2.1 (card3-ornith-ai-ornith-1-5-35b-a3b)</a>        2  1.70   0.39    19.1   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MATH-500 (first-party-amazon-scores)</a>                           2  1.56   0.39    15.9   0.0%
 <a href="https://lastexam.ai">Humanity's Last Exam (card-minimaxai--minimax-m1-80k)</a>          2  1.60   0.39    17.0   0.0%
-<a href="https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/README.md">SWE-bench Pro public set, Qwen-refined (first-party-qwe…</a>       4  1.19   0.33    12.8   0.0%
 <a href="https://arxiv.org/html/2607.02770v1">MMMU Pro (glm-v-github-bench-image)</a>                            2  1.22   0.39     9.9   0.0%
+<a href="https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/README.md">SWE-bench Pro public set, Qwen-refined (first-party-qwe…</a>       4  1.19   0.33    12.8   0.0%
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Telecom (paper-2606.03892v2-synthesize-and-rew…</a>       4  2.27   0.44    26.7   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BoolQ (granite-3-0-paper-github)</a>                               8  1.05   0.38     7.8   0.0%
 <a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0326">MathArena BrokenArXiv March 2026 (56 problems)</a>                15  2.10   0.71     8.9   0.0%
@@ -1021,16 +1021,16 @@ test (evaluator)                                          models     a      σ  
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (gemma4-report)</a>                                       6  1.46   0.33    19.6   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">CharXiv (reasoning questions) (card2-xiaomimimo-mimo-v2…</a>       2  1.40   0.39    13.1   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">CharXiv (reasoning questions) (first-party-xiaomi-score…</a>       2  1.40   0.39    13.1   0.0%
+<a href="https://github.com/harbor-framework/terminal-bench/releases/tag/v4.1.0">Terminal-Bench 4.1 (deepseek-1214-card)</a>                        2  2.33   0.41    33.0   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">SWE-bench Pro (split unspecified) (speed-meta-muse-glim…</a>       3  2.10   0.37    32.0   0.0%
 <a href="https://github.com/google/BIG-bench/tree/main/bigbench/benchmark_tasks/hhh_alignment">Static HHH alignment (BIG-bench hhh_alignment)</a>                 3  1.08   0.37     8.8   0.0%
 <a href="https://arxiv.org/html/2508.21376v2">AHELM FLEURS 7-language transcription by audio LLMs (WE…</a>      14  0.62   0.65     0.9   0.0%
 <a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">HumanEval (paper-2502.02737v1)</a>                                 3  1.96   0.43    20.3   0.0%
 <a href="https://arxiv.org/abs/2506.11928">LiveCodeBench Pro 2025Q2 (Easy) (report-2603.19220v2)</a>          4  1.49   0.42    12.4   0.0%
 <a href="https://github.com/idavidrein/gpqa">GPQA Diamond (card-qwen--qwen3.5-4b)</a>                           4  2.29   0.35    43.1   0.0%
-<a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (card2-ibm-granite-granite-4-1-8b)</a>                    3  1.46   0.36    16.4   0.0%
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">Terminal-Bench 4.0 (first-party-openai-scores)</a>                 3  2.67   0.35    56.7   0.0%
+<a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (card2-ibm-granite-granite-4-1-8b)</a>                    3  1.46   0.36    16.5   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MATH (first-party-deepseek-scores)</a>                             2  1.54   0.42    13.5   0.0%
-<a href="https://github.com/harbor-framework/terminal-bench/releases/tag/v4.1.0">Terminal-Bench 4.1 (deepseek-1214-card)</a>                        2  2.31   0.41    32.3   0.0%
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">Terminal-Bench 4.0 (first-party-openai-scores)</a>                 3  2.67   0.35    56.7   0.0%
 <a href="https://artofproblemsolving.com/wiki/index.php/2025_AIME_I">AIME 2025 (card2-huggingfacetb-smollm3-3b)</a>                     3  2.13   0.37    33.4   0.0%
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/lm_eval/tasks/wsc273.py">Winograd Schema Challenge (WSC273)</a>                             8  0.76   0.29     6.8   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">INCLUDE (card2-ibm-granite-granite-4-0-h-small)</a>                4  1.34   0.34    15.7   0.0%
@@ -1043,7 +1043,7 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MATH-500 (card-minimaxai--minimax-m1-80k)</a>                      2  1.56   0.39    16.0   0.0%
 <a href="https://www.swebench.com">SWE-bench Verified (paper-2607.20062v2-solar-open-2)</a>           6  1.88   0.70     7.1   0.0%
 <a href="https://arxiv.org/html/2607.02770v1">MMMU Pro (card2-qwen-qwen2-5-vl-32b-instruct)</a>                  3  1.22   0.36    11.6   0.0%
-<a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Telecom (report-2601.02346v1)</a>                         3  2.27   0.41    29.9   0.0%
+<a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Telecom (report-2601.02346v1)</a>                         3  2.27   0.41    30.0   0.0%
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">CMMLU</a>                                                          7  1.23   0.35    12.1   0.0%
 <a href="https://arxiv.org/html/2512.13961v2">PopQA (report-2512.13961v2)</a>                                    6  1.01   0.33     9.4   0.0%
 <a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MBPP (paper-mixtral-2401.04088v1)</a>                              6  1.31   0.34    14.9   0.0%
@@ -1145,8 +1145,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://aclanthology.org/2023.emnlp-main.890.pdf">FANToM BeliefQ [Choice], short context (zero-shot)</a>            12  1.89   1.67     1.3   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">OpenBookQA (first-party-nous-research-scores)</a>                  3  1.37   0.43    10.2   0.0%
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16/blob/2dc98e2afe4face0e4ce40972a915c45368bd34a/README.md">SWE-bench Multilingual (card3-ornith-ai-ornith-1-5-35b-…</a>       2  1.52   0.39    15.2   0.0%
-<a href="https://arxiv.org/html/2511.23404v1#A3">MGSM six languages, loose (Liquid)</a>                             6  1.09   0.39     7.8   0.0%
 <a href="https://arxiv.org/html/2605.08366v1">SWE Atlas (Codebase Q&amp;A, Test Writing, Refactoring; min…</a>       7  1.18   0.34    12.3   0.0%
+<a href="https://arxiv.org/html/2511.23404v1#A3">MGSM six languages, loose (Liquid)</a>                             6  1.09   0.39     7.8   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">PIQA (redpajama-2024-original-zero-shot)</a>                       3  0.60   0.36     2.9   0.0%
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS MuSiQue (zero-shot F1)</a>                            11  0.37   0.37     1.0   0.0%
 <a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">MATH (subset unspecified) (card-mistralai-ministral-3-8…</a>       3  1.57   0.37    18.3   0.0%
@@ -1177,7 +1177,7 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">INCLUDE (card2-ibm-granite-granite-4-1-8b)</a>                     3  1.34   0.37    13.5   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">LiveCodeBench (version unspecified) (card-mistralai-min…</a>       3  1.32   0.36    13.8   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">LiveCodeBench (version unspecified) (card-mistralai-min…</a>       3  1.32   0.36    13.8   0.0%
-<a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">Terminal-Bench 2.1 (card3-lgai-exaone-k-exaone-2-0-750b…</a>       2  1.70   0.40    17.7   0.0%
+<a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">Terminal-Bench 2.1 (card3-lgai-exaone-k-exaone-2-0-750b…</a>       2  1.70   0.40    17.6   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">OpenBookQA (acl-2023-emnlp-main-758)</a>                           5  1.37   0.44     9.5   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU (report-2503.19786v1)</a>                                     4  1.67   0.33    25.5   0.0%
 <a href="https://allenai.org/data/arc">ARC Easy (acl-2021-emnlp-main-564)</a>                             4  0.78   0.34     5.3   0.0%
@@ -1199,11 +1199,11 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MATH (paper-mixtral-2401.04088v1)</a>                              6  1.54   0.46    11.3   0.0%
 <a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">SciCode (level unspecified) (first-party-cohere-scores)</a>        2  1.15   0.40     8.1   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">DeepSWE v1.1 (resolved) (first-party-anthropic-scores)</a>         7  1.22   0.29    17.5   0.0%
-<a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (card-ernie-45-posttrained-final)</a>                     2  1.46   0.39    14.1   0.0%
 <a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/f186ab5041d6b768733b8ae8145151c867942134/build/v5.json">LiveCodeBench official release_v5 (Nov 1, 2023–Feb 1, 2…</a>       4  0.97   0.55     3.0   0.0%
+<a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (card-ernie-45-posttrained-final)</a>                     2  1.46   0.39    14.1   0.0%
 <a href="https://nlp.cs.washington.edu/triviaqa/">TriviaQA (acl-2023-emnlp-main-530)</a>                             3  1.17   0.39     9.2   0.0%
-<a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Telecom (card-meituan-longcat-flash-thinking)</a>         6  2.27   0.63    13.1   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">MMStar (glm-v-github-bench-image)</a>                              2  1.05   0.39     7.3   0.0%
+<a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Telecom (card-meituan-longcat-flash-thinking)</a>         6  2.27   0.63    13.1   0.0%
 <a href="https://github.com/idavidrein/gpqa">GPQA Diamond (card-microsoft--phi-4-reasoning)</a>                 2  2.29   0.39    35.0   0.0%
 <a href="https://lastexam.ai">Humanity's Last Exam (card3-lgai-exaone-k-exaone-2-0-75…</a>       2  1.60   0.39    16.8   0.0%
 <a href="https://arxiv.org/abs/2212.13138v1">PubMedQA (few-shot prompted) (paper-2212.13138v1)</a>              6  1.39   0.62     5.0   0.0%
@@ -1212,8 +1212,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://aclanthology.org/2023.findings-emnlp.152.pdf">12-dataset text classification, 4-shot in-context learn…</a>       9  0.61   0.27     4.9   0.0%
 <a href="https://arxiv.org/html/2607.02770v1">MMMU Pro (card2-xiaomimimo-mimo-v2-5)</a>                          2  1.22   0.39     9.9   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">HellaSwag (paper-mixtral-2401.04088v1)</a>                         6  1.07   0.30    12.7   0.0%
-<a href="https://github.com/idavidrein/gpqa">GPQA Diamond (card2-tencent-hy4-preview)</a>                       2  2.29   0.41    31.8   0.0%
 <a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">SciCode (level unspecified) (spark-x26-cards)</a>                  4  1.15   0.34    11.6   0.0%
+<a href="https://github.com/idavidrein/gpqa">GPQA Diamond (card2-tencent-hy4-preview)</a>                       2  2.29   0.41    31.8   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">VitaBench</a>                                                      7  1.24   0.40     9.3   0.0%
 <a href="https://aclanthology.org/2023.acl-long.367.pdf">UD English-GUM UPOS tagging, few-shot structured prompt…</a>       5  0.62   0.36     3.1   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">AIME 2024 (report-2504.21318v1)</a>                                7  1.94   0.69     8.0   0.0%
@@ -1232,8 +1232,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://arxiv.org/html/2604.18584v2">MathNet-Solve-Test micro-average accuracy (6,400 olympi…</a>       9  1.48   0.50     8.6   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">SWE-bench Pro (split unspecified) (card2-tencent-hy3)</a>          2  2.10   0.40    27.7   0.0%
 <a href="https://arxiv.org/html/2601.02346v1">LiveCodeBench v6 (window unspecified) (card3-google-dif…</a>       2  1.60   0.39    16.9   0.0%
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">LiveCodeBench (version unspecified) (card-mistralai-mis…</a>       2  1.32   0.39    11.6   0.0%
 <a href="https://artofproblemsolving.com/wiki/index.php/2025_AIME_I">AIME 2025 (first-party-arcee-scores)</a>                           2  2.13   0.98     4.8   0.0%
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">LiveCodeBench (version unspecified) (card-mistralai-mis…</a>       2  1.32   0.39    11.6   0.0%
 <a href="https://arxiv.org/html/2607.02770v1">MMMLU (card2-ibm-granite-granite-4-1-8b)</a>                       3  1.30   0.37    12.3   0.0%
 <a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">Global-MMLU (first-party-anthropic-scores)</a>                     8  1.13   0.30    14.2   0.0%
 <a href="https://allenai.org/data/arc">ARC Easy (acl-2023-findings-emnlp-180)</a>                         4  0.78   0.35     4.9   0.0%
@@ -1252,9 +1252,9 @@ test (evaluator)                                          models     a      σ  
 <a href="https://arxiv.org/html/2607.02770v1">InfographicVQA (first-party-qwen-scores)</a>                       3  1.20   0.36    11.2   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">INCLUDE (card3-ibm-granite-granite-4-0-h-1b)</a>                   4  1.34   0.42    10.1   0.0%
 <a href="https://people.ict.usc.edu/~gordon/copa.html">COPA (acl-2023-emnlp-main-758)</a>                                 5  1.00   0.34     8.7   0.0%
-<a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">SWE-bench Pro (split unspecified) (card2-tencent-hy4-pr…</a>       2  2.10   0.39    28.6   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GPQA (subset unspecified) (card-qwen--qwen3-4b-thinking…</a>       3  1.96   0.36    30.3   0.0%
 <a href="https://arxiv.org/html/2406.18521v1#A3.T4">CharXiv reasoning questions (test split)</a>                       7  0.92   0.32     8.4   0.0%
+<a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">SWE-bench Pro (split unspecified) (card2-tencent-hy4-pr…</a>       2  2.10   0.39    28.6   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md">MultiPL-E (card2-ibm-granite-granite-4-0-h-small)</a>              4  1.13   0.33    11.5   0.0%
 <a href="https://cs.rochester.edu/nlp/rocstories/">Story Cloze Test (acl-2022-acl-long-565)</a>                       4  0.75   0.34     4.8   0.0%
 <a href="https://arxiv.org/html/2501.00656v3">IFEval prompt-level loose (paper-2411.15124v5)</a>                 3  1.01   0.35     8.1   0.0%
@@ -1289,8 +1289,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (report-2504.00698v2)</a>                                 2  1.46   0.39    14.1   0.0%
 <a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">SimpleQA (card-ernie-45-posttrained-final)</a>                     2  1.39   0.40    12.0   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-reasoning">Arena-Hard (version/judge unspecified) (paper-2408.1257…</a>       3  1.30   0.40    10.6   0.0%
-<a href="https://github.com/idavidrein/gpqa">GPQA Diamond (card2-deepseek-ai-deepseek-v4-1-flash)</a>           3  2.29   0.37    38.1   0.0%
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">C-Eval (card-ernie-45-posttrained-final)</a>                       2  1.37   0.39    12.4   0.0%
+<a href="https://github.com/idavidrein/gpqa">GPQA Diamond (card2-deepseek-ai-deepseek-v4-1-flash)</a>           3  2.29   0.37    38.1   0.0%
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">τ²-bench aggregate (spark-x26-cards)</a>                           4  1.45   0.45    10.5   0.0%
 <a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified) (card3-ai-sage-gigach…</a>       3  1.13   0.40     7.9   0.0%
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16/blob/bf77c3174f68ad409e1c2aa60daeb46e32d1c606/README.md">SciCode subproblems</a>                                            7  1.05   0.28    13.9   0.0%
@@ -1299,8 +1299,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://lastexam.ai">Humanity's Last Exam (card2-xiaomimimo-mimo-v2-5-pro)</a>          2  1.60   0.40    16.1   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">Humanity's Last Exam with tools (spark-x26-cards)</a>              4  1.28   0.40    10.0   0.0%
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">GPQA Diamond (simple-evals) (report-2504.00698v2)</a>              2  2.09   0.47    19.5   0.0%
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">LiveCodeBench (version unspecified) (card-ernie-45-post…</a>       2  1.32   0.39    11.6   0.0%
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Telecom (tau2-bench-leaderboard-sierra)</a>               5  2.27   0.54    17.6   0.0%
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">LiveCodeBench (version unspecified) (card-ernie-45-post…</a>       2  1.32   0.39    11.6   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MATH-500 (first-party-deepseek-scores)</a>                         2  1.56   0.40    15.0   0.0%
 <a href="https://arxiv.org/html/2601.02346v1">HMMT 2025 (edition unspecified) (card-qwen--qwen3-next-…</a>       4  1.99   0.36    29.7   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B/blob/6e8885a6ff5c1dc5201574c8fd700323f23c25fa/README.md">HMMT February 2025 (first-party-lgai-scores)</a>                   2  1.52   0.42    13.0   0.0%
@@ -1311,14 +1311,14 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">PIQA (paper-2204.06745v1)</a>                                      6  0.60   0.30     4.0   0.0%
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive) (card-final-ling-3-0-fl…</a>       2  1.03   0.40     6.8   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">AIME 2024 (report-2503.01743v2)</a>                                4  1.94   0.62     9.7   0.0%
-<a href="https://arxiv.org/html/2512.13961v2">MBPP+ (card2-ibm-granite-granite-4-0-h-small)</a>                  4  1.05   0.33    10.1   0.0%
 <a href="https://github.com/idavidrein/gpqa">GPQA Diamond (card2-zai-org-glm-4-7)</a>                           2  2.29   0.39    35.1   0.0%
+<a href="https://arxiv.org/html/2512.13961v2">MBPP+ (card2-ibm-granite-granite-4-0-h-small)</a>                  4  1.05   0.33    10.1   0.0%
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive) (spark-x26-cards)</a>              4  1.03   0.33     9.7   0.0%
-<a href="https://github.com/xlang-ai/OSWorld-V2/blob/osworld-v2.1/benchmark_releases/osworld-v2.1.json">OSWorld 2.1 (partial score) (first-party-meta-scores)</a>          4  1.03   0.33     9.6   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">Video-MME (with subtitles) (card2-qwen-qwen2-5-vl-32b-i…</a>       3  0.97   0.35     7.5   0.0%
 <a href="https://huggingface.co/MiniMaxAI/MiniMax-M1-80k/blob/8d1494b1a260e22040d5b9b2eb332eb44500b34d/README.md">MultiChallenge (report-2603.19220v2)</a>                           3  1.11   0.38     8.7   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-reasoning">Arena-Hard (version/judge unspecified) (card-mistralai-…</a>       3  1.30   0.36    12.9   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">MMLU-ProX</a>                                                      7  1.05   0.29    12.9   0.0%
+<a href="https://github.com/xlang-ai/OSWorld-V2/blob/osworld-v2.1/benchmark_releases/osworld-v2.1.json">OSWorld 2.1 (partial score) (first-party-meta-scores)</a>          4  1.03   0.33     9.6   0.0%
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (card3-google-diffusiongemma-26b-a4b-it)</a>              2  1.46   0.39    13.9   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MATH (paper-2405.04324v1)</a>                                      6  1.54   0.54     8.0   0.0%
 <a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">Global-MMLU (gap-google-gemma3n)</a>                               2  1.13   0.39     8.5   0.0%
@@ -1331,12 +1331,12 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Telecom (card-qwen--qwen3-next-80b-a3b-instruc…</a>       4  2.27   0.52    19.0   0.0%
 <a href="https://arxiv.org/html/2607.02770v1">InfographicVQA (gemma4-report)</a>                                 6  1.20   0.34    12.6   0.0%
 <a href="https://arxiv.org/html/2607.02770v1">MMMLU (card3-ibm-granite-granite-4-0-h-1b)</a>                     4  1.30   0.45     8.5   0.0%
-<a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Telecom (tau2-bench-leaderboard-qwen)</a>                 2  2.27   0.48    22.1   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">AndroidWorld (glm-v-github-bench-image)</a>                        2  0.93   0.39     5.7   0.0%
+<a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Telecom (tau2-bench-leaderboard-qwen)</a>                 2  2.27   0.48    22.1   0.0%
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">Terminal-Bench 2.0 (card2-xiaomimimo-mimo-v2-5-pro)</a>            2  1.61   0.42    15.0   0.0%
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">τ²-bench aggregate (card3-google-diffusiongemma-26b-a4b…</a>       2  1.45   0.39    14.0   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">τ-bench Retail (tau2-bench-leaderboard-anthropic)</a>              3  1.53   0.36    18.6   0.0%
-<a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, two attempts) (card-qwen…</a>       3  3.04   0.48    40.3   0.0%
+<a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, two attempts) (card-qwen…</a>       3  3.04   0.48    40.4   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU (paper-2204.02311v5)</a>                                      4  1.67   0.45    14.1   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">HellaSwag (paper-2601.03286v1-hyperclova-x-32b-think)</a>          3  1.07   0.43     6.1   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.6-35B-A3B/blob/995ad96eacd98c81ed38be0c5b274b04031597b0/README.md">MCP-Atlas (public set) (card3-ornith-ai-ornith-1-5-35b-…</a>       2  1.27   0.39    10.7   0.0%
@@ -1412,7 +1412,7 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B/blob/6e8885a6ff5c1dc5201574c8fd700323f23c25fa/README.md">HMMT February 2025 (first-party-nvidia-scores)</a>                 2  1.52   0.39    15.3   0.0%
 <a href="https://github.com/LiveCodeBench/LiveCodeBench">LiveCodeBench v2</a>                                               4  1.03   0.39     7.0   0.0%
 <a href="https://arxiv.org/abs/2608.18409v2">SCHEDBench subset, solver-mediated (feasibility)</a>               5  1.50   0.59     6.5   0.0%
-<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">AutomationBench v1.0.6</a>                                         2  1.36   0.58     5.5   0.0%
+<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">AutomationBench v1.0.6</a>                                         2  1.36   0.58     5.4   0.0%
 <a href="https://nlp.cs.washington.edu/triviaqa/">TriviaQA (paper-2204.02311v5)</a>                                  4  1.17   0.33    12.7   0.0%
 <a href="https://artofproblemsolving.com/wiki/index.php/2025_AIME_I">AIME 2025 (card-microsoft--phi-4-reasoning)</a>                    2  2.13   0.43    24.2   0.0%
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md">IFEval instruction-level strict (card2-ibm-granite-gran…</a>       4  1.01   0.34     9.0   0.0%
@@ -1430,29 +1430,29 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU (paper-2212.12017v3-opt-iml)</a>                              3  1.67   0.47    12.5   0.0%
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16/blob/2dc98e2afe4face0e4ce40972a915c45368bd34a/README.md">SWE-bench Multilingual (card-deepseek-ai-deepseek-v3-1-…</a>       2  1.52   0.39    15.4   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">WinoGrande (paper-2212.12017v3-opt-iml)</a>                        3  1.22   0.36    11.7   0.0%
-<a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">Terminal-Bench 2.1 (card2-tencent-hy3)</a>                         2  1.70   0.39    19.3   0.0%
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">CMMLU (card-ernie-45-posttrained-final)</a>                        2  1.23   0.39    10.0   0.0%
+<a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">Terminal-Bench 2.1 (card2-tencent-hy3)</a>                         2  1.70   0.39    19.3   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU (acl-2023-emnlp-main-844)</a>                                 2  1.67   0.48    12.3   0.0%
 <a href="https://www.swebench.com">SWE-bench Verified (card3-xhtoken-spark-x2-5-4b)</a>               3  1.88   0.42    20.0   0.0%
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive) (card2-ibm-granite-gran…</a>       3  1.03   0.36     8.4   0.0%
 <a href="https://huggingface.co/MiniMaxAI/MiniMax-M1-80k/blob/8d1494b1a260e22040d5b9b2eb332eb44500b34d/README.md">MultiChallenge (card-minimaxai--minimax-m1-80k)</a>                2  1.11   0.39     8.2   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-397B-A17B/blob/8472618112abcbd45acbcdc58436aff4233c23f7/README.md">Toolathlon (Tool Decathlon) (first-party-anthropic-scor…</a>       6  1.20   0.30    16.0   0.0%
 <a href="https://arxiv.org/html/2607.02770v1">MRCR v2 8-needle, 128k (card3-google-diffusiongemma-26b…</a>       2  1.40   0.39    13.1   0.0%
-<a href="https://huggingface.co/Qwen/Qwen3.6-35B-A3B/blob/995ad96eacd98c81ed38be0c5b274b04031597b0/README.md">τ³-bench (report-2606.15007v1)</a>                                 7  0.92   0.28    11.0   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">τ-bench Retail (card-qwen--qwen3-next-80b-a3b-instruct)</a>        4  1.53   0.37    16.9   0.0%
+<a href="https://huggingface.co/Qwen/Qwen3.6-35B-A3B/blob/995ad96eacd98c81ed38be0c5b274b04031597b0/README.md">τ³-bench (report-2606.15007v1)</a>                                 7  0.92   0.28    11.0   0.0%
 <a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md">IFEval (aggregation unspecified) (spark-x26-cards)</a>             4  0.97   0.34     8.3   0.0%
 <a href="https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506">ChartQA (first-party-mistral-scores)</a>                           2  0.66   0.39     2.8   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">HellaSwag (paper-2411.19146v5-puzzle)</a>                          2  1.07   0.39     7.6   0.0%
 <a href="https://arxiv.org/html/2607.02770v1">MATH-Vision (card3-google-diffusiongemma-26b-a4b-it)</a>           2  1.34   0.39    11.7   0.0%
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">Multi-IF (aggregation unspecified) (card-final-ling-3-0…</a>       2  0.92   0.39     5.4   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">MMLU-ProX (report-2603.19220v2)</a>                                3  1.05   0.39     7.3   0.0%
-<a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">OSWorld-Verified (first-party-xiaomi)</a>                          2  1.46   0.39    14.2   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">RealWorldQA (paper-2601.10611v4-molmo2)</a>                        3  0.59   0.36     2.7   0.0%
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (first-party-nvidia-scores)</a>                           2  1.46   0.39    14.1   0.0%
-<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">AutomationBench v1.0.6 (first-party-xiaomi)</a>                    3  1.36   0.47     8.4   0.0%
+<a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">OSWorld-Verified (first-party-xiaomi)</a>                          2  1.46   0.39    14.2   0.0%
 <a href="https://huggingface.co/MiniMaxAI/MiniMax-M1-80k/blob/8d1494b1a260e22040d5b9b2eb332eb44500b34d/README.md">MultiChallenge</a>                                                 7  1.11   0.34    10.8   0.0%
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">IMO-AnswerBench (first-party-lgai-scores)</a>                      2  1.68   0.39    18.7   0.0%
 <a href="https://arxiv.org/html/2607.02770v1">MMMLU (card3-google-diffusiongemma-26b-a4b-it)</a>                 2  1.30   0.39    11.3   0.0%
+<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">AutomationBench v1.0.6 (first-party-xiaomi)</a>                    3  1.36   0.47     8.4   0.0%
 <a href="https://arxiv.org/html/2512.13961v2">MBPP+ (card2-ibm-granite-granite-4-1-8b)</a>                       3  1.05   0.36     8.6   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MATH-500 (card-meituan-longcat-flash-chat)</a>                     7  1.56   0.60     6.6   0.0%
 <a href="https://artofproblemsolving.com/wiki/index.php/2025_AIME_I">AIME 2025 (card-qwen--qwen3-next-80b-a3b-instruct)</a>             4  2.13   0.53    16.4   0.0%
@@ -1496,11 +1496,11 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Telecom (card-qwen--qwen3-235b-a22b-instruct-2…</a>       3  2.27   0.44    26.9   0.0%
 <a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">MATH (subset unspecified) (card2-mistralai-mistral-smal…</a>       2  1.57   0.39    16.1   0.0%
 <a href="https://artofproblemsolving.com/wiki/index.php/2025_AIME_I">AIME 2025 (card-deepseek-ai-deepseek-r1-0528-qwen3-8b)</a>         3  2.13   0.52    17.0   0.0%
-<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">Agents' Last Exam (metric/harness unspecified) (first-p…</a>       3  1.05   0.38     7.6   0.0%
 <a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MBPP (first-party-mistral-scores)</a>                              3  1.31   0.39    11.1   0.0%
 <a href="https://arxiv.org/html/2601.02346v1">LiveCodeBench v6 (window unspecified) (first-party-lgai…</a>       2  1.60   0.39    17.0   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">Video-MME (without subtitles) (card2-qwen-qwen2-5-vl-32…</a>       3  0.83   0.35     5.6   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">RealWorldQA</a>                                                    6  0.59   0.37     2.6   0.0%
+<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">Agents' Last Exam (metric/harness unspecified) (first-p…</a>       3  1.05   0.38     7.5   0.0%
 <a href="https://huggingface.co/ibm-granite/granite-4.1-8b">GSM-Symbolic (card2-ibm-granite-granite-4-1-8b)</a>                3  1.31   0.46     8.1   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">PIQA (card3-huggingfacetb-smollm2-360m-instruct)</a>               2  0.60   0.43     1.9   0.0%
 <a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot (225 exercises, two attempts) (card-deep…</a>       2  3.04   0.41    54.0   0.0%
@@ -1520,22 +1520,22 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/microsoft/Phi-4-reasoning">Arena-Hard (version/judge unspecified) (card-microsoft-…</a>       3  1.30   0.36    13.1   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">MathVista (testmini) (paper-2404.14219v3-phi3)</a>                 3  1.26   0.48     6.9   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">PIQA (paper-2210.11399v2)</a>                                      4  0.60   0.33     3.3   0.0%
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">SEC-Bench Pro (pass@1) (first-party-xiaomi)</a>                    3  1.39   0.51     7.5   0.0%
 <a href="https://www.swebench.com">SWE-bench Verified (speed-meta-muse-glimmer-30b)</a>               2  1.88   0.40    22.5   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MGSM (card-microsoft-phi-4)</a>                                    2  2.09   0.39    29.1   0.0%
 <a href="https://ai.google.com/research/NaturalQuestions">Natural Questions (closed book) (paper-2204.02311v5)</a>           4  1.17   0.35    10.9   0.0%
-<a href="https://allenai.org/data/arc">ARC Easy (acl-2023-emnlp-main-758)</a>                             5  0.78   0.33     5.5   0.0%
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">SEC-Bench Pro (pass@1) (first-party-xiaomi)</a>                    3  1.39   0.51     7.5   0.0%
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Retail (first-party-nvidia-scores)</a>                    2  1.36   0.39    12.3   0.0%
+<a href="https://allenai.org/data/arc">ARC Easy (acl-2023-emnlp-main-758)</a>                             5  0.78   0.33     5.5   0.0%
 <a href="https://arxiv.org/html/2601.02346v1">HMMT 2025 (edition unspecified) (card-qwen--qwen3-235b-…</a>       4  1.99   0.42    22.3   0.0%
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">Terminal-Bench 4.0 (card2-deepseek-ai-deepseek-v4-1-fla…</a>       3  2.67   0.52    26.4   0.0%
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">Terminal-Bench 4.0 (card2-deepseek-ai-deepseek-v4-1-fla…</a>       3  2.67   0.52    26.5   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU (acl-2023-emnlp-main-910)</a>                                 3  1.67   0.36    22.2   0.0%
 <a href="https://arxiv.org/abs/2603.26996v1">FormalProofBench (200 graduate-level Lean 4 problems, a…</a>      11  1.23   0.63     3.9   0.0%
 <a href="https://arxiv.org/html/2606.15007v1">IFBench prompt-level (loose) (first-party-cohere-scores)</a>       2  1.05   0.49     4.6   0.0%
 <a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md">IFEval (aggregation unspecified) (card3-jetbrains-mellu…</a>       5  0.97   0.51     3.7   0.0%
-<a href="https://lastexam.ai">Humanity's Last Exam (card2-tencent-hy4-preview)</a>               2  1.60   0.39    17.1   0.0%
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">CRUXEval-O (card3-ibm-granite-granite-4-0-h-1b)</a>                4  0.83   0.34     5.8   0.0%
 <a href="https://aclanthology.org/2023.emnlp-main.760.pdf">IndoMMLU (zero-shot)</a>                                          11  0.72   0.98     0.5   0.0%
 <a href="https://allenai.org/data/arc">ARC Easy (paper-2203.11171v4)</a>                                  4  0.78   0.54     2.1   0.0%
+<a href="https://lastexam.ai">Humanity's Last Exam (card2-tencent-hy4-preview)</a>               2  1.60   0.39    17.1   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GSM8K (paper-2203.11171v4)</a>                                     3  2.04   0.36    32.7   0.0%
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/lm_eval/tasks/race.py">RACE-high</a>                                                      7  0.58   0.28     4.2   0.0%
 <a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md">GSM-Plus (card3-jetbrains-mellum2-12b-a2-5b-instruct)</a>          5  0.69   0.36     3.8   0.0%
@@ -1549,8 +1549,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">τ²-bench aggregate (card2-google-gemma-4-31b-it)</a>               6  1.45   0.49     8.8   0.0%
 <a href="https://lastexam.ai">Humanity's Last Exam (card2-tencent-hy3)</a>                       2  1.60   0.40    16.2   0.0%
 <a href="https://github.com/idavidrein/gpqa">GPQA Diamond (card2-thinkingmachines-inkling-small)</a>            2  2.29   0.39    34.6   0.0%
-<a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">Terminal-Bench 2.1 (card2-tencent-hy4-preview)</a>                 2  1.70   0.41    17.1   0.0%
 <a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">BrowseComp (first-party-bytedance-seed-scores)</a>                 2  1.26   0.42     8.9   0.0%
+<a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">Terminal-Bench 2.1 (card2-tencent-hy4-preview)</a>                 2  1.70   0.41    17.1   0.0%
 <a href="https://arxiv.org/abs/2506.11928">LiveCodeBench Pro 2025Q2 (Medium) (first-party-lgai-sco…</a>       2  2.04   0.50    16.9   0.0%
 <a href="https://huggingface.co/ibm-granite/granite-4.2-30b">ProfBench (card2-ibm-granite-granite-4-2-30b)</a>                  3  1.01   0.36     7.9   0.0%
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (card-qwen--qwen3.5-4b)</a>                               4  1.46   0.33    19.6   0.0%
@@ -1558,8 +1558,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MBPP (paper-2302.13971v1)</a>                                      4  1.31   0.33    15.7   0.0%
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Telecom (paper-2602.22697v1-interactcs-rl)</a>            2  2.27   0.40    31.6   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GSM8K (acl-2023-acl-long-291)</a>                                  3  2.04   0.38    29.3   0.0%
-<a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">Terminal-Bench 2.1 (card-qwen--qwen3.8-27b)</a>                    3  1.70   0.37    21.2   0.0%
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct">BeyondAIME (card-meituan-longcat-flash-thinking)</a>               6  0.92   0.33     7.6   0.0%
+<a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">Terminal-Bench 2.1 (card-qwen--qwen3.8-27b)</a>                    3  1.70   0.37    21.2   0.0%
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">CRUXEval-O (first-party-qwen-scores)</a>                           7  0.83   0.54     2.3   0.0%
 <a href="https://github.com/google-deepmind/AQuA">AQuA-RAT (paper-2203.11171v4)</a>                                  3  2.67   0.41    42.4   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">Humanity's Last Exam with tools (card2-xiaomimimo-mimo-…</a>       2  1.28   0.40    10.1   0.0%
@@ -1570,8 +1570,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MATH-500 (card-meituan-longcat-flash-thinking)</a>                 6  1.56   0.56     7.6   0.0%
 <a href="https://ai.google.com/research/NaturalQuestions">Natural Questions (closed book) (acl-2023-emnlp-main-75…</a>       5  1.17   0.52     5.1   0.0%
 <a href="https://artofproblemsolving.com/wiki/index.php/2025_AIME_I">AIME 2025 (card-qwen--qwen3-30b-a3b-thinking-2507)</a>             3  2.13   0.36    35.6   0.0%
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16/blob/2dc98e2afe4face0e4ce40972a915c45368bd34a/README.md">SWE-bench Multilingual (card2-tencent-hy3)</a>                     2  1.52   0.39    15.1   0.0%
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (card2-mistralai-mistral-small-3-2-24b-instruc…</a>       2  1.46   0.39    14.1   0.0%
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16/blob/2dc98e2afe4face0e4ce40972a915c45368bd34a/README.md">SWE-bench Multilingual (card2-tencent-hy3)</a>                     2  1.52   0.39    15.1   0.0%
 <a href="https://github.com/arkilpatel/SVAMP">SVAMP (paper-2203.11171v4)</a>                                     3  1.93   0.36    28.7   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GSM8K (paper-2310.06825v1)</a>                                     4  2.04   0.48    18.1   0.0%
 <a href="https://github.com/idavidrein/gpqa">GPQA Diamond (card2-deepseek-ai-deepseek-v3-1)</a>                 2  2.29   0.39    35.1   0.0%
@@ -1611,16 +1611,16 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">WideSearch (card3-ornith-ai-ornith-1-5-35b-a3b)</a>                2  1.02   0.39     7.0   0.0%
 <a href="https://github.com/multi-swe-bench/experiments/tree/6a7d5566f62fa76f4192302cf763051b98e4facc/evaluation">Multi-SWE-bench, 7 languages (MagentLess scaffold)</a>             8  0.85   0.35     5.8   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1">IFEval prompt-level strict (card2-qwen-qwen2-0-5b-instr…</a>       2  0.99   0.39     6.5   0.0%
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16/blob/2dc98e2afe4face0e4ce40972a915c45368bd34a/README.md">SWE-bench Multilingual (card2-tencent-hy4-preview)</a>             2  1.52   0.39    15.4   0.0%
 <a href="https://epoch.ai/benchmarks/use-this-data">LiveCodeBench v6 (Feb–May 2025) (gemma4-report)</a>                6  1.28   0.45     8.0   0.0%
 <a href="https://aclanthology.org/2023.acl-long.855.pdf">CoNLL-2003 English NER, few-shot in-context prompting (…</a>       3  0.98   0.36     7.4   0.0%
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16/blob/2dc98e2afe4face0e4ce40972a915c45368bd34a/README.md">SWE-bench Multilingual (card2-tencent-hy4-preview)</a>             2  1.52   0.39    15.4   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-reasoning">FlenQA (3K-token subset)</a>                                       5  1.78   0.63     7.9   0.0%
 <a href="https://www.swebench.com">SWE-bench Verified (card2-zai-org-glm-4-6)</a>                     2  1.88   0.39    23.5   0.0%
 <a href="https://lastexam.ai">Humanity's Last Exam (card-qwen--qwen3.8-27b)</a>                  3  1.60   0.36    19.3   0.0%
 <a href="https://github.com/sierra-research/tau2-bench/tree/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699">τ³-bench telecom (tau2-bench ≥ v1.0.1)</a>                         7  1.29   0.45     8.0   0.0%
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">MMLU-Redux (card-qwen--qwen3.5-2b)</a>                             3  1.34   0.36    13.5   0.0%
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">Terminal-Bench 4.0 (deepseek-1017-card)</a>                        2  2.67   0.40    44.5   0.0%
 <a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">SimpleQA (gap-google-gemma3)</a>                                   4  1.39   0.36    14.7   0.0%
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">Terminal-Bench 4.0 (deepseek-1017-card)</a>                        2  2.67   0.40    44.5   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.6-35B-A3B/blob/995ad96eacd98c81ed38be0c5b274b04031597b0/README.md">τ³-bench (card3-ai-sage-gigachat3-5-432b-a28b-reasoning)</a>       3  0.92   0.42     4.8   0.0%
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">LongBench v2 (card-qwen--qwen3.5-9b)</a>                           4  1.54   0.37    17.5   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">HallusionBench (card-opengvlab-internvl2-cards)</a>                2  0.69   0.39     3.1   0.0%
@@ -1656,17 +1656,17 @@ test (evaluator)                                          models     a      σ  
 <a href="https://www.swebench.com">SWE-bench Verified (card-qwen--qwen3.5-397b-a17b)</a>              2  1.88   0.39    23.5   0.0%
 <a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/RESULTS.md">KoBALT-700 (Daekeun Kim)</a>                                       6  1.11   0.32    12.1   0.0%
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">SuperGPQA (first-party-bytedance-seed-scores)</a>                  2  1.07   0.39     7.5   0.0%
-<a href="https://arxiv.org/html/2508.10925v1">HealthBench Hard (first-party-openai-scores)</a>                   9  0.80   0.31     6.6   0.0%
 <a href="https://artofproblemsolving.com/wiki/index.php/2026_AIME_I">AIME 2026 (card-qwen--qwen3.5-397b-a17b)</a>                       2  1.96   0.40    23.5   0.0%
+<a href="https://arxiv.org/html/2508.10925v1">HealthBench Hard (first-party-openai-scores)</a>                   9  0.80   0.31     6.6   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">TruthfulQA MC2 (paper-2501.00656v3)</a>                           22  0.29   0.29     1.0   0.0%
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">CRUXEval-O (card2-ibm-granite-granite-4-0-h-small)</a>             4  0.83   0.33     6.1   0.0%
 <a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44/README.md">τ³-bench Banking</a>                                               6  0.82   0.48     2.9   0.0%
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">C-Eval (card-qwen--qwen3.5-9b)</a>                                 4  1.37   0.33    17.0   0.0%
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Telecom (card-qwen--qwen3-30b-a3b-thinking-250…</a>       3  2.27   0.41    31.2   0.0%
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md">BFCL v3 (card3-ibm-granite-granite-4-0-h-1b)</a>                   4  0.73   0.34     4.6   0.0%
-<a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">Terminal-Bench 2.1 (card2-deepseek-ai-deepseek-v4-1-fla…</a>       3  1.70   0.37    21.4   0.0%
 <a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md">IFEval (aggregation unspecified) (card-ernie-45-posttra…</a>       2  0.97   0.39     6.2   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GPQA (subset unspecified) (card-qwen--qwen3-4b-instruct…</a>       3  1.96   0.41    23.3   0.0%
+<a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">Terminal-Bench 2.1 (card2-deepseek-ai-deepseek-v4-1-fla…</a>       3  1.70   0.37    21.4   0.0%
 <a href="https://aclanthology.org/2021.findings-acl.404/">PROST (harness, micro accuracy)</a>                                6  0.89   0.50     3.2   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">AIME 2024 (report-2508.06471v1)</a>                                2  1.94   0.39    25.0   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MATH-500 (card-liquidai-lfm2-5-8b-a1b)</a>                         2  1.56   0.41    14.6   0.0%
@@ -1712,14 +1712,14 @@ test (evaluator)                                          models     a      σ  
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive) (card3-xhtoken-spark-x2…</a>       5  1.03   0.41     6.4   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BIG-Bench Hard (paper-gemma-2403.08295v4)</a>                      3  1.89   0.41    20.9   0.0%
 <a href="https://aclanthology.org/2023.blackboxnlp-1.7.pdf">Integer-sequence completion, unambiguous sequences (8-s…</a>       4  1.50   0.42    12.8   0.0%
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">ExploitGym (pass@1) (first-party-xiaomi)</a>                       3  1.53   0.63     5.9   0.0%
 <a href="https://huggingface.co/meta-models/Muse-Glimmer-30B">WildClawBench (speed-meta-muse-glimmer-30b)</a>                    3  1.25   0.36    11.8   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">HellaSwag (paper-2502.02737v1)</a>                                 3  1.07   0.40     7.0   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">INCLUDE (card-qwen--qwen3-next-80b-a3b-thinking)</a>               4  1.34   0.34    16.1   0.0%
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">ExploitGym (pass@1) (first-party-xiaomi)</a>                       3  1.53   0.63     5.9   0.0%
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (card-qwen--qwen3.6-27b)</a>                              4  1.46   0.33    19.8   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">τ-bench Retail (card-bytedance-seed--seed-oss-36b-instr…</a>       3  1.53   0.41    13.7   0.0%
-<a href="https://www.swebench.com">SWE-bench Verified (card-qwen--qwen3.5-27b)</a>                    3  1.88   0.36    27.9   0.0%
 <a href="https://www.swebench.com">SWE-bench Verified (card-qwen--qwen3.5-122b-a10b)</a>              3  1.88   0.36    27.9   0.0%
+<a href="https://www.swebench.com">SWE-bench Verified (card-qwen--qwen3.5-27b)</a>                    3  1.88   0.36    27.9   0.0%
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">IMO-AnswerBench (card2-zai-org-glm-4-7)</a>                        2  1.68   0.39    18.3   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813">Toolathlon-Verified (card3-ornith-ai-ornith-1-5-35b-a3b)</a>       2  0.93   0.39     5.7   0.0%
 <a href="https://arxiv.org/html/2607.02770v1">MMMLU (card-qwen--qwen3.5-9b)</a>                                  4  1.30   0.33    15.5   0.0%
@@ -1776,8 +1776,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">ARC Challenge (paper-2408.12570v1-jamba15)</a>                     3  1.76   0.84     4.4   0.0%
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">MMLU-Redux (card2-deepseek-ai-deepseek-v3-1)</a>                   3  1.34   0.35    14.3   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">OpenBookQA (acl-2023-findings-emnlp-976)</a>                       2  1.37   0.39    12.5   0.0%
-<a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">HMMT February 2026 (card2-thinkingmachines-inkling-smal…</a>       2  1.95   0.40    24.1   0.0%
 <a href="https://huggingface.co/tencent/Hy3">CL-bench</a>                                                       3  0.87   0.37     5.5   0.0%
+<a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">HMMT February 2026 (card2-thinkingmachines-inkling-smal…</a>       2  1.95   0.40    24.1   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">ARC Challenge (paper-2310.06825v1)</a>                             4  1.76   0.48    13.3   0.0%
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">HumanEval (simple-evals)</a>                                       5  1.09   0.38     8.4   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">τ-bench Airline (card-qwen--qwen3-next-80b-a3b-instruct)</a>       4  1.28   0.41     9.9   0.0%
@@ -1786,11 +1786,11 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Telecom (first-party-google-scores)</a>                   2  2.27   0.41    30.8   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">MMLU-ProX (card-qwen--qwen3-next-80b-a3b-instruct)</a>             4  1.05   0.33    10.1   0.0%
 <a href="https://aclanthology.org/P19-1092/">HEAD-QA (English, harness)</a>                                     4  0.61   0.35     3.0   0.0%
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813">Toolathlon-Verified (first-party-xiaomi)</a>                       3  0.93   0.42     4.8   0.0%
 <a href="https://www.swebench.com">SWE-bench Verified (card2-thinkingmachines-inkling-smal…</a>       2  1.88   0.39    23.4   0.0%
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">SuperGPQA (card-qwen--qwen3-next-80b-a3b-instruct)</a>             4  1.07   0.34     9.9   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.6-35B-A3B/blob/995ad96eacd98c81ed38be0c5b274b04031597b0/README.md">MCP-Atlas (public set) (card2-tencent-hy3)</a>                     2  1.27   0.39    10.5   0.0%
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md">BFCL v3 (card2-ibm-granite-granite-4-0-h-small)</a>                4  0.73   0.33     4.9   0.0%
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813">Toolathlon-Verified (first-party-xiaomi)</a>                       3  0.93   0.42     4.8   0.0%
 <a href="https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506">DocVQA (card2-qwen-qwen2-5-vl-32b-instruct)</a>                    3  0.69   0.37     3.5   0.0%
 <a href="https://epoch.ai/benchmarks/use-this-data">LiveCodeBench v6 (Feb–May 2025) (card-qwen--qwen3-4b-th…</a>       3  1.28   0.36    12.9   0.0%
 <a href="https://artofproblemsolving.com/wiki/index.php/2025_AIME_I">AIME 2025 (card-qwen--qwen3-4b-instruct-2507)</a>                  3  2.13   0.49    19.1   0.0%
@@ -1802,10 +1802,10 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">Humanity's Last Exam with tools (card2-tencent-hy3)</a>            2  1.28   0.40    10.4   0.0%
 <a href="https://aclanthology.org/2023.emnlp-main.418.pdf">MC-TACO as yes/no plausibility classification (accuracy)</a>       5  0.30   0.36     0.7   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">RealWorldQA (card-opengvlab-internvl2-cards)</a>                   2  0.59   0.39     2.3   0.0%
-<a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">INCLUDE</a>                                                        4  1.34   0.35    14.7   0.0%
 <a href="https://www.swebench.com">SWE-bench Verified (card-qwen--qwen3.6-35b-a3b)</a>                3  1.88   0.35    28.2   0.0%
-<a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">Terminal-Bench 2.1 (first-party-google-scores)</a>                 3  1.70   0.38    19.5   0.0%
+<a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">INCLUDE</a>                                                        4  1.34   0.35    14.7   0.0%
 <a href="https://lastexam.ai">Humanity's Last Exam (card2-zai-org-glm-4-6)</a>                   2  1.60   0.39    17.0   0.0%
+<a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">Terminal-Bench 2.1 (first-party-google-scores)</a>                 3  1.70   0.38    19.5   0.0%
 <a href="https://github.com/idavidrein/gpqa">GPQA Diamond (report-2508.10925v1)</a>                             2  2.29   0.39    35.1   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU (card-microsoft-phi-4)</a>                                    2  1.67   0.40    17.9   0.0%
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">MMLU (simple-evals, zero-shot CoT) (report-2504.00698v2)</a>       2  1.02   0.41     6.1   0.0%
@@ -1822,10 +1822,10 @@ test (evaluator)                                          models     a      σ  
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (card-qwen--qwen3-235b-a22b-thinking-2507)</a>            4  1.46   0.38    14.6   0.0%
 <a href="https://artofproblemsolving.com/wiki/index.php/2026_AIME_I">AIME 2026 (card2-thinkingmachines-inkling-small)</a>               2  1.96   0.41    22.5   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1">IFEval prompt-level strict (report-2512.13607v2)</a>               3  0.99   0.42     5.4   0.0%
-<a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">Humanity's Last Exam with tools (card2-tencent-hy4-prev…</a>       2  1.28   0.39    10.6   0.0%
-<a href="https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/README.md">NL2Repo (card2-tencent-hy4-preview)</a>                            2  1.29   0.39    10.7   0.0%
 <a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md">GSM-Plus</a>                                                       6  0.69   0.42     2.7   0.0%
+<a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">Humanity's Last Exam with tools (card2-tencent-hy4-prev…</a>       2  1.28   0.39    10.6   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">INCLUDE (card-qwen--qwen3-4b-thinking-2507)</a>                    3  1.34   0.38    12.4   0.0%
+<a href="https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/README.md">NL2Repo (card2-tencent-hy4-preview)</a>                            2  1.29   0.39    10.7   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">PIQA (acl-2023-emnlp-main-265)</a>                                 2  0.60   0.39     2.4   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">τ-bench Retail (card-qwen--qwen3-4b-thinking-2507)</a>             3  1.53   0.44    12.4   0.0%
 <a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">Agents' Last Exam (metric/harness unspecified) (first-p…</a>       5  1.05   0.32    10.6   0.0%
@@ -1844,8 +1844,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">MGSM (simple-evals)</a>                                            5  0.98   0.35     7.7   0.0%
 <a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">HumanEval (report-2503.01743v2)</a>                                2  1.96   0.39    25.2   0.0%
 <a href="https://arxiv.org/html/2508.06471v1">Terminal-Bench (pre-2.0 release) (card-deepseek-ai-deep…</a>       2  1.11   0.39     8.1   0.0%
-<a href="https://huggingface.co/Qwen/Qwen3.6-35B-A3B/blob/995ad96eacd98c81ed38be0c5b274b04031597b0/README.md">MCP-Atlas (public set) (card2-tencent-hy4-preview)</a>             2  1.27   0.39    10.4   0.0%
 <a href="https://arxiv.org/html/2607.02770v1">MedXPertQA MM (card-qwen--qwen3.5-122b-a10b)</a>                   3  1.73   0.36    23.1   0.0%
+<a href="https://huggingface.co/Qwen/Qwen3.6-35B-A3B/blob/995ad96eacd98c81ed38be0c5b274b04031597b0/README.md">MCP-Atlas (public set) (card2-tencent-hy4-preview)</a>             2  1.27   0.39    10.4   0.0%
 <a href="https://arxiv.org/html/2508.10925v1">HealthBench (first-party-anthropic-scores)</a>                     7  0.77   0.28     7.3   0.0%
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">Arena-Hard v2 aggregate (card-qwen--qwen3-30b-a3b-think…</a>       3  1.85   0.38    23.3   0.0%
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16/blob/2dc98e2afe4face0e4ce40972a915c45368bd34a/README.md">SWE-bench Multilingual (card2-zai-org-glm-4-7)</a>                 2  1.52   0.40    14.6   0.0%
@@ -1870,8 +1870,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://github.com/google-deepmind/AQuA">AQuA-RAT (acl-2023-findings-acl-651)</a>                           3  2.67   0.55    23.7   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/README.md">NL2Repo (card-qwen--qwen3.8-27b)</a>                               3  1.29   0.35    13.3   0.0%
 <a href="https://epoch.ai/benchmarks/use-this-data">LiveCodeBench v6 (Feb–May 2025) (card-qwen--qwen3.5-27b)</a>       4  1.28   0.33    15.0   0.0%
-<a href="https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/README.md">Claw-Eval Pass^3 (card2-xiaomimimo-mimo-v2-5-pro)</a>              2  1.00   0.40     6.4   0.0%
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (card2-zai-org-glm-4-7)</a>                               2  1.46   0.39    13.9   0.0%
+<a href="https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/README.md">Claw-Eval Pass^3 (card2-xiaomimimo-mimo-v2-5-pro)</a>              2  1.00   0.40     6.4   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">OJBench (card-qwen--qwen3-4b-thinking-2507)</a>                    3  1.23   0.36    11.4   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BoolQ (paper-2302.13971v1)</a>                                     4  1.05   0.33    10.2   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">AI2D test (paper-2601.10611v4-molmo2)</a>                          3  0.42   0.36     1.4   0.0%
@@ -1889,29 +1889,29 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">OmniDocBench 1.5 overall (higher is better)</a>                    3  1.05   0.36     8.7   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">HMMT November 2025 (first-party-lgai-scores)</a>                   2  1.17   0.39     9.0   0.0%
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">τ²-bench aggregate (card-qwen--qwen3.5-27b)</a>                    5  1.45   0.45    10.3   0.0%
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">ProgramBench (Almost@1) (first-party-meta-scores)</a>              2  1.02   0.39     6.8   0.0%
 <a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md">IFEval (aggregation unspecified) (card-qwen--qwen3-next…</a>       4  0.97   0.33     8.7   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-397B-A17B/blob/8472618112abcbd45acbcdc58436aff4233c23f7/README.md">Toolathlon (Tool Decathlon) (card2-tencent-hy3)</a>                2  1.20   0.40     9.1   0.0%
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct">BeyondAIME</a>                                                     7  0.92   0.50     3.4   0.0%
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">ProgramBench (Almost@1) (first-party-meta-scores)</a>              2  1.02   0.39     6.8   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">AIME 2024 (card3-open-thoughts-openthinker-7b)</a>                 4  1.94   1.05     3.4   0.0%
 <a href="https://epoch.ai/benchmarks/use-this-data">LiveCodeBench v6 (Feb–May 2025) (card-qwen--qwen3.6-27b)</a>       4  1.28   0.33    15.1   0.0%
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813">Toolathlon-Verified (first-party-anthropic-scores)</a>             6  0.93   0.33     8.0   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BIG-Bench Hard (acl-2023-findings-acl-824-bbh)</a>                 3  1.89   0.38    24.6   0.0%
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813">Toolathlon-Verified (first-party-anthropic-scores)</a>             6  0.93   0.33     8.0   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">PolyMATH (card-qwen--qwen3-next-80b-a3b-thinking)</a>              4  1.14   0.33    12.1   0.0%
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">DeepSWE v1.1 (resolved) (first-party-xiaomi)</a>                   3  1.22   0.61     4.0   0.0%
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Retail (card-qwen--qwen3-4b-thinking-2507)</a>            3  1.36   0.41    10.9   0.0%
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">DeepSWE v1.1 (resolved) (first-party-xiaomi)</a>                   3  1.22   0.61     4.0   0.0%
 <a href="https://github.com/google-deepmind/AQuA">AQuA-RAT (acl-2023-emnlp-main-225)</a>                             3  2.67   0.59    20.2   0.0%
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">LongBench v2 (card-qwen--qwen3.5-397b-a17b)</a>                    2  1.54   0.39    15.7   0.0%
-<a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified) (card3-xhtoken-spark-…</a>       5  1.13   0.45     6.3   0.0%
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (gap-google-gemma3)</a>                                   3  1.46   0.44    11.0   0.0%
+<a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified) (card3-xhtoken-spark-…</a>       5  1.13   0.45     6.3   0.0%
 <a href="https://lastexam.ai">Humanity's Last Exam (report-2508.06471v1)</a>                     2  1.60   0.39    16.8   0.0%
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16/blob/2dc98e2afe4face0e4ce40972a915c45368bd34a/README.md">SWE-bench Multilingual (card-qwen--qwen3.5-397b-a17b)</a>          2  1.52   0.39    15.4   0.0%
 <a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">SimpleQA</a>                                                       4  1.39   0.52     7.1   0.0%
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16/blob/2dc98e2afe4face0e4ce40972a915c45368bd34a/README.md">SWE-bench Multilingual (card-qwen--qwen3.5-397b-a17b)</a>          2  1.52   0.39    15.4   0.0%
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Retail (card-qwen--qwen3-235b-a22b-instruct-25…</a>       3  1.36   0.36    14.1   0.0%
 <a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">τ²-bench Airline (card-qwen--qwen3-next-80b-a3b-thinkin…</a>       4  1.20   0.35    11.8   0.0%
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md">BFCL v3 (card2-ibm-granite-granite-4-1-8b)</a>                     3  0.73   0.36     4.1   0.0%
-<a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">Terminal-Bench 2.1 (card2-thinkingmachines-inkling-smal…</a>       2  1.70   0.39    19.2   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">BrowseComp-ZH (card2-zai-org-glm-4-7)</a>                          2  1.51   0.41    13.4   0.0%
+<a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">Terminal-Bench 2.1 (card2-thinkingmachines-inkling-smal…</a>       2  1.70   0.39    19.2   0.0%
 <a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-shot F1 (paper-2402.0083…</a>       2  0.76   0.43     3.1   0.0%
 <a href="https://arxiv.org/html/2512.13961v2">HumanEval+ (report-2503.01743v2)</a>                               2  1.86   0.39    22.7   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">PIQA (paper-mixtral-2401.04088v1)</a>                              6  0.60   0.29     4.2   0.0%
@@ -1960,8 +1960,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">IMO-AnswerBench (card-qwen--qwen3.6-35b-a3b)</a>                   3  1.68   0.35    22.6   0.0%
 <a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md">IFEval (aggregation unspecified) (report-2512.13961v2)</a>         7  0.97   0.68     2.0   0.0%
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (card-qwen--qwen3.5-397b-a17b)</a>                        2  1.46   0.39    14.0   0.0%
-<a href="https://research.meta.ai/static/muse-wonder-model-card">HealthBench Professional (first-party-meta-scores)</a>             2  0.91   0.39     5.5   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">Global PIQA (card-qwen--qwen3.5-9b)</a>                            4  1.10   0.33    10.8   0.0%
+<a href="https://research.meta.ai/static/muse-wonder-model-card">HealthBench Professional (first-party-meta-scores)</a>             2  0.91   0.39     5.5   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">τ-bench Airline (card-qwen--qwen3-30b-a3b-instruct-2507)</a>       4  1.28   0.42     9.2   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">LiveBench 2024-11-25 (card-qwen--qwen3-next-80b-a3b-ins…</a>       4  0.97   0.35     7.7   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">MMMU (val) (gap-google-gemma3)</a>                                 3  1.25   0.36    12.1   0.0%
@@ -1975,8 +1975,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md">BFCL v3 (report-2512.13607v2)</a>                                  3  0.73   0.36     4.1   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">BrowseComp-ZH (card-qwen--qwen3.5-397b-a17b)</a>                   2  1.51   0.40    14.0   0.0%
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">MuSR (card-ernie-45-posttrained-final)</a>                         2  0.83   0.40     4.3   0.0%
-<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MBPP (paper-gemma-2403.08295v4)</a>                                3  1.31   0.36    13.5   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">SWE-bench Pro (split unspecified) (card-zai-org--glm-5.…</a>       2  2.10   0.39    29.3   0.0%
+<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MBPP (paper-gemma-2403.08295v4)</a>                                3  1.31   0.36    13.5   0.0%
 <a href="https://arxiv.org/html/2503.01743v2">BFCL (version not stated) (card2-allenai-olmo-3-7b-inst…</a>       4  0.86   0.34     6.4   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">τ-bench Retail</a>                                                 4  1.53   0.65     5.6   0.0%
 <a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44/README.md">τ³-bench Banking (card3-lgai-exaone-k-exaone-2-0-750b-a…</a>       2  0.82   0.39     4.5   0.0%
@@ -2022,8 +2022,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://aclanthology.org/2023.findings-emnlp.100.pdf">MenatQA (all factors), exact match, zero-shot</a>                  9  0.61   0.47     1.7   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BoolQ (paper-2212.12017v3-opt-iml)</a>                             3  1.05   0.49     4.5   0.0%
 <a href="https://github.com/idavidrein/gpqa">GPQA Diamond (card-qwen--qwen3.5-9b)</a>                           2  2.29   0.39    35.0   0.0%
-<a href="https://github.com/NVIDIA-NeMo/Evaluator/blob/e77dfb31fd1538080cbfb5a50f0ba0e4cb8f253f/src/nemo_evaluator/benchmarks/terminal_bench_hard.py">Terminal-Bench Hard (nvidia-modelopt-card-baselines)</a>           2  1.88   0.39    23.4   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">MMLU-ProX (card-qwen--qwen3.5-9b)</a>                              4  1.05   0.33     9.7   0.0%
+<a href="https://github.com/NVIDIA-NeMo/Evaluator/blob/e77dfb31fd1538080cbfb5a50f0ba0e4cb8f253f/src/nemo_evaluator/benchmarks/terminal_bench_hard.py">Terminal-Bench Hard (nvidia-modelopt-card-baselines)</a>           2  1.88   0.39    23.4   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GSM8K (acl-2023-emnlp-main-41)</a>                                 2  2.04   0.39    27.8   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">PolyMATH (card-qwen--qwen3.5-2b)</a>                               3  1.14   0.40     8.0   0.0%
 <a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md">IFEval (aggregation unspecified) (card2-huggingfacetb-s…</a>       3  0.97   0.37     6.9   0.0%
@@ -2054,9 +2054,9 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md">BFCL v3 (first-party-lgai-scores)</a>                              2  0.73   0.39     3.6   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">WideSearch (card2-tencent-hy3)</a>                                 2  1.02   0.39     7.0   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">PIQA (card-microsoft-phi-4-mini-instruct)</a>                     11  0.60   0.39     2.3   0.0%
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GSM8K (acl-2023-emnlp-industry-74)</a>                             2  2.04   0.40    26.7   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B/blob/6e8885a6ff5c1dc5201574c8fd700323f23c25fa/README.md">HMMT February 2025 (card2-zai-org-glm-4-7)</a>                     2  1.52   0.47    10.4   0.0%
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (card-qwen--qwen3.5-122b-a10b)</a>                        3  1.46   0.36    16.8   0.0%
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GSM8K (acl-2023-emnlp-industry-74)</a>                             2  2.04   0.40    26.7   0.0%
 <a href="https://pubmedqa.github.io/">PubMedQA (eleutherai-gpt-neo-2-7b-card)</a>                        4  0.42   0.35     1.4   0.0%
 <a href="https://github.com/arkilpatel/SVAMP">SVAMP (acl-2023-emnlp-main-85)</a>                                 2  1.93   0.39    24.8   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">INCLUDE (card-qwen--qwen3-30b-a3b-instruct-2507)</a>               3  1.34   0.36    13.8   0.0%
@@ -2079,13 +2079,13 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md">BFCL v3 (card-qwen-qwen3-coder-30b-a3b-instruct)</a>               2  0.73   0.39     3.6   0.0%
 <a href="https://huggingface.co/zai-org/GLM-5">BrowseComp with context management (card2-tencent-hy3)</a>         2  1.09   0.42     6.7   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">INCLUDE (card-qwen--qwen3.5-397b-a17b)</a>                         2  1.34   0.39    11.7   0.0%
-<a href="https://huggingface.co/tencent/Hy3">SkillsBench 79-task text-only (Claude Code, avg of 3) (…</a>       2  1.11   0.39     8.2   0.0%
 <a href="https://arxiv.org/html/2601.02346v1">LiveCodeBench v6 (window unspecified) (card2-zai-org-gl…</a>       2  1.60   0.48    11.0   0.0%
 <a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">HMMT February 2026 (card-zai-org--glm-5.1)</a>                     2  1.95   0.39    25.1   0.0%
+<a href="https://huggingface.co/tencent/Hy3">SkillsBench 79-task text-only (Claude Code, avg of 3) (…</a>       2  1.11   0.39     8.2   0.0%
 <a href="https://cs.rochester.edu/nlp/rocstories/">Story Cloze Test (paper-2212.12017v3-opt-iml)</a>                  3  0.75   0.36     4.3   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">MathArena Apex (pass@1) (card2-deepseek-ai-deepseek-v4-…</a>       3  1.22   0.36    11.7   0.0%
-<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">WritingBench (card-qwen--qwen3-next-80b-a3b-thinking)</a>          4  1.02   0.33     9.3   0.0%
 <a href="https://huggingface.co/meta-models/Muse-Glimmer-30B">SkillsBench (with skills)</a>                                      3  1.03   0.38     7.3   0.0%
+<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">WritingBench (card-qwen--qwen3-next-80b-a3b-thinking)</a>          4  1.02   0.33     9.3   0.0%
 <a href="https://arxiv.org/html/2601.02346v1">HMMT 2025 (edition unspecified) (card2-deepseek-ai-deep…</a>       3  1.99   0.66     8.9   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B/blob/6e8885a6ff5c1dc5201574c8fd700323f23c25fa/README.md">HMMT February 2025 (card-qwen--qwen3.5-397b-a17b)</a>              2  1.52   0.45    11.5   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">Creative Writing v3 (card-qwen--qwen3-4b-thinking-2507)</a>        3  1.14   0.39     8.4   0.0%
@@ -2103,13 +2103,13 @@ test (evaluator)                                          models     a      σ  
 <a href="https://github.com/facebookresearch/anli">ANLI Round 1 (prompted) (paper-2204.02311v5)</a>                   3  1.92   0.44    19.3   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">MathArena Apex (pass@1) (card2-tencent-hy3)</a>                    2  1.22   0.46     7.0   0.0%
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">MMLU-Redux (card-qwen--qwen3.5-397b-a17b)</a>                      2  1.34   0.40    11.0   0.0%
-<a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">WideSearch (card2-tencent-hy4-preview)</a>                         2  1.02   0.39     6.9   0.0%
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">LongBench v2 (report-2602.15763v2)</a>                             2  1.54   0.39    15.2   0.0%
+<a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">WideSearch (card2-tencent-hy4-preview)</a>                         2  1.02   0.39     6.9   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">BrowseComp-ZH (card-qwen--qwen3.5-122b-a10b)</a>                   3  1.51   0.38    15.6   0.0%
 <a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">τ²-bench Airline (card-qwen--qwen3-235b-a22b-instruct-2…</a>       3  1.20   0.37    10.5   0.0%
-<a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified) (card-qwen--qwen3.8-2…</a>       3  1.13   0.37     9.2   0.0%
 <a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">SimpleQA (card-microsoft-phi-4)</a>                                2  1.39   0.42    11.1   0.0%
 <a href="https://arxiv.org/html/2605.22535v1">TerminalWorld-Verified (200 tasks) with Terminus-2</a>             6  0.82   0.33     5.9   0.0%
+<a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified) (card-qwen--qwen3.8-2…</a>       3  1.13   0.37     9.2   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B/blob/6e8885a6ff5c1dc5201574c8fd700323f23c25fa/README.md">HMMT February 2025 (report-2602.15763v2)</a>                       2  1.52   0.39    15.1   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">LiveCodeBench (version unspecified) (first-party-nvidia…</a>       2  1.32   0.44     9.2   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/README.md">Claw-Eval Pass^3 (card2-tencent-hy3)</a>                           2  1.00   0.39     6.5   0.0%
@@ -2123,8 +2123,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://epoch.ai/benchmarks/use-this-data">LiveCodeBench v6 (Feb–May 2025) (card-qwen--qwen3.5-397…</a>       2  1.28   0.39    10.7   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">Humanity's Last Exam with tools (card-qwen--qwen3.5-397…</a>       2  1.28   0.39    10.8   0.0%
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Retail (card-liquidai-lfm2-5-8b-a1b)</a>                  2  1.36   0.54     6.4   0.0%
-<a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">Terminal-Bench 2.1 (card2-zai-org-glm-5-3-flash)</a>               2  1.70   0.39    18.9   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">BrowseComp-ZH (card2-zai-org-glm-5)</a>                            2  1.51   0.39    14.8   0.0%
+<a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">Terminal-Bench 2.1 (card2-zai-org-glm-5-3-flash)</a>               2  1.70   0.39    18.9   0.0%
 <a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified) (first-party-lgai-sco…</a>       2  1.13   0.47     5.8   0.0%
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">Terminal-Bench 2.0 (card2-zai-org-glm-5)</a>                       2  1.61   0.42    14.5   0.0%
 <a href="https://allenai.org/data/arc">ARC Easy (acl-2023-emnlp-main-102)</a>                             7  0.78   0.53     2.2   0.0%
@@ -2134,15 +2134,15 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">τ-bench Airline (card-qwen--qwen3-235b-a22b-instruct-25…</a>       3  1.28   0.40    10.1   0.0%
 <a href="https://arxiv.org/html/2607.02770v1">MMMLU (card-qwen--qwen3.5-397b-a17b)</a>                           2  1.30   0.40    10.5   0.0%
 <a href="https://arxiv.org/html/2601.02346v1">HMMT 2025 (edition unspecified) (card-qwen--qwen3-30b-a…</a>       3  1.99   0.57    12.1   0.0%
-<a href="https://huggingface.co/tencent/Hy3">SuperChem (card2-tencent-hy3)</a>                                  2  1.03   0.39     7.0   0.0%
 <a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md">IFEval (aggregation unspecified) (card-bytedance-seed--…</a>       4  0.97   0.41     5.6   0.0%
+<a href="https://huggingface.co/tencent/Hy3">SuperChem (card2-tencent-hy3)</a>                                  2  1.03   0.39     7.0   0.0%
 <a href="https://arxiv.org/html/2607.02770v1">MMMU Pro (card-qwen--qwen3.5-2b)</a>                               2  1.22   0.40     9.4   0.0%
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (card2-deepseek-ai-deepseek-v3-1)</a>                     2  1.46   0.39    13.8   0.0%
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">C-Eval (card-qwen--qwen3.5-122b-a10b)</a>                          3  1.37   0.36    14.8   0.0%
 <a href="https://epoch.ai/benchmarks/use-this-data">LiveCodeBench v6 (Feb–May 2025) (card-qwen--qwen3-30b-a…</a>       3  1.28   0.37    12.0   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">MMLU-ProX (report-2512.20848v1)</a>                                3  1.05   0.40     6.9   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">MMLU-ProX (card-qwen--qwen3-4b-thinking-2507)</a>                  3  1.05   0.38     7.6   0.0%
-<a href="https://ai.google.dev/gemma/docs/core/model_card_3">Global-MMLU-Lite (card2-thinkingmachines-inkling-small)</a>        2  1.48   0.40    14.0   0.0%
+<a href="https://ai.google.dev/gemma/docs/core/model_card_3">Global-MMLU-Lite (card2-thinkingmachines-inkling-small)</a>        2  1.48   0.40    14.1   0.0%
 <a href="https://arxiv.org/html/2608.12262v1">Diagram-MMU diagram question answering (DQA accuracy, s…</a>       7  0.87   0.44     3.9   0.0%
 <a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified) (speed-meta-muse-glim…</a>       2  1.13   0.40     7.9   0.0%
 <a href="https://epoch.ai/benchmarks/use-this-data">LiveCodeBench v6 (Feb–May 2025) (card-qwen--qwen3-235b-…</a>       4  1.28   0.43     8.8   0.0%
@@ -2207,9 +2207,9 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BoolQ (acl-2023-findings-emnlp-81)</a>                             2  1.05   0.56     3.5   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU (paper-gemma-2403.08295v4)</a>                                2  1.67   0.43    14.9   0.0%
 <a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">τ²-bench Airline (card-qwen--qwen3-4b-instruct-2507)</a>           3  1.20   0.38    10.1   0.0%
-<a href="https://huggingface.co/tencent/Hy3">SuperChem (card2-tencent-hy4-preview)</a>                          2  1.03   0.40     6.6   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">VitaBench (card-qwen--qwen3.5-397b-a17b)</a>                       2  1.24   0.40     9.6   0.0%
 <a href="https://github.com/NVIDIA-NeMo/Evaluator/blob/e77dfb31fd1538080cbfb5a50f0ba0e4cb8f253f/src/nemo_evaluator/benchmarks/terminal_bench_hard.py">Terminal-Bench Hard (multiverse-hypernova-60b-2602-card)</a>       2  1.88   0.43    18.7   0.0%
+<a href="https://huggingface.co/tencent/Hy3">SuperChem (card2-tencent-hy4-preview)</a>                          2  1.03   0.40     6.6   0.0%
 <a href="https://lastexam.ai">Humanity's Last Exam (deepseek-1017-card)</a>                      2  1.60   0.39    16.8   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">INCLUDE (card-qwen--qwen3-30b-a3b-thinking-2507)</a>               3  1.34   0.37    13.4   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GPQA (subset unspecified) (card-qwen--qwen3-235b-a22b-t…</a>       2  1.96   0.39    25.2   0.0%
@@ -2231,8 +2231,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md">IFEval (aggregation unspecified) (card-liquidai-lfm2-5-…</a>       2  0.97   0.42     5.3   0.0%
 <a href="https://arxiv.org/html/2512.13961v2">AlpacaEval 2 length-controlled (card-deepseek-ai--deeps…</a>       2  1.76   0.44    16.4   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">AI2D test (card-opengvlab-internvl2-cards)</a>                     2  0.42   0.40     1.1   0.0%
-<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">BrowseComp (card-qwen--qwen3.5-122b-a10b)</a>                      3  1.26   0.36    12.5   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">MathVista (testmini) (card-qwen--qwen3.5-122b-a10b)</a>            3  1.26   0.35    12.6   0.0%
+<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">BrowseComp (card-qwen--qwen3.5-122b-a10b)</a>                      3  1.26   0.36    12.5   0.0%
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">Multi-IF (aggregation unspecified) (card-qwen--qwen3-4b…</a>       3  0.92   0.36     6.5   0.0%
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md">BFCL v3 (card-qwen--qwen3-next-80b-a3b-instruct)</a>               4  0.73   0.33     5.0   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">Creative Writing v3</a>                                            4  1.14   0.41     7.6   0.0%
@@ -2250,12 +2250,12 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">MMStar (card-qwen--qwen3.5-2b)</a>                                 2  1.05   0.39     7.3   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">τ-bench Airline (card-qwen--qwen3-4b-instruct-2507)</a>            3  1.28   0.42     9.3   0.0%
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">MMLU-Redux (card2-qwen-qwen3-vl-235b-a22b-thinking)</a>            2  1.34   0.39    11.6   0.0%
-<a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">IntPhys 2</a>                                                      3  0.97   0.37     6.8   0.0%
-<a href="https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/README.md">SWE-bench Pro public set, Qwen-refined (card-qwen--qwen…</a>       5  1.19   0.49     6.0   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">ScreenSpot-Pro</a>                                                 3  0.78   0.35     4.8   0.0%
+<a href="https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/README.md">SWE-bench Pro public set, Qwen-refined (card-qwen--qwen…</a>       5  1.19   0.49     6.0   0.0%
+<a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">IntPhys 2</a>                                                      3  0.97   0.37     6.8   0.0%
 <a href="https://pubmedqa.github.io/">PubMedQA (acl-2023-emnlp-main-265)</a>                             5  0.42   0.47     0.8   0.0%
-<a href="https://huggingface.co/Qwen/Qwen3.6-35B-A3B/blob/995ad96eacd98c81ed38be0c5b274b04031597b0/README.md">MCP-Atlas (public set) (card2-thinkingmachines-inkling-…</a>       2  1.27   0.39    10.7   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">OJBench (card-qwen--qwen3.5-122b-a10b)</a>                         3  1.23   0.35    12.1   0.0%
+<a href="https://huggingface.co/Qwen/Qwen3.6-35B-A3B/blob/995ad96eacd98c81ed38be0c5b274b04031597b0/README.md">MCP-Atlas (public set) (card2-thinkingmachines-inkling-…</a>       2  1.27   0.39    10.7   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">OmniDocBench 1.5 overall (higher is better) (card-qwen-…</a>       2  1.05   0.39     7.2   0.0%
 <a href="https://huggingface.co/zai-org/GLM-5.2">CritPt (card2-thinkingmachines-inkling-small)</a>                  2  1.39   0.41    11.6   0.0%
 <a href="https://super.gluebenchmark.com/tasks">MultiRC (SuperGLUE, prompted, F1a) (paper-2204.02311v5)</a>        3  1.12   0.36     9.7   0.0%
@@ -2266,8 +2266,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://allenai.org/data/arc">ARC Easy (paper-2302.13971v1)</a>                                  4  0.78   0.33     5.5   0.0%
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">BIRD-SQL (dev) (gap-google-gemma3)</a>                             4  0.98   0.44     5.0   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">OSWorld-Verified (card-qwen--qwen3.5-397b-a17b)</a>                2  1.46   0.41    12.7   0.0%
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">MathArena Apex (pass@1) (card2-tencent-hy4-preview)</a>            2  1.22   0.53     5.3   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">SEC-Bench Pro (pass@1) (card2-deepseek-ai-deepseek-v4-1…</a>       3  1.39   0.47     8.5   0.0%
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">MathArena Apex (pass@1) (card2-tencent-hy4-preview)</a>            2  1.22   0.53     5.3   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md">MultiPL-E (card-qwen--qwen3-30b-a3b-instruct-2507)</a>             3  1.13   0.36     9.8   0.0%
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">SuperGPQA (card-qwen--qwen3-4b-instruct-2507)</a>                  3  1.07   0.36     8.9   0.0%
 <a href="https://arxiv.org/html/2607.02770v1">MMMU Pro (card-qwen--qwen3.5-122b-a10b)</a>                        3  1.22   0.36    11.7   0.0%
@@ -2301,13 +2301,13 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/README.md">τ-bench Retail (report-2508.10925v1)</a>                           2  1.53   0.39    15.2   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">Humanity's Last Exam with tools (report-2602.15763v2)</a>          2  1.28   0.40    10.4   0.0%
 <a href="https://huggingface.co/zai-org/GLM-5.1/blob/26e1bd6e011feb778d25ae34b09b07074139d92d/README.md">CyberGym (card2-deepseek-ai-deepseek-v4-1-flash)</a>               3  1.08   0.38     7.9   0.0%
-<a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (card-qwen--qwen3.5-2b)</a>                               2  1.46   0.39    13.7   0.0%
+<a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (card-qwen--qwen3.5-2b)</a>                               2  1.46   0.39    13.8   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">PIQA (paper-2212.12017v3-opt-iml)</a>                              3  0.60   0.36     2.8   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-397B-A17B/blob/8472618112abcbd45acbcdc58436aff4233c23f7/README.md">MCPMark (card-qwen--qwen3.5-397b-a17b)</a>                         2  1.20   0.42     8.3   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">HellaSwag (acl-2023-emnlp-main-892)</a>                            3  1.07   0.35     9.1   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">NOVA-63 (card-qwen--qwen3.5-2b)</a>                                3  0.85   0.39     4.8   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">VitaBench (card-qwen--qwen3.5-122b-a10b)</a>                       3  1.24   0.37    11.0   0.0%
-<a href="https://ai.google.com/research/NaturalQuestions">Natural Questions (closed book) (paper-2310.06825v1)</a>           4  1.17   0.48     5.8   0.0%
+<a href="https://ai.google.com/research/NaturalQuestions">Natural Questions (closed book) (paper-2310.06825v1)</a>           4  1.17   0.48     5.9   0.0%
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">SuperGPQA (card-qwen--qwen3.5-397b-a17b)</a>                       2  1.07   0.39     7.5   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">TruthfulQA MC2 (acl-2023-emnlp-main-183)</a>                       6  0.29   0.32     0.9   0.0%
 <a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md">IFEval (aggregation unspecified) (report-2412.08905v1)</a>         5  0.97   0.51     3.6   0.0%
@@ -2336,7 +2336,7 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">MMLU-ProX (card-qwen--qwen3-30b-a3b-instruct-2507)</a>             3  1.05   0.35     8.7   0.0%
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">AGIEval English (Gemma report)</a>                                 3  1.09   0.37     8.6   0.0%
 <a href="https://huggingface.co/MiniMaxAI/MiniMax-M1-80k/blob/8d1494b1a260e22040d5b9b2eb332eb44500b34d/README.md">MultiChallenge (report-2508.06471v1)</a>                           2  1.11   0.40     7.8   0.0%
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">OpenBookQA (paper-gemma-2403.08295v4)</a>                          2  1.37   0.40    11.6   0.0%
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">OpenBookQA (paper-gemma-2403.08295v4)</a>                          2  1.37   0.40    11.7   0.0%
 <a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">BrowseComp (report-2602.15763v2)</a>                               2  1.26   0.40     9.7   0.0%
 <a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">HMMT February 2026 (card-zai-org--glm-5.2)</a>                     2  1.95   0.43    20.6   0.0%
 <a href="https://github.com/arkilpatel/SVAMP">SVAMP (acl-2023-bea-1-2)</a>                                       2  1.93   0.41    22.2   0.0%
@@ -2363,8 +2363,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://artofproblemsolving.com/wiki/index.php/2025_AIME_I">AIME 2025 (card-qwen--qwen3-235b-a22b-instruct-2507)</a>           2  2.13   0.54    15.3   0.0%
 <a href="https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506">ChartQA (microsoft-phi35-vision-card-benchmarks)</a>               5  0.66   0.80     0.7   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">Creative Writing v3 (card-qwen--qwen3-30b-a3b-thinking-…</a>       3  1.14   0.35    10.3   0.0%
-<a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">SciCode (level unspecified) (card2-thinkingmachines-ink…</a>       2  1.15   0.39     8.7   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Social IQA (paper-2302.13971v1)</a>                                4  0.72   0.34     4.5   0.0%
+<a href="https://huggingface.co/IFM/K2-Horizon-7B/blob/036114ce8d46c32b24c15423211069abb9c5d25e/README.md">SciCode (level unspecified) (card2-thinkingmachines-ink…</a>       2  1.15   0.39     8.7   0.0%
 <a href="https://people.ict.usc.edu/~gordon/copa.html">COPA (paper-2204.02311v5)</a>                                      3  1.00   0.38     6.8   0.0%
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md">BFCL v3 (card-meituan-longcat-flash-thinking)</a>                  5  0.73   0.46     2.5   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/README.md">Claw-Eval Pass^3 (card-qwen--qwen3.6-27b)</a>                      4  1.00   0.37     7.3   0.0%
@@ -2377,8 +2377,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/MiniMaxAI/MiniMax-M1-80k/blob/8d1494b1a260e22040d5b9b2eb332eb44500b34d/README.md">MultiChallenge (card-qwen--qwen3.5-122b-a10b)</a>                  3  1.11   0.36     9.8   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">MMLU-ProX (card-qwen--qwen3.5-397b-a17b)</a>                       2  1.05   0.41     6.6   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/README.md">MultiPL-E (card2-qwen-qwen3-vl-235b-a22b-instruct)</a>             2  1.13   0.39     8.5   0.0%
-<a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">AndroidWorld (card-qwen--qwen3.8-27b)</a>                          3  0.93   0.38     5.9   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">CountBench (card-qwen--qwen3.5-2b)</a>                             2  0.98   0.42     5.5   0.0%
+<a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">AndroidWorld (card-qwen--qwen3.8-27b)</a>                          3  0.93   0.38     5.9   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">MAXIFE (card-qwen--qwen3.5-397b-a17b)</a>                          2  1.06   0.40     7.0   0.0%
 <a href="https://arxiv.org/html/2607.02770v1">MedXPertQA MM (card-qwen--qwen3.5-9b)</a>                          2  1.73   0.39    19.5   0.0%
 <a href="https://github.com/facebookresearch/anli">ANLI Round 2 (prompted) (paper-2204.02311v5)</a>                   3  1.27   0.40    10.1   0.0%
@@ -2400,15 +2400,15 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">Creative Writing v3 (card-qwen--qwen3-30b-a3b-instruct-…</a>       3  1.14   0.41     7.8   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/README.md">SkillsBench 78-task subset (OpenCode, avg of 5)</a>                5  1.11   0.51     4.8   0.0%
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">τ²-bench aggregate (card-qwen--qwen3.5-9b)</a>                     4  1.45   0.63     5.3   0.0%
-<a href="https://huggingface.co/Qwen/Qwen3.5-397B-A17B/blob/8472618112abcbd45acbcdc58436aff4233c23f7/README.md">Toolathlon (Tool Decathlon) (card-qwen--qwen3.5-397b-a1…</a>       2  1.20   0.47     6.5   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">VitaBench (card-qwen--qwen3.6-35b-a3b)</a>                         3  1.24   0.37    11.0   0.0%
+<a href="https://huggingface.co/Qwen/Qwen3.5-397B-A17B/blob/8472618112abcbd45acbcdc58436aff4233c23f7/README.md">Toolathlon (Tool Decathlon) (card-qwen--qwen3.5-397b-a1…</a>       2  1.20   0.47     6.5   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B/blob/6e8885a6ff5c1dc5201574c8fd700323f23c25fa/README.md">HMMT February 2025 (card-qwen--qwen3.6-27b)</a>                    2  1.52   0.40    14.6   0.0%
 <a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md">IFEval (aggregation unspecified) (card-qwen--qwen3.5-39…</a>       2  0.97   0.39     6.2   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">EmbSpatial-Bench (card-qwen--qwen3.5-2b)</a>                       2  0.91   0.39     5.5   0.0%
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">MMLU-Redux (card-deepseek-ai--deepseek-r1-0528)</a>                2  1.34   0.39    11.9   0.0%
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro">MMLU-Pro (card-qwen--qwen3-235b-a22b-instruct-2507)</a>            2  1.46   0.39    14.1   0.0%
-<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">AutomationBench v1.0.6 (deepseek-1017-card)</a>                    2  1.36   0.39    12.2   0.0%
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">SuperGPQA (card-qwen--qwen3.5-122b-a10b)</a>                       3  1.07   0.35     9.1   0.0%
+<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">AutomationBench v1.0.6 (deepseek-1017-card)</a>                    2  1.36   0.39    12.2   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">MMLongBench-Doc (card-qwen--qwen3.5-2b)</a>                        2  0.93   0.39     5.8   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">WinoGrande (paper-gemma-2403.08295v4)</a>                          2  1.22   0.39     9.8   0.0%
 <a href="https://arxiv.org/html/2212.12017v3">RTE (prompted) (paper-2204.02311v5)</a>                            3  1.12   0.40     7.9   0.0%
@@ -2418,8 +2418,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">Humanity's Last Exam with tools (card2-deepseek-ai-deep…</a>       2  1.28   0.39    10.6   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-reasoning">Omni-MATH</a>                                                      7  0.65   0.56     1.4   0.0%
 <a href="https://github.com/xlang-ai/OSWorld-V2/blob/osworld-v2.1/benchmark_releases/osworld-v2.1.json">OSWorld 2.1 (partial score) (first-party-anthropic-scor…</a>       3  1.03   0.36     8.0   0.0%
-<a href="https://huggingface.co/zai-org/GLM-5">BrowseComp with context management (card2-thinkingmachi…</a>       2  1.09   0.39     7.9   0.0%
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">IMO-AnswerBench (card-zai-org--glm-5.2)</a>                        2  1.68   0.40    17.4   0.0%
+<a href="https://huggingface.co/zai-org/GLM-5">BrowseComp with context management (card2-thinkingmachi…</a>       2  1.09   0.39     7.9   0.0%
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">SuperGPQA (card2-qwen-qwen3-vl-235b-a22b-instruct)</a>             2  1.07   0.39     7.6   0.0%
 <a href="https://people.ict.usc.edu/~gordon/copa.html">COPA (acl-2023-findings-emnlp-508)</a>                             3  1.00   0.37     7.2   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">Creative Writing v3 (card2-qwen-qwen3-vl-235b-a22b-thin…</a>       2  1.14   0.39     8.5   0.0%
@@ -2516,8 +2516,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://arxiv.org/html/2512.13961v2">MBPP+ (report-2503.01743v2)</a>                                    2  1.05   0.39     7.4   0.0%
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">Multi-IF (aggregation unspecified) (card3-liquidai-lfm2…</a>       5  0.92   0.64     2.1   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">Video-MME (with subtitles) (card-qwen--qwen3.5-122b-a10…</a>       3  0.97   0.35     7.5   0.0%
-<a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">OSWorld-Verified (card-qwen--qwen3.5-9b)</a>                       2  1.46   0.39    14.2   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">SealQA Seal-0 (card-qwen--qwen3.5-122b-a10b)</a>                   3  1.00   0.36     7.9   0.0%
+<a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">OSWorld-Verified (card-qwen--qwen3.5-9b)</a>                       2  1.46   0.39    14.2   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">LiveBench 2024-11-25 (card2-qwen-qwen3-vl-235b-a22b-ins…</a>       2  0.97   0.39     6.2   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">SLAKE (card-qwen--qwen3.5-122b-a10b)</a>                           3  0.98   0.35     7.7   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.6-35B-A3B/blob/995ad96eacd98c81ed38be0c5b274b04031597b0/README.md">MCP-Atlas (public set) (card-zai-org--glm-5.1)</a>                 2  1.27   0.39    10.7   0.0%
@@ -2574,9 +2574,9 @@ test (evaluator)                                          models     a      σ  
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/lm_eval/tasks/wsc273.py">Winograd Schema Challenge (WSC273) (paper-2204.02311v5)</a>        3  0.76   0.35     4.6   0.0%
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">TextVQA (paper-2404.14219v3-phi3)</a>                              3  0.40   0.40     1.0   0.0%
 <a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">τ²-bench Airline (card-qwen--qwen3-30b-a3b-thinking-250…</a>       3  1.20   0.48     6.4   0.0%
+<a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">MMLU-Redux (card-qwen--qwen3.5-9b)</a>                             2  1.34   0.39    11.8   0.0%
 <a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">AutomationBench v1.0.6 (card2-zai-org-glm-5-3-flash)</a>           2  1.36   0.48     7.9   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813">Toolathlon-Verified (card2-thinkingmachines-inkling-sma…</a>       2  0.93   0.40     5.4   0.0%
-<a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">MMLU-Redux (card-qwen--qwen3.5-9b)</a>                             2  1.34   0.39    11.8   0.0%
 <a href="https://arxiv.org/html/2607.02770v1">MATH-Vision (card-qwen--qwen3.5-9b)</a>                            2  1.34   0.39    12.0   0.0%
 <a href="https://github.com/PaddlePaddle/ERNIE/blob/790a50b045d1aca2753d5395d8bec0806b2e6925/README.md">Multi-IF (aggregation unspecified) (card-qwen--qwen3-30…</a>       3  0.92   0.36     6.4   0.0%
 <a href="https://aclanthology.org/2023.emnlp-main.891.pdf">RadNLI (3-class radiology NLI), zero-shot macro-F1</a>             3  1.29   0.53     6.0   0.0%
@@ -2604,8 +2604,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">Agents' Last Exam (metric/harness unspecified) (deepsee…</a>       2  1.05   0.39     7.2   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">RefSpatial-Bench (card-qwen--qwen3.5-397b-a17b)</a>                2  0.95   0.39     5.9   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-397B-A17B/blob/8472618112abcbd45acbcdc58436aff4233c23f7/README.md">We-Math (card-qwen--qwen3.5-397b-a17b)</a>                         2  1.07   0.41     6.7   0.0%
-<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">Agents' Last Exam (metric/harness unspecified) (card2-z…</a>       2  1.05   0.40     6.9   0.0%
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/v0.0.1/lm_eval/tasks/lambada.py">LAMBADA (OpenAI version), last-word accuracy (lm-eval-h…</a>      11  0.70   1.21     0.3   0.0%
+<a href="https://huggingface.co/zai-org/GLM-5.3-Flash/blob/eb9eb208eb0d988989d07a6a12d0fdeb5f52574a/README.md">Agents' Last Exam (metric/harness unspecified) (card2-z…</a>       2  1.05   0.40     6.9   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">ZEROBench subquestions (card-qwen--qwen3.6-35b-a3b)</a>            3  0.93   0.35     6.9   0.0%
 <a href="https://epoch.ai/benchmarks/use-this-data">LiveCodeBench v6 (Feb–May 2025) (card-qwen--qwen3.5-9b)</a>        2  1.28   0.40    10.5   0.0%
 <a href="https://cs.rochester.edu/nlp/rocstories/">Story Cloze Test (paper-2210.11399v2)</a>                          2  0.75   0.39     3.6   0.0%
@@ -2635,8 +2635,8 @@ test (evaluator)                                          models     a      σ  
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">SimpleVQA (card-qwen--qwen3.5-397b-a17b)</a>                       2  0.90   0.39     5.4   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">Terminal-Bench 3.0 (card2-deepseek-ai-deepseek-v4-1-fla…</a>       3  1.18   0.60     4.0   0.0%
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md">BFCL v3 (report-2508.06471v1)</a>                                  2  0.73   0.39     3.6   0.0%
-<a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">SuperGPQA (card-qwen--qwen3.6-27b)</a>                             2  1.07   0.39     7.6   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">HellaSwag (acl-2023-emnlp-main-39)</a>                             2  1.07   0.39     7.6   0.0%
+<a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">SuperGPQA (card-qwen--qwen3.6-27b)</a>                             2  1.07   0.39     7.6   0.0%
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md">BFCL v3 (card-qwen--qwen3-30b-a3b-instruct-2507)</a>               3  0.73   0.36     4.2   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1">CNMO 2024 (card-deepseek-ai--deepseek-r1-0528)</a>                 2  1.13   0.41     7.7   0.0%
 <a href="https://allenai.org/data/arc">ARC Easy (paper-2210.11399v2)</a>                                  2  0.78   0.44     3.2   0.0%
@@ -2672,12 +2672,12 @@ test (evaluator)                                          models     a      σ  
 <a href="https://arxiv.org/html/2512.13961v2">ZebraLogic (card-qwen--qwen3-30b-a3b-instruct-2507)</a>            3  1.53   0.79     3.7   0.0%
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md">BFCL v3 (card2-qwen-qwen3-vl-235b-a22b-instruct)</a>               2  0.73   0.39     3.6   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">VLMs Are Blind (card-qwen--qwen3.6-27b)</a>                        2  1.02   0.39     6.9   0.0%
-<a href="https://ai.google.com/research/NaturalQuestions">Natural Questions (closed book) (acl-2023-emnlp-main-46…</a>       2  1.17   0.41     8.2   0.0%
+<a href="https://ai.google.com/research/NaturalQuestions">Natural Questions (closed book) (acl-2023-emnlp-main-46…</a>       2  1.17   0.41     8.3   0.0%
 <a href="https://allenai.org/data/strategyqa">StrategyQA (acl-2023-emnlp-main-41)</a>                            2  0.99   0.39     6.3   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">RealWorldQA (card-qwen--qwen3.5-2b)</a>                            2  0.59   0.39     2.3   0.0%
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">OpenBookQA (acl-2023-emnlp-main-81)</a>                            2  1.37   0.50     7.4   0.0%
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">PIQA (paper-2310.06825v1)</a>                                      4  0.60   0.40     2.3   0.0%
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash">Terminal-Bench 3.0 (first-party-google-scores)</a>                 2  1.18   0.46     6.7   0.0%
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">PIQA (paper-2310.06825v1)</a>                                      4  0.60   0.40     2.3   0.0%
 <a href="https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/README.md">DeepPlanning (card-qwen--qwen3.5-9b)</a>                           4  0.94   0.60     2.4   0.0%
 <a href="https://huggingface.co/thinkingmachines/Inkling-Small/blob/8cc5877b44/README.md">τ³-bench Banking (card2-thinkingmachines-inkling-small)</a>        2  0.82   0.44     3.5   0.0%
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md">BFCL v3 (card-qwen--qwen3-30b-a3b-thinking-2507)</a>               3  0.73   0.36     4.2   0.0%
@@ -4933,7 +4933,7 @@ Changes: selected numerical cells transcribed into JSON; percentages divided by 
   <sub>Vladimir Arkhipkin, Andrei Filatov, Viacheslav Vasilev, Anastasia Maltseva, Said Azizov, Igor Pavlov, Julia Agafonova, Andrey Kuznetsov and Denis Dimitrov. Kandinsky 3.0 Technical Report. arXiv:2312.03511v2 (2023), CC BY 4.0. Figures 10, 13 and 16: printed outright-win fractions transcribed unchanged; tied/both/neither votes remain excluded from wins. No chart digitization or fabricated reference-model self-comparison. No endorsement.</sub>
 - **Kandinsky 2.1 card — original COCO-30k FID** · first-party · [Apache-2.0](../licenses/kandinsky21-card-original-fid-Apache-2.0.txt) · [terms](https://huggingface.co/kandinsky-community/kandinsky-2-1/blob/04b366659663bf60deacb96fd3e38f1cb39a3be4/README.md) · checked 2026-10-06  
   <sub>Kandinsky-community / AI Forever. Original Kandinsky 2.1 zero-shot COCO-30k FID, Apache-2.0 model-card documentation. Value retained as 8.21 FID; lower is better, no percentage conversion. No endorsement.</sub>
-- **Terminal-Bench 4.0 official leaderboard submissions** · leaderboard · [Apache-2.0](../licenses/terminal-bench-leaderboard-submissions-Apache-2.0.txt) · [terms](https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/LICENSE) · checked 2026-12-16  
+- **Terminal-Bench 4.0 official leaderboard submissions** · leaderboard · [Apache-2.0](../licenses/terminal-bench-leaderboard-submissions-Apache-2.0.txt) · [terms](https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/LICENSE) · checked 2026-12-20  
   <sub>Terminal-Bench maintainers (harbor-framework/terminal-bench), official Terminal-Bench 4.0 leaderboard submission files, Apache-2.0. Selected published accuracy per submission; model IDs mapped; percentages converted to fractions. No endorsement.</sub>
 - **Zapier AutomationBench README: public-set pass rates** · leaderboard · [MIT](../licenses/zapier-automationbench-readme-MIT.txt) · [terms](https://github.com/zapier/AutomationBench/blob/4a8e1061254004d9dac807054eed33fad7d1ff14/LICENSE) · checked 2026-10-07  
   <sub>Zapier, Inc., AutomationBench (github.com/zapier/AutomationBench), MIT. Selected pass rates from the README's public 600-task table; model IDs mapped; percentages converted to fractions. No endorsement.</sub>
@@ -6289,5 +6289,9 @@ Changes: selected numerical cells transcribed into JSON; percentages divided by 
   <sub>naklecha/caramel-2 model card, pinned revision c9d3330, observed 2026-12-18. Lab-reported, not independent. No endorsement.</sub>
 - **perplexity-ai/hydra-1-flash model card** · first-party · Factual vendor-reported score (not licensed content) · [terms](https://huggingface.co/perplexity-ai/hydra-1-flash/blob/0932da0b01300e77c6e7fdbe536d16ab147b2a9f/README.md) · checked 2026-12-18  
   <sub>perplexity-ai/hydra-1-flash model card, pinned revision 0932da0, observed 2026-12-18. Lab-reported, not independent. No endorsement.</sub>
+- **Prime Intellect INTELLECT-4 model card and launch blog (vendor-reported scores and model facts)** · first-party · Factual vendor-reported score (not licensed content) · [terms](https://huggingface.co/PrimeIntellect/INTELLECT-4/blob/443d0b7be99c37a3fd7a7bbdce1fb29ccb8c3a57/README.md) · checked 2026-12-20  
+  <sub>Prime Intellect, PrimeIntellect/INTELLECT-4 model card (revision 443d0b7, MIT) and launch blog (Dec 18th, 2026). Only Prime Intellect's own INTELLECT-4 column, hand-recorded one figure at a time on 2026-12-20; percentages converted to fractions. Other models' columns not used: the blog says they report 'the higher of the score published by the model or benchmark authors' and their own evaluation, without saying which. Lab-reported, not independent measurements. No endorsement.</sub>
+- **Noetra official model pages, press release and tech blog (model facts)** · first-party · Factual vendor-published model facts (not licensed content) · [terms](https://www.noetra.co.jp/news/press/20261218_01/) · checked 2026-12-20  
+  <sub>Noetra Inc., official model pages for Noetra-110B and Noetra-226B-A20B, press release of 2026-12-18 and the Noetra Tech Blog article on Noetra-226B-A20 (Zenn, 2026-12-18), observed 2026-12-20. Context windows, parameter counts and release date only; no scores (the blog's results are normalised charts).</sub>
 
 [interactive version](https://whatmodel.sh/method)

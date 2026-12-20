@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄█▇▅●▃▅▂▁▁    #125 of 337     41%      4
 coding          ▁▁▁▃▆█▇●▅▄▂▁   #129 of 490*     28%      1
 chat &amp; writing  ▁▁▁▄▆▄▇█●█▇▁   #144 of 415*     13%      1
-math            ▁▁▃▆●▅█▅▂▁▁▁    #269 of 461    9.3%      3
+math            ▁▁▃▆●▅█▅▂▁▁▁    #269 of 461    9.4%      3
 web search      ●█···█····██       #5 of 5*    8.6%      1
 </pre>
 
@@ -43,7 +43,7 @@ Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [Grok 4.3](grok-4-3.md), [Qwen
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1384.2  ▁▂▃▄●▅▆█▄▃▁▁ beats 38/152  avg 1004       28%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1384.2  ▁▂▃▄●▅▆█▄▃▁▁ beats 38/152  avg 1005       28%  sharp
 </pre>
 
 </details>
@@ -59,7 +59,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #269 of 461 · 9.3% of its score</summary>
+<details><summary>math · #269 of 461 · 9.4% of its score</summary>
 
 Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 

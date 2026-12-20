@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task                vs the others          rank  counts  tests
 agent tasks         ▁▁▃●▆▅▅▃▄▁▁▁    #312 of 378    4.1%      4
 coding              ▁▁▁▃▅█●▆▅▃▂▁    #241 of 560     23%      3
-chat &amp; writing      ▁▁▁▄▅▄▇●▇█▆▁   #242 of 487*    6.6%      2
+chat &amp; writing      ▁▁▁▄▅▄▇●▇█▆▁   #242 of 487*    6.5%      2
 math                ▁▂▃▇●▆█▅▂▁▁▁    #362 of 561     20%      4
 vision &amp; documents  ▁▁▂▃▂▃●▃▆▇█▄   #142 of 195*    3.1%      2
 web search          ▂▁▂▆▄█▅●▁▂▁▁    #12 of 102*    1.3%      1
@@ -51,7 +51,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #242 of 487 · 6.6% of its score</summary>
+<details><summary>chat &amp; writing · #242 of 487 · 6.5% of its score</summary>
 
 Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [Gemma 3 12B](gemma-3-12b.md) here, though they rank lower overall.
 

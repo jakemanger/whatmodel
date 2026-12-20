@@ -33,7 +33,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">Humanity's Last Exam with tools (…</a>   37.7%  ▃·●·▅····▅·█ beats 1/8    very hard · avg 11%    3.4%  at its level
 <a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">Toolathlon (Tool Decathlon) (make…</a>   35.5%  ▃··●··▃··▃█▅ beats 1/8    very hard · avg 14%    3.1%  at its level
 <a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">Terminal-Bench 2.0 (maker)</a>           46.3%  █●···██··███ beats 1/6    hard · avg 17%         2.7%  at its level
-<a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">OSWorld-Verified (maker)</a>             39.0%  ●▄·····▄·▄▄▄ beats 1/6    hard · avg 18%         2.1%  at its level
+<a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">OSWorld-Verified (maker)</a>             39.0%  ●▄·····▄·▄▄▄ beats 1/6    hard · avg 18%         2.0%  at its level
 <a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">τ²-bench Telecom (maker)</a>             92.5%  ▃·▅▅▃▃··●▃▃▅ beats 7/13   hard · avg 18%         1.8%  sharp · at its level · noisy
 <a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">SWE-bench Pro (maker)</a>                52.4%  ▄·····●·▄▄▄█ beats 1/6    hard · avg 30%         1.3%  blunt · at its level
 <a href="https://arxiv.org/html/2606.11070v1">T1-Bench multi-domain conversatio…</a>    7.2%  ●▂··▂·▂·▂▂█▄ beats 0/11   hard · avg 25%         0.0%  blunt · at its level · noisy

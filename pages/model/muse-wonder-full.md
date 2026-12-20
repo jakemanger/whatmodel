@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▇▅▆▃▅●▁▁    #18 of 337     56%      3
+agent tasks  ▁▁▄█▇▅▆▃▅●▁▁    #18 of 337     57%      3
 coding       ▁▁▁▃▆█▇▆▅▄●▁   #15 of 490*     36%      1
 </pre>
 
-<details><summary>agent tasks · #18 of 337 · 56% of its score</summary>
+<details><summary>agent tasks · #18 of 337 · 57% of its score</summary>
 
 Trails [MiniMax-M4](minimax-m4.md), [Claude Opus 5](claude-opus-5.md) here, though they rank lower overall.
 
@@ -39,7 +39,7 @@ Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Gemini 4 Hydrogen](gemini-4-hydrogen.m
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1722.2  ▁▂▃▄▅▅▆█●▃▁▁ beats 138/152  avg 1004       36%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1722.2  ▁▂▃▄▅▅▆█●▃▁▁ beats 138/152  avg 1005       36%  sharp
 </pre>
 
 </details>
@@ -48,7 +48,7 @@ test                       result  vs the others in its run    difficulty  count
 
 <pre>
 test                              result  vs the others in its run  difficulty           counts  why
-<a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">ProgramBench (Almost@1) (maker)</a>    59.0%  ▄▄·█▄▄·▄·▄·● beats 8/8    very hard · avg 12%    3.4%  at its level · small run
+<a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">ProgramBench (Almost@1) (maker)</a>    59.0%  █▄·█▄▄·▄·▄·● beats 9/9    very hard · avg 12%    3.4%  at its level · small run
 <a href="https://research.meta.ai/static/muse-wonder-model-card#page=3">HealthBench Professional (maker)</a>   62.3%  ▂·▂··▂▂▂█●▂▄ beats 10/13  hard · avg 22%         3.1%  blunt · at its level · small run
 </pre>
 

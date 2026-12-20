@@ -29,7 +29,7 @@ Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md) here, tho
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.2122 IPS  ▁▁▁▃▃█▃▂▂●▁▁ beats 78/82  avg -0.534 IPS           12%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-14-4-1-0-gemini-gemini-4-carbon-high-antigravity-cli.json">Terminal-Bench 4.1</a>                       64.5%  ▁▁▁▁·▃▁▃▄▅▇● beats 32/34  very hard · avg 1.1%    4.5%  sharp · at its level
+<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-14-4-1-0-gemini-gemini-4-carbon-high-antigravity-cli.json">Terminal-Bench 4.1</a>                       64.5%  ▁▁▁▁·▃▁▃▄▄▆● beats 33/35  very hard · avg 1.0%    4.7%  sharp · at its level
 </pre>
 
 </details>
@@ -40,7 +40,7 @@ Trails [Claude Sonnet 5.5](claude-sonnet-5-5.md), [Claude Opus 5.5](claude-opus-
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1757.1  ▁▂▃▄▅▅▆█▄●▁▁ beats 145/152  avg 1004      9.4%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1757.1  ▁▂▃▄▅▅▆█▄●▁▁ beats 145/152  avg 1005      9.4%  sharp
 </pre>
 
 </details>

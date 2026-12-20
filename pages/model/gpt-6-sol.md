@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█▇▅▆▃▅●▁▁    #21 of 337     14%      4
+agent tasks         ▁▁▄█▇▅▆▃▅●▁▁    #21 of 337     15%      4
 coding              ▁▁▁▃▆█▇▆▅▄●▁    #23 of 490    9.2%      3
 chat &amp; writing      ▁▁▁▄▆▄▇█▆█●▁   #54 of 415*    2.6%      1
 math                ▁▁▃▆▇▅█▅▂●▁▁    #11 of 461     31%      6
@@ -24,7 +24,7 @@ vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇●▄   #46 of 159*    2.
 web search          ▁▁▂▅▃█●▃▁▁▁▁    #23 of 90*    1.0%      1
 </pre>
 
-<details><summary>agent tasks · #21 of 337 · 14% of its score</summary>
+<details><summary>agent tasks · #21 of 337 · 15% of its score</summary>
 
 Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md) here, though they rank higher overall. Trails [Claude Fable 5](claude-fable-5.md), [Claude Mythos Preview (limited preview)](claude-mythos-preview.md), [MiniMax-M4](minimax-m4.md) here, though they rank lower overall.
 
@@ -44,7 +44,7 @@ Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md) here, though they rank hig
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1673.4  ▁▂▃▄▅▅▆█●▃▁▁ beats 130/152  avg 1004          5.8%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1673.4  ▁▂▃▄▅▅▆█●▃▁▁ beats 130/152  avg 1005          5.8%  sharp
 <a href="https://openai.com/index/introducing-gpt-6-sol-and-luna">DeepSWE v1.1 (resolved) (maker)</a>      68.8%  █··●▃····▃·▃ beats 3/6      hard · avg 21%    1.8%  at its level
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/676755cd82ed2886048e282f1a6106ddf6e5fea5/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   82.7%  ▁▁▁▁·▁▂▃▅▃█● beats 39/49    hard · avg 18%    1.6%  sharp
 </pre>
