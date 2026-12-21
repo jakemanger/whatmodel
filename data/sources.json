@@ -7443,7 +7443,8 @@
       "developers.openai.com/api/docs/models/gpt-6.2-sol",
       "openai.com/index/introducing-gpt-6-2-astra-sol",
       "developers.openai.com/api/docs/models/gpt-6.3-astra",
-      "openai.com/index/introducing-gpt-6-3-astra/"
+      "openai.com/index/introducing-gpt-6-3-astra/",
+      "developers.openai.com/api/docs/models/gpt-6.2-cyber"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
@@ -11648,7 +11649,9 @@
     "match": [
       "platform.claude.com/docs/en/models/sonnet-5-5/overview",
       "platform.claude.com/docs/en/models/haiku-5-5/overview",
-      "platform.claude.com/docs/en/about-claude/pricing"
+      "platform.claude.com/docs/en/about-claude/pricing",
+      "platform.claude.com/docs/en/models/opus-5-6/overview",
+      "platform.claude.com/docs/en/models/sonnet-5-6/overview"
     ],
     "exact": true,
     "verdict": "allowed",
@@ -11860,7 +11863,8 @@
       "www-cdn.anthropic.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5/Claude%20Mythos%20Preview%20System%20Card.pdf",
       "www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf",
       "anthropic.com/news/releasing-claude-instant-1-2",
-      "assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf"
+      "assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf",
+      "assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf"
     ],
     "kind": "first-party",
     "license": "Factual vendor-reported score (not licensed content)",
@@ -11945,7 +11949,11 @@
       "openai.com/index/gpt-5-5-instant",
       "openai.com/index/gpt-5-1-for-developers",
       "openai.com/index/introducing-gpt-6-1-terra/#a-significant-step-up-on-factuality-and-coding",
-      "openai.com/index/introducing-gpt-6-3-astra/#benchmarks"
+      "openai.com/index/introducing-gpt-6-3-astra/#benchmarks",
+      "deploymentsafety.openai.com/gpt-ada",
+      "openai.com/index/voyager",
+      "deploymentsafety.openai.com/gpt-6-2-cyber",
+      "openai.com/index/introducing-gpt-6-2-cyber"
     ],
     "kind": "first-party",
     "license": "Factual vendor-reported score (not licensed content)",
@@ -19446,7 +19454,9 @@
       "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/059823c239a81a8f23f565818256c1a694c7b815/benchmarks.parquet",
       "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/059823c239a81a8f23f565818256c1a694c7b815/leaderboard.parquet",
       "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/benchmarks.parquet",
-      "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/leaderboard.parquet"
+      "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/f17a220f5c0831cea273417c3ddd5bde39e102b6/leaderboard.parquet",
+      "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
+      "huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/leaderboard.parquet"
     ],
     "exact": true,
     "license": "CC BY 4.0",
@@ -19454,8 +19464,8 @@
     "terms_url": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/ce1e2f1cdd5792b88827bae406057a215d3b0784/README.md",
     "quote": "The dataset README declares 'license: cc-by-4.0' and says 'This repo mirrors the board' and '`benchmarks` the per-benchmark public scores'. CC BY 4.0 section 2(a)(1) permits reproduction, sharing and production of adapted material for any purpose, subject to attribution.",
     "scope": "Pinned publisher text-board numerical dataset: public per-benchmark results and model metadata, plus the separately executed private same_skills_eq and new_domains_eq aggregates from leaderboard.parquet. Private suites are run by the maintainers; public submissions retain their own provenance. No private questions, Full score, public aggregate, ranks or latency.",
-    "attribution": "Apolinário Passos / Decision Index contributors, Decision Index 0.4.1, generated 2026-10-29, 2026-12-06, 2026-12-11 and 2026-12-12 (revisions ce1e2f1, 1acaea5, 059823c and f17a220); CC BY 4.0. All public per-benchmark values and exact tested engine identities retained; whatmodel fits its own category score. No endorsement.",
-    "checked": "2026-12-12",
+    "attribution": "Apolinário Passos / Decision Index contributors, Decision Index 0.4.1, generated 2026-10-29, 2026-12-06, 2026-12-11, 2026-12-12 and 2026-12-21 (revisions ce1e2f1, 1acaea5, 059823c, f17a220 and c6b3e4a); CC BY 4.0. All public per-benchmark values and exact tested engine identities retained; whatmodel fits its own category score. No endorsement.",
+    "checked": "2026-12-21",
     "verdict": "allowed",
     "icon": "huggingface.co"
   },
@@ -19487,7 +19497,9 @@
       "huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/8f2c2b9988a5da331499d48f195f7d77e9a06484/benchmarks.parquet",
       "huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/8f2c2b9988a5da331499d48f195f7d77e9a06484/leaderboard.parquet",
       "huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/c02042be07c24447a01d2c22c0643d0caf5a52f5/benchmarks.parquet",
-      "huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/c02042be07c24447a01d2c22c0643d0caf5a52f5/leaderboard.parquet"
+      "huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/c02042be07c24447a01d2c22c0643d0caf5a52f5/leaderboard.parquet",
+      "huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/a6d5483f54ec13cfc6229d761e9123898d8acedc/benchmarks.parquet",
+      "huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/a6d5483f54ec13cfc6229d761e9123898d8acedc/leaderboard.parquet"
     ],
     "exact": true,
     "license": "CC BY 4.0",
@@ -19495,8 +19507,8 @@
     "terms_url": "https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/7b4f33ec85120700f8daed7381b0b54542315811/README.md",
     "quote": "Dataset card declares license: cc-by-4.0 and identifies benchmarks as the per-benchmark public scores. CC BY 4.0 section 2(a)(1) permits sharing and adaptation for any purpose with attribution.",
     "scope": "Pinned publisher numerical export: all 11 public benchmark point scores, engine identities and image-budget caveats, plus the separately executed private_score aggregate from leaderboard.parquet. Private execution is established by the maintainer protocol. No private questions, Full score, public aggregate, speed or base-model comparisons.",
-    "attribution": "Apolinário Passos / Decision Index contributors, 2026-10-29, 2026-12-06 and 2026-12-11 (revisions 7b4f33e, 8f2c2b9 and c02042b); CC BY 4.0. Original chance-corrected points retained, including negatives. No endorsement.",
-    "checked": "2026-12-11",
+    "attribution": "Apolinário Passos / Decision Index contributors, 2026-10-29, 2026-12-06, 2026-12-11 and 2026-12-21 (revisions 7b4f33e, 8f2c2b9, c02042b and a6d5483); CC BY 4.0. Original chance-corrected points retained, including negatives. No endorsement.",
+    "checked": "2026-12-21",
     "verdict": "allowed",
     "icon": "huggingface.co"
   },
