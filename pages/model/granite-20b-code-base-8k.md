@@ -6,7 +6,7 @@
 
 IBM · released 2024-04 · 20.07B params · apache-2.0
 
-**score 38.3** ±1.2 · #617 of 767 · from 7 benchmark results across 2 sources
+**score 38.3** ±1.2 · #620 of 771 · from 7 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -39,7 +39,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                     result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>   25.8%  ▂▁●▄▂▅▇█▆▂▂▂ beats 5/58   medium · avg 49%     15%  at its level
+<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>   25.8%  ▂▁●▄▂▅▇█▆▂▂▂ beats 5/58   medium · avg 50%     15%  at its level
 </pre>
 
 </details>

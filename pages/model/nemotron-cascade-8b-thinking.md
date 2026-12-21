@@ -6,7 +6,7 @@
 
 NVIDIA · released 2025-12 · 8.19B params · nvidia-open-model-license
 
-**score 56.1** ±1.5 · #279 of 767 · from 4 benchmark results across 2 sources
+**score 56.0** ±1.5 · #283 of 771 · from 4 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁▃▆█●▆▅▄▂▁    #228 of 490     94%      3
-math    ▁▁▃▆▇●█▅▂▁▁▁   #226 of 461*    5.1%      1
+math    ▁▂▃▆▇●█▅▂▁▁▁   #229 of 464*    5.1%      1
 </pre>
 
 <details><summary>coding · #228 of 490 · 94% of its score</summary>
@@ -33,7 +33,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #226 of 461 · 5.1% of its score</summary>
+<details><summary>math · #229 of 464 · 5.1% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Olmo 3 7B Instruct](olmo-3-7b-instruct.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md) here, though they rank lower overall.
 
@@ -53,7 +53,7 @@ source                                    results  share of the score
 <a name="report-2512.13607v2"></a><a href="https://arxiv.org/html/2512.13607v2">NVIDIA (submitted / maker-reported)</a>             3   94% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="paper-2604.19444v1-calibration"></a><a href="https://arxiv.org/html/2604.19444v1">Unsupervised Confidence Calibration for…</a>        1    5% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 56.1
+weighted average                                   = 56.0
 </pre>
 
 <sub>Licences: NVIDIA ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Unsupervised Confidence Calibration for Reasoning LLMs from a Single Generation ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

@@ -6,7 +6,7 @@
 
 Xiaomi · released 2026-09 · 9.41B params · mit
 
-**score 63.1** ±2.1 · #182 of 767 · from 5 benchmark results across 1 source · † no independently run results verified
+**score 62.9** ±2.1 · #186 of 771 · from 5 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█▇●▆▃▅▂▁▁    #157 of 337     90%      4
-coding       ▁▁▁▃▆█▇●▅▄▂▁   #151 of 490*     59%      2
+agent tasks  ▁▁▄█▇●▆▃▅▂▁▁    #162 of 340     90%      4
+coding       ▁▁▁▃▆█▇●▅▄▂▁   #151 of 490*     60%      2
 </pre>
 
-<details><summary>agent tasks · #157 of 337 · 90% of its score</summary>
+<details><summary>agent tasks · #162 of 340 · 90% of its score</summary>
 
 Beats [o3](o3.md), [Inkling Small (266B-A12B)](inkling-small.md), [Inkling (975B-A41B)](inkling.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">SWE-bench Pro (split unspecified)…</a>   44.6%  ▁·▁▁▁▁▁●█▁▁▁ beats 24/66   very hard · avg 9.8%     33%  sharp · at its level · small run
+<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">SWE-bench Pro (split unspecified)…</a>   44.6%  ▁·▁▁▁▁▁●█▁▁▁ beats 24/66   very hard · avg 9.9%     33%  sharp · at its level · small run
 <a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">SWE-bench Verified (maker)</a>           61.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 64/151  hard · avg 25%           27%  sharp · at its level · small run
 <a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">Terminal-Bench 2.1 (maker)</a>           37.1%  ▁·▁·▁▁▄●▅█▇█ beats 18/84   very hard · avg 13%      23%  sharp · at its level · small run
 <a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">Toolathlon-Verified (maker)</a>          35.2%  ▁·●▁▄▃··▁▃█▇ beats 1/21    hard · avg 24%          7.9%  at its level · small run
@@ -34,13 +34,13 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #151 of 490 · 59% of its score</summary>
+<details><summary>coding · #151 of 490 · 60% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Seed-OSS 36B Instruct](seed-oss-36b.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">SWE-bench Pro (split unspecified)…</a>   44.6%  ▁·▁▁▁▁▁●█▁▁▁ beats 24/66   very hard · avg 9.8%     33%  sharp · at its level · small run
+<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">SWE-bench Pro (split unspecified)…</a>   44.6%  ▁·▁▁▁▁▁●█▁▁▁ beats 24/66   very hard · avg 9.9%     33%  sharp · at its level · small run
 <a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">SWE-bench Verified (maker)</a>           61.1%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 64/151  hard · avg 25%           27%  sharp · at its level · small run
 </pre>
 
@@ -50,7 +50,7 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                            result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">AutomationBench v1.0.6 (maker)</a>   30.3%  ▁··▁·▁●·▁█▃▁ beats 3/13   very hard · avg 7.9%    7.8%  noisy · small run
+<a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">AutomationBench v1.0.6 (maker)</a>   30.3%  ▁··▁·▁●·▁█▃▁ beats 3/13   very hard · avg 8.1%    7.8%  noisy · small run
 </pre>
 
 </details>
@@ -63,7 +63,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="card3-xiaomimimo-mimo-v2-6-distill-qwen-9b"></a><a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md">XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B mo…</a>        5   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 63.1
+weighted average                                   = 62.9
 </pre>
 
 <sub>Licences: XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B model card ([MIT](https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/2367e865d009c13ac81713a2878291d33ab28177/README.md))</sub>

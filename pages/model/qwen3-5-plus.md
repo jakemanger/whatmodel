@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-02 · proprietary
 
-**score 65.5** ±1.5 · #145 of 767 · from 7 benchmark results across 3 sources
+**score 65.4** ±1.5 · #147 of 771 · from 7 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,40 +16,40 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█▇●▆▃▅▂▁▁   #134 of 337*    7.8%      1
-coding       ▁▁▁▃▆█▇●▅▄▂▁   #168 of 490*    7.8%      1
-math         ▁▁▃▆▇▅●▅▂▁▁▁   #112 of 461*     15%      1
+agent tasks  ▁▁▄█▇●▆▃▅▂▁▁   #136 of 340*    7.9%      1
+coding       ▁▁▁▃▆█▇●▅▄▂▁   #168 of 490*    7.9%      1
+math         ▁▂▃▆▇▅●▅▂▁▁▁   #115 of 464*     15%      1
 </pre>
 
-<details><summary>agent tasks · #134 of 337 · 7.8% of its score</summary>
+<details><summary>agent tasks · #136 of 340 · 7.9% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [Nova 2 Pro (Preview)](nova-2-pro.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   15.7%  ▃··▃·▃●█▃▃▃█ beats 5/14   very hard · avg 3.3%    7.8%  sharp · noisy
+<a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   15.7%  ▃··▃·▃●█▃▃▃█ beats 5/14   very hard · avg 3.4%    7.9%  sharp · noisy
 </pre>
 
 </details>
 
-<details><summary>coding · #168 of 490 · 7.8% of its score</summary>
+<details><summary>coding · #168 of 490 · 7.9% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   15.7%  ▃··▃·▃●█▃▃▃█ beats 5/14   very hard · avg 3.3%    7.8%  sharp · noisy
+<a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   15.7%  ▃··▃·▃●█▃▃▃█ beats 5/14   very hard · avg 3.4%    7.9%  sharp · noisy
 </pre>
 
 </details>
 
-<details><summary>math · #112 of 461 · 15% of its score</summary>
+<details><summary>math · #115 of 464 · 15% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4-5.md), [MiniMax-M3](minimax-m3.md) here, though they rank higher overall. Trails [Gemini 2.5 Flash](gemini-2-5-flash.md), [Granite 4.2 30B](granite-4-2-30b.md), [Qwen3-Next 80B-A3B Instruct](qwen3-next-80b-a3b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   86.7%  ▂▃▄▃▂▃▆▆●▄▃█ beats 131/225  very hard · avg 7.9%     15%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   86.7%  ▂▃▃▃▂▂▅▆●▃▂█ beats 131/228  very hard · avg 7.9%     15%  sharp · noisy
 </pre>
 
 </details>
@@ -58,10 +58,10 @@ test                      result  vs the others in its run    difficulty        
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         84.8%  ▁▁▁▁▂▃▅▄▅●█▃ beats 146/238  hard · avg 40%           36%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 9.0%  █▁▁●▂▂▄▃▄▂▁▁ beats 53/174   very hard · avg 5.7%     20%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         16.0%  ▇·▂●█▇▆▄▁▁▁▁ beats 24/98    very hard · avg 9.3%     13%  sharp · too hard for it · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    25.4%  ▁▂▁●▆█▄▄▃··▁ beats 22/108   very hard · avg 6.7%    8.0%  at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         84.8%  ▁▁▁▁▂▃▅▄▅●█▃ beats 146/241  hard · avg 40%           36%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 9.0%  █▁▁●▂▄▃▆▂▁▁▁ beats 53/177   very hard · avg 5.7%     21%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         16.0%  ▆·▃●█▆▄▁▁▁·▁ beats 24/101   very hard · avg 9.3%     13%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    25.4%  ▁▃▂●▆█▄▄▃··▁ beats 24/111   very hard · avg 6.9%    7.1%  at its level · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   89.3%  ▁▂▁▂▅●▂▃▃▃▁▁ beats 37/100   very easy · avg 90%     0.0%  blunt
 </pre>
 
@@ -77,7 +77,7 @@ source                             results  share of the score
 <a name="paper-2603.04601v3-vibe-code-bench"></a><a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench</a>                          1    8% ▇
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard</a>        1    0% ▇
 prior: pull toward the middle                 1% ▇
-weighted average                            = 65.5
+weighted average                            = 65.4
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Vibe Code Bench ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Vectara hallucination leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

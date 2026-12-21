@@ -6,7 +6,7 @@
 
 Microsoft · released 2024-04 · 3.82B params · mit
 
-**score 40.8** ±1.5 · #578 of 767 · from 10 benchmark results across 7 sources
+**score 40.8** ±1.5 · #582 of 771 · from 10 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,9 +26,9 @@ Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   45.9%  ▃··▁▂▂▃▂●▃▄▂ beats 22/47  medium · avg 53%    5.3%  sharp · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   45.9%  ▃··▁▂▂▃▂●▃▄▂ beats 22/47  medium · avg 54%    5.3%  sharp · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>    7.7%  ▁▁▁▁●▁▂▂▃█▅▄ beats 6/47   hard · avg 33%      4.4%  typical
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   30.7%  █▂▁▁▂▂▂▃●▅▅▇ beats 26/47  hard · avg 35%      4.0%  sharp · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   30.7%  █▂▁▁▂▂▂▃●▅▅▇ beats 26/47  medium · avg 35%    4.0%  sharp · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   76.9%  ▁▁▁······▁▃● beats 39/47  easy · avg 67%      0.2%  blunt · at its level · noisy
 </pre>
 

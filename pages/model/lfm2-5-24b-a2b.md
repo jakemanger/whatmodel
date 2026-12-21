@@ -68,7 +68,7 @@ test              result  vs the others in its run  counts  why
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">Humanity's Last Exam (maker)</a>          7.4%  ▁▁▁●▆▇▅█▆▂▂▁ beats 10/121   very hard · avg 7.0%    8.9%  small run
 <a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">IFBench (aggregation unspecified)…</a>   74.7%  ▅▃▁▄▄▁▃▅●▇▁▁ beats 68/94    easy · avg 74%          8.0%  small run
-<a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">GPQA Diamond (maker)</a>                 74.4%  ▁▁▁▁▁▃▄▆●██▂ beats 180/368  medium · avg 69%        0.8%  blunt · at its level · small run
+<a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">GPQA Diamond (maker)</a>                 74.4%  ▁▁▁▁▁▃▄▆●█▇▂ beats 180/371  medium · avg 69%        0.8%  blunt · at its level · small run
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-03 · closed weights
 
-**score 66.8** ±0.7 · #122 of 767 · from 23 benchmark results across 7 sources
+**score 66.6** ±0.7 · #126 of 771 · from 23 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,24 +16,24 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█▇▅●▃▅▂▁▁    #120 of 337     14%      7
-coding              ▁▁▁▃▆█▇▆●▄▂▁   #108 of 490*    5.9%      2
-chat &amp; writing      ▁▁▁▄▆▄▇█▆●▇▁   #126 of 415*    4.1%      1
-math                ▁▁▃▆▇▅█●▂▁▁▁     #88 of 461     40%      3
-vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄    #91 of 159*    6.9%      2
-web search          ▁▁▂●▃█▄▃▁▁▁▁     #76 of 90*    3.4%      1
+agent tasks         ▁▁▄█▇▅●▃▅▂▁▁    #123 of 340     15%      7
+coding              ▁▁▁▃▆█▇▆●▄▂▁   #108 of 490*    6.1%      2
+chat &amp; writing      ▁▁▁▄▆▄▇█▆●▇▁   #126 of 415*    4.3%      1
+math                ▁▂▃▆▇▅█●▂▁▁▁     #93 of 464     39%      3
+vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄    #91 of 159*    7.2%      2
+web search          ▁▁▂●▃█▄▃▁▁▁▁     #76 of 90*    3.6%      1
 </pre>
 
-<details><summary>agent tasks · #120 of 337 · 14% of its score</summary>
+<details><summary>agent tasks · #123 of 340 · 15% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md), [Hy3 preview (295B-A21B)](hy3-preview.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">Humanity's Last Exam with tools (…</a>   37.7%  ▃·●·▅····▅·█ beats 1/8    very hard · avg 11%    3.4%  at its level
-<a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">Toolathlon (Tool Decathlon) (make…</a>   35.5%  ▃··●··▃··▃█▅ beats 1/8    very hard · avg 14%    3.1%  at its level
-<a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">Terminal-Bench 2.0 (maker)</a>           46.3%  █●···██··███ beats 1/6    hard · avg 17%         2.7%  at its level
-<a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">OSWorld-Verified (maker)</a>             39.0%  ●▄·····▄·▄▄▄ beats 1/6    hard · avg 18%         2.0%  at its level
+<a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">Humanity's Last Exam with tools (…</a>   37.7%  ▃·●·▅····▅·█ beats 1/8    very hard · avg 11%    3.6%  at its level
+<a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">Toolathlon (Tool Decathlon) (make…</a>   35.5%  ▃··●··▃··▃█▅ beats 1/8    very hard · avg 14%    3.2%  at its level
+<a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">Terminal-Bench 2.0 (maker)</a>           46.3%  █●···██··███ beats 1/6    hard · avg 17%         2.8%  at its level
+<a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">OSWorld-Verified (maker)</a>             39.0%  ●▄·····▄·▄▄▄ beats 1/6    hard · avg 18%         2.1%  at its level
 <a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">τ²-bench Telecom (maker)</a>             92.5%  ▃·▅▅▃▃··●▃▃▅ beats 7/13   hard · avg 18%         1.8%  sharp · at its level · noisy
 <a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">SWE-bench Pro (maker)</a>                52.4%  ▄·····●·▄▄▄█ beats 1/6    hard · avg 30%         1.3%  blunt · at its level
 <a href="https://arxiv.org/html/2606.11070v1">T1-Bench multi-domain conversatio…</a>    7.2%  ●▂··▂·▂·▂▂█▄ beats 0/11   hard · avg 25%         0.0%  blunt · at its level · noisy
@@ -41,61 +41,61 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #108 of 490 · 5.9% of its score</summary>
+<details><summary>coding · #108 of 490 · 6.1% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [GPT-5.4 mini](gpt-5-4-mini.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [o4-mini](o4-mini.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   64.9%  ▁▁▁▁·▁▂▃●▃█▇ beats 17/49  hard · avg 18%    4.6%  sharp · at its level
+<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   64.9%  ▁▁▁▁·▁▂▃●▃█▇ beats 17/49  hard · avg 18%    4.8%  sharp · at its level
 <a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">SWE-bench Pro (maker)</a>                52.4%  ▄·····●·▄▄▄█ beats 1/6    hard · avg 30%    1.3%  blunt · at its level
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #126 of 415 · 4.1% of its score</summary>
+<details><summary>chat &amp; writing · #126 of 415 · 4.3% of its score</summary>
 
 Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank higher overall. Trails [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1401.3  ▁▁▁▃▃▂▄▇▆●▇▁ beats 248/398  avg 1267      4.1%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1401.3  ▁▁▁▃▃▂▄▇▆●▇▁ beats 248/398  avg 1267      4.3%  blunt
 </pre>
 
 </details>
 
-<details><summary>math · #88 of 461 · 40% of its score</summary>
+<details><summary>math · #93 of 464 · 39% of its score</summary>
 
-Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [Qwen3.6 Max Preview](qwen3-6-max-preview.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [GPT-5 mini](gpt-5-mini.md) here, though they rank lower overall.
+Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [Qwen3.7 Plus](qwen3-7-plus.md) here, though they rank higher overall. Trails [INTELLECT-3](intellect-3.md), [GPT-5 mini](gpt-5-mini.md), [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   44.9%  ▁··▁▁▂▄●█▆▄▃ beats 32/104   very hard · avg 1.5%     26%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      12.2%  ▁▂▁●█▆▃▃▂▁▁▁ beats 14/86    very hard · avg 0.1%     11%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    87.8%  ▂▃▄▃▂▃▆▆●▄▃█ beats 138/225  very hard · avg 7.9%    2.5%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   44.9%  ▁··▁▁▂▄●█▆▄▃ beats 32/108   very hard · avg 1.5%     24%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      12.2%  ▁▂▁●█▆▃▃▂▁▁▂ beats 14/88    very hard · avg 0.1%     12%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    87.8%  ▂▃▃▃▂▂▅▆●▃▂█ beats 138/228  very hard · avg 7.9%    2.6%  sharp · noisy
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #91 of 159 · 6.9% of its score</summary>
+<details><summary>vision &amp; documents · #91 of 159 · 7.2% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank higher overall. Trails [GPT-4.1 mini](gpt-4-1-mini.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty      counts  why
-<a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">MMMU Pro (maker)</a>                  66.1%  ●·····▃·▃·█▃ beats 0/7     hard · avg 41%    3.9%  at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1198.5  ▁▁▂▂▂▂▃▅●▆██ beats 72/156  avg 1069          3.0%  blunt
+<a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">MMMU Pro (maker)</a>                  66.1%  ●·····▃·▃·█▃ beats 0/7     hard · avg 41%    4.0%  at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1198.5  ▁▁▂▂▂▂▃▅●▆██ beats 72/156  avg 1070          3.2%  blunt
 </pre>
 
 </details>
 
-<details><summary>web search · #76 of 90 · 3.4% of its score</summary>
+<details><summary>web search · #76 of 90 · 3.6% of its score</summary>
 
 Beats [DeepSeek V4 Flash (Preview, Apr 2026)](deepseek-v4-flash-preview.md) here, though they rank higher overall. Trails [GPT-4.1 nano](gpt-4-1-nano-2025-04-14.md), [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md), [Mistral Small 3.1 24B (2503)](mistral-small-3-1.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">Humanity's Last Exam with tools (…</a>   37.7%  ▃·●·▅····▅·█ beats 1/8    very hard · avg 11%    3.4%  at its level
+<a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">Humanity's Last Exam with tools (…</a>   37.7%  ▃·●·▅····▅·█ beats 1/8    very hard · avg 11%    3.6%  at its level
 </pre>
 
 </details>
@@ -104,14 +104,14 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         78.5%  ▁▁▁▁▂▃▅▄●██▃ beats 123/238  hard · avg 40%          6.8%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                36.0%  █▁▁▁▂▂▄●▄▂▁▁ beats 117/174  very hard · avg 5.7%    5.0%  sharp · noisy
-<a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">Humanity's Last Exam (maker)</a>         24.3%  ▃··●·▃▃···▃█ beats 1/7      very hard · avg 4.4%    4.7%  typical
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>          5.0%  ●·▂▂█▇▆▄▁▁▁▁ beats 12/98    very hard · avg 9.3%    3.5%  sharp · too hard for it · noisy
-<a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/tree/3e9c9d1a8402aff82356815c106cecaea65cb7d9/gpt-5-4-nano-high">ARC-AGI-1 public evaluation set (…</a>   51.6%  ▁·▇▃▁·●▇▁·▇▃ beats 9/27     very hard · avg 5.1%    3.2%  sharp · at its level · noisy
-<a href="https://huggingface.co/datasets/arcprize/arc_agi_v2_public_eval/tree/026789c1c12a4c34580a32e84dcaf5630d7e8f31/gpt-5-4-nano-medium">ARC-AGI-2 public evaluation set (…</a>    3.5%  █··●▅▁▃▁▃·▁▃ beats 7/24     very hard · avg 0.4%    2.8%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    11.7%  ▁●▁▂▆█▄▄▃··▁ beats 7/108    very hard · avg 6.7%    1.8%  at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         78.5%  ▁▁▁▁▂▃▅▄●▇█▃ beats 123/241  hard · avg 40%          6.9%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                36.0%  █▁▁▁▂▄▃●▂▁▁▁ beats 117/177  very hard · avg 5.7%    5.2%  sharp · noisy
+<a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">Humanity's Last Exam (maker)</a>         24.3%  ▃··●·▃▃···▃█ beats 1/7      very hard · avg 4.5%    4.9%  typical
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>          5.0%  ●·▃██▆▄▁▁▁·▁ beats 12/101   very hard · avg 9.3%    3.5%  sharp · too hard for it · noisy
+<a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/tree/3e9c9d1a8402aff82356815c106cecaea65cb7d9/gpt-5-4-nano-high">ARC-AGI-1 public evaluation set (…</a>   51.6%  ▁·▇▃▁·●▇▁·▇▃ beats 9/27     very hard · avg 5.3%    3.3%  sharp · at its level · noisy
+<a href="https://huggingface.co/datasets/arcprize/arc_agi_v2_public_eval/tree/026789c1c12a4c34580a32e84dcaf5630d7e8f31/gpt-5-4-nano-medium">ARC-AGI-2 public evaluation set (…</a>    3.5%  █··●▅▁▃▁▃·▁▃ beats 7/24     very hard · avg 0.5%    2.9%  sharp · noisy
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">RobloxQA v2.0 multiple choice (To…</a>   89.0%  ▁▁▃▁●▄▃▃▆▂▂▂ beats 10/49    easy · avg 78%          1.8%  typical
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    11.7%  ▁●▂▂▆█▄▄▃··▁ beats 7/111    very hard · avg 6.9%    1.6%  at its level · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   96.9%  ▁▂▁▂▅█▂▃▃▃▁● beats 100/100  very easy · avg 90%     0.0%  blunt
 </pre>
 
@@ -123,15 +123,15 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">Epoch AI</a>                                        7   57% ▇▇▇▇▇▇▇
-<a name="first-party-openai-scores"></a><a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">OpenAI vendor-reported benchmark scores…</a>        8   23% ▇▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">Epoch AI</a>                                        7   56% ▇▇▇▇▇▇▇
+<a name="first-party-openai-scores"></a><a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">OpenAI vendor-reported benchmark scores…</a>        8   24% ▇▇▇
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2    7% ▇
-<a name="roblox-llm-leaderboard"></a><a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Roblox LLM Leaderboard</a>                          2    6% ▇
+<a name="roblox-llm-leaderboard"></a><a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Roblox LLM Leaderboard</a>                          2    7% ▇
 <a name="arcprize-model-baseline-outputs"></a><a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/tree/3e9c9d1a8402aff82356815c106cecaea65cb7d9/gpt-5-4-nano-high">ARC Prize Foundation model_baseline out…</a>        2    6% ▇
 <a name="paper-2606.11070v1-t1-bench"></a><a href="https://arxiv.org/html/2606.11070v1">T1-Bench: Benchmarking Multi-Scenario A…</a>        1    0% ▇
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard</a>               1    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 66.8
+weighted average                                   = 66.6
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Roblox LLM Leaderboard ([MIT](../../licenses/roblox-llm-leaderboard-MIT.txt)) · ARC Prize Foundation model\_baseline outputs on ARC-AGI-1/2 public evaluation sets ([MIT](../../licenses/arcprize-model-baseline-outputs-MIT.txt)) · T1-Bench: Benchmarking Multi-Scenario Agents in Real-World Domains ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Vectara hallucination leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

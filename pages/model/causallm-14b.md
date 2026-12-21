@@ -6,7 +6,7 @@
 
 CausalLM · released 2023-10 · 14B params · wtfpl
 
-**score 40.7** ±1.9 · #770 of 1002 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 40.7** ±1.9 · #773 of 1005 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

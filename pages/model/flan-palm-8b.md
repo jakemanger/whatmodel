@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▂●▇█▆█▅▂▁▁▁   #493 of 561*     17%      1
+math  ▁▂●▇█▅█▅▂▁▁▁   #496 of 564*     17%      1
 </pre>
 
-<details><summary>math · #493 of 561 · 17% of its score</summary>
+<details><summary>math · #496 of 564 · 17% of its score</summary>
 
 Beats [Command R Plus (04-2024)](command-r-plus-04-2024.md), [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md) here, though they rank higher overall. Trails [GPT-Neo 1.3B](gpt-neo-1-3b.md), [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md) here, though they rank lower overall.
 
@@ -51,7 +51,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="paper-2210.11416v5"></a><a href="https://arxiv.org/html/2210.11416v5">Scaling Instruction-Finetuned Language …</a>        4   75% ▇▇▇▇▇▇▇▇▇
-<a name="paper-2212.13138v1"></a><a href="https://arxiv.org/html/2212.13138v1">Large Language Models Encode Clinical K…</a>        3   25% ▇▇▇
+<a name="paper-2212.13138v1"></a><a href="https://arxiv.org/html/2212.13138v1">Large Language Models Encode Clinical K…</a>        3   24% ▇▇▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 37.1
 </pre>

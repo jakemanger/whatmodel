@@ -6,7 +6,7 @@
 
 IBM · released 2024-04 · 33.72B params · apache-2.0
 
-**score 46.6** ±1.1 · #461 of 767 · from 11 benchmark results across 4 sources
+**score 46.5** ±1.1 · #466 of 771 · from 11 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -28,9 +28,9 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   54.8%  ▁·▂▁▂▆▅█▄●▁▂ beats 32/35  medium · avg 63%     22%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   41.9%  ▄▇█▃▄▇▄▁▇●·▁ beats 33/35  medium · avg 47%     16%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   50.2%  ▁·▁▁▄██▄█▁▅● beats 32/35  medium · avg 53%     16%  sharp · at its level
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   19.3%  ▃··▁▂▂●▂█▃▄▂ beats 13/47  medium · avg 53%    3.9%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   20.7%  █▂▁▁▂▂▂●▅▅▅▇ beats 20/47  hard · avg 35%      3.8%  sharp · noisy
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   35.4%  ▁▁▁▁▁▁▂▂▃█●▄ beats 33/47  hard · avg 33%      3.0%  at its level
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   19.3%  ▃··▁▂▂●▂█▃▄▂ beats 13/47  medium · avg 54%    3.9%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   20.7%  █▂▁▁▂▂▂●▅▅▅▇ beats 20/47  medium · avg 35%    3.8%  sharp · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   35.4%  ▁▁▁▁▁▁▂▂▃█●▄ beats 33/47  hard · avg 33%      3.1%  at its level
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   72.3%  ▁▁▁······▁▃● beats 22/47  easy · avg 67%      0.1%  blunt · at its level · noisy
 </pre>
 
@@ -41,7 +41,7 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Instruct)</a>              35.8%  ▃▂·▆▆█●▆▅▃▃▃ beats 18/33   medium · avg 40%     15%  at its level
-<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>              43.8%  ▂▁▁▄▂▅▇●▆▂▂▂ beats 40/58   medium · avg 49%     15%  at its level
+<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>              43.8%  ▂▁▁▄▂▅▇●▆▂▂▂ beats 40/58   medium · avg 50%     15%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   34.1%  ▃·▁▁●▁▂▅█▇▄▁ beats 18/100  medium · avg 68%    2.6%  sharp · at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   51.5%  ▁▁▁▁▁▁●▂▄█▄▃ beats 20/146  easy · avg 83%      1.8%  at its level · noisy
 </pre>
@@ -59,7 +59,7 @@ source                                    results  share of the score
 <a name="paper-2503.16167v2-codereviewqa"></a><a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: The Code Review Comprehen…</a>        4   11% ▇
 <a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                           2    4% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 46.6
+weighted average                                   = 46.5
 </pre>
 
 <sub>Licences: Granite Code Models: A Family of Open Foundation Models for Code Intelligence ([CC BY 4.0](../../licenses/paper-2405.04324v1-CC-BY-4.0.txt)) · BigCodeBench paper ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/)) · CodeReviewQA: The Code Review Comprehension Assessment for Large Language Models ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · EuroEval leaderboards ([MIT](https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/LICENSE))</sub>

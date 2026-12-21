@@ -6,7 +6,7 @@
 
 IBM · released 2024-10 · 3.3B params (0.8B active) · apache-2.0
 
-**score 36.4** ±0.9 · #648 of 767 · from 16 benchmark results across 2 sources
+**score 36.4** ±0.9 · #652 of 771 · from 16 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▁▁▁●▆█▇▆▅▄▂▁   #439 of 490*     17%      2
 chat &amp; writing  ▁▁▁▄●▄▇█▆█▇▁   #368 of 415*    3.6%      1
-math            ▁▁●▆▇▅█▅▂▁▁▁   #412 of 461*     18%      2
+math            ▁▂●▆▇▅█▅▂▁▁▁   #415 of 464*     18%      2
 </pre>
 
 <details><summary>coding · #439 of 490 · 17% of its score</summary>
@@ -39,18 +39,18 @@ Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">IFEval (aggregation unspecified) …</a>   42.5%  ▄····●·▄··██ beats 2/7    easy · avg 66%    3.6%  at its level
+<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">IFEval (aggregation unspecified) …</a>   42.5%  ▄····●·▄··██ beats 2/7    easy · avg 67%    3.6%  at its level
 </pre>
 
 </details>
 
-<details><summary>math · #412 of 461 · 18% of its score</summary>
+<details><summary>math · #415 of 464 · 18% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md), [OPT-1.3B](opt-1-3b.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty        counts  why
-<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">GSM8K (maker)</a>                       47.5%  █▄····●··█▄▄ beats 3/7    easy · avg 81%       10%  sharp · at its level
+<a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">GSM8K (maker)</a>                       47.5%  █▄····●··█▄▄ beats 3/7    easy · avg 82%       10%  sharp · at its level
 <a href="https://github.com/ibm-granite/granite-3.0-language-models/blob/5960b7fb3308588bf5f86348278ec9d6015ab647/paper.pdf">MATH (subset unspecified) (maker)</a>   19.9%  ▄···▄●▄▄··█▄ beats 2/7    medium · avg 51%    8.1%  typical
 </pre>
 

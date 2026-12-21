@@ -6,7 +6,7 @@
 
 WizardLM · released 2023-08 · 34B params · llama2
 
-**score 46.6** ±0.6 · #462 of 767 · from 8 benchmark results across 4 sources
+**score 46.6** ±0.6 · #460 of 771 · from 8 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

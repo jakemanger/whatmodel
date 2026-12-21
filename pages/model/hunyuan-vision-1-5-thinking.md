@@ -6,7 +6,7 @@
 
 Tencent · released 2025-09 · closed weights
 
-**score 61.7** ±2.5 · #225 of 1002 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 61.6** ±2.5 · #227 of 1005 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 chat &amp; writing      ▁▁▁▄▆▆▇█●▇▆▁   #135 of 486*     56%      1
-vision &amp; documents  ▁▁▂▃▁▃▄●▅▇█▄   #105 of 162*     41%      1
+vision &amp; documents  ▁▁▂▃▁▃▄●▅▇█▄   #105 of 162*     42%      1
 </pre>
 
 <details><summary>chat &amp; writing · #135 of 486 · 56% of its score</summary>
@@ -31,13 +31,13 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>vision &amp; documents · #105 of 162 · 41% of its score</summary>
+<details><summary>vision &amp; documents · #105 of 162 · 42% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [Qwen3-VL 30B-A3B Thinking](qwen3-vl-30b-a3b-thinking.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1153.7  ▁▁▂▂▂▂▃●▅▆██ beats 50/156  avg 1069       41%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1153.7  ▁▁▂▂▂▂▃●▅▆██ beats 50/156  avg 1070       42%  blunt
 </pre>
 
 </details>
@@ -50,7 +50,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   97% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             3% ▇
-weighted average                        = 61.7
+weighted average                        = 61.6
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

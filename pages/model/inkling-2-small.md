@@ -6,7 +6,7 @@
 
 Thinking Machines · released 2026-11 · 594B params (17B active) · apache-2.0
 
-**score 72.0** ±1.2 · #62 of 767 · from 5 benchmark results across 1 source
+**score 71.8** ±1.2 · #66 of 771 · from 5 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others            rank  counts  tests
-agent tasks         ▁▁▄█▇▅▆▃●▂▁▁      #44 of 337*     38%      5
+agent tasks         ▁▁▄█▇▅▆▃●▂▁▁      #47 of 340*     38%      5
 coding              ▁▁▁▃▆█▇▆▅●▂▁      #34 of 490*     30%      3
 chat &amp; writing      ▁▁▁▄▆▄▇█▆●▇▁     #116 of 415*     14%      1
 math                               not ranked yet       —      1
@@ -24,16 +24,16 @@ vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄      #74 of 159*   
 web search                         not ranked yet       —      1
 </pre>
 
-<details><summary>agent tasks · #44 of 337 · 38% of its score</summary>
+<details><summary>agent tasks · #47 of 340 · 38% of its score</summary>
 
-Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [GPT-5.4](gpt-5-4.md) here, though they rank higher overall. Trails [Grok 4.5](grok-4-5.md) here, though they rank lower overall.
+Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [GPT-5.4](gpt-5-4.md) here, though they rank higher overall. Trails [Grok 4.5](grok-4-5.md), [Grok 4.7](grok-4-7.md) here, though they rank lower overall.
 
 <pre>
 test                                    result  vs the others in its run    difficulty        counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0005 IPS  ▁▁▁▃▃●▃▂▂▁▁▁ beats 46/82    avg -0.534 IPS       38%  sharp
 <a href="https://thinkingmachines.ai/model-card/inkling-2-small/">SWE-bench Verified (maker)</a>               82.2%  ▁▁▁▁▁▁▂▄█●▁▁ beats 144/151  hard · avg 20%         —  not counted yet: no other model in the …
 <a href="https://thinkingmachines.ai/model-card/inkling-2-small/">SWE-bench Multilingual (maker)</a>           81.2%  ▁··▂▁▃▆█●▂▁▁ beats 60/70    hard · avg 18%         —  not counted yet: no other model in the …
-<a href="https://thinkingmachines.ai/model-card/inkling-2-small/">DeepSearchQA (maker)</a>                     90.9%  ▄··▂···▂▄··● beats 8/9      medium · avg 49%       —  not counted yet: no other model in the …
+<a href="https://thinkingmachines.ai/model-card/inkling-2-small/">DeepSearchQA (maker)</a>                     90.9%  ▄··▂···▂▄··● beats 8/9      medium · avg 47%       —  not counted yet: no other model in the …
 <a href="https://thinkingmachines.ai/model-card/inkling-2-small/">JobBench (maker)</a>                         70.5%  ▃······▃·█●▃ beats 5/7                             —  not counted yet: no other model in the …
 </pre>
 
@@ -41,7 +41,7 @@ test                                    result  vs the others in its run    diff
 
 <details><summary>coding · #34 of 490 · 30% of its score</summary>
 
-Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Fable 5](claude-fable-5.md) here, though they rank higher overall. Trails [Grok 4.7](grok-4-7.md) here, though they rank lower overall.
+Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Fable 5](claude-fable-5.md), [GPT-5.5](gpt-5-5.md) here, though they rank higher overall. Trails [Grok 4.7](grok-4-7.md) here, though they rank lower overall.
 
 <pre>
 test                            result  vs the others in its run    difficulty      counts  why
@@ -67,7 +67,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 <pre>
 test                        result  vs the others in its run  difficulty      counts  why
-<a href="https://thinkingmachines.ai/model-card/inkling-2-small/">HMMT February 2026 (maker)</a>   95.8%  ▂▂▁▃▆▆▇█▆▂▂● beats 40/41  hard · avg 32%       —  not counted yet: no other model in the …
+<a href="https://thinkingmachines.ai/model-card/inkling-2-small/">HMMT February 2026 (maker)</a>   95.8%  ▂▂▁▃▆▆▇█▆▂▂● beats 40/41  hard · avg 33%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -78,7 +78,7 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, th
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1222.4  ▁▁▂▂▂▂▃▅▅●██ beats 87/156   avg 1069             10%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1222.4  ▁▁▂▂▂▂▃▅▅●██ beats 87/156   avg 1070             10%  blunt
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>   1426.1  ▁▁▁●▃▄▆▃█▃▄▄ beats 5/42     avg 1330            6.4%  blunt
 <a href="https://thinkingmachines.ai/model-card/inkling-2-small/">CharXiv (reasoning questions) (ma…</a>   85.6%  ▂▄▃▅▅▆▅▅▅█●▂ beats 100/107  medium · avg 36%       —  not counted yet: no other model in the …
 <a href="https://thinkingmachines.ai/model-card/inkling-2-small/">ScreenSpot-Pro (maker)</a>               83.8%  ▂▃▅▆██▆▂●··▂ beats 25/26    medium · avg 53%       —  not counted yet: no other model in the …
@@ -90,7 +90,7 @@ test                                result  vs the others in its run    difficul
 
 <pre>
 test                  result  vs the others in its run  difficulty        counts  why
-<a href="https://thinkingmachines.ai/model-card/inkling-2-small/">DeepSearchQA (maker)</a>   90.9%  ▄··▂···▂▄··● beats 8/9    medium · avg 49%       —  not counted yet: no other model in the …
+<a href="https://thinkingmachines.ai/model-card/inkling-2-small/">DeepSearchQA (maker)</a>   90.9%  ▄··▂···▂▄··● beats 8/9    medium · avg 47%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -99,7 +99,7 @@ test                  result  vs the others in its run  difficulty        counts
 
 <pre>
 test                           result  vs the others in its run    difficulty           counts  why
-<a href="https://thinkingmachines.ai/model-card/inkling-2-small/">GPQA Diamond (maker)</a>            93.0%  ▁▁▁▁▁▃▄▆▆█●▂ beats 336/368  hard · avg 40%            —  not counted yet: no other model in the …
+<a href="https://thinkingmachines.ai/model-card/inkling-2-small/">GPQA Diamond (maker)</a>            93.0%  ▁▁▁▁▁▃▄▆▆█●▂ beats 338/371  hard · avg 40%            —  not counted yet: no other model in the …
 <a href="https://thinkingmachines.ai/model-card/inkling-2-small/">LongBench v2 (maker)</a>            70.6%  ▂·▁·▂▂▂▃▃▄█● beats 38/38    very hard · avg 33%       —  not counted yet: no other model in the …
 <a href="https://thinkingmachines.ai/model-card/inkling-2-small/">BabyVision with tools (maker)</a>   93.7%  ▄·····▄··▄●▄ beats 4/5      hard · avg 34%            —  not counted yet: no other model in the …
 </pre>
@@ -114,7 +114,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          5   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 72.0
+weighted average                        = 71.8
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

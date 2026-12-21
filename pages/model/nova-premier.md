@@ -6,7 +6,7 @@
 
 Amazon · released 2025-04 · closed weights
 
-**score 54.4** ±1.5 · #308 of 767 · from 9 benchmark results across 2 sources · † no independently run results verified
+**score 54.3** ±1.5 · #312 of 771 · from 9 benchmark results across 2 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█●▅▆▃▅▂▁▁   #184 of 337*     23%      2
-coding              ▁▁▁▃▆●▇▆▅▄▂▁   #275 of 490*    5.6%      1
+agent tasks         ▁▁▄█●▅▆▃▅▂▁▁   #187 of 340*     23%      2
+coding              ▁▁▁▃▆●▇▆▅▄▂▁   #275 of 490*    5.7%      1
 math                █··········●       #1 of 2*     26%      2
 vision &amp; documents  ▁▁▂▃▁▃●▂▅▇█▄   #120 of 159*     16%      2
 </pre>
 
-<details><summary>agent tasks · #184 of 337 · 23% of its score</summary>
+<details><summary>agent tasks · #187 of 340 · 23% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -34,13 +34,13 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>coding · #275 of 490 · 5.6% of its score</summary>
+<details><summary>coding · #275 of 490 · 5.7% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [QwQ-32B-Preview](qwq-32b-preview.md), [InternLM2.5 20B Chat](internlm2-5-20b-chat.md) here, though they rank lower overall.
 
 <pre>
 test                  result  vs the others in its run  difficulty      counts  why
-<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">BigCodeBench (maker)</a>   28.1%  ▅····▃·●▃▅█▃ beats 3/12   hard · avg 27%    5.6%  at its level · small run
+<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">BigCodeBench (maker)</a>   28.1%  ▅····▃·●▃▅█▃ beats 3/12   hard · avg 27%    5.7%  at its level · small run
 </pre>
 
 </details>
@@ -61,8 +61,8 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4 
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">CharXiv (reasoning questions) (ma…</a>   48.8%  ▂▄▃▅●▆▅▅▅█▆▂ beats 28/107  medium · avg 40%    8.4%  at its level · small run
-<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">CharXiv descriptive questions (ma…</a>   84.6%  ▂▄▄▅█▄●█▇▃▂▂ beats 35/62   easy · avg 73%      7.2%  small run
+<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">CharXiv (reasoning questions) (ma…</a>   48.8%  ▂▄▃▅●▆▅▅▅█▆▂ beats 28/107  medium · avg 40%    8.5%  at its level · small run
+<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">CharXiv descriptive questions (ma…</a>   84.6%  ▂▄▄▅█▄●█▇▃▂▂ beats 35/62   easy · avg 74%      7.2%  small run
 </pre>
 
 </details>
@@ -71,7 +71,7 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                  result  vs the others in its run    difficulty      counts  why
-<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">GPQA Diamond (maker)</a>   57.1%  ▁▁▁▁▁▃▄●▆██▂ beats 108/368  hard · avg 47%     19%  sharp · at its level · small run
+<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">GPQA Diamond (maker)</a>   57.1%  ▁▁▁▁▁▃▄●▆█▇▂ beats 108/371  hard · avg 47%     19%  sharp · at its level · small run
 <a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">MMLU (maker)</a>           87.4%  ▁▁▁▁▁▂▂▅█▇▅● beats 206/225  easy · avg 82%     10%  small run
 </pre>
 
@@ -83,10 +83,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="first-party-amazon-scores"></a><a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">Amazon vendor-reported benchmark scores…</a>        8   79% ▇▇▇▇▇▇▇▇▇
+<a name="first-party-amazon-scores"></a><a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">Amazon vendor-reported benchmark scores…</a>        8   79% ▇▇▇▇▇▇▇▇▇▇
 <a name="massive-agents-paper"></a><a href="https://aclanthology.org/2025.findings-emnlp.1099.pdf">MASSIVE-Agents (submitted / maker-repor…</a>        1   20% ▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 54.4
+weighted average                                   = 54.3
 </pre>
 
 <sub>Licences: MASSIVE-Agents ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

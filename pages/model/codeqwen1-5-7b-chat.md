@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-04 · 7.25B params · tongyi-qianwen
 
-**score 50.9** ±0.7 · #372 of 767 · from 14 benchmark results across 3 sources
+**score 50.9** ±0.7 · #375 of 771 · from 14 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -40,8 +40,8 @@ test                result  vs the others in its run  difficulty        counts  
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Instruct) (maker)</a>      39.3%  ▃▂·▆▆██●▅▃▃▃ beats 24/33  medium · avg 40%    8.5%  at its level · several runs
-<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete) (maker)</a>      43.7%  ▂▁▁▄▂▅▇●▆▂▂▂ beats 39/58  medium · avg 49%    6.2%  at its level
+<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Instruct) (maker)</a>      39.3%  ▃▂·▆▆██●▅▃▃▃ beats 24/33  medium · avg 40%    8.4%  at its level · several runs
+<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete) (maker)</a>      43.7%  ▂▁▁▄▂▅▇●▆▂▂▂ beats 39/58  medium · avg 50%    6.2%  at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results/evalperf/Qwen--CodeQwen1.5-7B-Chat_vllm_temp_1.0_evalperf_results.brief.json">EvalPerf correctness (118 tasks, …</a>   74.1%  ▂·▂▂▂▆●▆▆▆▃█ beats 10/29  easy · avg 75%      3.1%  typical
 </pre>
 

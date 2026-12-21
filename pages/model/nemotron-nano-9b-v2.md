@@ -6,7 +6,7 @@
 
 NVIDIA · released 2025-08 · 8.89B params · nvidia-open-model
 
-**score 55.0** ±0.6 · #295 of 767 · from 34 benchmark results across 5 sources
+**score 54.9** ±0.6 · #299 of 771 · from 34 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█●▅▆▃▅▂▁▁   #209 of 337*    1.4%      1
+agent tasks     ▁▁▄█●▅▆▃▅▂▁▁   #212 of 340*    1.4%      1
 coding          ▁▁▁▃▆█●▆▅▄▂▁    #253 of 490     21%      7
 chat &amp; writing  ▁▁▁▄▆▄▇●▆█▇▁    #200 of 415    3.7%      4
-math            ▁▁▃▆▇▅●▅▂▁▁▁    #188 of 461     31%      5
+math            ▁▂▃▆▇▅●▅▂▁▁▁    #190 of 464     30%      5
 </pre>
 
-<details><summary>agent tasks · #209 of 337 · 1.4% of its score</summary>
+<details><summary>agent tasks · #212 of 340 · 1.4% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -43,8 +43,8 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench Pro 2025Q2 (Easy) (…</a>   59.3%  ▄·▄····●▄▄█▄ beats 2/7    medium · avg 48%        5.3%  at its level
 <a href="https://arxiv.org/html/2512.13607v2">LiveCodeBench v6 (Aug 2024–May 20…</a>   65.3%  ▄▄···●·▄▄█·▄ beats 2/7    medium · avg 59%        2.3%  at its level
 <a href="https://arxiv.org/html/2512.13961v2">MBPP+</a>                                66.1%  ▄▄····▄·●··█ beats 3/5    medium · avg 62%        1.7%  at its level
-<a href="https://arxiv.org/html/2512.13961v2">LiveCodeBench v3</a>                     83.4%  ▃▃·····▃·▃·● beats 5/6    easy · avg 65%          1.4%  typical
-<a href="https://arxiv.org/html/2512.13961v2">HumanEval+</a>                           89.7%  ▂·······▂·▂● beats 3/6    easy · avg 79%          1.4%  sharp · noisy
+<a href="https://arxiv.org/html/2512.13961v2">LiveCodeBench v3</a>                     83.4%  ▃▃·····▃·▃·● beats 5/6    easy · avg 66%          1.4%  typical
+<a href="https://arxiv.org/html/2512.13961v2">HumanEval+</a>                           89.7%  ▂·······▂·▂● beats 3/6    easy · avg 80%          1.4%  sharp · noisy
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md#evaluation-results">LiveCodeBench (version unspecifie…</a>   71.1%  ▁···▁▁▁█▇●▄▁ beats 32/39  medium · avg 47%        1.1%  at its level · small run
 </pre>
 
@@ -52,11 +52,11 @@ test                                result  vs the others in its run  difficulty
 
 <details><summary>chat &amp; writing · #200 of 415 · 3.7% of its score</summary>
 
-Beats [Seed-OSS 36B Instruct](seed-oss-36b.md), [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Nemotron-Cascade-14B-Thinking](nemotron-cascade-14b-thinking.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [Gemma 3 12B](gemma-3-12b.md) here, though they rank lower overall.
+Beats [Seed-OSS 36B Instruct](seed-oss-36b.md), [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Nemotron-Cascade-14B-Thinking](nemotron-cascade-14b-thinking.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2512.13961v2">AlpacaEval 2 length-controlled</a>       58.0%  █···█·█·●·██ beats 3/5    medium · avg 44%    2.5%  sharp · at its level
+<a href="https://arxiv.org/html/2512.13961v2">AlpacaEval 2 length-controlled</a>       58.0%  █···█·█·●·██ beats 3/5    medium · avg 45%    2.5%  sharp · at its level
 <a href="https://arxiv.org/html/2512.13607v2">IFEval prompt-level strict (maker)</a>   86.1%  ▁▁··▂··▃▆●▃▃ beats 18/28  easy · avg 78%      0.9%  small run
 <a href="https://arxiv.org/html/2512.13961v2">IFEval (aggregation unspecified)</a>     86.0%  ▄▄·····●▄▄·▄ beats 3/6    easy · avg 79%      0.3%  noisy
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md">IFEval instruction-level strict (…</a>   90.3%  ▄▄····▄▄█▄▄● beats 9/9                           —  not counted yet: no other model in the …
@@ -64,14 +64,14 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #188 of 461 · 31% of its score</summary>
+<details><summary>math · #190 of 464 · 30% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md) here, though they rank lower overall.
 
 <pre>
 test                         result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2512.13961v2">AIME 2025</a>                     58.9%  ▄··▄····●▄▄▄ beats 3/6    medium · avg 51%        14%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2512.13961v2">AIME 2024</a>                     72.1%  ▄·····▄··▄●█ beats 4/6    medium · avg 59%       9.2%  sharp · at its level · several runs
+<a href="https://arxiv.org/html/2512.13961v2">AIME 2025</a>                     58.9%  ▄··▄····●▄▄▄ beats 3/6    medium · avg 52%        14%  sharp · at its level · several runs
+<a href="https://arxiv.org/html/2512.13961v2">AIME 2024</a>                     72.1%  ▄·····▄··▄●█ beats 4/6    medium · avg 60%       9.1%  sharp · at its level · several runs
 <a href="https://huggingface.co/allenai/Olmo-3-7B-Think/blob/d97e442d7cc678210054dbcc9b440894d62c89a4/README.md">OMEGA (math generalisation)</a>   42.4%  ▄······█▄▄·● beats 5/6    hard · avg 32%         3.2%  at its level
 <a href="https://huggingface.co/allenai/Olmo-3-7B-Think/blob/d97e442d7cc678210054dbcc9b440894d62c89a4/README.md">MATH (subset unspecified)</a>     94.4%  ▃·····▃···●█ beats 2/6    very easy · avg 91%    3.1%  maxed out
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md#evaluation-results">MATH-500 (maker)</a>              97.8%  ▁▃▂▃▆▇▅▇█●▂▁ beats 80/91  very easy · avg 88%    1.1%  maxed out
@@ -83,18 +83,18 @@ test                         result  vs the others in its run  difficulty       
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://arxiv.org/html/2512.13961v2">GPQA (subset unspecified)</a>            56.2%  ▃······▃·▅·● beats 4/6      hard · avg 49%           15%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2512.13961v2">MMLU</a>                                 84.3%  ▄···▄··█··●█ beats 4/6      easy · avg 77%          6.7%  several runs
-<a href="https://arxiv.org/html/2512.13607v2">GPQA Diamond (maker)</a>                 64.0%  ▁▁▁▁▁▃▄●▆██▂ beats 130/368  hard · avg 47%          5.1%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2512.13961v2">GPQA (subset unspecified)</a>            56.2%  ▃······▃·▅·● beats 4/6      hard · avg 50%           15%  sharp · at its level · several runs
+<a href="https://arxiv.org/html/2512.13961v2">MMLU</a>                                 84.3%  ▄···▄··█··●█ beats 4/6      easy · avg 77%          6.8%  several runs
+<a href="https://arxiv.org/html/2512.13607v2">GPQA Diamond (maker)</a>                 64.0%  ▁▁▁▁▁▃▄●▆█▇▂ beats 130/371  hard · avg 47%          5.1%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2512.13961v2">BIG-Bench Hard</a>                       86.2%  ▄·····▄·▄·●█ beats 3/6      easy · avg 78%          4.9%  sharp
-<a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified)</a>    34.6%  █·█●·██····█ beats 2/5      hard · avg 31%          2.4%  at its level · small run · several runs
+<a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified)</a>    34.6%  █·█●·██····█ beats 2/5      hard · avg 31%          2.5%  at its level · small run · several runs
 <a href="https://arxiv.org/html/2512.13607v2">MMLU-Pro (maker)</a>                     73.3%  ▁▁·▁▁▁▃▂▄●█▁ beats 102/203  medium · avg 61%        2.4%  at its level · small run
 <a href="https://arxiv.org/html/2512.13961v2">AGIEval English</a>                      83.1%  ▄····▄·▄●··█ beats 3/5      easy · avg 77%          2.0%  typical
-<a href="https://arxiv.org/html/2512.13961v2">ZebraLogic</a>                           60.8%  █▄····●·▄·▄▄ beats 3/6      medium · avg 53%        1.8%  at its level
+<a href="https://arxiv.org/html/2512.13961v2">ZebraLogic</a>                           60.8%  █▄····●·▄·▄▄ beats 3/6      medium · avg 54%        1.8%  at its level
 <a href="https://arxiv.org/html/2512.13961v2">PopQA</a>                                17.9%  ▄··●···▄···█ beats 1/5      hard · avg 21%          1.6%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   62.4%  ▃·▁▁▂▁▂●█▇▄▁ beats 37/100   medium · avg 68%        0.7%  sharp · at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   92.1%  ▁▁▁▁▁▁▁▂▄█●▃ beats 125/146  easy · avg 83%          0.4%  noisy
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md">Humanity's Last Exam (maker)</a>          6.5%  ▁▁●▄▆▇▅█▆▂▂▁ beats 7/121    very hard · avg 3.9%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/blob/6533e8de2c68e4536bf7c411d7a3ce5734111476/README.md">Humanity's Last Exam (maker)</a>          6.5%  ▁▁●▄▆▇▅█▆▂▂▁ beats 7/121    very hard · avg 4.0%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -111,7 +111,7 @@ source                                    results  share of the score
 <a name="card2-allenai-olmo-3-7b-think"></a><a href="https://huggingface.co/allenai/Olmo-3-7B-Think/blob/d97e442d7cc678210054dbcc9b440894d62c89a4/README.md">allenai/Olmo-3-7B-Think model card</a>              2    6% ▇
 <a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                           2    1% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 55.0
+weighted average                                   = 54.9
 </pre>
 
 <sub>Licences: Olmo 3 ([CC BY 4.0](../../licenses/report-2512.13961v2.txt)) · NVIDIA ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · allenai/Olmo-3-7B-Think model card ([Apache-2.0](../../licenses/allenai--Olmo-3-7B-Think.txt)) · EuroEval leaderboards ([MIT](https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/LICENSE))</sub>

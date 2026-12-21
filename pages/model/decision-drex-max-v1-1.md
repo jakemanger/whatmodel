@@ -6,7 +6,7 @@
 
 Nace.AI · proprietary
 
-**score 81.9** ±3.0 · comparison only: no current run option verified · from 9 benchmark results across 1 source
+**score 79.4** ±2.8 · comparison only: no current run option verified · from 9 benchmark results across 1 source
 
 ## What it's good at
 
@@ -14,55 +14,57 @@ Nace.AI · proprietary
 
 <pre>
 task                    vs the others          rank  counts  tests
-tools &amp; automation      ▁▁▁▁▁▁▂▄▄█●▁    #16 of 421*     24%      2
-retrieval &amp; classific…  ▁▁▁▁▁▁▁▁▃●▆▁   #281 of 429*    2.5%      1
-language understanding  ▁▁▂▂▃▅▄██▅●▁     #5 of 427*     11%      2
-workflows               ▄··▄▄▄▄▄●··█       #3 of 10     58%      4
+tools &amp; automation      ▁▁▁▁▁▁▂▄▄█●▁    #11 of 454*     22%      2
+retrieval &amp; classific…  ▁▁▁▁▁▁▁▁▃●▇▁   #297 of 461*    2.3%      1
+language understanding  ▁▁▂▂▃▄▄██●▁▁     #8 of 459*     12%      2
+workflows               ▄··▄▄▄▄▄●··█       #3 of 10     61%      4
 </pre>
 
-<details><summary>tools &amp; automation · #16 of 421 · 24% of its score</summary>
+<details><summary>tools &amp; automation · #11 of 454 · 22% of its score</summary>
 
-Trails [Clef-flash](clef-flash.md), [Clef-omni](clef-omni.md), [Clef](clef.md) here, though they rank lower overall.
+Trails [Starlord 2B v2.1 Preview](decision-starlord-2b-v2-1-preview.md), [Clef-2](clef-2.md), [lg-decision-4B](decision-lg-decision-4b.md) here, though they rank lower overall.
 
 <pre>
 test                           result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/cd16926d8d6326d0d72ecdc3f86108d707047f78/README.md">DecideBench v2: action review</a>  100.0%  ▂▂··▃·▂····● beats 7/9    medium · avg 67%        19%  sharp · maxed out
-<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/cd16926d8d6326d0d72ecdc3f86108d707047f78/README.md">DecideBench v2: agent routing</a>   96.0%  ▅·▅···●····█ beats 4/9    very easy · avg 89%    5.3%  maxed out
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/cd16926d8d6326d0d72ecdc3f86108d707047f78/README.md">DecideBench v2: action review</a>  100.0%  ▂▂··▃·▂····● beats 7/9    medium · avg 68%        17%  sharp · maxed out
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/cd16926d8d6326d0d72ecdc3f86108d707047f78/README.md">DecideBench v2: agent routing</a>   96.0%  ▅·▅···●····█ beats 4/9    very easy · avg 89%    5.1%  maxed out
 </pre>
 
 </details>
 
-<details><summary>retrieval &amp; classification · #281 of 429 · 2.5% of its score</summary>
+<details><summary>retrieval &amp; classification · #297 of 461 · 2.3% of its score</summary>
 
-Trails [Bosun v3.1 1.7B LoRA](decision-bosun-v3-1-1-7b.md), [DM-JEPA 1.1](decision-dm-jepa-1-1.md), [PICK-150M v5](decision-pick-150m-v5.md) here, though they rank lower overall.
+Trails [Bosun v3.1 1.7B LoRA](decision-bosun-v3-1-1-7b.md), [DM-JEPA 1.1](decision-dm-jepa-1-1.md), [Kodiak v0.2 1B (accuracy)](decision-kodiak-v0-2-1b-accuracy.md) here, though they rank lower overall.
 
 <pre>
 test                            result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/cd16926d8d6326d0d72ecdc3f86108d707047f78/README.md">DecideBench v2: support intent</a>  100.0%  ▁▃···▁·····● beats 6/9    very easy · avg 91%    2.5%  sharp · maxed out · noisy
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/cd16926d8d6326d0d72ecdc3f86108d707047f78/README.md">DecideBench v2: support intent</a>  100.0%  ▁▃···▁·····● beats 6/9    very easy · avg 91%    2.3%  sharp · maxed out · noisy
 </pre>
 
 </details>
 
-<details><summary>language understanding · #5 of 427 · 11% of its score</summary>
+<details><summary>language understanding · #8 of 459 · 12% of its score</summary>
 
-Beats [Jev 1.16](jev-1-16.md) here, though they rank higher overall. Trails [lg-decision-4B](decision-lg-decision-4b.md), [Nace.AI Drex Max v2](decision-drex-max-v2.md), [Nace.AI Drex Max v1.2](decision-drex-max-v1-2.md) here, though they rank lower overall.
+Trails [lg-decision-4B](decision-lg-decision-4b.md), [Copernicus-57B](decision-copernicus-57b-fla.md), [Saif 27B r3](decision-saif-27b-r3.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/cd16926d8d6326d0d72ecdc3f86108d707047f78/README.md">DecideBench v2: content moderation</a>  100.0%  ▃·▂▂··▂····● beats 7/9    easy · avg 81%    5.8%  sharp · maxed out · noisy
-<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/cd16926d8d6326d0d72ecdc3f86108d707047f78/README.md">DecideBench v2: claim support</a>        98.0%  ▃·▂···●····▃ beats 5/9    easy · avg 84%    5.5%  sharp · maxed out · noisy
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/cd16926d8d6326d0d72ecdc3f86108d707047f78/README.md">DecideBench v2: content moderation</a>  100.0%  ▃·▂▂··▂····● beats 7/9    easy · avg 79%    6.9%  sharp · maxed out · noisy
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/cd16926d8d6326d0d72ecdc3f86108d707047f78/README.md">DecideBench v2: claim support</a>        98.0%  ▃·▂···●····▃ beats 5/9    easy · avg 84%    5.1%  sharp · maxed out · noisy
 </pre>
 
 </details>
 
-<details><summary>workflows · #3 of 10 · 58% of its score</summary>
+<details><summary>workflows · #3 of 10 · 61% of its score</summary>
+
+Trails [Jev 1.16](jev-1-16.md) here, though they rank lower overall.
 
 <pre>
 test                            result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/cd16926d8d6326d0d72ecdc3f86108d707047f78/README.md">DecideBench v2: ticket triage</a>    94.0%  ▂··▂·▂·▂▂●·▂ beats 7/9    medium · avg 60%     22%  sharp · maxed out
-<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/cd16926d8d6326d0d72ecdc3f86108d707047f78/README.md">DecideBench v2: email triage</a>     98.0%  ▂▂··▂▂··▄··● beats 7/9    easy · avg 77%       14%  sharp · maxed out
-<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/cd16926d8d6326d0d72ecdc3f86108d707047f78/README.md">DecideBench v2: rollout gate</a>     74.0%  ▃▃▅·█·●····▅ beats 7/9    medium · avg 42%     14%  at its level
-<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/cd16926d8d6326d0d72ecdc3f86108d707047f78/README.md">DecideBench v2: returns policy</a>   90.0%  ▂·●·▃······▃ beats 4/9    easy · avg 70%      8.0%  sharp · maxed out · noisy
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/cd16926d8d6326d0d72ecdc3f86108d707047f78/README.md">DecideBench v2: ticket triage</a>    94.0%  ▂··▂·▂·▂▂●·▂ beats 7/9    medium · avg 57%     29%  sharp · maxed out
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/cd16926d8d6326d0d72ecdc3f86108d707047f78/README.md">DecideBench v2: email triage</a>     98.0%  ▂▂··▂▂··▄··● beats 7/9    easy · avg 76%       14%  sharp · maxed out
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/cd16926d8d6326d0d72ecdc3f86108d707047f78/README.md">DecideBench v2: rollout gate</a>     74.0%  ▃▃▅·█·●····▅ beats 7/9    medium · avg 42%     11%  at its level
+<a href="https://huggingface.co/datasets/choyiny/decidebench/blob/cd16926d8d6326d0d72ecdc3f86108d707047f78/README.md">DecideBench v2: returns policy</a>   90.0%  ▂·●·▃······▃ beats 4/9    easy · avg 70%      7.1%  sharp · maxed out · noisy
 </pre>
 
 </details>
@@ -73,9 +75,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="decidebench-v2-20261217"></a><a href="https://huggingface.co/datasets/choyiny/decidebench/blob/cd16926d8d6326d0d72ecdc3f86108d707047f78/README.md">DecideBench v2</a>                       9   96% ▇▇▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle             4% ▇
-weighted average                        = 81.9
+<a name="decidebench-v2-20261217"></a><a href="https://huggingface.co/datasets/choyiny/decidebench/blob/cd16926d8d6326d0d72ecdc3f86108d707047f78/README.md">DecideBench v2</a>                       9   97% ▇▇▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle             3% ▇
+weighted average                        = 79.4
 </pre>
 
 <sub>Licences: DecideBench v2 ([CC BY 4.0](../../licenses/system-one-bench-CC-BY-4.0.txt))</sub>

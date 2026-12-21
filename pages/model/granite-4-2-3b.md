@@ -6,7 +6,7 @@
 
 IBM · released 2026-08 · 3.66B params · apache-2.0
 
-**score 56.3** ±0.7 · #272 of 767 · from 35 benchmark results across 3 sources
+**score 56.2** ±0.7 · #275 of 771 · from 35 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▄●▇▅▆▃▅▂▁▁   #232 of 337     13%      6
+agent tasks     ▁▁▄●▇▅▆▃▅▂▁▁   #235 of 340     13%      6
 coding          ▁▁▁▃▆█●▆▅▄▂▁   #265 of 490     21%      6
-chat &amp; writing  ▁▁▁▄▆▄●█▆█▇▁   #248 of 415    8.3%      3
-math            ▁▁▃▆▇▅●▅▂▁▁▁   #185 of 461     33%      5
+chat &amp; writing  ▁▁▁▄▆▄●█▆█▇▁   #248 of 415    8.4%      3
+math            ▁▂▃▆▇▅●▅▂▁▁▁   #189 of 464     33%      5
 web search      ▅·▅▅●·▃▃▃·▅▃     #7 of 15*    2.0%      1
 </pre>
 
-<details><summary>agent tasks · #232 of 337 · 13% of its score</summary>
+<details><summary>agent tasks · #235 of 340 · 13% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (
 test                               result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">BFCL V4 (December 2025 archive)</a>     52.2%  ▄·█·▄▄●▄·▄·▄ beats 5/8    medium · avg 45%        4.0%  at its level · several runs
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SWE-bench Verified</a>                  36.8%  ▄··▄▄█··▄·▄● beats 7/8    very hard · avg 12%     2.5%  sharp · noisy
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SWE-bench Pro (split unspecified)</a>   12.3%  █▂···▂···●·▂ beats 6/8    very hard · avg 4.0%    2.1%  sharp · noisy
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SWE-bench Pro (split unspecified)</a>   12.3%  █▂···▂···●·▂ beats 6/8    very hard · avg 4.1%    2.1%  sharp · noisy
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">BrowseComp-ZH</a>                       21.1%  ▄▄·▄▄▄·●···█ beats 6/8    very hard · avg 14%     2.0%  noisy
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">τ²-bench Telecom</a>                    40.9%  ▁·▄█●▄▂▃▄▂▃▁ beats 35/93  medium · avg 38%        1.3%  sharp · at its level · noisy · small run
 <a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">τ³-bench (maker)</a>                    45.8%  ▁▁▃▁▁▁·●▁▇█▁ beats 8/28   medium · avg 39%        1.2%  at its level · small run
@@ -45,47 +45,47 @@ Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LiveCodeBench v6 (window unspecif…</a>   58.9%  ▃····█·▃▅●·▃ beats 7/8    medium · avg 40%        8.3%  at its level · several runs
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LiveCodeBench v6 (window unspecif…</a>   58.9%  ▃····█·▃▅●·▃ beats 7/8    medium · avg 41%        8.3%  at its level · several runs
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LiveCodeBench Pro 2025Q2 (Easy)</a>      54.6%  ▄···█▄··▄●▄▄ beats 6/8    hard · avg 35%          3.2%  at its level
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LiveCodeBench Pro 2025Q2 (Medium)</a>     5.3%  █···▂··●▂··▂ beats 6/8    very hard · avg 2.3%    3.0%  sharp · too hard for it · noisy
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SWE-bench Verified</a>                   36.8%  ▄··▄▄█··▄·▄● beats 7/8    very hard · avg 12%     2.5%  sharp · noisy
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SWE-bench Pro (split unspecified)</a>    12.3%  █▂···▂···●·▂ beats 6/8    very hard · avg 4.0%    2.1%  sharp · noisy
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SWE-bench Pro (split unspecified)</a>    12.3%  █▂···▂···●·▂ beats 6/8    very hard · avg 4.1%    2.1%  sharp · noisy
 <a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">SciCode (level unspecified) (make…</a>   24.1%  ▁····▃●▄▅█▇▄ beats 7/45   hard · avg 19%          1.7%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #248 of 415 · 8.3% of its score</summary>
+<details><summary>chat &amp; writing · #248 of 415 · 8.4% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen2.5 Coder 32B Instruct](qwen2-5-coder-32b.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Gemma 3 4B](gemma-3-4b.md) here, though they rank lower overall.
 
 <pre>
 test                              result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                    1289.6  ▁▁▁▃▃▂●▇▆█▇▁ beats 122/398  avg 1267          5.0%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                    1289.6  ▁▁▁▃▃▂●▇▆█▇▁ beats 122/398  avg 1267          5.1%  blunt
 <a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">Arena-Hard v2 aggregate (maker)</a>    35.0%  ▁▁··●▃▁▃█▁▁▇ beats 3/22     hard · avg 30%    3.1%  sharp · at its level · small run
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">IFEval (aggregation unspecified)</a>   93.7%  ▄▄····▄··██● beats 8/8      easy · avg 77%    0.2%  noisy
 </pre>
 
 </details>
 
-<details><summary>math · #185 of 461 · 33% of its score</summary>
+<details><summary>math · #189 of 464 · 33% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md), [Qwen3-VL 4B Thinking](qwen3-vl-4b-thinking.md), [Nemotron 3 Nano 30B-A3B](nemotron-3-nano-30b-a3b.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">AIME 2025</a>                    79.4%  █▄▄▄▄····●·▄ beats 7/8    medium · avg 44%        14%  sharp · at its level · several runs
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">HMMT February 2026</a>           60.8%  ▅··▃▃·▃··▃·● beats 6/8    hard · avg 32%         8.3%  sharp · at its level
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">AIME 2026</a>                    83.5%  ▄·▄█·▄▄···●▄ beats 7/8    medium · avg 50%       5.2%  sharp · at its level
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">HMMT February 2026</a>           60.8%  ▅··▃▃·▃··▃·● beats 6/8    hard · avg 33%         8.3%  sharp · at its level
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">AIME 2026</a>                    83.5%  ▄·▄█·▄▄···●▄ beats 7/8    medium · avg 51%       5.1%  sharp · at its level
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">MATH-500</a>                     97.0%  ██▄▄▄··●···▄ beats 7/8    very easy · avg 90%    2.7%  maxed out
-<a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">HMMT February 2025 (maker)</a>   66.7%  ▁▁▁▂▁●▅▂█▇▁▃ beats 8/32   medium · avg 60%       2.6%  at its level · small run
+<a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">HMMT February 2025 (maker)</a>   66.7%  ▁▁▁▂▁●▅▂█▇▁▃ beats 8/32   medium · avg 61%       2.6%  at its level · small run
 </pre>
 
 </details>
 
 <details><summary>web search · #7 of 15 · 2.0% of its score</summary>
 
-Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemma 4 12B](gemma-4-12b.md) here, though they rank higher overall. Trails [Spark-X2.5 1.7B](spark-x2-5-1-7b.md) here, though they rank lower overall.
+Beats [Gemma 4 12B](gemma-4-12b.md), [Qwen3.5 9B](qwen3-5-9b.md) here, though they rank higher overall. Trails [Spark-X2.5 1.7B](spark-x2-5-1-7b.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run  difficulty           counts  why
@@ -99,18 +99,18 @@ test           result  vs the others in its run  difficulty           counts  wh
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">MMLU-Pro</a>                             65.8%  ▂··▂●·▂▂···▂ beats 5/8     medium · avg 56%       6.4%  at its level · small run · several runs
-<a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">GPQA (subset unspecified) (maker)</a>    54.8%  ▂▁▂▂▄▃▆▃●█▃▃ beats 59/108  hard · avg 42%         5.1%  sharp · at its level · small run
+<a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">GPQA (subset unspecified) (maker)</a>    54.8%  ▂▁▂▂▄▃▆▃●█▃▃ beats 59/108  hard · avg 43%         5.1%  sharp · at its level · small run
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">OJBench</a>                              21.8%  ▃····▃▅··●▃▃ beats 6/8     very hard · avg 13%    2.6%  typical
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">MMLU-Redux</a>                           78.9%  ▂···●··▂▂··▂ beats 1/8     easy · avg 78%         2.6%  typical
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LongBench v2</a>                         36.0%  ▃······▅▅●·█ beats 5/8     very hard · avg 33%    2.2%  typical
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SuperGPQA</a>                            39.9%  ▃·▃·▃▅●····▃ beats 6/8     hard · avg 33%         2.1%  at its level
-<a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">RULER 128k (maker)</a>                   55.3%  ▂·▃●▆██·▂▂·▂ beats 7/36    medium · avg 58%       1.4%  at its level · small run
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">IFBench (aggregation unspecified)</a>    73.0%  ▅····▃▃·█·▃● beats 8/8     medium · avg 45%       1.4%  at its level
+<a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">RULER 128k (maker)</a>                   55.3%  ▂·▃●▆██·▂▂·▂ beats 7/36    medium · avg 58%       1.4%  at its level · small run
 <a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">IFBench prompt-level (maker)</a>         74.3%  ▄·····▄█●▄▄▄ beats 5/8     medium · avg 64%       1.3%  at its level · small run
 <a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">ProfBench (maker)</a>                    32.1%  ●·········██ beats 0/2     hard · avg 26%         1.3%  at its level · small run
 <a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">RULER 64k (maker)</a>                    67.5%  ▁▁·●·▃▄▄█▂▁▁ beats 2/28    easy · avg 71%         1.2%  small run
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">Multi-IF (aggregation unspecified)</a>   75.9%  ▄▄···▄·▄·▄█● beats 7/8     medium · avg 61%       0.9%  at its level
-<a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">MMLU-ProX-Lite (maker)</a>               27.8%  ●·········██ beats 0/2     hard · avg 34%         0.9%  at its level · small run
+<a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">MMLU-ProX-Lite (maker)</a>               27.8%  ●·········██ beats 0/2     hard · avg 35%         0.9%  at its level · small run
 </pre>
 
 </details>
@@ -125,7 +125,7 @@ source                                    results  share of the score
 <a name="card2-ibm-granite-granite-4-2-30b"></a><a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">ibm-granite/granite-4.2-30b model card …</a>       14   35% ▇▇▇▇
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    5% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 56.3
+weighted average                                   = 56.2
 </pre>
 
 <sub>Licences: openbmb/MiniCPM5-2B model card ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · ibm-granite/granite-4.2-30b model card ([Apache-2.0](../../licenses/ibm-granite--granite-4.2-30b.txt)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

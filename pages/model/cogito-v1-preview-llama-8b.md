@@ -6,7 +6,7 @@
 
 Deep Cogito · released 2025-03 · 8.03B params · llama3.1
 
-**score 51.3** ±4.0 · #367 of 767 · from 3 benchmark results across 2 sources
+**score 51.3** ±4.0 · #370 of 771 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

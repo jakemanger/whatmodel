@@ -6,7 +6,7 @@
 
 LG AI Research · released 2026-07 · 750B params (37B active) · apache-2.0
 
-**score 64.9** ±1.3 · #152 of 767 · from 11 benchmark results across 1 source · † no independently run results verified
+**score 64.7** ±1.3 · #157 of 771 · from 11 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█▇▅●▃▅▂▁▁    #127 of 337     22%      3
+agent tasks     ▁▁▄█▇▅●▃▅▂▁▁    #131 of 340     22%      3
 coding          ▁▁▁▃▆█▇▆●▄▂▁   #114 of 490*     12%      1
 chat &amp; writing  ▁▁▁▄▆▄▇█▆●▇▁   #121 of 415*    5.1%      1
-math            ▁▁▃▆▇▅●▅▂▁▁▁    #148 of 461     38%      3
+math            ▁▂▃▆▇▅●▅▂▁▁▁    #152 of 464     37%      3
 </pre>
 
-<details><summary>agent tasks · #127 of 337 · 22% of its score</summary>
+<details><summary>agent tasks · #131 of 340 · 22% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md) here, though they rank lower overall.
 
@@ -30,7 +30,7 @@ Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3
 test                        result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">SWE-bench Verified (maker)</a>   68.2%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 78/151  hard · avg 21%           12%  sharp · at its level · small run
 <a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">Terminal-Bench 2.1 (maker)</a>   43.8%  ▁·▁·▁▁▄●▅█▇█ beats 21/84   very hard · avg 13%     7.9%  sharp · at its level · small run
-<a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">τ³-bench Banking (maker)</a>     14.2%  ▂▂▂▆▆▅●▆▆▅█▂ beats 15/32   very hard · avg 6.4%    2.4%  blunt · small run
+<a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">τ³-bench Banking (maker)</a>     14.2%  ▂▂▂▆▆▅●▆▆▅█▂ beats 15/32   very hard · avg 6.5%    2.4%  blunt · small run
 </pre>
 
 </details>
@@ -57,15 +57,15 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #148 of 461 · 38% of its score</summary>
+<details><summary>math · #152 of 464 · 37% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 30B-A3B Thinking](qwen3-vl-30b-a3b-thinking.md), [Granite 4.2 8B](granite-4-2-8b.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">AIME 2026 (maker)</a>            92.3%  ▁▁▁▁▂▁▆●█▂·▁ beats 35/64  medium · avg 64%     15%  sharp · maxed out · small run
+<a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">AIME 2026 (maker)</a>            92.3%  ▁▁▁▁▂▁▆●█▂·▁ beats 35/64  medium · avg 65%     15%  sharp · maxed out · small run
 <a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">HMMT February 2026 (maker)</a>   78.4%  ▂▂▁▃▆▆●█▆▂▂▂ beats 19/41  medium · avg 38%     14%  sharp · small run
-<a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">IMO-AnswerBench (maker)</a>      78.6%  ▁▁·▁▁▁▄●█▄▄▃ beats 20/46  medium · avg 41%    8.1%  small run
+<a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">IMO-AnswerBench (maker)</a>      78.6%  ▁▁·▁▁▁▄●█▄▄▃ beats 20/46  medium · avg 42%    8.1%  small run
 </pre>
 
 </details>
@@ -74,7 +74,7 @@ test                        result  vs the others in its run  difficulty        
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">GPQA Diamond (maker)</a>                 82.2%  ▁▁▁▁▁▃▄▆▆●█▂ beats 222/368  hard · avg 44%           14%  sharp · small run
+<a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">GPQA Diamond (maker)</a>                 82.2%  ▁▁▁▁▁▃▄▆▆●▇▂ beats 222/371  hard · avg 44%           14%  sharp · small run
 <a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">MMLU-Pro (maker)</a>                     83.5%  ▁▁·▁▁▁▃▂▄▅●▁ beats 168/203  medium · avg 57%        8.6%  small run
 <a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">Humanity's Last Exam (maker)</a>         18.3%  ▁▁▁▄▆●▅█▆▂▂▁ beats 49/121   very hard · avg 4.3%    7.7%  small run
 <a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">IFBench (aggregation unspecified)…</a>   72.6%  ▅▃▁▄▄▁▃▅●▇▁▁ beats 63/94    medium · avg 43%        4.2%  at its level · small run
@@ -90,7 +90,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="card3-lgai-exaone-k-exaone-2-0-750b-a37b"></a><a href="https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/README.md">LGAI-EXAONE/K-EXAONE-2.0-750B-A37B mode…</a>       11   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 64.9
+weighted average                                   = 64.7
 </pre>
 
 <sub>Licences: LGAI-EXAONE/K-EXAONE-2.0-750B-A37B model card ([Apache-2.0](https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B/blob/fec0c8dd25fdd20ffd09869d5af5277966d5523d/LICENSE))</sub>

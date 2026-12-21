@@ -6,7 +6,7 @@
 
 Mistral · released 2024-04 · 141B params (39B active) · apache-2.0
 
-**score 49.3** ±0.6 · #403 of 767 · from 20 benchmark results across 15 sources
+**score 49.3** ±0.6 · #407 of 771 · from 20 benchmark results across 15 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●█▇▅▆▃▅▂▁▁   #312 of 337*    0.8%      1
+agent tasks     ▁▁●█▇▅▆▃▅▂▁▁   #315 of 340*    0.8%      1
 coding          ▁▁▁▃▆●▇▆▅▄▂▁    #296 of 490     57%      8
 chat &amp; writing  ▁▁▁▄▆●▇█▆█▇▁    #308 of 415     28%      4
 </pre>
 
-<details><summary>agent tasks · #312 of 337 · 0.8% of its score</summary>
+<details><summary>agent tasks · #315 of 340 · 0.8% of its score</summary>
 
 Beats [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Bielik 11B v2.3 Instruct](bielik-11b-v2-3-instruct.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen3 0.6B](qwen3-0-6b.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
 
@@ -40,7 +40,7 @@ Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>                            76.2%  ▁·▁▁▃▄▆▅●▃▁▁ beats 75/99  easy · avg 78%           19%  sharp
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           72.0%  ▁·▁▁▁▃▄▄▄●▃▁ beats 79/99  easy · avg 72%           18%  sharp · at its level
-<a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   64.8%  ▁·▂▁▂▆▅█▄▄▁● beats 34/35  medium · avg 63%        5.5%  at its level
+<a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   64.8%  ▁·▂▁▂▆▅█▄▄▁● beats 34/35  medium · avg 63%        5.4%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   56.6%  ▄▇█▃▄▇▄▁▇▃·● beats 35/35  medium · avg 47%        4.3%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   56.1%  ▁·▁▁▄██▄█▁▅● beats 35/35  medium · avg 53%        4.1%  sharp · at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                64.3%  ▁···▁▁▂▅▇●▆▂ beats 47/75  easy · avg 67%          3.7%  at its level
@@ -59,7 +59,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       30.9%  ▁▂▂▃▆▆█●▄▄▁▁ beats 80/122  medium · avg 37%     14%  sharp · at its level
 <a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   36.4%  ▂▁▁▅█●▄▃▃▅▃▁ beats 31/60   medium · avg 50%    8.4%  sharp · at its level
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1152.0  ▂▁▂▁▃▇█▆●▄▂▂ beats 67/95   avg 1195            3.1%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1229.8  ▁▁▁▃▃●▄▇▆█▇▁ beats 83/398  avg 1267            2.8%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1229.8  ▁▁▁▃▃●▄▇▆█▇▁ beats 83/398  avg 1267            2.9%  blunt
 </pre>
 
 </details>
@@ -69,7 +69,7 @@ test                                result  vs the others in its run   difficult
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Instruct)</a>              40.4%  ▃▂·▆▆██▆●▃▃▃ beats 25/33    medium · avg 40%       4.0%  at its level
-<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>              49.6%  ▂▁▁▄▂▅▇█▆●▂▂ beats 50/58    medium · avg 49%       3.9%  at its level
+<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>              49.6%  ▂▁▁▄▂▅▇█▆●▂▂ beats 50/58    medium · avg 50%       3.9%  at its level
 <a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   71.2%  ▁▂▂▂▃█▃●▅▄▂▃ beats 57/95    easy · avg 66%         2.6%  at its level
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>      67.6%  ▁··▁▁▂▂▆▅▆●▆ beats 46/70    medium · avg 63%       2.0%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   76.6%  ▃▁▁▁▁▁▁▁▂█●▁ beats 235/276  medium · avg 73%       0.8%  at its level · noisy

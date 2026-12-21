@@ -6,7 +6,7 @@
 
 Google · released 2025-03 · 12.2B params · gemma
 
-**score 51.5** ±0.6 · #365 of 767 · from 56 benchmark results across 16 sources
+**score 51.4** ±0.6 · #368 of 771 · from 56 benchmark results across 16 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄●▇▅▆▃▅▂▁▁   #286 of 337*    2.3%      2
+agent tasks         ▁▁▄●▇▅▆▃▅▂▁▁   #289 of 340*    2.3%      2
 coding              ▁▁▁▃▆●▇▆▅▄▂▁    #321 of 490    8.8%      5
-chat &amp; writing      ▁▁▁▄▆▄▇●▆█▇▁   #188 of 415*    3.5%      2
-math                ▁▁▃▆▇●█▅▂▁▁▁    #238 of 461     15%      6
+chat &amp; writing      ▁▁▁▄▆▄▇●▆█▇▁   #188 of 415*    3.6%      2
+math                ▁▂▃▆▇●█▅▂▁▁▁    #241 of 464     15%      6
 vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #135 of 159    6.9%      9
 </pre>
 
-<details><summary>agent tasks · #286 of 337 · 2.3% of its score</summary>
+<details><summary>agent tasks · #289 of 340 · 2.3% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank higher overall. Trails [Granite 4.0 H 1B](granite-4-0-h-1b.md), [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
@@ -44,15 +44,15 @@ test                                result  vs the others in its run    difficul
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">HumanEval (maker)</a>                    85.4%  ▁▁▁▁▂▂▆▆█●▂▁ beats 197/210  easy · avg 84%      2.9%  sharp
 <a href="https://arxiv.org/html/2608.10408v1">VisEditBench strict pass rate (1,…</a>   35.0%  ▄··●·▄··▄█·▄ beats 1/7      hard · avg 34%      1.9%  at its level
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">LiveCodeBench (version unspecifie…</a>   24.6%  ▁···▁●▁█▇▃▄▁ beats 3/39     hard · avg 24%      1.7%  at its level
-<a href="https://ai.google.dev/gemma/docs/core/model_card_3">MBPP (maker)</a>                         73.0%  ▁▁▁▃▅█▆▆●▁▂▁ beats 78/93    easy · avg 71%      1.7%  at its level
+<a href="https://ai.google.dev/gemma/docs/core/model_card_3">MBPP (maker)</a>                         73.0%  ▁▁▁▃▅█▆▆●▁▂▁ beats 78/93    easy · avg 72%      1.7%  at its level
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">BIRD-SQL (dev) (maker)</a>               47.9%  ▂·······▂▂●▆ beats 4/11     medium · avg 44%    0.6%  at its level
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #188 of 415 · 3.5% of its score</summary>
+<details><summary>chat &amp; writing · #188 of 415 · 3.6% of its score</summary>
 
-Beats [MiniCPM5 2B](minicpm5-2b.md), [Granite 4.2 30B](granite-4-2-30b.md), [Seed-OSS 36B Instruct](seed-oss-36b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
+Beats [MiniCPM5 2B](minicpm5-2b.md), [Granite 4.2 30B](granite-4-2-30b.md), [Seed-OSS 36B Instruct](seed-oss-36b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
@@ -62,7 +62,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #238 of 461 · 15% of its score</summary>
+<details><summary>math · #241 of 464 · 15% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Olmo 3 7B Instruct](olmo-3-7b-instruct.md) here, though they rank lower overall.
 
@@ -70,9 +70,9 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), 
 test                          result  vs the others in its run   difficulty            counts  why
 <a href="https://arxiv.org/html/2604.25578v1">GSM8K</a>                          89.7%  █····█··▄·▄● beats 7/7     very easy · avg 87%     5.8%  sharp · several runs
 <a href="https://arxiv.org/html/2604.25578v1">MATH (subset unspecified)</a>      83.8%  █▄··▄●▄····▄ beats 4/7     easy · avg 82%          4.0%  several runs
-<a href="https://arxiv.org/html/2604.25578v1">PolyMath (Marco evaluation)</a>    35.5%  ▄··▄██··●··▄ beats 6/7     hard · avg 30%          1.5%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>       16.7%  ▂▃▄▃●▃▆▆▇▄▃█ beats 56/225  very hard · avg 7.9%    1.4%  sharp · noisy
-<a href="https://ai.google.dev/gemma/docs/core/model_card_3">MathVista (testmini) (maker)</a>   62.9%  ▁··▁▃▃▆●▄▆▇▃ beats 21/52   medium · avg 61%        1.3%  at its level · small run
+<a href="https://arxiv.org/html/2604.25578v1">PolyMath (Marco evaluation)</a>    35.5%  ▄··▄██··●··▄ beats 6/7     hard · avg 30%          1.4%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>       16.7%  ▂▃▃▃●▂▅▆▇▃▂█ beats 56/228  very hard · avg 7.9%    1.4%  sharp · noisy
+<a href="https://ai.google.dev/gemma/docs/core/model_card_3">MathVista (testmini) (maker)</a>   62.9%  ▁··▁▃▃▆●▄▆▇▃ beats 21/52   medium · avg 62%        1.3%  at its level · small run
 <a href="https://arxiv.org/html/2604.25578v1">MGSM (Marco evaluation)</a>        84.0%  ▄·▄·▄▄▄·▄··● beats 6/7     easy · avg 70%          1.2%  at its level
 </pre>
 
@@ -86,7 +86,7 @@ Trails [Qwen3.5 2B](qwen3-5-2b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2608.10408v1">VisEditBench strict pass rate (1,…</a>   35.0%  ▄··●·▄··▄█·▄ beats 1/7    hard · avg 34%         1.9%  at its level
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">MMMU (val) (maker)</a>                   59.6%  ▁····▁▁▄●▆▅▅ beats 26/56  medium · avg 58%       1.3%  at its level · small run
-<a href="https://ai.google.dev/gemma/docs/core/model_card_3">MathVista (testmini) (maker)</a>         62.9%  ▁··▁▃▃▆●▄▆▇▃ beats 21/52  medium · avg 61%       1.3%  at its level · small run
+<a href="https://ai.google.dev/gemma/docs/core/model_card_3">MathVista (testmini) (maker)</a>         62.9%  ▁··▁▃▃▆●▄▆▇▃ beats 21/52  medium · avg 62%       1.3%  at its level · small run
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">InfographicVQA (maker)</a>               64.9%  ▃·▃●█▃▃▃█▃▃▃ beats 2/15   easy · avg 67%         0.9%  at its level · small run
 <a href="https://arxiv.org/html/2503.19786v1">VQAv2 (val) (maker)</a>                  71.6%  ▃▅▃●·▃▅·▃·▃▅ beats 6/13   easy · avg 73%         0.5%  blunt · at its level · small run
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">ChartQA (maker)</a>                      75.7%  ▁··▁▁▁▁▁●▅▅█ beats 9/46   easy · avg 78%         0.4%  blunt · small run
@@ -101,12 +101,12 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         39.5%  ▁▁▁▁▂●▅▄▅██▃ beats 37/238   hard · avg 38%           15%  sharp · several runs
-<a href="https://arxiv.org/html/2604.25578v1">MMLU</a>                                 76.2%  ▄···▄▄·▄●··█ beats 4/7      easy · avg 75%          7.2%  at its level · several runs
-<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.4379  ▁▄▃▃●▄█▃▅▁▁▁ beats 8/30     avg 0.425               6.5%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         39.5%  ▁▁▁▁▂●▅▄▅▇█▃ beats 37/241   hard · avg 38%           15%  sharp · several runs
+<a href="https://arxiv.org/html/2604.25578v1">MMLU</a>                                 76.2%  ▄···▄▄·▄●··█ beats 4/7      easy · avg 76%          7.3%  at its level · several runs
+<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.4379  ▁▄▃▃●▄█▃▅▁▁▁ beats 8/30     avg 0.427               6.5%  sharp
 <a href="https://arxiv.org/html/2604.25578v1">MMLU-Pro</a>                             55.8%  ▄····█·●█·▄▄ beats 3/7      medium · avg 56%        4.5%  at its level · several runs
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">BIG-Bench Hard (maker)</a>               85.7%  ▁▁▁▁▂▄▅▆█▃●▁ beats 146/156  easy · avg 80%          3.3%  sharp
-<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   43.8%  ▂▃▅▂●▃█▅█▅▃▆ beats 8/34     medium · avg 42%        2.9%  blunt · at its level
+<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   43.8%  ▂▃▅▂●▃█▅█▅▃▆ beats 8/34     medium · avg 42%        3.0%  blunt · at its level
 <a href="https://arxiv.org/html/2606.12250v1">Polish medical board exams, bias-…</a>   53.3%  ▄·▂▂▂··●▂▄·▄ beats 5/13     hard · avg 48%          2.4%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">MMLU-ProX-Lite (Marco)</a>               51.3%  █··▄··█··●·▄ beats 5/7      medium · avg 43%        2.2%  at its level
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">SimpleQA (maker)</a>                      6.3%  ▃▃▃●▆▆▅█▅▂▂█ beats 6/34     very hard · avg 7.3%    2.1%  typical
@@ -125,7 +125,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   80.9%  ▃·▁▁▂▁▂▅█●▄▁ beats 75/100   medium · avg 68%        0.7%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2503.19786v1">WMT24++ (chrF) (maker)</a>               51.6%  █······█··●█ beats 2/3      medium · avg 53%        0.6%  blunt · at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   85.0%  ▁▁▁▁▁▁▁▂▄●▄▃ beats 99/146   easy · avg 83%          0.4%  noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▂▂▄▃▄▂▁▁ beats 31/174   very hard · avg 5.7%    0.3%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▂▄▃▆▂▁▁▁ beats 31/177   very hard · avg 5.7%    0.3%  sharp · too hard for it · noisy
 <a href="https://arxiv.org/pdf/2601.09012v2">WMT24++ (maker)</a>                      81.6%  █···█·●··███ beats 2/5      easy · avg 73%          0.2%  blunt · at its level
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   97.2%  ▁▁▂▃▄▄█●▃▂▂▁ beats 110/140  very easy · avg 94%     0.2%  blunt · maxed out · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   95.6%  ▁▂▁▂▅█▂▃▃▃●▁ beats 96/100   very easy · avg 90%     0.0%  blunt
@@ -141,7 +141,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="gap-google-gemma3"></a><a href="https://ai.google.dev/gemma/docs/core/model_card_3">Google DeepMind Gemma 3 270M IT model c…</a>       19   30% ▇▇▇▇
 <a name="report-marco-moe-260425578v1"></a><a href="https://arxiv.org/html/2604.25578v1">Marco-MoE: Open Multilingual Mixture-of…</a>       11   28% ▇▇▇
-<a name="paper-2605.01417v1"></a><a href="https://arxiv.org/html/2605.01417v1">Medmarks: A Comprehensive Open-Source L…</a>        2    9% ▇
+<a name="paper-2605.01417v1"></a><a href="https://arxiv.org/html/2605.01417v1">Medmarks: A Comprehensive Open-Source L…</a>        2   10% ▇
 <a name="report-2503.19786v1"></a><a href="https://arxiv.org/html/2503.19786v1">Gemma Team (submitted / maker-reported)</a>         6    7% ▇
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">Epoch AI</a>                                        3    7% ▇
 <a name="mimic-cdm-leaderboard"></a><a href="https://huggingface.co/spaces/MIMIC-CDM/leaderboard/blob/43e1ef313f61a726cfa30655284333ce7cfa641c/data/leaderboards.json">MIMIC Clinical Decision Making leaderbo…</a>        2    3% ▇
@@ -156,7 +156,7 @@ source                                    results  share of the score
 <a name="paper-2601.09012v2-translategemma"></a><a href="https://arxiv.org/pdf/2601.09012v2">TranslateGemma Technical Report (submit…</a>        1    0% ▇
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard</a>               2    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 51.5
+weighted average                                   = 51.4
 </pre>
 
 <sub>Licences: Google DeepMind Gemma 3 270M IT model card ([CC-BY-4.0](../../licenses/cards-final-NOTICE.txt)) · Marco-MoE: Open Multilingual Mixture-of-Expert Language Models with Efficient Upcycling ([CC BY 4.0](../../licenses/cards-final-NOTICE.txt)) · Medmarks: A Comprehensive Open-Source LLM Benchmark Suite for Medical Tasks ([CC BY 4.0](../../licenses/paper-2605.01417v1-CC-BY-4.0.txt)) · Gemma Team ([CC BY 4.0](../../licenses/report-2503.19786v1.txt)) · Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · MIMIC Clinical Decision Making leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Reassessing High-Performing LLMs on Polish Medical Exams: True Competence or Bias-Driven Performance? ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) · Berkeley Function Calling Leaderboard result archive ([Apache-2.0](../../licenses/bfcl-result-archive-v4-Apache-2.0.txt)) · BRIDGE Medical Leaderboard ([MIT](../../licenses/bridge-medical-leaderboard-MIT.txt)) · VisEditBench: Can Vision-Language Models Edit Visualization Code from Multimodal Feedback? ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Open Persian LLM Leaderboard v2 ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · EuroEval leaderboards ([MIT](https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/LICENSE)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · TranslateGemma Technical Report ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/)) · Vectara hallucination leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

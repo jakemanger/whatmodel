@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-10 · 33.4B params · apache-2.0
 
-**score 58.8** ±0.7 · #238 of 767 · from 26 benchmark results across 2 sources
+**score 58.7** ±0.7 · #242 of 771 · from 26 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█●▅▆▃▅▂▁▁   #191 of 337*    2.1%      1
+agent tasks         ▁▁▄█●▅▆▃▅▂▁▁   #194 of 340*    2.1%      1
 coding              ▁▁▁▃▆●▇▆▅▄▂▁   #339 of 490*    4.2%      1
 chat &amp; writing      ▁▁▁▄▆▄▇●▆█▇▁   #198 of 415*    2.6%      1
-math                ▁▁▃▆▇▅●▅▂▁▁▁   #186 of 461*    9.4%      2
-vision &amp; documents  ▁▁▂▃▁▃▄●▅▇█▄     #97 of 159     46%     13
+math                ▁▂▃▆▇▅●▅▂▁▁▁   #187 of 464*    9.4%      2
+vision &amp; documents  ▁▁▂▃▁▃▄●▅▇█▄     #97 of 159     47%     13
 </pre>
 
-<details><summary>agent tasks · #191 of 337 · 2.1% of its score</summary>
+<details><summary>agent tasks · #194 of 340 · 2.1% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -47,7 +47,7 @@ test                                result  vs the others in its run  difficulty
 
 <details><summary>chat &amp; writing · #198 of 415 · 2.6% of its score</summary>
 
-Beats [Seed-OSS 36B Instruct](seed-oss-36b.md), [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Nemotron-Cascade-14B-Thinking](nemotron-cascade-14b-thinking.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [Gemma 3 12B](gemma-3-12b.md) here, though they rank lower overall.
+Beats [Seed-OSS 36B Instruct](seed-oss-36b.md), [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Nemotron-Cascade-14B-Thinking](nemotron-cascade-14b-thinking.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
@@ -56,9 +56,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #186 of 461 · 9.4% of its score</summary>
+<details><summary>math · #187 of 464 · 9.4% of its score</summary>
 
-Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md), [Qwen3-VL 4B Thinking](qwen3-vl-4b-thinking.md), [Nemotron 3 Nano 30B-A3B](nemotron-3-nano-30b-a3b.md) here, though they rank lower overall.
+Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md), [MiniMax-M2.7](minimax-m2-7.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md), [Qwen3-VL 4B Thinking](qwen3-vl-4b-thinking.md), [Nemotron 3 Nano 30B-A3B](nemotron-3-nano-30b-a3b.md) here, though they rank lower overall.
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
@@ -68,14 +68,14 @@ test                          result  vs the others in its run  difficulty      
 
 </details>
 
-<details><summary>vision &amp; documents · #97 of 159 · 46% of its score</summary>
+<details><summary>vision &amp; documents · #97 of 159 · 47% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GLM-4.6V](glm-4-6v.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">CharXiv (reasoning questions) (ma…</a>   62.8%  ▄▂▄▆▄▄●··▄█▂ beats 12/21  medium · avg 40%        10%  at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=16">MMMU (val) (maker)</a>                   76.0%  ▂···▆▂▂▂▄▄▄● beats 13/16  medium · avg 62%       7.5%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=16">MMMU (val) (maker)</a>                   76.0%  ▂···▆▂▂▂▄▄▄● beats 13/16  medium · avg 62%       7.4%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">CharXiv descriptive questions (ma…</a>   90.5%  ▄··▂▂▂·▂▄▄▂● beats 13/14  easy · avg 75%         5.5%  typical
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">MMStar (maker)</a>                       77.7%  ▂··▄▂▂·▄█▂▄● beats 14/16  medium · avg 66%       5.0%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">MathVista (testmini) (maker)</a>         83.8%  ▃··▃▅·▃█▅▅▅● beats 14/16  medium · avg 70%       4.8%  typical
@@ -83,10 +83,10 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">HallusionBench (maker)</a>               63.8%  ▃·▃·▅▃▅▅▃▅●▅ beats 12/16  medium · avg 55%       2.1%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">ChartQA (maker)</a>                      88.5%  ▂··▂·▂▃·▅▂●█ beats 9/17   very easy · avg 85%    1.5%  blunt
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">RealWorldQA (maker)</a>                  79.0%  ▅▃·▃▅▅·█·▃▅● beats 15/16  easy · avg 71%         1.5%  blunt
+<a href="https://arxiv.org/pdf/2511.21631v2#page=16">ScreenSpot-Pro (maker)</a>               57.9%  ▂····▂▄··▂●▆ beats 7/11   medium · avg 47%       1.3%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">DocVQA (maker)</a>                       96.9%  ▃··▅▃▅▃█▃█▅● beats 16/17  very easy · avg 95%    1.3%  blunt · maxed out
-<a href="https://arxiv.org/pdf/2511.21631v2#page=16">ScreenSpot-Pro (maker)</a>               57.9%  ▂····▂▄··▂●▆ beats 7/11   medium · avg 47%       1.2%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">CC-OCR (maker)</a>                       80.3%  ▃··▃▅·▅▅·█●▃ beats 11/13  easy · avg 74%         1.0%  blunt
-<a href="https://arxiv.org/pdf/2511.21631v2#page=16">OCRBench (maker)</a>                     89.5%  ▅█·▃▃█▃▅●▃·▃ beats 13/16  easy · avg 84%         0.5%  blunt
+<a href="https://arxiv.org/pdf/2511.21631v2#page=16">OCRBench (maker)</a>                     89.5%  ▅█·▃▃█▃▅●▃·▃ beats 13/16  easy · avg 85%         0.5%  blunt
 </pre>
 
 </details>
@@ -95,7 +95,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=22">GPQA (subset unspecified) (maker)</a>    68.9%  ▂····▂·▂▂█●█ beats 8/14   hard · avg 50%      8.9%  sharp · at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=22">GPQA (subset unspecified) (maker)</a>    68.9%  ▂····▂·▂▂█●█ beats 8/14   hard · avg 51%      8.9%  sharp · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=22">MMLU-Pro (maker)</a>                     78.6%  ▄·▄·▄▄▄▄█▄●█ beats 10/12  medium · avg 64%    6.5%  typical
 <a href="https://arxiv.org/html/2604.18224v1">WebCompass (overall)</a>                 35.2%  ▅·●▃▃···▃·▃█ beats 2/9    hard · avg 20%      5.0%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=22">MMLU-Redux (maker)</a>                   89.8%  ▃··▃·▃·█▃▅●▅ beats 9/11   easy · avg 80%      4.6%  typical
@@ -117,7 +117,7 @@ source                                    results  share of the score
 <a name="first-party-qwen-scores"></a><a href="https://arxiv.org/pdf/2511.21631v2#page=16">Qwen (submitted / maker-reported)</a>              25   95% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="paper-2604.18224v1-webcompass"></a><a href="https://arxiv.org/html/2604.18224v1">WebCompass: Towards Multimodal Web Codi…</a>        1    5% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 58.8
+weighted average                                   = 58.7
 </pre>
 
 <sub>Licences: WebCompass: Towards Multimodal Web Coding Evaluation for Code Language Models ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/))</sub>

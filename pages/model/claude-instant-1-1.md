@@ -6,7 +6,7 @@
 
 Anthropic · released 2023-05 · proprietary
 
-**score 44.0** ±1.6 · comparison only: no current run option verified · from 6 benchmark results across 2 sources
+**score 43.9** ±1.6 · comparison only: no current run option verified · from 6 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁▃●██▆▅▃▂▁   #454 of 560*     21%      1
-math    ▁▂▃●█▆█▅▂▁▁▁   #400 of 561*     28%      1
+math    ▁▂▃●█▅█▅▂▁▁▁   #403 of 564*     28%      1
 </pre>
 
 <details><summary>coding · #454 of 560 · 21% of its score</summary>
@@ -31,9 +31,9 @@ test               result  vs the others in its run   difficulty      counts  wh
 
 </details>
 
-<details><summary>math · #400 of 561 · 28% of its score</summary>
+<details><summary>math · #403 of 564 · 28% of its score</summary>
 
-Beats [Molmo 2 8B](molmo-2-8b.md), [Llama 3.1 Nemotron 70B Instruct](llama-3-1-nemotron-70b.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
+Beats [Molmo 2 8B](molmo-2-8b.md), [GPT-4 (0613)](gpt-4-0613.md), [Llama 3.1 Nemotron 70B Instruct](llama-3-1-nemotron-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run    difficulty           counts  why
@@ -63,7 +63,7 @@ source                                    results  share of the score
 <a name="first-party-anthropic-scores"></a><a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">Anthropic system cards and model announ…</a>        7   96% ▇▇▇▇▇▇▇▇▇▇▇▇
 <a name="acl-2023-emnlp-main-429"></a><a href="https://aclanthology.org/2023.emnlp-main.429.pdf">An Investigation of LLMs' Inefficacy in…</a>        1    3% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 44.0
+weighted average                                   = 43.9
 </pre>
 
 <sub>Licences: An Investigation of LLMs' Inefficacy in Understanding Converse Relations ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-429-CC-BY-4-0.txt))</sub>

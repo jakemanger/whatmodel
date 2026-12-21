@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 2.85B params · apache-2.0
 
-**score 36.9** ±0.9 · #642 of 767 · from 22 benchmark results across 14 sources
+**score 36.9** ±0.9 · #645 of 771 · from 22 benchmark results across 14 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁●▃▆▇▅█▅▂▁▁▁   #440 of 461     24%      2
+math  ▁●▃▆▇▅█▅▂▁▁▁   #442 of 464     24%      2
 </pre>
 
-<details><summary>math · #440 of 461 · 24% of its score</summary>
+<details><summary>math · #442 of 464 · 24% of its score</summary>
 
-Beats [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
+Beats [Command R (03-2024)](command-r-03-2024.md), [Gemma 2 2B IT](gemma-2-2b.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
 <pre>
 test          result  vs the others in its run   difficulty        counts  why
@@ -40,7 +40,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   16.6%  ▂··▂·▂●▄·███ beats 3/18   medium · avg 62%       4.3%  at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.504.pdf">POSQA general (yes/no) size quest…</a>   58.0%  █···█·····█● beats 3/3    medium · avg 68%       3.2%  typical
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS QuALITY (zero-shot ac…</a>   69.6%  ▃····▃·▃▃●▅▅ beats 6/10   easy · avg 82%         2.6%  at its level
-<a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS Qasper (zero-shot F1)</a>    46.6%  ▂▂··▂·▂··●█▄ beats 4/10   medium · avg 56%       2.3%  blunt · at its level
+<a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS Qasper (zero-shot F1)</a>    46.6%  ▂▂··▂·▂··●█▄ beats 4/10   medium · avg 57%       2.3%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.483.pdf">SciTab 3-class claim verification…</a>   38.0%  █···▄▄·▄▄●·▄ beats 6/7    medium · avg 52%       2.0%  blunt · at its level
 <a href="https://aclanthology.org/2023.acl-long.550.pdf">CSK-PN boolean commonsense QA (10…</a>   81.4%  ▃·▃·····▃●▃█ beats 3/7    easy · avg 87%         1.9%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.782.pdf">BIG-Bench Hard, 27 subsets, zero-…</a>   37.1%  █····█··●··█ beats 2/3    medium · avg 57%       1.8%  blunt · at its level

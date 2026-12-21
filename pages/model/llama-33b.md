@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  ▁▁▁●▅██▆▅▃▂▁   #526 of 560     13%      2
-math    ▁▂▃▇●▆█▅▂▁▁▁   #375 of 561     19%      3
+math    ▁▂▃▇●▅█▅▂▁▁▁   #378 of 564     19%      3
 </pre>
 
 <details><summary>coding · #526 of 560 · 13% of its score</summary>
@@ -26,20 +26,20 @@ Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B
 
 <pre>
 test       result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2401.04088v1#S3.T2">HumanEval</a>   25.0%  █···█·●██··█ beats 2/5    medium · avg 62%     10%  sharp · several runs
+<a href="https://arxiv.org/html/2401.04088v1#S3.T2">HumanEval</a>   25.0%  █···█·●██··█ beats 2/5    medium · avg 63%     10%  sharp · several runs
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">MBPP</a>        40.9%  ▄··▄·●··█··▄ beats 2/5    medium · avg 60%    3.0%  at its level · several runs
 </pre>
 
 </details>
 
-<details><summary>math · #375 of 561 · 19% of its score</summary>
+<details><summary>math · #378 of 564 · 19% of its score</summary>
 
-Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Llama 3.1 70B Instruct](llama-3-1-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md) here, though they rank lower overall.
+Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Llama 3.1 70B Instruct](llama-3-1-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 
 <pre>
 test    result  vs the others in its run  difficulty      counts  why
-<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-30B/llama-30B_gsm8k_8-shot.json">GSM8K</a>    30.5%  ▄▄█▄···▄·▄·● beats 7/7    easy · avg 66%     16%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2401.04088v1#S3.T2">MATH</a>      8.4%  █·█·●·██···█ beats 2/5    hard · avg 24%    3.1%  too hard for it · several runs
+<a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-30B/llama-30B_gsm8k_8-shot.json">GSM8K</a>    30.5%  ▄▄█▄···▄·▄·● beats 7/7    easy · avg 67%     16%  sharp · at its level · several runs
+<a href="https://arxiv.org/html/2401.04088v1#S3.T2">MATH</a>      8.4%  █·█·●·██···█ beats 2/5    hard · avg 24%    3.0%  too hard for it · several runs
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-30B/llama-30B_mathematical_reasoning_0-shot.json">MathQA</a>   30.6%  ▃·▃▃█▅··▃·▃● beats 10/10  hard · avg 34%    0.2%  blunt · small run
 </pre>
 
@@ -51,7 +51,7 @@ test    result  vs the others in its run  difficulty      counts  why
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-30B/llama-30B_common_sense_reasoning_0-shot.json">ARC Challenge</a>                        46.8%  █···▁▁·▃▁▃▁● beats 15/15  easy · avg 75%          17%  sharp · at its level · several runs
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-30B/llama-30B_common_sense_reasoning_0-shot.json">WinoGrande</a>                           72.8%  ▂····▄·▂▄▄█● beats 15/15  easy · avg 88%         8.0%  at its level · several runs
-<a href="https://arxiv.org/html/2401.04088v1#S3.T2">MMLU</a>                                 56.8%  ▄····▄●·▄··█ beats 2/5    easy · avg 83%         7.7%  at its level · several runs
+<a href="https://arxiv.org/html/2401.04088v1#S3.T2">MMLU</a>                                 56.8%  ▄····▄●·▄··█ beats 2/5    easy · avg 83%         7.8%  at its level · several runs
 <a href="https://aclanthology.org/2023.emnlp-main.102.pdf">HellaSwag</a>                            79.2%  ▅█······▃▃·● beats 7/8    easy · avg 82%         5.6%  at its level · several runs
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-30B/llama-30B_common_sense_reasoning_0-shot.json">OpenBookQA</a>                           29.4%  █········▂●▂ beats 6/7    hard · avg 40%         3.9%  too hard for it · several runs
 <a href="https://arxiv.org/html/2306.04751v2">BIG-Bench Hard</a>                       49.5%  █···▄··▄··●▄ beats 4/5    easy · avg 75%         3.2%  sharp · at its level
@@ -62,7 +62,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://aclanthology.org/2023.emnlp-industry.17.pdf">F2WTQ free-form table QA, 2-shot …</a>   31.8%  ▄···█·●█··▄▄ beats 3/7    medium · avg 57%       2.3%  at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   61.3%  ▂·▄·▂█▄▄█▄▂● beats 19/21  easy · avg 75%         1.9%  blunt · at its level
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-30B/llama-30B_common_sense_reasoning_0-shot.json">BoolQ</a>                                68.4%  ▄··▄·█▄··●·▄ beats 5/7    easy · avg 90%         1.7%  at its level · several runs
-<a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   27.3%  ▅····▃▅·█●·█ beats 9/13   medium · avg 53%       1.5%  at its level
+<a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   27.3%  ▅····▃▅·█●·█ beats 9/13   medium · avg 54%       1.5%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.225.pdf">AQuA-RAT</a>                             20.0%  ●··▁▁▁··▁▁▁▁ beats 0/27   medium · avg 49%       1.2%  sharp · too hard for it · noisy · small…
 <a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   48.9%  ▃▅▃··▅▃·█▃●▅ beats 11/13  medium · avg 61%       0.8%  at its level
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/llama/llama-30B/llama-30B_common_sense_reasoning_0-shot.json">COPA</a>                                 90.0%  ▄··█▄▄···▄·● beats 6/7    very easy · avg 95%    0.8%  typical

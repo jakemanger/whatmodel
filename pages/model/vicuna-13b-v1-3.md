@@ -6,7 +6,7 @@
 
 LMSYS · released 2023-06 · 13B params
 
-**score 36.7** ±1.9 · #646 of 767 · from 4 benchmark results across 2 sources
+**score 36.7** ±1.9 · #650 of 771 · from 4 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

@@ -6,7 +6,7 @@
 
 IBM · released 2026-04 · 8.79B params · apache-2.0
 
-**score 54.3** ±0.8 · #311 of 767 · from 24 benchmark results across 3 sources
+**score 54.3** ±0.8 · #313 of 771 · from 24 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●▇▅▆▃▅▂▁▁   #239 of 337*    8.1%      2
+agent tasks     ▁▁▄●▇▅▆▃▅▂▁▁   #242 of 340*    8.0%      2
 coding          ▁▁▁▃▆█●▆▅▄▂▁    #237 of 490     36%      8
-chat &amp; writing  ▁▁▁▄▆▄▇●▆█▇▁   #235 of 415*    8.1%      2
+chat &amp; writing  ▁▁▁▄▆▄▇●▆█▇▁   #235 of 415*    8.2%      2
 math            ▄··········●        #1 of 3     17%      5
 </pre>
 
-<details><summary>agent tasks · #239 of 337 · 8.1% of its score</summary>
+<details><summary>agent tasks · #242 of 340 · 8.0% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -52,7 +52,7 @@ test                       result  vs the others in its run    difficulty       
 
 </details>
 
-<details><summary>chat &amp; writing · #235 of 415 · 8.1% of its score</summary>
+<details><summary>chat &amp; writing · #235 of 415 · 8.2% of its score</summary>
 
 Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Granite 4.0 H Micro 3B](granite-4-0-h-micro.md), [Gemma 3n E4B](gemma-3n-e4b.md) here, though they rank lower overall.
 
@@ -71,10 +71,10 @@ Beats [Granite 4.1 30B](granite-4-1-30b.md) here, though they rank higher overal
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">GSM8K (maker)</a>                        92.5%  ▂▂▂▁▃▄▄▆▇█●▄ beats 194/217  very easy · avg 87%    6.8%  sharp · maxed out · small run
-<a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">Minerva MATH (maker)</a>                 80.1%  ▁·▃▁▁▂▁█▄▁▄● beats 27/28    easy · avg 67%         3.9%  small run
+<a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">Minerva MATH (maker)</a>                 80.1%  ▁·▃▁▁▂▁█▄▁▄● beats 27/28    easy · avg 68%         3.9%  small run
 <a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">DeepMind Mathematics (maker)</a>         80.1%  ▅····▅·█▃▃·● beats 9/10     easy · avg 67%         3.4%  small run
 <a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">GSM-Symbolic (maker)</a>                 83.7%  ▃▃····▃·▅▅●▃ beats 9/10     easy · avg 77%         1.8%  small run
-<a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">MGSM, 5 languages (en, es, fr, ja…</a>   82.3%  █·▄▄██···█·● beats 10/10    medium · avg 63%       1.5%  at its level · small run
+<a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">MGSM, 5 languages (en, es, fr, ja…</a>   82.3%  █·▄▄██···█·● beats 10/10    medium · avg 64%       1.5%  at its level · small run
 </pre>
 
 </details>
@@ -101,7 +101,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="card2-ibm-granite-granite-4-1-8b"></a><a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">ibm-granite/granite-4.1-8b model card (…</a>       21   72% ▇▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   20% ▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   21% ▇▇
 <a name="paper-2606.03892v2-synthesize-and-reward"></a><a href="https://arxiv.org/html/2606.03892v2">Synthesize and Reward: Reinforcement Le…</a>        1    7% ▇
 prior: pull toward the middle                        0% ▇
 weighted average                                   = 54.3

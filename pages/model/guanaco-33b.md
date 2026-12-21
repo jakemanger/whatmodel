@@ -6,7 +6,7 @@
 
 University of Washington · released 2023-05 · 33B params · llama-1-noncommercial-research
 
-**score 34.8** ±1.5 · #659 of 767 · from 6 benchmark results across 5 sources
+**score 34.8** ±1.5 · #663 of 771 · from 6 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-chat &amp; writing  ▁▁▁●▆▄▇█▆█▇▁   #390 of 415     94%      5
+chat &amp; writing  ▁▁▁●▆▄▇█▆█▇▁   #390 of 415     95%      5
 </pre>
 
-<details><summary>chat &amp; writing · #390 of 415 · 94% of its score</summary>
+<details><summary>chat &amp; writing · #390 of 415 · 95% of its score</summary>
 
 Beats [Phi-2 (2.7B)](phi-2.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [Nous-Hermes-13b](nous-hermes-13b.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 350M](granite-4-0-350m.md) here, though they rank lower overall.
 
@@ -28,7 +28,7 @@ test                                                      result  vs the others 
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>                              5.7%  ▁▂●▃▆▆█▆▄▄▁▁ beats 11/122  medium · avg 37%             33%  sharp
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>                        1035.0  ▂▁▂▁▃●█▆▇▄▂▂ beats 20/95   avg 1195                     21%  typical
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                                            1127.7  ▁▁▁●▃▂▄▇▆█▇▁ beats 25/398  avg 1267                     19%  blunt
-<a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  6.5300 MT-Bench score (1-10)  ▆▂▂▆▆▄█●▂▄▄▆ beats 17/28   avg 8.644 MT-Bench scor…     16%  sharp · noisy
+<a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  6.5300 MT-Bench score (1-10)  ▆▂▂▆▆▄█●▂▄▄▆ beats 17/28   avg 8.653 MT-Bench scor…     16%  sharp · noisy
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval/alpaca_eval_gpt4_leaderboard.csv">AlpacaEval 1.0 win rate (vs text-…</a>                         66.0%  ▂▂·▆·●▃▆█▆▄▂ beats 12/45   very easy · avg 94%         5.5%  sharp · at its level · noisy
 </pre>
 
@@ -38,7 +38,7 @@ test                                                      result  vs the others 
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://aclanthology.org/2023.findings-emnlp.750.pdf">Spider dev execution accuracy, ze…</a>   24.4%  █·█▄··●····▄ beats 5/6    medium · avg 55%    4.6%  sharp · noisy
+<a href="https://aclanthology.org/2023.findings-emnlp.750.pdf">Spider dev execution accuracy, ze…</a>   24.4%  █·█▄··●····▄ beats 5/6    medium · avg 55%    4.5%  sharp · noisy
 </pre>
 
 </details>

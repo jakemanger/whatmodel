@@ -6,7 +6,7 @@
 
 Microsoft · released 2025-04 · 14.7B params · mit
 
-**score 57.6** ±0.7 · #249 of 767 · from 32 benchmark results across 5 sources
+**score 57.5** ±0.7 · #252 of 771 · from 32 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others         rank  counts  tests
 coding          ▁▁▁▃▆█●▆▅▄▂▁   #195 of 490     13%      5
 chat &amp; writing  ▁▁▁▄▆▄▇█●█▇▁   #170 of 415    7.0%      3
-math            ▁▁▃▆▇▅●▅▂▁▁▁   #191 of 461     36%      5
+math            ▁▂▃▆▇▅●▅▂▁▁▁   #194 of 464     36%      5
 </pre>
 
 <details><summary>coding · #195 of 490 · 13% of its score</summary>
@@ -27,7 +27,7 @@ Beats [Gemini 2.5 Pro](gemini-2-5-pro.md), [Grok 4.1 Fast (Reasoning)](grok-4-1-
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://arxiv.org/html/2504.21318v1">HumanEval+ (maker)</a>                   92.3%  ▁·▁▁▂▃▄▄█▅▄● beats 143/149  easy · avg 78%          7.8%  sharp · several runs
+<a href="https://arxiv.org/html/2504.21318v1">HumanEval+ (maker)</a>                   92.3%  ▁·▁▁▂▃▄▄█▅▄● beats 143/149  easy · avg 79%          7.8%  sharp · several runs
 <a href="https://arxiv.org/html/2601.02346v1">LiveCodeBench v6 (window unspecif…</a>   53.1%  ●·▄·▄····▄·▄ beats 1/5      medium · avg 43%        4.0%  at its level
 <a href="https://arxiv.org/html/2601.02346v1">SciCode main problems</a>                 7.2%  ▄··▄····█●·▄ beats 4/5      very hard · avg 4.0%    0.9%  too hard for it
 <a href="https://huggingface.co/microsoft/Phi-4-reasoning/blob/1de18ec97600877ce63dbf60c73b998da99f0195/README.md">LiveCodeBench (Aug 1, 2024–Feb 1,…</a>   53.1%  ●··········█ beats 0/1                                 —  not counted yet: no other model in the …
@@ -49,7 +49,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #191 of 461 · 36% of its score</summary>
+<details><summary>math · #194 of 464 · 36% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [Olmo 3 7B Think](olmo-3-7b-think.md), [Nemotron Nano 9B v2](nemotron-nano-9b-v2.md), [Qwen3-VL 4B Thinking](qwen3-vl-4b-thinking.md) here, though they rank lower overall.
 
@@ -58,8 +58,8 @@ test                             result  vs the others in its run  difficulty   
 <a href="https://arxiv.org/html/2504.21318v1">AIME 2025 (maker)</a>                 78.0%  █··▄··█··●·▄ beats 5/6    medium · avg 53%        13%  sharp · several runs
 <a href="https://arxiv.org/html/2504.21318v1">AIME 2024 (maker)</a>                 81.3%  ▄···▄█·▄●··▄ beats 5/6    medium · avg 64%        12%  sharp · several runs
 <a href="https://arxiv.org/html/2601.02346v1">HMMT 2025 (edition unspecified)</a>   47.7%  ▄··●▄·▄····█ beats 1/5    hard · avg 32%         6.2%  sharp · at its level
-<a href="https://arxiv.org/html/2601.02346v1">MATH-500</a>                          95.4%  ▄·●·····█··█ beats 1/5    very easy · avg 92%    3.0%  maxed out
-<a href="https://arxiv.org/html/2504.21318v1">HMMT February 2025 (maker)</a>        53.6%  ▁▁▁▂●▅▅▂█▇▁▃ beats 5/32   hard · avg 34%         2.0%  at its level · small run
+<a href="https://arxiv.org/html/2601.02346v1">MATH-500</a>                          95.4%  ▄·●·····█··█ beats 1/5    very easy · avg 93%    3.0%  maxed out
+<a href="https://arxiv.org/html/2504.21318v1">HMMT February 2025 (maker)</a>        53.6%  ▁▁▁▂●▅▅▂█▇▁▃ beats 5/32   hard · avg 35%         2.0%  at its level · small run
 </pre>
 
 </details>
@@ -73,7 +73,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2601.02346v1">Humanity's Last Exam</a>                  5.9%  █··█●···█·██ beats 2/5      very hard · avg 3.8%    4.2%  typical
 <a href="https://arxiv.org/html/2504.21318v1">FlenQA (3K-token subset) (maker)</a>     97.9%  ▄···▄····▄·● beats 4/4      easy · avg 87%          2.5%  sharp · noisy · several runs
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   66.0%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 121/276  medium · avg 73%        1.1%  at its level · noisy
-<a href="https://arxiv.org/html/2601.02346v1">IFBench (aggregation unspecified)</a>    51.7%  ███···●█···█ beats 3/5      medium · avg 35%        1.1%  at its level
+<a href="https://arxiv.org/html/2601.02346v1">IFBench (aggregation unspecified)</a>    51.7%  ███···●█···█ beats 3/5      medium · avg 36%        1.1%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   25.0%  ●·▁▁▂▁▂▅█▇▄▁ beats 0/100    medium · avg 68%        0.8%  sharp · noisy
 <a href="https://arxiv.org/html/2504.21318v1">Omni-MATH (maker)</a>                    81.9%  █·█·█·██··●█ beats 5/6      easy · avg 69%          0.7%  blunt · small run · several runs
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   52.8%  ▁▁▁▁▁▁●▂▄█▄▃ beats 22/146   easy · avg 83%          0.4%  noisy
@@ -93,7 +93,7 @@ source                                    results  share of the score
 <a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                           2    1% ▇
 <a name="open-pt-llm-leaderboard"></a><a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open Portuguese LLM Leaderboard</a>                 1    1% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 57.6
+weighted average                                   = 57.5
 </pre>
 
 <sub>Licences: Falcon-H1R: Pushing the Reasoning Frontiers with a Hybrid Model for Efficient Test-Time Scaling ([CC BY 4.0](../../licenses/report-2601.02346v1.txt)) · Microsoft ([CC BY 4.0](../../licenses/report-2504.21318v1.txt)) · microsoft/Phi-4-reasoning model card ([mit](../../licenses/microsoft--Phi-4-reasoning.txt)) · EuroEval leaderboards ([MIT](https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/LICENSE)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt))</sub>

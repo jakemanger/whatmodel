@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁▃●██▆▅▃▂▁   #440 of 560*     11%      1
-math    ▁▂▃▇█●█▅▂▁▁▁    #286 of 561     30%      1
+math    ▁▂▃▇█●█▅▂▁▁▁    #286 of 564     30%      1
 </pre>
 
 <details><summary>coding · #440 of 560 · 11% of its score</summary>
@@ -31,7 +31,7 @@ test               result  vs the others in its run    difficulty      counts  w
 
 </details>
 
-<details><summary>math · #286 of 561 · 30% of its score</summary>
+<details><summary>math · #286 of 564 · 30% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md) here, though they rank lower overall.
 
@@ -48,10 +48,10 @@ test   result  vs the others in its run    difficulty           counts  why
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">ARC Challenge (maker)</a>                90.0%  ▄▁▂▂▄▇█▅▂▃●▁ beats 137/145  very easy · avg 91%     11%  sharp · small run
 <a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">MMLU (maker)</a>                         77.0%  ▁▁▁▁▁▂▂▅█●▅▄ beats 164/225  easy · avg 82%          10%  at its level · small run
-<a href="https://arxiv.org/html/2305.17306v1">BIG-Bench Hard</a>                       67.3%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 106/156  medium · avg 70%        10%  sharp · at its level · small run
-<a href="https://aclanthology.org/2023.emnlp-main.689.pdf">clembench v1.0 clemscore (self-pl…</a>   37.1%  ▄······▄·●·▄ beats 3/4      medium · avg 40%       7.4%  at its level
+<a href="https://arxiv.org/html/2305.17306v1">BIG-Bench Hard</a>                       67.3%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 106/156  medium · avg 71%        10%  sharp · at its level · small run
+<a href="https://aclanthology.org/2023.emnlp-main.689.pdf">clembench v1.0 clemscore (self-pl…</a>   37.1%  ▄······▄·●·▄ beats 3/4      medium · avg 40%       7.3%  at its level
 <a href="https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf">TriviaQA (maker)</a>                     86.7%  ▁▁▂▂▄▄▃▆▅█▅● beats 81/82    very easy · avg 85%    4.8%  small run
-<a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS Qasper (zero-shot F1)</a>    52.3%  ▂▂··▂·▂··▂●▄ beats 8/10     medium · avg 56%       4.2%  blunt · at its level
+<a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS Qasper (zero-shot F1)</a>    52.3%  ▂▂··▂·▂··▂●▄ beats 8/10     medium · avg 57%       4.2%  blunt · at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS QuALITY (zero-shot ac…</a>   84.8%  ▃····▃·▃▃█▅● beats 9/10     easy · avg 82%         3.7%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.600.pdf">SummEdits factual-consistency det…</a>   59.8%  ▄····▄·●···▄ beats 2/4      hard · avg 65%         3.5%  at its level · noisy
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS NarrativeQA (zero-sho…</a>   32.6%  ▃··▃·█▃·█▃·● beats 10/10    hard · avg 29%         2.3%  blunt · at its level

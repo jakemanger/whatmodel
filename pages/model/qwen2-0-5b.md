@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-06 · 0.49B params · apache-2.0
 
-**score 27.6** ±1.5 · #713 of 767 · from 8 benchmark results across 4 sources
+**score 27.6** ±1.5 · #718 of 771 · from 8 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,14 +18,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ●··········█       #2 of 2*     14%      1
 chat &amp; writing  ●··········█       #2 of 2*    4.8%      1
-math            ▁●▃▆▇▅█▅▂▁▁▁   #442 of 461*     17%      1
+math            ▁●▃▆▇▅█▅▂▁▁▁   #446 of 464*     17%      1
 </pre>
 
 <details><summary>coding · #2 of 2 · 14% of its score</summary>
 
 <pre>
 test               result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/Qwen/Qwen2-0.5B-Instruct/blob/c540970f9e29518b1d8f06ab8b24cba66ad77b6d/README.md#evaluation">HumanEval (maker)</a>   17.1%  ▁▁▁▁▂●▆▆█▅▂▁ beats 29/210  easy · avg 81%     14%  sharp · small run
+<a href="https://huggingface.co/Qwen/Qwen2-0.5B-Instruct/blob/c540970f9e29518b1d8f06ab8b24cba66ad77b6d/README.md#evaluation">HumanEval (maker)</a>   17.1%  ▁▁▁▁▂●▆▆█▅▂▁ beats 29/210  easy · avg 82%     14%  sharp · small run
 </pre>
 
 </details>
@@ -39,7 +39,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #442 of 461 · 17% of its score</summary>
+<details><summary>math · #446 of 464 · 17% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md), [Llama 2 13B Chat](llama-2-13b-chat.md), [Flan-T5 Large](flan-t5-large.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 

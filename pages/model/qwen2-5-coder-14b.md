@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-11 · 14.77B params · apache-2.0
 
-**score 55.0** ±1.1 · #296 of 767 · from 15 benchmark results across 5 sources
+**score 54.9** ±1.1 · #300 of 771 · from 15 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -27,13 +27,13 @@ Beats [Gemini 2.5 Flash](gemini-2-5-flash.md), [Qwen3 30B-A3B Instruct 2507](qwe
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml">Aider code editing (133 Exercism …</a>   69.2%  ▁·▁▂▄▁▆▄█●▂▂ beats 46/62  medium · avg 53%        25%  sharp · at its level
 <a href="https://arxiv.org/html/2409.12186v3">HumanEval (maker)</a>                    89.6%  ▄·▄···█··●·▄ beats 5/6    very easy · avg 85%     11%  sharp
-<a href="https://arxiv.org/html/2409.12186v3">HumanEval+ (maker)</a>                   87.2%  ▄·▄····▄▄·▄● beats 6/6    easy · avg 81%          10%  sharp
+<a href="https://arxiv.org/html/2409.12186v3">HumanEval+ (maker)</a>                   87.2%  ▄·▄····▄▄·▄● beats 6/6    easy · avg 82%          10%  sharp
 <a href="https://arxiv.org/html/2409.12186v3">MBPP (maker)</a>                         86.2%  █···███·█●·█ beats 5/6    easy · avg 78%         7.3%  typical
 <a href="https://arxiv.org/html/2409.12186v3">MultiPL-E (maker)</a>                    79.6%  ▄·▄····▄▄·▄● beats 6/6    easy · avg 71%         6.5%  typical
 <a href="https://arxiv.org/html/2409.12186v3">MBPP+ (maker)</a>                        72.8%  ▄····▄▄·▄·●▄ beats 5/6    easy · avg 67%         6.1%  at its level
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   37.3%  █▂▁▁▂▂▂▃▅●▅▇ beats 30/47  hard · avg 35%         5.3%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   37.3%  █▂▁▁▂▂▂▃▅●▅▇ beats 30/47  medium · avg 35%       5.3%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   46.6%  ▁▁▁▁▁▁▂▂▃█▅● beats 45/47  hard · avg 33%         3.9%  at its level
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   56.2%  ▃··▁▂▂▃▂●▃▄▂ beats 31/47  medium · avg 53%       3.6%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   56.2%  ▃··▁▂▂▃▂●▃▄▂ beats 31/47  medium · avg 54%       3.6%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2409.12186v3">CRUXEval-I (maker)</a>                   69.5%  █·██·█··█·●█ beats 5/6    medium · avg 57%       3.2%  at its level
 <a href="https://arxiv.org/html/2409.12186v3">CRUXEval-O (maker)</a>                   79.5%  ▄·█··▄·▄··●▄ beats 5/6    medium · avg 55%       1.2%  blunt · at its level
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   73.9%  ▁▁▁······▁▃● beats 27/47  easy · avg 67%         0.1%  blunt · at its level · noisy
@@ -64,7 +64,7 @@ source                                    results  share of the score
 <a name="paper-2608.30248v1"></a><a href="https://arxiv.org/html/2608.30248v1">DSEffi-Bench: Demystifying Large Langua…</a>        1    9% ▇
 <a name="open-pt-llm-leaderboard"></a><a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open Portuguese LLM Leaderboard</a>                 1    3% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 55.0
+weighted average                                   = 54.9
 </pre>
 
 <sub>Licences: Aider code editing benchmark runs ([Apache-2.0](../../licenses/aider-polyglot-runs-Apache-2.0.txt)) · CodeReviewQA: The Code Review Comprehension Assessment for Large Language Models ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · DSEffi-Bench: Demystifying Large Language Models' Capability in Efficient Data Science Code Generation ([CC BY 4.0](../../licenses/paper-2608.30248v1-CC-BY-4.0.txt)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt))</sub>

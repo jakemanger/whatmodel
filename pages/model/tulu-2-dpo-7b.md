@@ -6,7 +6,7 @@
 
 Allen Institute for AI · released 2023-11 · 7B params · AI2 ImpACT Low-risk; Llama 2 base terms
 
-**score 36.7** ±1.3 · #645 of 767 · from 8 benchmark results across 3 sources
+**score 36.7** ±1.3 · #649 of 771 · from 8 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▁▁●▃▆█▇▆▅▄▂▁   #470 of 490*     12%      1
 chat &amp; writing  ▁▁▁●▆▄▇█▆█▇▁   #383 of 415*     36%      2
-math            ▁▁▃●▇▅█▅▂▁▁▁   #338 of 461*     12%      1
+math            ▁▂▃●▇▅█▅▂▁▁▁   #341 of 464*     12%      1
 </pre>
 
 <details><summary>coding · #470 of 490 · 12% of its score</summary>
@@ -44,9 +44,9 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #338 of 461 · 12% of its score</summary>
+<details><summary>math · #341 of 464 · 12% of its score</summary>
 
-Beats [Molmo 2 8B](molmo-2-8b.md), [Llama 3.1 Nemotron 70B Instruct](llama-3-1-nemotron-70b.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank higher overall.
+Beats [Molmo 2 8B](molmo-2-8b.md), [GPT-4 (0613)](gpt-4-0613.md), [Llama 3.1 Nemotron 70B Instruct](llama-3-1-nemotron-70b.md) here, though they rank higher overall.
 
 <pre>
 test           result  vs the others in its run  difficulty      counts  why

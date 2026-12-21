@@ -6,7 +6,7 @@
 
 LG AI Research · released 2026-04 · 34.4B params · exaone
 
-**score 62.4** ±1.6 · #191 of 767 · from 7 benchmark results across 2 sources · † no independently run results verified
+**score 62.3** ±1.6 · #195 of 771 · from 7 benchmark results across 2 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,41 +16,41 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others            rank  counts  tests
-agent tasks         ▁▁▄█▇●▆▃▅▂▁▁     #139 of 337*     14%      1
-chat &amp; writing      ▁▁▁▄▆▄▇█●█▇▁     #157 of 415*    4.5%      1
-math                ▁▁▃▆▇▅█●▂▁▁▁     #107 of 461*     21%      1
+agent tasks         ▁▁▄█▇●▆▃▅▂▁▁     #142 of 340*     14%      1
+chat &amp; writing      ▁▁▁▄▆▄▇█●█▇▁     #157 of 415*    4.6%      1
+math                ▁▂▃▆▇▅●▅▂▁▁▁     #110 of 464*     21%      1
 vision &amp; documents                 not ranked yet       —      3
 </pre>
 
-<details><summary>agent tasks · #139 of 337 · 14% of its score</summary>
+<details><summary>agent tasks · #142 of 340 · 14% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [Devstral 2 (2512)](devstral-2.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/570aa4b15a4f45ba1133072b45f50198f6e3b4fd/README.md#evaluation-results">τ²-bench Telecom (maker)</a>   73.0%  ▁·▄█▆▄●▃▄▂▃▁ beats 58/93  hard · avg 19%     14%  sharp · at its level · noisy · small run
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/570aa4b15a4f45ba1133072b45f50198f6e3b4fd/README.md#evaluation-results">τ²-bench Telecom (maker)</a>   73.0%  ▁·▄█▆▄●▃▄▂▃▁ beats 58/93  hard · avg 20%     14%  sharp · at its level · noisy · small run
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #157 of 415 · 4.5% of its score</summary>
+<details><summary>chat &amp; writing · #157 of 415 · 4.6% of its score</summary>
 
 Beats [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md), [INTELLECT-3](intellect-3.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/570aa4b15a4f45ba1133072b45f50198f6e3b4fd/README.md#evaluation-results">IFEval (aggregation unspecified) …</a>   89.6%  ▄·▄·▄·▄▄···● beats 5/6    easy · avg 79%    4.5%  typical
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/570aa4b15a4f45ba1133072b45f50198f6e3b4fd/README.md#evaluation-results">IFEval (aggregation unspecified) …</a>   89.6%  ▄·▄·▄·▄▄···● beats 5/6    easy · avg 79%    4.6%  typical
 </pre>
 
 </details>
 
-<details><summary>math · #107 of 461 · 21% of its score</summary>
+<details><summary>math · #110 of 464 · 21% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4-5.md), [Qwen3.5 397B-A17B](qwen3-5-397b-a17b.md) here, though they rank higher overall. Trails [Gemini 2.5 Flash](gemini-2-5-flash.md), [Granite 4.2 30B](granite-4-2-30b.md), [Qwen3-Next 80B-A3B Instruct](qwen3-next-80b-a3b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test               result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/570aa4b15a4f45ba1133072b45f50198f6e3b4fd/README.md#evaluation-results">AIME 2025 (maker)</a>   92.9%  █·▄▄····▄··● beats 6/6    medium · avg 55%     21%  sharp
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/570aa4b15a4f45ba1133072b45f50198f6e3b4fd/README.md#evaluation-results">AIME 2025 (maker)</a>   92.9%  █·▄▄····▄··● beats 6/6    medium · avg 56%     21%  sharp
 </pre>
 
 </details>
@@ -71,9 +71,9 @@ test                                result  vs the others in its run   difficult
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/570aa4b15a4f45ba1133072b45f50198f6e3b4fd/README.md#evaluation-results">GPQA Diamond (maker)</a>                 80.5%  █···▄▄···▄·● beats 6/6      medium · avg 53%        28%  sharp
-<a href="https://arxiv.org/html/2609.05395v1">KOPA-Bench (pass@1) (maker)</a>          25.9%  ▄·█··●··█▄·█ beats 3/8      very hard · avg 14%     13%  at its level
+<a href="https://arxiv.org/html/2609.05395v1">KOPA-Bench (pass@1) (maker)</a>          25.9%  ▄·█··●··█▄·█ beats 3/8      very hard · avg 15%     13%  at its level
 <a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/570aa4b15a4f45ba1133072b45f50198f6e3b4fd/README.md#evaluation-results">MMLU-Pro (maker)</a>                     83.3%  ▁▁·▁▁▁▃▂▄▅●▁ beats 164/203  medium · avg 64%        13%  typical
-<a href="https://arxiv.org/html/2609.05395v1">BFCL multi-turn (version not stat…</a>   53.0%  ▄▄···▄·▄●▄▄▄ beats 5/8      hard · avg 27%         6.4%  at its level
+<a href="https://arxiv.org/html/2609.05395v1">BFCL multi-turn (version not stat…</a>   53.0%  ▄▄···▄·▄●▄▄▄ beats 5/8      hard · avg 28%         6.4%  at its level
 </pre>
 
 </details>
@@ -87,7 +87,7 @@ source                                    results  share of the score
 <a name="first-party-lgai-scores"></a><a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/570aa4b15a4f45ba1133072b45f50198f6e3b4fd/README.md#evaluation-results">LG AI Research vendor-reported benchmar…</a>        5   80% ▇▇▇▇▇▇▇▇▇▇
 <a name="paper-2609.05395v1-kopa"></a><a href="https://arxiv.org/html/2609.05395v1">Multi-Step Tool-Calling over Korean Ope…</a>        2   19% ▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 62.4
+weighted average                                   = 62.3
 </pre>
 
 <sub>Licences: Multi-Step Tool-Calling over Korean Open Public APIs: A Benchmark and a Data-Synthesis Recipe ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

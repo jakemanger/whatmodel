@@ -6,7 +6,7 @@
 
 Ghost X · released 2024-04 · 7.24B params · other (ghost-7b)
 
-**score 33.1** ±1.9 · #675 of 767 · from 5 benchmark results across 2 sources
+**score 33.1** ±1.9 · #678 of 771 · from 5 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

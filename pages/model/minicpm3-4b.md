@@ -6,7 +6,7 @@
 
 OpenBMB · released 2024-09 · 4B params · minicpm-model-license
 
-**score 48.0** ±2.0 · #427 of 767 · from 3 benchmark results across 2 sources
+**score 47.9** ±2.0 · #432 of 771 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄●▇▅▆▃▅▂▁▁   #292 of 337*     26%      2
+agent tasks  ▁▁▄●▇▅▆▃▅▂▁▁   #295 of 340*     26%      2
 coding       ▁▁▁▃▆●▇▆▅▄▂▁   #314 of 490*     72%      1
 </pre>
 
-<details><summary>agent tasks · #292 of 337 · 26% of its score</summary>
+<details><summary>agent tasks · #295 of 340 · 26% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank higher overall. Trails [Granite 4.0 H 1B](granite-4-0-h-1b.md), [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
@@ -52,7 +52,7 @@ source                                    results  share of the score
 <a name="livecodebench-website-20241226"></a><a href="https://github.com/LiveCodeBench/livecodebench.github.io/blob/aa37a9f8317713b146ff5ada8ab8b2513bb20b70/src/mocks/performances_generation.json">LiveCodeBench official website results</a>          1   72% ▇▇▇▇▇▇▇▇▇
 <a name="bfcl-result-archive-v4"></a><a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">Berkeley Function Calling Leaderboard r…</a>        2   26% ▇▇▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 48.0
+weighted average                                   = 47.9
 </pre>
 
 <sub>Licences: LiveCodeBench official website results ([CC-BY-SA-4.0](../../licenses/lcb-sharealike-NOTICE.txt)) · Berkeley Function Calling Leaderboard result archive ([Apache-2.0](../../licenses/bfcl-result-archive-v4-Apache-2.0.txt))</sub>

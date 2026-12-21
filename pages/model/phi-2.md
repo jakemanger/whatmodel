@@ -6,7 +6,7 @@
 
 Microsoft · released 2023-12 · 2.78B params · mit
 
-**score 39.9** ±0.5 · #593 of 767 · from 19 benchmark results across 8 sources
+**score 39.9** ±0.5 · #597 of 771 · from 19 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▁▁▁▃●█▇▆▅▄▂▁    #403 of 490     70%      6
 chat &amp; writing  ▁●▁▄▆▄▇█▆█▇▁   #411 of 415*    8.0%      2
-math            ▁▁▃▆▇●█▅▂▁▁▁   #243 of 461*    2.7%      1
+math            ▁▂▃▆▇●█▅▂▁▁▁   #244 of 464*    2.7%      1
 </pre>
 
 <details><summary>coding · #403 of 490 · 70% of its score</summary>
@@ -49,7 +49,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #243 of 461 · 2.7% of its score</summary>
+<details><summary>math · #244 of 464 · 2.7% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall.
 

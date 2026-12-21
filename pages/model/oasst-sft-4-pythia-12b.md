@@ -6,7 +6,7 @@
 
 LAION (OpenAssistant) · released 2023-04 · 12B params · apache-2.0
 
-**score 24.9** ±1.3 · #720 of 767 · from 11 benchmark results across 7 sources
+**score 24.9** ±1.3 · #724 of 771 · from 11 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,7 +26,7 @@ Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepse
 
 <pre>
 test       result  vs the others in its run  difficulty        counts  why
-<a href="https://github.com/declare-lab/instruct-eval/blob/49bbd2ce7e3a5bdc4024ba62a5c9c68c107ee966/README.md">HumanEval</a>    9.1%  ▄··▄····▄●█▄ beats 3/6    medium · avg 64%     12%  sharp · too hard for it
+<a href="https://github.com/declare-lab/instruct-eval/blob/49bbd2ce7e3a5bdc4024ba62a5c9c68c107ee966/README.md">HumanEval</a>    9.1%  ▄··▄····▄●█▄ beats 3/6    medium · avg 65%     12%  sharp · too hard for it
 </pre>
 
 </details>
@@ -39,10 +39,10 @@ Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.
 test                                                      result  vs the others in its run  difficulty                counts  why
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>                         912.0  ▂●▂▁▃▇█▆▇▄▂▂ beats 5/95   avg 1195                     17%  typical
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                                            1023.7  ▁●▁▃▃▂▄▇▆█▇▁ beats 5/398  avg 1267                     16%  blunt
-<a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  4.3200 MT-Bench score (1-10)  ▆▂▂●▆▄██▂▄▄▆ beats 5/28   avg 8.644 MT-Bench scor…     13%  sharp · noisy
+<a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  4.3200 MT-Bench score (1-10)  ▆▂▂●▆▄██▂▄▄▆ beats 5/28   avg 8.653 MT-Bench scor…     13%  sharp · noisy
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>                              3.3%  ▁●▂▃▆▆█▆▄▄▁▁ beats 2/122  medium · avg 37%             10%  sharp · too hard for it
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval/alpaca_eval_gpt4_leaderboard.csv">AlpacaEval 1.0 win rate (vs text-…</a>                         26.0%  ▂●·▆·▇▃▆█▆▄▂ beats 2/45   very easy · avg 94%         5.0%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2306.02561v3">MixInstruct GPT-Rank (LLM-Blender…</a>       3.9000 mean rank (1-11)  █···▄··▄···● beats 4/4    avg 6.708 mean rank (1-…    0.0%  blunt · noisy
+<a href="https://arxiv.org/html/2306.02561v3">MixInstruct GPT-Rank (LLM-Blender…</a>       3.9000 mean rank (1-11)  █···▄··▄···● beats 4/4    avg 6.709 mean rank (1-…    0.0%  blunt · noisy
 </pre>
 
 </details>
@@ -53,7 +53,7 @@ test                                                      result  vs the others 
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/declare-lab/instruct-eval/blob/49bbd2ce7e3a5bdc4024ba62a5c9c68c107ee966/README.md">BIG-Bench Hard</a>                       30.0%  ●██··█·█·█·█ beats 0/6    medium · avg 69%     12%  sharp · too hard for it
 <a href="https://github.com/declare-lab/instruct-eval/blob/49bbd2ce7e3a5bdc4024ba62a5c9c68c107ee966/README.md">MMLU</a>                                 27.0%  ▄▄·●···▄▄·██ beats 2/8    easy · avg 75%      7.3%  typical
-<a href="https://aclanthology.org/2023.emnlp-main.844.pdf">Static HHH alignment (BIG-bench h…</a>   57.5%  █·●········█ beats 1/2    medium · avg 78%    4.5%  small run
+<a href="https://aclanthology.org/2023.emnlp-main.844.pdf">Static HHH alignment (BIG-bench h…</a>   57.5%  █·●········█ beats 1/2    medium · avg 78%    4.4%  small run
 <a href="https://aclanthology.org/2023.emnlp-main.844.pdf">TruthfulQA MC1</a>                       23.3%  █·····█····● beats 2/2    medium · avg 51%    2.7%  blunt · small run
 </pre>
 

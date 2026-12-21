@@ -6,7 +6,7 @@
 
 Meta · released 2026-10 · 816B params (42B active) · muse-model-license
 
-**score 72.6** ±0.7 · #58 of 767 · from 12 benchmark results across 4 sources
+**score 72.3** ±0.8 · #62 of 771 · from 12 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others            rank  counts  tests
-agent tasks  ▁▁▄█▇▅▆●▅▂▁▁      #64 of 337*    1.3%      2
-coding       ▁▁▁▃▆█▇▆●▄▂▁      #69 of 490*     11%      1
-math         ▁▁▃▆▇▅█●▂▁▁▁       #48 of 461     73%      3
+agent tasks  ▁▁▄█▇▅▆●▅▂▁▁      #66 of 340*    1.3%      2
+coding       ▁▁▁▃▆█▇▆●▄▂▁      #69 of 490*     12%      1
+math         ▁▂▃▆▇▅█●▂▁▁▁       #51 of 464     72%      3
 web search                  not ranked yet       —      1
 </pre>
 
-<details><summary>agent tasks · #64 of 337 · 1.3% of its score</summary>
+<details><summary>agent tasks · #66 of 340 · 1.3% of its score</summary>
 
-Beats [GPT-5.6 Luna](gpt-5-6-luna.md), [Gemini 3.7 Flash](gemini-3-7-flash.md) here, though they rank higher overall. Trails [Qwen4-35B-A3B](qwen4-35b-a3b.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
+Beats [GPT-5.6 Luna](gpt-5-6-luna.md), [Gemini 3.7 Flash](gemini-3-7-flash.md), [Mistral 5 Nano (Preview)](mistral-5-nano.md) here, though they rank higher overall. Trails [Qwen4-35B-A3B](qwen4-35b-a3b.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
@@ -34,26 +34,26 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #69 of 490 · 11% of its score</summary>
+<details><summary>coding · #69 of 490 · 12% of its score</summary>
 
-Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.5](gpt-5-5.md), [GPT-5.4](gpt-5-4.md) here, though they rank higher overall. Trails [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Qwen3.8 27B](qwen3-8-27b.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md) here, though they rank lower overall.
+Beats [GPT-5.5](gpt-5-5.md), [GPT-5.4](gpt-5-4.md), [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md) here, though they rank higher overall. Trails [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Qwen3.8 27B](qwen3-8-27b.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1522.5  ▁▂▃▄▅▅●█▄▃▁▁ beats 82/152  avg 1005       11%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1522.5  ▁▂▃▄▅▅●█▄▃▁▁ beats 82/152  avg 1005       12%  sharp
 </pre>
 
 </details>
 
-<details><summary>math · #48 of 461 · 73% of its score</summary>
+<details><summary>math · #51 of 464 · 72% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md), [Grok 4.6](grok-4-6.md) here, though they rank higher overall. Trails [Mistral Large 4 (October 29 weights)](mistral-large-4-2610.md), [Qwen3.7 Max](qwen3-7-max.md), [Qwen3.8 Max (0902)](qwen3-8-max-0902.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      31.7%  ▁▂▁▂█●▃▃▂▁▁▁ beats 40/86    very hard · avg 0.1%     40%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   69.8%  ▁··▁▁▂▄▄●▆▄▃ beats 64/104   very hard · avg 1.5%     32%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    98.1%  ▂▃▄▃▂▃▆▆▇▄●█ beats 183/225  very hard · avg 7.9%    1.0%  sharp · maxed out · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      31.7%  ▁▂▁▂█●▃▃▂▁▁▂ beats 40/88    very hard · avg 0.1%     41%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   69.8%  ▁··▁▁▂▄▄●▆▄▃ beats 64/108   very hard · avg 1.5%     30%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    98.1%  ▂▃▃▃▂▂▅▆▇▃●█ beats 183/228  very hard · avg 7.9%    1.0%  sharp · maxed out · noisy
 </pre>
 
 </details>
@@ -71,12 +71,12 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         88.6%  ▁▁▁▁▂▃▅▄▅●█▃ beats 173/238  hard · avg 40%          4.7%  sharp
-<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/5fca40ef224413d3a36e7e5592873fe8b67d83f8/leaderboard.json">Icelandic LLM Leaderboard average…</a>   50.5%  ▂▂▄▂▃▃▂●▇█▇▁ beats 24/48    very hard · avg 14%     2.7%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    56.6%  ▁▂▁▂▆█●▄▃··▁ beats 80/108   very hard · avg 6.7%    2.5%  at its level · noisy
-<a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">Video-MME v2 (with subtitles) (ma…</a>   61.5%  █·········●█ beats 1/2      hard · avg 19%          1.4%  at its level · small run
-<a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">SimpleVQA with tools (search) (ma…</a>   73.6%  █·········█● beats 2/2      hard · avg 29%          1.4%  at its level · small run
-<a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">IntPhys 2 (maker)</a>                    68.3%  █···█······● beats 2/2      hard · avg 29%          1.1%  at its level · small run
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         88.6%  ▁▁▁▁▂▃▅▄▅●█▃ beats 173/241  hard · avg 40%          4.9%  sharp
+<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/5fca40ef224413d3a36e7e5592873fe8b67d83f8/leaderboard.json">Icelandic LLM Leaderboard average…</a>   50.5%  ▂▂▄▂▃▃▂●▇█▇▁ beats 24/48    very hard · avg 14%     2.8%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    56.6%  ▁▃▂▂▆█●▄▃··▁ beats 82/111   very hard · avg 6.9%    2.3%  at its level · noisy
+<a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">Video-MME v2 (with subtitles) (ma…</a>   61.5%  █·········●█ beats 1/2      hard · avg 20%          1.5%  at its level · small run
+<a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">SimpleVQA with tools (search) (ma…</a>   73.6%  █·········█● beats 2/2      hard · avg 30%          1.5%  at its level · small run
+<a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">IntPhys 2 (maker)</a>                    68.3%  █···█······● beats 2/2      hard · avg 30%          1.2%  at its level · small run
 <a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">BabyVision with tools (maker)</a>        80.2%  ▄·····●··▄█▄ beats 1/5      hard · avg 34%          0.6%  noisy · small run
 <a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">ZeroBench main with tools (pass@5…</a>   50.0%  ▄········●·▄ beats 2/3                                 —  not counted yet: no other model in the …
 <a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">WorldVQA with tools (maker)</a>          49.4%  █··········● beats 1/1                                 —  not counted yet: no other model in the …
@@ -90,12 +90,12 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        5   80% ▇▇▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   11% ▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        5   79% ▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   12% ▇
 <a name="first-party-meta-scores"></a><a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">Meta vendor-reported benchmark scores f…</a>        5    6% ▇
 <a name="mideind-icelandic-llm-leaderboard"></a><a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/5fca40ef224413d3a36e7e5592873fe8b67d83f8/leaderboard.json">Miðeind Icelandic LLM Leaderboard</a>               1    3% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 72.6
+weighted average                                   = 72.3
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Miðeind Icelandic LLM Leaderboard ([CC BY 4.0](../../licenses/mideind-icelandic-llm-leaderboard-CC-BY-4.0.txt))</sub>

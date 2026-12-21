@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-11 · 9.03B params · nvidia-open-model
 
-**score 42.1** ±2.0 · #560 of 767 · from 3 benchmark results across 1 source · † no independently run results verified
+**score 42.0** ±2.0 · #564 of 771 · from 3 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ●······█···█       #3 of 3*     52%      4
-math    ▁▁▃●▇▅█▅▂▁▁▁   #361 of 461*     46%      2
+math    ▁▂▃●▇▅█▅▂▁▁▁   #367 of 464*     46%      2
 </pre>
 
 <details><summary>coding · #3 of 3 · 52% of its score</summary>
@@ -32,13 +32,13 @@ test                result  vs the others in its run    difficulty           cou
 
 </details>
 
-<details><summary>math · #361 of 461 · 46% of its score</summary>
+<details><summary>math · #367 of 464 · 46% of its score</summary>
 
-Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
+Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall. Trails [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md) here, though they rank lower overall.
 
 <pre>
 test                  result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">GSM8K (maker)</a>          88.4%  ▂▂▂▁▃▄▄▆▇█●▄ beats 177/217  very easy · avg 94%     46%  sharp · small run
+<a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">GSM8K (maker)</a>          88.4%  ▂▂▂▁▃▄▄▆▇█●▄ beats 177/217  very easy · avg 95%     46%  sharp · small run
 <a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">Minerva MATH (maker)</a>   64.4%  ▁·▃▁▁▂▁█▄▁●▃ beats 22/28                              —  not counted yet: no other model in the …
 </pre>
 
@@ -52,7 +52,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="first-party-nvidia-scores"></a><a href="https://huggingface.co/nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8/blob/f97bbf6d2d333296241a5587cb03568f6a0e944a/README.md#evaluation-results">NVIDIA vendor-reported benchmark scores…</a>        3   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 42.1
+weighted average                                   = 42.0
 </pre>
 
 <details><summary>Not counted (3)</summary>

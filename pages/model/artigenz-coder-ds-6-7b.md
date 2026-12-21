@@ -6,7 +6,7 @@
 
 Artigenz · released 2024-04 · 6.74B params · other (deepseek)
 
-**score 49.8** ±0.9 · #392 of 767 · from 3 benchmark results across 1 source
+**score 49.8** ±0.9 · #394 of 771 · from 3 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

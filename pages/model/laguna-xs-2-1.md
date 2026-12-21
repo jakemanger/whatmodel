@@ -6,7 +6,7 @@
 
 Poolside · released 2026-06 · 33B params (3B active) · openmdw-1.1
 
-**score 63.2** ±2.3 · #180 of 767 · from 4 benchmark results across 1 source · † no independently run results verified
+**score 63.1** ±2.3 · #184 of 771 · from 4 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -27,7 +27,7 @@ test                            result  vs the others in its run   difficulty   
 <a href="https://huggingface.co/poolside/Laguna-XS-2.1/blob/c5f36269bbdbd3f27fddc9a9f9dbae0cf2cf57db/README.md#benchmark-results">SWE-bench Verified (maker)</a>       70.9%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 92/151  hard · avg 30%          32%  sharp · at its level · small run
 <a href="https://huggingface.co/poolside/Laguna-XS-2.1/blob/c5f36269bbdbd3f27fddc9a9f9dbae0cf2cf57db/README.md#benchmark-results">SWE-bench Multilingual (maker)</a>   63.1%  ▁··▂▁▃●█▃▂▁▁ beats 26/70   hard · avg 29%          32%  at its level · small run
 <a href="https://huggingface.co/poolside/Laguna-XS-2.1/blob/c5f36269bbdbd3f27fddc9a9f9dbae0cf2cf57db/README.md#benchmark-results">Terminal-Bench 2.0 (maker)</a>       37.5%  ▁▁▃▃●█▅▆▄▁▂▂ beats 11/40   very hard · avg 13%     25%  at its level · small run
-<a href="https://huggingface.co/poolside/Laguna-XS-2.1/blob/c5f36269bbdbd3f27fddc9a9f9dbae0cf2cf57db/README.md#benchmark-results">SWE-bench Pro (maker)</a>            47.6%  ▄●▂▂▆▂▆█·▂·▂ beats 2/17    hard · avg 31%         9.4%  blunt · at its level · small run
+<a href="https://huggingface.co/poolside/Laguna-XS-2.1/blob/c5f36269bbdbd3f27fddc9a9f9dbae0cf2cf57db/README.md#benchmark-results">SWE-bench Pro (maker)</a>            47.6%  ▄●▂▂▆▂▆█·▂·▂ beats 2/17    hard · avg 32%         9.4%  blunt · at its level · small run
 </pre>
 
 </details>
@@ -40,7 +40,7 @@ Beats [Grok 4.3](grok-4-3.md), [Qwen3.5 122B-A10B](qwen3-5-122b-a10b.md), [Muse 
 test                            result  vs the others in its run   difficulty      counts  why
 <a href="https://huggingface.co/poolside/Laguna-XS-2.1/blob/c5f36269bbdbd3f27fddc9a9f9dbae0cf2cf57db/README.md#benchmark-results">SWE-bench Verified (maker)</a>       70.9%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 92/151  hard · avg 30%     32%  sharp · at its level · small run
 <a href="https://huggingface.co/poolside/Laguna-XS-2.1/blob/c5f36269bbdbd3f27fddc9a9f9dbae0cf2cf57db/README.md#benchmark-results">SWE-bench Multilingual (maker)</a>   63.1%  ▁··▂▁▃●█▃▂▁▁ beats 26/70   hard · avg 29%     32%  at its level · small run
-<a href="https://huggingface.co/poolside/Laguna-XS-2.1/blob/c5f36269bbdbd3f27fddc9a9f9dbae0cf2cf57db/README.md#benchmark-results">SWE-bench Pro (maker)</a>            47.6%  ▄●▂▂▆▂▆█·▂·▂ beats 2/17    hard · avg 31%    9.4%  blunt · at its level · small run
+<a href="https://huggingface.co/poolside/Laguna-XS-2.1/blob/c5f36269bbdbd3f27fddc9a9f9dbae0cf2cf57db/README.md#benchmark-results">SWE-bench Pro (maker)</a>            47.6%  ▄●▂▂▆▂▆█·▂·▂ beats 2/17    hard · avg 32%    9.4%  blunt · at its level · small run
 </pre>
 
 </details>
@@ -53,7 +53,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="first-party-poolside-scores"></a><a href="https://huggingface.co/poolside/Laguna-XS-2.1/blob/c5f36269bbdbd3f27fddc9a9f9dbae0cf2cf57db/README.md#benchmark-results">Poolside vendor-reported benchmark scor…</a>        4   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 63.2
+weighted average                                   = 63.1
 </pre>
 
 ## How to run it

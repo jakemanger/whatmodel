@@ -6,7 +6,7 @@
 
 DeepSeek · released 2024-06 · 236B params (21B active) · deepseek
 
-**score 53.3** ±0.6 · #332 of 767 · from 12 benchmark results across 8 sources
+**score 53.3** ±0.6 · #335 of 771 · from 12 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▁▁▁▃▆█●▆▅▄▂▁    #233 of 490     54%      6
 chat &amp; writing  ▁▁▁▄▆▄●█▆█▇▁    #279 of 415     18%      3
-math            ▁▁▃▆●▅█▅▂▁▁▁   #311 of 461*    3.5%      1
+math            ▁▂▃▆●▅█▅▂▁▁▁   #314 of 464*    3.5%      1
 </pre>
 
 <details><summary>coding · #233 of 490 · 54% of its score</summary>
@@ -50,7 +50,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #311 of 461 · 3.5% of its score</summary>
+<details><summary>math · #314 of 464 · 3.5% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md), [DeepSeek-V2.5](deepseek-v2-5.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 
@@ -65,7 +65,7 @@ test                         result  vs the others in its run  difficulty       
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">MMLU-Redux (ZeroEval, 2,778 quest…</a>   79.6%  ▁·▁▁▄▄▄●█▄▂▁ beats 26/53  easy · avg 76%     16%  typical
+<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">MMLU-Redux (ZeroEval, 2,778 quest…</a>   79.6%  ▁·▁▁▄▄▄●█▄▂▁ beats 26/53  easy · avg 77%     16%  typical
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>   21.1%  ▁▁▃▆●█▁▁·▁▁▁ beats 32/57  hard · avg 17%    7.9%  sharp · at its level
 </pre>
 

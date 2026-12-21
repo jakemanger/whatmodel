@@ -26,7 +26,7 @@ Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepse
 
 <pre>
 test       result  vs the others in its run  difficulty        counts  why
-<a href="https://github.com/declare-lab/instruct-eval/blob/49bbd2ce7e3a5bdc4024ba62a5c9c68c107ee966/README.md">HumanEval</a>   11.0%  ▄··▄····▄▄●▄ beats 5/6    medium · avg 64%     14%  sharp
+<a href="https://github.com/declare-lab/instruct-eval/blob/49bbd2ce7e3a5bdc4024ba62a5c9c68c107ee966/README.md">HumanEval</a>   11.0%  ▄··▄····▄▄●▄ beats 5/6    medium · avg 65%     14%  sharp
 </pre>
 
 </details>
@@ -39,7 +39,7 @@ Beats [Phi-2 (2.7B)](phi-2.md) here, though they rank higher overall. Trails [Ge
 test                                                      result  vs the others in its run   difficulty                counts  why
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>                         967.0  ▂▁▂●▃▇█▆▇▄▂▂ beats 11/95   avg 1195                     11%  typical
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                                            1071.1  ▁▁●▃▃▂▄▇▆█▇▁ beats 12/398  avg 1267                     10%  blunt
-<a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  5.3500 MT-Bench score (1-10)  ▆▂▂▆●▄██▂▄▄▆ beats 10/28   avg 8.644 MT-Bench scor…    8.4%  sharp · noisy
+<a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  5.3500 MT-Bench score (1-10)  ▆▂▂▆●▄██▂▄▄▆ beats 10/28   avg 8.653 MT-Bench scor…    8.4%  sharp · noisy
 </pre>
 
 </details>
@@ -52,7 +52,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/declare-lab/instruct-eval/blob/49bbd2ce7e3a5bdc4024ba62a5c9c68c107ee966/README.md">BIG-Bench Hard</a>                       34.6%  ███··●·█·█·█ beats 3/6    medium · avg 69%        15%  sharp
 <a href="https://aclanthology.org/2023.emnlp-main.183.pdf">ARC Challenge</a>                        52.9%  ▄·▄···●·▄··▄ beats 3/5    easy · avg 87%          11%  sharp · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.183.pdf">HellaSwag</a>                            77.5%  ▄·▄●··▄····▄ beats 3/5    very easy · avg 92%    5.1%  at its level
-<a href="https://arxiv.org/html/2312.06281v2">EQ-Bench v1 (60 questions, paper …</a>   24.9%  ▂··●·▂▆▄▂█·▂ beats 1/14   medium · avg 54%       4.1%  at its level
+<a href="https://arxiv.org/html/2312.06281v2">EQ-Bench v1 (60 questions, paper …</a>   24.9%  ▂··●·▂▆▄▂█·▂ beats 1/14   medium · avg 55%       4.1%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset (negation),…</a>   52.8%  █▁····●▁·▁·▁ beats 11/14  hard · avg 67%         1.2%  sharp · too hard for it · noisy
 <a href="https://aclanthology.org/2023.emnlp-main.183.pdf">TruthfulQA MC2</a>                       50.1%  ▃···█·▃····● beats 5/5    medium · avg 56%       0.4%  blunt · at its level
 </pre>

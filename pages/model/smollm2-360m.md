@@ -6,7 +6,7 @@
 
 Hugging Face · released 2024-10 · 0.362B params · apache-2.0
 
-**score 21.6** ±2.6 · #732 of 767 · from 6 benchmark results across 2 sources
+**score 21.6** ±2.6 · #736 of 771 · from 6 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,7 +26,7 @@ Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">IFEval (aggregation unspecified) …</a>   41.0%  ▁●▄▂▂▅▆██▅▂▁ beats 3/153  easy · avg 76%    9.4%  at its level · small run
+<a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">IFEval (aggregation unspecified) …</a>   41.0%  ▁●▄▂▂▅▆██▅▂▁ beats 3/153  easy · avg 77%    9.4%  at its level · small run
 </pre>
 
 </details>

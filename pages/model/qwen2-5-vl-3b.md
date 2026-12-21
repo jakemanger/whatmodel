@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-01 · 3.75B params · qwen-research
 
-**score 44.0** ±1.0 · #519 of 767 · from 14 benchmark results across 2 sources
+**score 44.0** ±0.9 · #522 of 771 · from 14 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-math                ▁▁▃▆●▅█▅▂▁▁▁   #327 of 461*     12%      1
+math                ▁▂▃▆●▅█▅▂▁▁▁   #330 of 464*     12%      1
 vision &amp; documents  ▁▁●▃▁▃▄▂▅▇█▄    #145 of 159    100%     14
 </pre>
 
-<details><summary>math · #327 of 461 · 12% of its score</summary>
+<details><summary>math · #330 of 464 · 12% of its score</summary>
 
-Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Llama 3.1 Nemotron 70B Instruct](llama-3-1-nemotron-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
+Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
@@ -42,14 +42,14 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2502.13923v1">MMMU (val) (maker)</a>                   53.1%  ▂···●▂▂▂▄▄▄█ beats 1/16   medium · avg 62%        14%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">MathVista (testmini) (maker)</a>         62.3%  ▃··▃●·▃█▅▅▅█ beats 3/16   medium · avg 70%        12%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">MMStar (maker)</a>                       55.9%  ▂··●▂▂·▄█▂▄▆ beats 1/16   medium · avg 66%        10%  at its level
-<a href="https://arxiv.org/html/2502.13923v1">MMMU Pro (maker)</a>                     31.6%  ●·█·▅▃▃▃▅▅▃█ beats 0/16   medium · avg 47%       6.9%  at its level
+<a href="https://arxiv.org/html/2502.13923v1">MMMU Pro (maker)</a>                     31.6%  ●·█·▅▃▃▃▅▅▃█ beats 0/16   medium · avg 47%       6.8%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">HallusionBench (maker)</a>               46.3%  ▃·●·▅▃▅▅▃▅█▅ beats 1/16   medium · avg 55%       4.1%  blunt · at its level
 <a href="https://arxiv.org/html/2502.13923v1">ChartQA (maker)</a>                      84.0%  ▂··▂·▂●·▅▂▆█ beats 3/17   very easy · avg 85%    4.0%  blunt
 <a href="https://arxiv.org/html/2502.13923v1">DocVQA (maker)</a>                       93.9%  ▃··▅●▅▃█▃█▅▅ beats 3/17   very easy · avg 95%    3.9%  blunt · maxed out
-<a href="https://arxiv.org/html/2606.01348v3">ChartArena chart parsing (English…</a>   21.4%  ▁·▁·●▃▁▇▃█·▄ beats 2/22   hard · avg 27%         3.7%  blunt
+<a href="https://arxiv.org/html/2606.01348v3">ChartArena chart parsing (English…</a>   21.4%  ▁·▁·●▃▁▇▃█·▄ beats 2/22   hard · avg 27%         3.8%  blunt
 <a href="https://arxiv.org/html/2502.13923v1">RealWorldQA (maker)</a>                  65.4%  ▅●·▃▅▅·█·▃▅█ beats 2/16   easy · avg 71%         3.2%  blunt · at its level
 <a href="https://arxiv.org/html/2502.13923v1">CC-OCR (maker)</a>                       74.5%  ▃··▃●·▅▅·█▅▃ beats 3/13   easy · avg 74%         2.2%  blunt · at its level
-<a href="https://arxiv.org/html/2502.13923v1">OCRBench (maker)</a>                     79.7%  ●█·▃▃█▃▅▅▃·▃ beats 1/16   easy · avg 84%         1.2%  blunt
+<a href="https://arxiv.org/html/2502.13923v1">OCRBench (maker)</a>                     79.7%  ●█·▃▃█▃▅▅▃·▃ beats 1/16   easy · avg 85%         1.2%  blunt
 <a href="https://arxiv.org/html/2502.13923v1">TextVQA (maker)</a>                      79.3%  ●······▄·▄▄▄ beats 0/5    easy · avg 81%         0.7%  blunt
 </pre>
 

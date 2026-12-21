@@ -6,7 +6,7 @@
 
 IBM · released 2024-04 · 8.05B params · apache-2.0
 
-**score 40.1** ±1.1 · #590 of 767 · from 10 benchmark results across 3 sources
+**score 40.1** ±1.1 · #594 of 771 · from 10 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁▃●█▇▆▅▄▂▁    #411 of 490     74%      6
-math    ▁▁▃▆▇●█▅▂▁▁▁   #228 of 461*     10%      2
+math    ▁▂▃▆▇●█▅▂▁▁▁   #230 of 464*     10%      2
 </pre>
 
 <details><summary>coding · #411 of 490 · 74% of its score</summary>
@@ -36,7 +36,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #228 of 461 · 10% of its score</summary>
+<details><summary>math · #230 of 464 · 10% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall.
 
@@ -52,7 +52,7 @@ test           result  vs the others in its run  difficulty        counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>              35.6%  ▂▁▁▄▂●▇█▆▂▂▂ beats 17/58  medium · avg 49%     13%  at its level
+<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>              35.6%  ▂▁▁▄▂●▇█▆▂▂▂ beats 17/58  medium · avg 50%     13%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   34.5%  ▁▁▁▁●▁▁▂▄█▄▃ beats 9/146  easy · avg 83%      2.1%  at its level · noisy
 </pre>
 

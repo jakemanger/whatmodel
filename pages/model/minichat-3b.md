@@ -6,7 +6,7 @@
 
 GeneZC · released 2023-11 · 3.02B params · apache-2.0
 
-**score 30.9** ±2.7 · #912 of 1002 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 30.9** ±2.7 · #915 of 1005 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-10 · 2.13B params · apache-2.0
 
-**score 44.0** ±0.6 · #520 of 767 · from 41 benchmark results across 5 sources
+**score 43.9** ±0.6 · #525 of 771 · from 41 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄●▇▅▆▃▅▂▁▁   #271 of 337*    1.9%      1
+agent tasks         ▁▁▄●▇▅▆▃▅▂▁▁   #274 of 340*    1.9%      1
 coding              ▁▁▁●▆█▇▆▅▄▂▁   #447 of 490*    2.5%      1
 chat &amp; writing      ▁▁▁▄▆●▇█▆█▇▁   #299 of 415*    4.2%      1
-math                ▁▁▃▆●▅█▅▂▁▁▁   #328 of 461*    9.1%      2
+math                ▁▂▃▆●▅█▅▂▁▁▁   #331 of 464*    9.0%      2
 vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #143 of 159     53%     19
 </pre>
 
-<details><summary>agent tasks · #271 of 337 · 1.9% of its score</summary>
+<details><summary>agent tasks · #274 of 340 · 1.9% of its score</summary>
 
 Beats [o3-mini](o3-mini.md), [Llama 4 Maverick (402B-A17B)](llama-4-maverick.md), [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
@@ -56,9 +56,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #328 of 461 · 9.1% of its score</summary>
+<details><summary>math · #331 of 464 · 9.0% of its score</summary>
 
-Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Llama 3.1 Nemotron 70B Instruct](llama-3-1-nemotron-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
+Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
@@ -85,14 +85,14 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">RealWorldQA (maker)</a>                  63.9%  ●▃·▃▅▅·█·▃▅█ beats 1/16   easy · avg 71%         1.9%  blunt · at its level · several runs
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">DocVQA (maker)</a>                       93.3%  ▃··●▃▅▃█▃█▅▅ beats 2/17   very easy · avg 95%    1.7%  blunt · maxed out
 <a href="https://arxiv.org/html/2606.01348v3">ChartArena chart parsing (English…</a>   27.0%  ▁·▁·▃●▁▇▃█·▄ beats 5/22   hard · avg 27%         1.7%  blunt
-<a href="https://arxiv.org/pdf/2511.21631v2#page=18">CC-OCR (maker)</a>                       72.8%  ▃··●▅·▅▅·█▅▃ beats 1/13   easy · avg 74%         1.0%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">ScreenSpot-Pro (maker)</a>               48.5%  ▂····▂●··▂█▆ beats 2/11   medium · avg 47%       1.0%  blunt · at its level
-<a href="https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct/blob/fa548d9aa62c1220bfd21fc6cfc465f1bd2a1a40/README.md">MMBench-EN dev v1.1</a>                  74.4%  █·····▃··●·▃ beats 4/5    easy · avg 79%         0.9%  blunt · at its level
-<a href="https://arxiv.org/html/2608.17895v1">BEAR-Bench (bilingual RU/EN enter…</a>   14.3%  ▃●·▅·▃·█·█▅▅ beats 1/14   hard · avg 25%         0.9%  typical
-<a href="https://arxiv.org/pdf/2511.21631v2#page=18">OCRBench (maker)</a>                     85.8%  ▅█·▃▃●▃▅▅▃·▃ beats 7/16   easy · avg 84%         0.8%  blunt · several runs
+<a href="https://arxiv.org/pdf/2511.21631v2#page=18">CC-OCR (maker)</a>                       72.8%  ▃··●▅·▅▅·█▅▃ beats 1/13   easy · avg 74%         1.0%  blunt · at its level
+<a href="https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct/blob/fa548d9aa62c1220bfd21fc6cfc465f1bd2a1a40/README.md">MMBench-EN dev v1.1</a>                  74.4%  █·····▃··●·▃ beats 4/5    easy · avg 80%         0.9%  blunt · at its level
+<a href="https://arxiv.org/html/2608.17895v1">BEAR-Bench (bilingual RU/EN enter…</a>   14.3%  ▃●·▅·▃·█·█▅▅ beats 1/14   hard · avg 26%         0.9%  typical
+<a href="https://arxiv.org/pdf/2511.21631v2#page=18">OCRBench (maker)</a>                     85.8%  ▅█·▃▃●▃▅▅▃·▃ beats 7/16   easy · avg 85%         0.8%  blunt · several runs
 <a href="https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct/blob/fa548d9aa62c1220bfd21fc6cfc465f1bd2a1a40/README.md">CountBench</a>                           84.8%  ▄··▄··█··▄·● beats 5/5    easy · avg 85%         0.4%  noisy
 <a href="https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct/blob/fa548d9aa62c1220bfd21fc6cfc465f1bd2a1a40/README.md">AI2D test</a>                            71.3%  ●···▄▄···▄·▄ beats 1/5    easy · avg 82%         0.2%  blunt · at its level
-<a href="https://arxiv.org/html/2605.07492v2">PureDocBench document parsing (Av…</a>   62.1%  ▂·▁·●▂▅█·▁▂▂ beats 3/22   medium · avg 62%       0.1%  blunt · at its level
+<a href="https://arxiv.org/html/2605.07492v2">PureDocBench document parsing (Av…</a>   62.1%  ▂·▁·●▂▅█·▁▂▂ beats 3/22   medium · avg 63%       0.1%  blunt · at its level
 </pre>
 
 </details>
@@ -102,8 +102,8 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">MMLU-Pro (maker)</a>                     49.0%  ●·▄·▄▄▄▄█▄██ beats 0/12   medium · avg 64%    9.3%  at its level · several runs
-<a href="https://arxiv.org/pdf/2511.21631v2#page=23">MMLU-Redux (maker)</a>                   66.5%  ●··▃·▃·█▃▅▃▅ beats 0/11   easy · avg 80%      6.6%  at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=23">GPQA (subset unspecified) (maker)</a>    42.0%  ▂····●·▂▂█▆█ beats 1/14   hard · avg 50%      4.6%  sharp
+<a href="https://arxiv.org/pdf/2511.21631v2#page=23">MMLU-Redux (maker)</a>                   66.5%  ●··▃·▃·█▃▅▃▅ beats 0/11   easy · avg 80%      6.5%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=23">GPQA (subset unspecified) (maker)</a>    42.0%  ▂····●·▂▂█▆█ beats 1/14   hard · avg 51%      4.6%  sharp
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">SuperGPQA (maker)</a>                    24.3%  ●··▄·▄▄▄█▄██ beats 0/11   medium · avg 38%    2.8%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">Video-MME (without subtitles) (ma…</a>   61.9%  ▃··●··▅█▃▃▅▃ beats 1/13   medium · avg 67%    2.5%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">AndroidWorld (maker)</a>                 36.4%  ●··▃▅▃▃▃▃▃·█ beats 0/11   medium · avg 44%    2.3%  at its level
@@ -127,7 +127,7 @@ source                                    results  share of the score
 <a name="paper-2608.17895v1-bear-bench"></a><a href="https://arxiv.org/html/2608.17895v1">BEAR-Bench: A Bilingual Enterprise and …</a>        1    1% ▇
 <a name="paper-2605.07492v2-puredocbench"></a><a href="https://arxiv.org/html/2605.07492v2">How Far Is Document Parsing from Solved…</a>        1    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 44.0
+weighted average                                   = 43.9
 </pre>
 
 <sub>Licences: CohereLabs/North-Micro-Vision-Instruct model card ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · ChartArena: Benchmarking Chart Parsing across Languages ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · BEAR-Bench: A Bilingual Enterprise and Academic Reasoning Benchmark for Multimodal Models ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · How Far Is Document Parsing from Solved? PureDocBench: A Source-Traceable Benchmark across Clean ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

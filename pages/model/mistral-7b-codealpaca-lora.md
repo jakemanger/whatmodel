@@ -6,7 +6,7 @@
 
 Nondzu · released 2023-10 · 7.24B params · apache-2.0
 
-**score 39.9** ±0.8 · #784 of 1002 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 39.9** ±0.8 · #787 of 1005 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-08 · 180B params (6B active) · qwen-community-1.0
 
-**score 71.8** ±0.9 · #66 of 767 · from 14 benchmark results across 5 sources
+**score 71.6** ±0.9 · #71 of 771 · from 14 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,49 +16,49 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█▇▅▆●▅▂▁▁    #68 of 337     31%      4
+agent tasks         ▁▁▄█▇▅▆●▅▂▁▁    #71 of 340     31%      4
 coding              ▁▁▁▃▆█▇▆▅●▂▁    #38 of 490     38%      6
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●   #14 of 159*     10%      2
+vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●   #14 of 159*    9.5%      2
 </pre>
 
-<details><summary>agent tasks · #68 of 337 · 31% of its score</summary>
+<details><summary>agent tasks · #71 of 340 · 31% of its score</summary>
 
-Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md) here, though they rank higher overall. Trails [Qwen4-35B-A3B](qwen4-35b-a3b.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
+Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Qwen3.8-Omni-Flash](qwen3-8-omni-flash.md) here, though they rank higher overall. Trails [Qwen4-35B-A3B](qwen4-35b-a3b.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty      counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0526 IPS  ▁▁▁▃●█▃▂▂▁▁▁ beats 23/82  avg -0.534 IPS     21%  sharp
-<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">SWE-bench Multilingual (maker)</a>            81.0%  ▁··▂▁▃▆█●▂▁▁ beats 59/70  hard · avg 30%    5.8%  typical
-<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">SWE-bench Pro public set, Qwen-re…</a>        62.5%  ▂·····▂·▂█▃● beats 11/12  hard · avg 23%    3.7%  at its level
-<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">DeepSWE v1.1 (resolved) (maker)</a>           58.7%  ▄····▄··●▄·▄ beats 3/5    hard · avg 17%    1.4%  at its level · noisy
+<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">SWE-bench Multilingual (maker)</a>            81.0%  ▁··▂▁▃▆█●▂▁▁ beats 59/70  hard · avg 30%    5.7%  typical
+<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">SWE-bench Pro public set, Qwen-re…</a>        62.5%  ▂·····▂·▂█▃● beats 11/12  hard · avg 23%    3.6%  at its level
+<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">DeepSWE v1.1 (resolved) (maker)</a>           58.7%  ▄····▄··●▄·▄ beats 3/5    hard · avg 18%    1.3%  at its level · noisy
 </pre>
 
 </details>
 
 <details><summary>coding · #38 of 490 · 38% of its score</summary>
 
-Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.6 Sol](gpt-5-6-sol.md), [GPT-5.5](gpt-5-5.md) here, though they rank higher overall.
+Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [GPT-5.5](gpt-5-5.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1626.9  ▁▂▃▄▅▅▆●▄▃▁▁ beats 116/152  avg 1005             16%  sharp
-<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/676755cd82ed2886048e282f1a6106ddf6e5fea5/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   76.4%  ▁▁▁▁·▁▂▃▅●█▇ beats 26/49    hard · avg 18%      7.0%  sharp · at its level
-<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">SWE-bench Multilingual (maker)</a>       81.0%  ▁··▂▁▃▆█●▂▁▁ beats 59/70    hard · avg 30%      5.8%  typical
-<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">SWE-bench Pro public set, Qwen-re…</a>   62.5%  ▂·····▂·▂█▃● beats 11/12    hard · avg 23%      3.7%  at its level
-<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">LiveCodeBench v6 (window unspecif…</a>   91.9%  ▃▅█▅▅▃▅···▃● beats 15/16    medium · avg 37%    3.6%  typical
-<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">DeepSWE v1.1 (resolved) (maker)</a>      58.7%  ▄····▄··●▄·▄ beats 3/5      hard · avg 17%      1.4%  at its level · noisy
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1626.9  ▁▂▃▄▅▅▆●▄▃▁▁ beats 116/152  avg 1005             17%  sharp
+<a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/676755cd82ed2886048e282f1a6106ddf6e5fea5/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   76.4%  ▁▁▁▁·▁▂▃▅●█▇ beats 26/49    hard · avg 18%      6.9%  sharp · at its level
+<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">SWE-bench Multilingual (maker)</a>       81.0%  ▁··▂▁▃▆█●▂▁▁ beats 59/70    hard · avg 30%      5.7%  typical
+<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">SWE-bench Pro public set, Qwen-re…</a>   62.5%  ▂·····▂·▂█▃● beats 11/12    hard · avg 23%      3.6%  at its level
+<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">LiveCodeBench v6 (window unspecif…</a>   91.9%  ▃▅█▅▅▃▅···▃● beats 15/16    medium · avg 37%    3.5%  typical
+<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">DeepSWE v1.1 (resolved) (maker)</a>      58.7%  ▄····▄··●▄·▄ beats 3/5      hard · avg 18%      1.3%  at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #14 of 159 · 10% of its score</summary>
+<details><summary>vision &amp; documents · #14 of 159 · 9.5% of its score</summary>
 
 Beats [GPT-6 Astra](gpt-6-astra.md), [GPT-6.1 Sol](gpt-6-1-sol.md), [GPT-6.1 Terra](gpt-6-1-terra.md) here, though they rank higher overall. Trails [Muse Spark 1.2](muse-spark-1-2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/Qwen/Qwen3.8-Flash-Next/blob/de4b8e4d43b917e7706784d8bb445c9af86a3540/README.md">CharXiv (reasoning questions) (ma…</a>   84.6%  ▄▂▄▆▄▄▆··▄●▂ beats 20/21  medium · avg 40%    9.4%  typical
-<a href="https://arxiv.org/html/2605.07492v2">PureDocBench document parsing (Av…</a>   68.5%  ▂·▁·▂▂●█·▁▂▂ beats 10/22  medium · avg 62%    0.2%  blunt · at its level
+<a href="https://huggingface.co/Qwen/Qwen3.8-Flash-Next/blob/de4b8e4d43b917e7706784d8bb445c9af86a3540/README.md">CharXiv (reasoning questions) (ma…</a>   84.6%  ▄▂▄▆▄▄▆··▄●▂ beats 20/21  medium · avg 40%    9.3%  typical
+<a href="https://arxiv.org/html/2605.07492v2">PureDocBench document parsing (Av…</a>   68.5%  ▂·▁·▂▂●█·▁▂▂ beats 10/22  medium · avg 63%    0.2%  blunt · at its level
 </pre>
 
 </details>
@@ -67,10 +67,10 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">GPQA Diamond (maker)</a>                 91.7%  ▁▁▁▁▁▃▄▆▆█●▂ beats 323/368  hard · avg 42%           13%  sharp
+<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">GPQA Diamond (maker)</a>                 91.7%  ▁▁▁▁▁▃▄▆▆█●▂ beats 325/371  hard · avg 42%           12%  sharp
 <a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">Humanity's Last Exam (maker)</a>         35.9%  ▁▁▁▄▆▇▅█●▂▂▁ beats 92/121   very hard · avg 5.7%    7.6%  at its level
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   46.9%  ▁▁▁▁▁▂▂▃▄▆█● beats 97/97    hard · avg 32%          5.9%  blunt · at its level
-<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">IFBench (aggregation unspecified)…</a>   81.3%  ▅▃▁▄▄▁▃▅█●▁▁ beats 90/94    medium · avg 45%        3.4%  typical
+<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">IFBench (aggregation unspecified)…</a>   81.3%  ▅▃▁▄▄▁▃▅█●▁▁ beats 90/94    medium · avg 46%        3.4%  typical
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/676755cd82ed2886048e282f1a6106ddf6e5fea5/data/leaderboard.json">RobloxQA v2.0 multiple choice (To…</a>   90.7%  ▁▁▃▁●▄▃▃▆▂▂▂ beats 17/49    easy · avg 78%          2.4%  maxed out
 </pre>
 
@@ -88,7 +88,7 @@ source                                    results  share of the score
 <a name="bridge-medical-leaderboard"></a><a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE Medical Leaderboard</a>                      1    6% ▇
 <a name="paper-2605.07492v2-puredocbench"></a><a href="https://arxiv.org/html/2605.07492v2">How Far Is Document Parsing from Solved…</a>        1    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 71.8
+weighted average                                   = 71.6
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Roblox LLM Leaderboard ([MIT](../../licenses/roblox-llm-leaderboard-MIT.txt)) · BRIDGE Medical Leaderboard ([MIT](../../licenses/bridge-medical-leaderboard-MIT.txt)) · How Far Is Document Parsing from Solved? PureDocBench: A Source-Traceable Benchmark across Clean ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

@@ -6,7 +6,7 @@
 
 DeepSeek · released 2024-01 · 6.91B params · deepseek
 
-**score 48.4** ±0.7 · #422 of 767 · from 9 benchmark results across 3 sources
+**score 48.3** ±0.7 · #426 of 771 · from 9 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -28,8 +28,8 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>                            75.6%  ▁·▁▁▃▄▆▅●▃▁▁ beats 74/99  easy · avg 78%       49%  sharp · at its level · several runs
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           71.3%  ▁·▁▁▁▃▄▄▄●▃▁ beats 75/99  easy · avg 72%       27%  sharp · at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                62.2%  ▁···▁▁▂▅▇●▆▂ beats 42/75  easy · avg 67%      5.5%  at its level
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    4.6%  █▂▁▁●▂▂▃▅▅▅▇ beats 14/47  hard · avg 35%      1.6%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   11.4%  ▃··▁▂●▃▂█▃▄▂ beats 9/47   medium · avg 53%    1.5%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    4.6%  █▂▁▁●▂▂▃▅▅▅▇ beats 14/47  medium · avg 35%    1.6%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>   11.4%  ▃··▁▂●▃▂█▃▄▂ beats 9/47   medium · avg 54%    1.5%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>   36.3%  ▁▁▁▁▁▁▂▂▃█●▄ beats 35/47  hard · avg 33%      1.2%  at its level
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>   58.1%  ▁▁▁······▁●█ beats 9/47   easy · avg 67%      0.0%  blunt · at its level · noisy
 </pre>
@@ -55,7 +55,7 @@ source                                    results  share of the score
 <a name="paper-2403.19114v1"></a><a href="https://arxiv.org/html/2403.19114v1">Top Leaderboard Ranking = Top Coding Pr…</a>        2   33% ▇▇▇▇
 <a name="paper-2503.16167v2-codereviewqa"></a><a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: The Code Review Comprehen…</a>        4    4% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 48.4
+weighted average                                   = 48.3
 </pre>
 
 <sub>Licences: EvalPlus / EvalPerf published evaluation runs ([Apache-2.0](../../licenses/evalplus-published-runs-Apache-2.0.txt)) · Top Leaderboard Ranking = Top Coding Proficiency ([CC BY 4.0](../../licenses/paper-2403.19114v1-CC-BY-4.0.txt)) · CodeReviewQA: The Code Review Comprehension Assessment for Large Language Models ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

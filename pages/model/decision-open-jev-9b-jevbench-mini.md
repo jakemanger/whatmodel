@@ -6,7 +6,7 @@
 
 Zefan Cai
 
-**score 52.5** ±2.4 · #274 of 541 · from 6 benchmark results across 1 source
+**score 52.4** ±2.4 · #289 of 574 · from 6 benchmark results across 1 source
 
 ## What it's good at
 
@@ -14,10 +14,10 @@ Zefan Cai
 
 <pre>
 task         vs the others      rank  counts  tests
-consistency  ▃·▂▂·▅▃·▃▅▃●   #2 of 21     69%      5
+consistency  ▃·▂▂·▅▃·▃▅▃●   #2 of 21     68%      5
 </pre>
 
-<details><summary>consistency · #2 of 21 · 69% of its score</summary>
+<details><summary>consistency · #2 of 21 · 68% of its score</summary>
 
 Trails [JevAny-Gemma-4B (pointer) (JevBench mini)](decision-jevany-gemma-4b-jevbench-mini.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                  results  share of the score
 <a name="jevbench-mini-010"></a><a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench 0.1.0 mini evaluation reports</a>        6   97% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                      3% ▇
-weighted average                                 = 52.5
+weighted average                                 = 52.4
 </pre>
 
 <sub>Licences: JevBench 0.1.0 mini evaluation reports ([Apache-2.0](../../licenses/jevbench-Apache-2.0.txt))</sub>

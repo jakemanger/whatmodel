@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-08 · 2.21B params · apache-2.0
 
-**score 37.6** ±1.1 · #630 of 767 · from 16 benchmark results across 2 sources
+**score 37.6** ±1.1 · #634 of 771 · from 16 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,18 +16,18 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-math                ▁▁●▆▇▅█▅▂▁▁▁   #435 of 461*     19%      2
+math                ▁▂●▆▇▅█▅▂▁▁▁   #439 of 464*     19%      2
 vision &amp; documents  ●▁▂▃▁▃▄▂▅▇█▄    #158 of 159     85%     12
 </pre>
 
-<details><summary>math · #435 of 461 · 19% of its score</summary>
+<details><summary>math · #439 of 464 · 19% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md), [Mistral 7B Instruct v0.3](mistral-7b-instruct-v0-3.md), [Gemma 2 2B IT](gemma-2-2b.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2409.12191v2">MathVista (testmini) (maker)</a>   43.0%  ●··▃▅·▃█▅▅▅█ beats 0/16   medium · avg 70%     15%  at its level
-<a href="https://arxiv.org/html/2409.12191v2">MATH-Vision (maker)</a>            12.4%  ●▁▁▁··▄▁▃▇▇█ beats 0/25   hard · avg 26%      3.7%  too hard for it · small run
+<a href="https://arxiv.org/html/2409.12191v2">MATH-Vision (maker)</a>            12.4%  ●▁▁▁··▄▁▃▇▇█ beats 0/25   hard · avg 26%      3.6%  too hard for it · small run
 </pre>
 
 </details>
@@ -42,13 +42,13 @@ test                          result  vs the others in its run  difficulty      
 <a href="https://arxiv.org/html/2409.12191v2">MathVista (testmini) (maker)</a>   43.0%  ●··▃▅·▃█▅▅▅█ beats 0/16   medium · avg 70%        15%  at its level
 <a href="https://arxiv.org/html/2409.12191v2">MMStar (maker)</a>                 48.0%  ●··▄▂▂·▄█▂▄▆ beats 0/16   medium · avg 66%        12%  at its level
 <a href="https://arxiv.org/html/2409.12191v2">MMMU Pro (maker)</a>               37.6%  ▃·●·▅▃▃▃▅▅▃█ beats 2/16   medium · avg 47%       7.1%  typical
-<a href="https://arxiv.org/html/2409.12191v2">DocVQA (maker)</a>                 90.1%  ●··▅▃▅▃█▃█▅▅ beats 0/17   very easy · avg 95%    6.5%  blunt
+<a href="https://arxiv.org/html/2409.12191v2">DocVQA (maker)</a>                 90.1%  ●··▅▃▅▃█▃█▅▅ beats 0/17   very easy · avg 95%    6.6%  blunt
 <a href="https://arxiv.org/html/2409.12191v2">ChartQA (maker)</a>                73.5%  ●··▂·▂▃·▅▂▆█ beats 0/17   very easy · avg 85%    6.2%  blunt
 <a href="https://arxiv.org/html/2409.12191v2">HallusionBench (maker)</a>         41.7%  ●·▃·▅▃▅▅▃▅█▅ beats 0/16   medium · avg 55%       5.3%  blunt · at its level
 <a href="https://arxiv.org/html/2409.12191v2">InfographicVQA (maker)</a>         65.5%  ▃·▃●█▃▃▃█▃▃▃ beats 3/15   easy · avg 81%         5.1%  at its level · small run
 <a href="https://arxiv.org/html/2409.12191v2">RealWorldQA (maker)</a>            62.9%  ●▃·▃▅▅·█·▃▅█ beats 0/16   easy · avg 71%         4.6%  blunt · at its level
-<a href="https://arxiv.org/html/2409.12191v2">MATH-Vision (maker)</a>            12.4%  ●▁▁▁··▄▁▃▇▇█ beats 0/25   hard · avg 26%         3.7%  too hard for it · small run
-<a href="https://arxiv.org/html/2409.12191v2">OCRBench (maker)</a>               80.9%  ▅●·▃▃█▃▅▅▃·▃ beats 3/16   easy · avg 84%         1.9%  blunt
+<a href="https://arxiv.org/html/2409.12191v2">MATH-Vision (maker)</a>            12.4%  ●▁▁▁··▄▁▃▇▇█ beats 0/25   hard · avg 26%         3.6%  too hard for it · small run
+<a href="https://arxiv.org/html/2409.12191v2">OCRBench (maker)</a>               80.9%  ▅●·▃▃█▃▅▅▃·▃ beats 3/16   easy · avg 85%         1.9%  blunt
 <a href="https://arxiv.org/html/2409.12191v2">TextVQA (maker)</a>                79.7%  ●······▄·▄▄▄ beats 1/5    easy · avg 81%         1.0%  blunt · at its level
 </pre>
 

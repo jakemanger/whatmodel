@@ -6,7 +6,7 @@
 
 Zhipu AI (THUDM) · released 2024-01 · 6B params
 
-**score 34.3** ±3.9 · #667 of 767 · from 3 benchmark results across 2 sources
+**score 34.3** ±3.9 · #671 of 771 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://github.com/NVIDIA/RULER/blob/c3f5e3b4f87f97e048793bb510a3a6b19a46bf3a/README.md">RULER 64k</a>                            56.0%  ▁●·▁·▂▃▄█▂·▁ beats 1/22    easy · avg 82%       50%  at its level
+<a href="https://github.com/NVIDIA/RULER/blob/c3f5e3b4f87f97e048793bb510a3a6b19a46bf3a/README.md">RULER 64k</a>                            56.0%  ▁●·▁·▂▃▄█▂·▁ beats 1/22    easy · avg 82%       49%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   49.0%  ▃▁▁▁▁▁▁●▂█▅▁ beats 66/276  medium · avg 73%     31%  at its level · noisy
 <a href="https://github.com/NVIDIA/RULER/blob/c3f5e3b4f87f97e048793bb510a3a6b19a46bf3a/README.md">RULER 128k</a>                           42.0%  ▄··●▄▂▆██▄▄▂ beats 2/21    easy · avg 68%       13%  at its level · noisy
 </pre>

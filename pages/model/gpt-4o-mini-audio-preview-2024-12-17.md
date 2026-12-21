@@ -6,7 +6,7 @@
 
 OpenAI · released 2024-12 · proprietary
 
-**score 47.8** ±2.4 · comparison only: no current run option verified · from 10 benchmark results across 1 source
+**score 47.7** ±2.4 · comparison only: no current run option verified · from 10 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2508.21376v2#A8.T19">AHELM Speech Robust Bench (LibriS…</a>   47.1%  ▂·●··▆▄·▂▂·▄ beats 2/13   avg 31%                 42%  typical
 <a href="https://arxiv.org/html/2508.21376v2#A8.T10">AHELM CoRe-Bench conversational a…</a>   51.4%  ▂·▄··●▂·▄▂█▄ beats 3/13   medium · avg 54%        23%  at its level
 <a href="https://arxiv.org/html/2508.21376v2#A8.T8">AHELM LibriSpeech transcription b…</a>   16.3%  ▃···●·█▃▅▃▅█ beats 1/13   avg 10%                 11%  typical
-<a href="https://arxiv.org/html/2508.21376v2#A8.T11">AHELM MUStARD audio sarcasm detec…</a>   62.3%  ▂·······▆█▆● beats 11/13  very hard · avg 57%    6.3%  blunt
+<a href="https://arxiv.org/html/2508.21376v2#A8.T11">AHELM MUStARD audio sarcasm detec…</a>   62.3%  ▂·······▆█▆● beats 11/13  very hard · avg 57%    6.4%  blunt
 <a href="https://arxiv.org/html/2508.21376v2#A8.T8">AHELM VoxCeleb2 same-speaker dete…</a>   50.9%  ▂·●·▂█▂▄▄··▄ beats 1/13   very hard · avg 54%    5.2%  sharp · too hard for it · noisy
 <a href="https://arxiv.org/html/2508.21376v2#A8.T9">AHELM AIR-Bench Foundation music …</a>   54.1%  ▃█●▅▃·▃·▃▅▃▃ beats 4/13   medium · avg 57%       4.1%  blunt · at its level
 <a href="https://arxiv.org/html/2508.21376v2#A8.T11">AHELM MELD audio emotion classifi…</a>   33.4%  ▃··●▃▃·▃▅▅█▅ beats 1/13   medium · avg 40%       3.3%  blunt · at its level
@@ -44,7 +44,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="paper-2508.21376v2-ahelm"></a><a href="https://arxiv.org/html/2508.21376v2#A8.T19">AHELM: A Holistic Evaluation of Audio-L…</a>       10   97% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        3% ▇
-weighted average                                   = 47.8
+weighted average                                   = 47.7
 </pre>
 
 <sub>Licences: AHELM: A Holistic Evaluation of Audio-Language Models ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

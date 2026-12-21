@@ -6,7 +6,7 @@
 
 Meta · released 2022-05 · 6.7B params · opt-175b-license-noncommercial
 
-**score 23.7** ±0.7 · #728 of 767 · from 40 benchmark results across 11 sources
+**score 23.7** ±0.7 · #732 of 771 · from 40 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ●▁▁▃▆█▇▆▅▄▂▁   #488 of 490*    1.8%      1
-math    ▁●▃▆▇▅█▅▂▁▁▁   #443 of 461*    5.2%      1
+math    ▁●▃▆▇▅█▅▂▁▁▁   #445 of 464*    5.2%      1
 </pre>
 
 <details><summary>coding · #488 of 490 · 1.8% of its score</summary>
@@ -31,7 +31,7 @@ test       result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>math · #443 of 461 · 5.2% of its score</summary>
+<details><summary>math · #445 of 464 · 5.2% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md), [Llama 2 13B Chat](llama-2-13b-chat.md), [Flan-T5 Large](flan-t5-large.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 AI21 Labs · released 2025-07 · 398B params (94B active) · jamba-open-model-license
 
-**score 50.2** ±14.9 · #490 of 1002 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 50.2** ±14.9 · #490 of 1005 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

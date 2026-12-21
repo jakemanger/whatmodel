@@ -6,7 +6,7 @@
 
 SK Telecom · released 2025-12 · 518.98B params (33B active) · apache-2.0
 
-**score 60.1** ±1.2 · #223 of 767 · from 7 benchmark results across 1 source · † no independently run results verified
+**score 60.0** ±1.2 · #227 of 771 · from 7 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁▃▆█▇●▅▄▂▁   #184 of 490*     15%      2
-math    ▁▁▃▆▇▅●▅▂▁▁▁   #156 of 461*     11%      1
+math    ▁▂▃▆▇▅●▅▂▁▁▁   #160 of 464*     11%      1
 </pre>
 
 <details><summary>coding · #184 of 490 · 15% of its score</summary>
@@ -26,19 +26,19 @@ Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2608.30181v1">LiveCodeBench v6 (Feb–May 2025) (…</a>   74.9%  ▄··●····▄▄·█ beats 1/6    medium · avg 49%    8.4%  at its level
+<a href="https://arxiv.org/html/2608.30181v1">LiveCodeBench v6 (Feb–May 2025) (…</a>   74.9%  ▄··●····▄▄·█ beats 1/6    medium · avg 49%    8.3%  at its level
 <a href="https://arxiv.org/html/2608.30181v1">SciCode (level unspecified) (make…</a>   24.1%  ●·····▄█▄▄·▄ beats 0/6    hard · avg 17%      6.2%  at its level
 </pre>
 
 </details>
 
-<details><summary>math · #156 of 461 · 11% of its score</summary>
+<details><summary>math · #160 of 464 · 11% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3 32B Think](olmo-3-32b-think.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md) here, though they rank lower overall.
 
 <pre>
 test               result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2608.30181v1">AIME 2026 (maker)</a>   91.3%  ▄·▄·●▄··█··▄ beats 2/6    medium · avg 60%     11%  sharp · noisy
+<a href="https://arxiv.org/html/2608.30181v1">AIME 2026 (maker)</a>   91.3%  ▄·▄·●▄··█··▄ beats 2/6    medium · avg 61%     11%  sharp · noisy
 </pre>
 
 </details>
@@ -49,8 +49,8 @@ test               result  vs the others in its run  difficulty        counts  w
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/html/2608.30181v1">GPQA Diamond (maker)</a>                 76.4%  ●·····▄█▄▄·▄ beats 0/6    hard · avg 46%           41%  sharp · at its level
 <a href="https://arxiv.org/html/2608.30181v1">Global-MMLU-Lite (maker)</a>             77.8%  ●······▅··█▃ beats 0/6    medium · avg 64%         16%  at its level
-<a href="https://arxiv.org/html/2608.30181v1">Humanity's Last Exam (maker)</a>          8.3%  ●········█·▂ beats 0/6    very hard · avg 5.6%    9.1%  typical
-<a href="https://arxiv.org/html/2608.30181v1">IFBench (aggregation unspecified)…</a>   63.2%  ●······█▃▃·▃ beats 0/6    medium · avg 47%        8.3%  at its level
+<a href="https://arxiv.org/html/2608.30181v1">Humanity's Last Exam (maker)</a>          8.3%  ●········█·▂ beats 0/6    very hard · avg 5.7%    9.1%  typical
+<a href="https://arxiv.org/html/2608.30181v1">IFBench (aggregation unspecified)…</a>   63.2%  ●······█▃▃·▃ beats 0/6    medium · avg 47%        8.4%  at its level
 </pre>
 
 </details>
@@ -63,7 +63,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="paper-2608.30181v1-ax-k2"></a><a href="https://arxiv.org/html/2608.30181v1">A.X K2 Technical Report (submitted / ma…</a>        7   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 60.1
+weighted average                                   = 60.0
 </pre>
 
 <sub>Licences: A.X K2 Technical Report ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/))</sub>

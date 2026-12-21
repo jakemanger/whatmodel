@@ -6,7 +6,7 @@
 
 Arcee AI · released 2026-04 · 398B params (13B active) · openmdw-1.1
 
-**score 61.0** ±1.5 · #212 of 767 · from 5 benchmark results across 2 sources
+**score 60.8** ±1.5 · #217 of 771 · from 5 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -19,14 +19,14 @@ task            vs the others            rank  counts  tests
 agent tasks                    not ranked yet       —      1
 coding          ▁▁▁▃▆█●▆▅▄▂▁     #208 of 490*     46%      1
 chat &amp; writing  ▁▁▁▄▆▄▇█●█▇▁     #160 of 415*     21%      1
-math            █··········●         #1 of 2*    3.6%      1
+math            █··········●         #1 of 2*    3.5%      1
 </pre>
 
 <details><summary>agent tasks · 0.0% of its score</summary>
 
 <pre>
-test                      result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">τ²-bench Telecom (maker)</a>   94.7%  ▁·▄█▆▄▂▃●▂▃▁ beats 78/93  very hard · avg 9.9%       —  not counted yet: no other model in the …
+test                      result  vs the others in its run  difficulty           counts  why
+<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">τ²-bench Telecom (maker)</a>   94.7%  ▁·▄█▆▄▂▃●▂▃▁ beats 78/93  very hard · avg 10%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -53,11 +53,11 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #1 of 2 · 3.6% of its score</summary>
+<details><summary>math · #1 of 2 · 3.5% of its score</summary>
 
 <pre>
 test               result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">AIME 2025 (maker)</a>   96.3%  ▁·▁▁▂▃▅▇█▆●▂ beats 137/143  medium · avg 37%    3.6%  sharp · at its level · noisy · small run
+<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">AIME 2025 (maker)</a>   96.3%  ▁·▁▁▂▃▅▇█▆●▂ beats 137/143  medium · avg 37%    3.5%  sharp · at its level · noisy · small run
 </pre>
 
 </details>
@@ -66,8 +66,8 @@ test               result  vs the others in its run    difficulty        counts 
 
 <pre>
 test                  result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">GPQA Diamond (maker)</a>   76.3%  ▁▁▁▁▁▃▄▆●██▂ beats 191/368  hard · avg 45%       20%  sharp · at its level · small run
-<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">MMLU-Pro (maker)</a>       83.4%  ▁▁·▁▁▁▃▂▄▅●▁ beats 166/203  medium · avg 61%    8.9%  small run
+<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">GPQA Diamond (maker)</a>   76.3%  ▁▁▁▁▁▃▄▆●█▇▂ beats 191/371  hard · avg 45%       20%  sharp · at its level · small run
+<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">MMLU-Pro (maker)</a>       83.4%  ▁▁·▁▁▁▃▂▄▅●▁ beats 166/203  medium · avg 61%    8.8%  small run
 </pre>
 
 </details>
@@ -81,7 +81,7 @@ source                                    results  share of the score
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   67% ▇▇▇▇▇▇▇▇
 <a name="first-party-arcee-scores"></a><a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">Arcee AI vendor-reported benchmark scor…</a>        3   32% ▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 61.0
+weighted average                                   = 60.8
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

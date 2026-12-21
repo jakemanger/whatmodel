@@ -6,7 +6,7 @@
 
 MiniMax · released 2026-12 · 2740B params (66B active) · proprietary
 
-**score 77.6** ±1.4 · #23 of 767 · from 3 benchmark results across 1 source
+**score 77.3** ±1.3 · #25 of 771 · from 3 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,19 +16,19 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▄█▇▅▆▃▅●▁▁   #16 of 337*     46%      3
+agent tasks     ▁▁▄█▇▅▆▃▅●▁▁   #18 of 340*     46%      3
 coding          ▁▁▁▃▆█▇▆▅▄●▁   #14 of 490*     37%      1
 chat &amp; writing  ▁▁▁▄▆▄▇█▆█●▁   #57 of 415*     17%      1
 </pre>
 
-<details><summary>agent tasks · #16 of 337 · 46% of its score</summary>
+<details><summary>agent tasks · #18 of 340 · 46% of its score</summary>
 
-Beats [Muse Wonder Full](muse-wonder-full.md), [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [Claude Opus 5](claude-opus-5.md) here, though they rank higher overall.
+Beats [Muse Wonder Full](muse-wonder-full.md), [Claude Opus 5](claude-opus-5.md), [GPT-6 Sol](gpt-6-sol.md) here, though they rank higher overall.
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.1095 IPS  ▁▁▁▃▃█▃●▂▁▁▁ beats 67/82  avg -0.534 IPS           46%  sharp
-<a href="https://minimax.io/blog/m4">Terminal-Bench 4.1 (maker)</a>               56.6%  ▁▁▁▁·▂▂▃▃▄▆● beats 30/39  very hard · avg 1.0%       —  not counted yet: no other model in the …
+<a href="https://minimax.io/blog/m4">Terminal-Bench 4.1 (maker)</a>               56.6%  ▁▁▁▁▁▂▂▃▃▆●▅ beats 30/41  very hard · avg 1.1%       —  not counted yet: no other model in the …
 <a href="https://minimax.io/blog/m4">OSWorld 2.1 (partial score) (make…</a>       80.0%  █·██·█··█●██ beats 5/7                               —  not counted yet: no other model in the …
 </pre>
 
@@ -73,7 +73,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          3   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 77.6
+weighted average                        = 77.3
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

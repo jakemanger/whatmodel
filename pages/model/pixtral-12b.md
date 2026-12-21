@@ -6,7 +6,7 @@
 
 Mistral · released 2024-09 · 12.4B params · apache-2.0
 
-**score 49.0** ±1.7 · #409 of 767 · from 11 benchmark results across 4 sources
+**score 48.9** ±1.6 · #415 of 771 · from 11 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 coding              ▁▁▁▃▆●▇▆▅▄▂▁   #304 of 490*     22%      2
-math                ▁▁▃▆●▅█▅▂▁▁▁   #320 of 461*     15%      2
+math                ▁▂▃▆●▅█▅▂▁▁▁   #323 of 464*     15%      2
 vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #136 of 159     63%      8
 </pre>
 
@@ -33,13 +33,13 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #320 of 461 · 15% of its score</summary>
+<details><summary>math · #323 of 464 · 15% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Llama 3.1 70B Instruct](llama-3-1-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2410.07073v2#S3.T3">MATH (subset unspecified) (maker)</a>   48.1%  ▂▄▃▃●▇▅▅▃▃▄▁ beats 24/82  medium · avg 53%    9.3%  at its level
+<a href="https://arxiv.org/html/2410.07073v2#S3.T3">MATH (subset unspecified) (maker)</a>   48.1%  ▂▄▃▃●▇▅▅▃▃▄▁ beats 24/82  medium · avg 53%    9.2%  at its level
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">MathVista (testmini) (maker)</a>        58.3%  ▂····▂···▂●▆ beats 6/9    medium · avg 53%    6.1%  at its level · noisy
 </pre>
 
@@ -51,13 +51,13 @@ Beats [Llama 3.2 90B Vision Instruct](llama-3-2-90b-vision.md), [Nova Pro](nova-
 
 <pre>
 test                                                         result  vs the others in its run   difficulty                counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>                              1025.6  ▁▁▂▂●▂▃▅▅▆██ beats 17/156  avg 1069                     18%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>                              1025.6  ▁▁▂▂●▂▃▅▅▆██ beats 17/156  avg 1070                     19%  blunt
 <a href="https://arxiv.org/html/2608.10408v1">VisEditBench strict pass rate (1,…</a>                            35.3%  ▄··●·▄··▄█·▄ beats 2/7     hard · avg 34%               15%  at its level
-<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MM-MT-Bench (Mistral, GPT-4o judg…</a>  6.0500 MM-MT-Bench score (1-10)  ▅··▃·█·●▃··▅ beats 6/9     avg 5.709 MM-MT-Bench s…    8.6%  sharp · noisy
+<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MM-MT-Bench (Mistral, GPT-4o judg…</a>  6.0500 MM-MT-Bench score (1-10)  ▅··▃·█·●▃··▅ beats 6/9     avg 5.719 MM-MT-Bench s…    8.6%  sharp · noisy
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">MMMU (val) (maker)</a>                                            52.0%  ▂·▂······●▄▄ beats 4/9     medium · avg 52%            6.7%  at its level
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">MathVista (testmini) (maker)</a>                                  58.3%  ▂····▂···▂●▆ beats 6/9     medium · avg 53%            6.1%  at its level · noisy
-<a href="https://arxiv.org/html/2410.07073v2#S3.T2">VQAv2 (val) (maker)</a>                                           78.6%  ▃···█▃··▅▃●▃ beats 8/9     easy · avg 73%              5.1%  blunt · at its level
-<a href="https://huggingface.co/allenai/Molmo-72B-0924/blob/ab586dd9640de059566975b8e5bcd0c6fdc73956/README.md#evaluations">Ai2 Molmo human preference Elo (S…</a>                           1016.0  ▄▄·▄·●▄▄·▄·█ beats 3/8     avg 1036                    2.9%  blunt
+<a href="https://arxiv.org/html/2410.07073v2#S3.T2">VQAv2 (val) (maker)</a>                                           78.6%  ▃···█▃··▅▃●▃ beats 8/9     easy · avg 74%              5.1%  blunt · at its level
+<a href="https://huggingface.co/allenai/Molmo-72B-0924/blob/ab586dd9640de059566975b8e5bcd0c6fdc73956/README.md#evaluations">Ai2 Molmo human preference Elo (S…</a>                           1016.0  ▄▄·▄·●▄▄·▄·█ beats 3/8     avg 1037                    2.9%  blunt
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">ChartQA (maker)</a>                                               81.8%  ▄·▄▄▄··▄▄▄●█ beats 7/9     easy · avg 75%              0.5%  blunt · at its level · noisy
 </pre>
 
@@ -79,11 +79,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="paper-2410.07073v2-pixtral"></a><a href="https://arxiv.org/html/2410.07073v2#S3.T3">Pixtral 12B (submitted / maker-reported)</a>        8   63% ▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   18% ▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   19% ▇▇
 <a name="paper-2608.10408v1-viseditbench"></a><a href="https://arxiv.org/html/2608.10408v1">VisEditBench: Can Vision-Language Model…</a>        1   15% ▇▇
 <a name="molmo-card-human-elo"></a><a href="https://huggingface.co/allenai/Molmo-72B-0924/blob/ab586dd9640de059566975b8e5bcd0c6fdc73956/README.md#evaluations">Ai2 Molmo-72B-0924 model card: Human Pr…</a>        1    3% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 49.0
+weighted average                                   = 48.9
 </pre>
 
 <sub>Licences: Pixtral 12B ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · VisEditBench: Can Vision-Language Models Edit Visualization Code from Multimodal Feedback? ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Ai2 Molmo-72B-0924 model card: Human Preference Elo Rating column ([Apache-2.0](https://huggingface.co/allenai/Molmo-72B-0924/blob/ab586dd9640de059566975b8e5bcd0c6fdc73956/README.md))</sub>

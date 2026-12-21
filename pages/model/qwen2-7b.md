@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-06 · 7.62B params · apache-2.0
 
-**score 44.9** ±0.6 · #498 of 767 · from 22 benchmark results across 10 sources
+**score 44.8** ±0.6 · #503 of 771 · from 22 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁●█▇▅▆▃▅▂▁▁   #314 of 337*    0.9%      1
+agent tasks     ▁▁●█▇▅▆▃▅▂▁▁   #317 of 340*    0.9%      1
 coding          ▁▁▁▃●█▇▆▅▄▂▁   #373 of 490*     11%      1
 chat &amp; writing  ▁▁▁▄▆▄●█▆█▇▁   #293 of 415*    2.8%      1
-math            ▁▁▃●▇▅█▅▂▁▁▁    #386 of 461     28%      5
+math            ▁▂▃●▇▅█▅▂▁▁▁    #389 of 464     28%      5
 </pre>
 
-<details><summary>agent tasks · #314 of 337 · 0.9% of its score</summary>
+<details><summary>agent tasks · #317 of 340 · 0.9% of its score</summary>
 
 Beats [Bielik 11B v2.3 Instruct](bielik-11b-v2-3-instruct.md), [GLM-4 9B Chat](glm-4-9b-chat.md), [DBRX Instruct](dbrx-instruct.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen3 0.6B](qwen3-0-6b.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
 
@@ -55,14 +55,14 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #386 of 461 · 28% of its score</summary>
+<details><summary>math · #389 of 464 · 28% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2409.12122v1">GSM8K (maker)</a>                        85.7%  ▄···█●▄·▄·▄█ beats 3/8    very easy · avg 93%     10%  sharp · several runs
-<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/gsm.summary.json">GSM8K (ZeroEval, zero-shot)</a>          80.1%  ▁▄·▁▄●▅▅▅███ beats 10/43  very easy · avg 88%    7.3%  sharp
+<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/gsm.summary.json">GSM8K (ZeroEval, zero-shot)</a>          80.1%  ▁▄·▁▄●▅▅▅███ beats 10/43  very easy · avg 88%    7.2%  sharp
 <a href="https://arxiv.org/html/2409.12122v1">MATH (subset unspecified) (maker)</a>    52.9%  ▃····●·▅·▅·█ beats 1/8    easy · avg 75%         4.6%  at its level · several runs
 <a href="https://arxiv.org/html/2409.12122v1">Minerva MATH (maker)</a>                 19.5%  ▃·····●··█▅▅ beats 1/8    medium · avg 35%       3.3%  typical
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/math-l5.summary.json">MATH Level 5 (ZeroEval, 721 probl…</a>   23.9%  ▁▁▁▆●▂▇▇▄··▂ beats 12/38  hard · avg 33%         3.2%  sharp
@@ -74,9 +74,9 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">MMLU-Redux (ZeroEval, 2,778 quest…</a>   66.9%  ▁·▁▁▄●▄▅█▄▂▁ beats 10/53    easy · avg 76%       19%  at its level
+<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">MMLU-Redux (ZeroEval, 2,778 quest…</a>   66.9%  ▁·▁▁▄●▄▅█▄▂▁ beats 10/53    easy · avg 77%       19%  at its level
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                 26.6%  ▁▁▁▂▂▃●█▆▃▅▃ beats 19/61    medium · avg 40%     14%  at its level
-<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete) (maker)</a>      40.7%  ▂▁▁▄▂▅●█▆▂▂▂ beats 29/58    medium · avg 49%    4.3%  at its level
+<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete) (maker)</a>      40.7%  ▂▁▁▄▂▅●█▆▂▂▂ beats 29/58    medium · avg 50%    4.3%  at its level
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Instruct) (maker)</a>      28.0%  ▃▂·●▆██▆▅▃▃▃ beats 3/33     medium · avg 40%    4.2%  at its level
 <a href="https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/model_cards/internlm2.5_7b.md">BIG-Bench Hard</a>                       65.0%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 96/156   medium · avg 73%    3.0%  sharp · at its level · small run
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>    8.4%  ▁▁●▆██▁▁·▁▁▁ beats 5/57     hard · avg 17%      2.8%  sharp
@@ -107,7 +107,7 @@ source                                    results  share of the score
 <a name="open-pt-llm-leaderboard"></a><a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open Portuguese LLM Leaderboard</a>                 1    1% ▇
 <a name="bfcl-result-archive-v4"></a><a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-04-13/score/data_overall.csv">Berkeley Function Calling Leaderboard r…</a>        1    1% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 44.9
+weighted average                                   = 44.8
 </pre>
 
 <sub>Licences: WildEval ZeroEval published results ([Apache-2.0](../../licenses/zeroeval-published-results-Apache-2.0.txt)) · InternLM GitHub repository model cards ([Apache-2.0](https://github.com/InternLM/InternLM/blob/68fdc71330059255fd647abf28219ad11e8e4865/LICENSE)) · LiveBench model judgments ([Apache-2.0 (stated in the LiveBench datasheet)](https://www.apache.org/licenses/LICENSE-2.0)) · BigCodeBench paper ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/)) · Inception Arabic/Hindi leaderboards ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · SpeakLeash Polish EQ-Bench leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · Open Persian LLM Leaderboard v2 ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · Berkeley Function Calling Leaderboard result archive ([Apache-2.0](../../licenses/bfcl-result-archive-v4-Apache-2.0.txt))</sub>

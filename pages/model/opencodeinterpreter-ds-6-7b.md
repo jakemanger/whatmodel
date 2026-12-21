@@ -6,7 +6,7 @@
 
 M-A-P · released 2024-02 · 6.74B params · apache-2.0
 
-**score 49.9** ±0.9 · #388 of 767 · from 3 benchmark results across 1 source
+**score 49.9** ±0.9 · #392 of 771 · from 3 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

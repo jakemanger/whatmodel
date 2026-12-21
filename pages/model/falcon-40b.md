@@ -6,7 +6,7 @@
 
 TII · released 2023-05 · 41.8B params · apache-2.0
 
-**score 36.1** ±1.1 · #650 of 767 · from 16 benchmark results across 8 sources
+**score 36.1** ±1.1 · #654 of 771 · from 16 benchmark results across 8 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁●▆█▇▆▅▄▂▁   #463 of 490*     17%      2
-math    ▁▁▃●▇▅█▅▂▁▁▁   #356 of 461*     10%      1
+math    ▁▂▃●▇▅█▅▂▁▁▁   #358 of 464*     10%      1
 </pre>
 
 <details><summary>coding · #463 of 490 · 17% of its score</summary>
@@ -32,9 +32,9 @@ test       result  vs the others in its run   difficulty      counts  why
 
 </details>
 
-<details><summary>math · #356 of 461 · 10% of its score</summary>
+<details><summary>math · #358 of 464 · 10% of its score</summary>
 
-Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
+Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run   difficulty      counts  why
@@ -48,11 +48,11 @@ test   result  vs the others in its run   difficulty      counts  why
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2404.06395v3">BIG-Bench Hard</a>                       36.2%  ▁▁▁▁▂●▅▆█▃▃▁ beats 26/156   medium · avg 66%     15%  sharp
-<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-40b/results_2024-01-10%2008%3A05%3A28.458205.json">Natural Questions (closed book)</a>      32.0%  ▁·▁·▁▂▁▂·▅▂● beats 27/28    medium · avg 49%     12%  typical
+<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-40b/results_2024-01-10%2008%3A05%3A28.458205.json">Natural Questions (closed book)</a>      32.0%  ▁·▁·▁▂▁▂·▅▂● beats 27/28    medium · avg 50%     12%  typical
 <a href="https://arxiv.org/html/2404.06395v3">ARC Challenge</a>                        57.7%  ▄▁▂▂▄▇█●▂▃▁▁ beats 102/145  easy · avg 86%      9.0%  sharp · at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   61.7%  ▂·▄·▂█▄▄█▄▂● beats 20/21    easy · avg 75%      9.0%  blunt · at its level
-<a href="https://arxiv.org/html/2404.06395v3">MMLU</a>                                 53.5%  ▁▁▁▁▁▂▂●█▇▅▄ beats 62/225   easy · avg 80%      8.3%  at its level
-<a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   26.6%  ▅····▃▅·█●·█ beats 8/13     medium · avg 53%    6.6%  at its level
+<a href="https://arxiv.org/html/2404.06395v3">MMLU</a>                                 53.5%  ▁▁▁▁▁▂▂●█▇▅▄ beats 62/225   easy · avg 80%      8.4%  at its level
+<a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   26.6%  ▅····▃▅·█●·█ beats 8/13     medium · avg 54%    6.6%  at its level
 <a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   42.3%  ▃▅▃··▅▃·●▃▃▅ beats 9/13     medium · avg 61%    3.9%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   60.3%  ▃▁▁▁▁▁▁▁●█▅▁ beats 91/276   medium · avg 73%    2.6%  at its level · noisy
 <a href="https://arxiv.org/html/2404.06395v3">C-Eval</a>                               40.3%  ▁···▁●▂▁▂▂█▆ beats 3/38     medium · avg 60%    2.5%  noisy

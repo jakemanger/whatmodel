@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁▃●██▆▅▃▂▁   #472 of 560*    1.0%      1
-math    ▁▂▃▇●▆█▅▂▁▁▁    #296 of 561     27%      2
+math    ▁▂▃▇●▅█▅▂▁▁▁    #296 of 564     27%      2
 </pre>
 
 <details><summary>coding · #472 of 560 · 1.0% of its score</summary>
@@ -31,9 +31,9 @@ test       result  vs the others in its run   difficulty      counts  why
 
 </details>
 
-<details><summary>math · #296 of 561 · 27% of its score</summary>
+<details><summary>math · #296 of 564 · 27% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run  difficulty        counts  why
@@ -53,7 +53,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2201.11903v6">ASDiv</a>                                80.4%  ▅▃▃▅··▃▃·▃▃● beats 12/12    easy · avg 84%         5.5%  sharp · several runs
 <a href="https://arxiv.org/html/2201.11903v6">MAWPS (CoT-paper union)</a>              92.6%  ▅▃█···▅·▃▃▃● beats 11/12    very easy · avg 94%    4.2%  sharp
 <a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard</a>                       52.8%  ▂▂▂▂·▅·▃▂█●▃ beats 16/18    medium · avg 61%       3.9%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2210.11416v5">MMLU</a>                                 68.2%  ▁···▁··▃▁▅▅● beats 14/18    easy · avg 75%         2.8%  at its level
+<a href="https://arxiv.org/html/2210.11416v5">MMLU</a>                                 68.2%  ▁···▁··▃▁▅▅● beats 14/18    easy · avg 75%         2.9%  at its level
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Sports Understanding</a>       71.7%  █·····▃·▁·●▁ beats 10/12    medium · avg 82%       2.5%  sharp · at its level
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Date Understanding</a>         49.0%  ▃·▅·▅▃▅·▃▃·● beats 12/12    medium · avg 53%       2.2%  at its level · several runs
 <a href="https://arxiv.org/html/2201.11903v6">StrategyQA</a>                           67.1%  █·····▅▃▃▅▃● beats 11/12    medium · avg 70%       2.0%  at its level · several runs

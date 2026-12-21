@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-10 · 2.13B params · apache-2.0
 
-**score 48.5** ±0.7 · #421 of 767 · from 26 benchmark results across 2 sources
+**score 48.4** ±0.7 · #425 of 771 · from 26 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄●▇▅▆▃▅▂▁▁   #262 of 337*    2.1%      1
+agent tasks         ▁▁▄●▇▅▆▃▅▂▁▁   #265 of 340*    2.1%      1
 coding              ▁▁▁▃●█▇▆▅▄▂▁   #410 of 490*    3.4%      1
 chat &amp; writing      ▁▁▁▄▆▄●█▆█▇▁   #271 of 415*    3.4%      1
-math                ▁▁▃▆▇●█▅▂▁▁▁   #249 of 461*     11%      2
+math                ▁▂▃▆▇●█▅▂▁▁▁   #252 of 464*     11%      2
 vision &amp; documents  ▁▁▂▃●▃▄▂▅▇█▄    #132 of 159     51%     14
 </pre>
 
-<details><summary>agent tasks · #262 of 337 · 2.1% of its score</summary>
+<details><summary>agent tasks · #265 of 340 · 2.1% of its score</summary>
 
 Beats [o3-mini](o3-mini.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Nova 2 Lite](nova-2-lite.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md) here, though they rank lower overall.
 
@@ -56,9 +56,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #249 of 461 · 11% of its score</summary>
+<details><summary>math · #252 of 464 · 11% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md) here, though they rank lower overall.
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
@@ -74,7 +74,7 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Gemma 
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=18">CharXiv (reasoning questions) (ma…</a>   37.1%  ▄●▄▆▄▄▆··▄█▂ beats 2/21   medium · avg 40%       8.5%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=18">CharXiv (reasoning questions) (ma…</a>   37.1%  ▄●▄▆▄▄▆··▄█▂ beats 2/21   medium · avg 40%       8.6%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">CharXiv descriptive questions (ma…</a>   70.1%  ▄··●▂▂·▂▄▄▂█ beats 2/14   easy · avg 75%         8.4%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MMMU (val) (maker)</a>                   61.4%  ▂···▆▂●▂▄▄▄█ beats 5/16   medium · avg 62%       7.6%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MathVista (testmini) (maker)</a>         73.6%  ▃··▃▅·▃●▅▅▅█ beats 6/16   medium · avg 70%       5.8%  at its level
@@ -85,9 +85,9 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">ChartQA (maker)</a>                      86.6%  ▂··▂·▂▃·●▂▆█ beats 5/17   very easy · avg 85%    1.8%  blunt
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">DocVQA (maker)</a>                       92.9%  ▃··●▃▅▃█▃█▅▅ beats 1/17   very easy · avg 95%    1.7%  blunt · maxed out
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">RealWorldQA (maker)</a>                  69.5%  ▅▃·▃●▅·█·▃▅█ beats 4/16   easy · avg 71%         1.5%  blunt · at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=18">ScreenSpot-Pro (maker)</a>               32.2%  ●····▂▄··▂█▆ beats 0/11   medium · avg 47%       1.1%  blunt · at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=18">ScreenSpot-Pro (maker)</a>               32.2%  ●····▂▄··▂█▆ beats 0/11   medium · avg 47%       1.2%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">CC-OCR (maker)</a>                       68.3%  ●··▃▅·▅▅·█▅▃ beats 0/13   easy · avg 74%         1.0%  blunt · at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=18">OCRBench (maker)</a>                     79.2%  ●█·▃▃█▃▅▅▃·▃ beats 0/16   easy · avg 84%         0.6%  blunt
+<a href="https://arxiv.org/pdf/2511.21631v2#page=18">OCRBench (maker)</a>                     79.2%  ●█·▃▃█▃▅▅▃·▃ beats 0/16   easy · avg 85%         0.6%  blunt
 </pre>
 
 </details>
@@ -97,7 +97,7 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/pdf/2511.21631v2#page=24">MMLU-Pro (maker)</a>                     62.3%  ▄·▄·●▄▄▄█▄██ beats 2/12   medium · avg 64%    8.0%  at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=24">GPQA (subset unspecified) (maker)</a>    49.5%  ▂····▂·●▂█▆█ beats 2/14   hard · avg 50%      7.0%  sharp · at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=24">GPQA (subset unspecified) (maker)</a>    49.5%  ▂····▂·●▂█▆█ beats 2/14   hard · avg 51%      7.0%  sharp · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=24">MMLU-Redux (maker)</a>                   76.9%  ▃··●·▃·█▃▅▃▅ beats 1/11   easy · avg 80%      6.6%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=24">SuperGPQA (maker)</a>                    34.6%  ▄··●·▄▄▄█▄██ beats 1/11   medium · avg 38%    3.5%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">AndroidWorld (maker)</a>                 46.1%  ▃··▃●▃▃▃▃▃·█ beats 2/11   medium · avg 44%    2.8%  at its level
@@ -117,7 +117,7 @@ source                                    results  share of the score
 <a name="first-party-qwen-scores"></a><a href="https://arxiv.org/pdf/2511.21631v2#page=18">Qwen (submitted / maker-reported)</a>              25   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 <a name="paper-2606.01348v3-chartarena"></a><a href="https://arxiv.org/html/2606.01348v3">ChartArena: Benchmarking Chart Parsing …</a>        1    2% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 48.5
+weighted average                                   = 48.4
 </pre>
 
 <sub>Licences: ChartArena: Benchmarking Chart Parsing across Languages ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

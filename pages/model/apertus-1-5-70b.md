@@ -6,7 +6,7 @@
 
 Swiss AI · released 2026-07 · 72.01B params · apache-2.0
 
-**score 52.7** ±5.6 · #423 of 1002 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 52.7** ±5.6 · #421 of 1005 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

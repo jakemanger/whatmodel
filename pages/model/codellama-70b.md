@@ -6,7 +6,7 @@
 
 Meta · released 2024-01 · 68.98B params · llama2
 
-**score 44.2** ±1.0 · #514 of 767 · from 6 benchmark results across 3 sources
+**score 44.2** ±1.0 · #518 of 771 · from 6 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -38,7 +38,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                     result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>   44.3%  ▂▁▁▄▂▅▇●▆▂▂▂ beats 41/58  medium · avg 49%     13%  at its level
+<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>   44.3%  ▂▁▁▄▂▅▇●▆▂▂▂ beats 41/58  medium · avg 50%     13%  at its level
 </pre>
 
 </details>

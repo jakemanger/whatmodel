@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-02 · 79.7B params (3B active) · apache-2.0
 
-**score 65.6** ±1.7 · #142 of 767 · from 5 benchmark results across 2 sources
+**score 65.5** ±1.7 · #145 of 771 · from 5 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task         vs the others            rank  counts  tests
 agent tasks                 not ranked yet       —      4
 coding       ▁▁▁▃▆█▇●▅▄▂▁     #187 of 490*    9.0%      4
-math         ▁▁▃▆▇▅█●▂▁▁▁      #75 of 461*     16%      1
+math         ▁▂▃▆▇▅█●▂▁▁▁      #78 of 464*     16%      1
 </pre>
 
 <details><summary>agent tasks · 0.0% of its score</summary>
@@ -27,8 +27,8 @@ math         ▁▁▃▆▇▅█●▂▁▁▁      #75 of 461*     16%      
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">SWE-bench Verified (maker)</a>           70.6%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 89/151  hard · avg 20%             —  not counted yet: no other model in the …
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">SWE-bench Multilingual (maker)</a>       62.8%  ▁··▂▁▃●█▃▂▁▁ beats 24/70   hard · avg 18%             —  not counted yet: no other model in the …
-<a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">SWE-bench Pro (split unspecified)…</a>   44.3%  ▁·▁▁▁▁▁●█▁▁▁ beats 22/66   very hard · avg 4.0%       —  not counted yet: no other model in the …
-<a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">Terminal-Bench 2.0 (maker)</a>           36.2%  ▁▁▃▃●█▅▆▄▁▂▂ beats 10/40   very hard · avg 11%        —  not counted yet: no other model in the …
+<a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">SWE-bench Pro (split unspecified)…</a>   44.3%  ▁·▁▁▁▁▁●█▁▁▁ beats 22/66   very hard · avg 4.1%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">Terminal-Bench 2.0 (maker)</a>           36.2%  ▁▁▃▃●█▅▆▄▁▂▂ beats 10/40   very hard · avg 12%        —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -42,18 +42,18 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">HumanEval (Vector Institute, Insp…</a>   91.5%  ▄·▄·█·●·█·▄▄ beats 5/9     easy · avg 79%          9.0%  sharp · maxed out
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">SWE-bench Verified (maker)</a>           70.6%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 89/151  hard · avg 20%             —  not counted yet: no other model in the …
 <a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">SWE-bench Multilingual (maker)</a>       62.8%  ▁··▂▁▃●█▃▂▁▁ beats 24/70   hard · avg 18%             —  not counted yet: no other model in the …
-<a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">SWE-bench Pro (split unspecified)…</a>   44.3%  ▁·▁▁▁▁▁●█▁▁▁ beats 22/66   very hard · avg 4.0%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md">SWE-bench Pro (split unspecified)…</a>   44.3%  ▁·▁▁▁▁▁●█▁▁▁ beats 22/66   very hard · avg 4.1%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>math · #75 of 461 · 16% of its score</summary>
+<details><summary>math · #78 of 464 · 16% of its score</summary>
 
-Beats [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Gemini 3 Flash (Preview)](gemini-3-flash-preview.md) here, though they rank higher overall.
+Beats [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">MATH (Vector Institute, Inspect E…</a>   97.8%  ▄··██▄··▄·▄● beats 9/9    medium · avg 53%     16%  sharp · maxed out
+<a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">MATH (Vector Institute, Inspect E…</a>   97.8%  ▄··██▄··▄·▄● beats 9/9    medium · avg 53%     16%  sharp
 </pre>
 
 </details>
@@ -62,8 +62,8 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">GPQA Diamond (Vector Institute, I…</a>   75.6%  ▃··▃▃▃▃·▃·▃● beats 9/9    hard · avg 41%       35%  sharp · at its level
-<a href="https://arxiv.org/html/2608.30248v1">DSEffi-Bench Pass (1,000 data-sci…</a>   50.5%  ▅··▃▅·█·●██▃ beats 8/15   hard · avg 24%       22%  at its level
+<a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">GPQA Diamond (Vector Institute, I…</a>   75.6%  ▃··▃▃▃▃·▃·▃● beats 9/9    hard · avg 41%       34%  sharp · at its level
+<a href="https://arxiv.org/html/2608.30248v1">DSEffi-Bench Pass (1,000 data-sci…</a>   50.5%  ▅··▃▅·█·●██▃ beats 8/15   hard · avg 24%       23%  at its level
 <a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">MMLU-Pro (Vector Institute, Inspe…</a>   82.5%  ▃····▃▅·▃▅·● beats 7/9    medium · avg 60%     17%  typical
 </pre>
 
@@ -76,9 +76,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="vector-inspect-evals-leaderboard"></a><a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">Vector Institute Evaluation Leaderboard</a>         4   76% ▇▇▇▇▇▇▇▇▇
-<a name="paper-2608.30248v1"></a><a href="https://arxiv.org/html/2608.30248v1">DSEffi-Bench: Demystifying Large Langua…</a>        1   22% ▇▇▇
+<a name="paper-2608.30248v1"></a><a href="https://arxiv.org/html/2608.30248v1">DSEffi-Bench: Demystifying Large Langua…</a>        1   23% ▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 65.6
+weighted average                                   = 65.5
 </pre>
 
 <sub>Licences: Vector Institute Evaluation Leaderboard ([Apache-2.0](../../licenses/vector-inspect-evals-leaderboard-Apache-2.0.txt)) · DSEffi-Bench: Demystifying Large Language Models' Capability in Efficient Data Science Code Generation ([CC BY 4.0](../../licenses/paper-2608.30248v1-CC-BY-4.0.txt))</sub>

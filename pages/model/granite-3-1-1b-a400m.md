@@ -6,7 +6,7 @@
 
 IBM · released 2024-12 · 1.3B params (0.4B active) · apache-2.0
 
-**score 30.8** ±1.7 · #689 of 767 · from 6 benchmark results across 1 source · † no independently run results verified
+**score 30.8** ±1.7 · #694 of 771 · from 6 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▄●▄▇█▆█▇▁   #367 of 415*    9.2%      1
-math            ▁▁●▆▇▅█▅▂▁▁▁   #418 of 461*     36%      1
+math            ▁▂●▆▇▅█▅▂▁▁▁   #421 of 464*     36%      1
 </pre>
 
 <details><summary>chat &amp; writing · #367 of 415 · 9.2% of its score</summary>
@@ -31,7 +31,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #418 of 461 · 36% of its score</summary>
+<details><summary>math · #421 of 464 · 36% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 

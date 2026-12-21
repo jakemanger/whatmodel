@@ -6,7 +6,7 @@
 
 Mistral · released 2026-10 · 1000B params (52B active) · Mistral Ecosystem Open-Weight License
 
-**score 70.5** ±1.0 · #84 of 767 · from 7 benchmark results across 1 source
+**score 70.4** ±1.0 · #86 of 771 · from 7 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▁▃▆▇▅█▅●▁▁▁   #43 of 461*    2.9%      1
+math  ▁▂▃▆▇▅█▅●▁▁▁   #46 of 464*    2.8%      1
 </pre>
 
-<details><summary>math · #43 of 461 · 2.9% of its score</summary>
+<details><summary>math · #46 of 464 · 2.8% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md), [Gemini 3.7 Flash](gemini-3-7-flash.md) here, though they rank higher overall.
 
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   99.4%  ▂▃▄▃▂▃▆▆▇▄▃● beats 198/225  very hard · avg 7.9%    2.9%  sharp · maxed out · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   99.4%  ▂▃▃▃▂▂▅▆▇▃▂● beats 199/228  very hard · avg 7.9%    2.8%  sharp · maxed out · noisy
 </pre>
 
 </details>
@@ -34,12 +34,12 @@ test                      result  vs the others in its run    difficulty        
 
 <pre>
 test                          result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>     30.8%  ▂▆●█▅▄▂▁▂▃·▄ beats 14/52    very hard · avg 0.7%     27%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>              18.1%  ▃▃●▆█▅▄▂▁·▁▁ beats 11/39    very hard · avg 0.2%     19%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          29.0%  █▁▁▁▂▂▄●▄▂▁▁ beats 108/174  very hard · avg 5.7%     18%  sharp · at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   20.0%  ▇·▂▂●▇▆▄▁▁▁▁ beats 36/98    very hard · avg 9.3%     17%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   90.2%  ▁▁▁▁▂▃▅▄▅█●▃ beats 185/238  hard · avg 40%           11%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              22.4%  ▁▂▁●▆█▄▄▃··▁ beats 20/108   very hard · avg 6.7%    4.8%  at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>     30.8%  ▃▇●▇▄▇·▃▄▁▄▂ beats 14/53    very hard · avg 0.7%     27%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>              18.1%  ▃▃●▆█▅▄▂▁·▁▂ beats 11/40    very hard · avg 0.1%     20%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          29.0%  █▁▁▁▂▄●▆▂▁▁▁ beats 108/177  very hard · avg 5.7%     18%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   20.0%  ▆·▃●█▆▄▁▁▁·▁ beats 37/101   very hard · avg 9.3%     16%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   90.2%  ▁▁▁▁▂▃▅▄▅▇●▃ beats 185/241  hard · avg 40%           11%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              22.4%  ▁▃▂●▆█▄▄▃··▁ beats 22/111   very hard · avg 6.9%    4.1%  at its level · noisy
 </pre>
 
 </details>
@@ -52,7 +52,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Epoch AI</a>                             7  100% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             0% ▇
-weighted average                        = 70.5
+weighted average                        = 70.4
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

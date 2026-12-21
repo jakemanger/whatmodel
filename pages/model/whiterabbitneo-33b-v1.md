@@ -6,7 +6,7 @@
 
 WhiteRabbitNeo · released 2023-12 · 33B params · other (deepseek)
 
-**score 47.9** ±0.8 · #432 of 767 · from 3 benchmark results across 1 source
+**score 47.9** ±0.8 · #433 of 771 · from 3 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

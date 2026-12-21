@@ -6,7 +6,7 @@
 
 Mistral · released 2025-07 · 23.57B params · apache-2.0
 
-**score 53.7** ±1.4 · #327 of 767 · from 4 benchmark results across 1 source · † no independently run results verified
+**score 53.6** ±1.3 · #330 of 771 · from 4 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  █●········██       #3 of 4*    8.8%      1
-math    ▁▁▃▆▇●█▅▂▁▁▁   #247 of 461*     59%      2
+math    ▁▂▃▆▇●█▅▂▁▁▁   #250 of 464*     59%      2
 </pre>
 
 <details><summary>coding · #3 of 4 · 8.8% of its score</summary>
@@ -26,18 +26,18 @@ Beats [Magistral Small 1.0 (2506)](magistral-small-2506.md) here, though they ra
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">LiveCodeBench v5 (window unspecif…</a>   59.2%  ▄●▄······▄·▄ beats 1/5    medium · avg 51%    8.8%  at its level
+<a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">LiveCodeBench v5 (window unspecif…</a>   59.2%  ▄●▄······▄·▄ beats 1/5    medium · avg 52%    8.8%  at its level
 </pre>
 
 </details>
 
-<details><summary>math · #247 of 461 · 59% of its score</summary>
+<details><summary>math · #250 of 464 · 59% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md) here, though they rank lower overall.
 
 <pre>
 test               result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">AIME 2025 (maker)</a>   62.0%  ●▃·····▃···▃ beats 1/5    medium · avg 49%     35%  sharp · at its level
+<a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">AIME 2025 (maker)</a>   62.0%  ●▃·····▃···▃ beats 1/5    medium · avg 50%     35%  sharp · at its level
 <a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">AIME 2024 (maker)</a>   70.5%  ●▃·····▃···▃ beats 0/5    medium · avg 62%     24%  sharp · at its level
 </pre>
 
@@ -60,7 +60,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="card2-mistralai-magistral-small-2509"></a><a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">mistralai/Magistral-Small-2509 model ca…</a>        4   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 53.7
+weighted average                                   = 53.6
 </pre>
 
 <sub>Licences: mistralai/Magistral-Small-2509 model card ([Apache-2.0](../../licenses/mistralai--Magistral-Small-2509.txt))</sub>

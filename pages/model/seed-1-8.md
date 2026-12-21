@@ -6,7 +6,7 @@
 
 ByteDance Seed · released 2025-12 · proprietary
 
-**score 66.1** ±1.7 · #136 of 767 · from 4 benchmark results across 1 source
+**score 66.0** ±1.7 · #140 of 771 · from 4 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task         vs the others            rank  counts  tests
 agent tasks                 not ranked yet       —      6
 coding                      not ranked yet       —      3
-math         ▁▁▃▆▇▅●▅▂▁▁▁     #122 of 461*     17%      3
+math         ▁▂▃▆▇▅●▅▂▁▁▁     #126 of 464*     17%      3
 web search                  not ranked yet       —      3
 </pre>
 
@@ -28,7 +28,7 @@ web search                  not ranked yet       —      3
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf">SWE-bench Verified (maker)</a>           72.9%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 97/151  hard · avg 20%             —  not counted yet: no other model in the …
 <a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf">BrowseComp (maker)</a>                   67.6%  ▁·▃▁▂▄██●▄▄▄ beats 39/59   very hard · avg 12%        —  not counted yet: no other model in the …
-<a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf">Terminal-Bench 2.0 (maker)</a>           45.2%  ▁▁▃▃▅●▅▆▄▁▂▂ beats 17/40   very hard · avg 11%        —  not counted yet: no other model in the …
+<a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf">Terminal-Bench 2.0 (maker)</a>           45.2%  ▁▁▃▃▅●▅▆▄▁▂▂ beats 17/40   very hard · avg 12%        —  not counted yet: no other model in the …
 <a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf">BrowseComp-ZH (maker)</a>                81.3%  ▃▁▁▁▁▁▁▄▇▄█● beats 25/25   very hard · avg 14%        —  not counted yet: no other model in the …
 <a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf">WideSearch (maker)</a>                   63.8%  █·●█··▂···▂▄ beats 5/13                               —  not counted yet: no other model in the …
 <a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf">Multi-SWE-bench (scaffold per not…</a>   42.0%  ██··█······● beats 3/3     very hard · avg 6.3%       —  not counted yet: no other model in the …
@@ -41,19 +41,19 @@ test                                result  vs the others in its run   difficult
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf">SWE-bench Verified (maker)</a>           72.9%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 97/151  hard · avg 20%             —  not counted yet: no other model in the …
-<a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf">LiveCodeBench v6 (window unspecif…</a>   79.5%  ▂▂▄▃▆▇▆▆●█▅▅ beats 48/77   medium · avg 40%           —  not counted yet: no other model in the …
+<a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf">LiveCodeBench v6 (window unspecif…</a>   79.5%  ▂▂▄▃▆▇▆▆●█▅▅ beats 48/77   medium · avg 41%           —  not counted yet: no other model in the …
 <a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf">Multi-SWE-bench (scaffold per not…</a>   42.0%  ██··█······● beats 3/3     very hard · avg 6.3%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>math · #122 of 461 · 17% of its score</summary>
+<details><summary>math · #126 of 464 · 17% of its score</summary>
 
-Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4-5.md), [MiniMax-M3](minimax-m3.md) here, though they rank higher overall. Trails [Gemini 2.5 Flash](gemini-2-5-flash.md), [GLM-4.5-Air](glm-4-5-air.md), [Granite 4.2 30B](granite-4-2-30b.md) here, though they rank lower overall.
+Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4-5.md), [MiniMax-M3](minimax-m3.md) here, though they rank higher overall. Trails [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md), [Gemini 2.5 Flash](gemini-2-5-flash.md), [GLM-4.5-Air](glm-4-5-air.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>     84.7%  ▂▃▄▃▂▃▆●▇▄▃█ beats 127/225  very hard · avg 7.9%     17%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>     84.7%  ▂▃▃▃▂▂▅●▇▃▂█ beats 127/228  very hard · avg 7.9%     17%  sharp · noisy
 <a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf">AIME 2025 (maker)</a>            94.3%  ▁·▁▁▂▃▅▇█▆●▂ beats 133/143  medium · avg 44%           —  not counted yet: no other model in the …
 <a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf">HMMT February 2025 (maker)</a>   89.7%  ▁▁▁▂▁▅▅▂●▇▁▃ beats 19/32    medium · avg 64%           —  not counted yet: no other model in the …
 </pre>
@@ -75,12 +75,12 @@ test                   result  vs the others in its run  difficulty           co
 
 <pre>
 test                          result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   81.1%  ▁▁▁▁▂▃▅▄▅●█▃ beats 131/238  hard · avg 40%           43%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          21.0%  █▁▁▁▂▂●▃▄▂▁▁ beats 89/174   very hard · avg 5.7%     27%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              20.8%  ▁▂▁●▆█▄▄▃··▁ beats 18/108   very hard · avg 6.7%     10%  at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   81.1%  ▁▁▁▁▂▃▅▄▅●█▃ beats 131/241  hard · avg 40%           43%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          21.0%  █▁▁▁▂●▃▆▂▁▁▁ beats 89/177   very hard · avg 5.7%     29%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              20.8%  ▁▃▂●▆█▄▄▃··▁ beats 20/111   very hard · avg 6.9%    9.3%  at its level · noisy
 <a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf">MMLU (maker)</a>                   92.3%  ▁▁▁▁▁▂▂▅█▇▅● beats 225/225  easy · avg 74%             —  not counted yet: no other model in the …
 <a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf">MMLU-Pro (maker)</a>               84.9%  ▁▁·▁▁▁▃▂▄▅●▁ beats 182/203  medium · avg 56%           —  not counted yet: no other model in the …
-<a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf">Humanity's Last Exam (maker)</a>   22.1%  ▁▁▁▄▆▇●█▆▂▂▁ beats 57/121   very hard · avg 3.9%       —  not counted yet: no other model in the …
+<a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf">Humanity's Last Exam (maker)</a>   22.1%  ▁▁▁▄▆▇●█▆▂▂▁ beats 57/121   very hard · avg 4.0%       —  not counted yet: no other model in the …
 <a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf">SuperGPQA (maker)</a>              64.8%  ▃▁▂▂▄▅▃▆▆▅●▄ beats 47/55    hard · avg 33%             —  not counted yet: no other model in the …
 <a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf">MultiChallenge (maker)</a>         66.7%  ▁·▁·▂▄▇▃▆▃█● beats 35/39    hard · avg 29%             —  not counted yet: no other model in the …
 <a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf">BeyondAIME (maker)</a>             77.0%  ▄▂·▂▄▂▄█▆▄●▄ beats 18/20    hard · avg 25%             —  not counted yet: no other model in the …
@@ -98,7 +98,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">Epoch AI</a>                             4   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 66.1
+weighted average                        = 66.0
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

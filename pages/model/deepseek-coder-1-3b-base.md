@@ -6,7 +6,7 @@
 
 DeepSeek · released 2023-10 · 1.3B params · deepseek
 
-**score 34.0** ±0.6 · #669 of 767 · from 12 benchmark results across 5 sources
+**score 34.0** ±0.6 · #673 of 771 · from 12 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁●▆█▇▆▅▄▂▁    #452 of 490     86%      7
-math    ▁▁●▆▇▅█▅▂▁▁▁   #422 of 461*    3.1%      1
+math    ▁▂●▆▇▅█▅▂▁▁▁   #425 of 464*    3.1%      1
 </pre>
 
 <details><summary>coding · #452 of 490 · 86% of its score</summary>
@@ -37,7 +37,7 @@ test        result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>math · #422 of 461 · 3.1% of its score</summary>
+<details><summary>math · #425 of 464 · 3.1% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Command R (03-2024)](command-r-03-2024.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 
@@ -53,7 +53,7 @@ test   result  vs the others in its run  difficulty      counts  why
 <pre>
 test                     result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>         20.3%  ▂▂●▄▄█▁▄▅▃▁▃ beats 5/42   medium · avg 54%    7.3%  typical
-<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>   22.3%  ●▁▁▄▂▅▇█▆▂▂▂ beats 2/58   medium · avg 49%    3.5%  typical
+<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>   22.3%  ●▁▁▄▂▅▇█▆▂▂▂ beats 2/58   medium · avg 50%    3.5%  typical
 </pre>
 
 </details>

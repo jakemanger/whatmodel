@@ -6,7 +6,7 @@
 
 Ai2 · released 2023-11 · 69B params · ai2-impact-low-risk
 
-**score 43.6** ±0.9 · #527 of 767 · from 12 benchmark results across 7 sources
+**score 43.6** ±0.9 · #529 of 771 · from 12 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▁▁▁▃●█▇▆▅▄▂▁   #404 of 490*    4.8%      1
 chat &amp; writing  ▁▁▁▄●▄▇█▆█▇▁    #338 of 415     58%      5
-math            ▁▁▃▆▇●█▅▂▁▁▁   #240 of 461*    6.5%      1
+math            ▁▂▃▆▇●█▅▂▁▁▁   #242 of 464*    6.5%      1
 </pre>
 
 <details><summary>coding · #404 of 490 · 4.8% of its score</summary>
@@ -41,13 +41,13 @@ test                                result  vs the others in its run   difficult
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       21.2%  ▁▂▂▃▆▆●▆▄▄▁▁ beats 55/122  medium · avg 37%        26%  sharp
 <a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   15.0%  ▂▁▁●█▅▄▃▃▅▃▁ beats 8/60    medium · avg 50%        15%  sharp
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1122.0  ▂▁▂▁▃▇█●▇▄▂▂ beats 57/95   avg 1195               7.8%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1177.9  ▁▁▁▃●▂▄▇▆█▇▁ beats 54/398  avg 1267               7.2%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1177.9  ▁▁▁▃●▂▄▇▆█▇▁ beats 54/398  avg 1267               7.3%  blunt
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval/alpaca_eval_gpt4_leaderboard.csv">AlpacaEval 1.0 win rate (vs text-…</a>   95.0%  ▂▂·▆·▇▃▆█▆●▂ beats 42/45   very easy · avg 94%    1.1%  sharp · noisy
 </pre>
 
 </details>
 
-<details><summary>math · #240 of 461 · 6.5% of its score</summary>
+<details><summary>math · #242 of 464 · 6.5% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md) here, though they rank lower overall.
 
@@ -63,7 +63,7 @@ test           result  vs the others in its run  difficulty      counts  why
 <pre>
 test                                          result  vs the others in its run    difficulty           counts  why
 <a href="https://arxiv.org/html/2311.10702v2">BIG-Bench Hard (maker)</a>                         66.0%  ▁·····▂█▂●·▁ beats 21/25    easy · avg 75%          13%  sharp · at its level
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro…</a>  27.9838 WB-Score  ▁·▁▁·▃●▄▇▆▅▆ beats 10/52    avg 44.207 WB-Score    8.9%  sharp
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro…</a>  27.9838 WB-Score  ▁·▁▁·▃●▄▇▆▅▆ beats 10/52    avg 44.314 WB-Score    8.9%  sharp
 <a href="https://arxiv.org/html/2311.10702v2">MMLU (maker)</a>                                   67.8%  ▁▁▃▃▄█▄▁●··▁ beats 23/25    easy · avg 74%         5.5%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>             74.1%  ▃▁▁▁▁▁▁▁▂█●▁ beats 213/276  medium · avg 73%       2.1%  at its level · noisy
 <a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>             35.8%  ▂··▁●▂▂▂█▅▁▂ beats 3/25     medium · avg 60%       1.3%  blunt · at its level

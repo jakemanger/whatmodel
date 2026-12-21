@@ -6,7 +6,7 @@
 
 Meta · released 2023-08 · 33.74B params · llama2
 
-**score 41.1** ±0.5 · #574 of 767 · from 23 benchmark results across 7 sources
+**score 41.1** ±0.5 · #578 of 771 · from 23 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁▃●█▇▆▅▄▂▁    #398 of 490     86%     11
-math    ▁▁▃▆●▅█▅▂▁▁▁   #312 of 461*    4.7%      1
+math    ▁▂▃▆●▅█▅▂▁▁▁   #312 of 464*    4.7%      1
 </pre>
 
 <details><summary>coding · #398 of 490 · 86% of its score</summary>
@@ -41,7 +41,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #312 of 461 · 4.7% of its score</summary>
+<details><summary>math · #312 of 464 · 4.7% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md), [DeepSeek-V2.5](deepseek-v2-5.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 
@@ -57,7 +57,7 @@ test   result  vs the others in its run  difficulty      counts  why
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2311.10702v2">BIG-Bench Hard</a>                       57.0%  ▁·····▂█●▅·▁ beats 16/25  easy · avg 75%      3.9%  sharp · at its level
-<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>              37.1%  ▂▁▁▄▂●▇█▆▂▂▂ beats 19/58  medium · avg 49%    2.9%  at its level
+<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>              37.1%  ▂▁▁▄▂●▇█▆▂▂▂ beats 19/58  medium · avg 50%    2.9%  at its level
 <a href="https://arxiv.org/html/2311.10702v2">MMLU</a>                                 47.4%  ▁▁▃▃●█▄▁█··▁ beats 8/25   easy · avg 74%      1.7%  at its level
 <a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>   57.1%  ▂··▁▃▂▂▂█●▁▂ beats 22/25  medium · avg 60%    0.4%  blunt · at its level
 </pre>

@@ -6,7 +6,7 @@
 
 Cohere · released 2026-05 · 218B params (25B active) · apache-2.0
 
-**score 62.4** ±0.9 · #190 of 767 · from 23 benchmark results across 3 sources
+**score 62.3** ±0.9 · #194 of 771 · from 23 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,24 +16,24 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█▇●▆▃▅▂▁▁   #166 of 337     23%      6
+agent tasks         ▁▁▄█▇●▆▃▅▂▁▁   #170 of 340     23%      6
 coding              ▁▁▁▃▆█▇●▅▄▂▁   #183 of 490    9.1%      3
-math                ▁▁▃▆▇▅●▅▂▁▁▁   #153 of 461     17%      3
-vision &amp; documents  ······●·····      #1 of 1*    5.9%      2
+math                ▁▂▃▆▇▅●▅▂▁▁▁   #158 of 464     17%      3
+vision &amp; documents  ······●·····      #1 of 1*    6.0%      2
 </pre>
 
-<details><summary>agent tasks · #166 of 337 · 23% of its score</summary>
+<details><summary>agent tasks · #170 of 340 · 23% of its score</summary>
 
-Beats [Inkling Small (266B-A12B)](inkling-small.md), [Inkling (975B-A41B)](inkling.md), [DeepSeek V3.2 Exp](deepseek-v3-2-exp.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
+Beats [Inkling Small (266B-A12B)](inkling-small.md), [Inkling (975B-A41B)](inkling.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">Terminal-Bench Hard</a>        25.0%  ▄········●█▄ beats 1/5    very hard · avg 5.3%    8.0%  sharp · several runs
-<a href="https://cohere.com/blog/command-a-plus">τ²-bench Telecom (maker)</a>   85.0%  ▁·▄█▆▄▂●▄▂▃▁ beats 65/93  hard · avg 29%          5.5%  sharp · at its level · small run
+<a href="https://cohere.com/blog/command-a-plus">τ²-bench Telecom (maker)</a>   85.0%  ▁·▄█▆▄▂●▄▂▃▁ beats 65/93  hard · avg 29%          5.4%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">APEX-Agents (pass@1)</a>        1.6%  ●▄····▄···█▄ beats 0/5    very hard · avg 2.2%    3.3%  too hard for it
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MCP-Atlas (public set)</a>     27.2%  ●▄▄·······█▄ beats 0/5    hard · avg 21%          3.0%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">SWE-bench Verified</a>         14.4%  ●··········█ beats 0/5    hard · avg 17%          2.6%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">τ³-bench Banking</a>            5.8%  ●·▄▄······▄▄ beats 1/5    very hard · avg 5.6%    0.9%  blunt
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">τ³-bench Banking</a>            5.8%  ●·▄▄······▄▄ beats 1/5    very hard · avg 5.7%    0.9%  blunt
 </pre>
 
 </details>
@@ -51,25 +51,25 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #153 of 461 · 17% of its score</summary>
+<details><summary>math · #158 of 464 · 17% of its score</summary>
 
-Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 30B-A3B Thinking](qwen3-vl-30b-a3b-thinking.md) here, though they rank lower overall.
+Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3 32B Think](olmo-3-32b-think.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md) here, though they rank lower overall.
 
 <pre>
 test                result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">AIME 2026</a>            96.0%  ▄▄··▄····●·▄ beats 4/5      easy · avg 68%      8.3%  sharp
-<a href="https://cohere.com/blog/command-a-plus">AIME 2025 (maker)</a>    90.0%  ▁·▁▁▂▃▅▇█●▃▂ beats 120/143  medium · avg 48%    5.0%  sharp · small run
+<a href="https://cohere.com/blog/command-a-plus">AIME 2025 (maker)</a>    90.0%  ▁·▁▁▂▃▅▇█●▃▂ beats 120/143  medium · avg 49%    5.0%  sharp · small run
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">HMMT February 2026</a>   73.5%  █▄●········█ beats 3/5      hard · avg 34%      3.7%  sharp · at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #1 of 1 · 5.9% of its score</summary>
+<details><summary>vision &amp; documents · #1 of 1 · 6.0% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run   difficulty      counts  why
-<a href="https://cohere.com/blog/command-a-plus">CharXiv (reasoning questions) (ma…</a>   52.7%  ▂▄▃▅●▆▅▅▅█▆▂ beats 33/107  hard · avg 33%    3.1%  at its level · small run
-<a href="https://cohere.com/blog/command-a-plus">CharXiv descriptive questions (ma…</a>   88.0%  ▂▄▄▅█▄█●▇▃▂▂ beats 44/62   easy · avg 71%    2.9%  small run
+<a href="https://cohere.com/blog/command-a-plus">CharXiv (reasoning questions) (ma…</a>   52.7%  ▂▄▃▅●▆▅▅▅█▆▂ beats 33/107  hard · avg 34%    3.1%  at its level · small run
+<a href="https://cohere.com/blog/command-a-plus">CharXiv descriptive questions (ma…</a>   88.0%  ▂▄▄▅█▄█●▇▃▂▂ beats 44/62   easy · avg 72%    2.9%  small run
 </pre>
 
 </details>
@@ -78,9 +78,9 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">GPQA Diamond</a>                         75.6%  █···●█·█··██ beats 1/5    hard · avg 43%           22%  sharp · at its level
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">GPQA Diamond</a>                         75.6%  █···●█·█··██ beats 1/5    hard · avg 43%           21%  sharp · at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MMLU-Pro</a>                             79.0%  ●·▄▄····▄··█ beats 0/5    medium · avg 57%        6.8%  typical
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Humanity's Last Exam</a>                 11.4%  ●▄······▄·▄▄ beats 0/5    very hard · avg 4.8%    6.6%  typical
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Humanity's Last Exam</a>                 11.4%  ●▄······▄·▄▄ beats 0/5    very hard · avg 4.9%    6.7%  typical
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">IFBench (aggregation unspecified)</a>    73.9%  ▄···▄▄··●··█ beats 3/5    medium · avg 45%        4.0%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MultiChallenge</a>                       45.8%  █··●·▄·····█ beats 2/5    hard · avg 26%          3.3%  at its level
 <a href="https://arxiv.org/html/2609.13916v1">WMT25 Terminology Translation (te…</a>   68.7%  ▂·●··▂·▄▂·█▆ beats 1/12   medium · avg 65%        1.8%  noisy
@@ -101,7 +101,7 @@ source                                    results  share of the score
 <a name="first-party-cohere-scores"></a><a href="https://cohere.com/blog/command-a-plus">Cohere vendor-reported benchmark scores…</a>        7   24% ▇▇▇
 <a name="paper-2609.13916v1-north-small-translate"></a><a href="https://arxiv.org/html/2609.13916v1">Cohere (submitted / maker-reported)</a>             3    3% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 62.4
+weighted average                                   = 62.3
 </pre>
 
 <sub>Licences: Solar Open 2 Technical Report ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Cohere ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

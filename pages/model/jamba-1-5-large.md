@@ -6,7 +6,7 @@
 
 AI21 Labs · released 2024-08 · 398B params (94B active) · jamba-open-model-license
 
-**score 50.9** ±1.1 · #371 of 767 · from 12 benchmark results across 3 sources
+**score 50.8** ±1.1 · #376 of 771 · from 12 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,19 +16,19 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█▇▅●▃▅▂▁▁   #130 of 337*    2.3%      1
+agent tasks     ▁▁▄█▇▅●▃▅▂▁▁   #133 of 340*    2.3%      1
 coding          █··········●       #1 of 2*    7.6%      1
 chat &amp; writing  ▁▁▁▄▆▄●█▆█▇▁    #255 of 415     18%      3
-math            ▁▁▃▆●▅█▅▂▁▁▁   #301 of 461*     11%      1
+math            ▁▂▃▆●▅█▅▂▁▁▁   #305 of 464*     11%      1
 </pre>
 
-<details><summary>agent tasks · #130 of 337 · 2.3% of its score</summary>
+<details><summary>agent tasks · #133 of 340 · 2.3% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">BFCL (version not stated) (maker)</a>   85.5%  ▄▆▄▂·█●·▄··▂ beats 14/17  easy · avg 81%    2.3%  blunt · small run
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">BFCL (version not stated) (maker)</a>   85.5%  ▄▆▄▂·█●·▄··▂ beats 14/17  easy · avg 82%    2.3%  blunt · small run
 </pre>
 
 </details>
@@ -55,9 +55,9 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #301 of 461 · 11% of its score</summary>
+<details><summary>math · #305 of 464 · 11% of its score</summary>
 
-Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
+Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Tulu 2 DPO 13B](tulu-2-dpo-13b.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run    difficulty      counts  why
@@ -89,7 +89,7 @@ source                                    results  share of the score
 <a name="mmlu-pro-author-runs"></a><a href="https://github.com/TIGER-AI-Lab/MMLU-Pro/blob/f418b116db00b065c2aea046518d8fcf74d39872/eval_results/model_outputs_jamba-1.5-large_5shots.zip">MMLU-Pro author-released evaluation runs</a>        1   22% ▇▇▇
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   11% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 50.9
+weighted average                                   = 50.8
 </pre>
 
 <sub>Licences: Jamba-1.5: Hybrid Transformer-Mamba Models at Scale ([CC BY-SA 4.0](http://creativecommons.org/licenses/by-sa/4.0/)) · MMLU-Pro author-released evaluation runs ([Apache-2.0](../../licenses/mmlu-pro-author-runs-Apache-2.0.txt)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

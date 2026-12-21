@@ -6,7 +6,7 @@
 
 Google · released 2026-12 · proprietary
 
-**score 85.6** ±5.2 · #2 of 1002 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 85.4** ±5.2 · #3 of 1005 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 test                            result  vs the others in its run  difficulty      counts  why
-<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">SEC-Bench Pro (pass@1) (maker)</a>   92.2%  ▄·▄▄▄▄█···▄● beats 8/8    hard · avg 21%     88%  small run
+<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">SEC-Bench Pro (pass@1) (maker)</a>   92.2%  ▄·▄▄▄▄█···▄● beats 8/8    hard · avg 22%     88%  small run
 </pre>
 
 </details>
@@ -35,7 +35,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="first-party-google-scores"></a><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">Google DeepMind Gemini model page and m…</a>        1   88% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                       12% ▇
-weighted average                                   = 85.6
+weighted average                                   = 85.4
 </pre>
 
 ## How to run it

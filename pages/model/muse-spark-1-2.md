@@ -6,7 +6,7 @@
 
 Meta · released 2026-08 · closed weights
 
-**score 71.1** ±1.0 · #76 of 767 · from 10 benchmark results across 3 sources
+**score 70.8** ±1.0 · #80 of 771 · from 10 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,30 +16,30 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█▇▅▆●▅▂▁▁    #86 of 337     38%      4
+agent tasks         ▁▁▄█▇▅▆●▅▂▁▁    #89 of 340     39%      4
 coding              ▁▁▁▃▆█▇▆▅●▂▁   #66 of 490*     21%      1
 chat &amp; writing      ▁▁▁▄▆▄▇█▆█●▁   #16 of 415*    9.4%      1
 vision &amp; documents  ▁▁▂▃▁▃▄▂▅▇█●   #11 of 159*    7.0%      1
-web search          ▁▁▂▅▃●▄▃▁▁▁▁    #35 of 90*    3.2%      1
+web search          ▁▁▂▅▃●▄▃▁▁▁▁    #35 of 90*    3.5%      1
 </pre>
 
-<details><summary>agent tasks · #86 of 337 · 38% of its score</summary>
+<details><summary>agent tasks · #89 of 340 · 39% of its score</summary>
 
 Trails [GLM-5.1](glm-5-1.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Claude Opus 4.5](claude-opus-4-5.md) here, though they rank lower overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.1237 IPS  ▁▁▁●▃█▃▂▂▁▁▁ beats 12/82  avg -0.534 IPS       26%  sharp
-<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=3">Terminal-Bench 2.1 (maker)</a>                82.9%  ▁·▁·▁▁▄▃▅█●█ beats 64/84  hard · avg 29%      5.5%  sharp · small run
+<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=3">Terminal-Bench 2.1 (maker)</a>                82.9%  ▁·▁·▁▁▄▃▅█●█ beats 64/84  hard · avg 30%      5.4%  sharp · small run
 <a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">JobBench (maker)</a>                          61.6%  ▃······▃·●▅▃ beats 2/7    hard · avg 28%      3.6%  at its level
-<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">DeepSearchQA (maker)</a>                      85.9%  ▄··▂···▂●··█ beats 5/9    medium · avg 62%    3.2%  typical
+<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">DeepSearchQA (maker)</a>                      85.9%  ▄··▂···▂●··█ beats 5/9    medium · avg 62%    3.5%  typical
 </pre>
 
 </details>
 
 <details><summary>coding · #66 of 490 · 21% of its score</summary>
 
-Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank higher overall. Trails [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Qwen3.8 27B](qwen3-8-27b.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md) here, though they rank lower overall.
+Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [GPT-5.4](gpt-5-4.md) here, though they rank higher overall. Trails [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Qwen3.8 27B](qwen3-8-27b.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
@@ -65,18 +65,18 @@ Beats [GPT-6 Astra](gpt-6-astra.md), [Claude Opus 5.5](claude-opus-5-5.md), [GPT
 
 <pre>
 test                             result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1292.8  ▁▁▂▂▂▂▃▅▅▆█● beats 149/156  avg 1069      7.0%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1292.8  ▁▁▂▂▂▂▃▅▅▆█● beats 149/156  avg 1070      7.0%  blunt
 </pre>
 
 </details>
 
-<details><summary>web search · #35 of 90 · 3.2% of its score</summary>
+<details><summary>web search · #35 of 90 · 3.5% of its score</summary>
 
 Beats [Claude Opus 4.8](claude-opus-4-8.md), [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-5.4](gpt-5-4.md) here, though they rank higher overall. Trails [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md), [Mistral Small 3.1 24B (2503)](mistral-small-3-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank lower overall.
 
 <pre>
 test                  result  vs the others in its run  difficulty        counts  why
-<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">DeepSearchQA (maker)</a>   85.9%  ▄··▂···▂●··█ beats 5/9    medium · avg 62%    3.2%  typical
+<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">DeepSearchQA (maker)</a>   85.9%  ▄··▂···▂●··█ beats 5/9    medium · avg 62%    3.5%  typical
 </pre>
 
 </details>
@@ -85,9 +85,9 @@ test                  result  vs the others in its run  difficulty        counts
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                27.0%  █▁▁▁▂▂▄●▄▂▁▁ beats 104/174  very hard · avg 5.7%     18%  sharp · at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    60.3%  ▁▂▁▂▆█●▄▃··▁ beats 84/108   very hard · avg 6.7%    4.6%  at its level · noisy
-<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">AutomationBench public set (Zapie…</a>   38.2%  ●······▄█··█ beats 1/6      very hard · avg 14%     1.9%  at its level · small run
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                27.0%  █▁▁▁▂▄●▆▂▁▁▁ beats 104/177  very hard · avg 5.7%     18%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    60.3%  ▁▃▂▂▆█●▄▃··▁ beats 86/111   very hard · avg 6.9%    4.0%  at its level · noisy
+<a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">AutomationBench public set (Zapie…</a>   38.2%  ●······▄█··█ beats 1/6      very hard · avg 15%     1.8%  at its level · small run
 </pre>
 
 </details>
@@ -99,10 +99,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     4   63% ▇▇▇▇▇▇▇▇
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Epoch AI</a>                                        2   23% ▇▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Epoch AI</a>                                        2   22% ▇▇▇
 <a name="first-party-meta-scores"></a><a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=3">Meta vendor-reported benchmark scores f…</a>        4   14% ▇▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 71.1
+weighted average                                   = 70.8
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

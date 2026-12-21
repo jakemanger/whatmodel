@@ -6,7 +6,7 @@
 
 DeepSeek · released 2023-11 · 7B params · deepseek
 
-**score 36.1** ±1.6 · #651 of 767 · from 8 benchmark results across 1 source · † no independently run results verified
+**score 36.0** ±1.6 · #656 of 771 · from 8 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -26,7 +26,7 @@ Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B
 
 <pre>
 test               result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">HumanEval (maker)</a>   45.1%  ▁▁▁▁▂▂▆●█▅▂▁ beats 80/210  easy · avg 82%     18%  sharp · at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">HumanEval (maker)</a>   45.1%  ▁▁▁▁▂▂▆●█▅▂▁ beats 80/210  easy · avg 83%     18%  sharp · at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">MBPP (maker)</a>        39.0%  ▁▁▁▃●█▆▆▄▁▂▁ beats 17/93   easy · avg 70%    8.8%  at its level · small run
 </pre>
 
@@ -48,7 +48,7 @@ test           result  vs the others in its run    difficulty           counts  
 test                    result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">BIG-Bench Hard (maker)</a>   43.1%  ▁▁▁▁▂▄●▆█▃▃▁ beats 43/156  medium · avg 72%     16%  sharp · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">MMLU (maker)</a>             49.7%  ▁▁▁▁▁▂▂●█▇▅▄ beats 50/225  easy · avg 77%       13%  at its level · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">C-Eval (maker)</a>           44.7%  ▁···▁▁●▁▂▂█▆ beats 4/38    medium · avg 73%    7.8%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">C-Eval (maker)</a>           44.7%  ▁···▁▁●▁▂▂█▆ beats 4/38    medium · avg 73%    7.7%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">CMMLU (maker)</a>            51.2%  ●·▄···█·▆▆▆▄ beats 0/18    easy · avg 75%      6.9%  at its level · small run
 </pre>
 
@@ -62,7 +62,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="first-party-deepseek-scores"></a><a href="https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat/blob/85864749cd611b4353ce1decdb286193298f64c7/README.md#chat-model">DeepSeek vendor-reported benchmark scor…</a>        8   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 36.1
+weighted average                                   = 36.0
 </pre>
 
 ## How to run it

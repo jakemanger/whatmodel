@@ -6,7 +6,7 @@
 
 Stability AI · released 2024-01 · 2.8B params · stability-ai-community
 
-**score 34.3** ±0.6 · #666 of 767 · from 15 benchmark results across 4 sources
+**score 34.3** ±0.6 · #670 of 771 · from 15 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁●▆█▇▆▅▄▂▁    #453 of 490     91%     10
-math    ▁▁▃●▇▅█▅▂▁▁▁   #350 of 461*    2.8%      1
+math    ▁▂▃●▇▅█▅▂▁▁▁   #350 of 464*    2.7%      1
 </pre>
 
 <details><summary>coding · #453 of 490 · 91% of its score</summary>
@@ -40,13 +40,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #350 of 461 · 2.8% of its score</summary>
+<details><summary>math · #350 of 464 · 2.7% of its score</summary>
 
-Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall.
+Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall.
 
 <pre>
 test   result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2402.19173v1">GSM8K</a>   39.7%  ▄▄▄·▄█·●█·█▄ beats 7/12   easy · avg 77%    2.8%  sharp · at its level
+<a href="https://arxiv.org/html/2402.19173v1">GSM8K</a>   39.7%  ▄▄▄·▄█·●█·█▄ beats 7/12   easy · avg 77%    2.7%  sharp · at its level
 </pre>
 
 </details>
@@ -68,7 +68,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="evalplus-published-runs"></a><a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">EvalPlus / EvalPerf published evaluatio…</a>        3   45% ▇▇▇▇▇
 <a name="paper-2403.19114v1"></a><a href="https://arxiv.org/html/2403.19114v1">Top Leaderboard Ranking = Top Coding Pr…</a>        2   20% ▇▇
-<a name="paper-2402.19173v1"></a><a href="https://arxiv.org/html/2402.19173v1">StarCoder 2 and The Stack v2: The Next …</a>        4   19% ▇▇
+<a name="paper-2402.19173v1"></a><a href="https://arxiv.org/html/2402.19173v1">StarCoder 2 and The Stack v2: The Next …</a>        4   18% ▇▇
 <a name="paper-2405.04324v1"></a><a href="https://arxiv.org/html/2405.04324v1">Granite Code Models: A Family of Open F…</a>        6   17% ▇▇
 prior: pull toward the middle                        0% ▇
 weighted average                                   = 34.3

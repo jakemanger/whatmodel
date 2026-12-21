@@ -6,7 +6,7 @@
 
 ajibawa-2023 · released 2023-11 · 13.02B params · cc-by-nc-nd-4.0
 
-**score 35.4** ±0.9 · #869 of 1002 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 35.4** ±0.9 · #872 of 1005 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B
 
 <pre>
 test        result  vs the others in its run  difficulty      counts  why
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    32.9%  ▁·▁▁▃●▆▅█▃▁▁ beats 17/99  easy · avg 78%     58%  sharp · at its level
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval</a>    32.9%  ▁·▁▁▃●▆▅█▃▁▁ beats 17/99  easy · avg 78%     57%  sharp · at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>   30.5%  ▁·▁▁▁▃●▄▄█▃▁ beats 21/99  easy · avg 72%     42%  sharp · at its level
 </pre>
 

@@ -6,7 +6,7 @@
 
 Google · released 2025-08 · 0.27B params · gemma
 
-**score 16.3** ±3.5 · #743 of 767 · from 5 benchmark results across 3 sources
+**score 16.3** ±3.5 · #747 of 771 · from 5 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

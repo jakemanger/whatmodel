@@ -6,7 +6,7 @@
 
 BigCode · released 2023-06 · 3B params · bigcode-openrail-m
 
-**score 29.4** ±0.8 · #701 of 767 · from 12 benchmark results across 3 sources
+**score 29.4** ±0.8 · #705 of 771 · from 12 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁●▃▆█▇▆▅▄▂▁    #472 of 490     96%      9
-math    ▁▁●▆▇▅█▅▂▁▁▁   #431 of 461*    3.4%      1
+math    ▁▂●▆▇▅█▅▂▁▁▁   #434 of 464*    3.4%      1
 </pre>
 
 <details><summary>coding · #472 of 490 · 96% of its score</summary>
@@ -39,7 +39,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #431 of 461 · 3.4% of its score</summary>
+<details><summary>math · #434 of 464 · 3.4% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md), [Mistral 7B Instruct v0.3](mistral-7b-instruct-v0-3.md), [Llama-3-Instruct-8B-SimPO-v0.2](llama-3-instruct-8b-simpo-v0-2.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Ai2 · released 2025-11 · 7.3B params · apache-2.0
 
-**score 45.7** ±0.7 · #483 of 767 · from 29 benchmark results across 5 sources
+**score 45.6** ±0.7 · #487 of 771 · from 29 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,19 +16,19 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁●█▇▅▆▃▅▂▁▁   #325 of 337    3.5%      3
+agent tasks     ▁▁●█▇▅▆▃▅▂▁▁   #328 of 340    3.5%      3
 coding          ▁▁▁▃●█▇▆▅▄▂▁   #379 of 490     13%      5
 chat &amp; writing  ▁▁▁▄▆▄▇●▆█▇▁   #237 of 415    4.5%      2
-math            ▁▁▃▆▇●█▅▂▁▁▁   #225 of 461     20%      4
+math            ▁▂▃▆▇●█▅▂▁▁▁   #228 of 464     20%      4
 </pre>
 
-<details><summary>agent tasks · #325 of 337 · 3.5% of its score</summary>
+<details><summary>agent tasks · #328 of 340 · 3.5% of its score</summary>
 
 Beats [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank higher overall. Trails [Granite 4.0 350M](granite-4-0-350m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md), [ChatGLM3-6B](chatglm3-6b.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">BFCL V4 (December 2025 archive)</a>     19.8%  ▁▁▁●▆▆▅▆█▂▄▃ beats 6/114   medium · avg 37%    1.3%  at its level
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">BFCL V4 (December 2025 archive)</a>     19.8%  ▁▁▁●▆▆▅▆█▂▄▃ beats 6/114   medium · avg 37%    1.4%  at its level
 <a href="https://huggingface.co/allenai/Olmo-3-7B-Instruct/blob/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/README.md">BFCL (version not stated) (maker)</a>   49.8%  ●▆▄▂·█▆·▄··▂ beats 0/17    medium · avg 64%    1.3%  blunt · at its level
 <a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">BFCL v3</a>                             41.9%  ▁▁▁▁▁●▅█▇▅▄▁ beats 21/176  medium · avg 56%    0.8%  blunt · at its level
 </pre>
@@ -42,9 +42,9 @@ Beats [LFM2.5 2.6B](lfm2-5-2-6b.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-V
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">LiveCodeBench v6 (window unspecif…</a>   28.2%  ▂●▄▃▆▇▆▆▇█▅▅ beats 2/77   medium · avg 35%    3.9%  at its level
-<a href="https://arxiv.org/html/2512.13961v2">HumanEval+ (maker)</a>                   77.2%  ▂·······●·▂█ beats 1/6    easy · avg 79%      3.1%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2512.13961v2">HumanEval+ (maker)</a>                   77.2%  ▂·······●·▂█ beats 1/6    easy · avg 80%      3.1%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2512.13961v2">MBPP+ (maker)</a>                        60.2%  ●▄····▄·▄··█ beats 0/5    medium · avg 62%    2.5%  at its level
-<a href="https://arxiv.org/html/2512.13961v2">LiveCodeBench v3 (maker)</a>             29.5%  ●▃·····▃·▃·█ beats 0/6    easy · avg 65%      2.4%  at its level
+<a href="https://arxiv.org/html/2512.13961v2">LiveCodeBench v3 (maker)</a>             29.5%  ●▃·····▃·▃·█ beats 0/6    easy · avg 66%      2.4%  at its level
 <a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">MultiPL-E</a>                            36.1%  ▃··●·▅▅▇▄█▃▄ beats 3/31   medium · avg 55%    1.0%  at its level
 </pre>
 
@@ -56,20 +56,20 @@ Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2512.13961v2">AlpacaEval 2 length-controlled (m…</a>   40.9%  █···●·█·█·██ beats 1/5    medium · avg 44%    3.0%  sharp · at its level
+<a href="https://arxiv.org/html/2512.13961v2">AlpacaEval 2 length-controlled (m…</a>   40.9%  █···●·█·█·██ beats 1/5    medium · avg 45%    3.0%  sharp · at its level
 <a href="https://arxiv.org/html/2512.13961v2">IFEval (aggregation unspecified) …</a>   85.6%  ▄▄·····●▄▄·▄ beats 2/6    easy · avg 76%      1.5%  at its level · several runs
 </pre>
 
 </details>
 
-<details><summary>math · #225 of 461 · 20% of its score</summary>
+<details><summary>math · #228 of 464 · 20% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2512.13961v2">AIME 2025 (maker)</a>                    32.5%  ▄··●····█▄▄▄ beats 1/6    medium · avg 51%    9.0%  sharp · at its level
-<a href="https://arxiv.org/html/2512.13961v2">AIME 2024 (maker)</a>                    44.3%  ▄·····●··▄██ beats 1/6    medium · avg 59%    8.1%  sharp · at its level
+<a href="https://arxiv.org/html/2512.13961v2">AIME 2025 (maker)</a>                    32.5%  ▄··●····█▄▄▄ beats 1/6    medium · avg 52%    9.0%  sharp · at its level
+<a href="https://arxiv.org/html/2512.13961v2">AIME 2024 (maker)</a>                    44.3%  ▄·····●··▄██ beats 1/6    medium · avg 60%    8.0%  sharp · at its level
 <a href="https://huggingface.co/allenai/Olmo-3-7B-Instruct/blob/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/README.md">MATH (subset unspecified) (maker)</a>    87.3%  ██····██·█●█ beats 5/6    easy · avg 71%      1.2%  at its level · noisy
 <a href="https://huggingface.co/allenai/Olmo-3-7B-Instruct/blob/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/README.md">OMEGA (math generalisation) (make…</a>   28.9%  █···▄·▄·▄··● beats 5/6    hard · avg 20%      1.2%  typical
 </pre>
@@ -80,15 +80,15 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.3503  ▁●▃▃▇▄█▃▅▁▁▁ beats 1/30    avg 0.425            11%  sharp
+<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.3503  ▁●▃▃▇▄█▃▅▁▁▁ beats 1/30    avg 0.427            11%  sharp
 <a href="https://arxiv.org/html/2512.13961v2">BIG-Bench Hard (maker)</a>               71.2%  ▄·····●·▄·██ beats 1/6     easy · avg 78%      9.3%  sharp · at its level
 <a href="https://arxiv.org/html/2512.13961v2">MMLU (maker)</a>                         69.1%  ▄···●··█··▄█ beats 1/6     easy · avg 77%      6.7%  at its level
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">GPQA Diamond</a>                         40.9%  ▁▁▁▁▁●▄▆▆██▂ beats 53/368  hard · avg 48%      6.1%  sharp
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">GPQA Diamond</a>                         40.9%  ▁▁▁▁▁●▄▆▆█▇▂ beats 53/371  hard · avg 48%      6.1%  sharp
 <a href="https://arxiv.org/html/2512.13961v2">GPQA (subset unspecified) (maker)</a>    40.4%  ▃······●·▅·█ beats 1/6     hard · avg 44%      5.7%  sharp
+<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   35.0%  ▂●▅▂▆▃█▅█▅▃▆ beats 1/34    medium · avg 42%    4.6%  blunt · at its level
 <a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">MMLU-Redux</a>                           71.8%  ▁▁●▁▂▄▄▅▆▇█▄ beats 5/71    easy · avg 79%      4.5%  at its level
-<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   35.0%  ▂●▅▂▆▃█▅█▅▃▆ beats 1/34    medium · avg 42%    4.5%  blunt · at its level
 <a href="https://arxiv.org/html/2512.13961v2">AGIEval English (maker)</a>              64.4%  ●····▄·▄▄··█ beats 0/5     easy · avg 77%      3.6%  at its level
-<a href="https://arxiv.org/html/2512.13961v2">ZebraLogic (maker)</a>                   32.9%  ●▄····▄·▄·▄▄ beats 1/6     medium · avg 53%    2.5%  at its level
+<a href="https://arxiv.org/html/2512.13961v2">ZebraLogic (maker)</a>                   32.9%  ●▄····▄·▄·▄▄ beats 1/6     medium · avg 54%    2.5%  at its level
 <a href="https://arxiv.org/html/2512.13961v2">PopQA (maker)</a>                        14.1%  ●··█···▄···█ beats 0/5     hard · avg 21%      1.5%  typical
 <a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified)…</a>   32.3%  █·●█·██····█ beats 1/5     medium · avg 37%    1.2%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   61.3%  ▃·▁▁▂▁▂●█▇▄▁ beats 36/100  medium · avg 68%    1.1%  sharp · at its level · noisy
@@ -110,7 +110,7 @@ source                                    results  share of the score
 <a name="card2-allenai-olmo-3-7b-instruct"></a><a href="https://huggingface.co/allenai/Olmo-3-7B-Instruct/blob/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/README.md">allenai/Olmo-3-7B-Instruct model card (…</a>        3    4% ▇
 <a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                           2    2% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 45.7
+weighted average                                   = 45.6
 </pre>
 
 <sub>Licences: Olmo 3 ([CC BY 4.0](../../licenses/report-2512.13961v2.txt)) · JetBrains/Mellum2-12B-A2.5B-Instruct model card ([Apache-2.0](https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md)) · Medmarks: A Comprehensive Open-Source LLM Benchmark Suite for Medical Tasks ([CC BY 4.0](../../licenses/paper-2605.01417v1-CC-BY-4.0.txt)) · allenai/Olmo-3-7B-Instruct model card ([Apache-2.0](../../licenses/allenai--Olmo-3-7B-Instruct.txt)) · EuroEval leaderboards ([MIT](https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/LICENSE))</sub>

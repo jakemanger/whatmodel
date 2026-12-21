@@ -6,7 +6,7 @@
 
 Google · released 2024-08 · proprietary
 
-**score 55.3** ±0.9 · comparison only: no current run option verified · from 5 benchmark results across 2 sources
+**score 55.2** ±0.9 · comparison only: no current run option verified · from 5 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁▃▅█●▆▅▃▂▁   #247 of 560*     17%      1
-math    ▁▂▃▇●▆█▅▂▁▁▁   #333 of 561*    5.1%      1
+math    ▁▂▃▇●▅█▅▂▁▁▁   #338 of 564*    5.1%      1
 </pre>
 
 <details><summary>coding · #247 of 560 · 17% of its score</summary>
@@ -31,7 +31,7 @@ test                               result  vs the others in its run  difficulty 
 
 </details>
 
-<details><summary>math · #333 of 561 · 5.1% of its score</summary>
+<details><summary>math · #338 of 564 · 5.1% of its score</summary>
 
 Beats [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md), [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
 
@@ -47,7 +47,7 @@ test                         result  vs the others in its run  difficulty       
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                 52.2%  ▁▁▁▂▂▃▂█▆▃●▃ beats 55/61  medium · avg 40%     35%  at its level
-<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">MMLU-Redux (ZeroEval, 2,778 quest…</a>   85.5%  ▁·▁▁▄▄▄▅█●▂▁ beats 44/53  easy · avg 76%       26%  typical
+<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">MMLU-Redux (ZeroEval, 2,778 quest…</a>   85.5%  ▁·▁▁▄▄▄▅█●▂▁ beats 44/53  easy · avg 77%       26%  typical
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>   25.2%  ▁▁▃▆█●▁▁·▁▁▁ beats 39/57  hard · avg 17%       16%  sharp · at its level
 </pre>
 
@@ -62,7 +62,7 @@ source                               results  share of the score
 <a name="zeroeval-published-results"></a><a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">WildEval ZeroEval published results</a>        4   65% ▇▇▇▇▇▇▇▇
 <a name="livebench-model-judgment-apache"></a><a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench model judgments</a>                  1   35% ▇▇▇▇
 prior: pull toward the middle                   0% ▇
-weighted average                              = 55.3
+weighted average                              = 55.2
 </pre>
 
 <sub>Licences: WildEval ZeroEval published results ([Apache-2.0](../../licenses/zeroeval-published-results-Apache-2.0.txt)) · LiveBench model judgments ([Apache-2.0 (stated in the LiveBench datasheet)](https://www.apache.org/licenses/LICENSE-2.0))</sub>

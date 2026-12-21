@@ -6,7 +6,7 @@
 
 OpenAI · released 2026-01 · closed weights
 
-**score 65.6** ±1.6 · comparison only: no current run option verified · from 5 benchmark results across 3 sources
+**score 65.4** ±1.6 · comparison only: no current run option verified · from 5 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▃█▆▅●▃▄▁▁▁    #91 of 378     46%      4
-coding       ▁▁▁▃▅██●▅▃▂▁   #163 of 560     70%      3
+agent tasks  ▁▁▄█▆▅●▃▄▂▁▁    #95 of 381     45%      4
+coding       ▁▁▁▃▅██●▅▃▂▁   #163 of 560     71%      3
 </pre>
 
-<details><summary>agent tasks · #91 of 378 · 46% of its score</summary>
+<details><summary>agent tasks · #95 of 381 · 45% of its score</summary>
 
 Beats [GPT-5 Pro](gpt-5-pro.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [GPT-5](gpt-5.md) here, though they rank higher overall.
 
@@ -28,20 +28,20 @@ Beats [GPT-5 Pro](gpt-5-pro.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [GPT
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://openai.com/index/introducing-gpt-5-3-codex">Terminal-Bench 2.0 (maker)</a>           64.0%  ██···█●··███ beats 3/6    hard · avg 17%           16%  at its level
 <a href="https://openai.com/index/introducing-gpt-5-3-codex">OSWorld-Verified (maker)</a>             38.2%  ●▄·····▄·▄▄▄ beats 0/6    hard · avg 18%           12%  at its level
-<a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   37.9%  ▃··▃·▃██▃●▃█ beats 10/14  very hard · avg 3.3%     10%  sharp · noisy
+<a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   37.9%  ▃··▃·▃██▃●▃█ beats 10/14  very hard · avg 3.4%     10%  sharp · noisy
 <a href="https://openai.com/index/introducing-gpt-5-3-codex">SWE-bench Pro (maker)</a>                56.4%  ▄·····▄·▄●▄█ beats 3/6    hard · avg 30%          7.7%  blunt · at its level
 </pre>
 
 </details>
 
-<details><summary>coding · #163 of 560 · 70% of its score</summary>
+<details><summary>coding · #163 of 560 · 71% of its score</summary>
 
-Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Solar Pro 4](solar-pro-4.md), [Nemotron 3 Super 120B-A12B](nemotron-3-super-120b-a12b.md) here, though they rank lower overall.
+Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Solar Pro 4](solar-pro-4.md), [Nemotron 3 Super 120B-A12B](nemotron-3-super-120b-a12b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1339.1  ▁▂▃●▅▅▆█▄▃▁▁ beats 25/152  avg 1005                 53%  sharp
-<a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   37.9%  ▃··▃·▃██▃●▃█ beats 10/14   very hard · avg 3.3%     10%  sharp · noisy
+<a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   37.9%  ▃··▃·▃██▃●▃█ beats 10/14   very hard · avg 3.4%     10%  sharp · noisy
 <a href="https://openai.com/index/introducing-gpt-5-3-codex">SWE-bench Pro (maker)</a>                56.4%  ▄·····▄·▄●▄█ beats 3/6     hard · avg 30%          7.7%  blunt · at its level
 </pre>
 
@@ -57,7 +57,7 @@ source                                    results  share of the score
 <a name="first-party-openai-scores"></a><a href="https://openai.com/index/introducing-gpt-5-3-codex">OpenAI vendor-reported benchmark scores…</a>        3   36% ▇▇▇▇
 <a name="paper-2603.04601v3-vibe-code-bench"></a><a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench</a>                                 1   10% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 65.6
+weighted average                                   = 65.4
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Vibe Code Bench ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

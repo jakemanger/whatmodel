@@ -6,7 +6,7 @@
 
 WizardLM · released 2024-01 · 33.34B params · msft-research
 
-**score 50.2** ±0.7 · #383 of 767 · from 5 benchmark results across 3 sources
+**score 50.2** ±0.7 · #385 of 771 · from 5 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

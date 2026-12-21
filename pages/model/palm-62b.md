@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  █·●······█·█      #3 of 4*    2.6%      2
-math    ▁▂▃●█▆█▅▂▁▁▁   #408 of 561     18%      3
+math    ▁▂▃●█▅█▅▂▁▁▁   #408 of 564     18%      3
 </pre>
 
 <details><summary>coding · #3 of 4 · 2.6% of its score</summary>
@@ -30,9 +30,9 @@ test               result  vs the others in its run   difficulty        counts  
 
 </details>
 
-<details><summary>math · #408 of 561 · 18% of its score</summary>
+<details><summary>math · #408 of 564 · 18% of its score</summary>
 
-Beats [Molmo 2 8B](molmo-2-8b.md), [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md) here, though they rank higher overall. Trails [StarCoder2 7B](starcoder2-7b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md), [Gemma 7B (base)](gemma-7b-base.md) here, though they rank lower overall.
+Beats [Molmo 2 8B](molmo-2-8b.md), [GPT-4 (0613)](gpt-4-0613.md), [Llama 3.1 Nemotron 70B Instruct](llama-3-1-nemotron-70b.md) here, though they rank higher overall. Trails [StarCoder2 7B](starcoder2-7b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md), [Gemma 7B (base)](gemma-7b-base.md) here, though they rank lower overall.
 
 <pre>
 test                  result  vs the others in its run  difficulty        counts  why
@@ -79,7 +79,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2204.02311v5">RTE (prompted) (maker)</a>               67.9%  ▅▃·▃··▅·▅▅▃● beats 12/13    medium · avg 76%        0.6%  at its level · small run
 <a href="https://arxiv.org/html/2206.14858v2">OCWCourses (Minerva) (maker)</a>          5.9%  ▄·····●█··▄▄ beats 1/5      hard · avg 16%          0.5%  too hard for it
 <a href="https://aclanthology.org/2023.acl-long.9.pdf">ARCADE New Tasks pass@1 (notebook…</a>    7.2%  ●·█········█ beats 0/2      hard · avg 24%          0.5%  small run
-<a href="https://arxiv.org/html/2204.02311v5">SQuAD 2.0 (prompted, F1) (maker)</a>     75.6%  ▃▃···▃▃█▃▃●▃ beats 9/10     very easy · avg 85%     0.4%  at its level · small run
+<a href="https://arxiv.org/html/2204.02311v5">SQuAD 2.0 (prompted, F1) (maker)</a>     75.6%  ▃▃···▃▃█▃▃●▃ beats 9/10     very easy · avg 86%     0.4%  at its level · small run
 <a href="https://arxiv.org/html/2212.13138v1">PubMedQA (few-shot prompted) (mak…</a>   57.8%  ▄·······▄●▄█ beats 2/5      medium · avg 76%        0.4%  at its level · noisy
 <a href="https://arxiv.org/html/2204.02311v5">CoQA (maker)</a>                         75.7%  ▂···▃▂▂·▆▅▂● beats 14/17    very easy · avg 88%     0.3%  small run
 <a href="https://arxiv.org/html/2204.02311v5">Winograd Schema Challenge (WSC273…</a>   87.5%  █▃·▅▃▃█▅██●▃ beats 20/21    easy · avg 92%          0.3%  blunt · small run

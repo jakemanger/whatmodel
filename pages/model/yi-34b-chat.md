@@ -6,7 +6,7 @@
 
 01.AI · released 2023-11 · 34.39B params · apache-2.0
 
-**score 44.4** ±1.0 · #512 of 767 · from 8 benchmark results across 7 sources
+**score 44.4** ±1.0 · #516 of 771 · from 8 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▄●▄▇█▆█▇▁    #332 of 415     81%      5
-math            ▁▁●▆▇▅█▅▂▁▁▁   #426 of 461*     11%      1
+math            ▁▂●▆▇▅█▅▂▁▁▁   #429 of 464*     11%      1
 </pre>
 
 <details><summary>chat &amp; writing · #332 of 415 · 81% of its score</summary>
@@ -35,13 +35,13 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #426 of 461 · 11% of its score</summary>
+<details><summary>math · #429 of 464 · 11% of its score</summary>
 
 Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 
 <pre>
 test          result  vs the others in its run  difficulty      counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>    5.1%  ●▂▅▆▄█▆▃▅▂▃▄ beats 2/92   hard · avg 31%     11%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>    5.1%  ●▂▅▆▄█▆▃▅▂▃▄ beats 2/92   hard · avg 32%     11%  sharp
 </pre>
 
 </details>
@@ -50,9 +50,9 @@ test          result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://arxiv.org/html/2312.06281v2">EQ-Bench v1 (60 questions, paper …</a>   51.0%  ▂··▄·▂▆▄▂●·▂ beats 11/14    medium · avg 54%    5.0%  at its level
+<a href="https://arxiv.org/html/2312.06281v2">EQ-Bench v1 (60 questions, paper …</a>   51.0%  ▂··▄·▂▆▄▂●·▂ beats 11/14    medium · avg 55%    5.0%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   70.8%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 173/276  medium · avg 73%    2.8%  at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         14.7%  ▁▁▁▁▁▃▄▆▆██▂ beats 0/368    hard · avg 40%         —  failed run: Well below the 25% guess ra…
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         14.7%  ▁▁▁▁▁▃▄▆▆█▇▂ beats 0/371    hard · avg 40%         —  failed run: Well below the 25% guess ra…
 </pre>
 
 </details>

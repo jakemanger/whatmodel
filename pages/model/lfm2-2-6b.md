@@ -6,7 +6,7 @@
 
 Liquid AI · released 2025-09 · 2.57B params · lfm1.0
 
-**score 43.6** ±1.3 · #531 of 767 · from 13 benchmark results across 2 sources
+**score 43.6** ±1.3 · #534 of 771 · from 13 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▄▆▄●█▆█▇▁   #262 of 415*     11%      1
-math            ▁▁▃▆●▅█▅▂▁▁▁   #325 of 461*     11%      2
+math            ▁▂▃▆●▅█▅▂▁▁▁   #328 of 464*     11%      2
 </pre>
 
 <details><summary>chat &amp; writing · #262 of 415 · 11% of its score</summary>
@@ -31,9 +31,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #325 of 461 · 11% of its score</summary>
+<details><summary>math · #328 of 464 · 11% of its score</summary>
 
-Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Llama 3.1 Nemotron 70B Instruct](llama-3-1-nemotron-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
+Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
@@ -48,7 +48,7 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://arxiv.org/html/2511.23404v1">MMLU (maker)</a>                         64.4%  ▄█···●·····▄ beats 3/5     easy · avg 74%          17%  at its level
-<a href="https://arxiv.org/html/2511.23404v1">GPQA Diamond (maker)</a>                 26.6%  █●····███··█ beats 1/5     very hard · avg 34%     11%  sharp · too hard for it
+<a href="https://arxiv.org/html/2511.23404v1">GPQA Diamond (maker)</a>                 26.6%  █●····███··█ beats 1/5     very hard · avg 35%     11%  sharp · too hard for it
 <a href="https://arxiv.org/html/2511.23404v1">MMLU-Pro (maker)</a>                     26.0%  ██●···██···█ beats 2/5     medium · avg 44%        10%  typical
 <a href="https://arxiv.org/html/2511.23404v1">IFBench (aggregation unspecified)…</a>   22.2%  █··█●█··█··█ beats 2/5     hard · avg 32%         9.2%  typical
 <a href="https://arxiv.org/html/2511.23404v1">Multi-IF three-turn average (make…</a>   60.3%  ▄··█●··▄···▄ beats 3/5     easy · avg 71%         8.1%  at its level
@@ -67,7 +67,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="report-2511.23404v1"></a><a href="https://arxiv.org/html/2511.23404v1">LFM2 Technical Report (submitted / make…</a>       11   93% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="report-2511.23404v1"></a><a href="https://arxiv.org/html/2511.23404v1">LFM2 Technical Report (submitted / make…</a>       11   92% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                           2    7% ▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 43.6

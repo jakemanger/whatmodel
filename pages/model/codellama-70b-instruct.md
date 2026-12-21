@@ -6,7 +6,7 @@
 
 Meta · released 2024-01 · 69B params · llama2
 
-**score 47.0** ±0.5 · #447 of 767 · from 13 benchmark results across 7 sources
+**score 47.0** ±0.5 · #451 of 771 · from 13 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -54,7 +54,7 @@ test                                result  vs the others in its run   difficult
 test                     result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>         47.7%  ▂▂▃▄▄█▁▄●▃▁▃ beats 33/42  medium · avg 54%    9.3%  at its level
 <a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Instruct)</a>   40.5%  ▃▂·▆▆██▆●▃▃▃ beats 26/33  medium · avg 40%    3.7%  at its level
-<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>   48.9%  ▂▁▁▄▂▅▇█●▂▂▂ beats 49/58  medium · avg 49%    3.7%  at its level
+<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>   48.9%  ▂▁▁▄▂▅▇█●▂▂▂ beats 49/58  medium · avg 50%    3.7%  at its level
 </pre>
 
 </details>

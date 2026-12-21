@@ -6,7 +6,7 @@
 
 Poolside · released 2026-04 · 225B params (23B active) · apache-2.0
 
-**score 64.5** ±1.7 · #160 of 767 · from 4 benchmark results across 2 sources
+**score 64.3** ±1.7 · #166 of 771 · from 4 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others         rank  counts  tests
 agent tasks  █···█······●       #1 of 3     43%      4
-coding       ▁▁▁▃▆█▇●▅▄▂▁   #146 of 490     85%      4
+coding       ▁▁▁▃▆█▇●▅▄▂▁   #146 of 490     86%      4
 </pre>
 
 <details><summary>agent tasks · #1 of 3 · 43% of its score</summary>
@@ -32,7 +32,7 @@ test                            result  vs the others in its run    difficulty  
 
 </details>
 
-<details><summary>coding · #146 of 490 · 85% of its score</summary>
+<details><summary>coding · #146 of 490 · 86% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Solar Pro 4](solar-pro-4.md), [Laguna XS 2.1 (33B-A3B)](laguna-xs-2-1.md) here, though they rank lower overall.
 
@@ -55,7 +55,7 @@ source                                 results  share of the score
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                  1   56% ▇▇▇▇▇▇▇
 <a name="report-2605.27605v1"></a><a href="https://arxiv.org/html/2605.27605v1">Poolside (submitted / maker-reported)</a>        3   43% ▇▇▇▇▇
 prior: pull toward the middle                     1% ▇
-weighted average                                = 64.5
+weighted average                                = 64.3
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Poolside ([CC BY-SA 4.0](../../licenses/report-2605.27605v1.txt))</sub>

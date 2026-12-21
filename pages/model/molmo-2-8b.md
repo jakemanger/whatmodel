@@ -6,7 +6,7 @@
 
 Ai2 · released 2025-12 · 8.66B params · apache-2.0
 
-**score 54.6** ±1.7 · #301 of 767 · from 15 benchmark results across 2 sources
+**score 54.6** ±1.7 · #305 of 771 · from 15 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,29 +16,29 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-chat &amp; writing      ▁▁▁▄▆▄▇●▆█▇▁   #218 of 415*     26%      1
-math                ▁▁▃●▇▅█▅▂▁▁▁   #345 of 461*    8.9%      1
+chat &amp; writing      ▁▁▁▄▆▄▇●▆█▇▁   #218 of 415*     27%      1
+math                ▁▂▃●▇▅█▅▂▁▁▁   #348 of 464*    8.8%      1
 vision &amp; documents  ▁▁▂▃▁●▄▂▅▇█▄    #121 of 159     72%     14
 </pre>
 
-<details><summary>chat &amp; writing · #218 of 415 · 26% of its score</summary>
+<details><summary>chat &amp; writing · #218 of 415 · 27% of its score</summary>
 
-Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [Gemma 3 12B](gemma-3-12b.md) here, though they rank lower overall.
+Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1320.7  ▁▁▁▃▃▂▄●▆█▇▁ beats 154/398  avg 1267       26%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1320.7  ▁▁▁▃▃▂▄●▆█▇▁ beats 154/398  avg 1267       27%  blunt
 </pre>
 
 </details>
 
-<details><summary>math · #345 of 461 · 8.9% of its score</summary>
+<details><summary>math · #348 of 464 · 8.8% of its score</summary>
 
 Trails [StarCoder2 7B](starcoder2-7b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md), [Gemma 7B (base)](gemma-7b-base.md) here, though they rank lower overall.
 
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2601.10611v4#S4.T6">MathVista (testmini) (maker)</a>   58.9%  ▁··▁▃▃●█▄▆▇▃ beats 15/52  medium · avg 60%    8.9%  at its level · small run
+<a href="https://arxiv.org/html/2601.10611v4#S4.T6">MathVista (testmini) (maker)</a>   58.9%  ▁··▁▃▃●█▄▆▇▃ beats 15/52  medium · avg 60%    8.8%  at its level · small run
 </pre>
 
 </details>
@@ -49,17 +49,17 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4 
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1112.5  ▁▁▂▂▂▂●▅▅▆██ beats 31/156  avg 1069                20%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1112.5  ▁▁▂▂▂▂●▅▅▆██ beats 31/156  avg 1070                20%  blunt
 <a href="https://arxiv.org/html/2601.10611v4#S4.T6">MMMU (val) (maker)</a>                   53.0%  ▁····▁▁▄●▆▅▅ beats 16/56   medium · avg 54%        10%  at its level · small run
-<a href="https://arxiv.org/html/2601.10611v4#S4.T6">MathVista (testmini) (maker)</a>         58.9%  ▁··▁▃▃●█▄▆▇▃ beats 15/52   medium · avg 60%       8.9%  at its level · small run
-<a href="https://arxiv.org/html/2601.10611v4#S4.T6">InfographicVQA (maker)</a>               80.1%  ▃·▃▅█▃●▃█▃▃▃ beats 8/15    easy · avg 79%         7.0%  small run
+<a href="https://arxiv.org/html/2601.10611v4#S4.T6">MathVista (testmini) (maker)</a>         58.9%  ▁··▁▃▃●█▄▆▇▃ beats 15/52   medium · avg 60%       8.8%  at its level · small run
+<a href="https://arxiv.org/html/2601.10611v4#S4.T6">InfographicVQA (maker)</a>               80.1%  ▃·▃▅█▃●▃█▃▃▃ beats 8/15    easy · avg 79%         6.9%  small run
 <a href="https://arxiv.org/html/2601.10611v4#S4.T6">CountBench (maker)</a>                   93.7%  ▂▂▃▂▂▅▃▆●·▅█ beats 15/24   very easy · avg 92%    5.5%  maxed out · small run
-<a href="https://arxiv.org/html/2601.10611v4#S4.T6">VQAv2 (val) (maker)</a>                  87.0%  ▃▅▃█·▃▅·▃·▃● beats 13/13   easy · avg 82%         3.4%  blunt · small run
+<a href="https://arxiv.org/html/2601.10611v4#S4.T6">VQAv2 (val) (maker)</a>                  87.0%  ▃▅▃█·▃▅·▃·▃● beats 13/13   easy · avg 82%         3.3%  blunt · small run
 <a href="https://arxiv.org/html/2601.10611v4#S4.T6">ChartQA (maker)</a>                      86.0%  ▁··▁▁▁▁▁▁▅●█ beats 26/46   easy · avg 84%         2.9%  blunt · small run
 <a href="https://arxiv.org/html/2601.10611v4#S4.T6">DocVQA (maker)</a>                       93.2%  ▁··▂▁▁▁●▇█▃▅ beats 8/30    very easy · avg 93%    2.9%  blunt · maxed out · small run
 <a href="https://arxiv.org/html/2601.10611v4#S4.T2">Molmo2-VideoCount accuracy (val) …</a>   35.5%  ▃··▃·▃····●▃ beats 3/6     hard · avg 22%         2.8%  blunt · at its level
 <a href="https://arxiv.org/html/2601.10611v4#S4.T6">RealWorldQA (maker)</a>                  77.6%  ▁▂▁▆▂██●▆▁▄▄ beats 30/46   easy · avg 74%         2.7%  blunt · small run
-<a href="https://arxiv.org/html/2601.10611v4#S4.T2">Ai2 Molmo2 human preference Elo (…</a>  1057.0  ▄··▄··●··▄█▄ beats 2/6     avg 972                2.6%  blunt
+<a href="https://arxiv.org/html/2601.10611v4#S4.T2">Ai2 Molmo2 human preference Elo (…</a>  1057.0  ▄··▄··●··▄█▄ beats 2/6     avg 973                2.6%  blunt
 <a href="https://arxiv.org/html/2601.10611v4#S4.T6">AI2D test (maker)</a>                    95.8%  ▁▃█▅▃▄▃▁▇▁●▁ beats 27/30   easy · avg 88%         1.5%  blunt · small run
 <a href="https://arxiv.org/html/2601.10611v4#S4.T2">Molmo2-CapTest dense video captio…</a>   43.2%  █···█·█●██·█ beats 3/6     hard · avg 31%         1.4%  blunt · at its level
 <a href="https://arxiv.org/html/2601.10611v4#S4.T6">TextVQA (maker)</a>                      85.7%  ▁▁▁▃▄▂▂▁▂▂▂● beats 28/28   easy · avg 79%         1.3%  blunt · small run
@@ -73,7 +73,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="paper-2601.10611v4-molmo2"></a><a href="https://arxiv.org/html/2601.10611v4#S4.T6">Molmo2: Open Weights and Data for Visio…</a>       13   53% ▇▇▇▇▇▇
+<a name="paper-2601.10611v4-molmo2"></a><a href="https://arxiv.org/html/2601.10611v4#S4.T6">Molmo2: Open Weights and Data for Visio…</a>       13   52% ▇▇▇▇▇▇
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   46% ▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 54.6

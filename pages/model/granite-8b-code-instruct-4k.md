@@ -6,7 +6,7 @@
 
 IBM · released 2024-04 · 8.05B params · apache-2.0
 
-**score 44.8** ±1.3 · #501 of 767 · from 5 benchmark results across 3 sources
+**score 44.8** ±1.3 · #502 of 771 · from 5 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -36,7 +36,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>              39.2%  ▂▁▁▄▂▅●█▆▂▂▂ beats 26/58   medium · avg 49%     21%  at its level
+<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>              39.2%  ▂▁▁▄▂▅●█▆▂▂▂ beats 26/58   medium · avg 50%     21%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   45.2%  ▁▁▁▁▁▁●▂▄█▄▃ beats 16/146  easy · avg 83%      2.8%  at its level · noisy
 </pre>
 

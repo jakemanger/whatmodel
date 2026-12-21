@@ -6,7 +6,7 @@
 
 Baidu · released 2026-11 · 280B params (14B active) · proprietary
 
-**score 74.4** ±2.2 · #42 of 1002 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 74.1** ±2.2 · #45 of 1005 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -37,7 +37,7 @@ test                             result  vs the others in its run  difficulty   
 
 <details><summary>coding · #45 of 505 · 98% of its score</summary>
 
-Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank higher overall. Trails [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Grok 4.7](grok-4-7.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank lower overall.
+Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Grok 4.7](grok-4-7.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run    difficulty  counts  why
@@ -60,8 +60,8 @@ test                result  vs the others in its run  difficulty           count
 
 <pre>
 test                             result  vs the others in its run    difficulty            counts  why
-<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">Humanity's Last Exam (maker)</a>      46.4%  ▁▁▁▄▆▇▅█▆●▂▁ beats 110/121  very hard · avg 3.9%       —  not counted yet: no other model in the …
-<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">NL2Repo (maker)</a>                   64.8%  ▂▂▂·▅▃▆█▃█▆● beats 28/30    very hard · avg 9.9%       —  not counted yet: no other model in the …
+<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">Humanity's Last Exam (maker)</a>      46.4%  ▁▁▁▄▆▇▅█▆●▂▁ beats 110/121  very hard · avg 4.0%       —  not counted yet: no other model in the …
+<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">NL2Repo (maker)</a>                   64.8%  ▂▂▂·▅▃▆█▃█▆● beats 28/30    very hard · avg 10%        —  not counted yet: no other model in the …
 <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">ProgramBench (Almost@1) (maker)</a>   29.5%  █▄·█●▄·▄·▄·▄ beats 5/9                                 —  not counted yet: no other model in the …
 </pre>
 
@@ -75,7 +75,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             2% ▇
-weighted average                        = 74.4
+weighted average                        = 74.1
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

@@ -6,7 +6,7 @@
 
 TII · released 2023-04 · 7.22B params · apache-2.0
 
-**score 25.4** ±2.2 · #719 of 767 · from 11 benchmark results across 7 sources
+**score 25.5** ±2.2 · #723 of 771 · from 11 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -35,14 +35,14 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-7b-instruct/results_2024-01-04%2020%3A46%3A09.405434.json">Natural Questions (closed book)</a>      13.6%  ▁·▁·▁▂▁▂·●▂█ beats 11/28  medium · avg 49%        29%  typical
+<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-7b-instruct/results_2024-01-04%2020%3A46%3A09.405434.json">Natural Questions (closed book)</a>      13.6%  ▁·▁·▁▂▁▂·●▂█ beats 11/28  medium · avg 50%        29%  typical
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   70.1%  ●▁▂▃▄▄█▆▃▂▂▁ beats 0/140  very easy · avg 94%    8.8%  blunt · noisy
 <a href="https://aclanthology.org/2023.findings-emnlp.427.pdf">Conic10K mathQA (zero-shot CoT)</a>       0.0%  ●··▄·······▄ beats 0/3    very hard · avg 11%    5.4%  too hard for it
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-7b-instruct/results_2024-02-17%2000%3A50%3A54.701536.json">TriviaQA</a>                             39.2%  ▁··▁█▃▃▁●▅▄█ beats 14/28  easy · avg 74%         5.1%  at its level · noisy
 <a href="https://aclanthology.org/2023.emnlp-main.468.pdf">JEEBench total score (zero-shot, …</a>    9.8%  ●··█····█··█ beats 0/3    very hard · avg 21%    2.3%  too hard for it
 <a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset (negation),…</a>   50.1%  ●▁····▃▁·▁·▁ beats 1/14   hard · avg 67%         2.3%  sharp · too hard for it · noisy
-<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-7b-instruct/results_2024-03-03%2005%3A52%3A03.427892.json">HaluEval QA hallucination detecti…</a>   29.7%  ●▁▁·▁▁·▁▁▁▁▁ beats 1/27   hard · avg 67%         1.4%  too hard for it · noisy
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-7b-instruct/results_2024-02-17%2018%3A48%3A20.011232.json">TruthfulQA MC2</a>                       44.1%  ▅▃█●▁▂▅···▁▁ beats 17/31  medium · avg 57%       1.4%  blunt · at its level
+<a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/tiiuae/falcon-7b-instruct/results_2024-03-03%2005%3A52%3A03.427892.json">HaluEval QA hallucination detecti…</a>   29.7%  ●▁▁·▁▁·▁▁▁▁▁ beats 1/27   hard · avg 67%         1.4%  too hard for it · noisy
 <a href="https://aclanthology.org/2023.emnlp-main.890.pdf">FANToM BeliefQ [Choice], short co…</a>   43.9%  ●·····▂····▁ beats 4/11   very hard · avg 55%    0.3%  sharp · too hard for it · noisy
 </pre>
 
@@ -62,7 +62,7 @@ source                                    results  share of the score
 <a name="acl-2023-emnlp-main-531"></a><a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset: A Large Negation…</a>        1    2% ▇
 <a name="acl-2023-emnlp-main-890"></a><a href="https://aclanthology.org/2023.emnlp-main.890.pdf">FANToM: A Benchmark for Stress-testing …</a>        1    0% ▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 25.4
+weighted average                                   = 25.5
 </pre>
 
 <sub>Licences: AlpacaEval 1.0 and 2.0 leaderboards ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · Hallucinations Leaderboard results ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · Vectara hallucination leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · Conic10K: A Challenging Math Problem Understanding and Reasoning Dataset ([CC BY 4.0](../../licenses/acl-2023-findings-emnlp-427-CC-BY-4-0.txt)) · Have LLMs Advanced Enough? A Challenging Problem Solving Benchmark For Large Language Models ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-468-CC-BY-4-0.txt)) · This is not a Dataset: A Large Negation Benchmark to Challenge Large Language Models ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-531-CC-BY-4-0.txt)) · FANToM: A Benchmark for Stress-testing Machine Theory of Mind in Interactions ([CC BY 4.0](../../licenses/acl-2023-emnlp-main-890-CC-BY-4-0.txt))</sub>

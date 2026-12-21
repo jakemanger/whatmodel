@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▂▃▇●▆█▅▂▁▁▁   #346 of 564*     39%      1
+math  ▁▂▃▇●▅█▅▂▁▁▁   #347 of 567*     39%      1
 </pre>
 
-<details><summary>math · #346 of 564 · 39% of its score</summary>
+<details><summary>math · #347 of 567 · 39% of its score</summary>
 
 Beats [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Mistral Large 2 (2411)](mistral-large-2.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test   result  vs the others in its run    difficulty      counts  why
 
 <pre>
 test            result  vs the others in its run    difficulty        counts  why
-<a href="https://arxiv.org/html/2305.17306v1">BIG-Bench Hard</a>   66.9%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 105/156  medium · avg 70%     56%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2305.17306v1">BIG-Bench Hard</a>   66.9%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 105/156  medium · avg 71%     57%  sharp · at its level · small run
 </pre>
 
 </details>

@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▂▃●█▆█▅▂▁▁▁   #459 of 561*     68%      2
+math  ▁▂▃●█▅█▅▂▁▁▁   #460 of 564*     68%      2
 </pre>
 
-<details><summary>math · #459 of 561 · 68% of its score</summary>
+<details><summary>math · #460 of 564 · 68% of its score</summary>
 
-Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
+Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Phi-3 Medium 128K Instruct](phi-3-medium-128k-instruct.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 
 <pre>
 test                  result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2206.14858v2">GSM8K (maker)</a>          16.2%  ▃····●··▃··█ beats 1/5    easy · avg 67%     59%  sharp
+<a href="https://arxiv.org/html/2206.14858v2">GSM8K (maker)</a>          16.2%  ▃····●··▃··█ beats 1/5    easy · avg 68%     59%  sharp
 <a href="https://arxiv.org/html/2206.14858v2">Minerva MATH (maker)</a>   14.1%  ▄··▄··▄·●··█ beats 3/5    hard · avg 34%    8.7%  typical
 </pre>
 

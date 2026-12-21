@@ -6,7 +6,7 @@
 
 Open Thoughts · released 2025-02 · 32.76B params · apache-2.0
 
-**score 54.0** ±1.2 · #319 of 767 · from 8 benchmark results across 2 sources · † no independently run results verified
+**score 53.8** ±1.2 · #325 of 771 · from 8 benchmark results across 2 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,22 +16,22 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃▆█▇●▅▄▂▁   #193 of 490*    3.8%      1
-math    ▁▁▃▆▇●█▅▂▁▁▁    #209 of 461     59%      3
+coding  ▁▁▁▃▆█▇●▅▄▂▁   #193 of 490*    3.7%      1
+math    ▁▂▃▆▇●█▅▂▁▁▁    #212 of 464     59%      3
 </pre>
 
-<details><summary>coding · #193 of 490 · 3.8% of its score</summary>
+<details><summary>coding · #193 of 490 · 3.7% of its score</summary>
 
 Beats [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md), [Grok 4.1 Fast (Reasoning)](grok-4-1-fast-reasoning.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/open-thoughts/OpenThinker-32B/blob/840749ca114a8f02be56f378d2999ad6d9e42d4f/README.md">LiveCodeBench v2 (maker)</a>   68.9%  ▄··█·▄···▄●█ beats 5/7    medium · avg 60%    3.8%  at its level · small run
+<a href="https://huggingface.co/open-thoughts/OpenThinker-32B/blob/840749ca114a8f02be56f378d2999ad6d9e42d4f/README.md">LiveCodeBench v2 (maker)</a>   68.9%  ▄··█·▄···▄●█ beats 5/7    medium · avg 60%    3.7%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>math · #209 of 461 · 59% of its score</summary>
+<details><summary>math · #212 of 464 · 59% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md), [GPT-4.1](gpt-4-1.md) here, though they rank higher overall. Trails [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [OpenThinker3 7B](openthinker3-7b.md), [Olmo 3 7B Think](olmo-3-7b-think.md) here, though they rank lower overall.
 
@@ -39,7 +39,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [Mistral Medium 3.5 (128B)](mistral-mediu
 test               result  vs the others in its run   difficulty           counts  why
 <a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">AIME 2024 (maker)</a>   68.0%  ▁▂·▂▁▂▂●█▅▆▁ beats 36/88   medium · avg 58%        25%  sharp · at its level · several runs
 <a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">MATH-500 (maker)</a>    90.6%  ▁▃▂▃▆▇●▇█▄▂▁ beats 46/91   very easy · avg 86%     18%  several runs
-<a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">AIME 2025 (maker)</a>   49.3%  ▁·▁▁▂▃●▇█▆▃▂ beats 37/143  medium · avg 37%        16%  sharp · at its level
+<a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">AIME 2025 (maker)</a>   49.3%  ▁·▁▁▂▃●▇█▆▃▂ beats 37/143  medium · avg 38%        17%  sharp · at its level
 </pre>
 
 </details>
@@ -48,7 +48,7 @@ test               result  vs the others in its run   difficulty           count
 
 <pre>
 test                  result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">GPQA Diamond (maker)</a>   63.5%  ▁▁▁▁▁▃▄●▆██▂ beats 128/368  medium · avg 52%     37%  sharp · at its level · several runs
+<a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">GPQA Diamond (maker)</a>   63.5%  ▁▁▁▁▁▃▄●▆█▇▂ beats 128/371  medium · avg 53%     37%  sharp · at its level · several runs
 </pre>
 
 </details>
@@ -62,7 +62,7 @@ source                                    results  share of the score
 <a name="card3-open-thoughts-openthinker2-32b"></a><a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">open-thoughts/OpenThinker2-32B model ca…</a>        4   61% ▇▇▇▇▇▇▇
 <a name="card3-open-thoughts-openthinker-32b"></a><a href="https://huggingface.co/open-thoughts/OpenThinker-32B/blob/840749ca114a8f02be56f378d2999ad6d9e42d4f/README.md">open-thoughts/OpenThinker-32B model car…</a>        4   38% ▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 54.0
+weighted average                                   = 53.8
 </pre>
 
 <sub>Licences: open-thoughts/OpenThinker2-32B model card ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · open-thoughts/OpenThinker-32B model card ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

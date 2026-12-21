@@ -6,7 +6,7 @@
 
 01.AI · released 2024-05 · proprietary
 
-**score 52.8** ±0.8 · comparison only: no current run option verified · from 6 benchmark results across 3 sources
+**score 52.7** ±0.8 · comparison only: no current run option verified · from 6 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 coding          ▁▁▁▃▅●█▆▅▃▂▁   #328 of 560*     17%      1
 chat &amp; writing  ▁▁▁▄▅▄▇●▇█▆▁   #260 of 487*     31%      1
-math            ▁▂▃●█▆█▅▂▁▁▁   #466 of 561*    6.0%      1
+math            ▁▂▃●█▅█▅▂▁▁▁   #469 of 564*    6.0%      1
 </pre>
 
 <details><summary>coding · #328 of 560 · 17% of its score</summary>
@@ -43,7 +43,7 @@ test                            result  vs the others in its run    difficulty  
 
 </details>
 
-<details><summary>math · #466 of 561 · 6.0% of its score</summary>
+<details><summary>math · #469 of 564 · 6.0% of its score</summary>
 
 Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 
@@ -58,9 +58,9 @@ test                         result  vs the others in its run  difficulty       
 
 <pre>
 test                                          result  vs the others in its run  difficulty           counts  why
-<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">MMLU-Redux (ZeroEval, 2,778 quest…</a>             82.2%  ▁·▁▁▄▄▄▅●▄▂▁ beats 36/53  easy · avg 76%          26%  at its level
+<a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/mmlu-redux.summary.json">MMLU-Redux (ZeroEval, 2,778 quest…</a>             82.2%  ▁·▁▁▄▄▄▅●▄▂▁ beats 36/53  easy · avg 77%          26%  at its level
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>             18.9%  ▁▁▃▆●█▁▁·▁▁▁ beats 27/57  hard · avg 17%          12%  sharp
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  55.2946 WB-Score  ▁·▁▁·▃█▄▇▆▅● beats 48/52  avg 44.207 WB-Score    7.2%  sharp
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  55.2946 WB-Score  ▁·▁▁·▃█▄▇▆▅● beats 48/52  avg 44.314 WB-Score    7.2%  sharp
 </pre>
 
 </details>
@@ -75,7 +75,7 @@ source                               results  share of the score
 <a name="alpaca-eval-leaderboard-apache"></a><a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 1.0 and 2.0 leaderboards</a>        1   31% ▇▇▇▇
 <a name="wildbench-leaderboard-data"></a><a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 leaderboard data</a>              1    7% ▇
 prior: pull toward the middle                   0% ▇
-weighted average                              = 52.8
+weighted average                              = 52.7
 </pre>
 
 <sub>Licences: WildEval ZeroEval published results ([Apache-2.0](../../licenses/zeroeval-published-results-Apache-2.0.txt)) · AlpacaEval 1.0 and 2.0 leaderboards ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · WildBench v2 leaderboard data ([Apache-2.0](https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/LICENSE))</sub>

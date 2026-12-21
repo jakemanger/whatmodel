@@ -6,7 +6,7 @@
 
 Amazon · released 2024-12 · closed weights
 
-**score 49.9** ±1.1 · #387 of 767 · from 17 benchmark results across 6 sources
+**score 49.9** ±1.1 · #390 of 771 · from 17 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄●▇▅▆▃▅▂▁▁    #246 of 337     14%      4
+agent tasks         ▁▁▄●▇▅▆▃▅▂▁▁    #249 of 340     14%      4
 coding              ▁▁▁▃▆●▇▆▅▄▂▁   #288 of 490*     28%      2
 chat &amp; writing      ▁▁▁▄▆▄●█▆█▇▁   #254 of 415*     11%      1
 math                ●··········█       #2 of 2*     13%      2
 vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #140 of 159     17%      3
 </pre>
 
-<details><summary>agent tasks · #246 of 337 · 14% of its score</summary>
+<details><summary>agent tasks · #249 of 340 · 14% of its score</summary>
 
-Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Granite 4.1 3B](granite-4-1-3b.md) here, though they rank lower overall.
+Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
@@ -65,7 +65,7 @@ test            result  vs the others in its run    difficulty  counts  why
 <pre>
 test               result  vs the others in its run  difficulty           counts  why
 <a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">AIME 2025 (maker)</a>    5.3%  ▁·▁●▂▃▅▇█▆▃▂ beats 4/143  very hard · avg 12%    7.8%  sharp · small run
-<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">MATH-500 (maker)</a>    76.6%  ▁▃▂▃●▇▅▇█▄▂▁ beats 23/91  easy · avg 79%         5.5%  small run
+<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">MATH-500 (maker)</a>    76.6%  ▁▃▂▃●▇▅▇█▄▂▁ beats 23/91  easy · avg 79%         5.4%  small run
 </pre>
 
 </details>
@@ -76,9 +76,9 @@ Trails [Qwen2-VL 7B Instruct](qwen2-vl-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [Int
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1019.2  ▁▁▂●▂▂▃▅▅▆██ beats 14/156  avg 1069            7.9%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1019.2  ▁▁▂●▂▂▃▅▅▆██ beats 14/156  avg 1070            8.0%  blunt
 <a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">CharXiv (reasoning questions) (ma…</a>   40.6%  ▂▄▃●▅▆▅▅▅█▆▂ beats 19/107  medium · avg 40%    4.4%  at its level · small run
-<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">CharXiv descriptive questions (ma…</a>   70.5%  ▂▄▄●█▄██▇▃▂▂ beats 13/62   easy · avg 73%      4.2%  at its level · small run
+<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">CharXiv descriptive questions (ma…</a>   70.5%  ▂▄▄●█▄██▇▃▂▂ beats 13/62   easy · avg 74%      4.2%  at its level · small run
 </pre>
 
 </details>
@@ -87,8 +87,8 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">GPQA Diamond (maker)</a>                 50.0%  ▁▁▁▁▁▃●▆▆██▂ beats 88/368   hard · avg 47%          10%  sharp · at its level · small run
-<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">MMLU (maker)</a>                         85.9%  ▁▁▁▁▁▂▂▅█▇●▄ beats 198/225  easy · avg 82%         6.0%  small run
+<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">GPQA Diamond (maker)</a>                 50.0%  ▁▁▁▁▁▃●▆▆█▇▂ beats 88/371   hard · avg 47%          10%  sharp · at its level · small run
+<a href="https://cdn.amazon.science/e5/e6/ccc5378c42dca467d1abe1628ec9/amazon-nova-premier-technical-report-and-model-card.pdf">MMLU (maker)</a>                         85.9%  ▁▁▁▁▁▂▂▅█▇●▄ beats 198/225  easy · avg 82%         5.9%  small run
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   98.2%  ▁▁▂▃▄▄█▆▃●▂▁ beats 124/140  very easy · avg 94%    0.8%  blunt · maxed out · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   94.9%  ▁▂▁▂▅█▂▃▃●▁▁ beats 93/100   very easy · avg 90%    0.0%  blunt
 </pre>

@@ -6,7 +6,7 @@
 
 LAION (OpenAssistant) · released 2023-05 · 12B params · apache-2.0
 
-**score 28.4** ±2.9 · #936 of 1002 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 28.4** ±2.9 · #939 of 1005 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

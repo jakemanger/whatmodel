@@ -6,7 +6,7 @@
 
 BigCode · released 2024-02 · 3.03B params · bigcode-openrail-m
 
-**score 34.8** ±0.6 · #660 of 767 · from 17 benchmark results across 5 sources
+**score 34.8** ±0.6 · #664 of 771 · from 17 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁●▆█▇▆▅▄▂▁    #448 of 490     88%      9
-math    ▁▁▃●▇▅█▅▂▁▁▁   #384 of 461*    2.8%      1
+math    ▁▂▃●▇▅█▅▂▁▁▁   #386 of 464*    2.7%      1
 </pre>
 
 <details><summary>coding · #448 of 490 · 88% of its score</summary>
@@ -31,7 +31,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2405.04324v1">MBPP</a>                                 42.4%  █·▅▃▃▃●▃▃▅·▅ beats 9/15   easy · avg 82%      7.1%  at its level · several runs
 <a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   31.7%  ▁·▂▁▂●▅█▄▄▁▂ beats 9/35   medium · avg 63%    4.9%  at its level
 <a href="https://arxiv.org/html/2405.04324v1">CRUXEval-I</a>                           32.1%  ▃▅●▃▃▅·▃▃▅·▅ beats 5/15   medium · avg 57%    3.0%  at its level · several runs
-<a href="https://arxiv.org/html/2402.19173v1">DS-1000 (maker)</a>                      25.0%  ▄▄·▄█●▄█·█·▄ beats 6/12   medium · avg 50%    2.8%  typical
+<a href="https://arxiv.org/html/2402.19173v1">DS-1000 (maker)</a>                      25.0%  ▄▄·▄█●▄█·█·▄ beats 6/12   medium · avg 50%    2.7%  typical
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   13.1%  ▄●█▃▄▇▄▁▇▃·▁ beats 5/35   medium · avg 47%    2.5%  typical
 <a href="https://arxiv.org/html/2405.04324v1">CRUXEval-O</a>                           34.0%  ▃·▃█●▅▃·▃▃▅▃ beats 6/15   medium · avg 54%    2.4%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>   11.0%  ▁·▁▁▄●█▄█▁▅▅ beats 8/35   medium · avg 53%    2.0%  sharp
@@ -39,13 +39,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #384 of 461 · 2.8% of its score</summary>
+<details><summary>math · #386 of 464 · 2.7% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Phi-3 Medium 128K Instruct](phi-3-medium-128k-instruct.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2402.19173v1">GSM8K (maker)</a>   27.7%  ▄▄▄·▄●·██·█▄ beats 5/12   easy · avg 77%    2.8%  sharp · at its level
+<a href="https://arxiv.org/html/2402.19173v1">GSM8K (maker)</a>   27.7%  ▄▄▄·▄●·██·█▄ beats 5/12   easy · avg 77%    2.7%  sharp · at its level
 </pre>
 
 </details>
@@ -55,7 +55,7 @@ test           result  vs the others in its run  difficulty      counts  why
 <pre>
 test                             result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2403.19114v1">EvoEval (overall)</a>                 20.2%  ▂▂●▄▄█▁▄▅▃▁▃ beats 4/42   medium · avg 54%    6.5%  typical
-<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete) (maker)</a>   21.4%  ●▁▁▄▂▅▇█▆▂▂▂ beats 1/58   medium · avg 49%    3.0%  at its level
+<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete) (maker)</a>   21.4%  ●▁▁▄▂▅▇█▆▂▂▂ beats 1/58   medium · avg 50%    3.0%  at its level
 </pre>
 
 </details>

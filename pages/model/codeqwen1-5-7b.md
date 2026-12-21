@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-04 · 7.25B params · other (tongyi-qianwen-research)
 
-**score 41.9** ±0.8 · #563 of 767 · from 4 benchmark results across 2 sources
+**score 41.9** ±0.8 · #566 of 771 · from 4 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -36,7 +36,7 @@ test        result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test                     result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>   45.6%  ▂▁▁▄▂▅▇█●▂▂▂ beats 43/58  medium · avg 49%    6.5%  at its level
+<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>   45.6%  ▂▁▁▄▂▅▇█●▂▂▂ beats 43/58  medium · avg 50%    6.5%  at its level
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 Mistral · released 2026-12 · 95.2B params (6.7B active) · Mistral 5 Ecosystem Open-Weight License
 
-**score 71.9** ±2.0 · #70 of 1002 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 72.6** ±0.9 · #60 of 771 · from 6 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,40 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▆▅▅●▄▁▁▁   #65 of 374*     98%      1
+agent tasks  ▁▁▄█▇▅▆●▅▂▁▁   #67 of 340*     23%      1
+math         ▁▂▃▆▇▅█▅●▁▁▁   #32 of 464*     47%      2
 </pre>
 
-<details><summary>agent tasks · #65 of 374 · 98% of its score</summary>
+<details><summary>agent tasks · #67 of 340 · 23% of its score</summary>
 
-Beats [GPT-5.6 Luna](gpt-5-6-luna.md), [Gemini 3.7 Flash](gemini-3-7-flash.md), [MiniMax M3.1 Flash](minimax-m3-1-flash.md) here, though they rank higher overall. Trails [Qwen4-35B-A3B](qwen4-35b-a3b.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
+Beats [GPT-5.6 Luna](gpt-5-6-luna.md), [Gemini 3.7 Flash](gemini-3-7-flash.md) here, though they rank higher overall. Trails [Qwen4-35B-A3B](qwen4-35b-a3b.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0380 IPS  ▁▁▁▃▃●▃▂▂▁▁▁ beats 27/82  avg -0.534 IPS     98%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0380 IPS  ▁▁▁▃▃●▃▂▂▁▁▁ beats 27/82  avg -0.534 IPS     23%  sharp
+</pre>
+
+</details>
+
+<details><summary>math · #32 of 464 · 47% of its score</summary>
+
+Beats [Qwen4-Max](qwen4-max.md), [Qwen3.8 Max (2.4T-A95B)](qwen3-8-2-4t-a95b.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall.
+
+<pre>
+test                       result  vs the others in its run    difficulty            counts  why
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   77.5%  ▁··▁▁▂▄▄█●▄▃ beats 75/108   very hard · avg 1.5%     45%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   100.0%  ▂▃▃▃▂▂▅▆▇▃▂● beats 203/228  very hard · avg 7.9%    1.4%  sharp · maxed out · noisy
+</pre>
+
+</details>
+
+<details><summary>other tests (3)</summary>
+
+<pre>
+test                          result  vs the others in its run    difficulty            counts  why
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   24.0%  ▆·▃█●▆▄▁▁▁·▁ beats 47/101   very hard · avg 9.3%     19%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   91.4%  ▁▁▁▁▂▃▅▄▅▇●▃ beats 200/241  hard · avg 40%          7.3%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              14.7%  ▁▃●▂▆█▄▄▃··▁ beats 13/111   very hard · avg 6.9%    3.6%  at its level · noisy
 </pre>
 
 </details>
@@ -36,12 +60,13 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle             2% ▇
-weighted average                        = 71.9
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">Epoch AI</a>                             5   77% ▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   23% ▇▇▇
+prior: pull toward the middle             0% ▇
+weighted average                        = 72.6
 </pre>
 
-<sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>
+<sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>
 
 ## How to run it
 

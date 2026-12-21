@@ -6,7 +6,7 @@
 
 NVIDIA · released 2025-12 · 8.19B params · nvidia-open-model-license
 
-**score 57.4** ±1.0 · #253 of 767 · from 12 benchmark results across 1 source · † no independently run results verified
+**score 57.3** ±1.0 · #257 of 771 · from 12 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●▇▅▆▃▅▂▁▁   #231 of 337*    7.7%      2
+agent tasks     ▁▁▄●▇▅▆▃▅▂▁▁   #234 of 340*    7.8%      2
 coding          ▁▁▁▃▆█●▆▅▄▂▁    #227 of 490     49%      4
 chat &amp; writing  ▁▁▁▄▆▄▇█▆●▇▁   #123 of 415*    1.9%      1
-math            ▁▁▃▆▇▅●▅▂▁▁▁   #151 of 461*     20%      2
+math            ▁▂▃▆▇▅●▅▂▁▁▁   #154 of 464*     20%      2
 </pre>
 
-<details><summary>agent tasks · #231 of 337 · 7.7% of its score</summary>
+<details><summary>agent tasks · #234 of 340 · 7.8% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -59,7 +59,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #151 of 461 · 20% of its score</summary>
+<details><summary>math · #154 of 464 · 20% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall.
 
@@ -75,9 +75,9 @@ test               result  vs the others in its run   difficulty        counts  
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://arxiv.org/html/2512.13607v2">GPQA Diamond (maker)</a>                 66.5%  ▁▁▁▁▁▃▄●▆██▂ beats 144/368  hard · avg 47%       12%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2512.13607v2">MMLU (maker)</a>                         83.7%  ▁▁▁▁▁▂▂▅█▇●▄ beats 187/225  medium · avg 72%    6.7%  small run
-<a href="https://arxiv.org/html/2512.13607v2">MMLU-Pro (maker)</a>                     75.7%  ▁▁·▁▁▁▃▂▄●█▁ beats 112/203  medium · avg 61%    5.3%  at its level · small run
+<a href="https://arxiv.org/html/2512.13607v2">GPQA Diamond (maker)</a>                 66.5%  ▁▁▁▁▁▃▄●▆█▇▂ beats 144/371  hard · avg 47%       12%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2512.13607v2">MMLU (maker)</a>                         83.7%  ▁▁▁▁▁▂▂▅█▇●▄ beats 187/225  medium · avg 72%    6.8%  small run
+<a href="https://arxiv.org/html/2512.13607v2">MMLU-Pro (maker)</a>                     75.7%  ▁▁·▁▁▁▃▂▄●█▁ beats 112/203  medium · avg 61%    5.4%  at its level · small run
 <a href="https://arxiv.org/html/2512.13607v2">IFBench (aggregation unspecified)…</a>   40.8%  ▅▃▁▄●▁▃▅█▇▁▁ beats 29/94    hard · avg 31%      3.4%  at its level · small run
 </pre>
 
@@ -91,7 +91,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                               results  share of the score
 <a name="report-2512.13607v2"></a><a href="https://arxiv.org/html/2512.13607v2">NVIDIA (submitted / maker-reported)</a>       12  100% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                   0% ▇
-weighted average                              = 57.4
+weighted average                              = 57.3
 </pre>
 
 <sub>Licences: NVIDIA ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  █·█······█·●      #1 of 4*    2.6%      2
-math    ▁▂▃▇●▆█▅▂▁▁▁   #301 of 561     21%      3
+math    ▁▂▃▇●▅█▅▂▁▁▁   #302 of 564     21%      3
 </pre>
 
 <details><summary>coding · #1 of 4 · 2.6% of its score</summary>
@@ -30,7 +30,7 @@ test               result  vs the others in its run   difficulty        counts  
 
 </details>
 
-<details><summary>math · #301 of 561 · 21% of its score</summary>
+<details><summary>math · #302 of 564 · 21% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
@@ -82,7 +82,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2204.02311v5">MultiRC (SuperGLUE, prompted, F1a…</a>   83.5%  ▃·▃██···▅··● beats 10/10    very easy · avg 86%     0.4%  small run
 <a href="https://arxiv.org/html/2212.13138v1">PubMedQA (few-shot prompted) (mak…</a>   55.0%  ▄·······●▄▄█ beats 1/5      medium · avg 76%        0.3%  at its level · noisy
 <a href="https://arxiv.org/html/2203.11171v4">MultiArith (maker)</a>                   94.7%  █·········●█ beats 1/2      very easy · avg 93%     0.3%  noisy · small run
-<a href="https://arxiv.org/html/2204.02311v5">SQuAD 2.0 (prompted, F1) (maker)</a>     80.8%  ▃▃···▃▃█▃▃▃● beats 10/10    very easy · avg 85%     0.3%  small run
+<a href="https://arxiv.org/html/2204.02311v5">SQuAD 2.0 (prompted, F1) (maker)</a>     80.8%  ▃▃···▃▃█▃▃▃● beats 10/10    very easy · avg 86%     0.3%  small run
 <a href="https://arxiv.org/html/2204.02311v5">ANLI Round 3 (prompted) (maker)</a>      45.7%  ▂·▆▂██·▄··▂● beats 16/16    hard · avg 44%          0.3%  small run
 <a href="https://arxiv.org/html/2204.02311v5">SuperGLUE WSC (prompted) (maker)</a>     89.1%  █··▁·▃·▄▂▁▅● beats 26/26    medium · avg 82%        0.2%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2204.02311v5">Winograd Schema Challenge (WSC273…</a>   90.1%  █▃·▅▃▃█▅██▅● beats 21/21    easy · avg 92%          0.2%  blunt · small run

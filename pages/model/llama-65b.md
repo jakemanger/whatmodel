@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  ▁▁▁●▅██▆▅▃▂▁   #518 of 560     15%      2
-math    ▁▂▃▇●▆█▅▂▁▁▁   #315 of 561     15%      2
+math    ▁▂▃▇●▅█▅▂▁▁▁   #317 of 564     15%      2
 </pre>
 
 <details><summary>coding · #518 of 560 · 15% of its score</summary>
@@ -32,9 +32,9 @@ test          result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>math · #315 of 561 · 15% of its score</summary>
+<details><summary>math · #317 of 564 · 15% of its score</summary>
 
-Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
 
 <pre>
 test          result  vs the others in its run  difficulty      counts  why
@@ -55,7 +55,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.emnlp-industry.17.pdf">F2WTQ free-form table QA, 2-shot …</a>   36.2%  ▄···█·▄●··▄▄ beats 4/7     medium · avg 57%       4.2%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.102.pdf">HellaSwag</a>                            80.7%  ▅█······▃▃·● beats 8/8     very easy · avg 92%    4.1%  several runs
 <a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   65.1%  ▂·▄·▂█▄▄█▄▂● beats 21/21   easy · avg 75%         3.3%  blunt · at its level
-<a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   35.3%  ▅····▃▅·██·● beats 12/13   medium · avg 53%       2.8%  at its level
+<a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   35.3%  ▅····▃▅·██·● beats 12/13   medium · avg 54%       2.8%  at its level
 <a href="https://arxiv.org/html/2302.13971v1">Natural Questions (closed book) (…</a>   35.0%  ▂▁▁▁▂▄▄▃▅█●▁ beats 67/68   medium · avg 54%       2.1%  at its level
 <a href="https://arxiv.org/html/2302.13971v1">OpenBookQA (maker)</a>                   60.2%  ▅▁▁▁▃▃▆█●▃▁▁ beats 92/108  easy · avg 77%         2.0%  at its level
 <a href="https://arxiv.org/html/2302.13971v1">TriviaQA (maker)</a>                     72.6%  ▁▁▂▂▄▄▃▆▅█●▃ beats 72/82   easy · avg 85%         1.8%  at its level

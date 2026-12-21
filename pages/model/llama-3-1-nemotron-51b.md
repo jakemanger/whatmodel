@@ -6,7 +6,7 @@
 
 NVIDIA · released 2024-09 · 51.5B params · nvidia-open-model-license
 
-**score 51.9** ±1.7 · #356 of 767 · from 6 benchmark results across 2 sources
+**score 51.8** ±1.7 · #359 of 771 · from 6 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ▁▁▁▄▆▄●█▆█▇▁   #260 of 415*     27%      1
-math            ▁▁▃▆●▅█▅▂▁▁▁   #299 of 461*     22%      1
+math            ▁▂▃▆●▅█▅▂▁▁▁   #301 of 464*     22%      1
 </pre>
 
 <details><summary>chat &amp; writing · #260 of 415 · 27% of its score</summary>
@@ -31,7 +31,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #299 of 461 · 22% of its score</summary>
+<details><summary>math · #301 of 464 · 22% of its score</summary>
 
 Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-2-8b.md), [Llama 3.3 70B Instruct](llama-3-3-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ test                   result  vs the others in its run    difficulty        cou
 <a href="https://arxiv.org/html/2411.19146v5">ARC Challenge (maker)</a>   69.2%  ▄▁▂▂▄▇█▅●▃▁▁ beats 117/145  medium · avg 67%     17%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2411.19146v5">MMLU (maker)</a>            80.2%  ▁▁▁▁▁▂▂▅█▇●▄ beats 174/225  easy · avg 77%       16%  at its level · small run
 <a href="https://arxiv.org/html/2411.19146v5">WinoGrande (maker)</a>      84.5%  ▁▁▁▁▂▁▁▄▇█▃● beats 131/133  easy · avg 83%      9.1%  at its level · small run
-<a href="https://arxiv.org/html/2411.19146v5">HellaSwag (maker)</a>       85.6%  ▁▁▁▂▂▂▄▆██●▂ beats 129/137  easy · avg 85%      7.4%  small run
+<a href="https://arxiv.org/html/2411.19146v5">HellaSwag (maker)</a>       85.6%  ▁▁▁▂▂▂▄▆██●▂ beats 129/137  easy · avg 85%      7.3%  small run
 </pre>
 
 </details>
@@ -63,7 +63,7 @@ source                                    results  share of the score
 <a name="paper-2411.19146v5-puzzle"></a><a href="https://arxiv.org/html/2411.19146v5">Puzzle: Distillation-Based NAS for Infe…</a>        5   71% ▇▇▇▇▇▇▇▇▇
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   27% ▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 51.9
+weighted average                                   = 51.8
 </pre>
 
 <sub>Licences: Puzzle: Distillation-Based NAS for Inference-Optimized LLMs ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

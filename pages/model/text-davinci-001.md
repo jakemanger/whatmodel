@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 chat &amp; writing  ●▁▁▄▅▄▇█▇█▆▁   #482 of 487*     18%      2
-math            ▁▂▃●█▆█▅▂▁▁▁   #453 of 561*     10%      1
+math            ▁▂▃●█▅█▅▂▁▁▁   #455 of 564*     10%      1
 </pre>
 
 <details><summary>chat &amp; writing · #482 of 487 · 18% of its score</summary>
@@ -32,7 +32,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>math · #453 of 561 · 10% of its score</summary>
+<details><summary>math · #455 of 564 · 10% of its score</summary>
 
 Beats [Athene-70B](athene-70b.md), [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md) here, though they rank higher overall. Trails [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
 
@@ -52,13 +52,13 @@ test                                result  vs the others in its run    difficul
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">BoolQ</a>                                64.2%  ▁····▁▂●▆▅▆▄ beats 34/103   medium · avg 78%       4.9%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">OpenBookQA</a>                           52.8%  ▅▁▁▁▃▃▆●▁▃▁▁ beats 77/108   easy · avg 78%         4.8%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">HellaSwag</a>                            77.6%  ▁▁▁▂▂▂▄▆█●▄▂ beats 103/137  very easy · avg 90%    4.3%  at its level
-<a href="https://arxiv.org/html/2312.06281v2">EQ-Bench v1 (60 questions, paper …</a>   15.2%  ●··▄·▂▆▄▂█·▂ beats 0/14     medium · avg 54%       4.1%  at its level
+<a href="https://arxiv.org/html/2312.06281v2">EQ-Bench v1 (60 questions, paper …</a>   15.2%  ●··▄·▂▆▄▂█·▂ beats 0/14     medium · avg 55%       4.1%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">WinoGrande</a>                           66.3%  ▁▁▁▁▂▁▁▄●█▃▁ beats 69/133   easy · avg 87%         4.1%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">COPA</a>                                 83.0%  ▁·▁▁▁▅▄●▆▂▁▁ beats 35/68    easy · avg 92%         3.4%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">Natural Questions (closed book)</a>       4.8%  ▂▁▁▁▂●▄▃▅█▅▁ beats 14/68    very hard · avg 13%    2.9%  too hard for it
 <a href="https://aclanthology.org/2023.acl-long.550.pdf">CSK-PN boolean commonsense QA (10…</a>   80.6%  ▃·▃·····●▃▃█ beats 2/7      easy · avg 87%         2.4%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">ARC Easy</a>                             67.0%  ▁▃▄●▆▄▁·▁▁·▁ beats 50/101   easy · avg 81%         2.3%  blunt · at its level
-<a href="https://aclanthology.org/2022.emnlp-main.340.pdf">Super-NaturalInstructions English…</a>   52.1%  █····█··●··█ beats 2/3      easy · avg 71%         2.2%  at its level
+<a href="https://aclanthology.org/2022.emnlp-main.340.pdf">Super-NaturalInstructions English…</a>   52.1%  █····█··●··█ beats 2/3      easy · avg 71%         2.1%  at its level
 <a href="https://aclanthology.org/2023.findings-acl.551.pdf">SelfAware unanswerable-question d…</a>   49.6%  █●▄▄·······▄ beats 2/5      medium · avg 63%       1.7%  blunt · at its level
 <a href="https://aclanthology.org/2023.acl-long.754.pdf">Super-NaturalInstructions English…</a>   40.8%  ▄·▄······▄▄● beats 4/5      medium · avg 64%       1.4%  at its level · noisy · small run
 <a href="https://aclanthology.org/2023.emnlp-main.758.pdf">PIQA</a>                                 79.1%  ▁▁▂▂▄▆●▄▂▁·▁ beats 85/127   easy · avg 86%         1.4%  blunt · at its level

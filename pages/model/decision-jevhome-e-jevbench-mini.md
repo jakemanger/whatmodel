@@ -6,7 +6,7 @@
 
 Jibril Frej
 
-**score 31.5** ±2.1 · #464 of 541 · from 6 benchmark results across 1 source
+**score 31.4** ±2.1 · #494 of 574 · from 6 benchmark results across 1 source
 
 ## What it's good at
 
@@ -14,10 +14,10 @@ Jibril Frej
 
 <pre>
 task         vs the others       rank  counts  tests
-consistency  ▃·▂▂·●▃·▃▅▃█   #17 of 21     45%      5
+consistency  ▃·▂▂·●▃·▃▅▃█   #17 of 21     44%      5
 </pre>
 
-<details><summary>consistency · #17 of 21 · 45% of its score</summary>
+<details><summary>consistency · #17 of 21 · 44% of its score</summary>
 
 Beats [CLM v0.1 (JevBench mini)](decision-clm-jevbench-mini.md), [Laya (typed-decisions) (JevBench mini)](decision-laya-typed-jevbench-mini.md) here, though they rank higher overall.
 
@@ -36,7 +36,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · unchanged-a…</a>   55.8%  ●·▂·▂···▂▂▁█ beats 0/20   very easy · avg 88%     53%  sharp · at its level
+<a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench mini 0.1.0 · unchanged-a…</a>   55.8%  ●·▂·▂···▂▂▁█ beats 0/20   very easy · avg 88%     54%  sharp · at its level
 </pre>
 
 </details>
@@ -49,7 +49,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                  results  share of the score
 <a name="jevbench-mini-010"></a><a href="https://huggingface.co/datasets/JevBench/jevbench/blob/cfd3325a6ff0752cda83f799c507ce81c4d0c58d/results/leaderboard.json">JevBench 0.1.0 mini evaluation reports</a>        6   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                      2% ▇
-weighted average                                 = 31.5
+weighted average                                 = 31.4
 </pre>
 
 <sub>Licences: JevBench 0.1.0 mini evaluation reports ([Apache-2.0](../../licenses/jevbench-Apache-2.0.txt))</sub>

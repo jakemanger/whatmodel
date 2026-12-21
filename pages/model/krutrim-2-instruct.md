@@ -6,7 +6,7 @@
 
 Krutrim (Ola) · released 2025-02 · 12B params · other (krutrim-community-license-agreement-version-1.0)
 
-**score 54.8** ±4.0 · #358 of 1002 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 54.8** ±4.0 · #360 of 1005 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

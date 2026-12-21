@@ -6,7 +6,7 @@
 
 Mistral · released 2025-08 · closed weights
 
-**score 62.8** ±2.3 · comparison only: no current run option verified · from 4 benchmark results across 3 sources
+**score 62.7** ±2.3 · comparison only: no current run option verified · from 4 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▃█▆▅●▃▄▁▁▁   #137 of 378*     12%      1
+agent tasks         ▁▁▄█▆▅●▃▄▂▁▁   #140 of 381*     12%      1
 chat &amp; writing      ▁▁▁▄▅▄▇█▇●▆▁   #135 of 487*     48%      1
 vision &amp; documents  ▁▁▂▃▂▃▅●▆▇█▄   #125 of 195*     36%      1
 </pre>
 
-<details><summary>agent tasks · #137 of 378 · 12% of its score</summary>
+<details><summary>agent tasks · #140 of 381 · 12% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, th
 
 <pre>
 test                             result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1159.6  ▁▁▂▂▂▂▃●▅▆██ beats 53/156  avg 1069       36%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1159.6  ▁▁▂▂▂▂▃●▅▆██ beats 53/156  avg 1070       36%  blunt
 </pre>
 
 </details>
@@ -73,7 +73,7 @@ source                             results  share of the score
 <a name="galileo-agent-leaderboard"></a><a href="https://huggingface.co/spaces/galileo-ai/agent-leaderboard/blob/8158b75ae542c2e847ff6d517a0b66caa704b19a/results_v2.csv">Galileo Agent Leaderboard</a>                1   12% ▇
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard</a>        1    2% ▇
 prior: pull toward the middle                 2% ▇
-weighted average                            = 62.8
+weighted average                            = 62.7
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Galileo Agent Leaderboard ([Apache-2.0](../../licenses/galileo-agent-leaderboard-Apache-2.0.txt)) · Vectara hallucination leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

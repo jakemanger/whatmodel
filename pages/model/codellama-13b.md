@@ -6,7 +6,7 @@
 
 Meta · released 2023-08 · 13.02B params · llama2
 
-**score 38.0** ±0.5 · #623 of 767 · from 23 benchmark results across 7 sources
+**score 38.0** ±0.5 · #627 of 771 · from 23 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  ▁▁▁▃●█▇▆▅▄▂▁    #428 of 490     87%     11
-math    ▁▁▃●▇▅█▅▂▁▁▁   #354 of 461*    4.7%      1
+math    ▁▂▃●▇▅█▅▂▁▁▁   #357 of 464*    4.6%      1
 </pre>
 
 <details><summary>coding · #428 of 490 · 87% of its score</summary>
@@ -32,8 +32,8 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   37.8%  ▁·▂▁▂▆●█▄▄▁▂ beats 15/35  medium · avg 63%    4.6%  at its level
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                52.6%  ▁···▁▁▂▅●█▆▂ beats 23/75  easy · avg 67%      3.5%  at its level
 <a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-I (maker)</a>                   42.5%  ▁··▁▅▂●▇▁··▁ beats 14/22  medium · avg 57%    3.0%  at its level · several runs
-<a href="https://arxiv.org/html/2402.19173v1">DS-1000</a>                              25.1%  ▄▄·▄██●█·█·▄ beats 7/12   medium · avg 50%    2.6%  at its level
 <a href="https://github.com/facebookresearch/cruxeval/blob/190faf16d175b5847b0af05d937872b1fb395942/samples/evaluation_results.zip">CRUXEval-O (maker)</a>                   39.7%  ▁·▂▃▁●▁▂···▁ beats 9/22   medium · avg 54%    2.6%  blunt · at its level · several runs
+<a href="https://arxiv.org/html/2402.19173v1">DS-1000</a>                              25.1%  ▄▄·▄██●█·█·▄ beats 7/12   medium · avg 50%    2.6%  at its level
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   15.0%  ▄▇●▃▄▇▄▁▇▃·▁ beats 10/35  medium · avg 47%    2.5%  typical
 <a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>    9.5%  ▁·▁▁●██▄█▁▅▅ beats 5/35   medium · avg 53%    2.2%  sharp
 <a href="https://arxiv.org/html/2311.10702v2">Tulu 2: CodexEval pass@10</a>            69.8%  ▃▃▃·▆▃▃●▃▂▂▅ beats 18/25  easy · avg 84%      1.9%  sharp · at its level
@@ -41,13 +41,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #354 of 461 · 4.7% of its score</summary>
+<details><summary>math · #357 of 464 · 4.6% of its score</summary>
 
-Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Gemma 2 27B IT](gemma-2-27b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [Qwen3 0.6B](qwen3-0-6b.md), [StarCoder2 7B](starcoder2-7b.md) here, though they rank lower overall.
+Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [Qwen3 0.6B](qwen3-0-6b.md), [StarCoder2 7B](starcoder2-7b.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2311.10702v2">GSM8K</a>   22.0%  ▆▂●█▅▅▃▆···▂ beats 5/25   easy · avg 77%    4.7%  sharp · at its level · several runs
+<a href="https://arxiv.org/html/2311.10702v2">GSM8K</a>   22.0%  ▆▂●█▅▅▃▆···▂ beats 5/25   easy · avg 77%    4.6%  sharp · at its level · several runs
 </pre>
 
 </details>
@@ -57,7 +57,7 @@ test   result  vs the others in its run  difficulty      counts  why
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2311.10702v2">BIG-Bench Hard</a>                       49.5%  ▁·····▂●▂▅·▁ beats 13/25  easy · avg 75%      3.7%  sharp · at its level
-<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>              32.0%  ▂▁▁▄●▅▇█▆▂▂▂ beats 13/58  medium · avg 49%    2.8%  at its level
+<a href="https://arxiv.org/html/2406.15877v4">BigCodeBench (Complete)</a>              32.0%  ▂▁▁▄●▅▇█▆▂▂▂ beats 13/58  medium · avg 50%    2.8%  at its level
 <a href="https://arxiv.org/html/2311.10702v2">MMLU</a>                                 37.5%  ▁●▃▃▄█▄▁█··▁ beats 1/25   easy · avg 74%      1.6%  at its level
 <a href="https://arxiv.org/html/2311.10702v2">Tulu 2: TyDiQA gold passage, 1-sh…</a>   52.1%  ▂··▁▃▂▂▂●▅▁▂ beats 15/25  medium · avg 60%    0.4%  blunt · at its level
 </pre>
@@ -70,7 +70,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="evalplus-published-runs"></a><a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">EvalPlus / EvalPerf published evaluatio…</a>        3   42% ▇▇▇▇▇
+<a name="evalplus-published-runs"></a><a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">EvalPlus / EvalPerf published evaluatio…</a>        3   43% ▇▇▇▇▇
 <a name="paper-2402.19173v1"></a><a href="https://arxiv.org/html/2402.19173v1">StarCoder 2 and The Stack v2: The Next …</a>        4   17% ▇▇
 <a name="paper-2405.04324v1"></a><a href="https://arxiv.org/html/2405.04324v1">Granite Code Models: A Family of Open F…</a>        6   16% ▇▇
 <a name="paper-2308.12950v3"></a><a href="https://arxiv.org/html/2308.12950v3">Code Llama: Open Foundation Models for …</a>        2   10% ▇
