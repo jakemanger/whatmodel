@@ -559306,7 +559306,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine afm-juri-lite-32m; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-afm-juri-lite-32m",
@@ -559326,7 +559327,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine afm-juri-lite-32m; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-afm-juri-lite-32m",
@@ -559746,7 +559748,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine apus-reflex2.2-loop; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-apus-reflex2-2-loop",
@@ -559766,7 +559769,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine apus-reflex2.2-loop; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-apus-reflex2-2-loop",
@@ -560186,7 +560190,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine apus-reflex2.2-think; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-apus-reflex2-2-think",
@@ -560206,7 +560211,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine apus-reflex2.2-think; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-apus-reflex2-2-think",
@@ -560626,7 +560632,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine boole-4b; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-boole-4b",
@@ -560646,7 +560653,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine boole-4b; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-boole-4b",
@@ -561066,7 +561074,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine colibri-2b; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-colibri-2b",
@@ -561086,7 +561095,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine colibri-2b; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-colibri-2b",
@@ -561506,7 +561516,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine colibri-4b; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-colibri-4b",
@@ -561526,7 +561537,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine colibri-4b; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-colibri-4b",
@@ -561926,7 +561938,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine flyai-decision-4b-loop; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-flyai-decision-4b-loop",
@@ -561946,7 +561959,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine flyai-decision-4b-loop; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-flyai-decision-4b-loop",
@@ -562366,7 +562380,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine h2o-lightning-27b-v2.0; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-h2o-lightning-27b-v2-0",
@@ -562386,7 +562401,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine h2o-lightning-27b-v2.0; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-h2o-lightning-27b-v2-0",
@@ -562926,7 +562942,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine herb-r-150m; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-herb-r-150m",
@@ -562946,7 +562963,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine herb-r-150m; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-herb-r-150m",
@@ -563366,7 +563384,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine if-yfxj-27b-v4; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-if-yfxj-27b-v4",
@@ -563386,7 +563405,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine if-yfxj-27b-v4; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-if-yfxj-27b-v4",
@@ -563806,7 +563826,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine if-yfxj-32b-v2; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-if-yfxj-32b-v2",
@@ -563826,7 +563847,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine if-yfxj-32b-v2; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-if-yfxj-32b-v2",
@@ -564246,7 +564268,8 @@
     "by": "independent",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine jina-decision-v1; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-jina-decision-v1",
@@ -564266,7 +564289,8 @@
     "by": "independent",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine jina-decision-v1; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-jina-decision-v1",
@@ -564686,7 +564710,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine kestrel-150m; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-kestrel-150m",
@@ -564706,7 +564731,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine kestrel-150m; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-kestrel-150m",
@@ -565126,7 +565152,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine piccolo-0.8b-t1216; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-piccolo-0-8b-t1216",
@@ -565146,7 +565173,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine piccolo-0.8b-t1216; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-piccolo-0-8b-t1216",
@@ -565566,7 +565594,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine piccolo-2b-t1216; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-piccolo-2b-t1216",
@@ -565586,7 +565615,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine piccolo-2b-t1216; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-piccolo-2b-t1216",
@@ -566006,7 +566036,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine piccolo-4b-t1216; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-piccolo-4b-t1216",
@@ -566026,7 +566057,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine piccolo-4b-t1216; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-piccolo-4b-t1216",
@@ -566446,7 +566478,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine reax-1.5; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-reax-1-5",
@@ -566466,7 +566499,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine reax-1.5; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-reax-1-5",
@@ -566886,7 +566920,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine saif-0.8b-r3; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-saif-0-8b-r3",
@@ -566906,7 +566941,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine saif-0.8b-r3; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-saif-0-8b-r3",
@@ -567326,7 +567362,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine saif-27b-r3; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-saif-27b-r3",
@@ -567346,7 +567383,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine saif-27b-r3; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-saif-27b-r3",
@@ -567766,7 +567804,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine saif-2b-r3; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-saif-2b-r3",
@@ -567786,7 +567825,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine saif-2b-r3; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-saif-2b-r3",
@@ -568206,7 +568246,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine saif-4b-r3; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-saif-4b-r3",
@@ -568226,7 +568267,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine saif-4b-r3; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-saif-4b-r3",
@@ -568646,7 +568688,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine saif-9b-r3; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-saif-9b-r3",
@@ -568666,7 +568709,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine saif-9b-r3; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-saif-9b-r3",
@@ -569086,7 +569130,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine searchone-27b-v2; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-searchone-27b-v2",
@@ -569106,7 +569151,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine searchone-27b-v2; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-searchone-27b-v2",
@@ -569526,7 +569572,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine seligo2-31b; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-seligo2-31b",
@@ -569546,7 +569593,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine seligo2-31b; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-seligo2-31b",
@@ -569966,7 +570014,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine sleabhac; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-sleabhac",
@@ -569986,7 +570035,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine sleabhac; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-sleabhac",
@@ -570526,7 +570576,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine starlord-27b-v2.2-evod-preview; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-starlord-27b-v2-2-evod-preview",
@@ -570546,7 +570597,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine starlord-27b-v2.2-evod-preview; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-starlord-27b-v2-2-evod-preview",
@@ -570966,7 +571018,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine starlord-9b-v2.1-evod-preview; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-starlord-9b-v2-1-evod-preview",
@@ -570986,7 +571039,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine starlord-9b-v2.1-evod-preview; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-starlord-9b-v2-1-evod-preview",
@@ -571406,7 +571460,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine sysone-micro-v1-e2; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-sysone-micro-v1-e2",
@@ -571426,7 +571481,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine sysone-micro-v1-e2; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-sysone-micro-v1-e2",
@@ -571846,7 +571902,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine verdin-4b-v1.3; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-verdin-4b-v1-3",
@@ -571866,7 +571923,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine verdin-4b-v1.3; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-verdin-4b-v1-3",
@@ -572286,7 +572344,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine z3-flash-weekly-w51; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-z3-flash-weekly-w51",
@@ -572306,7 +572365,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine z3-flash-weekly-w51; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-z3-flash-weekly-w51",
@@ -572726,7 +572786,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine z3-lite-weekly-w51; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-z3-lite-weekly-w51",
@@ -572746,7 +572807,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine z3-lite-weekly-w51; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-z3-lite-weekly-w51",
@@ -573166,7 +573228,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine z3-mini-weekly-w51; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-z3-mini-weekly-w51",
@@ -573186,7 +573249,8 @@
     "by": "submitted",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine z3-mini-weekly-w51; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "decision-z3-mini-weekly-w51",
@@ -573606,7 +573670,8 @@
     "by": "independent",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine lemon-onion; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json The board lists engine lemon-onion as Nemotron-3.5-Decision-8B (NVIDIA) linked to nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4; publisher note: 'Served with quantized weights as provided.'",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "nemotron-3-5-decision-8b",
@@ -573626,7 +573691,8 @@
     "by": "independent",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine lemon-onion; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json The board lists engine lemon-onion as Nemotron-3.5-Decision-8B (NVIDIA) linked to nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4; publisher note: 'Served with quantized weights as provided.'",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "nemotron-3-5-decision-8b",
@@ -574046,7 +574112,8 @@
     "by": "independent",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher excludes this protocol because its prompt reveals GPT-4 as the best route. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "jev-1-14",
@@ -574066,7 +574133,8 @@
     "by": "independent",
     "date": "2026-12-21",
     "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
-    "source_id": "decision-index-public-041"
+    "source_id": "decision-index-public-041",
+    "invalid": "Publisher reports a builder bug exposing dialogue turns after the classified turn; awaiting corrected rerun. Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json"
   },
   {
     "model": "jev-1-14",
