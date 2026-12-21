@@ -573993,9 +573993,9 @@
     "bench": "decision-index-041-bfcl",
     "score": 0.964,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; case exact accuracy; 1694/1694 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; case exact accuracy; 1694/1694 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574003,9 +574003,9 @@
     "bench": "decision-index-041-toolret",
     "score": 0.6505,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; nDCG@10; 685/685 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; nDCG@10; 685/685 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574013,9 +574013,9 @@
     "bench": "decision-index-041-api-bank",
     "score": 0.8661,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 508/508 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 508/508 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574023,9 +574023,9 @@
     "bench": "decision-index-041-banking77",
     "score": 0.7994,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; macro-F1; 3080/3080 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; macro-F1; 3080/3080 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574033,9 +574033,9 @@
     "bench": "decision-index-041-clinc150-oos",
     "score": 0.9028,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; macro-F1; 5500/5500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; macro-F1; 5500/5500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574043,9 +574043,9 @@
     "bench": "decision-index-041-routerbench",
     "score": 0.7988,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; selected quality (quality objective); 10000/10000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574053,9 +574053,9 @@
     "bench": "decision-index-041-home-appliance-simulator",
     "score": 0.4545,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; case exact accuracy; 88/88 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; case exact accuracy; 88/88 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574063,9 +574063,9 @@
     "bench": "decision-index-041-sgd-sgd-x",
     "score": 0.0903,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; macro-F1; 2500/2500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574073,9 +574073,9 @@
     "bench": "decision-index-041-contractnli",
     "score": 0.7076,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; macro-F1; 123/123 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; macro-F1; 123/123 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574083,9 +574083,9 @@
     "bench": "decision-index-041-anli",
     "score": 0.7427,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; macro-F1; 3200/3200 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; macro-F1; 3200/3200 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574093,9 +574093,9 @@
     "bench": "decision-index-041-bpomp",
     "score": 0.9006,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 5000/5000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 5000/5000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574103,9 +574103,9 @@
     "bench": "decision-index-041-humicroedit",
     "score": 0.6176,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 2628/2628 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 2628/2628 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574113,9 +574113,9 @@
     "bench": "decision-index-041-pop909-cl",
     "score": 0.1645,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 2000/2000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 2000/2000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574123,9 +574123,9 @@
     "bench": "decision-index-041-cfcolor",
     "score": 0.6634,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 5000/5000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 5000/5000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574133,9 +574133,9 @@
     "bench": "decision-index-041-mmlu",
     "score": 0.9167,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 14033/14033 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 14033/14033 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574143,9 +574143,9 @@
     "bench": "decision-index-041-gpqa-diamond",
     "score": 0.7551,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 196/196 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 196/196 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574153,9 +574153,9 @@
     "bench": "decision-index-041-arc-easy",
     "score": 0.9933,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 2376/2376 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 2376/2376 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574163,9 +574163,9 @@
     "bench": "decision-index-041-arc-challenge",
     "score": 0.9761,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 1172/1172 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 1172/1172 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574173,9 +574173,9 @@
     "bench": "decision-index-041-winogrande",
     "score": 0.9108,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 1267/1267 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 1267/1267 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574183,9 +574183,9 @@
     "bench": "decision-index-041-hellaswag",
     "score": 0.9434,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 10042/10042 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 10042/10042 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574193,9 +574193,9 @@
     "bench": "decision-index-041-gsm8k",
     "score": 0.7301,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy (4- and 10-choice); 2638/2638 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy (4- and 10-choice); 2638/2638 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574203,9 +574203,9 @@
     "bench": "decision-index-041-chessbench",
     "score": 0.1688,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 5000/5000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 5000/5000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574213,9 +574213,9 @@
     "bench": "decision-index-041-musr",
     "score": 0.7261,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 752/752 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 752/752 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574223,9 +574223,9 @@
     "bench": "decision-index-041-sata-bench",
     "score": 0.2788,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; case exact accuracy; 1650/1650 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; case exact accuracy; 1650/1650 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574233,9 +574233,9 @@
     "bench": "decision-index-041-bright",
     "score": 0.4705,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; nDCG@10; 220/220 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; nDCG@10; 220/220 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574243,9 +574243,9 @@
     "bench": "decision-index-041-amazon-esci",
     "score": 0.5718,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; macro-F1; 5000/5000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; macro-F1; 5000/5000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574253,9 +574253,9 @@
     "bench": "decision-index-041-acos",
     "score": 0.3314,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; per-review F1; 1565/1565 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; per-review F1; 1565/1565 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574263,9 +574263,9 @@
     "bench": "decision-index-041-finentity",
     "score": 0.8768,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; macro-F1; 979/979 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; macro-F1; 979/979 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574273,9 +574273,9 @@
     "bench": "decision-index-041-isarcasmeval",
     "score": 0.5327,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; Sarcasm F1 · track A, English; 4600/4600 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; Sarcasm F1 · track A, English; 4600/4600 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574283,9 +574283,9 @@
     "bench": "decision-index-041-vast",
     "score": 0.7365,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; macro-F1; 3006/3006 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; macro-F1; 3006/3006 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574293,9 +574293,9 @@
     "bench": "decision-index-041-nli4ct",
     "score": 0.8512,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; macro-F1; 5500/5500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; macro-F1; 5500/5500 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574303,9 +574303,9 @@
     "bench": "decision-index-041-cruxeval",
     "score": 0.7474,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 570/570 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 570/570 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574313,9 +574313,9 @@
     "bench": "decision-index-041-cladder",
     "score": 0.8858,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 5000/5000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 5000/5000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574323,9 +574323,9 @@
     "bench": "decision-index-041-hle",
     "score": 0.1936,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 501/501 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 501/501 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574333,9 +574333,9 @@
     "bench": "decision-index-041-habermas-machine",
     "score": 0.4457,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 1676/1676 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 1676/1676 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574343,9 +574343,9 @@
     "bench": "decision-index-041-phishnchips-phishing-decisions",
     "score": 0.8375,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 2000/2000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 2000/2000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574353,9 +574353,9 @@
     "bench": "decision-index-041-mmlu-pro",
     "score": 0.8213,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 12032/12032 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 12032/12032 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574363,9 +574363,9 @@
     "bench": "decision-index-041-bbh",
     "score": 0.9319,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 5507/5507 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 5507/5507 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574373,9 +574373,9 @@
     "bench": "decision-index-041-ragtruth",
     "score": 0.7512,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; F1 on hallucinated class; 2700/2700 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; F1 on hallucinated class; 2700/2700 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574383,9 +574383,9 @@
     "bench": "decision-index-041-hover",
     "score": 0.7675,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 4000/4000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 4000/4000 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574393,9 +574393,9 @@
     "bench": "decision-index-041-when2call",
     "score": 0.8165,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 3652/3652 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 3652/3652 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
@@ -574403,9 +574403,9 @@
     "bench": "decision-index-041-new-yorker",
     "score": 0.7254,
     "source": "https://huggingface.co/datasets/multimodalart/decision-index-leaderboard/blob/c6b3e4abc7b1ef119bf9dffcf88d66f564d17f19/benchmarks.parquet",
-    "by": "submitted",
+    "by": "independent",
     "date": "2026-12-21",
-    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 528/528 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); reviewed benchmark submission; a full independent rerun of these public results has not been established. This does not assert that the submitter was the model maker.",
+    "note": "Decision Index 0.4.1 text public suite, engine jev-1.14.0; accuracy; 528/528 requests answered. Raw published 0–1 value, not chance-corrected aggregate. Submitted public runs, re-scored by the board; lab agreement checks do not establish independent full accuracy reruns. Exact model/inference settings retained; no private-test or latency data imported. Board export 2026-12-21 (revision c6b3e4a); the benchmark publisher explicitly identifies this public run as executed by its maintainers, independently of the model maker. Publisher note for this model: 'TypeSafe hosted API, model id jev-1.14.0, run by the lab with the same clients, rows and scoring as the Jev 1.13 run; only the model id differs.' Evidence: https://huggingface.co/spaces/multimodalart/jev-decision-index/blob/3c7e6c3ed710f9995345da20ad86d1b8a20a3299/data/index.json",
     "source_id": "decision-index-public-041"
   },
   {
