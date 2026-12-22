@@ -6,7 +6,7 @@
 
 Liquid AI · released 2026-01 · 1.17B params · lfm1.0
 
-**score 48.9** ±1.6 · #414 of 771 · from 10 benchmark results across 2 sources
+**score 48.9** ±1.6 · #414 of 772 · from 10 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,23 +16,23 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●▇▅▆▃▅▂▁▁   #252 of 340*    3.0%      1
-chat &amp; writing  ▁▁▁▄▆▄▇█●█▇▁   #154 of 415*    7.7%      1
-math            ▁▂▃▆▇●█▅▂▁▁▁    #246 of 464     40%      3
+agent tasks     ▁▁▄●▆▆▅▃▅▂▁▁   #253 of 341*    3.1%      1
+chat &amp; writing  ▁▁▁▄▅▄▆█●█▇▁   #156 of 417*    7.7%      1
+math            ▁▂▃▆▇●█▅▂▁▁▁    #249 of 467     40%      3
 </pre>
 
-<details><summary>agent tasks · #252 of 340 · 3.0% of its score</summary>
+<details><summary>agent tasks · #253 of 341 · 3.1% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md) here, though they rank lower overall.
 
 <pre>
 test             result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">BFCL v3 (maker)</a>   57.0%  ▄▄·······▄█● beats 6/6    medium · avg 56%    3.0%  blunt · at its level
+<a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">BFCL v3 (maker)</a>   57.0%  ▄▄·······▄█● beats 6/6    medium · avg 56%    3.1%  blunt · at its level
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #154 of 415 · 7.7% of its score</summary>
+<details><summary>chat &amp; writing · #156 of 417 · 7.7% of its score</summary>
 
 Beats [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md), [INTELLECT-3](intellect-3.md) here, though they rank higher overall.
 
@@ -43,7 +43,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #246 of 464 · 40% of its score</summary>
+<details><summary>math · #249 of 467 · 40% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md) here, though they rank lower overall.
 
@@ -64,7 +64,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">MMLU-Pro (maker)</a>                     49.6%  █···█·██·█●█ beats 5/6     medium · avg 54%     12%  at its level
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">IFBench (aggregation unspecified)…</a>   44.9%  ▄·█·█······● beats 5/6     medium · avg 43%     10%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   38.9%  ▃·▁▁▂●▂▅█▇▄▁ beats 20/100  medium · avg 68%    5.5%  sharp · at its level · noisy
-<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   75.2%  ▁▁▁▁▁▁▁▂●█▄▃ beats 50/146  easy · avg 83%      3.5%  at its level · noisy
+<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   75.2%  ▁▁▁▁▁▁▁▂●█▄▃ beats 50/146  easy · avg 83%      3.5%  noisy
 </pre>
 
 </details>

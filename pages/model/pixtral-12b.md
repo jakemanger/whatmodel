@@ -6,7 +6,7 @@
 
 Mistral · released 2024-09 · 12.4B params · apache-2.0
 
-**score 48.9** ±1.6 · #415 of 771 · from 11 benchmark results across 4 sources
+**score 48.9** ±1.7 · #415 of 772 · from 11 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,44 +16,44 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-coding              ▁▁▁▃▆●▇▆▅▄▂▁   #304 of 490*     22%      2
-math                ▁▂▃▆●▅█▅▂▁▁▁   #323 of 464*     15%      2
-vision &amp; documents  ▁▁▂●▁▃▄▂▅▇█▄    #136 of 159     63%      8
+coding              ▁▁▁▃▆●▇▆▅▄▂▁   #310 of 493*     22%      2
+math                ▁▂▃▆●▄█▅▂▁▁▁   #326 of 467*     15%      2
+vision &amp; documents  ▁▁▂●▁▂▄▂▅▇█▄    #141 of 164     63%      8
 </pre>
 
-<details><summary>coding · #304 of 490 · 22% of its score</summary>
+<details><summary>coding · #310 of 493 · 22% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [Mistral NeMo Instruct (2407)](mistral-nemo-instruct-2407.md), [Phi-3 Medium 128K Instruct](phi-3-medium-128k-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://arxiv.org/html/2608.10408v1">VisEditBench strict pass rate (1,…</a>   35.3%  ▄··●·▄··▄█·▄ beats 2/7      hard · avg 34%     15%  at its level
-<a href="https://arxiv.org/html/2410.07073v2#S3.T3">HumanEval (maker)</a>                    72.0%  ▁▁▁▁▂▂▆▆●▅▂▁ beats 146/210  easy · avg 69%    7.2%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2608.10408v1">VisEditBench strict pass rate (1,…</a>   35.3%  ▄··●·▄··▄█·▄ beats 2/7      hard · avg 35%     15%  at its level
+<a href="https://arxiv.org/html/2410.07073v2#S3.T3">HumanEval (maker)</a>                    72.0%  ▁▁▁▁▂▂▆▆●▅▂▁ beats 146/210  easy · avg 69%    7.3%  sharp · at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>math · #323 of 464 · 15% of its score</summary>
+<details><summary>math · #326 of 467 · 15% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Llama 3.1 70B Instruct](llama-3-1-70b.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2410.07073v2#S3.T3">MATH (subset unspecified) (maker)</a>   48.1%  ▂▄▃▃●▇▅▅▃▃▄▁ beats 24/82  medium · avg 53%    9.2%  at its level
+<a href="https://arxiv.org/html/2410.07073v2#S3.T3">MATH (subset unspecified) (maker)</a>   48.1%  ▂▄▃▃●▇▅▅▃▃▄▁ beats 24/82  medium · avg 53%    9.3%  at its level
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">MathVista (testmini) (maker)</a>        58.3%  ▂····▂···▂●▆ beats 6/9    medium · avg 53%    6.1%  at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #136 of 159 · 63% of its score</summary>
+<details><summary>vision &amp; documents · #141 of 164 · 63% of its score</summary>
 
 Beats [Llama 3.2 90B Vision Instruct](llama-3-2-90b-vision.md), [Nova Pro](nova-pro.md), [Nova Lite](nova-lite.md) here, though they rank higher overall. Trails [Qwen3.5 2B](qwen3-5-2b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md) here, though they rank lower overall.
 
 <pre>
 test                                                         result  vs the others in its run   difficulty                counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>                              1025.6  ▁▁▂▂●▂▃▅▅▆██ beats 17/156  avg 1070                     19%  blunt
-<a href="https://arxiv.org/html/2608.10408v1">VisEditBench strict pass rate (1,…</a>                            35.3%  ▄··●·▄··▄█·▄ beats 2/7     hard · avg 34%               15%  at its level
-<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MM-MT-Bench (Mistral, GPT-4o judg…</a>  6.0500 MM-MT-Bench score (1-10)  ▅··▃·█·●▃··▅ beats 6/9     avg 5.719 MM-MT-Bench s…    8.6%  sharp · noisy
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>                              1025.4  ▁▁▂▂●▂▃▄▅▆██ beats 17/160  avg 1070                     18%  blunt
+<a href="https://arxiv.org/html/2608.10408v1">VisEditBench strict pass rate (1,…</a>                            35.3%  ▄··●·▄··▄█·▄ beats 2/7     hard · avg 35%               15%  at its level
+<a href="https://arxiv.org/html/2410.07073v2#S3.T2">MM-MT-Bench (Mistral, GPT-4o judg…</a>  6.0500 MM-MT-Bench score (1-10)  ▅··▃·█·●▃··▅ beats 6/9     avg 5.723 MM-MT-Bench s…    8.6%  sharp · noisy
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">MMMU (val) (maker)</a>                                            52.0%  ▂·▂······●▄▄ beats 4/9     medium · avg 52%            6.7%  at its level
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">MathVista (testmini) (maker)</a>                                  58.3%  ▂····▂···▂●▆ beats 6/9     medium · avg 53%            6.1%  at its level · noisy
 <a href="https://arxiv.org/html/2410.07073v2#S3.T2">VQAv2 (val) (maker)</a>                                           78.6%  ▃···█▃··▅▃●▃ beats 8/9     easy · avg 74%              5.1%  blunt · at its level
@@ -79,7 +79,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="paper-2410.07073v2-pixtral"></a><a href="https://arxiv.org/html/2410.07073v2#S3.T3">Pixtral 12B (submitted / maker-reported)</a>        8   63% ▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   19% ▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/vision_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   18% ▇▇
 <a name="paper-2608.10408v1-viseditbench"></a><a href="https://arxiv.org/html/2608.10408v1">VisEditBench: Can Vision-Language Model…</a>        1   15% ▇▇
 <a name="molmo-card-human-elo"></a><a href="https://huggingface.co/allenai/Molmo-72B-0924/blob/ab586dd9640de059566975b8e5bcd0c6fdc73956/README.md#evaluations">Ai2 Molmo-72B-0924 model card: Human Pr…</a>        1    3% ▇
 prior: pull toward the middle                        1% ▇

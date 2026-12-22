@@ -6,7 +6,7 @@
 
 Nous Research · released 2024-01 · 46.7B params (12.9B active) · apache-2.0
 
-**score 41.4** ±1.7 · #572 of 771 · from 4 benchmark results across 4 sources
+**score 41.4** ±1.7 · #573 of 772 · from 4 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄●▄▇█▆█▇▁   #359 of 415*     57%      2
+chat &amp; writing  ▁▁▁▄●▄▆█▆█▇▁   #361 of 417*     57%      2
 </pre>
 
-<details><summary>chat &amp; writing · #359 of 415 · 57% of its score</summary>
+<details><summary>chat &amp; writing · #361 of 417 · 57% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty  counts  why
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1090.0  ▂▁▂▁▃▇●▆▇▄▂▂ beats 41/95   avg 1195       30%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1164.6  ▁▁▁▃●▂▄▇▆█▇▁ beats 46/398  avg 1267       28%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1164.6  ▁▁▁▃●▂▄▇▅█▇▁ beats 46/400  avg 1267       28%  blunt
 </pre>
 
 </details>
@@ -35,7 +35,7 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                                          result  vs the others in its run    difficulty           counts  why
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  30.7114 WB-Score  ▁·▁▁·▃█●▇▆▅▆ beats 17/52    avg 44.314 WB-Score     34%  sharp
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  30.7114 WB-Score  ▁·▁▁·▃█●▇▆▅▆ beats 17/52    avg 44.341 WB-Score     34%  sharp
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>             67.2%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 133/276  medium · avg 73%       7.7%  at its level · noisy
 </pre>
 
@@ -49,7 +49,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="wildbench-leaderboard-data"></a><a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 leaderboard data</a>                   1   34% ▇▇▇▇
 <a name="paper-2409.00696v3-polyrating"></a><a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating: A Cost-Effective and Bias-A…</a>        1   30% ▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   28% ▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   28% ▇▇▇
 <a name="open-pt-llm-leaderboard"></a><a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open Portuguese LLM Leaderboard</a>                 1    8% ▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 41.4

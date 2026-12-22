@@ -23,7 +23,7 @@ Beats [HunyuanVideo 1.5](hunyuanvideo-1-5.md) here, though they rank higher over
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2504.08685v2#S4.T3">MagicArena image-to-video Elo (Se…</a>  1047.0  ▄·····▄█··●▄ beats 4/5    avg 1052       84%  typical
+<a href="https://arxiv.org/html/2504.08685v2#S4.T3">MagicArena image-to-video Elo (Se…</a>  1047.0  ▄·····▄█··●▄ beats 4/5    avg 1051       84%  typical
 </pre>
 
 </details>

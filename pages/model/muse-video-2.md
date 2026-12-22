@@ -6,7 +6,7 @@
 
 Meta · released 2026-12 · proprietary
 
-**score 85.5** ±1.6 · #1 of 96 · from 3 benchmark results across 1 source
+**score 86.4** ±1.6 · #1 of 96 · from 3 benchmark results across 1 source
 
 ## What it's good at
 
@@ -14,16 +14,16 @@ Meta · released 2026-12 · proprietary
 
 <pre>
 task            vs the others       rank  counts  tests
-text to video   ▅▃▅▃▅█▅▂▂▃▅●   #1 of 72*     55%      1
-image to video  ▁▂·▄█▇▄▅▅▄▆●   #1 of 53*     33%      1
-video editing   ▄·▄▄·▄·▄▄██●   #1 of 11*     11%      1
+text to video   ▅▃▅▃▅█▂▂▁▃▃●   #1 of 72*     55%      1
+image to video  ▁▂·▃█▆▃▆▅▃▆●   #1 of 53*     33%      1
+video editing   ▄·▄▄·▄·▄██▄●   #1 of 11*     11%      1
 </pre>
 
 <details><summary>text to video · #1 of 72 · 55% of its score</summary>
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1594.8  ▂▂▃██▁▆▃▁█▄● beats 46/46  avg 1163       55%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1611.7  ▂▂▃█▅·▅▂▄▄▂● beats 46/46  avg 1162       55%  typical
 </pre>
 
 </details>
@@ -32,7 +32,7 @@ test           result  vs the others in its run  difficulty  counts  why
 
 <pre>
 test                  result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1580.3  ▁▁▁▄▇▄▇▃▃█▅● beats 44/44  avg 1205       33%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1583.8  ▁▁▁▄▇▄▇▃▃█▅● beats 44/44  avg 1205       33%  typical
 </pre>
 
 </details>
@@ -41,7 +41,7 @@ test                  result  vs the others in its run  difficulty  counts  why
 
 <pre>
 test              result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9c49d29675fecb931b3b50f51d2730fe62fd5dc0/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1450.9  ▅·▃▃·▃··▅█▅● beats 12/12  avg 1130       11%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1454.3  █·▄▄·▄·█▄██● beats 12/12  avg 1134       11%  typical
 </pre>
 
 </details>
@@ -52,9 +52,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          3   99% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          3   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 85.5
+weighted average                        = 86.4
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

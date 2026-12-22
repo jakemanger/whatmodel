@@ -6,7 +6,7 @@
 
 SpaceXAI (xAI) · released 2026-03 · closed weights
 
-**score 71.2** ±2.2 · #76 of 771 · from 3 benchmark results across 1 source
+**score 71.2** ±2.2 · #77 of 772 · from 3 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,29 +16,29 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-chat &amp; writing      ▁▁▁▄▆▄▇█▆█●▁   #43 of 415*     46%      1
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄   #49 of 159*     34%      1
+chat &amp; writing      ▁▁▁▄▅▄▆█▆█●▁   #43 of 417*     46%      1
+vision &amp; documents  ▁▁▂▂▁▂▄▂▅●█▄   #51 of 164*     34%      1
 web search          ▁▁▂▅▃●▄▃▁▁▁▁    #33 of 90*     17%      1
 </pre>
 
-<details><summary>chat &amp; writing · #43 of 415 · 46% of its score</summary>
+<details><summary>chat &amp; writing · #43 of 417 · 46% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md), [GPT-6 Sol](gpt-6-sol.md) here, though they rank higher overall. Trails [Grok 4.20 (0309 reasoning)](grok-4-20.md), [Gemini 3 Flash (Preview)](gemini-3-flash-preview.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1471.5  ▁▁▁▃▃▂▄▇▆█●▁ beats 351/398  avg 1267       46%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1471.4  ▁▁▁▃▃▂▄▇▅█●▁ beats 353/400  avg 1267       46%  blunt
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #49 of 159 · 34% of its score</summary>
+<details><summary>vision &amp; documents · #51 of 164 · 34% of its score</summary>
 
-Beats [MiMo-V2.6-Pro](mimo-v2-6-pro.md), [MiMo-V2.6-Flash (309B-A15B)](mimo-v2-6-flash.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank higher overall. Trails [Qwen3.6 Flash](qwen3-6-flash.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md), [Kimi K2.5](kimi-k2-5.md) here, though they rank lower overall.
+Beats [MiniMax-M4](minimax-m4.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md), [Mistral 5 Flash (Preview)](mistral-5-flash.md) here, though they rank higher overall. Trails [Qwen3.6 Flash](qwen3-6-flash.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md), [Kimi K2.5](kimi-k2-5.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1250.9  ▁▁▂▂▂▂▃▅▅▆●█ beats 110/156  avg 1070       34%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1251.0  ▁▁▂▂▂▂▃▄▅▆●█ beats 114/160  avg 1070       34%  blunt
 </pre>
 
 </details>
@@ -60,7 +60,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          3   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          3   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             2% ▇
 weighted average                        = 71.2
 </pre>

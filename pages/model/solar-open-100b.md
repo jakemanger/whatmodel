@@ -6,7 +6,7 @@
 
 Upstage · released 2025-12 · 102.6B params (12B active) · upstage-solar-license
 
-**score 58.1** ±1.0 · #249 of 771 · from 14 benchmark results across 2 sources · † no independently run results verified
+**score 58.0** ±1.0 · #250 of 772 · from 14 benchmark results across 2 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,19 +16,19 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█●▅▆▃▅▂▁▁    #222 of 340     19%      6
-coding       ▁▁▁▃▆●▇▆▅▄▂▁   #361 of 490*    9.3%      2
-math         ▁▂▃▆▇●█▅▂▁▁▁   #216 of 464*     19%      2
+agent tasks  ▁▁▄█●▆▅▃▅▂▁▁    #225 of 341     19%      6
+coding       ▁▁▁▃▆●▇▆▅▄▂▁   #367 of 493*    9.4%      2
+math         ▁▂▃▆▇●█▅▂▁▁▁   #220 of 467*     19%      2
 </pre>
 
-<details><summary>agent tasks · #222 of 340 · 19% of its score</summary>
+<details><summary>agent tasks · #225 of 341 · 19% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                            result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2601.07022v1">τ²-bench Telecom (maker)</a>         55.6%  ▁·▄█▆●▂▃▄▂▃▁ beats 47/93  hard · avg 17%          5.1%  sharp · at its level · noisy · small run
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Terminal-Bench Hard (maker)</a>       2.3%  ●········██▄ beats 0/5    very hard · avg 5.3%    3.8%  sharp
+<a href="https://arxiv.org/html/2601.07022v1">τ²-bench Telecom (maker)</a>         55.6%  ▁·▄█▆●▂▃▄▂▃▁ beats 47/93  hard · avg 17%          5.0%  sharp · at its level · noisy · small run
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Terminal-Bench Hard (maker)</a>       2.3%  ●········██▄ beats 0/5    very hard · avg 5.4%    3.8%  sharp
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MCP-Atlas (public set) (maker)</a>   34.4%  ▄▄●·······█▄ beats 2/5    hard · avg 21%          3.5%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">SWE-bench Verified (maker)</a>       15.4%  ●··········█ beats 1/5    hard · avg 17%          3.0%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">APEX-Agents (pass@1) (maker)</a>      2.4%  ▄●····▄···█▄ beats 1/5    very hard · avg 2.2%    2.9%  too hard for it
@@ -37,7 +37,7 @@ test                            result  vs the others in its run  difficulty    
 
 </details>
 
-<details><summary>coding · #361 of 490 · 9.3% of its score</summary>
+<details><summary>coding · #367 of 493 · 9.4% of its score</summary>
 
 Trails [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md) here, though they rank lower overall.
 
@@ -49,9 +49,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #216 of 464 · 19% of its score</summary>
+<details><summary>math · #220 of 467 · 19% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md) here, though they rank higher overall. Trails [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [OpenThinker3 7B](openthinker3-7b.md), [Olmo 3 7B Think](olmo-3-7b-think.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run  difficulty      counts  why
@@ -83,7 +83,7 @@ source                                    results  share of the score
 <a name="paper-2607.20062v2-solar-open-2"></a><a href="https://arxiv.org/html/2607.20062v2#S5.T3">Solar Open 2 Technical Report (submitte…</a>       13   94% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="report-2601.07022v1"></a><a href="https://arxiv.org/html/2601.07022v1">Solar Open Technical Report (submitted …</a>        1    5% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 58.1
+weighted average                                   = 58.0
 </pre>
 
 <sub>Licences: Solar Open 2 Technical Report ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Solar Open Technical Report ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

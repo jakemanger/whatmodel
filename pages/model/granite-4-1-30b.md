@@ -6,7 +6,7 @@
 
 IBM · released 2026-04 · 30B params · apache-2.0
 
-**score 56.0** ±1.0 · #282 of 771 · from 21 benchmark results across 1 source · † no independently run results verified
+**score 56.0** ±1.0 · #283 of 772 · from 21 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█●▅▆▃▅▂▁▁   #184 of 340*    1.5%      1
-coding          ▁▁▁▃▆█●▆▅▄▂▁    #239 of 490     29%      7
-chat &amp; writing  ▁▁▁▄▆▄▇█●█▇▁   #169 of 415*    2.4%      1
+agent tasks     ▁▁▄█●▆▅▃▅▂▁▁   #185 of 341*    1.5%      1
+coding          ▁▁▁▃▆█●▆▅▄▂▁    #244 of 493     29%      7
+chat &amp; writing  ▁▁▁▄▅▄▆█●█▇▁   #171 of 417*    2.4%      1
 math            ▄··········●        #2 of 3     23%      5
 </pre>
 
-<details><summary>agent tasks · #184 of 340 · 1.5% of its score</summary>
+<details><summary>agent tasks · #185 of 341 · 1.5% of its score</summary>
 
-Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o4-mini](o4-mini.md), [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
+Beats [o4-mini](o4-mini.md), [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
 <pre>
 test             result  vs the others in its run    difficulty        counts  why
@@ -33,7 +33,7 @@ test             result  vs the others in its run    difficulty        counts  w
 
 </details>
 
-<details><summary>coding · #239 of 490 · 29% of its score</summary>
+<details><summary>coding · #244 of 493 · 29% of its score</summary>
 
 Beats [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md), [Qwen3.5 4B](qwen3-5-4b.md), [Falcon-H1R 7B](falcon-h1r-7b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
 
@@ -50,7 +50,7 @@ test                  result  vs the others in its run    difficulty        coun
 
 </details>
 
-<details><summary>chat &amp; writing · #169 of 415 · 2.4% of its score</summary>
+<details><summary>chat &amp; writing · #171 of 417 · 2.4% of its score</summary>
 
 Beats [INTELLECT-3](intellect-3.md), [MiniMax-M2](minimax-m2.md), [MiniCPM5 2B](minicpm5-2b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 

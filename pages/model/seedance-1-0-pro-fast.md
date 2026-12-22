@@ -14,7 +14,7 @@ ByteDance · closed weights
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▅▃▅▃▅█▅●▂▃▅▁   #19 of 72*     53%      1
+text to video  ▅▃▅▃▅█▂●▁▃▃▁   #19 of 72*     53%      1
 </pre>
 
 <details><summary>text to video · #19 of 72 · 53% of its score</summary>

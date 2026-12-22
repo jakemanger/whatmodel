@@ -6,7 +6,7 @@
 
 DeepSeek · released 2025-01 · 1.78B params · mit
 
-**score 37.1** ±1.6 · #640 of 771 · from 16 benchmark results across 7 sources
+**score 37.1** ±1.6 · #641 of 772 · from 16 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,18 +16,18 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁●▁▃▆█▇▆▅▄▂▁   #486 of 490     27%      5
-math    ▁▂▃▆●▅█▅▂▁▁▁   #283 of 464     32%      4
+coding  ▁●▁▃▆█▇▆▅▄▂▁   #489 of 493     27%      5
+math    ▁▂▃▆●▄█▅▂▁▁▁   #286 of 467     32%      4
 </pre>
 
-<details><summary>coding · #486 of 490 · 27% of its score</summary>
+<details><summary>coding · #489 of 493 · 27% of its score</summary>
 
 Trails [GPT-Neo 2.7B](gpt-neo-2-7b.md), [Phi-1 (1.3B)](phi-1.md), [Pythia 6.9B](pythia-6-9b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">LiveCodeBench (version unspecifie…</a>   16.9%  ●····▄▄··▄█▄ beats 0/6    medium · avg 43%     15%  typical
-<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>    0.0%  ●··▁▂▂▃▂█▃▄▂ beats 2/47   medium · avg 54%    4.5%  sharp · noisy
+<a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: solution identifica…</a>    0.0%  ●··▁▂▂▃▂█▃▄▂ beats 2/47   medium · avg 54%    4.4%  sharp · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: automated code refi…</a>    2.2%  ●▁▁▁▁▁▂▂▃█▅▄ beats 0/47   hard · avg 33%      4.2%  typical
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>    0.0%  ●▂▁▁▂▂▂▃▅▅▅▇ beats 3/47   medium · avg 35%    2.9%  sharp · too hard for it · noisy
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change type recogni…</a>    0.0%  ●▁▁······▁▃█ beats 1/47   easy · avg 67%      0.2%  blunt · at its level · noisy
@@ -35,7 +35,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #283 of 464 · 32% of its score</summary>
+<details><summary>math · #286 of 467 · 32% of its score</summary>
 
 Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md) here, though they rank lower overall.
 
@@ -43,8 +43,8 @@ Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MATH-500 (maker)</a>                     83.9%  ●·▄▄·▄▄█···▄ beats 0/7     very easy · avg 92%      18%  at its level
 <a href="https://arxiv.org/html/2505.22113v1">THINK-Bench final-answer accuracy…</a>   62.9%  ●█·▄····▄▄·█ beats 0/7     easy · avg 77%          7.9%  at its level
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">AIME 2024 (maker)</a>                    28.9%  ●·▃·▃▃···█·▃ beats 0/7     medium · avg 52%        5.3%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             21.4%  ▂▃▃▃●▂▅▆▇▃▂█ beats 59/228  very hard · avg 7.9%    0.4%  sharp · too hard for it · noisy
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">AIME 2024 (maker)</a>                    28.9%  ●·▃·▃▃···█·▃ beats 0/7     medium · avg 52%        5.4%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             21.4%  ▂▂▃▂●▂▅▅▆▃▂█ beats 59/231  very hard · avg 7.9%    0.4%  sharp · too hard for it · noisy
 </pre>
 
 </details>
@@ -53,12 +53,12 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         33.6%  ▁▁▁▁●▃▅▄▅▇█▃ beats 24/241  hard · avg 40%           13%  sharp · too hard for it · several runs
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         33.6%  ▁▁▁▁●▃▅▄▄▇█▃ beats 24/242  hard · avg 40%           13%  sharp · too hard for it · several runs
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   14.3%  ▁▁●▁▁▂▂▃▄▆█▃ beats 3/97    hard · avg 32%           12%  blunt
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   25.3%  ●▁▁▁▁▁▁▁▂█▅▁ beats 26/276  medium · avg 73%        5.9%  at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   29.9%  ▁▁▁●▁▁▁▂▄█▄▃ beats 6/146   easy · avg 83%          4.6%  at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   32.1%  ▃·▁▁●▁▂▅█▇▄▁ beats 14/100  medium · avg 68%        3.9%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▂▄▃▆▂▁▁▁ beats 28/177  very hard · avg 5.7%    0.2%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 0.0%  ●▁▁▁▂▄▃▆▂▁▁▁ beats 28/180  very hard · avg 5.7%    0.2%  sharp · too hard for it · noisy
 </pre>
 
 </details>

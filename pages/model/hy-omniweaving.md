@@ -20,7 +20,7 @@ Tencent · released 2026-03 · 8.3B params · tencent-hy-community
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2609.28654v1#S5.T2">WROP object-permanence exam (huma…</a>  1268.5  ●····██···▄█ beats 0/7    avg 1302             31%  noisy
+<a href="https://arxiv.org/html/2609.28654v1#S5.T2">WROP object-permanence exam (huma…</a>  1268.5  ●····██···▄█ beats 0/7    avg 1301             31%  noisy
 <a href="https://arxiv.org/html/2608.05485v1#S3.T2">VideoArgus-Bench T2V (rubric-grou…</a>   84.0%  █▄·▄●▄▄····▄ beats 4/8    easy · avg 82%       24%  blunt
 <a href="https://arxiv.org/html/2608.05485v1#S3.T2">VideoArgus-Bench TI2V (rubric-gro…</a>   79.9%  █··▄●▄▄····▄ beats 3/6    easy · avg 78%       22%  blunt
 <a href="https://arxiv.org/html/2605.10806v1#S4.T2">PhyGround physics human evaluatio…</a>   62.0%  █▄▄··▄···●·█ beats 5/7    medium · avg 58%     17%  blunt · at its level

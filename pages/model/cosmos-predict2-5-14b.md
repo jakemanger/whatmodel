@@ -14,8 +14,8 @@ NVIDIA · released 2025-12 · 14B params · nvidia-open-model-license
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▆▅▇▅●█▄▃▃▃▄▁   #57 of 99*     32%      1
-image to video  ▁▁▁▃●▄▃▃▃▃▃▁   #63 of 78*     55%      2
+text to video   ▆▅▆▆●█▂▄▂▄▃▁   #57 of 99*     32%      1
+image to video  ▁▁▁●█▄▃▃▃▃▃▁   #63 of 78*     55%      2
 </pre>
 
 <details><summary>text to video · #57 of 99 · 32% of its score</summary>

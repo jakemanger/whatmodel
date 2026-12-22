@@ -14,8 +14,8 @@ ByteDance Seed · released 2025-12 · proprietary
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▅▃▅▃▅█●▂▂▃▅▁   #20 of 72*     49%      2
-image to video  ▁▂·▄█●▄▅▅▄▆▁    #37 of 53     43%      4
+text to video   ▅▃▅▃▅█●▂▁▃▃▁   #20 of 72*     49%      2
+image to video  ▁▂·▃●▆▃▆▅▃▆▁    #37 of 53     43%      4
 </pre>
 
 <details><summary>text to video · #20 of 72 · 49% of its score</summary>
@@ -24,7 +24,7 @@ Beats [Wan 2.5 Preview](wan-2-5-preview.md), [Kling 2.6 Pro](kling-2-6-pro.md), 
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1256.9  ▂▂▃██●▆▃▁█▄▁ beats 23/46  avg 1163                44%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1256.9  ▂▂▃█●·▅▂▄▄▂▁ beats 23/46  avg 1162                44%  typical
 <a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, text…</a>   90.0%  █▄▄··▄▄▄▄●·▄ beats 8/9    very easy · avg 86%    5.6%  typical
 </pre>
 
@@ -36,10 +36,10 @@ Trails [Cosmos3-Nano](cosmos3-nano.md), [Hailuo 2.3](hailuo-2-3.md), [Vidu Q2 Tu
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1307.0  ▁▁▁▄▇▄●▃▃█▅▁ beats 20/44  avg 1205           26%  typical
-<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>   697.0  ●··▂▂▆█▆▂▂▆▄ beats 0/19   avg 780            11%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1306.8  ▁▁▁▄▇▄●▃▃█▅▁ beats 20/44  avg 1205           26%  typical
+<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>   697.0  ●··▂▂▆█▆▂▂▆▄ beats 0/19   avg 781            11%  sharp
 <a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, imag…</a>   87.6%  ▄·█··▄··●▄▄█ beats 4/8    easy · avg 85%    4.6%  typical
-<a href="https://arxiv.org/html/2605.27589v1#S4.T2">What-If World causal-intervention…</a>   32.4%  █·●····▄···█ beats 2/5    hard · avg 28%    2.0%  blunt · at its level
+<a href="https://arxiv.org/html/2605.27589v1#S4.T2">What-If World causal-intervention…</a>   32.4%  █·●····▄···█ beats 2/5    hard · avg 29%    2.0%  blunt · at its level
 </pre>
 
 </details>
@@ -59,7 +59,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   70% ▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   70% ▇▇▇▇▇▇▇▇
 <a name="visual-rapid-physics"></a><a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata/world-model-physics published …</a>        1   11% ▇
 <a name="visual-cosmos3-report"></a><a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos 3: Omnimodal World Models for Ph…</a>        2   10% ▇
 <a name="visual-mindworldbench"></a><a href="https://arxiv.org/html/2609.39147v1#S3.T1">MindWorldBench: Evaluating Mental-State…</a>        1    6% ▇

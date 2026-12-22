@@ -14,7 +14,7 @@ Google · released 2024-01 · proprietary
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ●▅▇▅▇█▄▃▃▃▄▁   #92 of 99*     95%      2
+text to video  ●▅▆▆▆█▂▄▂▄▃▁   #92 of 99*     95%      2
 </pre>
 
 <details><summary>text to video · #92 of 99 · 95% of its score</summary>

@@ -14,7 +14,7 @@ UC Santa Barbara · released 2024-05 · cc-by-4.0
 
 <pre>
 task           vs the others       rank  counts  tests
-text to video  ▅▃●▃▅█▅▂▂▃▅▁   #54 of 72     97%      2
+text to video  ▅▃●▃▅█▂▂▁▃▃▁   #54 of 72     97%      2
 </pre>
 
 <details><summary>text to video · #54 of 72 · 97% of its score</summary>

@@ -14,7 +14,7 @@ Alibaba DAMO Academy · released 2023-03 · 1.7B params · cc-by-nc-4.0
 
 <pre>
 task           vs the others       rank  counts  tests
-text to video  ●▃▅▃▅█▅▂▂▃▅▁   #68 of 72     99%      9
+text to video  ●▃▅▃▅█▂▂▁▃▃▁   #68 of 72     99%      9
 </pre>
 
 <details><summary>text to video · #68 of 72 · 99% of its score</summary>
@@ -25,10 +25,10 @@ Beats [Open-Sora 1.2](open-sora-1-2.md) here, though they rank higher overall.
 test                                     result  vs the others in its run  difficulty                counts  why
 <a href="https://huggingface.co/spaces/TIGER-Lab/GenAI-Arena/blob/4197b3a6b50aca8fae6c01d5968f08c3537024d1/arena_elo/results/20250322/video_generation_leaderboard.csv">GenAI-Arena text-to-video (anonym…</a>        830.4  ●▃···▅▃·▃▅·█ beats 0/10   avg 1234                     21%  sharp
 <a href="https://arxiv.org/html/2505.12098v1#A6.T8">AIGVE-60K human perception MOS (L…</a>        38.0%  ▄●·█··█▄▄▄▄▄ beats 1/10   easy · avg 74%               14%  at its level
-<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 motion quality</a>     52.47 / 100  ▄····●██··▄▄ beats 1/7    easy · avg 84.21 / 100       12%  at its level
-<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 visual quality</a>     53.09 / 100  ▄●·····▄·█▄▄ beats 1/7    very easy · avg 87.05 /…     12%  at its level
-<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 temporal consist…</a>  57.80 / 100  ▄···▄●▄▄▄··█ beats 2/7    very easy · avg 87.87 /…     11%  at its level
-<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 text-video align…</a>  54.46 / 100  ▂··●▂·····▂█ beats 1/7    very easy · avg 87.08 /…     10%  at its level
+<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 motion quality</a>     52.47 / 100  ▄····●██··▄▄ beats 1/7    easy · avg 84.19 / 100       12%  at its level
+<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 visual quality</a>     53.09 / 100  ▄●·····▄·█▄▄ beats 1/7    very easy · avg 87.03 /…     12%  at its level
+<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 temporal consist…</a>  57.80 / 100  ▄···▄●▄▄▄··█ beats 2/7    very easy · avg 87.85 /…     11%  at its level
+<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 text-video align…</a>  54.46 / 100  ▂··●▂·····▂█ beats 1/7    very easy · avg 87.07 /…     10%  at its level
 <a href="https://arxiv.org/html/2505.12098v1#A6.T9">AIGVE-60K human text-video corres…</a>        43.7%  ▄●·█▄█▄··▄▄▄ beats 1/10   easy · avg 71%              8.7%  at its level
 <a href="https://arxiv.org/html/2406.18522v2#S5.T4">ChronoMagic-Bench-150 GPT4o-MTSco…</a>        60.2%  ▄·▄█▄▄▄·▄·●█ beats 8/10   medium · avg 72%            4.9%  at its level
 <a href="https://arxiv.org/html/2311.01813v3#A6.F20">FETV manual video quality (mean o…</a>     3.93 / 5  █·····█····● beats 2/2    very easy · avg 4.63 / 5    4.3%  at its level · small run

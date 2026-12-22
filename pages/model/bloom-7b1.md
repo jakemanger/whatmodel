@@ -6,7 +6,7 @@
 
 BigScience · released 2022-07 · 7.07B params · bigscience-bloom-rail-1.0
 
-**score 20.6** ±0.7 · #739 of 771 · from 56 benchmark results across 13 sources
+**score 20.6** ±0.7 · #740 of 772 · from 56 benchmark results across 13 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others          rank  counts  tests
 coding  █··█·█·█●··█       #2 of 6*    5.1%      1
-math    ▁●▃▆▇▅█▅▂▁▁▁   #451 of 464*    5.5%      1
+math    ▁●▃▆▇▄█▅▂▁▁▁   #454 of 467*    5.5%      1
 </pre>
 
 <details><summary>coding · #2 of 6 · 5.1% of its score</summary>
@@ -29,7 +29,7 @@ test               result  vs the others in its run  difficulty      counts  why
 
 </details>
 
-<details><summary>math · #451 of 464 · 5.5% of its score</summary>
+<details><summary>math · #454 of 467 · 5.5% of its score</summary>
 
 Beats [Flan-T5 Large](flan-t5-large.md), [OPT-66B](opt-66b.md), [Flan-T5 Base](flan-t5-base.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -61,7 +61,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-7b1/bloom-7b1_common_sense_reasoning_0-shot.json">Winograd Schema Challenge (WSC273)</a>   81.3%  ▄▄·▄·▄··●··█ beats 5/7     very easy · avg 93%     1.3%  blunt · at its level
 <a href="https://aclanthology.org/2023.wmt-1.44.pdf">DiBiMT lexical-ambiguity translat…</a>   41.0%  ●█···██···██ beats 0/5     easy · avg 74%          1.1%  blunt · at its level
 <a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>    3.2%  ●····▃▅·██·█ beats 0/13    medium · avg 54%        1.0%  typical
-<a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   18.1%  ●▅▃··▅▃·█▃▃▅ beats 0/13    medium · avg 61%        1.0%  typical
+<a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   18.1%  ●▅▃··▅▃·█▃▃▅ beats 0/13    medium · avg 62%        1.0%  typical
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-7b1/bloom-7b1_reading_comprehension_0-shot.json">RACE-high</a>                            36.6%  ▄···█··▄●··█ beats 4/6     medium · avg 52%        0.8%  blunt
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/bigscience-bloom-7b1.json">Social IQA</a>                           42.1%  ▁···▁▃●▁▁▁·▁ beats 14/26   hard · avg 56%          0.8%  blunt
 <a href="https://github.com/EleutherAI/lm-evaluation-harness/blob/afbf8e6639c86490cc086eb949eac89b55ce58ab/results/bloom/bloom-7b1/bloom-7b1_reading_comprehension_0-shot.json">DROP</a>                                  9.9%  ▄▄···█·●·▄·▄ beats 4/6     hard · avg 35%          0.7%  blunt

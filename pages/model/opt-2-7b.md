@@ -6,7 +6,7 @@
 
 Meta · released 2022-05 · 2.7B params · opt-175b-license-noncommercial
 
-**score 18.7** ±0.7 · #743 of 771 · from 40 benchmark results across 9 sources
+**score 18.7** ±0.7 · #744 of 772 · from 40 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▂▃●▇▅█▅▂▁▁▁   #377 of 464*    0.7%      1
+math  ▁▂▃●▇▄█▅▂▁▁▁   #377 of 467*    0.7%      1
 </pre>
 
-<details><summary>math · #377 of 464 · 0.7% of its score</summary>
+<details><summary>math · #377 of 467 · 0.7% of its score</summary>
 
-Beats [Athene-70B](athene-70b.md), [Gemma 2 9B IT](gemma-2-9b.md), [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md) here, though they rank higher overall.
+Beats [Athene-70B](athene-70b.md), [OLMo 2 32B Instruct (0325)](olmo-2-32b.md), [Hermes 2 Theta Llama-3 70B](hermes-2-theta-llama-3-70b.md) here, though they rank higher overall.
 
 <pre>
 test    result  vs the others in its run  difficulty      counts  why
@@ -46,9 +46,9 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2210.17323v2">Story Cloze Test</a>                     71.7%  ▂▂▄▂·▂·●·▂█▂ beats 7/14    easy · avg 89%         2.8%  blunt · at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.345.pdf">TriviaQA</a>                             21.4%  ▁▁▂▂▄●▃▆▅█▅▃ beats 24/82   easy · avg 78%         2.0%  small run
 <a href="https://aclanthology.org/2023.emnlp-main.265.pdf">COPA</a>                                 77.0%  ▁·▁▁▁▅●█▆▂▁▁ beats 26/68   very easy · avg 96%    1.8%  at its level
-<a href="https://aclanthology.org/2023.nlrse-1.7.pdf">WebQSP closed-book zero-shot (ans…</a>   19.9%  ●█···██····█ beats 0/4     easy · avg 66%         1.5%  typical
+<a href="https://aclanthology.org/2023.nlrse-1.7.pdf">WebQSP closed-book zero-shot (ans…</a>   19.9%  ●█···██····█ beats 0/4     easy · avg 66%         1.6%  typical
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/facebook-opt-2.7b.json">Social IQA</a>                           40.8%  ▁···▁●█▁▁▁·▁ beats 4/26    hard · avg 56%         0.9%  blunt
-<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/facebook-opt-2.7b.json">OpenBookQA</a>                           25.0%  ●·▁▁▃·▁▃▅▇▃▄ beats 1/26    hard · avg 49%         0.8%  too hard for it
+<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/external/facebook-opt-2.7b.json">OpenBookQA</a>                           25.0%  ●·▁▁▃·▁▃▅▇▃▄ beats 1/26    hard · avg 50%         0.8%  too hard for it
 <a href="https://aclanthology.org/2023.nlrse-1.7.pdf">Mintaka (English) closed-book zer…</a>   19.8%  ▄····●···▄·█ beats 1/4     medium · avg 48%       0.6%  blunt
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   27.0%  ●▁▁▁▁▁▁▁▂█▅▁ beats 14/276  medium · avg 73%       0.5%  noisy
 <a href="https://aclanthology.org/2023.emnlp-main.265.pdf">PubMedQA</a>                             60.8%  ▂·····▅█●▆▆█ beats 11/24   medium · avg 74%       0.2%  blunt · at its level

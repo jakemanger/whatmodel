@@ -14,7 +14,7 @@ Tencent AI Lab · released 2024-01 · apache-2.0
 
 <pre>
 task           vs the others       rank  counts  tests
-text to video  ▅▃●▃▅█▅▂▂▃▅▁   #59 of 72     99%      7
+text to video  ▅▃●▃▅█▂▂▁▃▃▁   #59 of 72     99%      7
 </pre>
 
 <details><summary>text to video · #59 of 72 · 99% of its score</summary>

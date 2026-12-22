@@ -6,7 +6,7 @@
 
 Mistral AI · released 2024-07 · 7.25B params · apache-2.0
 
-**score 43.3** ±1.3 · #541 of 771 · from 4 benchmark results across 4 sources
+**score 43.3** ±1.2 · #541 of 772 · from 4 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▂▃●▇▅█▅▂▁▁▁   #369 of 464*    4.6%      1
+math  ▁▂▃●▇▄█▅▂▁▁▁   #372 of 467*    4.6%      1
 </pre>
 
-<details><summary>math · #369 of 464 · 4.6% of its score</summary>
+<details><summary>math · #372 of 467 · 4.6% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall. Trails [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md) here, though they rank lower overall.
 

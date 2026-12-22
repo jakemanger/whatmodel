@@ -14,7 +14,7 @@ Google · released 2025-07 · closed weights
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▆▅▇▅▇█▄▃●▃▄▁    #19 of 99     65%      3
+text to video   ▆▅▆▆▆█▂●▂▄▃▁    #19 of 99     65%      3
 image to video  ▁▁▁▃█▄●▃▃▃▃▁   #29 of 78*     34%      1
 </pre>
 
@@ -24,8 +24,8 @@ Beats [Grok Imagine Video](grok-imagine-video.md), [Wan 2.7](wan-2-7.md) here, t
 
 <pre>
 test                                        result  vs the others in its run  difficulty                counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                               1347.9  ▂▂▃██▁●▃▁█▄▁ beats 29/46  avg 1163                     57%  typical
-<a href="https://arxiv.org/html/2510.08398v4#S3.T1">VideoVerse overall (Gemini 2.5 Pr…</a>  1292.03 / 1608  █·▄··▄·····● beats 4/5    easy · avg 1120.51 / 16…    4.6%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                               1347.7  ▂▂▃█▅·●▂▄▄▂▁ beats 29/46  avg 1162                     57%  typical
+<a href="https://arxiv.org/html/2510.08398v4#S3.T1">VideoVerse overall (Gemini 2.5 Pr…</a>  1292.03 / 1608  █·▄··▄·····● beats 4/5    easy · avg 1120.56 / 16…    4.6%  typical
 <a href="https://arxiv.org/html/2512.09299v2#S3.T1">VABench T2AV micro Visual QA</a>                 81.0%  ▄····▄····▄● beats 4/4    easy · avg 69%              4.1%  typical
 </pre>
 
@@ -37,7 +37,7 @@ Trails [Runway Gen-4.5](runway-gen-4-5.md), [Kling 2.6 Pro](kling-2-6-pro.md), [
 
 <pre>
 test                  result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1327.7  ▁▁▁▄▇▄●▃▃█▅▁ beats 23/44  avg 1205       34%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1327.6  ▁▁▁▄▇▄●▃▃█▅▁ beats 23/44  avg 1205       34%  typical
 </pre>
 
 </details>
@@ -48,7 +48,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   90% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   90% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="video-videoverse"></a><a href="https://arxiv.org/html/2510.08398v4#S3.T1">VideoVerse: Does Your T2V Generator Hav…</a>        1    5% ▇
 <a name="visual-vabench"></a><a href="https://arxiv.org/html/2512.09299v2#S3.T1">VABench: A Comprehensive Benchmark for …</a>        1    4% ▇
 prior: pull toward the middle                        1% ▇

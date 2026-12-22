@@ -6,7 +6,7 @@
 
 Runway · released 2025-04 · closed weights
 
-**score 35.9** ±2.7 · #78 of 96 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 36.0** ±2.7 · #78 of 96 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -14,14 +14,14 @@ Runway · released 2025-04 · closed weights
 
 <pre>
 task            vs the others        rank  counts  tests
-image to video  ▁●·▄█▇▄▅▅▄▆▁   #51 of 53*     97%      1
+image to video  ▁●·▃█▆▃▆▅▃▆▁   #51 of 53*     97%      1
 </pre>
 
 <details><summary>image to video · #51 of 53 · 97% of its score</summary>
 
 <pre>
 test                  result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1053.9  ▁●▁▄▇▄▇▃▃█▅▁ beats 1/44   avg 1205       97%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1053.9  ▁●▁▄▇▄▇▃▃█▅▁ beats 1/44   avg 1205       97%  typical
 </pre>
 
 </details>
@@ -32,9 +32,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   97% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   97% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             3% ▇
-weighted average                        = 35.9
+weighted average                        = 36.0
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

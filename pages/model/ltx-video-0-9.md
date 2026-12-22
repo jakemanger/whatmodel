@@ -14,7 +14,7 @@ Lightricks · released 2024-11 · 2B params · ltxv-rail-m
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▅●▅▃▅█▅▂▂▃▅▁   #61 of 72*     96%      1
+text to video  ▅●▅▃▅█▂▂▁▃▃▁   #61 of 72*     96%      1
 </pre>
 
 <details><summary>text to video · #61 of 72 · 96% of its score</summary>

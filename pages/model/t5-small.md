@@ -6,7 +6,7 @@
 
 Google · released 2019-10 · 0.061B params · apache-2.0
 
-**score 11.9** ±2.9 · #755 of 771 · from 8 benchmark results across 2 sources
+**score 11.9** ±2.9 · #756 of 772 · from 8 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁●▃▆▇▅█▅▂▁▁▁   #452 of 464*     14%      1
+math  ▁●▃▆▇▄█▅▂▁▁▁   #455 of 467*     14%      1
 </pre>
 
-<details><summary>math · #452 of 464 · 14% of its score</summary>
+<details><summary>math · #455 of 467 · 14% of its score</summary>
 
 Beats [Flan-T5 Large](flan-t5-large.md), [OPT-66B](opt-66b.md), [Flan-T5 Base](flan-t5-base.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -36,7 +36,7 @@ test   result  vs the others in its run  difficulty        counts  why
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://aclanthology.org/2022.emnlp-main.335.pdf">COPEN concept identification in c…</a>   40.1%  ▃···▃▃·▃·▃·● beats 5/7    easy · avg 81%          40%  typical
 <a href="https://aclanthology.org/2023.acl-long.830.pdf">CommonsenseQA</a>                        19.3%  ●····▁·····▁ beats 5/9    easy · avg 77%          18%  sharp · too hard for it
-<a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 1.3%  █·●▂▄▂▂····▂ beats 4/12   easy · avg 71%          15%  sharp · too hard for it
+<a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 1.3%  █·●▂▄▂▂····▂ beats 4/12   easy · avg 72%          15%  sharp · too hard for it
 <a href="https://aclanthology.org/2023.acl-long.830.pdf">StrategyQA</a>                           46.0%  ●········▁▃▁ beats 3/9    hard · avg 62%         5.0%  too hard for it · noisy
 <a href="https://aclanthology.org/2022.emnlp-main.335.pdf">COPEN conceptual similarity judgm…</a>    6.5%  ●···█···██·▄ beats 0/7    hard · avg 22%         3.6%  blunt · too hard for it
 <a href="https://aclanthology.org/2022.emnlp-main.335.pdf">COPEN conceptual property judgmen…</a>   53.2%  █·······▁··● beats 7/7    very hard · avg 52%    0.2%  blunt · too hard for it · noisy

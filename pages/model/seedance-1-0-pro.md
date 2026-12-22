@@ -14,8 +14,8 @@ ByteDance Seed · released 2025-06 · closed weights
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▅▃▅▃▅●▅▂▂▃▅▁   #30 of 72*     61%      1
-image to video  ▁▂·▄█●▄▅▅▄▆▁   #33 of 53*     37%      1
+text to video   ▅▃▅▃▅●▂▂▁▃▃▁   #30 of 72*     61%      1
+image to video  ▁▂·▃█●▃▆▅▃▆▁   #33 of 53*     37%      1
 </pre>
 
 <details><summary>text to video · #30 of 72 · 61% of its score</summary>
@@ -24,7 +24,7 @@ Trails [Hailuo 2.3](hailuo-2-3.md), [P-Video](p-video.md), [Kling O1 Pro](kling-
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1191.9  ▂▂▃●█▁▆▃▁█▄▁ beats 13/46  avg 1163       61%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1191.7  ▂▂▃●▅·▅▂▄▄▂▁ beats 13/46  avg 1162       61%  typical
 </pre>
 
 </details>
@@ -35,7 +35,7 @@ Beats [Seedance 1.5 Pro](seedance-1-5-pro.md), [Wan 2.2 I2V A14B](wan-2-2-i2v-a1
 
 <pre>
 test                  result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1274.1  ▁▁▁▄▇●▇▃▃█▅▁ beats 16/44  avg 1205       37%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1274.0  ▁▁▁▄▇●▇▃▃█▅▁ beats 16/44  avg 1205       37%  typical
 </pre>
 
 </details>
@@ -55,7 +55,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 <a name="visual-vigor-bench"></a><a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench: How Far Are Visual Generat…</a>        1    1% ▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 54.1

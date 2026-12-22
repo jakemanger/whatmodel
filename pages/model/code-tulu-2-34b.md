@@ -6,7 +6,7 @@
 
 Allen Institute for AI · released 2023-11 · 34B params · AI2 ImpACT Low-risk; Llama 2 base terms
 
-**score 44.7** ±1.6 · #509 of 771 · from 5 benchmark results across 1 source · † no independently run results verified
+**score 44.7** ±1.6 · #510 of 772 · from 5 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃▆●▇▆▅▄▂▁   #336 of 490*     15%      1
-math    ▁▂▃▆●▅█▅▂▁▁▁   #286 of 464*     21%      1
+coding  ▁▁▁▃▆●▇▆▅▄▂▁   #339 of 493*     15%      1
+math    ▁▂▃▆●▄█▅▂▁▁▁   #289 of 467*     21%      1
 </pre>
 
-<details><summary>coding · #336 of 490 · 15% of its score</summary>
+<details><summary>coding · #339 of 493 · 15% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3-VL 30B-A3B Instruct](qwen3-vl-30b-a3b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test                               result  vs the others in its run  difficulty 
 
 </details>
 
-<details><summary>math · #286 of 464 · 21% of its score</summary>
+<details><summary>math · #289 of 467 · 21% of its score</summary>
 
 Beats [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md), [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
 

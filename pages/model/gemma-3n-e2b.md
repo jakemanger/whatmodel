@@ -6,7 +6,7 @@
 
 Google · released 2025-06 · 5.44B params (2B active) · gemma
 
-**score 44.0** ±1.4 · #521 of 771 · from 12 benchmark results across 4 sources
+**score 44.0** ±1.4 · #522 of 772 · from 12 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -24,8 +24,8 @@ math    ●··········█   #2 of 2*     28%      2
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">HumanEval (maker)</a>                    66.5%  ▁▁▁▁▂▂▆▆●▅▂▁ beats 128/210  easy · avg 79%     14%  sharp · at its level · small run
-<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MBPP (maker)</a>                         56.6%  ▁▁▁▃▅█●▆▄▁▂▁ beats 54/93    easy · avg 70%    6.8%  at its level · small run
+<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">HumanEval (maker)</a>                    66.5%  ▁▁▁▁▂▂▆▆●▅▂▁ beats 128/210  easy · avg 80%     14%  sharp · at its level · small run
+<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MBPP (maker)</a>                         56.6%  ▁▁▁▃▅█●▆▄▁▂▁ beats 54/93    easy · avg 70%    6.9%  at its level · small run
 <a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">LiveCodeBench v5 (window unspecif…</a>   18.6%  ●▃·····▃█··▅ beats 0/7      hard · avg 34%    4.4%  small run
 </pre>
 
@@ -36,7 +36,7 @@ test                                result  vs the others in its run    difficul
 <pre>
 test               result  vs the others in its run  difficulty      counts  why
 <a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MGSM (maker)</a>        53.1%  ▁·▁▁▁·▁▃●▃▂▁ beats 27/45  easy · avg 70%     14%  sharp · at its level · small run
-<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">AIME 2025 (maker)</a>    6.7%  ▁·▁●▂▃▅▇█▆▃▂ beats 5/143  hard · avg 19%     14%  sharp · small run
+<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">AIME 2025 (maker)</a>    6.7%  ▁·▁●▂▃▅▇█▆▃▂ beats 5/144  hard · avg 19%     14%  sharp · small run
 </pre>
 
 </details>
@@ -45,13 +45,13 @@ test               result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   52.0%  ▂▄▂▃█●▃▆▃▅▂▂ beats 36/81   medium · avg 58%     10%  blunt · at its level
+<a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   52.0%  ▂▄▂▃█●▃▆▃▅▂▂ beats 36/81   medium · avg 58%     11%  blunt · at its level
 <a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MMLU (maker)</a>                         60.1%  ▁▁▁▁▁▂▂▅●▇▅▄ beats 90/225  medium · avg 72%     10%  at its level · small run
-<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MMLU-Pro (maker)</a>                     40.5%  ▁▁·▁▁▁●▂▄▅█▁ beats 28/203  medium · avg 55%    7.9%  at its level · small run
+<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MMLU-Pro (maker)</a>                     40.5%  ▁▁·▁▁▁●▂▄▅█▁ beats 28/203  medium · avg 55%    8.0%  at its level · small run
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   56.3%  ▃▁▁▁▁▁▁▁●█▅▁ beats 80/276  medium · avg 73%    5.2%  at its level · noisy
-<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">Global-MMLU (maker)</a>                  55.1%  ●▄▂▂···▂▂▄█▄ beats 1/15    medium · avg 65%    5.0%  at its level · small run
+<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">Global-MMLU (maker)</a>                  55.1%  ●▄▂▂···▂▂▄█▄ beats 1/15    medium · avg 65%    4.5%  at its level · small run
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   66.4%  ▃·▁▁▂▁▂▅●▇▄▁ beats 42/100  medium · avg 68%    4.1%  sharp · at its level · noisy
-<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   79.4%  ▁▁▁▁▁▁▁▂▄●▄▃ beats 63/146  easy · avg 83%      3.2%  at its level · noisy
+<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   79.4%  ▁▁▁▁▁▁▁▂▄●▄▃ beats 63/146  easy · avg 83%      3.3%  at its level · noisy
 <a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">GPQA Diamond (Google RelaxedAccur…</a>   24.8%  ······●····· beats 1/1                            —  not counted yet: no other model in the …
 <a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">Codegolf v2.2 (maker)</a>                11.0%  ●··········█ beats 0/1                            —  not counted yet: no other model in the …
 </pre>
@@ -65,7 +65,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="gap-google-gemma3n"></a><a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">Google DeepMind Gemma 3n E2B IT model c…</a>        8   76% ▇▇▇▇▇▇▇▇▇
-<a name="open-persian-llm-leaderboard"></a><a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2</a>                 1   10% ▇
+<a name="open-persian-llm-leaderboard"></a><a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2</a>                 1   11% ▇
 <a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                           2    7% ▇
 <a name="open-pt-llm-leaderboard"></a><a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open Portuguese LLM Leaderboard</a>                 1    5% ▇
 prior: pull toward the middle                        1% ▇

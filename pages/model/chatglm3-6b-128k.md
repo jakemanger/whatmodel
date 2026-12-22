@@ -6,7 +6,7 @@
 
 Zhipu AI (THUDM) · released 2024-01 · 6B params
 
-**score 34.3** ±3.9 · #671 of 771 · from 3 benchmark results across 2 sources
+**score 34.3** ±3.9 · #672 of 772 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

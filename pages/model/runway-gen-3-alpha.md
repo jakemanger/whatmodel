@@ -14,7 +14,7 @@ Runway · released 2024-06 · closed weights
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▆▅●▅▇█▄▃▃▃▄▁    #71 of 99     83%      3
+text to video   ▆▅●▆▆█▂▄▂▄▃▁    #71 of 99     83%      3
 image to video  ▁▁▁●█▄▃▃▃▃▃▁   #66 of 78*     14%      1
 </pre>
 
@@ -37,7 +37,7 @@ Beats [Wan 2.2 A14B](wan-2-2-a14b.md), [LTX-2](ltx-2.md), [Wan 2.1 I2V Turbo](wa
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2504.08685v2#S4.T3">MagicArena image-to-video Elo (Se…</a>  1000.0  ▄·····▄●··▄▄ beats 2/5    avg 1052       14%  typical
+<a href="https://arxiv.org/html/2504.08685v2#S4.T3">MagicArena image-to-video Elo (Se…</a>  1000.0  ▄·····▄●··▄▄ beats 2/5    avg 1051       14%  typical
 </pre>
 
 </details>

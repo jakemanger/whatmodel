@@ -6,7 +6,7 @@
 
 Liquid AI · released 2026-01 · 1.17B params · lfm1.0
 
-**score 44.0** ±1.6 · #523 of 771 · from 10 benchmark results across 2 sources
+**score 44.0** ±1.6 · #524 of 772 · from 10 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●▇▅▆▃▅▂▁▁   #287 of 340*    3.0%      1
-chat &amp; writing  ▁▁▁▄▆▄▇●▆█▇▁   #182 of 415*     10%      1
-math            ▁▂▃●▇▅█▅▂▁▁▁    #351 of 464     46%      3
+agent tasks     ▁▁▄●▆▆▅▃▅▂▁▁   #288 of 341*    3.0%      1
+chat &amp; writing  ▁▁▁▄▅▄▆●▆█▇▁   #183 of 417*     10%      1
+math            ▁▂▃●▇▄█▅▂▁▁▁    #354 of 467     46%      3
 </pre>
 
-<details><summary>agent tasks · #287 of 340 · 3.0% of its score</summary>
+<details><summary>agent tasks · #288 of 341 · 3.0% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank higher overall. Trails [Granite 4.0 H 1B](granite-4-0-h-1b.md), [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test             result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>chat &amp; writing · #182 of 415 · 10% of its score</summary>
+<details><summary>chat &amp; writing · #183 of 417 · 10% of its score</summary>
 
 Beats [MiniMax-M2](minimax-m2.md), [MiniCPM5 2B](minicpm5-2b.md), [Granite 4.2 30B](granite-4-2-30b.md) here, though they rank higher overall.
 
@@ -43,7 +43,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #351 of 464 · 46% of its score</summary>
+<details><summary>math · #354 of 467 · 46% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [StarCoder2 7B](starcoder2-7b.md), [Tulu 2 DPO 7B](tulu-2-dpo-7b.md) here, though they rank lower overall.
 

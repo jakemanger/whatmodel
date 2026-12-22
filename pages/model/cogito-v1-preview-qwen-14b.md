@@ -6,7 +6,7 @@
 
 Deep Cogito · released 2025-03 · 14.77B params · apache-2.0
 
-**score 59.4** ±6.3 · #259 of 1005 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 59.4** ±6.3 · #260 of 1006 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

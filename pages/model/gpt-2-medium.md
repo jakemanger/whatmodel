@@ -6,7 +6,7 @@
 
 OpenAI · released 2019-05 · 0.355B params · mit
 
-**score -4.9** ±1.3 · #769 of 771 · from 36 benchmark results across 9 sources
+**score -4.9** ±1.3 · #770 of 772 · from 36 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ●▂▃▆▇▅█▅▂▁▁▁   #463 of 464*    0.3%      1
+math  ●▂▃▆▇▄█▅▂▁▁▁   #466 of 467*    0.3%      1
 </pre>
 
-<details><summary>math · #463 of 464 · 0.3% of its score</summary>
+<details><summary>math · #466 of 467 · 0.3% of its score</summary>
 
 Beats [GPT-2 Large (774M)](gpt-2-large.md) here, though they rank higher overall. Trails [GPT-2 Small (124M)](gpt-2-small.md) here, though they rank lower overall.
 
@@ -46,7 +46,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2022.acl-long.565.pdf">PIQA</a>                                 67.6%  ▁▁▂●▄▆█▄▂▁·▁ beats 15/127  easy · avg 89%         1.9%  blunt · at its level
 <a href="https://aclanthology.org/2022.acl-long.565.pdf">BoolQ</a>                                56.6%  ▁····▁●█▆▅▆▄ beats 4/103   easy · avg 91%         1.6%  noisy
 <a href="https://aclanthology.org/2022.emnlp-main.335.pdf">COPEN conceptual similarity judgm…</a>   10.5%  ▄···█···●█·▄ beats 4/7     hard · avg 22%         0.5%  blunt · too hard for it
-<a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 0.0%  ●·▆▂▄▂▂····▂ beats 1/12    easy · avg 71%         0.4%  sharp · too hard for it
+<a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 0.0%  ●·▆▂▄▂▂····▂ beats 1/12    easy · avg 72%         0.4%  sharp · too hard for it
 <a href="https://aclanthology.org/2023.acl-long.830.pdf">StrategyQA</a>                            0.1%  ●········▁▃▁ beats 1/9     hard · avg 62%         0.3%  too hard for it · noisy
 <a href="https://aclanthology.org/2023.acl-long.830.pdf">CommonsenseQA</a>                         0.0%  ●····▁·····▁ beats 1/9     easy · avg 77%         0.3%  sharp · too hard for it · several runs
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   29.1%  ●▁▁▁▁▁▁▁▂█▅▁ beats 24/276  medium · avg 73%       0.2%  too hard for it · noisy

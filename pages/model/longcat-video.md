@@ -14,8 +14,8 @@ Meituan · released 2025-10 · 13.6B params · mit
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▅▃▅▃▅●▅▂▂▃▅▁   #35 of 72*    7.9%      1
-image to video  ▁▂·▄●▇▄▅▅▄▆▁   #43 of 53*     66%      1
+text to video   ▅▃▅▃▅●▂▂▁▃▃▁   #35 of 72*    7.9%      1
+image to video  ▁▂·▃●▆▃▆▅▃▆▁   #43 of 53*     66%      1
 </pre>
 
 <details><summary>text to video · #35 of 72 · 7.9% of its score</summary>
@@ -45,7 +45,7 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
 <a href="https://arxiv.org/html/2609.39147v1#S3.T1">MindWorldBench intention accuracy…</a>   22.2%  ▅·▃●·█·▃···▃ beats 3/9    hard · avg 23%     14%  typical
-<a href="https://arxiv.org/html/2608.05485v1#S3.T2">VideoArgus-Bench T2V (rubric-grou…</a>   81.1%  █▄·●█▄▄····▄ beats 3/8    easy · avg 82%    9.5%  blunt
+<a href="https://arxiv.org/html/2608.05485v1#S3.T2">VideoArgus-Bench T2V (rubric-grou…</a>   81.1%  █▄·●█▄▄····▄ beats 3/8    easy · avg 82%     10%  blunt
 </pre>
 
 </details>
@@ -58,7 +58,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="video-worldreasonbench"></a><a href="https://arxiv.org/html/2605.10434v1#S4.T4">WorldReasonBench: Human-Aligned Stress …</a>        1   66% ▇▇▇▇▇▇▇▇
 <a name="visual-mindworldbench"></a><a href="https://arxiv.org/html/2609.39147v1#S3.T1">MindWorldBench: Evaluating Mental-State…</a>        1   14% ▇▇
-<a name="visual-videoargus"></a><a href="https://arxiv.org/html/2608.05485v1#S3.T2">VideoArgus: Agentic Rubric-Grounded Uni…</a>        1    9% ▇
+<a name="visual-videoargus"></a><a href="https://arxiv.org/html/2608.05485v1#S3.T2">VideoArgus: Agentic Rubric-Grounded Uni…</a>        1   10% ▇
 <a name="visual-scivbench"></a><a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench: Evaluating Knowledge- and R…</a>        1    8% ▇
 prior: pull toward the middle                        2% ▇
 weighted average                                   = 49.8

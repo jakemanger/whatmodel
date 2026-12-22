@@ -6,7 +6,7 @@
 
 IBM · released 2025-09 · 6.94B params (1B active) · apache-2.0
 
-**score 47.9** ±0.9 · #435 of 771 · from 24 benchmark results across 3 sources
+**score 47.9** ±0.9 · #435 of 772 · from 24 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,8 +18,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 agent tasks     ▄·●········█       #3 of 4*    1.4%      1
 coding          █···●······▄        #2 of 4     32%      7
-chat &amp; writing  ▁▁▁▄▆▄●█▆█▇▁   #252 of 415*    4.7%      2
-math            ▁▂▃▆●▅█▅▂▁▁▁    #276 of 464     24%      5
+chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁   #255 of 417*    4.7%      2
+math            ▁▂▃▆●▄█▅▂▁▁▁    #279 of 467     24%      5
 </pre>
 
 <details><summary>agent tasks · #3 of 4 · 1.4% of its score</summary>
@@ -48,7 +48,7 @@ test                  result  vs the others in its run    difficulty           c
 
 </details>
 
-<details><summary>chat &amp; writing · #252 of 415 · 4.7% of its score</summary>
+<details><summary>chat &amp; writing · #255 of 417 · 4.7% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Instruct](qwen2-5-coder-32b.md), [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Gemma 3 4B](gemma-3-4b.md) here, though they rank lower overall.
 
@@ -60,7 +60,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #276 of 464 · 24% of its score</summary>
+<details><summary>math · #279 of 467 · 24% of its score</summary>
 
 Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
@@ -86,7 +86,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">INCLUDE (maker)</a>                      53.1%  ▂····▂▂●▄▄█▄ beats 9/37     medium · avg 58%       4.1%  at its level
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-small/blob/b8c0982bab7fde4eb48110f5a069527c008fab39/README.md">MMMLU (maker)</a>                        61.9%  ▂▁▁▂▂▂▃●▅█▇▂ beats 15/48    medium · avg 64%       3.7%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   70.4%  ▃·▁▁▂▁▂▅●▇▄▁ beats 51/100   medium · avg 68%       1.6%  sharp · at its level · noisy
-<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   81.2%  ▁▁▁▁▁▁▁▂▄●▄▃ beats 71/146   easy · avg 83%         1.1%  at its level · noisy
+<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   81.2%  ▁▁▁▁▁▁▁▂▄●▄▃ beats 71/146   easy · avg 83%         1.0%  at its level · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   92.7%  ▁▁▂▃●▄█▆▃▂▂▁ beats 41/140   very easy · avg 94%    0.6%  blunt · maxed out · noisy
 </pre>
 

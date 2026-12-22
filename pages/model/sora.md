@@ -14,7 +14,7 @@ OpenAI · released 2024-12 · closed weights
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▆▅▇●▇█▄▃▃▃▄▁    #64 of 99     87%      4
+text to video   ▆▅▆●▆█▂▄▂▄▃▁    #64 of 99     87%      4
 image to video  ▁▁●▃█▄▃▃▃▃▃▁   #73 of 78*    6.0%      1
 </pre>
 
@@ -24,10 +24,10 @@ Trails [T2V-Turbo-v2](t2v-turbo-v2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1069.6  ▂●▃██▁▆▃▁█▄▁ beats 3/46   avg 1163             56%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1069.3  ▂●▃█▅·▅▂▄▄▂▁ beats 3/46   avg 1162             56%  typical
 <a href="https://arxiv.org/html/2505.12098v1#A6.T8">AIGVE-60K human perception MOS (L…</a>   62.1%  ▄▄·█··█▄▄▄▄● beats 10/10  easy · avg 74%       16%  at its level
 <a href="https://arxiv.org/html/2505.12098v1#A6.T9">AIGVE-60K human text-video corres…</a>   59.7%  ▄▄·█▄█▄··▄▄● beats 10/10  easy · avg 71%       10%  at its level
-<a href="https://arxiv.org/html/2505.00337v1#S4.T2">T2VPhysBench (human physical cons…</a>   28.0%  ●··█·█·····█ beats 0/3    medium · avg 47%    5.2%  at its level
+<a href="https://arxiv.org/html/2505.00337v1#S4.T2">T2VPhysBench (human physical cons…</a>   28.0%  ●··█·█·····█ beats 0/3    medium · avg 47%    5.3%  at its level
 </pre>
 
 </details>
@@ -36,7 +36,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2504.08685v2#S4.T3">MagicArena image-to-video Elo (Se…</a>   903.0  ●·····▄█··▄▄ beats 0/5    avg 1052      6.0%  typical
+<a href="https://arxiv.org/html/2504.08685v2#S4.T3">MagicArena image-to-video Elo (Se…</a>   903.0  ●·····▄█··▄▄ beats 0/5    avg 1051      6.0%  typical
 </pre>
 
 </details>
@@ -56,7 +56,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   56% ▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   56% ▇▇▇▇▇▇▇
 <a name="video-love-aigve60k"></a><a href="https://arxiv.org/html/2505.12098v1#A6.T8">LOVE: Benchmarking and Evaluating Text-…</a>        2   26% ▇▇▇
 <a name="video-seaweed-7b"></a><a href="https://arxiv.org/html/2504.08685v2#S4.T3">Seaweed-7B: Cost-Effective Training of …</a>        1    6% ▇
 <a name="card2-wan-ai-wan2-1-t2v-14b"></a><a href="https://huggingface.co/Wan-AI/Wan2.1-T2V-14B/blob/a064a6c71f5be440641209c07bf2a5ce7a2ff5e4/README.md">Wan-AI/Wan2.1-T2V-14B model card</a>                1    5% ▇

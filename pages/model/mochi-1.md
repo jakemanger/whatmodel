@@ -6,7 +6,7 @@
 
 Genmo · released 2024-10 · 10B params · apache-2.0
 
-**score 39.0** ±1.6 · #72 of 96 · from 6 benchmark results across 6 sources
+**score 39.1** ±1.6 · #72 of 96 · from 6 benchmark results across 6 sources
 
 ## What it's good at
 
@@ -14,7 +14,7 @@ Genmo · released 2024-10 · 10B params · apache-2.0
 
 <pre>
 task           vs the others       rank  counts  tests
-text to video  ▅▃●▃▅█▅▂▂▃▅▁   #53 of 72     89%      4
+text to video  ▅▃●▃▅█▂▂▁▃▃▁   #53 of 72     89%      4
 </pre>
 
 <details><summary>text to video · #53 of 72 · 89% of its score</summary>
@@ -23,7 +23,7 @@ Trails [LTX-2.3](ltx-2-3.md), [T2V-Turbo-v2](t2v-turbo-v2.md), [HunyuanVideo](hu
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1007.3  ●▂▃██▁▆▃▁█▄▁ beats 0/46   avg 1163             54%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1007.0  ●▂▃█▅·▅▂▄▄▂▁ beats 0/46   avg 1162             54%  typical
 <a href="https://huggingface.co/spaces/TIGER-Lab/GenAI-Arena/blob/4197b3a6b50aca8fae6c01d5968f08c3537024d1/arena_elo/results/20250322/video_generation_leaderboard.csv">GenAI-Arena text-to-video (anonym…</a>  1121.3  ▃▃···▅▃·▃▅·● beats 9/10   avg 1234             23%  sharp
 <a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md#automatic-leaderboard-">VideoPhy (auto-evaluator average)</a>    41.0%  ▅·▃▅··▃●···▃ beats 8/9    medium · avg 57%    7.1%  at its level
 <a href="https://arxiv.org/html/2505.00337v1#S4.T2">T2VPhysBench (human physical cons…</a>   34.0%  █··█·●·····█ beats 2/3    medium · avg 47%    4.9%  at its level
@@ -47,14 +47,14 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   54% ▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   54% ▇▇▇▇▇▇
 <a name="video-genai-arena-space"></a><a href="https://huggingface.co/spaces/TIGER-Lab/GenAI-Arena/blob/4197b3a6b50aca8fae6c01d5968f08c3537024d1/arena_elo/results/20250322/video_generation_leaderboard.csv">GenAI-Arena</a>                                     1   23% ▇▇▇
 <a name="visual-videophy-readme"></a><a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md#automatic-leaderboard-">VideoPhy / VideoPhy-2 official reposito…</a>        1    7% ▇
 <a name="card2-wan-ai-wan2-1-t2v-14b"></a><a href="https://huggingface.co/Wan-AI/Wan2.1-T2V-14B/blob/a064a6c71f5be440641209c07bf2a5ce7a2ff5e4/README.md">Wan-AI/Wan2.1-T2V-14B model card</a>                1    5% ▇
 <a name="visual-t2vphysbench"></a><a href="https://arxiv.org/html/2505.00337v1#S4.T2">T2VPhysBench: A First-Principles Benchm…</a>        1    5% ▇
 <a name="video-worldmodelbench"></a><a href="https://arxiv.org/html/2502.20694v1#S3.T3">WorldModelBench: Judging Video Generati…</a>        1    5% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 39.0
+weighted average                                   = 39.1
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · GenAI-Arena ([MIT](../../licenses/video-genai-arena-space.txt)) · VideoPhy / VideoPhy-2 official repository leaderboards ([MIT](../../licenses/visual-videophy-readme.txt)) · Wan-AI/Wan2.1-T2V-14B model card ([Apache-2.0](../../licenses/Wan-AI--Wan2.1-T2V-14B.txt)) · T2VPhysBench: A First-Principles Benchmark for Physical Consistency in Text-to-Video Generation ([CC-BY-4.0](../../licenses/visual-t2vphysbench.txt)) · WorldModelBench: Judging Video Generation Models As World Models ([CC-BY-4.0](../../licenses/video-worldmodelbench.txt))</sub>

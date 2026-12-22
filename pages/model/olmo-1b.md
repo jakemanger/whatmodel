@@ -6,7 +6,7 @@
 
 Allen Institute for AI · released 2024-02 · 1.18B params · apache-2.0
 
-**score 20.9** ±1.7 · #737 of 771 · from 8 benchmark results across 1 source · † no independently run results verified
+**score 20.9** ±1.7 · #738 of 772 · from 8 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

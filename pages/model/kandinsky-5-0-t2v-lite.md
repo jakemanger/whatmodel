@@ -14,7 +14,7 @@ Sber · released 2025-09 · 2B params · MIT
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▅▃▅▃●█▅▂▂▃▅▁   #43 of 72*     98%      1
+text to video  ▅▃▅▃●█▂▂▁▃▃▁   #43 of 72*     98%      1
 </pre>
 
 <details><summary>text to video · #43 of 72 · 98% of its score</summary>
@@ -23,7 +23,7 @@ Beats [Wan 2.2 TI2V 5B](wan-2-2-5b.md) here, though they rank higher overall. Tr
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1112.7  ▂▂●██▁▆▃▁█▄▁ beats 4/46   avg 1163       98%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1112.4  ▂▂●█▅·▅▂▄▄▂▁ beats 4/46   avg 1162       98%  typical
 </pre>
 
 </details>
@@ -34,7 +34,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             2% ▇
 weighted average                        = 45.8
 </pre>

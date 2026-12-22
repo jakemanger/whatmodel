@@ -6,7 +6,7 @@
 
 SK Telecom · released 2026-07 · 691.69B params (33B active) · apache-2.0
 
-**score 66.5** ±1.3 · #129 of 771 · from 7 benchmark results across 1 source · † no independently run results verified
+**score 66.4** ±1.3 · #132 of 772 · from 7 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,23 +16,23 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃▆█▇▆●▄▂▁   #96 of 490*     17%      2
-math    ▁▂▃▆▇▅█●▂▁▁▁   #62 of 464*    7.8%      1
+coding  ▁▁▁▃▆█▇▆●▄▂▁   #99 of 493*     17%      2
+math    ▁▂▃▆▇▄█●▂▁▁▁   #65 of 467*    7.8%      1
 </pre>
 
-<details><summary>coding · #96 of 490 · 17% of its score</summary>
+<details><summary>coding · #99 of 493 · 17% of its score</summary>
 
 Beats [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2608.30181v1">SciCode (level unspecified) (make…</a>   41.0%  ▄·····▄●▄▄·▄ beats 2/6    hard · avg 17%      8.7%  at its level
-<a href="https://arxiv.org/html/2608.30181v1">LiveCodeBench v6 (Feb–May 2025) (…</a>   84.0%  ▄··█····▄●·█ beats 4/6    medium · avg 49%    8.3%  typical
+<a href="https://arxiv.org/html/2608.30181v1">LiveCodeBench v6 (Feb–May 2025) (…</a>   84.0%  ▄··█····▄●·█ beats 4/6    medium · avg 50%    8.2%  typical
 </pre>
 
 </details>
 
-<details><summary>math · #62 of 464 · 7.8% of its score</summary>
+<details><summary>math · #65 of 467 · 7.8% of its score</summary>
 
 Beats [Claude Opus 4.7](claude-opus-4-7.md), [Grok 4.7](grok-4-7.md), [Claude Opus 4.6](claude-opus-4-6.md) here, though they rank higher overall.
 
@@ -63,7 +63,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="paper-2608.30181v1-ax-k2"></a><a href="https://arxiv.org/html/2608.30181v1">A.X K2 Technical Report (submitted / ma…</a>        7   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 66.5
+weighted average                                   = 66.4
 </pre>
 
 <sub>Licences: A.X K2 Technical Report ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/))</sub>

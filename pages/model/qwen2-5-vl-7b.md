@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-01 · 8.29B params · apache-2.0
 
-**score 49.2** ±0.9 · #409 of 771 · from 14 benchmark results across 2 sources
+**score 49.2** ±0.9 · #410 of 772 · from 14 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-math                ▁▂▃▆●▅█▅▂▁▁▁   #280 of 464*     11%      1
-vision &amp; documents  ▁▁▂▃●▃▄▂▅▇█▄    #131 of 159    100%     14
+math                ▁▂▃▆●▄█▅▂▁▁▁   #281 of 467*     11%      1
+vision &amp; documents  ▁▁▂▂●▂▄▂▅▇█▄    #136 of 164    100%     14
 </pre>
 
-<details><summary>math · #280 of 464 · 11% of its score</summary>
+<details><summary>math · #281 of 467 · 11% of its score</summary>
 
 Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test                          result  vs the others in its run  difficulty      
 
 </details>
 
-<details><summary>vision &amp; documents · #131 of 159 · 100% of its score</summary>
+<details><summary>vision &amp; documents · #136 of 164 · 100% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Gemma 3 12B](gemma-3-12b.md), [Llama 3.2 90B Vision Instruct](llama-3-2-90b-vision.md) here, though they rank higher overall. Trails [Qwen3.5 2B](qwen3-5-2b.md) here, though they rank lower overall.
 
@@ -42,8 +42,8 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2502.13923v1">MMMU (val) (maker)</a>                   58.6%  ▂···▆●▂▂▄▄▄█ beats 4/16   medium · avg 62%        15%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">MathVista (testmini) (maker)</a>         68.2%  ▃··▃▅·●█▅▅▅█ beats 4/16   medium · avg 70%        11%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">MMStar (maker)</a>                       63.9%  ▂··▄▂●·▄█▂▄▆ beats 4/16   medium · avg 66%        10%  at its level
-<a href="https://arxiv.org/html/2502.13923v1">MMMU Pro (maker)</a>                     38.3%  ▃·●·▅▃▃▃▅▅▃█ beats 3/16   medium · avg 47%       7.9%  at its level
-<a href="https://arxiv.org/html/2606.01348v3">ChartArena chart parsing (English…</a>   23.3%  ▁·▁·●▃▁▇▃█·▄ beats 3/22   hard · avg 27%         4.4%  blunt · at its level
+<a href="https://arxiv.org/html/2502.13923v1">MMMU Pro (maker)</a>                     38.3%  ▃·●·▅▃▃▃▅▅▃█ beats 3/16   medium · avg 47%       7.8%  at its level
+<a href="https://arxiv.org/html/2606.01348v3">ChartArena chart parsing (English…</a>   23.3%  ▁·▁·●▃▁▇▃█·▄ beats 3/22   hard · avg 28%         4.4%  blunt · at its level
 <a href="https://arxiv.org/html/2502.13923v1">HallusionBench (maker)</a>               52.9%  ▃·▃·▅●▅▅▃▅█▅ beats 4/16   medium · avg 55%       4.0%  blunt · at its level
 <a href="https://arxiv.org/html/2502.13923v1">ChartQA (maker)</a>                      87.3%  ▂··▂·▂▃·●▂▆█ beats 7/17   very easy · avg 85%    3.5%  blunt
 <a href="https://arxiv.org/html/2502.13923v1">DocVQA (maker)</a>                       95.7%  ▃··▅▃▅▃█●█▅▅ beats 10/17  very easy · avg 95%    3.2%  blunt · maxed out

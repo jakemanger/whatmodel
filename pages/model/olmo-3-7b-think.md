@@ -6,7 +6,7 @@
 
 Ai2 · released 2025-11 · 7.3B params · apache-2.0
 
-**score 52.2** ±0.8 · #353 of 771 · from 25 benchmark results across 5 sources
+**score 52.2** ±0.8 · #354 of 772 · from 25 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-coding          ▁▁▁▃▆█●▆▅▄▂▁   #261 of 490    9.4%      4
-chat &amp; writing  ▁▁▁▄▆▄▇●▆█▇▁   #214 of 415    4.7%      2
-math            ▁▂▃▆▇▅●▅▂▁▁▁   #181 of 464     28%      4
+coding          ▁▁▁▃▆█●▆▅▄▂▁   #266 of 493    9.4%      4
+chat &amp; writing  ▁▁▁▄▅▄▆●▆█▇▁   #216 of 417    4.7%      2
+math            ▁▂▃▆▇▄●▅▂▁▁▁   #184 of 467     28%      4
 </pre>
 
-<details><summary>coding · #261 of 490 · 9.4% of its score</summary>
+<details><summary>coding · #266 of 493 · 9.4% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [InternLM2.5 20B Chat](internlm2-5-20b-chat.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md) here, though they rank lower overall.
 
@@ -29,13 +29,13 @@ Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2512.13961v2">MBPP+ (maker)</a>                        64.7%  ▄▄····●·▄··█ beats 2/5    medium · avg 62%    2.5%  at its level
 <a href="https://arxiv.org/html/2512.13961v2">HumanEval+ (maker)</a>                   89.9%  ▂·······▂·▂● beats 4/6    easy · avg 80%      2.4%  sharp · noisy
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">LiveCodeBench v6 (window unspecif…</a>   59.8%  ▂▂▄▃▆●▆▆▇█▅▅ beats 25/77  medium · avg 45%    2.3%  at its level
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">LiveCodeBench v6 (window unspecif…</a>   59.8%  ▂▂▄▃▆●▆▇▇█▅▅ beats 25/78  medium · avg 45%    2.3%  at its level
 <a href="https://arxiv.org/html/2512.13961v2">LiveCodeBench v3 (maker)</a>             75.2%  ▃▃·····▃·●·█ beats 3/6    easy · avg 66%      2.2%  at its level
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #214 of 415 · 4.7% of its score</summary>
+<details><summary>chat &amp; writing · #216 of 417 · 4.7% of its score</summary>
 
 Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md) here, though they rank lower overall.
 
@@ -47,7 +47,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #181 of 464 · 28% of its score</summary>
+<details><summary>math · #184 of 467 · 28% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md) here, though they rank higher overall.
 
@@ -72,10 +72,10 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   41.3%  ▂▃▅●▆▃█▅█▅▃▆ beats 6/34     medium · avg 42%    5.3%  blunt · at its level
 <a href="https://arxiv.org/html/2512.13961v2">AGIEval English (maker)</a>              81.5%  ▄····▄·●▄··█ beats 2/5      easy · avg 77%      3.2%  typical
 <a href="https://arxiv.org/html/2512.13961v2">ZebraLogic (maker)</a>                   66.5%  █▄····▄·●·▄▄ beats 4/6      medium · avg 54%    2.7%  at its level
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">GPQA Diamond</a>                         29.3%  ▁▁▁●▁▃▄▆▆█▇▂ beats 17/371   hard · avg 43%      2.6%  sharp · at its level · noisy
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">GPQA Diamond</a>                         29.3%  ▁▁▁●▁▃▄▆▇██▂ beats 17/374   hard · avg 43%      2.6%  sharp · at its level · noisy
 <a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">MMLU-Redux</a>                           71.3%  ▁▁●▁▂▄▄▅▆▇█▄ beats 3/71     easy · avg 78%      2.6%  at its level
 <a href="https://arxiv.org/html/2512.13961v2">PopQA (maker)</a>                        23.7%  ▄··█···●···█ beats 3/5      hard · avg 21%      2.1%  typical
-<a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified)…</a>   41.6%  █·██·●█····█ beats 3/5      medium · avg 37%    1.4%  at its level
+<a href="https://arxiv.org/html/2512.13961v2">IFBench (aggregation unspecified)…</a>   41.6%  █·██·●█····█ beats 3/5      medium · avg 37%    1.5%  at its level
 <a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">GSM-Plus</a>                             88.1%  ▁··▃▁▁·▃▁▄●▁ beats 13/17    easy · avg 84%      1.2%  blunt
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   60.4%  ▃·▁▁▂▁▂●█▇▄▁ beats 35/100   medium · avg 68%    1.2%  sharp · at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   85.7%  ▁▁▁▁▁▁▁▂▄●▄▃ beats 100/146  easy · avg 83%      0.7%  noisy

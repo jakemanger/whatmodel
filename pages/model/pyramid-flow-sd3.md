@@ -14,7 +14,7 @@ Peking University / Kuaishou · released 2024-10 · 2B params · stabilityai-ai-
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▅▃▅●▅█▅▂▂▃▅▁   #47 of 72*     96%      1
+text to video  ▅▃▅●▅█▂▂▁▃▃▁   #47 of 72*     96%      1
 </pre>
 
 <details><summary>text to video · #47 of 72 · 96% of its score</summary>

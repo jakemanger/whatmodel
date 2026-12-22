@@ -6,7 +6,7 @@
 
 Meta · released 2022-05 · 30B params · opt-175b-license-noncommercial
 
-**score 27.9** ±0.7 · #714 of 771 · from 48 benchmark results across 11 sources
+**score 27.9** ±0.7 · #715 of 772 · from 48 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

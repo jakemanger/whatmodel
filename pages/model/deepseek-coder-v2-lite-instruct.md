@@ -6,7 +6,7 @@
 
 DeepSeek · released 2024-06 · 15.71B params (2.4B active) · deepseek
 
-**score 45.6** ±1.1 · #488 of 771 · from 10 benchmark results across 7 sources
+**score 45.6** ±1.1 · #489 of 772 · from 10 benchmark results across 7 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ●▁▄█▇▅▆▃▅▂▁▁   #337 of 340*    3.0%      1
-coding       ▁▁▁▃▆●▇▆▅▄▂▁    #338 of 490     34%      6
+agent tasks  ●▁▄█▆▆▅▃▅▂▁▁   #338 of 341*    3.0%      1
+coding       ▁▁▁▃▆●▇▆▅▄▂▁    #341 of 493     33%      6
 </pre>
 
-<details><summary>agent tasks · #337 of 340 · 3.0% of its score</summary>
+<details><summary>agent tasks · #338 of 341 · 3.0% of its score</summary>
 
 Beats [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank higher overall. Trails [Granite 4.0 350M](granite-4-0-350m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen2.5 0.5B Instruct](qwen2-5-0-5b.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test     result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #338 of 490 · 34% of its score</summary>
+<details><summary>coding · #341 of 493 · 33% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3-VL 30B-A3B Instruct](qwen3-vl-30b-a3b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Phi-4-mini 3.8B](phi-4-mini.md) here, though they rank lower overall.
 
@@ -52,7 +52,7 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                 29.5%  ▁▁▁▂▂▃▂●▆▃▅▃ beats 26/61  medium · avg 40%     48%  at its level
-<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results/evalperf/deepseek-ai--DeepSeek-Coder-V2-Lite-Instruct_vllm_temp_1.0_evalperf_results.brief.json">EvalPerf correctness (118 tasks, …</a>   79.0%  ▂·▂▂▂▆▅▆●▆▃█ beats 16/29  easy · avg 75%      9.1%  at its level
+<a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results/evalperf/deepseek-ai--DeepSeek-Coder-V2-Lite-Instruct_vllm_temp_1.0_evalperf_results.brief.json">EvalPerf correctness (118 tasks, …</a>   79.0%  ▂·▂▂▂▆▅▆●▆▃█ beats 16/29  easy · avg 76%      9.1%  at its level
 <a href="https://arxiv.org/html/2608.30248v1">DSEffi-Bench Pass (1,000 data-sci…</a>   17.1%  ●··▃▅·█·▃██▃ beats 0/15   hard · avg 24%      6.0%  typical
 </pre>
 

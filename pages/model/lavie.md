@@ -6,7 +6,7 @@
 
 Shanghai AI Lab (Vchitect) · released 2023-09 · lavie-weights
 
-**score 32.0** ±1.8 · #84 of 96 · from 6 benchmark results across 4 sources
+**score 32.1** ±1.8 · #84 of 96 · from 6 benchmark results across 4 sources
 
 ## What it's good at
 
@@ -14,7 +14,7 @@ Shanghai AI Lab (Vchitect) · released 2023-09 · lavie-weights
 
 <pre>
 task           vs the others       rank  counts  tests
-text to video  ▅●▅▃▅█▅▂▂▃▅▁   #60 of 72     99%      6
+text to video  ▅●▅▃▅█▂▂▁▃▃▁   #60 of 72     99%      6
 </pre>
 
 <details><summary>text to video · #60 of 72 · 99% of its score</summary>
@@ -42,7 +42,7 @@ source                                    results  share of the score
 <a name="visual-videophy-readme"></a><a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md#human-leaderboard-">VideoPhy / VideoPhy-2 official reposito…</a>        2   29% ▇▇▇
 <a name="video-chronomagic-bench"></a><a href="https://arxiv.org/html/2406.18522v2#S5.T4">ChronoMagic-Bench: A Benchmark for Meta…</a>        1    7% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 32.0
+weighted average                                   = 32.1
 </pre>
 
 <sub>Licences: LOVE: Benchmarking and Evaluating Text-to-Video Generation and Video-to-Text Interpretation ([CC-BY-4.0](../../licenses/video-love-aigve60k.txt)) · GenAI-Arena ([MIT](../../licenses/video-genai-arena-space.txt)) · VideoPhy / VideoPhy-2 official repository leaderboards ([MIT](../../licenses/visual-videophy-readme.txt)) · ChronoMagic-Bench: A Benchmark for Metamorphic Evaluation of Text-to-Time-lapse Video Generation ([CC-BY-4.0](../../licenses/video-chronomagic-bench.txt))</sub>

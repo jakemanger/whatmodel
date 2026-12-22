@@ -14,17 +14,19 @@ cerspense · released 2023-06 · cc-by-nc-4.0
 
 <pre>
 task           vs the others       rank  counts  tests
-text to video  ●▃▅▃▅█▅▂▂▃▅▁   #71 of 72     98%      4
+text to video  ●▃▅▃▅█▂▂▁▃▃▁   #70 of 72     98%      4
 </pre>
 
-<details><summary>text to video · #71 of 72 · 98% of its score</summary>
+<details><summary>text to video · #70 of 72 · 98% of its score</summary>
+
+Beats [LVDM (text-to-video)](lvdm-t2v.md) here, though they rank higher overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty                counts  why
-<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 motion quality</a>     53.61 / 100  ▄····▄█●··▄▄ beats 4/7    easy · avg 84.21 / 100       26%  at its level
-<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 visual quality</a>     53.41 / 100  ▄●·····▄·█▄▄ beats 2/7    very easy · avg 87.05 /…     25%  at its level
-<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 temporal consist…</a>  58.91 / 100  ▄···▄▄●▄▄··█ beats 3/7    very easy · avg 87.87 /…     24%  at its level
-<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 text-video align…</a>  51.21 / 100  ●··▂▂·····▂█ beats 0/7    very easy · avg 87.08 /…     23%  at its level
+<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 motion quality</a>     53.61 / 100  ▄····▄█●··▄▄ beats 4/7    easy · avg 84.19 / 100       26%  at its level
+<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 visual quality</a>     53.41 / 100  ▄●·····▄·█▄▄ beats 2/7    very easy · avg 87.03 /…     25%  at its level
+<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 temporal consist…</a>  58.91 / 100  ▄···▄▄●▄▄··█ beats 3/7    very easy · avg 87.85 /…     24%  at its level
+<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 text-video align…</a>  51.21 / 100  ●··▂▂·····▂█ beats 0/7    very easy · avg 87.07 /…     23%  at its level
 </pre>
 
 </details>

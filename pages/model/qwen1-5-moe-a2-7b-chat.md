@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-03 · 14.32B params (2.7B active) · tongyi-qianwen
 
-**score 44.0** ±5.7 · #688 of 1005 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 44.0** ±5.7 · #689 of 1006 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

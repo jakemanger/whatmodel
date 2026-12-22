@@ -6,7 +6,7 @@
 
 Anthropic · released 2026-12 · proprietary
 
-**score 80.3** ±1.9 · #12 of 771 · from 4 benchmark results across 1 source · † no independently run results verified
+**score 82.1** ±1.0 · #7 of 772 · from 10 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,27 +16,44 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▇▅▆▃▅●▁▁   #13 of 340*     68%      2
+agent tasks  ▁▁▄█▆▆▅▃▅●▁▁   #14 of 341*     16%      2
+math         ▁▂▃▆▇▄█▅●▁▁▁   #44 of 467*    0.2%      1
 </pre>
 
-<details><summary>agent tasks · #13 of 340 · 68% of its score</summary>
+<details><summary>agent tasks · #14 of 341 · 16% of its score</summary>
 
-Beats [GPT-6.2 Sol](gpt-6-2-sol.md), [GPT-6.1 Sol](gpt-6-1-sol.md) here, though they rank higher overall. Trails [Gemini 4 Hydrogen](gemini-4-hydrogen.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md), [Claude Fable 5.1](claude-fable-5-1.md) here, though they rank lower overall.
+Trails [Kimi K3.2 Flash](kimi-k3-2-flash.md), [Gemini 4 Hydrogen](gemini-4-hydrogen.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run  difficulty            counts  why
-<a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=237">Chartography with tools (maker)</a>   89.4%  ▂·······▂▂▅● beats 7/10   very hard · avg 5.2%     35%  sharp
-<a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=224">Terminal-Bench 4.1 (maker)</a>        67.9%  ▁▁▁▁▁▂▂▃▃▆█● beats 39/41  very hard · avg 1.7%     33%  sharp · at its level · small run
+<a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=224">Terminal-Bench 4.1 (maker)</a>        67.9%  ▁▁▁▁▁▁▂▃▃▆█● beats 40/42  very hard · avg 1.2%    9.0%  sharp · at its level · small run
+<a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=237">Chartography with tools (maker)</a>   89.4%  ▂·······▂▂▅● beats 7/10   very hard · avg 6.3%    6.9%  sharp
 </pre>
 
 </details>
 
-<details><summary>other tests (2)</summary>
+<details><summary>math · #44 of 467 · 0.2% of its score</summary>
+
+Trails [Mistral 5 Nano (Preview)](mistral-5-nano.md), [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank lower overall.
 
 <pre>
-test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=258">Global-MMLU (maker)</a>                  93.6%  ▃▃··▃▃·●▃▃·▃ beats 4/9    medium · avg 64%     23%  typical
-<a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=226">Terminal-Bench Science 0.1 (avera…</a>   74.9%  █··█·····●·█ beats 2/3    hard · avg 25%      7.1%  at its level · small run
+test                      result  vs the others in its run    difficulty            counts  why
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>  100.0%  ▂▂▃▂▂▂▅▅▆▃▂● beats 203/231  very hard · avg 7.9%    0.2%  sharp · maxed out · noisy
+</pre>
+
+</details>
+
+<details><summary>other tests (7)</summary>
+
+<pre>
+test                                result  vs the others in its run    difficulty            counts  why
+<a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>           87.5%  ▂▆▇█▂▆▁▃▃●▄▂ beats 49/56    very hard · avg 0.6%     27%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         86.0%  ▆·▃██▆▄●▁▁▁▁ beats 97/103   very hard · avg 9.3%     23%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                57.0%  █▁▁▁▂▄▃▆●▁▁▁ beats 157/180  very hard · avg 5.7%     17%  sharp · noisy
+<a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=258">Global-MMLU (maker)</a>                  93.6%  ▃▃··▃▃·●▃▃·▃ beats 4/9      medium · avg 66%        5.4%  maxed out
+<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/1280075624872c5241c613b0c9ef641c8dde7bb1/leaderboard.json">Icelandic LLM Leaderboard average…</a>   74.5%  ▂▂▄▂▃▃▂█▇██● beats 49/51    very hard · avg 14%     4.4%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    72.4%  ▁▃▂▂▆█▄▄●·▁▁ beats 102/114  very hard · avg 6.6%    3.8%  at its level · noisy
+<a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=226">Terminal-Bench Science 0.1 (avera…</a>   74.9%  ██··█····●·█ beats 3/4      hard · avg 23%          2.1%  at its level · small run
 </pre>
 
 </details>
@@ -47,10 +64,14 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="first-party-anthropic-scores"></a><a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=237">Anthropic system cards and model announ…</a>        4   98% ▇▇▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle                        2% ▇
-weighted average                                   = 80.3
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Epoch AI</a>                                        5   72% ▇▇▇▇▇▇▇▇▇
+<a name="first-party-anthropic-scores"></a><a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=224">Anthropic system cards and model announ…</a>        4   23% ▇▇▇
+<a name="mideind-icelandic-llm-leaderboard"></a><a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/1280075624872c5241c613b0c9ef641c8dde7bb1/leaderboard.json">Miðeind Icelandic LLM Leaderboard</a>               1    4% ▇
+prior: pull toward the middle                        0% ▇
+weighted average                                   = 82.1
 </pre>
+
+<sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Miðeind Icelandic LLM Leaderboard ([CC BY 4.0](../../licenses/mideind-icelandic-llm-leaderboard-CC-BY-4.0.txt))</sub>
 
 ## How to run it
 

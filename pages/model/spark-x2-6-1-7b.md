@@ -6,7 +6,7 @@
 
 iFLYTEK (SparkLLM) · released 2026-10 · 1.708B params · apache-2.0
 
-**score 57.5** ±0.9 · #253 of 771 · from 17 benchmark results across 1 source · † no independently run results verified
+**score 57.5** ±0.9 · #252 of 772 · from 17 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,21 +16,21 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█▇●▆▃▅▂▁▁    #165 of 340     30%      7
-coding          ▁▁▁▃▆█●▆▅▄▂▁    #196 of 490     20%      4
-chat &amp; writing  ▁▁▁▄▆▄▇█●█▇▁   #161 of 415*    2.8%      1
-math            ▁▂▃▆▇●█▅▂▁▁▁    #239 of 464     24%      3
+agent tasks     ▁▁▄█▆●▅▃▅▂▁▁    #166 of 341     30%      7
+coding          ▁▁▁▃▆█●▆▅▄▂▁    #200 of 493     20%      4
+chat &amp; writing  ▁▁▁▄▅▄▆█●█▇▁   #163 of 417*    2.8%      1
+math            ▁▂▃▆▇●█▅▂▁▁▁    #243 of 467     24%      3
 web search      ▅·▅▅█·▃▃▃·●▃      #3 of 15*    6.4%      2
 </pre>
 
-<details><summary>agent tasks · #165 of 340 · 30% of its score</summary>
+<details><summary>agent tasks · #166 of 341 · 30% of its score</summary>
 
 Beats [Inkling Small (266B-A12B)](inkling-small.md), [Inkling (975B-A41B)](inkling.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">SWE-bench Pro (split unspecified)…</a>   26.7%  ▁·▁▁▁▁●▄█▁▁▁ beats 13/66   very hard · avg 10%    9.3%  sharp
-<a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">SWE-bench Verified (maker)</a>           59.8%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 58/151  hard · avg 21%         3.9%  sharp · at its level
+<a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">SWE-bench Pro (split unspecified)…</a>   26.7%  ▁·▁▁▁▁●▄█▁▁▁ beats 13/66   very hard · avg 10%    9.4%  sharp
+<a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">SWE-bench Verified (maker)</a>           59.8%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 58/152  hard · avg 21%         4.0%  sharp · at its level
 <a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">SWE-bench Multilingual (maker)</a>       57.3%  ▁··▂▁▃●█▃▂▁▁ beats 19/70   hard · avg 26%         3.7%  at its level
 <a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">BrowseComp (maker)</a>                   41.7%  ▁·▃▁▂▄●█▄▄▄▄ beats 19/59   hard · avg 23%         3.7%  at its level
 <a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">τ²-bench aggregate (maker)</a>           85.3%  ▁▁▁·▁▁▃▃▃▅●▁ beats 30/40   medium · avg 56%       3.5%  at its level
@@ -40,21 +40,21 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #196 of 490 · 20% of its score</summary>
+<details><summary>coding · #200 of 493 · 20% of its score</summary>
 
 Beats [Gemini 2.5 Pro](gemini-2-5-pro.md), [Grok 4.1 Fast (Reasoning)](grok-4-1-fast-reasoning.md), [Qwen3.5 Flash](qwen3-5-flash.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [OpenThinker 32B](openthinker-32b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">SWE-bench Pro (split unspecified)…</a>   26.7%  ▁·▁▁▁▁●▄█▁▁▁ beats 13/66   very hard · avg 10%    9.3%  sharp
-<a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">SWE-bench Verified (maker)</a>           59.8%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 58/151  hard · avg 21%         3.9%  sharp · at its level
+<a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">SWE-bench Pro (split unspecified)…</a>   26.7%  ▁·▁▁▁▁●▄█▁▁▁ beats 13/66   very hard · avg 10%    9.4%  sharp
+<a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">SWE-bench Verified (maker)</a>           59.8%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 58/152  hard · avg 21%         4.0%  sharp · at its level
 <a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">SWE-bench Multilingual (maker)</a>       57.3%  ▁··▂▁▃●█▃▂▁▁ beats 19/70   hard · avg 26%         3.7%  at its level
 <a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">SciCode (level unspecified) (make…</a>   20.1%  ▁····●▃▄▅█▇▄ beats 3/45    hard · avg 15%         3.3%  typical
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #161 of 415 · 2.8% of its score</summary>
+<details><summary>chat &amp; writing · #163 of 417 · 2.8% of its score</summary>
 
 Beats [INTELLECT-3](intellect-3.md), [Nemotron 3 Super 120B-A12B](nemotron-3-super-120b-a12b.md), [MiniMax-M2](minimax-m2.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
@@ -65,15 +65,15 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #239 of 464 · 24% of its score</summary>
+<details><summary>math · #243 of 467 · 24% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall. Trails [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Olmo 3 7B Instruct](olmo-3-7b-instruct.md) here, though they rank lower overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md) here, though they rank higher overall. Trails [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Tulu 2 DPO 70B](tulu-2-dpo-70b.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">AIME 2026 (maker)</a>            70.1%  ▁▁▁▁●▁▆██▂·▁ beats 10/64  medium · avg 56%    8.8%  sharp
+<a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">AIME 2026 (maker)</a>            70.1%  ▁▁▁▁●▁▆██▂·▁ beats 10/65  medium · avg 56%    8.8%  sharp
 <a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">HMMT February 2026 (maker)</a>   48.8%  ▂▂▁●▆▆▇█▆▂▂▂ beats 6/41   hard · avg 35%      8.2%  sharp · at its level
-<a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">IMO-AnswerBench (maker)</a>      47.1%  ▁▁·●▁▁▄▆█▄▄▃ beats 4/46   hard · avg 34%      7.0%  at its level
+<a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">IMO-AnswerBench (maker)</a>      47.1%  ▁▁·●▁▁▃▅█▄▃▃ beats 4/47   hard · avg 34%      7.0%  at its level
 </pre>
 
 </details>
@@ -94,10 +94,10 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">GPQA Diamond (maker)</a>                 56.1%  ▁▁▁▁▁▃▄●▆█▇▂ beats 105/371  hard · avg 39%           15%  sharp · at its level
+<a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">GPQA Diamond (maker)</a>                 56.1%  ▁▁▁▁▁▃▄●▇██▂ beats 105/374  hard · avg 39%           15%  sharp · at its level
 <a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">GPQA (subset unspecified) (maker)</a>    51.3%  ▂▁▂▂▄▃▆●▅█▃▃ beats 55/108   hard · avg 38%           10%  sharp · at its level
 <a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">LongBench v2 (maker)</a>                 40.4%  ▂·▁·▂▂▂●▃▄█▅ beats 11/38    very hard · avg 33%     5.5%  typical
-<a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">Humanity's Last Exam (maker)</a>          8.7%  ▁▁▁●▆▇▅█▆▂▂▁ beats 16/121   very hard · avg 3.9%    5.4%  typical
+<a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">Humanity's Last Exam (maker)</a>          8.7%  ▁▁▁●▆▇▅█▆▂▂▁ beats 16/122   very hard · avg 3.9%    5.4%  typical
 <a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">IFBench (aggregation unspecified)…</a>   65.5%  ▅▃▁▄▄▁▃●█▇▁▁ beats 51/94    medium · avg 51%        3.4%  at its level
 </pre>
 

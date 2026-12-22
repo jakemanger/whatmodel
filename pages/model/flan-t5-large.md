@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 0.783B params · apache-2.0
 
-**score 31.3** ±1.1 · #692 of 771 · from 18 benchmark results across 11 sources
+**score 31.3** ±1.1 · #693 of 772 · from 18 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁●▃▆▇▅█▅▂▁▁▁   #456 of 464*     19%      2
+math  ▁●▃▆▇▄█▅▂▁▁▁   #459 of 467*     19%      2
 </pre>
 
-<details><summary>math · #456 of 464 · 19% of its score</summary>
+<details><summary>math · #459 of 467 · 19% of its score</summary>
 
 Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -36,7 +36,7 @@ test          result  vs the others in its run   difficulty        counts  why
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         45.1%  ▁···▁··▃●▅▅█ beats 4/18   easy · avg 75%          32%  several runs
-<a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 8.3%  █·▆▂▄●▂····▂ beats 10/12  easy · avg 71%          16%  sharp
+<a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 8.3%  █·▆▂▄●▂····▂ beats 10/12  easy · avg 72%          16%  sharp
 <a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               37.5%  ▂▂▂▂·●·▃▂█▃▃ beats 6/18   medium · avg 61%       6.1%  sharp
 <a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   12.3%  ▂··▂·●▄▄·███ beats 2/18   medium · avg 62%       4.6%  typical
 <a href="https://aclanthology.org/2023.findings-emnlp.504.pdf">POSQA general (yes/no) size quest…</a>   56.0%  █···█·····●█ beats 2/3    medium · avg 68%       3.9%  typical

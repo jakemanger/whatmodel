@@ -6,7 +6,7 @@
 
 PRIME-RL · released 2024-12 · 7.62B params · apache-2.0
 
-**score 36.9** ±2.8 · #646 of 771 · from 3 benchmark results across 1 source · † no independently run results verified
+**score 36.9** ±2.8 · #647 of 772 · from 3 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

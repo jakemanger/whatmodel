@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-04 · proprietary
 
-**score 60.0** ±2.1 · #253 of 1005 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 60.0** ±2.1 · #254 of 1006 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▂▃▆▇▅●▅▂▁▁▁   #174 of 466*    7.1%      1
+math  ▁▂▃▆▇▄●▅▂▁▁▁   #177 of 469*    7.1%      1
 </pre>
 
-<details><summary>math · #174 of 466 · 7.1% of its score</summary>
+<details><summary>math · #177 of 469 · 7.1% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3 32B Think](olmo-3-32b-think.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test          result  vs the others in its run   difficulty      counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>   65.4%  ▁▁▁▁▂▃▅●▅▇█▃ beats 95/241  hard · avg 40%     91%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>   65.4%  ▁▁▁▁▂▃▅●▄▇█▃ beats 95/242  hard · avg 40%     91%  sharp · at its level
 </pre>
 
 </details>

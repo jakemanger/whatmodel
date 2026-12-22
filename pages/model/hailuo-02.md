@@ -14,15 +14,15 @@ MiniMax · released 2025-06 · closed weights
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▅▃▅▃▅●▅▂▂▃▅▁   #31 of 72*     62%      2
-image to video  ▁▂·▄●▇▄▅▅▄▆▁   #39 of 53*     37%      2
+text to video   ▅▃▅▃▅●▂▂▁▃▃▁   #31 of 72*     62%      2
+image to video  ▁▂·▃●▆▃▆▅▃▆▁   #39 of 53*     37%      2
 </pre>
 
 <details><summary>text to video · #31 of 72 · 62% of its score</summary>
 
 <pre>
 test              result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>     1181.6  ▂▂▃●█▁▆▃▁█▄▁ beats 12/46  avg 1163           60%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>     1181.3  ▂▂▃●▅·▅▂▄▄▂▁ beats 12/46  avg 1162           60%  typical
 <a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore (T2V)</a>   85.8%  ▂··▂··●▄▂··▆ beats 4/11   easy · avg 85%    1.6%  blunt
 </pre>
 
@@ -34,7 +34,7 @@ Beats [Kling 2.1 Standard](kling-2-1-standard.md) here, though they rank higher 
 
 <pre>
 test                            result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>            1225.1  ▁▁▁▄●▄▇▃▃█▅▁ beats 9/44   avg 1205           36%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>            1225.0  ▁▁▁▄●▄▇▃▃█▅▁ beats 9/44   avg 1205           36%  typical
 <a href="https://arxiv.org/html/2511.16668v1#S3.T2">V-ReasonBench (average pass@5)</a>   37.5%  █·····▄···●▄ beats 3/4    hard · avg 19%    1.5%  noisy
 </pre>
 
@@ -46,7 +46,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   96% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   96% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="visual-humanscore"></a><a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore: Benchmarking Human Motions …</a>        1    2% ▇
 <a name="visual-v-reasonbench"></a><a href="https://arxiv.org/html/2511.16668v1#S3.T2">V-ReasonBench: Toward Unified Reasoning…</a>        1    1% ▇
 prior: pull toward the middle                        1% ▇

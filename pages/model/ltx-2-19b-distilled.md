@@ -14,7 +14,7 @@ Lightricks · released 2026-01 · 19B params · ltx-2-community
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▅▃▅▃●█▅▂▂▃▅▁   #41 of 72*     76%      1
+text to video  ▅▃▅▃●█▂▂▁▃▃▁   #41 of 72*     76%      1
 </pre>
 
 <details><summary>text to video · #41 of 72 · 76% of its score</summary>

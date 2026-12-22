@@ -14,7 +14,7 @@ Zhipu AI (THUDM) · released 2024-08 · 5B params · cogvideox
 
 <pre>
 task           vs the others       rank  counts  tests
-text to video  ▅▃▅▃●█▅▂▂▃▅▁   #45 of 72     87%      5
+text to video  ▅▃▅▃●█▂▂▁▃▃▁   #45 of 72     87%      5
 </pre>
 
 <details><summary>text to video · #45 of 72 · 87% of its score</summary>

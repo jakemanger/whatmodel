@@ -6,7 +6,7 @@
 
 OpenAI · released 2019-11 · 1.558B params · mit
 
-**score 6.8** ±0.9 · #761 of 771 · from 52 benchmark results across 15 sources
+**score 6.8** ±0.9 · #762 of 772 · from 52 benchmark results across 15 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▂●▆▇▅█▅▂▁▁▁   #416 of 464*    0.7%      1
+math  ▁▂●▆▇▄█▅▂▁▁▁   #418 of 467*    0.7%      1
 </pre>
 
-<details><summary>math · #416 of 464 · 0.7% of its score</summary>
+<details><summary>math · #418 of 467 · 0.7% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md) here, though they rank lower overall.
 
@@ -35,8 +35,8 @@ test    result  vs the others in its run  difficulty      counts  why
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://arxiv.org/html/2309.05463v1">ARC Challenge</a>                        25.0%  ●····▃▃···▅█ beats 0/8     very hard · avg 27%     21%  sharp · too hard for it · several runs
-<a href="https://arxiv.org/html/2309.05463v1">HellaSwag</a>                            40.0%  ●▃▃··▅····▃█ beats 0/8     easy · avg 88%          15%  several runs
-<a href="https://arxiv.org/html/2309.05463v1">OpenBookQA</a>                           22.4%  ●······▂·▆·▂ beats 0/8     very hard · avg 26%     13%  too hard for it · several runs
+<a href="https://arxiv.org/html/2309.05463v1">HellaSwag</a>                            40.0%  ●▃▃··▅····▃█ beats 0/8     easy · avg 88%          14%  several runs
+<a href="https://arxiv.org/html/2309.05463v1">OpenBookQA</a>                           22.4%  ●······▂·▆·▂ beats 0/8     very hard · avg 26%     14%  too hard for it · several runs
 <a href="https://arxiv.org/html/2309.05463v1">ARC Easy</a>                             58.3%  ●·▃▃··▃··▃·█ beats 1/8     easy · avg 88%         8.6%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2021.emnlp-main.564.pdf">Story Cloze Test</a>                     67.6%  ▃▃▃●▅█▅▂▁··▂ beats 15/50   easy · avg 91%         6.2%  blunt · at its level · several runs
 <a href="https://aclanthology.org/2021.emnlp-main.564.pdf">COPA</a>                                 69.0%  ▁·▁▁▁▅●█▆▂▁▁ beats 23/68   very easy · avg 97%    4.8%  at its level · several runs

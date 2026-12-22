@@ -6,7 +6,7 @@
 
 OpenChat · released 2024-03 · 8.54B params · other (gemma-terms-of-use)
 
-**score 46.2** ±2.3 · #479 of 771 · from 3 benchmark results across 3 sources
+**score 46.2** ±2.3 · #480 of 772 · from 3 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

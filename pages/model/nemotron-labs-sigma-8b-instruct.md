@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-11 · 8.49B params · nvidia-open-model
 
-**score 46.0** ±1.3 · #483 of 771 · from 8 benchmark results across 1 source · † no independently run results verified
+**score 46.0** ±1.3 · #483 of 772 · from 8 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  █······█···●      #1 of 3*     20%      2
-math    ▁▂▃●▇▅█▅▂▁▁▁   #355 of 464     46%      4
+math    ▁▂▃●▇▄█▅▂▁▁▁   #358 of 467     46%      4
 </pre>
 
 <details><summary>coding · #1 of 3 · 20% of its score</summary>
@@ -30,7 +30,7 @@ test               result  vs the others in its run    difficulty           coun
 
 </details>
 
-<details><summary>math · #355 of 464 · 46% of its score</summary>
+<details><summary>math · #358 of 467 · 46% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall. Trails [Stable Code 3B](stable-code-3b.md), [Qwen3 0.6B](qwen3-0-6b.md), [StarCoder2 7B](starcoder2-7b.md) here, though they rank lower overall.
 

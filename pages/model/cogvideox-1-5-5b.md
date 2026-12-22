@@ -14,18 +14,18 @@ Zhipu AI (THUDM) · released 2024-11 · 5.57B params · cogvideox
 
 <pre>
 task           vs the others       rank  counts  tests
-text to video  ▅▃●▃▅█▅▂▂▃▅▁   #57 of 72     86%      5
+text to video  ▅▃●▃▅█▂▂▁▃▃▁   #58 of 72     86%      5
 </pre>
 
-<details><summary>text to video · #57 of 72 · 86% of its score</summary>
+<details><summary>text to video · #58 of 72 · 86% of its score</summary>
 
-Trails [Pika 2.2](pika-2-2.md), [LTX-2.3](ltx-2-3.md) here, though they rank lower overall.
+Trails [Allegro](allegro.md), [Pika 2.2](pika-2-2.md), [LTX-2.3](ltx-2-3.md) here, though they rank lower overall.
 
 <pre>
 test                                       result  vs the others in its run  difficulty                counts  why
 <a href="https://arxiv.org/html/2505.12098v1#A6.T8">AIGVE-60K human perception MOS (L…</a>          50.6%  ▄▄·█··█●▄▄▄▄ beats 6/10   easy · avg 74%               35%  at its level
 <a href="https://arxiv.org/html/2505.12098v1#A6.T9">AIGVE-60K human text-video corres…</a>          49.7%  ▄▄·█▄●▄··▄▄▄ beats 5/10   easy · avg 71%               20%  at its level
-<a href="https://arxiv.org/html/2510.08398v4#S3.T1">VideoVerse overall (Gemini 2.5 Pr…</a>  894.05 / 1608  ●·▄··▄·····█ beats 0/5    easy · avg 1120.51 / 16…     14%  at its level
+<a href="https://arxiv.org/html/2510.08398v4#S3.T1">VideoVerse overall (Gemini 2.5 Pr…</a>  894.05 / 1608  ●·▄··▄·····█ beats 0/5    easy · avg 1120.56 / 16…     14%  at its level
 <a href="https://arxiv.org/html/2504.13074v3#S5.T6">VBench T2V total (long-prompt ver…</a>          80.3%  ●···█···█··█ beats 0/3    very easy · avg 89%          11%  typical
 <a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench testmini (expert human…</a>          38.6%  ●·▃█▃·▅▃▅▃▃▃ beats 1/14   hard · avg 45%              6.3%  blunt
 </pre>

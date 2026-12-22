@@ -4,7 +4,7 @@
 
 [llm](../README.md) · [image](image.md) · [video](video.md) · [tts](tts.md) · **stt** · [decision](decision.md)
 
-updated 2026-12-21 22:16 UTC · 212 models · scores combine 87 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/stt)
+updated 2026-12-22 23:05 UTC · 215 models · scores combine 87 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/stt)
 
 <details><summary>Extra: filter models and choose a score scale</summary>
 
@@ -305,10 +305,13 @@ curl.exe "whatmodel.sh/stt?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemory
   —  <a href="model/soniox-v6-async.md">Soniox v6 Async</a>             no reviewed results  api $0.0017/audio…                 <a href="https://soniox.com/docs/stt/models">soniox.com ↗</a>
   —  <a href="model/transcribepsy2-0-6b.md">TranscribePsy2-0.6B</a>         no reviewed results  local               ~0.8GB         <a href="model/transcribepsy2-0-6b.md#run-it-on-your-own-machine">how to run ›</a>
   —  <a href="model/transcribepsy2-250m-eu-sub.md">TranscribePsy2-250M-EU-sub</a>  no reviewed results  local               ~0.3GB         <a href="model/transcribepsy2-250m-eu-sub.md#run-it-on-your-own-machine">how to run ›</a>
+  —  <a href="model/voxtral-mini-transcribe-3-1.md">Voxtral Mini Transcribe 3…</a>  no reviewed results  api $0.0035/audio…                 <a href="https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1">mistral.ai ↗</a>
   —  <a href="model/voxtral-mini-transcribe-realtime-3.md">Voxtral Mini Transcribe R…</a>  no reviewed results  api $0.0080/audio…                 <a href="https://mistral.ai/news/voxtral-3">mistral.ai ↗</a>
+  —  <a href="model/voxtral-mini-transcribe-realtime-3-1.md">Voxtral Mini Transcribe R…</a>  no reviewed results  api $0.0080/audio…                 <a href="https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-1">mistral.ai ↗</a>
+  —  <a href="model/voxtral-small-transcribe-3-1.md">Voxtral Small Transcribe …</a>  no reviewed results  api $0.0040/audio…                 <a href="https://docs.mistral.ai/models/voxtral-small-transcribe-3-1">mistral.ai ↗</a>
 </pre>
 
-\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 212 of 215 catalogue models listed here · [sources and licences](method.md#sources)
+\* new or thinly tested: ranked on too few benchmark results · † no independently run results verified · ~RAM is estimated; full context may need more memory · 215 of 218 catalogue models listed here · [sources and licences](method.md#sources)
 
 <details><summary>Models without a score (1)</summary>
 

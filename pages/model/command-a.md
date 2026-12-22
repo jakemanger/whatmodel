@@ -6,7 +6,7 @@
 
 Cohere · released 2025-03 · 111B params · cc-by-nc-4.0
 
-**score 56.8** ±0.9 · #265 of 771 · from 22 benchmark results across 6 sources
+**score 56.8** ±0.9 · #265 of 772 · from 22 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█●▅▆▃▅▂▁▁    #219 of 340     28%      6
-coding          ▁▁▁▃▆█●▆▅▄▂▁    #250 of 490     38%      5
-chat &amp; writing  ▁▁▁▄▆▄▇█●█▇▁   #174 of 415*    8.3%      2
-math            ▁▂▃▆●▅█▅▂▁▁▁   #287 of 464*    8.8%      2
+agent tasks     ▁▁▄█●▆▅▃▅▂▁▁    #220 of 341     28%      6
+coding          ▁▁▁▃▆█●▆▅▄▂▁    #252 of 493     39%      5
+chat &amp; writing  ▁▁▁▄▅▄▆█●█▇▁   #176 of 417*    8.3%      2
+math            ▁▂▃▆●▄█▅▂▁▁▁   #290 of 467*    8.8%      2
 web search      ▁▁▂▅▃●▄▃▁▁▁▁     #50 of 90*    4.4%      1
 </pre>
 
-<details><summary>agent tasks · #219 of 340 · 28% of its score</summary>
+<details><summary>agent tasks · #220 of 341 · 28% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -39,14 +39,14 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #250 of 490 · 38% of its score</summary>
+<details><summary>coding · #252 of 493 · 39% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/pdf/2504.00698v2">SWE-bench Verified (maker)</a>           26.8%  ▃···▃·▃·●█·▃ beats 3/7    hard · avg 19%           13%  sharp · at its level
-<a href="https://arxiv.org/pdf/2504.00698v2">Aider polyglot (225 exercises, tw…</a>   14.7%  █▄··█·●····▄ beats 6/7    very hard · avg 6.5%     12%  sharp · noisy
+<a href="https://arxiv.org/pdf/2504.00698v2">Aider polyglot (225 exercises, tw…</a>   14.7%  █▄··█·●····▄ beats 6/7    very hard · avg 6.6%     12%  sharp · noisy
 <a href="https://arxiv.org/pdf/2504.00698v2">LiveCodeBench v5 (Oct 2024–Feb 20…</a>   26.9%  ▄▄·▄·····●▄█ beats 4/7    hard · avg 19%          6.6%  at its level
 <a href="https://arxiv.org/pdf/2504.00698v2">MBPP+ (maker)</a>                        86.2%  ██·██···●███ beats 4/7    easy · avg 79%          3.8%  typical
 <a href="https://arxiv.org/pdf/2504.00698v2">BIRD-SQL (dev) (maker)</a>               59.5%  ▄··▄·▄·█··▄● beats 7/7    medium · avg 49%        3.3%  at its level
@@ -54,19 +54,19 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #174 of 415 · 8.3% of its score</summary>
+<details><summary>chat &amp; writing · #176 of 417 · 8.3% of its score</summary>
 
 Beats [MiniMax-M2](minimax-m2.md), [MiniCPM5 2B](minicpm5-2b.md), [Granite 4.2 30B](granite-4-2-30b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1353.8  ▁▁▁▃▃▂▄▇●█▇▁ beats 199/398  avg 1267      8.3%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1353.8  ▁▁▁▃▃▂▄▇●█▇▁ beats 199/400  avg 1267      8.3%  blunt
 <a href="https://arxiv.org/pdf/2504.00698v2">IFEval strict, mean of prompt and…</a>   90.9%  █··········● beats 1/1                       —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>math · #287 of 464 · 8.8% of its score</summary>
+<details><summary>math · #290 of 467 · 8.8% of its score</summary>
 
 Trails [Gemma 7B (base)](gemma-7b-base.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [CodeGemma 7B (v1.0)](codegemma-7b.md) here, though they rank lower overall.
 
@@ -99,7 +99,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   70.0%  ▂▄▂▃█▄▃▆▃●▂▂ beats 72/81   medium · avg 58%       4.3%  blunt · at its level
 <a href="https://arxiv.org/pdf/2504.00698v2">MMLU-Pro (maker)</a>                     69.6%  ▁▁·▁▁▁▃▂●▅█▁ beats 91/203  medium · avg 56%       3.6%  at its level · small run
 <a href="https://arxiv.org/pdf/2504.00698v2">LongBench v2 (maker)</a>                 43.4%  ▂·▁·▂▂▂●▃▄█▅ beats 13/38   very hard · avg 34%    3.1%  small run
-<a href="https://arxiv.org/pdf/2504.00698v2">RULER 128k (maker)</a>                   90.0%  ▂·▃▄▆██·●▂·▂ beats 32/36   easy · avg 71%         1.7%  small run
+<a href="https://arxiv.org/pdf/2504.00698v2">RULER 128k (maker)</a>                   90.0%  ▂·▃▄▆██·●▂·▂ beats 32/36   easy · avg 71%         1.6%  small run
 <a href="https://arxiv.org/pdf/2504.00698v2">MMLU (simple-evals, zero-shot CoT…</a>   85.5%  ▁···▂▁▅●▂▂▃▁ beats 9/22    easy · avg 77%         1.5%  small run
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   95.5%  ▁▁▂▃▄▄●▆▃▂▂▁ beats 74/140  very easy · avg 94%    0.4%  blunt · maxed out · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   90.7%  ▁▂▁▂▅●▂▃▃▃▁▁ beats 58/100  very easy · avg 90%    0.0%  blunt
@@ -115,7 +115,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="report-2504.00698v2"></a><a href="https://arxiv.org/pdf/2504.00698v2">Cohere (submitted / maker-reported)</a>            15   75% ▇▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    8% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    8% ▇
 <a name="bfcl-result-archive-v4"></a><a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">Berkeley Function Calling Leaderboard r…</a>        2    7% ▇
 <a name="paper-2508.00828v1-finance-agent-benchmark"></a><a href="https://arxiv.org/abs/2508.00828v1">Finance Agent Benchmark</a>                         1    4% ▇
 <a name="open-persian-llm-leaderboard"></a><a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2</a>                 1    4% ▇

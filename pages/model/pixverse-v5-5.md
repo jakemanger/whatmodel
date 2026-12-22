@@ -14,7 +14,7 @@ PixVerse · released 2025-12 · closed weights
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▅▃▅▃▅●▅▂▂▃▅▁   #33 of 72*     58%      1
+text to video  ▅▃▅▃▅●▂▂▁▃▃▁   #33 of 72*     58%      1
 </pre>
 
 <details><summary>text to video · #33 of 72 · 58% of its score</summary>

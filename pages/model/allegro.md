@@ -14,10 +14,12 @@ Rhymes AI · released 2024-10 · 2.8B params · apache-2.0
 
 <pre>
 task           vs the others       rank  counts  tests
-text to video  ▅▃●▃▅█▅▂▂▃▅▁   #58 of 72     98%      3
+text to video  ▅▃●▃▅█▂▂▁▃▃▁   #57 of 72     98%      3
 </pre>
 
-<details><summary>text to video · #58 of 72 · 98% of its score</summary>
+<details><summary>text to video · #57 of 72 · 98% of its score</summary>
+
+Beats [CogVideoX1.5-5B](cogvideox-1-5-5b.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why

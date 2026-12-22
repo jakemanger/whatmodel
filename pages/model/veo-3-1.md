@@ -14,15 +14,15 @@ Google · released 2025-10 · proprietary
 
 <pre>
 task            vs the others       rank  counts  tests
-text to video   ▅▃▅▃▅█▅▂●▃▅▁   #14 of 72     34%      3
-image to video  ▁▂·▄█▇▄▅●▄▆▁   #19 of 53     42%      9
+text to video   ▅▃▅▃▅█▂▂●▃▃▁   #14 of 72     34%      3
+image to video  ▁▂·▃█▆▃●▅▃▆▁   #19 of 53     42%      9
 </pre>
 
 <details><summary>text to video · #14 of 72 · 34% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1363.9  ▂▂▃██▁▆●▁█▄▁ beats 31/46  avg 1163                30%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1363.8  ▂▂▃█▅·▅●▄▄▂▁ beats 31/46  avg 1162                30%  typical
 <a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, text…</a>   91.3%  █▄▄··▄▄▄▄▄·● beats 9/9    very easy · avg 86%    2.4%  maxed out
 <a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench testmini (expert human…</a>   56.0%  ▅·▃█▃·▅▃●▃▃▃ beats 11/14  hard · avg 45%         2.3%  blunt · at its level
 </pre>
@@ -35,15 +35,15 @@ Beats [HappyHorse 1.1](happyhorse-1-1.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1399.1  ▁▁▁▄▇▄▇▃●█▅▁ beats 28/44  avg 1205                18%  typical
-<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>  1077.0  ▂··▂▂▆●▆▂▂▆▄ beats 8/19   avg 780                7.2%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1398.9  ▁▁▁▄▇▄▇▃●█▅▁ beats 28/44  avg 1205                18%  typical
+<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>  1077.0  ▂··▂▂▆●▆▂▂▆▄ beats 8/19   avg 781                7.3%  sharp
 <a href="https://arxiv.org/html/2511.17792v2#S4.T3">Target-Bench v2 (VGGT planning sc…</a>   21.0%  ▃·▃···▃▃●·▃▃ beats 5/8    very hard · avg 10%    6.2%  typical
 <a href="https://arxiv.org/html/2608.19583v3#S3.T2">VGI-Bench visual reasoning (I2V)</a>     32.0%  ▄▄···●▄█·█·▄ beats 2/8    hard · avg 21%         3.2%  at its level
 <a href="https://arxiv.org/html/2609.11242v1#S4.T2">VWG-Bench think-with-video reason…</a>   71.0%  █··▄······▄● beats 5/5    medium · avg 51%       2.4%  at its level
 <a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, imag…</a>   89.7%  ▄·█··▄··▄▄▄● beats 8/8    easy · avg 85%         2.1%  maxed out
-<a href="https://arxiv.org/html/2605.27589v1#S4.T2">What-If World causal-intervention…</a>   50.9%  █·▄····▄···● beats 4/5    hard · avg 28%         1.5%  blunt · at its level
+<a href="https://arxiv.org/html/2605.27589v1#S4.T2">What-If World causal-intervention…</a>   50.9%  █·▄····▄···● beats 4/5    hard · avg 29%         1.5%  blunt · at its level
 <a href="https://arxiv.org/html/2511.16668v1#S3.T2">V-ReasonBench (average pass@5)</a>       24.3%  █·····●···▄▄ beats 2/4    hard · avg 19%         1.0%  at its level · noisy
-<a href="https://huggingface.co/datasets/Rapidata/camera-movement/blob/7e12622bf6a39b07bfead20e2cede1ae056459ea/README.md#overall-ranking-elo-on-the-movement-leaderboard">Rapidata camera movement (I2V)</a>       917.9  ▄···▄●▄█··▄█ beats 2/8    avg 762                0.7%  noisy
+<a href="https://huggingface.co/datasets/Rapidata/camera-movement/blob/7e12622bf6a39b07bfead20e2cede1ae056459ea/README.md#overall-ranking-elo-on-the-movement-leaderboard">Rapidata camera movement (I2V)</a>       917.9  ▄···▄●▄█··▄█ beats 2/8    avg 766                0.6%  noisy
 </pre>
 
 </details>
@@ -52,10 +52,10 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/datasets/Rapidata/relative-camera-movement-human-preference-900k/blob/e03ac787593bada12ac6b088d3d35da4716517c7/README.md#overall-ranking-elo-on-the-alignment-leaderboard">Rapidata relative camera movement…</a>  1114.3  █···▄▄█●·█▄█ beats 6/12   avg 685                6.6%  sharp · noisy
+<a href="https://huggingface.co/datasets/Rapidata/relative-camera-movement-human-preference-900k/blob/e03ac787593bada12ac6b088d3d35da4716517c7/README.md#overall-ranking-elo-on-the-alignment-leaderboard">Rapidata relative camera movement…</a>  1114.3  █···▄▄█●·█▄█ beats 6/12   avg 687                6.4%  sharp · noisy
 <a href="https://arxiv.org/html/2609.39147v1#S3.T1">MindWorldBench intention accuracy…</a>   59.5%  ▅·▃▅·█·▃···● beats 9/9    hard · avg 23%         4.9%  at its level
 <a href="https://arxiv.org/html/2511.17649v5#S4.T3">SWITCH interactive-interface I2V …</a>   41.8%  ███··●·····█ beats 3/4    very hard · avg 29%    3.3%  at its level
-<a href="https://huggingface.co/datasets/Rapidata/image-to-video-realism/blob/d7abf89e71cb45fff0b08d70df389026cb78024f/README.md#overall-ranking">Rapidata image-to-video realism (…</a>  1266.6  ▂······▃▂▃●█ beats 7/12   avg 899                2.7%  sharp · noisy
+<a href="https://huggingface.co/datasets/Rapidata/image-to-video-realism/blob/d7abf89e71cb45fff0b08d70df389026cb78024f/README.md#overall-ranking">Rapidata image-to-video realism (…</a>  1266.6  ▂······▃▂▃●█ beats 7/12   avg 900                2.7%  sharp · noisy
 <a href="https://arxiv.org/html/2608.05485v1#S3.T2">VideoArgus-Bench T2V (rubric-grou…</a>   86.6%  █▄·▄█▄●····▄ beats 7/8    easy · avg 82%         1.5%  blunt
 <a href="https://arxiv.org/html/2608.05485v1#S3.T2">VideoArgus-Bench TI2V (rubric-gro…</a>   83.6%  █··▄▄▄●····▄ beats 5/6    easy · avg 78%         1.5%  blunt
 <a href="https://arxiv.org/html/2605.10806v1#S4.T2">PhyGround physics human evaluatio…</a>   65.6%  █▄▄··▄···▄·● beats 6/7    medium · avg 58%       1.5%  blunt · at its level
@@ -70,9 +70,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   47% ▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   47% ▇▇▇▇▇▇
 <a name="visual-rapid-physics"></a><a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata/world-model-physics published …</a>        1    7% ▇
-<a name="visual-rapid-relative-camera"></a><a href="https://huggingface.co/datasets/Rapidata/relative-camera-movement-human-preference-900k/blob/e03ac787593bada12ac6b088d3d35da4716517c7/README.md#overall-ranking-elo-on-the-alignment-leaderboard">Rapidata/relative-camera-movement-human…</a>        1    7% ▇
+<a name="visual-rapid-relative-camera"></a><a href="https://huggingface.co/datasets/Rapidata/relative-camera-movement-human-preference-900k/blob/e03ac787593bada12ac6b088d3d35da4716517c7/README.md#overall-ranking-elo-on-the-alignment-leaderboard">Rapidata/relative-camera-movement-human…</a>        1    6% ▇
 <a name="visual-gap-target-bench"></a><a href="https://arxiv.org/html/2511.17792v2#S4.T3">Target-Bench: Can Video World Models Ac…</a>        1    6% ▇
 <a name="visual-mindworldbench"></a><a href="https://arxiv.org/html/2609.39147v1#S3.T1">MindWorldBench: Evaluating Mental-State…</a>        1    5% ▇
 <a name="visual-cosmos3-report"></a><a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos 3: Omnimodal World Models for Ph…</a>        2    5% ▇

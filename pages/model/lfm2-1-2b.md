@@ -6,7 +6,7 @@
 
 Liquid AI · released 2025-07 · 1.17B params · lfm1.0
 
-**score 40.4** ±1.3 · #590 of 771 · from 10 benchmark results across 3 sources
+**score 40.4** ±1.3 · #591 of 772 · from 10 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆▄●█▆█▇▁   #286 of 415*    5.8%      1
-math            ▁▂▃▆●▅█▅▂▁▁▁   #327 of 464*     38%      2
+chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁   #288 of 417*    5.8%      1
+math            ▁▂▃▆●▄█▅▂▁▁▁   #332 of 467*     38%      2
 </pre>
 
-<details><summary>chat &amp; writing · #286 of 415 · 5.8% of its score</summary>
+<details><summary>chat &amp; writing · #288 of 417 · 5.8% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 14B](ministral-3-14b.md), [Phi-4 14B](phi-4.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #327 of 464 · 38% of its score</summary>
+<details><summary>math · #332 of 467 · 38% of its score</summary>
 
 Beats [Molmo 2 8B](molmo-2-8b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Mistral 7B v0.1 (base)](mistral-7b-v0-1.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md) here, though they rank lower overall.
 

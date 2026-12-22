@@ -14,7 +14,7 @@ Luma AI · released 2024-06 · proprietary
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▆▅▇●▇█▄▃▃▃▄▁   #65 of 99*     84%      1
+text to video  ▆▅▆●▆█▂▄▂▄▃▁   #65 of 99*     84%      1
 </pre>
 
 <details><summary>text to video · #65 of 99 · 84% of its score</summary>

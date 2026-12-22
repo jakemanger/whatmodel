@@ -6,7 +6,7 @@
 
 Google · released 2025-05 · 27.01B params · health-ai-developer-foundations
 
-**score 56.7** ±3.2 · #313 of 1005 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 56.7** ±3.2 · #314 of 1006 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

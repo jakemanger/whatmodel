@@ -14,7 +14,7 @@ cerspense · released 2023-06 · cc-by-nc-4.0
 
 <pre>
 task           vs the others       rank  counts  tests
-text to video  ●▃▅▃▅█▅▂▂▃▅▁   #65 of 72     96%      4
+text to video  ●▃▅▃▅█▂▂▁▃▃▁   #65 of 72     96%      4
 </pre>
 
 <details><summary>text to video · #65 of 72 · 96% of its score</summary>

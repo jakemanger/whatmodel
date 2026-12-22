@@ -6,7 +6,7 @@
 
 Intel · released 2023-12 · 7.24B params · apache-2.0
 
-**score 49.3** ±5.2 · #521 of 1005 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 49.3** ±5.2 · #522 of 1006 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

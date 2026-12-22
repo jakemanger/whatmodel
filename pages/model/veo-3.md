@@ -6,7 +6,7 @@
 
 Google · released 2025-07 · proprietary
 
-**score 62.8** ±1.6 · comparison only: no current run option verified · from 5 benchmark results across 3 sources
+**score 62.7** ±1.6 · comparison only: no current run option verified · from 5 benchmark results across 3 sources
 
 ## What it's good at
 
@@ -14,17 +14,17 @@ Google · released 2025-07 · proprietary
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▆▅▇▅▇█▄●▃▃▄▁   #21 of 99*     54%      1
+text to video   ▆▅▆▆▆█▂●▂▄▃▁   #21 of 99*     54%      1
 image to video  ▁▁▁▃█▄●▃▃▃▃▁    #32 of 78     44%      3
 </pre>
 
 <details><summary>text to video · #21 of 99 · 54% of its score</summary>
 
-Beats [Wan 2.7](wan-2-7.md) here, though they rank higher overall.
+Beats [Wan 2.7](wan-2-7.md), [Wan 2.6](wan-2-6.md) here, though they rank higher overall.
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1340.6  ▂▂▃██▁●▃▁█▄▁ beats 26/46  avg 1163       54%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1339.1  ▂▂▃█▅·●▂▄▄▂▁ beats 26/46  avg 1162       54%  typical
 </pre>
 
 </details>
@@ -35,8 +35,8 @@ Trails [Runway Gen-4.5](runway-gen-4-5.md), [PixVerse V5.6](pixverse-v5-6.md), [
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1331.6  ▁▁▁▄▇▄●▃▃█▅▁ beats 24/44  avg 1205           32%  typical
-<a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G human preference aren…</a>  1112.2  ▄······██··● beats 6/6    avg 1013           10%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1331.6  ▁▁▁▄▇▄●▃▃█▅▁ beats 24/44  avg 1205           32%  typical
+<a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G human preference aren…</a>  1112.2  ▄······██··● beats 6/6    avg 1014           10%  typical
 <a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G physical-AI video gen…</a>   82.2%  ▃······▅·█▅● beats 9/10   easy · avg 81%    2.3%  blunt
 </pre>
 
@@ -57,11 +57,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   86% ▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   86% ▇▇▇▇▇▇▇▇▇▇
 <a name="paper-2512.01989v1-paibench"></a><a href="https://arxiv.org/html/2512.01989v1">PAI-Bench: A Comprehensive Benchmark Fo…</a>        2   12% ▇
 <a name="visual-vigor-bench"></a><a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench: How Far Are Visual Generat…</a>        1    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 62.8
+weighted average                                   = 62.7
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · PAI-Bench: A Comprehensive Benchmark For Physical AI ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · ViGoR-Bench: How Far Are Visual Generative Models From Zero-Shot Visual Reasoners? ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

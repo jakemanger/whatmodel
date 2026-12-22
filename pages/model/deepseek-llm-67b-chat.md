@@ -6,7 +6,7 @@
 
 DeepSeek · released 2023-11 · 67B params · deepseek
 
-**score 42.2** ±1.2 · #559 of 771 · from 11 benchmark results across 5 sources
+**score 42.2** ±1.2 · #559 of 772 · from 11 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▆█●▆▅▄▂▁    #274 of 490     10%      4
-chat &amp; writing  ▁▁▁▄●▄▇█▆█▇▁    #341 of 415     70%      3
-math            ▁▂●▆▇▅█▅▂▁▁▁   #427 of 464*     11%      2
+coding          ▁▁▁▃▆█●▆▅▄▂▁    #277 of 493     10%      4
+chat &amp; writing  ▁▁▁▄●▄▆█▆█▇▁    #344 of 417     70%      3
+math            ▁▂●▆▇▄█▅▂▁▁▁   #430 of 467*     11%      2
 </pre>
 
-<details><summary>coding · #274 of 490 · 10% of its score</summary>
+<details><summary>coding · #277 of 493 · 10% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall.
 
@@ -35,7 +35,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #341 of 415 · 70% of its score</summary>
+<details><summary>chat &amp; writing · #344 of 417 · 70% of its score</summary>
 
 Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 
@@ -43,19 +43,19 @@ Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Cod
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>       17.8%  ▁▂▂▃▆●█▆▄▄▁▁ beats 47/122  medium · avg 37%     43%  sharp
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>  1092.0  ▂▁▂▁▃▇●▆▇▄▂▂ beats 42/95   avg 1195             14%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1185.1  ▁▁▁▃●▂▄▇▆█▇▁ beats 63/398  avg 1267             13%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1185.2  ▁▁▁▃●▂▄▇▅█▇▁ beats 63/400  avg 1267             13%  blunt
 </pre>
 
 </details>
 
-<details><summary>math · #427 of 464 · 11% of its score</summary>
+<details><summary>math · #430 of 467 · 11% of its score</summary>
 
 Beats [Yi 34B Chat](yi-34b-chat.md), [Command R (03-2024)](command-r-03-2024.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md), [GPT-Neo 1.3B](gpt-neo-1-3b.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run  difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                6.4%  ▂●▅▆▄█▆▃▅▂▃▄ beats 4/92   hard · avg 32%           10%  sharp · too hard for it
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    0.8%  ●▃▃▃▂▂▅▆▇▃▂█ beats 7/228  very hard · avg 7.9%    0.7%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    0.8%  ●▂▃▂▂▂▅▅▆▃▂█ beats 7/231  very hard · avg 7.9%    0.7%  sharp · too hard for it · noisy
 </pre>
 
 </details>
@@ -64,8 +64,8 @@ test                      result  vs the others in its run  difficulty          
 
 <pre>
 test                   result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>            24.6%  ●▁▁▁▂▃▅▄▅▇█▃ beats 2/241   hard · avg 40%          7.8%  sharp · too hard for it
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>    0.0%  ●▁▁▁▂▄▃▆▂▁▁▁ beats 20/177  very hard · avg 5.7%    0.2%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>            24.6%  ●▁▁▁▂▃▅▄▄▇█▃ beats 2/242   hard · avg 40%          7.8%  sharp · too hard for it
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>    0.0%  ●▁▁▁▂▄▃▆▂▁▁▁ beats 20/180  very hard · avg 5.7%    0.2%  sharp · too hard for it · noisy
 </pre>
 
 </details>
@@ -79,7 +79,7 @@ source                                    results  share of the score
 <a name="alpaca-eval-leaderboard-apache"></a><a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 1.0 and 2.0 leaderboards</a>             1   43% ▇▇▇▇▇
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">Epoch AI</a>                                        4   19% ▇▇
 <a name="paper-2409.00696v3-polyrating"></a><a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating: A Cost-Effective and Bias-A…</a>        1   14% ▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   13% ▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   13% ▇▇
 <a name="paper-2503.16167v2-codereviewqa"></a><a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: The Code Review Comprehen…</a>        4   10% ▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 42.2

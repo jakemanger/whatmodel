@@ -6,7 +6,7 @@
 
 AWS (aws-prototyping) · released 2024-07 · 7.24B params · apache-2.0
 
-**score 48.6** ±4.1 · #422 of 771 · from 3 benchmark results across 2 sources
+**score 48.6** ±4.1 · #423 of 772 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

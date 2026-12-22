@@ -14,7 +14,7 @@ Kuaishou (Kling AI) · released 2026-02 · proprietary
 
 <pre>
 task            vs the others        rank  counts  tests
-image to video  ▁▂·▄█▇▄▅▅●▆▁   #13 of 53*     39%      1
+image to video  ▁▂·▃█▆▃▆●▃▆▁   #13 of 53*     39%      1
 </pre>
 
 <details><summary>image to video · #13 of 53 · 39% of its score</summary>

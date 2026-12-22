@@ -6,7 +6,7 @@
 
 Tencent · released 2026-08 · 770B params (49B active) · apache-2.0
 
-**score 74.0** ±0.9 · #43 of 771 · from 17 benchmark results across 3 sources
+**score 73.8** ±0.9 · #45 of 772 · from 17 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,40 +16,40 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others        rank  counts  tests
-agent tasks  ▁▁▄█▇▅▆▃●▂▁▁   #45 of 340     64%     10
-coding       ▁▁▁▃▆█▇▆▅●▂▁   #37 of 490     27%      3
+agent tasks  ▁▁▄█▆▆▅▃●▂▁▁   #47 of 341     64%     10
+coding       ▁▁▁▃▆█▇▆▅●▂▁   #39 of 493     27%      3
 math         █····█·····●     #1 of 3*    1.4%      1
 web search   █·······█··●     #1 of 3*    4.5%      2
 </pre>
 
-<details><summary>agent tasks · #45 of 340 · 64% of its score</summary>
+<details><summary>agent tasks · #47 of 341 · 64% of its score</summary>
 
-Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank higher overall. Trails [Grok 4.5](grok-4-5.md), [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GLM-5.4](glm-5-4.md) here, though they rank lower overall.
+Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [GPT-5.4](gpt-5-4.md) here, though they rank higher overall. Trails [Grok 4.5](grok-4-5.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md) here, though they rank lower overall.
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0047 IPS  ▁▁▁▃▃●▃▂▂▁▁▁ beats 48/82  avg -0.534 IPS           22%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0047 IPS  ▁▁▁▂▂●▂▂▂▁▁▁ beats 47/83  avg -0.530 IPS           22%  sharp
 <a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-12-4-0-0-openrouter-tencent-hy4-preview-max-claude-code.json">Terminal-Bench 4.0</a>                       19.4%  ▁··▁·▁▄●▇▇██ beats 10/33  very hard · avg 0.6%     11%  sharp · at its level
-<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-15-4-1-0-hy4-preview-regrade.json">Terminal-Bench 4.1</a>                       19.1%  ▁▁▁▁·▃▁●▄▄▆█ beats 9/35   very hard · avg 1.1%    7.7%  sharp · at its level
-<a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">SWE-bench Pro (split unspecified)…</a>       65.7%  ▁·▁▁▁▁▁▄█●▁▁ beats 56/66  very hard · avg 6.9%    6.3%  sharp · at its level · small run
-<a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">Terminal-Bench 2.1 (maker)</a>               85.4%  ▁·▁·▁▁▄▃▅█▇● beats 73/84  hard · avg 22%          3.9%  sharp · small run
+<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-15-4-1-0-hy4-preview-regrade.json">Terminal-Bench 4.1</a>                       19.1%  ▁▁▁▁·▃▁●▄▄▆█ beats 9/35   very hard · avg 1.1%    7.6%  sharp · at its level
+<a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">SWE-bench Pro (split unspecified)…</a>       65.7%  ▁·▁▁▁▁▁▄█●▁▁ beats 56/66  very hard · avg 7.0%    6.2%  sharp · at its level · small run
+<a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">Terminal-Bench 2.1 (maker)</a>               85.4%  ▁·▁·▁▁▄▃▅█▇● beats 74/85  hard · avg 22%          3.8%  sharp · small run
 <a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">SWE-bench Multilingual (maker)</a>           82.9%  ▁··▂▁▃▆█●▂▁▁ beats 61/70  hard · avg 28%          3.5%  small run
-<a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">APEX-Agents (pass@1) (maker)</a>             37.1%  ▃▃·▃·█▃▃·●·▅ beats 8/10   very hard · avg 4.1%    3.4%  at its level · small run
+<a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">APEX-Agents (pass@1) (maker)</a>             37.1%  ▅··▃▃█▃·●·▅▃ beats 8/11   very hard · avg 4.2%    3.4%  at its level · small run
 <a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">Humanity's Last Exam with tools (…</a>       55.4%  ▁·▁▂▁▂▃▃█●▄▁ beats 49/68  very hard · avg 15%     2.7%  at its level · small run
-<a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">MCP-Atlas (public set) (maker)</a>           83.7%  ▁·▁▂▁·▂▁█▄▅● beats 43/44  hard · avg 35%          2.5%  small run
-<a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">WideSearch (maker)</a>                       83.9%  █·▄█··▂···▂● beats 13/13  medium · avg 46%        1.8%  small run
+<a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">MCP-Atlas (public set) (maker)</a>           83.7%  ▁·▁▂▁·▂▁█▄▅● beats 43/44  medium · avg 35%        2.5%  small run
+<a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">WideSearch (maker)</a>                       83.9%  █·▄█··▂···▂● beats 13/13  medium · avg 46%        1.7%  small run
 </pre>
 
 </details>
 
-<details><summary>coding · #37 of 490 · 27% of its score</summary>
+<details><summary>coding · #39 of 493 · 27% of its score</summary>
 
 Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [GPT-5.5](gpt-5-5.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md) here, though they rank higher overall. Trails [Grok 4.7](grok-4-7.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [Qwen3.8 Max (0902)](qwen3-8-max-0902.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1631.1  ▁▂▃▄▅▅▆●▄▃▁▁ beats 117/152  avg 1005                 17%  sharp
-<a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">SWE-bench Pro (split unspecified)…</a>   65.7%  ▁·▁▁▁▁▁▄█●▁▁ beats 56/66    very hard · avg 6.9%    6.3%  sharp · at its level · small run
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1631.4  ▁▂▃▅▅▆▆●▅▃▁▁ beats 118/155  avg 1002                 18%  sharp
+<a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">SWE-bench Pro (split unspecified)…</a>   65.7%  ▁·▁▁▁▁▁▄█●▁▁ beats 56/66    very hard · avg 7.0%    6.2%  sharp · at its level · small run
 <a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">SWE-bench Multilingual (maker)</a>       82.9%  ▁··▂▁▃▆█●▂▁▁ beats 61/70    hard · avg 28%          3.5%  small run
 </pre>
 
@@ -59,7 +59,7 @@ test                                result  vs the others in its run    difficul
 
 <pre>
 test                             result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">MathArena Apex (pass@1) (maker)</a>   74.2%  ▄····▄···▄█● beats 5/5    hard · avg 16%    1.4%  at its level · small run
+<a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">MathArena Apex (pass@1) (maker)</a>   74.2%  ▄····▄···▄█● beats 5/5    hard · avg 17%    1.4%  at its level · small run
 </pre>
 
 </details>
@@ -69,7 +69,7 @@ test                             result  vs the others in its run  difficulty   
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">Humanity's Last Exam with tools (…</a>   55.4%  ▁·▁▂▁▂▃▃█●▄▁ beats 49/68  very hard · avg 15%    2.7%  at its level · small run
-<a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">WideSearch (maker)</a>                   83.9%  █·▄█··▂···▂● beats 13/13  medium · avg 46%       1.8%  small run
+<a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">WideSearch (maker)</a>                   83.9%  █·▄█··▂···▂● beats 13/13  medium · avg 46%       1.7%  small run
 </pre>
 
 </details>
@@ -78,8 +78,8 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">GPQA Diamond (maker)</a>                 92.3%  ▁▁▁▁▁▃▄▆▆█●▂ beats 328/371  hard · avg 42%          6.4%  sharp · small run
-<a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">Humanity's Last Exam (maker)</a>         43.4%  ▁▁▁▄▆▇▅█●▂▂▁ beats 108/121  very hard · avg 5.4%    4.2%  at its level · small run
+<a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">GPQA Diamond (maker)</a>                 92.3%  ▁▁▁▁▁▃▄▆▇█●▂ beats 329/374  hard · avg 42%          6.4%  sharp · small run
+<a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">Humanity's Last Exam (maker)</a>         43.4%  ▁▁▁▄▆▇▅█●▂▂▁ beats 109/122  very hard · avg 5.5%    4.1%  at its level · small run
 <a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">NL2Repo (maker)</a>                      58.9%  ▂▂▂·▅▃▆█▃█●▅ beats 25/30    very hard · avg 14%     2.7%  at its level · small run
 <a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">SkillsBench 79-task text-only (Cl…</a>   62.9%  █··········● beats 1/1      hard · avg 21%          1.9%  at its level · small run
 <a href="https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/README.md#benchmark-appendix">SuperChem (maker)</a>                    66.4%  █··········● beats 1/1      hard · avg 24%          1.5%  at its level · small run
@@ -97,7 +97,7 @@ source                                    results  share of the score
 <a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4ca698d9bb5780db156459679d5c7e6dff4edbd3/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   39% ▇▇▇▇▇
 <a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-12-4-0-0-openrouter-tencent-hy4-preview-max-claude-code.json">Terminal-Bench 4.0 official leaderboard…</a>        2   18% ▇▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 74.0
+weighted average                                   = 73.8
 </pre>
 
 <sub>Licences: Tencent Hy4 preview model card ([Apache-2.0](https://huggingface.co/tencent/Hy4-preview/blob/705d81ee51566a186d645b74c974d642ef2828fe/LICENSE)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Terminal-Bench 4.0 official leaderboard submissions ([Apache-2.0](../../licenses/terminal-bench-leaderboard-submissions-Apache-2.0.txt))</sub>

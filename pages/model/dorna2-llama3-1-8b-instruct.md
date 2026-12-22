@@ -6,7 +6,7 @@
 
 Part AI · released 2024-12 · 8.03B params · llama3.1
 
-**score 44.0** ±4.2 · #687 of 1005 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 44.0** ±4.2 · #688 of 1006 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

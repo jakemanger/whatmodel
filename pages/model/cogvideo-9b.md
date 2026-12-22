@@ -14,7 +14,7 @@ Tsinghua / Zhipu · released 2022-05 · 9.4B params · cogvideo-license
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ●▃▅▃▅█▅▂▂▃▅▁   #72 of 72*     81%      1
+text to video  ●▃▅▃▅█▂▂▁▃▃▁   #72 of 72*     81%      1
 </pre>
 
 <details><summary>text to video · #72 of 72 · 81% of its score</summary>

@@ -6,7 +6,7 @@
 
 Meta · released 2026-12 · 29.6B params · apache-2.0
 
-**score 73.1** ±0.7 · #55 of 771 · from 11 benchmark results across 2 sources
+**score 72.9** ±0.7 · #56 of 772 · from 11 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,29 +16,29 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█▇▅▆▃●▂▁▁    #30 of 340    4.1%      3
-coding              ▁▁▁▃▆█▇▆●▄▂▁   #85 of 490*    0.4%      1
-math                ▁▂▃▆▇▅█▅●▁▁▁    #37 of 464     66%      3
-vision &amp; documents  ▁▁▂▃▁▃▄▂▅●█▄   #66 of 159*    0.7%      1
+agent tasks         ▁▁▄█▆▆▅▃●▂▁▁    #33 of 341    3.8%      3
+coding              ▁▁▁▃▆█▇▆●▄▂▁   #86 of 493*    0.4%      1
+math                ▁▂▃▆▇▄█▅●▁▁▁    #37 of 467     67%      3
+vision &amp; documents  ▁▁▂▂▁▂▄▂▅●█▄   #70 of 164*    0.7%      1
 web search          ▁▁▂▅▃█●▃▁▁▁▁    #16 of 90*    1.6%      1
 </pre>
 
-<details><summary>agent tasks · #30 of 340 · 4.1% of its score</summary>
+<details><summary>agent tasks · #33 of 341 · 3.8% of its score</summary>
 
-Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [Muse Wonder](muse-wonder.md), [GPT-5.5](gpt-5-5.md) here, though they rank higher overall.
+Beats [Muse Wonder](muse-wonder.md), [GPT-5.5](gpt-5-5.md), [Hy4](hy4.md) here, though they rank higher overall.
 
 <pre>
 test                             result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">Chartography with tools (maker)</a>   78.0%  ▁▁······▁●▄█ beats 3/15   very hard · avg 3.8%    2.0%  sharp · at its level · noisy · small run
+<a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">Chartography with tools (maker)</a>   78.0%  ▁▁······▁●▅█ beats 3/16   very hard · avg 4.8%    1.8%  sharp · at its level · noisy · small run
 <a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">DeepSearchQA (maker)</a>              90.7%  ▄··▂···▂▄··● beats 7/9    medium · avg 62%        1.6%  typical
 <a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">DeepSWE v1.1 (resolved) (maker)</a>   74.1%  ▁···▁··▁▁▅▆● beats 40/52  hard · avg 19%          0.4%  at its level · noisy · small run
 </pre>
 
 </details>
 
-<details><summary>coding · #85 of 490 · 0.4% of its score</summary>
+<details><summary>coding · #86 of 493 · 0.4% of its score</summary>
 
-Beats [GPT-5.4](gpt-5-4.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [MiniMax-M3](minimax-m3.md) here, though they rank lower overall.
+Beats [GPT-5.4](gpt-5-4.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiniMax-M3](minimax-m3.md), [GLM-5.1](glm-5-1.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run  difficulty      counts  why
@@ -47,20 +47,20 @@ test                             result  vs the others in its run  difficulty   
 
 </details>
 
-<details><summary>math · #37 of 464 · 66% of its score</summary>
+<details><summary>math · #37 of 467 · 67% of its score</summary>
 
-Beats [Qwen3.8 Max (2.4T-A95B)](qwen3-8-2-4t-a95b.md), [DeepSeek V4.1 Flash 1017](deepseek-v4-1-flash-1017.md), [GPT-5.2 Pro](gpt-5-2-pro.md) here, though they rank higher overall. Trails [Mistral 5 Nano (Preview)](mistral-5-nano.md) here, though they rank lower overall.
+Beats [Claude Opus 5.6](claude-opus-5-6.md), [Claude Sonnet 5.6](claude-sonnet-5-6.md), [Qwen3.8 Max (2.4T-A95B)](qwen3-8-2-4t-a95b.md) here, though they rank higher overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      48.8%  ▁▂▁▂█●▃▃▂▁▁▂ beats 54/88    very hard · avg 0.1%     40%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   74.7%  ▁··▁▁▂▄▄█●▄▃ beats 72/108   very hard · avg 1.5%     26%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    99.4%  ▂▃▃▃▂▂▅▆▇▃▂● beats 198/228  very hard · avg 7.9%    0.7%  sharp · maxed out · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      48.8%  ▁▂▁▂█●▃▃▂▁▁▂ beats 55/90    very hard · avg 0.1%     40%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   74.7%  ▁··▁▁▂▄▄█●▄▃ beats 72/109   very hard · avg 1.5%     26%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    99.4%  ▂▂▃▂▂▂▅▅▆▃▂● beats 198/231  very hard · avg 7.9%    0.8%  sharp · maxed out · noisy
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #66 of 159 · 0.7% of its score</summary>
+<details><summary>vision &amp; documents · #70 of 164 · 0.7% of its score</summary>
 
 Trails [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Qwen3.6 Flash](qwen3-6-flash.md), [Qwen3.5 35B-A3B](qwen3-5-35b-a3b.md) here, though they rank lower overall.
 
@@ -86,10 +86,10 @@ test                  result  vs the others in its run  difficulty        counts
 
 <pre>
 test                          result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   17.0%  ▆·▃●█▆▄▁▁▁·▁ beats 26/101   very hard · avg 9.3%     12%  sharp · at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          40.0%  █▁▁▁▂▄▃●▂▁▁▁ beats 125/177  very hard · avg 5.7%     11%  sharp · at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   90.3%  ▁▁▁▁▂▃▅▄▅▇●▃ beats 187/241  hard · avg 40%          4.0%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              12.5%  ▁●▂▂▆█▄▄▃··▁ beats 8/111    very hard · avg 6.9%    2.1%  at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   17.0%  ▆·▃●█▆▄▂▁▁▁▁ beats 26/103   very hard · avg 9.3%     12%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          40.0%  █▁▁▁▂▄▃●▂▁▁▁ beats 125/180  very hard · avg 5.7%     10%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   90.3%  ▁▁▁▁▂▃▅▄▄▇●▃ beats 187/242  hard · avg 40%          4.0%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              12.5%  ▁●▂▂▆█▄▄▄·▁▁ beats 8/114    very hard · avg 6.6%    2.2%  at its level · noisy
 </pre>
 
 </details>
@@ -103,7 +103,7 @@ source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        7   95% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="first-party-meta-scores"></a><a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">Meta vendor-reported benchmark scores f…</a>        4    5% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 73.1
+weighted average                                   = 72.9
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

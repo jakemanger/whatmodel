@@ -14,7 +14,7 @@ Sber · released 2025-11 · 19B params · mit
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▅▃▅▃▅●▅▂▂▃▅▁   #34 of 72*     98%      2
+text to video  ▅▃▅▃▅●▂▂▁▃▃▁   #34 of 72*     98%      2
 </pre>
 
 <details><summary>text to video · #34 of 72 · 98% of its score</summary>
@@ -23,7 +23,7 @@ Beats [Kling 2.1 Master](kling-2-1-master.md) here, though they rank higher over
 
 <pre>
 test              result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>     1173.4  ▂▂▃●█▁▆▃▁█▄▁ beats 11/46  avg 1163           95%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>     1173.2  ▂▂▃●▅·▅▂▄▄▂▁ beats 11/46  avg 1162           95%  typical
 <a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore (T2V)</a>   86.5%  ▂··▂··█●▂··▆ beats 7/11   easy · avg 85%    2.6%  blunt
 </pre>
 
@@ -35,7 +35,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   95% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   95% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="visual-humanscore"></a><a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore: Benchmarking Human Motions …</a>        1    3% ▇
 prior: pull toward the middle                        2% ▇
 weighted average                                   = 50.9

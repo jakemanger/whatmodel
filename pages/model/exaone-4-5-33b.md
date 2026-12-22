@@ -6,7 +6,7 @@
 
 LG AI Research · released 2026-04 · 34.4B params · exaone
 
-**score 62.3** ±1.6 · #195 of 771 · from 7 benchmark results across 2 sources · † no independently run results verified
+**score 62.3** ±1.6 · #195 of 772 · from 7 benchmark results across 2 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others            rank  counts  tests
-agent tasks         ▁▁▄█▇●▆▃▅▂▁▁     #142 of 340*     14%      1
-chat &amp; writing      ▁▁▁▄▆▄▇█●█▇▁     #157 of 415*    4.6%      1
-math                ▁▂▃▆▇▅●▅▂▁▁▁     #110 of 464*     21%      1
+agent tasks         ▁▁▄█▆●▅▃▅▂▁▁     #143 of 341*     14%      1
+chat &amp; writing      ▁▁▁▄▅▄▆█●█▇▁     #159 of 417*    4.6%      1
+math                ▁▂▃▆▇▄●▅▂▁▁▁     #113 of 467*     21%      1
 vision &amp; documents                 not ranked yet       —      3
 </pre>
 
-<details><summary>agent tasks · #142 of 340 · 14% of its score</summary>
+<details><summary>agent tasks · #143 of 341 · 14% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [Devstral 2 (2512)](devstral-2.md) here, though they rank lower overall.
 
@@ -33,7 +33,7 @@ test                      result  vs the others in its run  difficulty      coun
 
 </details>
 
-<details><summary>chat &amp; writing · #157 of 415 · 4.6% of its score</summary>
+<details><summary>chat &amp; writing · #159 of 417 · 4.6% of its score</summary>
 
 Beats [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md), [INTELLECT-3](intellect-3.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
@@ -44,7 +44,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #110 of 464 · 21% of its score</summary>
+<details><summary>math · #113 of 467 · 21% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4-5.md), [Qwen3.5 397B-A17B](qwen3-5-397b-a17b.md) here, though they rank higher overall. Trails [Gemini 2.5 Flash](gemini-2-5-flash.md), [Granite 4.2 30B](granite-4-2-30b.md), [Qwen3-Next 80B-A3B Instruct](qwen3-next-80b-a3b-instruct.md) here, though they rank lower overall.
 

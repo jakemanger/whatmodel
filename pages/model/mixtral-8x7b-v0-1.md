@@ -6,7 +6,7 @@
 
 Mistral AI · released 2023-12 · 46.7B params (12.9B active) · apache-2.0
 
-**score 42.3** ±0.8 · #558 of 771 · from 19 benchmark results across 5 sources
+**score 42.2** ±0.8 · #561 of 772 · from 19 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃●█▇▆▅▄▂▁    #419 of 490     51%      7
-math    ▁▂▃▆▇●█▅▂▁▁▁   #217 of 464*     11%      2
+coding  ▁▁▁▃●█▇▆▅▄▂▁    #422 of 493     51%      7
+math    ▁▂▃▆▇●█▅▂▁▁▁   #216 of 467*     11%      2
 </pre>
 
-<details><summary>coding · #419 of 490 · 51% of its score</summary>
+<details><summary>coding · #422 of 493 · 51% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Falcon3 3B Instruct](falcon3-3b.md) here, though they rank lower overall.
 
@@ -37,9 +37,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #217 of 464 · 11% of its score</summary>
+<details><summary>math · #216 of 467 · 11% of its score</summary>
 
-Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md) here, though they rank higher overall.
+Beats [MiniMax-M2.1](minimax-m2-1.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md), [GPT-4.1](gpt-4-1.md) here, though they rank higher overall.
 
 <pre>
 test           result  vs the others in its run  difficulty      counts  why
@@ -55,7 +55,7 @@ test           result  vs the others in its run  difficulty      counts  why
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">ARC Challenge (maker)</a>                59.7%  ▄···▄···█▄·● beats 5/5      easy · avg 78%         8.5%  sharp · at its level
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">MMLU (maker)</a>                         70.6%  ▄····▄▄·▄··● beats 5/5      easy · avg 83%         8.1%  at its level
-<a href="https://arxiv.org/html/2401.04088v1#S3.T2">WinoGrande (maker)</a>                   77.2%  █··█·█·█●··█ beats 4/5      easy · avg 86%         4.5%  at its level
+<a href="https://arxiv.org/html/2401.04088v1#S3.T2">WinoGrande (maker)</a>                   77.2%  █··█·█·█●··█ beats 4/5      easy · avg 87%         4.5%  at its level
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">Natural Questions (closed book) (…</a>   30.6%  █·····▄▄▄··● beats 5/5      medium · avg 43%       4.5%  at its level
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">TriviaQA (maker)</a>                     71.5%  █···██··█·●█ beats 4/5      easy · avg 83%         3.8%  at its level
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">HellaSwag (maker)</a>                    84.4%  █···██···█●█ beats 4/5      very easy · avg 91%    3.0%  typical
@@ -79,7 +79,7 @@ source                                    results  share of the score
 <a name="open-pt-llm-leaderboard"></a><a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open Portuguese LLM Leaderboard</a>                 1    2% ▇
 <a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                           1    1% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 42.3
+weighted average                                   = 42.2
 </pre>
 
 <sub>Licences: Mixtral of Experts ([CC BY 4.0](../../licenses/CC-BY-4.0.txt)) · Granite Code Models: A Family of Open Foundation Models for Code Intelligence ([CC BY 4.0](../../licenses/paper-2405.04324v1-CC-BY-4.0.txt)) · CRUXEval published evaluation results ([MIT](../../licenses/cruxeval-published-results-MIT.txt)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · EuroEval leaderboards ([MIT](https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/LICENSE))</sub>

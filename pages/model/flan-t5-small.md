@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 0.077B params · apache-2.0
 
-**score 16.3** ±2.5 · #748 of 771 · from 11 benchmark results across 5 sources
+**score 16.3** ±2.5 · #749 of 772 · from 11 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ●▂▃▆▇▅█▅▂▁▁▁   #460 of 464*    3.9%      1
+math  ●▂▃▆▇▄█▅▂▁▁▁   #463 of 467*    3.9%      1
 </pre>
 
-<details><summary>math · #460 of 464 · 3.9% of its score</summary>
+<details><summary>math · #463 of 467 · 3.9% of its score</summary>
 
 Beats [Flan-T5 Base](flan-t5-base.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [BLOOM 560M](bloom-560m.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test          result  vs the others in its run  difficulty        counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 1.7%  █·●▂▄▂▂····▂ beats 5/12   easy · avg 71%       20%  sharp · too hard for it
+<a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 1.7%  █·●▂▄▂▂····▂ beats 5/12   easy · avg 72%       20%  sharp · too hard for it
 <a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         28.7%  ▁···●··▃▁▅▅█ beats 1/18   easy · avg 75%       20%  too hard for it
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS Qasper (zero-shot F1)</a>    18.5%  ▂●··▂·▂··▂█▄ beats 1/10   medium · avg 57%     11%  blunt
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS QuALITY (zero-shot ac…</a>   34.6%  ▃····●·▃▃█▅▅ beats 1/10   easy · avg 82%       10%  typical

@@ -6,7 +6,7 @@
 
 Stability AI · released 2023-04 · 3.6B params · cc-by-sa-4.0
 
-**score 1.0** ±1.7 · #763 of 771 · from 12 benchmark results across 2 sources
+**score 1.0** ±1.7 · #764 of 772 · from 12 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -31,7 +31,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/stablelm-base-alpha-3b.json">ARC Challenge (maker)</a>                25.8%  ●·▁··▁▁▇▂█▆▃ beats 0/26   easy · avg 83%         7.7%  sharp · too hard for it
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/stablelm-base-alpha-3b.json">WinoGrande (maker)</a>                   52.6%  ▁····●··▁▂█▄ beats 1/26   easy · avg 87%         6.5%  too hard for it
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/stablelm-base-alpha-3b.json">Social IQA (maker)</a>                   35.6%  ●···▁▃█▁▁▁·▁ beats 0/26   hard · avg 56%         2.2%  blunt · too hard for it
-<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/stablelm-base-alpha-3b.json">OpenBookQA (maker)</a>                   17.0%  ●·▁▁▃·▁▃▅▇▃▄ beats 5/26   hard · avg 49%         0.9%  too hard for it
+<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/stablelm-base-alpha-3b.json">OpenBookQA (maker)</a>                   17.0%  ●·▁▁▃·▁▃▅▇▃▄ beats 5/26   hard · avg 50%         0.9%  too hard for it
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/stablelm-base-alpha-3b.json">TruthfulQA MC2 (maker)</a>               40.5%  █·█·█▄···▄·● beats 9/9    medium · avg 55%       0.8%  blunt · at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   27.6%  ●▁▁▁▁▁▁▁▂█▅▁ beats 2/276  medium · avg 73%       0.6%  too hard for it · noisy
 </pre>

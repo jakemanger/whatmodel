@@ -6,7 +6,7 @@
 
 Stability AI · released 2023-04 · 7.9B params · cc-by-sa-4.0
 
-**score 8.6** ±1.3 · #758 of 771 · from 16 benchmark results across 4 sources
+**score 8.6** ±1.3 · #759 of 772 · from 16 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ●▁▁▃▆█▇▆▅▄▂▁   #489 of 490     18%      2
+coding  ●▁▁▃▆█▇▆▅▄▂▁   #492 of 493     18%      2
 </pre>
 
-<details><summary>coding · #489 of 490 · 18% of its score</summary>
+<details><summary>coding · #492 of 493 · 18% of its score</summary>
 
 Beats [Zyte-1B](zyte-1b.md) here, though they rank higher overall.
 
@@ -45,7 +45,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/stablelm-base-alpha-7b.json">LAMBADA (OpenAI version), last-wo…</a>   55.1%  ▁··▂●▁▁▂▆█▅▃ beats 3/26   very easy · avg 87%    5.4%  blunt · at its level
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/stablelm-base-alpha-7b.json">Social IQA (maker)</a>                   39.5%  ▁···●▃█▁▁▁·▁ beats 1/26   hard · avg 56%         2.0%  blunt · too hard for it
 <a href="https://github.com/declare-lab/instruct-eval/blob/49bbd2ce7e3a5bdc4024ba62a5c9c68c107ee966/README.md">MMLU</a>                                 26.2%  ▄●·▄···▄▄·██ beats 1/8    easy · avg 75%         1.6%  too hard for it
-<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/stablelm-base-alpha-7b.json">OpenBookQA (maker)</a>                   21.4%  ●·▁▁▃·▁▃▅▇▃▄ beats 4/26   hard · avg 49%         1.1%  too hard for it
+<a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/stablelm-base-alpha-7b.json">OpenBookQA (maker)</a>                   21.4%  ●·▁▁▃·▁▃▅▇▃▄ beats 4/26   hard · avg 50%         1.1%  too hard for it
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   25.4%  ●▁▁▁▁▁▁▁▂█▅▁ beats 1/276  medium · avg 73%       0.7%  too hard for it · noisy
 <a href="https://github.com/Stability-AI/StableLM/blob/93eea082c49c61e64da1a0e1092fe82cc74b46d3/evals/stablelm-base-alpha-7b.json">TruthfulQA MC2 (maker)</a>               40.0%  █·█·█▄···▄·● beats 8/9    medium · avg 55%       0.6%  blunt · at its level
 </pre>

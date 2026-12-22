@@ -14,7 +14,7 @@ Pika · released 2023-11 · proprietary
 
 <pre>
 task           vs the others       rank  counts  tests
-text to video  ▆●▇▅▇█▄▃▃▃▄▁   #83 of 99     96%      3
+text to video  ▆●▆▆▆█▂▄▂▄▃▁   #83 of 99     96%      3
 </pre>
 
 <details><summary>text to video · #83 of 99 · 96% of its score</summary>

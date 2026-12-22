@@ -14,8 +14,8 @@ Pika · released 2025-02 · proprietary
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▅▃●▃▅█▅▂▂▃▅▁    #55 of 72     65%      3
-image to video  ●▂·▄█▇▄▅▅▄▆▁   #53 of 53*     34%      1
+text to video   ▅▃●▃▅█▂▂▁▃▃▁    #55 of 72     65%      3
+image to video  ●▂·▃█▆▃▆▅▃▆▁   #53 of 53*     34%      1
 </pre>
 
 <details><summary>text to video · #55 of 72 · 65% of its score</summary>
@@ -24,7 +24,7 @@ Beats [CogVideoX-2B](cogvideox-2b.md), [CogVideoX1.5-5B](cogvideox-1-5-5b.md) he
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1009.6  ●▂▃██▁▆▃▁█▄▁ beats 1/46   avg 1163             58%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1009.3  ●▂▃█▅·▅▂▄▄▂▁ beats 1/46   avg 1162             58%  typical
 <a href="https://arxiv.org/html/2505.00337v1#S4.T2">T2VPhysBench (human physical cons…</a>   32.0%  █··●·█·····█ beats 1/3    medium · avg 47%    4.9%  at its level
 <a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore (T2V)</a>                     81.6%  ▂··●··█▄▂··▆ beats 1/11   easy · avg 85%      2.0%  blunt
 </pre>
@@ -35,7 +35,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                  result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>   998.6  ●▁▁▄▇▄▇▃▃█▅▁ beats 0/44   avg 1205       34%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>   998.5  ●▁▁▄▇▄▇▃▃█▅▁ beats 0/44   avg 1205       34%  typical
 </pre>
 
 </details>
@@ -46,7 +46,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   92% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   92% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="visual-t2vphysbench"></a><a href="https://arxiv.org/html/2505.00337v1#S4.T2">T2VPhysBench: A First-Principles Benchm…</a>        1    5% ▇
 <a name="visual-humanscore"></a><a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore: Benchmarking Human Motions …</a>        1    2% ▇
 prior: pull toward the middle                        1% ▇

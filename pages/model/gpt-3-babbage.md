@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁●▃▇█▅█▅▂▁▁▁   #548 of 564*    3.9%      1
+math  ▁●▃▆█▅█▄▂▁▁▁   #551 of 567*    3.9%      1
 </pre>
 
-<details><summary>math · #548 of 564 · 3.9% of its score</summary>
+<details><summary>math · #551 of 567 · 3.9% of its score</summary>
 
 Beats [Flan-T5 Large](flan-t5-large.md), [OPT-66B](opt-66b.md), [Flan-T5 Base](flan-t5-base.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -37,14 +37,14 @@ test                                result  vs the others in its run  difficulty
 <a href="https://huggingface.co/EleutherAI/gpt-j-6b/blob/47e169305d2e8376be1d31e765533382721b2cc1/README.md">HellaSwag</a>                            54.5%  ▄·█·●··▄▄··▄ beats 3/7    very easy · avg 91%     14%  at its level · several runs
 <a href="https://huggingface.co/EleutherAI/gpt-j-6b/blob/47e169305d2e8376be1d31e765533382721b2cc1/README.md">WinoGrande</a>                           59.0%  ▄·▄·▄●▄··█·▄ beats 3/7    easy · avg 87%          14%  several runs
 <a href="https://huggingface.co/EleutherAI/gpt-j-6b/blob/47e169305d2e8376be1d31e765533382721b2cc1/README.md">LAMBADA (OpenAI version), last-wo…</a>   62.4%  █·▄··●··█··▄ beats 4/7    very easy · avg 88%    8.0%  blunt · at its level · several runs
-<a href="https://arxiv.org/html/2204.06745v1">ARC Challenge</a>                        27.5%  ▄····●···█▄▄ beats 1/5    easy · avg 79%         7.3%  sharp · too hard for it
+<a href="https://arxiv.org/html/2204.06745v1">ARC Challenge</a>                        27.5%  ▄····●···█▄▄ beats 1/5    easy · avg 79%         7.4%  sharp · too hard for it
 <a href="https://arxiv.org/html/2204.06745v1">LogiQA (harness)</a>                     19.8%  ······●····· beats 2/5    very hard · avg 25%    6.8%  too hard for it
 <a href="https://aclanthology.org/2023.acl-long.830.pdf">CommonsenseQA</a>                        18.7%  ●····▁·····▁ beats 6/9    easy · avg 77%         5.6%  sharp · too hard for it
 <a href="https://huggingface.co/EleutherAI/gpt-j-6b/blob/47e169305d2e8376be1d31e765533382721b2cc1/README.md">PIQA</a>                                 75.5%  █··▃··●▃·▃·▃ beats 4/7    easy · avg 88%         5.2%  blunt · at its level · several runs
 <a href="https://arxiv.org/html/2204.06745v1">SciQ</a>                                 86.6%  █●····███··█ beats 1/5    very easy · avg 98%    5.0%  blunt
 <a href="https://arxiv.org/html/2204.06745v1">TriviaQA</a>                             11.5%  █···●·███··█ beats 1/5    easy · avg 68%         4.6%  typical
 <a href="https://arxiv.org/html/2204.06745v1">ARC Easy</a>                             59.8%  ▄···●··█·▄·▄ beats 1/5    easy · avg 88%         4.2%  blunt · at its level
-<a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 4.3%  █·▆▂●▂▂····▂ beats 9/12   easy · avg 71%         4.2%  sharp · too hard for it
+<a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 4.3%  █·▆▂●▂▂····▂ beats 9/12   easy · avg 72%         4.2%  sharp · too hard for it
 <a href="https://aclanthology.org/2023.emnlp-main.927.pdf">DMath (English) few-shot CoT accu…</a>    8.9%  ●·▄······▄·▄ beats 1/4    easy · avg 65%         3.1%  too hard for it
 <a href="https://arxiv.org/html/2204.06745v1">OpenBookQA</a>                           22.4%  ●·······█··▃ beats 0/5    hard · avg 50%         2.7%  too hard for it
 <a href="https://arxiv.org/html/2204.06745v1">QA4MRE 2013 (harness)</a>                37.0%  ▄····▄●▄···▄ beats 2/5    medium · avg 57%       1.8%  blunt

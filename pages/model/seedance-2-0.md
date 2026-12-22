@@ -6,7 +6,7 @@
 
 ByteDance Seed · released 2026-03 · proprietary
 
-**score 76.5** ±1.2 · #8 of 96 · from 12 benchmark results across 9 sources
+**score 76.4** ±1.2 · #8 of 96 · from 12 benchmark results across 9 sources
 
 ## What it's good at
 
@@ -14,18 +14,18 @@ ByteDance Seed · released 2026-03 · proprietary
 
 <pre>
 task            vs the others       rank  counts  tests
-text to video   ▅▃▅▃▅█▅▂▂▃●▁   #9 of 72*     34%      2
-image to video  ▁▂·▄█▇▄▅▅▄●▁    #6 of 53     52%      6
-video editing   ▄·▄▄·▄·●▄██▄   #7 of 11*    6.3%      1
+text to video   ▅▃▅▃▅█▂▂▁●▃▁   #8 of 72*     34%      2
+image to video  ▁▂·▃█▆▃▆▅▃●▁    #6 of 53     52%      6
+video editing   ▄·▄▄·▄·●██▄▄   #7 of 11*    6.1%      1
 </pre>
 
-<details><summary>text to video · #9 of 72 · 34% of its score</summary>
+<details><summary>text to video · #8 of 72 · 34% of its score</summary>
 
-Trails [Grok Imagine Video 1.5](grok-imagine-video-1-5.md), [Dreamina Seedance 2.5](seedance-2-5.md) here, though they rank lower overall.
+Beats [Wan 3.0](wan-3-0.md) here, though they rank higher overall. Trails [Grok Imagine Video 1.5](grok-imagine-video-1-5.md), [Dreamina Seedance 2.5](seedance-2-5.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1479.6  ▂▂▃██▁▆▃▁●▄▁ beats 39/46  avg 1163           32%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1479.4  ▂▂▃█▅·▅▂▄●▂▁ beats 39/46  avg 1162           32%  typical
 <a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench testmini (expert human…</a>   58.8%  ▅·▃█▃·▅▃▅●▃▃ beats 12/14  hard · avg 45%    2.5%  blunt · at its level
 </pre>
 
@@ -37,23 +37,23 @@ Beats [Gemini Omni Flash](gemini-omni-flash.md), [Wan 3.0](wan-3-0.md) here, tho
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1482.3  ▁▁▁▄▇▄▇▃▃●▅▁ beats 37/44  avg 1205             19%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1482.6  ▁▁▁▄▇▄▇▃▃●▅▁ beats 37/44  avg 1205             19%  typical
 <a href="https://arxiv.org/html/2605.10434v1#S4.T4">WorldReasonBench human Elo (image…</a>  1471.0  ▃▃··█··▃▃▃·● beats 8/8    avg 901              18%  sharp
-<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>  1268.0  ▂··▂▂▆█▆▂▂●▄ beats 16/19  avg 780             7.8%  sharp
+<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>  1268.0  ▂··▂▂▆█▆▂▂●▄ beats 16/19  avg 781             7.8%  sharp
 <a href="https://arxiv.org/html/2608.19583v3#S3.T2">VGI-Bench visual reasoning (I2V)</a>     51.0%  ▄▄···▄▄█·█·● beats 8/8    hard · avg 21%      3.6%  at its level
 <a href="https://arxiv.org/html/2609.11242v1#as1_Pt0.A1.T3">VWG-Bench think-with-video reason…</a>   70.4%  █··▄······▄● beats 4/5    medium · avg 51%    2.3%  at its level
-<a href="https://arxiv.org/html/2605.27589v1#S4.T2">What-If World causal-intervention…</a>   41.8%  █·▄····●···█ beats 3/5    hard · avg 28%      1.6%  blunt · at its level
+<a href="https://arxiv.org/html/2605.27589v1#S4.T2">What-If World causal-intervention…</a>   41.8%  █·▄····●···█ beats 3/5    hard · avg 29%      1.6%  blunt · at its level
 </pre>
 
 </details>
 
-<details><summary>video editing · #7 of 11 · 6.3% of its score</summary>
+<details><summary>video editing · #7 of 11 · 6.1% of its score</summary>
 
 Trails [MiniMax H3](minimax-h3.md), [Dreamina Seedance 2.5](seedance-2-5.md) here, though they rank lower overall.
 
 <pre>
 test              result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9c49d29675fecb931b3b50f51d2730fe62fd5dc0/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1362.9  ▅·▃▃·▃··●█▅▃ beats 5/12   avg 1130      6.3%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1359.8  █·▄▄·▄·●▄██▄ beats 5/12   avg 1134      6.1%  typical
 </pre>
 
 </details>
@@ -75,7 +75,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   57% ▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   57% ▇▇▇▇▇▇▇
 <a name="video-worldreasonbench"></a><a href="https://arxiv.org/html/2605.10434v1#S4.T4">WorldReasonBench: Human-Aligned Stress …</a>        1   18% ▇▇
 <a name="visual-rapid-physics"></a><a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata/world-model-physics published …</a>        1    8% ▇
 <a name="visual-switch-bench"></a><a href="https://arxiv.org/html/2511.17649v5#S4.T3">SWITCH: Benchmarking Modeling and Handl…</a>        1    4% ▇
@@ -85,7 +85,7 @@ source                                    results  share of the score
 <a name="visual-vwg-bench"></a><a href="https://arxiv.org/html/2609.11242v1#as1_Pt0.A1.T3">From Evaluation to Enhancement: Benchma…</a>        1    2% ▇
 <a name="visual-whatif-world-ccby"></a><a href="https://arxiv.org/html/2605.27589v1#S4.T2">What-If World: A Causal Benchmark for G…</a>        1    2% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 76.5
+weighted average                                   = 76.4
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · WorldReasonBench: Human-Aligned Stress Testing of Video Generators as Future World-State Predictors ([CC-BY-4.0](../../licenses/video-worldreasonbench.txt)) · Rapidata/world-model-physics published dataset-card rankings ([CC-BY-4.0](../../licenses/visual-rapid-physics.txt)) · SWITCH: Benchmarking Modeling and Handling of Tangible Interfaces in Long-horizon Embodied Scenarios ([CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/)) · VGI-Bench: Probing Visual Intelligence in Video Generation Models ([CC-BY-4.0](../../licenses/visual-vgi.txt)) · Sci-VBench: Evaluating Knowledge- and Reasoning-Intensive Video Generation in Science Domains ([CC-BY-4.0](../../licenses/visual-scivbench.txt)) · VideoArgus: Agentic Rubric-Grounded Unified Evaluation for Video Generation and Editing ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · From Evaluation to Enhancement: Benchmarking and Improving Think-with-Video Reasoning for Video Generative Models ([CC-BY-4.0](../../licenses/visual-vwg-bench.txt)) · What-If World: A Causal Benchmark for General World Models in Embodied Scenarios ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

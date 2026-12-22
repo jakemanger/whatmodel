@@ -6,7 +6,7 @@
 
 HPC-AI Tech · released 2024-06 · 1.1B params · apache-2.0
 
-**score 27.0** ±2.7 · #90 of 96 · from 3 benchmark results across 3 sources
+**score 27.1** ±2.7 · #90 of 96 · from 3 benchmark results across 3 sources
 
 ## What it's good at
 
@@ -14,7 +14,7 @@ HPC-AI Tech · released 2024-06 · 1.1B params · apache-2.0
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ●▃▅▃▅█▅▂▂▃▅▁   #69 of 72*     81%      2
+text to video  ●▃▅▃▅█▂▂▁▃▃▁   #69 of 72*     81%      2
 </pre>
 
 <details><summary>text to video · #69 of 72 · 81% of its score</summary>
@@ -33,7 +33,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                              result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2502.20694v1#S3.T3">WorldModelBench (human total)</a>  6.11 / 10  ●··▅▃···▃··█ beats 0/8    easy · avg 7.77 / 10     15%  at its level
+<a href="https://arxiv.org/html/2502.20694v1#S3.T3">WorldModelBench (human total)</a>  6.11 / 10  ●··▅▃···▃··█ beats 0/8    easy · avg 7.77 / 10     16%  at its level
 </pre>
 
 </details>
@@ -45,10 +45,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="video-genai-arena-space"></a><a href="https://huggingface.co/spaces/TIGER-Lab/GenAI-Arena/blob/4197b3a6b50aca8fae6c01d5968f08c3537024d1/arena_elo/results/20250322/video_generation_leaderboard.csv">GenAI-Arena</a>                                     1   66% ▇▇▇▇▇▇▇▇
-<a name="video-worldmodelbench"></a><a href="https://arxiv.org/html/2502.20694v1#S3.T3">WorldModelBench: Judging Video Generati…</a>        1   15% ▇▇
+<a name="video-worldmodelbench"></a><a href="https://arxiv.org/html/2502.20694v1#S3.T3">WorldModelBench: Judging Video Generati…</a>        1   16% ▇▇
 <a name="video-chronomagic-bench"></a><a href="https://arxiv.org/html/2406.18522v2#S5.T4">ChronoMagic-Bench: A Benchmark for Meta…</a>        1   15% ▇▇
 prior: pull toward the middle                        3% ▇
-weighted average                                   = 27.0
+weighted average                                   = 27.1
 </pre>
 
 <sub>Licences: GenAI-Arena ([MIT](../../licenses/video-genai-arena-space.txt)) · WorldModelBench: Judging Video Generation Models As World Models ([CC-BY-4.0](../../licenses/video-worldmodelbench.txt)) · ChronoMagic-Bench: A Benchmark for Metamorphic Evaluation of Text-to-Time-lapse Video Generation ([CC-BY-4.0](../../licenses/video-chronomagic-bench.txt))</sub>

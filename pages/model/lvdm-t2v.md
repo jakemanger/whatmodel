@@ -14,10 +14,12 @@ HKUST / Tencent AI Lab · released 2023-05 · mit
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ●▃▅▃▅█▅▂▂▃▅▁   #70 of 72*     96%      2
+text to video  ●▃▅▃▅█▂▂▁▃▃▁   #71 of 72*     96%      2
 </pre>
 
-<details><summary>text to video · #70 of 72 · 96% of its score</summary>
+<details><summary>text to video · #71 of 72 · 96% of its score</summary>
+
+Trails [ZeroScope v2 XL (576w → XL pipeline)](zeroscope-v2-xl.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why

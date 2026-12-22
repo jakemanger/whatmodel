@@ -6,7 +6,7 @@
 
 PRIME-RL · released 2024-12 · 7.62B params · apache-2.0
 
-**score 45.1** ±2.2 · #494 of 771 · from 4 benchmark results across 2 sources
+**score 45.1** ±2.2 · #495 of 772 · from 4 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -34,7 +34,7 @@ test                  result  vs the others in its run  difficulty           cou
 
 <pre>
 test          result  vs the others in its run   difficulty      counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>   33.9%  ▁▁▁▁●▃▅▄▅▇█▃ beats 25/241  hard · avg 40%     37%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>   33.9%  ▁▁▁▁●▃▅▄▄▇█▃ beats 25/242  hard · avg 40%     37%  sharp
 </pre>
 
 </details>

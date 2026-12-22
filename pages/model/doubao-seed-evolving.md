@@ -6,7 +6,7 @@
 
 ByteDance Seed · released 2026-06 · proprietary
 
-**score 72.9** ±1.7 · #57 of 771 · from 4 benchmark results across 1 source
+**score 72.8** ±1.7 · #58 of 772 · from 4 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▂▃▆▇▅█●▂▁▁▁   #47 of 464*    4.4%      1
+math  ▁▂▃▆▇▄█●▂▁▁▁   #50 of 467*    4.5%      1
 </pre>
 
-<details><summary>math · #47 of 464 · 4.4% of its score</summary>
+<details><summary>math · #50 of 467 · 4.5% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md), [Gemini 3.7 Flash](gemini-3-7-flash.md) here, though they rank higher overall. Trails [Mistral Large 4 (October 29 weights)](mistral-large-4-2610.md), [Mistral 5 Nano (Preview)](mistral-5-nano.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   99.2%  ▂▃▃▃▂▂▅▆▇▃▂● beats 195/228  very hard · avg 7.9%    4.4%  sharp · maxed out · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   99.2%  ▂▂▃▂▂▂▅▅▆▃▂● beats 195/231  very hard · avg 7.9%    4.5%  sharp · maxed out · noisy
 </pre>
 
 </details>
@@ -34,9 +34,9 @@ test                      result  vs the others in its run    difficulty        
 
 <pre>
 test                   result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>   40.0%  █▁▁▁▂▄▃●▂▁▁▁ beats 126/177  very hard · avg 5.7%     60%  sharp · at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>            93.1%  ▁▁▁▁▂▃▅▄▅▇●▃ beats 211/241  hard · avg 40%           23%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>       41.9%  ▁▃▂▂▆●▄▄▃··▁ beats 54/111   very hard · avg 6.9%     12%  at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>   40.0%  █▁▁▁▂▄▃●▂▁▁▁ beats 126/180  very hard · avg 5.7%     58%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>            93.1%  ▁▁▁▁▂▃▅▄▄▇●▃ beats 211/242  hard · avg 40%           24%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>       41.9%  ▁▃▂▂▆●▄▄▄·▁▁ beats 54/114   very hard · avg 6.6%     13%  at its level · noisy
 </pre>
 
 </details>
@@ -49,7 +49,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Epoch AI</a>                             4   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 72.9
+weighted average                        = 72.8
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

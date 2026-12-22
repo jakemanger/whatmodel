@@ -6,7 +6,7 @@
 
 venkycs (aihub-app) · released 2024-01 · 1.1B params · apache-2.0
 
-**score 10.7** ±2.4 · #757 of 771 · from 3 benchmark results across 1 source
+**score 10.8** ±2.4 · #758 of 772 · from 3 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ●▁▁▃▆█▇▆▅▄▂▁   #490 of 490     97%      3
+coding  ●▁▁▃▆█▇▆▅▄▂▁   #493 of 493     97%      3
 </pre>
 
-<details><summary>coding · #490 of 490 · 97% of its score</summary>
+<details><summary>coding · #493 of 493 · 97% of its score</summary>
 
 Trails [StableLM-Base-Alpha 7B](stablelm-base-alpha-7b.md) here, though they rank lower overall.
 
@@ -40,7 +40,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="evalplus-published-runs"></a><a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">EvalPlus / EvalPerf published evaluatio…</a>        3   97% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        3% ▇
-weighted average                                   = 10.7
+weighted average                                   = 10.8
 </pre>
 
 <sub>Licences: EvalPlus / EvalPerf published evaluation runs ([Apache-2.0](../../licenses/evalplus-published-runs-Apache-2.0.txt))</sub>

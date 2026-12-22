@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-vision &amp; documents  ▁▁▂▃●▃▅▃▆▇█▄   #159 of 195     82%      3
+vision &amp; documents  ▁▁▂▃●▂▅▃▆██▄   #164 of 200     82%      3
 </pre>
 
-<details><summary>vision &amp; documents · #159 of 195 · 82% of its score</summary>
+<details><summary>vision &amp; documents · #164 of 200 · 82% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Gemma 3 12B](gemma-3-12b.md), [Llama 3.2 90B Vision Instruct](llama-3-2-90b-vision.md) here, though they rank higher overall. Trails [Qwen3.5 2B](qwen3-5-2b.md) here, though they rank lower overall.
 

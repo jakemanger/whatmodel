@@ -14,15 +14,15 @@ Alibaba · released 2025-12 · closed weights
 
 <pre>
 task            vs the others       rank  counts  tests
-text to video   ▅▃▅▃▅█▅●▂▃▅▁   #18 of 72     41%      3
-image to video  ▁▂·▄█▇▄●▅▄▆▁   #23 of 53     52%      3
+text to video   ▅▃▅▃▅█▂●▁▃▃▁   #18 of 72     41%      3
+image to video  ▁▂·▃█▆▃●▅▃▆▁   #23 of 53     52%      3
 </pre>
 
 <details><summary>text to video · #18 of 72 · 41% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1325.1  ▂▂▃██▁●▃▁█▄▁ beats 24/46  avg 1163           37%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1325.0  ▂▂▃█▅·●▂▄▄▂▁ beats 24/46  avg 1162           37%  typical
 <a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench testmini (expert human…</a>   50.4%  ▅·▃█▃·●▃▅▃▃▃ beats 7/14   hard · avg 45%    2.8%  blunt · at its level
 <a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore (T2V)</a>                     84.8%  ▂··▂··●▄▂··▆ beats 2/11   easy · avg 85%    0.8%  blunt
 </pre>
@@ -35,9 +35,9 @@ Beats [Vidu Q3 Pro](vidu-q3-pro.md) here, though they rank higher overall. Trail
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1309.4  ▁▁▁▄▇▄●▃▃█▅▁ beats 21/44  avg 1205       22%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1309.7  ▁▁▁▄▇▄●▃▃█▅▁ beats 21/44  avg 1205       22%  typical
 <a href="https://arxiv.org/html/2605.10434v1#S4.T4">WorldReasonBench human Elo (image…</a>  1211.0  ▃▃··█··▃●▃·▃ beats 6/8    avg 901        21%  sharp
-<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>  1023.0  ▂··▂▂●█▆▂▂▆▄ beats 5/19   avg 780       9.1%  sharp
+<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>  1023.0  ▂··▂▂●█▆▂▂▆▄ beats 5/19   avg 781       9.2%  sharp
 </pre>
 
 </details>
@@ -57,7 +57,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   60% ▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   60% ▇▇▇▇▇▇▇
 <a name="video-worldreasonbench"></a><a href="https://arxiv.org/html/2605.10434v1#S4.T4">WorldReasonBench: Human-Aligned Stress …</a>        1   21% ▇▇▇
 <a name="visual-rapid-physics"></a><a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata/world-model-physics published …</a>        1    9% ▇
 <a name="visual-mindworldbench"></a><a href="https://arxiv.org/html/2609.39147v1#S3.T1">MindWorldBench: Evaluating Mental-State…</a>        1    6% ▇

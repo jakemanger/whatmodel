@@ -6,7 +6,7 @@
 
 Google · released 2026-06 · 11.9B params · apache-2.0
 
-**score 60.8** ±0.8 · #215 of 771 · from 30 benchmark results across 3 sources
+**score 60.8** ±0.8 · #216 of 772 · from 30 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,22 +16,22 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█●▅▆▃▅▂▁▁   #193 of 340     21%      8
-coding              ▁▁▁▃▆█▇●▅▄▂▁   #155 of 490    6.8%      3
-chat &amp; writing      ▁▁▁▄▆▄▇█▆●▇▁   #86 of 415*    0.9%      2
-math                ▁▂▃▆▇▅●▅▂▁▁▁   #199 of 464     19%      4
-vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄    #78 of 159     10%      4
+agent tasks         ▁▁▄█●▆▅▃▅▂▁▁   #194 of 341     21%      8
+coding              ▁▁▁▃▆█▇●▅▄▂▁   #158 of 493    6.8%      3
+chat &amp; writing      ▁▁▁▄▅▄▆█▆●▇▁   #84 of 417*    0.9%      2
+math                ▁▂▃▆▇▄●▅▂▁▁▁   #202 of 467     19%      4
+vision &amp; documents  ▁▁▂▂▁▂▄▂●▇█▄    #83 of 164     10%      4
 web search          ▅·▅▅●·▃▃▃·▅▃     #8 of 15*    1.2%      1
 </pre>
 
-<details><summary>agent tasks · #193 of 340 · 21% of its score</summary>
+<details><summary>agent tasks · #194 of 341 · 21% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty            counts  why
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">Terminal-Bench Hard (maker)</a>       18.0%  ██··█·█·●··█ beats 4/5     very hard · avg 5.3%    5.8%  sharp
-<a href="https://arxiv.org/html/2607.02770v1#S2.T5">τ²-bench Telecom (maker)</a>          54.4%  ▄····█··▄·●▄ beats 4/5     very hard · avg 15%     4.8%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2607.02770v1#S2.T5">τ²-bench Telecom (maker)</a>          54.4%  ▄····█··▄·●▄ beats 4/5     hard · avg 15%          4.7%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">Tau2 – airline (maker)</a>            75.0%  ▃·▃··▃·····● beats 3/5     medium · avg 44%        3.3%  at its level
 <a href="https://huggingface.co/google/gemma-4-31B-it/blob/842da3794eaa0b77d5f08bae87a17459d91ff475/README.md">τ²-bench aggregate (maker)</a>        69.0%  ▄·▄··▄····●▄ beats 4/5     medium · avg 37%        2.2%  at its level
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">BFCL V4 (December 2025 archive)</a>   37.4%  ▁▁▁▂▆▆●▆█▂▄▃ beats 48/114  medium · avg 36%        1.6%  at its level
@@ -42,7 +42,7 @@ test                             result  vs the others in its run   difficulty  
 
 </details>
 
-<details><summary>coding · #155 of 490 · 6.8% of its score</summary>
+<details><summary>coding · #158 of 493 · 6.8% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank lower overall.
 
@@ -55,19 +55,19 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #86 of 415 · 0.9% of its score</summary>
+<details><summary>chat &amp; writing · #84 of 417 · 0.9% of its score</summary>
 
-Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md) here, though they rank higher overall.
+Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [Mistral 5 Nano (Preview)](mistral-5-nano.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank higher overall.
 
 <pre>
 test                              result  vs the others in its run    difficulty           counts  why
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">IFEval (maker)</a>                     97.2%  ▄··▄··●···▄▄ beats 3/5      very easy · avg 94%    0.7%  maxed out · noisy
-<a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">IFEval (aggregation unspecified)</a>   94.8%  ▁▂▄▂▂▅▆██▅●▁ beats 146/153  easy · avg 74%         0.2%  noisy
+<a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">IFEval (aggregation unspecified)</a>   94.8%  ▁▂▄▂▂▅▆██▅●▁ beats 146/153  easy · avg 75%         0.2%  noisy
 </pre>
 
 </details>
 
-<details><summary>math · #199 of 464 · 19% of its score</summary>
+<details><summary>math · #202 of 467 · 19% of its score</summary>
 
 Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [MiniMax-M2.1](minimax-m2-1.md) here, though they rank higher overall. Trails [OpenThinker3 7B](openthinker3-7b.md), [Olmo 3 7B Think](olmo-3-7b-think.md), [Nemotron Nano 9B v2](nemotron-nano-9b-v2.md) here, though they rank lower overall.
 
@@ -81,7 +81,7 @@ test                 result  vs the others in its run  difficulty        counts 
 
 </details>
 
-<details><summary>vision &amp; documents · #78 of 159 · 10% of its score</summary>
+<details><summary>vision &amp; documents · #83 of 164 · 10% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GPT-5.4 nano](gpt-5-4-nano.md) here, though they rank higher overall.
 
@@ -116,7 +116,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">MedXPertQA MM (maker)</a>                48.7%  ▂···▃·▅··●▂█ beats 7/15   very hard · avg 31%     5.1%  sharp · at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">MMLU-Pro (maker)</a>                     77.2%  ▄··█···●··▄▄ beats 3/5    medium · avg 62%        4.0%  typical
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">MMMLU (maker)</a>                        83.4%  ██··█···●·██ beats 3/5    medium · avg 70%        3.5%  typical
-<a href="https://arxiv.org/html/2607.02770v1#S2.T5">MRCR v2 8-needle, 128k (maker)</a>       43.4%  ▄▄·▄···●···▄ beats 3/5    hard · avg 23%          3.1%  at its level
+<a href="https://arxiv.org/html/2607.02770v1#S2.T5">MRCR v2 8-needle, 128k (maker)</a>       43.4%  ▄▄·▄···●···▄ beats 3/5    hard · avg 24%          3.1%  at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">IFBench (maker)</a>                      74.0%  ▄▄·▄······▄● beats 4/5    medium · avg 42%        2.6%  at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">Big Bench Extra Hard micro avg (m…</a>   53.0%  █··▄···●·▄·▄ beats 3/5    hard · avg 30%          2.3%  at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">HLE (maker)</a>                           5.2%  ●···█······█ beats 0/2    very hard · avg 4.5%    1.0%  small run

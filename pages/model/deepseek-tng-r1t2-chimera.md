@@ -6,7 +6,7 @@
 
 TNG Technology Consulting · released 2025-07 · 684.53B params (37B active) · mit
 
-**score 51.1** ±9.5 · #466 of 1005 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 51.1** ±9.5 · #467 of 1006 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

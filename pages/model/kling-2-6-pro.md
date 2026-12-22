@@ -14,8 +14,8 @@ Kuaishou (Kling AI) · released 2025-12 · proprietary
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▅▃▅▃▅█●▂▂▃▅▁   #26 of 72*     57%      2
-image to video  ▁▂·▄█▇▄●▅▄▆▁   #25 of 53*     42%      2
+text to video   ▅▃▅▃▅●▂▂▁▃▃▁   #26 of 72*     57%      2
+image to video  ▁▂·▃█▆▃●▅▃▆▁   #25 of 53*     42%      2
 </pre>
 
 <details><summary>text to video · #26 of 72 · 57% of its score</summary>
@@ -24,7 +24,7 @@ Trails [Kling 2.5 Turbo Pro](kling-2-5-turbo-pro.md), [Seedance 1.5 Pro](seedanc
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1216.5  ▂▂▃█●▁▆▃▁█▄▁ beats 18/46  avg 1163       50%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1216.5  ▂▂▃█●·▅▂▄▄▂▁ beats 18/46  avg 1162       50%  typical
 <a href="https://arxiv.org/html/2605.03475v2#S5.T1">WorldJen human preference (Bradle…</a>  1572.0  █···██·█··●█ beats 4/5    avg 1484      6.1%  typical
 </pre>
 
@@ -36,8 +36,8 @@ Beats [Wan 2.5 Preview](wan-2-5-preview.md) here, though they rank higher overal
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1294.2  ▁▁▁▄▇▄●▃▃█▅▁ beats 18/44  avg 1205       30%  typical
-<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>  1034.0  ▂··▂▂▆●▆▂▂▆▄ beats 6/19   avg 780        12%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1293.9  ▁▁▁▄▇▄●▃▃█▅▁ beats 18/44  avg 1205       30%  typical
+<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>  1034.0  ▂··▂▂▆●▆▂▂▆▄ beats 6/19   avg 781        12%  sharp
 </pre>
 
 </details>
@@ -48,7 +48,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   81% ▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   80% ▇▇▇▇▇▇▇▇▇▇
 <a name="visual-rapid-physics"></a><a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata/world-model-physics published …</a>        1   12% ▇
 <a name="visual-worldjen"></a><a href="https://arxiv.org/html/2605.03475v2#S5.T1">WorldJen: An End-to-End Multi-Dimension…</a>        1    6% ▇
 prior: pull toward the middle                        1% ▇

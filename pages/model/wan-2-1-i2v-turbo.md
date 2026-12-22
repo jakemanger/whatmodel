@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-02 · proprietary
 
-**score 41.9** ±6.9 · #69 of 96 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 41.9** ±6.9 · #70 of 96 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -14,7 +14,7 @@ Alibaba · released 2025-02 · proprietary
 
 <pre>
 task            vs the others        rank  counts  tests
-image to video  ▁▂·●█▇▄▅▅▄▆▁   #48 of 53*     79%      1
+image to video  ▁▂·●█▆▃▆▅▃▆▁   #48 of 53*     79%      1
 </pre>
 
 <details><summary>image to video · #48 of 53 · 79% of its score</summary>

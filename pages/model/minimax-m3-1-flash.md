@@ -6,7 +6,7 @@
 
 MiniMax · released 2026-10 · proprietary
 
-**score 71.9** ±1.5 · #69 of 1005 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 71.8** ±1.5 · #70 of 1006 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,29 +16,29 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▆▅▅●▄▂▁▁   #74 of 376*     55%      2
-coding       ▁▁▁▃▆█▇▆▅●▂▁   #59 of 505*     44%      2
+agent tasks  ▁▁▄█▆▅▅●▄▂▁▁   #76 of 377*     55%      2
+coding       ▁▁▁▃▆█▇▆▅●▂▁   #60 of 508*     44%      2
 </pre>
 
-<details><summary>agent tasks · #74 of 376 · 55% of its score</summary>
+<details><summary>agent tasks · #76 of 377 · 55% of its score</summary>
 
 Trails [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md), [GLM-5.2](glm-5-2.md) here, though they rank lower overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0563 IPS  ▁▁▁▃●█▃▂▂▁▁▁ beats 21/82  avg -0.534 IPS     55%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0539 IPS  ▁▁▁▂●█▂▂▂▁▁▁ beats 20/83  avg -0.530 IPS     55%  sharp
 <a href="https://www.minimax.io/blog/minimax-m31f">DeepSWE v1.1 (resolved) (maker)</a>           73.7%  ▁···▁··▁▁▅▆● beats 38/52                       —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>coding · #59 of 505 · 44% of its score</summary>
+<details><summary>coding · #60 of 508 · 44% of its score</summary>
 
-Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md), [DeepSeek V4 Flash (0731)](deepseek-v4-flash.md) here, though they rank lower overall.
+Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1581.4  ▁▂▃▄▅▅▆●▄▃▁▁ beats 97/152  avg 1005       44%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1581.3  ▁▂▃▅▅▆▆●▅▃▁▁ beats 97/155  avg 1002       44%  sharp
 <a href="https://www.minimax.io/blog/minimax-m31f">DeepSWE v1.1 (resolved) (maker)</a>   73.7%  ▁···▁··▁▁▅▆● beats 38/52                    —  not counted yet: no other model in the …
 </pre>
 
@@ -60,9 +60,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   99% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 71.9
+weighted average                        = 71.8
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

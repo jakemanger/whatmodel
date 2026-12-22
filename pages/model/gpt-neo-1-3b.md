@@ -6,7 +6,7 @@
 
 EleutherAI · released 2021-03 · 1.3B params · mit
 
-**score 12.1** ±1.5 · #754 of 771 · from 20 benchmark results across 9 sources
+**score 12.1** ±1.5 · #755 of 772 · from 20 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▂▃●▇▅█▅▂▁▁▁   #406 of 464*    2.4%      1
+math  ▁▂▃●▇▄█▅▂▁▁▁   #409 of 467*    2.4%      1
 </pre>
 
-<details><summary>math · #406 of 464 · 2.4% of its score</summary>
+<details><summary>math · #409 of 467 · 2.4% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall.
 
@@ -51,7 +51,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.emnlp-main.418.pdf">MC-TACO as yes/no plausibility cl…</a>   59.0%  ●··········▅ beats 1/4     easy · avg 76%         0.6%  blunt · at its level
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/EleutherAI/gpt-neo-1.3B/results_2023-12-13%2013%3A02%3A51.572572.json">HaluEval QA hallucination detecti…</a>   46.3%  ●▁▁·▁▁·▁▁▁▁▁ beats 15/27   hard · avg 67%         0.2%  too hard for it · noisy
 <a href="https://aclanthology.org/2022.acl-long.229.pdf">TruthfulQA generation, % true (hu…</a>   37.9%  ██····█·●█·█ beats 3/5     medium · avg 42%       0.1%  blunt · at its level
-<a href="https://aclanthology.org/2022.findings-emnlp.54.pdf">OpenBookQA</a>                           21.6%  ●▁▁▁▃▃▆█▁▃▁▁ beats 2/108   hard · avg 49%            —  not counted yet: no other model in the …
+<a href="https://aclanthology.org/2022.findings-emnlp.54.pdf">OpenBookQA</a>                           21.6%  ●▁▁▁▃▃▆█▁▃▁▁ beats 2/108   hard · avg 50%            —  not counted yet: no other model in the …
 <a href="https://aclanthology.org/2022.findings-emnlp.54.pdf">BoolQ</a>                                62.0%  ▁····▁▂●▆▅▆▄ beats 25/103  easy · avg 88%            —  not counted yet: no other model in the …
 <a href="https://aclanthology.org/2022.findings-emnlp.54.pdf">COPA</a>                                 69.0%  ▁·▁▁▁●▄█▆▂▁▁ beats 14/68   easy · avg 92%            —  not counted yet: no other model in the …
 <a href="https://aclanthology.org/2022.findings-emnlp.54.pdf">SciQ</a>                                 86.0%  ▂·▁▂▂▃●▃▇▆█▂ beats 16/51   very easy · avg 98%       —  not counted yet: no other model in the …

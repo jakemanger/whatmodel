@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁●▄▅▄▇█▇█▆▁   #473 of 487*    0.3%      1
-math            ▁▂▃▇●▅█▅▂▁▁▁    #310 of 564     29%      2
+chat &amp; writing  ▁▁●▄▅▄▆█▆█▆▁   #475 of 489*    0.3%      1
+math            ▁▂▃▆●▅█▄▂▁▁▁    #312 of 567     29%      2
 </pre>
 
-<details><summary>chat &amp; writing · #473 of 487 · 0.3% of its score</summary>
+<details><summary>chat &amp; writing · #475 of 489 · 0.3% of its score</summary>
 
 Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 350M](granite-4-0-350m.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #310 of 564 · 29% of its score</summary>
+<details><summary>math · #312 of 567 · 29% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command-a.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [CodeGemma 7B (v1.0)](codegemma-7b.md), [Phi-2 (2.7B)](phi-2.md) here, though they rank lower overall.
 
@@ -116,7 +116,7 @@ source                                    results  share of the score
 <a name="acl-2023-findings-emnlp-826"></a><a href="https://aclanthology.org/2023.findings-emnlp.826.pdf">Not All Languages Are Created Equal in …</a>        1    2% ▇
 <a name="acl-2023-emnlp-main-392"></a><a href="https://aclanthology.org/2023.emnlp-main.392.pdf">MoT: Memory-of-Thought Enables ChatGPT …</a>        2    2% ▇
 <a name="acl-2023-emnlp-main-397"></a><a href="https://aclanthology.org/2023.emnlp-main.397.pdf">HaluEval: A Large-Scale Hallucination E…</a>        3    2% ▇
-<a name="acl-2023-findings-emnlp-81"></a><a href="https://aclanthology.org/2023.findings-emnlp.81.pdf">In-Context Demonstration Selection with…</a>        2    1% ▇
+<a name="acl-2023-findings-emnlp-81"></a><a href="https://aclanthology.org/2023.findings-emnlp.81.pdf">In-Context Demonstration Selection with…</a>        2    2% ▇
 <a name="acl-2023-resourceful-1-13"></a><a href="https://aclanthology.org/2023.resourceful-1.13.pdf">Bridging the Resource Gap: Exploring th…</a>        1    1% ▇
 <a name="paper-2312.06281v2"></a><a href="https://arxiv.org/html/2312.06281v2">EQ-Bench: An Emotional Intelligence Ben…</a>        1    1% ▇
 <a name="acl-2023-emnlp-main-689"></a><a href="https://aclanthology.org/2023.emnlp-main.689.pdf">clembench: Using Game Play to Evaluate …</a>        1    1% ▇

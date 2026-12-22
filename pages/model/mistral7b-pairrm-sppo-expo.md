@@ -6,7 +6,7 @@
 
 Chujie Zheng (ExPO) · released 2024-05 · 7.24B params · apache-2.0
 
-**score 47.8** ±1.5 · #566 of 1005 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 47.8** ±1.5 · #566 of 1006 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆●▇█▆▇▆▁   #324 of 486*     93%      1
+chat &amp; writing  ▁▁▁▄▆●▆█▆▇▆▁   #326 of 488*     93%      1
 </pre>
 
-<details><summary>chat &amp; writing · #324 of 486 · 93% of its score</summary>
+<details><summary>chat &amp; writing · #326 of 488 · 93% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 8B](ministral-3-8b.md), [Gemma 4 E4B](gemma-4-e4b.md) here, though they rank higher overall. Trails [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [LFM2 700M](lfm2-700m.md), [Flan-T5 XXL](flan-t5-xxl.md) here, though they rank lower overall.
 

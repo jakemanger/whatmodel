@@ -14,7 +14,7 @@ Tencent · released 2025-03 · tencent-hunyuan-community
 
 <pre>
 task            vs the others       rank  counts  tests
-image to video  ▁▂·●█▇▄▅▅▄▆▁   #47 of 53     95%      3
+image to video  ▁▂·●█▆▃▆▅▃▆▁   #47 of 53     95%      3
 </pre>
 
 <details><summary>image to video · #47 of 53 · 95% of its score</summary>
@@ -23,7 +23,7 @@ Beats [Wan 2.2 A14B](wan-2-2-a14b.md), [LTX-2](ltx-2.md) here, though they rank 
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G human preference aren…</a>   964.3  ▄······●█··█ beats 1/6    avg 1013             44%  typical
+<a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G human preference aren…</a>   964.3  ▄······●█··█ beats 1/6    avg 1014             44%  typical
 <a href="https://arxiv.org/html/2504.13074v3#S6.T7">SkyReels-Bench I2V (human rating)</a>    56.8%  ●···▄······█ beats 0/3    medium · avg 67%     36%  at its level
 <a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G physical-AI video gen…</a>   77.6%  ▃······●·█▅█ beats 2/10   easy · avg 81%       15%  blunt
 </pre>

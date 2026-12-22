@@ -14,7 +14,7 @@ OpenAI · released 2025-10 · proprietary
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▆▅▇▅▇█▄▃●▃▄▁   #16 of 99*     97%      1
+text to video  ▆▅▆▆▆█▂▄●▄▃▁   #16 of 99*     97%      1
 </pre>
 
 <details><summary>text to video · #16 of 99 · 97% of its score</summary>
@@ -23,7 +23,7 @@ Beats [Veo 3.1](veo-3-1.md) here, though they rank higher overall.
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1367.7  ▂▂▃██▁▆●▁█▄▁ beats 32/46  avg 1163       97%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1367.5  ▂▂▃█▅·▅●▄▄▂▁ beats 32/46  avg 1162       97%  typical
 </pre>
 
 </details>
@@ -43,8 +43,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   97% ▇▇▇▇▇▇▇▇▇▇▇▇
-<a name="visual-vigor-bench"></a><a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench: How Far Are Visual Generat…</a>        1    1% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   97% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="visual-vigor-bench"></a><a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench: How Far Are Visual Generat…</a>        1    2% ▇
 prior: pull toward the middle                        2% ▇
 weighted average                                   = 66.5
 </pre>

@@ -6,7 +6,7 @@
 
 NovaSky (UC Berkeley) · released 2025-01 · 32.76B params · apache-2.0
 
-**score 55.8** ±4.3 · #284 of 771 · from 3 benchmark results across 2 sources
+**score 55.8** ±4.3 · #285 of 772 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄●▇▅▆▃▅▂▁▁   #281 of 340*     44%      1
+agent tasks  ▁▁▄●▆▆▅▃▅▂▁▁   #282 of 341*     44%      1
 </pre>
 
-<details><summary>agent tasks · #281 of 340 · 44% of its score</summary>
+<details><summary>agent tasks · #282 of 341 · 44% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3-VL 2B Instruct](qwen3-vl-2b-instruct.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test     result  vs the others in its run   difficulty        counts  why
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   91.0%  ▃·▁▁▂▁▂▅█▇●▁ beats 94/100   medium · avg 68%     31%  sharp · at its level · noisy
-<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   93.8%  ▁▁▁▁▁▁▁▂▄█▄● beats 132/146  easy · avg 83%       17%  noisy
+<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   93.8%  ▁▁▁▁▁▁▁▂▄█▄● beats 132/146  easy · avg 83%       16%  noisy
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 Meta · released 2022-05 · 1.3B params · opt-175b-license-noncommercial
 
-**score 14.4** ±0.8 · #750 of 771 · from 61 benchmark results across 11 sources
+**score 14.4** ±0.8 · #751 of 772 · from 61 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ▁▂▃●▇▅█▅▂▁▁▁   #396 of 464*    0.7%      1
+math  ▁▂▃●▇▄█▅▂▁▁▁   #397 of 467*    0.7%      1
 </pre>
 
-<details><summary>math · #396 of 464 · 0.7% of its score</summary>
+<details><summary>math · #397 of 467 · 0.7% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall.
 

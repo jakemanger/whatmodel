@@ -16,22 +16,22 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▃●······▃·▃▃       #5 of 7*    8.9%      1
-math    ▁▂▃▇█●█▅▂▁▁▁   #285 of 564*     58%      2
+coding  ▃●······▃·▃▃       #5 of 7*    8.8%      1
+math    ▁▂▃▆█●█▄▂▁▁▁   #290 of 567*     58%      2
 </pre>
 
-<details><summary>coding · #5 of 7 · 8.9% of its score</summary>
+<details><summary>coding · #5 of 7 · 8.8% of its score</summary>
 
 Beats [Magistral Small 1.0 (2506)](magistral-small-2506.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">LiveCodeBench v5 (window unspecif…</a>   59.4%  ▄●▄······▄·▄ beats 2/5    medium · avg 52%    8.9%  at its level
+<a href="https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md">LiveCodeBench v5 (window unspecif…</a>   59.4%  ▄●▄······▄·▄ beats 2/5    medium · avg 52%    8.8%  at its level
 </pre>
 
 </details>
 
-<details><summary>math · #285 of 564 · 58% of its score</summary>
+<details><summary>math · #290 of 567 · 58% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md), [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md) here, though they rank lower overall.
 

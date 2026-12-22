@@ -14,8 +14,8 @@ Kuaishou (Kling AI) · closed weights
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▅▃▅▃▅●▅▂▂▃▅▁   #29 of 72*     82%      1
-video editing  ●·▄▄·▄·▄▄██▄   #11 of 11*     16%      1
+text to video  ▅▃▅▃▅●▂▂▁▃▃▁   #29 of 72*     82%      1
+video editing  ●·▄▄·▄·▄██▄▄   #11 of 11*     16%      1
 </pre>
 
 <details><summary>text to video · #29 of 72 · 82% of its score</summary>
@@ -24,7 +24,7 @@ Beats [Seedance 1.0 Pro](seedance-1-0-pro.md) here, though they rank higher over
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1201.2  ▂▂▃●█▁▆▃▁█▄▁ beats 14/46  avg 1163       82%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1200.7  ▂▂▃●▅·▅▂▄▄▂▁ beats 14/46  avg 1162       82%  typical
 </pre>
 
 </details>
@@ -33,7 +33,7 @@ test           result  vs the others in its run  difficulty  counts  why
 
 <pre>
 test              result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/9c49d29675fecb931b3b50f51d2730fe62fd5dc0/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1188.8  ●·▃▃·▃··▅█▅▃ beats 1/12   avg 1130       16%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1191.1  ●·▄▄·▄·█▄██▄ beats 1/12   avg 1134       16%  typical
 </pre>
 
 </details>
@@ -44,7 +44,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             2% ▇
 weighted average                        = 53.6
 </pre>

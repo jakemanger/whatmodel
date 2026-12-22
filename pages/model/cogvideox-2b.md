@@ -6,7 +6,7 @@
 
 Zhipu AI (THUDM) · released 2024-08 · 2B params · apache-2.0
 
-**score 36.2** ±2.1 · #77 of 96 · from 4 benchmark results across 3 sources
+**score 36.3** ±2.1 · #77 of 96 · from 4 benchmark results across 3 sources
 
 ## What it's good at
 
@@ -14,7 +14,7 @@ Zhipu AI (THUDM) · released 2024-08 · 2B params · apache-2.0
 
 <pre>
 task           vs the others       rank  counts  tests
-text to video  ▅▃●▃▅█▅▂▂▃▅▁   #56 of 72     98%      4
+text to video  ▅▃●▃▅█▂▂▁▃▃▁   #56 of 72     98%      4
 </pre>
 
 <details><summary>text to video · #56 of 72 · 98% of its score</summary>
@@ -41,7 +41,7 @@ source                                    results  share of the score
 <a name="video-genai-arena-space"></a><a href="https://huggingface.co/spaces/TIGER-Lab/GenAI-Arena/blob/4197b3a6b50aca8fae6c01d5968f08c3537024d1/arena_elo/results/20250322/video_generation_leaderboard.csv">GenAI-Arena</a>                                     1   41% ▇▇▇▇▇
 <a name="video-chronomagic-bench"></a><a href="https://arxiv.org/html/2406.18522v2#S5.T4">ChronoMagic-Bench: A Benchmark for Meta…</a>        1   10% ▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 36.2
+weighted average                                   = 36.3
 </pre>
 
 <sub>Licences: VideoPhy / VideoPhy-2 official repository leaderboards ([MIT](../../licenses/visual-videophy-readme.txt)) · GenAI-Arena ([MIT](../../licenses/video-genai-arena-space.txt)) · ChronoMagic-Bench: A Benchmark for Metamorphic Evaluation of Text-to-Time-lapse Video Generation ([CC-BY-4.0](../../licenses/video-chronomagic-bench.txt))</sub>

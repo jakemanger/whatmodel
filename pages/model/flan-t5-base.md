@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 0.248B params · apache-2.0
 
-**score 24.7** ±1.4 · #727 of 771 · from 16 benchmark results across 9 sources
+**score 24.7** ±1.4 · #728 of 772 · from 16 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others          rank  counts  tests
-math  ●▂▃▆▇▅█▅▂▁▁▁   #461 of 464*     15%      2
+math  ●▂▃▆▇▄█▅▂▁▁▁   #464 of 467*     15%      2
 </pre>
 
-<details><summary>math · #461 of 464 · 15% of its score</summary>
+<details><summary>math · #464 of 467 · 15% of its score</summary>
 
 Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [BLOOM 560M](bloom-560m.md) here, though they rank lower overall.
 
@@ -36,7 +36,7 @@ test          result  vs the others in its run   difficulty        counts  why
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         35.9%  ▁···▁··●▁▅▅█ beats 2/18   easy · avg 75%       35%  several runs
-<a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 3.7%  █·▆▂●▂▂····▂ beats 8/12   easy · avg 71%       15%  sharp
+<a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 3.7%  █·▆▂●▂▂····▂ beats 8/12   easy · avg 72%       15%  sharp
 <a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>    4.1%  ▂··●·▂▄▄·███ beats 1/18   medium · avg 62%    4.8%  typical
 <a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               31.3%  ▂▂●▂·▅·▃▂█▃▃ beats 2/18   medium · avg 61%    4.8%  sharp · too hard for it
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS QuALITY (zero-shot ac…</a>   48.4%  ▃····▃·●▃█▅▅ beats 2/10   easy · avg 82%      4.8%  at its level

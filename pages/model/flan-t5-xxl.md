@@ -6,7 +6,7 @@
 
 Google · released 2022-10 · 11.3B params · apache-2.0
 
-**score 38.7** ±0.9 · #615 of 771 · from 26 benchmark results across 18 sources
+**score 38.7** ±0.9 · #616 of 772 · from 26 benchmark results across 18 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆▄▇●▆█▇▁   #241 of 415*    0.0%      1
-math            ▁▂●▆▇▅█▅▂▁▁▁    #432 of 464     24%      2
+chat &amp; writing  ▁▁▁▄▅▄▆●▆█▇▁   #243 of 417*    0.0%      1
+math            ▁▂●▆▇▄█▅▂▁▁▁    #435 of 467     24%      2
 </pre>
 
-<details><summary>chat &amp; writing · #241 of 415 · 0.0% of its score</summary>
+<details><summary>chat &amp; writing · #243 of 417 · 0.0% of its score</summary>
 
 Beats [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md) here, though they rank higher overall.
 
@@ -31,7 +31,7 @@ test                                                 result  vs the others in it
 
 </details>
 
-<details><summary>math · #432 of 464 · 24% of its score</summary>
+<details><summary>math · #435 of 467 · 24% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Mistral 7B Instruct v0.3](mistral-7b-instruct-v0-3.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
@@ -51,7 +51,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2210.11416v5">MMLU (maker)</a>                         55.1%  ▁···▁··▃▁●▅█ beats 8/18   easy · avg 75%          22%  at its level · several runs
 <a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   20.6%  ▅····▃▅·●█·█ beats 5/13   medium · avg 54%       4.6%  at its level
 <a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   19.0%  ▂··▂·▂●▄·███ beats 4/18   medium · avg 62%       3.9%  at its level
-<a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   20.9%  ▃●▃··▅▃·█▃▃▅ beats 1/13   medium · avg 61%       2.5%  at its level
+<a href="https://arxiv.org/html/2404.16164v1">Factual knowledge recall, Premium…</a>   20.9%  ▃●▃··▅▃·█▃▃▅ beats 1/13   medium · avg 62%       2.5%  at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS QuALITY (zero-shot ac…</a>   75.2%  ▃····▃·▃▃█●▅ beats 7/10   easy · avg 82%         2.3%  at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS Qasper (zero-shot F1)</a>    48.3%  ▂▂··▂·▂··▂●▄ beats 5/10   medium · avg 57%       2.0%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset (negation),…</a>   66.1%  █▁····▃▁·▁·● beats 14/14  hard · avg 67%         1.8%  sharp · noisy

@@ -14,8 +14,8 @@ Alibaba · released 2025-07 · 27B params (14B active) · apache-2.0
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▅▃▅▃●█▅▂▂▃▅▁    #39 of 72     67%      4
-image to video  ▁▂·●█▇▄▅▅▄▆▁   #49 of 53*     28%      1
+text to video   ▅▃▅▃●█▂▂▁▃▃▁    #39 of 72     67%      4
+image to video  ▁▂·●█▆▃▆▅▃▆▁   #49 of 53*     28%      1
 </pre>
 
 <details><summary>text to video · #39 of 72 · 67% of its score</summary>
@@ -24,10 +24,10 @@ Trails [LTX-2](ltx-2.md) here, though they rank lower overall.
 
 <pre>
 test                                        result  vs the others in its run  difficulty                counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                               1132.1  ▂▂●██▁▆▃▁█▄▁ beats 6/46   avg 1163                     48%  typical
-<a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, text…</a>           88.2%  █▄▄··▄▄●▄▄·▄ beats 6/9    very easy · avg 86%         8.1%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                               1131.8  ▂▂●█▅·▅▂▄▄▂▁ beats 6/46   avg 1162                     48%  typical
+<a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, text…</a>           88.2%  █▄▄··▄▄●▄▄·▄ beats 6/9    very easy · avg 86%         8.2%  typical
 <a href="https://arxiv.org/html/2605.03475v2#S5.T1">WorldJen human preference (Bradle…</a>          1518.0  █···██·●··██ beats 3/5    avg 1484                    5.8%  typical
-<a href="https://arxiv.org/html/2510.08398v4#S3.T1">VideoVerse overall (Gemini 2.5 Pr…</a>  1085.08 / 1608  █·▄··●·····█ beats 3/5    easy · avg 1120.51 / 16…    5.3%  at its level
+<a href="https://arxiv.org/html/2510.08398v4#S3.T1">VideoVerse overall (Gemini 2.5 Pr…</a>  1085.08 / 1608  █·▄··●·····█ beats 3/5    easy · avg 1120.56 / 16…    5.3%  at its level
 </pre>
 
 </details>
@@ -38,7 +38,7 @@ Trails [Wan 2.1 I2V Turbo](wan-2-1-i2v-turbo.md), [HunyuanVideo-I2V](hunyuanvide
 
 <pre>
 test                  result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1171.7  ▁▁▁●▇▄▇▃▃█▅▁ beats 5/44   avg 1205       28%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1171.6  ▁▁▁●▇▄▇▃▃█▅▁ beats 5/44   avg 1205       28%  typical
 </pre>
 
 </details>
@@ -58,7 +58,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   76% ▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   76% ▇▇▇▇▇▇▇▇▇
 <a name="visual-cosmos3-report"></a><a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos 3: Omnimodal World Models for Ph…</a>        1    8% ▇
 <a name="visual-worldjen"></a><a href="https://arxiv.org/html/2605.03475v2#S5.T1">WorldJen: An End-to-End Multi-Dimension…</a>        1    6% ▇
 <a name="video-videoverse"></a><a href="https://arxiv.org/html/2510.08398v4#S3.T1">VideoVerse: Does Your T2V Generator Hav…</a>        1    5% ▇

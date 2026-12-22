@@ -6,7 +6,7 @@
 
 Stability AI · released 2024-01 · 2.8B params · stability-ai-community
 
-**score 34.3** ±0.6 · #670 of 771 · from 15 benchmark results across 4 sources
+**score 34.3** ±0.6 · #671 of 772 · from 15 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁●▆█▇▆▅▄▂▁    #453 of 490     91%     10
-math    ▁▂▃●▇▅█▅▂▁▁▁   #350 of 464*    2.7%      1
+coding  ▁▁▁●▆█▇▆▅▄▂▁    #456 of 493     91%     10
+math    ▁▂▃●▇▄█▅▂▁▁▁   #352 of 467*    2.7%      1
 </pre>
 
-<details><summary>coding · #453 of 490 · 91% of its score</summary>
+<details><summary>coding · #456 of 493 · 91% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md), [Mistral 7B Instruct v0.1](mistral-7b-instruct-v0-1.md) here, though they rank lower overall.
 
@@ -40,7 +40,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #350 of 464 · 2.7% of its score</summary>
+<details><summary>math · #352 of 467 · 2.7% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall.
 

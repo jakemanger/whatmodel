@@ -14,17 +14,17 @@ Pruna · released 2026-02 · closed weights
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▅▃▅▃▅●▅▂▂▃▅▁   #28 of 72*     61%      1
-image to video  ▁▂·▄●▇▄▅▅▄▆▁   #38 of 53*     38%      2
+text to video   ▅▃▅▃▅●▂▂▁▃▃▁   #27 of 72*     61%      1
+image to video  ▁▂·▃●▆▃▆▅▃▆▁   #38 of 53*     38%      2
 </pre>
 
-<details><summary>text to video · #28 of 72 · 61% of its score</summary>
+<details><summary>text to video · #27 of 72 · 61% of its score</summary>
 
-Beats [Seedance 1.0 Pro](seedance-1-0-pro.md), [Kling O1 Pro](kling-o1-pro.md) here, though they rank higher overall. Trails [Hailuo 2.3](hailuo-2-3.md) here, though they rank lower overall.
+Beats [Seedance 1.0 Pro](seedance-1-0-pro.md), [Kling O1 Pro](kling-o1-pro.md) here, though they rank higher overall.
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1206.7  ▂▂▃█●▁▆▃▁█▄▁ beats 17/46  avg 1163       61%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1207.5  ▂▂▃●▅·▅▂▄▄▂▁ beats 17/46  avg 1162       61%  typical
 </pre>
 
 </details>
@@ -35,7 +35,7 @@ Trails [Cosmos3-Nano](cosmos3-nano.md), [Hailuo 2.3](hailuo-2-3.md) here, though
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1240.6  ▁▁▁▄●▄▇▃▃█▅▁ beats 13/44  avg 1205           36%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1240.4  ▁▁▁▄●▄▇▃▃█▅▁ beats 13/44  avg 1205           36%  typical
 <a href="https://arxiv.org/html/2606.18943v1#A5.T4">Physics-IQ Verified (I2V, best-pr…</a>   25.3%  ●█···█··█·██ beats 0/5    hard · avg 25%    2.2%  blunt · at its level
 </pre>
 
@@ -47,7 +47,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   97% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   97% ▇▇▇▇▇▇▇▇▇▇▇▇
 <a name="visual-physics-verified"></a><a href="https://arxiv.org/html/2606.18943v1#A5.T4">Physics-IQ Verified</a>                  1    2% ▇
 prior: pull toward the middle             1% ▇
 weighted average                        = 53.4

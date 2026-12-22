@@ -14,15 +14,15 @@ Alibaba · released 2026-04 · proprietary
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▅▃▅▃▅█▅●▂▃▅▁   #17 of 72*     47%      1
-image to video  ▁▂·▄█▇▄●▅▄▆▁    #20 of 53     45%      3
+text to video   ▅▃▅▃▅█▂●▁▃▃▁   #17 of 72*     47%      1
+image to video  ▁▂·▃█▆▃●▅▃▆▁    #20 of 53     45%      3
 </pre>
 
 <details><summary>text to video · #17 of 72 · 47% of its score</summary>
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1338.1  ▂▂▃██▁●▃▁█▄▁ beats 25/46  avg 1163       47%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1338.3  ▂▂▃█▅·●▂▄▄▂▁ beats 25/46  avg 1162       47%  typical
 </pre>
 
 </details>
@@ -33,8 +33,8 @@ Beats [HappyHorse 1.1](happyhorse-1-1.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1429.0  ▁▁▁▄▇▄▇▃●█▅▁ beats 30/44  avg 1205           28%  typical
-<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>  1009.0  ▂··▂▂●█▆▂▂▆▄ beats 4/19   avg 780            12%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1429.7  ▁▁▁▄▇▄▇▃●█▅▁ beats 30/44  avg 1205           28%  typical
+<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>  1009.0  ▂··▂▂●█▆▂▂▆▄ beats 4/19   avg 781            12%  sharp
 <a href="https://arxiv.org/html/2608.19583v3#S3.T2">VGI-Bench visual reasoning (I2V)</a>     35.7%  ▄▄···▄●█·█·▄ beats 3/8    hard · avg 21%    5.0%  at its level
 </pre>
 
@@ -56,7 +56,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   75% ▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   75% ▇▇▇▇▇▇▇▇▇
 <a name="visual-rapid-physics"></a><a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata/world-model-physics published …</a>        1   12% ▇
 <a name="visual-switch-bench"></a><a href="https://arxiv.org/html/2511.17649v5#S4.T3">SWITCH: Benchmarking Modeling and Handl…</a>        1    5% ▇
 <a name="visual-vgi"></a><a href="https://arxiv.org/html/2608.19583v3#S3.T2">VGI-Bench: Probing Visual Intelligence …</a>        1    5% ▇

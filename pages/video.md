@@ -4,7 +4,7 @@
 
 [llm](../README.md) · [image](image.md) · **video** · [tts](tts.md) · [stt](stt.md) · [decision](decision.md)
 
-updated 2026-12-21 22:16 UTC · 156 models · scores combine 55 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/video)
+updated 2026-12-22 23:05 UTC · 156 models · scores combine 55 benchmarks · [how it works](method.md) · [benchmark your machine](https://whatmodel.sh/bench) · [interactive version](https://whatmodel.sh/video)
 
 Run `curl "whatmodel.sh/video?mac=$(sysctl -n hw.memsize)"` to see what your Mac can run, or `curl whatmodel.sh/video` for this list in your terminal.
 
@@ -23,7 +23,7 @@ curl.exe "whatmodel.sh/video?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemo
   score vs API price
        │               Gemini Omni 1.2 Flash    ◆ Muse Video 2
     80 ┤ ··· · · · · · · ·◆─────────────────◆───◇· · ◇◇· · · ∘◇· ·◇·◇· ··· · · · · ◇ · · · · ·
-    60 ┤ · · · · Wan 2.6 Flash ·◇·◇◇◇· · · ·◇· ·∘◇ · ◇ · ◇◇· · · · · · · · · · · ◇ · · · · ◇ ·
+    60 ┤ · · · · Wan 2.6 Flash ·◇·◇◇◇· · · ·◇· · ◇ · ◇ · ◇◇· · · · · · · · · · · ◇ · · · · ◇ ·
        │  ◆─────◆─────────┘  ∘   ◇ ◇◇   ◇     ∘ ∘◇   ·   ◇∘             ·    ∘   ◇
     40 ┤ · · · · · · · · · · ◇ · · ◇ · · · · · · · · · · · · · · · · · · · · · · · · · · · · ·
        └──┬────────────────────────┬─────────────────┬──────────────────┬─────────────────────
@@ -38,15 +38,15 @@ curl.exe "whatmodel.sh/video?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemo
        │
        │  ·                        ·            ◆ Muse Video 2          ·
        │                                     Gemini Omni 1.2 Flash
-    80 ┤ ··· · · · · · · · · · · · · · · · ·◆───┘· · ·◇· · · ·◇· ·◇· · ··· · · · · · · · · · ·
-       │                                    │   ◇    ◇◇      ∘◇                    ◇
-       │  ·               ◆─Wan 2.2 I2V Flash        ·              ◇   ·
+    80 ┤ ··· · · · · · · · · · · · · · · · ·◆───┘· · ·◇· · · ·◇· · · · ··· · · · · · · · · · ·
+       │                                    │        ◇◇      ∘    ◇                ◇
+       │  ·               ◆─Wan 2.2 I2V Flash   ◇    ·        ◇     ◇   ·
        │                  │                          ◇        ◇
-       │  ·               │        ◇             ◇   ◇   ◇              ·        ◇         ◇
-       │                  │                          ◇   ◇
+       │  ·               │        ◇             ◇   ◇   ◇              ·                  ◇
+       │                  │                          ◇   ◇                       ◇
     60 ┤ ··· · · · · · · ·│· · · ·◇· · · · · · · · · ◇ · · · · · · · · ··· · · · · · · · · · ·
        │   P-Video        │     ◇   ◇       ◇             ◇
-       │  ◆─────◆─Wan 2.6 Flash  ◇ ◇◇         ∘ ∘    ·   ◇              ·
+       │  ◆─────◆─Wan 2.6 Flash  ◇ ◇◇           ∘    ·   ◇              ·
        │                     ∘          ◇     ∘ ∘         ∘                      ◇
        │  ∘                        ·             ◇   ·                  ·    ∘
        │
@@ -68,8 +68,8 @@ curl.exe "whatmodel.sh/video?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemo
        │  ·               ·               ·                │    ·               ·
     60 ┤ · · · · · · · · · · · · · · · · · · · · · · · · · │ · · · · · · · · · · · · · · · · ·
        │  ·               ·               ·          ●─Wan 2.2 I2V A14B         ·          ∘
-       │                           LTX-2.5           │      ∘         ∘  ∘
-       │  ·               ·       ●───────∘────∘─────∘ ∘        ·               ∘   ∘
+       │                          ●─LTX-2.5──────────┘      ∘         ∘  ∘
+       │  ·        Wan 2.2 TI2V 5B│       ∘    ∘     ∘ ∘        ·               ∘   ∘
        │          ●──────────────∘┘       ∘        ∘∘      ∘                      ∘
        │  ·       │  ∘    ·      ∘        ·                     · ∘∘            ·
     40 ┤ · · · · ·∘· · ·∘· · · · · · · · · · · ∘ ·∘· · · · · · · · · · · · · · · · · · · · · ·
@@ -93,13 +93,13 @@ curl.exe "whatmodel.sh/video?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemo
   5  <a href="model/kling-4-0.md">Kling 4.0</a>                                 78±2*  api $0.16/sec                              <a href="https://kling.ai/document-api/pricing/base/video.md">kling.ai ↗</a>
   6  <a href="model/gemini-omni-flash.md">Gemini Omni Flash</a>                         78±2   api $0.10/sec                              <a href="https://ai.google.dev/gemini-api/docs/pricing">google.dev ↗</a>
   7  <a href="model/wan-3-0.md">Wan 3.0</a>                                   77±1   api $0.10/sec                              <a href="https://www.alibabacloud.com/help/en/model-studio/model-pricing">alibabacloud.co…</a>
-  8  <a href="model/seedance-2-0.md">Dreamina Seedance 2.0</a>                     77±1   api $0.30/sec                              <a href="https://fal.ai/models/bytedance/seedance-2.0/text-to-video">fal.ai ↗</a>
+  8  <a href="model/seedance-2-0.md">Dreamina Seedance 2.0</a>                     76±1   api $0.30/sec                              <a href="https://fal.ai/models/bytedance/seedance-2.0/text-to-video">fal.ai ↗</a>
   9  <a href="model/seedance-2-5.md">Dreamina Seedance 2.5</a>                     76±1   api $0.30/sec                              <a href="https://docs.dev.runwayml.com/guides/pricing">dev.runwayml.co…</a>
  10  <a href="model/minimax-h3.md">MiniMax H3</a>                                76±1   api $0.13/sec +lo…   ~40GB                 <a href="https://fal.ai/models/minimax/h3/text-to-video">fal.ai ↗</a>
  11  <a href="model/grok-imagine-video-1-5.md">Grok Imagine Video 1.5</a>                    75±1   api $0.080/sec                             <a href="https://docs.x.ai/developers/models/grok-imagine-video-1.5">x.ai ↗</a>
  12  <a href="model/happyhorse-1-1.md">HappyHorse 1.1</a>                            75±3   api $0.14/sec                              <a href="https://www.alibabacloud.com/help/en/model-studio/model-pricing">alibabacloud.co…</a>
- 13  <a href="model/minimax-h3-max.md">MiniMax H3 Max</a>                            75±4*  api $0.080/sec                             <a href="https://platform.minimax.io/docs/guides/pricing-paygo.md">minimax.io ↗</a>
- 14  <a href="model/skyreels-v4.md">SkyReels V4</a>                               75±2   comparison only
+ 13  <a href="model/skyreels-v4.md">SkyReels V4</a>                               75±2   comparison only
+ 14  <a href="model/minimax-h3-max.md">MiniMax H3 Max</a>                            75±4*  api $0.080/sec                             <a href="https://platform.minimax.io/docs/guides/pricing-paygo.md">minimax.io ↗</a>
  15  <a href="model/muse-video.md">Muse Video</a>                                74±2*  comparison only
  16  <a href="model/flux-3-video.md">FLUX 3 Video</a>                              74±1   api $0.17/sec                              <a href="https://docs.bfl.ai/flux_3/flux3_video">bfl.ai ↗</a>
  17  <a href="model/hidream-o1-video-1-0.md">HiDream-O1-Video 1.0</a>                      73±3*  comparison only
@@ -109,18 +109,18 @@ curl.exe "whatmodel.sh/video?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemo
  21  <a href="model/veo-3-1.md">Veo 3.1</a>                                   67±1   api $0.40/sec                              <a href="https://ai.google.dev/gemini-api/docs/pricing">google.dev ↗</a>
  22  <a href="model/kling-3-0-pro.md">Kling 3.0 Pro</a>                             67±2   api $0.11/sec                              <a href="https://fal.ai/models/fal-ai/kling-video/v3/pro/text-to-video">fal.ai ↗</a>
  23  <a href="model/sora-2-pro.md">Sora 2 Pro</a>                                67±2*  comparison only
- 24  <a href="model/grok-imagine-video.md">Grok Imagine Video</a>                        67±2   api $0.050/sec                             <a href="https://docs.x.ai/docs/models/grok-imagine-video">x.ai ↗</a>
+ 24  <a href="model/grok-imagine-video.md">Grok Imagine Video</a>                        66±2   api $0.050/sec                             <a href="https://docs.x.ai/docs/models/grok-imagine-video">x.ai ↗</a>
  25  <a href="model/veo-3-1-fast.md">Veo 3.1 Fast</a>                              66±1   api $0.10/sec                              <a href="https://ai.google.dev/gemini-api/docs/pricing">google.dev ↗</a>
  26  <a href="model/kling-3-0.md">Kling 3.0</a>                                 66±4   api $0.084/sec                             <a href="https://kling.ai/dev/pricing">kling.ai ↗</a>
  27  <a href="model/wan-2-7.md">Wan 2.7</a>                                   66±2   api $0.10/sec                              <a href="https://www.alibabacloud.com/help/en/model-studio/model-pricing">alibabacloud.co…</a>
  28  <a href="model/runway-aleph-2.md">Runway Aleph 2.0</a>                          65±6*  api $0.28/sec                              <a href="https://docs.dev.runwayml.com/guides/models">dev.runwayml.co…</a>
  29  <a href="model/wan-2-1-vace-14b.md">Wan2.1-VACE-14B</a>                           64±6*  comparison only
- 30  <a href="model/vidu-q3-pro.md">Vidu Q3 Pro</a>                               64±2   api $0.10/sec                              <a href="https://platform.vidu.com/docs/pricing">vidu.com ↗</a>
- 31  <a href="model/veo-3-fast.md">Veo 3 Fast</a>                                64±2   comparison only
- 32  <a href="model/kling-o3-pro.md">Kling O3 Pro</a>                              64±4*  api $0.11/sec                              <a href="https://fal.ai/models/fal-ai/kling-video/o3/pro/text-to-video">fal.ai ↗</a>
- 33  <a href="model/sora-2.md">Sora 2</a>                                    64±1   comparison only
- 34  <a href="model/veo-3.md">Veo 3</a>                                     63±2   comparison only
- 35  <a href="model/wan-2-6.md">Wan 2.6</a>                                   63±1   api $0.10/sec                              <a href="https://www.alibabacloud.com/help/en/model-studio/model-pricing">alibabacloud.co…</a>
+ 30  <a href="model/veo-3-fast.md">Veo 3 Fast</a>                                64±2   comparison only
+ 31  <a href="model/kling-o3-pro.md">Kling O3 Pro</a>                              64±4*  api $0.11/sec                              <a href="https://fal.ai/models/fal-ai/kling-video/o3/pro/text-to-video">fal.ai ↗</a>
+ 32  <a href="model/vidu-q3-pro.md">Vidu Q3 Pro</a>                               64±2   api $0.10/sec                              <a href="https://platform.vidu.com/docs/pricing">vidu.com ↗</a>
+ 33  <a href="model/sora-2.md">Sora 2</a>                                    63±1   comparison only
+ 34  <a href="model/wan-2-6.md">Wan 2.6</a>                                   63±1   api $0.10/sec                              <a href="https://www.alibabacloud.com/help/en/model-studio/model-pricing">alibabacloud.co…</a>
+ 35  <a href="model/veo-3.md">Veo 3</a>                                     63±2   comparison only
  36  <a href="model/seedance-1-0-pro-fast.md">Seedance 1.0 Pro Fast</a>                    61±11*  api $0.049/sec                             <a href="https://fal.ai/models/fal-ai/bytedance/seedance/v1/pro/fast/text-to-video">fal.ai ↗</a>
  37  <a href="model/wan-2-5-preview.md">Wan 2.5 Preview</a>                           59±2   api $0.10/sec                              <a href="https://www.alibabacloud.com/help/en/model-studio/model-pricing">alibabacloud.co…</a>
  38  <a href="model/kling-2-6-pro.md">Kling 2.6 Pro</a>                             57±2   api $0.070/sec                             <a href="https://fal.ai/models/fal-ai/kling-video/v2.6/pro/text-to-video">fal.ai ↗</a>
@@ -143,13 +143,13 @@ curl.exe "whatmodel.sh/video?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemo
  55  <a href="model/kling-2-1-standard.md">Kling 2.1 Standard</a>                        52±3*  api $0.050/sec                             <a href="https://replicate.com/kwaivgi/kling-v2.1">replicate.com ↗</a>
  56  <a href="model/hailuo-02.md">Hailuo 02</a>                                 52±2   api $0.047/sec                             <a href="https://platform.minimax.io/docs/guides/pricing-paygo.md">minimax.io ↗</a>
  57  <a href="model/vidu-q2-pro.md">Vidu Q2 Pro</a>                               52±3*  comparison only
- 58  <a href="model/hunyuanvideo-1-5-i2v.md">HunyuanVideo 1.5 (I2V)</a>                    52±2   api $0.075/sec +l…   ~66GB                 <a href="https://fal.ai/models/fal-ai/hunyuan-video-v1.5/image-to-video">fal.ai ↗</a>
- 59  <a href="model/hy-omniweaving.md">HY-OmniWeaving</a>                            52±4   comparison only
+ 58  <a href="model/hy-omniweaving.md">HY-OmniWeaving</a>                            52±4   comparison only
+ 59  <a href="model/hunyuanvideo-1-5-i2v.md">HunyuanVideo 1.5 (I2V)</a>                    51±2   api $0.075/sec +l…   ~66GB                 <a href="https://fal.ai/models/fal-ai/hunyuan-video-v1.5/image-to-video">fal.ai ↗</a>
  60  <a href="model/kling-2-1-master.md">Kling 2.1 Master</a>                          51±2*  api $0.28/sec                              <a href="https://replicate.com/kwaivgi/kling-v2.1-master">replicate.com ↗</a>
  61  <a href="model/pixverse-v5-5.md">PixVerse 5.5</a>                             51±10*  api $0.060/sec                             <a href="https://docs.platform.pixverse.ai/model-pricing-796039m0">platform.pixver…</a>
  62  <a href="model/kandinsky-5-0-pro.md">Kandinsky 5.0 Pro</a>                         51±2*  api $0.040/sec +l…   ~76GB                 <a href="https://fal.ai/models/fal-ai/kandinsky5-pro/text-to-video">fal.ai ↗</a>
- 63  <a href="model/cosmos3-nano.md">Cosmos3-Nano</a>                              51±3   local                ~42GB                 <a href="model/cosmos3-nano.md#run-it-on-your-own-machine">how to run ›</a>
- 64  <a href="model/ltx-2-5.md">LTX-2.5</a>                                   51±6*  api $0.12/sec +lo…   ~14GB                 <a href="https://docs.ltx.io/pricing.md">ltx.io ↗</a>
+ 63  <a href="model/ltx-2-5.md">LTX-2.5</a>                                   51±6*  api $0.12/sec +lo…   ~14GB                 <a href="https://docs.ltx.io/pricing.md">ltx.io ↗</a>
+ 64  <a href="model/cosmos3-nano.md">Cosmos3-Nano</a>                              51±3   local                ~42GB                 <a href="model/cosmos3-nano.md#run-it-on-your-own-machine">how to run ›</a>
  65  <a href="model/kling-1-6-pro.md">Kling 1.6 (Pro mode)</a>                      51±4*  comparison only
  66  <a href="model/hunyuanvideo-1-5.md">HunyuanVideo 1.5</a>                          50±2   api $0.075/sec +l…   ~20GB                 <a href="https://fal.ai/models/fal-ai/hunyuan-video-v1.5/text-to-video">fal.ai ↗</a>
  67  <a href="model/kandinsky-6-0-lite.md">Kandinsky 6.0 Video Lite</a>                 50±7*†  local                ~34GB                 <a href="model/kandinsky-6-0-lite.md#run-it-on-your-own-machine">how to run ›</a>
@@ -183,8 +183,8 @@ curl.exe "whatmodel.sh/video?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemo
  95  <a href="model/cogvideox-5b.md">CogVideoX-5B</a>                              44±2   api price unknown…   ~13GB                 <a href="https://fal.ai/models/fal-ai/cogvideox-5b">fal.ai ↗</a>
  96  <a href="model/stepvideo-ti2v.md">Step-Video-TI2V</a>                           43±7*  comparison only
  97  <a href="model/pyramid-flow-sd3.md">Pyramid Flow (SD3)</a>                        42±3*  local                 ~8GB                 <a href="model/pyramid-flow-sd3.md#run-it-on-your-own-machine">how to run ›</a>
- 98  <a href="model/wan-2-1-i2v-turbo.md">Wan 2.1 I2V Turbo</a>                         42±7*  api price unknown                          <a href="https://www.alibabacloud.com/help/en/model-studio/image-to-video-api-reference">alibabacloud.co…</a>
- 99  <a href="model/open-sora-2-0.md">Open-Sora 2.0</a>                             42±5*  local                ~55GB                 <a href="model/open-sora-2-0.md#run-it-on-your-own-machine">how to run ›</a>
+ 98  <a href="model/open-sora-2-0.md">Open-Sora 2.0</a>                             42±5*  local                ~55GB                 <a href="model/open-sora-2-0.md#run-it-on-your-own-machine">how to run ›</a>
+ 99  <a href="model/wan-2-1-i2v-turbo.md">Wan 2.1 I2V Turbo</a>                         42±7*  api price unknown                          <a href="https://www.alibabacloud.com/help/en/model-studio/image-to-video-api-reference">alibabacloud.co…</a>
 100  <a href="model/luma-ray-2.md">Ray 2</a>                                     42±2   comparison only
 101  <a href="model/luma-dream-machine-1-0.md">Luma Dream Machine 1.0</a>                    41±6*  comparison only
 102  <a href="model/sora.md">Sora (original, 2024)</a>                     41±2   comparison only
@@ -193,11 +193,11 @@ curl.exe "whatmodel.sh/video?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemo
 105  <a href="model/mochi-1.md">Mochi 1</a>                                   39±2   api price unknown…  ~6.5GB                 <a href="https://replicate.com/genmoai/mochi-1">replicate.com ↗</a>
 106  <a href="model/open-sora-plan-1-3-i2v.md">Open-Sora Plan v1.3 (I2V)</a>                 39±7*  local                ~24GB                 <a href="model/open-sora-plan-1-3-i2v.md#run-it-on-your-own-machine">how to run ›</a>
 107  <a href="model/t2v-turbo-ms.md">T2V-Turbo (MS)</a>                           39±6*†  comparison only
-108  <a href="model/pandora.md">Pandora (world model)</a>                     39±7*  comparison only
-109  <a href="model/hunyuanvideo.md">HunyuanVideo</a>                              38±2   api price unknown…   ~28GB  ~3676 s/video  <a href="https://fal.ai/models/fal-ai/hunyuan-video">fal.ai ↗</a>
+108  <a href="model/hunyuanvideo.md">HunyuanVideo</a>                              39±2   api price unknown…   ~28GB  ~3676 s/video  <a href="https://fal.ai/models/fal-ai/hunyuan-video">fal.ai ↗</a>
+109  <a href="model/pandora.md">Pandora (world model)</a>                     39±7*  comparison only
 110  <a href="model/univideo.md">UniVideo</a>                                  38±3*  comparison only
-111  <a href="model/t2v-turbo-vc2.md">T2V-Turbo (VC2)</a>                           38±3†  local               ~9.4GB                 <a href="model/t2v-turbo-vc2.md#run-it-on-your-own-machine">how to run ›</a>
-112  <a href="model/vidu-1-5.md">Vidu 1.5</a>                                  38±3*  comparison only
+111  <a href="model/vidu-1-5.md">Vidu 1.5</a>                                  38±3*  comparison only
+112  <a href="model/t2v-turbo-vc2.md">T2V-Turbo (VC2)</a>                           38±3†  local               ~9.4GB                 <a href="model/t2v-turbo-vc2.md#run-it-on-your-own-machine">how to run ›</a>
 113  <a href="model/t2v-turbo-v2.md">T2V-Turbo-v2</a>                              38±5*  api price unknown…  ~9.4GB                 <a href="https://replicate.com/chenxwh/t2v-turbo-v2">replicate.com ↗</a>
 114  <a href="model/cogvideox-2b.md">CogVideoX-2B</a>                              36±2   local               ~5.3GB                 <a href="model/cogvideox-2b.md#run-it-on-your-own-machine">how to run ›</a>
 115  <a href="model/runway-gen-4-turbo.md">Runway Gen-4 Turbo</a>                        36±3*  api $0.050/sec                             <a href="https://docs.dev.runwayml.com/guides/models">dev.runwayml.co…</a>
@@ -213,12 +213,12 @@ curl.exe "whatmodel.sh/video?ram=$((gcim Win32_ComputerSystem).TotalPhysicalMemo
 125  <a href="model/ltx-video-0-9.md">LTX-Video 0.9 (2B)</a>                        32±3*  local               ~5.3GB                 <a href="model/ltx-video-0-9.md#run-it-on-your-own-machine">how to run ›</a>
 126  <a href="model/pika-1-0.md">Pika 1.0</a>                                  32±3   comparison only
 127  <a href="model/open-sora-1-1.md">Open-Sora 1.1</a>                             32±6*  local                ~14GB                 <a href="model/open-sora-1-1.md#run-it-on-your-own-machine">how to run ›</a>
-128  <a href="model/cosmos-1-0-autoregressive-5b-video2world.md">Cosmos-1.0-Autoregressive…</a>               30±5*†  comparison only
+128  <a href="model/cosmos-1-0-autoregressive-5b-video2world.md">Cosmos-1.0-Autoregressive…</a>               31±5*†  comparison only
 129  <a href="model/nova-0-6b-t2v.md">NOVA-0.6B T2V</a>                             30±3*  local               ~9.3GB                 <a href="model/nova-0-6b-t2v.md#run-it-on-your-own-machine">how to run ›</a>
 130  <a href="model/hotshot-xl.md">Hotshot-XL</a>                                28±2   local                ~10GB                 <a href="model/hotshot-xl.md#run-it-on-your-own-machine">how to run ›</a>
 131  <a href="model/pikalab-2023-09.md">PikaLab (September 2023)</a>                  28±2   comparison only
-132  <a href="model/zeroscope-v2-576w.md">ZeroScope v2 576w</a>                         28±3   local               ~7.9GB                 <a href="model/zeroscope-v2-576w.md#run-it-on-your-own-machine">how to run ›</a>
-133  <a href="model/runway-gen-2.md">Runway Gen-2</a>                              28±2   comparison only
+132  <a href="model/runway-gen-2.md">Runway Gen-2</a>                              28±2   comparison only
+133  <a href="model/zeroscope-v2-576w.md">ZeroScope v2 576w</a>                         28±3   local               ~7.9GB                 <a href="model/zeroscope-v2-576w.md#run-it-on-your-own-machine">how to run ›</a>
 134  <a href="model/lumiere-t2v.md">Lumiere (T2V)</a>                             27±4*  comparison only
 135  <a href="model/open-sora-1-2.md">Open-Sora 1.2</a>                             27±3   local                ~39GB                 <a href="model/open-sora-1-2.md#run-it-on-your-own-machine">how to run ›</a>
 136  <a href="model/videocrafter1-t2v.md">VideoCrafter1 T2V</a>                         27±2   local               ~8.1GB                 <a href="model/videocrafter1-t2v.md#run-it-on-your-own-machine">how to run ›</a>

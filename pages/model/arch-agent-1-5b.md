@@ -6,7 +6,7 @@
 
 Katanemo · released 2025-06 · 1.54B params · other (katanemo-research)
 
-**score 50.1** ±4.5 · #494 of 1005 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 50.1** ±4.5 · #495 of 1006 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄●▆▅▅▃▄▂▁▁   #292 of 376*     91%      1
+agent tasks  ▁▁▄●▆▅▅▃▄▂▁▁   #293 of 377*     91%      1
 </pre>
 
-<details><summary>agent tasks · #292 of 376 · 91% of its score</summary>
+<details><summary>agent tasks · #293 of 377 · 91% of its score</summary>
 
 Beats [o3-mini](o3-mini.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Llama 4 Maverick (402B-A17B)](llama-4-maverick.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Phi-3.5-mini-instruct](phi-3-5-mini-instruct.md), [Jamba 1.5 Mini](jamba-1-5-mini.md) here, though they rank lower overall.
 

@@ -14,16 +14,16 @@ Meta · proprietary
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▆▅▇▅▇█▄▃▃●▄▁   #11 of 99*     98%      1
+text to video  ▆▅▆▆▆█▂▄▂●▃▁   #12 of 99*     98%      1
 </pre>
 
-<details><summary>text to video · #11 of 99 · 98% of its score</summary>
+<details><summary>text to video · #12 of 99 · 98% of its score</summary>
 
 Beats [MiniMax H3](minimax-h3.md), [HappyHorse 1.1](happyhorse-1-1.md) here, though they rank higher overall. Trails [FLUX 3 Video](flux-3-video.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1457.1  ▂▂▃██▁▆▃▁●▄▁ beats 35/46  avg 1163       98%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1457.2  ▂▂▃█▅·▅▂●▄▂▁ beats 35/46  avg 1162       98%  typical
 </pre>
 
 </details>
@@ -34,7 +34,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             2% ▇
 weighted average                        = 74.2
 </pre>

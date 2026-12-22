@@ -14,7 +14,7 @@ Google · released 2025-04 · closed weights
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▆▅▇▅▇●▄▃▃▃▄▁   #44 of 99*     58%      1
+text to video   ▆▅▆▆▆●▂▄▂▄▃▁   #44 of 99*     58%      1
 image to video  ▁▁▁●█▄▃▃▃▃▃▁   #69 of 78*     41%      2
 </pre>
 
@@ -24,7 +24,7 @@ Beats [Kling 2.1 Master](kling-2-1-master.md), [Wan 2.2 A14B](wan-2-2-a14b.md) h
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1164.9  ▂▂▃●█▁▆▃▁█▄▁ beats 9/46   avg 1163       58%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1164.6  ▂▂▃●▅·▅▂▄▄▂▁ beats 9/46   avg 1162       58%  typical
 </pre>
 
 </details>
@@ -35,8 +35,8 @@ Trails [Wan 2.1 I2V Turbo](wan-2-1-i2v-turbo.md), [HunyuanVideo-I2V](hunyuanvide
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1167.3  ▁▁▁●▇▄▇▃▃█▅▁ beats 4/44   avg 1205       35%  typical
-<a href="https://arxiv.org/html/2504.08685v2#S4.T3">MagicArena image-to-video Elo (Se…</a>   992.0  ▄·····●█··▄▄ beats 1/5    avg 1052      6.2%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1167.2  ▁▁▁●▇▄▇▃▃█▅▁ beats 4/44   avg 1205       35%  typical
+<a href="https://arxiv.org/html/2504.08685v2#S4.T3">MagicArena image-to-video Elo (Se…</a>   992.0  ▄·····●█··▄▄ beats 1/5    avg 1051      6.2%  typical
 </pre>
 
 </details>
@@ -47,7 +47,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   93% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   93% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="video-seaweed-7b"></a><a href="https://arxiv.org/html/2504.08685v2#S4.T3">Seaweed-7B: Cost-Effective Training of …</a>        1    6% ▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 48.4

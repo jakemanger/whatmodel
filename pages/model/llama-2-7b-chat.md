@@ -6,7 +6,7 @@
 
 Meta · released 2023-07 · 6.74B params · llama2
 
-**score 31.6** ±0.9 · #689 of 771 · from 30 benchmark results across 19 sources
+**score 31.6** ±0.9 · #690 of 772 · from 30 benchmark results across 19 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁●▁▃▆█▇▆▅▄▂▁   #482 of 490*    4.9%      1
-chat &amp; writing  ▁▁▁●▆▄▇█▆█▇▁    #399 of 415     34%      7
-math            ▁▂▃●▇▅█▅▂▁▁▁   #403 of 464*    3.7%      1
+coding          ▁●▁▃▆█▇▆▅▄▂▁   #485 of 493*    4.9%      1
+chat &amp; writing  ▁▁▁●▅▄▆█▆█▇▁    #401 of 417     34%      7
+math            ▁▂▃●▇▄█▅▂▁▁▁   #405 of 467*    3.7%      1
 </pre>
 
-<details><summary>coding · #482 of 490 · 4.9% of its score</summary>
+<details><summary>coding · #485 of 493 · 4.9% of its score</summary>
 
 Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank higher overall. Trails [Phi-1 (1.3B)](phi-1.md), [Pythia 6.9B](pythia-6-9b.md), [GPT-J 6B](gpt-j-6b.md) here, though they rank lower overall.
 
@@ -32,7 +32,7 @@ test                       result  vs the others in its run  difficulty      cou
 
 </details>
 
-<details><summary>chat &amp; writing · #399 of 415 · 34% of its score</summary>
+<details><summary>chat &amp; writing · #401 of 417 · 34% of its score</summary>
 
 Beats [Phi-2 (2.7B)](phi-2.md), [Nous-Hermes-13b](nous-hermes-13b.md), [Qwen1.5 4B Chat](qwen1-5-4b-chat.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 350M](granite-4-0-350m.md) here, though they rank lower overall.
 
@@ -40,8 +40,8 @@ Beats [Phi-2 (2.7B)](phi-2.md), [Nous-Hermes-13b](nous-hermes-13b.md), [Qwen1.5 
 test                                                      result  vs the others in its run   difficulty                counts  why
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval_2/weighted_alpaca_eval_gpt4_turbo_leaderboard.csv">AlpacaEval 2 length-controlled</a>                              5.3%  ▁▂●▃▆▆█▆▄▄▁▁ beats 8/122   medium · avg 37%            8.4%  sharp · too hard for it
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>                        1036.0  ▂▁▂▁▃●█▆▇▄▂▂ beats 21/95   avg 1195                    7.1%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                                            1108.1  ▁▁▁●▃▂▄▇▆█▇▁ beats 16/398  avg 1267                    6.7%  blunt
-<a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  6.2700 MT-Bench score (1-10)  ▆▂▂▆▆▄●█▂▄▄▆ beats 14/28   avg 8.653 MT-Bench scor…    5.4%  sharp · noisy
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                                            1108.1  ▁▁▁●▃▂▄▇▅█▇▁ beats 16/400  avg 1267                    6.7%  blunt
+<a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">MT-Bench (GPT-4 single-answer gra…</a>  6.2700 MT-Bench score (1-10)  ▆▂▂▆▆▄●█▂▄▄▆ beats 14/28   avg 8.656 MT-Bench scor…    5.4%  sharp · noisy
 <a href="https://github.com/lmarena/arena-hard-auto/blob/3071ef95d913bb5cd632641db336a3b6c7fe4bdd/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>                          4.6%  ●▁▁▅█▅▄▃▃▅▃▁ beats 2/60    medium · avg 50%            2.4%  sharp · too hard for it
 <a href="https://github.com/tatsu-lab/alpaca_eval/blob/cd543a149df89434d8a54582c0151c0b945c3d20/src/alpaca_eval/leaderboards/data_AlpacaEval/alpaca_eval_gpt4_leaderboard.csv">AlpacaEval 1.0 win rate (vs text-…</a>                         71.4%  ▂▂·▆·●▃▆█▆▄▂ beats 16/45   very easy · avg 94%         2.1%  sharp · at its level · noisy
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/ifeval_results.jsonl">Arabic IFEval prompt-level (Incep…</a>                          0.7%  ●·▁▁▂▁▄▄▆▄█▄ beats 0/38    medium · avg 48%            1.9%  sharp · too hard for it
@@ -49,7 +49,7 @@ test                                                      result  vs the others 
 
 </details>
 
-<details><summary>math · #403 of 464 · 3.7% of its score</summary>
+<details><summary>math · #405 of 467 · 3.7% of its score</summary>
 
 Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instruct.md), [Command R Plus (04-2024)](command-r-plus-04-2024.md) here, though they rank higher overall. Trails [OPT-1.3B](opt-1-3b.md), [OPT-2.7B](opt-2-7b.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
 
@@ -65,12 +65,12 @@ test   result  vs the others in its run  difficulty      counts  why
 <pre>
 test                                         result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                          11.6%  ▁▁▁●▂▃▂█▆▃▅▃ beats 6/61    medium · avg 40%         13%  typical
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  8.2621 WB-Score  ▁·▁●·▃█▄▇▆▅▆ beats 2/52    avg 44.314 WB-Score     8.2%  sharp
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  8.2621 WB-Score  ▁·▁●·▃█▄▇▆▅▆ beats 2/52    avg 44.341 WB-Score     8.2%  sharp
 <a href="https://arxiv.org/html/2311.10702v2">BIG-Bench Hard</a>                                25.6%  ●·····▂█▂▅·▁ beats 0/25    easy · avg 75%          6.6%  sharp
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/meta-llama/Llama-2-7b-chat-hf/results_2024-02-12%2002%3A41%3A41.097397.json">Natural Questions (closed book)</a>               23.7%  ▁·▁·▁▂▁▂·▅●█ beats 18/28   medium · avg 50%        6.1%  typical
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>            31.7%  ●▄▂▃█▄▃▆▃▅▂▂ beats 2/81    medium · avg 58%        3.4%  blunt · at its level
 <a href="https://arxiv.org/html/2311.10702v2">MMLU</a>                                          46.8%  ▁▁▃▃●█▄▁█··▁ beats 7/25    easy · avg 74%          3.2%  typical
-<a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>            16.5%  ▁▁▁●▁▂▂▃▄▆█▃ beats 6/97    hard · avg 32%          2.9%  blunt
+<a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>            16.5%  ▁▁▁●▁▂▂▃▄▆█▃ beats 6/97    hard · avg 32%          3.0%  blunt
 <a href="https://aclanthology.org/2023.emnlp-main.726.pdf">VEC embodied concepts, zero-shot …</a>            56.7%  ▁····▁▁·▁·▃● beats 11/11   hard · avg 63%          2.8%  typical
 <a href="https://arxiv.org/html/2312.06281v2">EQ-Bench v1 (60 questions, paper …</a>            25.4%  ▂··●·▂▆▄▂█·▂ beats 2/14    medium · avg 55%        2.6%  at its level
 <a href="https://aclanthology.org/2023.emnlp-main.397.pdf">HaluEval knowledge-grounded dialo…</a>            44.0%  ●·········▄▄ beats 0/3     medium · avg 69%        1.4%  sharp · too hard for it · noisy
@@ -83,7 +83,7 @@ test                                         result  vs the others in its run   
 <a href="https://aclanthology.org/2023.emnlp-main.397.pdf">HaluEval QA hallucination recogni…</a>            49.6%  ●··········▃ beats 0/3     very hard · avg 56%     0.2%  too hard for it · noisy
 <a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/meta-llama/Llama-2-7b-chat-hf/results_2024-02-12%2017%3A46%3A56.163631.json">TruthfulQA MC2</a>                                45.3%  ▅▃█●▁▂▅···▁▁ beats 20/31   medium · avg 57%        0.2%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.726.pdf">VEC visual concepts, zero-shot pe…</a>            63.8%  ▅▅▃●·▃··▃·▃▃ beats 7/11    hard · avg 66%          0.0%  blunt · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                          0.0%  ●▁▁▁▂▄▃▆▂▁▁▁ beats 14/177  very hard · avg 5.7%    0.0%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                          0.0%  ●▁▁▁▂▄▃▆▂▁▁▁ beats 14/180  very hard · avg 5.7%    0.0%  sharp · too hard for it · noisy
 <a href="https://aclanthology.org/2023.emnlp-main.397.pdf">HaluEval summarization hallucinat…</a>            49.5%  ●··········▃ beats 0/3     very hard · avg 50%     0.0%  blunt · too hard for it · noisy
 </pre>
 
@@ -101,7 +101,7 @@ source                                    results  share of the score
 <a name="wildbench-leaderboard-data"></a><a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 leaderboard data</a>                   1    8% ▇
 <a name="hallucinations-leaderboard-results-apache"></a><a href="https://huggingface.co/datasets/hallucinations-leaderboard/results/blob/30f759225f89edcc18cb403b93f27bf4231223f7/meta-llama/Llama-2-7b-chat-hf/results_2024-02-12%2002%3A41%3A41.097397.json">Hallucinations Leaderboard results</a>              4    8% ▇
 <a name="paper-2409.00696v3-polyrating"></a><a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating: A Cost-Effective and Bias-A…</a>        1    7% ▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    7% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    7% ▇
 <a name="lmsys-arena-space-mtbench"></a><a href="https://huggingface.co/spaces/lmarena-ai/arena-leaderboard/blob/6f2eeeba09bf42144dbc118fe1a8e12e4c533f9d/leaderboard_table_20250804.csv">LMSYS Chatbot Arena leaderboard Space: …</a>        1    5% ▇
 <a name="open-persian-llm-leaderboard"></a><a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2</a>                 1    3% ▇
 <a name="bridge-medical-leaderboard"></a><a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE Medical Leaderboard</a>                      1    3% ▇

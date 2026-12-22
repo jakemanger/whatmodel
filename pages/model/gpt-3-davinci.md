@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task  vs the others         rank  counts  tests
-math  ▁▂●▇█▅█▅▂▁▁▁   #522 of 564    6.6%      2
+math  ▁▂●▆█▅█▄▂▁▁▁   #525 of 567    6.6%      2
 </pre>
 
-<details><summary>math · #522 of 564 · 6.6% of its score</summary>
+<details><summary>math · #525 of 567 · 6.6% of its score</summary>
 
 Beats [Command R (03-2024)](command-r-03-2024.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Mistral 7B Instruct v0.3](mistral-7b-instruct-v0-3.md) here, though they rank higher overall. Trails [GPT-Neo 125M](gpt-neo-125m.md), [OPT-125M](opt-125m.md), [GPT-2 XL (1.5B)](gpt-2-xl.md) here, though they rank lower overall.
 
 <pre>
 test   result  vs the others in its run   difficulty        counts  why
-<a href="https://aclanthology.org/2023.resourceful-1.13.pdf">GSM8K</a>    0.0%  ▂▂▂▁●▄▄▆▇█▇▄ beats 34/217  medium · avg 63%    4.5%  sharp · small run · several runs
+<a href="https://aclanthology.org/2023.resourceful-1.13.pdf">GSM8K</a>    0.0%  ▂▂▂▁●▄▄▆▇█▇▄ beats 34/217  medium · avg 64%    4.5%  sharp · small run · several runs
 <a href="https://arxiv.org/html/2210.11416v5">MGSM</a>     5.7%  ▆·▂·▄●▂▂▂█▄▆ beats 6/18    medium · avg 50%    2.2%  sharp · too hard for it
 </pre>
 
@@ -67,7 +67,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.findings-acl.551.pdf">SelfAware unanswerable-question d…</a>   45.7%  ●▄▄▄·······▄ beats 0/5     medium · avg 63%       0.8%  blunt · at its level
 <a href="https://aclanthology.org/2023.acl-long.754.pdf">Super-NaturalInstructions English…</a>    6.8%  ●·▄······▄▄█ beats 0/5     medium · avg 64%       0.6%  at its level · noisy · small run
 <a href="https://arxiv.org/html/2204.06745v1">HEAD-QA (English, harness)</a>           35.6%  █··█····█··● beats 3/3     medium · avg 59%       0.6%  blunt · at its level
-<a href="https://arxiv.org/html/2204.06745v1">SuperGLUE WSC (prompted)</a>             54.8%  █··········● beats 4/5     hard · avg 62%         0.5%  blunt
+<a href="https://arxiv.org/html/2204.06745v1">SuperGLUE WSC (prompted)</a>             54.8%  █··········● beats 4/5     hard · avg 62%         0.6%  blunt
 <a href="https://aclanthology.org/2023.findings-acl.666.pdf">LMentry accuracy (zero-shot)</a>         38.0%  ▂▆·●▄█▂·▂··▂ beats 5/14    medium · avg 65%       0.3%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.397.pdf">HaluEval QA hallucination recogni…</a>   49.2%  ●··········▃ beats 2/3     very hard · avg 56%    0.2%  too hard for it · noisy
 <a href="https://aclanthology.org/2023.emnlp-main.397.pdf">HaluEval summarization hallucinat…</a>   51.2%  █··········● beats 3/3     very hard · avg 50%    0.0%  blunt · too hard for it · noisy

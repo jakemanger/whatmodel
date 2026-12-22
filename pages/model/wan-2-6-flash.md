@@ -14,7 +14,7 @@ Alibaba · released 2026-01 · closed weights
 
 <pre>
 task            vs the others        rank  counts  tests
-image to video  ▁▂·▄█●▄▅▅▄▆▁   #31 of 53*     81%      1
+image to video  ▁▂·▃█●▃▆▅▃▆▁   #31 of 53*     81%      1
 </pre>
 
 <details><summary>image to video · #31 of 53 · 81% of its score</summary>

@@ -14,8 +14,8 @@ MiniMax · released 2024-08 · closed weights
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▅▃▅▃●█▅▂▂▃▅▁   #44 of 72*     47%      1
-image to video  ▁▂·▄●▇▄▅▅▄▆▁   #44 of 53*     47%      1
+text to video   ▅▃▅▃●█▂▂▁▃▃▁   #44 of 72*     47%      1
+image to video  ▁▂·▃●▆▃▆▅▃▆▁   #44 of 53*     47%      1
 </pre>
 
 <details><summary>text to video · #44 of 72 · 47% of its score</summary>

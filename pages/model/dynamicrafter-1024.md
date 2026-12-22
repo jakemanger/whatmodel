@@ -23,7 +23,7 @@ Beats [Pika 2.2](pika-2-2.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G human preference aren…</a>   734.9  ●······██··█ beats 0/6    avg 1013           65%  typical
+<a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G human preference aren…</a>   734.9  ●······██··█ beats 0/6    avg 1014           65%  typical
 <a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G physical-AI video gen…</a>   68.3%  ●······▅·█▅█ beats 0/10   easy · avg 81%     28%  blunt · at its level
 </pre>
 

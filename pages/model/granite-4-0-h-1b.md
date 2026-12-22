@@ -6,7 +6,7 @@
 
 IBM · released 2025-10 · 1.46B params · apache-2.0
 
-**score 41.3** ±0.8 · #574 of 771 · from 29 benchmark results across 2 sources
+**score 41.3** ±0.8 · #575 of 772 · from 29 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,19 +16,19 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●▇▅▆▃▅▂▁▁   #283 of 340*    1.8%      1
+agent tasks     ▁▁▄●▆▆▅▃▅▂▁▁   #283 of 341*    1.9%      1
 coding          █··········●        #1 of 4     25%      7
-chat &amp; writing  ▁▁▁▄▆▄●█▆█▇▁    #257 of 415    6.1%      3
-math            ▁▂▃●▇▅█▅▂▁▁▁    #366 of 464     30%      7
+chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁    #259 of 417    6.1%      3
+math            ▁▂▃●▇▄█▅▂▁▁▁    #369 of 467     30%      7
 </pre>
 
-<details><summary>agent tasks · #283 of 340 · 1.8% of its score</summary>
+<details><summary>agent tasks · #283 of 341 · 1.9% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Magistral Small 1.0 (2506)](magistral-small-2506.md) here, though they rank higher overall.
 
 <pre>
 test     result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">BFCL v3</a>   50.7%  ▄▄·······▄●█ beats 3/6    medium · avg 63%    1.8%  blunt · at its level · several runs
+<a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">BFCL v3</a>   50.7%  ▄▄·······▄●█ beats 3/6    medium · avg 63%    1.9%  blunt · at its level · several runs
 </pre>
 
 </details>
@@ -50,7 +50,7 @@ test                  result  vs the others in its run    difficulty           c
 
 </details>
 
-<details><summary>chat &amp; writing · #257 of 415 · 6.1% of its score</summary>
+<details><summary>chat &amp; writing · #259 of 417 · 6.1% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Instruct](qwen2-5-coder-32b.md), [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md) here, though they rank lower overall.
 
@@ -63,7 +63,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #366 of 464 · 30% of its score</summary>
+<details><summary>math · #369 of 467 · 30% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall. Trails [Gemma 2B (base)](gemma-2b-base.md), [Stable Code 3B](stable-code-3b.md), [Zephyr 7B beta](zephyr-7b-beta.md) here, though they rank lower overall.
 
@@ -91,7 +91,7 @@ test                               result  vs the others in its run   difficulty
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">INCLUDE (maker)</a>                     43.4%  ▂····●▂▅▄▄█▄ beats 4/37    medium · avg 53%    2.8%  typical
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MMMLU (maker)</a>                       49.4%  ▂▁▁▂▂●▃▅▅█▇▂ beats 10/48   medium · avg 58%    2.4%  at its level
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">GPQA Diamond</a>                        24.3%  ●··········█ beats 0/5     hard · avg 41%      2.1%  sharp · too hard for it · noisy
-<a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">IFBench (aggregation unspecified)</a>   24.9%  ▄·█·●······█ beats 3/6     medium · avg 43%    2.0%  at its level
+<a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">IFBench (aggregation unspecified)</a>   24.9%  ▄·█·●······█ beats 3/6     medium · avg 43%    2.1%  at its level
 </pre>
 
 </details>

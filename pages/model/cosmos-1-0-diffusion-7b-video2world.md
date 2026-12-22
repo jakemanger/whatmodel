@@ -14,7 +14,7 @@ NVIDIA · released 2025-01 · 7B params · nvidia-open-model
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▆▅▇▅●█▄▃▃▃▄▁   #47 of 99*     91%      2
+text to video  ▆▅▆▆●█▂▄▂▄▃▁   #47 of 99*     91%      2
 </pre>
 
 <details><summary>text to video · #47 of 99 · 91% of its score</summary>

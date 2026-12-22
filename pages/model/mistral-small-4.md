@@ -6,7 +6,7 @@
 
 Mistral · released 2026-03 · 119B params (6.5B active) · apache-2.0
 
-**score 58.2** ±1.5 · #247 of 771 · from 10 benchmark results across 4 sources
+**score 58.2** ±1.5 · #248 of 772 · from 10 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,34 +16,34 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others            rank  counts  tests
-agent tasks         ▁▁▄█▇●▆▃▅▂▁▁     #172 of 340*     18%      1
-coding              ██········█●         #1 of 4*    7.5%      1
-chat &amp; writing      ▁▁▁▄▆▄●█▆█▇▁     #276 of 415*    7.2%      1
+agent tasks         ▁▁▄█▆●▅▃▅▂▁▁     #172 of 341*     18%      1
+coding              ██········█●         #1 of 4*    7.4%      1
+chat &amp; writing      ▁▁▁▄▅▄●█▆█▇▁     #278 of 417*    7.2%      1
 math                               not ranked yet       —      1
-vision &amp; documents  ▁▁▂▃▁▃▄●▅▇█▄      #98 of 159*    7.9%      1
+vision &amp; documents  ▁▁▂▂▁▂▄●▅▇█▄     #103 of 164*    7.9%      1
 </pre>
 
-<details><summary>agent tasks · #172 of 340 · 18% of its score</summary>
+<details><summary>agent tasks · #172 of 341 · 18% of its score</summary>
 
-Beats [Inkling Small (266B-A12B)](inkling-small.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md), [o1 (2024-12-17)](o1-2024-12-17.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
+Beats [Inkling Small (266B-A12B)](inkling-small.md), [Inkling (975B-A41B)](inkling.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
 <pre>
-test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2605.17281v2">ContractBench success rate (33 ob…</a>   42.4%  ▆··▆▄▂▄●▆▆█▄ beats 11/23  very hard · avg 15%     18%  sharp · at its level
+test                                result  vs the others in its run  difficulty      counts  why
+<a href="https://arxiv.org/html/2605.17281v2">ContractBench success rate (33 ob…</a>   42.4%  ▆··▆▄▂▄●▆▆█▄ beats 11/23  hard · avg 15%     18%  sharp · at its level
 </pre>
 
 </details>
 
-<details><summary>coding · #1 of 4 · 7.5% of its score</summary>
+<details><summary>coding · #1 of 4 · 7.4% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">LiveCodeBench (version unspecifie…</a>   63.6%  ▁···▁▁▁█▇●▄▁ beats 29/39  medium · avg 44%    7.5%  at its level · small run
+<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">LiveCodeBench (version unspecifie…</a>   63.6%  ▁···▁▁▁█▇●▄▁ beats 29/39  medium · avg 44%    7.4%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #276 of 415 · 7.2% of its score</summary>
+<details><summary>chat &amp; writing · #278 of 417 · 7.2% of its score</summary>
 
 Trails [Flan-T5 XXL](flan-t5-xxl.md), [North Micro Vision Instruct (2.4B)](north-micro-vision-instruct.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md) here, though they rank lower overall.
 
@@ -58,18 +58,18 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test               result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">AIME 2025 (maker)</a>   83.8%  ▁·▁▁▂▃▅▇●▆▃▂ beats 100/143  medium · avg 44%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">AIME 2025 (maker)</a>   83.8%  ▁·▁▁▂▃▅▇●▆▃▂ beats 100/144  medium · avg 44%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #98 of 159 · 7.9% of its score</summary>
+<details><summary>vision &amp; documents · #103 of 164 · 7.9% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GLM-4.6V](glm-4-6v.md) here, though they rank higher overall.
 
 <pre>
 test              result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">MMMU Pro (maker)</a>   60.0%  ▃▁▂▄▅▇●▇▆██▅ beats 23/59  hard · avg 43%    7.9%  at its level · small run
+<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">MMMU Pro (maker)</a>   60.0%  ▃▁▂▄▅▇●▇▆██▆ beats 23/60  hard · avg 43%    7.9%  at its level · small run
 </pre>
 
 </details>
@@ -78,10 +78,10 @@ test              result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">GPQA Diamond (maker)</a>                 71.2%  ▁▁▁▁▁▃▄▆●█▇▂ beats 163/371  hard · avg 44%          16%  sharp · at its level · small run
+<a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">GPQA Diamond (maker)</a>                 71.2%  ▁▁▁▁▁▃▄▆●██▂ beats 163/374  hard · avg 44%          16%  sharp · at its level · small run
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   33.9%  ▁▁·▁▂▂▄●▄▅▄▄ beats 31/66    hard · avg 31%          15%  at its level
 <a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">MMLU-Pro (maker)</a>                     78.0%  ▁▁·▁▁▁▃▂▄●█▁ beats 123/203  medium · avg 61%       9.2%  at its level · small run
-<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/7b12ee6799a4735154be85170c53d7266b2de4e6/leaderboard.json">Icelandic LLM Leaderboard average…</a>   20.6%  ▂▂▄●▃▃▂█▇█▇▁ beats 8/48     very hard · avg 14%    8.0%  typical
+<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/7b12ee6799a4735154be85170c53d7266b2de4e6/leaderboard.json">Icelandic LLM Leaderboard average…</a>   20.6%  ▂▂▄●▃▃▂█▇██▃ beats 8/51     very hard · avg 14%    8.1%  typical
 <a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">IFBench (aggregation unspecified)…</a>   48.0%  ▅▃▁▄●▁▃▅█▇▁▁ beats 38/94    hard · avg 31%         6.5%  at its level · small run
 <a href="https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/a11f36bebf709121056b1dbcc943d1c6afbe494d/README.md">COLLIE (constrained text generati…</a>   62.9%  ▄·▄█▄··▄▄·▄● beats 8/8      medium · avg 44%       4.0%  at its level · small run
 </pre>

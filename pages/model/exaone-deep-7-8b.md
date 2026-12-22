@@ -6,7 +6,7 @@
 
 LG AI Research · released 2025-03 · 7.82B params · exaone
 
-**score 52.9** ±1.4 · #342 of 771 · from 5 benchmark results across 1 source · † no independently run results verified
+**score 52.9** ±1.4 · #343 of 772 · from 5 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others         rank  counts  tests
 coding  █●·········█      #2 of 3*    8.8%      1
-math    ▁▂▃▆▇●█▅▂▁▁▁   #253 of 464     59%      3
+math    ▁▂▃▆▇●█▅▂▁▁▁   #257 of 467     59%      3
 </pre>
 
 <details><summary>coding · #2 of 3 · 8.8% of its score</summary>
@@ -29,7 +29,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #253 of 464 · 59% of its score</summary>
+<details><summary>math · #257 of 467 · 59% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank higher overall. Trails [Gemma 7B (base)](gemma-7b-base.md), [Phi-2 (2.7B)](phi-2.md), [Granite 8B Code Base (4K)](granite-8b-code-base-4k.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 DeepSeek · released 2025-01 · 7.62B params · mit
 
-**score 47.6** ±0.8 · #440 of 771 · from 32 benchmark results across 13 sources
+**score 47.6** ±0.8 · #441 of 772 · from 32 benchmark results across 13 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁●▆█▇▆▅▄▂▁   #462 of 490     15%      6
-math    ▁▂▃▆▇●█▅▂▁▁▁   #221 of 464     49%      7
+coding  ▁▁▁●▆█▇▆▅▄▂▁   #466 of 493     15%      6
+math    ▁▂▃▆▇●█▅▂▁▁▁   #224 of 467     49%      7
 </pre>
 
-<details><summary>coding · #462 of 490 · 15% of its score</summary>
+<details><summary>coding · #466 of 493 · 15% of its score</summary>
 
 Trails [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md), [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md) here, though they rank lower overall.
 
@@ -36,7 +36,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>math · #221 of 464 · 49% of its score</summary>
+<details><summary>math · #224 of 467 · 49% of its score</summary>
 
 Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen3-235b-a22b.md) here, though they rank higher overall. Trails [Mixtral 8x7B v0.1 (base)](mixtral-8x7b-v0-1.md), [Phi-4-mini-reasoning 3.8B](phi-4-mini-reasoning.md) here, though they rank lower overall.
 
@@ -45,7 +45,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">AIME 2024 (maker)</a>                    55.5%  ▃·▃·▃●···█·▃ beats 3/7     medium · avg 55%        14%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MATH-500 (maker)</a>                     92.8%  ▄·▄▄·●▄█···▄ beats 3/7     very easy · avg 90%     10%  small run · several runs
 <a href="https://huggingface.co/allenai/Olmo-3-7B-Think/blob/d97e442d7cc678210054dbcc9b440894d62c89a4/README.md">MATH (subset unspecified)</a>            87.9%  ●·····▃···▅█ beats 0/6     very easy · avg 91%    8.2%  typical
-<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">AIME 2025</a>                            33.3%  ▁·▁▁▂●▅▇█▆▃▂ beats 22/143  medium · avg 40%       7.4%  sharp · at its level · small run
+<a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">AIME 2025</a>                            33.3%  ▁·▁▁▂●▅▇█▆▃▂ beats 22/144  medium · avg 40%       7.4%  sharp · at its level · small run
 <a href="https://huggingface.co/allenai/Olmo-3-7B-Think/blob/d97e442d7cc678210054dbcc9b440894d62c89a4/README.md">OMEGA (math generalisation)</a>          28.5%  ●······█▄▄·█ beats 0/6     hard · avg 32%         4.2%  at its level
 <a href="https://arxiv.org/html/2604.19444v1">GSM8K</a>                                91.5%  ▃··▃··▃●·▃·█ beats 3/7     very easy · avg 93%    3.7%  sharp · noisy
 <a href="https://arxiv.org/html/2505.22113v1">THINK-Bench final-answer accuracy…</a>   68.5%  ▄●·▄····▄▄·█ beats 1/7     easy · avg 77%         1.7%  at its level

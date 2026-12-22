@@ -6,7 +6,7 @@
 
 Allen Institute for AI · released 2024-02 · 6.89B params · apache-2.0
 
-**score 29.5** ±1.2 · #701 of 771 · from 13 benchmark results across 1 source · † no independently run results verified
+**score 29.5** ±1.2 · #702 of 772 · from 13 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -33,7 +33,7 @@ test                               result  vs the others in its run  difficulty 
 
 <pre>
 test           result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/html/2402.00838v4#A5.T8">GSM8K (maker)</a>    8.5%  ▂▂▂▁●▄▄▆▇█▇▄ beats 32/217  easy · avg 65%     11%  sharp · small run
+<a href="https://arxiv.org/html/2402.00838v4#A5.T8">GSM8K (maker)</a>    8.5%  ▂▂▂▁●▄▄▆▇█▇▄ beats 32/217  easy · avg 66%     11%  sharp · small run
 </pre>
 
 </details>

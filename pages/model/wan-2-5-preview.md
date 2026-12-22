@@ -14,17 +14,17 @@ Alibaba · released 2025-09 · closed weights
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▅▃▅▃▅█●▂▂▃▅▁   #21 of 72*     50%      2
-image to video  ▁▂·▄█▇●▅▅▄▆▁    #26 of 53     50%      4
+text to video   ▅▃▅▃▅█●▂▁▃▃▁   #21 of 72*     49%      2
+image to video  ▁▂·▃█▆●▆▅▃▆▁    #26 of 53     50%      4
 </pre>
 
-<details><summary>text to video · #21 of 72 · 50% of its score</summary>
+<details><summary>text to video · #21 of 72 · 49% of its score</summary>
 
 Trails [Seedance 1.5 Pro](seedance-1-5-pro.md) here, though they rank lower overall.
 
 <pre>
 test                          result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                 1244.3  ▂▂▃█●▁▆▃▁█▄▁ beats 22/46  avg 1163           46%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                 1244.1  ▂▂▃█●·▅▂▄▄▂▁ beats 22/46  avg 1162           46%  typical
 <a href="https://arxiv.org/html/2512.09299v2#S3.T1">VABench T2AV micro Visual QA</a>   79.3%  ▄····▄····●█ beats 2/4    easy · avg 69%    3.8%  typical
 </pre>
 
@@ -36,8 +36,8 @@ Trails [Runway Gen-4.5](runway-gen-4-5.md), [Kling 2.6 Pro](kling-2-6-pro.md) he
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1321.9  ▁▁▁▄▇▄●▃▃█▅▁ beats 22/44  avg 1205                27%  typical
-<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>   918.0  ▂··●▂▆█▆▂▂▆▄ beats 1/19   avg 780                 11%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1321.7  ▁▁▁▄▇▄●▃▃█▅▁ beats 22/44  avg 1205                27%  typical
+<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>   918.0  ▂··●▂▆█▆▂▂▆▄ beats 1/19   avg 781                 11%  sharp
 <a href="https://arxiv.org/html/2511.17792v2#S4.T3">Target-Bench v2 (VGGT planning sc…</a>   21.5%  ▃·▃···▃▃●·▃▃ beats 6/8    very hard · avg 10%    7.4%  typical
 <a href="https://arxiv.org/html/2609.11242v1#S4.T2">VWG-Bench think-with-video reason…</a>   55.0%  ●··▄······▄█ beats 0/5    medium · avg 51%       3.8%  at its level
 </pre>
@@ -50,7 +50,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   73% ▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   73% ▇▇▇▇▇▇▇▇▇
 <a name="visual-rapid-physics"></a><a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata/world-model-physics published …</a>        1   11% ▇
 <a name="visual-gap-target-bench"></a><a href="https://arxiv.org/html/2511.17792v2#S4.T3">Target-Bench: Can Video World Models Ac…</a>        1    7% ▇
 <a name="visual-vwg-bench"></a><a href="https://arxiv.org/html/2609.11242v1#S4.T2">From Evaluation to Enhancement: Benchma…</a>        1    4% ▇

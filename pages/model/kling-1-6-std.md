@@ -14,7 +14,7 @@ Kuaishou (Kling AI) · released 2024-12 · closed weights
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▆▅▇▅●█▄▃▃▃▄▁   #56 of 99*     88%      1
+text to video  ▆▅▆▆●█▂▄▂▄▃▁   #56 of 99*     88%      1
 </pre>
 
 <details><summary>text to video · #56 of 99 · 88% of its score</summary>

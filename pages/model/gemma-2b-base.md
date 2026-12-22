@@ -6,7 +6,7 @@
 
 Google · released 2024-02 · 2.51B params · gemma
 
-**score 30.7** ±0.6 · #695 of 771 · from 37 benchmark results across 9 sources
+**score 30.7** ±0.6 · #696 of 772 · from 37 benchmark results across 9 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁●▆█▇▆▅▄▂▁    #467 of 490     67%      7
-math    ▁▂▃●▇▅█▅▂▁▁▁   #364 of 464*    3.8%      2
+coding  ▁▁▁●▆█▇▆▅▄▂▁    #470 of 493     67%      7
+math    ▁▂▃●▇▄█▅▂▁▁▁   #365 of 467*    3.8%      2
 </pre>
 
-<details><summary>coding · #467 of 490 · 67% of its score</summary>
+<details><summary>coding · #470 of 493 · 67% of its score</summary>
 
 Beats [Qwen3.5 2B](qwen3-5-2b.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7B](tulu-2-7b.md) here, though they rank higher overall. Trails [Falcon3 1B Instruct](falcon3-1b.md), [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md) here, though they rank lower overall.
 
@@ -30,14 +30,14 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           20.7%  ▁·▁▁▁●▄▄▄█▃▁ beats 8/99   easy · avg 72%       14%  sharp
 <a href="https://arxiv.org/html/2405.04324v1">HumanEvalSynthesize (HumanEvalPac…</a>   17.2%  ▁·●▁▂▆▅█▄▄▁▂ beats 1/35   medium · avg 63%    4.6%  typical
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">MBPP+</a>                                34.1%  ▁···▁●▂▅▇█▆▂ beats 2/75   easy · avg 67%      4.1%  at its level
-<a href="https://arxiv.org/html/2406.11409v2">MBPP (maker)</a>                         29.2%  ▁▁●▃▅█▆▆▄▁▂▁ beats 7/93   easy · avg 73%      3.2%  at its level · several runs
+<a href="https://arxiv.org/html/2406.11409v2">MBPP (maker)</a>                         29.2%  ▁▁●▃▅█▆▆▄▁▂▁ beats 7/93   easy · avg 73%      3.3%  at its level · several runs
 <a href="https://arxiv.org/html/2405.04324v1#S6.T10">HumanEvalExplain (HumanEvalPack, …</a>   10.9%  ●▇█▃▄▇▄▁▇▃·▁ beats 1/35   medium · avg 47%    2.0%  typical
 <a href="https://arxiv.org/html/2405.04324v1#S6.T11">HumanEvalFix (HumanEvalPack, 6-la…</a>    1.9%  ●·▁▁▄██▄█▁▅▅ beats 0/35   medium · avg 53%    1.4%  sharp
 </pre>
 
 </details>
 
-<details><summary>math · #364 of 464 · 3.8% of its score</summary>
+<details><summary>math · #365 of 467 · 3.8% of its score</summary>
 
 Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B Instruct](llama-3-70b.md) here, though they rank higher overall.
 

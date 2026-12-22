@@ -14,17 +14,17 @@ NVIDIA · released 2026-05 · 64B params · openmdw-1.1
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▅▃▅▃▅█●▂▂▃▅▁   #23 of 72*     50%      1
-image to video  ▁▂·▄█▇●▅▅▄▆▁   #29 of 53*     42%      1
+text to video   ▅▃▅▃▅█●▂▁▃▃▁   #23 of 72*     51%      1
+image to video  ▁▂·▃█▆●▆▅▃▆▁   #29 of 53*     42%      1
 </pre>
 
-<details><summary>text to video · #23 of 72 · 50% of its score</summary>
+<details><summary>text to video · #23 of 72 · 51% of its score</summary>
 
 Beats [Kling 2.6 Pro](kling-2-6-pro.md) here, though they rank higher overall. Trails [Seedance 1.5 Pro](seedance-1-5-pro.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, text…</a>   89.3%  █▄▄··▄▄▄●▄·▄ beats 7/9    very easy · avg 86%     50%  typical
+<a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, text…</a>   89.3%  █▄▄··▄▄▄●▄·▄ beats 7/9    very easy · avg 86%     51%  typical
 </pre>
 
 </details>

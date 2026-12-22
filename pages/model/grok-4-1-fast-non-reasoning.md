@@ -6,7 +6,7 @@
 
 SpaceXAI (xAI) · released 2025-11 · proprietary
 
-**score 64.2** ±4.2 · #183 of 1005 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 64.2** ±4.2 · #184 of 1006 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█▆●▅▃▄▂▁▁   #158 of 376*     92%      1
+agent tasks  ▁▁▄█▆●▅▃▄▂▁▁   #159 of 377*     92%      1
 </pre>
 
-<details><summary>agent tasks · #158 of 376 · 92% of its score</summary>
+<details><summary>agent tasks · #159 of 377 · 92% of its score</summary>
 
 Beats [o3-pro](o3-pro.md), [o3](o3.md), [Inkling Small (266B-A12B)](inkling-small.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Mistral · released 2025-12 · 3.8B params · apache-2.0
 
-**score 49.4** ±0.9 · #404 of 771 · from 12 benchmark results across 4 sources
+**score 49.4** ±0.9 · #405 of 772 · from 12 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃▆█●▆▅▄▂▁   #224 of 490*    8.1%      1
+coding  ▁▁▁▃▆█●▆▅▄▂▁   #227 of 493*    8.1%      1
 math    ●·····█····█        #3 of 3     40%      2
 </pre>
 
-<details><summary>coding · #224 of 490 · 8.1% of its score</summary>
+<details><summary>coding · #227 of 493 · 8.1% of its score</summary>
 
 Beats [Gemini 2.5 Flash](gemini-2-5-flash.md), [Devstral 2 (2512)](devstral-2.md), [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test               result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/mistralai/Ministral-3-3B-Reasoning-2512/blob/4a36357c811bf511a7b625d132e12f22408aac91/README.md">AIME 2025 (maker)</a>   72.1%  ▁·▁▁▂▃▅▇●▆▃▂ beats 71/143  easy · avg 69%     22%  sharp · at its level · small run · seve…
+<a href="https://huggingface.co/mistralai/Ministral-3-3B-Reasoning-2512/blob/4a36357c811bf511a7b625d132e12f22408aac91/README.md">AIME 2025 (maker)</a>   72.1%  ▁·▁▁▂▃▅▇●▆▃▂ beats 71/144  easy · avg 69%     22%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/mistralai/Ministral-3-3B-Reasoning-2512/blob/4a36357c811bf511a7b625d132e12f22408aac91/README.md">AIME 2024 (maker)</a>   77.5%  ▁▂·▂▁▂▂▄●▅▆▁ beats 52/88   easy · avg 77%     19%  sharp · small run · several runs
 </pre>
 
@@ -45,7 +45,7 @@ test               result  vs the others in its run   difficulty      counts  wh
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/mistralai/Ministral-3-3B-Reasoning-2512/blob/4a36357c811bf511a7b625d132e12f22408aac91/README.md">GPQA Diamond (maker)</a>                 53.4%  ▁▁▁▁▁▃●▆▆█▇▂ beats 96/371  medium · avg 55%     22%  sharp · at its level · small run · seve…
+<a href="https://huggingface.co/mistralai/Ministral-3-3B-Reasoning-2512/blob/4a36357c811bf511a7b625d132e12f22408aac91/README.md">GPQA Diamond (maker)</a>                 53.4%  ▁▁▁▁▁▃●▆▇██▂ beats 96/374  medium · avg 55%     22%  sharp · at its level · small run · seve…
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.3741  ▁●▃▃▇▄█▃▅▁▁▁ beats 3/30    avg 0.427            18%  sharp
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   37.4%  ▂▃●▂▆▃█▅█▅▃▆ beats 3/34    medium · avg 42%    7.9%  blunt · at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   75.6%  ▃·▁▁▂▁▂▅●▇▄▁ beats 61/100  medium · avg 68%    1.9%  sharp · at its level · noisy

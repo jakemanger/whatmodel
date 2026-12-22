@@ -6,7 +6,7 @@
 
 uukuguy · released 2023-10 · 7B params · apache-2.0
 
-**score 39.9** ±0.8 · #598 of 771 · from 4 benchmark results across 2 sources
+**score 39.9** ±0.8 · #599 of 772 · from 4 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃●█▇▆▅▄▂▁   #416 of 490     98%      3
+coding  ▁▁▁▃●█▇▆▅▄▂▁   #418 of 493     98%      3
 </pre>
 
-<details><summary>coding · #416 of 490 · 98% of its score</summary>
+<details><summary>coding · #418 of 493 · 98% of its score</summary>
 
 Beats [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md) here, though they rank higher overall. Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Falcon3 3B Instruct](falcon3-3b.md) here, though they rank lower overall.
 

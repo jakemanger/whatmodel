@@ -14,8 +14,8 @@ Runway · released 2025-12 · proprietary
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▅▃▅▃▅█●▂▂▃▅▁   #24 of 72*     84%      1
-image to video  ▁▂·▄█▇▄●▅▄▆▁   #21 of 53*    7.6%      1
+text to video   ▅▃▅▃▅●▂▂▁▃▃▁   #24 of 72*     84%      1
+image to video  ▁▂·▃█▆▃●▅▃▆▁   #21 of 53*    7.6%      1
 </pre>
 
 <details><summary>text to video · #24 of 72 · 84% of its score</summary>
@@ -24,7 +24,7 @@ Beats [Kling 2.6 Pro](kling-2-6-pro.md) here, though they rank higher overall. T
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1223.6  ▂▂▃█●▁▆▃▁█▄▁ beats 20/46  avg 1163       84%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1223.5  ▂▂▃█●·▅▂▄▄▂▁ beats 20/46  avg 1162       84%  typical
 </pre>
 
 </details>
@@ -55,7 +55,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   84% ▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   84% ▇▇▇▇▇▇▇▇▇▇
 <a name="visual-vgi"></a><a href="https://arxiv.org/html/2608.19583v3#S3.T2">VGI-Bench: Probing Visual Intelligence …</a>        1    8% ▇
 <a name="visual-switch-bench"></a><a href="https://arxiv.org/html/2511.17649v5#S4.T3">SWITCH: Benchmarking Modeling and Handl…</a>        1    7% ▇
 prior: pull toward the middle                        2% ▇

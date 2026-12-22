@@ -24,8 +24,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://aclanthology.org/2023.acl-long.724.pdf">MMLU</a>                                 30.9%  ▁▁▁▁●▂▂▅█▇▅▄ beats 14/225  easy · avg 75%       33%  small run
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS QuALITY (zero-shot ac…</a>   21.4%  ●····▃·▃▃█▅▅ beats 0/10    easy · avg 82%       13%  typical
-<a href="https://aclanthology.org/2023.acl-long.806.pdf">Super-NaturalInstructions English…</a>   40.3%  ▄·▄······▄●█ beats 3/5     easy · avg 77%       12%  at its level · small run
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS Qasper (zero-shot F1)</a>    25.0%  ▂▂··●·▂··▂█▄ beats 2/10    medium · avg 57%     12%  blunt
+<a href="https://aclanthology.org/2023.acl-long.806.pdf">Super-NaturalInstructions English…</a>   40.3%  ▄·▄······▄●█ beats 3/5     easy · avg 77%       12%  at its level · small run
 <a href="https://aclanthology.org/2023.acl-long.806.pdf">BIG-Bench Hard</a>                       13.9%  ●▁▁▁▂▄▅▆█▃▃▁ beats 1/156   medium · avg 60%     11%  sharp · too hard for it · small run
 <a href="https://aclanthology.org/2023.findings-emnlp.536.pdf">ZeroSCROLLS NarrativeQA (zero-sho…</a>   18.7%  ▃··▃·●▃·█▃·▃ beats 2/10    hard · avg 29%      5.9%  blunt
 <a href="https://aclanthology.org/2023.findings-acl.666.pdf">LMentry accuracy (zero-shot)</a>         49.9%  ▂▆·▄▄●▂·▂··▂ beats 11/14   medium · avg 65%    3.9%  blunt · at its level

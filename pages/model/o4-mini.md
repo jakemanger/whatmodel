@@ -6,7 +6,7 @@
 
 OpenAI · released 2025-04 · closed weights
 
-**score 64.3** ±0.5 · #164 of 771 · from 54 benchmark results across 18 sources
+**score 64.3** ±0.5 · #164 of 772 · from 54 benchmark results across 18 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,21 +16,21 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█●▅▆▃▅▂▁▁   #185 of 340     16%      6
-coding              ▁▁▁▃▆█▇▆●▄▂▁   #104 of 490     12%      5
-chat &amp; writing      ▁▁▁▄▆▄▇█●█▇▁   #136 of 415    9.1%      5
-math                ▁▂▃▆▇▅●▅▂▁▁▁   #121 of 464     25%      8
-vision &amp; documents  ▁▁▂▃▁▃▄▂●▇█▄   #84 of 159*    1.9%      1
+agent tasks         ▁▁▄█●▆▅▃▅▂▁▁   #186 of 341     16%      6
+coding              ▁▁▁▃▆█▇▆●▄▂▁   #107 of 493     12%      5
+chat &amp; writing      ▁▁▁▄▅▄▆█●█▇▁   #136 of 417    9.1%      5
+math                ▁▂▃▆▇▄●▅▂▁▁▁   #124 of 467     26%      8
+vision &amp; documents  ▁▁▂▂▁▂▄▂●▇█▄   #89 of 164*    1.9%      1
 web search          ▁▁▂▅▃█▄▃▁▁▁●     #2 of 90*    2.3%      1
 </pre>
 
-<details><summary>agent tasks · #185 of 340 · 16% of its score</summary>
+<details><summary>agent tasks · #186 of 341 · 16% of its score</summary>
 
-Beats [o1 (2024-12-17)](o1-2024-12-17.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
+Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://openai.com/index/introducing-gpt-5-for-developers">τ²-bench Telecom (maker)</a>             40.5%  ▃·▅●▃▃··█▃▃▅ beats 3/13   very hard · avg 8.8%    7.5%  sharp · at its level · several runs
+<a href="https://openai.com/index/introducing-gpt-5-for-developers">τ²-bench Telecom (maker)</a>             40.5%  ▃·▅●▃▃··█▃▃▅ beats 3/13   very hard · avg 8.9%    7.5%  sharp · at its level · several runs
 <a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/o4-mini_openai_2024-06-20/submission.json">τ²-bench Retail</a>                      68.3%  ▁····▂▁▃▆●▃▁ beats 31/48  medium · avg 42%        2.7%  at its level · several runs
 <a href="https://arxiv.org/abs/2508.00828v1">Finance Agent Benchmark v1 (537 q…</a>   37.3%  █·▃▃·█▅▅▅▅●▅ beats 16/18  very hard · avg 6.2%    2.3%  sharp · at its level
 <a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/o4-mini_openai_2024-06-20/submission.json">τ²-bench Airline</a>                     52.1%  ▁▁▁▁▃▂▁●▄▂▁▁ beats 29/47  hard · avg 30%          2.1%  at its level · several runs
@@ -40,7 +40,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #104 of 490 · 12% of its score</summary>
+<details><summary>coding · #107 of 493 · 12% of its score</summary>
 
 Beats [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank lower overall.
 
@@ -55,14 +55,14 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #136 of 415 · 9.1% of its score</summary>
+<details><summary>chat &amp; writing · #136 of 417 · 9.1% of its score</summary>
 
-Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Step 3.5 Flash (196B-A11B)](step-3-5-flash.md) here, though they rank higher overall. Trails [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [DeepSeek V3 0324](deepseek-v3-0324.md) here, though they rank lower overall.
+Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Step 3.5 Flash (196B-A11B)](step-3-5-flash.md) here, though they rank higher overall. Trails [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard v2.0 hard prompts (sty…</a>   79.1%  ▂·▃▅▅·▃█▆▂●▂ beats 21/22    very hard · avg 14%    3.4%  sharp · at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1390.9  ▁▁▁▃▃▂▄▇●█▇▁ beats 235/398  avg 1267               2.6%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1390.8  ▁▁▁▃▃▂▄▇●█▇▁ beats 236/400  avg 1267               2.6%  blunt
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">Arena-Hard v2 aggregate</a>              59.3%  ▁▁··▄▃▁●█▁▁▇ beats 9/22     hard · avg 31%         1.7%  sharp · at its level
 <a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard v2.0 creative writing …</a>   58.7%  ▆▂▂▆▂▂▃●▂▃·▂ beats 14/22    hard · avg 21%         0.7%  sharp · at its level · noisy
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">IFEval (aggregation unspecified)</a>     92.4%  ▁▂▄▂▂▅▆██●▂▁ beats 134/153  easy · avg 78%         0.7%  typical
@@ -70,31 +70,31 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>math · #121 of 464 · 25% of its score</summary>
+<details><summary>math · #124 of 467 · 26% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4-5.md), [MiniMax-M3](minimax-m3.md) here, though they rank higher overall. Trails [Gemini 2.5 Flash](gemini-2-5-flash.md), [Granite 4.2 30B](granite-4-2-30b.md), [Qwen3-Next 80B-A3B Instruct](qwen3-next-80b-a3b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>         36.1%  ▁··▁▁▂●▄█▆▄▃ beats 26/108   very hard · avg 1.5%     12%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>             4.9%  ▁▂●▂█▆▃▃▂▁▁▂ beats 9/88     very hard · avg 0.1%    3.8%  sharp · too hard for it
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>          81.7%  ▂▃▃▃▂▂▅●▇▃▂█ beats 117/228  very hard · avg 7.9%    2.3%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>         36.1%  ▁··▁▁▂●▄█▆▄▃ beats 26/109   very hard · avg 1.5%     12%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>             4.9%  ▁▂●▂█▆▃▃▂▁▁▂ beats 9/90     very hard · avg 0.1%    3.9%  sharp · too hard for it
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>          81.7%  ▂▂▃▂▂▂▅●▆▃▂█ beats 117/231  very hard · avg 7.9%    2.3%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                      97.8%  ▂▂▅▆▄█▆▃▅▂▃● beats 90/92    hard · avg 32%          2.2%  sharp
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">HMMT 2025 (edition unspecified)</a>   66.7%  ▃█▇●▇▅▁·▁··▁ beats 18/32    hard · avg 31%          2.2%  sharp · at its level
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">MATH-500 (simple-evals) (maker)</a>   98.2%  ▃··▅▅▃···▃·● beats 9/9      medium · avg 64%        1.3%  sharp · maxed out
-<a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">PolyMATH</a>                          48.7%  ▁···▃▁·▇●▄▄▄ beats 10/23    hard · avg 29%          0.8%  at its level
+<a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">PolyMATH</a>                          48.7%  ▁···▃▁·▇●▄▄▄ beats 10/23    hard · avg 30%          0.8%  at its level
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">MGSM (simple-evals) (maker)</a>       93.5%  ▁····▁▅▁█▁▃● beats 16/16    easy · avg 81%          0.8%  typical
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #84 of 159 · 1.9% of its score</summary>
+<details><summary>vision &amp; documents · #89 of 164 · 1.9% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GPT-5.4 nano](gpt-5-4-nano.md) here, though they rank higher overall. Trails [Qwen3.5 9B](qwen3-5-9b.md), [Gemma 4 12B](gemma-4-12b.md), [GPT-4.1](gpt-4-1.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/64c90b10290ee75663109b4d4e5cecea5b1c0fed/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1201.6  ▁▁▂▂▂▂▃▅●▆██ beats 76/156  avg 1070      1.9%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1201.3  ▁▁▂▂▂▂▃▄●▆██ beats 76/160  avg 1070      1.9%  blunt
 </pre>
 
 </details>
@@ -114,22 +114,22 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         79.6%  ▁▁▁▁▂▃▅▄●▇█▃ beats 127/241  hard · avg 40%          4.9%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         79.6%  ▁▁▁▁▂▃▅▄●▇█▃ beats 127/242  hard · avg 40%          4.9%  sharp · at its level
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">GPQA Diamond (simple-evals) (make…</a>   81.3%  █▃▃█·▃▃▅▃▃▃● beats 15/16    hard · avg 40%          4.9%  sharp · at its level
 <a href="https://aclanthology.org/2026.eacl-short.17.pdf">KCL-Essay vanilla</a>                    31.3%  ▁···▁▃▂●▂▃▃▂ beats 9/23     hard · avg 18%          2.4%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                13.0%  █▁▁▁●▄▃▆▂▁▁▁ beats 65/177   very hard · avg 5.7%    2.3%  sharp · noisy
-<a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1224.1  ▁·▂▁▄▅▅●█▄▁▁ beats 33/62    avg 1044                1.9%  typical
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                13.0%  █▁▁▁●▄▃▆▂▁▁▁ beats 65/180   very hard · avg 5.7%    2.2%  sharp · noisy
+<a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1224.1  ▁·▂▁▄▅▅●█▄▁▁ beats 33/62    avg 1045                1.9%  typical
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   70.6%  ▁▁·▁▂▂▄█▄▅●▄ beats 56/66    hard · avg 31%          1.7%  at its level
 <a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">MMLU (simple-evals, zero-shot CoT…</a>   90.3%  ▂▂·█▄▄▂·●▂·▂ beats 12/16    easy · avg 80%          1.5%  typical
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">INCLUDE</a>                              80.8%  ▂····▂▂▅▄▄●▄ beats 31/37    medium · avg 61%        1.4%  typical
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">MMLU-Pro</a>                             81.9%  ▁▁·▁▁▁▃▂▄▅●▁ beats 150/203  medium · avg 60%        1.4%  typical
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">MMLU-Redux</a>                           92.8%  ▁▁▂▁▂▄▄▅▆▇●▄ beats 58/71    easy · avg 82%          1.3%  typical
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>          5.0%  ●·▃██▆▄▁▁▁·▁ beats 15/101   very hard · avg 9.3%    1.3%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>          5.0%  ●·▃██▆▄▂▁▁▁▁ beats 15/103   very hard · avg 9.3%    1.3%  sharp · too hard for it · noisy
 <a href="https://aclanthology.org/2026.eacl-short.17.pdf">KCL-MCQA vanilla</a>                     37.7%  ▂···█▂▆●██▆▂ beats 10/23    very hard · avg 30%     1.3%  at its level
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/hindigen_v1_results.json">HindiGen-v1 3C3H score (Inception…</a>   75.5%  ▁▁▁▁·▂·█▆█●▁ beats 28/31    medium · avg 48%        1.2%  typical
-<a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">OJBench</a>                              33.3%  ▁···▁▃·▅▄▅●█ beats 19/26    very hard · avg 12%     1.1%  at its level
+<a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">OJBench</a>                              33.3%  ▁···▁▃·▅▄▅●█ beats 19/26    very hard · avg 12%     1.0%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    18.8%  ▁▃●▂▆█▄▄▄·▁▁ beats 16/114   very hard · avg 6.6%    0.9%  at its level · noisy
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">MMLU-ProX</a>                            79.0%  ▁·▁▁▁▂▁▃▃●▅▄ beats 21/36    medium · avg 62%        0.9%  typical
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    18.8%  ▁▃●▂▆█▄▄▃··▁ beats 16/111   very hard · avg 6.9%    0.9%  at its level · noisy
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">Multi-IF (aggregation unspecified)</a>   78.0%  ▁▁▁▁▁▁▃▄●▅▁▂ beats 28/42    medium · avg 61%        0.8%  typical
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">Creative Writing v3</a>                  78.8%  ▂····▂●··▆█▆ beats 3/14     easy · avg 67%          0.8%  typical
 <a href="https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507/blob/6cbffae6d8e28b986a6b17bd36f42f9fa0f1f0a5/README.md">SuperGPQA</a>                            56.4%  ▃▁▂▂▄▅▃▆●▅█▄ beats 33/55    medium · avg 39%        0.7%  at its level · small run
@@ -154,7 +154,7 @@ source                                    results  share of the score
 <a name="openai-simple-evals-readme"></a><a href="https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md">OpenAI simple-evals README benchmark re…</a>        7   10% ▇
 <a name="aider-polyglot-runs"></a><a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot benchmark runs</a>                   1    7% ▇
 <a name="tau2-bench-leaderboard-sierra"></a><a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/o4-mini_openai_2024-06-20/submission.json">τ²/τ³-bench leaderboard: Sierra's own e…</a>        3    5% ▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2    5% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2    4% ▇
 <a name="arena-hard-auto-readme-v2"></a><a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard-Auto v2.0-Preview leaderboard</a>        2    4% ▇
 <a name="acl-kcl-2026"></a><a href="https://aclanthology.org/2026.eacl-short.17.pdf">Korean Canonical Legal Benchmark: Towar…</a>        2    4% ▇
 <a name="inception-leaderboards-space"></a><a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">Inception Arabic/Hindi leaderboards</a>             2    3% ▇

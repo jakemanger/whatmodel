@@ -14,7 +14,7 @@ Alibaba · released 2025-01 · proprietary
 
 <pre>
 task            vs the others        rank  counts  tests
-image to video  ▁▂·▄█▇●▅▅▄▆▁   #28 of 53*     88%      1
+image to video  ▁▂·▃█▆●▆▅▃▆▁   #28 of 53*     88%      1
 </pre>
 
 <details><summary>image to video · #28 of 53 · 88% of its score</summary>

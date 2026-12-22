@@ -14,8 +14,8 @@ Alibaba · released 2025-07 · 5B params · apache-2.0
 
 <pre>
 task            vs the others       rank  counts  tests
-text to video   ▅▃▅▃●█▅▂▂▃▅▁   #46 of 72     40%      4
-image to video  ▁▂·▄●▇▄▅▅▄▆▁   #45 of 53     38%      4
+text to video   ▅▃▅●▅█▂▂▁▃▃▁   #46 of 72     40%      4
+image to video  ▁▂·▃●▆▃▆▅▃▆▁   #45 of 53     38%      4
 </pre>
 
 <details><summary>text to video · #46 of 72 · 40% of its score</summary>
@@ -41,7 +41,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, imag…</a>   80.4%  ●·█··▄··▄▄▄█ beats 0/8    easy · avg 85%          16%  typical
 <a href="https://arxiv.org/html/2511.17792v2#S4.T3">Target-Bench v2 (VGGT planning sc…</a>    8.4%  ▃·●···▃▃█·▃▃ beats 1/8    very hard · avg 10%     11%  typical
 <a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G physical-AI video gen…</a>   81.3%  ▃······▅·█●█ beats 7/10   easy · avg 81%         6.7%  blunt
-<a href="https://arxiv.org/html/2605.27589v1#S4.T2">What-If World causal-intervention…</a>   28.4%  ●·▄····▄···█ beats 1/5    hard · avg 28%         4.4%  blunt · at its level
+<a href="https://arxiv.org/html/2605.27589v1#S4.T2">What-If World causal-intervention…</a>   28.4%  ●·▄····▄···█ beats 1/5    hard · avg 29%         4.4%  blunt · at its level
 </pre>
 
 </details>

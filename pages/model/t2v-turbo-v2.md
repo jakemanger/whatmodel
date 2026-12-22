@@ -14,7 +14,7 @@ UC Santa Barbara · released 2024-10 · apache-2.0
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▅▃▅●▅█▅▂▂▃▅▁   #48 of 72*     46%      1
+text to video  ▅▃▅●▅█▂▂▁▃▃▁   #48 of 72*     46%      1
 </pre>
 
 <details><summary>text to video · #48 of 72 · 46% of its score</summary>

@@ -14,7 +14,7 @@ Luma AI · released 2025-01 · closed weights
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▆▅▇●▇█▄▃▃▃▄▁   #62 of 99*     63%      2
+text to video   ▆▅▆●▆█▂▄▂▄▃▁   #62 of 99*     63%      2
 image to video  ▁▁●▃█▄▃▃▃▃▃▁   #71 of 78*     36%      2
 </pre>
 
@@ -24,7 +24,7 @@ Beats [Open-Sora 2.0](open-sora-2-0.md) here, though they rank higher overall. T
 
 <pre>
 test                               result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                      1066.0  ▂●▃██▁▆▃▁█▄▁ beats 2/46   avg 1163           51%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                      1065.7  ▂●▃█▅·▅▂▄▄▂▁ beats 2/46   avg 1162           51%  typical
 <a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/VIDEOPHY2/README.md#human-leaderboard-">VideoPhy-2 (human, joint SA &amp; PC)</a>   20.3%  ▄···▄·●·█··▄ beats 2/5    hard · avg 34%     11%  typical
 </pre>
 
@@ -34,8 +34,8 @@ test                               result  vs the others in its run  difficulty 
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3099b7c7d28c388ca4043d5fda8aad34e225e4dc/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1110.1  ▁▁●▄▇▄▇▃▃█▅▁ beats 2/44   avg 1205       31%  typical
-<a href="https://arxiv.org/html/2504.08685v2#S4.T3">MagicArena image-to-video Elo (Se…</a>  1003.0  ▄·····▄●··▄▄ beats 3/5    avg 1052      5.5%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1110.0  ▁▁●▄▇▄▇▃▃█▅▁ beats 2/44   avg 1205       31%  typical
+<a href="https://arxiv.org/html/2504.08685v2#S4.T3">MagicArena image-to-video Elo (Se…</a>  1003.0  ▄·····▄●··▄▄ beats 3/5    avg 1051      5.5%  typical
 </pre>
 
 </details>
@@ -46,7 +46,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/ed63ec8530d165788bbb5e23f05f8a800da93ca5/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   82% ▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   82% ▇▇▇▇▇▇▇▇▇▇
 <a name="visual-videophy-readme"></a><a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/VIDEOPHY2/README.md#human-leaderboard-">VideoPhy / VideoPhy-2 official reposito…</a>        1   11% ▇
 <a name="video-seaweed-7b"></a><a href="https://arxiv.org/html/2504.08685v2#S4.T3">Seaweed-7B: Cost-Effective Training of …</a>        1    5% ▇
 prior: pull toward the middle                        1% ▇

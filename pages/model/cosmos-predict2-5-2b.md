@@ -6,7 +6,7 @@
 
 NVIDIA · released 2025-10 · 2B params · nvidia-open-model-license
 
-**score 47.4** ±2.4 · comparison only: no current run option verified · from 6 benchmark results across 4 sources
+**score 47.3** ±2.4 · comparison only: no current run option verified · from 6 benchmark results across 4 sources
 
 ## What it's good at
 
@@ -14,7 +14,7 @@ NVIDIA · released 2025-10 · 2B params · nvidia-open-model-license
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▆▅▇▅●█▄▃▃▃▄▁   #58 of 99*     22%      1
+text to video   ▆▅▆●▆█▂▄▂▄▃▁   #58 of 99*     22%      1
 image to video  ▁▁▁▃●▄▃▃▃▃▃▁    #53 of 78     69%      4
 </pre>
 
@@ -36,7 +36,7 @@ Beats [HunyuanVideo 1.5](hunyuanvideo-1-5.md), [LongCat-Video](longcat-video.md)
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2605.23699v1#S4.T1">CRONOS counterfactual rigid-body …</a>   12.0%  █·····█··●·█ beats 2/3    very hard · avg 13%     23%  sharp
-<a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G human preference aren…</a>  1008.1  ▄······█●··█ beats 4/6    avg 1013                22%  typical
+<a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G human preference aren…</a>  1008.1  ▄······█●··█ beats 4/6    avg 1014                22%  typical
 <a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, imag…</a>   82.6%  ▄·●··▄··▄▄▄█ beats 1/8    easy · avg 85%          17%  typical
 <a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G physical-AI video gen…</a>   81.4%  ▃······▅·█▅● beats 8/10   easy · avg 81%         7.1%  blunt
 </pre>
@@ -47,7 +47,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2605.10806v1#S4.T2">PhyGround physics human evaluatio…</a>   51.6%  ●▄▄··▄···▄·█ beats 1/7    medium · avg 58%    6.5%  blunt · at its level
+<a href="https://arxiv.org/html/2605.10806v1#S4.T2">PhyGround physics human evaluatio…</a>   51.6%  ●▄▄··▄···▄·█ beats 1/7    medium · avg 58%    6.4%  blunt · at its level
 </pre>
 
 </details>
@@ -63,7 +63,7 @@ source                                    results  share of the score
 <a name="visual-cronos-ccby"></a><a href="https://arxiv.org/html/2605.23699v1#S4.T1">CRONOS: Benchmarking Counterfactual Phy…</a>        1   23% ▇▇▇
 <a name="visual-phyground"></a><a href="https://arxiv.org/html/2605.10806v1#S4.T2">PhyGround: Benchmarking Physical Reason…</a>        1    6% ▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 47.4
+weighted average                                   = 47.3
 </pre>
 
 <sub>Licences: Cosmos 3: Omnimodal World Models for Physical AI ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · PAI-Bench: A Comprehensive Benchmark For Physical AI ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · CRONOS: Benchmarking Counterfactual Physical Consistency in Video Models ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · PhyGround: Benchmarking Physical Reasoning in Generative World Models ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

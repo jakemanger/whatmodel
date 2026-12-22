@@ -24,7 +24,7 @@ Beats [Kling 2.1 Standard](kling-2-1-standard.md), [Hailuo 02](hailuo-02.md), [H
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2504.13074v3#S6.T7">SkyReels-Bench I2V (human rating)</a>    68.0%  ▄···▄······● beats 3/3    medium · avg 67%     53%  at its level
-<a href="https://arxiv.org/html/2504.08685v2#S4.T3">MagicArena image-to-video Elo (Se…</a>  1065.0  ▄·····▄█··▄● beats 5/5    avg 1052             40%  typical
+<a href="https://arxiv.org/html/2504.08685v2#S4.T3">MagicArena image-to-video Elo (Se…</a>  1065.0  ▄·····▄█··▄● beats 5/5    avg 1051             40%  typical
 </pre>
 
 </details>
