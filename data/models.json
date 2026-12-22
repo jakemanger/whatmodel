@@ -100589,5 +100589,206 @@
     "params_b_source": "https://huggingface.co/datasets/multimodalart/decision-index-vision-leaderboard/blob/a6d5483f54ec13cfc6229d761e9123898d8acedc/leaderboard.parquet",
     "params_note": "Publisher parameter count; includes the served backbone, not just adapter size.",
     "model_repo": "https://github.com/Nicholas-WKK/jev-clp-2b/tree/525a9b5d87fd1489a2aa4cde2efd44ce95842c50"
+  },
+  {
+    "id": "kimi-k3-2-flash",
+    "name": "Kimi K3.2 Flash",
+    "provider": "Moonshot AI",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://www.kimi.com/blog",
+    "source": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+    "open_weights": false,
+    "license": "proprietary",
+    "context_k": 1048.576,
+    "context_source": "https://platform.kimi.ai/docs/pricing/chat",
+    "context_note": "Pricing page: 'All K3 series models support a 1,048,576-token context window.' Quickstart: max_completion_tokens defaults to 131072 and can be set up to 1048576. Observed 2026-12-22.",
+    "api": {
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "provider": "Moonshot AI",
+      "price_in": 0.3,
+      "price_out": 1.2,
+      "price_source": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "price_note": "USD per 1M tokens, flat across the 1M context ('$0.30 / MTok for input, $1.20 / MTok for output, and $0.006 / MTok for cached input'), as printed in Moonshot's quickstart. The pricing page says kimi-k3.2-flash 'isn't available on the Kimi API Platform yet. Please contact sales for access.' Observed 2026-12-22."
+    },
+    "local": null,
+    "identity_note": "Moonshot AI's Kimi K3.2 Flash ('Kimi's first Flash model', API id kimi-k3.2-flash), announced 2026-12-22 (Kimi blog index date). Thinking always on; reasoning effort low to max, default max. Live in Kimi.com, the app, Kimi Work and Kimi Code; self-serve API not yet open. The launch post says weights will be opened 'in the coming weeks', so open_weights is false and licence recorded as proprietary until a release. Parameter counts not published.",
+    "identity_sources": [
+      "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "https://platform.kimi.ai/docs/pricing/chat"
+    ]
+  },
+  {
+    "id": "nemotron-labs-dory2-0-4b",
+    "name": "Nemotron-Labs Dory2.0 4B",
+    "provider": "NVIDIA",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/blob/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/README.md",
+    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/blob/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/README.md",
+    "open_weights": true,
+    "license": "openmdw-1.1",
+    "license_source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/blob/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/README.md",
+    "params_b": 4.1,
+    "active_b": 4.1,
+    "params_b_source": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/revision/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be",
+    "params_note": "Card: 'Total Parameters | 4B'; Hugging Face safetensors metadata at the pinned revision: 4,116,202,816 BF16 parameters. Dense looped model: the shared recurrent block runs 1 to 4 times per token, so compute per token grows with the loop count but parameters do not.",
+    "context_k": 262.144,
+    "context_source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/blob/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/README.md",
+    "context_note": "Card: 'Context Length | Up to 256K tokens' and 'Validated context: 256K tokens'; config.json max_position_embeddings 262144. Observed 2026-12-22.",
+    "api": null,
+    "local": null,
+    "access": {
+      "kind": "weights",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/tree/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be",
+      "source": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/revision/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be",
+      "checked": "2026-12-22",
+      "revision": "d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be",
+      "note": "BF16 safetensors (Dory2ForCausalLM), plus NVFP4 and GGUF repos. Serving needs a vLLM branch (support under review in vllm-project/vllm#69214) or NVIDIA's llama.cpp fork, so no one-line command from a released runtime is listed yet."
+    },
+    "model_repo": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "identity_note": "NVIDIA's Nemotron-Labs Dory2.0-4B, a 4B looped hybrid Gated DeltaProduct/attention language model whose loop count (1-4) is set per request. English only. Card release date 'December 22, 2026'.",
+    "identity_sources": [
+      "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/blob/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/README.md",
+      "https://research.nvidia.com/labs/nemotron/dory2.0/"
+    ]
+  },
+  {
+    "id": "subq-savant-1-5",
+    "name": "SubQ Savant 1.5",
+    "provider": "Subquadratic",
+    "category": "llm",
+    "released": "2026-12",
+    "released_source": "https://subq.ai/subq-savant-1-5",
+    "source": "https://subq.ai/subq-savant-1-5",
+    "open_weights": false,
+    "license": "proprietary",
+    "context_k": 4000,
+    "context_source": "https://subq.ai/subq-savant-1-5",
+    "context_note": "Launch post: 'the same 4M-token context window'. Observed 2026-12-22.",
+    "api": {
+      "url": "https://console.subq.ai/",
+      "provider": "Subquadratic",
+      "price_in": 0.1,
+      "price_out": 0.5,
+      "price_source": "https://subq.ai/subq-savant-1-5",
+      "price_note": "USD per 1M tokens as printed in the launch post (21 Dec 2026): '$0.10 input / $0.01 cached input / $0.50 output per 1M tokens'. List rate; the post also offers 50% off for 7 days. Observed 2026-12-22."
+    },
+    "local": null,
+    "identity_note": "Subquadratic's SubQ Savant 1.5, 'a new checkpoint' of SubQ Savant (subq-savant, 2 Dec 2026) with stronger coding; API id subq-savant-1.5. Launch post dated December 21, 2026. Weights and parameter count not stated; licence recorded as proprietary because only API access is offered.",
+    "identity_sources": [
+      "https://subq.ai/subq-savant-1-5"
+    ]
+  },
+  {
+    "id": "voxtral-mini-transcribe-3-1",
+    "name": "Voxtral Mini Transcribe 3.1",
+    "provider": "Mistral AI",
+    "category": "stt",
+    "released": "2026-12",
+    "released_source": "https://docs.mistral.ai/resources/release-notes",
+    "source": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1",
+      "provider": "Mistral AI",
+      "price": 0.0035,
+      "unit": "audio-minute",
+      "price_source": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1",
+      "price_note": "Official USD API rate on Mistral's model page and release notes ('$0.0035/Min'), observed 2026-12-22. Public Preview; enterprise self-deployment terms separate."
+    },
+    "local": null,
+    "identity_note": "Mistral's Voxtral 3.1 audio family, released in Public Preview on the Mistral API and AI Studio on 2026-12-21 (release note 'Voxtral 3.1 audio model family in Public Preview'); API id voxtral-mini-transcribe-3-1. Successor to the October Voxtral 3 variant of the same name; no public weights listed on the model page.",
+    "identity_sources": [
+      "https://docs.mistral.ai/resources/release-notes",
+      "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1"
+    ],
+    "params_b": 4,
+    "params_b_source": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1",
+    "params_note": "Model page size label: '4B'."
+  },
+  {
+    "id": "voxtral-mini-transcribe-realtime-3-1",
+    "name": "Voxtral Mini Transcribe Realtime 3.1",
+    "provider": "Mistral AI",
+    "category": "stt",
+    "released": "2026-12",
+    "released_source": "https://docs.mistral.ai/resources/release-notes",
+    "source": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-1",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-1",
+      "provider": "Mistral AI",
+      "price": 0.008,
+      "unit": "audio-minute",
+      "price_source": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-1",
+      "price_note": "Official USD API rate on Mistral's model page and release notes ('$0.008/Min'), observed 2026-12-22. Public Preview; enterprise self-deployment terms separate."
+    },
+    "local": null,
+    "identity_note": "Mistral's Voxtral 3.1 audio family, released in Public Preview on the Mistral API and AI Studio on 2026-12-21 (release note 'Voxtral 3.1 audio model family in Public Preview'); API id voxtral-mini-transcribe-realtime-3-1. Successor to the October Voxtral 3 variant of the same name; no public weights listed on the model page.",
+    "identity_sources": [
+      "https://docs.mistral.ai/resources/release-notes",
+      "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-1"
+    ],
+    "params_b": 4,
+    "params_b_source": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-1",
+    "params_note": "Model page size label: '4B'."
+  },
+  {
+    "id": "voxtral-small-transcribe-3-1",
+    "name": "Voxtral Small Transcribe 3.1",
+    "provider": "Mistral AI",
+    "category": "stt",
+    "released": "2026-12",
+    "released_source": "https://docs.mistral.ai/resources/release-notes",
+    "source": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-1",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-1",
+      "provider": "Mistral AI",
+      "price": 0.004,
+      "unit": "audio-minute",
+      "price_source": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-1",
+      "price_note": "Official USD API rate on Mistral's model page and release notes ('$0.004/Min'), observed 2026-12-22. Public Preview; enterprise self-deployment terms separate."
+    },
+    "local": null,
+    "identity_note": "Mistral's Voxtral 3.1 audio family, released in Public Preview on the Mistral API and AI Studio on 2026-12-21 (release note 'Voxtral 3.1 audio model family in Public Preview'); API id voxtral-small-transcribe-3-1. Successor to the October Voxtral 3 variant of the same name; no public weights listed on the model page.",
+    "identity_sources": [
+      "https://docs.mistral.ai/resources/release-notes",
+      "https://docs.mistral.ai/models/voxtral-small-transcribe-3-1"
+    ],
+    "params_b": 119,
+    "params_b_source": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-1",
+    "active_b": 7,
+    "params_note": "Model page size label: '119B', '7B active'."
+  },
+  {
+    "id": "voxtral-mini-tts-3-1",
+    "name": "Voxtral Mini TTS 3.1",
+    "provider": "Mistral AI",
+    "category": "tts",
+    "released": "2026-12",
+    "released_source": "https://docs.mistral.ai/resources/release-notes",
+    "source": "https://docs.mistral.ai/models/voxtral-mini-tts-3-1",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://docs.mistral.ai/models/voxtral-mini-tts-3-1",
+      "provider": "Mistral AI",
+      "price": 13,
+      "unit": "1M-chars",
+      "price_source": "https://docs.mistral.ai/models/voxtral-mini-tts-3-1",
+      "price_note": "Official USD API rate on Mistral's model page and release notes ('$13/M Chars'), observed 2026-12-22. Public Preview; enterprise self-deployment terms separate."
+    },
+    "local": null,
+    "identity_note": "Mistral's Voxtral 3.1 audio family, released in Public Preview on the Mistral API and AI Studio on 2026-12-21 (release note 'Voxtral 3.1 audio model family in Public Preview'); API id voxtral-mini-tts-3-1. Successor to the October Voxtral 3 variant of the same name; no public weights listed on the model page.",
+    "identity_sources": [
+      "https://docs.mistral.ai/resources/release-notes",
+      "https://docs.mistral.ai/models/voxtral-mini-tts-3-1"
+    ]
   }
 ]

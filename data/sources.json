@@ -103,14 +103,22 @@
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/51bab2b7d9d50563bb779ff55d51389ae8cf1b4d/agent/latest-00000-of-00001.parquet",
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/agent/latest-00000-of-00001.parquet",
       "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/text_style_control/latest-00000-of-00001.parquet",
-      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet"
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/89fca2b172af5547b5a42d9bf00dbd719fc05545/webdev/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/document_style_control/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/video_edit/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/vision_style_control/latest-00000-of-00001.parquet",
+      "huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet"
     ],
     "name": "LMArena leaderboard dataset",
     "kind": "dataset",
     "license": "CC BY 4.0",
     "terms_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
     "verdict": "allowed",
-    "checked": "2026-12-19",
+    "checked": "2026-12-22",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "Arena Leaderboard Dataset by LMArena (lmarena-ai), CC BY 4.0. Selected snapshots; ratings rounded to one decimal and transformed into relative scores. No endorsement. Refreshed exact model/task rows from revision 46919c467f7f93d9609b668a283bcd20d87c28bc, observed 2026-10-06. Earlier rows are retained only when their exact entry is absent from the new snapshot. Agent aggregate IPS values from the October 2 snapshot retained in their original signed units; one highest available effort per model, with no component-signal duplication. Latent fit uses a fixed 0.1 IPS unit conversion.",
     "icon": "arena.ai",
@@ -1548,6 +1556,22 @@
       "research.nvidia.com/labs/nemotron/nemotron-cascade-3/"
     ],
     "attribution": "NVIDIA, nvidia/Nemotron-Labs-Cascade-3-30B-A3B model card (revision 69f8b67, 2026-12-18) and project page (published 2026-12-18). Only NVIDIA's own Cascade-3 column, hand-recorded one figure at a time on 2026-12-19; percentages converted to fractions; other models' columns not used. Lab-reported, not independent measurements. No endorsement.",
+    "quote": "Owner policy 2026-10-07: a vendor's published scores for its own models may be hand-recorded one figure at a time with link, date and printed settings, labelled lab-reported; cells the source credits to a third party are not used."
+  },
+  {
+    "id": "first-party-nvidia-dory2",
+    "name": "NVIDIA Nemotron-Labs Dory2.0 4B model card (vendor-reported scores and model facts)",
+    "kind": "first-party",
+    "license": "Factual vendor-reported score (not licensed content)",
+    "terms_url": "https://openmdw.ai/license/1-1/",
+    "verdict": "allowed",
+    "checked": "2026-12-22",
+    "exact": true,
+    "icon": "huggingface.co",
+    "match": [
+      "huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/blob/d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be/README.md"
+    ],
+    "attribution": "NVIDIA, nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 model card (revision d6a003a, 2026-12-22). Only NVIDIA's own Dory2.0-4B K=4 column, hand-recorded one figure at a time on 2026-12-22; percentages converted to fractions; other models' columns, GDPval (Elo) and AA-LCR not used. Lab-reported, not independent measurements. No endorsement.",
     "quote": "Owner policy 2026-10-07: a vendor's published scores for its own models may be hand-recorded one figure at a time with link, date and printed settings, labelled lab-reported; cells the source credits to a third party are not used."
   },
   {
@@ -3662,13 +3686,18 @@
       "docs.mistral.ai/models/mistral-5-flash",
       "docs.mistral.ai/models/mistral-5-nano",
       "huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/blob/418b84aa0a1f4c912fe220f544f515a44b259389/README.md",
-      "huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/734979ee6f2e51b194a223139ce58b00f7a6dde2/README.md"
+      "huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/734979ee6f2e51b194a223139ce58b00f7a6dde2/README.md",
+      "docs.mistral.ai/resources/release-notes",
+      "docs.mistral.ai/models/voxtral-mini-transcribe-3-1",
+      "docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-1",
+      "docs.mistral.ai/models/voxtral-small-transcribe-3-1",
+      "docs.mistral.ai/models/voxtral-mini-tts-3-1"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://mistral.ai/pricing/api",
     "verdict": "allowed",
-    "checked": "2026-12-17",
+    "checked": "2026-12-22",
     "exact": true,
     "icon": "mistral.ai",
     "attribution": "Mistral AI official pricing/docs, observed 2026-09-25",
@@ -7388,13 +7417,14 @@
     "name": "Moonshot AI (Kimi) official pricing and model documentation",
     "match": [
       "platform.kimi.ai/docs/pricing/chat.md",
-      "platform.kimi.ai/docs/pricing/chat"
+      "platform.kimi.ai/docs/pricing/chat",
+      "platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
     ],
     "kind": "first-party",
     "license": "Factual list price (not licensed content)",
     "terms_url": "https://platform.kimi.ai/docs/pricing/chat.md",
     "verdict": "allowed",
-    "checked": "2026-10-29",
+    "checked": "2026-12-22",
     "exact": true,
     "icon": "kimi.ai",
     "attribution": "Moonshot AI (Kimi) official pricing/docs, observed 2026-09-25 Additional own-model facts reviewed 2026-10-29; see docs/research/refresh-2026-10-29.md.",
@@ -7770,14 +7800,15 @@
       "huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/f8e42e15da1b985242bbb29eff139ec62405b53b/leaderboard.json",
       "huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/7b12ee6799a4735154be85170c53d7266b2de4e6/leaderboard.json",
       "huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/5fca40ef224413d3a36e7e5592873fe8b67d83f8/leaderboard.json",
-      "huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/002f21ef8a80ca9d15f6ae0a3e761d09b94847b1/leaderboard.json"
+      "huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/002f21ef8a80ca9d15f6ae0a3e761d09b94847b1/leaderboard.json",
+      "huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/1280075624872c5241c613b0c9ef641c8dde7bb1/leaderboard.json"
     ],
     "exact": true,
     "license": "CC BY 4.0",
-    "terms_url": "https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/f8e42e15da1b985242bbb29eff139ec62405b53b/README.md",
+    "terms_url": "https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/1280075624872c5241c613b0c9ef641c8dde7bb1/README.md",
     "license_url": "/licenses/mideind-icelandic-llm-leaderboard-CC-BY-4.0.txt",
     "verdict": "allowed",
-    "checked": "2026-12-16",
+    "checked": "2026-12-22",
     "attribution": "Miðeind ehf., Icelandic LLM Leaderboard (huggingface.co/spaces/mideind/icelandic-llm-leaderboard), CC BY 4.0. Adapted by whatmodel.sh: selected the published 'average' per model at its highest listed reasoning setting and mapped model IDs. No endorsement.",
     "quote": "README at the pinned revision: 'Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse freely with attribution.' Space card YAML: `license: cc-by-4.0`. Built and maintained by Miðeind.",
     "icon": "huggingface.co"
@@ -14326,7 +14357,8 @@
       "huggingface.co/moonshotai/Kimi-K2.6/blob/7eb5002f6aadc958aed6a9177b7ed26bb94011bb/README.md",
       "huggingface.co/moonshotai/Kimi-K3/blob/f831ab66814297da540d832a5235f8e904f29d06/README.md",
       "www.kimi.ai/blog/kimi-k3-1-pro",
-      "huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/d9e99b0792a5e93b78ea9bea62a68167e36ddd9e/README.md"
+      "huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/d9e99b0792a5e93b78ea9bea62a68167e36ddd9e/README.md",
+      "www.kimi.com/en/blog/kimi-k3-2-flash"
     ],
     "exact": true,
     "license": "Factual vendor-reported score (not licensed content)",
@@ -14336,7 +14368,7 @@
     "scope": "Own Kimi columns only, CharXiv (RQ) without tools. 'w/ python' / with-tool cells and all other labs' columns (several are re-evaluations marked * or cited from Artificial Analysis / Vals AI) are not used. Alternative: if the owner treats Modified MIT as open, K2.5/K2.6 could get card2-moonshotai-kimi-k2-5 / card2-moonshotai-kimi-k2-6 entries instead, but then each card is a one-model CharXiv run (K2.6 card + its K2.5 column would be two).",
     "icon": "huggingface.co",
     "verdict": "allowed",
-    "checked": "2026-11-12"
+    "checked": "2026-12-22"
   },
   {
     "id": "first-party-xiaomi-scores",
@@ -20638,13 +20670,14 @@
     "name": "Subquadratic SubQ launch posts (lab-reported scores, prices, context)",
     "match": [
       "subq.ai/introducing-subq-savant",
-      "subq.ai/subq-snap-1-3"
+      "subq.ai/subq-snap-1-3",
+      "subq.ai/subq-savant-1-5"
     ],
     "kind": "first-party",
     "license": "Factual vendor-reported score (not licensed content)",
     "terms_url": "https://subq.ai/introducing-subq-savant",
     "verdict": "allowed",
-    "checked": "2026-12-08",
+    "checked": "2026-12-22",
     "exact": true,
     "attribution": "Subquadratic, benchmark results, list prices and context window it published for its own SubQ models on subq.ai, observed 2026-12-08. Lab-reported, not independent. Not endorsed by Subquadratic.",
     "quote": "Owner rule (b), 2026-10-07 (docs/research/vendor-terms-2026-10-07.md). A vendor’s own published score for its own model may be recorded from its announcement page, model card or docs, one figure at a time, with the exact page, date and printed settings. Only the maker’s own models’ cells are used: other labs’ columns and cells the page credits to a third party (including Artificial Analysis) are excluded. Also covers the vendor’s own list price and context window (owner policy 2026-09-25). AA-LCR (Artificial Analysis) is not used. Remove these rows if the maker objects.",
