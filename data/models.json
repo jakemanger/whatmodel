@@ -100680,5 +100680,115 @@
     "identity_sources": [
       "https://subq.ai/subq-savant-1-5"
     ]
+  },
+  {
+    "id": "voxtral-mini-transcribe-3-1",
+    "name": "Voxtral Mini Transcribe 3.1",
+    "provider": "Mistral AI",
+    "category": "stt",
+    "released": "2026-12",
+    "released_source": "https://docs.mistral.ai/resources/release-notes",
+    "source": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1",
+      "provider": "Mistral AI",
+      "price": 0.0035,
+      "unit": "audio-minute",
+      "price_source": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1",
+      "price_note": "Official USD API rate on Mistral's model page and release notes ('$0.0035/Min'), observed 2026-12-22. Public Preview; enterprise self-deployment terms separate."
+    },
+    "local": null,
+    "identity_note": "Mistral's Voxtral 3.1 audio family, released in Public Preview on the Mistral API and AI Studio on 2026-12-21 (release note 'Voxtral 3.1 audio model family in Public Preview'); API id voxtral-mini-transcribe-3-1. Successor to the October Voxtral 3 variant of the same name; no public weights listed on the model page.",
+    "identity_sources": [
+      "https://docs.mistral.ai/resources/release-notes",
+      "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1"
+    ],
+    "params_b": 4,
+    "params_b_source": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1",
+    "params_note": "Model page size label: '4B'."
+  },
+  {
+    "id": "voxtral-mini-transcribe-realtime-3-1",
+    "name": "Voxtral Mini Transcribe Realtime 3.1",
+    "provider": "Mistral AI",
+    "category": "stt",
+    "released": "2026-12",
+    "released_source": "https://docs.mistral.ai/resources/release-notes",
+    "source": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-1",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-1",
+      "provider": "Mistral AI",
+      "price": 0.008,
+      "unit": "audio-minute",
+      "price_source": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-1",
+      "price_note": "Official USD API rate on Mistral's model page and release notes ('$0.008/Min'), observed 2026-12-22. Public Preview; enterprise self-deployment terms separate."
+    },
+    "local": null,
+    "identity_note": "Mistral's Voxtral 3.1 audio family, released in Public Preview on the Mistral API and AI Studio on 2026-12-21 (release note 'Voxtral 3.1 audio model family in Public Preview'); API id voxtral-mini-transcribe-realtime-3-1. Successor to the October Voxtral 3 variant of the same name; no public weights listed on the model page.",
+    "identity_sources": [
+      "https://docs.mistral.ai/resources/release-notes",
+      "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-1"
+    ],
+    "params_b": 4,
+    "params_b_source": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-1",
+    "params_note": "Model page size label: '4B'."
+  },
+  {
+    "id": "voxtral-small-transcribe-3-1",
+    "name": "Voxtral Small Transcribe 3.1",
+    "provider": "Mistral AI",
+    "category": "stt",
+    "released": "2026-12",
+    "released_source": "https://docs.mistral.ai/resources/release-notes",
+    "source": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-1",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-1",
+      "provider": "Mistral AI",
+      "price": 0.004,
+      "unit": "audio-minute",
+      "price_source": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-1",
+      "price_note": "Official USD API rate on Mistral's model page and release notes ('$0.004/Min'), observed 2026-12-22. Public Preview; enterprise self-deployment terms separate."
+    },
+    "local": null,
+    "identity_note": "Mistral's Voxtral 3.1 audio family, released in Public Preview on the Mistral API and AI Studio on 2026-12-21 (release note 'Voxtral 3.1 audio model family in Public Preview'); API id voxtral-small-transcribe-3-1. Successor to the October Voxtral 3 variant of the same name; no public weights listed on the model page.",
+    "identity_sources": [
+      "https://docs.mistral.ai/resources/release-notes",
+      "https://docs.mistral.ai/models/voxtral-small-transcribe-3-1"
+    ],
+    "params_b": 119,
+    "params_b_source": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-1",
+    "active_b": 7,
+    "params_note": "Model page size label: '119B', '7B active'."
+  },
+  {
+    "id": "voxtral-mini-tts-3-1",
+    "name": "Voxtral Mini TTS 3.1",
+    "provider": "Mistral AI",
+    "category": "tts",
+    "released": "2026-12",
+    "released_source": "https://docs.mistral.ai/resources/release-notes",
+    "source": "https://docs.mistral.ai/models/voxtral-mini-tts-3-1",
+    "open_weights": false,
+    "license": "proprietary",
+    "api": {
+      "url": "https://docs.mistral.ai/models/voxtral-mini-tts-3-1",
+      "provider": "Mistral AI",
+      "price": 13,
+      "unit": "1M-chars",
+      "price_source": "https://docs.mistral.ai/models/voxtral-mini-tts-3-1",
+      "price_note": "Official USD API rate on Mistral's model page and release notes ('$13/M Chars'), observed 2026-12-22. Public Preview; enterprise self-deployment terms separate."
+    },
+    "local": null,
+    "identity_note": "Mistral's Voxtral 3.1 audio family, released in Public Preview on the Mistral API and AI Studio on 2026-12-21 (release note 'Voxtral 3.1 audio model family in Public Preview'); API id voxtral-mini-tts-3-1. Successor to the October Voxtral 3 variant of the same name; no public weights listed on the model page.",
+    "identity_sources": [
+      "https://docs.mistral.ai/resources/release-notes",
+      "https://docs.mistral.ai/models/voxtral-mini-tts-3-1"
+    ]
   }
 ]
