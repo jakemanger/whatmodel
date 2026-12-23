@@ -6,7 +6,7 @@
 
 Xiaomi · released 2025-12 · 309.8B params (15B active) · mit
 
-**score 63.5** ±1.2 · #179 of 772 · from 12 benchmark results across 3 sources
+**score 63.5** ±1.2 · #178 of 772 · from 12 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

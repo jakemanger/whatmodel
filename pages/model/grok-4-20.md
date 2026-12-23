@@ -6,7 +6,7 @@
 
 SpaceXAI (xAI) · released 2026-04 · closed weights
 
-**score 68.7** ±0.7 · #106 of 772 · from 15 benchmark results across 6 sources
+**score 68.6** ±0.7 · #107 of 772 · from 15 benchmark results across 6 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -64,7 +64,7 @@ Beats [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Qwen3.8 27B](qwen3-8-27b.md), [Claude 
 test                       result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   44.9%  ▁··▁▁▂▄●█▆▄▃ beats 31/109   very hard · avg 1.5%     28%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      17.1%  ▁▂▁▂●▆▃▃▂▁▁▂ beats 20/90    very hard · avg 0.1%     21%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    92.2%  ▂▂▃▂▂▂▅▅●▃▂█ beats 156/231  very hard · avg 7.9%    1.8%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    92.2%  ▂▂▃▂▂▂▅▅●▃▂█ beats 156/231  very hard · avg 7.9%    1.9%  sharp · noisy
 </pre>
 
 </details>
@@ -76,7 +76,7 @@ Beats [MiniMax-M4](minimax-m4.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md), [Mistral 5
 <pre>
 test                               result  vs the others in its run    difficulty  counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>    1255.1  ▁▁▂▂▂▂▃▄▅▆●█ beats 116/160  avg 1070      3.2%  blunt
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>  1439.2  ▁▁▃▂▅●▇▃█▅▃▄ beats 13/44    avg 1332      1.8%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>  1439.2  ▁▁▃▂▅●▇▃█▅▃▄ beats 13/44    avg 1332      1.9%  blunt
 </pre>
 
 </details>
@@ -85,7 +85,7 @@ test                               result  vs the others in its run    difficult
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                29.0%  █▁▁▁▂▄●▆▂▁▁▁ beats 107/180  very hard · avg 5.7%    6.7%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                29.0%  █▁▁▁▂▄●▆▂▁▁▁ beats 107/180  very hard · avg 5.7%    6.5%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         89.3%  ▁▁▁▁▂▃▅▄▄▇●▃ beats 177/242  hard · avg 40%          6.0%  sharp
 <a href="https://huggingface.co/datasets/arcprize/arc_agi_v2_public_eval/tree/026789c1c12a4c34580a32e84dcaf5630d7e8f31/grok-4.20-beta-0309b-reasoning">ARC-AGI-2 public evaluation set (…</a>   63.6%  █··▂▅▁▃▁▃·●▃ beats 21/24    very hard · avg 0.5%    4.0%  sharp · at its level · noisy
 <a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/tree/3e9c9d1a8402aff82356815c106cecaea65cb7d9/grok-4.20-beta-0309b-reasoning">ARC-AGI-1 public evaluation set (…</a>   95.5%  ▁·▇▃▁·█▇▁·●▃ beats 23/27    very hard · avg 5.3%    3.0%  sharp · at its level · noisy
@@ -109,7 +109,7 @@ source                                    results  share of the score
 <a name="paper-2605.10912v1-wildclawbench"></a><a href="https://arxiv.org/html/2605.10912v1">WildClawBench: A Benchmark for Real-Wor…</a>        1    3% ▇
 <a name="paper-2602.17831v2"></a><a href="https://arxiv.org/html/2602.17831v2">The Token Games: Evaluating Language Mo…</a>        1    3% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 68.7
+weighted average                                   = 68.6
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · ARC Prize Foundation model\_baseline outputs on ARC-AGI-1/2 public evaluation sets ([MIT](../../licenses/arcprize-model-baseline-outputs-MIT.txt)) · τ²/τ³-bench leaderboard: Sierra's own evaluation runs ([MIT](https://opensource.org/license/mit)) · WildClawBench: A Benchmark for Real-World ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · The Token Games: Evaluating Language Model Reasoning with Puzzle Duels ([CC BY-SA 4.0](../../licenses/paper-2602.17831v2-CC-BY-SA-4.0.txt))</sub>

@@ -16,26 +16,26 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others            rank  counts  tests
-agent tasks         ▁▁▄█▆▆●▃▅▂▁▁      #116 of 341     35%      8
+agent tasks         ▁▁▄█▆▆●▃▅▂▁▁      #114 of 341     35%      8
 coding              ▁▁▁▃▆█▇●▅▄▂▁      #148 of 493     47%      6
-chat &amp; writing      ▁▁▁▄▅▄▆█▆●▇▁      #97 of 417*    8.1%      1
+chat &amp; writing      ▁▁▁▄▅▄▆█▆●▇▁      #97 of 417*    8.2%      1
 math                               not ranked yet       —      1
 vision &amp; documents  ▁▁▂▂▁▂▄▂▅●█▄       #77 of 164    8.8%      3
 web search          ▁▁▂▅▃●▄▃▁▁▁▁       #51 of 90*    5.8%      1
 </pre>
 
-<details><summary>agent tasks · #116 of 341 · 35% of its score</summary>
+<details><summary>agent tasks · #114 of 341 · 35% of its score</summary>
 
-Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [o3-pro](o3-pro.md) here, though they rank higher overall. Trails [Nova 2 Pro (Preview)](nova-2-pro.md), [MiniMax-M2.7](minimax-m2-7.md), [Step 3.5 Flash (196B-A11B)](step-3-5-flash.md) here, though they rank lower overall.
+Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [o3-pro](o3-pro.md) here, though they rank higher overall. Trails [MiniMax-M2.7](minimax-m2-7.md), [Step 3.5 Flash (196B-A11B)](step-3-5-flash.md), [Qwen3.5 27B](qwen3-5-27b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/meta-models/Muse-Glimmer-30B/blob/a4e59da52a7bc87ae7251dd5545c0dd437c44b68/README.md">SWE-bench Pro (split unspecified)…</a>   51.2%  ▁·▁▁▁▁▁▄●▁▁▁ beats 31/66    very hard · avg 8.4%    9.0%  sharp · at its level · small run
 <a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">DeepSearchQA (maker)</a>                 85.3%  ▄··▂···▂●··█ beats 4/9      medium · avg 62%        5.8%  several runs
-<a href="https://huggingface.co/meta-models/Muse-Glimmer-30B/blob/a4e59da52a7bc87ae7251dd5545c0dd437c44b68/README.md">SWE-bench Verified (maker)</a>           76.0%  ▁▁▁▁▁▁▂▄█●▁▁ beats 121/152  hard · avg 26%          5.3%  sharp · at its level · small run
+<a href="https://huggingface.co/meta-models/Muse-Glimmer-30B/blob/a4e59da52a7bc87ae7251dd5545c0dd437c44b68/README.md">SWE-bench Verified (maker)</a>           76.0%  ▁▁▁▁▁▁▂▄█●▁▁ beats 121/152  hard · avg 26%          5.4%  sharp · at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.8-27B/blob/1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0/README.md">SWE-bench Pro public set, Qwen-re…</a>   51.2%  ▂·····▂·▂●▃▅ beats 5/12     hard · avg 23%          4.0%  at its level
 <a href="https://huggingface.co/meta-models/Muse-Glimmer-30B/blob/a4e59da52a7bc87ae7251dd5545c0dd437c44b68/README.md">OSWorld-Verified (maker)</a>             65.9%  █▃·▂▅▂●▂▅▃▆▆ beats 13/28    hard · avg 29%          4.0%  at its level · small run
-<a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">Chartography with tools (maker)</a>      13.5%  ▁●······▁▅▅█ beats 1/16     very hard · avg 4.8%    3.1%  sharp · at its level · noisy · small run
+<a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">Chartography with tools (maker)</a>      13.5%  ▁●······▁▅▅█ beats 1/16     very hard · avg 5.1%    3.0%  sharp · at its level · noisy · small run
 <a href="https://huggingface.co/meta-models/Muse-Glimmer-30B/blob/a4e59da52a7bc87ae7251dd5545c0dd437c44b68/README.md">MCP-Atlas (public set) (maker)</a>       75.5%  ▁·▁▂▁·▂▁█▄●▃ beats 33/44    hard · avg 32%          2.7%  at its level · small run
 <a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">DeepSWE v1.1 (resolved) (maker)</a>       4.4%  ●···▁··▁▁▅▆█ beats 0/52     hard · avg 19%          0.7%  at its level · noisy · small run
 </pre>
@@ -48,23 +48,23 @@ Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [So
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1351.9  ▁▂▃●▅▆▆█▅▃▁▁ beats 28/155   avg 1002                 18%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1351.9  ▁▂▃●▅▆▆█▅▃▁▁ beats 28/155   avg 1002                 19%  sharp
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/676755cd82ed2886048e282f1a6106ddf6e5fea5/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   68.3%  ▁▁▁▁·▁▂▃●▃█▇ beats 19/49    hard · avg 18%          9.3%  sharp · at its level
 <a href="https://huggingface.co/meta-models/Muse-Glimmer-30B/blob/a4e59da52a7bc87ae7251dd5545c0dd437c44b68/README.md">SWE-bench Pro (split unspecified)…</a>   51.2%  ▁·▁▁▁▁▁▄●▁▁▁ beats 31/66    very hard · avg 8.4%    9.0%  sharp · at its level · small run
-<a href="https://huggingface.co/meta-models/Muse-Glimmer-30B/blob/a4e59da52a7bc87ae7251dd5545c0dd437c44b68/README.md">SWE-bench Verified (maker)</a>           76.0%  ▁▁▁▁▁▁▂▄█●▁▁ beats 121/152  hard · avg 26%          5.3%  sharp · at its level · small run
+<a href="https://huggingface.co/meta-models/Muse-Glimmer-30B/blob/a4e59da52a7bc87ae7251dd5545c0dd437c44b68/README.md">SWE-bench Verified (maker)</a>           76.0%  ▁▁▁▁▁▁▂▄█●▁▁ beats 121/152  hard · avg 26%          5.4%  sharp · at its level · small run
 <a href="https://huggingface.co/Qwen/Qwen3.8-27B/blob/1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0/README.md">SWE-bench Pro public set, Qwen-re…</a>   51.2%  ▂·····▂·▂●▃▅ beats 5/12     hard · avg 23%          4.0%  at its level
 <a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">DeepSWE v1.1 (resolved) (maker)</a>       4.4%  ●···▁··▁▁▅▆█ beats 0/52     hard · avg 19%          0.7%  at its level · noisy · small run
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #97 of 417 · 8.1% of its score</summary>
+<details><summary>chat &amp; writing · #97 of 417 · 8.2% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [Mistral 5 Nano (Preview)](mistral-5-nano.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1425.4  ▁▁▁▃▃▂▄▇▅●▇▁ beats 284/400  avg 1267      8.1%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1425.4  ▁▁▁▃▃▂▄▇▅●▇▁ beats 284/400  avg 1267      8.2%  blunt
 </pre>
 
 </details>

@@ -97,8 +97,8 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/tencent/Hy3/blob/a960ebc3da325ba167f069f76c41eb62c9280d22/README.md">GPQA Diamond (maker)</a>                 87.2%  ▁▁▁▁▁▃▄▆▇●█▂ beats 264/374  hard · avg 47%          7.4%  sharp · small run
-<a href="https://huggingface.co/tencent/Hy3/blob/a960ebc3da325ba167f069f76c41eb62c9280d22/README.md">Humanity's Last Exam (maker)</a>         30.0%  ▁▁▁▄▆▇▅●▆▂▂▁ beats 79/122   very hard · avg 6.5%    4.1%  at its level · small run
-<a href="https://huggingface.co/tencent/Hy3/blob/a960ebc3da325ba167f069f76c41eb62c9280d22/README.md">NL2Repo (maker)</a>                      35.3%  ▂▂▂·▅▃●█▃█▆▅ beats 8/30     very hard · avg 13%     3.0%  at its level · small run
+<a href="https://huggingface.co/tencent/Hy3/blob/a960ebc3da325ba167f069f76c41eb62c9280d22/README.md">Humanity's Last Exam (maker)</a>         30.0%  ▁▁▁▄▆▇▅●▆▂▂▁ beats 79/122   very hard · avg 6.5%    4.0%  at its level · small run
+<a href="https://huggingface.co/tencent/Hy3/blob/a960ebc3da325ba167f069f76c41eb62c9280d22/README.md">NL2Repo (maker)</a>                      35.3%  ▂▂▂·▅▃●█▃█▆▅ beats 8/30     very hard · avg 13%     2.9%  at its level · small run
 <a href="https://huggingface.co/tencent/Hy3/blob/a960ebc3da325ba167f069f76c41eb62c9280d22/README.md">Claw-Eval Pass^3 (maker)</a>             55.0%  ██●▄▄·▄▄···▄ beats 4/9      hard · avg 31%          1.9%  at its level · small run
 <a href="https://huggingface.co/tencent/Hy3/blob/a960ebc3da325ba167f069f76c41eb62c9280d22/README.md">SuperChem (maker)</a>                    47.0%  ●··········█ beats 0/1      hard · avg 24%          1.8%  at its level · small run
 <a href="https://huggingface.co/tencent/Hy3/blob/a960ebc3da325ba167f069f76c41eb62c9280d22/README.md">SkillsBench 79-task text-only (Cl…</a>   29.1%  ●··········█ beats 0/1      hard · avg 18%          1.6%  at its level · small run

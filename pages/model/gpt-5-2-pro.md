@@ -21,7 +21,7 @@ math  ▁▂▃▆▇▄█▅●▁▁▁   #41 of 467*     78%      2
 
 <details><summary>math · #41 of 467 · 78% of its score</summary>
 
-Beats [Claude Opus 5.6](claude-opus-5-6.md), [Claude Sonnet 5.6](claude-sonnet-5-6.md), [DeepSeek V4.1 Flash 1017](deepseek-v4-1-flash-1017.md) here, though they rank higher overall. Trails [Mistral 5 Nano (Preview)](mistral-5-nano.md), [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank lower overall.
+Beats [Claude Opus 5.6](claude-opus-5-6.md), [Claude Sonnet 5.6](claude-sonnet-5-6.md), [DeepSeek V4.1 Flash 1017](deepseek-v4-1-flash-1017.md) here, though they rank higher overall. Trails [Mistral 5 Nano (Preview)](mistral-5-nano.md), [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.6 Luna](gpt-5-6-luna.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty            counts  why

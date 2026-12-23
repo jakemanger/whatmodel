@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█▆▆▅▃●▂▁▁    #44 of 341     11%      3
+agent tasks         ▁▁▄█▆▆▅▃●▂▁▁    #44 of 341     12%      3
 coding              ▁▁▁▃▆█▇▆▅▄●▁    #25 of 493     10%      3
 chat &amp; writing      ▁▁▁▄▅▄▆█▆█●▁   #24 of 417*    2.5%      1
 math                ▁▂▃▆▇▄█▅●▁▁▁    #38 of 467     53%      9
@@ -24,13 +24,13 @@ vision &amp; documents  ▁▁▂▂▁▂▄▂▅▇█●    #5 of 164*    4.
 web search          ▁▁▂▅▃█●▃▁▁▁▁    #25 of 90*    1.0%      1
 </pre>
 
-<details><summary>agent tasks · #44 of 341 · 11% of its score</summary>
+<details><summary>agent tasks · #44 of 341 · 12% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [Muse Ember 1.1](muse-ember-1-1.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank higher overall. Trails [Grok 4.5](grok-4-5.md), [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [Gemini 3.8 Flash](gemini-3-8-flash.md) here, though they rank lower overall.
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0012 IPS  ▁▁▁▂▂●▂▂▂▁▁▁ beats 41/83  avg -0.530 IPS          7.1%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0022 IPS  ▁▁▁▂▂●▂▂▂▁▁▁ beats 42/84  avg -0.532 IPS          7.3%  sharp
 <a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/qwen3-8-max_sierra_2026-08-04/submission.json">τ³-bench banking_knowledge (v1.0.…</a>       55.1%  ▃▃▂▃·▆▃▂█▅▅● beats 25/25  very hard · avg 4.9%    2.2%  at its level
 <a href="https://arxiv.org/html/2609.21562v2">GameLogicBench solve rate (72 God…</a>       44.4%  █▄·█·▄·██●·▄ beats 10/11  very hard · avg 6.0%    2.1%  at its level
 </pre>
@@ -63,7 +63,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 <details><summary>math · #38 of 467 · 53% of its score</summary>
 
-Beats [Claude Opus 5.6](claude-opus-5-6.md), [Claude Sonnet 5.6](claude-sonnet-5-6.md) here, though they rank higher overall. Trails [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-6 Luna](gpt-6-luna.md), [GPT-5.6 Luna](gpt-5-6-luna.md) here, though they rank lower overall.
+Beats [Claude Opus 5.6](claude-opus-5-6.md), [Claude Sonnet 5.6](claude-sonnet-5-6.md) here, though they rank higher overall. Trails [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.6 Luna](gpt-5-6-luna.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
@@ -107,10 +107,10 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         38.0%  ▆·▃██●▄▂▁▁▁▁ beats 73/103   very hard · avg 9.3%    7.3%  sharp · at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                46.0%  █▁▁▁▂▄▃●▂▁▁▁ beats 141/180  very hard · avg 5.7%    5.7%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         38.0%  ▆·▃██●▄▂▁▁▁▁ beats 73/103   very hard · avg 9.3%    7.4%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                46.0%  █▁▁▁▂▄▃●▂▁▁▁ beats 141/180  very hard · avg 5.7%    5.6%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         92.7%  ▁▁▁▁▂▃▅▄▄▇●▃ beats 208/242  hard · avg 40%          1.8%  sharp
-<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/f8e42e15da1b985242bbb29eff139ec62405b53b/leaderboard.json">Icelandic LLM Leaderboard average…</a>   44.1%  ▂▂▄▂▃▃▂●▇██▃ beats 18/51    very hard · avg 14%     1.3%  at its level
+<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/f8e42e15da1b985242bbb29eff139ec62405b53b/leaderboard.json">Icelandic LLM Leaderboard average…</a>   44.1%  ▂▂▄▂▃▃▂●▇██▃ beats 18/51    very hard · avg 15%     1.3%  at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv">MirrorCode (Epoch)</a>                   52.2%  ▁▁▃▃█●▃·▁▁▁▁ beats 27/49    very hard · avg 2.4%    1.2%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    45.8%  ▁▃▂▂▆●▄▄▄·▁▁ beats 62/114   very hard · avg 6.6%    1.2%  at its level · noisy
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">RobloxQA v2.0 multiple choice (To…</a>   95.4%  ▁▁▃▁█▄▃●▆▂▂▂ beats 29/49    easy · avg 78%          0.7%  maxed out
@@ -124,9 +124,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        8   52% ▇▇▇▇▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        8   51% ▇▇▇▇▇▇
 <a name="matharena-arxiv-outputs-bysa"></a><a href="https://huggingface.co/datasets/MathArena/arxivmath-0426_outputs/blob/31b49f173ea747a53fb613b8c8f24b6b4bdf6fcf/data/train-00000-of-00001.parquet">MathArena ArXivMath / BrokenArXiv / ArX…</a>        6   19% ▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     5   18% ▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     5   18% ▇▇
 <a name="roblox-llm-leaderboard"></a><a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Roblox LLM Leaderboard</a>                          2    3% ▇
 <a name="first-party-qwen-scores"></a><a href="https://qwen.ai/blog?id=qwen3.8">Qwen (submitted / maker-reported)</a>               1    3% ▇
 <a name="tau2-bench-leaderboard-sierra"></a><a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/qwen3-8-max_sierra_2026-08-04/submission.json">τ²/τ³-bench leaderboard: Sierra's own e…</a>        1    2% ▇

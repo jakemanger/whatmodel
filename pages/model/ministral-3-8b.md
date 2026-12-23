@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●▆▆▅▃▅▂▁▁   #262 of 341*    3.6%      1
+agent tasks     ▁▁▄●▆▆▅▃▅▂▁▁   #263 of 341*    3.6%      1
 chat &amp; writing  ▁▁▁▄▅●▆█▆█▇▁   #307 of 417*    2.8%      1
 math            ▁▂▃▆▇●█▅▂▁▁▁    #250 of 467     23%      4
 </pre>
 
-<details><summary>agent tasks · #262 of 341 · 3.6% of its score</summary>
+<details><summary>agent tasks · #263 of 341 · 3.6% of its score</summary>
 
-Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
+Beats [o3-mini](o3-mini.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
@@ -67,14 +67,14 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2604.25578v1">MMLU-Pro</a>                             63.9%  ▄····█·▄█·●▄ beats 6/7    medium · avg 56%       6.2%  at its level
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   44.4%  ▂▃▅▂●▃█▅█▅▃▆ beats 9/34   medium · avg 42%       5.8%  blunt · at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   89.7%  ▂·▂▂·▂·▃●·█▃ beats 6/14   easy · avg 81%         4.7%  typical
-<a href="https://arxiv.org/html/2604.25578v1">MMLU-ProX-Lite (Marco)</a>               43.3%  █··▄··●··█·▄ beats 3/7    medium · avg 43%       4.3%  at its level
+<a href="https://arxiv.org/html/2604.25578v1">MMLU-ProX-Lite (Marco)</a>               43.3%  █··▄··●··█·▄ beats 3/7    medium · avg 43%       4.2%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">GlobalMMLU (Marco evaluation)</a>        55.4%  ▃··▃▃··●···█ beats 3/7    medium · avg 58%       3.1%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), val…</a>   73.1%  ▂··▂▂·▂●▆█·▄ beats 6/15   medium · avg 65%       2.8%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">MMMLU (Marco evaluation)</a>             56.4%  ▄···▄·●·▄·▄█ beats 2/7    medium · avg 60%       2.7%  at its level
 <a href="https://arxiv.org/html/2609.05395v1">KOPA-Bench (pass@1)</a>                  13.0%  ●·█··▄··█▄·█ beats 0/8    very hard · avg 15%    2.3%  typical
 <a href="https://arxiv.org/html/2604.25578v1">AGIEval (Marco suite unspecified)</a>    52.4%  ▄··▄█▄··▄··● beats 7/7    medium · avg 47%       2.2%  blunt · at its level
 <a href="https://arxiv.org/html/2606.08071v1">SurgiQ surgical MCQ (zero-shot, l…</a>   54.4%  ▂···▂▂·▃▂●██ beats 6/17   medium · avg 53%       1.6%  at its level
-<a href="https://arxiv.org/html/2609.05395v1">BFCL multi-turn (version not stat…</a>   24.5%  ▄●···▄·▄█▄▄▄ beats 1/8    hard · avg 28%         1.4%  at its level
+<a href="https://arxiv.org/html/2609.05395v1">BFCL multi-turn (version not stat…</a>   24.5%  ▄●···▄·▄█▄▄▄ beats 1/8    hard · avg 28%         1.5%  at its level
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   78.3%  ●▂▁▂▅█▂▃▃▃▁▁ beats 3/100  very easy · avg 90%    0.0%  blunt
 </pre>
 

@@ -16,20 +16,20 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█▆▆▅▃●▂▁▁    #33 of 341    3.8%      3
+agent tasks         ▁▁▄█▆▆▅▃●▂▁▁    #34 of 341    3.8%      3
 coding              ▁▁▁▃▆█▇▆●▄▂▁   #86 of 493*    0.4%      1
 math                ▁▂▃▆▇▄█▅●▁▁▁    #37 of 467     67%      3
 vision &amp; documents  ▁▁▂▂▁▂▄▂▅●█▄   #70 of 164*    0.7%      1
 web search          ▁▁▂▅▃█●▃▁▁▁▁    #16 of 90*    1.6%      1
 </pre>
 
-<details><summary>agent tasks · #33 of 341 · 3.8% of its score</summary>
+<details><summary>agent tasks · #34 of 341 · 3.8% of its score</summary>
 
-Beats [Muse Wonder](muse-wonder.md), [GPT-5.5](gpt-5-5.md), [Hy4](hy4.md) here, though they rank higher overall.
+Beats [Muse Wonder](muse-wonder.md), [GPT-5.5](gpt-5-5.md), [Muse Ember 1.1](muse-ember-1-1.md) here, though they rank higher overall.
 
 <pre>
 test                             result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">Chartography with tools (maker)</a>   78.0%  ▁▁······▁●▅█ beats 3/16   very hard · avg 4.8%    1.8%  sharp · at its level · noisy · small run
+<a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">Chartography with tools (maker)</a>   78.0%  ▁▁······▁●▅█ beats 3/16   very hard · avg 5.1%    1.7%  sharp · at its level · noisy · small run
 <a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">DeepSearchQA (maker)</a>              90.7%  ▄··▂···▂▄··● beats 7/9    medium · avg 62%        1.6%  typical
 <a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">DeepSWE v1.1 (resolved) (maker)</a>   74.1%  ▁···▁··▁▁▅▆● beats 40/52  hard · avg 19%          0.4%  at its level · noisy · small run
 </pre>
@@ -88,7 +88,7 @@ test                  result  vs the others in its run  difficulty        counts
 test                          result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   17.0%  ▆·▃●█▆▄▂▁▁▁▁ beats 26/103   very hard · avg 9.3%     12%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          40.0%  █▁▁▁▂▄▃●▂▁▁▁ beats 125/180  very hard · avg 5.7%     10%  sharp · at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   90.3%  ▁▁▁▁▂▃▅▄▄▇●▃ beats 187/242  hard · avg 40%          4.0%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   90.3%  ▁▁▁▁▂▃▅▄▄▇●▃ beats 187/242  hard · avg 40%          4.1%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              12.5%  ▁●▂▂▆█▄▄▄·▁▁ beats 8/114    very hard · avg 6.6%    2.2%  at its level · noisy
 </pre>
 
@@ -101,7 +101,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        7   95% ▇▇▇▇▇▇▇▇▇▇▇
-<a name="first-party-meta-scores"></a><a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">Meta vendor-reported benchmark scores f…</a>        4    5% ▇
+<a name="first-party-meta-scores"></a><a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa/README.md">Meta vendor-reported benchmark scores f…</a>        4    4% ▇
 prior: pull toward the middle                        0% ▇
 weighted average                                   = 72.9
 </pre>

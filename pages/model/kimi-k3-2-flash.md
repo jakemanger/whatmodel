@@ -6,7 +6,7 @@
 
 Moonshot AI · released 2026-12 · proprietary
 
-**score 78.6** ±1.2 · #19 of 772 · from 6 benchmark results across 2 sources
+**score 78.4** ±1.2 · #20 of 772 · from 6 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,32 +16,32 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█▆▆▅▃▅●▁▁   #13 of 341*     50%      4
-coding              ▁▁▁▃▆█▇▆▅▄●▁    #5 of 493*     32%      1
+agent tasks         ▁▁▄█▆▆▅▃▅●▁▁   #16 of 341*     50%      4
+coding              ▁▁▁▃▆█▇▆▅▄●▁    #5 of 493*     31%      1
 vision &amp; documents  ▁▁▂▂▁▂▄▂▅▇●▄   #25 of 164*    4.2%      1
 </pre>
 
-<details><summary>agent tasks · #13 of 341 · 50% of its score</summary>
+<details><summary>agent tasks · #16 of 341 · 50% of its score</summary>
 
-Beats [Claude Sonnet 5.6](claude-sonnet-5-6.md), [GPT-6.2 Sol](gpt-6-2-sol.md), [GPT-6.1 Sol](gpt-6-1-sol.md) here, though they rank higher overall.
+Beats [GPT-6.2 Sol](gpt-6-2-sol.md), [Gemini 4 Argon](gemini-4-argon.md), [Muse Wonder Full](muse-wonder-full.md) here, though they rank higher overall.
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.1460 IPS  ▁▁▁▂▂█▂▂●▁▁▁ beats 72/83  avg -0.530 IPS           39%  sharp
-<a href="https://www.kimi.com/en/blog/kimi-k3-2-flash">Chartography with tools (maker)</a>          88.4%  ▁▁······▁▅●█ beats 10/16  very hard · avg 10%      11%  sharp · small run
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.1372 IPS  ▁▁▁▂▂█▂▂●▁▁▁ beats 71/84  avg -0.532 IPS           39%  sharp
+<a href="https://www.kimi.com/en/blog/kimi-k3-2-flash">Chartography with tools (maker)</a>          88.4%  ▁▁······▁▅●█ beats 10/16  very hard · avg 11%      11%  sharp · small run
 <a href="https://www.kimi.com/en/blog/kimi-k3-2-flash">Terminal-Bench 4.1 (maker)</a>               60.6%  ▁▁▁▁▁▁▂▃▃▆●▄ beats 32/42  very hard · avg 1.1%       —  not counted yet: no other model in the …
 <a href="https://www.kimi.com/en/blog/kimi-k3-2-flash">APEX-Agents (pass@1) (maker)</a>             76.2%  ▅··▃▃█▃·▃·▅● beats 11/11  very hard · avg 2.2%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>coding · #5 of 493 · 32% of its score</summary>
+<details><summary>coding · #5 of 493 · 31% of its score</summary>
 
 Beats [Gemini 4 Neon](gemini-4-neon.md), [GPT-6 Astra](gpt-6-astra.md), [Gemini 4 Carbon](gemini-4-carbon.md) here, though they rank higher overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1775.8  ▁▂▃▅▅▆▆█▅●▁▁ beats 151/155  avg 1002       32%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1775.8  ▁▂▃▅▅▆▆█▅●▁▁ beats 151/155  avg 1002       31%  sharp
 </pre>
 
 </details>
@@ -51,8 +51,8 @@ test                       result  vs the others in its run    difficulty  count
 Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md) here, though they rank higher overall. Trails [Gemini 3.6 Flash](gemini-3-6-flash.md), [Muse Spark 1.2](muse-spark-1-2.md), [Gemini 3.5 Flash](gemini-3-5-flash.md) here, though they rank lower overall.
 
 <pre>
-test              result  vs the others in its run  difficulty      counts  why
-<a href="https://www.kimi.com/en/blog/kimi-k3-2-flash">MMMU Pro (maker)</a>   83.9%  ▃▁▂▄▅▇▄▇▆██● beats 59/60  hard · avg 43%    4.2%  small run
+test              result  vs the others in its run  difficulty        counts  why
+<a href="https://www.kimi.com/en/blog/kimi-k3-2-flash">MMMU Pro (maker)</a>   83.9%  ▃▁▂▄▅▇▄▇▆██● beats 59/60  medium · avg 43%    4.2%  small run
 </pre>
 
 </details>
@@ -61,7 +61,7 @@ test              result  vs the others in its run  difficulty      counts  why
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://www.kimi.com/en/blog/kimi-k3-2-flash">GPQA Diamond (maker)</a>                 93.2%  ▁▁▁▁▁▃▄▆▇█●▂ beats 344/374  hard · avg 37%     10%  sharp · maxed out · small run
+<a href="https://www.kimi.com/en/blog/kimi-k3-2-flash">GPQA Diamond (maker)</a>                 93.2%  ▁▁▁▁▁▃▄▆▇█●▂ beats 344/374  hard · avg 37%     11%  sharp · maxed out · small run
 <a href="https://www.kimi.com/en/blog/kimi-k3-2-flash">ZeroBench main with tools (pass@5…</a>   60.0%  ▄········█·● beats 3/4      hard · avg 15%    3.3%  at its level · small run
 <a href="https://www.kimi.com/en/blog/kimi-k3-2-flash">Terminal-Bench Science 0.1 (avera…</a>   47.1%  ●█··█····█·█ beats 0/4                           —  not counted yet: no other model in the …
 </pre>
@@ -74,10 +74,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   71% ▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   71% ▇▇▇▇▇▇▇▇
 <a name="first-party-moonshot-scores"></a><a href="https://www.kimi.com/en/blog/kimi-k3-2-flash">Moonshot AI vendor-reported benchmark s…</a>        4   29% ▇▇▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 78.6
+weighted average                                   = 78.4
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

@@ -90,7 +90,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">HMMT November 2025 (maker)</a>           19.6%  ▁●····▁▅▃█▇▁ beats 1/23   medium · avg 40%        0.7%  at its level · small run
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0526_outputs/blob/85f1009458c2d2e1527d3e592d04cf40ee8b3a90/data/train-00000-of-00001.parquet">MathArena ArXivMath May 2026 (40 …</a>   10.6%  ●··▁▄█▅▁·▃·▃ beats 0/19   very hard · avg 11%     0.7%  sharp · too hard for it
 <a href="https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/README.md">DynaMath (maker)</a>                     73.6%  ▂·····●··█▄▆ beats 1/10   easy · avg 72%          0.6%  at its level · small run
-<a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0626_outputs/blob/c4fac0ea2939a252ea72e9712fa49c639becb252/data/train-00000-of-00001.parquet">MathArena BrokenArXiv June 2026 (…</a>    2.8%  ●·█▃█▃·▂···▃ beats 0/18   very hard · avg 0.8%    0.0%  sharp · too hard for it · noisy
+<a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0626_outputs/blob/c4fac0ea2939a252ea72e9712fa49c639becb252/data/train-00000-of-00001.parquet">MathArena BrokenArXiv June 2026 (…</a>    2.8%  ●·█▃█▃·▂···▃ beats 0/18   very hard · avg 0.9%    0.0%  sharp · too hard for it · noisy
 </pre>
 
 </details>

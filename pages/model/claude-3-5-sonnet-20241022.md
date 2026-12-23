@@ -94,7 +94,7 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5 
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1161.4  ▁▁▂▂▂▂▃●▅▆██ beats 56/160  avg 1070            1.9%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1161.4  ▁▁▂▂▂▂▃●▅▆██ beats 56/160  avg 1070            2.0%  blunt
 <a href="https://arxiv.org/html/2504.07072v2">Kaleidoscope (in-language multimo…</a>   62.9%  █·█···█·█·█● beats 5/5     medium · avg 47%    1.1%  at its level
 </pre>
 

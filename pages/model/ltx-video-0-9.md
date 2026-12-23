@@ -6,7 +6,7 @@
 
 Lightricks · released 2024-11 · 2B params · ltxv-rail-m
 
-**score 32.0** ±3.2 · #85 of 96 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 32.2** ±3.2 · #85 of 96 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -34,7 +34,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="video-genai-arena-space"></a><a href="https://huggingface.co/spaces/TIGER-Lab/GenAI-Arena/blob/4197b3a6b50aca8fae6c01d5968f08c3537024d1/arena_elo/results/20250322/video_generation_leaderboard.csv">GenAI-Arena</a>                          1   96% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             4% ▇
-weighted average                        = 32.0
+weighted average                        = 32.2
 </pre>
 
 <sub>Licences: GenAI-Arena ([MIT](../../licenses/video-genai-arena-space.txt))</sub>

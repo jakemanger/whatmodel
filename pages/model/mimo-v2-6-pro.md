@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task                vs the others         rank  counts  tests
 agent tasks         ▁▁▄█▆▆▅▃●▂▁▁    #40 of 341     58%      8
 coding              ▁▁▁▃▆█▇▆▅●▂▁   #41 of 493*     21%      2
-chat &amp; writing      ▁▁▁▄▅▄▆█▆█●▁   #30 of 417*    8.7%      1
+chat &amp; writing      ▁▁▁▄▅▄▆█▆█●▁   #30 of 417*    8.6%      1
 vision &amp; documents  ▁▁▂▂▁▂▄▂▅●█▄   #57 of 164*    6.3%      1
 </pre>
 
@@ -28,7 +28,7 @@ Beats [GPT-5.5](gpt-5-5.md), [Muse Ember 1.1](muse-ember-1-1.md) here, though th
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0090 IPS  ▁▁▁▂▂●▂▂▂▁▁▁ beats 49/83  avg -0.530 IPS           24%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0103 IPS  ▁▁▁▂▂●▂▂▂▁▁▁ beats 49/84  avg -0.532 IPS           25%  sharp
 <a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/5711b268169967567844e1e560e8a3966da959b1/README.md">Terminal-Bench 4.0 (maker)</a>               34.9%  ▁·▁▁·▁▄▆▅●▇▃ beats 26/50  very hard · avg 0.5%     11%  sharp · at its level · small run
 <a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-mimo-v2-6-pro-none-mini-swe-agent-regrade.json">Terminal-Bench 4.1</a>                       27.0%  ▁▁▁▁·▃▁▃●▄▆█ beats 12/35  very hard · avg 1.1%    8.9%  sharp · at its level
 <a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/5711b268169967567844e1e560e8a3966da959b1/README.md">Terminal-Bench 2.1 (maker)</a>               89.9%  ▁·▁·▁▁▄▃▅█▇● beats 83/85  hard · avg 26%          4.5%  sharp · small run
@@ -52,13 +52,13 @@ test                             result  vs the others in its run    difficulty 
 
 </details>
 
-<details><summary>chat &amp; writing · #30 of 417 · 8.7% of its score</summary>
+<details><summary>chat &amp; writing · #30 of 417 · 8.6% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md) here, though they rank higher overall. Trails [Gemini 3.6 Flash](gemini-3-6-flash.md), [Muse Spark 1.2](muse-spark-1-2.md), [Muse Spark 1.1](muse-spark-1-1.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1480.5  ▁▁▁▃▃▂▄▇▅█●▁ beats 369/400  avg 1267      8.7%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1480.5  ▁▁▁▃▃▂▄▇▅█●▁ beats 369/400  avg 1267      8.6%  blunt
 </pre>
 
 </details>
@@ -91,7 +91,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     4   59% ▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     4   59% ▇▇▇▇▇▇▇
 <a name="first-party-xiaomi"></a><a href="https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/5711b268169967567844e1e560e8a3966da959b1/README.md">Xiaomi MiMo official model cards and do…</a>        9   32% ▇▇▇▇
 <a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-mimo-v2-6-pro-none-mini-swe-agent-regrade.json">Terminal-Bench 4.0 official leaderboard…</a>        1    9% ▇
 prior: pull toward the middle                        0% ▇

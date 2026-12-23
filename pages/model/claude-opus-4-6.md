@@ -19,7 +19,7 @@ task                vs the others        rank  counts  tests
 agent tasks         ▁▁▄█▆▆▅●▅▂▁▁   #77 of 341     17%     14
 coding              ▁▁▁▃▆█▇▆▅●▂▁   #65 of 493     11%      5
 chat &amp; writing      ▁▁▁▄▅▄▆█▆█▇●   #9 of 417*    2.1%      2
-math                ▁▂▃▆▇▄█●▂▁▁▁   #67 of 467     35%     10
+math                ▁▂▃▆▇▄█●▂▁▁▁   #67 of 467     34%     10
 vision &amp; documents  ▁▁▂▂▁▂▄▂▅▇●▄   #19 of 164    4.6%      5
 web search          ▁▁▂▅▃●▄▃▁▁▁▁   #32 of 90*    1.4%      2
 </pre>
@@ -75,7 +75,7 @@ test                              result  vs the others in its run    difficulty
 
 </details>
 
-<details><summary>math · #67 of 467 · 35% of its score</summary>
+<details><summary>math · #67 of 467 · 34% of its score</summary>
 
 Beats [Grok 4.7](grok-4-7.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md), [Mistral Large 4 (October 29 weights)](mistral-large-4-2610.md), [Qwen3.7 Max](qwen3-7-max.md) here, though they rank lower overall.
 
@@ -127,10 +127,10 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>           28.3%  ▂▆●█▂▆▁▃▃▁▄▂ beats 12/56    very hard · avg 0.6%    6.4%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>                    12.7%  ▃▃●▇█▆▄▂▁·▁▂ beats 7/42     very hard · avg 0.2%    4.5%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>                    12.7%  ▃▃●▇█▆▅▂▁·▁▃ beats 7/44     very hard · avg 0.1%    4.8%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         25.0%  ▆·▃█●▆▄▂▁▁▁▁ beats 48/103   very hard · avg 9.3%    3.8%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                21.0%  █▁▁▁▂●▃▆▂▁▁▁ beats 91/180   very hard · avg 5.7%    3.6%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         88.4%  ▁▁▁▁▂▃▅▄▄●█▃ beats 170/242  hard · avg 40%          3.5%  sharp · several runs
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                21.0%  █▁▁▁▂●▃▆▂▁▁▁ beats 91/180   very hard · avg 5.7%    3.5%  sharp · at its level · noisy
 <a href="https://huggingface.co/datasets/arcprize/arc_agi_v2_public_eval/blob/026789c1c12a4c34580a32e84dcaf5630d7e8f31/claude-opus-4-6-thinking-120K-high/results.json">ARC-AGI-2 public evaluation set (…</a>   79.0%  █··▂▅▁▃▁▃·▁● beats 24/24    very hard · avg 0.5%    2.1%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2606.05104v2">KINA (Knowledge Index of Noah's A…</a>   49.9%  ▁▁▂▁▃▄█▆▄▅▂● beats 38/39    very hard · avg 22%     1.8%  at its level
 <a href="https://arxiv.org/html/2608.30248v1">DSEffi-Bench Pass (1,000 data-sci…</a>   61.3%  ▅··▃▅·█·▃█●▃ beats 13/15    hard · avg 24%          1.6%  at its level
@@ -138,7 +138,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/Qwen/Qwen-AgentWorld-35B-A3B/blob/60d2b0434a53d2e62a7c00a489586815d94ebffb/README.md">AgentWorldBench (open-ended, over…</a>   57.8%  ▄▄··▄▄·▄█▄█● beats 10/11    hard · avg 27%          1.2%  blunt · at its level
 <a href="https://arxiv.org/html/2605.10912v1">WildClawBench</a>                        51.6%  ▃·▅▅█·▅█▅●▃▃ beats 15/17    very hard · avg 13%     1.1%  at its level
 <a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/blob/3e9c9d1a8402aff82356815c106cecaea65cb7d9/claude-opus-4-6-thinking-120K-max/results.json">ARC-AGI-1 public evaluation set (…</a>   96.8%  ▁·▇▃▁·█▇▁·▇● beats 26/27    very hard · avg 5.3%    0.9%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    47.0%  ▁▃▂▂▆●▄▄▄·▁▁ beats 66/114   very hard · avg 6.6%    0.9%  at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    47.0%  ▁▃▂▂▆●▄▄▄·▁▁ beats 66/114   very hard · avg 6.6%    0.8%  at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv">MirrorCode (Epoch)</a>                   33.3%  ▁▁▃●█▇▃·▁▁▁▁ beats 12/49    very hard · avg 2.4%    0.8%  sharp · at its level · noisy
 <a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">FORTE (AGI-Eval)</a>                     73.2%  ▄···●·····▄█ beats 1/5      medium · avg 41%        0.8%  at its level
 <a href="https://www-cdn.anthropic.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5/Claude%20Mythos%20Preview%20System%20Card.pdf#page=189">MMMLU (maker)</a>                        91.1%  ▂▁▁▂▂▂▃▅▅█▇● beats 47/48    medium · avg 63%        0.7%  small run

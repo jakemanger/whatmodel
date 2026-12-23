@@ -32,7 +32,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/pdf/2504.00698v2">SWE-bench Verified (maker)</a>           26.8%  ▃···▃·▃·●█·▃ beats 3/7     hard · avg 19%           13%  sharp · at its level
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>      46.5%  ▁▁▁▂██▅●▆▂▂▂ beats 52/77   hard · avg 32%          4.6%  at its level
 <a href="https://arxiv.org/abs/2508.00828v1">Finance Agent Benchmark v1 (537 q…</a>    4.6%  █·●▃·█▅▅▅▅▃▅ beats 3/18    very hard · avg 6.2%    4.4%  sharp
-<a href="https://arxiv.org/pdf/2504.00698v2">τ-bench Airline (maker)</a>              45.3%  ▁▁▁·▅▄▁●▇▁▁▇ beats 14/28   hard · avg 23%          2.8%  at its level
+<a href="https://arxiv.org/pdf/2504.00698v2">τ-bench Airline (maker)</a>              45.3%  ▁▁▁·▅▄▁●▇▁▁▇ beats 14/28   hard · avg 23%          2.7%  at its level
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                              64.4%  ▁▁▁▁▁▃▅█▅●▁▁ beats 95/114  medium · avg 52%        2.1%  blunt · at its level
 <a href="https://arxiv.org/pdf/2504.00698v2">τ-bench Retail (maker)</a>               60.0%  ▁····▃·▂●█▂▆ beats 9/28    hard · avg 29%          1.9%  at its level · noisy
 </pre>
@@ -96,7 +96,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/pdf/2504.00698v2">RepoQA (32K, threshold 0.8) (make…</a>   92.6%  ▄▄▄··▄▄··▄·● beats 7/7     easy · avg 81%         4.7%  typical
 <a href="https://arxiv.org/pdf/2504.00698v2">BigCodeBench (Instruct) (maker)</a>      45.4%  ▄··▄▄···▄▄●▄ beats 5/7     medium · avg 36%       4.5%  at its level
 <a href="https://arxiv.org/pdf/2504.00698v2">GPQA Diamond (simple-evals) (make…</a>   50.8%  ▁·····▄●▂▂▃▃ beats 11/22   very hard · avg 36%    4.3%  sharp · at its level · small run
-<a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   70.0%  ▂▄▂▃█▄▃▆▃●▂▂ beats 72/81   medium · avg 58%       4.3%  blunt · at its level
+<a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   70.0%  ▂▄▂▃█▄▃▆▃●▂▂ beats 72/81   medium · avg 58%       4.2%  blunt · at its level
 <a href="https://arxiv.org/pdf/2504.00698v2">MMLU-Pro (maker)</a>                     69.6%  ▁▁·▁▁▁▃▂●▅█▁ beats 91/203  medium · avg 56%       3.6%  at its level · small run
 <a href="https://arxiv.org/pdf/2504.00698v2">LongBench v2 (maker)</a>                 43.4%  ▂·▁·▂▂▂●▃▄█▅ beats 13/38   very hard · avg 34%    3.1%  small run
 <a href="https://arxiv.org/pdf/2504.00698v2">RULER 128k (maker)</a>                   90.0%  ▂·▃▄▆██·●▂·▂ beats 32/36   easy · avg 71%         1.6%  small run

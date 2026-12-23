@@ -16,15 +16,15 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█▆●▅▃▅▂▁▁    #153 of 341    8.9%      4
-coding              ▁▁▁▃▆█▇●▅▄▂▁   #146 of 493*     11%      1
-chat &amp; writing      ▁▁▁▄▅▄▆█▆●▇▁    #77 of 417*    5.0%      1
+agent tasks         ▁▁▄█▆●▅▃▅▂▁▁    #153 of 341    9.0%      4
+coding              ▁▁▁▃▆█▇●▅▄▂▁   #146 of 493*     12%      1
+chat &amp; writing      ▁▁▁▄▅▄▆█▆●▇▁    #77 of 417*    5.1%      1
 math                ▁▂▃▆▇▄█●▂▁▁▁     #88 of 467     51%      3
 vision &amp; documents  ▁▁▂▂▁▂▄▂▅●█▄    #63 of 164*    3.7%      1
 web search          ▁▁▂●▃█▄▃▁▁▁▁     #72 of 90*    3.6%      2
 </pre>
 
-<details><summary>agent tasks · #153 of 341 · 8.9% of its score</summary>
+<details><summary>agent tasks · #153 of 341 · 9.0% of its score</summary>
 
 Beats [o3-pro](o3-pro.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
@@ -38,24 +38,24 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #146 of 493 · 11% of its score</summary>
+<details><summary>coding · #146 of 493 · 12% of its score</summary>
 
 Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Solar Pro 4](solar-pro-4.md), [Laguna XS 2.1 (33B-A3B)](laguna-xs-2-1.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1357.6  ▁▂▃●▅▆▆█▅▃▁▁ beats 30/155  avg 1002       11%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1357.6  ▁▂▃●▅▆▆█▅▃▁▁ beats 30/155  avg 1002       12%  sharp
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #77 of 417 · 5.0% of its score</summary>
+<details><summary>chat &amp; writing · #77 of 417 · 5.1% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [Mistral 5 Nano (Preview)](mistral-5-nano.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank higher overall. Trails [Nemotron Cascade 2 30B-A3B](nemotron-cascade-2-30b-a3b.md), [Gemma 4 31B](gemma-4-31b.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1441.7  ▁▁▁▃▃▂▄▇▅●▇▁ beats 310/400  avg 1267      5.0%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1441.7  ▁▁▁▃▃▂▄▇▅●▇▁ beats 310/400  avg 1267      5.1%  blunt
 </pre>
 
 </details>
@@ -101,7 +101,7 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         88.8%  ▁▁▁▁▂▃▅▄▄▇●▃ beats 174/242  hard · avg 40%          7.7%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                18.0%  █▁▁▁▂●▃▆▂▁▁▁ beats 76/180   very hard · avg 5.7%    6.5%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                18.0%  █▁▁▁▂●▃▆▂▁▁▁ beats 76/180   very hard · avg 5.7%    6.4%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    33.2%  ▁▃▂▂●█▄▄▄·▁▁ beats 36/114   very hard · avg 6.6%    2.1%  at its level · noisy
 <a href="https://arxiv.org/abs/2610.00609v1">Legal Research Bench (single-shot…</a>    4.1%  ▃▃█▃·●···█▃▃ beats 6/12     very hard · avg 0.9%    1.9%  too hard for it
 </pre>

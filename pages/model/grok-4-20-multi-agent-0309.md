@@ -34,7 +34,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 <details><summary>vision &amp; documents · #51 of 164 · 34% of its score</summary>
 
-Beats [MiniMax-M4](minimax-m4.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md), [Mistral 5 Flash (Preview)](mistral-5-flash.md) here, though they rank higher overall. Trails [Qwen3.6 Flash](qwen3-6-flash.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md), [Kimi K2.5](kimi-k2-5.md) here, though they rank lower overall.
+Beats [MiniMax-M4](minimax-m4.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md), [Mistral 5 Flash (Preview)](mistral-5-flash.md) here, though they rank higher overall. Trails [Qwen3.6 Flash](qwen3-6-flash.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md), [Qwen3.6 Plus](qwen3-6-plus.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run    difficulty  counts  why

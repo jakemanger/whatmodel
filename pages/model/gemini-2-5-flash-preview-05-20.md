@@ -61,7 +61,7 @@ test                      result  vs the others in its run    difficulty        
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2508.21376v2#A8.T19">AHELM Speech Robust Bench (LibriS…</a>    7.7%  ▂·█··▆▄·▂●·▄ beats 11/13  avg 31%                8.5%  typical
-<a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/hindigen_v1_results.json">HindiGen-v1 3C3H score (Inception…</a>   73.7%  ▁▁▁▁·▂·█▆●▇▁ beats 24/31  medium · avg 48%       5.7%  at its level
+<a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/hindigen_v1_results.json">HindiGen-v1 3C3H score (Inception…</a>   73.7%  ▁▁▁▁·▂·█▆●▇▁ beats 24/31  medium · avg 48%       5.8%  at its level
 <a href="https://arxiv.org/html/2508.21376v2#A8.T10">AHELM CoRe-Bench conversational a…</a>   64.4%  ▂·▄··▂▂·●▂█▄ beats 5/13   medium · avg 54%       3.5%  typical
 <a href="https://arxiv.org/html/2508.21376v2#A8.T8">AHELM VoxCeleb2 same-speaker dete…</a>   75.9%  ▂·▂·▂█▂▄▄··● beats 13/13  very hard · avg 54%    2.9%  sharp · noisy
 <a href="https://arxiv.org/html/2508.21376v2#A8.T8">AHELM LibriSpeech transcription b…</a>    7.7%  ▃···▃·█▃●▃▅█ beats 6/13   avg 10%                2.2%  typical

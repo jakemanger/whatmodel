@@ -49,7 +49,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2201.11903v6">ASDiv (maker)</a>                        46.6%  ▅▃▃▅··▃▃·●▃█ beats 8/12    easy · avg 84%          15%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2201.11903v6">CommonsenseQA (maker)</a>                53.6%  █······▁·●▁▃ beats 8/12    very easy · avg 88%    9.4%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2201.11903v6">AQuA-RAT (maker)</a>                     20.6%  █●·▁▁·····▂▁ beats 7/12    medium · avg 50%       4.8%  sharp · too hard for it · several runs
-<a href="https://arxiv.org/html/2203.11171v4">ARC Challenge (maker)</a>                55.1%  ▄▁▂▂▄▇█●▂▃▁▁ beats 98/145  easy · avg 86%         3.6%  sharp · at its level
+<a href="https://arxiv.org/html/2203.11171v4">ARC Challenge (maker)</a>                55.1%  ▄▁▂▂▄▇█●▂▃▁▁ beats 98/145  easy · avg 86%         3.7%  sharp · at its level
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Sports Understanding (m…</a>   59.5%  █·····▃·●·▄▁ beats 8/12    medium · avg 82%       3.6%  sharp
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Date Understanding (mak…</a>   21.5%  ▃·▅·▅▃▅·●▃·█ beats 8/12    medium · avg 53%       3.0%  at its level
 <a href="https://arxiv.org/html/2201.11903v6">StrategyQA (maker)</a>                   62.4%  █·····▅▃▃▅●█ beats 9/12    medium · avg 70%       2.0%  several runs

@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█▆▆●▃▅▂▁▁   #120 of 341*    1.6%      1
+agent tasks     ▁▁▄█▆▆●▃▅▂▁▁   #119 of 341*    1.6%      1
 coding          ▁▁▁▃●█▇▆▅▄▂▁   #426 of 493*    2.1%      1
 chat &amp; writing  ▁▁▁▄▅●▆█▆█▇▁   #303 of 417*    7.2%      2
 math            ▁▂▃▆●▄█▅▂▁▁▁    #295 of 467     13%      3
 </pre>
 
-<details><summary>agent tasks · #120 of 341 · 1.6% of its score</summary>
+<details><summary>agent tasks · #119 of 341 · 1.6% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall.
 
@@ -78,12 +78,12 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2511.23404v1">MMLU</a>                                 59.8%  ▄●···█·····▄ beats 1/5      easy · avg 75%      7.7%  at its level
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   35.5%  ▂●▅▂▆▃█▅█▅▃▆ beats 2/34     medium · avg 42%    6.6%  blunt · at its level
 <a href="https://arxiv.org/html/2511.23404v1">MMLU-Pro</a>                             23.9%  █●█···██···█ beats 1/5      medium · avg 44%    4.4%  typical
-<a href="https://arxiv.org/html/2511.23404v1">IFBench (aggregation unspecified)</a>    17.9%  ●··███··█··█ beats 0/5      hard · avg 32%      4.0%  typical
+<a href="https://arxiv.org/html/2511.23404v1">IFBench (aggregation unspecified)</a>    17.9%  ●··███··█··█ beats 0/5      hard · avg 32%      4.1%  typical
 <a href="https://arxiv.org/html/2511.23404v1">Multi-IF three-turn average</a>          58.9%  ▄··●▄··▄···▄ beats 2/5      easy · avg 71%      3.6%  at its level
 <a href="https://arxiv.org/html/2511.23404v1">MMMLU seven languages (Liquid)</a>       50.0%  ▄·●····█···▄ beats 1/5      medium · avg 60%    3.3%  at its level
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   16.2%  ▁▁·▁▂▂●█▄▅▄▄ beats 14/66    hard · avg 31%      3.2%  typical
-<a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md#evaluation">Global-MMLU (maker)</a>                  64.1%  ▄▄●▂···▂▂▄█▄ beats 4/15     medium · avg 71%    2.4%  at its level · small run
 <a href="https://arxiv.org/html/2511.23404v1">MGSM six languages, loose (Liquid)</a>   68.7%  ▄·●·█···▄··▄ beats 1/5      easy · avg 81%      2.4%  at its level
+<a href="https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/a07cc9a04f16550a088caea529712d1d335b0ac1/README.md#evaluation">Global-MMLU (maker)</a>                  64.1%  ▄▄●▂···▂▂▄█▄ beats 4/15     medium · avg 71%    2.3%  at its level · small run
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   67.5%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 135/276  medium · avg 73%    2.1%  at its level · noisy
 <a href="https://arxiv.org/html/2511.23404v1">GSM-Plus</a>                             58.9%  █·····█●█·██ beats 2/5      easy · avg 84%      2.0%  blunt · small run · several runs
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   59.0%  ▃·▁▁▂▁▂●█▇▄▁ beats 32/100   medium · avg 68%    1.6%  sharp · at its level · noisy

@@ -48,7 +48,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">LiveCodeBench v6 (window unspecif…</a>   73.2%  ▂▂▄▃▆▇▆●▇█▅▅ beats 40/78   medium · avg 51%        6.8%  at its level · small run
 <a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">SWE-bench Verified (maker)</a>           47.7%  ▁▁▁▁▁▁▂●█▆▁▁ beats 39/152  hard · avg 23%          6.8%  sharp · at its level · small run
 <a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">SWE-bench Multilingual (maker)</a>       30.8%  ▁··▂●▃▆█▃▂▁▁ beats 7/70    hard · avg 19%          4.6%  at its level · small run
-<a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">SciCode (level unspecified) (make…</a>   36.1%  ▁····▃▃▄●█▇▄ beats 20/45   hard · avg 19%          3.5%  at its level · small run
+<a href="https://huggingface.co/ibm-granite/granite-4.2-30b/blob/9e668ce1c538387ef24d3644e9b0606647762636/README.md">SciCode (level unspecified) (make…</a>   36.1%  ▁····▃▃▄●█▇▄ beats 20/45   hard · avg 19%          3.4%  at its level · small run
 </pre>
 
 </details>

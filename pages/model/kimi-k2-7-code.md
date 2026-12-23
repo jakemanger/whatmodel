@@ -6,7 +6,7 @@
 
 Moonshot AI · released 2026-06 · 1000B params (32B active) · modified-mit
 
-**score 68.7** ±0.8 · #107 of 772 · from 7 benchmark results across 2 sources
+**score 68.7** ±0.8 · #106 of 772 · from 7 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -38,7 +38,7 @@ Beats [Qwen3.8 27B](qwen3-8-27b.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md), 
 <pre>
 test                       result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   54.0%  ▁··▁▁▂▄●█▆▄▃ beats 40/109   very hard · avg 1.5%     37%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      12.2%  ▁▂▁●█▆▃▃▂▁▁▂ beats 13/90    very hard · avg 0.1%     27%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      12.2%  ▁▂▁●█▆▃▃▂▁▁▂ beats 13/90    very hard · avg 0.1%     28%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    95.6%  ▂▂▃▂▂▂▅▅▆●▂█ beats 169/231  very hard · avg 7.9%    2.5%  sharp · noisy
 </pre>
 
@@ -48,7 +48,7 @@ test                       result  vs the others in its run    difficulty       
 
 <pre>
 test                   result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>   14.0%  █▁▁▁●▄▃▆▂▁▁▁ beats 68/180   very hard · avg 5.7%    8.9%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>   14.0%  █▁▁▁●▄▃▆▂▁▁▁ beats 68/180   very hard · avg 5.7%    8.7%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>            87.9%  ▁▁▁▁▂▃▅▄▄●█▃ beats 163/242  hard · avg 40%          8.0%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>       36.5%  ▁▃▂▂●█▄▄▄·▁▁ beats 43/114   very hard · avg 6.6%    2.6%  at its level · noisy
 </pre>

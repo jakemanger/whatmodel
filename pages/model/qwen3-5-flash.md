@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-02 · proprietary
 
-**score 62.5** ±1.0 · #193 of 772 · from 9 benchmark results across 3 sources
+**score 62.5** ±1.0 · #192 of 772 · from 9 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -50,7 +50,7 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiMo-V2.5 (310B-A15B)](mimo-v2
 <pre>
 test                       result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>    9.5%  ▁··▁●▂▄▄█▆▄▃ beats 6/109    very hard · avg 1.5%     33%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    84.4%  ▂▂▃▂▂▂▅●▆▃▂█ beats 124/231  very hard · avg 7.9%    9.3%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    84.4%  ▂▂▃▂▂▂▅●▆▃▂█ beats 124/231  very hard · avg 7.9%    9.4%  sharp · at its level · noisy
 </pre>
 
 </details>
@@ -60,8 +60,8 @@ test                       result  vs the others in its run    difficulty       
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         82.3%  ▁▁▁▁▂▃▅▄▄●█▃ beats 134/242  hard · avg 40%           18%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                14.0%  █▁▁▁●▄▃▆▂▁▁▁ beats 67/180   very hard · avg 5.7%    5.6%  sharp · too hard for it · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         20.0%  ▆·▃●█▆▄▂▁▁▁▁ beats 38/103   very hard · avg 9.3%    2.8%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                14.0%  █▁▁▁●▄▃▆▂▁▁▁ beats 67/180   very hard · avg 5.7%    5.5%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         20.0%  ▆·▃●█▆▄▂▁▁▁▁ beats 38/103   very hard · avg 9.3%    2.9%  sharp · too hard for it · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    20.3%  ▁▃▂●▆█▄▄▄·▁▁ beats 19/114   very hard · avg 6.6%    2.8%  noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   89.5%  ▁▂▁▂▅●▂▃▃▃▁▁ beats 42/100   very easy · avg 90%     0.0%  blunt
 </pre>

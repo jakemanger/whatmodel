@@ -6,7 +6,7 @@
 
 SpeakLeash · released 2025-11 · 11.17B params · apache-2.0
 
-**score 54.3** ±2.0 · #314 of 772 · from 5 benchmark results across 4 sources
+**score 54.3** ±2.0 · #313 of 772 · from 5 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

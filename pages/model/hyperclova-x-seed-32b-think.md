@@ -27,7 +27,7 @@ Beats [o3](o3.md), [Inkling Small (266B-A12B)](inkling-small.md), [Inkling (975B
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">Terminal-Bench Hard (maker)</a>           9.9%  ▂▅▆▂▂●▂▂█▅▅▂ beats 13/27  very hard · avg 2.4%     24%  sharp · small run
-<a href="https://arxiv.org/html/2601.03286v1#S5.T5">τ²-bench Telecom (maker)</a>             65.1%  ▁·▄█▆●▂▃▄▂▃▁ beats 53/93  very hard · avg 14%      20%  sharp · at its level
+<a href="https://arxiv.org/html/2601.03286v1#S5.T5">τ²-bench Telecom (maker)</a>             65.1%  ▁·▄█▆●▂▃▄▂▃▁ beats 53/93  very hard · avg 14%      20%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">τ²-bench Retail (maker)</a>              71.6%  ▁····▂▁▃▆●▃▁ beats 34/48  medium · avg 39%         16%  at its level
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">τ²-bench Airline (maker)</a>             58.0%  ▁▁▁▁▃▂▁●▄▂▁▁ beats 22/47  hard · avg 30%           13%  at its level
 <a href="https://arxiv.org/html/2606.02404v1">K-BrowseComp-Verified (Korean web…</a>    2.3%  ●····█··▃█·▃ beats 0/8    very hard · avg 4.3%     11%  typical

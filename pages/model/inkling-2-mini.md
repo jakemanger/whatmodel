@@ -29,7 +29,7 @@ Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Muse Spark 1.1](muse-spark
 
 <pre>
 test                                     result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0955 IPS  ▁▁▁●▂█▂▂▂▁▁▁ beats 16/83  avg -0.530 IPS     12%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0925 IPS  ▁▁▁●▂█▂▂▂▁▁▁ beats 16/84  avg -0.532 IPS     12%  sharp
 </pre>
 
 </details>
@@ -87,7 +87,7 @@ test                               result  vs the others in its run   difficulty
 test                        result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>   17.5%  ●▆▇█▂▆▁▃▃▁▄▂ beats 1/56     very hard · avg 0.6%     10%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                 86.9%  ▁▁▁▁▂▃▅▄▄●█▃ beats 157/242  hard · avg 40%          6.2%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>        42.0%  █▁▁▁▂▄▃●▂▁▁▁ beats 132/180  very hard · avg 5.7%    5.9%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>        42.0%  █▁▁▁▂▄▃●▂▁▁▁ beats 132/180  very hard · avg 5.7%    5.7%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>             8.6%  ●▃▂▂▆█▄▄▄·▁▁ beats 3/114    very hard · avg 6.6%    1.8%  at its level · noisy
 </pre>
 
@@ -100,7 +100,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                         results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">Epoch AI</a>                             7   69% ▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          5   31% ▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          5   31% ▇▇▇▇
 prior: pull toward the middle             0% ▇
 weighted average                        = 67.9
 </pre>

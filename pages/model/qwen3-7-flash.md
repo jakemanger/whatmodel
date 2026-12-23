@@ -37,7 +37,7 @@ test                       result  vs the others in its run    difficulty       
 test                          result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   82.3%  ▁▁▁▁▂▃▅▄▄●█▃ beats 135/242  hard · avg 40%           20%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          23.0%  █▁▁▁▂▄●▆▂▁▁▁ beats 99/180   very hard · avg 5.7%     10%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   15.0%  ▆·●██▆▄▂▁▁▁▁ beats 22/103   very hard · avg 9.3%    6.0%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   15.0%  ▆·●██▆▄▂▁▁▁▁ beats 22/103   very hard · avg 9.3%    6.1%  sharp · too hard for it · noisy
 </pre>
 
 </details>

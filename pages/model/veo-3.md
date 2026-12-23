@@ -6,38 +6,38 @@
 
 Google · released 2025-07 · proprietary
 
-**score 62.7** ±1.6 · comparison only: no current run option verified · from 5 benchmark results across 3 sources
+**score 62.2** ±1.6 · comparison only: no current run option verified · from 5 benchmark results across 3 sources
 
 ## What it's good at
 
 <sub>● marks Veo 3 among every model on that task or test, worst to best.</sub>
 
 <pre>
-task            vs the others        rank  counts  tests
-text to video   ▆▅▆▆▆█▂●▂▄▃▁   #21 of 99*     54%      1
-image to video  ▁▁▁▃█▄●▃▃▃▃▁    #32 of 78     44%      3
+task            vs the others         rank  counts  tests
+text to video   ▆▅▆▆▆█▂●▂▄▃▁   #23 of 100*     54%      1
+image to video  ▁▁▁▃█▄●▃▃▃▃▁     #33 of 79     44%      3
 </pre>
 
-<details><summary>text to video · #21 of 99 · 54% of its score</summary>
+<details><summary>text to video · #23 of 100 · 54% of its score</summary>
 
-Beats [Wan 2.7](wan-2-7.md), [Wan 2.6](wan-2-6.md) here, though they rank higher overall.
+Beats [Wan 2.6](wan-2-6.md) here, though they rank higher overall.
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1339.1  ▂▂▃█▅·●▂▄▄▂▁ beats 26/46  avg 1162       54%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1339.1  ▂▂▃█▅·●▂▄▄▂▂ beats 26/47  avg 1167       54%  typical
 </pre>
 
 </details>
 
-<details><summary>image to video · #32 of 78 · 44% of its score</summary>
+<details><summary>image to video · #33 of 79 · 44% of its score</summary>
 
 Trails [Runway Gen-4.5](runway-gen-4-5.md), [PixVerse V5.6](pixverse-v5-6.md), [Kling 2.6 Pro](kling-2-6-pro.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1331.6  ▁▁▁▄▇▄●▃▃█▅▁ beats 24/44  avg 1205           32%  typical
-<a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G human preference aren…</a>  1112.2  ▄······██··● beats 6/6    avg 1014           10%  typical
-<a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G physical-AI video gen…</a>   82.2%  ▃······▅·█▅● beats 9/10   easy · avg 81%    2.3%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1331.6  ▁▁▁▄▇▄●▃▃█▅▂ beats 24/45  avg 1209           32%  typical
+<a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G human preference aren…</a>  1112.2  ▄······██··● beats 6/6    avg 1017          9.4%  typical
+<a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G physical-AI video gen…</a>   82.2%  ▃······▅·█▅● beats 9/10   easy · avg 82%    2.3%  blunt
 </pre>
 
 </details>
@@ -46,7 +46,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench zero-shot visual reas…</a>   20.5%  █··●·······█ beats 1/2    hard · avg 16%    0.8%  blunt · noisy · small run
+<a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench zero-shot visual reas…</a>   20.5%  █··●·······█ beats 1/2    hard · avg 17%    0.8%  blunt · noisy · small run
 </pre>
 
 </details>
@@ -57,11 +57,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   86% ▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   86% ▇▇▇▇▇▇▇▇▇▇
 <a name="paper-2512.01989v1-paibench"></a><a href="https://arxiv.org/html/2512.01989v1">PAI-Bench: A Comprehensive Benchmark Fo…</a>        2   12% ▇
 <a name="visual-vigor-bench"></a><a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench: How Far Are Visual Generat…</a>        1    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 62.7
+weighted average                                   = 62.2
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · PAI-Bench: A Comprehensive Benchmark For Physical AI ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · ViGoR-Bench: How Far Are Visual Generative Models From Zero-Shot Visual Reasoners? ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

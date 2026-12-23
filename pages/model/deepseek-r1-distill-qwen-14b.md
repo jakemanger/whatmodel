@@ -59,7 +59,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2606.08071v1">SurgiQ surgical MCQ (zero-shot, l…</a>   55.9%  ▂···▂▂·▃▂●██ beats 7/17     medium · avg 53%        2.5%  at its level
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   68.1%  ▃▁▁▁▁▁▁▁▂●▅▁ beats 147/276  medium · avg 73%        2.2%  at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   72.6%  ▃·▁▁▂▁▂▅●▇▄▁ beats 57/100   medium · avg 68%        1.7%  sharp · at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 1.0%  ●▁▁▁▂▄▃▆▂▁▁▁ beats 29/180   very hard · avg 5.7%    1.6%  sharp · too hard for it · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 1.0%  ●▁▁▁▂▄▃▆▂▁▁▁ beats 29/180   very hard · avg 5.7%    1.5%  sharp · too hard for it · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   53.8%  ▁▁▁▁▁▁▁●▄█▄▃ beats 23/146   easy · avg 83%          0.9%  noisy
 </pre>
 

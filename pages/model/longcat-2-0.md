@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others            rank  counts  tests
-agent tasks     ▁▁▄█▆▆●▃▅▂▁▁     #100 of 341*     24%      6
+agent tasks     ▁▁▄█▆▆●▃▅▂▁▁      #99 of 341*     24%      6
 coding                         not ranked yet       —      2
 chat &amp; writing  ▁▁▁▄▅▄▆█●█▇▁     #150 of 417*    5.2%      1
 math            ▁▂▃▆▇▄█●▂▁▁▁      #76 of 467*     15%      1
 web search      ▁▁▂▅▃●▄▃▁▁▁▁       #47 of 90*     12%      2
 </pre>
 
-<details><summary>agent tasks · #100 of 341 · 24% of its score</summary>
+<details><summary>agent tasks · #99 of 341 · 24% of its score</summary>
 
-Beats [GPT-5 Pro](gpt-5-pro.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [GLM-5.1](glm-5-1.md) here, though they rank lower overall.
+Beats [GPT-5 Pro](gpt-5-pro.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [GLM-5.1](glm-5-1.md), [Qwen3.5 397B-A17B](qwen3-5-397b-a17b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why

@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▆▆●▃▅▂▁▁   #102 of 341     68%      9
+agent tasks  ▁▁▄█▆▆●▃▅▂▁▁   #101 of 341     68%      9
 coding       ▁▁▁▃▆█▇▆●▄▂▁    #92 of 493     34%      3
 web search   █··········●       #1 of 2     16%      3
 </pre>
 
-<details><summary>agent tasks · #102 of 341 · 68% of its score</summary>
+<details><summary>agent tasks · #101 of 341 · 68% of its score</summary>
 
-Beats [GPT-5 Pro](gpt-5-pro.md), [GPT-5](gpt-5.md), [Gemini 3 Flash (Preview)](gemini-3-flash-preview.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Beam 1.0 501B A23B](beam-1-0-501b-a23b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md) here, though they rank lower overall.
+Beats [GPT-5 Pro](gpt-5-pro.md), [GPT-5](gpt-5.md), [Gemini 3 Flash (Preview)](gemini-3-flash-preview.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
@@ -70,7 +70,7 @@ test                                result  vs the others in its run  difficulty
 test                          result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">GPQA Diamond (maker)</a>           89.2%  ▁▁▁▁▁▃▄▆▇█●▂ beats 286/374  hard · avg 47%           16%  sharp · small run
 <a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">Humanity's Last Exam (maker)</a>   25.6%  ▁▁▁▄▆▇●█▆▂▂▁ beats 68/122   very hard · avg 5.0%    9.1%  at its level · small run
-<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">NL2Repo (maker)</a>                46.2%  ▂▂▂·▅▃▆█●█▆▅ beats 17/30    very hard · avg 14%     5.9%  at its level · small run
+<a href="https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/blob/10fbf86fed7ecee4a061f8b499a618f46001cac1/README.md">NL2Repo (maker)</a>                46.2%  ▂▂▂·▅▃▆█●█▆▅ beats 17/30    very hard · avg 14%     5.8%  at its level · small run
 </pre>
 
 </details>

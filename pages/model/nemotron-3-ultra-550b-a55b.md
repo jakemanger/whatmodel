@@ -16,20 +16,20 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▄█▆●▅▃▅▂▁▁   #141 of 341     30%      8
+agent tasks     ▁▁▄█▆●▅▃▅▂▁▁   #140 of 341     30%      8
 coding          ▁▁▁▃▆█▇▆●▄▂▁   #116 of 493     18%      6
 chat &amp; writing  ▁▁▁▄▅▄▆█▆●▇▁   #95 of 417*    3.4%      1
 math            ▁▂▃▆▇▄●▅▂▁▁▁   #148 of 467    5.9%      3
 web search      ▁▁●▅▃█▄▃▁▁▁▁    #81 of 90*    4.1%      2
 </pre>
 
-<details><summary>agent tasks · #141 of 341 · 30% of its score</summary>
+<details><summary>agent tasks · #140 of 341 · 30% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [Devstral 2 (2512)](devstral-2.md) here, though they rank lower overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.2340 IPS  ▁●▁▂▂█▂▂▂▁▁▁ beats 3/83   avg -0.530 IPS         9.5%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.2321 IPS  ▁●▁▂▂█▂▂▂▁▁▁ beats 3/84   avg -0.532 IPS          10%  sharp
 <a href="https://arxiv.org/html/2606.15007v1">SWE-bench Verified (maker)</a>                70.7%  ●····██·████ beats 0/6    hard · avg 24%         5.6%  sharp · at its level
 <a href="https://arxiv.org/html/2606.15007v1">SWE-bench Multilingual (maker)</a>            67.7%  ●··▄▄···▄▄·█ beats 0/6    hard · avg 31%         4.3%  at its level
 <a href="https://arxiv.org/html/2606.15007v1">Terminal-Bench 2.1 (maker)</a>                56.4%  █··▄●·▄····▄ beats 4/6    very hard · avg 15%    3.5%  sharp · at its level
@@ -70,7 +70,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 <details><summary>math · #148 of 467 · 5.9% of its score</summary>
 
-Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Nemotron-Cascade-14B-Thinking](nemotron-cascade-14b-thinking.md), [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md) here, though they rank lower overall.
+Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Nemotron-Cascade-14B-Thinking](nemotron-cascade-14b-thinking.md), [gpt-oss-120b](gpt-oss-120b.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
@@ -98,10 +98,10 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         85.4%  ▁▁▁▁▂▃▅▄▄●█▃ beats 149/242  hard · avg 46%           14%  sharp · several runs
-<a href="https://arxiv.org/html/2606.15007v1">Humanity's Last Exam (maker)</a>         26.7%  ▄··●▄··▄·▄·▄ beats 1/6      very hard · avg 5.9%    7.9%  at its level · several runs
-<a href="https://arxiv.org/html/2606.15007v1">GPQA (subset unspecified) (maker)</a>    87.0%  ▄●▄▄·▄·····▄ beats 2/6      hard · avg 50%          6.9%  sharp
+<a href="https://arxiv.org/html/2606.15007v1">Humanity's Last Exam (maker)</a>         26.7%  ▄··●▄··▄·▄·▄ beats 1/6      very hard · avg 5.9%    7.8%  at its level · several runs
+<a href="https://arxiv.org/html/2606.15007v1">GPQA (subset unspecified) (maker)</a>    87.0%  ▄●▄▄·▄·····▄ beats 2/6      hard · avg 50%          6.8%  sharp
 <a href="https://arxiv.org/html/2606.15007v1">MMLU-Pro (maker)</a>                     86.8%  ▄·····▄▄●·▄█ beats 3/6      medium · avg 55%        4.0%  typical
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                12.0%  █▁▁▁●▄▃▆▂▁▁▁ beats 64/180   very hard · avg 5.7%    3.8%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                12.0%  █▁▁▁●▄▃▆▂▁▁▁ beats 64/180   very hard · avg 5.7%    3.7%  sharp · noisy
 <a href="https://arxiv.org/html/2608.30181v1">Global-MMLU-Lite</a>                     90.9%  ▃······▅··●▃ beats 5/6      medium · avg 64%        3.2%  typical
 <a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         20.0%  ▆·▃●█▆▄▂▁▁▁▁ beats 40/103   very hard · avg 9.3%    2.6%  sharp · too hard for it · noisy
 <a href="https://arxiv.org/html/2606.15007v1">LongBench v2 (maker)</a>                 61.9%  ▂·▁·▂▂▂▃▃▄●▅ beats 31/38    very hard · avg 35%     2.0%  at its level
@@ -125,7 +125,7 @@ source                               results  share of the score
 <a name="report-2606.15007v1"></a><a href="https://arxiv.org/html/2606.15007v1">NVIDIA (submitted / maker-reported)</a>       18   49% ▇▇▇▇▇▇
 <a name="paper-2608.30181v1-ax-k2"></a><a href="https://arxiv.org/html/2608.30181v1">A.X K2 Technical Report</a>                    7   22% ▇▇▇
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">Epoch AI</a>                                   4   14% ▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                2   13% ▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                2   13% ▇▇
 <a name="paper-2609.13916v1-north-small-translate"></a><a href="https://arxiv.org/html/2609.13916v1">Cohere</a>                                     2    1% ▇
 prior: pull toward the middle                   0% ▇
 weighted average                              = 66.2

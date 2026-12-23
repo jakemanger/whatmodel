@@ -44,7 +44,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [Mistral Medium 3.5 (128B)](mistral-mediu
 <pre>
 test           result  vs the others in its run  difficulty      counts  why
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">GSM8K (maker)</a>   74.4%  █···█·██··█● beats 5/5    easy · avg 83%    6.8%  sharp · at its level
-<a href="https://arxiv.org/html/2401.04088v1#S3.T2">MATH (maker)</a>    28.4%  █·█·█·██···● beats 5/5    hard · avg 33%    4.0%  typical
+<a href="https://arxiv.org/html/2401.04088v1#S3.T2">MATH (maker)</a>    28.4%  █·█·█·██···● beats 5/5    hard · avg 33%    3.9%  typical
 </pre>
 
 </details>
@@ -55,7 +55,7 @@ test           result  vs the others in its run  difficulty      counts  why
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">ARC Challenge (maker)</a>                59.7%  ▄···▄···█▄·● beats 5/5      easy · avg 78%         8.5%  sharp · at its level
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">MMLU (maker)</a>                         70.6%  ▄····▄▄·▄··● beats 5/5      easy · avg 83%         8.1%  at its level
-<a href="https://arxiv.org/html/2401.04088v1#S3.T2">WinoGrande (maker)</a>                   77.2%  █··█·█·█●··█ beats 4/5      easy · avg 87%         4.5%  at its level
+<a href="https://arxiv.org/html/2401.04088v1#S3.T2">WinoGrande (maker)</a>                   77.2%  █··█·█·█●··█ beats 4/5      easy · avg 86%         4.5%  at its level
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">Natural Questions (closed book) (…</a>   30.6%  █·····▄▄▄··● beats 5/5      medium · avg 43%       4.5%  at its level
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">TriviaQA (maker)</a>                     71.5%  █···██··█·●█ beats 4/5      easy · avg 83%         3.8%  at its level
 <a href="https://arxiv.org/html/2401.04088v1#S3.T2">HellaSwag (maker)</a>                    84.4%  █···██···█●█ beats 4/5      very easy · avg 91%    3.0%  typical

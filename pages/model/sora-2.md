@@ -6,43 +6,43 @@
 
 OpenAI · released 2025-10 · proprietary
 
-**score 63.4** ±1.4 · comparison only: no current run option verified · from 11 benchmark results across 11 sources
+**score 63.0** ±1.4 · comparison only: no current run option verified · from 11 benchmark results across 11 sources
 
 ## What it's good at
 
 <sub>● marks Sora 2 among every model on that task or test, worst to best.</sub>
 
 <pre>
-task            vs the others       rank  counts  tests
-text to video   ▆▅▆▆▆█▂●▂▄▃▁   #23 of 99     55%      5
-image to video  ▁▁▁▃█▄▃●▃▃▃▁   #27 of 78     44%      6
+task            vs the others        rank  counts  tests
+text to video   ▆▅▆▆▆█▂●▂▄▃▁   #24 of 100     56%      5
+image to video  ▁▁▁▃█▄▃●▃▃▃▁    #28 of 79     44%      6
 </pre>
 
-<details><summary>text to video · #23 of 99 · 55% of its score</summary>
+<details><summary>text to video · #24 of 100 · 56% of its score</summary>
 
 <pre>
 test                                        result  vs the others in its run  difficulty                counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                               1342.5  ▂▂▃█▅·●▂▄▄▂▁ beats 28/46  avg 1162                     44%  typical
-<a href="https://arxiv.org/html/2510.08398v4#S3.T1">VideoVerse overall (Gemini 2.5 Pr…</a>  1298.94 / 1608  █·▄··▄·····● beats 5/5    easy · avg 1120.56 / 16…    3.6%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                               1342.5  ▂▂▃█▅·●▂▄▄▂▂ beats 28/47  avg 1167                     45%  typical
+<a href="https://arxiv.org/html/2510.08398v4#S3.T1">VideoVerse overall (Gemini 2.5 Pr…</a>  1298.94 / 1608  █·▄··▄·····● beats 5/5    easy · avg 1125.11 / 16…    3.6%  typical
 <a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench testmini (expert human…</a>           53.6%  ▅·▃█▃·▅●▅▃▃▃ beats 9/14   hard · avg 45%              3.3%  blunt · at its level
-<a href="https://arxiv.org/html/2512.09299v2#S3.T1">VABench T2AV micro Visual QA</a>                 79.9%  ▄····▄····▄● beats 3/4    easy · avg 69%              3.2%  typical
-<a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore (T2V)</a>                             86.1%  ▂··▂··█●▂··▆ beats 6/11   easy · avg 85%              0.9%  blunt
+<a href="https://arxiv.org/html/2512.09299v2#S3.T1">VABench T2AV micro Visual QA</a>                 79.9%  ▄····▄····▄● beats 3/4    easy · avg 70%              3.2%  typical
+<a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore (T2V)</a>                             86.1%  ▂··▂··█●▂··▆ beats 6/11   very easy · avg 85%         0.9%  blunt
 </pre>
 
 </details>
 
-<details><summary>image to video · #27 of 78 · 44% of its score</summary>
+<details><summary>image to video · #28 of 79 · 44% of its score</summary>
 
 Trails [Runway Gen-4.5](runway-gen-4-5.md), [Wan 2.6](wan-2-6.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2605.10434v1#S4.T4">WorldReasonBench human Elo (image…</a>  1118.0  ▃▃··█··●▃▃·▃ beats 5/8    avg 901                 25%  sharp
-<a href="https://arxiv.org/html/2511.17792v2#S4.T3">Target-Bench v2 (VGGT planning sc…</a>   20.7%  ▃·▃···▃▃●·▃▃ beats 4/8    very hard · avg 10%    8.3%  typical
+<a href="https://arxiv.org/html/2605.10434v1#S4.T4">WorldReasonBench human Elo (image…</a>  1118.0  ▃▃··█··●▃▃·▃ beats 5/8    avg 908                 24%  sharp
+<a href="https://arxiv.org/html/2511.17792v2#S4.T3">Target-Bench v2 (VGGT planning sc…</a>   20.7%  ▃·▃···▃▃●·▃▃ beats 4/8    very hard · avg 11%    8.2%  typical
 <a href="https://arxiv.org/html/2608.19583v3#S3.T2">VGI-Bench visual reasoning (I2V)</a>     36.7%  ▄▄···▄▄●·█·▄ beats 5/8    hard · avg 21%         4.5%  at its level
-<a href="https://arxiv.org/html/2609.11242v1#S4.T2">VWG-Bench think-with-video reason…</a>   68.8%  █··▄······●█ beats 3/5    medium · avg 51%       3.6%  at its level
-<a href="https://arxiv.org/html/2606.18943v1#A5.T4">Physics-IQ Verified (I2V, best-pr…</a>   26.5%  █●···█··█·██ beats 1/5    hard · avg 25%         1.8%  blunt · at its level
-<a href="https://arxiv.org/html/2511.16668v1#S3.T2">V-ReasonBench (average pass@5)</a>       43.9%  █·····▄···▄● beats 4/4    hard · avg 19%         1.4%  at its level · noisy
+<a href="https://arxiv.org/html/2609.11242v1#S4.T2">VWG-Bench think-with-video reason…</a>   68.8%  █··▄······●█ beats 3/5    medium · avg 52%       3.6%  at its level
+<a href="https://arxiv.org/html/2606.18943v1#A5.T4">Physics-IQ Verified (I2V, best-pr…</a>   26.5%  █●···█··█·██ beats 1/5    hard · avg 26%         1.8%  blunt · at its level
+<a href="https://arxiv.org/html/2511.16668v1#S3.T2">V-ReasonBench (average pass@5)</a>       43.9%  █·····▄···▄● beats 4/4    hard · avg 19%         1.3%  at its level · noisy
 </pre>
 
 </details>
@@ -53,10 +53,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   44% ▇▇▇▇▇
-<a name="video-worldreasonbench"></a><a href="https://arxiv.org/html/2605.10434v1#S4.T4">WorldReasonBench: Human-Aligned Stress …</a>        1   25% ▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   45% ▇▇▇▇▇
+<a name="video-worldreasonbench"></a><a href="https://arxiv.org/html/2605.10434v1#S4.T4">WorldReasonBench: Human-Aligned Stress …</a>        1   24% ▇▇▇
 <a name="visual-gap-target-bench"></a><a href="https://arxiv.org/html/2511.17792v2#S4.T3">Target-Bench: Can Video World Models Ac…</a>        1    8% ▇
-<a name="visual-vgi"></a><a href="https://arxiv.org/html/2608.19583v3#S3.T2">VGI-Bench: Probing Visual Intelligence …</a>        1    5% ▇
+<a name="visual-vgi"></a><a href="https://arxiv.org/html/2608.19583v3#S3.T2">VGI-Bench: Probing Visual Intelligence …</a>        1    4% ▇
 <a name="visual-vwg-bench"></a><a href="https://arxiv.org/html/2609.11242v1#S4.T2">From Evaluation to Enhancement: Benchma…</a>        1    4% ▇
 <a name="video-videoverse"></a><a href="https://arxiv.org/html/2510.08398v4#S3.T1">VideoVerse: Does Your T2V Generator Hav…</a>        1    4% ▇
 <a name="visual-scivbench"></a><a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench: Evaluating Knowledge- and R…</a>        1    3% ▇
@@ -65,7 +65,7 @@ source                                    results  share of the score
 <a name="visual-v-reasonbench"></a><a href="https://arxiv.org/html/2511.16668v1#S3.T2">V-ReasonBench: Toward Unified Reasoning…</a>        1    1% ▇
 <a name="visual-humanscore"></a><a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore: Benchmarking Human Motions …</a>        1    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 63.4
+weighted average                                   = 63.0
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · WorldReasonBench: Human-Aligned Stress Testing of Video Generators as Future World-State Predictors ([CC-BY-4.0](../../licenses/video-worldreasonbench.txt)) · Target-Bench: Can Video World Models Achieve Mapless Path Planning with Semantic Targets? ([CC-BY-4.0](../../licenses/visual-gap-target-bench.txt)) · VGI-Bench: Probing Visual Intelligence in Video Generation Models ([CC-BY-4.0](../../licenses/visual-vgi.txt)) · From Evaluation to Enhancement: Benchmarking and Improving Think-with-Video Reasoning for Video Generative Models ([CC-BY-4.0](../../licenses/visual-vwg-bench.txt)) · VideoVerse: Does Your T2V Generator Have World Model Capability to Synthesize Videos? ([CC-BY-4.0](../../licenses/video-videoverse.txt)) · Sci-VBench: Evaluating Knowledge- and Reasoning-Intensive Video Generation in Science Domains ([CC-BY-4.0](../../licenses/visual-scivbench.txt)) · VABench: A Comprehensive Benchmark for Audio-Video Generation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Physics-IQ Verified ([CC-BY-4.0](../../licenses/visual-physics-verified.txt)) · V-ReasonBench: Toward Unified Reasoning Benchmark Suite for Video Generation Models ([CC-BY-4.0](../../licenses/visual-v-reasonbench.txt)) · HumanScore: Benchmarking Human Motions in Generated Videos ([CC-BY-4.0](../../licenses/visual-humanscore.txt))</sub>

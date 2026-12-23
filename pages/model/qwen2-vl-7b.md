@@ -57,7 +57,7 @@ test                                                         result  vs the othe
 <a href="https://arxiv.org/html/2409.12191v2">MMMU Pro (maker)</a>                                              43.5%  ▃·█·●▃▃▃▅▅▃█ beats 5/16    medium · avg 47%            6.5%  at its level
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>                              1031.2  ▁▁▂▂●▂▃▄▅▆██ beats 18/160  avg 1070                    5.4%  blunt
 <a href="https://arxiv.org/html/2409.12191v2">MATH-Vision (maker)</a>                                           16.3%  ▁●▁▁··▄▁▃▇▇█ beats 1/25    hard · avg 27%              3.7%  small run
-<a href="https://arxiv.org/html/2503.12329v1">CapArena-Auto detailed image capt…</a>                         -49.0000  ▃●▃·▃█·▅▃▃▃▃ beats 1/12    avg -0.948                  3.7%  typical
+<a href="https://arxiv.org/html/2503.12329v1">CapArena-Auto detailed image capt…</a>                         -49.0000  ▃●▃·▃█·▅▃▃▃▃ beats 1/12    avg -0.945                  3.7%  typical
 <a href="https://arxiv.org/html/2409.12191v2">HallusionBench (maker)</a>                                        50.6%  ▃·▃·●▃▅▅▃▅█▅ beats 2/16    medium · avg 55%            3.7%  blunt · at its level
 <a href="https://arxiv.org/html/2409.12191v2">ChartQA (maker)</a>                                               83.0%  ▂··▂·●▃·▅▂▆█ beats 2/17    very easy · avg 85%         3.6%  blunt · several runs
 <a href="https://arxiv.org/html/2409.12191v2">DocVQA (maker)</a>                                                94.5%  ▃··▅▃●▃█▃█▅▅ beats 5/17    very easy · avg 95%         3.3%  blunt · maxed out

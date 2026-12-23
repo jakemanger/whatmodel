@@ -55,7 +55,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">AIME 2025 (maker)</a>                    89.0%  ▁·▁▁▂▃▅▇█●▃▂ beats 114/144  medium · avg 50%     12%  sharp · small run
 <a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">AIME 2026 (maker)</a>                    92.0%  ▁▁▁▁▂▁▆●█▂·▁ beats 33/65    medium · avg 56%     11%  sharp · small run
 <a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">HMMT 2025 (edition unspecified) (…</a>   83.1%  ▃█▇▅▇●▁·▁··▁ beats 26/32    medium · avg 35%    9.0%  sharp · small run
-<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">IMO-AnswerBench (maker)</a>              73.0%  ▁▁·▁▁▁●▅█▄▃▃ beats 12/47    hard · avg 34%      8.8%  at its level · small run
+<a href="https://huggingface.co/ai-sage/GigaChat3.5-432B-A28B-Reasoning/blob/02f55379ac0b20abd9378791bffd6254725e6f5c/README.md">IMO-AnswerBench (maker)</a>              73.0%  ▁▁·▁▁▁●▅█▄▃▃ beats 12/47    hard · avg 34%      8.7%  at its level · small run
 </pre>
 
 </details>

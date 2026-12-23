@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-04 · proprietary
 
-**score 65.9** ±1.5 · #23 of 96 · from 6 benchmark results across 5 sources
+**score 65.4** ±1.5 · #23 of 96 · from 6 benchmark results across 5 sources
 
 ## What it's good at
 
@@ -14,28 +14,28 @@ Alibaba · released 2026-04 · proprietary
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▅▃▅▃▅█▂●▁▃▃▁   #17 of 72*     47%      1
-image to video  ▁▂·▃█▆▃●▅▃▆▁    #20 of 53     45%      3
+text to video   ▅▃▅▃▅█▂●▁▃▃▁   #17 of 72*     48%      1
+image to video  ▁▂·▄█▆▄▅●▄▆▁    #19 of 53     44%      3
 </pre>
 
-<details><summary>text to video · #17 of 72 · 47% of its score</summary>
+<details><summary>text to video · #17 of 72 · 48% of its score</summary>
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1338.3  ▂▂▃█▅·●▂▄▄▂▁ beats 25/46  avg 1162       47%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1338.3  ▂▂▃█▅·●▂▄▄▂▂ beats 25/47  avg 1167       48%  typical
 </pre>
 
 </details>
 
-<details><summary>image to video · #20 of 53 · 45% of its score</summary>
+<details><summary>image to video · #19 of 53 · 44% of its score</summary>
 
-Beats [HappyHorse 1.1](happyhorse-1-1.md) here, though they rank higher overall.
+Beats [Veo 3.1](veo-3-1.md), [Veo 3.1 Fast](veo-3-1-fast.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1429.7  ▁▁▁▄▇▄▇▃●█▅▁ beats 30/44  avg 1205           28%  typical
-<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>  1009.0  ▂··▂▂●█▆▂▂▆▄ beats 4/19   avg 781            12%  sharp
-<a href="https://arxiv.org/html/2608.19583v3#S3.T2">VGI-Bench visual reasoning (I2V)</a>     35.7%  ▄▄···▄●█·█·▄ beats 3/8    hard · avg 21%    5.0%  at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1429.7  ▁▁▁▄▇▄▇▃●█▅▂ beats 30/45  avg 1209           28%  typical
+<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>  1009.0  ▂··▂▂●█▆▂▂▆▄ beats 4/19   avg 788            11%  sharp
+<a href="https://arxiv.org/html/2608.19583v3#S3.T2">VGI-Bench visual reasoning (I2V)</a>     35.7%  ▄▄···▄●█·█·▄ beats 3/8    hard · avg 21%    4.9%  at its level
 </pre>
 
 </details>
@@ -44,7 +44,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2511.17649v5#S4.T3">SWITCH interactive-interface I2V …</a>   34.4%  ●██··█·····█ beats 0/4    very hard · avg 29%    5.2%  typical
+<a href="https://arxiv.org/html/2511.17649v5#S4.T3">SWITCH interactive-interface I2V …</a>   34.4%  ●██··█·····█ beats 0/4    very hard · avg 29%    5.1%  typical
 <a href="https://arxiv.org/html/2605.14843v1#S4.T1">MechVerse mechanical-motion I2V (…</a>   75.9%  ▂···▂······● beats 4/5    easy · avg 66%         1.8%  blunt
 </pre>
 
@@ -56,13 +56,13 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   75% ▇▇▇▇▇▇▇▇▇
-<a name="visual-rapid-physics"></a><a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata/world-model-physics published …</a>        1   12% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   76% ▇▇▇▇▇▇▇▇▇
+<a name="visual-rapid-physics"></a><a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata/world-model-physics published …</a>        1   11% ▇
 <a name="visual-switch-bench"></a><a href="https://arxiv.org/html/2511.17649v5#S4.T3">SWITCH: Benchmarking Modeling and Handl…</a>        1    5% ▇
 <a name="visual-vgi"></a><a href="https://arxiv.org/html/2608.19583v3#S3.T2">VGI-Bench: Probing Visual Intelligence …</a>        1    5% ▇
 <a name="visual-mechverse"></a><a href="https://arxiv.org/html/2605.14843v1#S4.T1">MechVerse: Evaluating Physical Motion C…</a>        1    2% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 65.9
+weighted average                                   = 65.4
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Rapidata/world-model-physics published dataset-card rankings ([CC-BY-4.0](../../licenses/visual-rapid-physics.txt)) · SWITCH: Benchmarking Modeling and Handling of Tangible Interfaces in Long-horizon Embodied Scenarios ([CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/)) · VGI-Bench: Probing Visual Intelligence in Video Generation Models ([CC-BY-4.0](../../licenses/visual-vgi.txt)) · MechVerse: Evaluating Physical Motion Consistency in Video Generation Models ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

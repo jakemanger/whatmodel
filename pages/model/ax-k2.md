@@ -50,7 +50,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2608.30181v1">GPQA Diamond (maker)</a>                 85.6%  ▄·····●█▄▄·▄ beats 1/6    hard · avg 46%           35%  sharp
 <a href="https://arxiv.org/html/2608.30181v1">Humanity's Last Exam (maker)</a>         27.8%  ▂········●·▂ beats 3/6    very hard · avg 5.7%     16%  at its level
 <a href="https://arxiv.org/html/2608.30181v1">Global-MMLU-Lite (maker)</a>             87.6%  ▃······●··█▃ beats 2/6    medium · avg 64%         14%  typical
-<a href="https://arxiv.org/html/2608.30181v1">IFBench (aggregation unspecified)…</a>   75.9%  ▃······●▃▃·▃ beats 2/6    medium · avg 47%        8.8%  typical
+<a href="https://arxiv.org/html/2608.30181v1">IFBench (aggregation unspecified)…</a>   75.9%  ▃······●▃▃·▃ beats 2/6    medium · avg 47%        8.9%  typical
 </pre>
 
 </details>

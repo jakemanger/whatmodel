@@ -73,7 +73,7 @@ Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Gemini 3.5 Flash-Lite](gemini-3-5-
 test                        result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2603.19220v2">AIME 2025 (maker)</a>            89.1%  ▁·▁▁▂▃▅▇█●▃▂ beats 115/144  easy · avg 66%      8.8%  sharp
 <a href="https://arxiv.org/html/2603.19220v2">AIME 2026 (maker)</a>            89.9%  ▁▁▁▁▂▁●██▂·▁ beats 26/65    easy · avg 68%      6.7%  sharp
-<a href="https://arxiv.org/html/2603.19220v2">IMO-AnswerBench (maker)</a>      70.4%  ▁▁·▁▁▁●▅█▄▃▃ beats 11/47    medium · avg 46%    5.8%  at its level
+<a href="https://arxiv.org/html/2603.19220v2">IMO-AnswerBench (maker)</a>      70.4%  ▁▁·▁▁▁●▅█▄▃▃ beats 11/47    medium · avg 46%    5.7%  at its level
 <a href="https://arxiv.org/html/2603.19220v2">HMMT February 2025 (maker)</a>   84.6%  ▁▁▁▂▁▅▅●█▇▁▃ beats 15/32    easy · avg 74%      3.1%  small run
 </pre>
 

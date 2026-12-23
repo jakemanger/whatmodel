@@ -4,16 +4,63 @@
 
 # Dreamina Seedance 2.6
 
-ByteDance · released 2026-12
+ByteDance · released 2026-12 · proprietary
 
-BytePlus ModelArk model page: Dreamina-Seedance-2.6, Model ID dreamina-seedance-2-6-261215, tagged 'Trial'; 'Compared with Seedance-2.5, Seedance-2.6 renders fast-paced action more convincingly...'. 720p/1080p/4k, 4-30 s, 24 fps; text, image, video and audio references; edit and extension. The pricing page's rate table could not be read unambiguously, so no price is recorded.
+**score 83.9** ±1.6 · comparison only: no current run option verified · from 3 benchmark results across 1 source
 
-[Catalogue source](https://ai.byteplus.com/ark/region:ap-southeast-1/model/detail?Id=dreamina-seedance-2-6)
+## What it's good at
 
-No reviewed benchmark results yet. This catalogue entry has no score or rank.
+<sub>● marks Dreamina Seedance 2.6 among every model on that task or test, worst to best.</sub>
+
+<pre>
+task            vs the others        rank  counts  tests
+text to video   ▆▅▆▆▆█▂▄▂▄▃●   #2 of 100*     55%      1
+image to video  ▁▁▁▃█▄▃▃▃▃▃●    #2 of 79*     33%      1
+video editing   █·▄▄·▄·█▄██●    #2 of 14*     11%      1
+</pre>
+
+<details><summary>text to video · #2 of 100 · 55% of its score</summary>
+
+<pre>
+test           result  vs the others in its run  difficulty  counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1582.8  ▂▂▃█▅·▅▂▄▄▂● beats 46/47  avg 1167       55%  typical
+</pre>
+
+</details>
+
+<details><summary>image to video · #2 of 79 · 33% of its score</summary>
+
+<pre>
+test                  result  vs the others in its run  difficulty  counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1571.2  ▁▁▁▄▇▄▇▃▃█▅● beats 44/45  avg 1209       33%  typical
+</pre>
+
+</details>
+
+<details><summary>video editing · #2 of 14 · 11% of its score</summary>
+
+<pre>
+test              result  vs the others in its run  difficulty  counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1443.0  █·▄▄·▄·█▄██● beats 12/13  avg 1138       11%  typical
+</pre>
+
+</details>
+
+## How the score was worked out
+
+Each result implies a score on its own, after adjusting for how hard that test is and who ran it. The model's score is their weighted average, with a small pull toward the middle for thinly tested models. Each test's weight is its *counts* column above; here it is added up by who ran the tests. [Method](../method.md)
+
+<pre>
+source                         results  share of the score
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          3   99% ▇▇▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle             1% ▇
+weighted average                        = 83.9
+</pre>
+
+<sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>
 
 ## How to run it
 
 No verified API or local download yet.
 
-[Sources and licences](../method.md#sources) · [raw data](../../data/results.json) · [interactive version](https://whatmodel.sh/model/seedance-2-6)
+[interactive version](https://whatmodel.sh/model/seedance-2-6) · [JSON](https://whatmodel.sh/api?format=json&all=1)

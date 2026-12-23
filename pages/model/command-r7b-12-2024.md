@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●▆▆▅▃▅▂▁▁    #289 of 341     19%      3
+agent tasks     ▁▁▄●▆▆▅▃▅▂▁▁    #288 of 341     19%      3
 coding          ▁▁▁▃●█▇▆▅▄▂▁    #403 of 493     35%      5
 chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁   #246 of 417*     12%      2
 </pre>
 
-<details><summary>agent tasks · #289 of 341 · 19% of its score</summary>
+<details><summary>agent tasks · #288 of 341 · 19% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank higher overall. Trails [Granite 4.0 H 1B](granite-4-0-h-1b.md), [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 

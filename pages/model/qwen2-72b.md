@@ -58,7 +58,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                         39.1%  ▂▂▅▆●█▆▃▅▂▃▄ beats 30/92  hard · avg 32%         5.3%  sharp · at its level
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/math-l5.summary.json">MATH Level 5 (ZeroEval, 721 probl…</a>   38.3%  ▁▁▁▆█▂●▇▄··▂ beats 19/38  hard · avg 33%         3.2%  sharp · at its level
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/gsm.summary.json">GSM8K (ZeroEval, zero-shot)</a>          92.7%  ▁▄·▁▄█▅▅▅●██ beats 27/43  very easy · avg 88%    2.7%  sharp
-<a href="https://arxiv.org/html/2409.12122v1">Minerva MATH (maker)</a>                 31.6%  ▃·····▃··●▅▅ beats 4/8    medium · avg 35%       2.7%  at its level
+<a href="https://arxiv.org/html/2409.12122v1">Minerva MATH (maker)</a>                 31.6%  ▃·····▃··●▅▅ beats 4/8    medium · avg 35%       2.6%  at its level
 <a href="https://arxiv.org/html/2409.12122v1">GSM8K (maker)</a>                        93.2%  ▄···█▄▄·●·▄█ beats 5/8    very easy · avg 93%    2.0%  sharp · maxed out
 <a href="https://arxiv.org/html/2409.12122v1">MATH (subset unspecified) (maker)</a>    69.0%  ▃····▃·●·▅·█ beats 2/8    easy · avg 75%         1.4%  typical
 </pre>

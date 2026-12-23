@@ -29,7 +29,7 @@ Trails [GLM-5.1](glm-5-1.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md),
 
 <pre>
 test                                     result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.1158 IPS  ▁▁▁●▂█▂▂▂▁▁▁ beats 12/83  avg -0.530 IPS       26%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.1154 IPS  ▁▁▁●▂█▂▂▂▁▁▁ beats 12/84  avg -0.532 IPS       27%  sharp
 <a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=3">Terminal-Bench 2.1 (maker)</a>                82.9%  ▁·▁·▁▁▄▃▅█●█ beats 65/85  hard · avg 30%      5.4%  sharp · small run
 <a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">JobBench (maker)</a>                          61.6%  ▃······▃·●▅▃ beats 2/7    hard · avg 28%      3.6%  at its level
 <a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">DeepSearchQA (maker)</a>                      85.9%  ▄··▂···▂●··█ beats 5/9    medium · avg 62%    3.5%  typical
@@ -86,7 +86,7 @@ test                  result  vs the others in its run  difficulty        counts
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                27.0%  █▁▁▁▂▄●▆▂▁▁▁ beats 104/180  very hard · avg 5.7%     17%  sharp · at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    60.3%  ▁▃▂▂▆█●▄▄·▁▁ beats 86/114   very hard · avg 6.6%    4.3%  at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    60.3%  ▁▃▂▂▆█●▄▄·▁▁ beats 86/114   very hard · avg 6.6%    4.2%  at its level · noisy
 <a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=2">AutomationBench public set (Zapie…</a>   38.2%  ●······▄█··█ beats 1/6      very hard · avg 15%     1.8%  at its level · small run
 </pre>
 
@@ -98,8 +98,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     4   64% ▇▇▇▇▇▇▇▇
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Epoch AI</a>                                        2   22% ▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     4   64% ▇▇▇▇▇▇▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Epoch AI</a>                                        2   21% ▇▇▇
 <a name="first-party-meta-scores"></a><a href="https://research.meta.ai/static/muse-spark-1-3-multimodal-evaluation-methodology#page=3">Meta vendor-reported benchmark scores f…</a>        4   14% ▇▇
 prior: pull toward the middle                        0% ▇
 weighted average                                   = 70.7

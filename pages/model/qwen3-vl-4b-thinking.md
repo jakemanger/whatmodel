@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█●▆▅▃▅▂▁▁   #208 of 341*    2.1%      1
+agent tasks         ▁▁▄█●▆▅▃▅▂▁▁   #207 of 341*    2.1%      1
 coding              ▁▁▁▃▆●▇▆▅▄▂▁   #300 of 493*    4.0%      1
 chat &amp; writing      ▁▁▁▄▅▄▆●▆█▇▁   #222 of 417*    2.8%      1
 math                ▁▂▃▆▇▄●▅▂▁▁▁   #185 of 467*     10%      2
 vision &amp; documents  ▁▁▂▂▁▂●▂▅▇█▄    #119 of 164     51%     15
 </pre>
 
-<details><summary>agent tasks · #208 of 341 · 2.1% of its score</summary>
+<details><summary>agent tasks · #207 of 341 · 2.1% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 

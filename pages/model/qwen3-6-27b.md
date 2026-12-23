@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█▆▆●▃▅▂▁▁   #107 of 341     19%     12
+agent tasks         ▁▁▄█▆▆●▃▅▂▁▁   #106 of 341     19%     12
 coding              ▁▁▁▃▆█▇▆●▄▂▁   #108 of 493     15%      7
 math                ▁▂▃▆▇▄●▅▂▁▁▁   #118 of 467     26%      9
 vision &amp; documents  ▁▁▂▂▁▂▄▂▅●█▄    #59 of 164    9.5%     14
 web search          ▁▁▂●▃█▄▃▁▁▁▁    #65 of 90*    0.6%      1
 </pre>
 
-<details><summary>agent tasks · #107 of 341 · 19% of its score</summary>
+<details><summary>agent tasks · #106 of 341 · 19% of its score</summary>
 
-Beats [GPT-5](gpt-5.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank lower overall.
+Beats [GPT-5](gpt-5.md), [Gemini 3 Flash (Preview)](gemini-3-flash-preview.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
@@ -122,7 +122,7 @@ test          result  vs the others in its run  difficulty        counts  why
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         85.9%  ▁▁▁▁▂▃▅▄▄●█▃ beats 152/242  hard · avg 46%           12%  sharp · several runs
 <a href="https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/README.md">Humanity's Last Exam (maker)</a>         24.0%  ▁▁▁▄▆▇●█▆▂▂▁ beats 61/122   very hard · avg 5.3%    3.7%  several runs
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                22.0%  █▁▁▁▂●▃▆▂▁▁▁ beats 97/180   very hard · avg 5.7%    2.8%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                22.0%  █▁▁▁▂●▃▆▂▁▁▁ beats 97/180   very hard · avg 5.7%    2.7%  sharp · noisy
 <a href="https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/README.md">NL2Repo (maker)</a>                      36.2%  ▄·····█·▄●·▄ beats 4/5      very hard · avg 10%     2.3%  at its level · several runs
 <a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>          7.0%  ●·▃██▆▄▂▁▁▁▁ beats 11/103   very hard · avg 9.3%    2.0%  sharp · too hard for it · noisy
 <a href="https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/README.md">MMLU-Pro (maker)</a>                     86.2%  ▁▁·▁▁▁▃▂▄▅●▁ beats 195/203  medium · avg 58%        1.8%  typical

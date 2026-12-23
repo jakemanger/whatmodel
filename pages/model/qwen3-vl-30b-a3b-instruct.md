@@ -98,7 +98,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/pdf/2511.21631v2#page=22">GPQA (subset unspecified) (maker)</a>    70.4%  ▂····▂·▂▂█●█ beats 10/14  hard · avg 51%      8.8%  sharp · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=22">MMLU-Pro (maker)</a>                     77.8%  ▄·▄·▄▄▄▄█▄●█ beats 9/12   medium · avg 64%    6.8%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=22">MMLU-Redux (maker)</a>                   88.4%  ▃··▃·▃·█▃●▃▅ beats 7/11   easy · avg 80%      5.0%  typical
-<a href="https://arxiv.org/html/2604.18224v1">WebCompass (overall)</a>                 28.1%  ●·▃▃▃···▃·▃█ beats 0/9    hard · avg 20%      4.4%  at its level
+<a href="https://arxiv.org/html/2604.18224v1">WebCompass (overall)</a>                 28.1%  ●·▃▃▃···▃·▃█ beats 0/9    hard · avg 20%      4.5%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=22">SuperGPQA (maker)</a>                    53.1%  ▄··▄·▄▄▄█▄●█ beats 8/11   medium · avg 39%    4.1%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">AndroidWorld (maker)</a>                 54.3%  ▃··▃▅▃▃●▃▃·█ beats 6/11   medium · avg 44%    3.1%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">LVBench (maker)</a>                      62.5%  ▅··▃·▅▃▃·●·▃ beats 7/10   medium · avg 52%    3.0%  at its level

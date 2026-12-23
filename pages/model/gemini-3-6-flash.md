@@ -29,7 +29,7 @@ Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Muse Spark 1.1](muse-spark
 
 <pre>
 test                                     result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/46919c467f7f93d9609b668a283bcd20d87c28bc/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0768 IPS  ▁▁▁▂●█▂▂▂▁▁▁ beats 17/83  avg -0.530 IPS          6.8%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/46919c467f7f93d9609b668a283bcd20d87c28bc/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0768 IPS  ▁▁▁▂●█▂▂▂▁▁▁ beats 17/84  avg -0.532 IPS          6.9%  sharp
 <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/guides/gemini-3-7-flash#whats-new">Terminal-Bench 2.1 (maker)</a>                73.0%  ▁·▁·▁▁▄▃▅█●█ beats 52/85  hard · avg 29%          3.2%  sharp · small run · several runs
 <a href="https://arxiv.org/html/2609.38335v1">E2E-SWE (build a working codebase…</a>        11.7%  ●··▅··▃█▃▅▃▅ beats 0/12   very hard · avg 4.8%    1.5%  sharp · at its level
 <a href="https://deepmind.google/models/model-cards/gemini-3-7-flash/#evaluation">Terminal-Bench 3.0 (maker)</a>                 5.4%  ●·█··██···██ beats 0/5    very hard · avg 2.3%    0.5%  small run
@@ -71,7 +71,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0626_outputs/blob/f782eef32107837304e2ecd4e78b4cb60ee1e122/data/train-00000-of-00001.parquet">MathArena ArXivMath June 2026 (48…</a>   56.9%  ▂···▃·●█▆▅▃▃ beats 6/22     very hard · avg 6.2%    6.2%  sharp · at its level
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0426_outputs/blob/31b49f173ea747a53fb613b8c8f24b6b4bdf6fcf/data/train-00000-of-00001.parquet">MathArena ArXivMath April 2026 (4…</a>   52.5%  ▁·····▅●█▄·▁ beats 8/20     very hard · avg 8.7%    5.8%  sharp · at its level
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0526_outputs/blob/85f1009458c2d2e1527d3e592d04cf40ee8b3a90/data/train-00000-of-00001.parquet">MathArena ArXivMath May 2026 (40 …</a>   54.2%  ▁··▁▄●▅▁·▃·▃ beats 7/19     very hard · avg 11%     2.3%  sharp · at its level
-<a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0626_outputs/blob/c4fac0ea2939a252ea72e9712fa49c639becb252/data/train-00000-of-00001.parquet">MathArena BrokenArXiv June 2026 (…</a>   12.0%  ▃·●▃█▃·▂···▃ beats 2/18     very hard · avg 0.8%    2.0%  sharp · at its level · noisy
+<a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0626_outputs/blob/c4fac0ea2939a252ea72e9712fa49c639becb252/data/train-00000-of-00001.parquet">MathArena BrokenArXiv June 2026 (…</a>   12.0%  ▃·●▃█▃·▂···▃ beats 2/18     very hard · avg 0.9%    2.0%  sharp · at its level · noisy
 <a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0426_outputs/blob/34779f2c3c287fda88ea06b4c7885a1d10ae8b36/data/train-00000-of-00001.parquet">MathArena BrokenArXiv April 2026 …</a>   16.0%  ▂▂●█▃▃▂▂▂··▂ beats 3/18     very hard · avg 1.1%    1.8%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             94.2%  ▂▂▃▂▂▂▅▅▆●▂█ beats 164/231  very hard · avg 7.9%    0.7%  sharp · maxed out · noisy
 </pre>
@@ -98,8 +98,8 @@ test                                result  vs the others in its run    difficul
 <pre>
 test                            result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>       23.3%  ▂●▇█▂▆▁▃▃▁▄▂ beats 8/56     very hard · avg 0.6%    7.8%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>            40.0%  █▁▁▁▂▄▃●▂▁▁▁ beats 129/180  very hard · avg 5.7%    4.4%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>     30.0%  ▆·▃█●▆▄▂▁▁▁▁ beats 57/103   very hard · avg 9.3%    4.3%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>            40.0%  █▁▁▁▂▄▃●▂▁▁▁ beats 129/180  very hard · avg 5.7%    4.3%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                     94.1%  ▁▁▁▁▂▃▅▄▄▇█● beats 224/242  hard · avg 40%          2.7%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                66.2%  ▁▃▂▂▆█▄●▄·▁▁ beats 91/114   very hard · avg 6.6%    1.1%  at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv">MirrorCode (Epoch)</a>               23.3%  ▁▁●▃█▇▃·▁▁▁▁ beats 5/49     very hard · avg 2.4%    1.1%  sharp · at its level · noisy

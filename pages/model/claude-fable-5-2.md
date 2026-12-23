@@ -21,7 +21,7 @@ coding              ▁▁▁▃▆█▇▆▅▄▂●    #2 of 493     17%   
 chat &amp; writing      ▁▁▁▄▅▄▆█▆█▇●   #6 of 417*    3.4%      1
 math                ▁▂▃▆▇▄█▅▂▁●▁    #6 of 467     17%      4
 vision &amp; documents  ▁▁▂▂▁▂▄▂▅▇█●   #6 of 164*    2.5%      1
-web search          ▁▁▂▅▃█▄▃●▁▁▁    #7 of 90*    2.8%      1
+web search          ▁▁▂▅▃█▄▃●▁▁▁    #7 of 90*    2.7%      1
 </pre>
 
 <details><summary>agent tasks · #1 of 341 · 32% of its score</summary>
@@ -30,14 +30,14 @@ Beats [GPT-6.3 Astra](gpt-6-3-astra.md), [Claude Opus 5.6](claude-opus-5-6.md) h
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.3496 IPS  ▁▁▁▂▂█▂▂▂▁▁● beats 83/83  avg -0.530 IPS           10%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.3503 IPS  ▁▁▁▂▂█▂▂▂▁▁● beats 84/84  avg -0.532 IPS           10%  sharp
 <a href="https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=211">Terminal-Bench 4.0 (maker)</a>               67.6%  ▃·····▃··▅▅● beats 7/8    very hard · avg 0.6%    5.3%  sharp · at its level
 <a href="https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=207">SWE-bench Pro (split unspecified)…</a>       93.0%  ▄█▄·▄██··▄·● beats 10/10  very hard · avg 7.4%    5.0%  sharp
 <a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-10-anthropic-claude-fable-5-2-max-claude-code.json">Terminal-Bench 4.1</a>                       65.8%  ▁▁▁▁·▃▁▃▄▄▆● beats 34/35  very hard · avg 1.1%    3.4%  sharp · at its level
-<a href="https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=207">Humanity's Last Exam with tools (…</a>       74.2%  ▂·····▂·▅█▂● beats 11/11  very hard · avg 14%     2.8%  at its level
-<a href="https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=207">SWE-bench Multilingual (maker)</a>           96.6%  ▃·▃·▅▅█··▃·● beats 10/10  hard · avg 33%          2.3%  maxed out
+<a href="https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=207">Humanity's Last Exam with tools (…</a>       74.2%  ▂·····▂·▅█▂● beats 11/11  very hard · avg 14%     2.7%  at its level
+<a href="https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=207">SWE-bench Multilingual (maker)</a>           96.6%  ▃·▃·▅▅█··▃·● beats 10/10  hard · avg 32%          2.3%  maxed out
 <a href="https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=208">DeepSWE v1.1 (resolved) (maker)</a>          74.3%  ▄·····▄▄▄▄·● beats 6/6    hard · avg 19%          2.1%  typical
-<a href="https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=229">Chartography with tools (maker)</a>          91.6%  ▂·······▂▂▅● beats 9/10   very hard · avg 6.3%    1.9%  sharp · maxed out
+<a href="https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=229">Chartography with tools (maker)</a>          91.6%  ▂·······▂▂▅● beats 9/10   very hard · avg 6.6%    1.7%  sharp · maxed out
 </pre>
 
 </details>
@@ -48,7 +48,7 @@ test                                    result  vs the others in its run  diffic
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1817.2  ▁▂▃▅▅▆▆█▅▃●▁ beats 153/155  avg 1002                7.8%  sharp
 <a href="https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=207">SWE-bench Pro (split unspecified)…</a>   93.0%  ▄█▄·▄██··▄·● beats 10/10    very hard · avg 7.4%    5.0%  sharp
-<a href="https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=207">SWE-bench Multilingual (maker)</a>       96.6%  ▃·▃·▅▅█··▃·● beats 10/10    hard · avg 33%          2.3%  maxed out
+<a href="https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=207">SWE-bench Multilingual (maker)</a>       96.6%  ▃·▃·▅▅█··▃·● beats 10/10    hard · avg 32%          2.3%  maxed out
 <a href="https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=208">DeepSWE v1.1 (resolved) (maker)</a>      74.3%  ▄·····▄▄▄▄·● beats 6/6      hard · avg 19%          2.1%  typical
 </pre>
 
@@ -72,7 +72,7 @@ Beats [Claude Opus 5.6](claude-opus-5-6.md) here, though they rank higher overal
 <pre>
 test                          result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_erdos.csv">FrontierMath: Erdős problems</a>    2.9%  █·▃·●▁▁▁▁··▂ beats 14/22    very hard · avg 0.0%    9.3%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>        100.0%  ▁▂▁▂█▆▃▃▂▁▁● beats 89/90    very hard · avg 0.1%    4.7%  sharp · maxed out
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>        100.0%  ▁▂▁▂█▆▃▃▂▁▁● beats 89/90    very hard · avg 0.1%    4.6%  sharp · maxed out
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>      95.1%  ▁··▁▁▂▄▄█▆▄● beats 109/109  very hard · avg 1.5%    3.2%  sharp · maxed out
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>       99.7%  ▂▂▃▂▂▂▅▅▆▃▂● beats 220/231  very hard · avg 7.9%    0.0%  sharp · maxed out · noisy
 </pre>
@@ -90,13 +90,13 @@ test                             result  vs the others in its run    difficulty 
 
 </details>
 
-<details><summary>web search · #7 of 90 · 2.8% of its score</summary>
+<details><summary>web search · #7 of 90 · 2.7% of its score</summary>
 
 Trails [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [GPT-4.1 mini](gpt-4-1-mini.md), [GPT-4.1](gpt-4-1.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=207">Humanity's Last Exam with tools (…</a>   74.2%  ▂·····▂·▅█▂● beats 11/11  very hard · avg 14%    2.8%  at its level
+<a href="https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=207">Humanity's Last Exam with tools (…</a>   74.2%  ▂·····▂·▅█▂● beats 11/11  very hard · avg 14%    2.7%  at its level
 </pre>
 
 </details>
@@ -105,13 +105,13 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>                    90.5%  ▃▃▆▇█▆▄●▁·▁▂ beats 38/42    very hard · avg 0.2%    7.5%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>                    90.5%  ▃▃▆▇█▆▅●▁·▁▃ beats 39/44    very hard · avg 0.1%    7.7%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>           90.0%  ▂▆▇█▂▆▁▃▃▁●▂ beats 53/56    very hard · avg 0.6%    7.4%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         90.0%  ▆·▃██▆▄▂●▁▁▁ beats 98/103   very hard · avg 9.3%    5.8%  sharp · noisy
-<a href="https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=207">Humanity's Last Exam (maker)</a>         73.2%  ▂····▂·▃▂█▂● beats 11/11    very hard · avg 6.1%    5.1%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                79.0%  █▁▁▁▂▄▃▆▂▁●▁ beats 176/180  very hard · avg 5.7%    4.8%  sharp · noisy
-<a href="https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=248">Global-MMLU (maker)</a>                  96.0%  ▃▃··▃▃·█▃▃·● beats 9/9      medium · avg 66%        1.7%  maxed out
-<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/5fca40ef224413d3a36e7e5592873fe8b67d83f8/leaderboard.json">Icelandic LLM Leaderboard average…</a>   78.7%  ▂▂▄▂▃▃▂█▇██● beats 51/51    very hard · avg 14%     1.4%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         90.0%  ▆·▃██▆▄▂●▁▁▁ beats 98/103   very hard · avg 9.3%    5.9%  sharp · noisy
+<a href="https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=207">Humanity's Last Exam (maker)</a>         73.2%  ▂····▂·▃▂█▂● beats 11/11    very hard · avg 6.1%    5.0%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                79.0%  █▁▁▁▂▄▃▆▂▁●▁ beats 176/180  very hard · avg 5.7%    4.7%  sharp · noisy
+<a href="https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=248">Global-MMLU (maker)</a>                  96.0%  ▃▃··▃▃·█▃▃·● beats 9/9      medium · avg 67%        1.5%  maxed out
+<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/5fca40ef224413d3a36e7e5592873fe8b67d83f8/leaderboard.json">Icelandic LLM Leaderboard average…</a>   78.7%  ▂▂▄▂▃▃▂█▇██● beats 51/51    very hard · avg 15%     1.4%  at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    94.0%  ▁▃▂▂▆█▄▄▄·▁● beats 114/114  very hard · avg 6.6%    1.2%  noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv">MirrorCode (Epoch)</a>                   98.9%  ▁▁▃▃█▇▃·▁▁▁● beats 49/49    very hard · avg 2.4%    1.1%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         93.9%  ▁▁▁▁▂▃▅▄▄▇●▃ beats 221/242  hard · avg 40%          0.6%  sharp · maxed out
@@ -127,7 +127,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_erdos.csv">Epoch AI</a>                                       11   46% ▇▇▇▇▇
 <a name="first-party-anthropic-scores"></a><a href="https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf#page=211">Anthropic system cards and model announ…</a>        8   26% ▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     4   23% ▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     4   24% ▇▇▇
 <a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-10-anthropic-claude-fable-5-2-max-claude-code.json">Terminal-Bench 4.0 official leaderboard…</a>        1    3% ▇
 <a name="mideind-icelandic-llm-leaderboard"></a><a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/5fca40ef224413d3a36e7e5592873fe8b67d83f8/leaderboard.json">Miðeind Icelandic LLM Leaderboard</a>               1    1% ▇
 prior: pull toward the middle                        0% ▇

@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄█▆▆●▃▅▂▁▁    #113 of 341     22%      7
 coding          ▁▁▁▃▆█▇▆●▄▂▁    #124 of 493     30%      7
-chat &amp; writing  ▁▁▁▄▅▄▆█▆●▇▁   #111 of 417*    3.8%      1
+chat &amp; writing  ▁▁▁▄▅▄▆█▆●▇▁   #111 of 417*    3.9%      1
 math            ▁▂▃▆▇●█▅▂▁▁▁   #209 of 467*    4.6%      2
 web search      ▁▁▂●▃█▄▃▁▁▁▁     #77 of 90*    2.0%      1
 </pre>
@@ -57,13 +57,13 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #111 of 417 · 3.8% of its score</summary>
+<details><summary>chat &amp; writing · #111 of 417 · 3.9% of its score</summary>
 
 Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Kimi K2 Instruct (0905)](kimi-k2-0905.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1414.8  ▁▁▁▃▃▂▄▇▅●▇▁ beats 267/400  avg 1267      3.8%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1414.8  ▁▁▁▃▃▂▄▇▅●▇▁ beats 267/400  avg 1267      3.9%  blunt
 </pre>
 
 </details>

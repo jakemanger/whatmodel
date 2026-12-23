@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others            rank  counts  tests
-agent tasks  ▁▁▄█▆▆●▃▅▂▁▁      #118 of 341     37%      3
+agent tasks  ▁▁▄█▆▆●▃▅▂▁▁      #120 of 341     37%      3
 coding                      not ranked yet       —      1
 web search   ●··········█         #2 of 2*     11%      1
 </pre>
 
-<details><summary>agent tasks · #118 of 341 · 37% of its score</summary>
+<details><summary>agent tasks · #120 of 341 · 37% of its score</summary>
 
-Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [o3-pro](o3-pro.md) here, though they rank higher overall. Trails [Nova 2 Pro (Preview)](nova-2-pro.md), [MiniMax-M2.7](minimax-m2-7.md), [Step 3.5 Flash (196B-A11B)](step-3-5-flash.md) here, though they rank lower overall.
+Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md), [MiniMax-M2.7](minimax-m2-7.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run  difficulty            counts  why

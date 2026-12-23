@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-10 · 33.4B params · apache-2.0
 
-**score 60.5** ±0.7 · #223 of 772 · from 35 benchmark results across 3 sources
+**score 60.5** ±0.7 · #222 of 772 · from 35 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -81,7 +81,7 @@ Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inklin
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">CharXiv (reasoning questions) (ma…</a>   65.2%  ▄▂▄▆▄▄●··▄█▂ beats 13/21  medium · avg 40%       8.3%  at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=16">MMMU (val) (maker)</a>                   78.1%  ▂···▆▂▂▂▄▄▄● beats 15/16  medium · avg 62%       6.1%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=16">MMMU (val) (maker)</a>                   78.1%  ▂···▆▂▂▂▄▄▄● beats 15/16  medium · avg 62%       6.0%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">CharXiv descriptive questions (ma…</a>   90.2%  ▄··▂▂▂·▂▄▄▂● beats 12/14  easy · avg 75%         4.2%  typical
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">MMStar (maker)</a>                       79.4%  ▂··▄▂▂·▄█▂▄● beats 16/16  medium · avg 66%       4.1%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">MMMU Pro (maker)</a>                     68.1%  ▃·█·▅▃▃▃▅▅▃● beats 15/16  medium · avg 47%       3.9%  at its level

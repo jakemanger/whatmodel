@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▃█▆▅●▃▄▂▁▁    #96 of 382     45%      4
+agent tasks  ▁▁▃█▆▅●▃▄▂▁▁    #95 of 382     45%      4
 coding       ▁▁▁▃▅██●▅▃▂▁   #167 of 563     71%      3
 </pre>
 
-<details><summary>agent tasks · #96 of 382 · 45% of its score</summary>
+<details><summary>agent tasks · #95 of 382 · 45% of its score</summary>
 
-Beats [GPT-5 Pro](gpt-5-pro.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [GPT-5](gpt-5.md) here, though they rank higher overall.
+Beats [Qwen3.7 Max](qwen3-7-max.md), [GPT-5 Pro](gpt-5-pro.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why

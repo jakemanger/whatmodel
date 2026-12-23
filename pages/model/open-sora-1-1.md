@@ -6,7 +6,7 @@
 
 HPC-AI Tech · released 2024-04 · 0.7B params · apache-2.0
 
-**score 31.8** ±6.1 · #86 of 96 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 31.8** ±6.0 · #86 of 96 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -14,14 +14,14 @@ HPC-AI Tech · released 2024-04 · 0.7B params · apache-2.0
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▅●▅▃▅█▂▂▁▃▃▁   #62 of 72*     84%      1
+text to video  ▅●▅▃▅█▂▂▁▃▃▁   #62 of 72*     85%      1
 </pre>
 
-<details><summary>text to video · #62 of 72 · 84% of its score</summary>
+<details><summary>text to video · #62 of 72 · 85% of its score</summary>
 
 <pre>
-test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2406.18522v2#S5.T4">ChronoMagic-Bench-150 GPT4o-MTSco…</a>   51.4%  ▄·▄█●▄▄·▄·▄█ beats 4/10   medium · avg 72%     84%  at its level
+test                                result  vs the others in its run  difficulty      counts  why
+<a href="https://arxiv.org/html/2406.18522v2#S5.T4">ChronoMagic-Bench-150 GPT4o-MTSco…</a>   51.4%  ▄·▄█●▄▄·▄·▄█ beats 4/10   easy · avg 72%     85%  at its level
 </pre>
 
 </details>
@@ -32,8 +32,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="video-chronomagic-bench"></a><a href="https://arxiv.org/html/2406.18522v2#S5.T4">ChronoMagic-Bench: A Benchmark for Meta…</a>        1   84% ▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle                       16% ▇▇
+<a name="video-chronomagic-bench"></a><a href="https://arxiv.org/html/2406.18522v2#S5.T4">ChronoMagic-Bench: A Benchmark for Meta…</a>        1   85% ▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle                       15% ▇▇
 weighted average                                   = 31.8
 </pre>
 

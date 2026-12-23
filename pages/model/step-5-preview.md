@@ -6,7 +6,7 @@
 
 StepFun · proprietary
 
-**score 71.3** ±1.3 · comparison only: no current run option verified · from 4 benchmark results across 1 source
+**score 71.2** ±1.3 · comparison only: no current run option verified · from 4 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task                vs the others         rank  counts  tests
 agent tasks         ▁▁▃█▆▅▅●▄▂▁▁   #76 of 382*     41%      1
 coding              ▁▁▁▃▅██▇▅●▂▁   #59 of 563*     33%      1
-chat &amp; writing      ▁▁▁▄▅▄▆█▆●▆▁   #73 of 489*     15%      1
+chat &amp; writing      ▁▁▁▄▅▄▆█▆●▆▁   #73 of 489*     14%      1
 vision &amp; documents  ▁▁▂▃▂▂▅▃▆●█▄   #62 of 200*     11%      1
 </pre>
 
@@ -28,7 +28,7 @@ Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Claude Opus 4.6](claude-op
 
 <pre>
 test                                     result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0534 IPS  ▁▁▁▂●█▂▂▂▁▁▁ beats 21/83  avg -0.530 IPS     41%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0533 IPS  ▁▁▁▂●█▂▂▂▁▁▁ beats 21/84  avg -0.532 IPS     41%  sharp
 </pre>
 
 </details>
@@ -44,13 +44,13 @@ test                       result  vs the others in its run   difficulty  counts
 
 </details>
 
-<details><summary>chat &amp; writing · #73 of 489 · 15% of its score</summary>
+<details><summary>chat &amp; writing · #73 of 489 · 14% of its score</summary>
 
 Beats [Mistral 5 Flash (Preview)](mistral-5-flash.md), [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank higher overall. Trails [Gemma 4 31B](gemma-4-31b.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md), [Claude Sonnet 4.5](claude-sonnet-4-5.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1448.2  ▁▁▁▃▃▂▄▇▅●▇▁ beats 321/400  avg 1267       15%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1448.2  ▁▁▁▃▃▂▄▇▅●▇▁ beats 321/400  avg 1267       14%  blunt
 </pre>
 
 </details>
@@ -72,9 +72,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          4   99% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          4   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 71.3
+weighted average                        = 71.2
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

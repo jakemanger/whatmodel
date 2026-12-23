@@ -6,7 +6,7 @@
 
 Maitrix.org (MBZUAI / UC San Diego) · released 2024-05 · apache-2.0
 
-**score 38.5** ±6.5 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 38.5** ±6.4 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -20,7 +20,7 @@ Maitrix.org (MBZUAI / UC San Diego) · released 2024-05 · apache-2.0
 
 <pre>
 test                              result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2502.20694v1#S3.T3">WorldModelBench (human total)</a>  6.57 / 10  ▅··●▃···▃··█ beats 2/8    easy · avg 7.77 / 10     82%  at its level
+<a href="https://arxiv.org/html/2502.20694v1#S3.T3">WorldModelBench (human total)</a>  6.57 / 10  ▅··●▃···▃··█ beats 2/8    easy · avg 7.79 / 10     82%  at its level
 </pre>
 
 </details>

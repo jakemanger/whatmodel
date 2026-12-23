@@ -6,7 +6,7 @@
 
 IBM · released 2024-04 · 3.48B params · apache-2.0
 
-**score 34.7** ±1.3 · #666 of 772 · from 8 benchmark results across 3 sources
+**score 34.7** ±1.3 · #667 of 772 · from 8 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

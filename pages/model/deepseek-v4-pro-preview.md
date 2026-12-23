@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▄█▆▆▅●▅▂▁▁    #90 of 341     21%     11
+agent tasks     ▁▁▄█▆▆▅●▅▂▁▁    #90 of 341     22%     11
 coding          ▁▁▁▃▆█▇▆●▄▂▁    #91 of 493     19%      6
 chat &amp; writing  ▁▁▁▄▅▄▆█▆█●▁   #64 of 417*    2.7%      2
 math            ▁▂▃▆▇▄█●▂▁▁▁    #99 of 467     42%     12
 web search      ▁▁▂▅●█▄▃▁▁▁▁     #62 of 90    4.7%      4
 </pre>
 
-<details><summary>agent tasks · #90 of 341 · 21% of its score</summary>
+<details><summary>agent tasks · #90 of 341 · 22% of its score</summary>
 
 Beats [Qwen3.7 Max](qwen3-7-max.md), [GPT-5 Pro](gpt-5-pro.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md) here, though they rank higher overall. Trails [GLM-5.1](glm-5-1.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Claude Opus 4.5](claude-opus-4-5.md) here, though they rank lower overall.
 
@@ -62,7 +62,7 @@ test                                result  vs the others in its run   difficult
 
 <details><summary>chat &amp; writing · #64 of 417 · 2.7% of its score</summary>
 
-Beats [Mistral 5 Flash (Preview)](mistral-5-flash.md), [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-5.6 Luna](gpt-5-6-luna.md) here, though they rank higher overall. Trails [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md), [Claude Sonnet 4.5](claude-sonnet-4-5.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md) here, though they rank lower overall.
+Beats [Mistral 5 Flash (Preview)](mistral-5-flash.md), [Claude Haiku 5.5](claude-haiku-5-5.md), [MiMo-V2.6-Flash (309B-A15B)](mimo-v2-6-flash.md) here, though they rank higher overall. Trails [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md), [Claude Sonnet 4.5](claude-sonnet-4-5.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md) here, though they rank lower overall.
 
 <pre>
 test                              result  vs the others in its run    difficulty      counts  why
@@ -113,14 +113,14 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://arxiv.org/html/2606.15007v1">GPQA (subset unspecified)</a>            87.8%  ▄█▄●·▄·····▄ beats 4/6      hard · avg 50%          3.5%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                19.0%  █▁▁▁▂●▃▆▂▁▁▁ beats 78/180   very hard · avg 5.7%    3.3%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                19.0%  █▁▁▁▂●▃▆▂▁▁▁ beats 78/180   very hard · avg 5.7%    3.2%  sharp · noisy
 <a href="https://arxiv.org/html/2606.15007v1">Humanity's Last Exam</a>                 37.7%  ▄··█▄··▄·▄·● beats 6/6      very hard · avg 5.9%    2.9%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         17.0%  ▆·▃●█▆▄▂▁▁▁▁ beats 29/103   very hard · avg 9.3%    2.8%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         17.0%  ▆·▃●█▆▄▂▁▁▁▁ beats 29/103   very hard · avg 9.3%    2.9%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         89.6%  ▁▁▁▁▂▃▅▄▄▇●▃ beats 181/242  hard · avg 40%          2.8%  sharp
 <a href="https://arxiv.org/html/2606.15007v1">MMLU-Pro</a>                             87.5%  ▄·····▄▄▄·●█ beats 4/6      medium · avg 55%        2.1%  typical
 <a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1329.7  ▁·▂▁▄▅▅▃█●▁▁ beats 58/62    avg 1045                1.6%  typical
-<a href="https://arxiv.org/html/2606.15007v1">LongBench v2</a>                         62.1%  ▂·▁·▂▂▂▃▃▄●▅ beats 32/38    very hard · avg 35%     1.3%  at its level
 <a href="https://arxiv.org/html/2605.10912v1">WildClawBench</a>                        43.7%  ▃·▅▅█·▅●▅▃▃▃ beats 12/17    very hard · avg 13%     1.3%  at its level
+<a href="https://arxiv.org/html/2606.15007v1">LongBench v2</a>                         62.1%  ▂·▁·▂▂▂▃▃▄●▅ beats 32/38    very hard · avg 35%     1.3%  at its level
 <a href="https://arxiv.org/html/2606.15007v1">MMLU-ProX</a>                            85.6%  ▄·····▄·▄▄●▄ beats 4/6      medium · avg 60%        1.1%  typical
 <a href="https://arxiv.org/html/2606.15007v1">MultiChallenge</a>                       64.1%  ▁··········● beats 6/6      hard · avg 29%          1.0%  at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    47.0%  ▁▃▂▂▆●▄▄▄·▁▁ beats 65/114   very hard · avg 6.6%    0.9%  at its level · noisy

@@ -6,20 +6,20 @@
 
 NVIDIA · released 2025-01 · 7B params · nvidia-open-model
 
-**score 48.4** ±4.6 · comparison only: no current run option verified · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 48.3** ±4.5 · comparison only: no current run option verified · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 ## What it's good at
 
 <sub>● marks Cosmos-1.0-Diffusion-7B-Video2World among every model on that task or test, worst to best.</sub>
 
 <pre>
-task           vs the others        rank  counts  tests
-text to video  ▆▅▆▆●█▂▄▂▄▃▁   #47 of 99*     91%      2
+task           vs the others         rank  counts  tests
+text to video  ▆▅▆▆●█▂▄▂▄▃▁   #48 of 100*     91%      2
 </pre>
 
-<details><summary>text to video · #47 of 99 · 91% of its score</summary>
+<details><summary>text to video · #48 of 100 · 91% of its score</summary>
 
-Beats [Wan 2.2 A14B](wan-2-2-a14b.md) here, though they rank higher overall. Trails [LTX-2](ltx-2.md) here, though they rank lower overall.
+Trails [LTX-2](ltx-2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
@@ -37,7 +37,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="paper-2501.03575v3-cosmos"></a><a href="https://arxiv.org/html/2501.03575v3">Cosmos World Foundation Model Platform …</a>        2   91% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        9% ▇
-weighted average                                   = 48.4
+weighted average                                   = 48.3
 </pre>
 
 <sub>Licences: Cosmos World Foundation Model Platform for Physical AI ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

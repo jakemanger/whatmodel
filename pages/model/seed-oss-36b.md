@@ -81,13 +81,13 @@ test                          result  vs the others in its run    difficulty    
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">MMLU (maker)</a>                   87.4%  ▁▁▁▁▁▂▂▅█▇▅● beats 208/225  medium · avg 72%        5.6%  typical
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">Humanity's Last Exam (maker)</a>   10.1%  ▁▁▁▄●▇▅█▆▂▂▁ beats 19/122   very hard · avg 4.2%    5.5%  typical
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">MMLU-Pro (maker)</a>               82.7%  ▁▁·▁▁▁▃▂▄▅●▁ beats 160/203  medium · avg 65%        4.5%  typical
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          13.0%  █▁▁▁●▄▃▆▂▁▁▁ beats 66/180   very hard · avg 5.7%    3.9%  sharp · too hard for it · noisy
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">MMMLU (maker)</a>                  78.4%  ▂▁▁▂▂▂▃▅▅●▇▂ beats 28/48    medium · avg 66%        3.8%  typical
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          13.0%  █▁▁▁●▄▃▆▂▁▁▁ beats 66/180   very hard · avg 5.7%    3.8%  sharp · too hard for it · noisy
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">SuperGPQA (maker)</a>              55.7%  ▃▁▂▂▄▅▃▆●▅█▄ beats 31/55    medium · avg 38%        3.0%  at its level
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">SimpleQA (maker)</a>                9.7%  ▃▃▃▅●▆▅█▅▂▂█ beats 10/34    very hard · avg 6.7%    2.4%  typical
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">KOR-Bench (maker)</a>              70.6%  ▄·······●··▄ beats 2/3      medium · avg 57%        2.2%  at its level
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">RULER 128k (maker)</a>             94.6%  ▂·▃▄▆██·▂●·▂ beats 34/36    easy · avg 73%          1.4%  typical
-<a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">BeyondAIME (maker)</a>             65.0%  ▄▂·▂▄▂▄●▆▄▂▄ beats 12/20    medium · avg 39%        0.9%  at its level
+<a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">BeyondAIME (maker)</a>             65.0%  ▄▂·▂▄▂▄●▆▄▂▄ beats 12/20    medium · avg 39%        0.9%  at its level · noisy
 </pre>
 
 </details>

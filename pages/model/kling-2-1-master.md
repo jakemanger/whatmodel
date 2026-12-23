@@ -6,7 +6,7 @@
 
 Kuaishou (Kling AI) · released 2025-05 · closed weights
 
-**score 51.0** ±1.7 · #47 of 96 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 50.7** ±1.7 · #48 of 96 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -15,7 +15,7 @@ Kuaishou (Kling AI) · released 2025-05 · closed weights
 <pre>
 task            vs the others        rank  counts  tests
 text to video   ▅▃▅▃▅●▂▂▁▃▃▁   #37 of 72*     62%      1
-image to video  ▁▂·▃●▆▃▆▅▃▆▁   #40 of 53*     37%      1
+image to video  ▁▂·▄●▆▄▅▅▄▆▁   #40 of 53*     37%      1
 </pre>
 
 <details><summary>text to video · #37 of 72 · 62% of its score</summary>
@@ -24,7 +24,7 @@ Trails [LongCat-Video](longcat-video.md), [HunyuanVideo 1.5](hunyuanvideo-1-5.md
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1162.9  ▂▂▃●▅·▅▂▄▄▂▁ beats 8/46   avg 1162       62%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1162.9  ▂▂▃●▅·▅▂▄▄▂▂ beats 8/47   avg 1167       62%  typical
 </pre>
 
 </details>
@@ -35,7 +35,7 @@ Beats [Kling 2.1 Standard](kling-2-1-standard.md), [HunyuanVideo 1.5 (I2V)](huny
 
 <pre>
 test                  result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1236.2  ▁▁▁▄●▄▇▃▃█▅▁ beats 12/44  avg 1205       37%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1236.2  ▁▁▁▄●▄▇▃▃█▅▂ beats 12/45  avg 1209       37%  typical
 </pre>
 
 </details>
@@ -46,9 +46,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   99% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 51.0
+weighted average                        = 50.7
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

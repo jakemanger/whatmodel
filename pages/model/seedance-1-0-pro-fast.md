@@ -6,7 +6,7 @@
 
 ByteDance · closed weights
 
-**score 60.9** ±10.5 · #28 of 96 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 60.7** ±10.4 · #28 of 96 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -20,8 +20,8 @@ text to video  ▅▃▅▃▅█▂●▁▃▃▁   #19 of 72*     53%      1
 <details><summary>text to video · #19 of 72 · 53% of its score</summary>
 
 <pre>
-test              result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore (T2V)</a>   91.1%  ▂··▂··█▄▂··● beats 11/11  easy · avg 85%     53%  blunt
+test              result  vs the others in its run  difficulty           counts  why
+<a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore (T2V)</a>   91.1%  ▂··▂··█▄▂··● beats 11/11  very easy · avg 85%     53%  blunt
 </pre>
 
 </details>
@@ -34,7 +34,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="visual-humanscore"></a><a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore: Benchmarking Human Motions …</a>        1   53% ▇▇▇▇▇▇
 prior: pull toward the middle                       47% ▇▇▇▇▇▇
-weighted average                                   = 60.9
+weighted average                                   = 60.7
 </pre>
 
 <sub>Licences: HumanScore: Benchmarking Human Motions in Generated Videos ([CC-BY-4.0](../../licenses/visual-humanscore.txt))</sub>

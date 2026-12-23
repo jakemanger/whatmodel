@@ -65,7 +65,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">WinoGrande (maker)</a>                   65.4%  ▁▁▁▁▂▁▁▄●█▃▁ beats 62/133  easy · avg 85%         1.0%  at its level · small run
 <a href="https://huggingface.co/datasets/openlifescienceai/results/blob/62d7322cf11bf622399f7f54e5a7620ec6ef013d/google/gemma-2b/results_2024-05-18%2022%3A12%3A37.308839.json">MedMCQA</a>                              30.2%  ▂▂··●▄▂▂·▄██ beats 2/17    medium · avg 64%       1.0%  typical
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">HellaSwag (maker)</a>                    71.4%  ▁▁▁▂▂▂▄▆●█▄▂ beats 72/137  very easy · avg 89%    0.9%  at its level · small run
-<a href="https://arxiv.org/html/2403.08295v4#S3.T6">AGIEval English (Gemma report) (m…</a>   24.2%  ●··········█ beats 0/2     medium · avg 62%       0.9%  at its level · small run
+<a href="https://arxiv.org/html/2403.08295v4#S3.T6">AGIEval English (Gemma report) (m…</a>   24.2%  ●··········█ beats 0/2     medium · avg 62%       0.8%  at its level · small run
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">BoolQ (maker)</a>                        69.4%  ▁····▁▂█●▅▆▄ beats 50/103  easy · avg 89%         0.8%  at its level · small run
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   44.1%  ▃▁▁▁▁▁●▁▂█▅▁ beats 54/276  medium · avg 73%       0.6%  noisy
 <a href="https://arxiv.org/html/2403.08295v4#S3.T6">ARC Easy (maker)</a>                     73.2%  ▁▃▄█●▄▁·▁▁·▁ beats 74/101  easy · avg 87%         0.5%  blunt · at its level · small run

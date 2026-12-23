@@ -6,7 +6,7 @@
 
 Google · released 2025-12 · closed weights
 
-**score 69.4** ±0.6 · #96 of 772 · from 30 benchmark results across 14 sources
+**score 69.3** ±0.6 · #96 of 772 · from 30 benchmark results across 14 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█▆▆●▃▅▂▁▁   #105 of 341     14%      6
+agent tasks         ▁▁▄█▆▆●▃▅▂▁▁   #107 of 341     14%      6
 coding              ▁▁▁▃▆█▇▆●▄▂▁    #98 of 493     15%      3
 chat &amp; writing      ▁▁▁▄▅▄▆█▆█●▁   #39 of 417*    3.0%      1
 math                ▁▂▃▆▇▄█●▂▁▁▁    #83 of 467     41%      6
@@ -24,13 +24,13 @@ vision &amp; documents  ▁▁▂▂▁▂▄▂▅▇●▄    #33 of 164    8.
 web search          ▁▁▂▅▃●▄▃▁▁▁▁    #48 of 90*    1.1%      1
 </pre>
 
-<details><summary>agent tasks · #105 of 341 · 14% of its score</summary>
+<details><summary>agent tasks · #107 of 341 · 14% of its score</summary>
 
-Beats [GPT-5](gpt-5.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Beam 1.0 501B A23B](beam-1-0-501b-a23b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md) here, though they rank lower overall.
+Beats [GPT-5](gpt-5.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [Qwen3.6 27B](qwen3-6-27b.md), [Beam 1.0 501B A23B](beam-1-0-501b-a23b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#swe_bench_verified.csv">SWE-bench Verified</a>                   75.4%  ▁··▁·▁▂▁▄●▄▁ beats 19/29  hard · avg 20%          6.7%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#swe_bench_verified.csv">SWE-bench Verified</a>                   75.4%  ▁··▁·▁▂▁▄●▄▁ beats 19/29  hard · avg 20%          6.8%  sharp · at its level
 <a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/gemini-3-flash_sierra_2026-03-02/submission.json">τ³-bench banking_knowledge (v1.0.…</a>   27.3%  ▃▃▂▃·▆●▂█▅▅▂ beats 12/25  very hard · avg 4.9%    2.2%  at its level
 <a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   20.2%  ▃··▃·▃█●▃▃▃█ beats 7/14   very hard · avg 3.4%    1.5%  sharp · at its level · noisy
 <a href="https://github.com/sierra-research/tau2-bench/blob/4ce7c0397c1eb65c9bbe59aeacfe1ca44a1cd699/web/leaderboard/public/submissions/gemini-3-flash_sierra_2026-03-02/submission.json">τ³-bench airline (tau2-bench ≥ v1…</a>   82.5%  ▃······▃·▃●▃ beats 4/6    medium · avg 54%        1.3%  typical
@@ -42,11 +42,11 @@ test                                result  vs the others in its run  difficulty
 
 <details><summary>coding · #98 of 493 · 15% of its score</summary>
 
-Beats [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [MiniMax-M3](minimax-m3.md) here, though they rank lower overall.
+Beats [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [Qwen3.6 Plus](qwen3-6-plus.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#swe_bench_verified.csv">SWE-bench Verified</a>                   75.4%  ▁··▁·▁▂▁▄●▄▁ beats 19/29   hard · avg 20%          6.7%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#swe_bench_verified.csv">SWE-bench Verified</a>                   75.4%  ▁··▁·▁▂▁▄●▄▁ beats 19/29   hard · avg 20%          6.8%  sharp · at its level
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1440.3  ▁▂▃▅▅●▆█▅▃▁▁ beats 60/155  avg 1002                6.7%  sharp
 <a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   20.2%  ▃··▃·▃█●▃▃▃█ beats 7/14    very hard · avg 3.4%    1.5%  sharp · at its level · noisy
 </pre>
@@ -86,7 +86,7 @@ Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.m
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://deepmind.google/models/model-cards/gemini-3-5-flash/#evaluation">CharXiv (reasoning questions) (ma…</a>   80.3%  ▃·▃·▃▃▃·●▃█▅ beats 5/11     medium · avg 40%       4.3%  typical
+<a href="https://deepmind.google/models/model-cards/gemini-3-5-flash/#evaluation">CharXiv (reasoning questions) (ma…</a>   80.3%  ▃·▃·▃▃▃·●▃█▅ beats 5/11     medium · avg 40%       4.4%  typical
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1272.3  ▁▁▂▂▂▂▃▄▅▆●█ beats 130/160  avg 1070               2.2%  blunt
 <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/document_style_control/latest-00000-of-00001.parquet">Arena document (style controlled)</a>   1439.0  ▁▁▃▂▅●▇▃█▅▃▄ beats 12/44    avg 1332               1.2%  blunt
 <a href="https://arxiv.org/html/2608.12262v1">Diagram-MMU diagram question answ…</a>   84.1%  ▄·····▄▄·●·█ beats 4/6      medium · avg 58%       0.5%  blunt
@@ -110,12 +110,12 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                40.0%  █▁▁▁▂▄▃●▂▁▁▁ beats 128/180  very hard · avg 5.7%    4.8%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                40.0%  █▁▁▁▂▄▃●▂▁▁▁ beats 128/180  very hard · avg 5.7%    4.7%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         20.0%  ▆·▃●█▆▄▂▁▁▁▁ beats 39/103   very hard · avg 9.3%    4.3%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         89.4%  ▁▁▁▁▂▃▅▄▄▇●▃ beats 178/242  hard · avg 40%          3.7%  sharp
 <a href="https://arxiv.org/html/2604.18224v1">WebCompass (overall)</a>                 65.4%  ▅·▃▃▃···▃·▃● beats 7/9      hard · avg 20%          3.2%  at its level
 <a href="https://huggingface.co/datasets/arcprize/arc_agi_v2_public_eval/blob/026789c1c12a4c34580a32e84dcaf5630d7e8f31/gemini-3-flash-preview-thinking-high/results.json">ARC-AGI-2 public evaluation set (…</a>   34.0%  █··▂▅▁▃▁●·▁▃ beats 18/24    very hard · avg 0.5%    2.9%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2606.05104v2">KINA (Knowledge Index of Noah's A…</a>   43.9%  ▁▁▂▁▃▄█▆▄▅●▃ beats 36/39    very hard · avg 22%     2.8%  at its level
+<a href="https://arxiv.org/html/2606.05104v2">KINA (Knowledge Index of Noah's A…</a>   43.9%  ▁▁▂▁▃▄█▆▄▅●▃ beats 36/39    very hard · avg 22%     2.9%  at its level
 <a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/blob/3e9c9d1a8402aff82356815c106cecaea65cb7d9/gemini-3-flash-preview-thinking-minimal/results.json">ARC-AGI-1 public evaluation set (…</a>   31.9%  ▁·▇▃●·█▇▁·▇▃ beats 8/27     very hard · avg 5.3%    1.9%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    66.8%  ▁▃▂▂▆█▄●▄·▁▁ beats 93/114   very hard · avg 6.6%    1.3%  at its level · noisy
 <a href="https://arxiv.org/html/2608.18409v2">SCHEDBench subset, solver-mediate…</a>   12.0%  ▄·●·····▄··█ beats 1/4      very hard · avg 6.4%    0.8%  at its level · noisy
@@ -145,7 +145,7 @@ source                                    results  share of the score
 <a name="paper-2610.12402v1-spacecast-bench"></a><a href="https://arxiv.org/html/2610.12402v1">SpaceCast-Bench: Evaluating Predictive …</a>        1    0% ▇
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard</a>               1    0% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 69.4
+weighted average                                   = 69.3
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · τ²/τ³-bench leaderboard: Sierra's own evaluation runs ([MIT](https://opensource.org/license/mit)) · MathArena ArXivMath / BrokenArXiv / ArXivLean model-output datasets ([CC BY-SA 4.0](../../licenses/matharena-sharealike-NOTICE.txt)) · ARC Prize Foundation model\_baseline outputs on ARC-AGI-1/2 public evaluation sets ([MIT](../../licenses/arcprize-model-baseline-outputs-MIT.txt)) · WebCompass: Towards Multimodal Web Coding Evaluation for Code Language Models ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) · Knowledge Index of Noah's Ark ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Vibe Code Bench ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Improving Natural-Language Combinatorial-Optimization Accuracy in Resource-Constrained Language Models via Formal Abstractions ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · FormalProofBench ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Diagram-MMU: A Multi-Modal Benchmark for Scientific Diagrams ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · SpaceCast-Bench: Evaluating Predictive Spatial Reasoning in Vision-Language Models ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Vectara hallucination leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>

@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●▆▆▅▃▅▂▁▁    #261 of 341     33%     10
+agent tasks     ▁▁▄●▆▆▅▃▅▂▁▁    #262 of 341     33%     10
 coding          ▁▁▁▃▆●▇▆▅▄▂▁    #355 of 493     20%      4
 chat &amp; writing  ▁▁▁▄▅▄▆█●█▇▁   #155 of 417*    2.1%      1
 math            ▁▂▃▆▇●█▅▂▁▁▁    #242 of 467     32%      3
 web search      ▅·▅▅█·▃▃●·▅▃       #4 of 15    4.0%      2
 </pre>
 
-<details><summary>agent tasks · #261 of 341 · 33% of its score</summary>
+<details><summary>agent tasks · #262 of 341 · 33% of its score</summary>
 
-Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
+Beats [o3-mini](o3-mini.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
@@ -76,7 +76,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen
 test                        result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">HMMT February 2026 (maker)</a>   48.4%  █·▄··●··▄█·▄ beats 3/7    medium · avg 35%     13%  sharp · at its level · several runs
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">AIME 2026 (maker)</a>            69.4%  ▁▁▁▁●▁▆██▂·▁ beats 9/65   medium · avg 56%     11%  sharp · at its level · several runs
-<a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">IMO-AnswerBench (maker)</a>      45.4%  ▄▄···●·▄··█▄ beats 2/6    hard · avg 35%      8.2%  at its level · several runs
+<a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">IMO-AnswerBench (maker)</a>      45.4%  ▄▄···●·▄··█▄ beats 2/6    hard · avg 35%      8.1%  at its level · several runs
 </pre>
 
 </details>

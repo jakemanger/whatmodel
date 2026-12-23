@@ -6,24 +6,24 @@
 
 OpenAI · released 2025-10 · proprietary
 
-**score 66.5** ±2.1 · comparison only: no current run option verified · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 66.0** ±2.1 · comparison only: no current run option verified · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
 <sub>● marks Sora 2 Pro among every model on that task or test, worst to best.</sub>
 
 <pre>
-task           vs the others        rank  counts  tests
-text to video  ▆▅▆▆▆█▂▄●▄▃▁   #16 of 99*     97%      1
+task           vs the others         rank  counts  tests
+text to video  ▆▅▆▆▆█▂▄●▄▃▁   #17 of 100*     97%      1
 </pre>
 
-<details><summary>text to video · #16 of 99 · 97% of its score</summary>
+<details><summary>text to video · #17 of 100 · 97% of its score</summary>
 
 Beats [Veo 3.1](veo-3-1.md) here, though they rank higher overall.
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1367.5  ▂▂▃█▅·▅●▄▄▂▁ beats 32/46  avg 1162       97%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1367.5  ▂▂▃█▅·▅●▄▄▂▂ beats 32/47  avg 1167       97%  typical
 </pre>
 
 </details>
@@ -32,7 +32,7 @@ test           result  vs the others in its run  difficulty  counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench zero-shot visual reas…</a>   17.8%  ●··█·······█ beats 0/2    hard · avg 16%    1.5%  blunt · at its level · noisy · small run
+<a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench zero-shot visual reas…</a>   17.8%  ●··█·······█ beats 0/2    hard · avg 17%    1.5%  blunt · at its level · noisy · small run
 </pre>
 
 </details>
@@ -43,10 +43,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   97% ▇▇▇▇▇▇▇▇▇▇▇▇
-<a name="visual-vigor-bench"></a><a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench: How Far Are Visual Generat…</a>        1    2% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   97% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="visual-vigor-bench"></a><a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench: How Far Are Visual Generat…</a>        1    1% ▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 66.5
+weighted average                                   = 66.0
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · ViGoR-Bench: How Far Are Visual Generative Models From Zero-Shot Visual Reasoners? ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

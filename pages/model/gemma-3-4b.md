@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁●█▆▆▅▃▅▂▁▁   #321 of 341*    2.3%      2
+agent tasks         ▁▁●█▆▆▅▃▅▂▁▁   #322 of 341*    2.3%      2
 coding              ▁▁▁▃●█▇▆▅▄▂▁    #398 of 493     11%      5
 chat &amp; writing      ▁▁▁▄▅▄▆●▆█▇▁    #242 of 417    6.5%      3
 math                ▁▂▃▆●▄█▅▂▁▁▁    #301 of 467     12%      6
 vision &amp; documents  ●▁▂▂▁▂▄▂▅▇█▄    #162 of 164    8.1%     10
 </pre>
 
-<details><summary>agent tasks · #321 of 341 · 2.3% of its score</summary>
+<details><summary>agent tasks · #322 of 341 · 2.3% of its score</summary>
 
-Beats [GLM-4 9B Chat](glm-4-9b-chat.md), [DBRX Instruct](dbrx-instruct.md), [Qwen3.5 2B](qwen3-5-2b.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen3 0.6B](qwen3-0-6b.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
+Beats [DBRX Instruct](dbrx-instruct.md), [Qwen3.5 2B](qwen3-5-2b.md), [Gemma 4 E2B](gemma-4-e2b.md) here, though they rank higher overall. Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [Qwen3 0.6B](qwen3-0-6b.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty        counts  why
@@ -116,8 +116,8 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   49.1%  ▂▄▂▃●▄▃▆▃▅▂▂ beats 27/81    medium · avg 58%        2.0%  blunt · at its level
 <a href="https://arxiv.org/html/2511.23404v1">IFBench (aggregation unspecified)</a>    23.5%  █··██●··█··█ beats 3/5      hard · avg 32%          1.9%  typical
 <a href="https://huggingface.co/spaces/MIMIC-CDM/leaderboard/blob/43e1ef313f61a726cfa30655284333ce7cfa641c/data/leaderboards.json">MIMIC-CDM clinical decision makin…</a>   50.8%  █······●··██ beats 1/3      medium · avg 62%        1.9%  at its level
-<a href="https://arxiv.org/html/2511.23404v1">Multi-IF three-turn average</a>          66.6%  ▄··█▄··●···▄ beats 4/5      easy · avg 71%          1.6%  at its level
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">SimpleQA (maker)</a>                      4.0%  ▃●▃▅▆▆▅█▅▂▂█ beats 3/34     very hard · avg 7.3%    1.6%  too hard for it
+<a href="https://arxiv.org/html/2511.23404v1">Multi-IF three-turn average</a>          66.6%  ▄··█▄··●···▄ beats 4/5      easy · avg 71%          1.6%  at its level
 <a href="https://arxiv.org/html/2511.23404v1">MMMLU seven languages (Liquid)</a>       50.1%  ▄·●····█···▄ beats 2/5      medium · avg 60%        1.5%  at its level
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">FACTS Grounding (maker)</a>              70.1%  ▄········●·█ beats 1/3      easy · avg 73%          1.4%  at its level
 <a href="https://arxiv.org/html/2503.19786v1">Big Bench Extra Hard micro avg (m…</a>   11.0%  ▄●·█▄·▄·▄·▄▄ beats 1/8      hard · avg 19%          1.3%  small run

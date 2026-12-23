@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others            rank  counts  tests
-agent tasks         ▁▁▄█▆▆▅▃●▂▁▁      #45 of 341*     39%      5
+agent tasks         ▁▁▄█▆▆▅▃●▂▁▁      #46 of 341*     39%      5
 coding              ▁▁▁▃▆█▇▆▅●▂▁      #36 of 493*     31%      3
 chat &amp; writing      ▁▁▁▄▅▄▆█▆●▇▁     #118 of 417*     14%      1
 math                               not ranked yet       —      1
@@ -24,13 +24,13 @@ vision &amp; documents  ▁▁▂▂▁▂▄▂▅●█▄      #80 of 164*   
 web search                         not ranked yet       —      1
 </pre>
 
-<details><summary>agent tasks · #45 of 341 · 39% of its score</summary>
+<details><summary>agent tasks · #46 of 341 · 39% of its score</summary>
 
-Beats [GPT-5.5](gpt-5-5.md), [Muse Ember 1.1](muse-ember-1-1.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank higher overall. Trails [Grok 4.5](grok-4-5.md) here, though they rank lower overall.
+Beats [GPT-5.5](gpt-5-5.md), [Muse Ember 1.1](muse-ember-1-1.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank higher overall. Trails [Grok 4.5](grok-4-5.md), [Grok 4.7](grok-4-7.md) here, though they rank lower overall.
 
 <pre>
 test                                    result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0041 IPS  ▁▁▁▂▂●▂▂▂▁▁▁ beats 45/83    avg -0.530 IPS       39%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0045 IPS  ▁▁▁▂▂●▂▂▂▁▁▁ beats 45/84    avg -0.532 IPS       39%  sharp
 <a href="https://thinkingmachines.ai/model-card/inkling-2-small/">SWE-bench Verified (maker)</a>               82.2%  ▁▁▁▁▁▁▂▄█●▁▁ beats 145/152  hard · avg 20%         —  not counted yet: no other model in the …
 <a href="https://thinkingmachines.ai/model-card/inkling-2-small/">SWE-bench Multilingual (maker)</a>           81.2%  ▁··▂▁▃▆█●▂▁▁ beats 60/70    hard · avg 18%         —  not counted yet: no other model in the …
 <a href="https://thinkingmachines.ai/model-card/inkling-2-small/">DeepSearchQA (maker)</a>                     90.9%  ▄··▂···▂▄··● beats 8/9      medium · avg 47%       —  not counted yet: no other model in the …
@@ -112,7 +112,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          5   99% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          5   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
 weighted average                        = 71.8
 </pre>

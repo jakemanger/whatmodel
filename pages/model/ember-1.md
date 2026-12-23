@@ -26,7 +26,7 @@ Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Claude Opus 4.6](claude-op
 
 <pre>
 test                             result  vs the others in its run    difficulty            counts  why
-<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-16-4-0-0-ember-1-mini-swe-agent.json">Terminal-Bench 4.0</a>                21.8%  ▁··▁·▁▄█●▇██ beats 13/33    very hard · avg 0.6%     55%  sharp
+<a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-16-4-0-0-ember-1-mini-swe-agent.json">Terminal-Bench 4.0</a>                21.8%  ▁··▁·▁▄█●▇██ beats 13/33    very hard · avg 0.6%     56%  sharp
 <a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-15-4-1-0-ember-1-regrade.json">Terminal-Bench 4.1</a>                21.8%  ▁▁▁▁·▃▁●▄▄▆█ beats 10/35    very hard · avg 1.1%     42%  sharp
 <a href="https://fireworks.ai/blog/ember-1">SWE-bench Verified (maker)</a>        92.2%  ▁▁▁▁▁▁▂▄█▆●▁ beats 149/152  hard · avg 20%             —  not counted yet: no other model in the …
 <a href="https://fireworks.ai/blog/ember-1">Terminal-Bench 2.1 (maker)</a>        82.0%  ▁·▁·▁▁▄▃▅█●█ beats 61/85    very hard · avg 8.2%       —  not counted yet: no other model in the …

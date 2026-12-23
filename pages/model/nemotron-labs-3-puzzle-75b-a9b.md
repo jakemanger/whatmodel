@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-06 · 75.35B params (9.3B active) · openmdw-1.1
 
-**score 62.1** ±1.1 · #200 of 772 · from 12 benchmark results across 1 source · † no independently run results verified
+**score 62.1** ±1.1 · #199 of 772 · from 12 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█▆●▅▃▅▂▁▁    #176 of 341     51%      5
+agent tasks  ▁▁▄█▆●▅▃▅▂▁▁    #177 of 341     51%      5
 coding       ▁▁▁▃▆█▇●▅▄▂▁   #166 of 493*     15%      3
 math         ▁▂▃▆▇▄●▅▂▁▁▁   #139 of 467*     10%      2
 </pre>
 
-<details><summary>agent tasks · #176 of 341 · 51% of its score</summary>
+<details><summary>agent tasks · #177 of 341 · 51% of its score</summary>
 
 Beats [Inkling Small (266B-A12B)](inkling-small.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md), [o4-mini](o4-mini.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 

@@ -16,20 +16,20 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█▆▆▅▃●▂▁▁    #60 of 341*     11%      1
+agent tasks         ▁▁▄█▆▆▅▃●▂▁▁    #59 of 341*     11%      1
 coding              ▁▁▁▃▆█▇▆▅●▂▁    #49 of 493*    9.1%      1
 chat &amp; writing      ▁▁▁▄▅▄▆█▆●▇▁   #100 of 417*    4.0%      1
 math                ▁▂▃▆▇▄█▅●▁▁▁     #39 of 467     56%      3
 vision &amp; documents  ▁▁▂▂▁▂▄▂▅●█▄    #78 of 164*    4.6%      2
 </pre>
 
-<details><summary>agent tasks · #60 of 341 · 11% of its score</summary>
+<details><summary>agent tasks · #59 of 341 · 11% of its score</summary>
 
-Beats [GPT-5.6 Terra](gpt-5-6-terra.md), [GPT-5.6 Luna](gpt-5-6-luna.md), [Gemini 3.7 Flash](gemini-3-7-flash.md) here, though they rank higher overall. Trails [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Grok 4.5](grok-4-5.md), [Grok 4.7](grok-4-7.md) here, though they rank lower overall.
+Beats [GPT-5.6 Terra](gpt-5-6-terra.md), [GPT-5.4](gpt-5-4.md), [GPT-5.6 Luna](gpt-5-6-luna.md) here, though they rank higher overall. Trails [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Grok 4.5](grok-4-5.md), [Grok 4.7](grok-4-7.md) here, though they rank lower overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0180 IPS  ▁▁▁▂▂●▂▂▂▁▁▁ beats 31/83  avg -0.530 IPS     11%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0149 IPS  ▁▁▁▂▂●▂▂▂▁▁▁ beats 31/84  avg -0.532 IPS     11%  sharp
 </pre>
 
 </details>
@@ -98,8 +98,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                             6   71% ▇▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          5   29% ▇▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                             6   71% ▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          5   29% ▇▇▇
 prior: pull toward the middle             0% ▇
 weighted average                        = 72.6
 </pre>

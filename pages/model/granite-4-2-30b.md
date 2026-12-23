@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█▆●▅▃▅▂▁▁    #177 of 341     32%      6
+agent tasks     ▁▁▄█▆●▅▃▅▂▁▁    #176 of 341     32%      6
 coding          ▁▁▁▃▆█▇●▅▄▂▁    #181 of 493     30%      5
 chat &amp; writing  ▁▁▁▄▅▄▆●▆█▇▁   #192 of 417*     16%      2
 math            ▁▂▃▆▇▄█●▂▁▁▁    #98 of 467*     14%      2
 </pre>
 
-<details><summary>agent tasks · #177 of 341 · 32% of its score</summary>
+<details><summary>agent tasks · #176 of 341 · 32% of its score</summary>
 
 Beats [Inkling Small (266B-A12B)](inkling-small.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md), [o4-mini](o4-mini.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 

@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█▆▆●▃▅▂▁▁    #132 of 341     22%      5
+agent tasks     ▁▁▄█▆▆●▃▅▂▁▁    #130 of 341     22%      5
 coding          ▁▁▁▃▆█▇●▅▄▂▁    #189 of 493     23%      4
 chat &amp; writing  ▁▁▁▄▅▄▆█●█▇▁   #130 of 417*     11%      2
 math            ▁▂▃▆▇▄●▅▂▁▁▁    #154 of 467    8.9%      3
 </pre>
 
-<details><summary>agent tasks · #132 of 341 · 22% of its score</summary>
+<details><summary>agent tasks · #130 of 341 · 22% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md) here, though they rank lower overall.
 
@@ -57,7 +57,7 @@ Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1400.4  ▁▁▁▃▃▂▄▇●█▇▁ beats 247/400  avg 1267          7.5%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1400.4  ▁▁▁▃▃▂▄▇●█▇▁ beats 247/400  avg 1267          7.6%  blunt
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Chat/blob/f0b8e8d7380330f450ca1fde4ec56823a514584c/README.md">IFEval (aggregation unspecified) …</a>   89.6%  █··█·█··███● beats 6/6      easy · avg 75%    3.5%  typical
 </pre>
 

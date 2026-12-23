@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▃●▆▅▅▃▄▂▁▁   #264 of 382*    6.5%      1
+agent tasks         ▁▁▃●▆▅▅▃▄▂▁▁   #265 of 382*    6.5%      1
 coding              ▁▁▁▃▅█●▇▅▃▂▁   #228 of 563*    8.3%      1
 chat &amp; writing      ▁▁▁▄▅▄▆█●█▆▁   #162 of 489*     11%      1
 math                ▁▂▃▆█●█▄▂▁▁▁   #246 of 567*     36%      2
 vision &amp; documents  ▁▁▂▃▂▂▅●▆██▄   #131 of 200*    8.3%      1
 </pre>
 
-<details><summary>agent tasks · #264 of 382 · 6.5% of its score</summary>
+<details><summary>agent tasks · #265 of 382 · 6.5% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (Jan '25)](deepseek-r1.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -62,7 +62,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md) h
 
 <pre>
 test                      result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>               81.6%  ▂▂▅▆▄█▆●▅▂▃▄ beats 66/92   hard · avg 32%           23%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>               81.6%  ▂▂▅▆▄█▆●▅▂▃▄ beats 66/92   hard · avg 32%           22%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   32.2%  ▂▂▃▂▂●▅▅▆▃▂█ beats 68/231  very hard · avg 7.9%     14%  sharp · at its level · noisy
 </pre>
 

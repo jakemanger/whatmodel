@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▆▆▅▃●▂▁▁   #63 of 341*    6.5%      2
-coding       ▁▁▁▃▆█▇▆▅▄●▁   #26 of 493*    8.9%      1
+agent tasks  ▁▁▄█▆▆▅▃●▂▁▁   #63 of 341*    6.6%      2
+coding       ▁▁▁▃▆█▇▆▅▄●▁   #26 of 493*    9.0%      1
 math         ▁▂▃▆▇▄█●▂▁▁▁    #52 of 467     55%      3
 </pre>
 
-<details><summary>agent tasks · #63 of 341 · 6.5% of its score</summary>
+<details><summary>agent tasks · #63 of 341 · 6.6% of its score</summary>
 
 Beats [GPT-5.6 Luna](gpt-5-6-luna.md), [Gemini 3.7 Flash](gemini-3-7-flash.md), [DeepSeek V4 Pro (0813)](deepseek-v4-pro.md) here, though they rank higher overall. Trails [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Grok 4.5](grok-4-5.md), [Grok 4.7](grok-4-7.md) here, though they rank lower overall.
 
@@ -33,13 +33,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #26 of 493 · 8.9% of its score</summary>
+<details><summary>coding · #26 of 493 · 9.0% of its score</summary>
 
 Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Mythos Preview (limited preview)](claude-mythos-preview.md), [Claude Fable 5](claude-fable-5.md) here, though they rank higher overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1667.8  ▁▂▃▅▅▆▆█●▃▁▁ beats 129/155  avg 1002      8.9%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1667.8  ▁▂▃▅▅▆▆█●▃▁▁ beats 129/155  avg 1002      9.0%  sharp
 </pre>
 
 </details>
@@ -62,7 +62,7 @@ test                       result  vs the others in its run    difficulty       
 <pre>
 test                        result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>   20.0%  ●▆▇█▂▆▁▃▃▁▄▂ beats 2/56     very hard · avg 0.6%     14%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>        37.0%  █▁▁▁▂▄▃●▂▁▁▁ beats 121/180  very hard · avg 5.7%    8.0%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>        37.0%  █▁▁▁▂▄▃●▂▁▁▁ beats 121/180  very hard · avg 5.7%    7.8%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                 92.3%  ▁▁▁▁▂▃▅▄▄▇●▃ beats 205/242  hard · avg 40%          3.7%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv">MirrorCode (Epoch)</a>           47.8%  ▁▁▃▃●▇▃·▁▁▁▁ beats 25/49    very hard · avg 2.4%    1.8%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>            47.3%  ▁▃▂▂▆●▄▄▄·▁▁ beats 67/114   very hard · avg 6.6%    1.8%  at its level · noisy

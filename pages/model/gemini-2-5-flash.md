@@ -6,7 +6,7 @@
 
 Google · released 2025-06 · closed weights
 
-**score 60.6** ±0.7 · #221 of 772 · from 42 benchmark results across 16 sources
+**score 60.6** ±0.7 · #220 of 772 · from 42 benchmark results across 16 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

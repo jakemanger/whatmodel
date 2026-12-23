@@ -24,7 +24,7 @@ math  ▁▂▃▆▇▄█▅▂▁▁●   #1 of 467     63%      4
 <pre>
 test                          result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_erdos.csv">FrontierMath: Erdős problems</a>   36.8%  █·▃·▆▁▁▁▁··● beats 22/22    very hard · avg 0.0%     58%  sharp · at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>      94.4%  ▁··▁▁▂▄▄█▆▄● beats 107/109  very hard · avg 1.5%    2.9%  sharp · maxed out
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>      94.4%  ▁··▁▁▂▄▄█▆▄● beats 107/109  very hard · avg 1.5%    2.8%  sharp · maxed out
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>        100.0%  ▁▂▁▂█▆▃▃▂▁▁● beats 86/90    very hard · avg 0.1%    2.4%  sharp · maxed out
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>      100.0%  ▂▂▃▂▂▂▅▅▆▃▂● beats 207/231  very hard · avg 7.9%    0.0%  sharp · maxed out · noisy
 </pre>
@@ -35,10 +35,10 @@ test                          result  vs the others in its run    difficulty    
 
 <pre>
 test                              result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>         93.3%  ▂▆▇█▂▆▁▃▃▁▄● beats 55/56    very hard · avg 0.6%    8.6%  sharp · maxed out
-<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>                 100.0%  ▃▃▆▇█▆▄▂▁·▁● beats 41/42    very hard · avg 0.2%    7.4%  sharp · maxed out
+<a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>         93.3%  ▂▆▇█▂▆▁▃▃▁▄● beats 55/56    very hard · avg 0.6%    8.8%  sharp · maxed out
+<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>                 100.0%  ▃▃▆▇█▆▅▂▁·▁● beats 43/44    very hard · avg 0.1%    7.3%  sharp · maxed out
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>              92.0%  █▁▁▁▂▄▃▆▂▁▁● beats 180/180  very hard · avg 5.7%    6.3%  sharp · maxed out · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>      100.0%  ▆·▃██▆▄▂▁▁▁● beats 103/103  very hard · avg 9.3%    5.2%  sharp · maxed out · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>      100.0%  ▆·▃██▆▄▂▁▁▁● beats 103/103  very hard · avg 9.3%    5.3%  sharp · maxed out · noisy
 <a href="https://deploymentsafety.openai.com/gpt-ada">HealthBench Professional (maker)</a>   69.3%  ▃▃··▃▃█·▃▃·● beats 9/9      hard · avg 26%          2.9%  blunt · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                  78.9%  ▁▃▂▂▆█▄▄●·▁▁ beats 112/114  very hard · avg 6.6%    2.3%  noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv">MirrorCode (Epoch)</a>                 91.1%  ▁▁▃▃█▇▃·●▁▁▁ beats 45/49    very hard · avg 2.4%    1.8%  sharp · noisy

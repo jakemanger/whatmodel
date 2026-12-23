@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task         vs the others            rank  counts  tests
 agent tasks  ▁▁▄█▆▆▅●▅▂▁▁      #68 of 341*    1.3%      2
 coding       ▁▁▁▃▆█▇▆●▄▂▁      #72 of 493*     12%      1
-math         ▁▂▃▆▇▄█●▂▁▁▁       #54 of 467     72%      3
+math         ▁▂▃▆▇▄█●▂▁▁▁       #54 of 467     71%      3
 web search                  not ranked yet       —      1
 </pre>
 
@@ -45,7 +45,7 @@ test                       result  vs the others in its run   difficulty  counts
 
 </details>
 
-<details><summary>math · #54 of 467 · 72% of its score</summary>
+<details><summary>math · #54 of 467 · 71% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md), [Gemini 3.8 Flash](gemini-3-8-flash.md), [Grok 4.6](grok-4-6.md) here, though they rank higher overall. Trails [Mistral Large 4 (October 29 weights)](mistral-large-4-2610.md), [Qwen3.7 Max](qwen3-7-max.md), [Qwen3.8 Max (0902)](qwen3-8-max-0902.md) here, though they rank lower overall.
 
@@ -71,8 +71,8 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         88.6%  ▁▁▁▁▂▃▅▄▄●█▃ beats 173/242  hard · avg 40%          4.7%  sharp
-<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/5fca40ef224413d3a36e7e5592873fe8b67d83f8/leaderboard.json">Icelandic LLM Leaderboard average…</a>   50.5%  ▂▂▄▂▃▃▂●▇██▃ beats 24/51    very hard · avg 14%     2.7%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         88.6%  ▁▁▁▁▂▃▅▄▄●█▃ beats 173/242  hard · avg 40%          4.8%  sharp
+<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/5fca40ef224413d3a36e7e5592873fe8b67d83f8/leaderboard.json">Icelandic LLM Leaderboard average…</a>   50.5%  ▂▂▄▂▃▃▂●▇██▃ beats 24/51    very hard · avg 15%     2.7%  at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    56.6%  ▁▃▂▂▆█●▄▄·▁▁ beats 82/114   very hard · avg 6.6%    2.4%  at its level · noisy
 <a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">Video-MME v2 (with subtitles) (ma…</a>   61.5%  █·········●█ beats 1/2      hard · avg 20%          1.4%  at its level · small run
 <a href="https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/0fb02478b02565b2ce7fc57e6051c91172774ac9/README.md">SimpleVQA with tools (search) (ma…</a>   73.6%  █·········█● beats 2/2      hard · avg 30%          1.4%  at its level · small run

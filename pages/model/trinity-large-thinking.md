@@ -19,7 +19,7 @@ task            vs the others            rank  counts  tests
 agent tasks                    not ranked yet       —      1
 coding          ▁▁▁▃▆█●▆▅▄▂▁     #211 of 493*     47%      1
 chat &amp; writing  ▁▁▁▄▅▄▆█●█▇▁     #162 of 417*     21%      1
-math            █··········●         #1 of 2*    3.5%      1
+math            █··········●         #1 of 2*    3.4%      1
 </pre>
 
 <details><summary>agent tasks · 0.0% of its score</summary>
@@ -53,11 +53,11 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #1 of 2 · 3.5% of its score</summary>
+<details><summary>math · #1 of 2 · 3.4% of its score</summary>
 
 <pre>
 test               result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">AIME 2025 (maker)</a>   96.3%  ▁·▁▁▂▃▅▇█▆●▂ beats 138/144  medium · avg 37%    3.5%  sharp · at its level · noisy · small run
+<a href="https://huggingface.co/arcee-ai/Trinity-Large-Thinking/blob/dc6a99b6b74202880e31491a445a94884c97890c/README.md#benchmarks">AIME 2025 (maker)</a>   96.3%  ▁·▁▁▂▃▅▇█▆●▂ beats 138/144  medium · avg 37%    3.4%  sharp · at its level · noisy · small run
 </pre>
 
 </details>

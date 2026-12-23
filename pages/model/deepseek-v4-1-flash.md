@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█▆▆▅▃●▂▁▁    #36 of 341     20%     10
+agent tasks         ▁▁▄█▆▆▅▃●▂▁▁    #37 of 341     20%     10
 coding              ▁▁▁▃▆█▇▆▅●▂▁    #42 of 493    6.6%      2
 chat &amp; writing      ▁▁▁▄▅▄▆█▆█●▁   #38 of 417*    2.3%      1
 math                ▁▂▃▆▇▄█●▂▁▁▁    #59 of 467     36%      6
@@ -24,15 +24,15 @@ vision &amp; documents  ▁▁▂▂▁▂▄▂▅▇●▄   #44 of 164*    1.
 web search          ██·········●      #1 of 3*    1.0%      1
 </pre>
 
-<details><summary>agent tasks · #36 of 341 · 20% of its score</summary>
+<details><summary>agent tasks · #37 of 341 · 20% of its score</summary>
 
-Beats [Muse Wonder](muse-wonder.md), [GPT-5.5](gpt-5-5.md), [Muse Ember 1.1](muse-ember-1-1.md) here, though they rank higher overall. Trails [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GLM-5.4](glm-5-4.md) here, though they rank lower overall.
+Beats [GPT-5.5](gpt-5-5.md), [Muse Ember 1.1](muse-ember-1-1.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md) here, though they rank higher overall. Trails [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GLM-5.4](glm-5-4.md) here, though they rank lower overall.
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4491b06c6382aebe3224461fc7209b57f7beb1ae/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0191 IPS  ▁▁▁▂▂●▂▂▂▁▁▁ beats 54/83  avg -0.530 IPS          6.3%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/4491b06c6382aebe3224461fc7209b57f7beb1ae/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0191 IPS  ▁▁▁▂▂●▂▂▂▁▁▁ beats 53/84  avg -0.532 IPS          6.5%  sharp
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">Terminal-Bench 4.0 (maker)</a>               31.2%  ▁·▁▁·▁▄▆●█▇▃ beats 25/50  very hard · avg 0.8%    4.9%  sharp · at its level · small run · seve…
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/1bae0e1088993b9b82de08f59de5be5a34e42170/README.md">Chartography with tools (maker)</a>          78.9%  ▁▁······▁●▅█ beats 4/16   very hard · avg 9.5%    2.2%  sharp · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/1bae0e1088993b9b82de08f59de5be5a34e42170/README.md">Chartography with tools (maker)</a>          78.9%  ▁▁······▁●▅█ beats 4/16   very hard · avg 10%     2.1%  sharp · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">Terminal-Bench 2.1 (maker)</a>               90.6%  ▁·▁·▁▁▄▃▅█▇● beats 84/85  hard · avg 33%          1.6%  sharp · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">DeepSWE v1.1 (resolved) (maker)</a>          74.2%  ▁···▁··▁▁▅▆● beats 44/52  hard · avg 23%          1.4%  at its level · small run · several runs
 <a href="https://arxiv.org/html/2610.04432v2">Video2World V2WScore (coding agen…</a>       30.5%  █··▄●·▄····▄ beats 3/6    very hard · avg 8.2%    1.1%  at its level
@@ -107,9 +107,9 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>           34.2%  ▂▆●█▂▆▁▃▃▁▄▂ beats 18/56    very hard · avg 0.6%    8.7%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>           34.2%  ▂▆●█▂▆▁▃▃▁▄▂ beats 18/56    very hard · avg 0.6%    8.8%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         43.0%  ▆·▃██●▄▂▁▁▁▁ beats 77/103   very hard · avg 9.3%    5.9%  sharp · at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                48.0%  █▁▁▁▂▄▃●▂▁▁▁ beats 147/180  very hard · avg 5.7%    4.9%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                48.0%  █▁▁▁▂▄▃●▂▁▁▁ beats 147/180  very hard · avg 5.7%    4.8%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         89.8%  ▁▁▁▁▂▃▅▄▄▇●▃ beats 183/242  hard · avg 41%          4.5%  sharp · small run · several runs
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">Humanity's Last Exam (maker)</a>         39.1%  ▁▁▁▄▆▇▅█●▂▂▁ beats 100/122  very hard · avg 5.7%    2.7%  at its level · small run · several runs
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">NL2Repo (maker)</a>                      64.0%  ▂▂▂·▅▃▆█▃█▆● beats 29/30    hard · avg 17%          1.8%  at its level · small run · several runs

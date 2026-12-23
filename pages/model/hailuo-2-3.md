@@ -6,7 +6,7 @@
 
 MiniMax · released 2025-10 · proprietary
 
-**score 53.3** ±1.6 · #43 of 96 · from 3 benchmark results across 2 sources
+**score 52.9** ±1.6 · #43 of 96 · from 3 benchmark results across 2 sources
 
 ## What it's good at
 
@@ -15,7 +15,7 @@ MiniMax · released 2025-10 · proprietary
 <pre>
 task            vs the others        rank  counts  tests
 text to video   ▅▃▅▃▅●▂▂▁▃▃▁   #28 of 72*     57%      1
-image to video  ▁▂·▃█●▃▆▅▃▆▁   #35 of 53*     34%      1
+image to video  ▁▂·▄█●▄▅▅▄▆▁   #35 of 53*     34%      1
 </pre>
 
 <details><summary>text to video · #28 of 72 · 57% of its score</summary>
@@ -24,7 +24,7 @@ Beats [Seedance 1.0 Pro](seedance-1-0-pro.md), [Kling O1 Pro](kling-o1-pro.md) h
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1206.0  ▂▂▃●▅·▅▂▄▄▂▁ beats 15/46  avg 1162       57%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1206.0  ▂▂▃●▅·▅▂▄▄▂▂ beats 15/47  avg 1167       57%  typical
 </pre>
 
 </details>
@@ -35,7 +35,7 @@ Beats [Seedance 1.5 Pro](seedance-1-5-pro.md), [Vidu Q2 Turbo](vidu-q2-turbo.md)
 
 <pre>
 test                  result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1263.0  ▁▁▁▄▇●▇▃▃█▅▁ beats 15/44  avg 1205       34%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1263.0  ▁▁▁▄▇●▇▃▃█▅▂ beats 15/45  avg 1209       34%  typical
 </pre>
 
 </details>
@@ -44,7 +44,7 @@ test                  result  vs the others in its run  difficulty  counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2609.39147v1#S3.T1">MindWorldBench intention accuracy…</a>   13.0%  ●·▃▅·█·▃···▃ beats 1/9    hard · avg 23%    7.6%  at its level
+<a href="https://arxiv.org/html/2609.39147v1#S3.T1">MindWorldBench intention accuracy…</a>   13.0%  ●·▃▅·█·▃···▃ beats 1/9    hard · avg 23%    7.5%  at its level
 </pre>
 
 </details>
@@ -55,10 +55,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   91% ▇▇▇▇▇▇▇▇▇▇▇
-<a name="visual-mindworldbench"></a><a href="https://arxiv.org/html/2609.39147v1#S3.T1">MindWorldBench: Evaluating Mental-State…</a>        1    8% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   91% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="visual-mindworldbench"></a><a href="https://arxiv.org/html/2609.39147v1#S3.T1">MindWorldBench: Evaluating Mental-State…</a>        1    7% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 53.3
+weighted average                                   = 52.9
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · MindWorldBench: Evaluating Mental-State-to-Behavior Reasoning in Image-to-Video Generation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

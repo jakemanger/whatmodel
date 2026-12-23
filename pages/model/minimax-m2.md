@@ -6,7 +6,7 @@
 
 MiniMax · released 2025-10 · 230B params (10B active) · modified-mit
 
-**score 62.5** ±1.1 · #192 of 772 · from 7 benchmark results across 5 sources
+**score 62.5** ±1.1 · #191 of 772 · from 7 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

@@ -35,9 +35,9 @@ test                         result  vs the others in its run  difficulty      c
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   80.3%  ▁▁▁▁▁▁▁▂▄●▄▃ beats 68/146  easy · avg 83%          19%  at its level · noisy
+<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   80.3%  ▁▁▁▁▁▁▁▂▄●▄▃ beats 68/146  easy · avg 83%          20%  at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   58.1%  ▃·▁▁▂▁▂●█▇▄▁ beats 31/100  medium · avg 68%        19%  sharp · at its level · noisy
-<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/7b12ee6799a4735154be85170c53d7266b2de4e6/leaderboard.json">Icelandic LLM Leaderboard average…</a>    7.7%  ●▂▄▂▃▃▂█▇██▃ beats 0/51    very hard · avg 14%     13%  too hard for it
+<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/7b12ee6799a4735154be85170c53d7266b2de4e6/leaderboard.json">Icelandic LLM Leaderboard average…</a>    7.7%  ●▂▄▂▃▃▂█▇██▃ beats 0/51    very hard · avg 15%     13%  too hard for it
 </pre>
 
 </details>

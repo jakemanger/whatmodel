@@ -6,7 +6,7 @@
 
 Rhymes AI · released 2024-10 · 2.8B params · apache-2.0
 
-**score 35.1** ±2.2 · #82 of 96 · from 3 benchmark results across 2 sources
+**score 35.2** ±2.2 · #81 of 96 · from 3 benchmark results across 2 sources
 
 ## What it's good at
 
@@ -19,13 +19,13 @@ text to video  ▅▃●▃▅█▂▂▁▃▃▁   #57 of 72     98%      3
 
 <details><summary>text to video · #57 of 72 · 98% of its score</summary>
 
-Beats [CogVideoX1.5-5B](cogvideox-1-5-5b.md) here, though they rank higher overall.
+Beats [CogVideoX1.5-5B](cogvideox-1-5-5b.md) here, though they rank higher overall. Trails [Pika 2.2](pika-2-2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/spaces/TIGER-Lab/GenAI-Arena/blob/4197b3a6b50aca8fae6c01d5968f08c3537024d1/arena_elo/results/20250322/video_generation_leaderboard.csv">GenAI-Arena text-to-video (anonym…</a>  1001.9  ▃▃···▅●·▃▅·█ beats 4/10   avg 1234           46%  sharp
-<a href="https://arxiv.org/html/2505.12098v1#A6.T8">AIGVE-60K human perception MOS (L…</a>   56.1%  ▄▄·█··█▄▄●▄▄ beats 8/10   easy · avg 74%     33%  at its level
-<a href="https://arxiv.org/html/2505.12098v1#A6.T9">AIGVE-60K human text-video corres…</a>   50.7%  ▄▄·█▄●▄··▄▄▄ beats 6/10   easy · avg 71%     19%  at its level
+<a href="https://huggingface.co/spaces/TIGER-Lab/GenAI-Arena/blob/4197b3a6b50aca8fae6c01d5968f08c3537024d1/arena_elo/results/20250322/video_generation_leaderboard.csv">GenAI-Arena text-to-video (anonym…</a>  1001.9  ▃▃···▅●·▃▅·█ beats 4/10   avg 1234           45%  sharp
+<a href="https://arxiv.org/html/2505.12098v1#A6.T8">AIGVE-60K human perception MOS (L…</a>   56.1%  ▄▄·█··█▄▄●▄▄ beats 8/10   easy · avg 75%     33%  at its level
+<a href="https://arxiv.org/html/2505.12098v1#A6.T9">AIGVE-60K human text-video corres…</a>   50.7%  ▄▄·█▄●▄··▄▄▄ beats 6/10   easy · avg 71%     20%  at its level
 </pre>
 
 </details>
@@ -36,10 +36,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="video-love-aigve60k"></a><a href="https://arxiv.org/html/2505.12098v1#A6.T8">LOVE: Benchmarking and Evaluating Text-…</a>        2   52% ▇▇▇▇▇▇
-<a name="video-genai-arena-space"></a><a href="https://huggingface.co/spaces/TIGER-Lab/GenAI-Arena/blob/4197b3a6b50aca8fae6c01d5968f08c3537024d1/arena_elo/results/20250322/video_generation_leaderboard.csv">GenAI-Arena</a>                                     1   46% ▇▇▇▇▇▇
+<a name="video-love-aigve60k"></a><a href="https://arxiv.org/html/2505.12098v1#A6.T8">LOVE: Benchmarking and Evaluating Text-…</a>        2   53% ▇▇▇▇▇▇
+<a name="video-genai-arena-space"></a><a href="https://huggingface.co/spaces/TIGER-Lab/GenAI-Arena/blob/4197b3a6b50aca8fae6c01d5968f08c3537024d1/arena_elo/results/20250322/video_generation_leaderboard.csv">GenAI-Arena</a>                                     1   45% ▇▇▇▇▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 35.1
+weighted average                                   = 35.2
 </pre>
 
 <sub>Licences: LOVE: Benchmarking and Evaluating Text-to-Video Generation and Video-to-Text Interpretation ([CC-BY-4.0](../../licenses/video-love-aigve60k.txt)) · GenAI-Arena ([MIT](../../licenses/video-genai-arena-space.txt))</sub>

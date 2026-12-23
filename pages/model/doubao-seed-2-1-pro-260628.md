@@ -34,8 +34,8 @@ test                      result  vs the others in its run    difficulty        
 
 <pre>
 test                   result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>   21.0%  █▁▁▁▂●▃▆▂▁▁▁ beats 90/180   very hard · avg 5.7%     43%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>            89.3%  ▁▁▁▁▂▃▅▄▄▇●▃ beats 176/242  hard · avg 40%           34%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>   21.0%  █▁▁▁▂●▃▆▂▁▁▁ beats 90/180   very hard · avg 5.7%     42%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>            89.3%  ▁▁▁▁▂▃▅▄▄▇●▃ beats 176/242  hard · avg 40%           35%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>       44.7%  ▁▃▂▂▆●▄▄▄·▁▁ beats 59/114   very hard · avg 6.6%     12%  at its level · noisy
 </pre>
 

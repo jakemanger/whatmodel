@@ -68,7 +68,7 @@ Trails [Llama 3.3 Nemotron Super 49B v1](llama-3-3-nemotron-super-49b-v1.md) her
 test               result  vs the others in its run   difficulty           counts  why
 <a href="https://arxiv.org/html/2505.00949v5">AIME 2025 (maker)</a>   72.5%  ▁·▁▁▂▃▅▇●▆▃▂ beats 73/144  medium · avg 38%        15%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2505.00949v5">AIME 2024 (maker)</a>   80.8%  ▁▂·▂▁▂▂▄●▅▆▁ beats 57/88   medium · avg 50%        12%  sharp · small run
-<a href="https://arxiv.org/html/2505.00949v5">MATH-500 (maker)</a>    97.0%  ▁▃▂▃▆▇▅▇●▄▂▁ beats 75/91   very easy · avg 91%    8.3%  maxed out · small run
+<a href="https://arxiv.org/html/2505.00949v5">MATH-500 (maker)</a>    97.0%  ▁▃▂▃▆▇▅▇●▄▂▁ beats 75/91   very easy · avg 91%    8.2%  maxed out · small run
 </pre>
 
 </details>

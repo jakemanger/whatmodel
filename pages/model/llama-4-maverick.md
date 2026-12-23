@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄●▆▆▅▃▅▂▁▁   #277 of 341    9.0%      5
+agent tasks         ▁▁▄●▆▆▅▃▅▂▁▁   #278 of 341    9.0%      5
 coding              ▁▁▁▃▆█●▆▅▄▂▁   #229 of 493     16%      3
 chat &amp; writing      ▁▁▁▄▅▄▆●▆█▇▁   #213 of 417     13%      3
 math                ▁▂▃▆▇●█▅▂▁▁▁   #239 of 467     20%      3
@@ -24,9 +24,9 @@ vision &amp; documents  ▁▁▂▂▁▂●▂▅▇█▄   #112 of 164     1
 web search          ▁▁▂▅●█▄▃▁▁▁▁    #60 of 90*    2.6%      1
 </pre>
 
-<details><summary>agent tasks · #277 of 341 · 9.0% of its score</summary>
+<details><summary>agent tasks · #278 of 341 · 9.0% of its score</summary>
 
-Beats [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3-VL 2B Instruct](qwen3-vl-2b-instruct.md) here, though they rank lower overall.
+Trails [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md), [Qwen3-VL 2B Instruct](qwen3-vl-2b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why

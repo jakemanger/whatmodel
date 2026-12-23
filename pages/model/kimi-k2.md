@@ -19,7 +19,7 @@ task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄█▆●▅▃▅▂▁▁    #142 of 341     26%      7
 coding          ▁▁▁▃▆█▇●▅▄▂▁    #163 of 493     31%      5
 chat &amp; writing  ▁▁▁▄▅▄▆█▆●▇▁   #107 of 417*    7.9%      2
-math            ▁▂▃▆▇▄●▅▂▁▁▁   #162 of 467*    4.7%      2
+math            ▁▂▃▆▇▄●▅▂▁▁▁   #162 of 467*    4.6%      2
 </pre>
 
 <details><summary>agent tasks · #142 of 341 · 26% of its score</summary>
@@ -66,7 +66,7 @@ test                              result  vs the others in its run    difficulty
 
 </details>
 
-<details><summary>math · #162 of 467 · 4.7% of its score</summary>
+<details><summary>math · #162 of 467 · 4.6% of its score</summary>
 
 Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overall. Trails [Olmo 3 32B Think](olmo-3-32b-think.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md) here, though they rank lower overall.
 

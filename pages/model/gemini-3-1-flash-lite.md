@@ -98,7 +98,7 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         81.8%  ▁▁▁▁▂▃▅▄▄●█▃ beats 132/242  hard · avg 40%           12%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                20.0%  █▁▁▁▂●▃▆▂▁▁▁ beats 88/180   very hard · avg 5.7%    5.9%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                20.0%  █▁▁▁▂●▃▆▂▁▁▁ beats 88/180   very hard · avg 5.7%    5.8%  sharp · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   91.8%  ▁▂▁▂▅█●▃▃▃▁▁ beats 63/100   very easy · avg 90%     0.0%  blunt
 </pre>
 

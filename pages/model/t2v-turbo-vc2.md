@@ -14,12 +14,12 @@ UC Santa Barbara · released 2024-05 · cc-by-4.0
 
 <pre>
 task           vs the others       rank  counts  tests
-text to video  ▅▃●▃▅█▂▂▁▃▃▁   #54 of 72     97%      2
+text to video  ▅▃●▃▅█▂▂▁▃▃▁   #53 of 72     97%      2
 </pre>
 
-<details><summary>text to video · #54 of 72 · 97% of its score</summary>
+<details><summary>text to video · #53 of 72 · 97% of its score</summary>
 
-Trails [LTX-2.3](ltx-2-3.md), [T2V-Turbo-v2](t2v-turbo-v2.md) here, though they rank lower overall.
+Beats [Mochi 1](mochi-1.md) here, though they rank higher overall. Trails [LTX-2.3](ltx-2-3.md), [T2V-Turbo-v2](t2v-turbo-v2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why

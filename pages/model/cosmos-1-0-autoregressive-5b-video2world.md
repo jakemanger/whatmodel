@@ -13,11 +13,11 @@ NVIDIA · released 2025-01 · 5B params · nvidia-open-model
 <sub>● marks Cosmos-1.0-Autoregressive-5B-Video2World among every model on that task or test, worst to best.</sub>
 
 <pre>
-task           vs the others        rank  counts  tests
-text to video  ▆●▆▆▆█▂▄▂▄▃▁   #85 of 99*     91%      2
+task           vs the others         rank  counts  tests
+text to video  ▆●▆▆▆█▂▄▂▄▃▁   #86 of 100*     91%      2
 </pre>
 
-<details><summary>text to video · #85 of 99 · 91% of its score</summary>
+<details><summary>text to video · #86 of 100 · 91% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why

@@ -6,25 +6,25 @@
 
 Pika · released 2023-09 · closed weights
 
-**score 27.8** ±2.3 · comparison only: no current run option verified · from 4 benchmark results across 1 source
+**score 28.2** ±2.3 · comparison only: no current run option verified · from 4 benchmark results across 1 source
 
 ## What it's good at
 
 <sub>● marks PikaLab (September 2023) among every model on that task or test, worst to best.</sub>
 
 <pre>
-task           vs the others       rank  counts  tests
-text to video  ▆●▆▆▆█▂▄▂▄▃▁   #88 of 99     98%      4
+task           vs the others        rank  counts  tests
+text to video  ▆●▆▆▆█▂▄▂▄▃▁   #89 of 100     98%      4
 </pre>
 
-<details><summary>text to video · #88 of 99 · 98% of its score</summary>
+<details><summary>text to video · #89 of 100 · 98% of its score</summary>
 
 <pre>
 test                                     result  vs the others in its run  difficulty                counts  why
-<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 motion quality</a>     55.77 / 100  ▄····▄██··●▄ beats 6/7    easy · avg 84.19 / 100       26%  at its level
-<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 visual quality</a>     60.77 / 100  ▄█·····▄·●▄▄ beats 5/7    very easy · avg 87.03 /…     25%  at its level
-<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 temporal consist…</a>  65.41 / 100  ▄···▄▄▄▄▄··● beats 7/7    very easy · avg 87.85 /…     24%  at its level
-<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 text-video align…</a>  55.80 / 100  ▂··▂●·····▂█ beats 2/7    very easy · avg 87.07 /…     23%  at its level
+<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 motion quality</a>     55.77 / 100  ▄····▄██··●▄ beats 6/7    easy · avg 83.92 / 100       26%  at its level
+<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 visual quality</a>     60.77 / 100  ▄█·····▄·●▄▄ beats 5/7    very easy · avg 86.79 /…     25%  at its level
+<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 temporal consist…</a>  65.41 / 100  ▄···▄▄▄▄▄··● beats 7/7    very easy · avg 87.61 /…     24%  at its level
+<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 text-video align…</a>  55.80 / 100  ▂··▂●·····▂█ beats 2/7    very easy · avg 86.83 /…     23%  at its level
 </pre>
 
 </details>
@@ -37,7 +37,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="visual-evalcrafter-2023"></a><a href="https://arxiv.org/html/2310.11440v3">EvalCrafter: original 2023 text-to-vide…</a>        4   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 27.8
+weighted average                                   = 28.2
 </pre>
 
 <sub>Licences: EvalCrafter: original 2023 text-to-video evaluations ([CC-BY-4.0](../../licenses/visual-evalcrafter-2023.txt))</sub>

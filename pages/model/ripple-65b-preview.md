@@ -6,7 +6,7 @@
 
 Ricursive Intelligence · released 2026-11 · 65B params · apache-2.0
 
-**score 43.5** ±7.0 · #708 of 1006 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 43.4** ±7.0 · #710 of 1006 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -63,7 +63,7 @@ test                        result  vs the others in its run    difficulty      
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/5fca40ef224413d3a36e7e5592873fe8b67d83f8/leaderboard.json">Icelandic LLM Leaderboard average…</a>    7.7%  ●▂▄▂▃▃▂█▇██▃ beats 1/51     very hard · avg 14%     78%  typical
+<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/5fca40ef224413d3a36e7e5592873fe8b67d83f8/leaderboard.json">Icelandic LLM Leaderboard average…</a>    7.7%  ●▂▄▂▃▃▂█▇██▃ beats 1/51     very hard · avg 15%     78%  typical
 <a href="https://huggingface.co/ricursiveAI/Ripple-65B-Preview/blob/b172323ffd63e62de9ce1ba3830dfffe493c7671/README.md">GPQA Diamond (maker)</a>                 85.2%  ▁▁▁▁▁▃▄▆▇●█▂ beats 246/374  hard · avg 40%            —  not counted yet: no other model in the …
 <a href="https://huggingface.co/ricursiveAI/Ripple-65B-Preview/blob/b172323ffd63e62de9ce1ba3830dfffe493c7671/README.md">MMLU (maker)</a>                         89.6%  ▁▁▁▁▁▂▂▅█▇▅● beats 213/225  easy · avg 74%            —  not counted yet: no other model in the …
 <a href="https://huggingface.co/ricursiveAI/Ripple-65B-Preview/blob/b172323ffd63e62de9ce1ba3830dfffe493c7671/README.md">MMLU-Pro (maker)</a>                     84.2%  ▁▁·▁▁▁▃▂▄▅●▁ beats 174/203  medium · avg 56%          —  not counted yet: no other model in the …
@@ -81,7 +81,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                             results  share of the score
 <a name="mideind-icelandic-llm-leaderboard"></a><a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/5fca40ef224413d3a36e7e5592873fe8b67d83f8/leaderboard.json">Miðeind Icelandic LLM Leaderboard</a>        1   78% ▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                22% ▇▇▇
-weighted average                            = 43.5
+weighted average                            = 43.4
 </pre>
 
 <sub>Licences: Miðeind Icelandic LLM Leaderboard ([CC BY 4.0](../../licenses/mideind-icelandic-llm-leaderboard-CC-BY-4.0.txt))</sub>

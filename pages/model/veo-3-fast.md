@@ -6,7 +6,7 @@
 
 Google · released 2025-07 · closed weights
 
-**score 63.7** ±1.6 · comparison only: no current run option verified · from 4 benchmark results across 3 sources
+**score 63.2** ±1.6 · comparison only: no current run option verified · from 4 benchmark results across 3 sources
 
 ## What it's good at
 
@@ -14,30 +14,30 @@ Google · released 2025-07 · closed weights
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▆▅▆▆▆█▂●▂▄▃▁    #19 of 99     65%      3
-image to video  ▁▁▁▃█▄●▃▃▃▃▁   #29 of 78*     34%      1
+text to video   ▆▅▆▆▆█▂●▂▄▃▁   #20 of 100     65%      3
+image to video  ▁▁▁▃█▄●▃▃▃▃▁   #30 of 79*     34%      1
 </pre>
 
-<details><summary>text to video · #19 of 99 · 65% of its score</summary>
+<details><summary>text to video · #20 of 100 · 65% of its score</summary>
 
 Beats [Grok Imagine Video](grok-imagine-video.md), [Wan 2.7](wan-2-7.md) here, though they rank higher overall.
 
 <pre>
 test                                        result  vs the others in its run  difficulty                counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                               1347.7  ▂▂▃█▅·●▂▄▄▂▁ beats 29/46  avg 1162                     57%  typical
-<a href="https://arxiv.org/html/2510.08398v4#S3.T1">VideoVerse overall (Gemini 2.5 Pr…</a>  1292.03 / 1608  █·▄··▄·····● beats 4/5    easy · avg 1120.56 / 16…    4.6%  typical
-<a href="https://arxiv.org/html/2512.09299v2#S3.T1">VABench T2AV micro Visual QA</a>                 81.0%  ▄····▄····▄● beats 4/4    easy · avg 69%              4.1%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                               1347.7  ▂▂▃█▅·●▂▄▄▂▂ beats 29/47  avg 1167                     57%  typical
+<a href="https://arxiv.org/html/2510.08398v4#S3.T1">VideoVerse overall (Gemini 2.5 Pr…</a>  1292.03 / 1608  █·▄··▄·····● beats 4/5    easy · avg 1125.11 / 16…    4.5%  typical
+<a href="https://arxiv.org/html/2512.09299v2#S3.T1">VABench T2AV micro Visual QA</a>                 81.0%  ▄····▄····▄● beats 4/4    easy · avg 70%              4.0%  typical
 </pre>
 
 </details>
 
-<details><summary>image to video · #29 of 78 · 34% of its score</summary>
+<details><summary>image to video · #30 of 79 · 34% of its score</summary>
 
 Trails [Runway Gen-4.5](runway-gen-4-5.md), [Kling 2.6 Pro](kling-2-6-pro.md), [Wan 2.6](wan-2-6.md) here, though they rank lower overall.
 
 <pre>
 test                  result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1327.6  ▁▁▁▄▇▄●▃▃█▅▁ beats 23/44  avg 1205       34%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1327.6  ▁▁▁▄▇▄●▃▃█▅▂ beats 23/45  avg 1209       34%  typical
 </pre>
 
 </details>
@@ -48,11 +48,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   90% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   90% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="video-videoverse"></a><a href="https://arxiv.org/html/2510.08398v4#S3.T1">VideoVerse: Does Your T2V Generator Hav…</a>        1    5% ▇
 <a name="visual-vabench"></a><a href="https://arxiv.org/html/2512.09299v2#S3.T1">VABench: A Comprehensive Benchmark for …</a>        1    4% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 63.7
+weighted average                                   = 63.2
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · VideoVerse: Does Your T2V Generator Have World Model Capability to Synthesize Videos? ([CC-BY-4.0](../../licenses/video-videoverse.txt)) · VABench: A Comprehensive Benchmark for Audio-Video Generation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

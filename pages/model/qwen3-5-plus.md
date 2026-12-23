@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-02 · proprietary
 
-**score 65.4** ±1.5 · #148 of 772 · from 7 benchmark results across 3 sources
+**score 65.4** ±1.5 · #147 of 772 · from 7 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

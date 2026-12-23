@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▄●▆▆▅▃▅▂▁▁   #259 of 341    4.3%      3
+agent tasks     ▁▁▄●▆▆▅▃▅▂▁▁   #260 of 341    4.3%      3
 coding          ▁▁▁▃▆█▇●▅▄▂▁   #160 of 493     26%     10
 chat &amp; writing  ▁▁▁▄▅▄▆█●█▇▁   #132 of 417     11%      6
 math            ▁▂▃▆▇▄●▅▂▁▁▁   #183 of 467     16%      7
 </pre>
 
-<details><summary>agent tasks · #259 of 341 · 4.3% of its score</summary>
+<details><summary>agent tasks · #260 of 341 · 4.3% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
 
@@ -103,7 +103,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1-0528/blob/4236a6af538feda4548eca9ab308586007567f52/README.md">MMLU-Redux (maker)</a>                   92.9%  ▁▁▂▁▂▄▄▅▆▇●▄ beats 59/71    easy · avg 82%          1.7%  small run · several runs
 <a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   82.8%  ▁▂▂▂▃█▃▆▅▄●▃ beats 86/95    easy · avg 66%          1.3%  typical
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MMLU (maker)</a>                         90.8%  ▁▁▁▁▁▂▂▅█▇▅● beats 221/225  easy · avg 75%          1.2%  small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1-0528/blob/4236a6af538feda4548eca9ab308586007567f52/README.md">Humanity's Last Exam (maker)</a>          8.5%  ▁▁▁●▆▇▅█▆▂▂▁ beats 14/122   very hard · avg 4.0%    1.0%  small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1-0528/blob/4236a6af538feda4548eca9ab308586007567f52/README.md">Humanity's Last Exam (maker)</a>          8.5%  ▁▁▁●▆▇▅█▆▂▂▁ beats 14/122   very hard · avg 4.1%    1.0%  small run
 <a href="https://arxiv.org/html/2610.04118v1">LongSocialBench (full-context, 4-…</a>   47.3%  ▆▂·▄█·▂●·▄▄▂ beats 11/16    very hard · avg 36%     0.9%  blunt · at its level
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1-0528/blob/4236a6af538feda4548eca9ab308586007567f52/README.md">FRAMES (maker)</a>                       82.5%  ▄···█▄··▄··● beats 5/6      easy · avg 66%          0.9%  small run · several runs
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">C-Eval (maker)</a>                       91.8%  ▁···▁▁▂▁▂▂█● beats 31/38    easy · avg 76%          0.8%  small run

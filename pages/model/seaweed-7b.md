@@ -6,7 +6,7 @@
 
 ByteDance Seed · released 2025-04 · 7B params · proprietary
 
-**score 49.5** ±6.1 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 49.3** ±6.0 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 ## What it's good at
 
@@ -14,16 +14,16 @@ ByteDance Seed · released 2025-04 · 7B params · proprietary
 
 <pre>
 task            vs the others        rank  counts  tests
-image to video  ▁▁▁▃●▄▃▃▃▃▃▁   #56 of 78*     84%      1
+image to video  ▁▁▁▃●▄▃▃▃▃▃▁   #57 of 79*     85%      1
 </pre>
 
-<details><summary>image to video · #56 of 78 · 84% of its score</summary>
+<details><summary>image to video · #57 of 79 · 85% of its score</summary>
 
 Beats [HunyuanVideo 1.5](hunyuanvideo-1-5.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2504.08685v2#S4.T3">MagicArena image-to-video Elo (Se…</a>  1047.0  ▄·····▄█··●▄ beats 4/5    avg 1051       84%  typical
+<a href="https://arxiv.org/html/2504.08685v2#S4.T3">MagicArena image-to-video Elo (Se…</a>  1047.0  ▄·····▄█··●▄ beats 4/5    avg 1054       85%  typical
 </pre>
 
 </details>
@@ -34,9 +34,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="video-seaweed-7b"></a><a href="https://arxiv.org/html/2504.08685v2#S4.T3">Seaweed-7B: Cost-Effective Training of …</a>        1   84% ▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle                       16% ▇▇
-weighted average                                   = 49.5
+<a name="video-seaweed-7b"></a><a href="https://arxiv.org/html/2504.08685v2#S4.T3">Seaweed-7B: Cost-Effective Training of …</a>        1   85% ▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle                       15% ▇▇
+weighted average                                   = 49.3
 </pre>
 
 <sub>Licences: Seaweed-7B: Cost-Effective Training of Video Generation Foundation Model ([CC-BY-4.0](../../licenses/video-seaweed-7b.txt))</sub>

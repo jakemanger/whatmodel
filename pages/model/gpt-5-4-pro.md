@@ -16,19 +16,19 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▆▆▅▃●▂▁▁   #28 of 341*    8.6%      2
+agent tasks  ▁▁▄█▆▆▅▃●▂▁▁   #28 of 341*    8.7%      2
 math         ▁▂▃▆▇▄█▅●▁▁▁    #30 of 467     64%      3
-web search   ▁▁▂▅▃█●▃▁▁▁▁    #18 of 90*    8.6%      2
+web search   ▁▁▂▅▃█●▃▁▁▁▁    #18 of 90*    8.7%      2
 </pre>
 
-<details><summary>agent tasks · #28 of 341 · 8.6% of its score</summary>
+<details><summary>agent tasks · #28 of 341 · 8.7% of its score</summary>
 
 Beats [DeepSeek V4.1 Flash 1214](deepseek-v4-1-flash-1214.md), [GPT-5.6 Sol](gpt-5-6-sol.md) here, though they rank higher overall. Trails [Qwen4-Max](qwen4-max.md), [Kimi K3.1 Pro](kimi-k3-1-pro.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://openai.com/index/introducing-gpt-5-4">Humanity's Last Exam with tools (…</a>   58.7%  ▃·▃·▅····▅·● beats 8/8    very hard · avg 12%    4.6%  at its level
-<a href="https://openai.com/index/introducing-gpt-5-4">BrowseComp (maker)</a>                   89.3%  ▄··█▄··▄·●█▄ beats 5/8    medium · avg 41%       4.0%  typical
+<a href="https://openai.com/index/introducing-gpt-5-4">BrowseComp (maker)</a>                   89.3%  ▄··█▄··▄·●█▄ beats 5/8    medium · avg 41%       4.1%  typical
 </pre>
 
 </details>
@@ -46,14 +46,14 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>web search · #18 of 90 · 8.6% of its score</summary>
+<details><summary>web search · #18 of 90 · 8.7% of its score</summary>
 
 Beats [GPT-6.2 Sol](gpt-6-2-sol.md), [Claude Opus 5.5](claude-opus-5-5.md), [Claude Fable 5.1](claude-fable-5-1.md) here, though they rank higher overall. Trails [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md), [Mistral Small 3.1 24B (2503)](mistral-small-3-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://openai.com/index/introducing-gpt-5-4">Humanity's Last Exam with tools (…</a>   58.7%  ▃·▃·▅····▅·● beats 8/8    very hard · avg 12%    4.6%  at its level
-<a href="https://openai.com/index/introducing-gpt-5-4">BrowseComp (maker)</a>                   89.3%  ▄··█▄··▄·●█▄ beats 5/8    medium · avg 41%       4.0%  typical
+<a href="https://openai.com/index/introducing-gpt-5-4">BrowseComp (maker)</a>                   89.3%  ▄··█▄··▄·●█▄ beats 5/8    medium · avg 41%       4.1%  typical
 </pre>
 
 </details>
@@ -79,7 +79,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        5   75% ▇▇▇▇▇▇▇▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        5   74% ▇▇▇▇▇▇▇▇▇
 <a name="first-party-openai-scores"></a><a href="https://openai.com/index/introducing-gpt-5-4">OpenAI vendor-reported benchmark scores…</a>        4   18% ▇▇
 <a name="matharena-arxiv-outputs-bysa"></a><a href="https://huggingface.co/datasets/MathArena/arxivmath-0226_outputs/blob/92e08f2fb94f5fd7fdbf02b335f5ce6ff9a589a8/data/train-00000-of-00001.parquet">MathArena ArXivMath / BrokenArXiv / ArX…</a>        1    6% ▇
 <a name="arcprize-model-baseline-outputs"></a><a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/tree/3e9c9d1a8402aff82356815c106cecaea65cb7d9/gpt-5-4-pro-xhigh">ARC Prize Foundation model_baseline out…</a>        1    1% ▇

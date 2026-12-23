@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-04 · 35.5B params (3B active) · apache-2.0
 
-**score 65.3** ±0.4 · #149 of 772 · from 89 benchmark results across 11 sources
+**score 65.3** ±0.4 · #148 of 772 · from 89 benchmark results across 11 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -76,7 +76,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/README.md">IMO-AnswerBench (maker)</a>              78.9%  ▁▁·▁▁▁▃▅●▄▃▃ beats 21/47    medium · avg 40%        3.0%  small run · several runs
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0526_outputs/blob/85f1009458c2d2e1527d3e592d04cf40ee8b3a90/data/train-00000-of-00001.parquet">MathArena ArXivMath May 2026 (40 …</a>   37.5%  ▁··●▄█▅▁·▃·▃ beats 1/19     very hard · avg 11%     1.7%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>             86.7%  ▂▂▃▂▂▂▅▅●▃▂█ beats 136/231  very hard · avg 7.9%    1.4%  sharp · noisy
-<a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0626_outputs/blob/c4fac0ea2939a252ea72e9712fa49c639becb252/data/train-00000-of-00001.parquet">MathArena BrokenArXiv June 2026 (…</a>    3.4%  ●·█▃█▃·▂···▃ beats 1/18     very hard · avg 0.8%    0.9%  sharp · noisy
+<a href="https://huggingface.co/datasets/MathArena/brokenarxiv-0626_outputs/blob/c4fac0ea2939a252ea72e9712fa49c639becb252/data/train-00000-of-00001.parquet">MathArena BrokenArXiv June 2026 (…</a>    3.4%  ●·█▃█▃·▂···▃ beats 1/18     very hard · avg 0.9%    0.9%  sharp · noisy
 <a href="https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/README.md">HMMT February 2025 (maker)</a>           90.7%  ▁▁▁▂▁▅▅▂●▇▁▃ beats 20/32    easy · avg 69%          0.8%  small run
 <a href="https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/README.md">MathVista (testmini) (maker)</a>         86.4%  ▁··▁▃▃▆█▄▆●▃ beats 48/52    medium · avg 65%        0.6%  small run
 <a href="https://huggingface.co/Qwen/Qwen3.6-27B/blob/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/README.md">HMMT November 2025 (maker)</a>           89.1%  ▁▁····▁▅▃●▇▁ beats 10/23    easy · avg 71%          0.6%  small run
@@ -112,7 +112,7 @@ test                                result  vs the others in its run   difficult
 
 <details><summary>web search · #82 of 90 · 1.5% of its score</summary>
 
-Beats [GPT-5 mini](gpt-5-mini.md) here, though they rank higher overall. Trails [GPT-4.1 nano](gpt-4-1-nano-2025-04-14.md), [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md), [Mistral Small 3.1 24B (2503)](mistral-small-3-1.md) here, though they rank lower overall.
+Trails [GPT-4.1 nano](gpt-4-1-nano-2025-04-14.md), [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md), [Mistral Small 3.1 24B (2503)](mistral-small-3-1.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why

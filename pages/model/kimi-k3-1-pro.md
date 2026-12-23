@@ -17,9 +17,9 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others            rank  counts  tests
 agent tasks         ▁▁▄█▆▆▅▃▅●▁▁       #26 of 341     17%      7
-coding              ▁▁▁▃▆█▇▆▅▄●▁      #23 of 493*    6.0%      2
+coding              ▁▁▁▃▆█▇▆▅▄●▁      #23 of 493*    5.9%      2
 chat &amp; writing      ▁▁▁▄▅▄▆█▆█●▁      #23 of 417*    2.6%      1
-math                ▁▂▃▆▇▄█▅●▁▁▁       #27 of 467     31%      3
+math                ▁▂▃▆▇▄█▅●▁▁▁       #27 of 467     30%      3
 vision &amp; documents  ▁▁▂▂▁▂▄▂▅▇█●       #2 of 164*    2.3%      2
 web search                         not ranked yet       —      1
 </pre>
@@ -30,10 +30,10 @@ Beats [GPT-5.5 Pro](gpt-5-5-pro.md), [DeepSeek V4.1 Flash 1214](deepseek-v4-1-fl
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0580 IPS  ▁▁▁▂▂█●▂▂▁▁▁ beats 60/83  avg -0.530 IPS          7.4%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0581 IPS  ▁▁▁▂▂█●▂▂▁▁▁ beats 60/84  avg -0.532 IPS          7.5%  sharp
 <a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-10-30-moonshotai-kimi-k3-1-pro-max-claude-code.json">Terminal-Bench 4.0</a>                       60.9%  ▁··▁·▁▄█▇▇█● beats 31/33  very hard · avg 0.6%    4.1%  sharp · at its level
-<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-kimi-k3-1-pro-max-claude-code-regrade.json">Terminal-Bench 4.1</a>                       59.7%  ▁▁▁▁·▃▁▃▄▄▆● beats 28/35  very hard · avg 1.1%    2.9%  sharp · at its level
-<a href="https://www.kimi.ai/blog/kimi-k3-1-pro">Chartography with tools (maker)</a>          90.2%  ▁▁······▁▅▅● beats 13/16  very hard · avg 10%     2.2%  sharp · small run
+<a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-12-4-1-0-kimi-k3-1-pro-max-claude-code-regrade.json">Terminal-Bench 4.1</a>                       59.7%  ▁▁▁▁·▃▁▃▄▄▆● beats 28/35  very hard · avg 1.1%    2.8%  sharp · at its level
+<a href="https://www.kimi.ai/blog/kimi-k3-1-pro">Chartography with tools (maker)</a>          90.2%  ▁▁······▁▅▅● beats 13/16  very hard · avg 11%     2.1%  sharp · small run
 <a href="https://www.kimi.ai/blog/kimi-k3-1-pro">Humanity's Last Exam with tools (…</a>       70.0%  ▁·▁▂▁▂▃▃█▅▄● beats 67/68  hard · avg 16%             —  not counted yet: no other model in the …
 <a href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/d9e99b0792a5e93b78ea9bea62a68167e36ddd9e/README.md">DeepSWE v1.1 (resolved) (maker)</a>          75.5%  ▁···▁··▁▁▅▆● beats 48/52                             —  not counted yet: no other model in the …
 <a href="https://www.kimi.ai/blog/kimi-k3-1-pro">Agents' Last Exam (metric/harness…</a>       43.2%  ▃·▃▃█▅▅●█·▅▃ beats 10/16                             —  not counted yet: no other model in the …
@@ -41,13 +41,13 @@ test                                    result  vs the others in its run  diffic
 
 </details>
 
-<details><summary>coding · #23 of 493 · 6.0% of its score</summary>
+<details><summary>coding · #23 of 493 · 5.9% of its score</summary>
 
 Beats [GPT-6 Sol](gpt-6-sol.md), [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Mythos Preview (limited preview)](claude-mythos-preview.md) here, though they rank higher overall. Trails [GLM-5.4](glm-5-4.md), [Qwen4-Max](qwen4-max.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1681.1  ▁▂▃▅▅▆▆█●▃▁▁ beats 133/155  avg 1002      6.0%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1681.1  ▁▂▃▅▅▆▆█●▃▁▁ beats 133/155  avg 1002      5.9%  sharp
 <a href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/d9e99b0792a5e93b78ea9bea62a68167e36ddd9e/README.md">DeepSWE v1.1 (resolved) (maker)</a>   75.5%  ▁···▁··▁▁▅▆● beats 48/52                     —  not counted yet: no other model in the …
 </pre>
 
@@ -64,7 +64,7 @@ test            result  vs the others in its run    difficulty  counts  why
 
 </details>
 
-<details><summary>math · #27 of 467 · 31% of its score</summary>
+<details><summary>math · #27 of 467 · 30% of its score</summary>
 
 Beats [Claude Opus 5.6](claude-opus-5-6.md), [Claude Sonnet 5.6](claude-sonnet-5-6.md), [GPT-5.4 Pro](gpt-5-4-pro.md) here, though they rank higher overall. Trails [GPT-5.6 Terra](gpt-5-6-terra.md), [Muse Ember 1.1](muse-ember-1-1.md), [GPT-5.5](gpt-5-5.md) here, though they rank lower overall.
 
@@ -84,7 +84,7 @@ Beats [Claude Fable 5.2](claude-fable-5-2.md), [GPT-6 Astra](gpt-6-astra.md), [C
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/d9e99b0792a5e93b78ea9bea62a68167e36ddd9e/README.md">CharXiv (reasoning questions) (ma…</a>   89.0%  ▂▄▃▅▅▆▅▅▅█▆● beats 106/107  medium · avg 40%    1.4%  typical
-<a href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/d9e99b0792a5e93b78ea9bea62a68167e36ddd9e/README.md">MMMU Pro (maker)</a>                     84.1%  ▃▁▂▄▅▇▄▇▆██● beats 60/60    hard · avg 43%      0.9%  small run
+<a href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/d9e99b0792a5e93b78ea9bea62a68167e36ddd9e/README.md">MMMU Pro (maker)</a>                     84.1%  ▃▁▂▄▅▇▄▇▆██● beats 60/60    medium · avg 43%    0.9%  small run
 </pre>
 
 </details>
@@ -103,9 +103,9 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>           55.8%  ▂▆▇█▂●▁▃▃▁▄▂ beats 35/56    very hard · avg 0.6%     11%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>                    37.1%  ▃▃▆▇●▆▄▂▁·▁▂ beats 20/42    very hard · avg 0.2%     10%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         42.0%  ▆·▃██●▄▂▁▁▁▁ beats 75/103   very hard · avg 9.3%    8.5%  sharp · at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                45.0%  █▁▁▁▂▄▃●▂▁▁▁ beats 139/180  very hard · avg 5.7%    6.1%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>                    37.1%  ▃▃▆▇●▆▅▂▁·▁▃ beats 20/44    very hard · avg 0.1%     11%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         42.0%  ▆·▃██●▄▂▁▁▁▁ beats 75/103   very hard · avg 9.3%    8.4%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                45.0%  █▁▁▁▂▄▃●▂▁▁▁ beats 139/180  very hard · avg 5.7%    5.9%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         94.2%  ▁▁▁▁▂▃▅▄▄▇█● beats 225/242  hard · avg 37%          3.6%  sharp · small run · several runs
 <a href="https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv">MirrorCode (Epoch)</a>                   43.3%  ▁▁▃▃●▇▃·▁▁▁▁ beats 20/49    very hard · avg 2.4%    1.3%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    62.2%  ▁▃▂▂▆█▄●▄·▁▁ beats 89/114   very hard · avg 6.6%    1.2%  at its level · noisy
@@ -124,8 +124,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                       10   70% ▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   16% ▇▇
-<a name="first-party-moonshot-scores"></a><a href="https://www.kimi.ai/blog/kimi-k3-1-pro">Moonshot AI vendor-reported benchmark s…</a>        5    7% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   16% ▇▇
+<a name="first-party-moonshot-scores"></a><a href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/d9e99b0792a5e93b78ea9bea62a68167e36ddd9e/README.md">Moonshot AI vendor-reported benchmark s…</a>        5    7% ▇
 <a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-10-30-moonshotai-kimi-k3-1-pro-max-claude-code.json">Terminal-Bench 4.0 official leaderboard…</a>        2    7% ▇
 prior: pull toward the middle                        0% ▇
 weighted average                                   = 76.2

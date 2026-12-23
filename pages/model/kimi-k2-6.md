@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█▆▆▅●▅▂▁▁    #85 of 341     18%     13
+agent tasks         ▁▁▄█▆▆▅●▅▂▁▁    #84 of 341     18%     13
 coding              ▁▁▁▃▆█▇▆●▄▂▁    #78 of 493     16%      7
 chat &amp; writing      ▁▁▁▄▅▄▆█▆█●▁   #51 of 417*    1.8%      1
 math                ▁▂▃▆▇▄█●▂▁▁▁    #70 of 467     31%     11
@@ -24,9 +24,9 @@ vision &amp; documents  ▁▁▂▂▁▂▄▂▅▇●▄    #41 of 164    3.
 web search          ▁▁▂●▃█▄▃▁▁▁▁     #68 of 90    2.8%      3
 </pre>
 
-<details><summary>agent tasks · #85 of 341 · 18% of its score</summary>
+<details><summary>agent tasks · #84 of 341 · 18% of its score</summary>
 
-Beats [Muse Spark 1.1](muse-spark-1-1.md), [GPT-5.2](gpt-5-2.md), [Muse Spark 1.2](muse-spark-1-2.md) here, though they rank higher overall. Trails [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Claude Opus 4.5](claude-opus-4-5.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md) here, though they rank lower overall.
+Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Muse Spark 1.1](muse-spark-1-1.md), [GPT-5.2](gpt-5-2.md) here, though they rank higher overall. Trails [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Claude Opus 4.5](claude-opus-4-5.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
@@ -130,10 +130,10 @@ test                                result  vs the others in its run    difficul
 <a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>           21.7%  ▂●▇█▂▆▁▃▃▁▄▂ beats 5/56     very hard · avg 0.6%    5.3%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         90.8%  ▁▁▁▁▂▃▅▄▄▇●▃ beats 192/242  hard · avg 46%          5.1%  sharp · several runs
 <a href="https://arxiv.org/html/2606.15007v1">Humanity's Last Exam</a>                 34.8%  ▄··█▄··▄·●·▄ beats 5/6      very hard · avg 5.9%    4.7%  at its level · several runs
-<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>                     2.4%  ●▃▆▇█▆▄▂▁·▁▂ beats 1/42     very hard · avg 0.2%    3.3%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                20.0%  █▁▁▁▂●▃▆▂▁▁▁ beats 82/180   very hard · avg 5.7%    3.0%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>                     2.4%  ●▃▆▇█▆▅▂▁·▁▃ beats 1/44     very hard · avg 0.1%    3.5%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                20.0%  █▁▁▁▂●▃▆▂▁▁▁ beats 82/180   very hard · avg 5.7%    2.9%  sharp · noisy
 <a href="https://arxiv.org/html/2606.15007v1">GPQA (subset unspecified)</a>            91.0%  ▄█▄▄·▄·····● beats 6/6      hard · avg 50%          2.8%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         18.0%  ▆·▃●█▆▄▂▁▁▁▁ beats 34/103   very hard · avg 9.3%    2.7%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         18.0%  ▆·▃●█▆▄▂▁▁▁▁ beats 34/103   very hard · avg 9.3%    2.8%  sharp · noisy
 <a href="https://arxiv.org/html/2606.15007v1">MMLU-Pro</a>                             88.1%  ▄·····▄▄▄·▄● beats 5/6      medium · avg 55%        1.7%  typical
 <a href="https://arxiv.org/html/2608.30181v1">Global-MMLU-Lite</a>                     90.6%  ▃······▅··●▃ beats 4/6      medium · avg 64%        1.4%  typical
 <a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1319.2  ▁·▂▁▄▅▅▃█●▁▁ beats 55/62    avg 1045                1.3%  typical

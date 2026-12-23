@@ -6,7 +6,7 @@
 
 University of Washington · released 2023-05 · 33B params · llama-1-noncommercial-research
 
-**score 34.8** ±1.5 · #664 of 772 · from 6 benchmark results across 5 sources
+**score 34.8** ±1.4 · #664 of 772 · from 6 benchmark results across 5 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

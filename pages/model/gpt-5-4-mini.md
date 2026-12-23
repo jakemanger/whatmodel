@@ -16,7 +16,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█▆▆●▃▅▂▁▁     #96 of 341     17%     11
+agent tasks         ▁▁▄█▆▆●▃▅▂▁▁     #97 of 341     17%     11
 coding              ▁▁▁▃▆█▇▆●▄▂▁   #123 of 493*    8.4%      2
 chat &amp; writing      ▁▁▁▄▅▄▆█▆●▇▁    #69 of 417*    3.3%      1
 math                ▁▂▃▆▇▄█●▂▁▁▁    #101 of 467     35%      3
@@ -24,7 +24,7 @@ vision &amp; documents  ▁▁▂▂▁▂▄▂▅●█▄    #53 of 164*    5
 web search          ▁▁▂●▃█▄▃▁▁▁▁      #73 of 90    6.0%      3
 </pre>
 
-<details><summary>agent tasks · #96 of 341 · 17% of its score</summary>
+<details><summary>agent tasks · #97 of 341 · 17% of its score</summary>
 
 Beats [GPT-5 Pro](gpt-5-pro.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [GPT-5](gpt-5.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [GLM-5.1](glm-5-1.md), [Qwen3.5 397B-A17B](qwen3-5-397b-a17b.md) here, though they rank lower overall.
 
@@ -83,7 +83,7 @@ test                       result  vs the others in its run    difficulty       
 
 <details><summary>vision &amp; documents · #53 of 164 · 5.3% of its score</summary>
 
-Beats [MiniMax-M4](minimax-m4.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md), [Mistral 5 Flash (Preview)](mistral-5-flash.md) here, though they rank higher overall. Trails [Qwen3.6 Flash](qwen3-6-flash.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md), [Kimi K2.5](kimi-k2-5.md) here, though they rank lower overall.
+Beats [MiniMax-M4](minimax-m4.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md), [Mistral 5 Flash (Preview)](mistral-5-flash.md) here, though they rank higher overall. Trails [Qwen3.6 Flash](qwen3-6-flash.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md), [Qwen3.6 Plus](qwen3-6-plus.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run    difficulty      counts  why
@@ -111,7 +111,7 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         86.9%  ▁▁▁▁▂▃▅▄▄●█▃ beats 156/242  hard · avg 40%          4.6%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                17.0%  █▁▁▁▂●▃▆▂▁▁▁ beats 74/180   very hard · avg 5.7%    4.6%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                17.0%  █▁▁▁▂●▃▆▂▁▁▁ beats 74/180   very hard · avg 5.7%    4.5%  sharp · noisy
 <a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano">Humanity's Last Exam (maker)</a>         28.2%  ▃··▃·●▃···▃█ beats 2/7      very hard · avg 4.5%    4.1%  typical
 <a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>          7.0%  ●·▃██▆▄▂▁▁▁▁ beats 10/103   very hard · avg 9.3%    3.7%  sharp · noisy
 <a href="https://arxiv.org/html/2608.30248v1">DSEffi-Bench Pass (1,000 data-sci…</a>   62.2%  ▅··▃▅·█·▃█●▃ beats 14/15    hard · avg 24%          2.9%  at its level
