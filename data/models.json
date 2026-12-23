@@ -55187,6 +55187,46 @@
     ]
   },
   {
+    "id": "oruk-fourier-2b",
+    "name": "Oruk Fourier 2B",
+    "provider": "Oruk AI",
+    "category": "stt",
+    "released": "2026-11",
+    "released_source": "https://huggingface.co/api/models/oruk/oruk-fourier-2b",
+    "open_weights": true,
+    "license": "cc-by-nc-4.0",
+    "params_b": 2.04,
+    "params_b_source": "https://huggingface.co/oruk/oruk-fourier-2b/tree/f6380e78e53e25c29f011548dcb86fee7548e10a",
+    "params_note": "Hugging Face safetensors metadata: 2,038,052,480 parameters, BF16.",
+    "api": {
+      "url": "https://oruk.ai/models/fourier-2b",
+      "provider": "Oruk AI",
+      "price": 0.008,
+      "unit": "audio-minute",
+      "price_source": "https://oruk.ai/models/fourier-2b",
+      "price_note": "USD per audio minute: Oruk lists a prepaid reference rate of $0.0080 per minute with a one-second minimum. Product: Oruk Speech API, hosted preview. API model: oruk-fourier-2b. Price basis: published list rate. Exclusions: subscription allowances and overage. Currency: USD. Oruk official model page, observed 2026-12-23."
+    },
+    "local": {
+      "variants": [
+        {
+          "quant": "q8_0-gguf (transcribe.cpp)",
+          "gb": 2.19,
+          "gb_estimated": true,
+          "gb_source": "https://huggingface.co/oruk/oruk-fourier-2b/tree/f6380e78e53e25c29f011548dcb86fee7548e10a",
+          "cmd": "git clone https://github.com/handy-computer/transcribe.cpp.git && cd transcribe.cpp && cmake -B build && cmake --build build && hf download oruk/oruk-fourier-2b Fourier-2B-Q8_0.gguf --local-dir models/fourier && build/bin/transcribe-cli -m models/fourier/Fourier-2B-Q8_0.gguf -l en audio.wav",
+          "platform": "any",
+          "source": "https://huggingface.co/oruk/oruk-fourier-2b/blob/f6380e78e53e25c29f011548dcb86fee7548e10a/examples/handy-gguf/README.md",
+          "note": "Oruk's own Q8_0 file (2,185,030,848 bytes) in transcribe.cpp (MIT, ggml), per Oruk's transcribe.cpp guide. Input must be 16 kHz mono WAV. Needs git, cmake, a C++ compiler and the hf CLI. gb is the file size; runtime memory is higher."
+        }
+      ]
+    },
+    "model_repo": "https://huggingface.co/oruk/oruk-fourier-2b",
+    "identity_note": "oruk/oruk-fourier-2b: English recogniser fine-tuned from Qwen/Qwen3-ASR-1.7B (card front matter base_model). Weights are CC BY-NC 4.0: commercial integration and hosted inference need a separate Oruk licence. Submitted by Oruk in issue #16.",
+    "identity_sources": [
+      "https://huggingface.co/oruk/oruk-fourier-2b/blob/f6380e78e53e25c29f011548dcb86fee7548e10a/README.md"
+    ]
+  },
+  {
     "id": "parakeet-unified-en-0-6b",
     "name": "Parakeet Unified EN 0.6B",
     "provider": "NVIDIA",
